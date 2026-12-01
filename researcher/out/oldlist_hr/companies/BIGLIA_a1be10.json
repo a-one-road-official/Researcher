@@ -1,0 +1,765 @@
+{
+ "name": "BIGLIA",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T09:44:04.623105+00:00",
+ "official_url": "https://www.bigliaspa.it/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Precisione, solidità costruttiva e attenzione al dettaglio garantiscono macchine pensate per durare.",
+    "url": "https://www.bigliaspa.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Un supporto rapido, preciso e sempre vicino.",
+    "url": "https://www.bigliaspa.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Tecnologia, precisione e affidabilità raccontate attraverso lavorazioni reali,",
+    "url": "https://www.bigliaspa.it/",
+    "pass": 1
+   },
+   {
+    "quote": "applicazioni e soluzioni produttive.",
+    "url": "https://www.bigliaspa.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Soluzioni di tornitura avanzate per lavorazioni precise e affidabili.",
+    "url": "https://www.bigliaspa.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrazione, efficienza e continuità produttiva per ogni esigenza.",
+    "url": "https://www.bigliaspa.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Prestazioni elevate e massima flessibilità per produzioni complesse.",
+    "url": "https://www.bigliaspa.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Un’assistenza personalizzata, veloce e affidabile: ciò su cui da sempre",
+    "url": "https://www.bigliaspa.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Giulio ANDREOTTI: l'ombra della Prima Repubblica",
+    "url": "https://www.youtube.com/watch?v=hp4K6Bu2WeQ",
+    "pass": 3
+   },
+   {
+    "quote": "Come hanno fatto: il caso ARMAL - Industrial IoT per il monitoraggio della produzione",
+    "url": "https://www.youtube.com/watch?v=hp4K6Bu2WeQ",
+    "pass": 3
+   },
+   {
+    "quote": "Fox News Can't Defend Trump's Jensen Huang Scandal, Dems Promise to Probe NVIDIA Ties: A Closer Look",
+    "url": "https://www.youtube.com/watch?v=hp4K6Bu2WeQ",
+    "pass": 3
+   },
+   {
+    "quote": "Biglia Spa è tra i principali costruttori italiani di torni e centri di tornitura CNC e ha una presenza in 15 paesi nel mondo con oltre 17.000 macchine prodotte. E’ una realtà con più di 150 dipendenti e una capacità produttiva di 500 macchine/anno.",
+    "url": "https://www.youtube.com/watch?v=hp4K6Bu2WeQ",
+    "pass": 3
+   },
+   {
+    "quote": "Ha avviato e concluso un progetto di innovazione per produrre macchine connesse che hanno la possibilità di ordinare autono",
+    "url": "https://www.youtube.com/watch?v=hp4K6Bu2WeQ",
+    "pass": 3
+   },
+   {
+    "quote": "Ha avviato e concluso un progetto di innovazione per produrre macchine connesse che hanno la possibilità di ordinare autonomamente servizi e pezzi di ricambio grazie a un marketplace a cui le stesse macchine hanno accesso.",
+    "url": "https://www.youtube.com/watch?v=hp4K6Bu2WeQ",
+    "pass": 3
+   },
+   {
+    "quote": "Joe describes his Biglia machine as a milling machine with so much flexibility - MTDCNC - The home of CNC milling. turning, 5 axis and precision machining",
+    "url": "https://mtdcnc.com/case-studies/whitehouse-machine-tools/joe-describes-his-biglia-machine-as-a-milling-machine-with-so-much-flexibility/",
+    "pass": 3
+   },
+   {
+    "quote": "Read our privacy policy",
+    "url": "https://mtdcnc.com/case-studies/whitehouse-machine-tools/joe-describes-his-biglia-machine-as-a-milling-machine-with-so-much-flexibility/",
+    "pass": 3
+   },
+   {
+    "quote": "At the Hailsham, East Sussex factory of subcontract machinists, Dicker Precision Components, an Italian built Biglia twin-turret, twin spindle CNC turning centre supplied by Whitehouse Machine Tools has streamlined the production of a family of aluminium switch cover assemblies.",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "The savings are so great that the cycle time for producing one part of the assembly has been halved while the other part is produced in a little over one third of the time.",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "One reason for such substantial reductions is the provision on the Biglia B465- T2Y2 lathe of a second live turret with Y-axis, whereas the machine previously employed only had one. The second turret is able to operate at either spindle and allows balanced machining operations at one side or simultaneous cutting at both spindles.",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "A generous maximum driven tool speed on the Italian machine of 12,000 rpm, three times higher than on its predecessor, is a further factor contributing to raised output. Not only does it increase productivity per se, but it also reduces the breakage of tools.",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "Lee Chapman, shop floor manager at Dicker Precision said, “Modern cutting tools benefit from elevated machining speeds, whereas they suffer if they run too slowly.",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "“In particular, when profiling the outside of the assembly components, our rippers and end mills used to break frequently on the previous lathe. One or two tools would have to be replaced every day.",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "“On the Biglia, we only needed to change two cutters during the whole of the first six weeks of operation, which started in early March (2017). It is not only resulting in higher productivity but is also leading to big savings in tooling costs.”",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "Each assembly comprises a base and a cover. The former requires only a single turret to complete 2 the machining cycle. So the halving of the time taken to complete it to two minutes is due solely to the higher spindle speeds and the consequent ability to increase feed rates without risking tool breakage.",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "The cover, on the other hand, does benefit from twin-turret operation in addition to the advantages of the higher speeds and feeds. Synchronous transfer of the component after parting-off to the second spindle enables simultaneous machining of the reverse face of one component and the front of the next, resulting in a cycle time of two minutes instead of the previous 5.5 minutes.",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "Extra time is saved by including in the CNC cycle a routine for deburring the periphery of the cover and spotting holes on the back face automatically, eliminating the former need to finish each component by hand. With several thousand switch cover assemblies produced every month, the overall advantages in terms of higher productivity and reduced manufacturing costs are considerable.",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "For the first few months of operation, the B465-T2Y2 was devoted to switch cover component machining. Dicker Precision was soon well ahead of production target as a result of adopting thenew process, whereas bottlenecks were frequent before.",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "So additional work was quickly put onto the machine, including fulfilling a contract for the production of stainless steel door lock components for vans. The work came from another Whitehouse Machine Tools’ customer in the southeast of England through the machine supplier’s local sales engineer, Mark Drummond, who happened to hear that the business was available.",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "As a postscript, Mr Chapman added, “Whitehouse provided us with a turnkey installation comprising the Biglia lathe complete with tooling, programs and operator training. It has offered to program future jobs for us as well. The service so far has been brilliant.”",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "BIGLIA Unternehmensvideo",
+    "url": "https://www.youtube.com/watch?v=-Ai3ZtsCfhA",
+    "pass": 3
+   },
+   {
+    "quote": "Scopri come GROB ha supportato Officine Biglia, leader nella produzione di torni CNC da oltre 60 anni. Con soluzioni innovative – come la cella robotizzata e il centro di lavoro G350 Access – abbiamo ottimizzato tempi e produttività, dimostrando che unendo tradizione e tecnologia si crea valore e crescita duratura.",
+    "url": "https://www.youtube.com/watch?v=-Ai3ZtsCfhA",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how GROB supported Officine Biglia, a leading CNC lathe manufacturer with over 60 years of experience. Through innovative solutions – such as a robotic cell and the G350 Access machining center – we optimized cycle times and productivity, proving that combining tradition and technology creates lasting value and growth.",
+    "url": "https://www.youtube.com/watch?v=-Ai3ZtsCfhA",
+    "pass": 3
+   },
+   {
+    "quote": "For more information contact us or visit us on our website or our social media channels:",
+    "url": "https://www.youtube.com/watch?v=-Ai3ZtsCfhA",
+    "pass": 3
+   },
+   {
+    "quote": "Kontaktieren Sie uns für weitere Informationen oder besuchen Sie uns auf unserer Website oder unseren Social Media Kanälen:",
+    "url": "https://www.youtube.com/watch?v=-Ai3ZtsCfhA",
+    "pass": 3
+   },
+   {
+    "quote": "ReportAziende presenta",
+    "url": "https://www.reportaziende.it/officine_e_biglia_c_spa_mi_12849430157",
+    "pass": 3
+   },
+   {
+    "quote": "opera nella provincia di Milano con un fatturato significativamente superiore alla media provinciale. Costituita nel",
+    "url": "https://www.reportaziende.it/officine_e_biglia_c_spa_mi_12849430157",
+    "pass": 3
+   },
+   {
+    "quote": ", in leggero calo (-4,1%), a fronte di una media provinciale di €3,4 milioni. L'esercizio si chiude con",
+    "url": "https://www.reportaziende.it/officine_e_biglia_c_spa_mi_12849430157",
+    "pass": 3
+   },
+   {
+    "quote": "Visualizzazioni da utenti pro",
+    "url": "https://www.reportaziende.it/officine_e_biglia_c_spa_mi_12849430157",
+    "pass": 3
+   },
+   {
+    "quote": "13 mesi al prezzo di 12",
+    "url": "https://www.reportaziende.it/officine_e_biglia_c_spa_mi_12849430157",
+    "pass": 3
+   },
+   {
+    "quote": "13 mesi di report illimitati al prezzo di 12.",
+    "url": "https://www.reportaziende.it/officine_e_biglia_c_spa_mi_12849430157",
+    "pass": 3
+   },
+   {
+    "quote": "Abbonati entro il 7 dicembre: paghi un anno e consulti report aziendali illimitati per 13 mesi. Il prezzo che attivi oggi resta lo stesso a ogni rinnovo.",
+    "url": "https://www.reportaziende.it/officine_e_biglia_c_spa_mi_12849430157",
+    "pass": 3
+   },
+   {
+    "quote": "13 mesi di accesso al prezzo di 12",
+    "url": "https://www.reportaziende.it/officine_e_biglia_c_spa_mi_12849430157",
+    "pass": 3
+   },
+   {
+    "quote": "Prezzo bloccato per sempre, anche al rinnovo",
+    "url": "https://www.reportaziende.it/officine_e_biglia_c_spa_mi_12849430157",
+    "pass": 3
+   },
+   {
+    "quote": "Assistenza Premium al numero verde per tutta la durata",
+    "url": "https://www.reportaziende.it/officine_e_biglia_c_spa_mi_12849430157",
+    "pass": 3
+   },
+   {
+    "quote": "Scopri i piani disponibili",
+    "url": "https://www.reportaziende.it/officine_e_biglia_c_spa_mi_12849430157",
+    "pass": 3
+   },
+   {
+    "quote": "Analisi della produttività",
+    "url": "https://www.reportaziende.it/officine_e_biglia_c_spa_mi_12849430157",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "TORNITURA DA BARRA MULTIASSE",
+    "url": "https://www.bigliaspa.it/",
+    "pass": 1
+   },
+   {
+    "quote": "The savings are so great that the cycle time for producing one part of the assembly has been halved while the other part is produced in a little over one third of the time.",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Lucas Biglia - Wikipedia — Lucas Rodrigo Biglia (Spanish pronunciation: [ˈlukas roˈðɾiɣo ˈβiɣlja]; [a] born 30 January 1986) [5] is an Argentine former professional footballer who played as a defensive midfielder. Formerly of hometown clubs Argentinos Juniors and Independiente, he spent seven seasons with Belgian side Anderlecht, where he made 312 appearances in the Belgian Pro League, winning fou",
+    "url": "https://en.wikipedia.org/wiki/Lucas_Biglia",
+    "pass": 3
+   },
+   {
+    "quote": "Home_en - Biglia Spa — Tailored Solutions Why Biglia Gives You More Products Quality Services Biglia offers tailored, flexible and reliable solutions designed to meet a wide range of turning requirements. Learn More + Precision, robust construction and attention to detail ensure machines engineered for long-lasting performance. Discover More + Technical assistance, spare parts and specialized supp",
+    "url": "https://www.bigliaspa.it/en/home_en/",
+    "pass": 3
+   },
+   {
+    "quote": "Factory_en - Biglia Spa — Biglia S.p.A. Company Precision, innovation and reliability since 1958. About us Officine Biglia Founded in 1958 in Incisa Scapaccino, in the province of Asti, Biglia is one of Italy’s leading manufacturers of CNC lathes and turning centers. Reliability and expertise guide every stage of our work. Today, the company operates in numerous countries worldwide and […]",
+    "url": "https://www.bigliaspa.it/en/factory_en/",
+    "pass": 3
+   },
+   {
+    "quote": "BIGLIAモデル、販売、オークション、探し求める、販売店、販売代理店... — Today BIGLIA is an industrial reality with 160 employees. Since 1958 BIGLIA have produced more than 10,000 machines, of which about 5,500 are CNC-lathes. Reliability, accuracy and performance are assured by using state-of-the-art components, by monitoring manufacturing process closely and employing advanced production technology wherever ...",
+    "url": "https://www.machinetools.com/ja/brands/biglia",
+    "pass": 3
+   },
+   {
+    "quote": "Come hanno fatto : Il caso di Biglia e la machine customer ...Joe describes his Biglia machine as a milling machine with so ...Mintdale Engineering go from four operations to ONE with the ...FAST TWIN TURRET BIGLIA OFFERS BIG CYCLE TIME REDUCTIONSGROB Customer TechStories – Biglia - YouTubequality_en - Biglia Spa — Aug 24, 2022 · Biglia Spa è tra i principali costruttori italiani di torni e centri",
+    "url": "https://www.youtube.com/watch?v=hp4K6Bu2WeQ",
+    "pass": 3
+   },
+   {
+    "quote": "Joe describes his Biglia machine as a milling machine with so ... — Jul 13, 2021 · Joe ordered his Biglia machine from Whitehouse machine tools without a 2nd viewing. His company had a lot of components that were going through the shop on different machines for different operations. The versatility of this mill turn machine is perfect for Roscomac thanks to it’s large ATC, the equal capability of ",
+    "url": "https://mtdcnc.com/case-studies/whitehouse-machine-tools/joe-describes-his-biglia-machine-as-a-milling-machine-with-so-much-flexibility/",
+    "pass": 3
+   },
+   {
+    "quote": "FAST TWIN TURRET BIGLIA OFFERS BIG CYCLE TIME REDUCTIONS — At the Hailsham, East Sussex factory of subcontract machinists, Dicker Precision Components, an Italian built Biglia twin-turret, twin spindle CNC turning centre supplied by Whitehouse Machine Tools has streamlined the production of a family of aluminium switch cover assemblies",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "GROB Customer TechStories – Biglia - YouTubequality_en - Biglia Spa — May 27, 2025 · Scopri come GROB ha supportato Officine Biglia, leader nella produzione di torni CNC da oltre 60 anni. Con soluzioni innovative – come la cella robotizzata e... Our production facilities are equipped with the latest technologies to optimize both manufacturing and testing processes. For many years, Biglia has been ",
+    "url": "https://www.youtube.com/watch?v=-Ai3ZtsCfhA",
+    "pass": 3
+   },
+   {
+    "quote": "quality_en - Biglia Spa — Our production facilities are equipped with the latest technologies to optimize both manufacturing and testing processes. For many years, Biglia has been developing and offering a range of multitasking, multi-turret and Industry 4.0 Ready turning centers designed to meet a wide variety of customer requirements. Mauro Biglia Contact",
+    "url": "https://www.bigliaspa.it/en/quality_en/",
+    "pass": 3
+   },
+   {
+    "quote": "Biglia Spa Overview & Revenue | ContactOut — Biglia Spa is a Machinery Manufacturing company founded in 1958, headquartered in Incisa Scapaccino, Italy. See $3.8M revenue and verified contacts.",
+    "url": "https://contactout.com/company/Biglia-Spa-11702",
+    "pass": 3
+   },
+   {
+    "quote": "Biglia - Crunchbase Company Profile & FundingBiglia - Overview, News & Competitors | ZoomInfo.comOFFICINE E. BIGLIA & C. S.P.A. - Bilancio, Fatturato, Visure ...founded – Overview – Funding, Revenue & Growth – 2026Biglia Spa Information - RocketReachFactory_en - Biglia Spa — Machinery Manufacturing Companies With Fewer Than 1000 Employees (Top 10K) 9,753 Number of Organizations • $31.1B Total Fund",
+    "url": "https://www.crunchbase.com/organization/biglia",
+    "pass": 3
+   },
+   {
+    "quote": "Biglia - Overview, News & Competitors | ZoomInfo.com — View Biglia (www.bigliasrl.it) location in Li, Italy , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/biglia-srl/539494836",
+    "pass": 3
+   },
+   {
+    "quote": "OFFICINE E. BIGLIA & C. S.P.A. - Bilancio, Fatturato, Visure ... — OFFICINE E. BIGLIA & C. S.P.A. opera nella provincia di Milano con un fatturato significativamente superiore alla media provinciale. Costituita nel 1987, la società conta 39 anni di attività. Nel 2025 il fatturato è di €42,7 milioni, in leggero calo (-4,1%), a fronte di una media provinciale di €3,4 milioni. L'esercizio si chiude c",
+    "url": "https://www.reportaziende.it/officine_e_biglia_c_spa_mi_12849430157",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Come hanno fatto: il caso ARMAL - Industrial IoT per il monitoraggio della produzione",
+    "url": "https://www.youtube.com/watch?v=hp4K6Bu2WeQ",
+    "pass": 3
+   },
+   {
+    "quote": "European Dealers Visit Brother’s Kariya Factory in Japan",
+    "url": "https://mtdcnc.com/case-studies/whitehouse-machine-tools/joe-describes-his-biglia-machine-as-a-milling-machine-with-so-much-flexibility/",
+    "pass": 3
+   },
+   {
+    "quote": "At the Hailsham, East Sussex factory of subcontract machinists, Dicker Precision Components, an Italian built Biglia twin-turret, twin spindle CNC turning centre supplied by Whitehouse Machine Tools has streamlined the production of a family of aluminium switch cover assemblies.",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "Lee Chapman, shop floor manager at Dicker Precision said, “Modern cutting tools benefit from elevated machining speeds, whereas they suffer if they run too slowly.",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "Extra time is saved by including in the CNC cycle a routine for deburring the periphery of the cover and spotting holes on the back face automatically, eliminating the former need to finish each component by hand. With several thousand switch cover assemblies produced every month, the overall advantages in terms of higher productivity and reduced manufacturing costs are considerable.",
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how GROB supported Officine Biglia, a leading CNC lathe manufacturer with over 60 years of experience. Through innovative solutions – such as a robotic cell and the G350 Access machining center – we optimized cycle times and productivity, proving that combining tradition and technology creates lasting value and growth.",
+    "url": "https://www.youtube.com/watch?v=-Ai3ZtsCfhA",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "European Dealers Visit Brother’s Kariya Factory in Japan",
+    "url": "https://mtdcnc.com/case-studies/whitehouse-machine-tools/joe-describes-his-biglia-machine-as-a-milling-machine-with-so-much-flexibility/",
+    "pass": 3
+   },
+   {
+    "quote": "GROB顧客導入事例 — NOVA G750",
+    "url": "https://www.youtube.com/watch?v=-Ai3ZtsCfhA",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For more information contact us or visit us on our website or our social media channels:",
+    "url": "https://www.youtube.com/watch?v=-Ai3ZtsCfhA",
+    "pass": 3
+   },
+   {
+    "quote": "E-mail: info@de.grobgroup.com",
+    "url": "https://www.youtube.com/watch?v=-Ai3ZtsCfhA",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Richard Biglia (@richardbiglia) / X 1 Richard Biglia @richardbiglia Jan 15, 2012 twitter em NY não é muito usado mesmo, não é por nada que o meu criou teia de aranha",
+    "url": "https://x.com/richardbiglia",
+    "pass": 3
+   },
+   {
+    "quote": "Richard Biglia (@bigliarichard) / X 64 1.5K 52K Richard Biglia @bigliarichard Jul 30 @escariaoreal na minha cabeça tinha sido um beijão, mas foi muito mais que eu tinha imaginado",
+    "url": "https://x.com/bigliarichard",
+    "pass": 3
+   },
+   {
+    "quote": "Biglia Blu (@Biglia_Blu) / Posts / X Biglia Blu Un grande privilegio avere nostra ospite Jane Pettigrew, autrice insieme a Victoria Bisogno del \"Manuale del Sommelier del Tè\"",
+    "url": "https://x.com/Biglia_Blu",
+    "pass": 3
+   },
+   {
+    "quote": "lia ️ (@__BIGLIA) / X STL ️HTX These posts are protected Only approved followers can see @__BIGLIA’s posts.",
+    "url": "https://x.com/__BIGLIA",
+    "pass": 3
+   },
+   {
+    "quote": "Richard Biglia (@richardbiglia) / X 441 followers · 192 following. Porto Alegre/Caxias do Sul. Joined Jul 2009. See the latest conversations with @richardbiglia",
+    "url": "https://x.com/richardbiglia",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Biglia Spa - LinkedIn Biglia Spa | 5,839 followers on LinkedIn. Turning and milling centers since 1958 | Established in 1958 in Incisa Scapaccino in the province of Asti, Biglia is one of the leading Italian ...",
+    "url": "https://www.linkedin.com/company/biglia-spa",
+    "pass": 3
+   },
+   {
+    "quote": "1000+ \"Biglia\" profiles | LinkedIn View the profiles of professionals named \"Biglia\" on LinkedIn. There are 1000+ professionals named \"Biglia\", who use LinkedIn to exchange information, ideas, and opportunities.",
+    "url": "https://www.linkedin.com/pub/dir/+/Biglia",
+    "pass": 3
+   },
+   {
+    "quote": "Mauro Biglia - Responsabile Commerciale, officine biglia spa ...Carlo Biglia - Commerciale presso Officine E. Biglia & C. S.p ...Gustavo Centeno Biglia - Partner of Corporate, M&A and ...Luis Fernando Biglia Rodriguês - International Purchaser ...Nicolas Biglia - Beautiful Sports | LinkedIn Responsabile Commerciale, officine biglia spa · Esperienza: officine biglia spa · Località: Incisa Scapaccin",
+    "url": "https://it.linkedin.com/in/mauro-biglia-252a3328",
+    "pass": 3
+   },
+   {
+    "quote": "Carlo Biglia - Commerciale presso Officine E. Biglia & C. S.p ...Gustavo Centeno Biglia - Partner of Corporate, M&A and ...Luis Fernando Biglia Rodriguês - International Purchaser ...Nicolas Biglia - Beautiful Sports | LinkedIn Commerciale presso Officine E. Biglia & C. S.p.a. · Laureato al Politecnico di Torino in Ingegneria nel 2015, dopo una breve esperienza negli Stati Uniti dove ho potuto aff",
+    "url": "https://it.linkedin.com/in/carlo-biglia-434aa5112",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Richard Biglia - Facebook Richard Biglia is on Facebook. Join Facebook to connect with Richard Biglia and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/richard.biglia/",
+    "pass": 3
+   },
+   {
+    "quote": "Elisabetta Biglia (@elisabetta.biglia) • Facebook, Connect ... Elisabetta Biglia is on Facebook. Join Facebook to connect with Elisabetta Biglia and others you may know. Facebook gives people the power to share and...",
+    "url": "https://www.facebook.com/elisabetta.biglia/photos_albums/",
+    "pass": 3
+   },
+   {
+    "quote": "EU AMO ITAPORANGA | Facebook Nov 24, 2026 · #ITAPORANGA: Ponte sobre o Ribeirão Vermelho, na SP-281 é novamente interditada em Itaporanga A ponte sobre o Ribeirão Vermelho do Sul, localizada no km 55 da Rodovia Aparecido Biglia Filho (SP-281), próximo a Itaporanga, foi novamente interditada devido à elevação do nível do manancial.",
+    "url": "https://business.facebook.com/groups/168381923340803/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bigliaspa.it/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/Big_Hit_Japan",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lucas_Biglia",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=hp4K6Bu2WeQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mtdcnc.com/case-studies/whitehouse-machine-tools/joe-describes-his-biglia-machine-as-a-milling-machine-with-so-much-flexibility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-Ai3ZtsCfhA",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://contactout.com/company/Biglia-Spa-11702",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/biglia",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/biglia-srl/539494836",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reportaziende.it/officine_e_biglia_c_spa_mi_12849430157",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/richardbiglia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/bigliarichard",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Biglia_Blu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/biglia-spa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pub/dir/+/Biglia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/mauro-biglia-252a3328",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/carlo-biglia-434aa5112",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/richard.biglia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/elisabetta.biglia/photos_albums/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/168381923340803/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/__BIGLIA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/bigliarichard",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/richardbiglia",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BIGLIA 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BIGLIA 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BIGLIA Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Big_Hit_Japan",
+    "https://en.wikipedia.org/wiki/Lucas_Biglia",
+    "https://www.bigliaspa.it/en/home_en/",
+    "https://www.bigliaspa.it/en/factory_en/",
+    "https://www.machinetools.com/ja/brands/biglia",
+    "https://pdf.directindustry.com/ja/pdf/biglia-16571.html",
+    "https://www.ebay.com/itm/317562117385",
+    "https://www.biglia.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "BIGLIA manufacturing customer case study",
+   "results": [
+    "https://www.youtube.com/watch?v=hp4K6Bu2WeQ",
+    "https://mtdcnc.com/case-studies/whitehouse-machine-tools/joe-describes-his-biglia-machine-as-a-milling-machine-with-so-much-flexibility/",
+    "https://www.wmtcnc.com/case-studies/fast-twin-turret-biglia-offers-big-cycle-time-reductions/",
+    "https://www.youtube.com/watch?v=-Ai3ZtsCfhA",
+    "https://www.bigliaspa.it/en/quality_en/",
+    "https://www.wmtcnc.com/case-studies/vision-engineering-continues-expansion-of-its-uk-manufacturing-capability-with-new-biglia-lathe/",
+    "https://mtdcnc.com/case-studies/whitehouse-machine-tools/mintdale-engineering-go-from-four-operations-to-one-with-the-biglia-machine-from-whitehouse-machine-tools/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BIGLIA white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.bartendersoftware.com/partners"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BIGLIA founded funding employees revenue",
+   "results": [
+    "https://contactout.com/company/Biglia-Spa-11702",
+    "https://www.crunchbase.com/organization/biglia",
+    "https://www.zoominfo.com/c/biglia-srl/539494836",
+    "https://www.reportaziende.it/officine_e_biglia_c_spa_mi_12849430157",
+    "https://compworth.com/company/founded",
+    "https://rocketreach.co/biglia-spa-profile_b4174013ff8add01",
+    "https://www.bigliaspa.it/en/factory_en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BIGLIA",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com BIGLIA",
+   "results": [
+    "https://x.com/richardbiglia",
+    "https://x.com/bigliarichard",
+    "https://about.x.com/en",
+    "https://x.com/Biglia_Blu",
+    "https://x.com/Uyi_Biglia",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BIGLIA",
+   "results": [
+    "https://www.linkedin.com/company/biglia-spa",
+    "https://www.linkedin.com/pub/dir/+/Biglia",
+    "https://it.linkedin.com/in/mauro-biglia-252a3328",
+    "https://it.linkedin.com/in/carlo-biglia-434aa5112",
+    "https://br.linkedin.com/in/gustavocentenobiglia/en",
+    "https://br.linkedin.com/in/luisbiglia/en",
+    "https://be.linkedin.com/in/nicolas-biglia"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com BIGLIA",
+   "results": [
+    "https://www.facebook.com/richard.biglia/",
+    "https://www.facebook.com/elisabetta.biglia/photos_albums/",
+    "https://secure.facebook.com/",
+    "https://business.facebook.com/groups/168381923340803/",
+    "https://www.facebook.com/biglia.palchi.in.pista/",
+    "https://www.facebook.com/bigliadelseven/",
+    "https://business.facebook.com/groups/lailac/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BIGLIA note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://plus-note.jp/message/",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://plus-note.jp/message.html",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BIGLIA X 投稿",
+   "results": [
+    "https://x.com/__BIGLIA",
+    "https://x.com/bigliarichard",
+    "https://www.patreon.com/BigliaMods?l=ja-JP",
+    "https://x.com/richardbiglia",
+    "https://x.com/AlexandraBiglia",
+    "https://www.patreon.com/BigliaMods",
+    "https://www.biglia.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

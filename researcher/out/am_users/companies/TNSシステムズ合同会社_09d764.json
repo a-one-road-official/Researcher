@@ -1,0 +1,370 @@
+{
+ "name": "TNSシステムズ合同会社",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T09:31:06.935482+00:00",
+ "official_url": "http://www.tns-systems.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "半導体・FPD関連の製造・検査装置を、ご要望に合わせてカスタマイズしたシステムとしてお届けいたします",
+    "url": "http://www.tns-systems.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "フォトン・エミッション顕微鏡 YAGレーザー薄膜加工装置 半導体故障解析用治具 サーモチャックユニット プローブシステム プロービングテスト用冶具・部品等（フィクスチャ,プローブ,ケーブル,コネクタ等） 各種レーザーシステム 特注品 他",
+    "url": "http://www.tns-systems.jp/page/company",
+    "pass": 1
+   },
+   {
+    "quote": "フォトン・エミッション顕微鏡 PEMS-1000（Photon Emission Microscope System）は、半導体デバイスやFPD等の動作に伴い発生する微弱な発光現象（ホットエレクトロン、リーク、ラッチアップ等による発光）を検出し、不良個所を素早く特定する故障解析装置です",
+    "url": "http://www.tns-systems.jp/items",
+    "pass": 1
+   },
+   {
+    "quote": "YAGレーザー薄膜加工装置 VL-Cシリーズは、半導体の解析、FPDのリペア等の用途で幅広く使用されているYAGレーザーを搭載した薄膜加工装置です",
+    "url": "http://www.tns-systems.jp/items",
+    "pass": 1
+   },
+   {
+    "quote": "TNSシステムズ合同会社は、半導体・FPD関連の製造・検査装置を、",
+    "url": "https://mono.ipros.com/company/detail/2116060/",
+    "pass": 3
+   },
+   {
+    "quote": "主力製品は半導体等の解析で使用される故障解析装置、試料表面の",
+    "url": "https://mono.ipros.com/company/detail/2116060/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "フォトン・エミッション顕微鏡 YAGレーザー薄膜加工装置 半導体故障解析用治具 サーモチャックユニット プローブシステム プロービングテスト用冶具・部品等（フィクスチャ,プローブ,ケーブル,コネクタ等） 各種レーザーシステム 特注品 他",
+    "url": "http://www.tns-systems.jp/page/company",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "（※対象物材質、下地、加工条件等により異なります",
+    "url": "http://www.tns-systems.jp/items",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "※、応用物理学会附設展示会招待券をお送りいたしますので、お問い合わせページよりお申し込みください",
+    "url": "http://www.tns-systems.jp/whatsnew/view/yag",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://mono.ipros.com/company/detail/2116060/",
+    "pass": 3
+   },
+   {
+    "quote": "主力製品は半導体等の解析で使用される故障解析装置、試料表面の",
+    "url": "https://mono.ipros.com/company/detail/2116060/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (3)",
+    "url": "https://mono.ipros.com/company/detail/2116060/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TNSシステムズ 合同 会社 - イプロス ものづくり — TNSシステムズ 合同 会社 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/2116060/",
+    "pass": 3
+   },
+   {
+    "quote": "組織 概要 - TNSシステムズ合同会社 — 組織 概要 - TNSシステムズ合同会社 TNSシステムズ合同会社 http://www.tns-systems.jp > page > company",
+    "url": "http://www.tns-systems.jp/page/company",
+    "pass": 3
+   },
+   {
+    "quote": "取扱メーカー- TNSシステムズ 合同 会社 - 東機通商株式会社 — 取扱メーカー- TNSシステムズ 合同 会社 - 東機通商株式会社 東機通商 https://toki-com.co.jp > makers > maker099",
+    "url": "https://toki-com.co.jp/makers/maker099.html",
+    "pass": 3
+   },
+   {
+    "quote": "TNSシステムズ 合同会社（千葉県）の 会社概要 ・役員 — TNSシステムズ 合同会社（千葉県）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > 企業検索",
+    "url": "https://compalyze.co.jp/company/3040003001947",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ フォーム - TNSシステムズ合同会社 — お問い合わせ フォーム - TNSシステムズ合同会社 TNSシステムズ合同会社 http://www.tns-systems.jp > contact",
+    "url": "http://www.tns-systems.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "TNSシステムズ 合同会社 - イプロス ものづくり — TNSシステムズ 合同会社 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/2116060/",
+    "pass": 3
+   },
+   {
+    "quote": "取扱メーカー- TNSシステムズ 合同会社 - 東機通商株式会社 — 取扱メーカー- TNSシステムズ 合同会社 - 東機通商株式会社 東機通商 https://toki-com.co.jp > makers > maker099",
+    "url": "https://toki-com.co.jp/makers/maker099.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.tns-systems.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tns-systems.jp/page/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tns-systems.jp/items",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tns-systems.jp/whatsnew/view/yag",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2116060/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toki-com.co.jp/makers/maker099.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2116060/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toki-com.co.jp/makers/maker099.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TNSシステムズ 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://asiaplanning.com/machining/column/column-4733/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TNSシステムズ 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2116060/",
+    "http://www.tns-systems.jp/page/company",
+    "https://toki-com.co.jp/makers/maker099.html",
+    "https://www.tns-it.jp/about/",
+    "https://compalyze.co.jp/company/3040003001947",
+    "http://www.tns-systems.jp/",
+    "https://cnavi.g-search.or.jp/detail/3040003001947.html",
+    "https://lawplayer.com/jp/company/3040003001947",
+    "https://mono.ipros.com/company/detail/2116060/category/",
+    "https://www.ntsholdings-group.jp/company/systems/profile"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "TNSシステムズ お問い合わせ メール",
+   "results": [
+    "http://www.tns-systems.jp/contact",
+    "https://mono.ipros.com/company/detail/2116060/",
+    "https://toki-com.co.jp/makers/maker099.html",
+    "https://www.toyotasystems.com/contact/",
+    "https://www.tns-it.jp/inquiry/",
+    "http://www.tns-systems.jp/page/company",
+    "https://tns-am.com/contact/",
+    "https://tns.inc/contact/",
+    "http://www.tnscompany.co.jp/contact/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com TNSシステムズ",
+   "results": [
+    "https://note.com/johnny_guitarra/n/n767abfc6f5e2",
+    "https://note.com/apt_spirea516/n/n8b67875e27f2",
+    "https://note.com/nn1112/n/ndc6c8e696002",
+    "https://note.com/karmand/n/n04bfc8acd970",
+    "https://note.com/apt_spirea516/n/n235318517da9",
+    "https://note.com/momonya_/n/ndbd5118b5f71?hl=en",
+    "https://note.com/ldf_poppin0714/n/nd877f9b25bde",
+    "https://note.com/witty_elk152/n/n8f15b4ea2ff6?hl=en",
+    "https://note.com/bbbetch11/n/nbd083c85cf73",
+    "https://note.com/furunosystems"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com TNSシステムズ",
+   "results": [
+    "https://x.com/Foxhoundfl",
+    "https://x.com/TampaNeverSleep/status/2118878085634576877",
+    "https://x.com/TongNeverSleeps/status/2091276482685411640",
+    "https://x.com/RellFGC",
+    "https://x.com/ProXYTCG",
+    "https://x.com/jaytsu_",
+    "https://x.com/UpdatesChennai/status/2065689084828541288",
+    "https://x.com/southpawflash",
+    "https://x.com/KingJobber/status/2125364804743291182",
+    "https://x.com/GTekFGC/status/2122745209314553901"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com TNSシステムズ",
+   "results": [
+    "https://jp.linkedin.com/company/tns",
+    "https://in.linkedin.com/company/tns-networking-solution-pvt-ltd",
+    "https://www.linkedin.com/company/tns-cabling",
+    "https://in.linkedin.com/in/dr-sanjay-saini-5b656519",
+    "https://www.linkedin.com/in/robert-oppermann-675b8048",
+    "https://www.linkedin.com/in/malcolm-galindo-09381930",
+    "https://www.linkedin.com/in/stephen-hathaway-b989a467",
+    "https://www.linkedin.com/in/matthewloschert",
+    "https://www.linkedin.com/in/susanlove",
+    "https://www.linkedin.com/company/tns/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com TNSシステムズ",
+   "results": [
+    "https://www.facebook.com/mapeiusa/videos/the-right-surface-makes-all-the-difference-for-the-flying-pickle-project-with-co/933899089003239/",
+    "https://www.facebook.com/cmclb/videos/get-your-sport-court-ready-with-mapecoat-tns-multilayered-acrylic-systems-from-m/1572462557771907/",
+    "https://www.facebook.com/TnsDiamonds/videos/heres-how-watch-dealers-build-trust-establish-credit-and-use-something-called-a/29775867258705490/",
+    "https://www.facebook.com/MapeiMY/videos/mapecoat-tns-system-is-a-coating-and-finishing-system-made-from-arcylic-resin-in/842525867814072/",
+    "https://www.facebook.com/cmclb/videos/get-your-sport-court-ready-with-mapecoat-tns-multilayered-acrylic-systems-from-m/901975666002449/",
+    "https://www.facebook.com/cmclb/posts/get-your-sport-court-ready-with-mapecoat-tns-multilayered-acrylic-systems-from-m/1042360764735318/",
+    "https://www.facebook.com/TechnologyNetworksandSystems/",
+    "https://www.facebook.com/MapeiMY/posts/locateapickleballcourt-pickle-world-ampheads-up-at-kl-area-looking-for-a-pickleb/1687761833393059/",
+    "https://www.facebook.com/groups/nonleague/posts/2495512553987815/",
+    "https://www.facebook.com/tns365/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TNSシステムズ note 社長",
+   "results": [
+    "http://www.tns-systems.jp/page/company",
+    "https://mono.ipros.com/company/detail/2116060/",
+    "https://toki-com.co.jp/makers/maker099.html",
+    "https://support.hpe.com/hpesc/public/docDisplay?docId=a00090091en_us&page=GUID-D7147C7F-2016-0901-025E-00000000047D.html&docLocale=en_US",
+    "https://note.com/kakuka0904/n/nd0cafe426e15",
+    "https://tachyon-networks.freshdesk.com/support/solutions/articles/67000719274-tns-100-private-mib",
+    "https://www.oracle.com/security-alerts/alert-cve-2012-1675.html",
+    "http://www.tns-systems.jp/",
+    "https://ieeecss.org/publication/transactions-automatic-control",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TNSシステムズ X 投稿",
+   "results": [
+    "http://www.tns-systems.jp/items",
+    "https://toki-com.co.jp/makers/maker099.html",
+    "https://x.com/search?q=%24tns&src=cashtag_click",
+    "https://ieee-npss.org/publications/transactions-on-nuclear-science/",
+    "https://www.wis-tns.org/sites/default/files/TNS_Japanese.pdf",
+    "https://www.toyotasystems.com/service/edi/u-diex/doc/tnspkg-qa/",
+    "https://journals.ieeeauthorcenter.ieee.org/wp-content/uploads/sites/7/IEEE-Article-Processing-Charges-List.pdf",
+    "https://www.youtube.com/watch?v=aVAeN3prJg4&vl=ja",
+    "https://www.reddit.com/r/TreeClimbing/comments/1r03ui7/msystem_a_fast_srt_ascending_system/",
+    "http://tns-systems.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部7頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部7頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

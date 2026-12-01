@@ -1,0 +1,334 @@
+{
+ "name": "東栄バネ株式会社 営業部",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:32:38.285989+00:00",
+ "official_url": "http://www.toeibane.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　我妻慶信",
+    "url": "http://www.toeibane.co.jp/kaisyaannai.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社 〒103-0012　東京都中央区日本橋堀留町1-8-7　→ アクセス ＴＥＬ　03-5623-3610 ＦＡＸ　03-5623-3615 生産拠点：木更津工場 〒292-0834　千葉県木更津市潮見6-22　→ アクセス ＴＥＬ　0438-36-4571 ＦＡＸ　0438-36-4574",
+    "url": "http://www.toeibane.co.jp/kaisyaannai.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "生産拠点",
+    "value": "木更津工場",
+    "url": "http://www.toeibane.co.jp/kaisyaannai.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "・1個の試作からスピーディーに対応！",
+    "url": "http://www.toeibane.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "バネ設計、試作などご相談下さい",
+    "url": "http://www.toeibane.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "バネ設計、試作などご相談下さい",
+    "url": "http://www.toeibane.co.jp/seihinsyoukai.html",
+    "pass": 1
+   },
+   {
+    "quote": "バネ設計、試作などご相談下さい",
+    "url": "http://www.toeibane.co.jp/kaisyaannai.html",
+    "pass": 1
+   },
+   {
+    "quote": "バネ設計、試作などご相談下さい",
+    "url": "http://www.toeibane.co.jp/accesseigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "バネ設計、試作などご相談下さい",
+    "url": "http://www.toeibane.co.jp/jisyaseihin.html",
+    "pass": 1
+   },
+   {
+    "quote": "バネ設計、試作などご相談下さい",
+    "url": "http://www.toeibane.co.jp/accesskisaradu.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "自社製品 ランプシェード 東栄バネ株式会社",
+    "url": "http://www.toeibane.co.jp/jisyaseihin.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.toeibane.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.toeibane.co.jp/seihinsyoukai.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.toeibane.co.jp/kaisyaannai.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.toeibane.co.jp/accesseigyou.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.toeibane.co.jp/jisyaseihin.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.toeibane.co.jp/accesskisaradu.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://metoree.com/companies/5631/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000481052/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bane-shisaku.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2028515/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/5631/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2028515/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/5631/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "東栄バネ 営業部 取扱製品 試作 小ロット",
+   "results": [
+    "https://metoree.com/companies/5631/",
+    "https://mono.ipros.com/product/detail/2000481052/",
+    "https://www.bane-shisaku.com/products/",
+    "https://sp-w.co.jp/performance/127",
+    "https://www.fusehatsu.co.jp/flow/supring-short-lot-production.html",
+    "http://sinassp.com/spring.html",
+    "https://www.riken-spring.com/product/prototype/",
+    "https://diaspring.info/spring-prototype/about.html",
+    "http://www.tokusen-k.jp/menu/work/work.html",
+    "https://diaspring.info/spring-prototype/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "東栄バネ 営業部 会社概要 事業内容",
+   "results": [
+    "http://www.toeibane.co.jp/kaisyaannai.html",
+    "https://mono.ipros.com/company/detail/2028515/",
+    "https://metoree.com/companies/5631/",
+    "https://compalyze.co.jp/company/2010001052302",
+    "https://www.atengineer.com/pr/toeibane/company",
+    "https://p-compass.com/toeibane/",
+    "https://www.buffett-code.com/company/60dovzw7i2/",
+    "https://www.toeitanshi.co.jp/company/",
+    "https://www.tokaibane.com/com/about.html",
+    "https://mono.ipros.com/company/detail/2028515/category/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "東栄バネ 営業部 お問い合わせ メール",
+   "results": [
+    "http://www.toeibane.co.jp/accesseigyou.html",
+    "https://mono.ipros.com/company/detail/2028515/",
+    "https://metoree.com/companies/5631/",
+    "http://www.toeibane.co.jp/",
+    "https://www.buffett-code.com/company/b00fj06cpm/",
+    "https://www.touei.co.jp/contact/",
+    "https://www.city.yokosuka.kanagawa.jp/4421/shoukou/seizogyo/documents/matchingguide_2024_2.pdf",
+    "https://kansai.touch-match.jp/job_802666"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:note.com 東栄バネ 営業部",
+   "results": [
+    "https://note.com/hirose_museum/n/n8602e933aa4f",
+    "https://note.com/megane_kun/n/n81c0d64914ff",
+    "https://note.com/hirose_museum/n/ndac577a3a004",
+    "https://note.com/clipcorporation/n/na522faa48a5e",
+    "https://note.com/tokutoku777/n/nd40ce39e8f89",
+    "https://note.com/fab_kanano",
+    "https://note.com/toko_sangyo/n/n6cf0588088bd",
+    "https://note.com/gangle/n/nfdeb8155206c",
+    "https://note.com/azism/n/nbd79a5f7c761",
+    "https://note.com/triangler34/n/ne39c120ab3ed"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:x.com 東栄バネ 営業部",
+   "results": [
+    "https://x.com/toeibane/status/2040389013622927397",
+    "https://x.com/toeibane/status/2039858218047070331",
+    "https://x.com/toeibane/status/2036239774093398514",
+    "https://x.com/toeibane/status/2040221648469790766",
+    "https://x.com/TOEI_KOUHOU1081",
+    "https://x.com/labinox_toei",
+    "https://x.com/TOEI_KOUHOU1081/status/2072885543625711744"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 東栄バネ 営業部",
+   "results": [
+    "https://www.linkedin.com/pub/dir/+/Terakura",
+    "https://jp.linkedin.com/in/健人-寺倉-8507a1190",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102",
+    "https://www.linkedin.com/in/ramonanee",
+    "https://in.linkedin.com/company/linkedin",
+    "https://pk.linkedin.com/company/walee",
+    "https://jp.linkedin.com/in/春樹-加納-2a7600335",
+    "https://www.linkedin.com/pub/dir/+/Terakura/jp-0-Japan"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com 東栄バネ 営業部",
+   "results": [
+    "https://www.facebook.com/p/%E6%9D%B1%E6%A0%84%E3%83%90%E3%83%8D%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100054269990475/",
+    "https://www.facebook.com/100003078256507/videos/%E3%83%AD%E3%83%94%E3%82%A2%E8%A1%8C%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8B%E3%82%81%E3%81%A3%E3%81%A1%E3%82%83%E8%A1%8C%E3%81%8D%E3%81%9F%E3%81%84%E3%82%93%E3%81%A0%E3%81%91%E3%81%A9%E3%81%BE%E3%81%A0%E6%B7%B7%E3%82%93%E3%81%A7%E3%82%8B%E3%81%8B%E3%81%AA%E7%86%8A%E6%9C%AC-%E3%83%AD%E3%83%94%E3%82%A2/1060674580334476/",
+    "https://www.facebook.com/Tokaibane.co.jp/",
+    "https://www.facebook.com/toei.co.ltd/",
+    "https://www.facebook.com/TOEIkouhou/",
+    "https://www.facebook.com/p/東栄バネ株式会社-100054269990475/",
+    "https://www.facebook.com/100054269990475/posts/光回線電話fax復旧のご案内昨日より発生しておりました弊社営業本部での光回線のトラブルは先ほど8月18日16時頃改善復旧を致しましたお客様関係各位におかれまして/2376141882680921/",
+    "https://www.facebook.com/100054269990475/posts/創立64年を迎えましたおかげさまで弊社は創立64周年を迎えました一人ひとりの努力そして皆さまの支えがあってこその64年これからもどうぞよろしくお願いいたします/1227511372401184/",
+    "https://www.facebook.com/100054269990475/posts/夏季休業期間のおしらせ弊社では2024年8月10日土から2024年8月18日日まで夏季休業とさせていただきますご不便おかけ致しますが何卒ご理解とご協力をお願い申/977484727403851/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "東栄バネ 営業部 note 社長",
+   "results": [
+    "http://www.toeibane.co.jp/kaisyaannai.html",
+    "https://note.com/yoikaisha/n/ne9f1e50d2343",
+    "https://note.com/tag/%E3%83%90%E3%83%8D",
+    "https://www.tkc.jp/cc/senkei/201306_interview",
+    "https://diamond.jp/articles/-/5232",
+    "https://syukatsu-kaigi.jp/companies/160477/post_items/11/word_mouths",
+    "https://note.com/seihatsu_spring/n/nea2c5ccf360c",
+    "https://note.com/itb_brn/n/n22d319f54441",
+    "https://www.youtube.com/watch?v=KoAUCLh14OA",
+    "https://xsji.restartreality.org/東栄ハネ-コイル-東栄ハネ株式会社-社長-東栄ハネ/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "東栄バネ 営業部 X 投稿",
+   "results": [
+    "http://www.toeibane.co.jp/kaisyaannai.html",
+    "https://x.com/meihou_MSC/status/1689505877668368385",
+    "https://metoree.com/companies/5631/",
+    "https://syukatsu-kaigi.jp/companies/160477/word_mouths/employee/sex/male",
+    "https://www.youtube.com/watch?v=Ee3BVdDvIY4",
+    "http://www.toeibane.co.jp/",
+    "https://toko-bane.com/",
+    "https://ja.nc-net.or.jp/company/88133/",
+    "https://www.facebook.com/p/東栄バネ株式会社-100054269990475/",
+    "https://mobile.twstalker.com/toeibane"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

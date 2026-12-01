@@ -1,0 +1,551 @@
+{
+ "name": "猪爪精密製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:58:29.433167+00:00",
+ "official_url": "https://www.inozume-ss.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "試作品、少量品、1点物など、大量生産向け工場では対応できない製品もお任せ下さい",
+    "url": "https://www.inozume-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "事業用機械の保守・補修部品の製作、自社製品部品の製作等",
+    "url": "https://www.inozume-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社で加工した製品の一部をお客様のご承諾を得たものを紹介いたします",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社製品は特に純度が高いOFC無酸素同C1020を使用いたしました",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "キモリの削りだしのブレーキ台座で、今では貴重な製品のようです",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "とても格好の良い商品ですが、弱点として汎用性が無く、ブラケットもTスロットに収まる専用のものを用意する必要があり、またそのブラケットに取り付けられる製品はTHULEのものに限られてしまいます",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "各種メーカー様の試作部品や航空宇宙用部品など、技術と精度が求められる製品加工を数多く手掛けて参りました",
+    "url": "https://www.inozume-ss.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2071537/",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙用部品など、技術と精度が求められる製品加工を",
+    "url": "https://mono.ipros.com/company/detail/2071537/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2071537/",
+    "pass": 3
+   },
+   {
+    "quote": "猪爪精密製作所の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2071537/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2071537/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■試作品、少量品、1点物など大量生産向け工場では対応できない製品に対応",
+    "url": "https://mono.ipros.com/company/detail/2071537/category/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "鉄、アルミ、ステンレスはもちろん、樹脂、チタン等の材質もお任せ下さい",
+    "url": "https://www.inozume-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "・加工賃は材質、公差（精度）、寸法等により変化します",
+    "url": "https://www.inozume-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機などにも使われていてアルミ合金の中でも強度が優れている材質です",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "材質は軽くて丈夫なチタンと錆に強いSUS304です",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "掻き出し部分はφ3のチタン、グリップ部はSUS304です",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンとSUS304の接ぎ目はM3のネジを加工してゆるみ止めに接着しています",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "ドアの外側にビス止めにて取り付ける予定の為材質は錆に強いステンレス製（SUS304,SUS316)を使用します",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂製のため普通に銜えると破損してしまいますので金属の入れ子を製作して中に入れて加工します",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "材質はA5052のアルミブロックです",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、金属材料、樹脂材料など専門の販売店で購入いたしています",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "合成樹脂は真円度が出ていない(研磨品は除く)のでこれをしないと芯が出ない",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は東京都練馬区で旋盤、フライス盤などで各種金属、合成樹脂の挽物加工をしています",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "合成樹脂は真円度が出ていない(研磨品は除く)のでこれをしないと芯が出ない",
+    "url": "https://www.inozume-ss.jp/2012/11/11/mc%E3%83%8A%E3%82%A4%E3%83%AD%E3%83%B3%E3%81%AE%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "■鉄、アルミ、ステンレス、各種難削材、チタン等の材質に対応",
+    "url": "https://mono.ipros.com/company/detail/2071537/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作品、少量品、1点物など、大量生産向け工場では対応できない製品もお任せ下さい",
+    "url": "https://www.inozume-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "昭和41年の創業以来、メーカー試作品や難加工品を数多く手掛けてきております",
+    "url": "https://www.inozume-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量生産品、至急品等、熟練機械工による汎用機メリットを生かした各種加工",
+    "url": "https://www.inozume-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "主に小ロットで単発のお願いが多くなりますがご協力頂ける工場様におかれましては『お問い合わせ』フォームよりご連絡をお待ちしております",
+    "url": "https://www.inozume-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "新規のお客様から試作品のご依頼を承りました",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は試作、小ロットのご注文も承ります",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "主に、試作、小ロット品をメインに加工しています",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "各種メーカー様の試作部品や航空宇宙用部品など、技術と精度が求められる製品加工を数多く手掛けて参りました",
+    "url": "https://www.inozume-ss.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "猪爪精密製作所は昭和41年に創業し、各種メーカー様の試作部品や",
+    "url": "https://mono.ipros.com/company/detail/2071537/",
+    "pass": 3
+   },
+   {
+    "quote": "■試作品、少量品、1点物など大量生産向け工場では対応できない製品に対応",
+    "url": "https://mono.ipros.com/company/detail/2071537/category/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "・メール、FAXでの図面受渡し、電話でのお打合せでご対応致します",
+    "url": "https://www.inozume-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "主に小ロットで単発のお願いが多くなりますがご協力頂ける工場様におかれましては『お問い合わせ』フォームよりご連絡をお待ちしております",
+    "url": "https://www.inozume-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "最近、モデルガンやエアガンなどの玩具銃（トイガン）の部品や加工のご依頼やお問い合わせがたくさんいただくようになりましたので以前製作した事例や最近製作した部品をご紹介いたします",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "最近材料についてのお問い合わせを多くいただいております",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "航空機などにも使われていてアルミ合金の中でも強度が優れている材質です",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "治具を作って曲げる際にΦ3がつぶれないように工夫しています",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車を乗り換えたお客様よりルーフキャリアの幅が合わない為、バーの改造をご依頼いただきました",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "THULEのキャリアにTERZOのルーフボックスを取り付けるためのブラケット(取付金具)の製作をご依頼頂きました",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "とても格好の良い商品ですが、弱点として汎用性が無く、ブラケットもTスロットに収まる専用のものを用意する必要があり、またそのブラケットに取り付けられる製品はTHULEのものに限られてしまいます",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "バイスに銜えることが難しいので治具を製作して加工しました",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "自転車のボトムブラケット（Ｂ．Ｂ）のスペーサー",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "自転車のクランクが付いている部分をボトムブラケットといいます",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "画像に在りますものがボトムブラケットですが、両側のねじ部（ワンといいます）をフレームのＢ．Ｂハンガーにねじ込んで固定しますが、ギヤ板の付く右側のワンにスペーサーを入れて調整いたします",
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "各種メーカー様の試作部品や航空宇宙用部品など、技術と精度が求められる製品加工を数多く手掛けて参りました",
+    "url": "https://www.inozume-ss.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車を乗り換えたお客様よりルーフキャリアの幅が合わない為、バーの改造をご依頼いただきました",
+    "url": "https://www.inozume-ss.jp/2016/12/04/%E3%83%AB%E3%83%BC%E3%83%95%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2-%E3%83%90%E3%83%BC%E3%81%AE%E8%BF%BD%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙用部品など、技術と精度が求められる製品加工を",
+    "url": "https://mono.ipros.com/company/detail/2071537/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "猪爪精密製作所 | 企業情報 | イプロスものづくり — Aug 7, 2018 · 猪爪精密製作所の会社概要 金属加工のエキスパートとして数多くの実績がございます！ 猪爪精密製作所は昭和41年に創業し、各種メーカー様の試作部品や 航空宇宙用部品など、技術と精度が求められる製品加工を 数多く手掛けて参りました。",
+    "url": "https://mono.ipros.com/company/detail/2071537/",
+    "pass": 3
+   },
+   {
+    "quote": "猪爪精密製作所の製品・サービス一覧｜イプロスものづくり — Aug 7, 2018 · 猪爪精密製作所 の製品・サービス一覧です。 金属加工のエキスパートとして数多くの実績がございます！ 猪爪精密製作所は昭和41年に創業し、各種メーカー様の試作部品や 航空宇宙用部品など、技術と精度が求められる製品加工を 数多く手掛けて参りまし ...",
+    "url": "https://mono.ipros.com/company/detail/2071537/category/",
+    "pass": 3
+   },
+   {
+    "quote": "精密金属 挽物・切削加工の猪爪精密製作所 - — 「猪爪 (いのづめ)精密製作所」は昭和41年の創業以来、東京城北地区にて金属加工のエキスパートとして数多くの実績を持っています 旋盤加工、フライス盤加工、その他、各種金属加工ならお任せ下さい。",
+    "url": "https://www.inozume-ss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "精密金属 挽物・切削加工の猪爪精密製作所-会社案内 - — 昭和41年、「城北地域一番の旋盤職人」と呼ばれた先代が創業。各種メーカー様の試作部品や航空宇宙用部品など、技術と精度が求められる製品加工を数多く手掛けて参りました。 現在は二代目として創業者の息子三人で『日本のものづくり』の火を絶やさぬよう頑張っています。 小さく ...",
+    "url": "https://www.inozume-ss.jp/会社案内/",
+    "pass": 3
+   },
+   {
+    "quote": "精密金属 挽物・切削加工の猪爪精密製作所 - お問合わせ - — ※ メールアドレスの入力間違い等により、弊社からの返信メールが届かないことがございます。 3営業日ほど経過しても返事が届かない場合はお手数ですがメールアドレスをご確認の上、再度お問い合わせを頂くか電話にてお問い合わせ願います。",
+    "url": "https://www.inozume-ss.jp/お問合わせ/",
+    "pass": 3
+   },
+   {
+    "quote": "精密金属 挽物・切削加工の猪爪精密製作所 - — 弊社の設備だけでは対応出来ないご依頼を頂くことも多く、是非お助け頂ければ幸いです。 主に小ロットで単発のお願いが多くなりますがご協力頂ける工場様におかれましては『お問い合わせ』フォームよりご連絡をお待ちしております。",
+    "url": "https://www.inozume-ss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 猪爪精密製作所 東京都 練馬区 — Jul 15, 2013 · 旋盤加工、フライス盤加工、その他、各種金属加工ならお任せ下さい。 試作品、少量品、1点物など、大量生産向け工場では対応できない製品もお任せ下さい。 鉄、アルミ、ステンレスはもちろん、各種難削材、チタン等の材質もお任せ下さい。",
+    "url": "https://ja.nc-net.or.jp/company/89190/inquiry/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.inozume-ss.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inozume-ss.jp/%E5%8A%A0%E5%B7%A5%E5%AE%9F%E7%B8%BE-%E3%81%94%E6%A1%88%E5%86%85/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inozume-ss.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inozume-ss.jp/about/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.inozume-ss.jp/2016/12/04/%E3%83%AB%E3%83%BC%E3%83%95%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2-%E3%83%90%E3%83%BC%E3%81%AE%E8%BF%BD%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inozume-ss.jp/2015/11/02/%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inozume-ss.jp/2013/05/25/%E7%9C%9F%E9%8D%AE%E8%A3%BD-%E7%B6%99%E3%81%8E%E6%89%8B%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inozume-ss.jp/2013/05/13/%E3%82%AA%E3%83%BC%E3%83%88%E3%83%90%E3%82%A4-%E3%83%8F%E3%83%B3%E3%83%89%E3%83%AB%E8%BF%BD%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inozume-ss.jp/2013/01/30/%E4%B8%80%E5%93%81%E7%89%A9-%E3%83%AF%E3%83%B3%E3%82%AA%E3%83%95-%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inozume-ss.jp/2013/01/19/s45c%E6%9D%BF%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inozume-ss.jp/2012/11/11/mc%E3%83%8A%E3%82%A4%E3%83%AD%E3%83%B3%E3%81%AE%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2071537/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2071537/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tsugami.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanoyas.co.jp/pi/inquiry/index.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "猪爪精密製作所 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "猪爪精密製作所 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2071537/",
+    "https://mono.ipros.com/company/detail/2071537/category/",
+    "http://tsugami.co.jp/company/outline/",
+    "https://www.inozume-ss.jp/",
+    "https://www.inozume-ss.jp/会社案内/",
+    "https://ja.nc-net.or.jp/company/89190/",
+    "https://ja.nc-net.or.jp/company/89190/product/detail/44851/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "猪爪精密製作所 お問い合わせ メール",
+   "results": [
+    "https://www.inozume-ss.jp/お問合わせ/",
+    "https://www.inozume-ss.jp/",
+    "https://www.sanoyas.co.jp/pi/inquiry/index.php",
+    "https://ja.nc-net.or.jp/company/75042/inquiry/input/",
+    "https://ja.nc-net.or.jp/company/89190/inquiry/",
+    "https://seimitsu-sp.co.jp/contact/",
+    "https://www.tokyo-seimitsu-tanzo.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 猪爪精密製作所",
+   "results": [
+    "https://note.com/lively_tulip772/n/nf5a7a05cb123",
+    "https://note.com/lively_tulip772",
+    "https://note.com/lively_tulip772/all",
+    "https://note.com/fugal/n/nb9d44b175871",
+    "https://note.com/loglass_post/m/m2d8c55ffc1aa",
+    "https://note.com/loglass_post/n/n2cfd9f12132f",
+    "https://note.com/witty_ixora1236/n/nb1670730f55c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 猪爪精密製作所",
+   "results": [
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/hashtag/江黒",
+    "https://x.com/fujiseimitsu",
+    "https://x.com/toratsuba_movie/status/2107304839730393394",
+    "https://x.com/inotsume3",
+    "https://x.com/HJORev4jyjfGPCU",
+    "https://x.com/bisai_matsuura"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 猪爪精密製作所",
+   "results": [
+    "https://jp.linkedin.com/in/秀行-猪爪-9384b650",
+    "https://jp.linkedin.com/in/正和-猪爪-252ab0289",
+    "https://www.linkedin.com/in/shimna-sameer-1360b5ab",
+    "https://www.linkedin.com/in/shanan-buckingham-48923615",
+    "https://ro.linkedin.com/in/ana-cristina-varga-0376257b",
+    "https://ca.linkedin.com/in/sonja-denobrega-8b854028",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 猪爪精密製作所",
+   "results": [
+    "https://www.facebook.com/naohiro.inozume/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/猪爪造園-111918403849228/",
+    "https://www.facebook.com/p/猪爪政徳-61551514148719/",
+    "https://www.facebook.com/jara.jara.946/",
+    "https://www.facebook.com/public/猪爪-駿/",
+    "https://www.facebook.com/猪爪精密制作所-339170202845667/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "猪爪精密製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://ja.nc-net.or.jp/company/89190/history/",
+    "https://www.inozume-ss.jp/",
+    "https://www.inozume-ss.jp/会社案内/",
+    "https://www.eyesay.co.jp/publics/index/1/detail=1/b_id=9/r_id=4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "猪爪精密製作所 X 投稿",
+   "results": [
+    "https://www.inozume-ss.jp/",
+    "https://www.inozume-ss.jp/加工実績-ご案内/",
+    "https://minkara.carview.co.jp/partsreview/review.aspx?mk=430599",
+    "https://x.com/inozumess",
+    "https://x.com/inotsume3/status/2126654798342860919",
+    "https://www.facebook.com/猪爪精密制作所-339170202845667/",
+    "https://xmypage.syosetu.com/mypageblog/list/xid/x7678bo/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部4頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部4頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部4頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部4頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部4頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部4頁・検索9回）"
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "name": "イチコウエンジニアリング株式会社",
+ "aliases": [],
+ "context": "ipros_all:受注生産",
+ "researched_at": "2026-12-01T09:31:05.911256+00:00",
+ "official_url": "http://www.ichiko-tool.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2094285/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2094285/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "・樹脂加工炉：各種プラスチック板用（アクリル・ポリカーボネート等）",
+    "url": "https://mono.ipros.com/company/detail/2094285/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "お客様がお持ちの治具・取り付け具・加工ノウハウを生かします！",
+    "url": "https://mono.ipros.com/company/detail/2094285/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、加工部門が経験した様々な部品加工で蓄積した治具つくり・",
+    "url": "https://mono.ipros.com/company/detail/2094285/",
+    "pass": 3
+   },
+   {
+    "quote": "加工ノウハウ、先進デ－タに裏打ちされた治具つくりのための手法を用い、",
+    "url": "https://mono.ipros.com/company/detail/2094285/",
+    "pass": 3
+   },
+   {
+    "quote": "機械にマッチした治具で生産性の向上を実現いたします",
+    "url": "https://mono.ipros.com/company/detail/2094285/",
+    "pass": 3
+   },
+   {
+    "quote": "・治具取付具：量産対応用、マシンニングセンター用",
+    "url": "https://mono.ipros.com/company/detail/2094285/",
+    "pass": 3
+   },
+   {
+    "quote": "・産業用ロボット周辺装置、 ロボット用ハンド、ロボット走行台車",
+    "url": "https://mono.ipros.com/company/detail/2094285/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "イチコウエンジニアリング | 企業 情報 | イプロスものづくり — イチコウエンジニアリング | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > その他製造",
+    "url": "https://mono.ipros.com/company/detail/2094285/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ichiko-tool.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://tsutsumi-seisaku.com/product-prastic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ichiko-e.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp70027/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2094285/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichiko-e.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2086094/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ieg.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "イチコウエンジニアリング 取扱製品 試作 小ロット",
+   "results": [
+    "https://tsutsumi-seisaku.com/product-prastic",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.zen.co.jp/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://kishimotokogyo.co.jp/archives/original-small-lot/",
+    "https://www.manufacturing-world.jp/tokyo/en-gb/search/2026mto0701/product/product-details.exh-b7450a87-b0db-4167-93fe-42cdb78f3ef1.%E8%A9%A6%E4%BD%9C%E3%83%BB%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88.pro-4cdef4ba-f5ed-454f-8a29-e78c416fd25e.html",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.anazawa.co.jp/2026/07/20/small-lot/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "イチコウエンジニアリング 会社概要 事業内容",
+   "results": [
+    "https://www.ichiko-e.co.jp/company/",
+    "https://job.mynavi.jp/27/pc/search/corp70027/outline.html",
+    "https://mono.ipros.com/company/detail/2094285/",
+    "https://compalyze.co.jp/company/2020001010993",
+    "https://www.ichiko-e.co.jp/business/",
+    "https://metoree.com/companies/44766/",
+    "https://job.rikunabi.com/selection/job_descriptions/d055eb194143393d",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10006529088/",
+    "https://job.mynavi.jp/28/pc/search/corp77079/outline.html",
+    "https://job.mynavi.jp/28/pc/search/corp70027/outline.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "イチコウエンジニアリング お問い合わせ メール",
+   "results": [
+    "https://www.ichiko-e.co.jp/contact/",
+    "https://mono.ipros.com/company/detail/2086094/",
+    "https://ieg.jp/inquiry/",
+    "https://matching.idec.or.jp/%E3%82%A4%E3%83%81%E3%82%B3%E3%83%BC%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE",
+    "https://www.eng.nipponsteel.com/enquete/all/",
+    "https://ishikawa-engineering.com/pages/form?srsltid=AY6E961LSMw48Y0977Em69bk4As--NPcwCmuzogyY-Z84b7VYiaCGYFz",
+    "https://metoree.com/companies/44766/",
+    "https://ipm-eng.com/contact.php",
+    "https://ibnet.co.jp/contact/",
+    "https://www.aikoh.co.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com イチコウエンジニアリング",
+   "results": [
+    "https://note.com/earthbrain_eng/n/n3f32be5eabec?hl=en",
+    "https://note.com/earthbrain_eng/n/n0a957fee309c",
+    "https://note.com/yoonchulkoh/n/nba4b0cdf86f9",
+    "https://note.com/nalalys/n/n7793a75f0523",
+    "https://note.com/tag/%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%AE%E5%BD%B9%E5%89%B2",
+    "https://note.com/tkrb_community/n/n1794c9743264",
+    "https://note.com/south373/n/nd947e89c71e2?hl=en",
+    "https://note.com/chatareau/n/nd78fd7511590",
+    "https://note.com/2fc_design/n/n978e371f27e0",
+    "https://note.com/dinii/n/nc0caacc406d9"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com イチコウエンジニアリング",
+   "results": [
+    "https://x.com/588450_",
+    "https://x.com/sorave55/status/2124053954472387061",
+    "https://x.com/jugglertansan",
+    "https://x.com/KAISE_P",
+    "https://x.com/kofucityoffice",
+    "https://x.com/fsaej_official/status/1928359621632389391",
+    "https://x.com/financial_lens/status/2121386376260440487",
+    "https://x.com/toin_sc",
+    "https://x.com/miraietj/status/2120782452436472011",
+    "https://x.com/space_crowdfund"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com イチコウエンジニアリング",
+   "results": [
+    "https://www.linkedin.com/posts/christophe-vilatte-120b5527_valeo-ichikoh-automotiveengineeringexposition-activity-7465546181650296832-BJrD",
+    "https://in.linkedin.com/company/valeo?trk=ppro_cprof",
+    "https://jp.linkedin.com/in/%E7%BF%94-%E5%B2%A1%E9%87%8E-3ba9a0238",
+    "https://jp.linkedin.com/in/yoshihiro-samurada-463543183",
+    "https://www.linkedin.com/posts/yoko-ishii-b2814929_valeo-ichikoh-aee2026-activity-7451808110396092416-gFI0",
+    "https://fr.linkedin.com/pub/laurent-lanyou/17/50/773/",
+    "https://jp.linkedin.com/in/yoshiyuki-goto-427623241",
+    "https://jp.linkedin.com/posts/kimitake-hasuike-4aa23b5b_%E7%AC%AC21%E5%9B%9E%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%94%A3%E5%AD%A6%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AB%E3%81%A6%E6%9C%AC%E5%AD%A6%E3%81%AE3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%8C%E5%85%A5%E8%B3%9E%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-activity-7422602364538437632-qU9e",
+    "https://jp.linkedin.com/in/yamada-yoshihiro-94a1603b5",
+    "https://jp.linkedin.com/in/shivani-shah12"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com イチコウエンジニアリング",
+   "results": [
+    "https://www.facebook.com/groups/1106961026703525/posts/2288660631866886/",
+    "https://www.facebook.com/JapanConsAK/posts/%E8%8B%B1%E6%96%87%E3%81%AE%E5%BE%8C%E3%81%AB%E9%82%A6%E6%96%87%E8%A8%98%E4%BA%8B%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99on-january-26-the-consular-office-in-anchorage-held-an-online-japa/778371547659514/",
+    "https://www.facebook.com/tradenavigation/posts/%E7%9F%B3%E5%B2%A1%E5%B8%82-%E5%85%89%E3%81%AE%E3%82%A2%E3%83%BC%E3%83%88%E3%81%A8%E5%86%AC%E3%81%AE%E5%BA%AD%E5%9C%92%E3%81%8C%E7%B9%94%E3%82%8A%E3%81%AA%E3%81%99%E5%B9%BB%E6%83%B3%E7%9A%84%E3%81%AA%E3%82%A4%E3%83%AB%E3%83%9F%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3moonlight-rose-garden%E7%AC%AC2%E9%83%A8%E9%96%8B%E5%B9%95%E8%8C%A8%E5%9F%8E%E7%9C%8C%E7%9F%B3%E5%B2%A1%E5%B8%82-%E6%96%B0%E7%9D%80%E3%83%88%E3%83%AC%E3%81%9F%E3%81%A6%E7%9F%B3%E5%B2%A1%E5%B8%82-%E3%81%84%E3%81%B0%E3%82%89%E3%81%8D%E3%83%95%E3%83%A9/1831081905462237/",
+    "https://www.facebook.com/groups/firehouseoldandnew/posts/27122839930698840/",
+    "https://www.facebook.com/JapanConsManaus/posts/em-4-de-novembro-o-c%C3%B4nsul-geral-miyagawa-visitou-a-f%C3%A1brica-de-artefatos-de-mater/944731871022498/",
+    "https://www.facebook.com/groups/327149613069631/posts/1141535314964386/",
+    "https://www.facebook.com/groups/cto.founder/posts/2701905133509363/",
+    "https://www.facebook.com/100063662886177/?locale=tr_TR",
+    "https://www.facebook.com/people/有限会社-イチコウ/100083128452609/",
+    "https://www.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "イチコウエンジニアリング note 社長",
+   "results": [
+    "https://www.ichiko-e.co.jp/recruit/message/",
+    "https://y-kitakogyou.jpn.org/hp/?p=2203",
+    "https://www.ichiko-e.co.jp/philosophy/",
+    "https://matching.idec.or.jp/%E3%82%A4%E3%83%81%E3%82%B3%E3%83%BC%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE",
+    "https://www.nikkan.co.jp/articles/view/745357",
+    "https://note.com/kanmuinc/n/nf3833410dd94",
+    "https://www.ichiko-e.co.jp/company/",
+    "https://note.com/makivipdesigner/n/nbd733c9f73e6",
+    "https://www.ichiko-e.co.jp/",
+    "http://www.ichikou.com/greeting.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "イチコウエンジニアリング X 投稿",
+   "results": [
+    "https://www.ichiko-e.co.jp/",
+    "https://syukatsu-kaigi.jp/companies/112724/word_mouths",
+    "https://x.com/Engineering",
+    "https://en-hyouban.com/company/10006529088/",
+    "https://mono.ipros.com/company/detail/2094285/",
+    "https://careerconnection.jp/review/26126/whiteblack/",
+    "https://job.mynavi.jp/27/pc/search/corp70027/outline.html",
+    "https://jp.indeed.com/q-%E3%82%A4%E3%83%81%E3%82%B3%E3%83%BC%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0-l-%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C-%E6%A8%AA%E6%B5%9C%E5%B8%82-%E9%9D%92%E8%91%89%E5%8C%BA-%E6%B1%9F%E7%94%B0%E9%A7%85-%E6%B1%82%E4%BA%BA.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

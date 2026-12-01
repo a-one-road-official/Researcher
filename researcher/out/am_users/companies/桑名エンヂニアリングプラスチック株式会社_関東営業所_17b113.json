@@ -1,0 +1,1028 @@
+{
+ "name": "桑名エンヂニアリングプラスチック株式会社 関東営業所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T09:42:47.541226+00:00",
+ "official_url": "http://www.kuwana-enpla.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所 在 地：",
+    "value": "＜本社工場＞  〒511-0867　三重県桑名市陽だまりの丘五丁目101番地 TEL：050(3772)1033(代表)／FAX：0594(33)2233 ＜関東営業所＞〒369-1109　埼玉県深谷市上原323-5 ＜ベトナム工場＞ Dong Van Ⅲ Supporting Industrial Zones,Dong Van Ward, Duy Tien Town, Ha Nam, Vietnam",
+    "url": "https://www.kuwana-enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所 在 地：",
+    "value": "＜本社工場＞  〒511-0867　三重県桑名市陽だまりの丘五丁目101番地 TEL：050(3772)1033(代表)／FAX：0594(33)2233",
+    "url": "https://www.kuwana-enpla.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "所在地：",
+    "value": "＜関東営業所＞〒369-1109　埼玉県深谷市上原323-5 ＜ベトナム工場＞Dong Van Ⅲ Supporting Industrial Zones, Dong Van Ward, Ninh Binh province, Vietnam",
+    "url": "https://www.kuwana-enpla.co.jp/company/outline/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役：",
+    "value": "加藤 洋一",
+    "url": "https://www.kuwana-enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役：",
+    "value": "加藤 洋一",
+    "url": "https://www.kuwana-enpla.co.jp/company/outline/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数：",
+    "value": "200名",
+    "url": "https://www.kuwana-enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数：",
+    "value": "200名",
+    "url": "https://www.kuwana-enpla.co.jp/company/outline/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業案内：",
+    "value": "プラスチック部品加工（試作品、精密樹脂切削品）、光造形/粉末造形、真空注型品、治具類の設計 （半導体製造装置、自動車（2・4輪）、航空宇宙、ＯＡ機器、産業機械などの業界部品）",
+    "url": "https://www.kuwana-enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内：",
+    "value": "プラスチック部品加工（試作品、精密樹脂切削品）、光造形/粉末造形、真空注型品、治具類の設計 （半導体製造装置、自動車（2・4輪）、航空宇宙、ＯＡ機器、産業機械などの業界部品）",
+    "url": "https://www.kuwana-enpla.co.jp/company/outline/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "元となる製品をマスターとし、シリコンで型取りを行い、出来上がったシリコン型にウレタン樹脂等を流し込み、元の複製品を作り出します",
+    "url": "https://www.kuwana-enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、お客様が新たな製品／市場向けに開発された新素材を、支給材としてお預かりし、加工する事も柔軟に対応致します",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-6/",
+    "pass": 1
+   },
+   {
+    "quote": "高精細かつ耐久性のある造形物を製作できるため最終製品の製造にも用いることが可能です",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "W:130×D:50×H:60mm (製品サポート材付き)",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "「治工具」は生産の効率化や品質にばらつきが出ないよう、または製品の実験や検証するために用いられます",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-4/",
+    "pass": 1
+   },
+   {
+    "quote": "一口に治具と言っても部品を組み立てる時に使用する組立治具、成型品を矯正する矯正治具、部品製品のサイズや形状の製品検査を目的とした検査治具等があります",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-4/",
+    "pass": 1
+   },
+   {
+    "quote": "品質管理体制を常に改善し、お客様に安心・満足していただける製品品質を提供致します",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-5/",
+    "pass": 1
+   },
+   {
+    "quote": "自分に任された難易度の高い製品を作り上げた時の達成感はすばらしく、自らの技術力をまた伸ばせたという成長を体感できます",
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "その技術力で、製品をイメージ通り作り上げる面白さが魅力であり、「どの方向から削ろう？」「納期に間に合わすにはどうしよう？」「人手作業を減らし、機械に自動運転させよう」など上司、先輩ともフラットな関係で加工方法の効率改善などを相談し合えます",
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの手がけるプラスチック製品は、少し特殊です",
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "さまざまな工業製品の１点モノの試作品や、極めて高い精度が求められる少量生産の製品などで、その対応力と高い技術力が評価され、仕事の依頼が絶え間なくあります",
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からの製品図面やＣＡＤデータをもとに、プラスチック部品の加工を行います",
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "「営業」は、お客様の窓口として、ニーズ調査、受注図面の打合せ、見積価格や納期交渉、製品のデリバリー管理など、固定客との取引が中心となります",
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "品質管理部と同じく、材料や製品用途、図面の見方など業界ごとに特色があり、ＯＪＴを中心とした教育を通じて顧客担当が任せられるまでしっかり学びます",
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "半導体、液晶デバイス向け、自動車組立ライン、ハーネス導通検査治具等、樹脂、アルミ、ステンレス、チタン等を含めた部品・治具を設計製作しています",
+    "url": "https://www.kuwana-enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "元となる製品をマスターとし、シリコンで型取りを行い、出来上がったシリコン型にウレタン樹脂等を流し込み、元の複製品を作り出します",
+    "url": "https://www.kuwana-enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、液晶デバイス向け、自動車組立ライン、ハーネス導通検査治具等、樹脂、アルミ、ステンレス、チタン等を含めた部品・治具を設計製作しています",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-2/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、液晶デバイス向け、自動車組立ライン、ハーネス導通検査治具等、樹脂、アルミ、ステンレス、チタン等を含めた部品・治具を設計製作しています",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-6/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック部品加工（試作品、精密樹脂切削品）、光造形/粉末造形、真空注型品、治具類の設計",
+    "url": "https://www.kuwana-enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "桑名市本郷町268番地で、加藤洋一（現社長）が桑名樹脂工業所を創業",
+    "url": "https://www.kuwana-enpla.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末積層造形機 1号機導入、ナイロン樹脂による機能部品試作サービスを開始",
+    "url": "https://www.kuwana-enpla.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック部品加工（試作品、精密樹脂切削品）、光造形/粉末造形、真空注型品、治具類の設計",
+    "url": "https://www.kuwana-enpla.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "― 樹脂切削部品のリーディングカンパニー ―",
+    "url": "https://www.kuwana-enpla.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂数百種・ゴム・金属まで、軽量硬化や環境素材、新しい材料にも積極的に挑戦して行きます",
+    "url": "https://www.kuwana-enpla.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、液晶デバイス向け、自動車組立ライン、ハーネス導通検査治具等、樹脂、アルミ、ステンレス等を含めた部品・治具を設計製作しています",
+    "url": "https://www.kuwana-enpla.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "主要な手段として、紫外線を照射することで硬化する液体樹脂を利用した”光造形式”、パウダー状の粉末を層状に敷き詰め、光を当てて凝固させる粉末造形式、液化した材料または、バインダを噴射して積層させ、形状を作るインクジェット式などがあります",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "紫外線硬化樹脂の液面にレーザーを照射させ、硬化させながら造形します",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、液晶デバイス向け、自動車組立ライン、ハーネス導通検査治具等、樹脂、アルミ、ステンレス、チタン等を含めた部品・治具を設計製作しています",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、液晶デバイス向け、自動車組立ライン、ハーネス導通検査治具など、樹脂、アルミ、ステンレス等を含めた",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-4/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、液晶デバイス向け、自動車組立ライン、ハーネス導通検査治具等、樹脂、アルミ、ステンレス、チタン等を含めた部品・治具を設計製作しています",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-4/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、液晶デバイス向け、自動車組立ライン、ハーネス導通検査治具等、樹脂、アルミ、ステンレス、チタン等を含めた部品・治具を設計製作しています",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-5/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "少量多品種の小ロット生産、試作品の短納期、一個からの製造を行います",
+    "url": "https://www.kuwana-enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "三次元ＣＡＤデータからダイレクトに試作品を作ります",
+    "url": "https://www.kuwana-enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "加工された試作品を、最終的に測定機等により検査を行います",
+    "url": "https://www.kuwana-enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工は、試作品や、多品種少量生産に適した工法です",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-2/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車試作部品、レース部品、航空機、半導体制御装置部品などを生産しています",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-2/",
+    "pass": 1
+   },
+   {
+    "quote": "少量多品種の小ロット生産、試作品の短納期、一個からの製造を行います",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-2/",
+    "pass": 1
+   },
+   {
+    "quote": "三次元ＣＡＤデータからダイレクトに試作品を作ります",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-2/",
+    "pass": 1
+   },
+   {
+    "quote": "加工された試作品を、最終的に測定機等により検査を行います",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-2/",
+    "pass": 1
+   },
+   {
+    "quote": "少量多品種の小ロット生産、試作品の短納期、一個からの製造を行います",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-6/",
+    "pass": 1
+   },
+   {
+    "quote": "三次元ＣＡＤデータからダイレクトに試作品を作ります",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-6/",
+    "pass": 1
+   },
+   {
+    "quote": "加工された試作品を、最終的に測定機等により検査を行います",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-6/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック部品加工（試作品、精密樹脂切削品）、光造形/粉末造形、真空注型品、治具類の設計",
+    "url": "https://www.kuwana-enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末積層造形機 1号機導入、ナイロン樹脂による機能部品試作サービスを開始",
+    "url": "https://www.kuwana-enpla.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末造形機 2号機導入、金属・精密部品試作サービスを開始",
+    "url": "https://www.kuwana-enpla.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック部品加工（試作品、精密樹脂切削品）、光造形/粉末造形、真空注型品、治具類の設計",
+    "url": "https://www.kuwana-enpla.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の強みは、「安定品質・低価格・短納期・多品種少量生産」への総合的な対応力が評価されています",
+    "url": "https://www.kuwana-enpla.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "年間数万点の試作品づくり、精密加工を手掛け、その蓄積されたノウハウ、技術力でお客様にお応えします",
+    "url": "https://www.kuwana-enpla.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "少量多品種の小ロット生産、試作品の短納期、一個からの製造を行います",
+    "url": "https://www.kuwana-enpla.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量生産により、検査環境には力を入れています",
+    "url": "https://www.kuwana-enpla.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "― 短納期の試作モデルは、RPが最適です ―",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "ＲＰ造形”ラピッドプロトタイピング”（Rapid Prototyping）とは、文字通り、高速（Rapid）に試作（Prototyping）することで、CAD/CAMで作成した3Dモデルデータを短期間で形にする製作手法です",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "試作や冶具など、”まずは形にしたい時”に最適",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "少量多品種の小ロット生産、試作品の短納期、一個からの製造を行います",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "三次元ＣＡＤデータからダイレクトに試作品を作ります",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "加工された試作品を、最終的に測定機等により検査を行います",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "少量多品種の小ロット生産、試作品の短納期、一個からの製造を行います",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-4/",
+    "pass": 1
+   },
+   {
+    "quote": "三次元ＣＡＤデータからダイレクトに試作品を作ります",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-4/",
+    "pass": 1
+   },
+   {
+    "quote": "加工された試作品を、最終的に測定機等により検査を行います",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-4/",
+    "pass": 1
+   },
+   {
+    "quote": "1.プラスチック及び金属製試作品・検査治具等加工品の製造",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-5/",
+    "pass": 1
+   },
+   {
+    "quote": "少量多品種の小ロット生産、試作品の短納期、一個からの製造を行います",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-5/",
+    "pass": 1
+   },
+   {
+    "quote": "三次元ＣＡＤデータからダイレクトに試作品を作ります",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-5/",
+    "pass": 1
+   },
+   {
+    "quote": "加工された試作品を、最終的に測定機等により検査を行います",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-5/",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来５０年にわたり、様々な工業系産業界の大手メーカーへ、社会の発展に必要不可欠なオーダーメイドの工業用プラスチック部品と技術を世の中に提供してきた機械加工メーカーです",
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "何百種類もあるプラスチック材料を、工作機械を用いた切削加工や３Ｄプリンターを使って、試作・開発品や、製造装置、生産ラインに取り付ける多品種少量の部品など、顧客の求める仕様通り、短納期にて製造しています",
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "：レース部品や、エアコンやメーターパネル、ＥＶ周辺の試作部品",
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "さまざまな工業製品の１点モノの試作品や、極めて高い精度が求められる少量生産の製品などで、その対応力と高い技術力が評価され、仕事の依頼が絶え間なくあります",
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体、液晶デバイス向け、自動車組立ライン、ハーネス導通検査治具等、樹脂、アルミ、ステンレス、チタン等を含めた部品・治具を設計製作しています",
+    "url": "https://www.kuwana-enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長年の切削加工技術の構築から自動車、半導体、航空機、医療などあらゆる業界の品質要求に柔軟に対応しながら、QCDの総合力でお客様に満足いただけるよう努力しております",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-2/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車試作部品、レース部品、航空機、半導体制御装置部品などを生産しています",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-2/",
+    "pass": 1
+   },
+   {
+    "quote": "透明可視化、塗装ロボット用鏡面部品、軸受、シールリングなどを生産します",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-2/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、液晶デバイス向け、自動車組立ライン、ハーネス導通検査治具等、樹脂、アルミ、ステンレス、チタン等を含めた部品・治具を設計製作しています",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-2/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、液晶デバイス向け、自動車組立ライン、ハーネス導通検査治具等、樹脂、アルミ、ステンレス、チタン等を含めた部品・治具を設計製作しています",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-6/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック部品加工（試作品、精密樹脂切削品）、光造形/粉末造形、真空注型品、治具類の設計",
+    "url": "https://www.kuwana-enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "（半導体製造装置、自動車（2・4輪）、航空宇宙、ＯＡ機器、産業機械などの業界部品）",
+    "url": "https://www.kuwana-enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・東名阪自動車道：桑名東ICより車で約10分／桑名ICより車で約15分",
+    "url": "https://www.kuwana-enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・伊勢湾岸自動車道：湾岸桑名ICより車で約20分",
+    "url": "https://www.kuwana-enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、電子部品関連産業の精密・微細・極小化に備え、検査設備増強に努める",
+    "url": "https://www.kuwana-enpla.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック部品加工（試作品、精密樹脂切削品）、光造形/粉末造形、真空注型品、治具類の設計",
+    "url": "https://www.kuwana-enpla.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "（半導体製造装置、自動車（2・4輪）、航空宇宙、ＯＡ機器、産業機械などの業界部品）",
+    "url": "https://www.kuwana-enpla.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "・東名阪自動車道：桑名東ICより車で約10分／桑名ICより車で約15分",
+    "url": "https://www.kuwana-enpla.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "・伊勢湾岸自動車道：湾岸桑名ICより車で約20分",
+    "url": "https://www.kuwana-enpla.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、液晶デバイス向け、自動車組立ライン、ハーネス導通検査治具等、樹脂、アルミ、ステンレス等を含めた部品・治具を設計製作しています",
+    "url": "https://www.kuwana-enpla.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、液晶デバイス向け、自動車組立ライン、ハーネス導通検査治具等、樹脂、アルミ、ステンレス、チタン等を含めた部品・治具を設計製作しています",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "一口に治具と言っても部品を組み立てる時に使用する組立治具、成型品を矯正する矯正治具、部品製品のサイズや形状の製品検査を目的とした検査治具等があります",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-4/",
+    "pass": 1
+   },
+   {
+    "quote": "ノギスやマイクロメーターでは検査困難な形状の場合、検査治具（検具）で測定しやすい置き方に固定することで、簡単にチェックができます",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-4/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、液晶デバイス向け、自動車組立ライン、ハーネス導通検査治具など、樹脂、アルミ、ステンレス等を含めた",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-4/",
+    "pass": 1
+   },
+   {
+    "quote": "部品・治具を、設計・製作まで対応いたします",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-4/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、液晶デバイス向け、自動車組立ライン、ハーネス導通検査治具等、樹脂、アルミ、ステンレス、チタン等を含めた部品・治具を設計製作しています",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-4/",
+    "pass": 1
+   },
+   {
+    "quote": "1.プラスチック及び金属製試作品・検査治具等加工品の製造",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-5/",
+    "pass": 1
+   },
+   {
+    "quote": "2.プラスチック製半導体製造装置用及び航空機用加工部品等の製造",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-5/",
+    "pass": 1
+   },
+   {
+    "quote": "航空・宇宙用のプラスチック部品（摺動及びシール）の製造",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-5/",
+    "pass": 1
+   },
+   {
+    "quote": "1.航空宇宙市場に対する技術・品質レベルを追求します",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-5/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、液晶デバイス向け、自動車組立ライン、ハーネス導通検査治具等、樹脂、アルミ、ステンレス、チタン等を含めた部品・治具を設計製作しています",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-5/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車（4輪･2輪）業界",
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製造装置用洗浄バルブ部品、スマートフォン用のコンデンサー、チップの搬送治具",
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車や半導体など、業界ごとに求められる品質要求が異なりますので、お客様の要望に応えたり、検査を通じた学びから、自分の品質管理に関わるスキルアップにつながっていきます",
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "粉末・熱溶解・光造形と、異なる造形法から、要望に応じたＲＰモデルを製造いたします",
+    "url": "https://www.kuwana-enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末・熱溶解・光造形と、異なる造形法から、要望に応じたＲＰモデルを製造いたします",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-2/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末・熱溶解・光造形と、異なる造形法から、要望に応じたＲＰモデルを製造いたします",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-6/",
+    "pass": 1
+   },
+   {
+    "quote": "＜ベトナム工場＞ Dong Van Ⅲ Supporting Industrial Zones,Dong Van Ward, Duy Tien Town, Ha Nam, Vietnam",
+    "url": "https://www.kuwana-enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック部品加工（試作品、精密樹脂切削品）、光造形/粉末造形、真空注型品、治具類の設計",
+    "url": "https://www.kuwana-enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ＡＢＳ積層造形機導入、ＲＰ造形事業に参入",
+    "url": "https://www.kuwana-enpla.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "IT投資(CAD/CAM、社内ネットワーク構築等)インフラ整備を行い､短納期対応能力の向上に努める",
+    "url": "https://www.kuwana-enpla.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末積層造形機 1号機導入、ナイロン樹脂による機能部品試作サービスを開始",
+    "url": "https://www.kuwana-enpla.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末造形機 2号機導入、金属・精密部品試作サービスを開始",
+    "url": "https://www.kuwana-enpla.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形機 ２機導入",
+    "url": "https://www.kuwana-enpla.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "＜ベトナム工場＞Dong Van Ⅲ Supporting Industrial Zones, Dong Van Ward, Ninh Binh province, Vietnam",
+    "url": "https://www.kuwana-enpla.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック部品加工（試作品、精密樹脂切削品）、光造形/粉末造形、真空注型品、治具類の設計",
+    "url": "https://www.kuwana-enpla.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末・熱溶解・光造形と、異なる造形法から、要望に応じたＲＰモデルを製造いたします",
+    "url": "https://www.kuwana-enpla.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "RP造形 | 桑名エンヂニアリングプラスチック",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "ＲＰ造形”ラピッドプロトタイピング”（Rapid Prototyping）とは、文字通り、高速（Rapid）に試作（Prototyping）することで、CAD/CAMで作成した3Dモデルデータを短期間で形にする製作手法です",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "主要な手段として、紫外線を照射することで硬化する液体樹脂を利用した”光造形式”、パウダー状の粉末を層状に敷き詰め、光を当てて凝固させる粉末造形式、液化した材料または、バインダを噴射して積層させ、形状を作るインクジェット式などがあります",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "●光造形機：3D system ipro-8000",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "紫外線硬化樹脂の液面にレーザーを照射させ、硬化させながら造形します",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末状の素材にレーザーを照射して焼結させるタイプのプリンターです",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "高精細かつ耐久性のある造形物を製作できるため最終製品の製造にも用いることが可能です",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "●粉末／12N",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "●粉末／左から12N、12NG、PPSG",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末・熱溶解・光造形と、異なる造形法から、要望に応じたＲＰモデルを製造いたします",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末・熱溶解・光造形と、異なる造形法から、要望に応じたＲＰモデルを製造いたします",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-4/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末・熱溶解・光造形と、異なる造形法から、要望に応じたＲＰモデルを製造いたします",
+    "url": "https://www.kuwana-enpla.co.jp/business/page-5/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kuwana-enpla.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/page-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/page-6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/page-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/page-6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/page-4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/page-5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/page-3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/page-4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/page-5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/recruit/new-graduate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/page-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/page-6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/page-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/page-6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/page-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuwana-enpla.co.jp/business/page-6/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://baseconnect.in/branch_offices/bc536355-ce2d-4e5a-bdcc-e4a3c6be9f38",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.navitime.co.jp/poi?spot=01376-B1911290246",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2052229/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2052229/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.navitime.co.jp/poi?spot=01376-B1911290246",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://baseconnect.in/branch_offices/bc536355-ce2d-4e5a-bdcc-e4a3c6be9f38",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2052229/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "桑名エンヂニアリングプラスチック 関東営業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://baseconnect.in/branch_offices/bc536355-ce2d-4e5a-bdcc-e4a3c6be9f38",
+    "https://www.navitime.co.jp/poi?spot=01376-B1911290246",
+    "https://www.kuwana-enpla.co.jp/",
+    "https://www.kuwana-enpla.co.jp/business/",
+    "https://mono.ipros.com/company/detail/2052229/",
+    "https://mono.ipros.com/company/detail/2052229/category/",
+    "https://ja.nc-net.or.jp/company/72527/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "桑名エンヂニアリングプラスチック 関東営業所 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2052229/",
+    "https://mono.ipros.com/company/detail/2052229/category/",
+    "https://www.navitime.co.jp/poi?spot=01376-B1911290246",
+    "https://www.atengineer.com/pr/kuwana-enpla/company",
+    "https://www.kuwana-enpla.co.jp/company/",
+    "https://www.kuwana-enpla.co.jp/search/company/",
+    "https://baseconnect.in/branch_offices/bc536355-ce2d-4e5a-bdcc-e4a3c6be9f38"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "桑名エンヂニアリングプラスチック 関東営業所 お問い合わせ メール",
+   "results": [
+    "https://www.kuwana-enpla.co.jp/contact/",
+    "https://baseconnect.in/branch_offices/bc536355-ce2d-4e5a-bdcc-e4a3c6be9f38",
+    "https://mono.ipros.com/company/detail/2052229/",
+    "https://mono.ipros.com/en/company/detail/2052229/",
+    "https://www.navitime.co.jp/poi?spot=01376-B1911290246",
+    "https://www.kuwana-enpla.co.jp/",
+    "http://www.sankouep.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 桑名エンヂニアリングプラスチック 関東営業所",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-6961",
+    "https://note.com/clipcorporation/n/n22714392c340",
+    "https://note.com/iitomo3/n/n705d6aea27ef",
+    "https://tales.note.com/",
+    "https://note.com/elastic_dale5686/n/n3d1463fcae79",
+    "https://note.com/clipcorporation/n/n29416af883af",
+    "https://note.com/clipcorporation/n/ncd20722ba651"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 桑名エンヂニアリングプラスチック 関東営業所",
+   "results": [
+    "https://about.x.com/en",
+    "https://x.com/eplusplm_kanto/status/1540282428434305024",
+    "https://x.com/kps_1986",
+    "https://x.com/sagami_e",
+    "https://x.com/kuwana_city/status/1783038515208696139",
+    "https://x.com/kanta20194/status/1105824727363436549",
+    "https://x.com/YPK97533577/status/1299268008624287744"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 桑名エンヂニアリングプラスチック 関東営業所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 桑名エンヂニアリングプラスチック 関東営業所",
+   "results": [
+    "https://www.facebook.com/桑名エンヂニアリングプラスチック株式会社-560888544275051/",
+    "https://www.facebook.com/people/中崎夏生/100028028797119/",
+    "https://www.facebook.com/profile.php/?id=100023962329243",
+    "https://www.facebook.com/shinkopla/",
+    "https://www.facebook.com/桑名エンジニアリングプラスチック-1291069427587790/",
+    "https://www.facebook.com/shawnniles/",
+    "https://www.facebook.com/powerof100rrv/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "桑名エンヂニアリングプラスチック 関東営業所 note 社長",
+   "results": [
+    "https://www.kuwana-enpla.co.jp/company/",
+    "https://baseconnect.in/branch_offices/bc536355-ce2d-4e5a-bdcc-e4a3c6be9f38",
+    "https://mono.ipros.com/company/detail/2052229/",
+    "https://mono.ipros.com/en/company/detail/2052229/",
+    "https://compalyze.co.jp/company/2190001012156",
+    "https://biz-maps.com/item/3eYPJVNqlE",
+    "https://www.kuwana-enpla.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "桑名エンヂニアリングプラスチック 関東営業所 X 投稿",
+   "results": [
+    "https://www.kuwana-enpla.co.jp/company/",
+    "https://baseconnect.in/branch_offices/bc536355-ce2d-4e5a-bdcc-e4a3c6be9f38",
+    "https://mono.ipros.com/company/detail/2052229/",
+    "https://mono.ipros.com/company/detail/2052229/category/",
+    "https://www.navitime.co.jp/poi?spot=01376-B1911290246",
+    "https://ja.nc-net.or.jp/company/72527/map/",
+    "https://www.kuwana-enpla.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

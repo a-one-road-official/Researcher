@@ -1,0 +1,673 @@
+{
+ "name": "有限会社友親製作所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T10:02:25.561317+00:00",
+ "official_url": "https://yuushin-seisakusyo.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "齋藤友則",
+    "url": "https://yuushin-seisakusyo.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業概要",
+    "value": "金型製作・金属プレス・ロボット各種溶接・組立て",
+    "url": "https://yuushin-seisakusyo.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "10名",
+    "url": "https://yuushin-seisakusyo.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社工場",
+    "value": "さいたま市岩槻区馬込386番地",
+    "url": "https://yuushin-seisakusyo.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "さいたま市岩槻区馬込386",
+    "url": "https://iicca.jp/company/yuushinn/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "各種溶接や組立、表面処理にも対応し、製品完成まで一気通貫で対応します",
+    "url": "https://yuushin-seisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "工程内検査と出荷検査を重ね、製品検査表に基づいた寸法精度を確保します",
+    "url": "https://yuushin-seisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "友親製作所では、さまざまな業界向けの高品質な製品を製造しています",
+    "url": "https://yuushin-seisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "加工事例｜プレス加工・スポット溶接・カシメ加工の製品実績｜友親製作所",
+    "url": "https://yuushin-seisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "友親製作所では、長年の経験と技術を活かし、様々な産業向けの高品質な製品を製造しています",
+    "url": "https://yuushin-seisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "OAフロア製品・蓄電池・農機具・自動車シート・モーター・アンテナ・楽器など",
+    "url": "https://yuushin-seisakusyo.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品やサービスについてのご質問、お見積りのご依頼など、",
+    "url": "https://yuushin-seisakusyo.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "長年培ってきた技術と経験を活かし、高品質な製品を提供いたします",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "保有し、さまざまな板厚や形状の製品に幅広く対応しています",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "：抜きや曲げなど複数の工程を経る製品や、高い寸法精度が必要な複雑形状に対しても対応可能",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "：自動車・バイク部品から産業用機械向け部品まで幅広い分野の製品ノウハウがあります",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "など、多彩な装置を保有し、製品の形状や要件に合わせて最適な溶接方法を選択可能です",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "溶接箇所が多い製品や、位置決め精度が要求される製品に最適です",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "など、製品の保護と美観を目的とした表面処理にも対応します",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の品質は製品品質を左右する重要な要素です",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からの依頼から製品の納品まで、一貫した生産体制で対応いたします",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "品質管理を徹底し、安定した製品を提供します",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "厳重な検査を行った上で、製品を出荷・納品いたします",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "様々な材質に対応し、お客様のニーズに合わせた製品を製作いたします",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "「こんな製品は作れないだろうか？」というご相談にも、ワンストップで柔軟にお応えします",
+    "url": "https://yuushin-seisakusyo.co.jp/network.html",
+    "pass": 1
+   },
+   {
+    "quote": "友親製作所の加工ネットワークを活用した製品開発や製造についてのご相談、お見積りなど、",
+    "url": "https://yuushin-seisakusyo.co.jp/network.html",
+    "pass": 1
+   },
+   {
+    "quote": "友親製作所の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2082251/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2082251/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2082251/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "1枚の板が製品になるまでに様々な加工工程があります",
+    "url": "https://iicca.jp/company/yuushinn/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作から中量産まで、数十個〜10万個程度のロットに対応しています",
+    "url": "https://yuushin-seisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットや試作では手溶接に切り替えるなど、柔軟に対応します",
+    "url": "https://yuushin-seisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品のような「大量生産」向けのプレス加工のみならず、産業機械向け部品など、試作から中量産のプレス部品加工と組立に一貫生産で対応いたします",
+    "url": "https://yuushin-seisakusyo.co.jp/production.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで、どうぞお気軽にご相談ください",
+    "url": "https://yuushin-seisakusyo.co.jp/production.html",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットや試作段階では、手溶接への切り替えも柔軟に行います",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品を製作し、品質評価を行います",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "単発プレスの特性を生かし、多品種少量生産（数10個～10,000個程度）の",
+    "url": "https://mono.ipros.com/company/detail/2082251/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "御社のクライアント様への営業提案を加工面で全面サポートします！友親製作所（埼玉県さいたま市岩槻区）は、金型製作からプレス加工（順送プレス対応）・溶接（ファイバーレーザー溶接・ロボット溶接・スポット溶接・TIG溶接）・組立までを一貫して行い、さらに加工協力ネットワークで広範囲の加工にも対応します",
+    "url": "https://yuushin-seisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工では順送にも対応し、金型メンテナンスも自社内で実施",
+    "url": "https://yuushin-seisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "順送プレス機、各種溶接機（ファイバーレーザー、ロボット、スポット、TIG）など主要設備をご紹介します",
+    "url": "https://yuushin-seisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型は社内で設計・製作し、研磨や修理などのメンテナンスも自社で行っています",
+    "url": "https://yuushin-seisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状の金型は協力企業と連携して製作します",
+    "url": "https://yuushin-seisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス機（25t〜150t）12台、最大150トンの順送プレス機2台、ファイバーレーザー溶接機、ロボット溶接機2台、TIG溶接機、抵抗溶接機（スポット溶接）、タッピングマシン、カシメ機などを保有しています",
+    "url": "https://yuushin-seisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "上部と下部にはブラケットが取り付けられており、ブラケットはプレス加工後にスポット溶接によってパイプに固定されています",
+    "url": "https://yuushin-seisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "ただし、順送プレス機で使用する金型は高価になる傾向があります",
+    "url": "https://yuushin-seisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品という安全性が求められるため、",
+    "url": "https://yuushin-seisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "垂直度が重要なため、溶接治具が重要です",
+    "url": "https://yuushin-seisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作・金属プレス・ロボット各種溶接・組立て",
+    "url": "https://yuushin-seisakusyo.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "OAフロア製品・蓄電池・農機具・自動車シート・モーター・アンテナ・楽器など",
+    "url": "https://yuushin-seisakusyo.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス・組立一貫生産｜金型製作から溶接・表面処理・組立まで｜友親製作所",
+    "url": "https://yuushin-seisakusyo.co.jp/production.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品のような「大量生産」向けのプレス加工のみならず、産業機械向け部品など、試作から中量産のプレス部品加工と組立に一貫生産で対応いたします",
+    "url": "https://yuushin-seisakusyo.co.jp/production.html",
+    "pass": 1
+   },
+   {
+    "quote": "メッキや塗装などの専門加工、複雑な形状の金型製作",
+    "url": "https://yuushin-seisakusyo.co.jp/production.html",
+    "pass": 1
+   },
+   {
+    "quote": "：自動車・バイク部品から産業用機械向け部品まで幅広い分野の製品ノウハウがあります",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "ファイバーレーザー溶接機・ロボット溶接機（2台）・TIG溶接機・スポット溶接機",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "1. ロボット溶接",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車のシート部品など、プレス部品同士を短時間で確実に接合する際に用いられます",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の品質は製品品質を左右する重要な要素です",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型構造の深い理解が求められるメンテナンス作業は、熟練技術者が担当し、",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工やロボット溶接での位置決め・寸法精度を確保するには、",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "生涯製造数の予想に応じた金型を設計・製作します",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "設備一覧｜ファイバーレーザー溶接機・プレス機12台・順送プレス・ロボット溶接機｜友親製作所",
+    "url": "https://yuushin-seisakusyo.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "表面処理や特殊な金型製作、材料調達",
+    "url": "https://yuushin-seisakusyo.co.jp/network.html",
+    "pass": 1
+   },
+   {
+    "quote": "や、複雑な金型製作も、",
+    "url": "https://yuushin-seisakusyo.co.jp/network.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、金型製作からプレス・溶接・表面処理・組立までまとめて",
+    "url": "https://mono.ipros.com/company/detail/2082251/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■自動車部品、建築部品、アンテナ部品、楽器部品、丁番・モーター部品 など",
+    "url": "https://mono.ipros.com/company/detail/2082251/category/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は金属プレス、ロボット溶接などの技術を生かして色々な部品を製造している会社です",
+    "url": "https://iicca.jp/company/yuushinn/",
+    "pass": 3
+   },
+   {
+    "quote": "1978年から金型製作・金属プレス加工業を営んできた友親製作所のご案内です",
+    "url": "https://iicca.jp/company/yuushinn/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "5. 車のシート部品（スポット溶接、樹脂組み込み）",
+    "url": "https://yuushin-seisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "車のシート部品：スポット溶接されたプレス部品に、最後に樹脂パーツを組み込んで完成",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "様々な材質に対応し、お客様のニーズに合わせた製品を製作いたします",
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "友親製作所の製品・サービス一覧｜イプロスものづくり — Sep 19, 2019 · 友親製作所 の製品・サービス一覧です。 プレス・溶接加工ならお任せください！ 当社は1978年創業以来、金型製作・金属プレス加工業を営んで参りました。 2008年にロボット溶接機を導入し、現在ではASSY製品が約30％を 占めております。",
+    "url": "https://mono.ipros.com/company/detail/2082251/category/",
+    "pass": 3
+   },
+   {
+    "quote": "友親製作所のカタログ一覧 | イプロスものづくり — Sep 19, 2019 · 友親製作所のカタログ一覧です。 無料でダウンロードできます。 友親製作所は、プレス・溶接加工ならお任せください！ 当社は1978年創業以来、金型製作・金属プレス加工業を営んで参りました。",
+    "url": "https://mono.ipros.com/company/detail/2082251/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社友親製作所の会社概要・製品情報 | Metoree — クリックシェアは、対象期間内の各ページでの全企業の総クリック数を各企業のクリック数で割った値を指します。 また、製品はMetoreeに登録されているもののみが表示されています。",
+    "url": "https://metoree.com/companies/1011373/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜有限会社友親製作所（埼玉県さいたま市岩槻区） — 有限会社友親製作所の会社案内。 1975年創業、さいたま市岩槻区馬込の本社工場で金型製作・金属プレス・ロボット溶接・組立を行っています。 社長あいさつ、会社概要、沿革、企業理念、アクセスを掲載。",
+    "url": "https://yuushin-seisakusyo.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社友親製作所（埼玉県）の会社概要・役員 | Compalyze — 〒339-0077 埼玉県さいたま市岩槻区に本社を置く有限会社友親製作所の企業情報。 有限会社友親製作所は、金型製作と金属加工を主力とし、自動車部品、建築部品、アンテナ部品、楽器部品、丁番。 製造業 (鉄鋼・金属)、社会保険被保険者数8名。",
+    "url": "https://compalyze.co.jp/company/8030002021934",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社友親製作所 | 岩槻工業団地事業協同組合オフィシャルサイト友親製作所 | 企業情報 | イプロスものづくり有限会社友親製作所（埼玉県さいたま市岩槻区） 概要有限会社友親製作所 | 加工会社ナビ — 有限会社友親製作所の紹介 弊社は金属プレス、ロボット溶接などの技術を生かして色々な部品を製造している会社です。 今回の動画では、町工場の技術力を是非見ていただきたいと思います。 1枚の板が製品になるまでに様々な加工工程があります。 Sep 19, 2019 · 友親製作所の会社概要 プレス・溶接加工ならお任せください！ 当社は1978年創業以来、金型製作・金属プレス加工業を営んで参りました。 2008年にロボット溶接機を導入し、現在ではASSY製品が約30％を 占めております。 Mar 1, 2024 · この法人データが国税庁で更新されたのは2015年（平成27年）11月6日です。 事",
+    "url": "https://iicca.jp/company/yuushinn/",
+    "pass": 3
+   },
+   {
+    "quote": "友親製作所 | 企業情報 | イプロスものづくり有限会社友親製作所（埼玉県さいたま市岩槻区） 概要有限会社友親製作所 | 加工会社ナビ — Sep 19, 2019 · 友親製作所の会社概要 プレス・溶接加工ならお任せください！ 当社は1978年創業以来、金型製作・金属プレス加工業を営んで参りました。 2008年にロボット溶接機を導入し、現在ではASSY製品が約30％を 占めております。 Mar 1, 2024 · この法人データが国税庁で更新されたのは2015年（平成27年）11月6日です。 事業内容、組織沿革、役員名簿、売上高等につきましては、当該法人の公式ウェブサイト等をご確認下さい。 有限会社友親製作所の 概要 ロボット溶接技術を活用し、多岐にわたる分野の製品製作を手がけています。 金型製作から組立までの一貫した生産体制により、ワンストップでのサービス提供が可能です。",
+    "url": "https://mono.ipros.com/company/detail/2082251/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社友親製作所（埼玉県さいたま市岩槻区） 概要 — Mar 1, 2024 · この法人データが国税庁で更新されたのは2015年（平成27年）11月6日です。 事業内容、組織沿革、役員名簿、売上高等につきましては、当該法人の公式ウェブサイト等をご確認下さい。",
+    "url": "https://data-link-plus.com/jp/corporation/8030002021934",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "友安製作所 | Yao-shi Osaka - Facebook友村製作所台灣討論區 (我想去旅行) | Facebook早期名家-中國宜興-朱泥壺-紫砂壺 | Facebook有限会社 友親製作所友村製作所友村製作所 Oct 26, 2026 · 友安製作所, Yao-shi. 2,032 followers · 33 talking about this · 618 were here. 株式会社友安製作所の公式Facebookページです。 Sep 30, 2025 · 友村製作所. 2 followers. オーダーメイドで顧客の要望に沿った機械を単品で生産しています 這Group只討論有關台灣遊, 大家可以分享任何有關台灣美食, 優惠, 住宿, Shopping, 文化等問題. 請遵守以下條文: 1. 色情、暴力、粗言、未經管理員批准之商業推廣內容請勿post 2. 不可有任何罵戰",
+    "url": "https://www.facebook.com/tomoyasuworks/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 友親製作所 有限会社 友親製作所",
+    "url": "https://www.facebook.com/有限会社-友親製作所-102435992565856/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://yuushin-seisakusyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yuushin-seisakusyo.co.jp/works.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yuushin-seisakusyo.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yuushin-seisakusyo.co.jp/production.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yuushin-seisakusyo.co.jp/processing.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yuushin-seisakusyo.co.jp/equipment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yuushin-seisakusyo.co.jp/network.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://yuushin-seisakusyo.co.jp/images/production1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yuushin-seisakusyo.co.jp/images/production2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yuushin-seisakusyo.co.jp/images/production3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2082251/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2082251/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/8030002021934",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://iicca.jp/company/yuushinn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/tomoyasuworks/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/有限会社-友親製作所-102435992565856/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "友親製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2082251/category/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://mono.ipros.com/company/detail/2082251/catalog/",
+    "https://morpha.co.jp/work/precision/",
+    "https://metoree.com/companies/1011373/",
+    "https://yuushin-seisakusyo.co.jp/",
+    "https://yuushin-seisakusyo.co.jp/production.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "友親製作所 会社概要 事業内容",
+   "results": [
+    "https://yuushin-seisakusyo.co.jp/company.html",
+    "https://compalyze.co.jp/company/8030002021934",
+    "https://iicca.jp/company/yuushinn/",
+    "https://mono.ipros.com/company/detail/2082251/",
+    "https://data-link-plus.com/jp/corporation/8030002021934",
+    "https://eigyo-mfg.com/service/navi/company/abhCW4yg2hjR",
+    "https://yuushin-seisakusyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "友親製作所 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 友親製作所",
+   "results": [
+    "https://note.com/tomoeiseimitsu",
+    "https://note.com/thekobayashiyu",
+    "https://note.com/tag/療育",
+    "https://note.com/icopuu8/n/ne5b4851a78f9",
+    "https://note.com/fair_moraea4833/n/n401387c2e1ea",
+    "https://tales.note.com/iiyoiiyo323/wjoruq236ajzc/episodes/ekapyfbtzzwys",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 友親製作所",
+   "results": [
+    "https://x.com/tomotika3330",
+    "https://x.com/tomoyan920gt",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/bokunoibashyo",
+    "https://x.com/Hayashi_office_/status/2119950661903429817",
+    "https://x.com/Nagaoss",
+    "https://x.com/Ibaraki_rekishi/status/2042815759924236641"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 友親製作所",
+   "results": [
+    "https://jp.linkedin.com/in/友親-米ノ井-aa7933a0",
+    "https://www.linkedin.com/in/adamrobinsonatx",
+    "https://hk.linkedin.com/in/forfaiting/zh-tw",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102",
+    "https://jp.linkedin.com/in/友親-千坂-94459b398",
+    "https://cn.linkedin.com/posts/leung-jeff-13800436_2026年11月22日恭喜polly-and-ben-估不到在婚禮現場除了遇到本身已認識的朋友外-activity-7530481861769494528-IJ0a",
+    "https://www.linkedin.com/jobs/久保田　邦親　みちびき　製作所　安来-jobs"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 友親製作所",
+   "results": [
+    "https://www.facebook.com/tomoyasuworks/",
+    "https://www.facebook.com/有限会社-友親製作所-102435992565856/",
+    "https://business.facebook.com/groups/iwanttotravel.taiwan/",
+    "https://business.facebook.com/groups/386234642200335/",
+    "https://www.facebook.com/p/友村製作所-100054462730577/",
+    "https://www.facebook.com/100054462730577/",
+    "https://www.facebook.com/pages/友村製作所/1499833443383359/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "友親製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://yuushin-seisakusyo.co.jp/company.html",
+    "https://compalyze.co.jp/company/8030002021934",
+    "https://www.yuushin-seisakusyo.co.jp/overview",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/shacho_tomo",
+    "http://www.tomoike.co.jp/company.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "友親製作所 X 投稿",
+   "results": [
+    "https://yuushin-seisakusyo.co.jp/company.html",
+    "https://yuushin-seisakusyo.co.jp/",
+    "https://yuushin-seisakusyo.co.jp/factory.html",
+    "https://yuushin-seisakusyo.co.jp/equipment.html",
+    "https://x.com/bokunoibashyo",
+    "https://x.com/netatank",
+    "https://x.com/Samurai55fu/status/2121785620741927203"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像3件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像3件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像3件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式7頁／PDF・画像3件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式7頁／PDF・画像3件／外部7頁・検索9回）"
+ }
+}

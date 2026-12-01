@@ -1,0 +1,1078 @@
+{
+ "name": "Etleap",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜未接触",
+ "researched_at": "2026-12-01T10:08:08.465287+00:00",
+ "official_url": "https://www.etleap.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "4. Seed Round",
+    "value": "24-Apr-2018    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/63690-67",
+    "pass": 3
+   },
+   {
+    "label": "2. Seed Round",
+    "value": "27-Jun-2017 $1.62M $1.74M  Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/63690-67",
+    "pass": 3
+   },
+   {
+    "label": "Seed",
+    "value": "",
+    "url": "https://pitchbook.com/profiles/company/63690-67",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Iceberg defines how data is stored and evolves. Production requires a pipeline layer to keep tables fed, coordinated, and correct.",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The pipeline layer Iceberg needs in production",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Etleap provides the pipeline layer around Iceberg",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“It took six weeks to get our tech stack up and running. Going from no central access to having full adoption across the enterprise in under a year is pretty remarkable. The Etleap and Looker partnership, and the way they came together into one solution, was a big piece of the puzzle and was very attractive to us.”",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "from kickoff to production",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your first contact is an ETL-savvy engineer, ready to dive into any complex data problem.",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With private channels and quick response times, your entire team stays informed and engaged.",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you prefer the simplicity of hosted SaaS or the flexibility of deploying in your AWS VPC, both options give you the same seamless experience.",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deployed inside your AWS VPC, Etleap gives you the control and security of a private environment while maintaining the ease and agility of a cloud-native SaaS solution.",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Consumption-based pricing that",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our pricing model is designed to be predictable and scalable. Unlike competitors who charge based on data volumes—often beyond your control—we tie pricing to the number of pipelines. This approach lets you control your ETL budget confidently as your data grows.",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We were able to […] replace our aging Airflow ETL processes with a fully managed service […] at a significantly lower cost than some of the other competitors we considered.”",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Etleap has a solid foundation with a pricing model that really fits where we’re at in the company. As the volume increases, the pricing model supports that.",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing is based on pipelines, not throughput, so your costs remain steady as data volumes increase.",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Predictable costs with full control",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pipeline-based pricing gives you control over your ETL budget, with no surprise overages.",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Run Iceberg tables in production with built-in maintenance and lifecycle management.",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Moderna’s data engineering leader Carlos Peralta recently presented how they have handled the exponential data growth at the biotech firm over the past two years.",
+    "url": "https://etleap.com/customers/how-etleap-streamlined-data-integration-for-moderna-with-seamless-automation",
+    "pass": 1
+   },
+   {
+    "quote": "Etleap’s focus on security has given Moderna comfort and flexibility. For instance, it has allowed Moderna to isolate ingest and transformation workloads from other AWS workloads and run separate VPCs for production and pre-production. This has helped with audit-ability and development efficiency.",
+    "url": "https://etleap.com/customers/how-etleap-streamlined-data-integration-for-moderna-with-seamless-automation",
+    "pass": 1
+   },
+   {
+    "quote": "Data Engineering Team Productivity",
+    "url": "https://etleap.com/customers/how-etleap-streamlined-data-integration-for-moderna-with-seamless-automation",
+    "pass": 1
+   },
+   {
+    "quote": "The Moderna data engineering team has big expectations from the company, and they need to devote their scarce time to differentiating projects rather than the plumbing of building and maintaining data pipelines. In Etleap, they found a solution that is tightly integrated with AWS and just works.",
+    "url": "https://etleap.com/customers/how-etleap-streamlined-data-integration-for-moderna-with-seamless-automation",
+    "pass": 1
+   },
+   {
+    "quote": "Etleap has accelerated pipeline creation and also cut the time needed to maintain pipelines. If there's a connection issue or a schema change, Etleap delivers alerts and proposed corrections.",
+    "url": "https://etleap.com/customers/how-etleap-streamlined-data-integration-for-moderna-with-seamless-automation",
+    "pass": 1
+   },
+   {
+    "quote": "The small team has been able to manage pipelines into both an Amazon Redshift data warehouse and AWS Glue as its data lake catalog. They specify the schema and table name, and Etleap automatically creates the tables, pulls the data from the sources, applies the transformations, and then finally loads the data.",
+    "url": "https://etleap.com/customers/how-etleap-streamlined-data-integration-for-moderna-with-seamless-automation",
+    "pass": 1
+   },
+   {
+    "quote": "Moderna has had a busy few years to say the least. Along with its growing public profile has come a meteoric growth in data and the need to consolidate it for analytics and AI/ML workloads. Thanks to the Etleap architecture and private cloud (VPC) deployment option, Moderna does not worry about scalability and is confident that its data stays secure.",
+    "url": "https://etleap.com/customers/how-etleap-streamlined-data-integration-for-moderna-with-seamless-automation",
+    "pass": 1
+   },
+   {
+    "quote": "Invoice2go improves data accessibility and stability with Etleap.",
+    "url": "https://etleap.com/customers/how-etleap-streamlined-data-integration-for-moderna-with-seamless-automation",
+    "pass": 1
+   },
+   {
+    "quote": "who deliver great data products",
+    "url": "https://etleap.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "From fast-growing startups to global enterprises, organizations use Etleap to create reliable data infrastructure that powers their most impactful data products.",
+    "url": "https://etleap.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Invoice2go improves data accessibility and stability with Etleap.",
+    "url": "https://etleap.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Tophatter Improved Stability and Lowered Costs by Migrating to Amazon Redshift RA3",
+    "url": "https://etleap.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Empark processes millions of data rows daily with Etleap.",
+    "url": "https://etleap.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "At Etleap, we’re building the infrastructure that teams rely on to create powerful data products. Join us to solve complex challenges.",
+    "url": "https://etleap.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our purpose is to unlock the power of data and enable analytics teams to be more productive by removing the need for internal IT resources or knowledge of complex scripting languages, reducing the time spent on typical ETL projects from weeks to hours.",
+    "url": "https://etleap.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "“Working at Etleap has helped me grow significantly as an engineer. As we strive to stay at the forefront of ETL and big data, there is no shortage of opportunities to learn, and challenging projects to work on.",
+    "url": "https://etleap.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "I enjoy that we are often granted early access to product features being developed by industry leaders such as the Redshift team, and occasionally have the chance to work with these teams to support these features ahead of their public release. At Etleap I get to work with remarkable colleagues in a high-performing team which enables us to move quickly and win often.”",
+    "url": "https://etleap.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The greatest aspect of working here is being involved in all parts of the product. I've worked on everything from back-end and integrations, to our front-end stack and managing the infrastructure. This has allowed me to become a better engineer, and I am constantly improving and building my skills. The team is really cohesive, smart, and a joy to work with.”",
+    "url": "https://etleap.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our core product engineering team’s mission is to develop new and innovative ways to make ETL/ELT technology user-friendly.",
+    "url": "https://etleap.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We're seeking entrepreneurial Account Executives to join our sales team.",
+    "url": "https://etleap.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We’re hiring a Technical Support Engineer to support end-users, push product adoption, and collaborate across teams to help customers succeed with Etleap.",
+    "url": "https://etleap.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "from project kickoff to production",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "Rapid time-to-value for the new analytics stack: Six weeks from project kickoff to production implementation",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "Improved, quantifiable visibility into the customer journey and experience",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "Achieved 100% enterprise wide data adoption by focusing on individual team needs and implementing a hub-and spoke data team model",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "“From a technical perspective, we wanted to build a bigger footprint in the cloud, and our data stack was a great way to start. From a data perspective, the idea was to build the integrations so we could measure the customer journey and the process gaps, and then design solutions to improve flow,” shares Barrie Effron, vice president of information systems and delivery.",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "In addition to focusing on the client journey, the eMoney team was also committed to delivering more accessible and actionable insights across the organization for their internal users, whom they value as critical customers of their data and analytics program. To create a modern and person-first product and data experience, the eMoney team created clear criteria for their unified data solution.",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "\"It took six weeks to get our tech stack up and running. It only took a year to go from no central access to having full enterprise-wide Looker adoption. That’s pretty remarkable.\"",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "Barrie Effron - Vice President, Information Systems and Delivery, eMoney",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "As a Fintech company, eMoney must adhere to strict security standards and company data privacy policies. For this reason, the company previously deployed most of their external products and internal services on premises. However, eMoney felt migrating to the cloud was critical for the future success of their business.",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "They knew embracing the cloud created value for product and service deployments, including accelerated development, reduced operational burdens, and modernized infrastructure — all helping eMoney to serve their customers better.",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "“Going to the cloud opens up options that you don’t have otherwise. For us, security was 100% the primary consideration, and we had to find an innovative cloud option that met our standards,” explains Effron.",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "\"We’ve had gains in employee efficiency. People can do their day jobs faster and benefit from the insights they’ve never had before. They can tell stories and make hypothesis statements about our work and projections that we could never do before.\"",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "Customer satisfaction and loyalty are key to the success of a subscription business. The impetus behind the data analytics project at eMoney was to go above and beyond their product and services to make sure customer experience was always the number one priority.",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "And, eMoney’s Client Services team can now see operational metrics integrated with other information. “It helps them understand who they’re helping, points to instances that continue to come up, and gives them product insights to improve the customer experience. It also helps to drive the product roadmap,” says Minella.",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "They can track metrics and trends and, ultimately, make decisions to prioritize changes to the platform and roadmap in order to optimize the customer experience.",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "With all teams at eMoney leveraging data to continuously improve, the internal financial planning and analysis (FP&A) group is especially happy to experience improved speed and efficiency. With Looker’s data governance and granulated permissioning, they can trust all numbers and easily share with internal stakeholders who need viewing access to certain metrics.",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "Transforming effort and project measurements",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "“The speed of data generation for the FP&A team has been increased remarkably by Looker, and the quality has been vastly improved. This was our primary investment in the beginning. All data in any organization stems from FP&A. So, starting with that business unit gave us a confidence level and footing that helped the greater adoption,” says Effron.",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "As adoption and trust have increased, so have future plans to continue adding value for customers. eMoney plans to add machine learning to its insights to start making predictions, further enhancing its promise to deliver a top-tier customer experience.",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "Invoice2go improves data accessibility and stability with Etleap.",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "Empark’s eco-conscious consumer base rapidly outpaced the capacity of its data and analytic infrastructure. By integrating Etleap into a modernized data stack, Iberia’s leading mobility provider is self-serving data insights to drive profit growth and environmental impact.",
+    "url": "https://etleap.com/customers/empark-fuels-sustainable-parking-with-etleap-pipelines",
+    "pass": 1
+   },
+   {
+    "quote": "ETL staffing efficiency by 400% (1 engineer can do the previous work of 5)",
+    "url": "https://etleap.com/customers/empark-fuels-sustainable-parking-with-etleap-pipelines",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Part of your data team",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We operate as part of your team, ready to resolve issues with deep knowledge of your environment.",
+    "url": "https://etleap.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“From a technical perspective, we wanted to build a bigger footprint in the cloud, and our data stack was a great way to start. From a data perspective, the idea was to build the integrations so we could measure the customer journey and the process gaps, and then design solutions to improve flow,” shares Barrie Effron, vice president of information systems and delivery.",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "The solution should support data self-service to help more eMoney employees access, understand, and act on data.",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "Barrie Effron - Vice President, Information Systems and Delivery, eMoney",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "\"The Etleap and Looker solution was what we wanted, and we are able to do it in the cloud. We had to marry all the pieces in a secure way to maintain the balance of low headcount, speed, and security.\"",
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "pass": 1
+   },
+   {
+    "quote": "“When a customer enters a car park, the system records the time they take a ticket at the entrance barrier; when they leave, another timestamp is generated,” explains Delgado. “But these two records are separate, so we needed a way to connect them and tell the full story—how long the customer stayed, whether they found a parking spot, and if they used any of our services.”",
+    "url": "https://etleap.com/customers/empark-fuels-sustainable-parking-with-etleap-pipelines",
+    "pass": 1
+   },
+   {
+    "quote": "As Morningstar succeeded, matured, and acquired new companies, it also faced the common technical challenges that accompany growth. Over time, Morningstar’s internal data sources were peppered across the organization, so extra effort was required for separated parts of the organization to collect and share data with each other.",
+    "url": "https://etleap.com/customers/morningstar-empowers-investor-success-with-a-unified-data-lake",
+    "pass": 1
+   },
+   {
+    "quote": "“Acquiring a company is just the beginning,” explains Hirsch. “Integrating that newly acquired company into the parent company [from a data perspective] is extremely tedious and can take years.”",
+    "url": "https://etleap.com/customers/morningstar-empowers-investor-success-with-a-unified-data-lake",
+    "pass": 1
+   },
+   {
+    "quote": "Environmental, social, and corporate governance (ESG) data from Morningstar’s acquisition of Sustainalytics",
+    "url": "https://etleap.com/customers/morningstar-empowers-investor-success-with-a-unified-data-lake",
+    "pass": 1
+   },
+   {
+    "quote": "Considering the heavy workload required of both mainstream vendors and building in-house, Morningstar sought out better options. As part of their data lake roadmap, their engineers were pursuing workflows to facilitate data ingestion, operations, pipeline monitoring, and scaling.",
+    "url": "https://etleap.com/customers/morningstar-empowers-investor-success-with-a-unified-data-lake",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/etleap/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "440 North Barranca Avenue",
+    "url": "https://pitchbook.com/profiles/company/63690-67",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap has 26 total employees.",
+    "url": "https://pitchbook.com/profiles/company/63690-67",
+    "pass": 3
+   },
+   {
+    "quote": "What is Etleap’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/63690-67",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Etleap is",
+    "url": "https://pitchbook.com/profiles/company/63690-67",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Etleap",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Etleap",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Etleap",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Etleap",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Etleap",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The team has successfully navigated these challenges with the help of a modern data architecture, anchored by an AWS Redshift data warehouse and Etleap for data transformations and pipelines.",
+    "url": "https://etleap.com/customers/how-etleap-streamlined-data-integration-for-moderna-with-seamless-automation",
+    "pass": 1
+   },
+   {
+    "quote": "The small team has been able to manage pipelines into both an Amazon Redshift data warehouse and AWS Glue as its data lake catalog. They specify the schema and table name, and Etleap automatically creates the tables, pulls the data from the sources, applies the transformations, and then finally loads the data.",
+    "url": "https://etleap.com/customers/how-etleap-streamlined-data-integration-for-moderna-with-seamless-automation",
+    "pass": 1
+   },
+   {
+    "quote": "Read the full case study",
+    "url": "https://etleap.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "four distinct source databases into a low-latency warehouse for rapid decision-making",
+    "url": "https://etleap.com/customers/empark-fuels-sustainable-parking-with-etleap-pipelines",
+    "pass": 1
+   },
+   {
+    "quote": "“Even if your pipeline or model stalls, which thankfully is rare, you still have some data in the data warehouse, so you always have something to work with,” Delgado explains. “Etleap’s ease of configuration allows us to recover quickly, even if models have to be rebuilt.”",
+    "url": "https://etleap.com/customers/empark-fuels-sustainable-parking-with-etleap-pipelines",
+    "pass": 1
+   },
+   {
+    "quote": "Fivetran is the easiest way to replicate data into your warehouse. They’ve built the only zero-maintenance pipeline, turning months of on-going development into a 5-minute setup. Their connectors bring data …",
+    "url": "https://www.featuredcustomers.com/vendor/etleap/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/etleap/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of a data analytics tool designed to help with data warehouses and pipeline building without any need for coding.",
+    "url": "https://pitchbook.com/profiles/company/63690-67",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of a data analytics tool designed to help with data warehouses and pipeline building without any need for codi",
+    "url": "https://pitchbook.com/profiles/company/63690-67",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap, a stealthy startup that has gone through the prominent Silicon Valley accelerator Y Combinator, is launching today with a cloud service for easily cleaning up data from several sources and sticking it all into a data warehouse such as Redshift (from public cloud provider Amazon Web Servi ...",
+    "url": "https://growjo.com/company/Etleap",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Etleap | Iceberg pipeline platform — Deployed inside your AWS VPC, Etleap gives you the control and security of a private environment while maintaining the ease and agility of a cloud-native SaaS solution.",
+    "url": "https://etleap.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap利用企業のレビューまとめ - findy-tools.io — Top Etleap レビュー Etleap利用企業のレビューまとめ データ連携（ETL/ELT/iPaaS） Etleap Etleap Inc. 無料トライアル プロダクト情報",
+    "url": "https://findy-tools.io/products/etleap/1160/reviews",
+    "pass": 3
+   },
+   {
+    "quote": "etleap を使用している企業 (17) | TheirStack.com — etleap を使用している 17 社のリストをダウンロードできます。 このリストには、業界、企業規模、所在地、資金調達ラウンド、収益数値などの豊富なデータが含まれています。",
+    "url": "https://theirstack.com/ja/technology/etleap",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap: エンジニアリング不要の簡単データパイプライン — Etleapは、エンジニアリング作業を最小限に抑え、データパイプラインを簡単に構築・運用できるETLソリューションです。 自動化されたセットアップと10分間のシンプルなメンテナンスで、分析に集中できます。",
+    "url": "https://huntscreens.com/ja/products/etleap",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap | One tool to ingest and model data — Etleap provides secure connection methods to protect your data during ingestion, whether your data sources are on-premises or in the cloud. Our range of options gives you control and helps meet your infosec team’s compliance requirements.",
+    "url": "https://etleap.com/ingestion",
+    "pass": 3
+   },
+   {
+    "quote": "Customers | Etleap — “Having Etleap ingest line-delimited JSON is bulletproof. We point to an S3 bucket and path, the Data Wrangler pulls it apart, and we do any final touches to types and that’s it.”",
+    "url": "https://www-old.etleap.com/customers/",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap B2B Case Studies & Customer Successes — See how Etleap solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/etleap",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap | One tool to ingest and model data — From fast-growing startups to global enterprises, organizations use Etleap to create reliable data infrastructure that powers their most impactful data products.",
+    "url": "https://etleap.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "12 Etleap Case Studies, Success Stories, & Customer Stories — Etleap has a 4.8/5 star rating. Learn what their customers think, get 12 free case studies and more.",
+    "url": "https://www.featuredcustomers.com/vendor/etleap/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: ThredUp saves $100K annually with Etleap — The solution implemented by Etleap provided robust data pipelines that delivered accurate and timely information. This enabled ThredUp to save $100,000 annually in engineering costs, optimize advertising spend, and power AI-driven customer experiences.",
+    "url": "https://www.casestudies.com/company/etleap/case-study/thredup-saves-100k-annually-with-etleap",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap – Strategic Position & Company Metrics – 2026 — Etleap is believed to generate approximately $579.6K in annual revenue. Etleap’s operational efficiency results in $32.2K revenue per employee. Etleap has received total funding worth $1.6M. Etleap has scaled its team to over 10+ members. Etleap saw a 20% rise in total headcount last year.",
+    "url": "https://compworth.com/company/etleap",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap 2026 Company Profile: Valuation, Funding & Investors ...Etleap - 2025 Company Profile, Team, Funding & Competitors ...Etleap: Revenue, Competitors, Alternatives - GrowjoEtleap Information - RocketReachEtleap Revenue 2024: $7M ARR - getlatka.comEtleap Stock Price, Funding, Valuation, Revenue & Financial ... — Information on valuation, funding, cap tables, investors, and executives for Etleap",
+    "url": "https://pitchbook.com/profiles/company/63690-67",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap - 2025 Company Profile, Team, Funding & Competitors ... — Jun 16, 2025 · Etleap has raised $1.74M in funding from investors like First Round Capital, SV Angel and BoxGroup. The company has 72 active competitors, including 7 funded and 15 that have exited.",
+    "url": "https://tracxn.com/d/companies/etleap/__sjH4WTAKgpItXReFfxQlfsffBvJixz-Z40-FMiA4jeA",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap: Revenue, Competitors, Alternatives - Growjo — Etleap is a play on words for a common set of data practices: extract, transform and load. The startup is trying to place these activities in a modern context, automating what they can and in general speeding up what has been a tedious and highly technical practice.",
+    "url": "https://growjo.com/company/Etleap",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap Information - RocketReachEtleap Revenue 2024: $7M ARR - getlatka.comEtleap Stock Price, Funding, Valuation, Revenue & Financial ... — Etleap is a Software Development, Information Collection & Delivery, and ETL company located in San Francisco, California with $5.8 million in revenue and 24 employees. Nov 30, 2024 · Etleap 2024 revenue: $7M ARR (up from $1.1M in 2021). 15 employees. Industr",
+    "url": "https://rocketreach.co/etleap-profile_b4432d81fa077f23",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/etleap/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/etleap/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/63690-67",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Etleap",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Etleap",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Etleap (@etleap) / Posts / X Etleap simplifies and automates ETL. Etleap's data wrangler and modeling tools let users control how data is transformed for analysis, without writing any code.",
+    "url": "https://x.com/etleap",
+    "pass": 3
+   },
+   {
+    "quote": "Status Is DOWN on X: \"Etleap is reportedly down for some ... Etleap is reportedly down for some users right now. Are you one of them? #Etleap #EtleapDown https://t.co/2cMWVO7wNi 27 Nov 2026 16:30:28",
+    "url": "https://x.com/statusisdown/status/2126352969528443257",
+    "pass": 3
+   },
+   {
+    "quote": "Just published on the AWS Big Data blog: How Etleap and ... Just published on the AWS Big Data blog: How Etleap and Amazon Redshift Serverless optimize costs for ETL. The future is serverless, and we are excited to play a part in it by minimizing latency and maximizing ease of use for data pipelines.",
+    "url": "https://x.com/etleap/status/1595153337351307264",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap on X: \"Etleap is growing! Just announced our funding ... Etleap on X: \"Etleap is growing! Just announced our funding from @firstround, @svangel, and others https://t.co/wxiAu3hrLq\"",
+    "url": "https://x.com/etleap/status/988814004926599168",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap (@etleap) / Posts / X Dec 1, 2015 · Just published on the AWS Big Data blog: How Etleap and Amazon Redshift Serverless optimize costs for ETL. The future is serverless, and we are excited to play a part in it by minimizing latency and maximizing ease of use for data pipelines.",
+    "url": "https://x.com/etleap",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap on X: \"Etleap is growing! Just announced our funding ... Apr 24, 2018 · Etleap on X: \"Etleap is growing! Just announced our funding from @firstround, @svangel, and others https://t.co/wxiAu3hrLq\"",
+    "url": "https://x.com/etleap/status/988814004926599168",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Etleap - LinkedIn Etleap | 17,851 followers on LinkedIn. One tool to ingest and model data | Etleap streamlines data ingestion and modeling, making it effortless for teams to create data products.",
+    "url": "https://www.linkedin.com/company/etleap",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap Jobs in United States (10,000+ Open Roles) | LinkedIn Today’s top 10,000+ Etleap jobs in United States. Leverage your professional network, and get hired. New Etleap jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/etleap-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Luqman Liaquat - Etleap | LinkedInArchie M. - Principal Engineer at Etleap | SVIP Class of 2019 ...Luna jenny - software engineer at Etleap | LinkedInDennie Mae Goloso - Etleap | LinkedInFrancis V. - Etleap | LinkedIn I'm an assiduous software engineer who takes full advantage of every opportunity I get. I… · Experience: Etleap · Education: Imperial College London · Location: London · 500+ connect",
+    "url": "https://uk.linkedin.com/in/luqmanliaquat",
+    "pass": 3
+   },
+   {
+    "quote": "Archie M. - Principal Engineer at Etleap | SVIP Class of 2019 ... Principal Engineer at Etleap | SVIP Class of 2019 · Experience: Etleap · Education: University of Southampton · Location: London · 280 connections on LinkedIn. View Archie M.’s profile on...",
+    "url": "https://uk.linkedin.com/in/archie-menzies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Etleap - FacebookEtleap - MEET ETLEAP TEAM AT RE:INVENT @ BOOTH #1010 ...Etleap - Before you embark on a data mesh journey, make...Etleap - Listen to the latest episode of the Data Sharks ...Etleap - Etleap was featured at re:Invent's... | FacebookEtleap - Learn how Etleap supported Morningstar in... | FacebookEtleap - Announcing: Etleap Achieves Amazon Redshift Ready... Nov 22, 2022 · Etleap can ",
+    "url": "https://www.facebook.com/etleap/",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap - MEET ETLEAP TEAM AT RE:INVENT @ BOOTH #1010 ... Dec 3, 2019 · Just published on the AWS Big Data blog: How Etleap and Amazon Redshift Serverless optimize costs for ETL. The future is serverless, and we are excited to play a part in it by minimizing latency and maximizing ease of use for data pipelines. Read more here: https://hubs.li/Q01s-wVf0#Serverless#AmazonRedshift#ETL",
+    "url": "https://www.facebook.com/etleap/posts/meet-etleap-team-at-reinvent-booth-1010-effortless-enterprise-grade-etl-aws-etl-/1003706033318628/",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap - Before you embark on a data mesh journey, make... Aug 17, 2022 · The data mesh depends on a self-serve data platform. Etleap can help you make yours truly self-serve, not requiring developers. All reactions: 1 Like Comment Share",
+    "url": "https://www.facebook.com/etleap/posts/before-you-embark-on-a-data-mesh-journey-make-sure-you-enable-more-than-just-the/1742860822736475/",
+    "pass": 3
+   },
+   {
+    "quote": "Etleap - Listen to the latest episode of the Data Sharks ... Mar 16, 2022 · Listen to the latest episode of the Data Sharks podcast to hear @Etleap CEO Christian Romming and the Sharks talk about data pipelines and the rise of...",
+    "url": "https://www.facebook.com/etleap/posts/listen-to-the-latest-episode-of-the-data-sharks-podcast-to-hear-etleap-ceo-chris/1632307923791766/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://etleap.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://etleap.com/customers/how-etleap-streamlined-data-integration-for-moderna-with-seamless-automation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://etleap.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://etleap.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://etleap.com/customers/transforming-financial-data-integration-at-emoney",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://etleap.com/customers/empark-fuels-sustainable-parking-with-etleap-pipelines",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://etleap.com/customers/morningstar-empowers-investor-success-with-a-unified-data-lake",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://etleap.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://findy-tools.io/products/etleap/1160/reviews",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://theirstack.com/ja/technology/etleap",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://huntscreens.com/ja/products/etleap",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www-old.etleap.com/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/etleap",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://etleap.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/etleap/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nutanix.com/partners/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/etleap",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/63690-67",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/etleap/__sjH4WTAKgpItXReFfxQlfsffBvJixz-Z40-FMiA4jeA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://growjo.com/company/Etleap",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/etleap",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/statusisdown/status/2126352969528443257",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/etleap/status/1595153337351307264",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/etleap/status/988814004926599168",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/etleap",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/etleap-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/luqmanliaquat",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/archie-menzies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/etleap/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/etleap/posts/meet-etleap-team-at-reinvent-booth-1010-effortless-enterprise-grade-etl-aws-etl-/1003706033318628/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/etleap/posts/before-you-embark-on-a-data-mesh-journey-make-sure-you-enable-more-than-just-the/1742860822736475/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/etleap/posts/listen-to-the-latest-episode-of-the-data-sharks-podcast-to-hear-etleap-ceo-chris/1632307923791766/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/etleap",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/etleap/status/988814004926599168",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Etleap 日本 導入",
+   "results": [
+    "https://etleap.com/",
+    "https://findy-tools.io/products/etleap/1160/reviews",
+    "https://theirstack.com/ja/technology/etleap",
+    "https://huntscreens.com/ja/products/etleap",
+    "https://etleap.com/ingestion",
+    "https://findy-tools.io/products/etleap/1160",
+    "https://saasbrowser.com/ja/saas/145307/etleap"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Etleap 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://etap.com/ja/",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Etleap Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Etleap manufacturing customer case study",
+   "results": [
+    "https://www-old.etleap.com/customers/",
+    "https://www.casestudies.com/company/etleap",
+    "https://etleap.com/customers",
+    "https://www.featuredcustomers.com/vendor/etleap/case-studies",
+    "https://www.casestudies.com/company/etleap/case-study/thredup-saves-100k-annually-with-etleap",
+    "https://info.etleap.com/etleap-zava-case-study-0",
+    "https://etleap.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Etleap white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.nutanix.com/partners/resellers",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://partner.vw.com/",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Etleap founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/etleap",
+    "https://pitchbook.com/profiles/company/63690-67",
+    "https://tracxn.com/d/companies/etleap/__sjH4WTAKgpItXReFfxQlfsffBvJixz-Z40-FMiA4jeA",
+    "https://growjo.com/company/Etleap",
+    "https://rocketreach.co/etleap-profile_b4432d81fa077f23",
+    "https://getlatka.com/companies/etleap",
+    "https://www.cbinsights.com/company/etleap/financials"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Etleap",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/witty_ixora1236/n/n1cd8f2bfe754",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/ochyai/n/n7a1dbd68c8fa",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Etleap",
+   "results": [
+    "https://x.com/etleap",
+    "https://x.com/statusisdown/status/2126352969528443257",
+    "https://x.com/etleap/status/1595153337351307264",
+    "https://x.com/etleap/status/988814004926599168",
+    "https://x.com/grigoriy_kogan/status/1021805337538641923",
+    "https://x.com/",
+    "https://help.x.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Etleap",
+   "results": [
+    "https://www.linkedin.com/company/etleap",
+    "https://www.linkedin.com/jobs/etleap-jobs",
+    "https://uk.linkedin.com/in/luqmanliaquat",
+    "https://uk.linkedin.com/in/archie-menzies",
+    "https://in.linkedin.com/in/luna-jenny-75a0203b2",
+    "https://ph.linkedin.com/in/dennie-mae-goloso-26a043110",
+    "https://www.linkedin.com/in/francis-vu"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Etleap",
+   "results": [
+    "https://www.facebook.com/etleap/",
+    "https://www.facebook.com/etleap/posts/meet-etleap-team-at-reinvent-booth-1010-effortless-enterprise-grade-etl-aws-etl-/1003706033318628/",
+    "https://www.facebook.com/etleap/posts/before-you-embark-on-a-data-mesh-journey-make-sure-you-enable-more-than-just-the/1742860822736475/",
+    "https://www.facebook.com/etleap/posts/listen-to-the-latest-episode-of-the-data-sharks-podcast-to-hear-etleap-ceo-chris/1632307923791766/",
+    "https://www.facebook.com/etleap/posts/etleap-was-featured-at-reinvents-materializedviews-announcement-find-out-more-ab/1003700239985874/",
+    "https://www.facebook.com/etleap/posts/learn-how-etleap-supported-morningstar-in-building-their-data-lake-enabling-thei/1545477752474784/",
+    "https://www.facebook.com/etleap/posts/announcing-etleap-achieves-amazon-redshift-ready-designation-learn-more-on-our-b/1004606343228597/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Etleap note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://etleap.com/",
+    "https://www-old.etleap.com/company/",
+    "https://www.crunchbase.com/person/christian-romming",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.cbinsights.com/company/etleap/people"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Etleap X 投稿",
+   "results": [
+    "https://x.com/etleap",
+    "https://etleap.com/",
+    "https://docs.etleap.com/documentation/sources/applications/x/",
+    "https://x.com/etleap/status/988814004926599168",
+    "https://docs.etleap.com/",
+    "https://www.facebook.com/etleap/",
+    "https://app.etleap.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部34頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

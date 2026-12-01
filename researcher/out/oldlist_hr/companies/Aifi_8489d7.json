@@ -1,0 +1,1105 @@
+{
+ "name": "Aifi",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T09:37:46.632114+00:00",
+ "official_url": "https://aifi.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "California, United States",
+    "url": "https://corp.secureinc.co.jp/news/1590/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Built For Scalability With Privacy By Design",
+    "url": "https://www.aifi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Anonymous by default, GDPR-compliant, and camera-first.",
+    "url": "https://www.aifi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Improved on-shelf availability",
+    "url": "https://www.aifi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How do you ensure privacy and compliance?",
+    "url": "https://www.aifi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AiFi is fully GDPR-compliant and ISO 27001 certified. Our platform runs without identity by default and does not store personal data. When identity is required—such as for access control or payment—we integrate with your existing authentication or facial recognition providers. These features are modular and only activated when needed, with strict safeguards in place.",
+    "url": "https://www.aifi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How is AiFi different from other AI or computer vision providers?",
+    "url": "https://www.aifi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We collaborate closely from the start. Our team brings years of experience deploying spatial intelligence at scale and works alongside you to define the right use cases, prove value quickly, and support rollout across your organization. We act as a true partner — aligning our success with your outcomes.",
+    "url": "https://www.aifi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "To provide a digital understanding of what is happening in the physical world and make that accessible and useful.",
+    "url": "https://www.aifi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "To provide a digital understanding of what is happening in the physical world and make that accessible and useful.",
+    "url": "https://www.aifi.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "VP, Product & Innovation",
+    "url": "https://www.aifi.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "AiFi extends its presence across the globe, boasting a workforce and customer base spanning 16 countries.",
+    "url": "https://www.aifi.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We embrace a global perspective, with a diverse team representing 22 different nationalities.",
+    "url": "https://www.aifi.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "To provide a digital understanding of what is happening in the physical world and make that accessible and useful.",
+    "url": "https://www.aifi.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "To provide a digital understanding of what is happening in the physical world and make that accessible and useful.",
+    "url": "https://www.aifi.com/lets-talk",
+    "pass": 1
+   },
+   {
+    "quote": "We start with your outcomes, not a predefined deployment.",
+    "url": "https://www.aifi.com/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Understand your space, constraints, existing systems, challenges and priorities",
+    "url": "https://www.aifi.com/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "We expand deployment with confidence, guided by proven outcomes.",
+    "url": "https://www.aifi.com/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Scale only where value is proven",
+    "url": "https://www.aifi.com/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Driven by your problem",
+    "url": "https://www.aifi.com/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Deployment starts with the outcome you want to achieve, not a fixed technical footprint.",
+    "url": "https://www.aifi.com/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy in specific zones or scale to full-space understanding as value is proven, using existing hardware where it makes sense.",
+    "url": "https://www.aifi.com/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Technology that fits the problem",
+    "url": "https://www.aifi.com/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Prove impact on a specific problem.",
+    "url": "https://www.aifi.com/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "To provide a digital understanding of what is happening in the physical world and make that accessible and useful.",
+    "url": "https://www.aifi.com/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "We start with your outcomes, not a predefined deployment.",
+    "url": "https://www.aifi.com/industries/venues",
+    "pass": 1
+   },
+   {
+    "quote": "Understand your space, constraints, existing systems, challenges and priorities",
+    "url": "https://www.aifi.com/industries/venues",
+    "pass": 1
+   },
+   {
+    "quote": "We expand deployment with confidence, guided by proven outcomes.",
+    "url": "https://www.aifi.com/industries/venues",
+    "pass": 1
+   },
+   {
+    "quote": "Scale only where value is proven",
+    "url": "https://www.aifi.com/industries/venues",
+    "pass": 1
+   },
+   {
+    "quote": "Driven by your problem",
+    "url": "https://www.aifi.com/industries/venues",
+    "pass": 1
+   },
+   {
+    "quote": "Deployment starts with the outcome you want to achieve, not a fixed technical footprint.",
+    "url": "https://www.aifi.com/industries/venues",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy in specific zones or scale to full-space understanding as value is proven, using existing hardware where it makes sense.",
+    "url": "https://www.aifi.com/industries/venues",
+    "pass": 1
+   },
+   {
+    "quote": "Technology that fits the problem",
+    "url": "https://www.aifi.com/industries/venues",
+    "pass": 1
+   },
+   {
+    "quote": "Prove impact on a specific problem.",
+    "url": "https://www.aifi.com/industries/venues",
+    "pass": 1
+   },
+   {
+    "quote": "To provide a digital understanding of what is happening in the physical world and make that accessible and useful.",
+    "url": "https://www.aifi.com/industries/venues",
+    "pass": 1
+   },
+   {
+    "quote": "Understand Your Shoppers and Operations, Quantify Marketing & Layout Impact",
+    "url": "https://www.aifi.com/industries/specialty",
+    "pass": 1
+   },
+   {
+    "quote": "Target shoppers precisely, not generically",
+    "url": "https://www.aifi.com/industries/specialty",
+    "pass": 1
+   },
+   {
+    "quote": "We start with your outcomes, not a predefined deployment.",
+    "url": "https://www.aifi.com/industries/specialty",
+    "pass": 1
+   },
+   {
+    "quote": "Understand your space, constraints, existing systems, challenges and priorities",
+    "url": "https://www.aifi.com/industries/specialty",
+    "pass": 1
+   },
+   {
+    "quote": "We expand deployment with confidence, guided by proven outcomes.",
+    "url": "https://www.aifi.com/industries/specialty",
+    "pass": 1
+   },
+   {
+    "quote": "Scale only where value is proven",
+    "url": "https://www.aifi.com/industries/specialty",
+    "pass": 1
+   },
+   {
+    "quote": "Driven by your problem",
+    "url": "https://www.aifi.com/industries/specialty",
+    "pass": 1
+   },
+   {
+    "quote": "Deployment starts with the outcome you want to achieve, not a fixed technical footprint.",
+    "url": "https://www.aifi.com/industries/specialty",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy in specific zones or scale to full-space understanding as value is proven, using existing hardware where it makes sense.",
+    "url": "https://www.aifi.com/industries/specialty",
+    "pass": 1
+   },
+   {
+    "quote": "Technology that fits the problem",
+    "url": "https://www.aifi.com/industries/specialty",
+    "pass": 1
+   },
+   {
+    "quote": "Prove impact on a specific problem.",
+    "url": "https://www.aifi.com/industries/specialty",
+    "pass": 1
+   },
+   {
+    "quote": "To provide a digital understanding of what is happening in the physical world and make that accessible and useful.",
+    "url": "https://www.aifi.com/industries/specialty",
+    "pass": 1
+   },
+   {
+    "quote": "We start with your outcomes, not a predefined deployment.",
+    "url": "https://www.aifi.com/industries/qsr",
+    "pass": 1
+   },
+   {
+    "quote": "Understand your space, constraints, existing systems, challenges and priorities",
+    "url": "https://www.aifi.com/industries/qsr",
+    "pass": 1
+   },
+   {
+    "quote": "We expand deployment with confidence, guided by proven outcomes.",
+    "url": "https://www.aifi.com/industries/qsr",
+    "pass": 1
+   },
+   {
+    "quote": "Scale only where value is proven",
+    "url": "https://www.aifi.com/industries/qsr",
+    "pass": 1
+   },
+   {
+    "quote": "Driven by your problem",
+    "url": "https://www.aifi.com/industries/qsr",
+    "pass": 1
+   },
+   {
+    "quote": "Deployment starts with the outcome you want to achieve, not a fixed technical footprint.",
+    "url": "https://www.aifi.com/industries/qsr",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy in specific zones or scale to full-space understanding as value is proven, using existing hardware where it makes sense.",
+    "url": "https://www.aifi.com/industries/qsr",
+    "pass": 1
+   },
+   {
+    "quote": "Technology that fits the problem",
+    "url": "https://www.aifi.com/industries/qsr",
+    "pass": 1
+   },
+   {
+    "quote": "Prove impact on a specific problem.",
+    "url": "https://www.aifi.com/industries/qsr",
+    "pass": 1
+   },
+   {
+    "quote": "To provide a digital understanding of what is happening in the physical world and make that accessible and useful.",
+    "url": "https://www.aifi.com/industries/qsr",
+    "pass": 1
+   },
+   {
+    "quote": "Improve Throughput & Compliance, and Understand Your Travelers",
+    "url": "https://www.aifi.com/industries/travel-hubs",
+    "pass": 1
+   },
+   {
+    "quote": "\"Technology enables us to move passengers more effectively without compromising safety and security.\"",
+    "url": "https://www.aifi.com/industries/travel-hubs",
+    "pass": 1
+   },
+   {
+    "quote": "AiFi leverages Paravision technology to deliver real-time, precise detection and tracking while maintaining strict privacy standards.",
+    "url": "https://www.aifi.com/industries/travel-hubs",
+    "pass": 1
+   },
+   {
+    "quote": "AiFi works with Embross as a systems integrator to embed spatial intelligence into broader airport ecosystems. Together, we developed a biometric exit compliance solution to improve boarding efficiency, with additional travel hub use cases under active exploration.",
+    "url": "https://www.aifi.com/industries/travel-hubs",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "100+ Employees",
+    "url": "https://www.aifi.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "欧州の小売大手Carrefourが鉄道の駅での小規模店舗に展開してくれることを決めました",
+    "url": "https://techblitz.com/startup-interview/aifi/",
+    "pass": 3
+   },
+   {
+    "quote": "AiFi Revenue 2024: $13.6M Est.",
+    "url": "https://getlatka.com/companies/aifi",
+    "pass": 3
+   },
+   {
+    "quote": "AiFi has not published its revenue. Growjo puts it at about $13.6M a year (September 2024).",
+    "url": "https://getlatka.com/companies/aifi",
+    "pass": 3
+   },
+   {
+    "quote": "AiFi CEO, founders & employees",
+    "url": "https://getlatka.com/companies/aifi",
+    "pass": 3
+   },
+   {
+    "quote": "Steve Carlin founded AiFi in 2016 and runs it as CEO. AiFi had 160 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/aifi",
+    "pass": 3
+   },
+   {
+    "quote": "What is AiFi's revenue?",
+    "url": "https://getlatka.com/companies/aifi",
+    "pass": 3
+   },
+   {
+    "quote": "Growjo estimates AiFi's revenue at about",
+    "url": "https://getlatka.com/companies/aifi",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does AiFi have?",
+    "url": "https://getlatka.com/companies/aifi",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/aifi",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/aifi",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/aifi",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "セキュリティソリューションを手掛ける株式会社セキュア（本社：東京都新宿区 代表取締役社長：谷口 辰成、以下「セキュア」）は、AIを活用した店舗ソリューションを開発・提供するシリコンバレーのスタートアップAiFi Inc（本社：アメリカ合衆国カリフォルニア州 CEO：Steve Carlin、以下「AiFi」）と無人店舗ソリューションの展開に向けた業務提携をいたしましたのでお知らせいたします",
+    "url": "https://corp.secureinc.co.jp/news/1590/",
+    "pass": 3
+   },
+   {
+    "quote": "なお、リテールテックJAPAN2023にて無人店舗ソリューションを参考展示します",
+    "url": "https://corp.secureinc.co.jp/news/1590/",
+    "pass": 3
+   },
+   {
+    "quote": "今後は、SECURE AI STORE LABにおける研究開発で培った技術とノウハウをベースに、AiFiと共同で無人店舗ソリューションの開発を強化し、顧客からのフィードバックを受けながら日本の小売市場に最適化された無人店舗ソリューションの提供を目指してまいります",
+    "url": "https://corp.secureinc.co.jp/news/1590/",
+    "pass": 3
+   },
+   {
+    "quote": "日本市場における無人店舗の普及を加速させるためにも、セキュアとパートナーシップを結ぶことができ、大変嬉しく思います",
+    "url": "https://corp.secureinc.co.jp/news/1590/",
+    "pass": 3
+   },
+   {
+    "quote": "「エッジAIならびにセキュリティシステムに高い技術力をお持ちのセキュア様と、日本における無人店舗ソリューションを展開できることを大変心強く思います",
+    "url": "https://corp.secureinc.co.jp/news/1590/",
+    "pass": 3
+   },
+   {
+    "quote": "「レノボ・ジャパン合同会社は株式会社セキュア様とAiFi様における無人店舗ソリューション展開に向けた業務提携を心より歓迎致します",
+    "url": "https://corp.secureinc.co.jp/news/1590/",
+    "pass": 3
+   },
+   {
+    "quote": "■「リテールテックJAPAN2023」開催概要",
+    "url": "https://corp.secureinc.co.jp/news/1590/",
+    "pass": 3
+   },
+   {
+    "quote": "名称：第39回流通情報システム総合展「リテールテックJAPAN 2023」",
+    "url": "https://corp.secureinc.co.jp/news/1590/",
+    "pass": 3
+   },
+   {
+    "quote": "会場：東京ビッグサイト 東展示棟（東京都江東区有明3-10-1）",
+    "url": "https://corp.secureinc.co.jp/news/1590/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社セキュアが、開発・運営する未来型無人化店舗です",
+    "url": "https://corp.secureinc.co.jp/news/1590/",
+    "pass": 3
+   },
+   {
+    "quote": "セキュア、ラグビー「リコーブラックラムズ東京」とオフィシャルパートナー契約を締結",
+    "url": "https://corp.secureinc.co.jp/news/1590/",
+    "pass": 3
+   },
+   {
+    "quote": "日本では人手不足でコンビニの24時間営業が継続できるか取りざたされている",
+    "url": "https://techblitz.com/startup-interview/aifi/",
+    "pass": 3
+   },
+   {
+    "quote": "まずはアグレッシブな業者から展開していますが、日本や中国、東南アジアで広まらない理由はないと思います",
+    "url": "https://techblitz.com/startup-interview/aifi/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の小売業者や不動産系企業とのパートナーシップにも興味があります",
+    "url": "https://techblitz.com/startup-interview/aifi/",
+    "pass": 3
+   },
+   {
+    "quote": "コロナ禍で自動精算のニーズが拡大--AiFiとWundermartが無人コンビニを開発 - CNET Japan",
+    "url": "https://japan.cnet.com/article/35166816/",
+    "pass": 3
+   },
+   {
+    "quote": "Continue to CNET Japan",
+    "url": "https://japan.cnet.com/article/35166816/",
+    "pass": 3
+   },
+   {
+    "quote": "を朝日インタラクティブが日本向けに編集したものです",
+    "url": "https://japan.cnet.com/article/35166816/",
+    "pass": 3
+   },
+   {
+    "quote": "CNET Japanの記事を毎朝メールでまとめ読み（無料）",
+    "url": "https://japan.cnet.com/article/35166816/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "シリコンバレーのスタートアップ企業 AiFi と業務提携 ー共同で ... — シリコンバレーのスタートアップ企業 AiFi と業務提携 ー共同で ... 株式会社セキュア https://corp.secureinc.co.jp > ニュース",
+    "url": "https://corp.secureinc.co.jp/news/1590/",
+    "pass": 3
+   },
+   {
+    "quote": "AIで無人店舗を実現する AiFi 、僻地で24時間営業も可能に — AIで無人店舗を実現する AiFi 、僻地で24時間営業も可能に TECHBLITZ https://techblitz.com > startup-interview > aifi",
+    "url": "https://techblitz.com/startup-interview/aifi/",
+    "pass": 3
+   },
+   {
+    "quote": "コロナ禍で自動精算のニーズが拡大-- AiFi とWundermartが無人 ... — コロナ禍で自動精算のニーズが拡大-- AiFi とWundermartが無人 ... CNET Japan https://japan.cnet.com > ニュース > 企業・業界",
+    "url": "https://japan.cnet.com/article/35166816/",
+    "pass": 3
+   },
+   {
+    "quote": "AiFi / 小規模店から大型店まで 導入 可能なレジなし店舗 — AiFi / 小規模店から大型店まで 導入 可能なレジなし店舗 earthkey.blog https://earthkey.blog > 海外のサービス",
+    "url": "https://earthkey.blog/global/aifi/",
+    "pass": 3
+   },
+   {
+    "quote": "AiFi : Spatial Intelligence for Retail, Venues and Travel — AiFi : Spatial Intelligence for Retail, Venues and Travel AiFi Inc https://www.aifi.com",
+    "url": "https://www.aifi.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AiFi x STRV | Case Study — AiFi x STRV | Case Study STRV https://www.strv.com > our-work > aifi",
+    "url": "https://www.strv.com/our-work/aifi",
+    "pass": 3
+   },
+   {
+    "quote": "AiFi - 2026 Company Profile, Team, Funding & Competitors — AiFi - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/aifi/__W-AosdNmjWgMdUDJdI5gxhHs7XFKRTiBV8-nYp6krto",
+    "pass": 3
+   },
+   {
+    "quote": "AiFi 2026 Company Profile: Valuation, Funding & Investors — AiFi 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/166935-52",
+    "pass": 3
+   },
+   {
+    "quote": "AiFi - Crunchbase Company Profile & Funding — AiFi - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > aifi-c8f8",
+    "url": "https://www.crunchbase.com/organization/aifi-c8f8",
+    "pass": 3
+   },
+   {
+    "quote": "AiFi Revenue 2024: $13.6M Est. - GetLatka — AiFi Revenue 2024: $13.6M Est. - GetLatka GetLatka https://getlatka.com > companies > aifi",
+    "url": "https://getlatka.com/companies/aifi",
+    "pass": 3
+   },
+   {
+    "quote": "AiFi Stock Price, Funding , Valuation, Revenue & Financial ... — AiFi Stock Price, Funding , Valuation, Revenue & Financial ... CB Insights https://www.cbinsights.com > AiFi",
+    "url": "https://www.cbinsights.com/company/aifi-1/financials",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "AiFi x STRV | Case Study",
+    "url": "https://www.strv.com/our-work/aifi",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Joining forces with AiFi to create an AI-powered white label solution for autonomous retail, we built the consumer app, later adding engineers to support AiFi’s team and a designer to help design and implement the app’s second version.",
+    "url": "https://www.strv.com/our-work/aifi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "AI Financial Corporation ( AiFi ) (@AiFiCorp) / X AI Financial Corporation ( AiFi ) (@AiFiCorp) / X X https://x.com > AiFiCorp",
+    "url": "https://x.com/AiFiCorp",
+    "pass": 3
+   },
+   {
+    "quote": "AiFi : The Financial System for AI - @coinbase - X AiFi : The Financial System for AI - @coinbase - X X https://x.com > @coinbase",
+    "url": "https://x.com/coinbase/article/2092995079640141855",
+    "pass": 3
+   },
+   {
+    "quote": "AIFI (@As_Aifi) / X AIFI (@As_Aifi) / X X https://x.com > As_Aifi",
+    "url": "https://x.com/As_Aifi",
+    "pass": 3
+   },
+   {
+    "quote": "AiFi : Start Trading With Your First Five Prompts - @coinbase - X AiFi : Start Trading With Your First Five Prompts - @coinbase - X X https://x.com > @coinbase",
+    "url": "https://x.com/coinbase/article/2106030621361397853",
+    "pass": 3
+   },
+   {
+    "quote": "AIFI Studio (@aifi_studio) / X JIN ♐ — Adventure • Curiosity • Openness — AI-created character by AIFI AI Figure Study | Physique Exploration | Sculpting strength, form & presence",
+    "url": "https://x.com/aifi_studio",
+    "pass": 3
+   },
+   {
+    "quote": "AiFi (@AiFiEco) / Posts / X Nov 19, 2025 · AiFi Platform will officially launch its Public Beta on January 31, 2026 at 07:58 (UTC+0). We cordially invite creators and investors worldwide to explore the limitless possibilities of the AI-native content ecosystem.",
+    "url": "https://x.com/AiFiEco",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AiFi Inc. - LinkedIn AiFi Inc. - LinkedIn LinkedIn https://www.linkedin.com > aifi-inc",
+    "url": "https://www.linkedin.com/company/aifi-inc",
+    "pass": 3
+   },
+   {
+    "quote": "João Diogo Falcão - Chief Executive Officer at AiFi Inc. João Diogo Falcão - Chief Executive Officer at AiFi Inc. LinkedIn https://www.linkedin.com > joaodfalcao",
+    "url": "https://www.linkedin.com/in/joaodfalcao",
+    "pass": 3
+   },
+   {
+    "quote": "AiFi Technologies LLC | LinkedIn AiFi Technologies LLC | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/aifi-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "AIFI - Artificial Intelligence Finance Institute - LinkedIn AIFI - Artificial Intelligence Finance Institute - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/artificial-intelligence-finance-institute-aifi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AiFi Inc. (@AiFiInc) - Facebook AiFi Inc. (@AiFiInc) - Facebook Facebook https://www.facebook.com > ... > Computer Company",
+    "url": "https://www.facebook.com/AiFiInc/",
+    "pass": 3
+   },
+   {
+    "quote": "Aibi Aifi (@ApparelIndustryBoardInc) - Facebook Aibi Aifi (@ApparelIndustryBoardInc) - Facebook Facebook https://www.facebook.com > ApparelIndustryBoardInc",
+    "url": "https://www.facebook.com/ApparelIndustryBoardInc/",
+    "pass": 3
+   },
+   {
+    "quote": "AIFI | Rome - Facebook AIFI | Rome - Facebook Facebook https://www.facebook.com > ... > Nonprofit organization",
+    "url": "https://www.facebook.com/aifi.social/",
+    "pass": 3
+   },
+   {
+    "quote": "Finaleees Modo Gamer ON ✅️ # AIFI ⚽️ - Facebook Finaleees Modo Gamer ON ✅️ # AIFI ⚽️ - Facebook Facebook https://www.facebook.com > finaleees-modo-gamer-on-aifi",
+    "url": "https://www.facebook.com/AIFIoficial/posts/finaleees-modo-gamer-on-aifi/1797750175686660/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.aifi.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aifi.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aifi.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aifi.com/lets-talk",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aifi.com/industries/retail",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aifi.com/industries/venues",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aifi.com/industries/specialty",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aifi.com/industries/qsr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aifi.com/industries/travel-hubs",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://corp.secureinc.co.jp/news/1590/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techblitz.com/startup-interview/aifi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.cnet.com/article/35166816/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://earthkey.blog/global/aifi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/business/product/telecom-type/wifi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://itsuki-inc.net/cloud-wifi-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wifi-rental.com/agency",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://usen.com/portal/partner/column/successful-vendors-store-Wi-Fi-service-agent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aifi.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aify.jp/?srsltid=AY6E962khxLnO0fsRsC4PkrtDiUQsQQV6oJiMwoVILqwMTCqbpuvbhta",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corp.secureinc.co.jp/news/1590/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techblitz.com/startup-interview/aifi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.automate.org/ai/industry-insights/case-studies-ai-advanced-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.strv.com/our-work/aifi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eightgen.ai/case-studies/case-study-4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mywifinetworks.com/blog/best-white-label-wifi-platform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/aifi/__W-AosdNmjWgMdUDJdI5gxhHs7XFKRTiBV8-nYp6krto",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/166935-52",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/aifi-c8f8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/aifi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AiFiCorp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/coinbase/article/2092995079640141855",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/As_Aifi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/coinbase/article/2106030621361397853",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aifi-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/joaodfalcao",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aifi-technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/artificial-intelligence-finance-institute-aifi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AiFiInc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ApparelIndustryBoardInc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aifi.social/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AIFIoficial/posts/finaleees-modo-gamer-on-aifi/1797750175686660/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aifi_studio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AiFiEco",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aifi 日本 導入",
+   "results": [
+    "https://corp.secureinc.co.jp/news/1590/",
+    "https://techblitz.com/startup-interview/aifi/",
+    "https://japan.cnet.com/article/35166816/",
+    "https://earthkey.blog/global/aifi/",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00148/111300464/",
+    "https://www.napire.co.jp/insights/ai-wi-fi-and-climate-tech-trends-future-st-mux8v18r0.html",
+    "https://corporate.jp.canon/newsroom/newsrelease/2026/pr-1201b",
+    "https://businessnetwork.jp/article/38744/",
+    "https://www.aifi.com/",
+    "https://www.aifi.com/blog/retail-tech-innovation-hub-aifi-launches-the-first-autonomous-store-in-japan-with-cainz-corporation"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Aifi 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/business/product/telecom-type/wifi",
+    "https://itsuki-inc.net/cloud-wifi-partner/",
+    "https://www.wifi-rental.com/agency",
+    "https://usen.com/portal/partner/column/successful-vendors-store-Wi-Fi-service-agent/",
+    "https://www.hits-company.co.jp/alliance/mobile-sales/",
+    "https://bizresearch.net/prod/364",
+    "https://dailink.net/guide/wifi-agency",
+    "https://bahn-rep.com/dairiten-bosyu/uspot",
+    "https://dairitenboshu.com/search/keyword_wifi",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Aifi Japan",
+   "results": [
+    "https://www.aifi.com/",
+    "https://aify.jp/?srsltid=AY6E962khxLnO0fsRsC4PkrtDiUQsQQV6oJiMwoVILqwMTCqbpuvbhta",
+    "https://corp.secureinc.co.jp/news/1590/",
+    "https://techblitz.com/startup-interview/aifi/",
+    "https://forbesjapan.com/articles/detail/38789",
+    "https://techcrunchjapan.com/2022/03/12/2022-03-11-aifi-autonomous-retail-series-b/",
+    "https://jp.linkedin.com/company/aifi-inc?trk=ppro_cprof",
+    "https://www.aifi.com/life-at-aifi",
+    "https://earthkey.blog/global/aifi/",
+    "https://ja.wikipedia.org/wiki/Air_Japan"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Aifi manufacturing customer case study",
+   "results": [
+    "https://c3.ai/customers",
+    "https://www.automate.org/ai/industry-insights/case-studies-ai-advanced-manufacturing",
+    "https://www.strv.com/our-work/aifi",
+    "https://eightgen.ai/case-studies/case-study-4",
+    "https://f7i.ai/blog/beyond-the-hype-successful-case-studies-of-data-science-in-manufacturing-how-to-replicate-them",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962hMMQ2jlF3OG03QZVW4DJUVhOZ7371vyWN1VEYOqoCaAqRdPPr",
+    "https://insights.rstartec.com/eight-ai-case-studies-demonstrate-the-potential-of-ai-in-manufacturing",
+    "https://goamplifi.com/knowledge-base/case-study-6-case-studies-of-data-management-success-in-manufacturing",
+    "https://www.sciencedirect.com/science/article/pii/S2212827124013945",
+    "https://www.casestudies.com/company/strv/case-study/aifi-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Aifi white label OR reseller OR partner program",
+   "results": [
+    "https://www.mywifinetworks.com/blog/best-white-label-wifi-platform",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.agentz.ai/partners",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.reddit.com/r/wisp/comments/vmzrz0/white_label_managed_wifi_solutions_any_recs/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.cookieyes.com/partners/blog/top-saas-reseller-programs-for-agencies/",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://wayfront.com/blog/white-label-reseller-programs"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Aifi founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/aifi/__W-AosdNmjWgMdUDJdI5gxhHs7XFKRTiBV8-nYp6krto",
+    "https://pitchbook.com/profiles/company/166935-52",
+    "https://www.crunchbase.com/organization/aifi-c8f8",
+    "https://getlatka.com/companies/aifi",
+    "https://www.cbinsights.com/company/aifi-1/financials",
+    "https://www.vendingmarketwatch.com/technology/news/21260387/aifi-raises-65m-in-funding-to-strengthen-autonomous-retail-position",
+    "https://www.grocerydive.com/news/aifi-raises-65m-as-retailers-sharpen-focus-on-computer-vision/620331/",
+    "https://www.privco.com/company/aifi",
+    "https://globalventuring.com/corporate/aifi-checks-through-65m/",
+    "https://compworth.com/company/aifi"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:note.com Aifi",
+   "results": [
+    "https://note.com/toreo_bittrade/n/n903eb7c1798a",
+    "https://note.com/toreo_bittrade/n/n903eb7c1798a?hl=ko",
+    "https://note.com/kayzeesoul/n/n2ce234f95969",
+    "https://note.com/x402inc/n/n7d9ebdb13816",
+    "https://note.com/konoha_ily2/n/n7bb7ead68b0b?hl=en",
+    "https://note.com/ttec_cvc/n/n0592cfdfacc8?hl=en",
+    "https://note.com/aiai742/n/n6d79314e6d08",
+    "https://note.com/nifty_sheep2798/n/n50cd293b9725",
+    "https://note.com/reading_monkey/n/n4188e17ef405?hl=en",
+    "https://note.com/luke_skywalker/n/nf8a603e30ad0"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Aifi",
+   "results": [
+    "https://x.com/AiFiCorp",
+    "https://x.com/coinbase/article/2092995079640141855",
+    "https://x.com/As_Aifi",
+    "https://x.com/coinbase/article/2106030621361397853",
+    "https://x.com/RVanGrack/status/2120544482760556917",
+    "https://x.com/aifi_hq",
+    "https://x.com/aifi_studio",
+    "https://x.com/brian_armstrong/status/2081504081902780564",
+    "https://x.com/0rdlibrary/status/2125338354732740986",
+    "https://x.com/aifiinc"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com Aifi",
+   "results": [
+    "https://www.linkedin.com/company/aifi-inc",
+    "https://www.linkedin.com/in/joaodfalcao",
+    "https://www.linkedin.com/company/aifi-technologies",
+    "https://www.linkedin.com/company/artificial-intelligence-finance-institute-aifi",
+    "https://www.linkedin.com/learning/artificial-intelligence-and-business-strategy-case-studies/how-aifi-is-pioneering-autonomous-retail-shopping",
+    "https://www.linkedin.com/learning/artificial-intelligence-case-studies-in-different-business-industries/retail-how-aifi-is-pioneering-autonomous-shopping",
+    "https://www.linkedin.com/in/richgwallace",
+    "https://www.linkedin.com/in/will-hendry-13a318102",
+    "https://uk.linkedin.com/in/%C3%A1ine-riordan-1b32b010a",
+    "https://sg.linkedin.com/company/aifi-foru"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Aifi",
+   "results": [
+    "https://www.facebook.com/AiFiInc/",
+    "https://www.facebook.com/ApparelIndustryBoardInc/",
+    "https://www.facebook.com/aifi.social/",
+    "https://www.facebook.com/AIFIoficial/posts/finaleees-modo-gamer-on-aifi/1797750175686660/",
+    "https://www.facebook.com/AiFi.Technologies/",
+    "https://www.facebook.com/AIFIoficial/",
+    "https://www.facebook.com/ma.aifi/",
+    "https://www.facebook.com/aifi.social/posts/-%C3%A8-online-il-1-numero-2025-di-fisioterapia-la-rivista-aifi-tra-i-temi-%F0%9D%97%9F%F0%9D%97%AE-%F0%9D%97%B3%F0%9D%97%B6%F0%9D%98%80%F0%9D%97%B6%F0%9D%97%BC%F0%9D%98%81%F0%9D%97%B2/770299682028974/",
+    "https://www.facebook.com/iifa.oic/",
+    "https://www.facebook.com/AIFIidiomas/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Aifi note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.aifi.com/",
+    "https://note.com/claudeceo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aifi X 投稿",
+   "results": [
+    "https://x.com/aifi_studio",
+    "https://x.com/AiFiEco",
+    "https://www.aifi.com/",
+    "https://www.aifi.site/",
+    "https://aifilmindex.com/series",
+    "https://x-sou.com/ja/u/aifi_studio/2117957223142023663",
+    "https://www.conoha.jp/lets-wp/twitter-affiliate/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部38頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部38頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部38頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部38頁・検索12回）"
+ }
+}

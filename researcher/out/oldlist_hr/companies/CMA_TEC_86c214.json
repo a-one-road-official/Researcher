@@ -1,0 +1,780 @@
+{
+ "name": "CMA TEC",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T10:03:20.640493+00:00",
+ "official_url": "https://www.cmasrl.net/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Via Giuseppe Di Vittorio, 22, Dozza, Emilia-Romagna 40060, IT",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1968",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "delle Imprese che intendono",
+    "url": "https://www.cmasrl.net/",
+    "pass": 1
+   },
+   {
+    "quote": "ottimizzare i propri processi",
+    "url": "https://www.cmasrl.net/",
+    "pass": 1
+   },
+   {
+    "quote": "produttivi, il proprio prodotto,",
+    "url": "https://www.cmasrl.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Meccanica di precisione",
+    "url": "https://www.cmasrl.net/",
+    "pass": 1
+   },
+   {
+    "quote": "progettare e realizzare macchine utensili speciali, attrezzature di presa pezzo per centri di lavoro, torni",
+    "url": "https://www.cmasrl.net/",
+    "pass": 1
+   },
+   {
+    "quote": "rettifiche, banchi per prova di tenuta su componenti automotive, attrezzature di sollevamento, calibri",
+    "url": "https://www.cmasrl.net/",
+    "pass": 1
+   },
+   {
+    "quote": "realizzare particolari meccanici di precisione",
+    "url": "https://www.cmasrl.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Il nostro obiettivo è realizzare soluzioni tecnologiche al servizio delle imprese per ottimizzare i loro processi produttivi ed il loro prodotto.",
+    "url": "https://www.cmasrl.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Stabiliamo relazioni solide con i nostri partner progettando e realizzando le loro idee con un supporto estremamente personalizzato e cucito su misura cercando di offrire soluzioni tecniche vantaggiose.",
+    "url": "https://www.cmasrl.net/",
+    "pass": 1
+   },
+   {
+    "quote": "sono progettate per la",
+    "url": "https://www.cmasrl.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Saremo presenti presso BI-MU",
+    "url": "https://www.cmasrl.net/",
+    "pass": 1
+   },
+   {
+    "quote": "35.BI-MU, la principale e più importante manifestazione italiana",
+    "url": "https://www.cmasrl.net/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide a wide range of products and services, including:",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Production of precision mechanical parts",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We offer innovative technological solutions that enable companies to optimise their production processes. We are committed to building strong customer relationships, offering personalised support and the best technical solutions.",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We offer turnkey solutions for the industrialisation and automation of production processes.",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Study and design for turnkey projects",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Mechanical machining: machining centres, lathes, E.D.M., multitasking, grinding and boring machines. We put the expertise and experience of our operators and technicians at the disposal of our customers to produce precision mechanical parts in small batches and particular pieces.",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Testing: to guarantee production quality and to certify its products, at CMA tec, we have metrology rooms with three-dimensional machines, altimeters, profile projectors, hardness testers and roughness testers.",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We provide after-sales and post-warranty service with a competent, fast and comprehensive service.",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CMA tec Srl has approximately",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CMA Technology is a technology service provider that helps other organizations increase productivity, reduce the risk of downtime, and protect data from catastrophic failure and attack.",
+    "url": "https://growjo.com/company/CMA_Technology",
+    "pass": 3
+   },
+   {
+    "quote": "CMA Technology is far more than the name of our company. It's a promise that our service to your business will be impeccable; that we will act with complete integrity when advising you on IT issues; that we will not hold your system hostage; and that we will use our resources and talent to keep your systems consistent with the latest technology, to reduce costs and ensure continuity.",
+    "url": "https://growjo.com/company/CMA_Technology",
+    "pass": 3
+   },
+   {
+    "quote": "CMA's Principles of Service",
+    "url": "https://growjo.com/company/CMA_Technology",
+    "pass": 3
+   },
+   {
+    "quote": "Apollo.io API Pricing",
+    "url": "https://growjo.com/company/CMA_Technology",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Automotive & motorsport",
+    "url": "https://www.cmasrl.net/",
+    "pass": 1
+   },
+   {
+    "quote": "rettifiche, banchi per prova di tenuta su componenti automotive, attrezzature di sollevamento, calibri",
+    "url": "https://www.cmasrl.net/",
+    "pass": 1
+   },
+   {
+    "quote": "deformazione e additive, robot, digital manufacturing e automazione,",
+    "url": "https://www.cmasrl.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Gauges and jigs for the aerospace industry",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We offer turnkey solutions for the industrialisation and automation of production processes.",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Mechanical machining: machining centres, lathes, E.D.M., multitasking, grinding and boring machines. We put the expertise and experience of our operators and technicians at the disposal of our customers to produce precision mechanical parts in small batches and particular pieces.",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Homepage CMA tec - CMA tec: Costruzioni meccaniche e ... — We establish solid relationships with our partners by designing and implementing their ideas with extremely personalized and tailor-made support, trying to offer advantageous technical solutions.",
+    "url": "https://www.cmasrl.net/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Homepage CMA tec - CMA tec: Costruzioni meccaniche e ... — CMA tec - DIAMANTE Le macchine per rettifica di valvole a sfera della serie DIAMANTE sono progettate per la lavorazione di valvole a sfera con la tenuta metallo su metallo e rivestite in materiale duro oppure CBN.",
+    "url": "https://www.cmasrl.net/",
+    "pass": 3
+   },
+   {
+    "quote": "CMA TEC SRLジオマテック株式会社│私たちは真空成膜技術のパイオニア企業です。CMA CGM | Japan - オフィス・お問い合わせ先 — Find company research, competitor information, contact details & financial data for CMA TEC SRL of DOZZA, BOLOGNA. Get the latest business insights from Dun & Bradstreet. Nov 6, 2026 · GEOMATEC - 世界有数の技術力を誇る薄膜技術専門メーカー ジオマテックは、日本の横浜に本拠地を構える薄膜技術専門メーカーです。わたしたちは、1953年の創業以来一貫して真空成膜技術（ナノレベルの精密・高精度な薄膜コーティングができる技術）を磨き続け、世界中のさまざまな産",
+    "url": "https://www.dnb.com/business-directory/company-profiles.cma_tec_srl.24a5ea4b9d5722a4fd739ec287bfaac2.html",
+    "pass": 3
+   },
+   {
+    "quote": "CMA tec Srl - LinkedIn — Our History C.M.A. (\"Construction of Machines and Equipment\") was founded in 1968. Over the years, we have consistently led the way in machine tools and automation sectors, forging solid...",
+    "url": "https://www.linkedin.com/company/cma-tec-srl",
+    "pass": 3
+   },
+   {
+    "quote": "CMA tec Srl Revenue, Funding & Valuation - prospeo.io — Our History C.M.A. (\"Construction of Machines and Equipment\") was founded in 1968. Over the years, we have consistently led the way in machine tools and automation sectors, forging solid partnerships with significant domestic and international companies.",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CMA Technology – Funding, Acquisitions & Key Rivals – 2026 — Discover CMA Technology's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/cmaicom",
+    "pass": 3
+   },
+   {
+    "quote": "CMA Technology: Revenue, Competitors, Alternatives - Growjo — What Is CMA Technology? CMA Technology is a technology service provider that helps other organizations increase productivity, reduce the risk of downtime, and protect data from catastrophic failure and attack. CMA Technology is far more than the name of our company.",
+    "url": "https://growjo.com/company/CMA_Technology",
+    "pass": 3
+   },
+   {
+    "quote": "CMA Technology Solutions Information - RocketReachCMA Technology Solutions: Revenue, Competitors, AlternativesCMA Revenue, Funding & ValuationCMA Technology – Industry Ranking & Company Valuation – 2026 — CMA Technology Solutions is an IT Services and IT Consulting, Storage & System Management Software, and Disaster Recovery company located in Baton Rouge, Louisiana with $6.2 million in revenue an",
+    "url": "https://rocketreach.co/cma-technology-solutions-profile_b5c99742f42e3001",
+    "pass": 3
+   },
+   {
+    "quote": "CMA Technology Solutions: Revenue, Competitors, Alternatives — CMA Technology Solutions top competitors are TechPulse, Compart AG and Port Cargo Service and they have annual revenue of $14.5M and 100 employees.",
+    "url": "https://growjo.com/company/CMA_Technology_Solutions",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "CMA tec Srl Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At CMA tec Srl",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We provide after-sales and post-warranty service with a competent, fast and comprehensive service.",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of CMA tec Srl?",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CMA tec Srl generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does CMA tec Srl have?",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CMA Technology: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/CMA_Technology",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/CMA_Technology",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/CMA_Technology",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/CMA_Technology",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/CMA_Technology",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/CMA_Technology",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/CMA_Technology",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "CMA tec Srl - LinkedIn CMA tec Srl | 211 followers on LinkedIn. Technological solutions for grinding, ball valves and special machines | Our History C.M.A. (\"Construction of Machines and Equipment\") was founded in...",
+    "url": "https://www.linkedin.com/company/cma-tec-srl",
+    "pass": 3
+   },
+   {
+    "quote": "CMA Labtec - CMA LABTEC | LinkedInCMA LABTEC - LinkedInRida Rachyd - Tornitore cnc presso CMA tec Srl | LinkedInComatec Group - LinkedInMatteo Stefanini - Operaio presso CMA tec Srl | LinkedIn Experiencia: CMA LABTEC · Ubicación: Bogotá · 30 contactos en LinkedIn. Ver el perfil de CMA Labtec en LinkedIn, una red profesional de más de 1.000 millones de miembros. CMA LABTEC | 102 seguidores en Linke",
+    "url": "https://co.linkedin.com/in/cma-labtec-66b16a227",
+    "pass": 3
+   },
+   {
+    "quote": "CMA LABTEC - LinkedIn CMA LABTEC | 102 seguidores en LinkedIn. Consultoria y monitoreo medioambiental + Laboratorio y tecnología. | Somos una organización acreditada por el IDEAM bajo los lineamientos de la norma...",
+    "url": "https://co.linkedin.com/company/cma-laboratorio-tecnologia-sas",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "CMA tec | Imola - Facebook Apr 24, 2018 · si intravedono anche le nostre opere ! Ducati Previously dedicated to students and professors only, Fisica in Moto, the Fondazione Ducati hands-on physics laboratory, opens to the public! Discover its activities and book your visit: www.ducati. com/ww/en/editorial/fisica-moto-opening Alice Xu and 3 others 4 CMA tec May 24, 2017",
+    "url": "https://www.facebook.com/p/CMA-tec-100054645661500/",
+    "pass": 3
+   },
+   {
+    "quote": "CMA TÉC | Santa Maria RS - FacebookCMA tec | Imola - FacebookCma Tecnologia - FacebookCMA ,CPT ,EKG TEC - FacebookCMA TÉC | FacebookCMA Labtec | Bogotá - Facebook Entre em contato com a gente que resolveremos para você! #CMA #assistenciatecnica #bairrosaojose #camobi #celular Seu Android está corrompido? Calma tem jeito, entra em contato com a CMA que te ajudaremos a solucionar! Assistência com ga",
+    "url": "https://www.facebook.com/CMA.ASSISTENCIATECNICA/",
+    "pass": 3
+   },
+   {
+    "quote": "CMA tec | Imola - Facebook Apr 24, 2018 · Previously dedicated to students and professors only, Fisica in Moto, the Fondazione Ducati hands- on physics laboratory, opens to the public! Discover its activities and book your visit: www. ducati.com/ww/en/editorial/fisica-moto-opening Leo Zhang and 2 others CMA tec",
+    "url": "https://www.facebook.com/people/CMA-tec/100054645661500/",
+    "pass": 3
+   },
+   {
+    "quote": "Cma Tecnologia - Facebook Cma Tecnologia is on Facebook. Join Facebook to connect with Cma Tecnologia and others you may know. Facebook gives people the power to share and makes...",
+    "url": "https://www.facebook.com/p/Cma-Tecnologia-100074136826303/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cmasrl.net/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.cma-cgm.com/local/japan-agencies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cmatesting.jp/2021/11/10/cma%E6%97%A5%E6%9C%AC%E9%80%B2%E5%87%BA%E3%80%81%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E8%A3%BD%E5%93%81%E8%A9%A6%E9%A8%93%E6%A5%AD%E5%8B%99%E3%82%92%E5%BC%B7%E5%8C%96/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c-ma.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cmatesting.jp/about-us/%E5%AD%90%E4%BC%9A%E7%A4%BE/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cma-cgm.com/local/japan-agencies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cma-cgm.com/local/japan-agencies/offices-contacts",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.m-messe.co.jp/event/detail/8916",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cma-cgm.com/local/japan-agencies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.cma_tec_srl.24a5ea4b9d5722a4fd739ec287bfaac2.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://cma.com/our-success-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cma.com/our-success-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://central.worldsourcetech.com/case-studies/cma-manufacturing",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cmasolutions.com/work/njmep",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/cma-tec-srl-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/cmaicom",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/CMA_Technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/cma-technology-solutions-profile_b5c99742f42e3001",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/cma-tec-srl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://co.linkedin.com/in/cma-labtec-66b16a227",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://co.linkedin.com/company/cma-laboratorio-tecnologia-sas",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/CMA-tec-100054645661500/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CMA.ASSISTENCIATECNICA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/CMA-tec/100054645661500/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Cma-Tecnologia-100074136826303/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CMA TEC 日本 導入",
+   "results": [
+    "https://www.cma-cgm.com/local/japan-agencies",
+    "https://cmatesting.jp/2021/11/10/cma日本進出、ローカル製品試験業務を強化/",
+    "https://c-ma.net/",
+    "https://cmatesting.jp/about-us/子会社/",
+    "https://www.kyodo.co.jp/pr/2026-11-26_4051989/",
+    "https://www.cma-cgm.com/local/japan-agencies/all-news",
+    "https://j-lc.jp/global/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CMA TEC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.cma-cgm.com/local/japan-agencies",
+    "https://www.cma-cgm.com/local/japan-agencies/offices-contacts",
+    "https://www.m-messe.co.jp/event/detail/8916",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.cmatesting.org/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CMA TEC Japan",
+   "results": [
+    "https://www.cmasrl.net/en/",
+    "https://www.cma-cgm.com/local/japan-agencies",
+    "https://www.cmasrl.net/",
+    "https://www.dnb.com/business-directory/company-profiles.cma_tec_srl.24a5ea4b9d5722a4fd739ec287bfaac2.html",
+    "https://www.linkedin.com/company/cma-tec-srl",
+    "https://www.cma-cgm.com/local/japan-agencies/offices-contacts",
+    "https://www.geomatec.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CMA TEC manufacturing customer case study",
+   "results": [
+    "https://cma.com/about/success-stories",
+    "https://cma.com/our-success-stories/",
+    "https://central.worldsourcetech.com/case-studies/cma-manufacturing",
+    "https://cmasolutions.com/work/njmep",
+    "https://www.casestudies.com/company/pitchco/case-study/ceram-tec-customer-case-study-7ff177a5723c11f098e2f23c91e58870",
+    "https://www.featuredcustomers.com/vendor/cma-technology-solutions/case-studies",
+    "https://www.cmasrl.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CMA TEC white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CMA TEC founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/cma-tec-srl-revenue",
+    "https://compworth.com/company/cmaicom",
+    "https://growjo.com/company/CMA_Technology",
+    "https://rocketreach.co/cma-technology-solutions-profile_b5c99742f42e3001",
+    "https://growjo.com/company/CMA_Technology_Solutions",
+    "https://prospeo.io/c/cma-revenue",
+    "https://compworth.com/company/cma-technology"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com CMA TEC",
+   "results": [
+    "https://note.com/tag/ブラッサム",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/tag/オーストラリア旅行",
+    "https://note.com/kentabright",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/take1029tomar/n/necbf91c49751"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CMA TEC",
+   "results": [
+    "https://x.com/YESMAMATEC",
+    "https://x.com/comatecsa",
+    "https://x.com/cmacgm",
+    "https://x.com/ComatecIsmar",
+    "https://x.com/comatec_sa",
+    "https://x.com/ComatecDesign",
+    "https://x.com/OccamsBraiser/status/2099944486545809850"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CMA TEC",
+   "results": [
+    "https://www.linkedin.com/company/cma-tec-srl",
+    "https://www.linkedin.com/company/comatec",
+    "https://co.linkedin.com/in/cma-labtec-66b16a227",
+    "https://co.linkedin.com/company/cma-laboratorio-tecnologia-sas",
+    "https://it.linkedin.com/in/rida-rachyd-2543a63a8",
+    "https://ca.linkedin.com/company/comatec-group",
+    "https://it.linkedin.com/in/matteo-stefanini-81297a285"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CMA TEC",
+   "results": [
+    "https://www.facebook.com/p/CMA-tec-100054645661500/",
+    "https://www.facebook.com/CMA.ASSISTENCIATECNICA/",
+    "https://www.facebook.com/people/CMA-tec/100054645661500/",
+    "https://www.facebook.com/p/Cma-Tecnologia-100074136826303/",
+    "https://www.facebook.com/CMA-CPT-EKG-TEC-274872292369086/",
+    "https://www.facebook.com/CMA.ASSISTENCIATECNICA/posts/908517326533477/",
+    "https://www.facebook.com/Cma-Laboratorio-y-Tecnología-Labtec-Sas-106892824479650/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CMA TEC note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.cmasrl.net/",
+    "https://note.com/sadaaki",
+    "https://mystorymark-gov.note.jp/n/n0b5571e25b8c",
+    "https://www.tstech.co.jp/company/management/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CMA TEC X 投稿",
+   "results": [
+    "https://www.cmasrl.net/",
+    "https://www.cma.org.cn/attachment/2017814/1502674159235.doc",
+    "https://www.cmasrl.net/en/",
+    "https://muchong.com/t-15471029-1",
+    "https://www.cma.org.cn/?c=0",
+    "https://blog.csdn.net/y15520833229/article/details/127172516",
+    "https://www.sciencedirect.com/journal/computers-and-mathematics-with-applications"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

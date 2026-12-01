@@ -1,0 +1,618 @@
+{
+ "name": "株式会社金属被膜研究所",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T09:32:34.839766+00:00",
+ "official_url": "http://www.kinzokuh.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒140-0015 東京都品川区西大井6-5-12",
+    "url": "https://www.kinzokuh.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地1",
+    "value": "〒140-0015 東京都品川区西大井6-5-12 MAP",
+    "url": "https://job.career-tasu.jp/corp/00121347/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 今田 悠",
+    "url": "https://www.kinzokuh.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　今田　悠",
+    "url": "https://job.career-tasu.jp/corp/00121347/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場敷地",
+    "value": "580 m 2 建物延810m 2",
+    "url": "https://www.kinzokuh.co.jp/company/outline/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "各種無電解ニッケルめっき及びステンレス電解研磨技術開発、試作",
+    "url": "https://www.kinzokuh.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "事業所",
+    "value": "〈本社〉 〒140-0015　東京都品川区西大井6-5-12",
+    "url": "https://job.career-tasu.jp/corp/00121347/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "8.3億円（2023年6月期）",
+    "url": "https://job.career-tasu.jp/corp/00121347/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "69名（2024年1月現在）",
+    "url": "https://job.career-tasu.jp/corp/00121347/",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "35名",
+    "url": "https://mono.ipros.com/company/detail/359092/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "（株）大阪真空機器製作所、キヤノングループ各社、（株）京三製作所、芝浦プレシジョン（株）、住友重機械工業（株）、ゼブラ（株）。千代田交易（株）、（株）ディスコ、（株）東京精密、（株）ニコン、日機装（株）、日鉄ケミカル＆マテリアル（株）、（株）日本製鋼所、富士フイルム（株）、（株）ミツトヨ、三菱化工機（株）、三菱マテリアル（株）、レーザーテック（株）他",
+    "url": "https://job.career-tasu.jp/corp/00121347/",
+    "pass": 3
+   },
+   {
+    "label": "主要取引先",
+    "value": "キヤノングループ\n富士フイルム（株）\n（株）トプコン\nソニー（株）\n（株）ミツトヨ\n（株）オハラ\n（株）ディスコ\n日立情映テック（株）\n日立造船㈱\n（株）村田製作所\n三菱レイヨン㈱ (順不同・敬称略)",
+    "url": "https://mono.ipros.com/company/detail/359092/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "2025年10月 半導体産業展に出展いたします！",
+    "url": "http://www.kinzokuh.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "大量生産品のネジや部品ではなく、半導体製造装置や医",
+    "url": "https://www.kinzokuh.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、「医薬品、医療機器等の品質、有効性及び安全性の確保などに関する法律 第23条の2の第1項」の規定に則り、医療機器の組み立て・保管に携わることができる医療機器製造業者としての認定を取得しました",
+    "url": "https://www.kinzokuh.co.jp/company/quality/",
+    "pass": 1
+   },
+   {
+    "quote": "主に半導体製造装置部品、液晶製造装置部品、真空装置部品などに使用されています",
+    "url": "https://www.kinzokuh.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "光学系金型に向けた、",
+    "url": "https://www.kinzokuh.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "粘着離型を目的とするプラスチックやゴム成型用金型、シャフト、バルブやポンプ類の各種の潤滑性を必要とするものに最適です",
+    "url": "https://www.kinzokuh.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "微細加工が施された金型や、超精密検査器具及び治工具などに最適です",
+    "url": "https://www.kinzokuh.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "大量生産品のネジや部品ではなく、半導体製造装置や医薬品製造装置などの特殊装置の部材が多いです",
+    "url": "https://job.career-tasu.jp/corp/00121347/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "各種無電解ニッケルめっき及びステンレス電解研磨技術開発、試作",
+    "url": "https://www.kinzokuh.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "どこでもできるものではなく、私たちにしかできないもの、だからこそ多品種小ロットの道を選びました",
+    "url": "https://www.kinzokuh.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種小ロットの表面処理を得意としており、お客様の用途に合った表面処理を提案させていただいております",
+    "url": "https://www.kinzokuh.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "また、少量多品種での生産を得意としておりますので、１点から対応が可能です",
+    "url": "https://mono.ipros.com/company/detail/359092/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "三栄精機工業で加工した製品を金属被膜研究所でめっき処理することもあります",
+    "url": "https://www.kinzokuh.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "この段階で不具合が起きないよう、めっきの前後で細かくチェックし、丁寧に製品を取り扱います",
+    "url": "https://www.kinzokuh.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の取り扱いや膜厚の管理はもちろん、製品の外観からねじ穴の中まで細部のいたるところまで気を配り、必ずお客様にご満足いただける製品をご提供することを、 全社員の使命と考えております",
+    "url": "https://www.kinzokuh.co.jp/company/quality/",
+    "pass": 1
+   },
+   {
+    "quote": "環境に配慮した製品の提供および生産活動を行うことにより、環境汚染の予防、環境負荷の低減、地域との環境調和に努める",
+    "url": "https://www.kinzokuh.co.jp/company/environment/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(10)",
+    "url": "https://mono.ipros.com/company/detail/359092/",
+    "pass": 3
+   },
+   {
+    "quote": "お困りの事例、新しい製品の開発などにお役に立てるよう、研究所の名に恥じない取り組みを行なっておりますので、まずは弊社までご相談くださいませ",
+    "url": "https://mono.ipros.com/company/detail/359092/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (10)",
+    "url": "https://mono.ipros.com/company/detail/359092/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質：A5052",
+    "url": "https://www.kinzokuh.co.jp/about/character/",
+    "pass": 1
+   },
+   {
+    "quote": "環境に優しく、材質を問わない",
+    "url": "https://www.kinzokuh.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス、樹脂、カーボン、フィルムなど素材の機能を保ちつつ、無電解ニッケルめっきの特性を活かします",
+    "url": "https://www.kinzokuh.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "この他の表面処理や、ご希望の処理材質でのサンプル作成等も承っております",
+    "url": "https://www.kinzokuh.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "(フッ素樹脂を含有した無電解ニッケルめっき)",
+    "url": "https://mono.ipros.com/company/detail/359092/",
+    "pass": 3
+   },
+   {
+    "quote": "(カーボン、セラミックス、樹脂等への無電解ニッケルめっき)",
+    "url": "https://mono.ipros.com/company/detail/359092/",
+    "pass": 3
+   },
+   {
+    "quote": "特殊素材（セラミックス・樹脂素材）への無電解ニッケルめっき",
+    "url": "https://mono.ipros.com/company/detail/359092/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お電話かお問い合わせフォームより、ご希望のめっき種類をお申し付けいただければ、速やかに送付します",
+    "url": "https://www.kinzokuh.co.jp/technology/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "金属被膜 DNA — 金属被膜 DNA 株式会社 金属被膜研究所 https://www.kinzokuh.co.jp > about",
+    "url": "https://www.kinzokuh.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 金属被膜研究所 ｜加盟企業 - パーツネット北九州 — 株式会社 金属被膜研究所 ｜加盟企業 - パーツネット北九州 パーツネット北九州 https://parts-net-kitakyushu.jp > accession",
+    "url": "https://parts-net-kitakyushu.jp/accession/?_type=entry&_id=228",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 金属被膜研究所 の会社概要・ 製品 情報 - Metoree — 株式会社 金属被膜研究所 の会社概要・ 製品 情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/40668/",
+    "pass": 3
+   },
+   {
+    "quote": "金属被膜研究所 ｜無電化ニッケルめっきの専門加工会社 — 金属被膜研究所 ｜無電化ニッケルめっきの専門加工会社 メッキディア https://www.mekkidia.com > list > kinzokuh",
+    "url": "https://www.mekkidia.com/list/kinzokuh.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 金属被膜研究所 (@kinzokuhimaku_official) - Instagram — (株) 金属被膜研究所 (@kinzokuhimaku_official) - Instagram Instagram https://www.instagram.com > kinzokuhimaku_official",
+    "url": "https://www.instagram.com/kinzokuhimaku_official/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 金属被膜研究所 — 株式 会社 金属被膜研究所 株式会社 金属被膜研究所 https://www.kinzokuh.co.jp",
+    "url": "https://www.kinzokuh.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 金属被膜研究所 の 会社概要 ・製品情報 - Metoree — 株式会社 金属被膜研究所 の 会社概要 ・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/40668/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社金属被膜研究所 の企業 情報 - キャリタス就活 — 株式 会社金属被膜研究所 の企業 情報 - キャリタス就活 キャリタス就活 https://job.career-tasu.jp > corp",
+    "url": "https://job.career-tasu.jp/corp/00121347/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 金属被膜研究所 ｜加盟企業 - パーツネット北九州 — 株式 会社 金属被膜研究所 ｜加盟企業 - パーツネット北九州 パーツネット北九州 https://parts-net-kitakyushu.jp > accession",
+    "url": "https://parts-net-kitakyushu.jp/accession/?_type=entry&_id=228",
+    "pass": 3
+   },
+   {
+    "quote": "金属被膜研究所 | 企業 情報 | イプロスものづくり — 金属被膜研究所 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/359092/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜株式会社 金属被膜研究所 — お問い合わせ ｜株式会社 金属被膜研究所 株式会社 金属被膜研究所 https://www.kinzokuh.co.jp > contact",
+    "url": "https://www.kinzokuh.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 金属被膜研究所 の会社概要・製品情報 - Metoree — 株式会社 金属被膜研究所 の会社概要・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/40668/",
+    "pass": 3
+   },
+   {
+    "quote": "金属被膜研究所 | 企業情報 | イプロスものづくり — 金属被膜研究所 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/359092/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 金属被膜研究所 - 品川区中小企業支援サイト — 株式会社 金属被膜研究所 - 品川区中小企業支援サイト 品川区中小企業支援サイト https://www.mics.city.shinagawa.tokyo.jp > cgi-bin > detail",
+    "url": "https://www.mics.city.shinagawa.tokyo.jp/cgi-bin/recruit.php/1/detail/836",
+    "pass": 3
+   },
+   {
+    "quote": "ご相談から納品まで - 株式会社 金属被膜研究所 — ご相談から納品まで - 株式会社 金属被膜研究所 株式会社 金属被膜研究所 https://www.kinzokuh.co.jp > flow",
+    "url": "https://www.kinzokuh.co.jp/flow/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.kinzokuh.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzokuh.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzokuh.co.jp/company/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzokuh.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzokuh.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzokuh.co.jp/about/character/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzokuh.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzokuh.co.jp/technology/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzokuh.co.jp/company/quality/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzokuh.co.jp/company/environment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzokuh.co.jp/technology/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kinzokuh.co.jp/wp/wp-content/themes/kinzoku/common/images/outline/img_history01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kinzokuh.co.jp/wp/wp-content/themes/kinzoku/common/images/outline/img_history02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kinzokuh.co.jp/wp/wp-content/themes/kinzoku/common/images/outline/img_history03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kinzokuh.co.jp/wp/wp-content/themes/kinzoku/common/images/outline/img_history04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://parts-net-kitakyushu.jp/accession/?_type=entry&_id=228",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/40668/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/40668/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://job.career-tasu.jp/corp/00121347/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/40668/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/359092/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "金属被膜研究所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kinzokuh.co.jp/about/",
+    "https://parts-net-kitakyushu.jp/accession/?_type=entry&_id=228",
+    "https://metoree.com/companies/40668/",
+    "https://www.mekkidia.com/list/kinzokuh.html",
+    "https://www.instagram.com/kinzokuhimaku_official/",
+    "https://x.com/kinzokuhimakuma?lang=ja",
+    "https://eigyo-mfg.com/service/navi/company/7NjwzLCXiePd",
+    "https://mono.ipros.com/company/detail/359092/",
+    "https://www.kinzokuh.co.jp/technology/engineer/",
+    "https://www.kinzokuh.co.jp/technology/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "金属被膜研究所 会社概要 事業内容",
+   "results": [
+    "https://www.kinzokuh.co.jp/",
+    "https://metoree.com/companies/40668/",
+    "https://job.career-tasu.jp/corp/00121347/",
+    "https://parts-net-kitakyushu.jp/accession/?_type=entry&_id=228",
+    "https://mono.ipros.com/company/detail/359092/",
+    "https://www.openwork.jp/company.php?m_id=a0C2x00000S32zn",
+    "https://www.mics.city.shinagawa.tokyo.jp/cgi-bin/recruit.php/1/detail/836",
+    "https://www.polishing-qcd.net/list/kinzokuh.html",
+    "https://www.kinzokuh.co.jp/recruit/",
+    "https://www.kinzokuh.co.jp/company/outline/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "金属被膜研究所 お問い合わせ メール",
+   "results": [
+    "https://www.kinzokuh.co.jp/contact/",
+    "https://metoree.com/companies/40668/",
+    "https://mono.ipros.com/company/detail/359092/",
+    "https://www.mics.city.shinagawa.tokyo.jp/cgi-bin/recruit.php/1/detail/836",
+    "https://www.kinzokuh.co.jp/flow/",
+    "https://eigyo-mfg.com/service/navi/company/7NjwzLCXiePd",
+    "https://www.dhk.co.jp/contact/method/",
+    "https://www.alpha-kikaku.com/interview/page01.php",
+    "https://www.tokyo-kosha.or.jp/topics/tokyo_kirari/2016/2016_P83.pdf",
+    "https://www.kinzokuh.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 金属被膜研究所",
+   "results": [
+    "https://note.com/novalisnova/n/nb9ca9a987b04",
+    "https://note.com/ebinax/n/nd6c4b583c918",
+    "https://note.com/iwaki_academia02/n/n8d63fc29648d",
+    "https://note.com/kuroda841/n/n7879945178b7",
+    "https://note.com/taiho/n/nd20f6343f4d7",
+    "https://note.com/katana_case_shi/n/ncb9c7eccd351",
+    "https://note.com/thecxo/n/n95721bc83933",
+    "https://note.com/k_iskw/n/n75f81c5a8ed4",
+    "https://note.com/aeddgin/n/n2543d552af4b",
+    "https://note.com/kazzima/n/n73eb3cf37c37"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 金属被膜研究所",
+   "results": [
+    "https://x.com/kinzokuhimakuma",
+    "https://x.com/kinzokuhimakuma/with_replies",
+    "https://x.com/kinzokuhimakuma/status/1937396633618239966",
+    "https://x.com/Led_Artdirector",
+    "https://x.com/sibucho_labo/status/1628882393149976577",
+    "https://x.com/oonolabo",
+    "https://x.com/LaboMic/status/1958451820453568792",
+    "https://x.com/2866SS",
+    "https://x.com/handaiouka",
+    "https://x.com/pygmy_hem/status/1955036841918468318"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 金属被膜研究所",
+   "results": [
+    "https://jp.linkedin.com/company/nikkin-nagano",
+    "https://jp.linkedin.com/in/takeshi-kanetaka-48348750",
+    "https://jp.linkedin.com/in/kazushi-tanaka-bb7b4442",
+    "https://jp.linkedin.com/jobs/view/%E3%80%90%E6%A8%AA%E6%B5%9C%E3%80%91%E5%85%89%E3%83%95%E3%82%A1%E3%82%A4%E3%83%90%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%81%AE%E6%96%B0%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E2%97%86%E6%9D%B1%E8%A8%BC%E3%83%97%E3%83%A9%E3%82%A4%E3%83%A0%E4%B8%8A%E5%A0%B4%EF%BC%8F%E9%9D%9E%E9%89%84%E9%87%91%E5%B1%9E%E5%9B%BD%E5%86%85%E3%83%88%E3%83%83%E3%83%97%E3%82%B7%E3%82%A7%E3%82%A2-at-doda-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%80-4493673758",
+    "https://jp.linkedin.com/pulse/%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%96%E3%83%AB%E5%8E%9A%E3%81%95%E8%A8%88%E6%A5%AD%E7%95%8C%E3%81%AE%E4%B8%BB%E8%A6%81%E4%BC%81%E6%A5%AD10%E7%A4%BE-synorixc-gtiif",
+    "https://jp.linkedin.com/in/%E5%85%8B%E5%88%A9-%E5%AE%89%E8%97%A4-428470381",
+    "https://jp.linkedin.com/in/%E5%A4%A7%E8%BC%9D-%E5%8A%A0%E8%97%A4-22126617b",
+    "https://jp.linkedin.com/in/tsunaki-sato-7a16b4318",
+    "https://jp.linkedin.com/in/%E7%A6%8F%E7%94%B0%E7%90%A2%E7%A3%A8-takuma-fukuta-729b81313",
+    "https://jp.linkedin.com/pulse/%E9%AB%98%E6%B8%A9%E3%82%AC%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E6%9D%90%E6%96%99%E5%B8%82%E5%A0%B4%E3%81%AE%E9%80%B2%E5%B1%952026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E4%BA%88%E6%83%B3%E5%B9%B4%E5%B9%B3%E5%9D%87%E6%88%90%E9%95%B7%E7%8E%87cagr138-arado-motors-nunbe"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 金属被膜研究所",
+   "results": [
+    "https://www.facebook.com/thermal.spraying.job.shop/photos/%E9%87%91%E5%B1%9E%E6%BA%B6%E5%B0%84%E3%82%BB%E3%83%A9%E3%83%9F%E3%83%83%E3%82%AF%E6%BA%B6%E5%B0%84%E9%BB%92%E9%89%9B%E8%A3%BD%E5%93%81%E3%83%95%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B9%E3%81%AE%E4%BD%95%E3%81%A7%E3%82%82%E5%B1%8B%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%97%A5%E6%9C%AC%E9%8B%B3%E9%80%A0%E6%8A%80%E8%A1%93%E7%A0%94%E7%A9%B6%E6%89%80%E3%81%AE%E5%B9%B3%E6%88%B8%E3%81%A7%E3%81%99%E5%AE%9F%E3%81%AF%E5%87%BA%E5%BC%B5%E5%85%88%E3%81%8B%E3%82%89%E3%81%AE%E6%8A%95%E7%A8%BF%E3%81%AA%E3%81%AE%E3%81%A7%E3%81%A0%E3%81%84%E3%81%B6%E6%98%94%E3%81%AE%E6%8A%95%E7%A8%BF%E5%BC%95%E3%81%A3%E5%BC%B5%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%95%E3%81%A6%E6%9C%AC%E6%97%A5%E3%81%AE%E6%9D%90%E8%B3%AA/335606056516002/",
+    "https://www.facebook.com/100068215068998/photos/%E9%B3%A5%E5%8F%96%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E9%B3%A5%E5%8F%96%E7%9C%8C%E7%94%A3%E6%A5%AD%E6%8A%80%E8%A1%93%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E7%A0%94%E4%BF%AE%E5%AE%9F%E6%96%BD-11%E6%9C%8827%E6%97%A5%E6%9C%88-29%E6%97%A5%E6%B0%B4%E3%81%AE2%E6%B3%8A3%E6%97%A5%E3%81%AE%E6%97%A5%E7%A8%8B%E3%81%A7%E6%9C%AC%E6%A0%A11%E5%B9%B4%E7%94%9F%E5%B8%8C%E6%9C%9B%E8%80%85%E3%82%92%E5%AF%BE%E8%B1%A1%E3%81%AB%E9%B3%A5%E5%8F%96%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E9%B3%A5%E5%8F%96%E7%9C%8C%E7%94%A3%E6%A5%AD%E6%8A%80%E8%A1%93%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E7%A0%94%E4%BF%AE%E3%82%92%E5%AE%9F%E6%96%BD%E3%81%97/654922376791592/",
+    "https://www.facebook.com/kentaro.kato.labolatory/",
+    "https://www.facebook.com/100068215068998/posts/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%EF%BC%91%EF%BC%91%E6%9C%88%EF%BC%91%EF%BC%92%E6%97%A5%E6%97%A5%E3%81%AB%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%A7%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%9F%E7%AC%AC6%E5%9B%9E%E6%97%A5%E6%9C%AC%E6%95%B0%E5%AD%A6a-lympiad-%E5%85%BC%E5%9B%BD%E9%9A%9B%E6%95%B0%E5%AD%A6%E3%82%A8%E3%83%BC%E3%83%AA%E3%83%B3%E3%83%94%E3%82%A2%E3%83%BC%E3%83%89%E5%A4%A7%E4%BC%9Amath-a-lympiad%E6%97%A5%E6%9C%AC%E4%BB%A3%E8%A1%A8%E9%81%B8%E8%80%83%E4%BC%9A%E3%81%AB%E6%9C%AC%E6%A0%A1%E6%9C%89/731631162454046/",
+    "https://www.facebook.com/Advanced.Materials.Processing/",
+    "https://www.facebook.com/NagoyaUnivMaterial/",
+    "https://www.facebook.com/100068215068998/posts/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E5%BA%A6%E9%B3%A5%E5%8F%96%E7%9C%8C%E9%AB%98%E6%A0%A1%E7%94%9F%E7%90%86%E6%95%B0%E8%AA%B2%E9%A1%8C%E7%A0%94%E7%A9%B6%E7%AD%89%E7%99%BA%E8%A1%A8%E4%BC%9A-%E6%9C%80%E5%84%AA%E7%A7%80%E8%B3%9E%E5%8F%97%E8%B3%9E%E4%BB%A4%E5%92%8C%EF%BC%96%E5%B9%B4%EF%BC%91%E6%9C%88%EF%BC%92%EF%BC%98%E6%97%A5%E6%97%A5%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E5%BA%A6%E9%B3%A5%E5%8F%96%E7%9C%8C%E9%AB%98%E6%A0%A1%E7%94%9F%E7%90%86%E6%95%B0%E8%AA%B2%E9%A1%8C%E7%A0%94%E7%A9%B6%E7%AD%89%E7%99%BA%E8%A1%A8%E4%BC%9A%E3%81%8C%E5%80%89%E5%90%89%E6%9C%AA%E6%9D%A5%E4%B8%AD%E5%BF%83%E3%81%A7%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E6%9C%AC%E6%A0%A1%E3%81%8B%E3%82%89%E3%81%AF%EF%BC%92%E3%83%81%E3%83%BC%E3%83%A0/689112070039289/",
+    "https://www.facebook.com/golden.era.pickup/posts/69st%E3%81%AE%E9%9B%86%E5%A4%A7%E6%88%90golden-era%E3%81%AEultra-violet-set-79800-%E3%83%AA%E3%83%83%E3%83%81%E3%83%BC%E3%82%B8%E3%83%9F%E3%82%AE%E3%83%AB%E3%83%A2%E3%82%A2%E9%81%94%E3%81%8C%E6%84%9B%E7%94%A8%E3%81%97%E3%81%9F69%E5%B9%B4%E3%82%B9%E3%83%88%E3%83%A9%E3%83%88%E3%81%93%E3%81%A1%E3%82%89%E3%81%AE%E9%9B%86%E5%A4%A7%E6%88%90%E3%81%A8%E3%81%97%E3%81%A6%E7%94%9F%E3%81%BE%E3%82%8C%E3%81%9F%E3%81%AE/1471822434742559/",
+    "https://www.facebook.com/atuen4849/?locale=ja_JP",
+    "https://www.facebook.com/creema.jp/videos/%E6%B5%B7%E8%BE%BA%E3%81%A7%E9%87%91%E5%B1%9E%E3%82%92%E6%BA%B6%E3%81%8B%E3%81%99%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E5%B0%91%E5%B9%B4%E3%81%AF%E3%81%AA%E3%81%9C%E3%83%AC%E3%82%B8%E3%83%B3%E4%BD%9C%E5%AE%B6%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E5%A5%BD%E3%81%8D%E3%81%AA%E3%81%93%E3%81%A8%E3%81%A7%E7%94%9F%E3%81%8D%E3%82%8B%E3%83%8B%E3%82%B1%E3%83%ABxp%E3%81%95%E3%82%93-%E3%83%AC%E3%82%B8%E3%83%B3%E4%BD%9C%E5%AE%B6-%E3%83%8B%E3%82%B1%E3%83%ABxp%E3%81%95%E3%82%93%E3%81%AE%E8%BB%A2%E6%A9%9F%E3%81%AF%E3%83%AC%E3%82%B8%E3%83%B3%E3%81%AE%E4%B8%AD%E3%81%AB%E7%85%AE%E5%B9%B2%E3%81%97%E3%82%92%E9%96%89%E3%81%98%E8%BE%BC%E3%82%81%E3%81%9F%E7%85%AE%E5%B9%B2%E3%81%97/2291950554704731/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "金属被膜研究所 note 社長",
+   "results": [
+    "https://www.kinzokuh.co.jp/",
+    "https://metoree.com/companies/40668/",
+    "https://parts-net-kitakyushu.jp/accession/?_type=entry&_id=228",
+    "https://www.instagram.com/kinzokuhimaku_official/",
+    "https://www.openwork.jp/company.php?m_id=a0C2x00000S32zn",
+    "https://mono.ipros.com/company/detail/359092/",
+    "https://www.mics.city.shinagawa.tokyo.jp/cgi-bin/recruit.php/1/detail/836",
+    "https://www.alpha-kikaku.com/interview/page01.php",
+    "https://x.com/kinzokuhimakuma?lang=ja",
+    "https://www.kinzokuh.co.jp/company/outline/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "金属被膜研究所 X 投稿",
+   "results": [
+    "https://x.com/kinzokuhimakuma?lang=ja",
+    "https://www.kinzokuh.co.jp/info/870/",
+    "https://www.mics.city.shinagawa.tokyo.jp/cgi-bin/recruit.php/1/detail/836",
+    "https://www.instagram.com/kinzokuhimaku_official/",
+    "https://www.tokyo-kosha.or.jp/topics/tokyo_kirari/2016/2016_P83.pdf",
+    "https://metoree.com/companies/40668/",
+    "https://www.alpha-kikaku.com/interview/page01.php",
+    "https://www.kinzokuh.co.jp/",
+    "https://www.openwork.jp/company.php?m_id=a0C2x00000S32zn",
+    "https://www.instagram.com/p/DMuX0F7SSJq/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "AM関連": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部6頁・検索9回）"
+ }
+}

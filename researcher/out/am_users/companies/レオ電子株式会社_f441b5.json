@@ -1,0 +1,1171 @@
+{
+ "name": "レオ電子株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:40:00.297474+00:00",
+ "official_url": "http://www.leotokyo.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "中馬 宏樹",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "董事長：中馬 宏樹 、総経理：鈴木 輝行",
+    "url": "https://www.leotokyo.co.jp/company/china/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "山中 毅　General Director : Tsuyoshi Yamanaka",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社 所在地",
+    "value": "東京都港区芝浦一丁目14番5号 芝浦TYビル5階",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒105-0023\n東京都港区芝浦一丁目14番5号 芝浦TYビル5階 Leo Electronics Co., Ltd. 5F Shibaura TY Bldg., 1-14-5 Shibaura,Minato-ku, Tokyo 105-0023, JAPAN",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "香港北角英皇道338号\n華懋交易広場II期26楼2608-09室 Leo Electronics (H.K.) Ltd. Suites 2608-09, 26/F,Two Chinachem Exchange Square,\n338 King’s Road, North Point, Hong Kong",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "中華人民共和国広東省深圳市宝安区\n福海街道和平社区蚝業路22号 New Leo Electronics (S.Z.) Co., Ltd. New Leo Trading (S.Z.) Co., Ltd. 22 Haoye Road, Heping Community, Fuhai Subdistrict, Baoan District, Shenzhen, Guangdong, China",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "Phuc Dien Industrial Park, Mao Dien commune,\nHai Phong City, Vietnam",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "中華人民共和国広東省深圳市宝安区福海街道和平社区蚝業路22号",
+    "url": "https://www.leotokyo.co.jp/company/china/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "Phuc Dien Industrial Park, Mao Dien commune, Hai Phong City, Vietnam",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "総数 1293名（東京本社 22名　香港事務所 8名　中国工場 859名　ベトナム工場 404名）",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "ＥＭＳ事業(電子機器の製造受託) 金融機器、事務機器、社会インフラ機器、情報機器、医療関連機器、モビリティ機器などの部品調達から輸出までの製造受託 ＯＤＭ事業(相手先ブランドによる設計・生産) 理化学機器、情報機器、モビリティ機器、生産用特殊機器の開発および生産 板金・プレス加工、金型製作および関連部品の輸出入販売",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "取扱品目",
+    "value": "金融機器、事務機器、社会インフラ機器、情報機器、医療関連機器、モビリティ機器　およびこれらの関連部品",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "ＥＭＳ事業(電子機器の製造受託)",
+    "value": "金融機器、事務機器、社会インフラ機器、情報機器、医療関連機器、モビリティ機器などの部品調達から輸出までの製造受託",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "事務機器関連ユニット、ATMユニット等金融機器、社会インフラ機器など 各種製品の組立生産、基板実装および関連製品・部品の国内販売および輸出入販売",
+    "url": "https://www.leotokyo.co.jp/company/china/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "板金・プレス加工、金型製作、製品組立",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "label": "取扱品目",
+    "value": "・プレス加工 金融機器、医療機器、二輪/四輪、事務機器、セキュリティ機器、板バネ各種 ・板金加工 金融機器、医療機器、通信機器、配電盤 ・製品組立 金融機器、医療機器、通信機器、バーコードプリンタ、セキュリティ機器",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "㈱impact mirAI、東芝グループ、日立チャネルソリューションズ㈱、㈱日立ハイテクマニュファクチャ＆サービス、富士通アイソテック㈱、富士通フロンテック㈱、富士フイルム㈱、富士フイルムヘルスケアマニュファクチャリング㈱、リコーインダストリー㈱　他（五十音順）",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "主要仕入先",
+    "value": "㈱オリジン、キヤノン電子㈱、新光電子㈱、㈱槌屋、㈱日本アレフ、㈱フコク、三ツ星ベルト㈱、ミネベアミツミ㈱、明興双葉㈱　他（五十音順）",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "東京モートロニクス株式会社、株式会社夢・未来・テクノロジー",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "金型の設計、板金・プレス部品の加工から",
+    "url": "https://www.leotokyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金融機器、事務機器、社会インフラ機器、情報機器、医療関連機器、モビリティ機器などの部品調達から輸出までの製造受託",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "板金・プレス加工、金型製作および関連部品の輸出入販売",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金融機器、事務機器、社会インフラ機器、情報機器、医療関連機器、モビリティ機器 およびこれらの関連部品",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ベトナムのハノイ郊外に、LEO ELECTRONICS（VIETNAM）Ltd.（板金・プレス・金型工場）を設立",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作、各種工作機械を使った板金・プレス加工をおこない、金融機器・医療機器・",
+    "url": "https://www.leotokyo.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金融機器、医療機器、データ通信機器など私たちの日常生活を支える製品に必要不可欠な装置を、精密板金加工から金型設計、プレス加工、溶接加工、製品組立まで一貫した体制で生産対応いたします",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "板金・プレス加工、金型製作、製品組立",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "金融機器、医療機器、二輪/四輪、事務機器、セキュリティ機器、板バネ各種",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "金融機器、医療機器、通信機器、配電盤",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "金融機器、医療機器、通信機器、バーコードプリンタ、セキュリティ機器",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "富士フイルムテクノプロダクツ（株）向け医療機器UNIT生産を開始",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "（株）日立ハイテクマニュファクチャ＆サービス 向け、医療機器UNIT生産を開始",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計、試作、量産、コストダウン提案まで一貫対応",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "金融機器、医療機器、通信機器、配電盤など",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "金融機器、医療機器、二輪・四輪、事務機器、セキュリティ機器、板バネ各種",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "金融機器、医療機器、通信機器、バーコードプリンタ、セキュリティ機器など",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "その後も事務機器のほか、金融機器、医療機器、社会インフラ機器など、多種多様な製造委託のご依頼をいただいております",
+    "url": "https://www.leotokyo.co.jp/service/ems-odm/",
+    "pass": 1
+   },
+   {
+    "quote": "ベトナム工場では、金型設計から板金・プレス部品の製造、製品の組立までおこなっており、特に品質面で評価をいただいております",
+    "url": "https://www.leotokyo.co.jp/service/ems-odm/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品開発段階から参画し、金型設計・製造や最適な部品・部材をご提案します",
+    "url": "https://www.leotokyo.co.jp/service/ems-odm/",
+    "pass": 1
+   },
+   {
+    "quote": "ベトナム工場では、金型製作、各種工作機械を使った板金・プレス加工をおこない、",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "金融機器・医療機器・理化学機器・事務機器など多様な部品を生産しております",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からは、金型加工の精度、立ち上げのスピード感、厳しい品質管理体制による安定した部品・製品を評価いただき、ベトナム国内での部品調達や",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "ベトナム国内でコスト重視の海外メーカに依頼したものの、金型の不具合などにより品質要求を満たさずお困りのお客様より、ご相談を",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作を自社でおこなうため、試作から製品化まで迅速な対応が可能です",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "ベトナム国内でコスト重視の海外メーカに依頼したものの、金型の不具合などにより品質要求を満たさずお困りのお客様より、",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作もおこなっているため、",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "トライ後に金型の微調整や修正を社内でおこなえるため、柔軟かつスピディーに対応できます",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "ベトナム国内の他社では精度がでなかった金型も加工し、お客様の品質要求にお応えします",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "医療関連機器を製造しているお客様より、生産改革の一つとして、",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "「品質が安定しないため、金型を移管して生産引継ぎをしてほしい」",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "製造設備固有の特性に合わせた金型のメンテナンスをおこなっています",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "新しい原理による医療器を開発している大学発のベンチャー企業のお客様より、",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "IC、トランジスタなどの半導体やコネクタなどの電子部品が入手困難で",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "そのような時代の変遷の中で、私共レオ電子は、常にお客様に喜ばれる優れた製品をつくり、安定供給することに力を注いでおります",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "単なる取引の相手としてではなく、同じ立場で製品を見つめ、そのクオリティーとコストパフォーマンスを極め、共に繁栄することを目指す、かけがえのないビジネスパートナーであり続けたいと常に考えております",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "経済的な活況、技術革新の目覚ましい中国・ベトナムに生産拠点を置きましたことも、コスト・品質面でより競争力のある製品を供給することで、お客様の事業発展に寄与する事を目的としております",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "開発から製品まで様々なニーズにお応えできるものづくり、そしてレオ電子グループの総合力を集結した、より優れた製品のご提供を目指して参ります",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "宝安県雷欧電子廠を独資法人化、冠雷欧電器製品（深圳）有限公司と改名",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "新雷欧電子と冠雷欧電器製品を一社に統合、存続会社は新雷欧電子（深圳）有限公司",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ブランド製品を設計・製造するサービスのことです",
+    "url": "https://www.leotokyo.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の基準で必要としている部品・製品の調達機能を代行いたします",
+    "url": "https://www.leotokyo.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "厳しい監査に合格した品質を保証できる現地仕入先と長年の取引があり、部品・製品も",
+    "url": "https://www.leotokyo.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "社会インフラ機器・事務機器オプション品など、多種多様な製品の生産実績があります",
+    "url": "https://www.leotokyo.co.jp/company/china/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品の組立生産、基板実装および関連製品・部品の国内販売および輸出入販売",
+    "url": "https://www.leotokyo.co.jp/company/china/",
+    "pass": 1
+   },
+   {
+    "quote": "宝安県雷欧電子廠を独資法人化、冠雷欧電器製品（深圳）有限公司と改名",
+    "url": "https://www.leotokyo.co.jp/company/china/",
+    "pass": 1
+   },
+   {
+    "quote": "新雷欧電子と冠雷欧電器製品を一社に統合、存続会社は新雷欧電子（深圳）有限公司",
+    "url": "https://www.leotokyo.co.jp/company/china/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご要望や製品により、コンベアラインによる大量生産から、セルラインによる「多品種少量」生産まで対応いたします",
+    "url": "https://www.leotokyo.co.jp/company/china/",
+    "pass": 1
+   },
+   {
+    "quote": "あらゆる分野の製品の組立に迅速に対応いたします",
+    "url": "https://www.leotokyo.co.jp/company/china/",
+    "pass": 1
+   },
+   {
+    "quote": "金融機器、医療機器、データ通信機器など私たちの日常生活を支える製品に必要不可欠な装置を、精密板金加工から金型設計、プレス加工、溶接加工、製品組立まで一貫した体制で生産対応いたします",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "板金・プレス加工、金型製作、製品組立",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の生産数量に合わせた最適な加工方法で部品をご提供します",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な経験をもとに、高品質な製品を「安心」「安定」「安価」に提供します",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "製品組立はセル生産方式を取り入れており、「多品種少量生産」や「お客様の",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "製品組立まで調達面からの一貫した製品づくりをサポート",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "「お客様の自社工場」と同等以上の製品を生産することを目指して、製造委託のご依頼に対応しております",
+    "url": "https://www.leotokyo.co.jp/service/ems-odm/",
+    "pass": 1
+   },
+   {
+    "quote": "ベトナム工場では、金型設計から板金・プレス部品の製造、製品の組立までおこなっており、特に品質面で評価をいただいております",
+    "url": "https://www.leotokyo.co.jp/service/ems-odm/",
+    "pass": 1
+   },
+   {
+    "quote": "日本・中国・ベトナムに開発部門を設置し、お客様とともにアイデアを製品に具現してまいります",
+    "url": "https://www.leotokyo.co.jp/service/ems-odm/",
+    "pass": 1
+   },
+   {
+    "quote": "自社工場を持たないお客様に対しては、当社の検査基準、治工具のご提案、製品の品質基準、輸出方法まで一貫してお客様と共に最適な方法を検討し実施いたします",
+    "url": "https://www.leotokyo.co.jp/service/ems-odm/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品開発段階から参画し、金型設計・製造や最適な部品・部材をご提案します",
+    "url": "https://www.leotokyo.co.jp/service/ems-odm/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の構成やロット数にあわせた効率的な生産体制を構築します",
+    "url": "https://www.leotokyo.co.jp/service/ems-odm/",
+    "pass": 1
+   },
+   {
+    "quote": "また、コスト競争力をあげるため、CD設計を入れ込んだ製品開発をご提供します",
+    "url": "https://www.leotokyo.co.jp/service/ems-odm/",
+    "pass": 1
+   },
+   {
+    "quote": "機構設計から製品評価まで一貫した設計対応をおこないます",
+    "url": "https://www.leotokyo.co.jp/service/ems-odm/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からは、金型加工の精度、立ち上げのスピード感、厳しい品質管理体制による安定した部品・製品を評価いただき、ベトナム国内での部品調達や",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作を自社でおこなうため、試作から製品化まで迅速な対応が可能です",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "設計を含む試作段階から打ち合わせを重ね、製品の品質や機能を落とすことなくコストダウンにつながる提案ができます",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "電子部品から機構部品、多種多様な部品や製品を取り扱っています",
+    "url": "https://www.leotokyo.co.jp/service/agent-purchase/",
+    "pass": 1
+   },
+   {
+    "quote": "ベトナム製の部品・製品も責任を持ってお届けいたします",
+    "url": "https://www.leotokyo.co.jp/service/agent-purchase/",
+    "pass": 1
+   },
+   {
+    "quote": "中国工場では、「製品受入れ検査代行」も可能です",
+    "url": "https://www.leotokyo.co.jp/service/agent-purchase/",
+    "pass": 1
+   },
+   {
+    "quote": "海外部品・製品の面倒な輸入業務を請け負います",
+    "url": "https://www.leotokyo.co.jp/service/agent-purchase/",
+    "pass": 1
+   },
+   {
+    "quote": "国内に生産拠点をもつ金融機器メーカのお客様より、海外向けに製品展開するにあたり、",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "製品出荷試験では、輸出国の紙幣を準備し試験をしています",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "国内に生産拠点をもつ金融機器メーカのお客様より、海外向け新製品を短納期で量産化するため",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "特性改善の実験・評価に積極的に関わることで製品を熟知し、継続的な特性改善・VE提案をおこなっています",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "「飲食特有の便利機能を実装した、堅牢な製品を開発・製造してほしい」",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "市販の業務用Tabletと比較して約1/4の製品価格を実現しました",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップ拡充のための開発人員が不足しているため、",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "EMSサービスで製品を熟知しているため、生産性向上などを逆提案しました",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "日本国内向けに産業機器を開発販売しているお客様より、中国市場向けに製品展開するため、",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "製品出荷は、中国工場から中国国内へ直送する事でお客様のロジスティック部門を代行しています",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "製品約15機種",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "部品点数 100～200部品／製品",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "ベトナムへ工場進出し製品製造しているお客様より、",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "「故障が頻発し継続使用が困難なため、同等の製品を探してほしい」",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "ベトナムのハノイ郊外に、LEO ELECTRONICS（VIETNAM）Ltd.（板金・プレス・金型工場）を設立",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ベトナム（LEO ELECTRONICS (VIETNAM) Ltd.）",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Hai Phong City, Vietnam",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "レオ電子ベトナム LEO ELECTRONICS (VIETNAM) Ltd.",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "山中 毅 General Director : Tsuyoshi Yamanaka",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "Phuc Dien Industrial Park, Mao Dien commune, Hai Phong City, Vietnam",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "ベトナム北部、Hai Duong省に現地法人「LEO ELECTRONICS(VIETNAM)Ltd.」を設立",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "AMADA、AIDA、Chin Fong",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "AMADA、AIDA",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "Panasonic、AMADA",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "メーカ：AMADA、AIDA、Chin Fong",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "メーカ：AMADA、AIDA",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "お客様のご要望や製品により、コンベアラインによる大量生産から、セルラインによる「多品種少量」生産まで対応いたします",
+    "url": "https://www.leotokyo.co.jp/company/china/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計、試作、量産、コストダウン提案まで一貫対応",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "コスト面でも多品種少量部品を素材加工から初期投資を抑えることが可能です",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "製品組立はセル生産方式を取り入れており、「多品種少量生産」や「お客様の",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産の立ち上げにおいて、図面や調達方法のVE提案を得意としております",
+    "url": "https://www.leotokyo.co.jp/service/ems-odm/",
+    "pass": 1
+   },
+   {
+    "quote": "「少量多品種」の生産も最適価格でのものづくりをおこなっています",
+    "url": "https://www.leotokyo.co.jp/service/ems-odm/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでも、購買・物流スキームを活用し最適価格をご提案します",
+    "url": "https://www.leotokyo.co.jp/service/ems-odm/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の企画やアイデアがあれば、開発設計から試作、量産まで対応いたします",
+    "url": "https://www.leotokyo.co.jp/service/ems-odm/",
+    "pass": 1
+   },
+   {
+    "quote": "大量生産から小ロット生産にも対応しております",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "また、部品単品での生産・出荷から",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作を自社でおこなうため、試作から製品化まで迅速な対応が可能です",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産までQCD（品質・コスト・納期)に",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階ではCNCおよび板金加工、量産時はプレス加工と、試作から量産まで一貫して対応します",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "設計を含む試作段階から打ち合わせを重ね、製品の品質や機能を落とすことなくコストダウンにつながる提案ができます",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "単品部品での納品も可能ですが、量産後は梱包費用・輸送費などトータルコストを考慮した納品方法も選択いただけます",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "国内外への単品部品納入、組立品での納入どちらも実績があり、お客様に合った方法をご提案します",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   },
+   {
+    "quote": "中国・ベトナムにおいて仕入先の検討から試作、品質管理、納期調整、輸出業務まで調達業務をお任せください",
+    "url": "https://www.leotokyo.co.jp/service/agent-purchase/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産工程において国内外の部品調達を代行いたします",
+    "url": "https://www.leotokyo.co.jp/service/agent-purchase/",
+    "pass": 1
+   },
+   {
+    "quote": "「設計試作・評価と量産立ち上げを同時並行でおこないたい」",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "特性改善のため、複数の試作部品をベトナム工場の製造設備を活用し半日で仕上げました",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "機能試作機と図面から、量産に最適な材料・工法・形状を提案し量産設計に反映しました",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種に対応するため、共通部分をモジュール化することで効率化できました",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "「ベトナム生産で、高品質少量多品種の板金部品を安価に調達したい」",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "開発試作用 30台分",
+    "url": "https://www.leotokyo.co.jp/case/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "金属部品だけでなく、ネジなどの汎用部品から樹脂成型品、電子部品などを調達し、",
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "新機種の立ち上げを検討されているお客様からお問い合わせをいただいています",
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "取扱製品 - レオ電子 — LCDパネル ・標準サイズを約70種類取り揃え ・バックライト、ベゼル、データインタフェース カスタマイズ可能 ・コンシューマから産業用途まで幅広い用途で採用可能",
+    "url": "https://www.leotokyo.co.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "中国華南地区での基板実装 小LOTから対応いたします - レオ電子株式会... — Feb 3, 2026 · 基板設計、試作、量産共に対応可。 0402Chip実装、工程内検査機は勿論、X線検査機によるIC非破壊検査、 N2リフローにより品質ご要求の高い部品にも対応しております。 また、インライン式ポイントフロー設備により、混載基板でも部品に",
+    "url": "https://ja.nc-net.or.jp/company/112113/product/detail/266151/",
+    "pass": 3
+   },
+   {
+    "quote": "レオ電子株式会社-EMS・ODMといえば！ — 中国工場 電子機器の開発・設計から 現地での部品調達、組立製造まで お客様のニーズに合わせ 一貫したものづくりに対応しています。 ベトナム工場 金型の設計、板金・プレス部品の加工から 製品の組立までおこなっています。",
+    "url": "https://www.leotokyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "レオ電子株式会社の会社概要・製品情報 | Metoreeレオ電子株式会社 の企業情報 | バフェット・コード事業内容 - 株式会社レオレオ電子株式会社 - 東京都・精密機器製造業界の企業情報 | Baseconne... — レオ電子株式会社は1981年に設立された東京都港区芝浦一丁目14番5号に本社が所在する会社です。 DCモーター、LCDディスプレイ、ユニバーサルモーター、量産加工、基板実装等を取り扱っています。 事業内容 レオ電子株式会社は、電子機器の受託製造（EMS）および相手先ブランドによる設計生産（ODM）、精密板金・プレス加工と金型製作、さらに部品の代理購買まで一貫して提供する製造パートナーです。 マーケティング事業 BtoBからBtoCまで、オウンドメディア・ソーシャルメディア・ペイドメディアのトリプルメディアを、貴社の業務形態に合わせて提案・伴走するコンサルティングを提案",
+    "url": "https://metoree.com/companies/13179/",
+    "pass": 3
+   },
+   {
+    "quote": "レオ電子株式会社 の企業情報 | バフェット・コード事業内容 - 株式会社レオレオ電子株式会社 - 東京都・精密機器製造業界の企業情報 | Baseconne... — 事業内容 レオ電子株式会社は、電子機器の受託製造（EMS）および相手先ブランドによる設計生産（ODM）、精密板金・プレス加工と金型製作、さらに部品の代理購買まで一貫して提供する製造パートナーです。 マーケティング事業 BtoBからBtoCまで、オウンドメディア・ソーシャルメディア・ペイドメディアのトリプルメディアを、貴社の業務形態に合わせて提案・伴走するコンサルティングを提案しています。 東京本社および中国・ベトナムの工場を拠点に、電子機器を中心とした EMS および ODM を提供する。 事務機器、金融機器、医療機器、社会インフラ機器の製造委託を受け、金型設計から板金・プレス部品、製品組立まで対応する。",
+    "url": "https://www.buffett-code.com/company/6g01b5hmfc/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 - レオ電子 — 経済的な活況、技術革新の目覚ましい中国・ベトナムに生産拠点を置きましたことも、コスト・品質面でより競争力のある製品を供給することで、お客様の事業発展に寄与する事を目的としております。",
+    "url": "https://www.leotokyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - レオ電子 — 企業情報 レオ電子の強み サービス内容 事例紹介 発注フロー Q&A ブログ お知らせ",
+    "url": "https://www.leotokyo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "レオ電子株式会社-EMS・ODMといえば！ — レオ電子グループは、中国とベトナムに生産拠点を有し、電子製品の開発、部品調達、アセンブリおよび金型製造・プレス部品・板金部品の生産をおこなっています。また、ATM関連ユニット、電子機器や事務機器製品での実績をもとに、新規分野に向けて製品バリエーションの拡充を目指してい ...",
+    "url": "https://www.leotokyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - レオ電子株式会社 東京都 港区 — Jan 6, 2026 · 当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします。 かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします。",
+    "url": "https://ja.nc-net.or.jp/company/112113/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "レオ電子株式会社 (@leoelec_tokyo) / X Mention Follow Posts Posts RepliesReplies RepostsReposts MediaMedia レオ電子株式会社 @leoelec_tokyo May 27, 2025",
+    "url": "https://x.com/leoelec_tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "産機通信 on X: \"レオ電子、インド・カルナタカ州に精密製造拠点を新... レオ電子、インド・カルナタカ州に精密製造拠点を新設、10年間で500億ルピー投資 Posted on 2026年11月30日Author https://t.co ...",
+    "url": "https://x.com/kikainews/status/2127330659899453722",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Hiroki Chuma - レオ電子株式会社 - 代表取締役 | LinkedInLEO ELECTRONICS (VIETNAM) Ltd - LinkedInLeo - LinkedInLeo Tsai - 創意電子 Sr. Director | LinkedIn0 レオ電子株式会社における株式の状況 jobs in United StatesLeo Lin - 中磊電子工程師 | LinkedInFuruno Electric Co., Ltd | LinkedIn レオ電子株式会社 - 代表取締役 · 職歴: レオ電子株式会社 · 場所: 東京 · LinkedInのつながり3人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでHiroki Chumaさんのプロフィールを閲覧しましょう。 LEO ELECTRONICS (VIETNAM) Ltd",
+    "url": "https://jp.linkedin.com/in/hiroki-chuma-691335152",
+    "pass": 3
+   },
+   {
+    "quote": "Leo Tsai - 創意電子 Sr. Director | LinkedIn0 レオ電子株式会社における株式の状況 jobs in United StatesLeo Lin - 中磊電子工程師 | LinkedInFuruno Electric Co., Ltd | LinkedIn 創意電子 Sr. Director · 工作經歷：創意電子 · 教育背景：Syracuse University · 地點：新竹市 · 193 位 LinkedIn 聯絡人。 上 LinkedIn 查看Leo Tsai的個人檔案，LinkedIn 是擁有 10 億會員的專業社群。 Leverage your professional network, and get hired. New レオ電子株式会社における株式の状況 jobs added daily. 中磊電子工程師 · 工作經歷：中磊電子 · 地點",
+    "url": "https://tw.linkedin.com/in/leo-tsai-b188aa4a",
+    "pass": 3
+   },
+   {
+    "quote": "0 レオ電子株式会社における株式の状況 jobs in United States Leverage your professional network, and get hired. New レオ電子株式会社における株式の状況 jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/レオ電子株式会社における株式の状況-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Hiroki Chuma - レオ電子株式会社 - 代表取締役 | LinkedIn加藤貞顕 - Wikipediaレオ電子株式会社-EMS・ODMといえば！note 社長｜加藤貞顕氏と歴代社長の一覧レオ｜ゆるっと社長道｜notenote：役員一覧 | 社長・取締役の合計7名 レオ電子株式会社 - 代表取締役 · 職歴: レオ電子株式会社 · 場所: 東京 · LinkedInのつながり3人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでHiroki Chumaさんのプロフィールを閲覧しましょう。 加藤貞顕 加藤 貞顕 （かとう さだあき、 1973年 6月11日 [1] - ）は、日本の 編集者 、 実業家。 note株式会社 代表取締役CEO。 （2020年4月7日 株式会社ピースオブケイクより社名変更） 中国工場 電子機器の開発・設計から 現地での",
+    "url": "https://jp.linkedin.com/in/hiroki-chuma-691335152",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "レオ電子株式会社 Vietnam - Facebook レオ電子株式会社 Vietnam",
+    "url": "https://www.facebook.com/レオ電子株式会社-Vietnam-108757642145808/",
+    "pass": 3
+   },
+   {
+    "quote": "今週の注目企業のご紹介 レオ電子ベトナム... - ファクトリンクベトナ... 📣 今週の注目企業のご紹介 📣 レオ電子ベトナム 型設計・製作～プレス・板金加工～組立までの一貫生産 金型を必要としないレーザー加工機にて小ロット加工。 中～大ロットは、単発プレスや順送プレスにて加工します。 ...",
+    "url": "https://www.facebook.com/factlink.com.vn/posts/-今週の注目企業のご紹介-レオ電子ベトナム型設計製作プレス板金加工組立までの一貫生産金型を必要としないレーザー加工機にて小ロット加工中大ロットは単発プレスや順送/1047668467415358/",
+    "pass": 3
+   },
+   {
+    "quote": "今週の注目企業のご紹介 レオ電子ベトナム... - ファクトリンクベトナ... 金型を必要としないレーザー加工機にて小ロット加工。 中～大ロットは、単発プレスや順送プレスにて加工します。 また、金属だけでなく、ネジ～プラスチック～電子部品などを調達し製品組立まで一貫した生産体制でサポート致します。",
+    "url": "https://www.facebook.com/factlink.com.vn/posts/-今週の注目企業のご紹介-レオ電子ベトナム型設計製作プレス板金加工組立までの一貫生産金型を必要としないレーザー加工機にて小ロット加工中大ロットは単発プレスや順送/881127690736104/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.leotokyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.leotokyo.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.leotokyo.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.leotokyo.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.leotokyo.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.leotokyo.co.jp/company/china/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.leotokyo.co.jp/company/vietnam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.leotokyo.co.jp/service/ems-odm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.leotokyo.co.jp/service/sheetmetal-press/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.leotokyo.co.jp/service/agent-purchase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.leotokyo.co.jp/case/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.leotokyo.co.jp/leo_wp/wp-content/uploads/2026/08/%E9%9B%B7%E6%AC%A7%E7%94%B5%E5%AD%90%E9%9B%86%E5%9B%A22025%E5%B9%B4%E5%BA%A6ESG%E6%8A%A5%E5%91%8A-2-%E5%9C%A7%E7%B8%AE%E7%89%88.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.leotokyo.co.jp/leo_wp/wp-content/themes/leo_theme/img/company/vietnam/img3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.leotokyo.co.jp/leo_wp/wp-content/themes/leo_theme/img/case/odm1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.leotokyo.co.jp/leo_wp/wp-content/themes/leo_theme/img/case/odm4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.leotokyo.co.jp/leo_wp/wp-content/themes/leo_theme/img/case/agent1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://vn.emidas.com/ja/leolev/service/3998",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://revot.jp/prototype-seisaku.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/13179/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.buffett-code.com/company/6g01b5hmfc/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.leader.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/leoelec_tokyo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kikainews/status/2127330659899453722",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/hiroki-chuma-691335152",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/in/leo-tsai-b188aa4a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/レオ電子株式会社における株式の状況-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/レオ電子株式会社-Vietnam-108757642145808/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/factlink.com.vn/posts/-今週の注目企業のご紹介-レオ電子ベトナム型設計製作プレス板金加工組立までの一貫生産金型を必要としないレーザー加工機にて小ロット加工中大ロットは単発プレスや順送/1047668467415358/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/factlink.com.vn/posts/-今週の注目企業のご紹介-レオ電子ベトナム型設計製作プレス板金加工組立までの一貫生産金型を必要としないレーザー加工機にて小ロット加工中大ロットは単発プレスや順送/881127690736104/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/hiroki-chuma-691335152",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "レオ電子 取扱製品 試作 小ロット",
+   "results": [
+    "https://vn.emidas.com/ja/leolev/service/3998",
+    "https://revot.jp/prototype-seisaku.html",
+    "https://www.leotokyo.co.jp/product/",
+    "https://ja.nc-net.or.jp/company/112113/product/detail/266151/",
+    "https://www.leotokyo.co.jp/",
+    "https://denken-ec.com/trial/",
+    "https://vn.emidas.com/ja/leolev/service/37116"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "レオ電子 会社概要 事業内容",
+   "results": [
+    "https://metoree.com/companies/13179/",
+    "https://www.buffett-code.com/company/6g01b5hmfc/",
+    "https://www.leotokyo.co.jp/company/",
+    "https://www.leotokyo.co.jp/",
+    "https://rleo.co.jp/about/",
+    "https://baseconnect.in/companies/0b44614f-0658-4b58-8f69-386609b1f83f",
+    "https://leorex.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "レオ電子 お問い合わせ メール",
+   "results": [
+    "https://www.leotokyo.co.jp/contact/",
+    "https://www.leotokyo.co.jp/",
+    "https://www.leader.co.jp/contact/",
+    "https://ja.nc-net.or.jp/company/112113/inquiry/input/",
+    "https://www.leocorp.co.jp/business/contact/",
+    "http://reo-corporation.net/contact.html",
+    "https://rleo.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com レオ電子",
+   "results": [
+    "https://note.com/reofx",
+    "https://note.com/mo0980/n/nebd0de839cfe",
+    "https://tales.note.com/alive_iguana3660/ws9czymw8r3kr/episodes/e2yw39robrx96",
+    "https://note.com/idol_man_center/n/n1f030412571d",
+    "https://note.com/space_business/n/n5a0ebfeaba23",
+    "https://note.com/glad_fish8782/n/n4b896ea08384",
+    "https://note.com/gijutsu_lab/n/n9cb40a213496"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com レオ電子",
+   "results": [
+    "https://x.com/leoelec_tokyo",
+    "https://x.com/kikainews/status/2127330659899453722",
+    "https://x.com/LE0_jp",
+    "https://x.com/reochinaimport/status/2120290405346402660",
+    "https://x.com/reochinaimport",
+    "https://x.com/Reoebay",
+    "https://x.com/ranwww/status/2086460728719143229"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com レオ電子",
+   "results": [
+    "https://jp.linkedin.com/in/hiroki-chuma-691335152",
+    "https://vn.linkedin.com/company/leo-electronics-vietnam-ltd",
+    "https://tw.linkedin.com/in/leo-tsai-b188aa4a",
+    "https://www.linkedin.com/jobs/レオ電子株式会社における株式の状況-jobs",
+    "https://tw.linkedin.com/in/leo-lin-566b44218",
+    "https://www.linkedin.com/company/publicis-worldwide",
+    "https://jp.linkedin.com/company/furuno-electric-co-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com レオ電子",
+   "results": [
+    "https://www.facebook.com/レオ電子株式会社-Vietnam-108757642145808/",
+    "https://www.facebook.com/factlink.com.vn/posts/-今週の注目企業のご紹介-レオ電子ベトナム型設計製作プレス板金加工組立までの一貫生産金型を必要としないレーザー加工機にて小ロット加工中大ロットは単発プレスや順送/1047668467415358/",
+    "https://www.facebook.com/Leotv.youtube/",
+    "https://www.facebook.com/factlink.com.vn/posts/-今週の注目企業のご紹介-レオ電子ベトナム型設計製作プレス板金加工組立までの一貫生産金型を必要としないレーザー加工機にて小ロット加工中大ロットは単発プレスや順送/881127690736104/",
+    "https://www.facebook.com/leokato/",
+    "https://www.facebook.com/factlink.com.vn/photos/-今週の注目企業のご紹介-レオ電子ベトナム型設計製作プレス板金加工組立までの一貫生産金型を必要としないレーザー加工機にて小ロット加工中大ロットは単発プレスや順送/909084509795305/",
+    "https://www.facebook.com/factlink.com.vn/photos/-今週の注目企業のご紹介-レオ電子ベトナム型設計製作プレス板金加工組立までの一貫生産金型を必要としないレーザー加工機にて小ロット加工中大ロットは単発プレスや順送/1047668397415365/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "レオ電子 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.leotokyo.co.jp/company/",
+    "https://jp.linkedin.com/in/hiroki-chuma-691335152",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.leotokyo.co.jp/",
+    "https://note.com/reo_media"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "レオ電子 X 投稿",
+   "results": [
+    "https://www.youtube.com/channel/UCXjy3UXbbN0u5aPJ6Y7Hyhw",
+    "https://www.leotokyo.co.jp/blog/",
+    "https://www.leotokyo.co.jp/",
+    "https://x.com/leo001127",
+    "https://x.com/reo_34564",
+    "https://search.yahoo.co.jp/realtime/search/レオ/",
+    "https://www.youtube.com/@レオの投稿場"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像5件／外部14頁・検索9回）"
+ }
+}

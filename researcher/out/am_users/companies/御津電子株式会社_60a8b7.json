@@ -1,0 +1,2055 @@
+{
+ "name": "御津電子株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:37:06.375044+00:00",
+ "official_url": "https://mitsudenshi.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒700-0002　岡山市北区宿本町8-15",
+    "url": "https://mitsudenshi.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒701-4302 瀬戸内市牛窓町牛窓437-3",
+    "url": "https://mitsudenshi.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒762-0052 香川県坂出市沖の浜1-43",
+    "url": "https://mitsudenshi.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒769-0292 香川県綾歌郡宇多津町大字東1549-1",
+    "url": "https://mitsudenshi.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒704-8183 岡山県岡山市東区西大寺松崎156−8",
+    "url": "https://mitsudenshi.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "上海市浦东新区川沙路3790号 院内",
+    "url": "https://mitsudenshi.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "江苏省昆山市玉山镇潭淞路188号",
+    "url": "https://mitsudenshi.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "岡山県（国内製造拠点）",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒700-8544 岡山市北区大供一丁目1番1号 [",
+    "url": "https://www.city.okayama.jp/jigyosha/0000009896.html",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒700-0002\n岡山県岡山市北区宿本町8-15",
+    "url": "https://tenshoku.mynavi.jp/company/362892/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　人見 雄一",
+    "url": "https://mitsudenshi.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　人見　雄一",
+    "url": "https://tenshoku.mynavi.jp/company/362892/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "量産用制御盤の製造 制御装置の設計・開発 プラスチック加工（射出成形・削り） 金属加工（マシニング・旋盤・板金・塗装）",
+    "url": "https://mitsudenshi.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業",
+    "value": "精密プラスチック射出成形 量産金型の製作 簡易・試作金型の製作",
+    "url": "https://mitsudenshi.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "label": "事業",
+    "value": "制御装置の開発 制御装置の製造（調達・組立・検査）",
+    "url": "https://mitsudenshi.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "label": "事業",
+    "value": "B型事業所 ものづくり全般",
+    "url": "https://mitsudenshi.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "label": "事業所",
+    "value": "250㎡",
+    "url": "https://mitsudenshi.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "制御機器開発・製造（ODM事業） 制御機器組立・検査（OEM事業） 精密プラスチックの射出成形 精密プラスチックの量産金型製作 プラスチックの簡易金型および試作金型製作 金属加工（切削・切断・マシニング加工など）",
+    "url": "https://tenshoku.mynavi.jp/company/362892/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "グループ会社",
+    "value": "岡山障害者就労支援株式会社／Lumo岡山東区店",
+    "url": "https://mitsudenshi.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "工場",
+    "value": "660㎡",
+    "url": "https://mitsudenshi.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "label": "工場",
+    "value": "450㎡",
+    "url": "https://mitsudenshi.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "label": "工場",
+    "value": "512㎡",
+    "url": "https://mitsudenshi.co.jp/company/access/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "65名",
+    "url": "https://tenshoku.mynavi.jp/company/362892/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "複数分野の技術をつなぎ、製品の仕様に合う工法・材料・設計をご提案します",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の用途や仕様に合わせて、ものづくりを支援します",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の仕様に合わせた製造体制で、量産を支えます",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズや材料、必要数量に合わせてご相談いただけます",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に必要な機能に合わせて、制御基板の設計を支援",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "まだ図面になっていないアイデアを、製品の形へ",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "こちらのページでは、御津電子が実際に取り扱っている製品事例を紹介させて頂きます",
+    "url": "https://mitsudenshi.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせや製品の打ち合わせなどは、オンラインで対応も可能です",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を開発し製造するコストは、膨大になる傾向が強い",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "難易度の低い製品から、高度な製品までお任せください",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金属部品だけでなく、製品としての機構・電気設計や組立を検討されている場合は、関連する事業もご覧ください",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の仕様を確認し、試作と評価を経て量産へ進みます",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "電子・電気・機構の設計から、製品づくりを相談",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "ゼロイチ事業｜製品企画・設計・試作のものづくり支援｜御津電子",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "構想や開発中の製品についてご相談いただけます",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "商品開発において、トータルコストを極小化させる製品設計は避けては通れない",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "御津電子のゼロイチ事業部は、この製品設計を支援するために立ち上がりました",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "上場企業の数々の製品を立ち上げた経験豊富な技術者が揃い、ものづくり支援を確実に実現していきます",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "現場に適した製品設計は、不良品を抑え、効率的な生産を実現し、初期コストの削減にもつながります",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちゼロイチ事業部は、そんな重要な製品設計を、ものづくりのプロフェッショナルとしてサポートします",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、二次加工では製品の用途に合わせた最適な塗装や印刷を提案し、基板設計においてはシンプルで信頼性の高い基板構造を実現します",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "を活かし、最適な製品設計でお客様の課題を解決します",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "・アイデアは思いついたけれど、製品化の方法がわからない",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "・製品設計は終わったが、実際のものづくり現場に適しているか自信がない",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "・設計した製品を現場に持ち込んだら「こんなものは作れない」と言われた",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "・製品設計を専門のプロにアウトソーシングしたい",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体装置やETCレーンのナンバー認識装置、一部上場企業のエクステリアなど、多様な分野での実績が豊富な10年以上の現場経験を持つ技術者が、製品設計から組み立てまで一貫して対応します",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の設計だけでなく、組み立てから検査までのノウハウがたまっているため、理論だけでなく現場目線の提案をさせていただきます",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "量産を見据えた設計：製造工程の効率化を考慮し、製品を安定して生産可能",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の想いやアイデアを丁寧にお聞きし、製品のイメージを具体化します",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のアイデアを具体化し、製品設計の第一歩として、図面化をサポートします",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "図面設計専門のエンジニアが仕様を確認し、製品の構造や機能を図面に落とし込みます",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "まずはプロトタイプを作って、製品の基本的な形状や機能を確認していきます",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "STEP4 量産に向けた製品設計を行います",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階で得られたフィードバックを反映し、量産に適した製品設計を行います",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "現場やものづくりを知り尽くしたプロフェッショナルが、現場に即した製品設計を行います",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "御津電子では、製品の組立・部品加工・最終検査まで、一貫してものづくりが可能です",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "御津電子は、現場経験豊富な技術者が設計をチェックし、実際に作れる製品設計を提案",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで培ってきた設計力と製造技術を活かし、法人のお客様の製品開発を支援しています",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が企画・開発された製品の構想や仕様を正確に捉え、実現性の高い設計へと具体化",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "電子設計・電気設計・機構設計・金属加工設計・筐体設計といった複数の設計領域に対応しており、これらを個別ではなく連携させながら進めることで、製品全体の最適化",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "この一貫体制により、設計意図をそのまま製品に反映できるだけでなく、外部連携による伝達ロスや品質リスクを抑えることができます",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "として、製品価値の最大化に貢献します",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様側で仕様や構想が固まった製品に対し、",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の用途や使用環境、量産条件まで踏まえ、実現性と品質を両立した設計を行います",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "各設計領域は個別ではなく相互に連携しながら進めることで、製品全体の完成度を高めます",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "また、設計完了後はそのまま自社製造ラインで試作・量産へ移行できるため、設計変更の手間なくスムーズな製品化が可能です",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "設計と製造を一体化した体制により、ワンストップで製品開発を進められる点が御津電子の大きな強みです",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "各領域の専門技術者がお客様の製品仕様に合わせた最適設計を行います",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品仕様に基づき、マイコン制御回路・電源回路・通信回路・センサ回路など、",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "しており、継続的に安定した製品供給を可能にしています",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "Q2. 自社で開発した製品の設計を依頼できますか？",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "はい、お客様が企画・開発された製品の設計を受託するのが当社の主な事業です",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "Q3. どのような業界の製品に対応していますか？",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "製品仕様や規模により異なりますが、一般的な産業機器の場合、設計着手から試作完了まで",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種製品に対応しながら、",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "こうした製品の安定稼働を支えるうえで、制御盤・制御ボックスは「ただの箱」ではありません",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "御津電子は、お客様の発想を社会で使える製品に仕上げるパートナーとして、開発段階から伴走できる体制を持っています",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、制御盤単体にとどまらず、筐体や部品構成も含めた全体最適の視点で検討できるため、より完成度の高い製品づくりが可能です",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "また、工程全体を一貫して管理することで、品質のバラつきを抑え、安定した製品供給を実現します",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂部品の形状や精度、生産数量に合わせた金型を製作",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "FA機器・センサー・コネクタなどの樹脂部品を成形",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "材質や形状、数量に応じて加工をご提案します",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂部品の試作や少量生産に向けた金型を製作",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "基板や電子部品を収める小型樹脂ケースを設計",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "制御ボックス・センサー・樹脂部品・金属部品",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "加工方法は、図面・材質・数量・用途に合わせて検討します",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "材質から、加工を探す",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "材質の指定や使用環境、必要な寸法・数量をお聞かせください",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工の事例を、材質別に",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "材質ごとに、これまでの掲載事例をまとめました",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "図面・材質・数量・仕上げ条件を確認して個別にお見積もりします",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "図面の有無・材質・数量から、お気軽にご相談ください",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "仕様・2D／3D図面の有無・用途・材質・数量・希望納期・希望単価を確認します",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "部品の形状・材質・希望数量をお知らせください",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "材質・形状・加工工数・数量・表面処理などにより異なります",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "用途・材質・数量などを伺い、必要な情報を一緒に確認します",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "材質・数量・希望納期・仕上げ条件など、",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂筐体の設計：スライドのないシンプルな構造で金型費用を削減",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "事例1 樹脂筐体の設計見直しで、初期費用100万円削減",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "ハーネス、基板、組み立て、検査、筐体、樹脂加工など、製造工程のあらゆる分野で幅広く深い知識を持つプロフェッショナルです",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "入社以来、基板開発、樹脂筐体設計、電機設計を担当しています",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂筐体設計では、耐久性と成形効率を両立した構造を設計し、コスト削減と品質向上を実現",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "基板、樹脂筐体、電機設計と幅広い分野をカバーし、設計から試作まで一貫したサポートでお客様の製品化を支えています",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の金型構造をシンプルにし、コスト削減と生産効率の向上を実現",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "また、樹脂筐体のケースを簡素化し、量産しやすくする工夫で製造コストを大幅に削減しました",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂筐体、金属筐体、基板、電源供給ユニットなど、多様な製品に対応可能です",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計段階からコスト削減を考慮し、樹脂筐体の構造簡素化や金属筐体の効率的な設計を提案します",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂筐体、金属筐体、基板、電源供給ユニットの設計実績があります",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/company/purpose/#profile",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "金属・樹脂筐体設計（Enclosure Design）",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "板金加工・切削加工・樹脂成形（射出成形）などの製造方法を前提に、",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "板金筐体、アルミフレーム、樹脂筐体の設計",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "盤やボックスとあわせて、筐体や樹脂・金属部品の加工も相談できます",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工・金属加工・3Dプリンタを活用し、試作から量産まで対応可能",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "このような場合、電装だけ・板金だけ・樹脂だけの会社では、話が分断されやすくなります",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "板金、樹脂部品、金属部品など、周辺部材の加工もご相談いただけます",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工、金属加工、3Dプリンタ、試作設備などの基盤技術を活かし、周辺対応も可能です",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂・金属加工も含めた横断的なものづくり体制",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "センサーやコネクタなどに使う樹脂部品の成形に",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "精密プラスチック射出成形｜樹脂部品の試作・量産｜御津電子",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "用途・材質・数量など、分かる範囲からご相談ください",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂や加工方法のご相談から、",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "ご希望の樹脂・サイズ・納期をお聞かせください",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/service/precision_metal_mold/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/service/simple_metallic_mold/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度な寸法や特殊な樹脂を要する製品は、簡易金型が適さない場合があります",
+    "url": "https://mitsudenshi.co.jp/service/simple_metallic_mold/",
+    "pass": 1
+   },
+   {
+    "quote": "図面・用途・必要な公差を確認し、金型の材質や工法を検討します",
+    "url": "https://mitsudenshi.co.jp/service/simple_metallic_mold/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂・金型の技術者が製品の特性を確認し、スライドや傾斜ピンを減らす構造などをご提案します",
+    "url": "https://mitsudenshi.co.jp/service/simple_metallic_mold/",
+    "pass": 1
+   },
+   {
+    "quote": "ABS・PP・POMなどの汎用樹脂が主な検討対象です",
+    "url": "https://mitsudenshi.co.jp/service/simple_metallic_mold/",
+    "pass": 1
+   },
+   {
+    "quote": "PCなどのエンジニアリングプラスチックや特殊な樹脂は、金型の材質・構造・寿命への影響を確認する必要があります",
+    "url": "https://mitsudenshi.co.jp/service/simple_metallic_mold/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "電子・電気・機構の設計から試作、量産まで",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂部品の試作や少量生産に向けた金型を製作",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "使いやすさと組立性を考え、試作から量産につなぎます",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "回路や基板の検討から試作・製造までご相談に応じます",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "構想整理・図面化・試作・量産設計を支援します",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "【金型製作】精密プラスチック 簡易金型・試作金型",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "『こんな健康機器を作りたい』『小ロットで健康機器を作りたい』そういった要望にお応えする事が可能です",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工・板金・切削加工｜小ロット・量産対応｜御津電子",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットから量産へ、",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談から、試作・量産まで",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の仕様を確認し、試作と評価を経て量産へ進みます",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品を評価し、結果をご報告します",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "構想をもとに、設計・試作・評価・量産へ進める流れを紹介します",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "ゼロイチ事業｜製品企画・設計・試作のものづくり支援｜御津電子",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "図面をもとに、3Dプリンタで試作品を作成していきます",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階で得られたフィードバックを反映し、量産に適した製品設計を行います",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "STEP5 試作＆テスト",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "量産前の最終確認として、試作品を作成し、性能や品質を徹底的に検証",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "基板、樹脂筐体、電機設計と幅広い分野をカバーし、設計から試作まで一貫したサポートでお客様の製品化を支えています",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "設計から試作まで、一貫して対応できる技術力が強みです",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のアイデアをゼロから形にし、設計から試作、量産まで一貫してサポートします",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタによるプロトタイプ製造や、試作金型を使った射出成形も可能です",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作を通じて設計を確認し、不良リスクを事前に排除します",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "電子・電気・機構設計から、試作と量産まで",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "回路やプリント基板の設計、試作のご相談に",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "量産前の試作や、少量生産の検討に",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/company/purpose/#profile",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "また、設計完了後は自社の製造工程へとスムーズに移行し、試作・量産・検査・出荷まで一貫して対応可能です",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "また、設計完了後はそのまま自社製造ラインで試作・量産へ移行できるため、設計変更の手間なくスムーズな製品化が可能です",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "設計 → 試作 → 量産製造 → 検査・出荷",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、試作から量産への移行時にもスムーズに対応でき、製造段階での調整を最小限に抑えます",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品を製作し、機能・品質を検証",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の開発フェーズに応じて、設計のみ・設計＋試作・設計＋量産など柔軟に対応可能です",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "Q4. 小ロットでも対応可能ですか？",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "はい、試作1台から量産まで対応しています",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット生産にも柔軟に対応できる体制を整えています",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "製品仕様や規模により異なりますが、一般的な産業機器の場合、設計着手から試作完了まで",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "構想をもとに、設計・試作・評価・量産へ進める流れを紹介します",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "筐体の構造設計、3Dプリントでの試作、金型製作や検査の流れを解説します",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の樹脂筐体（ケース）の設計、試作、量産",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種製品に対応しながら、",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・試作から組立・配線・検査まで、案件に合わせてまとめて相談できます",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "制御盤・制御装置を「設計」「試作」「組立」「検査」まで一貫で対応できること",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "として、設計・試作・組立・検査までの流れを持っています",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "単なる受注生産先ではなく、",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工・金属加工・3Dプリンタを活用し、試作から量産まで対応可能",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工、金属加工、3Dプリンタ、試作設備などの基盤技術を活かし、周辺対応も可能です",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "案件に応じて設計や試作を実施し、量産を見据えた工程設計を行います",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットから量産まで一貫して対応できる体制を持っており、多品種案件にも柔軟に対応可能です",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "電子・電気・機構設計から、試作と量産まで",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "回路やプリント基板の設計、試作のご相談に",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "水位センサーの共同開発を例に、試作・評価から量産・最終検査までの流れを紹介します",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "精密プラスチック射出成形｜樹脂部品の試作・量産｜御津電子",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "樹脂部品の形状や精度、生産数量に合わせた金型を製作",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "量産品質と生産性を、金型から支えます",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "二次加工や金型のメンテナンスにも対応します",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂部品の試作や少量生産に向けた金型を製作",
+    "url": "https://mitsudenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "事業紹介｜制御機器の設計・受託製造・成形・金型・金属加工｜御津電子",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "【金型製作】精密プラスチック 簡易金型・試作金型",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "精密かつ高い外観要求を実現するプラスチック成形をする上で、金型は最上流の部分であり、非常に重要な役割を担ってます",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック成形における金型の完成度合いはプラスチック成形に大きくかかわってきます",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "御津電子では、精密かつ高い外観共有を実現する精密金型の製作を行っています",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "日本国内に協力工場、海外に関連会社があり、お客様の求めるコスト・品質・納期で金型の製作が可能です",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "低コストで金型を製作する為に、人件費の安い中国にて、かつ材料費の安いアルミで金型を作ります",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "もちろん、アルミで製作する為、金型寿命や寸法精度が限られていますが、簡易に金型を作る事が可能です",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "国内・海外の生産拠点や治具・自動機の活用も含め、原価低減に取り組みます",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "ネジ・治具・機械用部品など、必要な形状に合わせた金属部品を製作します",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "小さなネジから、治具・機械用部品まで",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "また、お客様の要求品質を確認したうえで、国内・海外の生産拠点の選定や治具・自動機の製作を検討し、原価低減をお手伝いします",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体装置やETCレーンのナンバー認識装置、一部上場企業のエクステリアなど、多様な分野での実績が豊富な10年以上の現場経験を持つ技術者が、製品設計から組み立てまで一貫して対応します",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂筐体の設計：スライドのないシンプルな構造で金型費用を削減",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "成形にスライド機構が必要で、金型費用が高額",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "スライド機構を省略し、金型構造をシンプル化",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "この変更により、金型費用を100万円削減し、成形も安定",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の構造を見直し、成形時間を短縮",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の金型構造をシンプルにし、コスト削減と生産効率の向上を実現",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで、海外向けAI機器や医療設備に使用される電源供給ユニットの筐体設計を担当",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタによるプロトタイプ製造や、試作金型を使った射出成形も可能です",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "AI機器、医療機器、産業用装置、家電製品など、多様な分野での製品設計・開発に対応可能です",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "200個のばねを一度に挿入する治具",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "2026年最新_半導体バブルは本物～AI特需によるメモリ・半導体需要の爆発、製造業へその波はすでに始まっている～",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "AIやロボット、テクノロジーがどれだけ進化しても、それを活かすのは人です",
+    "url": "https://mitsudenshi.co.jp/company/purpose/#profile",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット・PLCなどの装置を活用した技術、WEBのSEO対策を活用した新たな営業手法、システムを駆使した劇的な生産改善",
+    "url": "https://mitsudenshi.co.jp/company/purpose/#profile",
+    "pass": 1
+   },
+   {
+    "quote": "産業機器、制御機器、通信機器、計測機器、医療関連機器など、幅広い分野に対応しています",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "筐体の構造設計、3Dプリントでの試作、金型製作や検査の流れを解説します",
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "pass": 1
+   },
+   {
+    "quote": "自社で治具の製作にも対応しており、導通検査や出荷検査など、製品に応じた検査体制を構築しています",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "FA機器、建築建材、医療、健康機器、自動車、自転車など幅広い業界に対応しており、コインランドリー乾燥機、電力遮断機OEM、ETC関連機器、電動門扉、立体駐車場などの実績があります",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・量産、既存金型を使った製造移管",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "納期は生産管理システムで管理し、ご要求に応じて生産拠点や治具、自動化による原価低減を検討します",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "金型 30営業日・80万円",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "金型 30営業日・50万円",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "金型 40営業日・150万円",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "金型 30営業日・100万円",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "金型 50営業日・100万円",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "金型 40営業日・120万円",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "金型 50営業日・250万円",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の状態と製品仕様を確認してから生産準備を進めます",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "試作からご検討の場合は、簡易金型もご相談ください",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "まず既存金型の状態を確認し、製品仕様や品質基準をすり合わせたうえで生産を開始します",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "製造移管の流れや、既存金型のメンテナンス、工場監査への対応をご紹介します",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の初期費用と製品単価を踏まえ、生産数量による費用の違いを解説します",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "図面の準備からお見積り、金型仕様の確認、製作・試作までの流れをご紹介します",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "新規金型、既存金型の移管、試作・量産について、図面やご希望をお聞かせください",
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "精密プラスチック金型・量産金型 | 御津電子株式会社",
+    "url": "https://mitsudenshi.co.jp/service/precision_metal_mold/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作から量産まで、ご相談ください",
+    "url": "https://mitsudenshi.co.jp/service/precision_metal_mold/",
+    "pass": 1
+   },
+   {
+    "quote": "製品仕様・生産数量・希望納期を伺い、金型製作をご提案します",
+    "url": "https://mitsudenshi.co.jp/service/precision_metal_mold/",
+    "pass": 1
+   },
+   {
+    "quote": "金型づくりから、量産の課題に向き合う",
+    "url": "https://mitsudenshi.co.jp/service/precision_metal_mold/",
+    "pass": 1
+   },
+   {
+    "quote": "海外での金型製作を日本語で相談したい方も、お声がけください",
+    "url": "https://mitsudenshi.co.jp/service/precision_metal_mold/",
+    "pass": 1
+   },
+   {
+    "quote": "量産を見据え、金型と成形の両面からご相談を承ります",
+    "url": "https://mitsudenshi.co.jp/service/precision_metal_mold/",
+    "pass": 1
+   },
+   {
+    "quote": "生産計画に合わせて、金型を選ぶ",
+    "url": "https://mitsudenshi.co.jp/service/precision_metal_mold/",
+    "pass": 1
+   },
+   {
+    "quote": "生産数と製品仕様を踏まえ、金型費用と製品単価のバランスを考えます",
+    "url": "https://mitsudenshi.co.jp/service/precision_metal_mold/",
+    "pass": 1
+   },
+   {
+    "quote": "必要な精度・形状・材料・生産数量などにより、適した金型と費用は異なります",
+    "url": "https://mitsudenshi.co.jp/service/precision_metal_mold/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型は、耐久性のある鋼材を使用し、繰り返しの生産を見据えて製作します",
+    "url": "https://mitsudenshi.co.jp/service/precision_metal_mold/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "弊社では、Skype・Teams・Zoomなどを使用したWebミーティングシステムを採用しております",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "STEP3 3Dプリンタでアイデアを具体化・形状に！",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "図面をもとに、3Dプリンタで試作品を作成していきます",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、3Dプリンタを活用し、プロトタイプの製造も手がけています",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタによるプロトタイプ製造や、試作金型を使った射出成形も可能です",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、Skype・Teams・Zoomなどを使用したWebミーティングシステムを採用しております",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "部品加工、制御、電子、電気、アプリ開発、3Dプリンタ、図面設計など、幅広い技術者",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工・金属加工・3Dプリンタを活用し、試作から量産まで対応可能",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工、金属加工、3Dプリンタ、試作設備などの基盤技術を活かし、周辺対応も可能です",
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CADで設計し、金型をつくる前に3Dプリンタで確認",
+    "url": "https://mitsudenshi.co.jp/service/resin_housing_design/",
+    "pass": 1
+   },
+   {
+    "quote": "これまでもTeamsによるコミュニケーション基盤の整備や、SharePoint・Dataverseを活用したデータ統合を進めてきました",
+    "url": "https://mitsudenshi.co.jp/company/ai/",
+    "pass": 1
+   },
+   {
+    "quote": "3DFAMILY",
+    "url": "https://mitsudenshi.co.jp/company/equipment/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせや製品の打ち合わせなどは、オンラインで対応も可能です",
+    "url": "https://mitsudenshi.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "電話・メール・オンラインでの打ち合わせに対応しています",
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせや製品の打ち合わせなどは、オンラインで対応も可能です",
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "pass": 1
+   },
+   {
+    "quote": "日々、多くのお問い合わせをいただき、その中には経営指標に対するご質問も多く寄せられます",
+    "url": "https://mitsudenshi.co.jp/company/management-_indicators/",
+    "pass": 1
+   },
+   {
+    "quote": "ホームページを通じて、多くのお問い合わせを頂きましてありがと …",
+    "url": "https://mitsudenshi.co.jp/category/product_case_study/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "簡易金型・ 試作 金型の製作 - 御津電子株式会社 — 簡易金型・ 試作 金型の製作 - 御津電子株式会社 御津電子株式会社 https://mitsudenshi.co.jp > 事業紹介",
+    "url": "https://mitsudenshi.co.jp/service/simple_metallic_mold/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 御津電子株式会社 — 会社概要 - 御津電子株式会社 御津電子株式会社 https://mitsudenshi.co.jp > company",
+    "url": "https://mitsudenshi.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "企業 概要 データベース（ 御津電子 株式 会社 ） - 岡山市 — 企業 概要 データベース（ 御津電子 株式 会社 ） - 岡山市 岡山市 https://www.city.okayama.jp > jigyosha",
+    "url": "https://www.city.okayama.jp/jigyosha/0000009896.html",
+    "pass": 3
+   },
+   {
+    "quote": "御津電子 株式会社の 会社概要 - マイナビ転職 — 御津電子 株式会社の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/362892/",
+    "pass": 3
+   },
+   {
+    "quote": "御津電子 株式 会社 - ワクサポかがわ — 御津電子 株式 会社 - ワクサポかがわ ワクサポかがわ https://www.wskagawa.jp > ...",
+    "url": "https://www.wskagawa.jp/index.php?prog=pub_kigyo&exec=detail&kigyo_key=24-0090",
+    "pass": 3
+   },
+   {
+    "quote": "御津電子 株式 会社 - 香川県 — 御津電子 株式 会社 - 香川県 香川県公式ホームページ PDF https://www.pref.kagawa.lg.jp > documents",
+    "url": "https://www.pref.kagawa.lg.jp/documents/11826/2-6-0083.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 御津電子株式会社 — お問い合わせ - 御津電子株式会社 御津電子株式会社 https://mitsudenshi.co.jp > contact",
+    "url": "https://mitsudenshi.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "企業概要データベース（ 御津電子 株式会社） - 岡山市 — 企業概要データベース（ 御津電子 株式会社） - 岡山市 岡山市 https://www.city.okayama.jp > jigyosha",
+    "url": "https://www.city.okayama.jp/jigyosha/0000009896.html",
+    "pass": 3
+   },
+   {
+    "quote": "御津電子 株式会社 - ワクサポかがわ — 御津電子 株式会社 - ワクサポかがわ ワクサポかがわ https://www.wskagawa.jp > ...",
+    "url": "https://www.wskagawa.jp/index.php?prog=pub_kigyo&exec=detail&kigyo_key=24-0090",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "人見雄一氏（ 御津電子 株式会社 代表）×高浜敏之（株式 ... - note 人見雄一氏（ 御津電子 株式会社 代表）×高浜敏之（株式 ... - note note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/t_takahama/n/n330e5344db76",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "ファミリービジネスの事業承継は「家族の愛情」が大きなテーマ〜人見雄一氏（御津電子株式会社 代表）×高浜敏之（株式会社土屋 代表）対談｜高浜 敏之",
+    "url": "https://note.com/t_takahama/n/n330e5344db76",
+    "pass": 3
+   },
+   {
+    "quote": "ファミリービジネスの事業承継は「家族の愛情」が大きなテーマ〜人見雄一氏（御津電子株式会社 代表）×高浜敏之（株式会社土屋 代表）対談",
+    "url": "https://note.com/t_takahama/n/n330e5344db76",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社土屋の代表取締役/CEO 高浜 敏之（たかはま としゆき）",
+    "url": "https://note.com/t_takahama/n/n330e5344db76",
+    "pass": 3
+   },
+   {
+    "quote": "御津電子（みつ でんし）株式会社の代表取締役である人見 雄一（ひとみ ゆういち）さん",
+    "url": "https://note.com/t_takahama/n/n330e5344db76",
+    "pass": 3
+   },
+   {
+    "quote": "高浜氏と人見さんは、互いの子が同じ小学校の同級生という間柄。",
+    "url": "https://note.com/t_takahama/n/n330e5344db76",
+    "pass": 3
+   },
+   {
+    "quote": "ファミリービジネスの経営者であり、子育て真っ最中の親である",
+    "url": "https://note.com/t_takahama/n/n330e5344db76",
+    "pass": 3
+   },
+   {
+    "quote": "という共通項のある両氏が、仕事の極意やファミリービジネス、事業承継、家族との関係などといった話題について語り合いました。",
+    "url": "https://note.com/t_takahama/n/n330e5344db76",
+    "pass": 3
+   },
+   {
+    "quote": "御津電子株式会社の創業家の長男として生まれる。大学卒業後、美容・健康関連企業での勤務を経て、2007年に株式会社 リクルートへ入社。HOT PEPPER Beautyの大阪北エリアの新規開拓営業・既存顧客営業を担当し、複数の個人賞を受賞。その後、札幌や東海エリアを担当し、複数のチームタイトルや個人賞を受賞した。2013年よりGMに任用され、複数の組織タイトルを受賞。2017年（平成29年）、御津電子へ入社し、取締役に就任。人的資本経営を経営の柱として位置付け、人材の成長と働く環境の向上を最優先に取り組むことで、赤字続きの工場の業績V字回復を実現。コロナ禍の中、過去最高業績を記録した。2022年（令和4年）、三代目の代表取締役に就任。",
+    "url": "https://note.com/t_takahama/n/n330e5344db76",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "人見 雄一 - 御津電子 （株） - 経営者 - LinkedIn 人見 雄一 - 御津電子 （株） - 経営者 - LinkedIn LinkedIn https://jp.linkedin.com > yuichihitomi",
+    "url": "https://jp.linkedin.com/in/yuichihitomi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "御津電子 株式会社 | Setochi-shi Okayama - Facebook 御津電子 株式会社 | Setochi-shi Okayama - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/mitsudenshi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "御津電子 四国第一工場の門が新しくなりました ... - Facebook 御津電子 四国第一工場の門が新しくなりました ... - Facebook Facebook https://www.facebook.com > 御津電子株式会社 > Videos",
+    "url": "https://www.facebook.com/mitsudenshi.co.jp/videos/%E5%BE%A1%E6%B4%A5%E9%9B%BB%E5%AD%90-%E5%9B%9B%E5%9B%BD%E7%AC%AC%E4%B8%80%E5%B7%A5%E5%A0%B4%E3%81%AE%E9%96%80%E3%81%8C%E6%96%B0%E3%81%97%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%93%E3%81%AE%E9%96%80%E3%81%AF%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AE%E5%95%86%E5%93%81%E3%81%A7%E3%81%99%E3%81%8C-%E5%88%B6%E5%BE%A1%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E3%81%AE%E9%9B%BB%E6%B0%97%E9%9B%BB%E5%AD%90%E8%A8%AD%E8%A8%88%E3%82%92%E5%BC%8A%E7%A4%BE%E3%81%8C%E6%8B%85%E5%BD%93%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E6%99%AE%E6%AE%B5%E4%BD%95%E6%B0%97%E3%81%AA%E3%81%8F%E4%BD%BF%E3%81%86%E8%A8%AD%E5%82%99%E3%81%AE%E4%B8%AD%E3%81%AB%E3%82%82%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F/941739072231647/",
+    "pass": 3
+   },
+   {
+    "quote": "御津電子 人見雄一社長セミナー講師】 神戸市中小企業DX ... 御津電子 人見雄一社長セミナー講師】 神戸市中小企業DX ... Facebook https://www.facebook.com > sscg.jp > posts > 賛助会員御...",
+    "url": "https://www.facebook.com/sscg.jp/posts/%E8%B3%9B%E5%8A%A9%E4%BC%9A%E5%93%A1%E5%BE%A1%E6%B4%A5%E9%9B%BB%E5%AD%90-%E4%BA%BA%E8%A6%8B%E9%9B%84%E4%B8%80%E7%A4%BE%E9%95%B7%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E8%AC%9B%E5%B8%AB-%E7%A5%9E%E6%88%B8%E5%B8%82%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%ADdx%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%A7%E6%96%B0%E8%A6%8F%E9%A1%A7%E5%AE%A2%E9%96%8B%E6%8B%93%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%82%92%E5%8A%A0%E9%80%9F%E3%81%95%E3%81%9B%E3%82%8B%E5%96%B6%E6%A5%ADdx/1080822140414374/",
+    "pass": 3
+   },
+   {
+    "quote": "御津電子 株式会社 - 【健康寿命を伸ばそう  SLP参画活動 ... 御津電子 株式会社 - 【健康寿命を伸ばそう  SLP参画活動 ... Facebook https://www.facebook.com > mitsudenshi.co.jp > photos",
+    "url": "https://www.facebook.com/mitsudenshi.co.jp/photos/1098969082236928/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://mitsudenshi.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/service/metal_processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/company/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/service/zero-one-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/company/purpose/#profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/service/machine_development/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/service/machine_manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/service/precision-plastic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/service/precision_metal_mold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/service/simple_metallic_mold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/service/resin_housing_design/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/company/purpose/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/company/human_capital_management/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/company/ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/company/sdgs_esg/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/company/media_press/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/company/management-_indicators/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/service/contro_circuit_board_design/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/company/sdgs_esg/#declarations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/company/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/12521/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/9561/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/category/product_case_study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/3820/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/recruit/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/recruit/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABmMAAATKAQAAAACFqS1OAAAAAnRSTlMAAHaTzTgAAAEKSURBVBgZ7cEBAQAAAIKg/q92SMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4ETauQABpnL7RQAAAABJRU5ErkJggg==",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABWkAAAQOAQAAAACBEIckAAAAAnRSTlMAAHaTzTgAAADGSURBVBgZ7cGBAAAAAMOg+1MP4ArVAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABOxbAAAfqA0wYAAAAASUVORK5CYII=",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAB4AAAAWgAQMAAACFX8yaAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAAWdJREFUGBntwYEAAAAAw6D7U8/gBNUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC4AkvrAAH2llEFAAAAAElFTkSuQmCC",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABYcAAAQmAQAAAABDxD29AAAAAnRSTlMAAHaTzTgAAADOSURBVHja7cEBDQAAAMKg909tDjegAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/gziigABEyd5DgAAAABJRU5ErkJggg==",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABsQAAAUTAQMAAABP3tVbAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAASlJREFUGBntwTEBAAAAwiD7p14ND2AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHAtSagABNsrrXQAAAABJRU5ErkJggg==",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAB4AAAAWgAQMAAACFX8yaAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAAWdJREFUGBntwYEAAAAAw6D7U8/gBNUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC4AkvrAAH2llEFAAAAAElFTkSuQmCC",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAB4AAAAWgAQMAAACFX8yaAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAAWdJREFUGBntwYEAAAAAw6D7U8/gBNUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC4AkvrAAH2llEFAAAAAElFTkSuQmCC",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABAAAAAMAAQMAAACAdIdOAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAAHZJREFUGBntwQEBAAAAgqD+r3ZIwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgHsBgw8AAQKYnC0AAAAASUVORK5CYII=",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABAAAAAMAAQMAAACAdIdOAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAAHZJREFUGBntwQEBAAAAgqD+r3ZIwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgHsBgw8AAQKYnC0AAAAASUVORK5CYII=",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABcYAAARUAQMAAABm41IHAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAAN5JREFUGBntwQENAAAAwiD7p34PBwwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAjgQlNQABvlz3OgAAAABJRU5ErkJggg==",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAB4AAAAWgAQMAAACFX8yaAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAAWdJREFUGBntwYEAAAAAw6D7U8/gBNUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC4AkvrAAH2llEFAAAAAElFTkSuQmCC",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA8gAAALWAQAAAACygofwAAAAAnRSTlMAAHaTzTgAAABtSURBVHja7cExAQAAAMKg9U9tCU+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAICnAVoLAAH9vqfHAAAAAElFTkSuQmCC",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.city.okayama.jp/jigyosha/0000009896.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/362892/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ssl2.attend.jp/e13643/contact/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.city.okayama.jp/jigyosha/0000009896.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/t_takahama/n/n330e5344db76",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/yuichihitomi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mitsudenshi.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mitsudenshi.co.jp/videos/%E5%BE%A1%E6%B4%A5%E9%9B%BB%E5%AD%90-%E5%9B%9B%E5%9B%BD%E7%AC%AC%E4%B8%80%E5%B7%A5%E5%A0%B4%E3%81%AE%E9%96%80%E3%81%8C%E6%96%B0%E3%81%97%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%93%E3%81%AE%E9%96%80%E3%81%AF%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AE%E5%95%86%E5%93%81%E3%81%A7%E3%81%99%E3%81%8C-%E5%88%B6%E5%BE%A1%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E3%81%AE%E9%9B%BB%E6%B0%97%E9%9B%BB%E5%AD%90%E8%A8%AD%E8%A8%88%E3%82%92%E5%BC%8A%E7%A4%BE%E3%81%8C%E6%8B%85%E5%BD%93%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E6%99%AE%E6%AE%B5%E4%BD%95%E6%B0%97%E3%81%AA%E3%81%8F%E4%BD%BF%E3%81%86%E8%A8%AD%E5%82%99%E3%81%AE%E4%B8%AD%E3%81%AB%E3%82%82%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F/941739072231647/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sscg.jp/posts/%E8%B3%9B%E5%8A%A9%E4%BC%9A%E5%93%A1%E5%BE%A1%E6%B4%A5%E9%9B%BB%E5%AD%90-%E4%BA%BA%E8%A6%8B%E9%9B%84%E4%B8%80%E7%A4%BE%E9%95%B7%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E8%AC%9B%E5%B8%AB-%E7%A5%9E%E6%88%B8%E5%B8%82%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%ADdx%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%A7%E6%96%B0%E8%A6%8F%E9%A1%A7%E5%AE%A2%E9%96%8B%E6%8B%93%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%82%92%E5%8A%A0%E9%80%9F%E3%81%95%E3%81%9B%E3%82%8B%E5%96%B6%E6%A5%ADdx/1080822140414374/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mitsudenshi.co.jp/photos/1098969082236928/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/t_takahama/n/n330e5344db76",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/mitsudenshi.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "御津電子 取扱製品 試作 小ロット",
+   "results": [
+    "https://mitsudenshi.co.jp/service/simple_metallic_mold/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://mono.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://kakounosusume.com/product/epomold/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://mitsudenshi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "御津電子 会社概要 事業内容",
+   "results": [
+    "https://mitsudenshi.co.jp/company/",
+    "https://www.city.okayama.jp/jigyosha/0000009896.html",
+    "https://tenshoku.mynavi.jp/company/362892/",
+    "https://www.wskagawa.jp/index.php?prog=pub_kigyo&exec=detail&kigyo_key=24-0090",
+    "https://www.pref.kagawa.lg.jp/documents/11826/2-6-0083.pdf",
+    "https://en-gage.net/mitsudenshi_saiyo/",
+    "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%B4%A5%E9%9B%BB%E5%AD%90",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10001011569/",
+    "https://mitsudenshi.co.jp/company/access/",
+    "https://ja.wikipedia.org/wiki/御津電子"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "御津電子 お問い合わせ メール",
+   "results": [
+    "https://mitsudenshi.co.jp/contact/",
+    "https://ssl2.attend.jp/e13643/contact/",
+    "https://www.city.okayama.jp/jigyosha/0000009896.html",
+    "https://kikusui.co.jp/contact/",
+    "https://www.wskagawa.jp/index.php?prog=pub_kigyo&exec=detail&kigyo_key=24-0090",
+    "https://support.i-webs.jp/mitsuibussan_2028/contact/guide",
+    "https://www.shinkin.co.jp/hyoshin/cgi-bin/_custom/custom.cgi?paramtext=settings.txt",
+    "https://www.r-agent.com/viewjob/jk5a29f88a4e96f90a/",
+    "https://mitsu-sportspark.com/contact/",
+    "https://mitsudenshi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 御津電子",
+   "results": [
+    "https://note.com/t_takahama/n/n330e5344db76",
+    "https://note.com/yuichihitomi",
+    "https://note.com/selvanakayama/n/n00da4167ea60",
+    "https://note.com/momo_start/n/n857098da67b8",
+    "https://note.com/yuichihitomi/n/n3f2e9e41be38",
+    "https://note.com/yuichihitomi/n/nd3659383b490",
+    "https://note.com/t_takahama/n/nc7efe1f1d837",
+    "https://note.com/yuichihitomi/n/n6dd6cd5ef636",
+    "https://note.com/iceman_23/n/n3cf88bf99c18",
+    "https://note.com/obsermanyory/n/nb0cc5b3d28c7"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com 御津電子",
+   "results": [
+    "https://x.com/mitsudenshi",
+    "https://x.com/paccloa",
+    "https://x.com/GuardnerKenken",
+    "https://x.com/LumoOkayama",
+    "https://x.com/310blue",
+    "https://x.com/michinoekimitsu",
+    "https://x.com/aoirokaiyugyo/status/2107063333962862722",
+    "https://x.com/MG_kotaro/status/1910098765526233311",
+    "https://x.com/jtb_starcamp",
+    "https://x.com/bb3t7IzKLt9G75F?lang=bg"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 御津電子",
+   "results": [
+    "https://jp.linkedin.com/in/yuichihitomi",
+    "https://www.linkedin.com/pub/dir/+/%E3%81%B2%E3%81%A8%E3%81%BF",
+    "https://www.linkedin.com/pub/dir/+/%E4%BA%BA%E8%A6%8B",
+    "https://jp.linkedin.com/pub/dir/+/%E4%BA%BA%E8%A6%8B/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/posts/yuichihitomi_こんにちは御津電子株式会社の代表取締役を務める人見雄一です-御津電子株式会社-activity-7234377253252456449-cqyk",
+    "https://jp.linkedin.com/jobs/view/パートタイマー-at-御津電子（株）-4008735175",
+    "https://za.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/jobs/御津電子（株）-jobs-worldwide?f_C=73692512",
+    "https://jp.linkedin.com/posts/yuichihitomi_hiring-activity-7234390368367124480-w1Ra",
+    "https://www.linkedin.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com 御津電子",
+   "results": [
+    "https://www.facebook.com/mitsudenshi.co.jp/",
+    "https://www.facebook.com/mitsudenshi.co.jp/videos/%E5%BE%A1%E6%B4%A5%E9%9B%BB%E5%AD%90-%E5%9B%9B%E5%9B%BD%E7%AC%AC%E4%B8%80%E5%B7%A5%E5%A0%B4%E3%81%AE%E9%96%80%E3%81%8C%E6%96%B0%E3%81%97%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%93%E3%81%AE%E9%96%80%E3%81%AF%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AE%E5%95%86%E5%93%81%E3%81%A7%E3%81%99%E3%81%8C-%E5%88%B6%E5%BE%A1%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E3%81%AE%E9%9B%BB%E6%B0%97%E9%9B%BB%E5%AD%90%E8%A8%AD%E8%A8%88%E3%82%92%E5%BC%8A%E7%A4%BE%E3%81%8C%E6%8B%85%E5%BD%93%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E6%99%AE%E6%AE%B5%E4%BD%95%E6%B0%97%E3%81%AA%E3%81%8F%E4%BD%BF%E3%81%86%E8%A8%AD%E5%82%99%E3%81%AE%E4%B8%AD%E3%81%AB%E3%82%82%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F/941739072231647/",
+    "https://www.facebook.com/sscg.jp/posts/%E8%B3%9B%E5%8A%A9%E4%BC%9A%E5%93%A1%E5%BE%A1%E6%B4%A5%E9%9B%BB%E5%AD%90-%E4%BA%BA%E8%A6%8B%E9%9B%84%E4%B8%80%E7%A4%BE%E9%95%B7%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E8%AC%9B%E5%B8%AB-%E7%A5%9E%E6%88%B8%E5%B8%82%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%ADdx%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%A7%E6%96%B0%E8%A6%8F%E9%A1%A7%E5%AE%A2%E9%96%8B%E6%8B%93%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%82%92%E5%8A%A0%E9%80%9F%E3%81%95%E3%81%9B%E3%82%8B%E5%96%B6%E6%A5%ADdx/1080822140414374/",
+    "https://www.facebook.com/mitsudenshi.co.jp/photos/1098969082236928/",
+    "https://www.facebook.com/mitsudenshi.co.jp/posts/%E6%97%A5%E6%9C%AC%E7%B5%8C%E6%B8%88%E6%96%B0%E8%81%9E%E3%81%AB%E5%BE%A1%E6%B4%A5%E9%9B%BB%E5%AD%90%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%8C%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E6%96%B0%E5%B7%A5%E5%A0%B4%E3%81%AB%E3%82%82%E5%A4%A7%E3%81%8D%E3%81%AA%E6%9C%9F%E5%BE%85%E3%82%92%E5%AF%84%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E3%82%88%E3%81%86%E3%81%A7%E5%A4%A7%E5%A4%89%E3%81%82%E3%82%8A%E3%81%8C%E3%81%9F%E3%81%8F%E6%84%9F%E3%81%98%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E3%81%9D%E3%81%AE%E6%9C%9F%E5%BE%85%E3%81%AB%E5%BF%9C%E3%81%88%E3%82%89%E3%82%8C%E3%82%8B%E4%BC%81%E6%A5%AD%E3%81%A7%E3%81%82%E3%82%8A%E7%B6%9A%E3%81%91%E3%82%89%E3%82%8C/1501432861990546/",
+    "https://www.facebook.com/mitsudenshi.co.jp/photos/736894838444356/",
+    "https://www.facebook.com/mitsudenshi.co.jp/videos/%E5%85%88%E6%97%A5%E3%82%AA%E3%82%AB%E3%83%A4%E3%83%9E%E3%83%B3%E3%82%BA%E3%81%A7%E4%BA%BA%E7%9A%84%E8%B3%87%E6%9C%AC%E7%B5%8C%E5%96%B6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E8%AC%9B%E6%BC%94%E3%82%92%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%8C%E5%AE%9F%E9%9A%9B%E3%81%AB%E5%8F%96%E3%82%8A%E7%B5%84%E3%82%93%E3%81%A7%E3%81%8D%E3%81%9F%E3%81%93%E3%81%A8%E3%82%84%E3%81%9D%E3%81%AE%E4%B8%AD%E3%81%A7%E6%84%9F%E3%81%98%E3%81%A6%E3%81%8D%E3%81%9F%E3%81%93%E3%81%A8%E3%82%92%E5%B2%A1%E5%B1%B1%E3%81%AE%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%81%AB%E3%81%8A%E8%A9%B1%E3%81%97%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/1089143660119240/",
+    "https://www.facebook.com/61572791339524/videos/lumo%E3%81%A7%E3%81%AF%E9%9F%B3%E6%A5%BD%E3%82%92%E8%81%B4%E3%81%8D%E3%81%AA%E3%81%8C%E3%82%89%E4%BD%9C%E6%A5%AD%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E7%94%BB%E5%83%8F%E3%81%AB%E3%81%82%E3%82%8B%E8%B5%A4%E3%81%84%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%8B%E3%82%89%E9%9F%B3%E6%A5%BD%E3%82%92%E6%B5%81%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E3%81%84%E3%82%8D%E3%81%84%E3%82%8D%E3%81%AA%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%AB%E3%81%AE%E9%9F%B3%E6%A5%BD%E3%82%92%E8%81%B4%E3%81%8D%E3%81%AA%E3%81%8C%E3%82%89%E4%BD%9C%E6%A5%AD%E3%81%8C%E5%87%BA%E6%9D%A5%E3%81%A6%E6%98%8E%E3%82%8B%E3%81%84%E9%9B%B0%E5%9B%B2%E6%B0%97%E3%81%AElum/1871275340125964/",
+    "https://www.facebook.com/mitsudenshi.co.jp/posts/%E5%81%A5%E5%BA%B7%E5%AF%BF%E5%91%BD%E3%82%92%E4%BC%B8%E3%81%B0%E3%81%9D%E3%81%86-slp%E5%8F%82%E7%94%BB%E6%B4%BB%E5%8B%95-%E5%BD%93%E7%A4%BE%E3%81%AF%E5%8E%9A%E7%94%9F%E5%8A%B4%E5%83%8D%E7%9C%81%E3%81%8C%E6%8E%A8%E9%80%B2%E3%81%99%E3%82%8B-%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%A9%E3%82%A4%E3%83%95%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%97%E5%BE%93%E6%A5%AD%E5%93%A1%E3%82%84%E5%9C%B0%E5%9F%9F%E7%A4%BE%E4%BC%9A%E3%81%AE%E5%81%A5%E5%BA%B7%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AB%E5%8F%96%E3%82%8A%E7%B5%84%E3%82%93%E3%81%A7%E3%81%84%E3%81%BE%E3%81%99%E3%81%93%E3%81%AE%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88/1098969148903588/",
+    "https://www.facebook.com/61572791339524/videos/%E4%B8%83%E5%A4%95%E3%81%AE%E9%A3%BE%E3%82%8A%E4%BB%98%E3%81%91%E3%82%92%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E3%82%82%E3%81%86%E5%B0%91%E3%81%97%E3%81%A7%E4%B8%83%E5%A4%95%E3%81%AE%E5%AD%A3%E7%AF%80%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9D%E3%81%86%E3%81%A7%E3%81%99%E3%81%AD-%E7%9A%86%E3%81%95%E3%82%93%E3%81%AA%E3%82%89%E3%81%A9%E3%82%93%E3%81%AA%E9%A1%98%E3%81%84%E4%BA%8B%E3%82%92%E3%81%97%E3%81%BE%E3%81%99%E3%81%8B-b%E5%9E%8B%E4%BA%8B%E6%A5%AD%E6%89%80-lumo-%E3%83%AB%E3%83%A2%E3%81%A3%E3%81%A1-%E5%BE%A1%E6%B4%A5%E9%9B%BB%E5%AD%90-%E8%A5%BF%E5%A4%A7%E5%AF%BA/1541506530883486/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "御津電子 note 社長",
+   "results": [
+    "https://note.com/t_takahama/n/n330e5344db76",
+    "https://mitsudenshi.co.jp/12626/",
+    "https://www.sanyonews.jp/article/1919195?kw=4",
+    "https://www.city.okayama.jp/jigyosha/0000009896.html",
+    "https://www.instagram.com/p/DZwRvdKpEsI/",
+    "https://www.pref.kagawa.lg.jp/documents/11826/2-6-0083.pdf",
+    "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%B4%A5%E9%9B%BB%E5%AD%90",
+    "https://jp.indeed.com/cmp/%E5%BE%A1%E6%B4%A5%E9%9B%BB%E5%AD%90%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-1",
+    "https://mitsudenshi.co.jp/company/profile/",
+    "https://note.com/yuichihitomi"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "御津電子 X 投稿",
+   "results": [
+    "https://mitsudenshi.co.jp/12626/",
+    "https://www.instagram.com/mitsudenshi_official/reels/",
+    "https://www.facebook.com/mitsudenshi.co.jp/",
+    "https://www.pref.kagawa.lg.jp/documents/11826/2-6-0083.pdf",
+    "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%B4%A5%E9%9B%BB%E5%AD%90",
+    "https://www.wskagawa.jp/index.php?prog=pub_kigyo&exec=detail&kigyo_key=24-0090",
+    "https://www.city.okayama.jp/jigyosha/0000009896.html",
+    "https://x.com/futaba6986",
+    "https://jp.indeed.com/cmp/%E5%BE%A1%E6%B4%A5%E9%9B%BB%E5%AD%90%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-1/reviews",
+    "https://mitsudenshi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部14頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部14頁・検索9回）"
+ }
+}

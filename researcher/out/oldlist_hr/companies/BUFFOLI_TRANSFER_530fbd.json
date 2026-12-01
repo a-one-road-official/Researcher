@@ -1,0 +1,1383 @@
+{
+ "name": "BUFFOLI TRANSFER",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T09:50:02.641673+00:00",
+ "official_url": "https://buffoli.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$1,295,000",
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "4508 128th Avenue, Holland, MI 49424, US",
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1977",
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "RTM for Locks & Precision small parts",
+    "url": "https://buffoli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Turnkey production systems",
+    "url": "https://buffoli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision and Flexibility",
+    "url": "https://buffoli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Remote Customer training",
+    "url": "https://buffoli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A group of companies which produce turnkey precision CNC transfer machines and automation…",
+    "url": "https://buffoli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli on production machining",
+    "url": "https://buffoli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Training, research and industrial synergies",
+    "url": "https://buffoli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Two days of innovation, with exclusive previews and cutting-edge technologies...",
+    "url": "https://buffoli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "RTM for Locks & Precision small parts",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Turnkey production systems",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Precision and Flexibility",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Remote Customer training",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli Industries is a group of companies specialized in providing comprehensive turnkey solutions for the most demanding industrial sectors. Our core expertise lies in the design and implementation of complete production systems, with a strong focus on CNC rotary transfer machines, flexible automation and high-performance machining.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "The core of our group. We design, manufacture and install high-performance rotary and linear transfer machines, flexible manufacturing systems and multi-spindle turning machines. Our turnkey plants handle bars, coils, castings and forgings with maximum precision and productivity, and are delivered to major international manufacturers.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Dedicated to after-sales support, InterMach Service provides installation, assistance, programmed maintenance, machine rebuilding and retrofitting. It supports both Buffoli and non-Buffoli transfer machines, as well as machining centers and other CNC equipment, ensuring customers achieve maximum uptime and efficiency.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Specialized in turnkey robotized automation and vision systems, including Artificial Intelligence for quality control and predictive inspection. Our automation solutions improve productivity, flexibility and process reliability.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Focused on industrial electronics. We design and manufacture numerical controls (NC) and HMI systems, electric cabinets, programming consoles and Industry 4.0 applications, with strong expertise in Siemens and Fanuc platforms — ensuring seamless integration of machines and automation.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "CloudBits, a Microsoft Partner, develops digital solutions for the industrial sector, from augmented and virtual reality to digital twin platforms, full-stack web services and artificial intelligence. In 2025, together with Scao Informatica, CloudBits co-founded AI-Wonder, based in the BlueTechHub, dedicated to sovereign AI solutions that guarantee maximum data protection and local control.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Provides local sales, service and spare parts support for Buffoli customers across North America. The team includes application engineers, project managers and service technicians who coordinate daily with headquarters in Italy. They assist in machine runoff, installation, training and maintenance, ensuring continuity of service throughout the lifecycle of the equipment.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli also maintains a direct presence in India and Vietnam through ITC and IMT, both part of the Buffoli Industries Group, and a strategic partnership in Japan with S&F.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli has a permanent presence in Germany with dedicated personnel for both sales and service activities. In addition, Buffoli collaborates with HB Turnkey GmbH, a specialized agency with local staff, providing on-site support and coordination with Buffoli Transfer in Italy.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "With subsidiaries, joint ventures and service points in Germany, Austria, Scandinavia, Eastern Europe, North America, Japan, Brazil, India and Vietnam, Buffoli Industries provides local sales and service support worldwide.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Our international teams — sales engineers, project managers and application engineers — work daily in coordination with our headquarters in Italy.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "They support every project phase: from design to runoff and installation, to training and service in multiple languages (German, Swedish, English, Spanish, Chinese, Japanese, Portuguese, Hindi).",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "This global footprint ensures that every Buffoli solution is supported locally, with direct access to our expertise worldwide.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Our engineers support customers not only with installation and maintenance, but also with machining cycles, part programs and tooling integration for new components.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "With a total production value of over €40 million, Buffoli Industries confirms its role as a technology integrator and a global reference point for turnkey systems that combine innovation, flexibility, reliability and productivity.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli Transfer is the main company of the group. Since 1958, it has been a worldwide leader in the production of turnkey high-performance and high-precision machine tools: CNC rotary and linear transfer machines, multi-centers and flexible manufacturing cells (FMC/FMS), multi-spindle lathes and mill-turn machines (from bar, coil, castings and forgings), and special purpose machines.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced Robotics was born as the evolution of the Automation and Robotics department of Buffoli Industries, integrating partners, managers and professionals with strong expertise in robotics. Today, it designs and installs turnkey robotized automation and vision systems, also applying Artificial Intelligence to quality control and predictive inspection.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "In 2025 Buffoli Meccanismi was merged into Buffoli® Transfer. The department continues to design and manufacture bar loaders, part palletizing systems and machine tool accessories, fully integrated into Buffoli’s turnkey production plants.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 1952 as a research and development company, Buffoli Automazioni today owns part of the group’s properties, the electronic know-how and shares in Electro Engineering and 3D Evolve. It focuses on Industry 4.0 applications and robotic solutions, coordinated by Dr. Eng. Edoardo Buffoli.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "IM*CC is a Competence Center for the application of Artificial Intelligence and digital technologies to manufacturing. Based at the Buffoli Industries BlueTechHub in Brescia, it supports industrial companies in transforming production data and emerging technologies into measurable operational results.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "AI.WONDER was established in 2025 as a joint initiative between CloudBits and SCAO Informatica. It develops private and sovereign Artificial Intelligence solutions that combine dedicated infrastructure, software and customizable AI models, ensuring maximum data protection, full local control and independence from external cloud providers.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "RTM for Locks & Precision small parts",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Turnkey production systems",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Precision and Flexibility",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Remote Customer training",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Electro Engineering, a 100% Buffoli Group company, is a Siemens Solution Partner. Together we develop advanced systems for CNC control, industrial automation and customized software for machine tools and production plants, enabling the highest levels of precision and digital integration. Siemens is also a strategic partner in Buffoli’s educational initiatives within the BlueTechAcademy.",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli Transfer and Advanced Robotics are official ABB Value Providers, delivering integrated solutions in advanced automation and collaborative robotics. ABB is also a strategic partner in Buffoli’s educational initiatives and in programs dedicated to Italian Technical Institutes, such as the Robocup Award in memory of our founder Mario Buffoli.",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "With ZEISS we cooperate in the field of precision metrology and quality control. The partnership includes joint training within the BlueTechAcademy, as well as technical collaboration during machine acceptance and inspection phases at Buffoli facilities.",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Bosch Rexroth is a technical and training partner in initiatives developed with ITS Academy Machina Lonati, with particular emphasis on mechatronic components and intelligent automation systems for next-generation manufacturing.",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "In 2025, from the partnership with Scao Informatica, AI-Wonder was born within the BlueTechHub: a company dedicated to the development of sovereign AI solutions for maximum data protection and local control (",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli Transfer founded Italy’s first private industrial innovation center: the BlueTechHub in Brescia. More than a production site, it is an open platform for research, training and co-design, bringing together Buffoli Group companies, international partners, universities and students. Here, ideas turn into solutions and knowledge becomes shared value.",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "A strategic partner for training specialized industrial mechatronics technicians. Together with Buffoli, ITS Academy Machina Lonati has developed a two-year program dedicated to Industry 4.0 and 5.0, combining solid theoretical foundations with intensive hands-on training inside leading companies.",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Through collaborative projects with universities, research institutions and innovation pioneers, Buffoli actively shares know-how, develops new technologies and promotes a culture of industrial integration.",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "RTM for Locks & Precision small parts",
+    "url": "https://buffoli.com/44-digital-industries-world",
+    "pass": 1
+   },
+   {
+    "quote": "Turnkey production systems",
+    "url": "https://buffoli.com/44-digital-industries-world",
+    "pass": 1
+   },
+   {
+    "quote": "Precision and Flexibility",
+    "url": "https://buffoli.com/44-digital-industries-world",
+    "pass": 1
+   },
+   {
+    "quote": "Remote Customer training",
+    "url": "https://buffoli.com/44-digital-industries-world",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli and Siemens jointly developed an innovative solution, which uses PROFINET as the link between the BUFFOLI DIGITAL CNC and the digital drives of the SINAMICS series.",
+    "url": "https://buffoli.com/44-digital-industries-world",
+    "pass": 1
+   },
+   {
+    "quote": "This allows high performances, fast real-time communication between the CNC, drives and servomotors as well as a highly flexible bus system. Buffoli designed and produced the first machine tool in the world using a DIGITAL CNC and PROFINET as motion control system. A Buffoli machine has been exhibited in the Siemens booth at BIMU in 2008. The partnership is supported by the University of Brescia.",
+    "url": "https://buffoli.com/44-digital-industries-world",
+    "pass": 1
+   },
+   {
+    "quote": "High-Precision Flexibility for Modern Manufacturing - Buffoli Industries",
+    "url": "https://buffoli.com/71-high-precision-Flexibility-for-modern-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "RTM for Locks & Precision small parts",
+    "url": "https://buffoli.com/71-high-precision-Flexibility-for-modern-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Turnkey production systems",
+    "url": "https://buffoli.com/71-high-precision-Flexibility-for-modern-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Precision and Flexibility",
+    "url": "https://buffoli.com/71-high-precision-Flexibility-for-modern-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Remote Customer training",
+    "url": "https://buffoli.com/71-high-precision-Flexibility-for-modern-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli has established itself as the builder that has developed the widest range of flexible machining solutions worldwide. This leadership stems from a clear mission: to provide customers with the tools they need to achieve the highest efficiency in the strongly diversified production of complex, high-precision parts.",
+    "url": "https://buffoli.com/71-high-precision-Flexibility-for-modern-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Buffoli solutions move from the most flexible architectures to the most productive: from Tri-Center FMC to Verti-Center and Trans-N-Center families, each designed to combine flexibility with productivity at the highest level of precision.",
+    "url": "https://buffoli.com/71-high-precision-Flexibility-for-modern-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "For decades, Buffoli has specialized in machining castings and forgings, designing architectures that combine flexibility, productivity, and accuracy. Our machines integrate:",
+    "url": "https://buffoli.com/71-high-precision-Flexibility-for-modern-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "and/or revolver turret heads for rapid retooling",
+    "url": "https://buffoli.com/71-high-precision-Flexibility-for-modern-manufacturing",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Training, research and industrial synergies",
+    "url": "https://buffoli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "MECCATRONICA INDUSTRIALE",
+    "url": "https://buffoli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive applications",
+    "url": "https://buffoli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BUFFOLI INDUSTRIES: TURNKEY SOLUTIONS FOR ADVANCED MANUFACTURING",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli Industries is a group of companies specialized in providing comprehensive turnkey solutions for the most demanding industrial sectors. Our core expertise lies in the design and implementation of complete production systems, with a strong focus on CNC rotary transfer machines, flexible automation and high-performance machining.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 1952 as an engineering company, Buffoli has grown into a global player in advanced manufacturing and automation. Today, the group counts over 180 employees across Europe, the Americas and Asia, serving leading customers with integrated solutions that cover the entire lifecycle of the equipment — from design and engineering to installation, service and digital integration.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "The core of our group. We design, manufacture and install high-performance rotary and linear transfer machines, flexible manufacturing systems and multi-spindle turning machines. Our turnkey plants handle bars, coils, castings and forgings with maximum precision and productivity, and are delivered to major international manufacturers.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Focused on industrial electronics. We design and manufacture numerical controls (NC) and HMI systems, electric cabinets, programming consoles and Industry 4.0 applications, with strong expertise in Siemens and Fanuc platforms — ensuring seamless integration of machines and automation.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "CloudBits, a Microsoft Partner, develops digital solutions for the industrial sector, from augmented and virtual reality to digital twin platforms, full-stack web services and artificial intelligence. In 2025, together with Scao Informatica, CloudBits co-founded AI-Wonder, based in the BlueTechHub, dedicated to sovereign AI solutions that guarantee maximum data protection and local control.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Provides local sales, service and spare parts support for Buffoli customers across North America. The team includes application engineers, project managers and service technicians who coordinate daily with headquarters in Italy. They assist in machine runoff, installation, training and maintenance, ensuring continuity of service throughout the lifecycle of the equipment.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli Transfer is the main company of the group. Since 1958, it has been a worldwide leader in the production of turnkey high-performance and high-precision machine tools: CNC rotary and linear transfer machines, multi-centers and flexible manufacturing cells (FMC/FMS), multi-spindle lathes and mill-turn machines (from bar, coil, castings and forgings), and special purpose machines.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "In 2025 Buffoli Meccanismi was merged into Buffoli® Transfer. The department continues to design and manufacture bar loaders, part palletizing systems and machine tool accessories, fully integrated into Buffoli’s turnkey production plants.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Electro Engineering develops hardware and software for industrial automation, CNC and Industry 4.0 applications, particularly for transfer machines and multi-centers. Its expertise ranges from Buffoli co-designed CNC with Siemens to integration with Fanuc and other commercial Numerical Controls.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "INTELLIGENT MANUFACTURING COMPETENCE CENTER – IM*CC",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "IM*CC is a Competence Center for the application of Artificial Intelligence and digital technologies to manufacturing. Based at the Buffoli Industries BlueTechHub in Brescia, it supports industrial companies in transforming production data and emerging technologies into measurable operational results.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "ITALIAN MANUFACTURING TECHNOLOGY (IMT, Vietnam)",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Located in Ho Chi Minh City, IMT Vietnam is a network agreement among leading Italian machine tool manufacturers, offering a joint presence and coordinated support.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli is a founding member of Digital Industries World, a community of pioneers in digital transformation for manufacturing, promoting integration between advanced technologies and industrial ecosystems.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "These partnerships are not just supplier relationships: they are long-term alliances, combining industrial expertise, applied research and technical education. Through them, Buffoli delivers highly integrated, customized and future-oriented solutions while contributing to the growth of skills and competitiveness in the territories where we operate.",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "SIEMENS – CNC and Industrial Automation",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Electro Engineering, a 100% Buffoli Group company, is a Siemens Solution Partner. Together we develop advanced systems for CNC control, industrial automation and customized software for machine tools and production plants, enabling the highest levels of precision and digital integration. Siemens is also a strategic partner in Buffoli’s educational initiatives within the BlueTechAcademy.",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Bosch Rexroth is a technical and training partner in initiatives developed with ITS Academy Machina Lonati, with particular emphasis on mechatronic components and intelligent automation systems for next-generation manufacturing.",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial and Educational Partnerships",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "BlueTechHub – Open Industrial Innovation Center",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli Transfer founded Italy’s first private industrial innovation center: the BlueTechHub in Brescia. More than a production site, it is an open platform for research, training and co-design, bringing together Buffoli Group companies, international partners, universities and students. Here, ideas turn into solutions and knowledge becomes shared value.",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "The BlueTechHub is therefore not only Buffoli’s innovation center, but a shared ecosystem where companies and people come together to co-create the future of advanced manufacturing.",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "A strategic partner for training specialized industrial mechatronics technicians. Together with Buffoli, ITS Academy Machina Lonati has developed a two-year program dedicated to Industry 4.0 and 5.0, combining solid theoretical foundations with intensive hands-on training inside leading companies.",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": ", a network committed to driving digital transformation in manufacturing. We are also a partner of CSMT, one of Italy’s major applied research centers.",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Through collaborative projects with universities, research institutions and innovation pioneers, Buffoli actively shares know-how, develops new technologies and promotes a culture of industrial integration.",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Through its global partnerships and its role as a founder of the BlueTechHub and BlueTechAcademy, Buffoli Industries confirms its mission: to act as a technology integrator and innovation driver, combining industrial expertise with research and education to generate long-term value for companies, people and society — in Italy and worldwide.",
+    "url": "https://buffoli.com/62-our-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "was born, a community of digital pioneers aiming to shape the new digital industry globally, emphasizing the crucial role of technological innovation in the industrial world: a community no longer focused solely on a specific technology, such as IoT, but",
+    "url": "https://buffoli.com/44-digital-industries-world",
+    "pass": 1
+   },
+   {
+    "quote": "High-Precision Flexibility for Modern Manufacturing - Buffoli Industries",
+    "url": "https://buffoli.com/71-high-precision-Flexibility-for-modern-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "automotive, hydraulics, pneumatics, and energy.",
+    "url": "https://buffoli.com/71-high-precision-Flexibility-for-modern-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Located in Pune, the ITALIAN TECHNOLOGY CENTER (ITC) INDIA is a pioneering initiative that brings together a network of elite Italian enterprises. Endorsed and financially backed by the Italian Ministry of Economic Development, ITC's primary objective is to cultivate and bolster business synergies between Italian firms and the burgeoning manufacturing companies of India.",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "Bridging Business Cultures: ITC India stands as a testament to the potential of collaboration between Italian technological prowess and the industrial might of India.",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "Gateway to Advanced Italian Technology: Partner with leading Italian companies, harnessing their technological advancements for the Indian manufacturing landscape.",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "ITALIAN MANUFACTURING TECHNOLOGY",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "(IMT) VIETNAM is a groundbreaking network agreement comprising some of the foremost manufacturers of machine tools from Italy. Established with the vision of fortifying their presence in the Vietnamese market, IMT Vietnam also extends its reach and influence across the ASEAN region.",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "Strengthening Italian Presence: By creating a robust network of leading machine tool manufacturers, we aim to consolidate and expand the influence of Italian manufacturing technology in Vietnam and the broader ASEAN area.",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "Prompt Support and Solutions: With IMT Vietnam, Vietnamese enterprises have a direct line to engage with Italy's top machine tool manufacturers. Consider IMT as your immediate point of reference for any queries, ensuring you receive prompt and accurate responses.",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "Access to Cutting-edge Technology: Engage with the crème de la crème of Italian machine tool manufacturers, gaining access to the latest and most efficient manufacturing technologies.",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "of machining cells into production lines",
+    "url": "https://buffoli.com/55-intermach-service",
+    "pass": 1
+   },
+   {
+    "quote": "InterMach Service is committed to delivering not just technical service, but a true partnership with manufacturers. Thanks to its know-how and direct link with Buffoli",
+    "url": "https://buffoli.com/55-intermach-service",
+    "pass": 1
+   },
+   {
+    "quote": "Training, research and industrial synergies",
+    "url": "https://www.buffoli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MECCATRONICA INDUSTRIALE",
+    "url": "https://www.buffoli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive applications",
+    "url": "https://www.buffoli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Buffoli® Transfer S.p.A. is the flagship company of the Buffoli Industries Group — a global leader in the design and manufacturing of turnkey high-performance and",
+    "url": "https://www.buffoli.com/04-buffoli-transfer-spa",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1958 by Dr. Eng. Mario Buffoli as a mechanical engineering office, we have grown into a full-fledged industrial manufacturer.",
+    "url": "https://www.buffoli.com/04-buffoli-transfer-spa",
+    "pass": 3
+   },
+   {
+    "quote": "Direct presence in the PRC, India, and Vietnam through Buffoli (Shanghai) Intelligent Technology Co. Ltd., ITC – Italian Technology Center (Pune), and IMT – Italian Manufacturing Technology (Ho Chi Minh City), as well as a local partner and importer in Japan (S&F).",
+    "url": "https://www.buffoli.com/04-buffoli-transfer-spa",
+    "pass": 3
+   },
+   {
+    "quote": "We help manufacturers stay competitive through:",
+    "url": "https://www.buffoli.com/04-buffoli-transfer-spa",
+    "pass": 3
+   },
+   {
+    "quote": "TRANS-BAR bar transfer machines and MICRO-FLEX rotary transfer machines offer several advantages in the manufacturing industry.",
+    "url": "https://www.buffoli.com/65-bar-machines",
+    "pass": 3
+   },
+   {
+    "quote": "These machines are highly versatile and can handle a wide range of machining operations, such as drilling, milling, tapping, and turning. They can accommodate various workpiece sizes and shapes, making them suitable for diverse manufacturing requirements.",
+    "url": "https://www.buffoli.com/65-bar-machines",
+    "pass": 3
+   },
+   {
+    "quote": "These machines can be customized and scaled according to specific production needs. Additional modules/spindles can be added to accommodate future growth or changing manufacturing requirements, ensuring long-term flexibility and adaptability.",
+    "url": "https://www.buffoli.com/65-bar-machines",
+    "pass": 3
+   },
+   {
+    "quote": "machines produce extremely complex automotive parts in a matter of seconds thanks to the integration of various vertical lathes.",
+    "url": "https://www.buffoli.com/65-bar-machines",
+    "pass": 3
+   },
+   {
+    "quote": "TRANS-BAR bar transfer machines offer several advantages in the manufacturing industry.",
+    "url": "https://buffoli.us/focus-on-transbar/index",
+    "pass": 3
+   },
+   {
+    "quote": "These machines are highly versatile and can handle a wide range of machining operations, such as drilling, milling, tapping, and turning. They can accommodate various workpiece sizes and shapes, making them suitable for diverse manufacturing requirements.",
+    "url": "https://buffoli.us/focus-on-transbar/index",
+    "pass": 3
+   },
+   {
+    "quote": "These machines can be customized and scaled according to specific production needs. Additional modules/spindles can be added to accommodate future growth or changing manufacturing requirements, ensuring long-term flexibility and adaptability.",
+    "url": "https://buffoli.us/focus-on-transbar/index",
+    "pass": 3
+   },
+   {
+    "quote": "machines produce extremely complex automotive parts in a matter of seconds thanks to the integration of various vertical lathes.",
+    "url": "https://buffoli.us/focus-on-transbar/index",
+    "pass": 3
+   },
+   {
+    "quote": ", which includes a dedicated case study highlighting our long-standing technological collaboration and the advanced manufacturing solutions we develop for high-productivity applications.",
+    "url": "https://www.buffoli.com/en/news/buffoli-transfer-featured-in-fagor-automation-magazine",
+    "pass": 3
+   },
+   {
+    "quote": "provides an effective answer to the demands of modern manufacturing, where precision, reliability and continuous operation are essential requirements.",
+    "url": "https://www.buffoli.com/en/news/buffoli-transfer-featured-in-fagor-automation-magazine",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Buffoli also maintains a direct presence in India and Vietnam through ITC and IMT, both part of the Buffoli Industries Group, and a strategic partnership in Japan with S&F.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "With subsidiaries, joint ventures and service points in Germany, Austria, Scandinavia, Eastern Europe, North America, Japan, Brazil, India and Vietnam, Buffoli Industries provides local sales and service support worldwide.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "They support every project phase: from design to runoff and installation, to training and service in multiple languages (German, Swedish, English, Spanish, Chinese, Japanese, Portuguese, Hindi).",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli JAPAN – S&F (Tokyo)",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "S&F provides sales and service in Japan, ensuring continuity and training in the local market. Website",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli entered the Asian market in the early '60s. Since then Buffoli has installed various machines in Japan, Taiwan, South Korea and India",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "in Italy and offer first class assistance to our customers for the whole life of the equipment. Our team meticulously prepare the equipment for the runoff in Italy, follow the equipment acceptance, install the machine and the automation in Asia, execute the duplicate runoff and provide a complete training in English, Japanese or Chinese.",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "(in English, Japanese or Chinese);",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "S&F Inc. - BUFFOLI JAPAN",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "S&F Inc. (Buffoli Japan) provides sales and service in Japan through dedicated personnel trained in Italy.",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "You can also visit our japanese web site",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "100-0014 Tokyo",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli Transfer-ブッフォリ | 株式会社エスアンドエフ",
+    "url": "https://www.sandfinc.co.jp/buffolitransfer",
+    "pass": 3
+   },
+   {
+    "quote": "超高速加工トランスファーマシン｜Buffoli Transfer-ブッフォリ｜株式会社エスアンドエフ",
+    "url": "https://www.sandfinc.co.jp/buffolitransfer/1079.html",
+    "pass": 3
+   },
+   {
+    "quote": "Direct presence in the PRC, India, and Vietnam through Buffoli (Shanghai) Intelligent Technology Co. Ltd., ITC – Italian Technology Center (Pune), and IMT – Italian Manufacturing Technology (Ho Chi Minh City), as well as a local partner and importer in Japan (S&F).",
+    "url": "https://www.buffoli.com/04-buffoli-transfer-spa",
+    "pass": 3
+   },
+   {
+    "quote": "その他の地域 – 日本 - S&F (東京) / SH – (韓国) / Empire Machine Tools – (インド・ムンバイ)",
+    "url": "https://www.buffoli.jp/04-buffoli-transfer-spa-ja",
+    "pass": 3
+   },
+   {
+    "quote": "【LIVE】浅間山ライブカメラ 24時間｜群馬県嬬恋村 標高1,444m｜Mt. Asama Live Cam, Japan",
+    "url": "https://www.youtube.com/watch?v=1s6EZUIJon4",
+    "pass": 3
+   },
+   {
+    "quote": "【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！",
+    "url": "https://www.youtube.com/watch?v=1s6EZUIJon4",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Founded in 1952 as an engineering company, Buffoli has grown into a global player in advanced manufacturing and automation. Today, the group counts over 180 employees across Europe, the Americas and Asia, serving leading customers with integrated solutions that cover the entire lifecycle of the equipment — from design and engineering to installation, service and digital integration.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli also maintains a direct presence in India and Vietnam through ITC and IMT, both part of the Buffoli Industries Group, and a strategic partnership in Japan with S&F.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 1952 as a research and development company, Buffoli Automazioni today owns part of the group’s properties, the electronic know-how and shares in Electro Engineering and 3D Evolve. It focuses on Industry 4.0 applications and robotic solutions, coordinated by Dr. Eng. Edoardo Buffoli.",
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty (our extended warranty package includes",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "5-year warranty on our CNC and a consignment stock",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "Unified Growth: Being part of the ITC India network means joining a community that values mutual growth, knowledge-sharing, and a vision for a technologically advanced future.",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "Buffoli North America Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Buffoli North America Revenue",
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Buffoli North America",
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Buffoli North America?",
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Buffoli North America generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Buffoli North America have?",
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "PARTNERS AND AGENCIES",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "Direct presence through Buffoli North America Corp (Holland, Michigan), providing sales, service, spare parts, installation, training, and technical support throughout the continent, with the support of local agencies.",
+    "url": "https://www.buffoli.com/04-buffoli-transfer-spa",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For inquiries or more information, Contact Us.",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "For inquiries, or more information, Contact Us",
+    "url": "https://buffoli.com/09-asia",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to revolutionize your production? Contact us to learn how we can help automate your processes and boost productivity!",
+    "url": "https://www.youtube.com/watch?v=1s6EZUIJon4",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Buffoli Transfer-ブッフォリ | 株式会社エスアンドエフ — Buffoli Transfer-ブッフォリ ブッフォリ製トランスファーマシンは最大40工程の同時作業で、超高速、高精度の部品加工が可能。",
+    "url": "https://www.sandfinc.co.jp/buffolitransfer",
+    "pass": 3
+   },
+   {
+    "quote": "トランスファーマシン Buffoli | 伊藤忠マシンテクノス — Buffoli Transfer S.p.A. （イタリア） ブッフォリ社はイタリア・ブレシアに本社を置く、トランスファーマシンのターンキーソリューションカンパニーです。工程間搬送装置・測定器・洗浄機等のシステムインテグレーターとして、世界で約1000台の納入実績があります。",
+    "url": "https://www.itcmt.co.jp/products/2018/06/buffoli.html",
+    "pass": 3
+   },
+   {
+    "quote": "超高速加工トランスファーマシン｜Buffoli Transfer-ブッフォリ｜株式... — Buffoli Transfer-ブッフォリ 超高速加工トランスファーマシン 高速トランスファーマシン ブッフォリトランスファー社では旋盤型のトランスファーマシンから、マシニングセンター型のトランスファーマシンまで製造しています。",
+    "url": "https://www.sandfinc.co.jp/buffolitransfer/1079.html",
+    "pass": 3
+   },
+   {
+    "quote": "Buffoli Transfer Spa — 差別化を生み出すソリューションの提供”がBuffoli社の理念であり、独特な客先要求に 対応する事が我々の目標です 独特なソリューションに則って機械を製造する事によりBuffoli社のTransferはお客様に真に競争力のある強みを提供します。特許を有する技術的ソリューションとは、最高の精度と ...",
+    "url": "https://www.buffoli.jp/04-buffoli-transfer-spa-ja",
+    "pass": 3
+   },
+   {
+    "quote": "Buffoli Transfer Spa — Buffoli Transfer Spa, founded in 1958, is part of the Buffoli Industries. The company designs, produces and installs worldwide complete turnkey solutions for the machining of precision components from bar stock or blanks",
+    "url": "https://www.buffoli.com/04-buffoli-transfer-spa",
+    "pass": 3
+   },
+   {
+    "quote": "Buffoli Transfer Spa — Buffoli® Transfer S.p.A. is the flagship company of the Buffoli Industries Group — a global leader in the design and manufacturing of turnkey high-performance and high-precision production systems for the machining of metallic components.",
+    "url": "https://www.buffoli.com/04-buffoli-transfer-spa",
+    "pass": 3
+   },
+   {
+    "quote": "Buffoli Transfer Spa — Buffoli Transfer Spa, founded in 1958, is part of the Buffoli Industries. The company designs, produces and installs worldwide complete turnkey solutions for the machining of precision components from bar stock or blanks",
+    "url": "https://www.buffoli.jp/04-buffoli-transfer-spa-ja",
+    "pass": 3
+   },
+   {
+    "quote": "Bar machines case studies - Buffoli Industries — A distinctive feature of Buffoli Transfer machines, known especially for the production of Trans-Bar machines, is the ability to work on parts directly from the bar, without the need to rotate the bar itself, resulting in advantages in precision, quality, and efficiency.",
+    "url": "https://www.buffoli.com/65-bar-machines",
+    "pass": 3
+   },
+   {
+    "quote": "Buffoli Industries - Focus on TRANS-BAR — A distinctive feature of Buffoli Transfer machines, known especially for the production of Trans-Bar machines, is the ability to work on parts directly from the bar, without the need to rotate the bar itself, resulting in advantages in precision, quality, and efficiency.",
+    "url": "https://buffoli.us/focus-on-transbar/index",
+    "pass": 3
+   },
+   {
+    "quote": "Buffoli Transfer in Fagor Automation Magazine — 27/07/2026 - Press review Buffoli Transfer Featured in Fagor Automation Magazine Buffoli Transfer is featured in the latest issue of Fagor Automation Magazine, which includes a dedicated case study highlighting our long-standing technological collaboration and the advanced manufacturing solutions we develop for high-productivity applications.",
+    "url": "https://www.buffoli.com/en/news/buffoli-transfer-featured-in-fagor-automation-magazine",
+    "pass": 3
+   },
+   {
+    "quote": "Fully automated production line 733 - Buffoli TransferBUFFOLI INDUSTRIES#buffolitransfer #buffoliindustries #machinetools - LinkedInBuffoli Transfer: Innovation, Precision, and Automation ... — Oct 24, 2024 · 🔧 Experience the Future of Manufacturing with Buffoli Transfer! 🔧 Introducing our fully automated production lines, designed to elevate your workflow! From raw parts in the bin to precision .",
+    "url": "https://www.youtube.com/watch?v=1s6EZUIJon4",
+    "pass": 3
+   },
+   {
+    "quote": "BUFFOLI INDUSTRIES — Buffoli Transfer is the flagship company of our group, and for 70 years, it has been a global leader in designing and manufacturing turnkey, high-performance, and high-precision machine tools and plants. Our extensive product range includes CNC transfer machines (rotary and linear), multi-centers (FMC), multi-spindle lathes, mill-turn machines (suitable for bar, coil, castings",
+    "url": "https://www.buffoli.us/cataloghi/BUFFOLI_Catalogo_Aziende_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Buffoli Transfer - Crunchbase Company Profile & FundingBuffoli Transfer S.p.A. Information - RocketReachBuffoli Transfer SpA - Overview, News & Similar companies ...Buffoli Transfer S.p.A Information - RocketReachBuffoli Transfer company profile: firmographics, business ...Buffoli Software Revenue, Funding & Valuation — Buffoli Transfer provides rotary transfer machines, spare parts, turnkey produ",
+    "url": "https://www.crunchbase.com/organization/buffoli-transfer",
+    "pass": 3
+   },
+   {
+    "quote": "Buffoli Transfer S.p.A. Information - RocketReach — Buffoli Transfer S.p.A. is an Automation Machinery Manufacturing company located in IT with $17.7 million in revenue and 44 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/buffoli-transfer-s-p-a-profile_b45af281fc5b4a06",
+    "pass": 3
+   },
+   {
+    "quote": "Buffoli Transfer SpA - Overview, News & Similar companies ... — Oct 27, 2020 · View Buffoli Transfer SpA (www.buffoli.com) location in Michigan, United States , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/buffoli-transfer-spa/16354547",
+    "pass": 3
+   },
+   {
+    "quote": "Buffoli Transfer S.p.A Information - RocketReach — Buffoli Transfer S.p.A is an Automation Machinery Manufacturing, Industrial Machinery & Equipment, and Manufacturing company_reader located in Brescia, Lombardy with $17.7 million in revenue and 18 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/buffoli-transfer-spa-profile_b4598095fc5d53e1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Buffoli Transfer - Facebook Oct 6, 2026 · Buffoli Transfer. 105 followers. BUFFOLI TRANSFER is the main company of the group, designing, manufacturing and installing turnkey all over the world high-performance high-precision rotary and...",
+    "url": "https://www.facebook.com/buffolitransfer/",
+    "pass": 3
+   },
+   {
+    "quote": "Buffoli Transfer | Facebook Jan 24, 2023 · Buffoli Transfer. 106 likes. BUFFOLI TRANSFER is the main company of the group, designing, manufacturing and installing turnkey all over the world high-performance high-precision rotary and linear...",
+    "url": "https://www.facebook.com/buffolitransfer/posts/158575153603578/",
+    "pass": 3
+   },
+   {
+    "quote": "Buffoli transfer - Facebook Buffoli transfer",
+    "url": "https://www.facebook.com/Buffoli-transfer-110081522019142/",
+    "pass": 3
+   },
+   {
+    "quote": "Buffoli North America - Facebook**News from Buffoli Transfer... - Buffoli ... - FacebookBuffoli Transfer: Innovation,... - Buffoli North America ...Buffoli Transfer - Facebook Sep 30, 2025 · Buffoli Transfer confirms its role as the Italian leader in the export of high-performance rotary transfer machines, serving the world’s most advanced markets that demand the highest precision and performance.",
+    "url": "https://www.facebook.com/BuffoliNorthAmerica/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Edoardo Buffoli - President at Buffoli Transfer S.p.A. | LinkedInBuffoli Transfer: «Un portafoglio ordini che copre già 12 ...Buffoli Transfer SpaBuffoli Transfer - LinkedInBuffoli Transfer-ブッフォリ | 株式会社エスアンドエフ President at Buffoli Transfer S.p.A. · Experienced President with a demonstrated history of working in the industrial automation industry. Skilled in Negotiation, Operations Management, Engi",
+    "url": "https://it.linkedin.com/in/edoardo-buffoli-3737031b",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://buffoli.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://buffoli.com/62-our-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://buffoli.com/06-buffoli-industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://buffoli.com/44-digital-industries-world",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://buffoli.com/71-high-precision-Flexibility-for-modern-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://buffoli.com/09-asia",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://buffoli.com/55-intermach-service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://buffoli.com/images/gal-intermach1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://buffoli.com/images/gal-intermach2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://buffoli.com/images/gal-intermach3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://buffoli.com/images/logo_imcc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://buffoli.com/images/buffoli-partnership.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://buffoli.com/risorse/img-focus/icone/26-focus_home_air-way.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.buffoli.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sandfinc.co.jp/buffolitransfer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itcmt.co.jp/products/2018/06/buffoli.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sandfinc.co.jp/buffolitransfer/1079.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buffoli.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buffoli.com/04-buffoli-transfer-spa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buffoli.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sandfinc.co.jp/buffolitransfer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buffoli.com/04-buffoli-transfer-spa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buffoli.jp/04-buffoli-transfer-spa-ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buffoli.com/65-bar-machines",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://buffoli.us/focus-on-transbar/index",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buffoli.com/en/news/buffoli-transfer-featured-in-fagor-automation-magazine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=1s6EZUIJon4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/buffoli-north-america-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/buffoli-transfer",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/buffoli-transfer-s-p-a-profile_b45af281fc5b4a06",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/buffoli-transfer-spa/16354547",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/buffolitransfer/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/buffolitransfer/posts/158575153603578/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Buffoli-transfer-110081522019142/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BuffoliNorthAmerica/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/edoardo-buffoli-3737031b",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BUFFOLI TRANSFER 日本 導入",
+   "results": [
+    "https://www.buffoli.jp/",
+    "https://www.sandfinc.co.jp/buffolitransfer",
+    "https://www.itcmt.co.jp/products/2018/06/buffoli.html",
+    "https://www.sandfinc.co.jp/buffolitransfer/1079.html",
+    "https://www.buffoli.jp/04-buffoli-transfer-spa-ja",
+    "https://www.buffoli.com/65-bar-machines-ja",
+    "https://www.buffoli.jp/ja/machine-lines/flexible-transfer-machines"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BUFFOLI TRANSFER 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.buffoli.com/",
+    "https://www.buffoli.com/04-buffoli-transfer-spa",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BUFFOLI TRANSFER Japan",
+   "results": [
+    "https://www.buffoli.jp/",
+    "https://www.sandfinc.co.jp/buffolitransfer",
+    "https://www.buffoli.com/04-buffoli-transfer-spa",
+    "https://www.buffoli.jp/04-buffoli-transfer-spa-ja",
+    "https://www.sandfinc.co.jp/buffolitransfer/1079.html",
+    "https://www.itcmt.co.jp/products/2018/06/buffoli.html",
+    "https://pdf.directindustry.com/ja/pdf/buffoli-transfer-11873.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BUFFOLI TRANSFER manufacturing customer case study",
+   "results": [
+    "https://www.buffoli.com/65-bar-machines",
+    "https://buffoli.us/focus-on-transbar/index",
+    "https://www.buffoli.com/en/news/buffoli-transfer-featured-in-fagor-automation-magazine",
+    "https://www.youtube.com/watch?v=1s6EZUIJon4",
+    "https://www.buffoli.us/cataloghi/BUFFOLI_Catalogo_Aziende_EN.pdf",
+    "https://www.linkedin.com/posts/activity-7486864968395632641-CQ2o",
+    "https://www.linkedin.com/posts/francesco-buffoli-68738619_buffoli-transfer-innovation-precision-activity-7164187232625442817-sRrm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BUFFOLI TRANSFER white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BUFFOLI TRANSFER founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/buffoli-north-america-revenue",
+    "https://www.crunchbase.com/organization/buffoli-transfer",
+    "https://rocketreach.co/buffoli-transfer-s-p-a-profile_b45af281fc5b4a06",
+    "https://www.zoominfo.com/c/buffoli-transfer-spa/16354547",
+    "https://rocketreach.co/buffoli-transfer-spa-profile_b4598095fc5d53e1",
+    "https://akta.pro/company-profiles/000ri5w/buffoli-transfer",
+    "https://prospeo.io/c/buffoli-software-revenue"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BUFFOLI TRANSFER",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/dashboard",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/para7mii/n/n036af9e505b2"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BUFFOLI TRANSFER",
+   "results": [
+    "https://x.com/BuffoliCarolina",
+    "https://x.com/MarinaBuffoli",
+    "https://x.com/MaddaBuffoli",
+    "https://x.com/rachelebuffoli",
+    "https://x.com/BuffaloBillsPR/status/2122004261135581336",
+    "https://x.com/TomPelissero/status/2115182500087583145",
+    "https://x.com/BMusicSchool"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BUFFOLI TRANSFER",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com BUFFOLI TRANSFER",
+   "results": [
+    "https://www.facebook.com/buffolitransfer/",
+    "https://www.facebook.com/buffolitransfer/posts/158575153603578/",
+    "https://www.facebook.com/Buffoli-transfer-110081522019142/",
+    "https://www.facebook.com/BuffoliNorthAmerica/",
+    "https://www.facebook.com/buffolitransfer/posts/-news-from-buffoli-transfer-spa-we-are-proud-to-announce-that-buffoli-transfer-s/450982127696211/",
+    "https://www.facebook.com/BuffoliNorthAmerica/posts/buffoli-transfer-innovation-precision-and-automation-serving-the-precision-indus/364397269678073/",
+    "https://www.facebook.com/buffolitransfer/posts/604920852302337/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BUFFOLI TRANSFER note 社長",
+   "results": [
+    "https://www.buffoli.com/",
+    "https://www.buffoli.com/04-buffoli-transfer-spa",
+    "https://it.linkedin.com/in/edoardo-buffoli-3737031b",
+    "https://www.giornaledibrescia.it/economia/buffoli-transfer-ordini-esportazioni-ele5fd6v",
+    "https://www.buffoli.jp/04-buffoli-transfer-spa-ja",
+    "https://www.linkedin.com/company/buffoli-transfer",
+    "https://www.sandfinc.co.jp/buffolitransfer"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BUFFOLI TRANSFER X 投稿",
+   "results": [
+    "https://www.buffoli.com/04-buffoli-transfer-spa",
+    "https://www.buffoli.com/",
+    "https://www.buffoli.com/32-applications-sk.asp?id=1",
+    "https://www.buffoli.com/en/machine-lines/bar-machines-trans-bar",
+    "https://www.sandfinc.co.jp/buffolitransfer",
+    "https://www.buffoli.com/en/machine-lines/transfer-machines-for-long-parts",
+    "https://www.buffoli.com/en/news/buffoli-transfer--innovation--precision--and-automation-serving-the-precision-industry"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部29頁・検索12回）"
+ }
+}

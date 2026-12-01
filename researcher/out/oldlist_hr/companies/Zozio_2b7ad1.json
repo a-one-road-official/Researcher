@@ -1,0 +1,875 @@
+{
+ "name": "Zozio",
+ "aliases": [],
+ "context": "旧営業リスト｜RFID・資産追跡｜AI送信済み",
+ "researched_at": "2026-12-01T09:56:48.951503+00:00",
+ "official_url": "https://zozio.tech/en/services/track-and-trace/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Product · ROBIN.Tracking",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "An ordered sequence of operations required to produce or repair a part, with the associated times, resources, and skills.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Prove and deploy without an overhaul",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "The history provides the proof of execution expected in regulated environments, on an infrastructure that installs in weeks.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Precise radio location technology (30 cm to 1 m), used to track",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Parts, batches or equipment committed to production and not yet completed. The French term for WIP.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "No anchors. Public or private LoRaWAN network.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "The platform handles the handover from one technology to the other, not the operator: no scan, no re-entry. Every zone change produces a timestamped event in the work order history.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Tag and anchor firmware is updated remotely, in batches, with no field intervention and no production stoppage.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "An operator presses the tag button",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace · Production",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Production & assembly",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "A lightweight infrastructure of beacons and tags, sized to your site layout. Deployment requires no overhaul of your information system and no production stoppage.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Several years for a standard tag, depending on the transmission rate. This rate is configurable per workflow: faster for critical items, slower elsewhere, preserving battery life.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "On the production side, Daher manufactures aircraft — different types of aircraft — and in our business, we have a genuine need for real-time visibility into our physical flows. […] All of this, combined with Zozio's algorithms and expertise, enables us to improve our production and logistics operations. Knowing in",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "the position and status of parts currently in production allows us to be almost “omniscient” about our production flow.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "A demo prepared with a scheduling engineer, on your shop floor.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Product available with different options",
+    "url": "https://www.zozio.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Product added to compare.",
+    "url": "https://www.zozio.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Découvrez ROBIN, une solution développée pour optimiser les flux de production industriels",
+    "url": "https://eu-startup.ashita-dl.com/zozio/",
+    "pass": 3
+   },
+   {
+    "quote": "Zozio édite le logiciel ROBIN : une solution d'optimisation des flux de production utilisée par les leaders de l'industr...",
+    "url": "https://eu-startup.ashita-dl.com/zozio/",
+    "pass": 3
+   },
+   {
+    "quote": "Product added to compare.",
+    "url": "https://www.zozio.jp/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Boston Common LIVE - 24/7 Boston Skyline Webcam | Prudential, Frog Pond & Back Bay",
+    "url": "https://www.youtube.com/watch?v=_Io1Ea6R7c4",
+    "pass": 3
+   },
+   {
+    "quote": "Logistique prédictive grâce aux algorithmes d'IA",
+    "url": "https://www.youtube.com/watch?v=_Io1Ea6R7c4",
+    "pass": 3
+   },
+   {
+    "quote": "L'objectif du dispositif combinant plateforme logicielle et capteurs industriels (IIoT) : délivrer à Daher un service full track & trace pour optimiser les flux de production, au service de la performance, de l'amélioration continue et pour faciliter la tâche des industriels sur le terrain.",
+    "url": "https://www.youtube.com/watch?v=_Io1Ea6R7c4",
+    "pass": 3
+   },
+   {
+    "quote": "Pour suivre toutes les actualités Zozio, abonnez-vous à notre chaîne @YouTube et activez les notifications YouTube pour être informés de la sortie des prochaines vidéos.",
+    "url": "https://www.youtube.com/watch?v=_Io1Ea6R7c4",
+    "pass": 3
+   },
+   {
+    "quote": "Zozio Company Profile and Key Stats",
+    "url": "https://fundediq.co/zozio-zozio-tech-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Kolus is a company that focuses on providing visual assistance technologies for customer support in various…",
+    "url": "https://fundediq.co/zozio-zozio-tech-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Groover is an innovative platform reinventing music promotion by guaranteeing feedbacks to musicians from…",
+    "url": "https://fundediq.co/zozio-zozio-tech-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "The Arane is a corporate governane and consultancy firm that helps enterprises in decision making through…",
+    "url": "https://fundediq.co/zozio-zozio-tech-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Hashi provides an AI platform to generate videos using digital avatars and scripts.",
+    "url": "https://fundediq.co/zozio-zozio-tech-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Zozio provides logistic flow optimization, stock optimization, workplace environment, sustainable production, track, and trace services.",
+    "url": "https://fundediq.co/zozio-zozio-tech-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "FundedIQ tracks announced funding rounds and refreshes this profile every week. Round dates,",
+    "url": "https://fundediq.co/zozio-zozio-tech-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Radar from $49/mo · Pro from $149/mo. Card required, nothing charged until",
+    "url": "https://fundediq.co/zozio-zozio-tech-funding/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial IoT, traceability and real-time flow visibility. Shop floor data flows up on its own, with no manual scanning or system overhaul.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Capture the shop floor with no operator effort",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time positioning of every item on the shop floor, with no manual scanning.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Full history of a WO's journey, from shop floor entry to delivery.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Large warehouses, multi-building and multi-floor sites.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Directional anchors distributed across the shop floor, with no additional active tag on the label.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "The satellite signal drops as soon as an asset enters the building. The shop floor beacons pick up tracking seamlessly: granularity moves from the plot to the workstation.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace · Production",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing industries",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Indoor and outdoor technologies are combined, so a work order, container, tank or tool can be tracked on the shop floor as well as during a road transfer between sites. Position, condition and compliance remain visible at all times.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "What level of location accuracy can be expected on the shop floor?",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Data updated continuously from the shop floor, with no re-entry or consolidation delay.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Reaction time is the shop floor's real hidden cost",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "The whole shop floor, visible live",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "A demo prepared with a scheduling engineer, on your shop floor.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Angle-of-arrival measurement, compatible with electronic labels.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "13:47 · Arrival at yard P2",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Every device is listed with its identifier, technology, assignment and history — from commissioning to replacement.",
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "【SDGs】日本の上場企業における女性役員割合は7.5%・・欧米諸国に周回遅れ",
+    "url": "https://eu-startup.ashita-dl.com/zozio/",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Zozio have?",
+    "url": "https://fundediq.co/zozio-zozio-tech-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "the disclosed figures only — a round announced without a number is listed and excluded from",
+    "url": "https://fundediq.co/zozio-zozio-tech-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Employee counts are reported bands, not exact headcounts. Founder and executive names carry",
+    "url": "https://fundediq.co/zozio-zozio-tech-funding/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ので（zozioの代表の方が是非日本企業に宣伝してくれ！と言っていました）、ソリューションの導入のみならず、投資先や協業先を考えている方も是非ご覧ください",
+    "url": "https://eu-startup.ashita-dl.com/zozio/",
+    "pass": 3
+   },
+   {
+    "quote": "冒頭でも述べましたが、日本の企業とも相性が良いように思えますし、本記事の筆者がzozioの方にコンタクトしたところ、日本進出に関してかなり積極的な印象を受けたので、この技術に興味のある方、投資先を探している方は是非コンタクトしてみてください",
+    "url": "https://eu-startup.ashita-dl.com/zozio/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちはAshita Data Labといって、欧州在住者と日本在住者の両方で編成されたチームで、ヨーロッパと日本のSDGsやAIスタートアップ情報を発信しています",
+    "url": "https://eu-startup.ashita-dl.com/zozio/",
+    "pass": 3
+   },
+   {
+    "quote": "日本は18位",
+    "url": "https://eu-startup.ashita-dl.com/zozio/",
+    "pass": 3
+   },
+   {
+    "quote": "一方、日本は18位という結果でした",
+    "url": "https://eu-startup.ashita-dl.com/zozio/",
+    "pass": 3
+   },
+   {
+    "quote": "【SDGs】日本の上場企業における女性役員割合は7.5%・・欧米諸国に周回遅れ",
+    "url": "https://eu-startup.ashita-dl.com/zozio/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ZoZIO Online Shop — Accessories, birthday presents, beautiful clothes for adults and children, easy and comfortable to wear, in good fabrics. All ZoZIO items are made in Japan.",
+    "url": "https://www.zozio.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "ロジスティクスを再発明！IoTとAIで工場をDXするzozio | ヨーロッパの... — Jun 22, 2021 · IoTとAIを使って工場内のデータを取得、解析することで在庫を減らし、工場の生産性・効率を向上させます。 日本企業との相性も良いので、投資先、協業を考えている人は是非。",
+    "url": "https://eu-startup.ashita-dl.com/zozio/",
+    "pass": 3
+   },
+   {
+    "quote": "ゾジヲオンラインショップ - ZoZIO — 子供服・レディース・雑貨ブランド。日本製。フランス在住のデザイナーが織りなす上品な色合いとオリジナルのパターン ...",
+    "url": "https://www.zozio.jp/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "ゾジヲオンラインショップ - ZoZIO — 子供服・レディース・雑貨ブランド。 日本製。 フランス在住のデザイナーが織りなす上品な色合いとオリジナルのパターンが魅力.",
+    "url": "https://www.zozio.jp/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Scheduling and WIP tracking for manufacturing | ROBIN — Zozio was the simplest solution to implement, and the most flexible. It enabled us in particular to increase the productivity of our main production line — which also means avoiding the need for additional teams at weekends during production peaks.",
+    "url": "https://zozio.tech/en/industries/discrete-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Scheduling and real-time shop floor management | ROBIN - Zozio — Our story with Zozio was born from a need: to geolocate and track our tank fleet. Today, the application covers 4 roles — production assistant, washer, technician, and manufacturer.",
+    "url": "https://zozio.tech/en/",
+    "pass": 3
+   },
+   {
+    "quote": "[ Customer Success ] Zozio x Daher: Track & Trace Use Case — Gabriel Raffour, head of DaherLab, shares its feedback following Zozio's solution (ROBIN) roll-out within Daher's warehouses.",
+    "url": "https://www.youtube.com/watch?v=_Io1Ea6R7c4",
+    "pass": 3
+   },
+   {
+    "quote": "Zozio - French tech company | Builders Republic — Manufacturing execution system (MES) for industrial manufacturers — collecting real-time production data from factory floors, ERP, and WMS systems to optimize scheduling, reduce waste, and enable continuous production flow adaptation through IoT and AI-driven planning.",
+    "url": "https://www.buildersrepublic.com/en/startups/zozio",
+    "pass": 3
+   },
+   {
+    "quote": "Zozio — Funding, Investors & Team | Seedtable — Nobody has reviewed Zozio yet. If you work or worked there, write the first review — anonymously if you prefer.",
+    "url": "https://seedtable.com/companies/zozio",
+    "pass": 3
+   },
+   {
+    "quote": "Zozio 2026 Company Profile: Valuation, Funding & Investors ...Zozio: Funding, Investors & Team (Nov 2026) | FundedIQZOZO Revenue, Funding & ValuationZozio - 2026 Funding Rounds & List of Investors - TracxnZozio Stock Price, Funding, Valuation, Revenue & Financial ...ZOZO Company Profile - Office Locations, Competitors, Revenue ... — Information on valuation, funding, cap tables, investors, and exe",
+    "url": "https://pitchbook.com/profiles/company/496227-25",
+    "pass": 3
+   },
+   {
+    "quote": "Zozio: Funding, Investors & Team (Nov 2026) | FundedIQ — Zozio is a Media and Entertainment company in Paris, France. Raised $4.2M across 1 round; latest a Seed in May 2022. Investors, founders and funding history.",
+    "url": "https://fundediq.co/zozio-zozio-tech-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Zozio - 2026 Funding Rounds & List of Investors - Tracxn — Explore Zozio's funding history with round-wise details, lead investors, and complete investor list.",
+    "url": "https://tracxn.com/d/companies/zozio/__TRYhf5G_hF1Bv3DnwCCJDLxTe-twmHCWyyDu6kOS4UY/funding-and-investors",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact details for the Zozio team: 1 of 1 has an email address on file.",
+    "url": "https://fundediq.co/zozio-zozio-tech-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "day 15, and we email you 3 days before that. Need something specific?",
+    "url": "https://fundediq.co/zozio-zozio-tech-funding/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Zozio (@ZozioZore) / Posts / X Zozio (@ZozioZore) - Posts - yes, hello ? | X (formerly Twitter) ‼️STEAM GIVEAWAY Giving away ANY GAME YOU WANT to 3 People: 👍Like + Retweet 🏃♂️Follow @IntelDeadlock + @wildcardintel 💬 Comment which game you want! 📅Ends Tuesday May 27",
+    "url": "https://x.com/ZozioZore",
+    "pass": 3
+   },
+   {
+    "quote": "Zozio (nick) on X: \"Members of The Elemental Series community ... 🇧🇪 GD creator, very interested in photography & audiovisual arts. Hosting the Elemental Series !! Discord: zozio_art ...",
+    "url": "https://x.com/zozio_art/status/2076939785076183206",
+    "pass": 3
+   },
+   {
+    "quote": "Zozio (nick) on X: \"Yo! I'll be giving gd feedback to EVERY ... Yo! I'll be giving gd feedback to EVERY comment under this post!!! Give me an ID, a video if possible and the ideas and theme you were going for, so I can better understand your level",
+    "url": "https://x.com/zozio_art/status/2121319695253160381",
+    "pass": 3
+   },
+   {
+    "quote": "Zozio (nick) on X: \"Yo! I'll be giving gd feedback to EVERY ... Nov 13, 2026 · Yo! I'll be giving gd feedback to EVERY comment under this post!!! Give me an ID, a video if possible and the ideas and theme you were going for, so I can better understand your level",
+    "url": "https://x.com/zozio_art/status/2121319695253160381",
+    "pass": 3
+   },
+   {
+    "quote": "Zozio (nick) on X: \"Friendly reminder to report everytime you ... Oct 30, 2026 · Friendly reminder to report everytime you see stuff like this anywhere!! This guy's comments got nuked as soon as I did",
+    "url": "https://x.com/zozio_art/status/2116168541439418627",
+    "pass": 3
+   },
+   {
+    "quote": "Zozio (nick) on X: \"\"We gotta do smth about the daily chat ... Jul 8, 2026 · Another problem with GD comments I noticed is that any normal stuff like \"nice level\" or \"GG I liked it\" are being disliked only because kids have skill issue and can't beat medium demon in 3 attempts without practice mode",
+    "url": "https://x.com/zozio_art/status/2074878645219315933",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Zozio - LinkedIn Zozio | 4,064 followers on LinkedIn. Real-Time Data Only - Lean on us! | At Zozio, our mission is to bring clarity and control to complex industrial operations.",
+    "url": "https://www.linkedin.com/company/zozio",
+    "pass": 3
+   },
+   {
+    "quote": "Zozio - LinkedIn Zozio Technology, Information and Internet Architecture IT & Développement About us Website https://www.zozio.io External link for Zozio",
+    "url": "https://www.linkedin.com/company/zozioio",
+    "pass": 3
+   },
+   {
+    "quote": "Christian ZOZIO-ALLAVENA - Managing Director | Fusion One ...Charles Zozio - Superviseur/chef de bureau chez SAERT | LinkedInThierry ZOZIO - Assistant Director, WHO Supranational TB ...Bastien Triclot - Founder @Zozio | Smart logistics for ...Margloineson Zozio - A étudié à : Lycéé bertene juminer ... De ce fait et à ce jour, nous avons pour objectif de repousser toujours plus loin les limites de ",
+    "url": "https://mc.linkedin.com/in/christian-zozio-allavena-9738744",
+    "pass": 3
+   },
+   {
+    "quote": "Charles Zozio - Superviseur/chef de bureau chez SAERT | LinkedIn Superviseur/chef de bureau chez SAERT · Experience: SAERT · Location: Trois-Rivières · 2 connections on LinkedIn. View Charles Zozio’s profile on LinkedIn, a professional community of 1...",
+    "url": "https://gp.linkedin.com/in/charles-zozio-a122951ab",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Zozio - Facebook Apr 12, 2025 · Jul 26, 2022 Zozio reprend la route pour notre tournée estivale Programme de luxe Ce soir au Le Gorille à Gap demain 27 Juillet // Lieu en MP / GRENOBLE 28 Juillet // Zozio 4tet // Guinguette de Aouste / AOUSTE SUR SYE 29 Juillet // Météo - Mulhouse Music Festival / WATTWILLER 4 Août // LesNuits Dété/ NANCES 5 Août // L'Enrobé·e ...",
+    "url": "https://www.facebook.com/ZOZIOZOZIOZOZIO/",
+    "pass": 3
+   },
+   {
+    "quote": "ZoZIO - Facebook Jun 25, 2026 · まるでおもちゃ箱から飛び出してきたかのような白黒 ワンピース、 ふにゃふにゃウェーブカットのセットアップは不思議 の国の森に生える樹の根っこをイメージしました！ ！ 今期のZoZIOもZoZIOならではの世界観で遊び心がた っぷりな中",
+    "url": "https://www.facebook.com/ZoZIO-330573009074/",
+    "pass": 3
+   },
+   {
+    "quote": "Zozio - FacebookZozio - FacebookNatacha Zozio - FacebookZozio By Lexou | Mulhouse - FacebookDr Suzie Zozio - la santé par l'alimentation | Les Abymes ... Aug 8, 2025 · Zozio. 376 followers. Fondée en 2019 par Elisa Dequesne, Zozio est une marque d'accessoires pour pratiquer le \"zéro déchet\". Tous nos produits sont... Nov 8, 2019 · Zozio. 122 followers. Zozio propose une solution de géolocalisation",
+    "url": "https://www.facebook.com/zoziozerowaste/",
+    "pass": 3
+   },
+   {
+    "quote": "Zozio - FacebookNatacha Zozio - FacebookZozio By Lexou | Mulhouse - FacebookDr Suzie Zozio - la santé par l'alimentation | Les Abymes ... Nov 8, 2019 · Zozio. 122 followers. Zozio propose une solution de géolocalisation indoor basée sur de l’intelligence artificielle pour optimiser la logistique des... Mar 4, 2026 · Natacha Zozio Digital creator · Pompano Beach, FL · Cleveland Clinic Florida Follo",
+    "url": "https://www.facebook.com/zoziofrance/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://zozio.tech/en/product/robin-tracking/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/ZOZO",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zozio.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eu-startup.ashita-dl.com/zozio/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zozio.jp/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taimen-eigyo.com/words/so-dairiten/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/ZOO_JAPAN",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Yusaku_Maezawa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zozio.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zozio.jp/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=_Io1Ea6R7c4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.buildersrepublic.com/en/startups/zozio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/enroll-as-indirect-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seedtable.com/companies/zozio",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/496227-25",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://fundediq.co/zozio-zozio-tech-funding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/zozo-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ZozioZore",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/zozio_art/status/2076939785076183206",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/zozio_art/status/2121319695253160381",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/zozio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/zozioio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mc.linkedin.com/in/christian-zozio-allavena-9738744",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://gp.linkedin.com/in/charles-zozio-a122951ab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ZOZIOZOZIOZOZIO/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ZoZIO-330573009074/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/zoziozerowaste/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/zoziofrance/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/zozio_art/status/2121319695253160381",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/zozio_art/status/2116168541439418627",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/zozio_art/status/2074878645219315933",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Zozio 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ZOZO",
+    "https://www.zozio.jp/en/",
+    "https://eu-startup.ashita-dl.com/zozio/",
+    "https://www.zozio.jp/ja/",
+    "https://www.fashionsnap.com/article/zozo-20th/",
+    "https://www.wwdjapan.com/articles/2539515",
+    "https://corp.zozo.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zozio 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://taimen-eigyo.com/words/so-dairiten/",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://ejje.weblio.jp/content/総代理店",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://www.kkhashi.com/blogs/detail/145/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zozio Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ZOO_JAPAN",
+    "https://en.wikipedia.org/wiki/Yusaku_Maezawa",
+    "https://www.zozio.jp/en/",
+    "https://www.zozio.jp/ja/",
+    "https://corp.zozo.com/en/service/",
+    "https://zozo.jp/",
+    "https://corp.zozo.com/en/",
+    "https://zozo.jp/category/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Zozio manufacturing customer case study",
+   "results": [
+    "https://zozio.tech/en/industries/discrete-manufacturing/",
+    "https://zozio.tech/en/",
+    "https://www.youtube.com/watch?v=_Io1Ea6R7c4",
+    "https://www.buildersrepublic.com/en/startups/zozio",
+    "https://www.casestudies.com/company/domo/case-study/zippo-customer-case-study",
+    "https://www.industrya.com/en-our-start-up-ecosystem/zozio",
+    "https://www.casestudies.com/company/revenuecat/case-study/how-zozo-entered-the-world-of-mobile-subscriptions-with-revenuecat"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zozio white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/enroll-as-indirect-reseller",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.zoho.com/partners/",
+    "https://incentiveguide.partner.microsoft.com/en-US/csp-indirect-reseller-incentives/microsoft-365-csp-incentive-indirect-reseller/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zozio founded funding employees revenue",
+   "results": [
+    "https://seedtable.com/companies/zozio",
+    "https://pitchbook.com/profiles/company/496227-25",
+    "https://fundediq.co/zozio-zozio-tech-funding/",
+    "https://prospeo.io/c/zozo-revenue",
+    "https://tracxn.com/d/companies/zozio/__TRYhf5G_hF1Bv3DnwCCJDLxTe-twmHCWyyDu6kOS4UY/funding-and-investors",
+    "https://www.cbinsights.com/company/zozio/financials",
+    "https://craft.co/zozo"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Zozio",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/winracingclub",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/zoooom/n/n0d9ac3140d32",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/taida_reizi/n/ncf7255a9db72"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Zozio",
+   "results": [
+    "https://x.com:8443/zozio_art",
+    "https://x.com/ZozioZore",
+    "https://x.com/zozio_art/status/2076939785076183206",
+    "https://x.com/zozio_art/status/2121319695253160381",
+    "https://x.com/zozio_art/status/2074878645219315933",
+    "https://x.com/zozio_art/status/2123191138471362630",
+    "https://x.com/zozio_art/status/2120162739888796029"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Zozio",
+   "results": [
+    "https://www.linkedin.com/company/zozio",
+    "https://www.linkedin.com/company/zozioio",
+    "https://mc.linkedin.com/in/christian-zozio-allavena-9738744",
+    "https://gp.linkedin.com/in/charles-zozio-a122951ab",
+    "https://gp.linkedin.com/in/thierry-zozio-8b949b1a",
+    "https://fr.linkedin.com/in/bastientriclot/en",
+    "https://fr.linkedin.com/in/margloineson-zozio-724632116"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Zozio",
+   "results": [
+    "https://www.facebook.com/ZOZIOZOZIOZOZIO/",
+    "https://www.facebook.com/ZoZIO-330573009074/",
+    "https://www.facebook.com/zoziozerowaste/",
+    "https://www.facebook.com/zoziofrance/",
+    "https://www.facebook.com/nzozio/",
+    "https://www.facebook.com/Zoziobylexou/",
+    "https://www.facebook.com/drsuziezozio/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zozio note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://plus-note.jp/message.html",
+    "https://note.com/honest_crow1776/n/n1857c2e89a46"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zozio X 投稿",
+   "results": [
+    "https://x.com:8443/zozio_art",
+    "https://x.com/zozio_art/status/2121319695253160381",
+    "https://x.com/zozio_art/status/2116168541439418627",
+    "https://x.com/zozio_art/status/2074878645219315933",
+    "https://x.com/zozio_art/status/2120162739888796029",
+    "https://x.com/zozojp",
+    "https://x.com/ZOZO"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）"
+ }
+}

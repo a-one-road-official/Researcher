@@ -1,0 +1,408 @@
+{
+ "name": "株式会社スガモ技研",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T10:05:43.718845+00:00",
+ "official_url": "http://sugamogiken.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社・工場",
+    "value": "埼玉県三郷市半田1028番地4",
+    "url": "http://sugamogiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒341-0012 埼玉県三郷市半田1028-4",
+    "url": "https://sai-hataraku.jp/companies/view/428?page=63",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "蓮沼 秀之",
+    "url": "http://sugamogiken.co.jp/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "20名",
+    "url": "https://sai-hataraku.jp/companies/view/428?page=63",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "県内事業所",
+    "value": "三郷市本社・工場",
+    "url": "https://sai-hataraku.jp/companies/view/428?page=63",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "スガモ技研は、パーツメーカーとして、最新の設備と高度な専門技術により、高品質・高性能の製品をお届けしています",
+    "url": "http://sugamogiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は常に新しい技術にチャレンジし、高品質、高精度の製品のお届けは当然のことと認識しています",
+    "url": "https://sai-hataraku.jp/companies/view/428?page=63",
+    "pass": 3
+   },
+   {
+    "quote": "今後も、皆様の多様なニーズに対応し、より速く高寿命の製品をお届けすることをモットーに、当社の存在を展開することで、日本の産業の支えになると確信し、全社員一丸となってプロ集団を目指します",
+    "url": "https://sai-hataraku.jp/companies/view/428?page=63",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、パーツメーカーとして、最新の設備と高度な専門技術により、高品質・高性能の製品をお届けしています",
+    "url": "https://sai-hataraku.jp/companies/view/428?page=63",
+    "pass": 3
+   },
+   {
+    "quote": "製品のデザインが複雑化し、高度化が進む現在では、金型の製作も高度な精度が必要となっています",
+    "url": "https://sai-hataraku.jp/companies/view/428?page=63",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/79503/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型用部品・パンチ・ピンのパーツメーカーです",
+    "url": "http://sugamogiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、金型用特殊ピンの専業メーカーとしてあらゆるピンの製造を承っております",
+    "url": "https://sai-hataraku.jp/companies/view/428?page=63",
+    "pass": 3
+   },
+   {
+    "quote": "主要品目:冷間鍛造用パンチ・ピン、プレス金型用パンチ・ピン、プラスチック金型用ピン、金型向け特注部品、金型周辺器具・関連商品",
+    "url": "https://sai-hataraku.jp/companies/view/428?page=63",
+    "pass": 3
+   },
+   {
+    "quote": "製品のデザインが複雑化し、高度化が進む現在では、金型の製作も高度な精度が必要となっています",
+    "url": "https://sai-hataraku.jp/companies/view/428?page=63",
+    "pass": 3
+   },
+   {
+    "quote": "難しい金型の製作は大変ですが、創造性を活かし、上手く仕上がると嬉しく思います",
+    "url": "https://sai-hataraku.jp/companies/view/428?page=63",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Welcome to Sugamo Giken Co., Ltd.",
+    "url": "http://sugamogiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "英文名：Sugamo Giken Co.,Ltd.",
+    "url": "http://sugamogiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail：mail@sugamogiken.co.jp",
+    "url": "http://sugamogiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "http://sugamogiken.co.jp/",
+    "url": "https://sai-hataraku.jp/companies/view/428?page=63",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社スガモ技研 is a joint-stock company (kabushiki gaisha) with its head office in Misato, Saitama Prefecture, Japan.",
+    "url": "https://data-link-plus.com/jp/corporation/8030001036776",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-Mail：mail@sugamogiken.co.jp",
+    "url": "http://sugamogiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 スガモ技研 埼玉県 三郷市",
+    "url": "https://ja.nc-net.or.jp/company/79503/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/79503/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/79503/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/79503/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Sugamo Giken - 株式会社 スガモ技研 — 武蔵野銀行三郷支店 お問い合わせ スガモ技研は、パーツメーカーとして、最新の設備と高度な専門技術により、高品質・高性能の製品をお届けしています。 特に、NCカムレス研削盤による多角形や楕円といった異形状加工を得意としております。",
+    "url": "http://sugamogiken.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社スガモ技研 - sai-hataraku.jp株式会社スガモ技研（埼玉県三郷市） 概要 - 企業情報株式会社スガモ技研（埼玉県）の会社概要・役員 | Compalyzeスガモ技研 | 企業情報 | イプロスものづくり会社概要・所在地 - シグマー技研株式会社株式会社スガモ技研の会社概要とプレスリリース — 会社のアピール 当社は、パーツメーカーとして、最新の設備と高度な専門技術により、高品質・高性能の製品をお届けしています。 特に、NCカムレス研削盤による多角形や楕円といった異形状加工を得意としております。 この法人データが国税庁で更新されたのは2025年（令和7年）12月12日です。 事業内容、組織沿革、役員名簿、売上高等につきましては、当該法人の公式ウェブサイト等をご確認下さい。 事業概要 株式会社スガモ技研は、金型用部品を製造するパーツメーカーであり、同社は冷間鍛造用パンチ・",
+    "url": "https://sai-hataraku.jp/companies/view/428?page=63",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社スガモ技研（埼玉県三郷市） 概要 - 企業情報 — この法人データが国税庁で更新されたのは2025年（令和7年）12月12日です。 事業内容、組織沿革、役員名簿、売上高等につきましては、当該法人の公式ウェブサイト等をご確認下さい。",
+    "url": "https://data-link-plus.com/jp/corporation/8030001036776",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社スガモ技研（埼玉県）の会社概要・役員 | Compalyze — 事業概要 株式会社スガモ技研は、金型用部品を製造するパーツメーカーであり、同社は冷間鍛造用パンチ・ピンを中心に、プラスチック金型、ダイカスト金型、プレス金型、半導体向け金型の特注部品を手掛ける。",
+    "url": "https://compalyze.co.jp/company/8030001036776",
+    "pass": 3
+   },
+   {
+    "quote": "スガモ技研 | 企業情報 | イプロスものづくり会社概要・所在地 - シグマー技研株式会社株式会社スガモ技研の会社概要とプレスリリース — Jul 30, 2018 · スガモ技研の企業情報や製品・サービス、関連カタログをご紹介。 金型用部品・パンチ・ピンのパーツメーカー イプロスものづくりでは、製造・加工受託など製造業向けの情報を多数掲載。 シグマー技研の会社概要と所在地をご紹介します。 1977年設立、資本金4,900万円、代表取締役社長 林 正人、売上高15億5,600万円。 ギアモーター、減速機、シュレッダ及び包装機等の開発・設計・製造・販売を行っています。 Oct 29, 2026 · 法人概要 株式会社スガモ技研（スガモギケン）は、2015年設立の埼玉県三郷市半田1028番地4に所在する法人です（法人番号: 8030001036776）。 最終登記更新は2025/12/12で、",
+    "url": "https://mono.ipros.com/company/detail/2071253/",
+    "pass": 3
+   },
+   {
+    "quote": "Sugamo Giken - 株式会社 スガモ技研 — お問い合わせ スガモ技研は、パーツメーカーとして、最新の設備と高度な専門技術により、高品質・高性能の製品をお届けしています。 特に、NCカムレス研削盤による多角形や楕円といった異形状加工を得意としております。 お客様のニーズに合わせ、1本から製作致します。 お気軽にお ...",
+    "url": "http://sugamogiken.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 スガモ技研 埼玉県 三郷市 — 当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします。 かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします。",
+    "url": "https://ja.nc-net.or.jp/company/79503/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "主要品目:冷間鍛造用パンチ・ピン、プレス金型用パンチ・ピン、プラスチック金型用ピン、金型向け特注部品、金型周辺器具・関連商品",
+    "url": "https://sai-hataraku.jp/companies/view/428?page=63",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "スガモ技研 Sugamogiken - スガモ技研 - 代表取締役 | LinkedIn スガモ技研 - 代表取締役 · 職歴: スガモ技研 · 学歴: 北区立清水小学校 · 場所: 日本 · LinkedInのつながり11人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでスガモ技研 Sugamogikenさんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/スガモ技研-sugamogiken-a3318987",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://sugamogiken.co.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanko2000.com/manufacturer/m02",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sai-hataraku.jp/companies/view/428?page=63",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data-link-plus.com/jp/corporation/8030001036776",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/79503/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-giken.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/スガモ技研-sugamogiken-a3318987",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/スガモ技研-sugamogiken-a3318987",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "スガモ技研 取扱製品 試作 小ロット",
+   "results": [
+    "http://sugamogiken.co.jp/",
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "http://www.sanko2000.com/manufacturer/m02",
+    "https://a-giken.jp/prototype-page-up/",
+    "https://kouno-ss.com/small-lot/",
+    "https://www.asanuma-g.jp/service/cast/index.html",
+    "https://www.asanuma-g.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "スガモ技研 会社概要 事業内容",
+   "results": [
+    "http://sugamogiken.co.jp/",
+    "https://sai-hataraku.jp/companies/view/428?page=63",
+    "https://data-link-plus.com/jp/corporation/8030001036776",
+    "https://compalyze.co.jp/company/8030001036776",
+    "https://mono.ipros.com/company/detail/2071253/",
+    "https://www.sigma-giken.co.jp/company/summary.html",
+    "https://companydata.tsujigawa.com/company2/8030001036776/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "スガモ技研 お問い合わせ メール",
+   "results": [
+    "http://sugamogiken.co.jp/",
+    "https://ja.nc-net.or.jp/company/79503/inquiry/input/",
+    "https://www.s-giken.co.jp/contact/",
+    "https://amano-tec.com/consultation/",
+    "https://seibu-giken.com/contact/",
+    "https://www.sigma-giken.co.jp/inquery-contact/",
+    "https://sankogkn.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com スガモ技研",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/meuniere2008/n/n0d81a5b7e2eb",
+    "https://note.com/kakonyususyoukai/n/ne43f566534dd",
+    "https://note.com/kakonyususyoukai/n/nb5e65746020b",
+    "https://note.com/eager_auklet3455/n/n5ef8d357471a",
+    "https://note.com/kakonyususyoukai/n/n3a7aabef5232",
+    "https://note.com/tubo_suke1/n/n1f632392dd88"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com スガモ技研",
+   "results": [
+    "https://help.x.com/en/using-x/about-grok",
+    "https://x.com/hashtag/スガモ爆発",
+    "https://x.com/sugamo2026_g/status/1549723295552966656",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/pipisugamo",
+    "https://x.com/sugamoooo/status/2118477675920773477",
+    "https://x.com/sugamogeko36"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com スガモ技研",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com スガモ技研",
+   "results": [
+    "https://www.facebook.com/sankogiken/",
+    "https://www.facebook.com/GIKENLTD/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/iCOMgiken/",
+    "https://www.facebook.com/株式会社スガモ映研-1734368726869959/",
+    "https://www.facebook.com/p/株式会社スガモト建設-100067570576223/",
+    "https://www.facebook.com/mcgiken/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "スガモ技研 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://sugamogiken.co.jp/",
+    "https://note.com/soramichicoltd/m/m58bf1b7d4aae",
+    "https://jp.linkedin.com/in/スガモ技研-sugamogiken-a3318987",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://compalyze.co.jp/company/8030001036776",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "スガモ技研 X 投稿",
+   "results": [
+    "http://sugamogiken.co.jp/",
+    "https://sai-hataraku.jp/companies/view/428?page=63",
+    "https://jp.linkedin.com/in/スガモ技研-sugamogiken-a3318987",
+    "https://jp.indeed.com/cmp/株式会社スガモ技研/salaries",
+    "https://mono.ipros.com/en/company/detail/2071253/",
+    "https://x.com/sugamoooo/status/2123975917173452906",
+    "https://x.com/sugamo111/status/2126301357967909321"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

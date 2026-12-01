@@ -1,0 +1,1415 @@
+{
+ "name": "株式会社ライブラリー",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T09:37:22.769928+00:00",
+ "official_url": "https://www.library-inc.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒151-0051　東京都渋谷区千駄ヶ谷1-27-10　ミサトビル104",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "新住所",
+    "value": "〒151-0051 東京都渋谷区千駄ヶ谷1-27-10 ミサトビル104",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な販売先",
+    "value": "大学、官公庁の研究機関、民間の研究所及び研究開発部門 高校、高専、専門学校などの教育部門 大学病院、医療機関など",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ひまわりシリーズ カメラシステム サポート/修理対応の終了製品のお知らせ",
+    "url": "https://www.library-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Windows 7向けの製品サポート終了のお知らせ",
+    "url": "https://www.library-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜モーションキャプチャー、3次元計測 画像処理、動作解析、運動解析、流体解析など、幅広い画像解析ソフトをご紹介",
+    "url": "https://www.library-inc.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "モーションキャプチャー、3次元計測 画像処理、画像計測、運動解析などの解析ソフトの製品をご案内致します",
+    "url": "https://www.library-inc.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜運動解析や流体解析、動作解析製品の開発を通して、研究開発の分野の発展に貢献しております",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "画像解析や動作解析製品、モーションキャプチャーの開発は株式会社ライブラリーにお任せください",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の一部の製品にはソフトウェア開発キット（SDK）が標準添付されており、お客様自身で手軽にシステム構築が可能となっております",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは多くの幅広いお客様のニーズを分析し、今後もより多くの研究開発テーマに的確かつ柔軟に対応できる画像解析製品の開発、貢献を目指しています",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様や大学研究室との共同研究や開発によって生まれた成果を製品化し販売しております",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Windows95に対応した製品を発売",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Windows98に対応した新機能製品を発売",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "アナログ波形と動画を同期表示する新機能製品を発売",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/?id=1372149215-711718&ca=11&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "２次元行動解析システム 「Ginger2D」|動画像計測システム なのはなシリーズ|モーションキャプチャー、3次元計測 画像処理、画像計測、運動解析などの解析ソフトの製品をご案内致します",
+    "url": "https://www.library-inc.co.jp/product/?id=1385949443-058684&ca=12&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/?id=1385949443-058684&ca=12&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "流体計測ソフトウェア（PIV）「Flow-PIV」|画像解析（動画・静止画）パッケージソフトウェア コスモスシリーズ|モーションキャプチャー、3次元計測 画像処理、画像計測、運動解析などの解析ソフトの製品をご案内致します",
+    "url": "https://www.library-inc.co.jp/product/?id=1459470280-054653&ca=11&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/?id=1459470280-054653&ca=11&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "濃度変位計測ソフトウェア「Gray-val」|画像解析（動画・静止画）パッケージソフトウェア コスモスシリーズ|モーションキャプチャー、3次元計測 画像処理、画像計測、運動解析などの解析ソフトの製品をご案内致します",
+    "url": "https://www.library-inc.co.jp/product/?id=1372151616-117098&ca=11&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/?id=1372151616-117098&ca=11&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "３次元動画計測ソフトウェア 「Move-tr/3D」|画像解析（動画・静止画）パッケージソフトウェア コスモスシリーズ|モーションキャプチャー、3次元計測 画像処理、画像計測、運動解析などの解析ソフトの製品をご案内致します",
+    "url": "https://www.library-inc.co.jp/product/?id=1372147489-429207&ca=11&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/?id=1372147489-429207&ca=11&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/?id=1372156757-109116&ca=10&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "タブレットトラッカー「TT-A」 指タッピング運動測定装置|動画像計測システム なのはなシリーズ|モーションキャプチャー、3次元計測 画像処理、画像計測、運動解析などの解析ソフトの製品をご案内致します",
+    "url": "https://www.library-inc.co.jp/product/?id=1373536441-050485&ca=12&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "タッピング運動の条件の違いによる測定（タッピング速度/開閉距離、角度、角速度など）、指タッピングに関連するさまざまな研究用途（神経内科、作業療法、理学療法等）への活用が期待される製品です",
+    "url": "https://www.library-inc.co.jp/product/?id=1373536441-050485&ca=12&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/?id=1373536441-050485&ca=12&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "動作解析、運動計測モーションキャプチャー | 製品紹介｜モーションキャプチャー、動作解析、運動解析、変位計測、流体計測など、幅広い画像解析ソフトをご紹介",
+    "url": "https://www.library-inc.co.jp/product/?ca=1",
+    "pass": 1
+   },
+   {
+    "quote": "動作解析、運動計測モーションキャプチャー | モーションキャプチャー、画像計測、運動解析などの解析ソフトの製品をご案内致します",
+    "url": "https://www.library-inc.co.jp/product/?ca=1",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/?ca=1",
+    "pass": 1
+   },
+   {
+    "quote": "人、車、動物、虫、細胞生物、魚、行動計測 | 製品紹介｜モーションキャプチャー、動作解析、運動解析、変位計測、流体計測など、幅広い画像解析ソフトをご紹介",
+    "url": "https://www.library-inc.co.jp/product/?ca=2",
+    "pass": 1
+   },
+   {
+    "quote": "人、車、動物、虫、細胞生物、魚、行動計測 | モーションキャプチャー、画像計測、運動解析などの解析ソフトの製品をご案内致します",
+    "url": "https://www.library-inc.co.jp/product/?ca=2",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/?ca=2",
+    "pass": 1
+   },
+   {
+    "quote": "土質、コンクリート材料、部品、2次元歪み計測 | 製品紹介｜モーションキャプチャー、動作解析、運動解析、変位計測、流体計測など、幅広い画像解析ソフトをご紹介",
+    "url": "https://www.library-inc.co.jp/product/?ca=3",
+    "pass": 1
+   },
+   {
+    "quote": "土質、コンクリート材料、部品、2次元歪み計測 | モーションキャプチャー、画像計測、運動解析などの解析ソフトの製品をご案内致します",
+    "url": "https://www.library-inc.co.jp/product/?ca=3",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/?ca=3",
+    "pass": 1
+   },
+   {
+    "quote": "気流、水流、混相流、PIV、PTV流体計測 | 製品紹介｜モーションキャプチャー、動作解析、運動解析、変位計測、流体計測など、幅広い画像解析ソフトをご紹介",
+    "url": "https://www.library-inc.co.jp/product/?ca=4",
+    "pass": 1
+   },
+   {
+    "quote": "気流、水流、混相流、PIV、PTV流体計測 | モーションキャプチャー、画像計測、運動解析などの解析ソフトの製品をご案内致します",
+    "url": "https://www.library-inc.co.jp/product/?ca=4",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/?ca=4",
+    "pass": 1
+   },
+   {
+    "quote": "濃度、輝度計測、面積計測 | 製品紹介｜モーションキャプチャー、動作解析、運動解析、変位計測、流体計測など、幅広い画像解析ソフトをご紹介",
+    "url": "https://www.library-inc.co.jp/product/?ca=5",
+    "pass": 1
+   },
+   {
+    "quote": "濃度、輝度計測、面積計測 | モーションキャプチャー、画像計測、運動解析などの解析ソフトの製品をご案内致します",
+    "url": "https://www.library-inc.co.jp/product/?ca=5",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/?ca=5",
+    "pass": 1
+   },
+   {
+    "quote": "画像処理、画像生成、動きの可視化 | 製品紹介｜モーションキャプチャー、動作解析、運動解析、変位計測、流体計測など、幅広い画像解析ソフトをご紹介",
+    "url": "https://www.library-inc.co.jp/product/?ca=6",
+    "pass": 1
+   },
+   {
+    "quote": "画像処理、画像生成、動きの可視化 | モーションキャプチャー、画像計測、運動解析などの解析ソフトの製品をご案内致します",
+    "url": "https://www.library-inc.co.jp/product/?ca=6",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/?ca=6",
+    "pass": 1
+   },
+   {
+    "quote": "複数台カメラでの同期撮影 | 製品紹介｜モーションキャプチャー、動作解析、運動解析、変位計測、流体計測など、幅広い画像解析ソフトをご紹介",
+    "url": "https://www.library-inc.co.jp/product/?ca=7",
+    "pass": 1
+   },
+   {
+    "quote": "複数台カメラでの同期撮影 | モーションキャプチャー、画像計測、運動解析などの解析ソフトの製品をご案内致します",
+    "url": "https://www.library-inc.co.jp/product/?ca=7",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/?ca=7",
+    "pass": 1
+   },
+   {
+    "quote": "高速度現像、高精細画像の撮影・録画 | 製品紹介｜モーションキャプチャー、動作解析、運動解析、変位計測、流体計測など、幅広い画像解析ソフトをご紹介",
+    "url": "https://www.library-inc.co.jp/product/?ca=8",
+    "pass": 1
+   },
+   {
+    "quote": "高速度現像、高精細画像の撮影・録画 | モーションキャプチャー、画像計測、運動解析などの解析ソフトの製品をご案内致します",
+    "url": "https://www.library-inc.co.jp/product/?ca=8",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/?ca=8",
+    "pass": 1
+   },
+   {
+    "quote": "画像とアナログ信号の同期記録画像と音声の同期記録 | 製品紹介｜モーションキャプチャー、動作解析、運動解析、変位計測、流体計測など、幅広い画像解析ソフトをご紹介",
+    "url": "https://www.library-inc.co.jp/product/?ca=9",
+    "pass": 1
+   },
+   {
+    "quote": "画像とアナログ信号の同期記録画像と音声の同期記録 | モーションキャプチャー、画像計測、運動解析などの解析ソフトの製品をご案内致します",
+    "url": "https://www.library-inc.co.jp/product/?ca=9",
+    "pass": 1
+   },
+   {
+    "quote": "各製品の特徴、機能を",
+    "url": "https://www.library-inc.co.jp/product/?ca=9",
+    "pass": 1
+   },
+   {
+    "quote": "平素より弊社製品をご利用ご検討いただきありがとうございます",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "これまで上記製品をご愛用ご検討いただきましたお客様には、ご不便をおかけする部分もあるかとは存じますが、諸般の事情をご拝察くださいまして、何卒ご了承の程お願い申し上げます",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "ひまわりシリーズ カメラシステム サポート/修理対応の終了製品のお知らせ",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "平素より弊社製品をご利用いただきありがとうございます",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "これまで上記製品をご愛用いただきましたお客様には、ご不便をおかけする部分もあるかとは存じますが、諸般の事情をご拝察くださいまして、何卒ご了承の程お願い申し上げます",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "人体、物体、車両、ロボット、機械や構造物などの２次元３次元の動作解析、リアルタイム計測＆制御に最適です",
+    "url": "https://www.library-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "流体解析、動作解析、動画解析、モーションキャプチャー、3次元運動解析、動物行動解析、生体信号と画像処理、濃度解析、カラー解析、変位量解析、移動量解析、 土質動揺・応力歪み解析、ロボットビジョン、オプティカルフロー、ヒューマンインターフェース、マルチカメラ入力、GigEカメラ入力、多視点画像処理、嚥下解析、長時間HDD録画、高速度カメラ撮影、音声と画像の同期記録など",
+    "url": "https://www.library-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "第35回日本ロボット学会学術講演会（RSJ2017）に企業展示",
+    "url": "https://www.library-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "第33回日本ロボット学会学術講演会に企業展示",
+    "url": "https://www.library-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体励起レーザーシート照射装置「SISIE」",
+    "url": "https://www.library-inc.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "この他、お客様に合わせたシステム提案、ソフトウェアの特注対応も行っており、その分野は理化学、医療、自動車、機械、ロボット、土木、建築、気象関連に至るまで非常に多岐に渡ります",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "大学病院、医療機関など",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元対応の本格的なロボット視覚フィードバックの専用機を発売",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?id=1372149215-711718&ca=11&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "●車両、ロボットなどの移動量解析",
+    "url": "https://www.library-inc.co.jp/product/?id=1385949443-058684&ca=12&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?id=1385949443-058684&ca=12&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "●エコー画像での筋肉滑走の評価 ●ドローン空撮の画像解析",
+    "url": "https://www.library-inc.co.jp/product/?id=1459470280-054653&ca=11&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "半導体励起レーザーシート照射装置「SISIE」",
+    "url": "https://www.library-inc.co.jp/product/?id=1459470280-054653&ca=11&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?id=1459470280-054653&ca=11&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?id=1372151616-117098&ca=11&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "●ロボットや機械の運動計測 ●動物や魚、昆虫、生物等の行動計測",
+    "url": "https://www.library-inc.co.jp/product/?id=1372147489-429207&ca=11&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?id=1372147489-429207&ca=11&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?id=1372156757-109116&ca=10&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "なお、本装置は、非医療機器となりますので、臨床診断のための用途には使用できません",
+    "url": "https://www.library-inc.co.jp/product/?id=1373536441-050485&ca=12&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?id=1373536441-050485&ca=12&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?ca=1",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?ca=2",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?ca=3",
+    "pass": 1
+   },
+   {
+    "quote": "半導体励起レーザーシート照射装置「SISIE」",
+    "url": "https://www.library-inc.co.jp/product/?ca=4",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?ca=4",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?ca=5",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?ca=6",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?ca=7",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?ca=8",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?ca=9",
+    "pass": 1
+   },
+   {
+    "quote": "第35回日本ロボット学会学術講演会（RSJ2017）に企業展示",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "第35回日本ロボット学会学術講演会（RSJ2017）",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "第33回日本ロボット学会学術講演会に企業展示",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "第33回日本ロボット学会学術講演会",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?id=1617676834-494718&ca=13&list_flg=1",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/example/",
+    "pass": 1
+   },
+   {
+    "quote": "●移動ロボット、無人搬送車の位置計測及び制御",
+    "url": "https://www.library-inc.co.jp/product/?id=1372145201-852194&ca=1",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?id=1372145201-852194&ca=1",
+    "pass": 1
+   },
+   {
+    "quote": "●ロボットや機械の運動計測 ●動物や魚、昆虫、生物等の行動計測 ●昆虫科学",
+    "url": "https://www.library-inc.co.jp/product/?id=1372146225-105767&ca=1",
+    "pass": 1
+   },
+   {
+    "quote": "●バイオや医療等の粒子計測 ●建築・土木・地盤工学分野の各種変位計測 ●地震工学",
+    "url": "https://www.library-inc.co.jp/product/?id=1372146225-105767&ca=1",
+    "pass": 1
+   },
+   {
+    "quote": "●車両、飛行体等の位置/移動速度計測 ●ドローン空撮の画像解析",
+    "url": "https://www.library-inc.co.jp/product/?id=1372146225-105767&ca=1",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?id=1372146225-105767&ca=1",
+    "pass": 1
+   },
+   {
+    "quote": "●ロボットや機械の運動計測 ●動物や魚、昆虫、生物等の行動計測",
+    "url": "https://www.library-inc.co.jp/product/?id=1372147489-429207&ca=1",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?id=1372147489-429207&ca=1",
+    "pass": 1
+   },
+   {
+    "quote": "なお、本装置は、非医療機器となりますので、臨床診断のための用途には使用できません",
+    "url": "https://www.library-inc.co.jp/product/?id=1373536441-050485&ca=1",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?id=1373536441-050485&ca=1",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?id=1470623521-803995&ca=1",
+    "pass": 1
+   },
+   {
+    "quote": "●ロボットや機械の運動計測 ●動物や魚、昆虫、生物等の行動計測 ●昆虫科学",
+    "url": "https://www.library-inc.co.jp/product/?id=1372146225-105767&ca=2",
+    "pass": 1
+   },
+   {
+    "quote": "●バイオや医療等の粒子計測 ●建築・土木・地盤工学分野の各種変位計測 ●地震工学",
+    "url": "https://www.library-inc.co.jp/product/?id=1372146225-105767&ca=2",
+    "pass": 1
+   },
+   {
+    "quote": "●車両、飛行体等の位置/移動速度計測 ●ドローン空撮の画像解析",
+    "url": "https://www.library-inc.co.jp/product/?id=1372146225-105767&ca=2",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?id=1372146225-105767&ca=2",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?id=1372149107-549464&ca=2",
+    "pass": 1
+   },
+   {
+    "quote": "●車両、ロボットなどの移動量解析",
+    "url": "https://www.library-inc.co.jp/product/?id=1385949443-058684&ca=2",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場での使用や探索先での解析に威力を発揮します",
+    "url": "https://www.library-inc.co.jp/product/?id=1385949443-058684&ca=2",
+    "pass": 1
+   },
+   {
+    "quote": "#1-9 まちライブラリーを開設した歯科医！？【後編】 〜その場所はプラスしかない〜",
+    "url": "https://note.com/tag/%E3%81%BE%E3%81%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "この他、お客様に合わせたシステム提案、ソフトウェアの特注対応も行っており、その分野は理化学、医療、自動車、機械、ロボット、土木、建築、気象関連に至るまで非常に多岐に渡ります",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "尚、休業期間中にお問い合わせをいただきました件のご返答につきましては",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "上記期間にご連絡いただいたお問い合わせへの回答につきましては",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail：library@library-inc.co.jp",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "その場合は、大変お手数をおかけしますが、メールでのご連絡をお願いいたします",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "営業部 TEL：03-6438-9616 E-mail： library@library-inc.co.jp",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "尚、休業期間中にE-mail・FAX でお問い合わせをいただきました件のご返答につきましては",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "TEL： 03-6438-9616 E-mail： library@library-inc.co.jp",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail： library@library-inc.co.jp",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "製品のバージョンアップに関するお問い合わせは、以下にて承っております",
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | まちライブラリーとは？ | まちライブラリー",
+    "url": "https://machi-library.org/what/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "まちライブラリーに関するお問い合わせは下記まで、お気軽にご連絡ください",
+    "url": "https://machi-library.org/what/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "まちライブラリーグッズに関するお問い合わせ：",
+    "url": "https://machi-library.org/what/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "machilibrary.admi@gmail.com",
+    "url": "https://machi-library.org/what/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "その際、同じユーザー名・メールアドレスはお使いになれません",
+    "url": "https://www.worldlibrary.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "該当の注文番号（＃から始まる5桁の数字）を添えてお問い合わせいただけますと幸いです",
+    "url": "https://wooden-toy.net/pages/contact?srsltid=AY6E960DncfeWextUhfNS5IOJWX07z4hqrkW-YcaOKu5lGIXwq6yiqgr",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "●虫、魚、小動物等の行動解析 ●CFRP断面解析 ●X線画像解析",
+    "url": "https://www.library-inc.co.jp/product/?id=1617676834-494718&ca=13&list_flg=1",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式 会社 エレクトロニック・ ライブラリー - Compalyze — 株式 会社 エレクトロニック・ ライブラリー - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > Webメディア・配信",
+    "url": "https://compalyze.co.jp/company/3010701001805",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜運動解析や流体解析、動作解析製品の開発を通して — 会社概要 ｜運動解析や流体解析、動作解析製品の開発を通して 株式会社ライブラリー https://www.library-inc.co.jp > about",
+    "url": "https://www.library-inc.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - ワールドライブラリー WORLDLIBRARY — 会社概要 - ワールドライブラリー WORLDLIBRARY worldlibrary.co.jp https://www.worldlibrary.co.jp > company",
+    "url": "https://www.worldlibrary.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | ライブラリー コンテンツサービス株式会社 — 会社概要 | ライブラリー コンテンツサービス株式会社 ライブラリーコンテンツサービス株式会社 https://lib-con.jp > company",
+    "url": "https://lib-con.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | まち ライブラリー とは？ — お問い合わせ | まち ライブラリー とは？ まちライブラリー https://machi-library.org > what > contact",
+    "url": "https://machi-library.org/what/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "CONTACT WORLDLIBRARY - ワールド ライブラリー — CONTACT WORLDLIBRARY - ワールド ライブラリー worldlibrary.co.jp https://www.worldlibrary.co.jp > contact",
+    "url": "https://www.worldlibrary.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ ページ - なかよしライブラリー — お問合せ ページ - なかよしライブラリー なかよしライブラリー https://wooden-toy.net > pages > contact",
+    "url": "https://wooden-toy.net/pages/contact?srsltid=AY6E960DncfeWextUhfNS5IOJWX07z4hqrkW-YcaOKu5lGIXwq6yiqgr",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 東京ヒューマンライブラリー協会 — お問い合わせ - 東京ヒューマンライブラリー協会 東京ヒューマンライブラリー協会 https://www.tokyo-humanlibrary.com > contact-8",
+    "url": "https://www.tokyo-humanlibrary.com/contact-8",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - Legal Library — お問い合わせ - Legal Library LEGAL LIBRARY (リーガルライブラリー) https://legal-library.jp > inquiry",
+    "url": "https://legal-library.jp/inquiry",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "STEAM ライブラリー STEAM ライブラリー note.com https://note.com > steam_library",
+    "url": "https://note.com/steam_library",
+    "pass": 3
+   },
+   {
+    "quote": "超研まち ライブラリー ｜超図書館総合研究所 - note 超研まち ライブラリー ｜超図書館総合研究所 - note note https://note.com > kataru_lib",
+    "url": "https://note.com/kataru_lib/m/mfb49c185705e",
+    "pass": 3
+   },
+   {
+    "quote": "まち ライブラリー の人気・新着記事まとめ - note まち ライブラリー の人気・新着記事まとめ - note note https://note.com > tag > まちライブラリー",
+    "url": "https://note.com/tag/%E3%81%BE%E3%81%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "STEAMライブラリー：学年別コンテンツもくじ",
+    "url": "https://steam-library-gov.note.jp/?gs=75c2c51f67f514eb7399519e75dc231d",
+    "pass": 3
+   },
+   {
+    "quote": "2025/10/21実施 STEAMライブラリー移行説明会について",
+    "url": "https://steam-library-gov.note.jp/?gs=75c2c51f67f514eb7399519e75dc231d",
+    "pass": 3
+   },
+   {
+    "quote": "子どもたちの興味・関心を起点に、STEAM教育やSDGs・社会課題などを横断的に探究できる学習テーマ一覧です",
+    "url": "https://steam-library-gov.note.jp/?gs=75c2c51f67f514eb7399519e75dc231d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "本noteに関するお問合わせは、「未来の教室」公式サイト記載のお問合せ先までご連絡ください",
+    "url": "https://steam-library-gov.note.jp/?gs=75c2c51f67f514eb7399519e75dc231d",
+    "pass": 3
+   },
+   {
+    "quote": "STEAMライブラリー：学年別コンテンツもくじ",
+    "url": "https://steam-library-gov.note.jp/?gs=75c2c51f67f514eb7399519e75dc231d",
+    "pass": 3
+   },
+   {
+    "quote": "2025/10/21実施 STEAMライブラリー移行説明会について",
+    "url": "https://steam-library-gov.note.jp/?gs=75c2c51f67f514eb7399519e75dc231d",
+    "pass": 3
+   },
+   {
+    "quote": "これからの図書館を考えるために、実験と実践を繰り返す、超図書館総合研究所（通称：超研）に、2025年７月２日「超研まちライブラリー」をオープン！",
+    "url": "https://note.com/kataru_lib/m/mfb49c185705e",
+    "pass": 3
+   },
+   {
+    "quote": "11/25 wed. 18:30-20:30「続 ずろくが、ぞくぞく。」",
+    "url": "https://note.com/kataru_lib/m/mfb49c185705e",
+    "pass": 3
+   },
+   {
+    "quote": "[Report] 「ずろくが、ぞくぞく。」開催しました！",
+    "url": "https://note.com/kataru_lib/m/mfb49c185705e",
+    "pass": 3
+   },
+   {
+    "quote": "10/14 wed. 19:00-21:00「ずろくが、ぞくぞく。」",
+    "url": "https://note.com/kataru_lib/m/mfb49c185705e",
+    "pass": 3
+   },
+   {
+    "quote": "[Report] 「もってきて、ならべてみる、おいてみる」開催しました！",
+    "url": "https://note.com/kataru_lib/m/mfb49c185705e",
+    "pass": 3
+   },
+   {
+    "quote": "まちライブラリーの人気・新着記事まとめ｜note",
+    "url": "https://note.com/tag/%E3%81%BE%E3%81%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "本を介して人々が集い、交流を生み出すコミュニティ型の図書館や本棚の取り組みです。",
+    "url": "https://note.com/tag/%E3%81%BE%E3%81%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "施設の運営方法や、読書会、本の寄贈を通じた温かなつながりの記録が集まっています。",
+    "url": "https://note.com/tag/%E3%81%BE%E3%81%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "本を介して人々が集い、交流を生み出すコミュニティ型の図書館や本棚の取り組みで…",
+    "url": "https://note.com/tag/%E3%81%BE%E3%81%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "行けるときに本屋的行きたい場所へ行こうと思って。 ～信州大北・安曇野編～",
+    "url": "https://note.com/tag/%E3%81%BE%E3%81%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "coldmountainstudy・鳥越将路",
+    "url": "https://note.com/tag/%E3%81%BE%E3%81%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "南町田まちライブラリーへ🎵おすすめ本を寄贈〜めぐる本たち",
+    "url": "https://note.com/tag/%E3%81%BE%E3%81%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "放送 ライブラリー (@BPCJ_PR) / X 放送 ライブラリー (@BPCJ_PR) / X X https://x.com > BPCJ_PR",
+    "url": "https://x.com/BPCJ_PR",
+    "pass": 3
+   },
+   {
+    "quote": "B+ LIBRARY (ビープラス ライブラリー ) (@B_plus_LIBRARY) / X B+ LIBRARY (ビープラス ライブラリー ) (@B_plus_LIBRARY) / X X https://x.com > B_plus_LIBRARY",
+    "url": "https://x.com/B_plus_LIBRARY",
+    "pass": 3
+   },
+   {
+    "quote": "ライブラリー ・リソース・ガイド（LRG）57号「図書館 ... - X ライブラリー ・リソース・ガイド（LRG）57号「図書館 ... - X X https://x.com > LRGjp",
+    "url": "https://x.com/LRGjp",
+    "pass": 3
+   },
+   {
+    "quote": "平凡社 ライブラリー (@Heibonsha_L) / X 平凡社 ライブラリー (@Heibonsha_L) / X X https://x.com > Heibonsha_L",
+    "url": "https://x.com/Heibonsha_L",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "日本のシングルセル RNA ライブラリー 準備キット市場2026年版 日本のシングルセル RNA ライブラリー 準備キット市場2026年版 LinkedIn https://jp.linkedin.com > pulse > 日本のシングルセル-rna...",
+    "url": "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB%E3%82%BB%E3%83%AB-rna-%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC%E6%BA%96%E5%82%99%E3%82%AD%E3%83%83%E3%83%88%E5%B8%82%E5%A0%B42026%E5%B9%B4%E7%89%88-polytrend-market-insights-vxzmf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ライブラリー ・リソース・ガイド（lrg） (@LRGjp) - Facebook ライブラリー ・リソース・ガイド（lrg） (@LRGjp) - Facebook Facebook https://www.facebook.com > ... > Library",
+    "url": "https://www.facebook.com/LRGjp/",
+    "pass": 3
+   },
+   {
+    "quote": "（株）古典 ライブラリー | Chiba-shi Chiba - Facebook （株）古典 ライブラリー | Chiba-shi Chiba - Facebook Facebook https://www.facebook.com > ... > Publisher",
+    "url": "https://www.facebook.com/kotenlibrary/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.library-inc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?id=1372149215-711718&ca=11&list_flg=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?id=1385949443-058684&ca=12&list_flg=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?id=1459470280-054653&ca=11&list_flg=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?id=1372151616-117098&ca=11&list_flg=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?id=1372147489-429207&ca=11&list_flg=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?id=1372156757-109116&ca=10&list_flg=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?id=1373536441-050485&ca=12&list_flg=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?ca=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?ca=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?ca=3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?ca=4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?ca=5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?ca=6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?ca=7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?ca=8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?ca=9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/news/?p=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?id=1617676834-494718&ca=13&list_flg=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/example/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?id=1372145201-852194&ca=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?id=1372146225-105767&ca=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?id=1372147489-429207&ca=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?id=1373536441-050485&ca=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?id=1470623521-803995&ca=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?id=1372146225-105767&ca=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?id=1372149107-549464&ca=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/?id=1385949443-058684&ca=2",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.library-inc.co.jp/common_img/gnav02_off.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/common_img/gnav05_off.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/images/sld.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/images/himawari.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/images/cosmos.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/images/nanohana.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/images/kanren.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/common_img/side_ttl01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/about/images/sld.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/up_img/1372149215-711718_2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/up_img/1372149215-711718_3.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.library-inc.co.jp/product/images/btn_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wantedly.com/companies/librari",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/3010701001805",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://machi-library.org/what/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldlibrary.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wooden-toy.net/pages/contact?srsltid=AY6E960DncfeWextUhfNS5IOJWX07z4hqrkW-YcaOKu5lGIXwq6yiqgr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://steam-library-gov.note.jp/?gs=75c2c51f67f514eb7399519e75dc231d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kataru_lib/m/mfb49c185705e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E3%81%BE%E3%81%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/BPCJ_PR",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/B_plus_LIBRARY",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LRGjp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Heibonsha_L",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB%E3%82%BB%E3%83%AB-rna-%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC%E6%BA%96%E5%82%99%E3%82%AD%E3%83%83%E3%83%88%E5%B8%82%E5%A0%B42026%E5%B9%B4%E7%89%88-polytrend-market-insights-vxzmf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LRGjp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kotenlibrary/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ライブラリー 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.xeffect.com/small/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.zen.co.jp/",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://kakounosusume.com/product/epomold/",
+    "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ライブラリー 会社概要 事業内容",
+   "results": [
+    "https://www.wantedly.com/companies/librari",
+    "https://compalyze.co.jp/company/3010701001805",
+    "https://www.library-inc.co.jp/about/",
+    "https://www.worldlibrary.co.jp/company",
+    "https://lib-con.jp/company/",
+    "https://www.mli.co.jp/corporate.html",
+    "https://www.las2005.com/company/",
+    "https://www.lead-lib.com/company/",
+    "https://www.nippan.co.jp/works/case_proposal_cat/library/",
+    "https://www.atengineer.com/pr/library-inc/company"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ライブラリー お問い合わせ メール",
+   "results": [
+    "https://machi-library.org/what/contact/",
+    "https://www.worldlibrary.co.jp/contact",
+    "https://wooden-toy.net/pages/contact?srsltid=AY6E960DncfeWextUhfNS5IOJWX07z4hqrkW-YcaOKu5lGIXwq6yiqgr",
+    "https://www.tokyo-humanlibrary.com/contact-8",
+    "https://legal-library.jp/inquiry",
+    "https://www.schoolelibrary.info/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "https://lib-con.jp/contact/",
+    "https://shop-wl.jp/pages/contact",
+    "https://ligar.jp/contact",
+    "https://www.mli.co.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com ライブラリー",
+   "results": [
+    "https://note.com/steam_library",
+    "https://note.com/kataru_lib/m/mfb49c185705e",
+    "https://note.com/yuko_yoshida875/n/nf86ada4327e0",
+    "https://note.com/tag/%E3%81%BE%E3%81%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC",
+    "https://note.com/fukuchan5818/n/nec39841ad7ca",
+    "https://note.com/kataru_lib/n/n5ef83bda270d",
+    "https://note.com/buzen_note/n/n573f25061cd6",
+    "https://note.com/rin12/n/n36910e5d995a",
+    "https://note.com/educurator/n/nf2b14be8ac26",
+    "https://note.com/porafa_964/n/n2bc6d5de7abe"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com ライブラリー",
+   "results": [
+    "https://x.com/BPCJ_PR",
+    "https://x.com/B_plus_LIBRARY",
+    "https://x.com/LRGjp",
+    "https://x.com/Heibonsha_L",
+    "https://x.com/WORLDLIBRARY_",
+    "https://x.com/soundlibraryJFN",
+    "https://x.com/houstonlibrary",
+    "https://x.com/LegalLibraryJP",
+    "https://x.com/Llibraryosaka",
+    "https://x.com/waseda_WIHL/status/2090246067975790637"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com ライブラリー",
+   "results": [
+    "https://www.linkedin.com/learning-login/go",
+    "https://www.linkedin.com/help/linkedin/answer/a1637320?lang=ja-JP",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB%E3%82%BB%E3%83%AB-rna-%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC%E6%BA%96%E5%82%99%E3%82%AD%E3%83%83%E3%83%88%E5%B8%82%E5%A0%B42026%E5%B9%B4%E7%89%88-polytrend-market-insights-vxzmf",
+    "https://business.linkedin.com/learn/for-libraries",
+    "https://www.linkedin.com/help/learning/answer/a705966/linkedin-learning-for-library-faq-patron?lang=ja-JP",
+    "https://www.linkedin.com/learning-login/go/fortworthpubliclibrary",
+    "https://www.linkedin.com/help/learning/answer/a705966",
+    "https://www.linkedin.com/posts/toyota-boshoku-corp_%E6%B1%BA%E7%AE%97%E6%83%85%E5%A0%B1%E3%83%88%E3%83%A8%E3%82%BF%E7%B4%A1%E7%B9%94%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC%E4%BC%81%E6%A5%AD%E6%83%85%E5%A0%B1%E3%83%88%E3%83%A8%E3%82%BF%E7%B4%A1%E7%B9%94%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-activity-7454757385396715521-M6pD",
+    "https://www.linkedin.com/company/library-of-congress",
+    "https://uk.linkedin.com/company/the-british-library"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ライブラリー",
+   "results": [
+    "https://www.facebook.com/mysapl/",
+    "https://www.facebook.com/dallaslibrary/",
+    "https://www.facebook.com/LRGjp/",
+    "https://www.facebook.com/kotenlibrary/",
+    "https://ja-jp.facebook.com/ads/library/",
+    "https://developers.facebook.com/documentation/ads-commerce/conversions-api/parameter-builder-library",
+    "https://ai.facebook.com/blog/-introducing-pytorch3d-an-open-source-library-for-3d-deep-learning",
+    "https://www.facebook.com/events/%E3%81%BE%E3%81%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BCmufg-park/%E8%AA%AD%E5%BE%8C%E3%82%AB%E3%83%95%E3%82%A7%E3%81%BE%E3%81%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BCmufg-p-202610/28383591377970326/",
+    "https://developers.facebook.com/documentation/meta-content-library/get-access/mcl-application-guide",
+    "https://www.facebook.com/events/%E7%9C%8C%E7%AB%8B%E9%95%B7%E9%87%8E%E5%9B%B3%E6%9B%B8%E9%A4%A8%E4%BF%A1%E5%B7%9E%E5%AD%A6%E3%81%B3%E5%89%B5%E9%80%A0%E3%83%A9%E3%83%9C/11%E6%9C%88%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC%E3%82%AB%E3%83%BC%E3%83%89%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86/1390269002882908/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "ライブラリー note 社長",
+   "results": [
+    "https://note.com/tgoto",
+    "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E8%B2%9E%E9%A1%95",
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://note.com/d2cr_note/n/n5f6faf94a3df",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/recruit_laiblitz",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://diamond.jp/articles/-/388572",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ライブラリー X 投稿",
+   "results": [
+    "https://help.x.com/ja/using-x/media-studio-faqs",
+    "https://www.reddit.com/r/PPC/comments/1ey891d/ad_library_for_x_ads_creative/?tl=ja",
+    "https://liveboard.co.jp/information/202312002318.html",
+    "https://prtimes.jp/main/html/rd/p/000000233.000002036.html",
+    "https://www.youtube.com/watch?v=nqSqb2JRNxU",
+    "https://patterns.vektor-inc.co.jp/supported-themes/x-t9/",
+    "https://onlinelibrary.wiley.com/",
+    "https://commonslibrary.org/live-tweeting-at-rallies-and-marches/",
+    "https://www.arcadearchives.com/title/aca-178/",
+    "https://x.com/B_plus_LIBRARY"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部18頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部18頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部18頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部18頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部18頁・検索9回）"
+ }
+}

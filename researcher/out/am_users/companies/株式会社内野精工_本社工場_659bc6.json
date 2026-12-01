@@ -1,0 +1,242 @@
+{
+ "name": "株式会社内野精工 本社工場",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T10:05:27.267648+00:00",
+ "official_url": "http://uchinoseiko.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "内野精工の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2064266/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2064266/category/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "当社では、光学機器を含む産業機器向け金属部品・樹脂部品の",
+    "url": "https://mono.ipros.com/company/detail/2064266/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "医療機器向け微細加工技術で、手のひらに乗るサイズならどんな素材でも形に",
+    "url": "https://mono.ipros.com/company/detail/2064266/category/",
+    "pass": 3
+   },
+   {
+    "quote": "産業用機器・医療用機器部品の組立を行っております",
+    "url": "https://mono.ipros.com/company/detail/2064266/category/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://uchinoseiko.co.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2064266/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.onogomu.co.jp/cutting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/uchinoseiko/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohnoseiko.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohnoseiko.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://makino-seiko.co.jp/?page_id=506",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "内野精工 本社工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2064266/category/",
+    "https://www.onogomu.co.jp/cutting/",
+    "http://uchinoseiko.co.jp/",
+    "http://uchinoseiko.co.jp/company/",
+    "https://www.zen.co.jp/",
+    "https://pr.mono.ipros.com/ohnoseiko/product/detail/2000363606/",
+    "https://www.uchino-ss.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "内野精工 本社工場 会社概要 事業内容",
+   "results": [
+    "http://uchinoseiko.co.jp/company/profile/",
+    "http://uchinoseiko.co.jp/",
+    "https://www.atengineer.com/pr/uchinoseiko/company",
+    "https://eigyo-mfg.com/service/navi/company/fy3fFbA5fpXj",
+    "https://mono.ipros.com/product/detail/2000350385/",
+    "https://www.uchino.co.jp/company/profile/",
+    "https://www.ohnoseiko.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "内野精工 本社工場 お問い合わせ メール",
+   "results": [
+    "https://www.ohnoseiko.com/contact/",
+    "https://www.ohnoseiko.com/company/",
+    "https://makino-seiko.co.jp/?page_id=506",
+    "https://www.aiseiko.co.jp/contact/",
+    "https://www.uchino.co.jp/contact/",
+    "http://uchinoseiko.co.jp/",
+    "https://onoseiko.com/mail/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 内野精工 本社工場",
+   "results": [
+    "https://note.com/tomokiuchino",
+    "https://note.com/kyoei_seiko/n/n980e40331edd",
+    "https://note.com/monojirei/n/n484db453e92d",
+    "https://note.com/odakawatanabe/n/n1ded43d89491",
+    "https://note.com/genkaitoushi/n/na9edb7e1f802",
+    "https://note.com/keirimanx/n/n9f61e9cd6639",
+    "https://note.com/geographybu7/n/n0b48c807cbd5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 内野精工 本社工場",
+   "results": [
+    "https://x.com/elegelacom/status/2094288308931305610",
+    "https://x.com/Ohnoseiko_pr",
+    "https://x.com/England/status/2114852176463868299",
+    "https://x.com/murakoshimfg",
+    "https://x.com/SHOWASEIKO_",
+    "https://x.com/tokurikiseiko",
+    "https://x.com/nikkeideveloper/status/2103349012497850840"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 内野精工 本社工場",
+   "results": [
+    "https://jp.linkedin.com/in/徳昭-内野-25a751256",
+    "https://jp.linkedin.com/company/top-seiko-co-ltd",
+    "https://www.linkedin.com/in/david-hermance-98b6a0a1",
+    "https://www.linkedin.com/pulse/smileys-émojis-émoticônes-à-copiercoller-dans-linkedin-florence-marty",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://za.linkedin.com/in/laurinda-mabunda-90448a1a1",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 内野精工 本社工場",
+   "results": [
+    "https://www.facebook.com/pages/内野精工/186266154782378/",
+    "https://www.facebook.com/内野製作所-戸吹本社工場-2419237841436086/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/Kazu5995/posts/株式会社内野精工様-長岡第３工場増築工事-竣工引渡日乃出江口/1895657060525054/",
+    "https://www.facebook.com/uchinocoltd/",
+    "https://www.facebook.com/nittoseiko/posts/ニュースレター11月号を発行しました-11月10日より受注を開始した-新型電流制御ナットランナkx-r1-シリーズの誕生についてご紹介-その他にも当社のモノづく/1856578995904693/",
+    "https://www.facebook.com/nittoseiko/posts/11月4日水-α-station-エフエム京都one-fine-dayの月一コーナーayabe-connects毎月第１水曜日-10時35分ごろoa予定に日東精/1841719734057286/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "内野精工 本社工場 note 社長",
+   "results": [
+    "http://uchinoseiko.co.jp/",
+    "https://www.atengineer.com/pr/uchinoseiko/company",
+    "http://uchinoseiko.co.jp/company/",
+    "https://compalyze.co.jp/company/5012401003534",
+    "https://www.ohnoseiko.com/company/",
+    "https://www.uchino.co.jp/news/news-new-president20241201/",
+    "https://www.nose-seiko.co.jp/ja/company/message/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "内野精工 本社工場 X 投稿",
+   "results": [
+    "http://uchinoseiko.co.jp/",
+    "http://uchinoseiko.co.jp/company/profile/",
+    "https://x.com/wing120th/status/2023836585268310456",
+    "https://x.com/i/trending/2119073832057143612",
+    "http://ohno-seiko.jp/",
+    "https://www.uchino-ss.co.jp/",
+    "https://tsklmb.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

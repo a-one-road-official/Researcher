@@ -1,0 +1,596 @@
+{
+ "name": "株式会社日本メンブレン",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:39:20.224249+00:00",
+ "official_url": "https://n-membrane.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "代表取締役 吉田 厚英",
+    "url": "https://n-membrane.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役",
+    "value": "吉田 厚英",
+    "url": "https://www.nm-fa.com/company/",
+    "pass": 3
+   },
+   {
+    "label": "代表者役職",
+    "value": "代表取締役",
+    "url": "https://www.shibashin.jp/business_support/detail/n-membrane/",
+    "pass": 3
+   },
+   {
+    "label": "代表者名",
+    "value": "吉田　厚英",
+    "url": "https://www.shibashin.jp/business_support/detail/n-membrane/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "19名",
+    "url": "https://n-membrane.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "19名",
+    "url": "https://www.nm-fa.com/company/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "143-0013　東京都大田区大森南4-6-15　テクノFRONT森ヶ崎408号",
+    "url": "https://n-membrane.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "143-0013 東京都大田区大森南4-6-15　テクノFRONT森ヶ崎408号",
+    "url": "https://www.nm-fa.com/company/",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "東京都大田区大森南4-6-15 テクノフロント森ケ崎408号",
+    "url": "https://www.shibashin.jp/business_support/detail/n-membrane/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "■ 各種電子機器用メンブレンスイッチ・シートスイッチのデザイン、設計、製造及び販売 ■ 各種電子機器用印刷物のデザイン・設計・印刷及び販売 ■ 各種カスタム操作パネル、キーボードの開発・設計・製造及び販売 ■ 各種キーボード用インターフェイス回路の設計及びソフト開発 ■ プリント配線板の設計・部品実装・製造及び販売 ■ 各種電気コードの端末加工及び各種コネクターのアセンブル・電子部品販売 ■ 実装関連設備及び副資材の販売 ■ LED照明の販売、取り付け工事（アイリスオーヤマ取扱店） ■ 電気工事全般 ■ 機械工具古物販売",
+    "url": "https://n-membrane.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "ファクトリーオートメーション事業全般（組み立て・設計・据付　他） 基板・シーケンサ・タッチパネル等のソフトウェア開発 機械工具古物販売（基板実装ラインを中心とした中古装置、メンテナンスパーツの販売） 各種カスタム操作パネル、キーボードの開発・設計・製造及び販売 メンブレンスイッチ、シートスイッチのデザイン・設計・製造及び販売 各種電子機器用印刷物のデザイン・設計・印刷及び販売",
+    "url": "https://www.nm-fa.com/company/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先銀行",
+    "value": "芝信用金庫新蒲田支店、横浜銀行蒲田支店、三井住友銀行溝ノ口支店",
+    "url": "https://n-membrane.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "（株）吉田製作所、三菱電機（株） 関連会社、アヴネット（株）、鎌倉光機（株）、浜松ホトニクス（株）、長野オリンパス（株）、日本フェンオール（株）、（株）ジーシー、日本電気化学（株）、ミナト医科学（株） 、ファナック（株）、（株）セガ、大和無線電器（株）、ニチユ三菱フォークリフト（株）、NECプラットフォームズ（株） 、（株）トップ、オムロン（株）、東京レーダー（株）、（株）光波、スタンレー電気（株）、日東電工（株）、奥原電気（株）、第一実業（株）、（株）秩父富士、東京コスモス電機（株）、カシオ計算機（株）、（株）本田技術研究所、リコーエレメックス（株）、日本航空電子工業（株）、ケミコン長岡（株）、（株）メイコー、（株）ティーユーエレクトロニクス、（株）ソノコム、マランツエレクトロニクス（株）、カルソニックカンセイ（株）、シーエスワイ（株）、伊藤電機（株）、日川電気（株）、東亜エレクトロニクス（株）、荏原実業（株）、マリックス（株）、ヤマハ（株）、東京大学、東北大学、大阪大学　他　(順不同）",
+    "url": "https://n-membrane.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "取引先銀行",
+    "value": "芝信用金庫新蒲田支店、横浜銀行蒲田支店、三井住友銀行溝ノ口支店",
+    "url": "https://www.nm-fa.com/company/",
+    "pass": 3
+   },
+   {
+    "label": "主要取引先",
+    "value": "（株）鳥羽洋行／カルソニックカンセイ（株）／光栄産業（株）／鳥居電業／（株）メイコー／第一実業（株）／ファナック（株）／アヴネット（株）／長野オリンパス（株）／日本電気化学（株）／（株）セガ／大和無線電器（株）／鎌倉光機（株）／オムロン（株）／東京レーダー（株）／日東電工（株）／（株）秩父富士／カシオ計算機（株）／日川電機（株）／ヤマハ（株）／荏原実業（株）／日本航空電子工業（株）／三菱電機（株） 関連会社／マランツエレクトロニクス（株）／NECプラットフォームズ（株） 他　(順不同）",
+    "url": "https://www.nm-fa.com/company/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "芝信用金庫 担当支店",
+    "value": "新蒲田支店",
+    "url": "https://www.shibashin.jp/business_support/detail/n-membrane/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "これまで取り扱っておりましたディップカバーですが、 金型の消耗により、生産が困難になりました",
+    "url": "https://n-membrane.com/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで取り扱っておりましたディップカバーですが、 金型の消耗により、生産が困難になりました",
+    "url": "https://n-membrane.com/posts-smt/",
+    "pass": 1
+   },
+   {
+    "quote": "近年は工場自動化やロボット導入に関するご相談が増えているため、弊社でもFA事業にウェイトを置き、日々開発に力を入れております",
+    "url": "https://www.nm-fa.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "（株）鳥羽洋行／カルソニックカンセイ（株）／光栄産業（株）／鳥居電業／（株）メイコー／第一実業（株）／ファナック（株）／アヴネット（株）／長野オリンパス（株）／日本電気化学（株）／（株）セガ／大和無線電器（株）／鎌倉光機（株）／オムロン（株）／東京レーダー（株）／日東電工（株）／（株）秩父富士／カシオ計算機（株）／日川電機（株）／ヤマハ（株）／荏原実業（株）／日本航空電子工業（株）／三菱電機（株） 関連会社／マランツエレクトロニクス（株）／NECプラットフォームズ（株）",
+    "url": "https://www.nm-fa.com/company/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "昭和63年創業以来、「バランスとタイミング」、「人間尊重と、喜びを与える」を経営理念とし、「信頼される製品をお客様に提供し、敬愛される会社造りに徹する」を経営方針としております",
+    "url": "https://n-membrane.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "人の手・目に触れるスイッチ・視認部等の薄型化・小型化・軽量化をお客様と共に開発し良い製品を創り出す事に邁進しております",
+    "url": "https://n-membrane.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまの声に耳を傾け、お客さまに満足して頂ける製品をご提供し続けることで、幅広い分野でご利用頂いております",
+    "url": "https://n-membrane.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "常にその進化の先を見据え、新たな製品開発に努めております",
+    "url": "https://n-membrane.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "①カスタム製品(メンブレンスイッチ・基板・その他アセンブリ品・タッチパネル)",
+    "url": "https://n-membrane.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "これから世の中に出る製品に関して自社設計部と綿密な打ち合わせを",
+    "url": "https://n-membrane.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "各製品には多彩なオプションをご用意しております",
+    "url": "https://n-membrane.com/struct/wp-content/uploads/PrinterMounterRefrow-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "日本メンブレンは、昭和63年の創業以来、「バランスとタイミング」「人間尊重と、喜びを与える」を経営理念とし、「信頼される製品をお客様に提供し、敬愛される会社造りに徹する」を経営方針としております",
+    "url": "https://www.nm-fa.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社はこれまで、お客様の声に耳を傾け、お客様にご満足いただける製品をご提供し続けることで、幅広い分野でご利用いただいてまいりました",
+    "url": "https://www.nm-fa.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "当社がお勧めしたい商品・製品・サービス・技術等",
+    "url": "https://www.shibashin.jp/business_support/detail/n-membrane/",
+    "pass": 3
+   },
+   {
+    "quote": "創立以来カスタム製品、特にメンブレンスイッチ及び操作パネル関連の設計・開発を手掛けてまいりました",
+    "url": "https://www.shibashin.jp/business_support/detail/n-membrane/",
+    "pass": 3
+   },
+   {
+    "quote": "（取扱製品・材質等）メンブレンスイッチに関しては、主にポリエステルフィルムを素材としており、薄型・軽量化に適したスイッチの供給に対応いたします",
+    "url": "https://www.shibashin.jp/business_support/detail/n-membrane/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "当社の強みとして、設計から試作・量産製造、検査までを全工程一貫生産することで低コスト・高品質・短納期を実現します",
+    "url": "https://n-membrane.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "カーでのテスト実装ラインなどの小ロット生産に最適です",
+    "url": "https://n-membrane.com/struct/wp-content/uploads/e997ef6c88636ca2ec60f2cfbfae6e03.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "およぶ大型ラインに流すには惜しい少量生産枚数",
+    "url": "https://n-membrane.com/struct/wp-content/uploads/e997ef6c88636ca2ec60f2cfbfae6e03.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社の強みとしては、設計から試作・量産製造、検査までを全工程一貫生産することで低コスト・高品質・短納期を実現します",
+    "url": "https://www.shibashin.jp/business_support/detail/n-membrane/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "リフロー炉に掛けられない樹脂系基板の実装に",
+    "url": "https://n-membrane.com/struct/wp-content/uploads/e997ef6c88636ca2ec60f2cfbfae6e03.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "リフロー炉に掛けられない樹脂系基板の実装も、MH-250CVのヒーターであれば",
+    "url": "https://n-membrane.com/struct/wp-content/uploads/e997ef6c88636ca2ec60f2cfbfae6e03.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（取扱製品・材質等）メンブレンスイッチに関しては、主にポリエステルフィルムを素材としており、薄型・軽量化に適したスイッチの供給に対応いたします",
+    "url": "https://www.shibashin.jp/business_support/detail/n-membrane/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ 株式会社日本メンブレン営業グループ",
+    "url": "https://n-membrane.com/struct/wp-content/uploads/4323fd33640b91484032a899b9203b81.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 - 株式会社 日本メンブレン — 会社概要 - 株式会社 日本メンブレン 株式会社 日本メンブレン https://n-membrane.com > company",
+    "url": "https://n-membrane.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日本メンブレン会社概要 — 日本メンブレン会社概要 nm-fa.com https://www.nm-fa.com > company",
+    "url": "https://www.nm-fa.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 日本メンブレン の 会社概要 ・製品情報 | Metoree — 株式会社 日本メンブレン の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/5025/",
+    "pass": 3
+   },
+   {
+    "quote": "日本メンブレン | 企業 情報 | イプロスものづくり — 日本メンブレン | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/63970/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 日本メンブレン | ビジネスサポートネット - 芝信用金庫 — 株式 会社 日本メンブレン | ビジネスサポートネット - 芝信用金庫 芝信用金庫 https://www.shibashin.jp > detail > n-membrane",
+    "url": "https://www.shibashin.jp/business_support/detail/n-membrane/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 日本メンブレン — お問い合わせ - 株式会社 日本メンブレン 株式会社 日本メンブレン https://n-membrane.com > contact",
+    "url": "https://n-membrane.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 日本メンブレン | ビジネスサポートネット - 芝信用金庫 — 株式会社 日本メンブレン | ビジネスサポートネット - 芝信用金庫 芝信用金庫 https://www.shibashin.jp > detail > n-membrane",
+    "url": "https://www.shibashin.jp/business_support/detail/n-membrane/",
+    "pass": 3
+   },
+   {
+    "quote": "日本メンブレン 会社概要 — 日本メンブレン 会社概要 nm-fa.com https://www.nm-fa.com > company",
+    "url": "https://www.nm-fa.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日本メンブレン | 企業情報 | イプロスものづくり — 日本メンブレン | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/63970/",
+    "pass": 3
+   },
+   {
+    "quote": "新着情報 - 株式会社 日本メンブレン — 新着情報 - 株式会社 日本メンブレン 株式会社 日本メンブレン https://n-membrane.com > news",
+    "url": "https://n-membrane.com/news/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://n-membrane.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://n-membrane.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://n-membrane.com/information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://n-membrane.com/smt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://n-membrane.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://n-membrane.com/posts-smt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://n-membrane.com/news/tri%E5%8F%B0%E6%B9%BE3d%E3%80%80aoi%E4%B8%AD%E5%8F%A4%E8%A8%AD%E5%82%99%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://n-membrane.com/%E4%B8%AD%E5%8F%A4%E3%83%9E%E3%82%A6%E3%83%B3%E3%82%BF%E3%83%BC%E6%83%85%E5%A0%B1/%E4%B8%AD%E5%8F%A4%E3%83%9E%E3%82%A6%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%AE%E5%A3%B2%E8%B2%B7%E3%82%82%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://n-membrane.com/struct/wp-content/uploads/e997ef6c88636ca2ec60f2cfbfae6e03.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://n-membrane.com/struct/wp-content/uploads/PrinterMounterRefrow-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://n-membrane.com/struct/wp-content/uploads/FDL2014JP3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://n-membrane.com/struct/wp-content/uploads/meisho_catalog.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://n-membrane.com/struct/wp-content/uploads/4323fd33640b91484032a899b9203b81.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nm-fa.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/5025/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.shibashin.jp/business_support/detail/n-membrane/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nm-fa.com/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "日本メンブレン 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.zen.co.jp/",
+    "https://www.xeffect.com/small/",
+    "https://shinko56.com/plastic.html",
+    "https://mono.ipros.com/cg2/%E7%9C%9F%E7%A9%BA%E6%B3%A8%E5%9E%8B/",
+    "https://nihonyoki.co.jp/sisaku/",
+    "https://n-membrane.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "日本メンブレン 会社概要 事業内容",
+   "results": [
+    "https://n-membrane.com/company/",
+    "https://www.nm-fa.com/company/",
+    "https://metoree.com/companies/5025/",
+    "https://mono.ipros.com/company/detail/63970/",
+    "https://www.shibashin.jp/business_support/detail/n-membrane/",
+    "https://compalyze.co.jp/company/4010801009103",
+    "https://www.ccnet21.ne.jp/company/1643",
+    "https://n-membrane.com/",
+    "https://daicen.com/company/overview/",
+    "https://www.nm-fa.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "日本メンブレン お問い合わせ メール",
+   "results": [
+    "https://n-membrane.com/contact/",
+    "https://www.shibashin.jp/business_support/detail/n-membrane/",
+    "https://www.nm-fa.com/company/",
+    "https://mono.ipros.com/company/detail/63970/",
+    "https://n-membrane.com/news/",
+    "https://daicen.com/inquiry/",
+    "https://inquiry.nec.com/webapp/form/26880_wtnb_3/index.do?inqid=108manufacture_dx",
+    "https://ssl2.attend.jp/e13643/contact/",
+    "https://www.tjsys.co.jp/form/contact.php?blogid=2&entryid=4118&formid=contact-em",
+    "https://www.nm-fa.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 日本メンブレン",
+   "results": [
+    "https://note.com/reny12779/n/nfdbc9fcc85e0",
+    "https://note.com/witty_falcon8350/n/n50dfad4cb133",
+    "https://note.com/jrs1188/n/n0a5e37f31310",
+    "https://note.com/mocchan/n/n9e7fff18bfba",
+    "https://note.com/jpreportocean/n/ne697ee10abf2",
+    "https://note.com/deltacf/n/nba6d117649de",
+    "https://note.com/mocchan/n/n442bb6fbb4c5",
+    "https://note.com/ryo_070109/n/nb67540d307dd",
+    "https://note.com/eager_hare1953/n/n13503b0cc4e3",
+    "https://note.com/symbiosis17/n/nc498fd6e01d6"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 日本メンブレン",
+   "results": [
+    "https://x.com/kobahawk/status/2066332500759306518",
+    "https://x.com/watch_akiba/status/2072562201576308738",
+    "https://x.com/FiltrationJ/status/2125469340556501295",
+    "https://x.com/Kaiji_Press/status/1851587829488619958",
+    "https://x.com/semi_journal_jp/status/2116134713283035312",
+    "https://x.com/kyodonewsprwire/status/2094213757635535176",
+    "https://x.com/jimin_koho/status/2097599843552403787",
+    "https://x.com/Kaiji_Press/status/2031143736374366227",
+    "https://x.com/chutoislam/status/2071024975226773668",
+    "https://x.com/Tsukumo_eX/status/826273019928604672"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 日本メンブレン",
+   "results": [
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%A1%E3%83%B3%E3%83%96%E3%83%AC%E3%83%B3%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%81%A8%E5%AE%B9%E9%87%8F%E6%80%A7%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91-hytronax-08xke",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E6%AD%AF%E7%A7%91%E7%94%A8%E3%83%A1%E3%83%B3%E3%83%96%E3%83%AC%E3%83%B3%E3%81%8A%E3%82%88%E3%81%B3%E9%AA%A8%E7%A7%BB%E6%A4%8D%E4%BB%A3%E6%9B%BF%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AE%E6%9C%80%E6%96%B0%E5%8B%95%E5%90%91-conduitcorex-zyaqe",
+    "https://jp.linkedin.com/pulse/%E3%83%A1%E3%83%B3%E3%83%96%E3%83%AC%E3%83%B3%E3%83%90%E3%82%A4%E3%82%AA%E3%83%AA%E3%82%A2%E3%82%AF%E3%82%BF%E3%83%BC%E3%81%AE%E6%97%A5%E6%9C%AC%E4%BC%81%E6%A5%AD%E3%81%A8%E6%B5%B7%E5%A4%96%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC-platen-pulse-lrq8e",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%96%E3%83%AC%E3%83%B3%E3%82%AD%E3%83%BC%E3%83%91%E3%83%83%E3%83%89%E5%B8%82%E5%A0%B42026%E5%B9%B4%E7%89%88-artisan-yield-oe0re",
+    "https://jp.linkedin.com/pulse/pcb-%E3%83%A1%E3%83%B3%E3%83%96%E3%83%AC%E3%83%B3%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E6%A5%AD%E7%95%8C%E3%81%AE%E4%B8%BB%E8%A6%81%E4%BC%81%E6%A5%AD10%E7%A4%BE-aurora-insight-labs-nikme",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E8%87%AA%E5%8B%95%E8%BB%8A%E7%94%A8%E6%8F%9B%E6%B0%97%E3%83%A1%E3%83%B3%E3%83%96%E3%83%AC%E3%83%B3%E5%B8%82%E5%A0%B4%E3%81%AE%E6%9C%80%E6%96%B0%E5%8B%95%E5%90%91-eltrixav-acr4f",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AEcmp-%E3%83%A1%E3%83%B3%E3%83%96%E3%83%AC%E3%83%B3%E5%B8%82%E5%A0%B4%E8%A6%8B%E9%80%9A%E3%81%972026-drafter-drive-10s0e",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E9%AB%98%E6%80%A7%E8%83%BD%E3%83%A1%E3%83%B3%E3%83%96%E3%83%AC%E3%83%B3%E7%B4%A0%E6%9D%90%E5%B8%82%E5%A0%B4%E3%81%AE%E6%88%90%E9%95%B7%E8%A6%81%E5%9B%A0-triallens-market-insights-1qgve",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E3%83%95%E3%83%AC%E3%82%AD%E3%82%B7%E3%83%96%E3%83%AB%E3%82%B8%E3%82%AA%E3%83%A1%E3%83%B3%E3%83%96%E3%83%AC%E3%83%B3%E5%B8%82%E5%A0%B4%E8%A6%8B%E9%80%9A%E3%81%972026-lattice-lead-dbcse",
+    "https://ro.linkedin.com/in/madalina-feraru/en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 日本メンブレン",
+   "results": [
+    "https://www.facebook.com/groups/1718898918164455/posts/25980906031537072/",
+    "https://www.facebook.com/MorningPitch/posts/%E7%AC%AC588%E5%9B%9E-%E6%97%A5%E6%9C%AC%E6%88%90%E9%95%B7%E6%88%A6%E7%95%A5%E9%87%8D%E7%82%B9%E9%A0%98%E5%9F%9F%E7%AC%AC%E4%B9%9D%E5%BC%BE%E3%83%9E%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E9%87%8D%E8%A6%81%E9%89%B1%E7%89%A9%E9%83%A8%E7%B4%A0%E6%9D%90%E7%89%B9%E9%9B%86%E3%83%9E%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%81%8C%E6%8C%91%E3%82%80%E8%B3%87%E6%BA%90%E5%9C%B0%E6%94%BF%E5%AD%A6%E3%83%AA%E3%82%B9%E3%82%AF%E3%81%A8%E6%97%A5%E6%9C%AC%E3%81%AE%E5%8B%9D%E3%81%A1%E7%AD%8B5%E7%A4%BE%E7%9B%AE%E3%81%AF%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%82%A2%E3%83%A1%E3%83%B3%E3%83%96%E3%83%AC%E3%83%B3-%E5%8F%96/1486411340180877/",
+    "https://www.facebook.com/nanamica/posts/-nanamica-regal-shoe-co-collaboration-vol4-nanamica%E3%81%AF%E6%97%A5%E6%9C%AC%E3%81%AE%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BA%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89regal-shoe-co%E3%81%A8%E3%81%AE4%E5%9B%9E/1508179631354603/",
+    "https://www.facebook.com/funakoshireserchinstituteofperiodontology/posts/%E6%A2%85%E3%81%AE%E9%A6%99%E3%82%8A%E3%81%8C%E7%88%BD%E3%82%84%E3%81%8B%E3%81%AB%E6%BC%82%E3%81%86%E6%98%A5%E6%9A%96%E3%81%AE%E5%80%99%E5%85%88%E7%94%9F%E6%96%B9%E7%9A%86%E6%A7%98%E3%81%AB%E3%81%8A%E3%81%8B%E3%82%8C%E3%81%BE%E3%81%97%E3%81%A6%E3%81%AF%E3%81%94%E5%81%A5%E5%8B%9D%E3%81%AE%E3%81%93%E3%81%A8%E3%81%A8%E5%AD%98%E3%81%98%E3%81%BE%E3%81%99-%E3%81%95%E3%81%A62021%E5%B9%B44%E6%9C%8810%E6%97%A5%E5%9C%9F2000-2130%E3%82%88%E3%82%8Ageistlich%E4%B8%BB%E5%82%AC-web%E8%AC%9B/2261623150637708/",
+    "https://www.facebook.com/QuintessencePublishingJP/videos/2025%E5%B9%B47%E6%9C%88%E6%96%B0%E5%88%8A%E6%9B%B8%E7%B1%8D%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/1422745315709479/",
+    "https://www.facebook.com/MATLABJapan/posts/membrane%E8%86%9C%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E5%8F%AF%E8%A6%96%E5%8C%96%E3%81%8C%E4%BB%8A%E3%81%AE%E3%83%AD%E3%82%B4%E3%81%A8%E9%81%95%E3%81%84%E3%81%BE%E3%81%99%E3%81%AD%E3%81%93%E3%81%AE%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E6%97%A5%E6%9C%AC%E3%81%A7%E6%89%8B%E3%81%AB%E3%81%97%E3%81%9F%E6%96%B9%E3%81%AF%E3%81%84%E3%82%8B%E3%81%AE%E3%81%A7%E3%81%97%E3%82%87%E3%81%86%E3%81%8B/1381793474139682/",
+    "https://www.facebook.com/LinusTech/videos/the-all-razer-gaming-setup/1161538006266762/",
+    "https://www.facebook.com/dainese.hiroshima/posts/%E6%BF%A1%E3%82%8C%E3%81%9F%E6%89%8B%E5%85%83%E3%81%AF%E9%9B%86%E4%B8%AD%E5%8A%9B%E3%82%92%E5%A5%AA%E3%81%84%E3%81%BE%E3%81%99-udine-wp-gloves-%E3%81%AF%E9%98%B2%E6%B0%B4%E9%80%8F%E6%B9%BFd-dry-%E3%83%A1%E3%83%B3%E3%83%96%E3%83%AC%E3%83%B3%E3%82%92%E6%8E%A1%E7%94%A8%E3%81%97%E3%81%9F%E5%AF%92%E3%81%84%E5%AD%A3%E7%AF%80%E3%81%AE%E8%A1%97%E4%B9%97%E3%82%8A%E3%81%AB%E6%9C%80%E9%81%A9%E3%81%AA%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%96-%E3%83%8A%E3%83%83%E3%82%AF%E3%83%AB%E9%83%A8%E5%88%86/1661892159058079/",
+    "https://www.facebook.com/tokiwagrp/albums/631921846938043/",
+    "https://www.facebook.com/日本メンブレン-1117912024888367/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "日本メンブレン note 社長",
+   "results": [
+    "https://note.com/itshachou/n/n08f7ffe56bc7",
+    "https://note.com/mocchan/n/nea33139d8dab",
+    "https://note.com/ceramic711/n/n51017bfadb5c",
+    "https://www.reddit.com/r/osugame/comments/pk85oa/will_osu_kill_my_laptop_membrane_keyboard/?tl=ja",
+    "https://note.com/tag/%E3%83%A1%E3%83%B3%E3%83%96%E3%83%AC%E3%83%B3",
+    "https://www.youtube.com/watch?v=sgGzLX2lkew",
+    "https://pc.watch.impress.co.jp/docs/column/keyboard-relay/2089979.html",
+    "https://note.com/copkbd",
+    "https://n-membrane.com/switch/custom/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "日本メンブレン X 投稿",
+   "results": [
+    "https://n-membrane.com/",
+    "https://www.reddit.com/r/ANBERNIC/comments/1k9sac7/made_rg40xxv_abx_and_y_buttons_better_with_softer/?tl=ja",
+    "https://x.com/BREIMEN_JP/status/1887494123881681026",
+    "https://metoree.com/categories/2047/",
+    "https://www.youtube.com/watch?v=u2EnenYkekA",
+    "https://gosoudan.dental-plaza.com/tidings/2017/04/27/1120",
+    "https://n-membrane.com/%E3%81%94%E6%B3%A8%E6%96%87%E6%83%85%E5%A0%B1/",
+    "https://www.youtube.com/watch?v=SpzZngotGVY",
+    "https://jglobal.jst.go.jp/public/200902286768505163",
+    "https://n-membrane.com/2026/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像5件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式8頁／PDF・画像5件／外部7頁・検索9回）"
+ }
+}

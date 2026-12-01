@@ -8,47 +8,649 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-11-09T22:38:07.419237+00:00",
+ "researched_at": "2026-12-01T09:40:06.235266+00:00",
  "evidence": {
-  "一次情報の探し方": [
+  "失敗・落とし穴": [
    {
-    "quote": "マクロ経済統計の平均値による議論は、産業別の詳細な実態を覆い隠し、競争優位分野の可能性を過小評価するとともに、課題分野への適切な政策介入を困難にする",
+    "quote": "実際に、経済のファンダメンタルを決めるのは生産性であり、経済学において長期の経済",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "働生産性の比較を行う際には注意が必要となる",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "たが、 製造業において完全には対応していない部分が存在している点には注意が必要である",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "滝澤（2016、2018）などでも注意喚起されてきた通り、 産業別生産性の絶",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "対水準を国際比較する際には十分な注意が必要である",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "うした質の調整は引き続いての課題となっており、 結果の解釈に十分な注意が必要となる",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "いる業種とが混在しているという意味で高い異質性を示している点には注意が必要である",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "squares estimators of Π ’s (which are the best linear unbiased estimators) in the",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "generates quite different results although there is no uniform bias. Except for",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ータの出典とデータの作成基準及び産業分類が異なるため、単純には比較できない点に注意",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "滝澤 （2016、2018、2020） などでも繰り返し注意喚起されてきた通り、 産",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "業別生産性の絶対水準を国際比較する際には十分な注意が必要である",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "to considerable biases. First, expenditure-based PPPs include prices of",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "high distribution margins in Japan and therefore to a substantial bias in",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "systematic bias in our UVRs across industries. 1 In branches that in-",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "processes of factor substitution, skill-biases in technological change, etc. In addition, the dataset,",
+    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "産業別価格水準指数の計測を行い、併せて、生産性水準の比較と格差の要因検証を行って",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "なお、2017 年度国民経済計算年次推計においても、これまで同様、産業を29（製造業で",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Pilat et al (1993), Canada from De Jong (1996), Germany from ICOP/LCRA estimates (1996),",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "estimated the Laspeyres and Paasche indices by using the indirect comparison via the USA.",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Maddison and Rao (1996). In order to estimate πj (j=1,..M) and η i (i=1,..n), it is",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "impossible to estimate all the parameters due to the presence of perfect",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "multicollinearity. So it is customary to estimate all the parameters after imposing a",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "States, all the PPPs and commodity specific effects ( ηi) are all estimated using US",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The computational scheme to compute estimates of πj’s and ηi’s is very similar to that",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "estimates coincide with PPPs and P i’s from the Rao system. However, the Rao",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本研究は、日本生産性本部が2024年12月に公表した「産業別労働生産性水準の国際比較2024」の最新データ（2020年基準）を用いて、日本の産業別労働生産性の実態を詳細に分析し、従来の「日本の生産性は一律に低い」という通説に対する実証的検証を行った",
     "url": "https://note.com/btobmarketing/n/n7bb1cd09fab1",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "AI時代の採用面接メソッド〜フリートーク面接からの転換〜（曽和利光）",
-    "url": "https://apj.aidem.co.jp/current/detail/5282.html",
+    "quote": "業種別の詳細分析を行い、「日本の生産性は一律に低い」という通説を実証的に検証する",
+    "url": "https://note.com/btobmarketing/n/n7bb1cd09fab1",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "アイデム人と仕事研究所 - 人材の採用・育成・活用・定着に資する情報を提供",
-    "url": "https://apj.aidem.co.jp/current/detail/5282.html",
+    "quote": "構造的要因に対する具体的な政策介入効果の検証",
+    "url": "https://note.com/btobmarketing/n/n7bb1cd09fab1",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "採用面接で、応募者の中から「自社に合った人をどう見極めるか？」について、実践的な方法や企業が考えておかなければならないポイントを解説します",
-    "url": "https://apj.aidem.co.jp/current/detail/5282.html",
+    "quote": ". These estimates make use of ICOP's unit value ratios, but - in contrast to the estimates presented here - output and employment are directly taken from national accounts of individual countries instead of from industrial surveys and manufacturing censuses.",
+    "url": "https://www.rug.nl/ggdc/productivity/pr-projects/icop?lang=en",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "information are derived from the same primary source. However, production censuses and industrial surveys often",
+    "quote": "measures. Some discussion focussed on the data estimates for the 31 countries included in the",
     "url": "https://www.ilo.org/media/305836/download",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "primary source. For manufacturing the best source is the national census",
+    "quote": "estimates include 31 countries for the total economy (see Table 1) and 23 countries for",
+    "url": "https://www.ilo.org/media/305836/download",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "based estimates of labour productivity are obtained on the basis of purchasing power parities",
+    "url": "https://www.ilo.org/media/305836/download",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "with the estimates of purchasing power parities and unit value ratios.",
+    "url": "https://www.ilo.org/media/305836/download",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "3 In a limited number of cases the GGDC database also provides estimates of capital stock. The GGDC database is",
+    "url": "https://www.ilo.org/media/305836/download",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "can differ substantially, and the effect on GDP estimates can be as much as 15 to 20 per cent.",
+    "url": "https://www.ilo.org/media/305836/download",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The estimates in this paper are still based on guidelines laid down in the old United",
+    "url": "https://www.ilo.org/media/305836/download",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "also to annual working hours. Estimates of employment are for the average number of persons",
+    "url": "https://www.ilo.org/media/305836/download",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "provide employment estimates within the national accounts framework. For most countries",
+    "url": "https://www.ilo.org/media/305836/download",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "employment estimates are derived from labour force or population surveys. Using these",
+    "url": "https://www.ilo.org/media/305836/download",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Comprehensive estimates of annual working hours are difficult to obtain and their",
+    "url": "https://www.ilo.org/media/305836/download",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "United Kingdom and the United States, estimates of hours actually worked (as opposed to",
+    "url": "https://www.ilo.org/media/305836/download",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "However, the international comparability of these estimates is questionable. For most other",
+    "url": "https://www.ilo.org/media/305836/download",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "supplemented with estimates of “unusual” working hours (such as overtime) and various types",
+    "url": "https://www.ilo.org/media/305836/download",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "work. Estimates for use with the component method generally are obtained by combining",
+    "url": "https://www.ilo.org/media/305836/download",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "since 1950.1 The productivity level estimates are based on the industry-",
     "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "technological areas during the past decade. Nevertheless, recent estimates",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "were derived from the ICP estimates.",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "based on sectoral estimates. See Mulder and Maddison (1993) for a detailed account of",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "bis 1988, Wiesbaden). It should be emphasized that our estimates for Germany are based",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "many, and 2,161 in Japan. These estimates refer to \"actual hours,\"",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Source: See table I and tables A-3 and A-4. All estimates are based on the geometric average of the UVRs at own country",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "uted part of the estimated gain of U.S. manufacturing output compared",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "benchmark estimates of relative productivity levels for 1987 to obtain",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Source: See table 4 for manufacturing estimates. For total economy, GDP (in national currencies) and employment 1960",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "our manufacturing estimates, the total economy figures are converted to U.S. dollars with Fisher PPPs for 1985 (provided",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Estimates of labor productivity can be referred to as \"single factor",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "parative measures of per capita income. Sectoral estimates of labor",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "comparability of the official estimates for the various countries is very",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "weak. We then converted these capital stock estimates into U. S. dollars,",
+    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "tables and capital stock estimates for the EU members. The capital stock database covers 25",
+    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "education and health) are hard to measure. Output valuation in the latter sectors is partly estimated by",
+    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "countries and over time. Econometric estimates might be used as an alternative.",
+    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Eurostat can deliver sample weights of the LFS which can be used to estimate population levels.",
+    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "accuracy of the estimate. Note also that as a first approximation we can use total economy",
+    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "estimates (or broad sectors), instead of detailed industry estimates. It is not clear whether",
+    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "commonly used to estimate capital stocks. This method requires series of real investment and",
+    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "-2. as OECD series start only in 1960, they are not long enough to generate a full stock estimate",
+    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "time series estimates for longer periods (see OECD 1998c, p.45 vv).",
+    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "inventory method to build up a stock estimate. To interpolate between the benchmarks, we can",
+    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "series were taken from Eurostat, including estimates backwards as far as to 1870. Aim of this",
+    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "project was to arrive at an estimate of the capital stock for the EU as a whole, including countries",
+    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "stock estimates were based completely on data available within Eurostat. The data for France,",
+    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "stage, but needs to be cross-checked and supplemented with national sources, for example",
+    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "between efficiency used in estimate of the productive capital stock and the measure of",
+    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    }
   ],
   "実例": [
+   {
+    "quote": "第三に、 これらの結果を他国の産業別労働生産性水準でベ",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "その結果、2005 年の",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "るが、米国を 100 とした場合、日本は 70 との計測結果が得られている",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "得られた結果は、1991 年以前の時期において、日本が製造業と非製造業の両方で米国",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "おける生産性は米国の 6 割、 非製造業の生産性は同じく 45%程度であるとの結果を示して",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ス業といった非製造業で相対的に低い TFP 水準になっているとの結果も得られている",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "(付加価値) が増加 した結果、生産性が向上するパターンに対応している",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3 次産業では、 滝澤（2018）の結果同様、 金融・保険、 専門・科学技術、 業務支援サービス（研",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "年時点の結果と比べると製造業でやや格差が縮小、サービス産業でやや格差が拡大している",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "図２は、1997 年時点のデータを用いて同様の試算結果を描画したものである",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "水準に関する日米格差が拡大している結果、サービス産業全体の日米の労働生産性格差も拡",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "結果として、 製造業全体の労働生産性格差についても、97 年から 2017 年にかけて",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "今回の結果は、 こうした先端的テクノロジーのフロンティアである米国にさ",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "次に、 ドイツとの比較の結果を示す",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2017 年の労働生産性比較の結果を示した図３から",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "幅に改善している点は、対米比較の結果と同様に注目すべきであろう",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "以下では、 米国、 ドイツの他、欧州諸国との比較の結果を示す",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "図７には宿泊・飲食サービスの国際比較の結果が示されている",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "図８には、 運輸・郵便の結果が示されている",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、 異常な事態を除き、 日本の時間指定配送サービスは",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "図９には、情報・通信の国際比較の結果が示されている",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "図１０には、 専門・科学技術、業務支援サービスの国際比較の結果が示されている",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "with similar characteristics are matched, for example ladies’ shoes, cigarettes, cheese",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2. In the case that product matches in two binary comparisons appeared to be almost",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3. In some cases rather detailed matches were available for a particular country, but",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "not for the others. In that case, detailed product data was grouped. For example,",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "4. In a number of cases, important products (in terms of value) were only available at",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "product group. For example shoes in Indonesia and Korea were subdivided into men’s",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "This appeared not to be the case as shown in Table 2.1. Even in the machinery branch",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "For example, the last row in the table shows that the 256 products for which US data",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "researchers, use was made of experience collected in previous work, for example with",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "分析の結果、",
     "url": "https://note.com/btobmarketing/n/n7bb1cd09fab1",
@@ -434,347 +1036,245 @@
     "first_seen": "2026-11-09"
    }
   ],
-  "突き合わせ・推定": [
+  "一次情報の探し方": [
    {
-    "quote": "本研究は、日本生産性本部が2024年12月に公表した「産業別労働生産性水準の国際比較2024」の最新データ（2020年基準）を用いて、日本の産業別労働生産性の実態を詳細に分析し、従来の「日本の生産性は一律に低い」という通説に対する実証的検証を行った",
+    "quote": "Download full PDF article",
+    "url": "https://csls.ca/ipm-archive/issue-3/the-icop-manufacturing-database-international-comparisons-of-productivity-levels/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "IMPORTANT NOTE: You are advised to consult the publisher's version (publisher's PDF) if you wish to cite from",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Publisher's PDF, also known as Version of record",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "マクロ経済統計の平均値による議論は、産業別の詳細な実態を覆い隠し、競争優位分野の可能性を過小評価するとともに、課題分野への適切な政策介入を困難にする",
     "url": "https://note.com/btobmarketing/n/n7bb1cd09fab1",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "業種別の詳細分析を行い、「日本の生産性は一律に低い」という通説を実証的に検証する",
-    "url": "https://note.com/btobmarketing/n/n7bb1cd09fab1",
+    "quote": "AI時代の採用面接メソッド〜フリートーク面接からの転換〜（曽和利光）",
+    "url": "https://apj.aidem.co.jp/current/detail/5282.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "構造的要因に対する具体的な政策介入効果の検証",
-    "url": "https://note.com/btobmarketing/n/n7bb1cd09fab1",
+    "quote": "アイデム人と仕事研究所 - 人材の採用・育成・活用・定着に資する情報を提供",
+    "url": "https://apj.aidem.co.jp/current/detail/5282.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": ". These estimates make use of ICOP's unit value ratios, but - in contrast to the estimates presented here - output and employment are directly taken from national accounts of individual countries instead of from industrial surveys and manufacturing censuses.",
-    "url": "https://www.rug.nl/ggdc/productivity/pr-projects/icop?lang=en",
+    "quote": "採用面接で、応募者の中から「自社に合った人をどう見極めるか？」について、実践的な方法や企業が考えておかなければならないポイントを解説します",
+    "url": "https://apj.aidem.co.jp/current/detail/5282.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "measures. Some discussion focussed on the data estimates for the 31 countries included in the",
+    "quote": "information are derived from the same primary source. However, production censuses and industrial surveys often",
     "url": "https://www.ilo.org/media/305836/download",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "estimates include 31 countries for the total economy (see Table 1) and 23 countries for",
-    "url": "https://www.ilo.org/media/305836/download",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "based estimates of labour productivity are obtained on the basis of purchasing power parities",
-    "url": "https://www.ilo.org/media/305836/download",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "with the estimates of purchasing power parities and unit value ratios.",
-    "url": "https://www.ilo.org/media/305836/download",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "3 In a limited number of cases the GGDC database also provides estimates of capital stock. The GGDC database is",
-    "url": "https://www.ilo.org/media/305836/download",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "can differ substantially, and the effect on GDP estimates can be as much as 15 to 20 per cent.",
-    "url": "https://www.ilo.org/media/305836/download",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The estimates in this paper are still based on guidelines laid down in the old United",
-    "url": "https://www.ilo.org/media/305836/download",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "also to annual working hours. Estimates of employment are for the average number of persons",
-    "url": "https://www.ilo.org/media/305836/download",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "provide employment estimates within the national accounts framework. For most countries",
-    "url": "https://www.ilo.org/media/305836/download",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "employment estimates are derived from labour force or population surveys. Using these",
-    "url": "https://www.ilo.org/media/305836/download",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Comprehensive estimates of annual working hours are difficult to obtain and their",
-    "url": "https://www.ilo.org/media/305836/download",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "United Kingdom and the United States, estimates of hours actually worked (as opposed to",
-    "url": "https://www.ilo.org/media/305836/download",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "However, the international comparability of these estimates is questionable. For most other",
-    "url": "https://www.ilo.org/media/305836/download",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "supplemented with estimates of “unusual” working hours (such as overtime) and various types",
-    "url": "https://www.ilo.org/media/305836/download",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "work. Estimates for use with the component method generally are obtained by combining",
-    "url": "https://www.ilo.org/media/305836/download",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "since 1950.1 The productivity level estimates are based on the industry-",
+    "quote": "primary source. For manufacturing the best source is the national census",
     "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "technological areas during the past decade. Nevertheless, recent estimates",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "were derived from the ICP estimates.",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "based on sectoral estimates. See Mulder and Maddison (1993) for a detailed account of",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "bis 1988, Wiesbaden). It should be emphasized that our estimates for Germany are based",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "many, and 2,161 in Japan. These estimates refer to \"actual hours,\"",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Source: See table I and tables A-3 and A-4. All estimates are based on the geometric average of the UVRs at own country",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "uted part of the estimated gain of U.S. manufacturing output compared",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "benchmark estimates of relative productivity levels for 1987 to obtain",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Source: See table 4 for manufacturing estimates. For total economy, GDP (in national currencies) and employment 1960",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "our manufacturing estimates, the total economy figures are converted to U.S. dollars with Fisher PPPs for 1985 (provided",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Estimates of labor productivity can be referred to as \"single factor",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "parative measures of per capita income. Sectoral estimates of labor",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "comparability of the official estimates for the various countries is very",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "weak. We then converted these capital stock estimates into U. S. dollars,",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "tables and capital stock estimates for the EU members. The capital stock database covers 25",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "education and health) are hard to measure. Output valuation in the latter sectors is partly estimated by",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "countries and over time. Econometric estimates might be used as an alternative.",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Eurostat can deliver sample weights of the LFS which can be used to estimate population levels.",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "accuracy of the estimate. Note also that as a first approximation we can use total economy",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "estimates (or broad sectors), instead of detailed industry estimates. It is not clear whether",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "commonly used to estimate capital stocks. This method requires series of real investment and",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "-2. as OECD series start only in 1960, they are not long enough to generate a full stock estimate",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "time series estimates for longer periods (see OECD 1998c, p.45 vv).",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "inventory method to build up a stock estimate. To interpolate between the benchmarks, we can",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "series were taken from Eurostat, including estimates backwards as far as to 1870. Aim of this",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "project was to arrive at an estimate of the capital stock for the EU as a whole, including countries",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "stock estimates were based completely on data available within Eurostat. The data for France,",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "stage, but needs to be cross-checked and supplemented with national sources, for example",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "between efficiency used in estimate of the productive capital stock and the measure of",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    }
   ],
-  "失敗・落とし穴": [
+  "検索結果の抜粋": [
    {
-    "quote": "ータの出典とデータの作成基準及び産業分類が異なるため、単純には比較できない点に注意",
+    "quote": "産業別労働生産性水準の国際比較 2024 - jpc-net.jp — ベルの生産性」にブレイクダウンした上で、その動向を観察する。これまでも、滝澤(2016、2018、2020)(生産性レポート Vol.2、Vol.7、Vol.13 で公表)において、米国および主要先進国との労働生産性水準の産業別比較が行われてきた。本レポートでは、直近の生産性レポート Vol.13(滝澤(2020))の計測方法 ...",
     "url": "https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "滝澤 （2016、2018、2020） などでも繰り返し注意喚起されてきた通り、 産",
-    "url": "https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf",
+    "quote": "ICOP | Related Projects | Groningen Growth and Development ... — Apr 23, 2026 · The ICOP project now covers about 30 countries in Asia, East and West Europe, and North and South America. Comparisons of manufacturing output and productivity, which are based on unit value ratio comparisons and disaggregated into 16 manufacturing branches, are available for almost all of these countries.",
+    "url": "https://www.rug.nl/ggdc/productivity/pr-projects/icop?lang=en",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "業別生産性の絶対水準を国際比較する際には十分な注意が必要である",
-    "url": "https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf",
+    "quote": "The ICOP Manufacturing Database: International Comparisons of ... — This article describes the ICOP (International Comparisons of Output and Productivity) project’s methodology for constructing industry-of-origin international comparisons of manufacturing output and productivity using unit value ratios (UVRs) derived from manufacturing censuses. It presents benchmark results for over 30 countries ",
+    "url": "https://csls.ca/ipm-archive/issue-3/the-icop-manufacturing-database-international-comparisons-of-productivity-levels/",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "to considerable biases. First, expenditure-based PPPs include prices of",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
+    "quote": "University of Groningen Multilateral comparisons in the ICOP ... — To date, the ICOP project has undertaken a large number of bilateral comparisons spanning several benchmark years ranging from 1975 to 1997. The main focus of the ICOP work has been the comparison of manufacturing sector output and productivity. Detailed information from country censuses are used in obtaining the basic data for com",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
     "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "high distribution margins in Japan and therefore to a substantial bias in",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "systematic bias in our UVRs across industries. 1 In branches that in-",
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "processes of factor substitution, skill-biases in technological change, etc. In addition, the dataset,",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    }
   ],
   "手順・やり方": [
+   {
+    "quote": "[なんでやねん！ クレームを伝えるコツはツッコミ!?]",
+    "url": "https://apj.aidem.co.jp/current/detail/5282.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人の心が引き起こすさまざまなトラブルを取り上げ、その背景や解決方法、予防策などを探ります",
+    "url": "https://apj.aidem.co.jp/current/detail/5282.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "データから産業レベルの労働生産性を計算する手順をした後に、実務・政策的な議論に",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "計測方法を踏筐しつつ、利用可能な複数の公表データを組み合わせることで、分析用のデ",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "次に、 労働生産性の計測方法を示す",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "２．データと計測方法",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Prasada Rao, D. S., & Timmer, M. (2000). Multilateral comparisons in the ICOP project: issues, methods",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "of manufacturing sector output and productivity within the framework of the ICOP project. A",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "depth the problem of aggregation of unit value ratios. Various aggregation methods, both well-",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "known methods and new ones, are applied and sensitivity of the results is examined. New",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "multilateral aggregation methods are developed which take into account differences in number",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "data from the Food and Agriculture Organization and the Geary-Khamis method for",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "agricultural comparisons based on multilateral methods. Pilat and Rao (1991, 1996)",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "methods using recent major developments in the area of index number methods for",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "of aggregation of price data below the branch level. Index number methods including",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "the EKS, generalized EKS and CPD methods are described and applied. The",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "methods are employed in the aggregation. Computational procedures required to",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "make use of these methods are also discussed in detail. Results from all methods are",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "presented and the problem of selection of the aggregation method is discussed.",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "few selected multilateral methods and the sensitivity of the results to the choice of the",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "method is discussed. The paper is concluded with some comments of avenues for",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Multilateral comparisons in the ICOP project : issues, methods and empirical results",
+    "url": "https://ideas.repec.org/a/sls/ipmsls/v3y20014.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Multilateralisation of Manufacturing Sector Comparisons: Issues, Methods and Empirical Results",
+    "url": "https://ideas.repec.org/a/sls/ipmsls/v3y20014.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Multilateralisation of manufacturing sector comparisons : issues, methods and empirical results",
+    "url": "https://ideas.repec.org/a/sls/ipmsls/v3y20014.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "- Mathematical and Quantitative Methods - - Data Collection and Data Estimation Methodology; Computer Programs - - - Methodology for Collecting, Estimating, and Organizing Microeconomic Data; Data Access",
+    "url": "https://ideas.repec.org/a/sls/ipmsls/v3y20014.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "about how to correct material in RePEc.",
+    "url": "https://ideas.repec.org/a/sls/ipmsls/v3y20014.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "3. 研究方法とデータ",
     "url": "https://note.com/btobmarketing/n/n7bb1cd09fab1",
@@ -1117,52 +1617,27 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/pokemimi/n/n6801955d1345",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tommy610/n/nd90eaf5baffd",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ogawa_tech/n/n5c50bae0afa8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/good_robin7380/n/n212447265838",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/sharosimasayuki/n/n5683ef1ea66e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ogawa_tech/n/n8a764f993f6d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/btobmarketing/n/n7bb1cd09fab1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/2020/shokibo/b1_2_2.html",
+    "url": "https://note.com/ogawa_tech/n/naba6bc2b50fd",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.jeri.or.jp/survey/202410-11_09/",
+    "url": "https://note.com/ogawa_tech/n/n8a425b41439d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ogawa_tech/n/ne662a49926e8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hrm_labo/n/n65afbdfef3e9",
     "status": "ok",
     "method": "http"
    },
@@ -1172,64 +1647,49 @@
     "method": "http"
    },
    {
+    "url": "https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jpc-net.jp/research/list/comparison.html?Sid=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://www.rieti.go.jp/jp/publications/summary/18040004.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/2024/shokibo/b1_3_3.html",
+    "url": "https://apj.aidem.co.jp/current/detail/5282.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.tr.mufg.jp/shisan-ken/pdf/shisan_keisei_12.pdf",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www5.cao.go.jp/keizai3/keizaiwp/wp-je96/wp-je96-00204.html",
+    "url": "http://toukeigaku.sakura.ne.jp/jp/Toukeigaku/journal/116toukeigaku/izumi116.pdf",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.hitachi-solutions.co.jp/wsi/column/c022.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/johotsusintokei/02tsushin02_04000050.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.docusign.com/ja-jp/blog/how-to-enhance-labor-productivity",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jpc-net.jp/research/list/comparison.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mckinsey.com/jp/~/media/McKinsey/Locations/Asia/Japan/Our%20Insights/Why-is-Japan-sales-productivity-so-low-Jp.pdf",
-    "status": "network_error:ReadTimeout",
     "method": "pdf"
    },
    {
-    "url": "https://www.geppo.jp/blog/highoutput",
+    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_06.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://www.y-skt.co.jp/magazine/knowledge/labor_productivity/",
+    "url": "https://www.jil.go.jp/kokunai/statistics/databook/2026/01/d2026_1G-3.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://plus.nbc-consul.co.jp/blog/labour-productivity-japan",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
     "url": "https://www.n-seisanseihonbu.com/%E7%94%A3%E6%A5%AD%E5%88%A5%E5%8A%B4%E5%83%8D%E7%94%9F%E7%94%A3%E6%80%A7%E6%B0%B4%E6%BA%96%E3%81%AE%E5%9B%BD%E9%9A%9B%E6%AF%94%E8%BC%832024%EF%BD%9E2020%E5%B9%B4%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A7/",
@@ -1242,28 +1702,28 @@
     "method": "http"
    },
    {
-    "url": "https://www.sciencedirect.com/science/article/abs/pii/S1043951X99000176",
+    "url": "https://csls.ca/ipm-archive/issue-3/the-icop-manufacturing-database-international-comparisons-of-productivity-levels/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/24051629_The_ICOP_Manufacturing_Database_International_Comparisons_of_Productivity_Levels",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.ilo.org/media/305836/download",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.bls.gov/opub/hom/opt/calculation.htm",
+    "url": "https://www.researchgate.net/publication/4787000_Multilateral_comparisons_in_the_ICOP_project_issues_methods_and_empirical_results",
     "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ideas.repec.org/a/sls/ipmsls/v3y20014.html",
+    "status": "ok",
     "method": "http"
    }
   ]
@@ -1272,273 +1732,709 @@
   {
    "query": "国・業種をまたいだ生産性の水準の比べ方（業種の元の単価・照合できた割合・裾切りと従業者の定義をそろえる・Groningen の ICOP の手引き・4-120） site:note.com",
    "results": [
-    "https://note.com/pokemimi/n/n6801955d1345",
-    "https://note.com/tommy610/n/nd90eaf5baffd",
-    "https://note.com/ogawa_tech/n/n5c50bae0afa8",
-    "https://note.com/good_robin7380/n/n212447265838",
-    "https://note.com/sharosimasayuki/n/n5683ef1ea66e",
-    "https://note.com/ogawa_tech/n/n8a764f993f6d",
-    "https://note.com/yumiko_taniwaki/n/n4bd77c559b65",
-    "https://note.com/ayouth/n/n37c2bd6a4cce",
-    "https://note.com/kens_reading1/n/n502ebeaf1635",
-    "https://note.com/takachaneru/n/n9239d745f838"
+    "https://note.com/btobmarketing/n/n7bb1cd09fab1",
+    "https://note.com/ogawa_tech/n/naba6bc2b50fd",
+    "https://note.com/ogawa_tech/n/n8a425b41439d",
+    "https://note.com/ogawa_tech/n/ne662a49926e8",
+    "https://note.com/hrm_labo/n/n65afbdfef3e9",
+    "https://note.com/ogawa_tech/n/n10d0020d7679",
+    "https://note.com/ogawa_tech/n/n1c75af3a73e6"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "国・業種をまたいだ生産性の水準の比べ方（業種の元の単価・照合できた割合・裾切りと従業者の定義をそろえる・Groningen の ICOP の手引き・4-120） note",
    "results": [
-    "https://note.com/btobmarketing/n/n7bb1cd09fab1",
+    "https://note.com/ogawa_tech/n/naba6bc2b50fd",
+    "https://note.com/ogawa_tech/n/n8a425b41439d",
     "https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf",
-    "https://www.chusho.meti.go.jp/pamflet/hakusyo/2020/shokibo/b1_2_2.html",
-    "https://www.jeri.or.jp/survey/202410-11_09/",
-    "https://note.com/ogawa_tech/n/n10d0020d7679",
+    "https://www.jpc-net.jp/research/list/comparison.html?Sid=1",
     "https://www.rieti.go.jp/jp/publications/summary/18040004.html",
-    "https://www.soumu.go.jp/johotsusintokei/02tsushin02_04000050.html",
-    "https://note.com/a2c_0523/n/n93dd0bfb42e8",
-    "https://www5.cao.go.jp/keizai3/keizaiwp/wp-je96/wp-je96-00204.html",
-    "https://note.com/ogawa_tech/n/naba6bc2b50fd"
+    "https://apj.aidem.co.jp/current/detail/5282.html",
+    "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 14
+   "n_hits": 7
   },
   {
    "query": "国・業種をまたいだ生産性の水準の比べ方（業種の元の単価・照合できた割合・裾切りと従業者の定義をそろえる・Groningen の ICOP の手引き・4-120） やり方",
    "results": [
     "https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf",
-    "https://www.jeri.or.jp/survey/202410-11_09/",
-    "https://www.chusho.meti.go.jp/pamflet/hakusyo/2024/shokibo/b1_3_3.html",
+    "https://www.jpc-net.jp/research/list/comparison.html?Sid=1",
     "https://www.rieti.go.jp/jp/publications/summary/18040004.html",
-    "https://www.tr.mufg.jp/shisan-ken/pdf/shisan_keisei_12.pdf",
-    "https://www5.cao.go.jp/keizai3/keizaiwp/wp-je96/wp-je96-00204.html",
-    "https://www.hitachi-solutions.co.jp/wsi/column/c022.html",
-    "https://www.soumu.go.jp/johotsusintokei/02tsushin02_04000050.html",
-    "https://www.docusign.com/ja-jp/blog/how-to-enhance-labor-productivity",
-    "https://www.jpc-net.jp/research/list/comparison.html?Sid=1"
+    "http://toukeigaku.sakura.ne.jp/jp/Toukeigaku/journal/116toukeigaku/izumi116.pdf",
+    "https://apj.aidem.co.jp/current/detail/5282.html",
+    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_06.pdf",
+    "https://www.jil.go.jp/kokunai/statistics/databook/2026/01/d2026_1G-3.pdf"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 14
+   "n_hits": 7
   },
   {
    "query": "国・業種をまたいだ生産性の水準の比べ方（業種の元の単価・照合できた割合・裾切りと従業者の定義をそろえる・Groningen の ICOP の手引き・4-120） 事例",
    "results": [
-    "https://www.jpc-net.jp/research/list/comparison.html",
-    "https://www.jeri.or.jp/survey/202410-11_09/",
-    "https://www.chusho.meti.go.jp/pamflet/hakusyo/2020/shokibo/b1_2_2.html",
+    "https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf",
+    "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
     "https://www.rieti.go.jp/jp/publications/summary/18040004.html",
-    "https://www.tr.mufg.jp/shisan-ken/pdf/shisan_keisei_12.pdf",
-    "https://www.mckinsey.com/jp/~/media/McKinsey/Locations/Asia/Japan/Our%20Insights/Why-is-Japan-sales-productivity-so-low-Jp.pdf",
-    "https://www.geppo.jp/blog/highoutput",
-    "https://www.y-skt.co.jp/magazine/knowledge/labor_productivity/",
-    "https://plus.nbc-consul.co.jp/blog/labour-productivity-japan",
-    "https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf"
+    "https://apj.aidem.co.jp/current/detail/5282.html",
+    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_06.pdf",
+    "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "https://www.n-seisanseihonbu.com/産業別労働生産性水準の国際比較2024～2020年データで/"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 14
+   "n_hits": 7
   },
   {
    "query": "industry of origin productivity level comparison unit value ratio coverage ICOP methodology",
    "results": [
     "https://www.rug.nl/ggdc/productivity/pr-projects/icop?lang=en",
-    "https://www.sciencedirect.com/science/article/abs/pii/S1043951X99000176",
-    "https://www.ilo.org/media/305836/download",
-    "https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf",
-    "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
-    "https://www.bls.gov/opub/hom/opt/calculation.htm",
-    "https://www.oecd.org/sdd/productivity-stats/37538125.pdf",
-    "https://www.nber.org/system/files/chapters/c2225/c2225.pdf",
-    "https://www.chicagofed.org/publications/economic-perspectives/2025/1",
-    "https://csls.ca/ipm-archive/issue-3/the-icop-manufacturing-database-international-comparisons-of-productivity-levels/"
+    "https://csls.ca/ipm-archive/issue-3/the-icop-manufacturing-database-international-comparisons-of-productivity-levels/",
+    "https://www.researchgate.net/publication/24051629_The_ICOP_Manufacturing_Database_International_Comparisons_of_Productivity_Levels",
+    "https://www.researchgate.net/publication/4787000_Multilateral_comparisons_in_the_ICOP_project_issues_methods_and_empirical_results",
+    "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "https://ideas.repec.org/a/sls/ipmsls/v3y20014.html",
+    "https://csls.ca/ipm-archive/issue-3/the-icop-manufacturing-database-international-comparisons-of-productivity-levels.md"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "site:note.com 国・業種をまたいだ生産性の水準の比べ方（業種の元の単価・照合できた割合・裾切りと従業者の定義をそろえる・Groningen の ICOP の手引き・4-120）",
    "results": [
-    "https://note.com/pokemimi/n/n6801955d1345",
-    "https://note.com/tommy610/n/nd90eaf5baffd",
-    "https://note.com/ogawa_tech/n/n5c50bae0afa8",
-    "https://note.com/good_robin7380/n/n212447265838",
-    "https://note.com/sharosimasayuki/n/n5683ef1ea66e",
-    "https://note.com/yumiko_taniwaki/n/n4bd77c559b65",
-    "https://note.com/kens_reading1/n/n502ebeaf1635",
-    "https://note.com/takachaneru/n/n9239d745f838",
-    "https://note.com/fujiitetsuya/n/n1232d816b9e5",
-    "https://note.com/masa_hagiwara/n/n2d638ad17103?magazine_key=m56677a35ee53"
+    "https://note.com/ogawa_tech/n/naba6bc2b50fd",
+    "https://note.com/ogawa_tech/n/n8a425b41439d",
+    "https://note.com/ogawa_tech/n/n10d0020d7679",
+    "https://note.com/ogawa_tech/n/ne662a49926e8",
+    "https://note.com/hrm_labo/n/n65afbdfef3e9",
+    "https://note.com/ogawa_tech/n/n1c75af3a73e6",
+    "https://note.com/nbc_consul/n/nad230cf8db90"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:x.com 国・業種をまたいだ生産性の水準の比べ方（業種の元の単価・照合できた割合・裾切りと従業者の定義をそろえる・Groningen の ICOP の手引き・4-120）",
    "results": [
-    "https://x.com/prc_thinktank/status/2108024535291457795",
-    "https://x.com/luigi_jpn/article/2112692683017949491?lang=ar-x-fm",
-    "https://x.com/KagawaTomo/status/2110523688902873223",
-    "https://x.com/hiro_takai/status/2018884189672902749",
-    "https://x.com/luigi_jpn/article/2068128744443887660",
-    "https://x.com/luigi_jpn/article/2067729162769756542",
-    "https://x.com/OECDTokyo",
-    "https://x.com/GBaseHub",
-    "https://x.com/kantei/status/2058916315969298642",
-    "https://x.com/luigi_jpn/article/2062312333431750956"
+    "https://x.com/nkinvestigation/status/2114480699483000955",
+    "https://x.com/OgawaSeisakusho/status/2102505561988485217",
+    "https://x.com/i/trending/2050862416607789129",
+    "https://x.com/OgawaSeisakusho/status/2035840562528768337",
+    "https://x.com/nkinvestigation/status/2089336061948526881",
+    "https://x.com/OgawaSeisakusho/status/2099614651353088035",
+    "https://x.com/OgawaSeisakusho/status/2109751403480854654"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 国・業種をまたいだ生産性の水準の比べ方（業種の元の単価・照合できた割合・裾切りと従業者の定義をそろえる・Groningen の ICOP の手引き・4-120）",
    "results": [
-    "https://jp.linkedin.com/pulse/how-where-did-intra-industry-trade-emerge-richard-baldwin-ed4he?tl=ja",
-    "https://jp.linkedin.com/pulse/case-international-physician-entrepreneurship-arlen-meyers-md-mba-tgjre?tl=ja",
-    "https://jp.linkedin.com/pulse/trade-to-gdp-wrong-gauge-openness-richard-baldwin-ufu1e?tl=ja",
-    "https://jp.linkedin.com/pulse/from-potential-productivity-why-ais-real-value-lies-rupert-greenhalgh-luhde?tl=ja",
-    "https://jp.linkedin.com/pulse/countries-best-work-life-balance-what-numbers-reveal-tznxc?tl=ja",
-    "https://jp.linkedin.com/directory/articles",
-    "https://jp.linkedin.com/pulse/ensuring-ethical-labor-practices-global-supply-chains-historical-xlu6c?tl=ja",
-    "https://jp.linkedin.com/pulse/ai-agents-engineering-construction-staggering-potential-redefine-6csze?tl=ja",
-    "https://www.linkedin.com/posts/danmountstephen_%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%E7%B4%9A%E3%81%AE%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E3%81%A7%E3%82%BB%E3%82%AC%E3%81%AE%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E6%88%A6%E7%95%A5%E3%82%92%E5%8A%A0%E9%80%9F%E3%81%95%E3%81%9B%E3%82%8Bauth0-activity-7513808419242487808-q0Qf",
-    "https://jp.linkedin.com/pulse/canada-doesnt-have-ai-problem-we-absorption-mark-patterson-cl5cc?tl=ja"
+    "https://www.linkedin.com/pulse/国の威信をかけて水準を上げていく日本-global-kigyo",
+    "https://gh.linkedin.com/posts/yoshi-hasegawa_将来に不安を抱いた大手製薬会社のmrがベンチャー企業に飛び込み国をまたいで仕事をするようになった-activity-6993519589821218816-D4T0",
+    "https://jp.linkedin.com/pulse/技術者こそ企業経営トップを目指せ-ー-第2章-生産性向上への考え方ビット生産性bと量子ビット生産性q-mitsunobu-koshiba",
+    "https://jp.linkedin.com/posts/masayoshi-ogawa1980_日本の労働生産性は昔から低水準だった統計データの国際比較で見えたこと-activity-7161458625213874176-0zdz",
+    "https://www.linkedin.com/posts/takaaki-kushige-7918a1ba_同じ規模で比べても報酬設計は業種で分かれる-大型企業の変動報酬過半は輸送用機器-activity-7488967965036425216-6Kjh",
+    "https://jp.linkedin.com/posts/ayumumizuno_日本人は働いていないのか時間は減少生産性も低水準-日本経済新聞-activity-7414097038075691008-_xUy",
+    "https://jp.linkedin.com/posts/yukioshima11_日本人は働いていないのか時間は減少生産性も低水準-日本経済新聞-activity-7413791357464399873-3WHD"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com 国・業種をまたいだ生産性の水準の比べ方（業種の元の単価・照合できた割合・裾切りと従業者の定義をそろえる・Groningen の ICOP の手引き・4-120）",
    "results": [
-    "https://www.facebook.com/takenori.furuya/posts/%E8%87%AA%E5%88%86%E3%81%9F%E3%81%A1%E3%81%8C%E5%83%8D%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%8D%E3%82%B9%E5%B8%82%E5%A0%B4%E3%81%AE%E4%B8%96%E7%95%8C%E3%81%AE%E5%8B%95%E3%81%8D%E3%82%92%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8B%E3%81%9D%E3%81%97%E3%81%A6%E3%81%9D%E3%82%8C%E3%82%92%E8%87%AA%E7%A4%BE%E3%81%AE%E7%B5%8C%E5%96%B6%E3%81%AB%E5%BD%B9%E7%AB%8B%E3%81%A6%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8B%E6%97%A5%E6%9C%AC%E3%81%AE%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%8D%E3%82%B9%E5%B8%82%E5%A0%B4%E3%81%AE%E8%AA%BF%E6%9F%BB%E3%81%A8%E5%88%86%E6%9E%90%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AFfitnes/29282509818033772/",
-    "https://www.facebook.com/toshihito.kumagai/posts/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E4%BB%8A%E6%97%A5%E3%81%AF%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E6%A1%88%E3%81%AE%E3%81%86%E3%81%A1%E7%B5%8C%E6%B8%88%E7%94%A3%E6%A5%AD%E6%94%BF%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E9%81%8E%E5%8E%BB%E6%9C%80%E9%AB%98%E6%B0%B4%E6%BA%96%E3%81%AE%E4%BC%81%E6%A5%AD%E8%AA%98%E8%87%B4%E4%BB%B6%E6%95%B0%E5%9B%BD%E5%AE%B6%E6%88%A6%E7%95%A5%E7%89%B9%E5%8C%BA%E3%81%AE%E7%9C%8C%E5%85%A8%E5%9F%9F%E3%81%AE%E6%8C%87%E5%AE%9A%E6%88%90%E7%94%B0%E7%A9%BA%E6%B8%AF%E5%91%A8%E8%BE%BA%E3%81%AE%E5%9B%BD%E9%9A%9B%E7%94%A3%E6%A5%AD%E6%8B%A0%E7%82%B9%E5%BD%A2/25944892755153554/",
-    "https://www.facebook.com/takaichisanae/posts/%E7%89%A9%E4%BE%A1%E9%AB%98%E5%AF%BE%E7%AD%96%E2%91%A4%E3%81%9D%E3%82%82%E3%81%9D%E3%82%82%E7%B5%8C%E6%B8%88%E6%88%90%E9%95%B7%E3%81%AB%E3%81%AF%E4%B8%80%E5%AE%9A%E3%81%AE%E7%89%A9%E4%BE%A1%E4%B8%8A%E6%98%87%E3%81%8C%E4%BC%B4%E3%81%84%E3%81%BE%E3%81%99%E5%85%83%E3%80%852%E3%81%AE%E7%89%A9%E4%BE%A1%E5%AE%89%E5%AE%9A%E7%9B%AE%E6%A8%99%E6%B6%88%E8%B2%BB%E8%80%85%E7%89%A9%E4%BE%A1%E3%81%AE%E5%89%8D%E5%B9%B4%E6%AF%94%E4%B8%8A%E6%98%87%E7%8E%872%E3%82%92%E6%8C%81%E7%B6%9A%E7%9A%84%E3%81%AB%E5%AE%9F%E7%8F%BE%E3%81%99%E3%82%8B%E7%82%BA%E3%81%AB%E5%AE%89%E5%80%8D%E5%86%85%E9%96%A3%E4%BB%A5%E9%99%8D%E3%81%AE%E6%AD%B4%E4%BB%A3%E6%94%BF%E6%A8%A9%E3%82%82%E6%97%A5%E9%8A%80%E3%82%82%E5%8A%AA%E5%8A%9B%E3%82%92/1415278037364512/",
-    "https://www.facebook.com/takenori.furuya/posts/%E6%98%A8%E6%97%A5%E5%87%BA%E5%BC%B5%E3%81%A7%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%A7%E4%BB%8A%E6%97%A5%E3%82%92%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%8D%E3%82%B9%E3%83%87%E3%82%A4%E3%81%AB%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AB%E3%81%BE%E3%81%9A%E3%81%AF%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%A2%E3%83%83%E3%83%97%E4%BB%A3%E3%82%8F%E3%82%8A%E3%81%AB%E3%82%B5%E3%82%AF%E3%83%83%E3%81%A83km%E3%82%B8%E3%83%A7%E3%82%B0%E7%A7%8B%E9%A2%A8%E3%81%8C%E6%B0%97%E6%8C%81%E3%81%A1%E3%81%84%E3%81%84%E3%81%AD%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E3%83%A1%E3%82%AC%E3%83%AD%E3%82%B9%E5%90%89%E7%A5%A5%E5%AF%BA/29116389327979156/",
-    "https://www.facebook.com/takenori.furuya/posts/%E4%BB%8A%E6%97%A5%E3%81%AE%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%8D%E3%82%B9%E3%81%AF%E3%81%BE%E3%81%9A%E6%AD%A6%E8%94%B5%E9%87%8E%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%91%E3%83%BC%E3%82%AF%E6%88%90%E8%B9%8A%E5%A4%A7%E7%AB%8B%E9%87%8E%E5%85%AC%E5%9C%92%E3%82%92%E3%81%BE%E3%82%8F%E3%82%8B7km%E3%81%AE%E3%82%B8%E3%83%A7%E3%82%B05%E5%88%8657%E7%A7%92%E3%81%8B%E3%82%89%E3%81%84%E3%81%84%E7%A7%8B%E7%A9%BA%E3%81%A7%E7%88%BD%E3%82%84%E3%81%8B%E3%81%A7%E3%81%99%E3%81%AD%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E3%83%A1%E3%82%AC%E3%83%AD%E3%82%B9%E5%90%89%E7%A5%A5%E5%AF%BA%E3%81%A7%E7%AD%8B%E3%83%88%E3%83%AC%E3%81%97%E3%81%A6%E3%81%8B%E3%82%89%E5%A4%96%E3%81%A7%E8%AA%AD/29282990411319046/",
-    "https://www.facebook.com/asiax.biz/posts/%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%9D%E3%83%BC%E3%83%AB%E8%B3%BC%E8%B2%B7%E5%8A%9B%E3%81%A7%E4%B8%96%E7%95%8C1%E4%BD%8D%E3%82%82%E5%8A%B4%E5%83%8D%E6%99%82%E9%96%93%E8%80%83%E6%85%AE%E3%81%A78%E4%BD%8D%E3%81%AB%E5%BE%8C%E9%80%80%E4%B8%96%E7%95%8C%E5%90%84%E5%9B%BD%E3%81%AE%E7%B5%8C%E6%B8%88%E7%9A%84%E3%81%AA%E8%B1%8A%E3%81%8B%E3%81%95%E3%82%92%E6%AF%94%E8%BC%83%E3%81%97%E3%81%9F%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0%E3%81%A7%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%9D%E3%83%BC%E3%83%AB%E3%81%8C%E8%B3%BC%E8%B2%B7%E5%8A%9B%E3%82%92%E8%80%83%E6%85%AE%E3%81%97%E3%81%9F1%E4%BA%BA%E5%BD%93%E3%81%9F%E3%82%8A%E5%9B%BD%E5%86%85%E7%B7%8F%E7%94%9F%E7%94%A3gdp%E3%81%A7%E4%B8%96/1596177675886755/",
-    "https://www.facebook.com/Seko.Hiroshige/posts/%E6%97%A5%E6%9C%AC%E3%81%AE%E8%B2%A1%E6%94%BF%E3%81%AF%E6%9C%AC%E5%BD%93%E3%81%AB%E5%A4%A7%E4%B8%88%E5%A4%AB%E6%97%A5%E6%9C%AC%E3%81%AE%E8%B2%A1%E6%94%BF%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E4%BF%A1%E9%A0%BC%E3%81%8C%E6%8F%BA%E3%82%89%E3%81%84%E3%81%A7%E3%81%84%E3%82%8B%E3%81%AE%E3%81%A7%E3%81%AF%E3%81%9D%E3%82%93%E3%81%AA%E5%A3%B0%E3%82%82%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8C%E4%B8%96%E7%95%8C%E3%81%A8%E6%AF%94%E8%BC%83%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B%E3%81%A8%E9%81%95%E3%81%A3%E3%81%9F%E8%A6%8B%E3%81%88%E6%96%B9%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E5%9B%BD%E5%82%B5%E3%81%AE%E4%BF%A1%E7%94%A8%E5%BA%A6%E3%82%92%E6%B8%AC%E3%82%8B%E4%B8%80%E3%81%A4%E3%81%AE%E6%8C%87%E6%A8%99%E3%82%92%E8%A6%8B/1442949147645986/",
-    "https://www.facebook.com/matsuo.akihito/posts/%E4%BC%81%E6%A5%AD%E3%81%AE%E7%94%9F%E6%88%90ai%E5%88%A9%E7%94%A892-%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%AE6%E5%89%B2%E3%81%AF%E5%B0%8E%E5%85%A5%E4%BA%88%E5%AE%9A%E3%81%AA%E3%81%979%E6%9C%8830%E6%97%A5%E4%BB%8A%E6%97%A5%E3%81%AE%E6%97%A5%E7%B5%8C%E6%96%B0%E8%81%9E%E3%81%AB%E6%97%A5%E6%9C%AC%E4%BC%81%E6%A5%AD%E3%81%AE%E7%94%9F%E6%88%90ai%E5%88%A9%E7%94%A8%E7%8E%87%E3%81%AF92%E3%81%AB%E3%81%A8%E3%81%A9%E3%81%BE%E3%82%8Aoecd%E5%8A%A0%E7%9B%9F%E5%9B%BD%E5%B9%B3%E5%9D%87%E3%81%AE202%E3%81%AE%E5%8D%8A%E5%88%86%E3%81%AB%E3%82%82%E5%B1%8A%E3%81%84%E3%81%A6/28642303968723098/",
-    "https://www.facebook.com/camarajaponesapy/?locale=ja_JP",
-    "https://www.facebook.com/kawazoesatoshi/posts/29812291498359129/"
+    "https://www.facebook.com/nikkei/posts/日本人は働いていないのか-時間は減少生産性も低水準httpswwwnikkeicomarticledgxzqocd151ya0v11c25a2000000n_c/1406899860781412/",
+    "https://www.facebook.com/jpc0301/photos/日本の労働生産性の動向2025を公表2024年度の時間当たり名目労働生産性は5543円1994年度以降で最も高い水準に-実質ベースの上昇率は前年度比02-202/1349608696961827/",
+    "https://www.facebook.com/nikkei/photos/日本人は働いていないのか-時間は減少生産性も低水準httpswwwnikkeicomarticledgxzqocd151ya0v11c25a2000000n_c/1406899827448082/",
+    "https://www.facebook.com/ray.wang.10004/posts/これは非常に良い比較表だと思います日本を基準に見ることで日本の給与水準が世界の中でどの位置にあるのかがよく分かりますこの表は非常にリアルで私の実感にもかなり近い/10174744139010398/",
+    "https://www.facebook.com/WorldBankTokyo/posts/ブログ上位に移行した国とその理由-世界銀行グループ加盟国の所得水準別分類-最新版を読み解く世界銀行グループは毎年前年度の1人あたり国民総所得gniの推計値をもと/1478442127660163/",
+    "https://www.facebook.com/mhlw.japan/videos/動画版令和5年版労働経済の分析/313784328238248/",
+    "https://www.facebook.com/SENDAISangyo/photos/仙台市地域経済動向調査仙台市の令和7年1月3月期の調査結果が発表されました調査結果の概要は次の通りです日銀短観令和6年3月調査における全国及び東北の業況di全業/1283400217124430/"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "国・業種をまたいだ生産性の水準の比べ方（業種の元の単価・照合できた割合・裾切りと従業者の定義をそろえる・Groningen の ICOP の手引き・4-120） note 社長",
    "results": [
-    "https://note.com/btobmarketing/n/n7bb1cd09fab1",
-    "https://note.com/a2c_0523/n/n93dd0bfb42e8",
-    "https://www.chusho.meti.go.jp/pamflet/hakusyo/2024/shokibo/b1_3_3.html",
-    "https://www.youtube.com/watch?v=awVWv7suu04",
-    "https://www.jpc-net.jp/research/assets/pdf/2ef0b2ceb5970f08ad2a754f47e5bae3.pdf",
-    "https://www.soumu.go.jp/johotsusintokei/02tsushin02_04000050.html",
-    "https://www.rieti.go.jp/jp/publications/summary/18040004.html",
-    "https://hrnote.jp/contents/soshiki-rodoseisansei-20200618/",
-    "https://www.jeri.or.jp/survey/202410-11_09/",
-    "https://note.com/ogawa_tech/n/naba6bc2b50fd"
+    "https://note.com/ogawa_tech/n/naba6bc2b50fd",
+    "https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf",
+    "https://note.com/ogawa_tech/n/n8a425b41439d",
+    "https://www.jpc-net.jp/research/list/comparison.html?Sid=1",
+    "https://www.n-seisanseihonbu.com/産業別労働生産性水準の国際比較2024～2020年データで/",
+    "https://apj.aidem.co.jp/current/detail/5282.html",
+    "https://kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PR1fl_iW77dV48.pdf"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "国・業種をまたいだ生産性の水準の比べ方（業種の元の単価・照合できた割合・裾切りと従業者の定義をそろえる・Groningen の ICOP の手引き・4-120） X 投稿",
    "results": [
-    "https://www.rieti.go.jp/jp/publications/summary/18040004.html",
-    "https://www.chusho.meti.go.jp/pamflet/hakusyo/2024/shokibo/b1_3_3.html",
-    "https://www.jpc-net.jp/research/list/comparison.html",
-    "https://www.jeri.or.jp/survey/202410-11_09/",
-    "https://www.youtube.com/watch?v=awVWv7suu04",
-    "https://www5.cao.go.jp/keizai3/keizaiwp/wp-je96/wp-je96-00204.html",
-    "https://note.com/ogawa_tech/n/ne102ad717afd",
-    "https://kyodonewsprwire.jp/release/202512191380",
-    "https://www.soumu.go.jp/johotsusintokei/02tsushin02_04000050.html",
-    "https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf"
+    "https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf",
+    "https://www.jpc-net.jp/research/list/comparison.html?Sid=1",
+    "https://apj.aidem.co.jp/current/detail/5282.html",
+    "https://note.com/ogawa_tech/n/naba6bc2b50fd",
+    "https://kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PR1fl_iW77dV48.pdf",
+    "https://note.com/ogawa_tech/n/n8a425b41439d",
+    "https://www.n-seisanseihonbu.com/産業別労働生産性水準の国際比較2024～2020年データで/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "industry of origin productivity level comparison unit value ratio coverage ICOP methodology site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/madelinenbrooks",
-    "https://www.linkedin.com/in/darsei",
-    "https://www.linkedin.com/in/matthewkohler",
-    "https://www.linkedin.com/posts/sundarrameshkumar_if-ai-doubles-the-drafts-entering-a-marketing-activity-7519974163151949824--377",
-    "https://www.linkedin.com/in/jeremy-williams-121b8820",
-    "https://www.linkedin.com/in/jennaleejones95",
-    "https://www.linkedin.com/in/mems35",
-    "https://au.linkedin.com/in/benjamingazeau",
-    "https://www.linkedin.com/in/rickcrane",
-    "https://www.linkedin.com/in/jefferydickerson"
+    "https://www.linkedin.com/posts/single-source-regulations-office_ssro-icop-defenceindustry-activity-7252663777874055168-W9xi",
+    "https://ca.linkedin.com/company/icop-technology-inc",
+    "https://ng.linkedin.com/company/icopglobal",
+    "https://pe.linkedin.com/pulse/how-use-interest-coverage-ratio-financial-analysis-sullivan-mba-h8jtc",
+    "https://www.linkedin.com/pulse/semiconductor-trade-compliance-hs-codes-country-letchumanan-7y3jc",
+    "https://www.linkedin.com/pulse/defense-international-acquisition-exportability-iae-online-kenlon",
+    "https://www.linkedin.com/pulse/idl-mdl-loq-explained-practical-guide-icp-oes-icp-ms-fzkce"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {
+  "失敗・落とし穴": [
+   {
+    "quote": "実際に、経済のファンダメンタルを決めるのは生産性であり、経済学において長期の経済",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "働生産性の比較を行う際には注意が必要となる",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "たが、 製造業において完全には対応していない部分が存在している点には注意が必要である",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "滝澤（2016、2018）などでも注意喚起されてきた通り、 産業別生産性の絶",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "対水準を国際比較する際には十分な注意が必要である",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "うした質の調整は引き続いての課題となっており、 結果の解釈に十分な注意が必要となる",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "いる業種とが混在しているという意味で高い異質性を示している点には注意が必要である",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "squares estimators of Π ’s (which are the best linear unbiased estimators) in the",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "generates quite different results although there is no uniform bias. Except for",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "産業別価格水準指数の計測を行い、併せて、生産性水準の比較と格差の要因検証を行って",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "なお、2017 年度国民経済計算年次推計においても、これまで同様、産業を29（製造業で",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Pilat et al (1993), Canada from De Jong (1996), Germany from ICOP/LCRA estimates (1996),",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "estimated the Laspeyres and Paasche indices by using the indirect comparison via the USA.",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Maddison and Rao (1996). In order to estimate πj (j=1,..M) and η i (i=1,..n), it is",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "impossible to estimate all the parameters due to the presence of perfect",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "multicollinearity. So it is customary to estimate all the parameters after imposing a",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "States, all the PPPs and commodity specific effects ( ηi) are all estimated using US",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The computational scheme to compute estimates of πj’s and ηi’s is very similar to that",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "estimates coincide with PPPs and P i’s from the Rao system. However, the Rao",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
   "実例": [
    {
-    "quote": "serve as a base for further research into for example the impact of high-tech industries or human",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "quote": "第三に、 これらの結果を他国の産業別労働生産性水準でベ",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "returns, costs will rapidly increase. For example, comparability problems increase with a greater",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "quote": "その結果、2005 年の",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "the case of Denmark).",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "quote": "るが、米国を 100 とした場合、日本は 70 との計測結果が得られている",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "- This is the case with the treatment of government services and imputed interest of domestic banks and",
-    "url": "https://www.conference-board.org/pdf_free/eco_klems_report.pdf",
+    "quote": "得られた結果は、1991 年以前の時期において、日本が製造業と非製造業の両方で米国",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "おける生産性は米国の 6 割、 非製造業の生産性は同じく 45%程度であるとの結果を示して",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ス業といった非製造業で相対的に低い TFP 水準になっているとの結果も得られている",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "(付加価値) が増加 した結果、生産性が向上するパターンに対応している",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3 次産業では、 滝澤（2018）の結果同様、 金融・保険、 専門・科学技術、 業務支援サービス（研",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "年時点の結果と比べると製造業でやや格差が縮小、サービス産業でやや格差が拡大している",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "図２は、1997 年時点のデータを用いて同様の試算結果を描画したものである",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "水準に関する日米格差が拡大している結果、サービス産業全体の日米の労働生産性格差も拡",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "結果として、 製造業全体の労働生産性格差についても、97 年から 2017 年にかけて",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "今回の結果は、 こうした先端的テクノロジーのフロンティアである米国にさ",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "次に、 ドイツとの比較の結果を示す",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2017 年の労働生産性比較の結果を示した図３から",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "幅に改善している点は、対米比較の結果と同様に注目すべきであろう",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "以下では、 米国、 ドイツの他、欧州諸国との比較の結果を示す",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "図７には宿泊・飲食サービスの国際比較の結果が示されている",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "図８には、 運輸・郵便の結果が示されている",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、 異常な事態を除き、 日本の時間指定配送サービスは",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "図９には、情報・通信の国際比較の結果が示されている",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "図１０には、 専門・科学技術、業務支援サービスの国際比較の結果が示されている",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "with similar characteristics are matched, for example ladies’ shoes, cigarettes, cheese",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2. In the case that product matches in two binary comparisons appeared to be almost",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3. In some cases rather detailed matches were available for a particular country, but",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "not for the others. In that case, detailed product data was grouped. For example,",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "4. In a number of cases, important products (in terms of value) were only available at",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "product group. For example shoes in Indonesia and Korea were subdivided into men’s",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "This appeared not to be the case as shown in Table 2.1. Even in the machinery branch",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "For example, the last row in the table shows that the 256 products for which US data",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "researchers, use was made of experience collected in previous work, for example with",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Download full PDF article",
+    "url": "https://csls.ca/ipm-archive/issue-3/the-icop-manufacturing-database-international-comparisons-of-productivity-levels/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "IMPORTANT NOTE: You are advised to consult the publisher's version (publisher's PDF) if you wish to cite from",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Publisher's PDF, also known as Version of record",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "産業別労働生産性水準の国際比較 2024 - jpc-net.jp — ベルの生産性」にブレイクダウンした上で、その動向を観察する。これまでも、滝澤(2016、2018、2020)(生産性レポート Vol.2、Vol.7、Vol.13 で公表)において、米国および主要先進国との労働生産性水準の産業別比較が行われてきた。本レポートでは、直近の生産性レポート Vol.13(滝澤(2020))の計測方法 ...",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ICOP | Related Projects | Groningen Growth and Development ... — Apr 23, 2026 · The ICOP project now covers about 30 countries in Asia, East and West Europe, and North and South America. Comparisons of manufacturing output and productivity, which are based on unit value ratio comparisons and disaggregated into 16 manufacturing branches, are available for almost all of these countries.",
+    "url": "https://www.rug.nl/ggdc/productivity/pr-projects/icop?lang=en",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The ICOP Manufacturing Database: International Comparisons of ... — This article describes the ICOP (International Comparisons of Output and Productivity) project’s methodology for constructing industry-of-origin international comparisons of manufacturing output and productivity using unit value ratios (UVRs) derived from manufacturing censuses. It presents benchmark results for over 30 countries ",
+    "url": "https://csls.ca/ipm-archive/issue-3/the-icop-manufacturing-database-international-comparisons-of-productivity-levels/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "University of Groningen Multilateral comparisons in the ICOP ... — To date, the ICOP project has undertaken a large number of bilateral comparisons spanning several benchmark years ranging from 1975 to 1997. The main focus of the ICOP work has been the comparison of manufacturing sector output and productivity. Detailed information from country censuses are used in obtaining the basic data for com",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "[なんでやねん！ クレームを伝えるコツはツッコミ!?]",
+    "url": "https://apj.aidem.co.jp/current/detail/5282.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人の心が引き起こすさまざまなトラブルを取り上げ、その背景や解決方法、予防策などを探ります",
+    "url": "https://apj.aidem.co.jp/current/detail/5282.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "データから産業レベルの労働生産性を計算する手順をした後に、実務・政策的な議論に",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "計測方法を踏筐しつつ、利用可能な複数の公表データを組み合わせることで、分析用のデ",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "次に、 労働生産性の計測方法を示す",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "２．データと計測方法",
+    "url": "https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Prasada Rao, D. S., & Timmer, M. (2000). Multilateral comparisons in the ICOP project: issues, methods",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "of manufacturing sector output and productivity within the framework of the ICOP project. A",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "depth the problem of aggregation of unit value ratios. Various aggregation methods, both well-",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "known methods and new ones, are applied and sensitivity of the results is examined. New",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "multilateral aggregation methods are developed which take into account differences in number",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "data from the Food and Agriculture Organization and the Geary-Khamis method for",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "agricultural comparisons based on multilateral methods. Pilat and Rao (1991, 1996)",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "methods using recent major developments in the area of index number methods for",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "of aggregation of price data below the branch level. Index number methods including",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "the EKS, generalized EKS and CPD methods are described and applied. The",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "methods are employed in the aggregation. Computational procedures required to",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "make use of these methods are also discussed in detail. Results from all methods are",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "presented and the problem of selection of the aggregation method is discussed.",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "few selected multilateral methods and the sensitivity of the results to the choice of the",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "method is discussed. The paper is concluded with some comments of avenues for",
+    "url": "https://pure.rug.nl/ws/files/3136999/00C61.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Multilateral comparisons in the ICOP project : issues, methods and empirical results",
+    "url": "https://ideas.repec.org/a/sls/ipmsls/v3y20014.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Multilateralisation of Manufacturing Sector Comparisons: Issues, Methods and Empirical Results",
+    "url": "https://ideas.repec.org/a/sls/ipmsls/v3y20014.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Multilateralisation of manufacturing sector comparisons : issues, methods and empirical results",
+    "url": "https://ideas.repec.org/a/sls/ipmsls/v3y20014.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "- Mathematical and Quantitative Methods - - Data Collection and Data Estimation Methodology; Computer Programs - - - Methodology for Collecting, Estimating, and Organizing Microeconomic Data; Data Access",
+    "url": "https://ideas.repec.org/a/sls/ipmsls/v3y20014.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "about how to correct material in RePEc.",
+    "url": "https://ideas.repec.org/a/sls/ipmsls/v3y20014.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    }
   ]
  },
- "runs": 2,
+ "runs": 3,
  "first_researched_at": "2026-11-09T03:59:01.754472+00:00"
 }

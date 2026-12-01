@@ -1,0 +1,747 @@
+{
+ "name": "Getcleva",
+ "aliases": [],
+ "context": "旧営業リスト｜Financial Services / FinTech / Cross-border Payments｜未接触",
+ "researched_at": "2026-12-01T09:37:33.106602+00:00",
+ "official_url": "https://www.getcleva.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "I was able to complete projects back in Nigeria because sending money became easier with Cleva",
+    "url": "https://www.getcleva.com/us",
+    "pass": 1
+   },
+   {
+    "quote": "Join Us To Build World Class Products",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We prioritize taking initiative and swift action, driving progress and seizing opportunities to innovate and excel.",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We prioritize ethical behavior, making decisions based on honesty, ensuring trust and credibility in all our actions.",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "In a world where African currencies are fluctuating and getting devalued, it is paramount to preserve wealth. This problem applies to individuals and businesses on the continent, Cleva is on a mission to solve this by providing Africans with the flexibility to hold, grow, and move money in their preferred currencies.",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "It’s only Day 1 at Cleva with an excitingly significant amount of work towards our mission. This presents an unprecedented opportunity for you to build the best banking platform for Africans globally while having the greatest impact of your career.",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "- **Professionals in Africa:** Africans earning in local currency but seeking to preserve their income in more stable currencies and even grow their wealth.",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "As a Senior Engineer, you’ll build infrastructure, services, and shape software operational excellence at Cleva. You will also help to define the company’s technical strategy and processes to accelerate executional efficiency for engineers. You will use AWS technologies and languages like python and typescript to build.",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "- Define, and implement improvements to existing software infrastructure and build new ones.",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "- Engage confidently with senior management, providing strategic insights, ideas, and execution plans regarding the improvement of the company’s QAOps, TestOPs, and other software-related operations.",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "- Improve software development processes.",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "- Ability to foster technical conversations with software vendors and service providers.",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "- Ability to operate at a high level and provide strategic direction, while also being able to get into the details to fully execute the strategy",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "- Prior experience as a Senior Software Engineer or Engineering Lead",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "- Prior experience interfacing with external software vendors to design, plan and execute integrations.",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "- Prior experience working at a technology startup",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "- Has grit and is intrinsically driven to improve processes",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "- Curious and executes with an action-focused, proactive mindset",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We’ll review your answers and resume, and if selected to proceed, you’ll be contacted by our team. Thanks!",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Interested candidates should apply [here](https://forms.gle/2UrrEAiRXh7Ze4mD8).",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "In a world where African currencies are constantly fluctuating and getting devalued, it is paramount to preserve wealth. This problem applies to individuals and businesses on the continent, and Cleva is on a mission to solve this by providing Africans with the flexibility to hold, grow, and move money in their preferred currencies.",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Its only Day 1 at Cleva with an excitingly significant amount of work towards our mission. This presents an unprecedented opportunity for you to build the best payments platform for Africans across the world while having the greatest impact of your career.",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "- Collaborate with product managers, designers, and backend engineers to deliver features that delight our users.",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "- Apply SOLID principles in day-to-day development to deliver robust and extensible code.",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "- Participate in design and code reviews, providing constructive feedback to peers.",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "- 4–5+ years of professional mobile development experience, with at least 3 years in Flutter/Dart",
+    "url": "https://www.getcleva.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "A world-class product at an affordable price",
+    "url": "https://www.getcleva.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Choose whether transfers can go to accounts not in your name. Turn it on or off anytime to protect your account from unwanted transfers.",
+    "url": "https://play.google.com/store/apps/details?id=com.getcleva.cleva_mobile_app",
+    "pass": 3
+   },
+   {
+    "quote": "1. Swift onboarding",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": "3. Transparent pricing, no hidden or monthly fees",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": "Whether you’re a freelancer, remote worker, content creator, or entrepreneur, receive ACH and Wires from your employer and clients without hassle.",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": "Protect your money from volatility",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": "Cleva is always available to assist 24/7 whenever you need assistance. You can reach us via in-app chat or email at contact@getcleva.com. You can also reach us on our social media channels:",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": "Choose whether transfers can go to accounts not in your name. Turn it on or off anytime to protect your account from unwanted transfers.",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": "More Room for Declined Transactions — We've raised the failed transaction limit from 3 to 10 before any card termination action is taken. Occasional declines happen; your card shouldn't pay the price for it.",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": "20 Apr",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": "14 Apr",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": ", indicated that the app’s privacy practices may include handling of data as described below. This information has not been verified by Apple. For more information, see the",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": "developer’s privacy policy",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy Definitions and Examples",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy practices may vary based, for example, on the features you use or your age.",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": "Product Personalisation",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": ", indicated that the app’s privacy practices may include handling of data as described below. For more information, see the",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": "This app is rated 4+ with content restrictions.",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": "Some content may be rated higher, and may therefore be restricted and managed by the developer through in-app controls.",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": "Cleva Technologies, Inc. has identified itself as a trader for this app and confirmed that this product or service complies with European Union law.",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/getcleva.com",
+    "pass": 3
+   },
+   {
+    "quote": "Tolu brings relevant experience from her time as a Lead Product Manager building Issuing and Banking products at Stripe. Prior to Stripe, she was a Senior PM at Amazon working on multiple products from Logistics to Augmented Reality. In addition, she has an MBA from Stanford GSB and a B.A in Computer Science and Mathematics from Grinnell College.",
+    "url": "https://www.ycombinator.com/companies/cleva",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 05, 2024",
+    "url": "https://www.ycombinator.com/companies/cleva",
+    "pass": 3
+   },
+   {
+    "quote": "YC-backed African fintech Cleva, founded by Stripe and AWS alums, raises $1.5M pre-seed | TechCrunch",
+    "url": "https://www.ycombinator.com/companies/cleva",
+    "pass": 3
+   },
+   {
+    "quote": "Android: Link coming soon. (it’s pending play store approval)",
+    "url": "https://www.ycombinator.com/companies/cleva",
+    "pass": 3
+   },
+   {
+    "quote": "Connect us with USD Banking Providers and Remote Work Companies at",
+    "url": "https://www.ycombinator.com/companies/cleva",
+    "pass": 3
+   },
+   {
+    "quote": "Tolu Alabi: Handles all things business, product, and more. Tolu has 10+ years of experience building customer-centric products at Stripe and Amazon. She also has an MBA from Stanford GSB and is an enthusiastic basketball and Lebron James fan!",
+    "url": "https://www.ycombinator.com/companies/cleva",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Cleva is always available to assist 24/7 whenever you need assistance. You can reach us via in-app chat or email at contact@getcleva.com. You can also reach us on our social media channels:",
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Cleva | USD banking without borders — Cleva | USD banking without borders Cleva https://app.getcleva.com",
+    "url": "https://app.getcleva.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Send love across borders — Send love across borders Cleva https://www.getcleva.com",
+    "url": "https://www.getcleva.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Cleva Reviews | Read Customer Service Reviews of getcleva ... — Cleva Reviews | Read Customer Service Reviews of getcleva ... Trustpilot https://www.trustpilot.com > getcleva",
+    "url": "https://www.trustpilot.com/review/getcleva.com",
+    "pass": 3
+   },
+   {
+    "quote": "Cleva Revenue 2024: $4.4M Est. - GetLatka — Cleva Revenue 2024: $4.4M Est. - GetLatka GetLatka https://getlatka.com > getcleva",
+    "url": "https://getlatka.com/companies/getcleva.com",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Cleva Revenue 2024: $4.4M Est.",
+    "url": "https://getlatka.com/companies/getcleva.com",
+    "pass": 3
+   },
+   {
+    "quote": "Cleva has not published its revenue. GetLatka estimates it at about $4.4M a year (June 2024).",
+    "url": "https://getlatka.com/companies/getcleva.com",
+    "pass": 3
+   },
+   {
+    "quote": "Cleva CEO, founders & employees",
+    "url": "https://getlatka.com/companies/getcleva.com",
+    "pass": 3
+   },
+   {
+    "quote": "Tolu Alabi founded Cleva in 2023 and runs it as CEO. Cleva had 13–29 employees (June 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/getcleva.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Cleva's revenue?",
+    "url": "https://getlatka.com/companies/getcleva.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Cleva's revenue at about",
+    "url": "https://getlatka.com/companies/getcleva.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Cleva have?",
+    "url": "https://getlatka.com/companies/getcleva.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/getcleva.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/getcleva.com",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "#cleva #achdeposits # getcleva | Cleva (YC W24) - LinkedIn #cleva #achdeposits # getcleva | Cleva (YC W24) - LinkedIn LinkedIn https://www.linkedin.com > posts > cleva-banking_cleva-...",
+    "url": "https://www.linkedin.com/posts/cleva-banking_cleva-achdeposits-getcleva-activity-7296132529839915009-Hmss",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.getcleva.com/us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.getcleva.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.getcleva.com/pricing",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.agcbio.com/news/agc-biologics-selects-cytiva-to-provide-flex-factory-platforms-in-yokohama",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://global.honda/jp/news/2026/4260305b.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahi-kasei.com/news/2026/e260824",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachi.com/ja-jp/press/articles/2026/07/0702a/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nihondaikyo.or.jp/wp-content/themes/bones/pr24/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.gempharmatech.com/other/single_187_100707.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/partners/agency?id=4746045464",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://b-seeds.com/products/gr-dairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.getcleva.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.getcleva.cleva_mobile_app",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elisaindustriq.com/resources/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.novacura.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fluidpay.com/partners/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zift.io/white-label-payment-gateway-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/getcleva.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/cleva-banking",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/cleva",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/cleva-banking_cleva-achdeposits-getcleva-activity-7296132529839915009-Hmss",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Getcleva 日本 導入",
+   "results": [
+    "https://www.agcbio.com/news/agc-biologics-selects-cytiva-to-provide-flex-factory-platforms-in-yokohama",
+    "https://global.honda/jp/news/2026/4260305b.html",
+    "https://www.asahi-kasei.com/news/2026/e260824",
+    "https://www.hitachi.com/ja-jp/press/articles/2026/07/0702a/",
+    "https://group.nec/global/ja/about/technology/rd/journal/archives/g2501/250122",
+    "https://www.jetro.go.jp/news/announcement/2026/a4addd64fdd9cb17.html",
+    "https://pj.jiho.jp/article/252053",
+    "https://www.youtube.com/watch?v=L0lGV_20RKo",
+    "https://xeureka.co.jp/708",
+    "https://www.getcleva.work/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Getcleva 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.nihondaikyo.or.jp/wp-content/themes/bones/pr24/",
+    "https://jp.gempharmatech.com/other/single_187_100707.html",
+    "https://www.google.com/partners/agency?id=4746045464",
+    "https://b-seeds.com/products/gr-dairiten",
+    "https://g.co/kgs/VuQzKj",
+    "https://www.kenvue.com/ja-jp/locations/japan/",
+    "https://glive.co.jp/",
+    "https://www.veeva.com/jp/news/leading-global-company/",
+    "https://gveco.biz/company.html",
+    "https://partner-prop.com/lab/partner-business/agency/256/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Getcleva Japan",
+   "results": [
+    "https://app.getcleva.com/",
+    "https://play.google.com/store/apps/details?id=com.getcleva.cleva_mobile_app",
+    "https://www.getcleva.com/",
+    "https://apps.apple.com/gr/app/cleva-app/id6473619732",
+    "https://www.trustpilot.com/review/getcleva.com",
+    "https://x.com/clevabanking",
+    "https://www.ycombinator.com/companies/cleva",
+    "https://www.linkedin.com/company/cleva-banking",
+    "https://www.facebook.com/p/Cleva-Banking-61551351002083/",
+    "https://www.getcleva.work/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Getcleva manufacturing customer case study",
+   "results": [
+    "https://c3.ai/customers",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://www.novacura.com/case-studies/",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://help.getcleva.com/en/",
+    "https://www.trustpilot.com/review/getcleva.com?page=2",
+    "https://www.casestudies.com/company/fuse-animation/case-study/cleva-north-america-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Getcleva white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.fluidpay.com/partners/reseller",
+    "https://zift.io/white-label-payment-gateway-reseller/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://webinone.com/reseller-program",
+    "https://wayfront.com/features/resellers",
+    "https://suitedash.com/white-label-business-software/",
+    "https://advapay.eu/white-label-cloud-digital-wallet-e-wallet-software/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Getcleva founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/getcleva.com",
+    "https://www.crunchbase.com/organization/cleva-banking",
+    "https://www.ycombinator.com/companies/cleva",
+    "https://www.getcleva.com/",
+    "https://www.extruct.ai/hub/getcleva-com-funding/",
+    "https://tracxn.com/d/companies/cleva/__4GJDPxw_gK0-OASAkTAJKE11mI-R29hqNiNdmWJEfe4",
+    "https://www.linkedin.com/in/tolu-alabi-08697525",
+    "https://techcrunch.com/2024/01/08/yc-backed-african-fintech-cleva-founded-by-stripe-and-aws-alums-raises-1-5m-pre-seed/",
+    "https://www.startuplist.africa/startups/cleva",
+    "https://pitchbook.com/profiles/company/534702-88"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Getcleva",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/winracingclub",
+    "https://note.com/joyous_curlew541",
+    "https://note.com/akasakaakino",
+    "https://note.com/inuiazuma/n/nfc433e3e3b6a",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Getcleva",
+   "results": [
+    "https://x.com/clevabanking",
+    "https://x.com/clevabanking/status/2122725693901406577",
+    "https://x.com/clevabanking/status/2125258457666228445",
+    "https://x.com/clevabanking/status/2050537778568450248",
+    "https://x.com/clevabanking/status/2123450176941777164",
+    "https://x.com/clevabanking/status/2069100222278443163",
+    "https://x.com/clevabanking/with_replies",
+    "https://x.com/clevabanking/status/1931681343957569613",
+    "https://x.com/clevabanking/status/2013235843935162524",
+    "https://x.com/clevabanking/status/1912802699134836868"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Getcleva",
+   "results": [
+    "https://www.linkedin.com/company/cleva-banking",
+    "https://www.linkedin.com/in/tolu-alabi-08697525",
+    "https://www.linkedin.com/posts/cleva-banking_cleva-achdeposits-getcleva-activity-7296132529839915009-Hmss",
+    "https://uk.linkedin.com/in/toyeeb-adesokan-8b0038141",
+    "https://ng.linkedin.com/in/demiladeoni",
+    "https://ng.linkedin.com/in/odewole-oluwarotimi-3048a792",
+    "https://ng.linkedin.com/in/abraham-adetugboboh-b6385620a",
+    "https://ng.linkedin.com/in/gideon-imafidon",
+    "https://ng.linkedin.com/in/oluwapelumi-adisa-7071111b5",
+    "https://ng.linkedin.com/company/cleva-banking"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Getcleva",
+   "results": [
+    "https://www.facebook.com/p/Cleva-Banking-61551351002083/",
+    "https://www.facebook.com/61551351002083/videos/receive-usd-save-spend-and-convert-to-naira-seamlessly-all-on-the-cleva-app-clev/1249453487268646/",
+    "https://www.facebook.com/61551351002083/posts/think-cleva-is-just-for-receiving-dollar-payments-think-again-here-are-7-things/122204613860045033/",
+    "https://www.facebook.com/punchnewspaper/posts/branded-content-5-things-you-can-do-on-cleva-number-4-is-very-amazing-you-can-op/1122425969921585/",
+    "https://www.facebook.com/61551351002083/videos/heard-of-clevahere-are-5-things-you-can-easily-do-when-you-create-a-dollar-accou/1639730953606588/",
+    "https://www.facebook.com/61551351002083/videos/-your-card-was-declined-againwith-clevas-virtual-dollar-card-you-dont-have-to-wo/1309619513874933/",
+    "https://www.facebook.com/61551351002083/posts/if-your-business-earns-in-dollars-but-pays-in-naira-youre-doing-the-extra-work-o/122229630308045033/",
+    "https://www.facebook.com/61551351002083/videos/if-your-business-is-making-money-it-deserves-an-account-of-its-ownkeep-your-mone/937038919090233/",
+    "https://www.facebook.com/61551351002083/posts/where-you-withdraw-your-dollars-can-make-a-difference-in-how-much-you-get-in-nai/122253957134045033/",
+    "https://www.facebook.com/getcleva/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Getcleva note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.youtube.com/watch?v=xPafg3yYObE",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Getcleva X 投稿",
+   "results": [
+    "https://app.getcleva.com/auth/register",
+    "https://www.trustpilot.com/review/getcleva.com?page=8",
+    "https://www.getcleva.work/",
+    "https://x.com/getdelve",
+    "https://note.com/shotovim/n/nc446b6a455c0",
+    "https://chromewebstore.google.com/detail/x-post-scraper-export-pos/jimoikeoehpfbklddcipgiajdfmhfflp?hl=ja",
+    "https://zenn.dev/ricrio/articles/xurl-cli-setup-guide",
+    "https://twitterapi.io/ja/blog/twitter-scraping",
+    "https://thunderbit.com/ja/blog/best-twitter-scrapers",
+    "https://www.instagram.com/getcleva/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部23頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

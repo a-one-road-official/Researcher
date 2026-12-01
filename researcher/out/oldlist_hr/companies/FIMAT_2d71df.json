@@ -1,0 +1,450 @@
+{
+ "name": "FIMAT",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T09:54:15.826093+00:00",
+ "official_url": "https://www.fimat-srl.it/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Progettazione Eseguita nell'Azienda",
+    "url": "https://www.fimat-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "le capacità tecniche e la preparazione del personale interno, nonché il supporto di preziosi e selezionati fornitori, ha consentito alla",
+    "url": "https://www.fimat-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "di conquistare spazi di mercato e proporsi come",
+    "url": "https://www.fimat-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "di nuova costruzione appositamente studiata e realizzata per tutte le esigenze di progettazione, gestione, lavorazione, montaggio e collaudo.",
+    "url": "https://www.fimat-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "L’azienda ha iniziato l’attività nel settore della revisione e modifica di macchine speciali per l’industria automobilistica. Oggi opera in una struttura di 3000 mq di nuova costruzione appositamente studiata e realizzata per tutte le esigenze di progettazione, gestione, lavorazione, montaggio e collaudo.",
+    "url": "https://www.fimat-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Settori di produzione",
+    "url": "https://www.fimat-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Avanprogetti di fattibilità per offerta realizzati in FIMAT.",
+    "url": "https://www.fimat-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Tutta la progettazione meccanica, sia di macchine che attrezzature, è realizzata con l’ausilio di software come AUTOCAD Mechanical , INVENTOR , SOLIDWORKS.",
+    "url": "https://www.fimat-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "La progettazione degli impianti fluidici è realizzata con sistema AUTOCAD direttamente da FIMAT.",
+    "url": "https://www.fimat-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "La progettazione impianti elettrici ed/elettronici è realizzata con software EPLAN ed AUTOCAD Electrical.",
+    "url": "https://www.fimat-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Il design delle unità idrauliche è progettato con sistema AUTOCAD.",
+    "url": "https://www.fimat-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Oltre alla produzione di macchine nuove, FIMAT si occupa da sempre del retrofit di vecchie macchine, proponendo ai propri clienti un rinnovo totale degli impianti e un upgrade tecnologico della macchina. Le macchine vengono completamente revisionate e restituite ai clienti complete di certificazione CE e documentazione e con le stesse prestazioni di una macchina nuova.",
+    "url": "https://www.fimat-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Progettato e Sviluppato da",
+    "url": "https://www.fimat-srl.it/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "e-mail: fimat@fimat-srl.it",
+    "url": "https://www.fimat-srl.it/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fimat-srl.it/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.weersvoorspelling.nl/weer-nederland/-s-hertogenbosch/17584",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weersvoorspelling.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weersvoorspelling.nl/weer-nederland/deventer/8625",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weersvoorspelling.nl/weer-zweden/se",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marketwatch.com/livecoverage/dow-s-p-500-nasdaq-oil-futures-brent-crude-blue-chip-rally",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.marketwatch.com/investing/index/spx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.marketwatch.com/story/dow-s-p-500-enter-correction-as-nasdaq-suffers-worst-week-since-2020-bd74dadf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.marketwatch.com/investing/index/sp500ew?countryCode=xx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/First_Japan_Tour_LOVIN'_LIVE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Meijer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meijer.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meijer.com/shopping/weeklyad.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amazon.it/-/en/Gildo-No-15-Glass-Dildo/dp/B075MTZQSS",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.amazon.com.be/-/en/Gildo-No-Glass-Dildo-Temperature/dp/B075MTZQSS",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.easytoys.uk/glass-dildo-no-15-p-31112/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taboosantorini.gr/shop/gildo-glass-dildo-no-15/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Legionella",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Legionnaires'_disease",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cdc.gov/legionella/about/index.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/legionnaires-disease/symptoms-causes/syc-20351747",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Macy's",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macys.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macys.com/stores/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macys.com/myaccount/home",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FIMAT 日本 導入",
+   "results": [
+    "https://weersverwachting.nl/wereldweer/europa/nederland/-s-hertogenbosch/17584",
+    "https://weersverwachting.nl/",
+    "https://weersverwachting.nl/wereldweer/europa/nederland/deventer/8625",
+    "https://weersverwachting.nl/wereldweer/europa/zweden",
+    "https://weersverwachting.nl/wereldweer/europa/frankrijk",
+    "https://weersverwachting.nl/wereldweer/europa/italie",
+    "https://weersverwachting.nl/wereldweer",
+    "https://weersverwachting.nl/sneeuwhoogte",
+    "https://weersverwachting.nl/wereldweer/europa/kroatie",
+    "https://weersverwachting.nl/wereldweer/europa/malta"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "FIMAT 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.marketwatch.com/livecoverage/dow-s-p-500-nasdaq-oil-futures-brent-crude-blue-chip-rally",
+    "https://www.marketwatch.com/investing/index/spx",
+    "https://www.marketwatch.com/story/dow-s-p-500-enter-correction-as-nasdaq-suffers-worst-week-since-2020-bd74dadf",
+    "https://www.marketwatch.com/investing/index/sp500ew?countryCode=xx",
+    "https://www.marketwatch.com/investing/index/spx/download-data",
+    "https://www.marketwatch.com/investing/fund/voo",
+    "https://www.marketwatch.com/investing/future/es00",
+    "https://www.marketwatch.com/investing/fund/spy",
+    "https://www.marketwatch.com/investing/index/spx/charts",
+    "https://www.marketwatch.com/welcome-watchlist"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "FIMAT Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/First_Japan_Tour_LOVIN'_LIVE",
+    "https://en.m.wikipedia.org/wiki/Meijer",
+    "https://www.meijer.com/",
+    "https://www.meijer.com/shopping/weeklyad.html",
+    "https://weeklyad.meijer.com/h/m/meijer?locale=en-US&type=2",
+    "https://www.meijer.com/shopping/collections/weekly-ad",
+    "https://www.meijer.com/shopping/meijer-grocery.html",
+    "https://www.meijer.com/shopping/store-locator/321.html",
+    "https://www.meijer.com/shopping/departments.html",
+    "https://jobs.meijer.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "FIMAT manufacturing customer case study",
+   "results": [
+    "https://www.amazon.it/-/en/Gildo-No-15-Glass-Dildo/dp/B075MTZQSS",
+    "https://www.amazon.com.be/-/en/Gildo-No-Glass-Dildo-Temperature/dp/B075MTZQSS",
+    "https://www.easytoys.uk/glass-dildo-no-15-p-31112/",
+    "https://taboosantorini.gr/shop/gildo-glass-dildo-no-15/",
+    "https://www.romantika.lt/en/dildos/glass-and-metal/gildo-glass-dildo-nr-15-glass-dildo.html",
+    "https://love-store.eu/en/products/gildo-model-15-transparent-glass-intimate-device-with-ribbed-shaft-20-cm"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "FIMAT white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Legionella",
+    "https://en.wikipedia.org/wiki/Legionnaires'_disease",
+    "https://www.cdc.gov/legionella/about/index.html",
+    "https://www.mayoclinic.org/diseases-conditions/legionnaires-disease/symptoms-causes/syc-20351747",
+    "https://www.cdc.gov/legionella/index.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9124264/",
+    "https://my.clevelandclinic.org/health/diseases/17750-legionnaires-disease",
+    "https://www.ama-assn.org/public-health/prevention-wellness/legionella",
+    "https://www.nhs.uk/conditions/legionnaires-disease/",
+    "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/Legionellosis(Legionella).aspx"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "FIMAT founded funding employees revenue",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Macy's",
+    "https://www.macys.com/",
+    "https://www.macys.com/stores/",
+    "https://www.macys.com/myaccount/home",
+    "https://www.macys.com/shop/mens?id=1",
+    "https://www.macys.com/shop/womens-clothing?id=118",
+    "https://www.macys.com/shop/womens/clothing?id=188851",
+    "https://www.macys.com/stores/browse/",
+    "https://www.macysinc.com/overview/default.aspx",
+    "https://www.macy.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com FIMAT",
+   "results": [
+    "https://en.wikipedia.org/wiki/Headblade",
+    "https://www.amazon.com/headblade/s?k=headblade",
+    "https://www.amazon.com/stores/HeadBlade/page/456C4425-32DE-40F8-BE83-6C6C80F11E09",
+    "https://headblade.com/",
+    "https://www.headblade.eu/en/",
+    "https://headblade.com/pages/shop",
+    "https://bettershape.blog/headblade-moto-review-2026/",
+    "https://www.ebay.com/shop/headblade?_nkw=headblade",
+    "https://www.headblade.eu/en/service/",
+    "https://www.youtube.com/c/headblade/videos"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:x.com FIMAT",
+   "results": [
+    "https://support.google.com/chrome/answer/2693767?hl=vi&co=GENIE.Platform=Desktop",
+    "https://support.google.com/googleplay/answer/2850369?hl=vi",
+    "https://support.google.com/mail/answer/17091?hl=vi&co=GENIE.Platform=Desktop",
+    "https://support.google.com/chrome/answer/6130773?hl=vi&co=GENIE.Platform=Desktop",
+    "https://support.google.com/googleplay/answer/7431675?hl=vi",
+    "https://support.google.com/accounts/answer/19870?hl=vi&co=GENIE.Platform=Desktop",
+    "https://support.google.com/translate/?hl=vi",
+    "https://support.google.com/translate/answer/6142468?hl=vi",
+    "https://support.google.com/mail/?hl=vi",
+    "https://support.google.com/drive/answer/6374270?hl=vi"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com FIMAT",
+   "results": [
+    "https://en.wikipedia.org/wiki/Google",
+    "https://about.google/company-info/",
+    "https://about.google/",
+    "https://ai.google/",
+    "https://www.google.com.nf/webhp?gl=nf&hl=en&gws_rd=cr&pws=0",
+    "https://accounts.google.com/",
+    "https://www.google.com/",
+    "https://search.google/",
+    "https://blog.google/",
+    "https://www.google.com/chrome/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com FIMAT",
+   "results": [
+    "https://www.answers.com/automotive-information/What_is_the_Geico_insurance_company_3_digit_ID_number",
+    "https://www.geico.com/",
+    "https://wallethub.com/answers/ci/geico-rideshare-insurance-1000238-2140748210/",
+    "https://www.answers.com/motorsports/What_is_the_ticker_symbol_for_Geico_Insurance",
+    "https://wallethub.com/cheap-car-insurance/nevada",
+    "https://wallethub.com/answers/ci/how-long-will-insurance-pay-for-rental-car-after-total-loss-2140861668/",
+    "https://wallethub.com/answers/ci/geico-low-mileage-discount-1000058-2140697772/",
+    "https://www.vitalmx.com/forums/Old-School-Moto,22/1977-Yamaha-YZs,621441",
+    "https://www.vitalmx.com/forums/Tech-Help-Race-Shop,42/KLX-DRZ125-Big-Bore-Mods,1356060",
+    "https://wallethub.com/answers/ci/geico-referral-program-1000127-2140699630/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "FIMAT note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FIMAT X 投稿",
+   "results": [
+    "https://carsandbids.com/search/porsche",
+    "https://carsandbids.com/search/tesla",
+    "https://merch.carsandbids.com/pages/terms-of-use",
+    "https://merch.carsandbids.com/collections/apparel?page=1",
+    "https://carsandbids.com/search/porsche/911",
+    "https://carsandbids.com/",
+    "https://carsandbids.com/auctions/KPQ8LEPZ/2026-lucid-gravity-dream-edition",
+    "https://carsandbids.com/auctions/3oe14ELm/2014-falcon-f7",
+    "https://carsandbids.com/search/mercedes-benz",
+    "https://carsandbids.com/what-is/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

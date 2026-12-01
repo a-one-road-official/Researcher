@@ -1,0 +1,829 @@
+{
+ "name": "株式会社エルメック",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T09:43:17.351929+00:00",
+ "official_url": "http://www.elmec-gms.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "社長　石野　和明 (2024.10就任)",
+    "url": "https://www.elmec-gms.com/company",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "【本社】 〒194-0043　東京都町田市成瀬台2-18-29 TEL:042-722-8311　FAX:042-723-7541 メールでのお問い合わせは、右記からお願いします。 お問い合わせフォーム 【支社】 〒194-0011　東京都町田市成瀬ヶ丘2-23-11 ワコービル成瀬405 TEL:042-788-7222　FAX:042-799-6633 Wako Building Naruse 405, 2-23-11 Narusegaoka, Machida-shi, Tokyo 194-0011, Japan メールでのお問い合わせは、右記からお願いします。 お問い合わせフォーム　Contact us",
+    "url": "https://www.elmec-gms.com/company",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "24名",
+    "url": "https://www.elmec-gms.com/company",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "パソコンをベースとした高速大容量データ収録・解析システム、常時監視システム、音振ウェーブレット画像のAI判定、音・振動解析システム、エンジン燃焼解析システム、睡眠ステージ判定解析システム、自動車エンジン生産ライン検査・生産管理システム、心電図のウェーブレット解析を用いた非侵襲型不整脈・心筋障害の検査診断システム等の開発製造。",
+    "url": "https://www.elmec-gms.com/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "このアナログデータの計測は、製品が高度化するに従って高速で、しかも大容量のデータ収録の要求がますます高まってきています",
+    "url": "https://www.elmec-gms.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "エルメックでは、これらの要求に合った超高速・大容量計測のできる外部DMA型A/Dコンバータ、FFT・1/3オクターブ、ウェーブレット解析パッケージなどを開発し、新素材研究/音響振動解析/エンジン燃焼解析/波形解析など1500台を越える製品を創りました",
+    "url": "https://www.elmec-gms.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "深層学習AIによる音振判定システム 製品の良否判定(ひび割れ、亀裂・傷)",
+    "url": "https://www.elmec-gms.com/archives/category/case",
+    "pass": 1
+   },
+   {
+    "quote": "取扱製品：ソフトウェア│株式会社エルメック",
+    "url": "https://www.elmec-gms.com/products-software",
+    "pass": 1
+   },
+   {
+    "quote": "取扱製品：ハードウェア│株式会社エルメック",
+    "url": "https://www.elmec-gms.com/products-hardware",
+    "pass": 1
+   },
+   {
+    "quote": "当システムはお客様の計測ニーズに合わせて製作するカスマイズ製品となっております",
+    "url": "https://www.elmec-gms.com/products-software/aiwavelet",
+    "pass": 1
+   },
+   {
+    "quote": "取扱製品：BOXタイプUSB-A/Dコンバータ",
+    "url": "https://www.elmec-gms.com/dl/pdf/EC-6320series.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "取扱製品：ボードタイプUSB-A/Dコンバータ",
+    "url": "https://www.elmec-gms.com/dl/pdf/EC-2320series.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "特徴 : 構造物、製品の広い範囲を計測",
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2022/02/aiwevelet2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "特徴 : 構造物、製品の狭い範囲を計測",
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2022/02/aiwevelet2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "コンクリート/外壁/アンカーボルトなどの調査 製品 (ひび割れ、亀裂など) の良否判定",
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2022/02/aiwevelet2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当システムはお客様のニーズに合わせて製作するカスマイズ製品となつております",
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2022/02/aiwevelet2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "この数値を公表できているのは、ELMEC製品以外にありません",
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2026/06/mainvisual_20260630.jpg",
+    "pass": 2
+   },
+   {
+    "quote": "この数値を公表できているのは、ELMEC製品以外にはありません",
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2026/06/hardware-head2.png",
+    "pass": 2
+   },
+   {
+    "quote": "製品の研究、開発に役立てることができます",
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2020/09/sw_wavelet07_1140.png",
+    "pass": 2
+   },
+   {
+    "quote": "世界をリードする G& パイオニア技術 ! 信頼のエルメック製品",
+    "url": "https://www.elmec-gms.com/ja2/images/2021/home05-products-title.png",
+    "pass": 2
+   },
+   {
+    "quote": "食品衛生検査市場向け製品群の開発・製造及び販売",
+    "url": "https://www.elmex.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "パソコンをベースとした高速大容量データ収録・解析システム、常時監視システム、音振ウェーブレット画像のAI判定、音・振動解析システム、エンジン燃焼解析システム、睡眠ステージ判定解析システム、自動車エンジン生産ライン検査・生産管理システム、心電図のウェーブレット解析を用いた非侵襲型不整脈・心筋障害の検査診断システム等の開発製造",
+    "url": "https://www.elmec-gms.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "生産ラインのロボット、工作機械などの 異常を予測検知する予防保全システム",
+    "url": "https://www.elmec-gms.com/archives/category/case",
+    "pass": 1
+   },
+   {
+    "quote": "エルメック２号機はM工業殿に納められた自動車エンジンのキャブレタ燃料流量判定装置である",
+    "url": "https://www.elmec-gms.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "このシステムは自動車エンジンのアイドリング、30km/h、80km/h、エンジンブレーキ時の状態を、負圧をシミュレートしてキャブレタに流れ込む燃料流量を計測するものである",
+    "url": "https://www.elmec-gms.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "◆自動車エンジン生産ライン検査・生産管理システムの製造 N社",
+    "url": "https://www.elmec-gms.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "◆自動車エンジン音振判定装置の製造 N社 タイ",
+    "url": "https://www.elmec-gms.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "◆自動車エンジン音振判定装置６システムの製造 R社",
+    "url": "https://www.elmec-gms.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "◆自動車エンジン音振判定装置 ８システムの製造 D社 中国",
+    "url": "https://www.elmec-gms.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "◆自動車エンジン音振判定装置 ６システムの製造 Y社 台湾",
+    "url": "https://www.elmec-gms.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "◆自動車エンジン音振判定装置 ２７システムの製造 R社 韓国",
+    "url": "https://www.elmec-gms.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "◆自動車エンジン音振判定装置４システムの製造 R社 スペイン",
+    "url": "https://www.elmec-gms.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "◆自動車エンジン音振判定装置６システムの製造 N社 北米",
+    "url": "https://www.elmec-gms.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "◆自動車エンジン音振判定装置３システムの製造 N社",
+    "url": "https://www.elmec-gms.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "◆自動車エンジン音振判定装置２システムの製造 A社",
+    "url": "https://www.elmec-gms.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "◆自動車エンジン音振判定装置５システムの製造 R社 インド",
+    "url": "https://www.elmec-gms.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "◆自動車エンジンテストベンチ検査システム製造 N社",
+    "url": "https://www.elmec-gms.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "自動車のギアボックスをウェーブレット変換で解析した例",
+    "url": "https://www.elmec-gms.com/products-software/wavelet",
+    "pass": 1
+   },
+   {
+    "quote": "自動車産業を始めとする製造業全般のトップ企業に採用されています",
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2026/06/%E4%B8%96%E7%95%8C%E7%B4%8D%E5%85%A5%E5%AE%9F%E7%B8%BE.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "③製造業だけでなく、医療・インフラ業界など新規分野に応⽤し、販路を拡⼤",
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2026/06/%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%B5%8C%E5%96%B6%E2%BE%B0%E6%96%B0%E5%A5%A8%E5%8A%B1%E8%B3%9E%E5%8F%97%E8%B3%9E.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メールでのお問い合わせは、右記からお願いします",
+    "url": "https://www.elmec-gms.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせフォーム Contact us",
+    "url": "https://www.elmec-gms.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "長短・大小様々な輸送を行う産業用のコンベヤ、エレベータ・エスカレータ等の旅客用輸送機器、風力発電所のような無人連続運転装置を、加速度センサーにより異音と異常振動の常時監視を行い異常状況を検出して、電気信号・電子メール・携帯電話への発信などで異常状態を知らせます",
+    "url": "https://www.elmec-gms.com/archives/case/2353",
+    "pass": 1
+   },
+   {
+    "quote": "PLCへ制御信号、PC・携帯へメールで知らせます",
+    "url": "https://www.elmec-gms.com/archives/case/2353",
+    "pass": 1
+   },
+   {
+    "quote": "また、電子メールや携帯電話にメッセージを送る事も可能です",
+    "url": "https://www.elmec-gms.com/archives/case/2353",
+    "pass": 1
+   },
+   {
+    "quote": "長短・大小様々な輸送を行う産業用のコンベヤ、エレベータ・エスカレータ等の旅客用輸送機器、風力発電所のような無人連続運転装置を、加速度センサーにより異音と異常振動の常時監視を行い異常状況を検出して、電気信号・電子メール・携帯電話への発信などで異常状態を知らせます",
+    "url": "https://www.elmec-gms.com/products-software/monitoring",
+    "pass": 1
+   },
+   {
+    "quote": "PLCへ制御信号、PC・携帯へメールで知らせます",
+    "url": "https://www.elmec-gms.com/products-software/monitoring",
+    "pass": 1
+   },
+   {
+    "quote": "また、電子メールや携帯電話にメッセージを送る事も可能です",
+    "url": "https://www.elmec-gms.com/products-software/monitoring",
+    "pass": 1
+   },
+   {
+    "quote": "を検出して、 電気信号、電子メール、携帯電話への発信などで異常状態を知らせます",
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2020/09/monitoring_system.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "PLCへ制御信号、PC・携帯へメールで知らせます",
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2020/09/monitoring_system.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "請求書が完成次第、一括メールにてお知らせ",
+    "url": "https://elmec-o.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "※ポータルサイトお申し込み後は請求書の個別郵送や個別メールの送付は行いません",
+    "url": "https://elmec-o.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "2024年4月ご使用分請求書より、個別郵送・個別メールにて請求書をお受け取りの場合は手数料220円（税込）いただきます",
+    "url": "https://elmec-o.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜エルメック株式会社は「電気」と「機械」の特長を生かした商品の開発・販売を目的にして設立した会社です",
+    "url": "https://www.elmech.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お客さまからいただいたEメールアドレスが違っている場合や、システム障害などによりお返事できない場合がございます",
+    "url": "https://www.elmech.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "■ お問い合わせ情報は、フォームにご記入頂きましたメールアドレス宛にも自動返送されます",
+    "url": "https://www.elmech.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "本人からの個人情報の取扱いに関するお問い合わせには、妥当な範囲において、すみやかな対応に努めます",
+    "url": "https://www.elmech.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – エルメック株式会社公式サイト",
+    "url": "https://elmec-o.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "下記フォームからのお問い合わせ内容を確認後、2営業日以内にご返答いたします",
+    "url": "https://elmec-o.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールアドレスは半角英数字で入力し、送信前に誤りがない事をご確認ください",
+    "url": "https://elmec-o.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "USA Elmec America Incorporation",
+    "url": "https://www.elmec-gms.com/access",
+    "pass": 1
+   },
+   {
+    "quote": "◆ノートＰＣ対応RAM搭載型12bitA/DコンバータEC-6600の開発",
+    "url": "https://www.elmec-gms.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "◆CAM中心角計測システムの製造 D社 中国",
+    "url": "https://www.elmec-gms.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "Hello! My Name Is 404│株式会社エルメック",
+    "url": "https://www.elmec-gms.com/products-hardware/ec2350",
+    "pass": 1
+   },
+   {
+    "quote": "Hello! My Name Is 404",
+    "url": "https://www.elmec-gms.com/products-hardware/ec2350",
+    "pass": 1
+   },
+   {
+    "quote": "na )) “ >> Q a \" gammewec",
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2022/02/aiwevelet2.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社エルメック — エルメックの新型ADコンバータは稼働中の工場データを300日24時間隙間なく取得中！ もちろん取得したデータをAIにかけて分析可能。 設置からソフトまですべて一括でシステム化も実績多数。 詳細お問い合わせください。",
+    "url": "https://www.elmec-gms.com/",
+    "pass": 3
+   },
+   {
+    "quote": "エルメック株式会社公式サイト — Jun 3, 2026 · 大阪で新電力を販売する「エルメックでんき」では、新電力の販売を中心に、発電事業、再生可能エネルギー事業など様々な事業を展開しています。 安定した電力を初期費用不要、特価価格にてご提供。",
+    "url": "https://elmec-o.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "開発実績・製品 - 有限会社エルメック — 鉱山向けホウラ用AC/AC T/M ウォーター・ジェット用電気油圧式操舵装置 4WD駆動装置 沸騰冷却式超小型リターダ 300KVA×2 IGBTインバータ ブレーキ抵抗制御装置 鉄道車両用駆動装",
+    "url": "http://elmec.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要│株式会社エルメック — エルメックでは、これらの要求に合った超高速・大容量計測のできる外部DMA型A/Dコンバータ、FFT・1/3オクターブ、ウェーブレット解析パッケージなどを開発し、新素材研究/音響振動解析/エンジン燃焼解析/波形解析など1500台を越える製品を創りました。",
+    "url": "https://www.elmec-gms.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜エルメック株式会社 - ELMECH会社概要 | 株式会社エルメックス会社案内 – エルメック株式会社公式サイト株式会社エルメック会社概要 - 有限会社エルメック - elmec.jpエルメック株式会社公式サイト — 会社概要。 エルメック株式会社は「電気」と「機械」の特長を生かした商品の開発・販売を目的にして設立した会社です。 商品に関するお問い合わせご相談はお気軽にご連絡ください。 社員数 本社20名 / 工場70名 事業内容 食品衛生検査市場向け製品群の開発・製造及び販売 ・試薬・検査キット・消耗品・小型機械 ・デジタル情報システム（画像解析装置・ソフトウエア） 主な販売先 伊藤ハム株式会社 栄研化学株式会社 一般財団法人 東京 ... 大阪の新電力会社「エルメックでんき」の会社概要です。 当社では、新電力の電力販売を中心に、発電事業、再生可能エネルギー事業など、様々な事業",
+    "url": "https://www.elmech.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社エルメックス — 社員数 本社20名 / 工場70名 事業内容 食品衛生検査市場向け製品群の開発・製造及び販売 ・試薬・検査キット・消耗品・小型機械 ・デジタル情報システム（画像解析装置・ソフトウエア） 主な販売先 伊藤ハム株式会社 栄研化学株式会社 一般財団法人 東京 ...",
+    "url": "https://www.elmex.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 – エルメック株式会社公式サイト株式会社エルメック会社概要 - 有限会社エルメック - elmec.jpエルメック株式会社公式サイト — 大阪の新電力会社「エルメックでんき」の会社概要です。 当社では、新電力の電力販売を中心に、発電事業、再生可能エネルギー事業など、様々な事業を展開しております。 電力販売サービスで電気料金削減の最適なプランをご提供いたします。 エルメックの新型ADコンバータは稼働中の工場データを300日24時間隙間なく取得中！ もちろん取得したデータをAIにかけて分析可能。 設置からソフトまですべて一括でシステム化も実績多数。 詳細お問い合わせください。 会社概要 社名 ：有限会社 エルメック ELMEC INC 事業内容 ：各種電力変換装置等の電気機器及び各種車両とそのコンポーネント (油圧装置、変速機等)の企画、開発、設計、製作並びに販売 創業年月日：平成7",
+    "url": "https://elmec-o.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜エルメック株式会社は「電気」と「機械」の特長を生か... — メールでのお問い合わせ お見積もり・ご相談等お気軽に下記のフォームよりお問い合わせください。 お客さまからいただいたEメールアドレスが違っている場合や、システム障害などによりお返事できない場合がございます。",
+    "url": "https://www.elmech.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – エルメック株式会社公式サイト — 大阪で新電力販売を行う「エルメックでんき」のお問い合わせページです。 低圧、高圧、再生可能エネルギー、防災、感染症対策商品についてのお問い合わせは、お電話もしくはメールフォームよりお気軽にお問い合わせください。",
+    "url": "https://elmec-o.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社エルメック — お問い合わせ 製品,開発,試作,技術調査等,ご依頼したい項目,およびそれに関するご質問等あれば こちらにご記入の上,ご送信してください。 会社名 部署名 お名前 (必須） フリガナ (必須） メールアドレス (必須） 郵便番号 (必須） 住所 (必須） 電話番号 ...",
+    "url": "http://elmec.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "【公式】エルメック 異音振動判定 (@elmec_gms) / Posts and Replies ... 【公式】エルメック 異音振動判定 (@elmec_gms) - Posts and Replies - 叩打・打撃治具製作承ります。 異音と振動の解析のプロ集団。",
+    "url": "https://x.com/elmec_gms/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "クルグズスタンの新しい駐伊大使エルメック・オミュルアリエフ氏が石... Feb 20 クルグズスタンの新しい駐伊大使エルメック・オミュルアリエフ氏が石破元総理に似ている件について、あちらのメディアで石破の渾名は「ゲル」だとか紹介されている＞«Гэру» (прозвище Исибы Подробнее",
+    "url": "https://x.com/karategin/status/2024830023564444128",
+    "pass": 3
+   },
+   {
+    "quote": "石破茂元首相に似ていると話題になっているキルギスの駐イタリア大使... Feb 20 石破茂元首相に似ていると話題になっているキルギスの駐イタリア大使のエルメック・オミュルアリエフさん @ErmekOmuraliev のアカウント見つけた！ フォロワー少な！ 💬 1",
+    "url": "https://x.com/yonlee/status/2025015219454627906",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】エルメック 異音振動判定 (@elmec_gms) / Posts and Replies ... Sep 17, 2020 · 【公式】エルメック 異音振動判定 (@elmec_gms) - Posts and Replies - 叩打・打撃治具製作承ります。 異音と振動の解析のプロ集団。",
+    "url": "https://x.com/elmec_gms/with_replies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社エルメック - Facebook Jan 13, 2013 · 株式会社エルメック 1 1 株式会社エルメック Jan 13, 2013 スマート監視装置（常時異常監視システム）機械設備 の予防保全 生産設備の異常を音・振動から常時監視 大事な生産設備を常時監視して設備異常による不良品",
+    "url": "https://www.facebook.com/469277466468105/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エルメック - Facebook 株式会社エルメック. 18 likes. http://www.elmec-gms.com/ コンピュータ工業計測・解析",
+    "url": "https://www.facebook.com/p/株式会社エルメック-100069250285689/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 エルメックス - Facebook 企業展示いたします Shinichi Waku 1 株式会社 エルメックス Oct 3, 2022 11月4日 (金) (祝日と土曜日の間）に「食の安全安心セ ミナー」があります。 当社の技術顧問坂根 (元伊藤ハム (株)技術開発部長)がプレゼンします。 ハイブリッドセ ミナー ...",
+    "url": "https://www.facebook.com/p/株式会社-エルメックス-100064267561790/",
+    "pass": 3
+   },
+   {
+    "quote": "エルメック株式会社 - Facebook エルメック株式会社",
+    "url": "https://www.facebook.com/エルメック株式会社-122559444532432/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.elmec-gms.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmec-gms.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmec-gms.com/archives/category/case",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmec-gms.com/products-software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmec-gms.com/products-hardware",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmec-gms.com/access",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmec-gms.com/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmec-gms.com/products-software/aiwavelet",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmec-gms.com/products-software/wavelet",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmec-gms.com/archives/case/2353",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmec-gms.com/archives/category/case/page/2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmec-gms.com/products-hardware/ec2350",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmec-gms.com/products-software/monitoring",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmec-gms.com/products-software/monitoring",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.elmec-gms.com/dl/pdf/EC-6320series.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.elmec-gms.com/dl/pdf/EC-2320series.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2026/06/%E4%B8%96%E7%95%8C%E7%B4%8D%E5%85%A5%E5%AE%9F%E7%B8%BE.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2026/06/ELM-EC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2026/06/%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%B5%8C%E5%96%B6%E2%BE%B0%E6%96%B0%E5%A5%A8%E5%8A%B1%E8%B3%9E%E5%8F%97%E8%B3%9E.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2022/02/aiwevelet2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2025/01/WAVELET.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2020/09/monitoring_system.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2026/06/mainvisual_20260630.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2026/06/hardware-head2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.elmec-gms.com/ja2/wp-content/uploads/2020/09/sw_wavelet07_1140.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.elmec-gms.com/ja2/images/2021/home05-products-title.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.elmec-gms.com/ja2/images/2021/home05-products1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.elmec-gms.com/ja2/images/2021/home05-products-2c.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.elmec-gms.com/ja2/images/2021/home05-products-3c.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.nc-net.or.jp/company/76137/product/detail/258042/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elmec-o.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmech.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmex.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmech.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elmec-o.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://elmec.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/elmec_gms/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/karategin/status/2024830023564444128",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/yonlee/status/2025015219454627906",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/469277466468105/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/株式会社エルメック-100069250285689/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/株式会社-エルメックス-100064267561790/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/エルメック株式会社-122559444532432/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/elmec_gms/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エルメック 取扱製品 試作 小ロット",
+   "results": [
+    "https://ja.nc-net.or.jp/company/76137/product/detail/258042/",
+    "https://www.elmec-gms.com/",
+    "https://elmec-o.jp/",
+    "http://elmec.jp/products/",
+    "https://ja.nc-net.or.jp/company/76137/product/detail/250936/",
+    "https://www.elmec-gms.com/products-hardware",
+    "http://elmec.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エルメック 会社概要 事業内容",
+   "results": [
+    "https://www.elmec-gms.com/company",
+    "https://www.elmech.co.jp/company.html",
+    "https://www.elmex.co.jp/company/",
+    "https://elmec-o.jp/company/",
+    "https://www.elmec-gms.com/",
+    "http://elmec.jp/about/",
+    "https://elmec-o.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エルメック お問い合わせ メール",
+   "results": [
+    "https://www.elmech.co.jp/contact.html",
+    "https://elmec-o.jp/contact/",
+    "http://elmec.jp/inquiry/",
+    "https://www.epower-portal.com/elmec/inquiry/index/",
+    "https://elmec-o.jp/",
+    "https://www.elmec-gms.com/contact-form",
+    "https://www.elmech-denshi.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com エルメック",
+   "results": [
+    "https://note.com/lmessage",
+    "https://note.com/lmessage/n/n299332dd398b",
+    "https://note.com/lmessage/n/n4e0fc8b5d968",
+    "https://note.com/lmessage/n/n1e6a4204cb36",
+    "https://note.com/lmessage/n/n45f223128035",
+    "https://note.com/lmessage/n/na73cf19ec462",
+    "https://note.com/lmessage/n/naef04aa2bffa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com エルメック",
+   "results": [
+    "https://x.com/elmec_gms/with_replies",
+    "https://x.com/karategin/status/2024830023564444128",
+    "https://help.x.com/en/using-x",
+    "https://x.com/yonlee/status/2025015219454627906",
+    "https://x.com/EL_MASK2019/status/1746783330513867174",
+    "https://x.com/leveraged1/status/2087333342106767560",
+    "https://x.com/kXXWU5lsMmetWvU/status/2126189779121496389"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com エルメック",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com エルメック",
+   "results": [
+    "https://www.facebook.com/469277466468105/",
+    "https://www.facebook.com/p/株式会社エルメック-100069250285689/",
+    "https://www.facebook.com/p/株式会社-エルメックス-100064267561790/",
+    "https://www.facebook.com/エルメック株式会社-122559444532432/",
+    "https://www.facebook.com/alfameknet/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/permalink.php/?story_fbid=1031633883546017&id=407041102671968"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エルメック note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.elmech.co.jp/company.html",
+    "https://www.elmec-gms.com/company",
+    "https://elmec-o.jp/company/",
+    "http://elmec.jp/president/",
+    "https://www.elmec-gms.com/archives/custom/change-of-president"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エルメック X 投稿",
+   "results": [
+    "https://x.com/elmec_gms/with_replies",
+    "https://elmec-o.jp/denki-navi/",
+    "https://elmec-o.jp/",
+    "https://x.com/plamodel_ss/status/2126521108665168187",
+    "https://x.com/meck0210/status/2123804132826030285",
+    "https://x.com/kusu_17/article/2108208885022838822",
+    "https://x.com/yomeckbi/status/2107080579665809805"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式14頁／PDF・画像15件／外部15頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式14頁／PDF・画像15件／外部15頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式14頁／PDF・画像15件／外部15頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式14頁／PDF・画像15件／外部15頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式14頁／PDF・画像15件／外部15頁・検索9回）"
+ }
+}

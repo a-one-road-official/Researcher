@@ -1,0 +1,841 @@
+{
+ "name": "HAGE Sondermaschinenbau GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T09:33:58.292375+00:00",
+ "official_url": "https://hage.at",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Established",
+    "value": "Established：1982",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "Hauptstraße 52e, 8742 Obdach",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Zum Hauptinhalt springen",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "Sondermaschinen für die anspruchs­vollsten Branchen der Welt. Wo andere an Grenzen stoßen, finden wir die Lösung.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "Ob hochautomatisierte Sägeanlagen, weltweit führende Rührreibschweißanlagen (FSW) oder präzise Profilbearbeitung – HAGE integriert Einzelprozesse zu hocheffizienten Sondermaschinen.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "Das hauseigene FSW-Technologiezentrum, der digitale Zwilling und eine Echtzeit-Prozessüberwachung sichern reproduzierbare Ergebnisse – auch bei sicherheitskritischen Bauteilen.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "Konstante: höchste Präzision ohne Kompromisse.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "Was als Drei-Mann-Betrieb in einem Schulklassenzimmer begann, ist heute ein international gefragter Spezialist für Sondermaschinenbau. Das familiengeführte Unternehmen mit rund 150 Mitarbeiterinnen und Mitarbeitern ist in Obdach in der Steiermark tief verwurzelt und mit einer Exportquote von 80 Prozent global verankert.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "präsentiert HAGE einen neuen, ferngesteuerten Akku-Steilhangmäher für den professionellen Einsatz. Entwickelt wurde er für anspruchsvolle Hanglagen und schwer zugängliche Flächen, in denen herkömmliche Mähgeräte an ihre Grenzen stoßen.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "Entwickelt für anspruchsvolles Gelände",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "Der VIRTUS eignet sich für die Pflege extremer Steilhänge, Photovoltaikparks, Straßen- und Autobahnbegleitflächen sowie kommunaler Grünflächen. Mit einer Steigfähigkeit von über 45 Grad bewältigt er auch anspruchsvolle Hanglagen zuverlässig.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "Der vollelektrische Antrieb arbeitet lokal emissionsfrei und deutlich leiser als vergleichbare benzinbetriebene Geräte. Werkzeuglos wechselbare Akkus ermöglichen einen flexiblen Einsatz. Für die notwendige Zuverlässigkeit im professionellen Betrieb sorgt eine robuste Edelstahlkonstruktion.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "Die Idee zum VIRTUS stammt von HAGE-Geschäftsführer Peter Freigassner-Sanchez. Was als persönliches Entwicklungsprojekt begann, wurde gemeinsam mit einem engagierten Team bei HAGE zu einem serienreifen Produkt weiterentwickelt.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "Mit dem Start der Serienproduktion verlässt eine weitere Innovation aus Obdach die Entwicklungsphase und kommt dort zum Einsatz, wo sichere, wirtschaftliche und zuverlässige Lösungen für die professionelle Grünflächenpflege gefragt sind.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "In den Pausen sorgte eine Smoothie-Bar für frische Energie, und das Mittagsbuffet stärkte die Mitarbeiter für die nächsten Programmpunkte.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "Der fünfte Aktionstag von HAGE war ein voller Erfolg und unterstrich erneut die Bedeutung von Gesundheit und Wohlbefinden im Unternehmen. Mit einem vielfältigen Programm und speziellen Höhepunkten wurde nicht nur die körperliche Fitness, sondern auch der Teamgeist gefördert. Ein Tag, der in Erinnerung bleibt und die Basis für zukünftige Gesundheitsinitiativen legt.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "Wir sind der Überzeugung, dass Chancengleichheit nicht nur ein Schlagwort ist, sondern ein Grundprinzip, das den Erfolg bestimmt.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "Und auch sonst tut sich bei HAGE einiges. Momentan werden zwei Fertigungslinien zur Komponentenherstellung von Batteriewannen für Elektroautos eines deutschen Premium-Autoherstellers fertiggestellt. Zwei weitere Produktionsanlagen eines anderen Herstellers haben das Werk kürzlich verlassen und werden aktuell in Deutschland in Betrieb genommen bzw. nach Mexiko verschifft.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "Bereits im November 2019 konnte die angrenzende, 1800 m² große Montagehalle in Betrieb genommen werden. Neben Kundenprojekte aus dem Sondermaschinenbau werden in der neuen Halle auch die industriellen 3D Drucker von HAGE3D gefertigt.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "Dieses Projekt wird aus Mitteln des Europäischen Fonds für regionale Entwicklung kofinanziert.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "https://curator.io/privacy-policy",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "The automation specialists of HAGE have been developing and building impressive high-tech machines since 1982.",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Highlights of our product range are the machines for processing very large workpieces in aluminium and steel, and friction stir welding machines; both are in steady demand from customers who need these special processes. Brothers Stefan and Florian are the second generation of their family to lead the company, now with around 130 employees.",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "pass": 3
+   },
+   {
+    "quote": "HAGE is a full-service supplier and support our customers all the way from initial process ideas and design, through manufacturing and installation of the machines, to worldwide service and maintenance throughout their lifetime. The benefit for customers: well-designed machines that give many years of reliable and trouble-free performance. All from a single source.",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "pass": 3
+   },
+   {
+    "quote": "HAGE Matic – Präzise Bearbeitungsanlagen für Großprofile aus Stahl und Aluminium",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "pass": 3
+   },
+   {
+    "quote": "HAGE Special – unique solutions for every production process",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Forklift truck training mock test part 2 counterbalance B1",
+    "url": "https://www.youtube.com/watch?v=n5T8dnBm7IM",
+    "pass": 3
+   },
+   {
+    "quote": "Fox News Can't Defend Trump's Jensen Huang Scandal, Dems Promise to Probe NVIDIA Ties: A Closer Look",
+    "url": "https://www.youtube.com/watch?v=n5T8dnBm7IM",
+    "pass": 3
+   },
+   {
+    "quote": "Arbeitslos oder krank gewesen? Dann hast du ein Problem. Der Selbsttest für Jahrgang 1964 bis 1972.",
+    "url": "https://www.youtube.com/watch?v=n5T8dnBm7IM",
+    "pass": 3
+   },
+   {
+    "quote": "Prof. Dr. Oliver Pott",
+    "url": "https://www.youtube.com/watch?v=n5T8dnBm7IM",
+    "pass": 3
+   },
+   {
+    "quote": "Produkte & Dienstleistungen",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/de/",
+    "pass": 3
+   },
+   {
+    "quote": "Vor allem die Lösungen zur Bearbeitung von Großprofilen aus Aluminium und Stahl sind neben Rührreibschweißanlagen sehr gefragt. Die Brüder Stefan und Florian Hampel leiten gemeinsam mit Peter Freigassner das rund 130-köpfige Team in zweiter Generation.",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/de/",
+    "pass": 3
+   },
+   {
+    "quote": "Jedes Projekt eine neue Herausforderung! Abgestimmt auf die Bedürfnisse der Kunden entstehen individuelle Sondermaschinen nach neuesten technologischen Anforderungen. Der Philosophie „Alles aus einer Hand“ bleibt HAGE stets treu. Das Leistungsportfolio erstreckt sich von der Konstruktion der Anlagen, Produktion und Montage bis hin zu weltweiten Service- und Wartungsarbeiten.",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/de/",
+    "pass": 3
+   },
+   {
+    "quote": "Hinter vielen Produkten der Fahrzeugindustrie, Schienenindustrie, Bauindustrie und der Raumfahrt steckt eine HAGE Sondermaschine. In China entstehen Stoßfänger für Autos, in Russland werden Waggonbauteile für Hochgeschwindigkeitszüge produziert, in Saudi-Arabien Rohrbögen für Pipelines und in Deutschland Tanks für Raketen hergestellt.",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/de/",
+    "pass": 3
+   },
+   {
+    "quote": "HAGE Matic – Präzise Bearbeitungsanlagen für Großprofile aus Stahl und Aluminium",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/de/",
+    "pass": 3
+   },
+   {
+    "quote": "3DSP - 3D Screen Printing/M",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "CSD - Cold Spray Deposition",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "DLP - Digital Light Processing/M",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "LMP - Liquid Metal Printing",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "3DSP - 3D Screen Printing/P",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "DLP - Digital Light Processing/P",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "GDP - Gel Dispensing Printing",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "3DSP - 3D Screen Printing/K",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "DLP - Digital Light Processing/K",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "3DSP - 3D Screen Printing/A",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "HAGE konstruiert und fertigt anspruchsvolle Sondermaschinen, Vorrichtungen, Werkzeuge und komplette Fertigungslinien. Qualifizierte Mitarbeiter und ein moderner Maschinenpark garantieren eine effiziente Auftragsabwicklung. Die Konstruktionsabteilung arbeitet mit CAD-Anlagen (auch 3D) und realisiert die Vorschläge der Kunden oder eigene Problemlösungen.",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "Profile, Rohre, Stangen aus Alu, Stahl, Kunststoff und Holz werden bearbeitet.",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "· Höchste Produktivität durch HSC",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "Hage bietet Produkte in folgenden Themen",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "Das Fachmagazin für Rapid Prototyping, - Tooling, - Manufacturing",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "x-technik Industriemarketing GmbH",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "HAGE Sondermaschinenbau GmbH ist ein Unternehmen mit Sitz in Obdach. Das Unternehmen entwickelt und fertigt kundenspezifische Sondermaschinen und Anlagen für industrielle Anwendungen und begleitet Projekte von der Konstruktion über die Produktion und Montage bis zu weltweitem Service und Wartung.",
+    "url": "https://www.firmenatlas.com/firma/132735z",
+    "pass": 3
+   },
+   {
+    "quote": "HAGE Sondermaschinenbau GmbH ist im österreichischen Firmenbuch unter FN 132735z als Gesellschaft mit beschränkter Haftung mit Sitz in Obdach eingetragen. Das Unternehmensprofil enthält öffentliche Firmenbuchdaten, Vertretungsorgane, veröffentlichte Jahresabschlüsse und weitere Firmenbuchdokumente, die Firmenhistorie und Finanzkennzahlen aus veröffentlichten Jahresabschlüssen.",
+    "url": "https://www.firmenatlas.com/firma/132735z",
+    "pass": 3
+   },
+   {
+    "quote": "Leistungen & Produkte",
+    "url": "https://www.firmenatlas.com/firma/132735z",
+    "pass": 3
+   },
+   {
+    "quote": "Konstruktion, Produktion und Montage",
+    "url": "https://www.firmenatlas.com/firma/132735z",
+    "pass": 3
+   },
+   {
+    "quote": "14. Apr. 1993",
+    "url": "https://www.firmenatlas.com/firma/132735z",
+    "pass": 3
+   },
+   {
+    "quote": "Stößt eine neue Prüfung der Gewerbedaten an.",
+    "url": "https://www.firmenatlas.com/firma/132735z",
+    "pass": 3
+   },
+   {
+    "quote": "Großprojekte und Auslastung",
+    "url": "https://www.firmenatlas.com/firma/132735z",
+    "pass": 3
+   },
+   {
+    "quote": "Mehrere Großprojekte aus der Schienenindustrie sicherten die künftige Auslastung. HAGE erhielt auch einen Auftrag für eine Lösung zur Taktfertigung im Waggonbau. Die Anlagen für Großkunden der Bauindustrie befanden sich in der Inbetriebnahme und produzierten bereits Gutteile. Die Abnahmen wurden bis Ende 2025 erwartet.",
+    "url": "https://www.firmenatlas.com/firma/132735z",
+    "pass": 3
+   },
+   {
+    "quote": "Der Auftragsstand sicherte die Produktion über einen längeren Zeitraum. Auf Basis der Aufträge und Projektkalkulationen erwartete die Geschäftsführung für 2025/2026 ein positives Ergebnis. Hohe Personal- und Energiekosten belasteten das Geschäft. Die Liquidität für das laufende Geschäftsjahr war durch vorhandene Kreditlinien gesichert.",
+    "url": "https://www.firmenatlas.com/firma/132735z",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Die Einführung von Maßnahmen wie der 4-Tage-Woche zeigt, dass HAGE sich aktiv für die Work-Life-Balance seiner Mitarbeiterinnen und Mitarbeiter einsetzt. Diese Maßnahmen tragen dazu bei, die Vereinbarkeit von Karriere und Familie zu verbessern, insbesondere für Frauen, die oft vor der Herausforderung stehen, beides in Einklang zu bringen.",
+    "url": "https://hage.at/de",
+    "pass": 1
+   },
+   {
+    "quote": "Highlights of our product range are the machines for processing very large workpieces in aluminium and steel, and friction stir welding machines; both are in steady demand from customers who need these special processes. Brothers Stefan and Florian are the second generation of their family to lead the company, now with around 130 employees.",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-Mail: office@viewfromabove.at",
+    "url": "https://hage.at/de",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "HAGE is a full-service supplier and support our customers all the way from initial process ideas and design, through manufacturing and installation of the machines, to worldwide service and maintenance throughout their lifetime. The benefit for customers: well-designed machines that give many years of reliable and trouble-free performance. All from a single source.",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Contract manufacturing",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "pass": 3
+   },
+   {
+    "quote": "LLM/LOM - Layer Laminate Manufacturing/M",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "WAM - Wire-based Additive Manufacturing",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "LAM - Liquid Additive Manufacturing",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "LLM/LOM - Layer Laminate Manufacturing/P",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "LLM/LOM - Layer Laminate Manufacturing/A",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "Das Fachmagazin für Rapid Prototyping, - Tooling, - Manufacturing",
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "pass": 3
+   },
+   {
+    "quote": "HAGE entwickelte 2025 das gleichzeitige FSW-Schweißen von oben und unten und setzte es bereits ein. Damit lassen sich auch gebogene Bauteile wie Waggondächer mit weniger Verzug herstellen und spezifische Spannvorrichtungen weitgehend vermeiden. Das Kamerasystem Hawkeye zur Überwachung der Mitarbeitersicherheit war nahezu fertiggestellt. Für 2026 war der Beginn der Verwertung geplant.",
+    "url": "https://www.firmenatlas.com/firma/132735z",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "HAGE Sondermaschinenbau GmbH - Advantage Austria — HAGE Sondermaschinenbau GmbH - Advantage Austria advantageaustria.org https://www.advantageaustria.org > h...",
+    "url": "https://www.advantageaustria.org/se/company/en/hage-sondermaschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "HAGE Sondermaschinenbau GmbH - Leading Network — HAGE Sondermaschinenbau GmbH - Leading Network leadingnetwork.eu https://www.leadingnetwork.eu > hag...",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Kleine Zeitung 04 - HAGE Sondermaschinenbau GmbH — Kleine Zeitung 04 - HAGE Sondermaschinenbau GmbH YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=n5T8dnBm7IM",
+    "pass": 3
+   },
+   {
+    "quote": "HAGE Sondermaschinenbau GmbH | Obdach - Facebook — HAGE Sondermaschinenbau GmbH | Obdach - Facebook Facebook https://www.facebook.com > HAGESondermaschinenbau",
+    "url": "https://www.facebook.com/HAGESondermaschinenbau/",
+    "pass": 3
+   },
+   {
+    "quote": "HAGE Sondermaschinenbau GmbH - Leading Network — HAGE Sondermaschinenbau GmbH - Leading Network leadingnetwork.eu https://www.leadingnetwork.eu > hag...",
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/de/",
+    "pass": 3
+   },
+   {
+    "quote": "HAGE Sondermaschinenbau GmbH - LinkedIn — HAGE Sondermaschinenbau GmbH - LinkedIn LinkedIn Österreich https://at.linkedin.com > company > h...",
+    "url": "https://at.linkedin.com/company/hage-sondermaschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "HAGE Sondermaschinenbau GmbH - Firmenatlas — HAGE Sondermaschinenbau GmbH - Firmenatlas Firmenatlas https://www.firmenatlas.com > firma",
+    "url": "https://www.firmenatlas.com/firma/132735z",
+    "pass": 3
+   },
+   {
+    "quote": "HAGE Sondermaschinenbau GmbH Information - RocketReach — HAGE Sondermaschinenbau GmbH Information - RocketReach RocketReach https://rocketreach.co > hage-sonder...",
+    "url": "https://rocketreach.co/hage-sondermaschinenbau-gmbh-profile_b47b8bdffc3d1c3c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "HAGE Sondermaschinenbau GmbH - LinkedIn HAGE Sondermaschinenbau GmbH - LinkedIn LinkedIn Österreich https://at.linkedin.com > company > h...",
+    "url": "https://at.linkedin.com/company/hage-sondermaschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Florian Hampel - HAGE Sondermaschinenbau GmbH - LinkedIn Florian Hampel - HAGE Sondermaschinenbau GmbH - LinkedIn LinkedIn Österreich https://at.linkedin.com > florian-hamp...",
+    "url": "https://at.linkedin.com/in/florian-hampel-907671127",
+    "pass": 3
+   },
+   {
+    "quote": "Martin Fussi - HAGE Sondermaschinenbau GmbH - LinkedIn Martin Fussi - HAGE Sondermaschinenbau GmbH - LinkedIn LinkedIn Österreich https://at.linkedin.com > ...",
+    "url": "https://at.linkedin.com/in/martin-fussi-a971371b1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "HAGE Sondermaschinenbau GmbH | Obdach - Facebook HAGE Sondermaschinenbau GmbH | Obdach - Facebook Facebook https://www.facebook.com > HAGESondermaschinenbau",
+    "url": "https://www.facebook.com/HAGESondermaschinenbau/",
+    "pass": 3
+   },
+   {
+    "quote": "HAGE Sondermaschinenbau GmbH - Facebook HAGE Sondermaschinenbau GmbH - Facebook Facebook https://www.facebook.com > mentions",
+    "url": "https://www.facebook.com/HAGESondermaschinenbau/mentions/",
+    "pass": 3
+   },
+   {
+    "quote": "HAGE Sondermaschinenbau GmbH - Facebook HAGE Sondermaschinenbau GmbH - Facebook Facebook https://www.facebook.com > videos",
+    "url": "https://www.facebook.com/HAGESondermaschinenbau/videos/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://hage.at/de",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.advantageaustria.org/se/company/en/hage-sondermaschinenbau-gmbh",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=n5T8dnBm7IM",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additive-fertigung.com/firma/hage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://at.linkedin.com/company/hage-sondermaschinenbau-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.firmenatlas.com/firma/132735z",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/HAGESondermaschinenbau/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962yHu8iDdx07-0O9FGu8BXiQIPJF-GR2dvl-wehvGGF3ZaUQg94",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://highqa.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/HAGESondermaschinenbau/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/hage-sondermaschinenbau-gmbh-profile_b47b8bdffc3d1c3c",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://aalberts.com/progress/aalberts-industries-strengthens-stainless-steel-fittings-activities",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://at.linkedin.com/company/hage-sondermaschinenbau-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://at.linkedin.com/in/florian-hampel-907671127",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://at.linkedin.com/in/martin-fussi-a971371b1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HAGESondermaschinenbau/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HAGESondermaschinenbau/mentions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HAGESondermaschinenbau/videos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HAGESondermaschinenbau/mentions/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HAGE Sondermaschinenbau GmbH 日本 導入",
+   "results": [
+    "https://hage.at/en/company",
+    "https://www.advantageaustria.org/se/company/en/hage-sondermaschinenbau-gmbh",
+    "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "https://www.youtube.com/watch?v=n5T8dnBm7IM",
+    "https://www.facebook.com/HAGESondermaschinenbau/",
+    "https://rocketreach.co/hage-sondermaschinenbau-gmbh-profile_b47b8bdffc3d1c3c",
+    "https://www.firmenatlas.com/firma/132735z",
+    "https://www.sfg.at/s/hage-sondermaschinenbau/",
+    "https://hage.at/en/contact",
+    "https://en.m.wikipedia.org/wiki/Michael_Hage"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "HAGE Sondermaschinenbau GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://hage.at/en/company",
+    "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/de/",
+    "https://www.additive-fertigung.com/firma/hage",
+    "https://hage.at/en",
+    "https://hage.at/en/industries",
+    "https://www.batop.de/japanese/sales-offices_jp.html",
+    "https://www.hagisol.co.jp/dealer/",
+    "https://www.ihara-sc.co.jp/wp-*.php",
+    "https://www.hakko-elec.co.jp/site/distributor/distributors-oversea.html",
+    "https://en.m.wikipedia.org/wiki/Michael_Hage"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "HAGE Sondermaschinenbau GmbH Japan",
+   "results": [
+    "https://hage.at/en/company",
+    "https://at.linkedin.com/company/hage-sondermaschinenbau-gmbh",
+    "https://www.firmenatlas.com/firma/132735z",
+    "https://www.facebook.com/HAGESondermaschinenbau/",
+    "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "https://www.instagram.com/hage_sondermaschinenbau/",
+    "https://www.sfg.at/s/hage-sondermaschinenbau/",
+    "https://www.youtube.com/watch?v=4iNEgA9OBt8",
+    "https://hage.at/de",
+    "https://en.m.wikipedia.org/wiki/Michael_Hage"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "HAGE Sondermaschinenbau GmbH manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962yHu8iDdx07-0O9FGu8BXiQIPJF-GR2dvl-wehvGGF3ZaUQg94",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://highqa.com/case-studies/",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://c3.ai/customers",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://www.factbird.com/resources/case-studies",
+    "https://en.m.wikipedia.org/wiki/Michael_Hage"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "HAGE Sondermaschinenbau GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://hage.at/en/company",
+    "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.facebook.com/HAGESondermaschinenbau/",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://wayfront.com/features/resellers",
+    "https://sales-mind.ai/en/white-label/saas",
+    "https://webinone.com/reseller-program",
+    "https://wolfbot.ai/partners",
+    "https://en.m.wikipedia.org/wiki/Michael_Hage"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "HAGE Sondermaschinenbau GmbH founded funding employees revenue",
+   "results": [
+    "https://hage.at/en/company",
+    "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "https://rocketreach.co/hage-sondermaschinenbau-gmbh-profile_b47b8bdffc3d1c3c",
+    "https://aalberts.com/news/aalberts-industries-strengthens-stainless-steel-fittings-activities",
+    "https://www.whu.edu/en/news-insights/whu-magazine/article/start-ups-investment-report-18/",
+    "https://www.firmenatlas.com/firma/132735z",
+    "https://www.salzgitter-ag.com/fileadmin/finanzberichte/2025/3m/en/presentation/2025-05-12-SZAG-Presentation-of-the-Group.pdf",
+    "https://www.ziehl-abegg.com/en/company/press/press-releases/news-content-detail/ziehl-abegg-posts-record-sales-and-growth-in-employee-numbers?srsltid=AY6E9617Ry-N3w9Sy9LdqTgdS7RD1pjmKAn8OBlN76_3AS2TMZa3Vgzw",
+    "https://www.afp.com/en/german-ai-robotics-start-valued-85-bn-after-new-fundraising",
+    "https://en.m.wikipedia.org/wiki/Michael_Hage"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:note.com HAGE Sondermaschinenbau GmbH",
+   "results": [
+    "https://esut.de/2026/11/meldungen/77093/rumpfmittelteil-fuer-f-35a-fertig/",
+    "https://www.airliners.de/fag-aerospace-schaeffler-aerospace-germany/49597",
+    "https://esut.de/2026/06/fachbeitraege/70894/airbus-helicopters-technik-in-calden-schluesselstandort/",
+    "https://www.aerokurier.de/motorflug/extra-aircraft-die-erfolgsmanufaktur/",
+    "https://www.airliners.de/aserbaidschans-frachtflughafen-oeffnet-anfang-2028/91822",
+    "https://www.aerokurier.de/termine-2027-bitte-event-daten-melden/",
+    "https://forum.airliners.de/topic/62509-lufthansa-flottennews/page/305/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HAGE Sondermaschinenbau GmbH",
+   "results": [
+    "https://esut.de/2026/11/meldungen/77093/rumpfmittelteil-fuer-f-35a-fertig/",
+    "https://www.airliners.de/fag-aerospace-schaeffler-aerospace-germany/49597",
+    "https://esut.de/2026/06/fachbeitraege/70894/airbus-helicopters-technik-in-calden-schluesselstandort/",
+    "https://www.aerokurier.de/motorflug/extra-aircraft-die-erfolgsmanufaktur/",
+    "https://www.airliners.de/aserbaidschans-frachtflughafen-oeffnet-anfang-2028/91822",
+    "https://www.aerokurier.de/termine-2027-bitte-event-daten-melden/",
+    "https://forum.airliners.de/topic/62509-lufthansa-flottennews/page/305/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HAGE Sondermaschinenbau GmbH",
+   "results": [
+    "https://at.linkedin.com/company/hage-sondermaschinenbau-gmbh",
+    "https://at.linkedin.com/in/lukas-obermeier-006a3228a",
+    "https://at.linkedin.com/in/florian-hampel-907671127",
+    "https://at.linkedin.com/in/martin-fussi-a971371b1",
+    "https://at.linkedin.com/in/stefan-hampel-a2b1499b",
+    "https://at.linkedin.com/in/josef-fasch-a5620860",
+    "https://at.linkedin.com/in/markus-steinkellner-77219232a",
+    "https://at.linkedin.com/in/marco-rauchegger-ab6a99226",
+    "https://at.linkedin.com/in/gerd-schatz-3543a896",
+    "https://at.linkedin.com/in/johann-kern-ba251a229"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com HAGE Sondermaschinenbau GmbH",
+   "results": [
+    "https://www.facebook.com/HAGESondermaschinenbau/",
+    "https://www.facebook.com/HAGESondermaschinenbau/mentions/",
+    "https://www.facebook.com/HAGESondermaschinenbau/videos/",
+    "https://www.facebook.com/hage3d/",
+    "https://www.facebook.com/HAGESondermaschinenbau/posts/teambuilding-bei-hage-letzte-woche-stand-bei-hage-ganz-im-zeichen-des-teamworks/1680567094073658/",
+    "https://www.facebook.com/HAGESondermaschinenbau/posts/bei-hage-geht-es-nicht-nur-um-technik-sondern-auch-um-verantwortung-in-den-letzt/1538892081574494/?locale=da_DK",
+    "https://www.facebook.com/HAGESondermaschinenbau/posts/ende-m%C3%A4rz-waren-die-hage-f%C3%BChrungskr%C3%A4fte-f%C3%BCr-ein-zweit%C3%A4giges-teambuildingseminar-/5350391558307337/",
+    "https://www.facebook.com/pabstholz/photos/1369958168472939/",
+    "https://www.facebook.com/HAGESondermaschinenbau/posts/stars-of-styria-2025-die-wko-steiermark-w%C3%BCrdigt-herausragende-leistungen-in-der/1313322064131498/",
+    "https://www.facebook.com/61559873946960/posts/am-26-m%C3%A4rz-besuchten-uns-im-zuge-der-tecfit-initiative-ein-kooperationsprojekt-d/122172260780329131/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "HAGE Sondermaschinenbau GmbH note 社長",
+   "results": [
+    "https://rocketreach.co/hage-sondermaschinenbau-gmbh-profile_b47b8bdffc3d1c3c",
+    "https://note.com/khanh_heya/n/n4d7b6b45fe6b",
+    "https://note.com/syuji_toc",
+    "https://note.com/nikkankogyo/n/na4a1666413b5",
+    "https://www.homag.com/en/company/news/case-studies/detail/state-of-the-art-automation-1",
+    "https://note.com/chov/n/n620e54123fe2",
+    "https://note.com/cordialdesign",
+    "https://www.eu-japan.eu/sites/eu-japan-brt.eu/files/archives/dataobj-37-datafile.pdf",
+    "https://www.hawe.com/ja-jp/company/about-us/management/supervisory-board/",
+    "https://en.m.wikipedia.org/wiki/Michael_Hage"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "HAGE Sondermaschinenbau GmbH X 投稿",
+   "results": [
+    "https://www.youtube.com/watch?v=n5T8dnBm7IM",
+    "https://hage.at/en/company",
+    "https://www.facebook.com/HAGESondermaschinenbau/mentions/",
+    "https://www.leadingnetwork.eu/business/steiermark/hage-sondermaschinenbau-gmbh/en/",
+    "https://www.additive-fertigung.com/firma/hage",
+    "https://www.firmenatlas.com/firma/132735z",
+    "https://www.instagram.com/hage_sondermaschinenbau/",
+    "https://www.youtube.com/watch?v=vNwliB1kVG8",
+    "https://at.linkedin.com/company/hage-sondermaschinenbau-gmbh",
+    "https://en.m.wikipedia.org/wiki/Michael_Hage"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

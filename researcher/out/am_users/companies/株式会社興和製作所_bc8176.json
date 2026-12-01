@@ -1,0 +1,471 @@
+{
+ "name": "株式会社興和製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:52:05.372969+00:00",
+ "official_url": "http://kowaseisakusho.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒173-0024 東京都板橋区大山金井町４８番６号 MAP TEL　03-3955-0012（代） FAX　03-3973-0004",
+    "url": "http://kowaseisakusho.jp/profile/index.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "モータースポーツ用部品、二輪・四輪自動車試作品、工作機械・医療機器・航空機器部品の加工製作",
+    "url": "http://kowaseisakusho.jp/profile/index.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社本田技術研究所 株式会社ホンダ・レーシング 株式会社牧野フライス製作所 津田駒工業株式会社 株式会社アツミテック",
+    "url": "http://kowaseisakusho.jp/profile/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "「複雑形状・難削材・短納期というような難易度の高いご注文にも積極的に挑戦する」という姿勢を貫き、毎年数千点の製品を納品しておりますので、柔軟な発想力、数多くのデータ・技術を得ることが出来ました",
+    "url": "http://kowaseisakusho.jp/business-fields/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "VE提案により、単に作るだけでなく、お客様と一緒に製品を作り上げるパートナーとして丁寧に対応します",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "単発の加工にとどまらず、製品全体の生産性を考慮した最適な形を導き出します",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "興和製作所は、精密加工を中心としたものづくりを通じて、お客様の製品価値の向上に貢献してまいりました",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "私たちは1960年の創業以来、1ミクロンレベルの超精密加工をはじめとして、世界最速を求めるモータースポーツ用部品、二輪・四輪自動車試作品の製作に携わって参りました",
+    "url": "http://kowaseisakusho.jp/business-fields/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "モータースポーツ用部品、二輪・四輪自動車試作品、工作機械・医療機器・航空機器部品の加工製作",
+    "url": "http://kowaseisakusho.jp/profile/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作1点から小ロットまで、数量や内容に合わせて柔軟に対応しています",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ご要望を伺いながら最適な方法を検討し、試作から量産までお任せいただけます",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "試作段階から関わることで、量産時の効率やコストまで見据えた提案が可能です",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産まで、一貫して対応",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産まで一貫して対応し、継続的な供給にも対応しています",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "創業以来培ってきた技術力と現場力を強みに、試作から量産まで一貫した対応を行っています",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "私たちは1960年の創業以来、1ミクロンレベルの超精密加工をはじめとして、世界最速を求めるモータースポーツ用部品、二輪・四輪自動車試作品の製作に携わって参りました",
+    "url": "http://kowaseisakusho.jp/business-fields/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "50年以上の挑戦を経て培った技術は、今日ではエンジン・トランスミッションなどの自動車部品だけでなく、工作機械・医療機器・航空機器などの幅広い分野においてもご活用頂いております",
+    "url": "http://kowaseisakusho.jp/business-fields/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "モータースポーツ用部品、二輪・四輪自動車試作品、工作機械・医療機器・航空機器部品の加工製作",
+    "url": "http://kowaseisakusho.jp/profile/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体生産工場で使用される搬送ロボットのアーム部分で、非常に厳しい精度と外観を求められる",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "（上）置換用手術器械／（下）人工股関節のインプラント",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "骨折等された患者様の骨の中心部に挿入されるインプラントと固定用スクリュー",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機部品や医療機器といった高精度が求められる分野に対応できるのも、この積み重ねがあるからこそ",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体製造装置や関連部品など、ミクロン単位の精度が求められる部品を加工しています",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "医療機器向けの精密部品加工に対応しています",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "産業用ロボットやFA設備など、産業機器の基幹部品を数多く手がけています",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機部品など、極めて高い精度と信頼性が求められる分野にも対応しています",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "精密測定器、半導体製造装置、航空機、医療機器、",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "FFcam V11.0",
+    "url": "http://kowaseisakusho.jp/profile/index.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "大阪・西日本のマシニングセンター加工なら | 株式会社興和製作所 — 大阪市住吉区・岡山のマシニングセンター加工なら興和製作所へ。 時計職人から始まった創業80年の技術力と、独自システムKAPSによる標準化で試作1個から量産まで高精度・安定納期に対応。",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体試作部品 | プラスチック加工興和株式会社興和製作所プラスチック加工興和株式会社事業内容｜興和製作所 — －樹脂切削加工小ロット・中ロットなら－ プラスチック加工興和株式会社 本社・工場 静岡県静岡市駿河区中吉田10-69 TEL:054-265-0885 FAX:054-265-0948 ABOUT US HOME 1ミクロンレベルの超精密加工をはじめとして、世界最速を求めるモータースポーツ用部品、二輪・四輪自動車試作品の製作に携わっています。 手間をいとわず一歩一歩。 興和製作所はそんな会社です。 Feb 3, 2025 · 豊富な加工実績 確かな技術で お客様の設計ニーズに ずばりお応え！ 創業時以来、機械部品・自動車部品・医療部品・半導体などの業界、大きなものから微小、精密、特殊形状な製品まで多種多様なニーズにお応えしてきた実績がございます。 私たちは1960年の創業以来、1",
+    "url": "https://www.koowa-tec.co.jp/product/285/",
+    "pass": 3
+   },
+   {
+    "quote": "興和製作所 — 1ミクロンレベルの超精密加工をはじめとして、世界最速を求めるモータースポーツ用部品、二輪・四輪自動車試作品の製作に携わっています。 手間をいとわず一歩一歩。 興和製作所はそんな会社です。",
+    "url": "http://kowaseisakusho.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜興和製作所 — 私たちは1960年の創業以来、1ミクロンレベルの超精密加工をはじめとして、世界最速を求めるモータースポーツ用部品、二輪・四輪自動車試作品の製作に携わって参りました。",
+    "url": "http://kowaseisakusho.jp/business-fields/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜興和製作所 — 株式会社興和製作所 〒173-0024 東京都板橋区大山金井町48番6号 TEL：03-3955-0012 FAX：03-3973-0004 ホーム 事業内容 メッセージ 会社概要 ©KOWASEISAKUSHO.Inc",
+    "url": "http://kowaseisakusho.jp/business-fields/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜興和製作所 — 社名 株式会社興和製作所 創業 1960年3月 代表者 所在地 〒173-0024 東京都板橋区大山金井町48番6号 MAP TEL 03-3955-0012（代） FAX 03-3973-0004 事業内容 モータースポーツ用部品、二輪・四輪自動車試作品、工作機械・医療機器・航空機器部品の加工製作 主要取引先",
+    "url": "http://kowaseisakusho.jp/profile/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "大阪・西日本のマシニングセンター加工なら | 株式会社興和製作所 — 興和製作所は、精密加工を中心としたものづくりを通じて、お客様の製品価値の向上に貢献してまいりました。 創業以来培ってきた技術力と現場力を強みに、試作から量産まで一貫した対応を行っています。",
+    "url": "https://kowa-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 大阪・西日本のマシニングセンター加工なら | 株式会社興... — 興和製作所は大阪市住吉区・岡山でマシニングセンター加工を手がける創業80年の精密加工会社です。 「品質第一主義」を掲げ、半導体・医療・航空機分野の部品づくりに、確かな技術力とVE提案力、独自システムKAPSによる安定生産体制で応えています。",
+    "url": "https://kowa-ss.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社興和製作所 | お問い合わせ — ※ご入力頂いたメールアドレスへ、お問い合わせの確認メールが届きます。 ※お客様の情報はSSL暗号化通信により、高度なセキュリティで保護されています。 ※お問い合わせ内容によっては、お返事を差し上げるまでにお時間をいただく場合があります。",
+    "url": "http://www.kowa-ss.co.jp/contact/index.php",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "無料相談・お問い合わせ | 大阪・西日本のマシニングセンター加工なら | 株式会社興和製作所",
+    "url": "https://kowa-ss.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "興和製作所 興和製作所 ... 興和製作所",
+    "url": "https://www.facebook.com/興和製作所-185142758219448/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社興和製作所 株式会社興和製作所",
+    "url": "https://www.facebook.com/pages/株式会社興和製作所/190927067650025/",
+    "pass": 3
+   },
+   {
+    "quote": "貴和製作所 | Taito-ku Tokyo - Facebookアイネット/ i-Net - Su－さんの\"いたばし\"企業訪問記（No56） 「（株...興和工業 - Kowa | Taoyüanhsien - Facebook Nov 17, 2026 · #貴和製作所 #東京お出かけ #パープルコア #퍼플 #ぶとう 【新作レシピ】 個性的なカラーや形、そしてリーズナブルで人気のチ ェコビーズと天然石を使ったネックレス☆ くわしい作り方やパーツはオンラインストアから KR1428 でチェックできます！ Su－さんの\"いたばし\"企業訪問記（No56） 「（株）興和製作所」に伺いました。 専務が快く受入れてくれ、三工場の保有設備・計測機器を丁寧に見学させてもらいました。 ... Jan 29, 2020 · 興和工業 - Kowa, Taoyüanhsien. 84 followers ",
+    "url": "https://www.facebook.com/kiwaseisakujo/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://kowaseisakusho.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://kowaseisakusho.jp/business-fields/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kowaseisakusho.jp/profile/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://kowaseisakusho.jp/images/bt-company-profile.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://kowaseisakusho.jp/images/tt-company-profile.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://kowaseisakusho.jp/images/sec-title-facilities.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kowa-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kowa-n.co.jp/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koowa-tec.co.jp/product/285/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kowa-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kowa-seisakusho.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kowa.co.jp/contact/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kowa-ss.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/興和製作所-185142758219448/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/株式会社興和製作所/190927067650025/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kiwaseisakujo/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "興和製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://kowa-ss.co.jp/",
+    "https://www.kowa-n.co.jp/business",
+    "https://www.koowa-tec.co.jp/product/285/",
+    "http://kowaseisakusho.jp/",
+    "http://kowaseisakusho.jp/business-fields/index.html",
+    "https://kowa-ss.co.jp/machining-center/",
+    "https://www.koowa-tec.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "興和製作所 会社概要 事業内容",
+   "results": [
+    "http://kowaseisakusho.jp/business-fields/index.html",
+    "http://kowaseisakusho.jp/profile/index.html",
+    "https://kowa-ss.co.jp/",
+    "https://www.kowa.co.jp/company/",
+    "https://kowa-ss.co.jp/company/",
+    "https://kowa-seisakusho.co.jp/profile/",
+    "https://www.kowa.co.jp/business/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "興和製作所 お問い合わせ メール",
+   "results": [
+    "https://kowa-seisakusho.co.jp/contact/",
+    "https://www.kowa.co.jp/contact/contact.html",
+    "http://www.kowa-ss.co.jp/contact/index.php",
+    "https://www1.kowa.co.jp/contact/contact_c.cgi",
+    "https://www.kowa.co.jp/contact/index.html",
+    "https://www.at-kowa.co.jp/factory/001/contact",
+    "https://www.kowa-net.co.jp/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 興和製作所",
+   "results": [
+    "https://note.com/pharmawalker/n/nb4592614aa9b",
+    "https://note.com/suijinryu/n/n91a537e8bad8",
+    "https://note.com/kkrasuma/n/n150d945c9089",
+    "https://note.com/wise_gnu1332/n/n32284c6df1b0",
+    "https://tales.note.com/",
+    "https://note.com/seikeireport/n/na5ebffc9da29",
+    "https://note.com/tokkyoteki/n/n33ba57dbbb6f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 興和製作所",
+   "results": [
+    "https://x.com/KyowaJapan",
+    "https://x.com/kowa_seisakusho",
+    "https://x.com/CowaIncOfficial",
+    "https://x.com/kowa_seisakusho/status/2107662502431735919",
+    "https://x.com/kowahealthcare",
+    "https://x.com/kowadenshi",
+    "https://x.com/KOWAhappiness"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 興和製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 興和製作所",
+   "results": [
+    "https://www.facebook.com/興和製作所-185142758219448/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/pages/株式会社興和製作所/190927067650025/",
+    "https://www.facebook.com/kiwaseisakujo/",
+    "https://www.facebook.com/kowa.asia/",
+    "https://www.facebook.com/itabashiku.inet/posts/ｓuさんのいたばし企業訪問記no56株興和製作所に伺いました-専務が快く受入れてくれ三工場の保有設備計測機器を丁寧に見学させてもらいました工作機械は同時5軸横型/1671483896265339/",
+    "https://www.facebook.com/p/興和工業-Kowa-Kogyo-Official-61591362536310/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "興和製作所 note 社長",
+   "results": [
+    "http://kowa-ss.co.jp/",
+    "https://www.kowa.co.jp/company/director/index.html",
+    "https://the-shashi.com/tse/kowa/executives/",
+    "https://www.kowa.co.jp/company/",
+    "https://kowa-seisakusho.co.jp/profile/",
+    "https://the-shashi.com/tse/kowa/ceo/",
+    "https://kowa-seisakusho.co.jp/profile/philosophy/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "興和製作所 X 投稿",
+   "results": [
+    "https://kowa-ss.co.jp/",
+    "https://x.com/kowawood",
+    "https://x.com/hashtag/興和",
+    "https://x.com/hashtag/興和薬品",
+    "https://search.yahoo.co.jp/realtime/search/興和株式会社/?ei=UTF-8",
+    "https://x.com/imahashiss/status/2066341509591601200",
+    "https://x.com/nskre_ad/status/2096614397431214488"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部10頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部10頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部10頁・検索9回）"
+ }
+}

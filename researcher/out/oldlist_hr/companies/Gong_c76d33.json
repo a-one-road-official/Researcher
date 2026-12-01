@@ -1,0 +1,2618 @@
+{
+ "name": "Gong",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜状態なし",
+ "researched_at": "2026-12-01T09:31:12.188421+00:00",
+ "official_url": "https://www.gong.io",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "ARR",
+    "value": "$500M",
+    "url": "https://getlatka.com/companies/gong",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$583M",
+    "url": "https://getlatka.com/companies/gong",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Play video: Anthropic Customer Story - Homepage",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "increase in productivity",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Gong is the easy button that makes your sellers more productive, increases collaboration between account teams, and acts as a central point where the whole organization can gain insights from your customers.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Power your revenue engine with AI — from prospecting to expansion",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Prioritize and personalize every sales engagement. Send pipeline to the moon with AI keeping communications targeted and efficient.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Meet robust integrations and services expertly curated to help any enterprise win more with Gong.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "From execs to RevOps to frontline reps, bring your entire GTM team together in Gong to move faster, work smarter, and unlock sustained growth.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Gong presents its value more than",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Principal Manager of Sales Strategy and Systems at HubSpot",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Gong has saved us 6,700 hours across call prep, follow-up, and CRM updates. Gong's AI Tracker agent helped us lift buyer response rates by 32% by identifying which value props resonate most with different personas.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer at Sprout Social",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Gong Enable, especially AI Trainer, has been revolutionary for us. The biggest value is that we can create training grounded in our own customer conversations... The realism, speed, and feedback loop are on a completely different level.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "I built 14 training courses with more than 75 AI scenarios in about three hours.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "VP Sales at Frontline Education",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Gong Agent Builder can help accelerate pipeline generation by helping you work new leads faster, giving AEs a warmer handoff, and winning back deals you've lost.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Gong Agent Builder helps revenue teams automatically build custom agents that turn revenue signals into revenue action, providing teams with the context, execution, and action their revenue workflows need.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Anthropic's 64% productivity gain: Combining revenue AI with a customer-centric GTM strategy",
+    "url": "https://www.gong.io/customers/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Anthropic's 64% productivity gain: Combining revenue AI with a customer-centric GTM strategy",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "April 29, 2026",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "Anthropic's GTM team needed to stay customer-centric and nimble. They faced the challenge of freeing their sellers from time-consuming administrative work and manual processes so they could focus on what truly matters: customers.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "By implementing strategic efficiencies, including the Gong Revenue AI OS, Anthropic achieved a 64% increase in seller productivity. This new approach also delivered remarkable results, including a 46% improvement in ramp times and a more customer-focused GTM team.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "improvement in ramp times",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "High-quality customer data is a prized possession at Anthropic. As Kevin explains, \"",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "Really good customer data lets you understand exactly what your customers want and need. When you have that, you can prioritize and strategize accordingly",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": ".” This nimble approach and customer obsession is paramount to staying ahead of the competition in AI’s fast-paced GTM landscape.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "to bring everyone touching accounts up to speed. Users can understand a customer’s journey in minutes without needing to quiz the customer about their history or priorities. Plus, insights from",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "By having a central repository of customer conversations and insights, every team — from sales and marketing to product — has a deep understanding of what customers truly need, making it possible to shift tack as needed to deliver tailored solutions and build lasting relationships.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "Enabling 64% productivity gains by reclaiming time and ramping faster",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "At Anthropic, the enablement team makes sellers more productive by helping them reclaim time and ramp up faster. That means freeing them from administrative burdens so they can focus on customers and build lasting relationships. \"We don’t want our sellers doing administrative work instead of spending time with their customers,\" says Kevin. “",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "It’s our job to remove time-wasting manual processes that are better addressed through automation",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "This approach is working and the Gong Revenue AI OS has played a central role in these remarkable results.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "Driving a 46% improvement in ramp times and powerful adoption",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "“If it works, they’ll use it!” Kevin’s theory has proven true in accelerating onboarding and training for Anthropic’s rapidly scaling team.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "of winning conversations to understand best practices and stay up to date on messaging that works.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "\"Our sellers are able to be way more effective by listening to winning customer conversations in Gong to understand what good sounds like. Gong is like a buddy who shows them the customer’s priorities, points out use cases Anthropic excels at, and clarifies what customers need to be successful.\"",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "Seller use of the Gong Revenue AI OS has grown from 91 to 243 seats — a testament to its effectiveness. Kevin attributes this widespread adoption to a simple truth: \"We've had tremendous adoption of Gong because it works.” It seamlessly integrates into the sellers' workflows, acting as a productivity solution rather than an inspection tool.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "\" Kevin notes. “Our sellers are better informed and have time to provide our customers with the strategic advice they deserve.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "This ensures that cross-functional teams work effectively and empowers AEs to execute their strategies with precision. The platform’s insights benefit every team and improve their understanding of customers’ needs and how best to serve them.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "By making it easy to understand and share insights from customer calls, Anthropic has achieved enviable results, including a 64% increase in seller productivity and a 46% improvement in ramp times.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "“Gong is the easy button that makes your sellers more productive, increases collaboration between account teams, and acts as a central point where the whole organization can gain insights from your customers.\"",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "How fast growing data and AI governance platform, Atlan, accelerated growth and improved forecasting with Gong",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "Predictable growth starts with precision insights",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Leading manufacturers rely on Gong Revenue AI to turn revenue insights into action. Align global teams with trusted insights, ensure standards, and scale predictable growth in a fast-changing market.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "With over a decade as a revenue AI pioneer, we’ve earned the trust of 5,000+ innovative customers. With Gong, teams can scale productivity, drive growth, and build lasting competitive advantage.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We live in Gong. It’s our sales team’s primary solution for their day-to-day work. All our outreach, daily planning, Scorecards, metrics, and performance management happens in Gong.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Operate with a unified, prioritized view of every active account so your team can make smarter decisions, stay aligned, and act sooner on risk and opportunity.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Act on insights with precision",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver personalized coaching, accelerate development, and align teams to strategic initiatives. Drive predictable, efficient growth across your field and customer-facing teams with tailored coaching based on your scripts, your data, and your business.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Once we hear them talk about something their current product doesn't address, we feed that signal into the sales engine and expand our footprint.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Embrace AI without compromise. The Gong Revenue AI platform offers GTM organizations transparency, security, privacy, and control.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Trust Services Principles",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "BlueGrace used Gong to unify engagement data and AI insights, scaling more consistent, personalized outreach and improving sales team engagement.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: BlueGrace Case Study - case study page",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "I’ve got teams in Italy, France, Spain, and Germany, but I don’t speak their languages. Now, with Gong, I can see meeting summaries in English and use AI Ask Anything for any deal — What’s happening with this deal? Are they following our sales process? — and it answers me in English. For me, that’s a game changer.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Uber Freight embedded Gong Revenue AI across its global sales organization, helping standardize MEDDPICC methodology. Leaders gained real-time deal visibility and qualification consistency, improving deal quality.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Uber Freight Case Study - case study page",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Microsoft Teams is the hub for collaboration in Microsoft 365 that integrates the people, content, and tools your team needs to be more engaged and effective.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "This bi-directional CRM integration syncs imperative data between Salesforce and Gong to provide critical business insights.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Enable new team member provisioning, profile or permission updates, and profile deactivation in Gong with Okta.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Multilingual visibility and execution at scale: How global enterprises can cross language barriers with AI Translator",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by 5,000+ revenue teams",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 5,000+ customers",
+    "url": "https://www.gong.io/customers/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Gong Revenue AI for manufacturing",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Leading manufacturers rely on Gong Revenue AI to turn revenue insights into action. Align global teams with trusted insights, ensure standards, and scale predictable growth in a fast-changing market.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 5,000+ customers",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Innovate with industrial-grade revenue AI",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "For many manufacturing revenue leaders, embedding Gong Revenue AI across global sales teams drives meaningful ROI by unifying accounts, interactions, and outcomes in one place.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial-grade trust and safety",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Raving fans in manufacturing",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "See how manufacturing teams use AI to sell smarter and drive results.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: BlueGrace Case Study - case study page",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Uber Freight Case Study - case study page",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Industry-leading data, game-changing plays, and groundbreaking insights from leaders in manufacturing.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 5,000+ customers",
+    "url": "https://www.gong.io/platform",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Frontify Case Study - Platform Page",
+    "url": "https://www.gong.io/platform",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Uber for Business Case Study",
+    "url": "https://www.gong.io/platform",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Pitchbook Case Study - Platform Page",
+    "url": "https://www.gong.io/platform",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 5,000+ customers to deliver real outcomes.",
+    "url": "https://www.gong.io/platform",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 5,000+ customers",
+    "url": "https://www.gong.io/platform/ai-agents-for-revenue-teams",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Crayon Case Study",
+    "url": "https://www.gong.io/platform/ai-agents-for-revenue-teams",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: SpotOn Case Study",
+    "url": "https://www.gong.io/platform/ai-agents-for-revenue-teams",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Uber for Business Case Study",
+    "url": "https://www.gong.io/platform/ai-agents-for-revenue-teams",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 5,000+ customers",
+    "url": "https://www.gong.io/solutions/revenue-leadership",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Square case study video",
+    "url": "https://www.gong.io/solutions/revenue-leadership",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: SurveyMonkey Case Study Video",
+    "url": "https://www.gong.io/solutions/revenue-leadership",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Uber for Business Case Study",
+    "url": "https://www.gong.io/solutions/revenue-leadership",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Uber for Business Case Study",
+    "url": "https://www.gong.io/solutions/revenue-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 5,000+ customers",
+    "url": "https://www.gong.io/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Frontify Case Study - Platform Page",
+    "url": "https://www.gong.io/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: EdgePatrol Case Study video",
+    "url": "https://www.gong.io/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Demandbase case study",
+    "url": "https://www.gong.io/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 5,000+ customers",
+    "url": "https://www.gong.io/solutions/customer-success",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 5,000+ customers",
+    "url": "https://www.gong.io/solutions/revenue-enablement",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Iron Mountain Case Study",
+    "url": "https://www.gong.io/solutions/revenue-enablement",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Pitchbook Case Study - Customer Testimonials",
+    "url": "https://www.gong.io/solutions/revenue-enablement",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Intercom Case Study Video",
+    "url": "https://www.gong.io/solutions/revenue-enablement",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: 6Sense Case Study video",
+    "url": "https://www.gong.io/solutions/revenue-enablement",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 5,000+ customers",
+    "url": "https://www.gong.io/solutions/tech",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Uber for Business Case Study",
+    "url": "https://www.gong.io/solutions/tech",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Paycor Case Study",
+    "url": "https://www.gong.io/solutions/tech",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 5,000+ customers",
+    "url": "https://www.gong.io/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Pitchbook Case Study - Customer Testimonials",
+    "url": "https://www.gong.io/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Narmi case study video",
+    "url": "https://www.gong.io/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Experian Case Study - case study page",
+    "url": "https://www.gong.io/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: Chime Case Study - Customer Story page",
+    "url": "https://www.gong.io/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 5,000+ customers",
+    "url": "https://www.gong.io/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: GHX Case Study - customer story page",
+    "url": "https://www.gong.io/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "MotorK, a leader in digital solutions for automotive dealerships, saw AI’s potential to transform sales operations. Under the leadership of their CRO, Joe Sanchez, the company committed to an AI-first strategy to streamline processes and improve efficiency.",
+    "url": "https://www.gong.io/customers/case-studies/how-motork-boosted-sales-productivity-with-gongs-ai-driven-solutions",
+    "pass": 1
+   },
+   {
+    "quote": ", and Southern China were the four main gong manufacturing centres of the ancient world.",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "They are commonly used by drummers in rock music. Played with a nylon tip",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "Hubback's works have been used by many musicians including solo percussionist",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "Besides many traditional and centuries old manufacturers all around China, including",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "is the largest non-Asian manufacturer of gongs. This Swiss company of Estonian lineage makes gongs at their German factory. Also in Germany, Oetken Gongs, founded in 2011 by Broder Oetken-former Paiste gong master-offers his own range of gongs. He also built the first generation of Symphonic and Planetary gongs for",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "make a range of gongs at their factory in",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   },
+   {
+    "quote": ". Other independent gong manufacturers in Europe include Welshman Steve Hubback, currently based in the Netherlands;",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "uses them in his ballets. In more modern 20th century music, the tam-tam has been used by composers such as",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "Tuned gongs have also been used with the symphony orchestra, e.g. sets of differently tuned gongs used by",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "List of cymbal manufacturers",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "List of drum manufacturers",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "List of keyboard percussion manufacturers",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Revenue AI knows your business. Gong learns from every call, email and meeting, and its agents work alongside your reps, so every deal makes the next one smarter.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 5,000+ revenue teams",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Power your revenue engine with AI — from prospecting to expansion",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "AI applications purpose-built for revenue teams, with tuned agents powering your workflows.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn every rep into a top performer with the only revenue enablement solution grounded in real customer interactions.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "A living network of your revenue data that automatically captures and connects every interaction across your business.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Some of our 5,000+ customers share how they’ve transformed their business with revenue AI.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Global Head of Revenue Operations at Uber for Business",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer at Sprout Social",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Win more revenue with AI",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Book a demo to see how specialized agents, purpose-built applications, and the world’s richest revenue signals work together to help you win.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Gong Labs data shows holiday sales slow earlier than expected, with buyers deferring decisions and the strongest closing windows arriving before Christmas.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn revenue signals into revenue action with Gong Agent Builder",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Gong Agent Builder helps revenue teams automatically build custom agents that turn revenue signals into revenue action, providing teams with the context, execution, and action their revenue workflows need.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore how the world’s leading companies transform go to market outcomes with revenue AI.",
+    "url": "https://www.gong.io/customers/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "The future of Fintech: Nasdaq uses Gong to make bullish bets",
+    "url": "https://www.gong.io/customers/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Anthropic's 64% productivity gain: Combining revenue AI with a customer-centric GTM strategy",
+    "url": "https://www.gong.io/customers/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "1,300 employees",
+    "url": "https://www.gong.io/customers/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Increase in revenue – Canva",
+    "url": "https://www.gong.io/customers/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Get started with specialized agents, purpose-built applications, and the world’s richest revenue signals, all designed to help you win.",
+    "url": "https://www.gong.io/customers/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Anthropic's 64% productivity gain: Combining revenue AI with a customer-centric GTM strategy",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "For Anthropic, the Gong Revenue AI OS is not just a tool; it's an indispensable partner in their mission to deliver exceptional AI and foster genuine customer success.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "By implementing strategic efficiencies, including the Gong Revenue AI OS, Anthropic achieved a 64% increase in seller productivity. This new approach also delivered remarkable results, including a 46% improvement in ramp times and a more customer-focused GTM team.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "Anthropic’s teams use the Gong Revenue AI OS to this end in several ways, starting with rich transcripts and summaries from",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "This approach is working and the Gong Revenue AI OS has played a central role in these remarkable results.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "Seller use of the Gong Revenue AI OS has grown from 91 to 243 seats — a testament to its effectiveness. Kevin attributes this widespread adoption to a simple truth: \"We've had tremendous adoption of Gong because it works.” It seamlessly integrates into the sellers' workflows, acting as a productivity solution rather than an inspection tool.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "in the Gong Revenue AI OS enable Anthropic’s sellers to concentrate on high-value tasks that directly benefit customers.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond sales, the Gong Revenue AI OS acts as a critical hub that aligns the entire organization around accessible summaries of customer feedback.",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "201-500 employees",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "How Trimble boosted pipeline and tripled deal sizes with Gong's Revenue AI Operating System",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "12,100 employees",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "How Showpad increased quota attainment and forecast accuracy with Gong's Revenue AI OS",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "400 employees",
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "Gong Revenue AI for manufacturing",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Leading manufacturers rely on Gong Revenue AI to turn revenue insights into action. Align global teams with trusted insights, ensure standards, and scale predictable growth in a fast-changing market.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Innovate with industrial-grade revenue AI",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "With over a decade as a revenue AI pioneer, we’ve earned the trust of 5,000+ innovative customers. With Gong, teams can scale productivity, drive growth, and build lasting competitive advantage.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Create a connected, intelligent foundation for every revenue-driving activity",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "For many manufacturing revenue leaders, embedding Gong Revenue AI across global sales teams drives meaningful ROI by unifying accounts, interactions, and outcomes in one place.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Embrace AI without compromise. The Gong Revenue AI platform offers GTM organizations transparency, security, privacy, and control.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "As we scale our sales team in multiple locations, we need a place to collaborate. Gong is the community for my sales teams. We can be anywhere in the world and still be part of that community.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Uber Freight embedded Gong Revenue AI across its global sales organization, helping standardize MEDDPICC methodology. Leaders gained real-time deal visibility and qualification consistency, improving deal quality.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Out-of-the-box integrations for seamless revenue transformation",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Win more revenue with AI",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Book a demo to see how specialized agents, purpose-built applications, and the world’s richest revenue signals work together to help you win.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Multilingual visibility and execution at scale: How global enterprises can cross language barriers with AI Translator",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprises today operate across continents, time zones, and languages, but language gaps and siloed data systems are holding global revenue teams back.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The reliance on incomplete CRM data and lagging indicators — which is only compounded by language barriers — leaves revenue le",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Use AI Briefer to solve your revenue team’s handoff challenges and start unlocking more efficiency, alignment, and action.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Gong Revenue AI Pricing",
+    "url": "https://www.gong.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Gong Revenue AI | Revenue AI for Forecasting, Coaching & Pipeline",
+    "url": "https://www.gong.io/platform",
+    "pass": 1
+   },
+   {
+    "quote": "Where humans, agents, and tools work together to optimize revenue outcomes.",
+    "url": "https://www.gong.io/platform",
+    "pass": 1
+   },
+   {
+    "quote": "Empower your revenue team to win and grow predictably and consistently",
+    "url": "https://www.gong.io/platform",
+    "pass": 1
+   },
+   {
+    "quote": "the richest source of revenue context to power your AI strategy",
+    "url": "https://www.gong.io/platform",
+    "pass": 1
+   },
+   {
+    "quote": "Gong Revenue Harness:",
+    "url": "https://www.gong.io/platform",
+    "pass": 1
+   },
+   {
+    "quote": "purpose-built surfaces where agents and revenue teams work together across every workflow",
+    "url": "https://www.gong.io/platform",
+    "pass": 1
+   },
+   {
+    "quote": "The richest source of revenue data to power your AI strategy",
+    "url": "https://www.gong.io/platform",
+    "pass": 1
+   },
+   {
+    "quote": "The Gong Revenue Graph creates a living network of your organization’s revenue data, giving AI agents the context they need to take actions that actually drive outcomes.",
+    "url": "https://www.gong.io/platform",
+    "pass": 1
+   },
+   {
+    "quote": "The execution layer that makes AI work for revenue teams",
+    "url": "https://www.gong.io/platform",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Revenue AI knows your business. Gong learns from every call, email and meeting, and its agents work alongside your reps, so every deal makes the next one smarter.",
+    "url": "https://www.gong.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The MotorK team used Gong to automate follow-up emails and other manual tasks, saving reps time and supporting more consistent, timely communication.",
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Turn every conversation into clean, complete, structured data that is ready for analysis. AI Data Extractor listens to calls and emails, identifies key deal and account details, and automatically fills out CRM fields with no rep input required.",
+    "url": "https://www.gong.io/platform/ai-agents-for-revenue-teams",
+    "pass": 1
+   },
+   {
+    "quote": "Composes effective, personalized emails that create better customer connections and advance deals.",
+    "url": "https://www.gong.io/platform/ai-agents-for-revenue-teams",
+    "pass": 1
+   },
+   {
+    "quote": "Your revenue operations platform captures buyer and customer interactions across channels like email, calls, and webconferencing",
+    "url": "https://www.gong.io/solutions/revenue-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Gong revenue operations software integrates with all the pieces of your sales team’s tech stack (call recording VOIP, CRM software, web conferencing software, diallers, email). These include: Salesforce, Hubspot, Zoom, Cisco Webex, and more.",
+    "url": "https://www.gong.io/solutions/revenue-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Participants can receive an email 10 minutes ahead of the scheduled call reminding them about the call and that it’s recorded.",
+    "url": "https://www.gong.io/solutions/revenue-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Increase productivity with AI-generated summaries, emails, and coaching suggestions. Spend more time closing, not documenting.",
+    "url": "https://www.gong.io/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Give reps more time to sell with AI that generates summaries, suggests follow-ups, and drafts emails.",
+    "url": "https://www.gong.io/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "If you can use AI to supplement information gathering, writing emails, and coaching all at the same time, the boons for productivity are wild.",
+    "url": "https://www.gong.io/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Gong AI boosts performance by automating admin work (like keeping track of next steps and drafting email copy), flagging risk, and surfacing deal insights — so reps and managers can focus on closing, no second-guessing, no spreadsheets, no tasks slipping through the cracks.",
+    "url": "https://www.gong.io/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "We use Gong recordings to know when our customers are looking at our offering. It helped drive our deal cycle down. We used the same technique to cross-sell into other departments. When a recording gets circulated, especially in enterprise accounts, you can know who opened it and then reach out to them with the custom email.",
+    "url": "https://www.gong.io/solutions/customer-success",
+    "pass": 1
+   },
+   {
+    "quote": "Gong captures and centralizes all customer calls, emails, and demos across the revenue org, so CS sees sales promises, marketing hears buyer objections, and product gets direct voice-of-customer insights. Everyone works from the same real-world data.",
+    "url": "https://www.gong.io/solutions/customer-success",
+    "pass": 1
+   },
+   {
+    "quote": "By centralizing data from calls, emails, and your CRM, Gong helps you speak the same language, report on shared KPIs, and work together to drive a more predictable, efficient GTM motion in one place.",
+    "url": "https://www.gong.io/solutions/revenue-enablement",
+    "pass": 1
+   },
+   {
+    "quote": "Get data-based suggestions for personalization directly in the Gong Email Composer",
+    "url": "https://www.gong.io/solutions/revenue-enablement",
+    "pass": 1
+   },
+   {
+    "quote": "Gong unified CRM data, email/call activity, and deal insights into a single platform, granting leadership real-time transparency into pipeline health and emerging deal risk. This enabled more effective, consistent coaching across the revenue team.",
+    "url": "https://www.gong.io/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "It takes a village to close a deal. SDRs, AEs, CSMs, exec sponsors — today’s deals involve more stakeholders than ever. To keep everyone aligned, sellers often find themselves building briefs, stitching together key insights from emails, calls, CRM notes, and gut instinct. That’s",
+    "url": "https://www.gong.io/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Gong played a pivotal role in this transformation by automating time-consuming processes. One standout feature is its ability to automatically draft meeting follow-up emails. Sanchez emphasized the impact this is having on the team, calling it a significant turning point.",
+    "url": "https://www.gong.io/customers/case-studies/how-motork-boosted-sales-productivity-with-gongs-ai-driven-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "BlueGrace sellers now use Engage to create higher-quality outreach that gets 88% more responses. Engage’s workflow efficiency gains and AI-backed, prioritized to-do lists help those same reps execute 52% more calls and emails, and touch 49% more accounts",
+    "url": "https://www.gong.io/customers/case-studies/how-bluegraces-reps-got-an-88-lift-in-reply-rates-using-gong-engage",
+    "pass": 1
+   },
+   {
+    "quote": "BlueGrace sellers now use Engage to create higher-quality outreach that gets 88% more responses. Engage's workflow efficiency gains and AI-backed, prioritized to-do lists help those same reps execute 52% more calls and emails, and touch 49% more accounts.",
+    "url": "https://www.gong.io/customers/case-studies/how-bluegraces-reps-got-an-88-lift-in-reply-rates-using-gong-engage",
+    "pass": 1
+   },
+   {
+    "quote": "Increase in calls and email execution",
+    "url": "https://www.gong.io/customers/case-studies/how-bluegraces-reps-got-an-88-lift-in-reply-rates-using-gong-engage",
+    "pass": 1
+   },
+   {
+    "quote": "Bryce’s teams now use streamlined flows for activities, events, and key industries, all of which include email templates and phone scripts that can be personalized. The workflow is more efficient and the customer journey is tailored and cohesive from first touch to close.",
+    "url": "https://www.gong.io/customers/case-studies/how-bluegraces-reps-got-an-88-lift-in-reply-rates-using-gong-engage",
+    "pass": 1
+   },
+   {
+    "quote": "Since adopting Engage, BlueGrace sellers execute 52% more sales calls and emails, and touch 49% more accounts",
+    "url": "https://www.gong.io/customers/case-studies/how-bluegraces-reps-got-an-88-lift-in-reply-rates-using-gong-engage",
+    "pass": 1
+   },
+   {
+    "quote": "Gong’s AI-powered workflows help users save time while staying up to date on their key deal activities. With generated call summaries and prioritized daily to-do lists, for example, sellers spend less time on administrative tasks and more time making calls and sending personalized emails.",
+    "url": "https://www.gong.io/customers/case-studies/how-bluegraces-reps-got-an-88-lift-in-reply-rates-using-gong-engage",
+    "pass": 1
+   },
+   {
+    "quote": "TEL 03-5600-7763 E-Mail",
+    "url": "https://gonginternational.jp/about",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us for a free consultation!",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "If you need to return an item, simply login to your account, view the order using the 'Complete Orders' link under the My Account menu and click the Return Item(s) button. We'll notify you via e-mail of your refund once we've received and processed the returned item.",
+    "url": "https://shibui.com/products/antique-japanese-buddhist-gong?srsltid=AY6E960Utr_jE2dTyBz0c_p5L09AFymtB5IxNp2giUlHVG8br6eHOofR",
+    "pass": 3
+   },
+   {
+    "quote": "If you would like an exact shipping cost before your purchase, please contact us at",
+    "url": "https://shibui.com/products/antique-japanese-buddhist-gong?srsltid=AY6E960Utr_jE2dTyBz0c_p5L09AFymtB5IxNp2giUlHVG8br6eHOofR",
+    "pass": 3
+   },
+   {
+    "quote": "You want every sales call, email, and meeting captured, transcribed, and analyzed without reps logging anything manually",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "You manage multi-channel outreach sequences with AI-drafted emails informed by prior call context",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "Multi-channel outreach sequences with AI-composed emails and integrated dialer",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "The problem is straightforward: most revenue teams scatter data across separate systems. CRM fields go unfilled, calls never get logged, emails exist outside any deal record. Gong Labs research found that",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": ": voice (telephony, web conferences), text (emails, SMS), and digital (document signatures, video views, website visits, CPQ interactions, buyer intent signals). No manual logging. Second, it",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": ": 61% of sellers don't know where to focus their engagement efforts, sellers spend 6+ hours weekly creating personalized emails, and 91% of buyers perceive sales content as not personalized.",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "manual email, auto email, call, LinkedIn connect/message, and task",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "drafts outreach emails",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "on AI-composed emails.",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "embeds Engage functionality into Gmail, Salesforce, HubSpot, and Dynamics 365, so reps can compose emails, make calls, view activity timelines, and bulk-enroll contacts into flows without leaving the browser. Structured",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "track email open/click/reply rates, call connect rates, and meetings booked.",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "15% of analyzed deals contain email red flags, and flagged deals take 31% longer to close",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": ", then surfaces coaching nudges in post-call emails.",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "AI Tasker (prioritized next actions), AI Composer (follow-up emails from conversation context)",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": ", refreshing daily with calls, emails, meetings, and usage data in normalized tables.",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "Gong does not include its own database of contacts, companies, direct dials, or verified business emails. Gong Engage's Recommended Contacts feature surfaces stakeholders to connect with based on historical deal data, but the contact information itself comes from partners like",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": ", and 200M+ verified business email addresses. The data flows through a verification pipeline backed by",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "For a team using Gong Engage, this fills the gap between having sequences and having contacts to put in them. Gong's AI Composer can draft a follow-up email from call context, but it needs a verified email address to send it to. ZoomInfo provides",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "with decision-makers' direct dials and emails,",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "), email interactions, and behavioral signals into a single intelligence layer.",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "using natural language, enrich with first- and third-party data, define triggers, and activate plays across channels (email, calls, display ads, direct mail, LinkedIn, Meta, Connected TV) without engineering support. Pre-built",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "supplies the verified emails and direct dials Gong Engage's sequences run on.",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "No. Gong is a revenue intelligence and sales execution platform, not a data provider. It does not include its own database of contacts, companies, phone numbers, or email addresses. Gong Engage's Recommended Contacts feature surfaces stakeholders to connect with based on historical deal data, but the contact information comes from partners like LeadIQ, Cognism, and Apollo.",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "Gong Engage supports LinkedIn steps in its Flows (sequences), including LinkedIn connect and LinkedIn message step types. The AI Composer generates personalized email content from conversation context. LinkedIn steps are part of the multi-channel sequence, though AI automation for LinkedIn content depends on the AI Composer's capabilities across all channels.",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "Gong captures engagement signals from your own interactions (calls, emails, meetings) and can ingest intent signals from partner platforms through the Gong Collective's 300+ integrations. It does not include proprietary third-party intent data showing which companies are researching specific topics across the web.",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "Gong is a San Francisco-based revenue AI company whose platform records and analyzes sales calls, meetings and emails to help revenue teams coach reps, forecast and close more deals.",
+    "url": "https://getlatka.com/companies/gong",
+    "pass": 3
+   },
+   {
+    "quote": "Based on conversation data, the system automatically detects risks such as 'no next action set' or 'frequent competitor mentions.' Furthermore, tasks such as Salesforce updates, Slack notifications, and follow-up email generation are automated, significantly reducing the burden of manual work and input errors.",
+    "url": "https://note.com/gen_ai/n/n59bf52cb44bc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Reflects directly in actual sales processes, such as automatic CRM updates, Slack notifications, and drafting follow-up emails.",
+    "url": "https://note.com/gen_ai/n/n59bf52cb44bc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Integrates signals from conversations and emails to automatically detect missing stakeholders, unset next actions, and mentions of competitors. Enhances the quality of deal reviews and clarifies prioritization.",
+    "url": "https://note.com/gen_ai/n/n59bf52cb44bc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When a warning is triggered, you receive a notification via Slack or email, and you can confirm the next action, person in charge, and date directly on the Deal Board, which is then automatically reflected in the CRM. Furthermore, monitor competitor and price mentions with 'Trackers,' and create To-Dos for deals where these discussions haven't occurred yet as 'points to cover next time.'",
+    "url": "https://note.com/gen_ai/n/n59bf52cb44bc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It completes the flow of “capture, understand, act, and predict” on a single platform. It automates CRM updates, Slack notifications, email drafting, and next-action setting, minimizing friction for the field team.",
+    "url": "https://note.com/gen_ai/n/n59bf52cb44bc?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Gong（ゴング）とは？料金・機能・日本市場での判断を解説｜株式会社ネクサフロー",
+    "url": "https://nexaflow.io/blog/startup/gong-deep-dive",
+    "pass": 3
+   },
+   {
+    "quote": "だから、日本国内の営業チームだけを対象にするなら、私は英語UIのGongより日本語ネイティブのamptalkやMiiTelに録音・一次記録を任せ、Gongが提示した発見は「自組織で検証すべき問い」として借りる立場を取ります",
+    "url": "https://nexaflow.io/blog/startup/gong-deep-dive",
+    "pass": 3
+   },
+   {
+    "quote": "この立場を採るのは、録音・可視化ツールの導入事例で繰り返し報告されている失敗パターンが、Gartnerの調査結果と符合するからです",
+    "url": "https://nexaflow.io/blog/startup/gong-deep-dive",
+    "pass": 3
+   },
+   {
+    "quote": "Gongの基本情報として押さえておくべきは、R&D拠点がテルアビブにあること、文字起こしが70以上の言語（日本語含む）に対応していること、ISO 42001（AI管理、2025年6月取得）を含む主要認証を取得していることの3点です",
+    "url": "https://nexaflow.io/blog/startup/gong-deep-dive",
+    "pass": 3
+   },
+   {
+    "quote": "文字起こしは70以上の言語に対応していますが、AI分析・要約は英語が最も精度が高く、管理画面（UI）とカスタマーサポートは英語のみ、日本オフィスもありません（2026年3月時点）",
+    "url": "https://nexaflow.io/blog/startup/gong-deep-dive",
+    "pass": 3
+   },
+   {
+    "quote": "対して、amptalk・MiiTel（RevComm）・Magic Moment Playbook・ACES Meetは、いずれも日本語ネイティブで営業向けに設計されています",
+    "url": "https://nexaflow.io/blog/startup/gong-deep-dive",
+    "pass": 3
+   },
+   {
+    "quote": "日本語ネイティブの録音・一次記録の精度は、英語UIのGongが持つ数十億件のデータ資産より重要度が高いと考えます",
+    "url": "https://nexaflow.io/blog/startup/gong-deep-dive",
+    "pass": 3
+   },
+   {
+    "quote": "日本語ネイティブ、Gongの発見は仮説として借りる",
+    "url": "https://nexaflow.io/blog/startup/gong-deep-dive",
+    "pass": 3
+   },
+   {
+    "quote": "早稲田大学卒業後、ソフトバンク株式会社にてAI活用やCEO直下案件のプロジェクトマネージャーに従事",
+    "url": "https://nexaflow.io/blog/startup/gong-deep-dive",
+    "pass": 3
+   },
+   {
+    "quote": "その後、不動産スタートアップPit in株式会社の創業、他スタートアップでの業務改善・データ活用を経験後、2023年10月、株式会社ネクサフローを創業し代表取締役CEO就任",
+    "url": "https://nexaflow.io/blog/startup/gong-deep-dive",
+    "pass": 3
+   },
+   {
+    "quote": "2026年最新 AProf vs Gong 徹底比較｜「日本版Gong」を探しているあなたへ",
+    "url": "https://note.com/aprof/n/n63795a8a0db5",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、Gongの日本語対応は限定的だ",
+    "url": "https://note.com/aprof/n/n63795a8a0db5",
+    "pass": 3
+   },
+   {
+    "quote": "日本語の書き起こし精度、日本のCRM環境との連携、日本語でのインサイト抽出——いずれも英語圏ほどの品質は出ない",
+    "url": "https://note.com/aprof/n/n63795a8a0db5",
+    "pass": 3
+   },
+   {
+    "quote": "日本語でのインサイト抽出・分析の精度が不十分",
+    "url": "https://note.com/aprof/n/n63795a8a0db5",
+    "pass": 3
+   },
+   {
+    "quote": "日本のCRM環境（kintone等）への対応が弱い",
+    "url": "https://note.com/aprof/n/n63795a8a0db5",
+    "pass": 3
+   },
+   {
+    "quote": "低い（日本語、",
+    "url": "https://note.com/aprof/n/n63795a8a0db5",
+    "pass": 3
+   },
+   {
+    "quote": "\\verb!日本語対応! & 限定的（英語最適化） & 完全日本語対応（日本市場特化） & AProf \\cr",
+    "url": "https://note.com/aprof/n/n63795a8a0db5",
+    "pass": 3
+   },
+   {
+    "quote": "\\verb!導入ハードル! & 高い（英語UI、複雑な設定） & 低い（日本語、Fathom連携で即日稼働） & AProf \\cr",
+    "url": "https://note.com/aprof/n/n63795a8a0db5",
+    "pass": 3
+   },
+   {
+    "quote": "3. 「日本版Gong」として見た場合のAProf",
+    "url": "https://note.com/aprof/n/n63795a8a0db5",
+    "pass": 3
+   },
+   {
+    "quote": "「日本版Gong」を探している人が本当に欲しいのは何か",
+    "url": "https://note.com/aprof/n/n63795a8a0db5",
+    "pass": 3
+   },
+   {
+    "quote": "✅ 日本語で高精度に動いてほしい → AProfは完全日本語対応",
+    "url": "https://note.com/aprof/n/n63795a8a0db5",
+    "pass": 3
+   },
+   {
+    "quote": "つまり、50人以上の営業チームでパイプライン管理・売上予測が必要な企業は、Gong（または日本の同カテゴリツール）が適切",
+    "url": "https://note.com/aprof/n/n63795a8a0db5",
+    "pass": 3
+   },
+   {
+    "quote": "日本の中小BtoB SaaS企業が本当に必要としているのは、「売上予測ダッシュボード」ではない",
+    "url": "https://note.com/aprof/n/n63795a8a0db5",
+    "pass": 3
+   },
+   {
+    "quote": "「日本版Gong」ではなく「Gongの先にあるもの」",
+    "url": "https://note.com/aprof/n/n63795a8a0db5",
+    "pass": 3
+   },
+   {
+    "quote": "日本では SaaS プロダクトの CRM の導入や活用が定着してきた中、アメリカでは CRM と並行して SET（Sales Engagement Technology）と呼ばれるデータの収集・分析・可視化やそれに基づいた売上予測、アクションの提案を行う SaaS ツール（セールステック）の活用が当たり前になっています",
+    "url": "https://magicmoment.jp/blog/online-sales-tools-gong",
+    "pass": 3
+   },
+   {
+    "quote": "▼Gong と同じSET サービスで日本向けに展開している「Magic Moment Playbook」の資料請求はこちら",
+    "url": "https://magicmoment.jp/blog/online-sales-tools-gong",
+    "pass": 3
+   },
+   {
+    "quote": "より、導入事例をご紹介します",
+    "url": "https://magicmoment.jp/blog/online-sales-tools-gong",
+    "pass": 3
+   },
+   {
+    "quote": "Gong 代替・国内営業 AI ツール 5 選【日本語環境で使える商談分析 / コーチング】 | Stand",
+    "url": "https://yourstand.ai/ja/blog/gong-alternatives-japan-5",
+    "pass": 3
+   },
+   {
+    "quote": "Gong (ガング) は米国営業 AI 市場で圧倒的なシェアを持つ商談分析・コーチングツールですが、日本市場での導入には次のような課題があります",
+    "url": "https://yourstand.ai/ja/blog/gong-alternatives-japan-5",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内環境で実用的に使える 5 つの代替",
+    "url": "https://yourstand.ai/ja/blog/gong-alternatives-japan-5",
+    "pass": 3
+   },
+   {
+    "quote": "1. amptalk (国内、株式会社 amptalk)",
+    "url": "https://yourstand.ai/ja/blog/gong-alternatives-japan-5",
+    "pass": 3
+   },
+   {
+    "quote": "日本市場で Gong を完全代替する単一製品はありませんが、",
+    "url": "https://yourstand.ai/ja/blog/gong-alternatives-japan-5",
+    "pass": 3
+   },
+   {
+    "quote": "福岡の広告代理店｜広告企画・制作・スタッフ派遣の株式会社ゴング",
+    "url": "https://www.gong.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "福岡の総合広告代理店｜広告企画・制作・プロスタッフ派遣の株式会社ゴング",
+    "url": "https://www.gong.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "中・四国、東京、九州に広がる",
+    "url": "https://www.gong.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "親会社であるセーラー広告株式会社（本社：高松市）を中心とするグループ会社のネットワークを活用し、多種多様な業務を協働して行います",
+    "url": "https://www.gong.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "□セーラー広告株式会社（東証スタンダード市場）",
+    "url": "https://www.gong.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都江東区森下3丁目20-8 クライム山勢 201",
+    "url": "https://gonginternational.jp/about",
+    "pass": 3
+   },
+   {
+    "quote": "Head Office: 3-20-8-201 Morishita Koto-ku Tokyo, Japan",
+    "url": "https://gonginternational.jp/about",
+    "pass": 3
+   },
+   {
+    "quote": "is one of the Japanese Percussion instruments and an",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "that can be either shrill or deep. In China and Japan gongs are used in religious ceremonies, state processions, marriages and other festivals.",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese musical instruments",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "Articles containing Japanese-language text",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Rin Gongs for Sound Healing | Sunreed – Sunreed® Instruments",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "9\" D Note 440 Hz Japanese Rin Gong Singing Bowl +25 cents",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "11\" A#/E Note 440 Hz Japanese Rin Gong Singing Bowl +15 cents",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "11\" A/D# Note 440 Hz Japanese Rin Gong Singing Bowl +45 cents",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "11\" A# Note 432 Hz Japanese Rin Gong Singing Bowl -40 cents",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "11\" A#/E Note 440 Hz Japanese Rin Gong Singing Bowl +20 cents",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "11\" A#/E Note 440 Hz Japanese Rin Gong Singing Bowl +35 cents",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "26\" G#/D Note Japanese Rin Gong Singing Bowl +45 cents",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "11\" A#/E Note 440 Hz Japanese Rin Gong Singing Bowl -15 cents",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "11\" A#/E Note 440 Hz Perfect Pitch Japanese Rin Gong Singing Bowl -10 cents",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "11\" A#/E Note 440 Hz Japanese Rin Gong Singing Bowl -20 cents",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "*Blemished* 11\" G# Note 440 Hz Japanese Rin Gong Singing Bowl +35 cents",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "*Blemished* 11\" G# Note 440 Hz Perfect Pitch Japanese Rin Gong Singing Bowl +5 cents",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "11\" A Note 440 Hz Japanese Rin Gong Singing Bowl -45 cents",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "11\" G# Note 440 Hz Perfect Pitch Japanese Rin Gong Singing Bowl +5 cents",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "7\" G# Note 432 Hz Japanese Rin Gong Singing Bowl -25 cents",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "7\" G# Note 440 Hz Japanese Rin Gong Singing Bowl +20 cents",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Gong （ ゴング ）とは？料金・機能・ 日本 市場での判断を解説 — Gong （ ゴング ）とは？料金・機能・ 日本 市場での判断を解説 株式会社ネクサフロー https://nexaflow.io > ブログ > スタートアップ分析",
+    "url": "https://nexaflow.io/blog/startup/gong-deep-dive",
+    "pass": 3
+   },
+   {
+    "quote": "2026年最新 AProf vs Gong 徹底比較｜「 日本 版 Gong ... - note — 2026年最新 AProf vs Gong 徹底比較｜「 日本 版 Gong ... - note note https://note.com > ビジネス > マーケティング",
+    "url": "https://note.com/aprof/n/n63795a8a0db5",
+    "pass": 3
+   },
+   {
+    "quote": "オンライン営業を成功に導く先進 SaaS ツール： Gong とは — オンライン営業を成功に導く先進 SaaS ツール： Gong とは magicmoment.jp https://magicmoment.jp > ブログ",
+    "url": "https://magicmoment.jp/blog/online-sales-tools-gong",
+    "pass": 3
+   },
+   {
+    "quote": "Gong 代替・国内営業 AI ツール 5 選【 日本 語環境で使える ... — Gong 代替・国内営業 AI ツール 5 選【 日本 語環境で使える ... yourstand.ai https://yourstand.ai > Stand > ブログ",
+    "url": "https://yourstand.ai/ja/blog/gong-alternatives-japan-5",
+    "pass": 3
+   },
+   {
+    "quote": "Gong .io とは？営業 AI の仕組み・料金・向いている企業 ... — Gong .io とは？営業 AI の仕組み・料金・向いている企業 ... Laxis https://www.laxis.com > ホーム > ブログ",
+    "url": "https://www.laxis.com/ja/blog/what-is-gong/",
+    "pass": 3
+   },
+   {
+    "quote": "福岡の広告 代理店 ｜広告企画・制作・スタッフ派遣の株式会社 ... — 福岡の広告 代理店 ｜広告企画・制作・スタッフ派遣の株式会社 ... 株式会社ゴング http://www.gong.co.jp",
+    "url": "http://www.gong.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 Company - GONG INTERNATIONAL — 会社概要 Company - GONG INTERNATIONAL GONG INTERNATIONAL https://gonginternational.jp > about",
+    "url": "https://gonginternational.jp/about",
+    "pass": 3
+   },
+   {
+    "quote": "(有) ゴング ・インターナショナル[公式] (@gongintl_jp) / X — (有) ゴング ・インターナショナル[公式] (@gongintl_jp) / X X https://x.com > gongintl_jp",
+    "url": "https://x.com/gongintl_jp",
+    "pass": 3
+   },
+   {
+    "quote": "Gong - Wikipedia — Gong - Wikipedia Wikipedia https://en.wikipedia.org > wiki > Gong",
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Gong - Amazon.com — Japanese Gong - Amazon.com Amazon.com https://www.amazon.com > japanese-...",
+    "url": "https://www.amazon.com/japanese-gong/s?k=japanese+gong",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Rin Gongs for Sound Healing - Sunreed® Instruments — Japanese Rin Gongs for Sound Healing - Sunreed® Instruments Sunreed® Instruments https://sunreed.com > collections > ja...",
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "pass": 3
+   },
+   {
+    "quote": "Antique Japanese Buddhist Gong — Antique Japanese Buddhist Gong Shibui Japanese Antiques & Furniture https://shibui.com > ALL ARTS",
+    "url": "https://shibui.com/products/antique-japanese-buddhist-gong?srsltid=AY6E960Utr_jE2dTyBz0c_p5L09AFymtB5IxNp2giUlHVG8br6eHOofR",
+    "pass": 3
+   },
+   {
+    "quote": "Gong Japon Is Stock Photos - Getty Images — Gong Japon Is Stock Photos - Getty Images Getty Images https://www.gettyimages.com > photos",
+    "url": "https://www.gettyimages.com/photos/gong-japon-is",
+    "pass": 3
+   },
+   {
+    "quote": "Customer stories - Gong — Customer stories - Gong Gong - Revenue AI https://www.gong.io > case-studies",
+    "url": "https://www.gong.io/customers/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Gong Raving Fans | Customer Stories and Case Studies — Gong Raving Fans | Customer Stories and Case Studies Gong - Revenue AI https://www.gong.io > customers",
+    "url": "https://www.gong.io/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Gong Customer Success Story - CaptivateIQ — Gong Customer Success Story - CaptivateIQ CaptivateIQ https://www.captivateiq.com > gong",
+    "url": "https://www.captivateiq.com/customers/gong",
+    "pass": 3
+   },
+   {
+    "quote": "GONG | Case Studies - Kognitiv Inc. — GONG | Case Studies - Kognitiv Inc. Kognitiv Inc. https://kognitivinc.com > gong",
+    "url": "https://kognitivinc.com/case-studies/gong",
+    "pass": 3
+   },
+   {
+    "quote": "How Gong Constantly Finds Happy Customers and Shares ... — How Gong Constantly Finds Happy Customers and Shares ... UserEvidence https://userevidence.com > blog > ho...",
+    "url": "https://userevidence.com/blog/how-gong-constantly-finds-happy-customers-and-shares-their-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Integration and Partner Ecosystem - Gong Collective — Integration and Partner Ecosystem - Gong Collective Gong Collective https://collective.gong.io > new",
+    "url": "https://collective.gong.io/application_forms/become-an-agency-partner/partner_applications/new",
+    "pass": 3
+   },
+   {
+    "quote": "GTM Partner Application - Gong Collective — GTM Partner Application - Gong Collective Gong Collective https://collective.gong.io > pages > gt...",
+    "url": "https://collective.gong.io/pages/gtm-partner-application",
+    "pass": 3
+   },
+   {
+    "quote": "The power of partnerships and why they matter - Gong — The power of partnerships and why they matter - Gong Gong - Revenue AI https://www.gong.io > Blog",
+    "url": "https://www.gong.io/blog/power-of-partnerships-gong-partnership-network",
+    "pass": 3
+   },
+   {
+    "quote": "Gong Features: A Complete Breakdown in 2026 - ZoomInfo Blog — Gong Features: A Complete Breakdown in 2026 - ZoomInfo Blog ZoomInfo Blog https://pipeline.zoominfo.com > sales",
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "pass": 3
+   },
+   {
+    "quote": "Gong : Revenue Intelligence Platform | Sandler Partner — Gong : Revenue Intelligence Platform | Sandler Partner Sandler Training https://sandler.com > Insights",
+    "url": "https://sandler.com/tools/gong/",
+    "pass": 3
+   },
+   {
+    "quote": "Gong - 2026 Company Profile, Team, Funding & Competitors — Gong - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/gong/__mjeQDnUWFkOeqhLP0hTeCWKtGTQFGZ2jMcWDrks5qZ8",
+    "pass": 3
+   },
+   {
+    "quote": "About Gong — About Gong Gong - Revenue AI https://www.gong.io > about",
+    "url": "https://www.gong.io/about",
+    "pass": 3
+   },
+   {
+    "quote": "Gong Revenue 2026: $500M ARR, $583M Raised - GetLatka — Gong Revenue 2026: $500M ARR, $583M Raised - GetLatka GetLatka https://getlatka.com > gong",
+    "url": "https://getlatka.com/companies/gong",
+    "pass": 3
+   },
+   {
+    "quote": "Gong | Company Overview & News - Forbes — Gong | Company Overview & News - Forbes Forbes https://www.forbes.com > gong",
+    "url": "https://www.forbes.com/companies/gong/",
+    "pass": 3
+   },
+   {
+    "quote": "Gong hits $500 million revenue run rate as AI ... - CTech — Gong hits $500 million revenue run rate as AI ... - CTech calcalistech.com https://www.calcalistech.com > article",
+    "url": "https://www.calcalistech.com/ctechnews/article/hj4rgjgkzg",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Gong : Evolving Sales from Personal Intuition to Data-Driven ... Gong : Evolving Sales from Personal Intuition to Data-Driven ... note https://note.com > ビジネス > 営業",
+    "url": "https://note.com/gen_ai/n/n59bf52cb44bc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Where the Desert's North Wind Blows—On Gong's \"Shamal\" Where the Desert's North Wind Blows—On Gong's \"Shamal\" note https://note.com > 音楽 > ロック",
+    "url": "https://note.com/zep4/n/n7b63a6c83588?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Deep Story Behind Bain Capital's Acquisition of Gong cha ... The Deep Story Behind Bain Capital's Acquisition of Gong cha ... note https://note.com > ... > 戦略・組織論",
+    "url": "https://note.com/ma_strategynews/n/n78aca7f48b87?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Cao Su Gong , a Chinese Ink Stick Manufacturer Popular in ... Cao Su Gong , a Chinese Ink Stick Manufacturer Popular in ... note https://note.com > ホビー > 書道",
+    "url": "https://note.com/gaho_calligraphy/n/na273036e4732?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ACMA:GAME挿入歌 GONG /SixTONESを和訳＆超個人的解釈 ... ACMA:GAME挿入歌 GONG /SixTONESを和訳＆超個人的解釈 ... note https://note.com > 音楽 > ポップス",
+    "url": "https://note.com/oshiruko8ko/n/n042609a21751",
+    "pass": 3
+   },
+   {
+    "quote": "Gong の人気・新着記事まとめ - note Gong の人気・新着記事まとめ - note note https://note.com > tag > Gong",
+    "url": "https://note.com/tag/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "『さくっと”最強”決めようぜ。』株式会社THREE GONG 様と ... 『さくっと”最強”決めようぜ。』株式会社THREE GONG 様と ... note https://note.com > スポーツ > 野球",
+    "url": "https://note.com/dugout/n/n889528223b6a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Gong: Evolving Sales from Personal Intuition to Data-Driven Strategy｜生成AI事例集",
+    "url": "https://note.com/gen_ai/n/n59bf52cb44bc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Gong: Evolving Sales from Personal Intuition to Data-Driven Strategy",
+    "url": "https://note.com/gen_ai/n/n59bf52cb44bc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Gong is a platform that automatically records and analyzes the 'customer conversations' that organizations like sales and customer success conduct daily, transforming them into data that can be used for decision-making. While traditional CRM systems can record activity history—such as who did what and when—they cannot capture critical information contained within conversations, such as a customer'",
+    "url": "https://note.com/gen_ai/n/n59bf52cb44bc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Gong breaks through this limitation. By using AI to structure conversations and convert 'the voice of the customer' into organizational assets, it evolves sales from a process that was previously dependent on individuals into a system based on data. The results are clear: it boosts overall sales productivity by improving win rates, enhancing forecast accuracy, and shortening the ramp-up time for n",
+    "url": "https://note.com/gen_ai/n/n59bf52cb44bc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Supporting this product evolution is a robust financial foundation. Gong raised $250M in its 2021 Series E round, reaching a valuation of $7.25B. Its total funding has reached $584M, backed by top-tier investors such as Franklin Templeton, Coatue, Salesforce Ventures, Sequoia, Thrive Capital, and Tiger Global. With this capital and trust as a backdrop, the company has accelerated product expansion",
+    "url": "https://note.com/gen_ai/n/n59bf52cb44bc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Its most prominent strength lies in a design that seamlessly integrates 'recording conversations,' 'understanding content,' and 'translating insights into action.' The ability to reliably connect obtained insights to field actions distinguishes it from other fragmented toolsets and is the reason why Gong is chosen by so many companies.",
+    "url": "https://note.com/gen_ai/n/n59bf52cb44bc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. Challenges Solved and Solutions",
+    "url": "https://note.com/gen_ai/n/n59bf52cb44bc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.gong.io/solutions/sales",
+    "url": "https://note.com/gen_ai/n/n59bf52cb44bc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Where the Desert's North Wind Blows—On Gong's \"Shamal\"｜店長のりちゃん",
+    "url": "https://note.com/zep4/n/n7b63a6c83588?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Where the Desert's North Wind Blows—On Gong's \"Shamal\"",
+    "url": "https://note.com/zep4/n/n7b63a6c83588?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. Wingful of Eyes / 2. Chandra / 3. Bambooji / 4. Cat in Clark's Shoes / 5. Mandrake / 6. Shamal",
+    "url": "https://note.com/zep4/n/n7b63a6c83588?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1976 (Recorded: December 1975)",
+    "url": "https://note.com/zep4/n/n7b63a6c83588?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mike Howlett (bass, vocals) / Didier \"Bloom\" Malherbe (tenor & soprano sax, flute, bansuri) / Mireille Bauer (marimba, glockenspiel, xylophone, percussion) / Pierre Moerlen (drums, vibraphone, tubular bells) / Patrice Lemoine (organ, piano, synthesizer) / Guests: Steve Hillage (guitar on select tracks) / Jorge Pinchevsky (violin on select tracks)",
+    "url": "https://note.com/zep4/n/n7b63a6c83588?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Shamal\" (شمال) means \"north\" in Arabic, and also refers to the northwesterly seasonal wind that blows across Iraq and the Persian Gulf. It is a strong wind that causes sandstorms in the summer, staining the skies of Baghdad brown. Choosing this word as the album title clearly indicates the direction of this work. The mythic world of the \"Pot Head Pixies\" created by Daevid Allen—the imaginary alie",
+    "url": "https://note.com/zep4/n/n7b63a6c83588?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "To be honest, I have always struggled with the Allen-era Gong. The fictional space myths, Radio Gnome, and Pot Head Pixies—that unique brand of playfulness might strike a chord with some listeners, but personally, I could never quite bridge the gap. Even though I understood that humor and musical depth were coexisting, the ratio never quite felt right to me. On the other hand, the Pierre Moerlen's",
+    "url": "https://note.com/zep4/n/n7b63a6c83588?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Only this album, \"Shamal,\" is different. It is the only one I have kept on heavy rotation for many years, and it occupies a unique position in Gong's discography. The lineup and musical direction of this moment, later dubbed \"Shamal-Gong,\" belong to neither what came before nor what came after. It is truly a once-in-a-lifetime sound, which is why I never tire of it.",
+    "url": "https://note.com/zep4/n/n7b63a6c83588?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Did Bain Capital Acquire Gong cha, with Its 2,200 Stores, at a Price Significantly Lower Than the Reported $2 Billion? — The Depths of the Acquisition [M&A Strategy Analysis Report]｜M&A戦略ニュース",
+    "url": "https://note.com/ma_strategynews/n/n78aca7f48b87?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Did Bain Capital Acquire Gong cha, with Its 2,200 Stores, at a Price Significantly Lower Than the Reported $2 Billion? — The Depths of the Acquisition [M&A Strategy Analysis Report]",
+    "url": "https://note.com/ma_strategynews/n/n78aca7f48b87?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 1: Ownership Transition Between Investment Funds",
+    "url": "https://note.com/ma_strategynews/n/n78aca7f48b87?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Why did Gong cha, which was reported to have sought a valuation of approximately $2 billion from TA Associates, end up in the hands of Bain Capital at a reported level of approximately $635 million, which is significantly lower? Moreover, with reported 2025 EBITDA (earnings before interest, taxes, depreciation, and amortization) of approximately $70 million, this does not look like the sale of a c",
+    "url": "https://note.com/ma_strategynews/n/n78aca7f48b87?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The subject of this article is to decipher the acquisition of Gong cha by Bain Capital by examining the gap between the seller's desired sale price and the price accepted by the buyer, and to clarify how private equity (investment funds) is re-evaluating restaurant franchises.",
+    "url": "https://note.com/ma_strategynews/n/n78aca7f48b87?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There are three things you will understand from this article: (1) the distinction between confirmed facts and unconfirmed matters of the transaction, (2) how to interpret reported prices and multiples, and (3) the order of analysis to use when reading future deals. Note that this article does not recommend the buying or selling of specific stocks.",
+    "url": "https://note.com/ma_strategynews/n/n78aca7f48b87?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Primary sources (the full text of official announcements by the parties involved) corresponding to [Confirmed] have not been obtained for this material. The following is based on reports and summaries that are said to convey the content of official announcements, so it is indicated as [Estimated] in principle, and items that could not be obtained are marked as [Unknown].",
+    "url": "https://note.com/ma_strategynews/n/n78aca7f48b87?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. Overview and Strategic Intent of the Deal",
+    "url": "https://note.com/ma_strategynews/n/n78aca7f48b87?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Cao Su Gong, a Chinese Ink Stick Manufacturer Popular in Japan｜上條雅峰",
+    "url": "https://note.com/gaho_calligraphy/n/na273036e4732?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Cao Su Gong, a Chinese Ink Stick Manufacturer Popular in Japan",
+    "url": "https://note.com/gaho_calligraphy/n/na273036e4732?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It is read as \"Cao Su Gong.\" The founder's name became the name of the shop. His real name was Cao Shengchen, and his courtesy name was Changyan. His original name was Ruchang, another courtesy name was Jian'an, and his pseudonym was Sugong. Cao Su Gong was born in 1615, at the end of the Ming Dynasty, in Yan Town, She County, Anhui Province. He was a person who loved ink sticks dearly.",
+    "url": "https://note.com/gaho_calligraphy/n/na273036e4732?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The cover photo of this article features the \"Tiesaiweng Shuhua Baomo,\" which is particularly popular among Cao Su Gong's ink sticks. I believe many people in Japan use it as well. I myself am one of those who use it regularly.",
+    "url": "https://note.com/gaho_calligraphy/n/na273036e4732?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Cao Su Gong was founded when the famous ink maker \"Wu Shuda,\" who was renowned for ink making at the end of the Ming Dynasty, was closing down, and Cao took over the business. Initially, the shop was named \"Xuanli Zhai,\" but during the reign of the Kangxi Emperor, the character \"Xuan\" was avoided, and it was renamed \"Yisu Zhai.\" They inherited Wu Shuda's ink-making methods and molds exactly as the",
+    "url": "https://note.com/gaho_calligraphy/n/na273036e4732?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Cao Su Gong, Wang Jinsheng, Wang Jie'an, and Hu Kaiwen are called the \"Four Great Ink Makers of the Qing Dynasty,\" and among them, Cao Su Gong and Hu Kaiwen can be considered famous shops that continue to this day.",
+    "url": "https://note.com/gaho_calligraphy/n/na273036e4732?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Cao Su Gong's popular ink stick \"Ziyu Guang\"",
+    "url": "https://note.com/gaho_calligraphy/n/na273036e4732?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2. Expansion to Three Shops",
+    "url": "https://note.com/gaho_calligraphy/n/na273036e4732?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ACMA:GAME挿入歌 GONG/SixTONESを和訳＆超個人的解釈をしてみる。｜おしるこハチこ",
+    "url": "https://note.com/oshiruko8ko/n/n042609a21751",
+    "pass": 3
+   },
+   {
+    "quote": "ACMA:GAME挿入歌 GONG/SixTONESを和訳＆超個人的解釈をしてみる。",
+    "url": "https://note.com/oshiruko8ko/n/n042609a21751",
+    "pass": 3
+   },
+   {
+    "quote": "どんなに劣勢でも、自分を奮い立たせるエール",
+    "url": "https://note.com/oshiruko8ko/n/n042609a21751",
+    "pass": 3
+   },
+   {
+    "quote": "SixTONESの13thシングルGONG！リリースされたのは7月10日ですが、樹さん出演の「劇場版ACMA:GAME 最後の鍵」が明日10月25日に公開されます！祝！",
+    "url": "https://note.com/oshiruko8ko/n/n042609a21751",
+    "pass": 3
+   },
+   {
+    "quote": "先日の完成披露試写会に行った方のポストで、「やっぱり映画館で聴けるGONGはとても良かった」というコメントも多かったので、それなら映画観る前に少しでも解像度上げたいじゃないか！ということで、勝手に和訳第4弾。",
+    "url": "https://note.com/oshiruko8ko/n/n042609a21751",
+    "pass": 3
+   },
+   {
+    "quote": "⚠️私の性格上、他の方の和訳を見ると100%「おー素晴らしい！」となって、訳が完璧に引っ張られるのが目に見えているため、",
+    "url": "https://note.com/oshiruko8ko/n/n042609a21751",
+    "pass": 3
+   },
+   {
+    "quote": "あえて見ずに好き勝手訳しています。和訳や解釈が全然違ったり、逆に一部同じだったりしても",
+    "url": "https://note.com/oshiruko8ko/n/n042609a21751",
+    "pass": 3
+   },
+   {
+    "quote": "⚠️もともと日本語詞のところはそのままにしていますが、語順をちょっと変えたりしています。",
+    "url": "https://note.com/oshiruko8ko/n/n042609a21751",
+    "pass": 3
+   },
+   {
+    "quote": "商談をAIに採点されたとき、営業は誰に向かって話すのか。",
+    "url": "https://note.com/tag/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "#4_売れない営業ほど、負ける商談でしゃべっていた【海外の商談データ】",
+    "url": "https://note.com/tag/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "営業の答え合わせ｜海外の営業研究を日本語で",
+    "url": "https://note.com/tag/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "PIERRE MOERLEN'S GONG / BREAKTHROUGH",
+    "url": "https://note.com/tag/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年最新・完全保存版】海外セールステック徹底解剖：Gong、Clay、11x、Outreachから読み解く「日本的AIセールス」の最適解",
+    "url": "https://note.com/tag/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "『共鳴スル生き方〜越えていくこと〜』出演者紹介/GOCOO淺野香（KAOLY）さん",
+    "url": "https://note.com/tag/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "「今を生きるは、ずっこけと爆笑満載！」⑧GONG YouTubeの新たなスタート✨",
+    "url": "https://note.com/tag/Gong",
+    "pass": 3
+   },
+   {
+    "quote": "『さくっと”最強”決めようぜ。』株式会社THREE GONG様とスポンサー契約締結｜JF-Sports web Media ~ sports in your Life ~",
+    "url": "https://note.com/dugout/n/n889528223b6a",
+    "pass": 3
+   },
+   {
+    "quote": "『さくっと”最強”決めようぜ。』株式会社THREE GONG様とスポンサー契約締結",
+    "url": "https://note.com/dugout/n/n889528223b6a",
+    "pass": 3
+   },
+   {
+    "quote": "JF-Sports web Media ~ sports in your Life ~",
+    "url": "https://note.com/dugout/n/n889528223b6a",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.instagram.com/threegong89/",
+    "url": "https://note.com/dugout/n/n889528223b6a",
+    "pass": 3
+   },
+   {
+    "quote": "https://twitter.com/threegong3",
+    "url": "https://note.com/dugout/n/n889528223b6a",
+    "pass": 3
+   },
+   {
+    "quote": "支援のきっかけは出身の少年野球チームが統合され出身チームが無くなってしまったことです。",
+    "url": "https://note.com/dugout/n/n889528223b6a",
+    "pass": 3
+   },
+   {
+    "quote": "上記の経験から自身で何かできることがないかと思い微力ながら応援をさせて頂くことを決めました。",
+    "url": "https://note.com/dugout/n/n889528223b6a",
+    "pass": 3
+   },
+   {
+    "quote": "野球を通して様々な経験をさせて頂き私自身とても野球には感謝をしております。",
+    "url": "https://note.com/dugout/n/n889528223b6a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Gong (@Gong_io) / X Gong (@Gong_io) / X X https://x.com > Gong_io",
+    "url": "https://x.com/Gong_io",
+    "pass": 3
+   },
+   {
+    "quote": "Gerrit W. Gong (@GerritWGong) / X Gerrit W. Gong (@GerritWGong) / X X https://x.com > GerritWGong",
+    "url": "https://x.com/GerritWGong",
+    "pass": 3
+   },
+   {
+    "quote": "C.C. Gong (@CCgong) / X C.C. Gong (@CCgong) / X X https://x.com > CCgong",
+    "url": "https://x.com/CCgong",
+    "pass": 3
+   },
+   {
+    "quote": "Anna Gong (@trunadraws) / X Anna Gong (@trunadraws) / X X https://x.com > trunadraws",
+    "url": "https://x.com/trunadraws",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Gong | LinkedIn Gong | LinkedIn LinkedIn https://www.linkedin.com > gong-io",
+    "url": "https://www.linkedin.com/company/gong-io",
+    "pass": 3
+   },
+   {
+    "quote": "Gong | LinkedIn Gong | LinkedIn LinkedIn https://www.linkedin.com > products",
+    "url": "https://www.linkedin.com/products/gong-io-gongio/",
+    "pass": 3
+   },
+   {
+    "quote": "Gong : Jobs - LinkedIn Gong : Jobs - LinkedIn LinkedIn https://www.linkedin.com > jobs",
+    "url": "https://www.linkedin.com/company/gong-io/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Gong is truly one of the best-run sales orgs in SaaS history. Gong is truly one of the best-run sales orgs in SaaS history. LinkedIn https://www.linkedin.com > posts > c...",
+    "url": "https://www.linkedin.com/posts/chrisorlob_gong-is-truly-one-of-the-best-run-sales-orgs-activity-7368690420119195652-WRjo",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Gong (@officialgong) - Facebook Gong (@officialgong) - Facebook Facebook https://www.facebook.com > ... > Musician/band",
+    "url": "https://www.facebook.com/officialgong/",
+    "pass": 3
+   },
+   {
+    "quote": "Gong | San Francisco CA - Facebook Gong | San Francisco CA - Facebook Facebook https://www.facebook.com > ... > Internet company",
+    "url": "https://www.facebook.com/To.GongIO/",
+    "pass": 3
+   },
+   {
+    "quote": "Gerrit W. Gong (@gerritw. gong ) - Facebook Gerrit W. Gong (@gerritw. gong ) - Facebook Facebook https://www.facebook.com > Pages > Public figure",
+    "url": "https://www.facebook.com/gerritw.gong/",
+    "pass": 3
+   },
+   {
+    "quote": "What's the best size gong to use when starting out? I was ... What's the best size gong to use when starting out? I was ... Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/235814466274117/posts/658225894032970/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.gong.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/customers/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/customers/case-studies/anthropics-64-productivity-gain-combining-revenue-ai-with-a-customer-centric-gtm-strategy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/customers/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/solutions/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/platform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/platform/ai-agents-for-revenue-teams",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/solutions/revenue-leadership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/solutions/revenue-operations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/solutions/sales",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/solutions/customer-success",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/solutions/revenue-enablement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/solutions/tech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/solutions/financial-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/solutions/healthcare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/customers/case-studies/how-motork-boosted-sales-productivity-with-gongs-ai-driven-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/customers/case-studies/how-trimble-boosted-pipeline-and-tripled-deal-sizes-with-gong-s-revenue-ai-operating-system",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/customers/case-studies/how-bluegraces-reps-got-an-88-lift-in-reply-rates-using-gong-engage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.io/customers/case-studies/uber-freight-drives-standardized-meddpicc-adoption-and-improves-deal-outcomes-with-gong",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.sanity.io/images/ww20clc6/production/6c4ec0a0d20d22f57d2a5feaaa1eac1e4a4b1a62-1054x846.png?auto=format",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.sanity.io/images/ww20clc6/production/529e1a29a137fa36030a94e5ffcc7b84743ae644-2789x1597.png?w=720&auto=format",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://nexaflow.io/blog/startup/gong-deep-dive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/aprof/n/n63795a8a0db5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://magicmoment.jp/blog/online-sales-tools-gong",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yourstand.ai/ja/blog/gong-alternatives-japan-5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gong.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/5290001007473",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://gonginternational.jp/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.openwork.jp/company.php?m_id=a0C1000001OOlus",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Gong",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amazon.com/japanese-gong/s?k=japanese+gong",
+    "status": "http_503",
+    "method": "http"
+   },
+   {
+    "url": "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shibui.com/products/antique-japanese-buddhist-gong?srsltid=AY6E960Utr_jE2dTyBz0c_p5L09AFymtB5IxNp2giUlHVG8br6eHOofR",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.captivateiq.com/customers/gong",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kognitivinc.com/case-studies/gong",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://collective.gong.io/application_forms/become-an-agency-partner/partner_applications/new",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://collective.gong.io/pages/gtm-partner-application",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pipeline.zoominfo.com/sales/gong-features",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/gong/__mjeQDnUWFkOeqhLP0hTeCWKtGTQFGZ2jMcWDrks5qZ8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/gong",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forbes.com/companies/gong/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gen_ai/n/n59bf52cb44bc?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/zep4/n/n7b63a6c83588?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ma_strategynews/n/n78aca7f48b87?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gaho_calligraphy/n/na273036e4732?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Gong_io",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/GerritWGong",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CCgong",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/trunadraws",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/gong-io",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/gong-io-gongio/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/gong-io/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/chrisorlob_gong-is-truly-one-of-the-best-run-sales-orgs-activity-7368690420119195652-WRjo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/officialgong/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/To.GongIO/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gerritw.gong/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/235814466274117/posts/658225894032970/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/oshiruko8ko/n/n042609a21751",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/Gong",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/dugout/n/n889528223b6a",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Gong 日本 導入",
+   "results": [
+    "https://nexaflow.io/blog/startup/gong-deep-dive",
+    "https://note.com/aprof/n/n63795a8a0db5",
+    "https://magicmoment.jp/blog/online-sales-tools-gong",
+    "https://yourstand.ai/ja/blog/gong-alternatives-japan-5",
+    "https://www.laxis.com/ja/blog/what-is-gong/",
+    "https://tldv.io/ja/blog/how-does-gong-work/",
+    "https://www.ai-agent-x.com/media/gong-revenue-ai/",
+    "https://www.gong.io/hub",
+    "https://jp.linkedin.com/company/gong-io",
+    "https://my-best.ai/gong-review-2026/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Gong 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://www.gong.co.jp/",
+    "https://compalyze.co.jp/company/5290001007473",
+    "https://gonginternational.jp/about",
+    "https://www.openwork.jp/company.php?m_id=a0C1000001OOlus",
+    "https://x.com/gongintl_jp",
+    "https://www.laxis.com/ja/blog/what-is-gong/",
+    "https://www.gong.co.jp/disclosure",
+    "https://nexaflow.io/blog/startup/gong-deep-dive",
+    "https://gong-group.jp/",
+    "https://biz.moneyforward.com/contract/basic/8378/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Gong Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Gong",
+    "https://www.amazon.com/japanese-gong/s?k=japanese+gong",
+    "https://sunreed.com/collections/japanese-rin-gongs?srsltid=AY6E963I8K0aPpaPImzuYdwJGEmNRAvOitFK29yK3fg-iEFEF63gkRcG",
+    "https://shibui.com/products/antique-japanese-buddhist-gong?srsltid=AY6E960Utr_jE2dTyBz0c_p5L09AFymtB5IxNp2giUlHVG8br6eHOofR",
+    "https://www.gettyimages.com/photos/gong-japon-is",
+    "https://www.etsy.com/market/japanese_outdoor_gong",
+    "https://www.facebook.com/fb-answers/japanese-temple-gong-information/",
+    "https://grokipedia.com/page/japanizi_going_going_gong",
+    "https://ja.wikipedia.org/wiki/Go!_Japan_TV_日本大放送",
+    "https://en.wikipedia.org/wiki/Waniguchi"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Gong manufacturing customer case study",
+   "results": [
+    "https://www.gong.io/customers/case-studies",
+    "https://www.gong.io/customers",
+    "https://www.captivateiq.com/customers/gong",
+    "https://kognitivinc.com/case-studies/gong",
+    "https://userevidence.com/blog/how-gong-constantly-finds-happy-customers-and-shares-their-stories/",
+    "https://talentedlearning.com/case-study/gong-thought-industries/",
+    "https://www.norwest.com/case-study/gong-experienced-entrepreneur-solves-problem/",
+    "https://insidescale.com/case-study/gong/",
+    "https://www.reddit.com/r/b2bmarketing/comments/1jm1dp3/everyone_knows_gong_crushed_content_heres_how/",
+    "https://www.casestudies.com/company/gong"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Gong white label OR reseller OR partner program",
+   "results": [
+    "https://collective.gong.io/application_forms/become-an-agency-partner/partner_applications/new",
+    "https://collective.gong.io/pages/gtm-partner-application",
+    "https://www.gong.io/blog/power-of-partnerships-gong-partnership-network",
+    "https://pipeline.zoominfo.com/sales/gong-features",
+    "https://sandler.com/tools/gong/",
+    "https://careers.wing.vc/companies/gong/jobs/94282819-gtm-partner-solutions-lead",
+    "https://www.demandgenreport.com/industry-news/news-brief/gong-launches-mission-callisto-with-gong-enrich/54849/",
+    "https://www.revspire.io/compare/gong-enable-pricing",
+    "https://venn.cloud/alternatives/gong",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Gong founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/gong/__mjeQDnUWFkOeqhLP0hTeCWKtGTQFGZ2jMcWDrks5qZ8",
+    "https://www.gong.io/about",
+    "https://getlatka.com/companies/gong",
+    "https://www.forbes.com/companies/gong/",
+    "https://www.calcalistech.com/ctechnews/article/hj4rgjgkzg",
+    "https://www.trueup.io/co/gong",
+    "https://sacra.com/c/gong/",
+    "https://growjo.com/company/Gong",
+    "https://www.owler.com/company/gong",
+    "https://exa.ai/exapedia/gong-io"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Gong",
+   "results": [
+    "https://note.com/gen_ai/n/n59bf52cb44bc?hl=en",
+    "https://note.com/zep4/n/n7b63a6c83588?hl=en",
+    "https://note.com/ma_strategynews/n/n78aca7f48b87?hl=en",
+    "https://note.com/gaho_calligraphy/n/na273036e4732?hl=en",
+    "https://note.com/hachiware_anko/n/n12facb49a56b?hl=en",
+    "https://note.com/millecrepes2/n/n145947191d8b?hl=en",
+    "https://note.com/tag/Gong",
+    "https://note.com/fromkk/n/n47b99944631b?hl=en",
+    "https://note.com/aprof/n/n63795a8a0db5",
+    "https://note.com/gong_kakutogi/all"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Gong",
+   "results": [
+    "https://x.com/Gong_io",
+    "https://x.com/GerritWGong",
+    "https://x.com/CCgong",
+    "https://x.com/trunadraws",
+    "https://x.com/jgong15",
+    "https://x.com/BoqingGo",
+    "https://x.com/CCgong/highlights",
+    "https://x.com/gracegongGG",
+    "https://x.com/rennyxgong",
+    "https://x.com/gong_io"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Gong",
+   "results": [
+    "https://www.linkedin.com/company/gong-io",
+    "https://www.linkedin.com/products/gong-io-gongio/",
+    "https://www.linkedin.com/company/gong-io/jobs",
+    "https://www.linkedin.com/posts/chrisorlob_gong-is-truly-one-of-the-best-run-sales-orgs-activity-7368690420119195652-WRjo",
+    "https://www.linkedin.com/jobs/gong-jobs",
+    "https://www.linkedin.com/jobs/view/mid-market-account-executive-at-gong-4345006684",
+    "https://sg.linkedin.com/jobs/view/director-gtm-field-operations-apac-at-gong-4344507558",
+    "https://www.linkedin.com/pulse/wing-congratulates-gong-its-65-million-series-c-virtuous-peter-wagner",
+    "https://il.linkedin.com/jobs/view/senior-product-writer-at-gong-4485216271",
+    "https://www.linkedin.com/company/gong"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Gong",
+   "results": [
+    "https://www.facebook.com/officialgong/",
+    "https://www.facebook.com/To.GongIO/",
+    "https://www.facebook.com/gerritw.gong/",
+    "https://www.facebook.com/groups/235814466274117/posts/658225894032970/",
+    "https://www.facebook.com/groups/523446661495819/",
+    "https://www.facebook.com/groups/495500430514/posts/10172521906355515/",
+    "https://www.facebook.com/groups/390994357965889/posts/2518241458574491/",
+    "https://www.facebook.com/gongrestaurantspain/",
+    "https://www.facebook.com/groups/dockstart/posts/2005992673475767/",
+    "https://secure.facebook.com/login/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Gong note 社長",
+   "results": [
+    "https://note.com/oshiruko8ko/n/n042609a21751",
+    "https://note.com/tag/Gong",
+    "https://help.gong.io/docs/record-call",
+    "https://note.com/dugout/n/n889528223b6a",
+    "https://www.reddit.com/r/wherewindsmeet_/comments/1xogbum/keeper_of_lost_lore_soundtracks_of_time_the/",
+    "https://baike.baidu.com/en/item/Gong/2579048",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/myluck/n/n33c32067a60e?hl=en",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Gong X 投稿",
+   "results": [
+    "https://x.com/SixTONES_SME/status/1802266570573615231",
+    "https://prtimes.jp/main/html/rd/p/000000683.000005365.html",
+    "https://forum.gong-galaxy.com/",
+    "https://collective.gong.io/?filterbyfeature=11",
+    "https://www.jiji.com/jc/article?k=000000683.000005365&g=prt",
+    "https://x.com/ichijuuichi/status/2126708367867711757/video/1",
+    "https://x.com/Gong_ge_news",
+    "https://tg.me/gong_ge_news",
+    "https://www.instagram.com/gongcha_japan/",
+    "https://x.com/441_gong"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部39頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部39頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部39頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部39頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部39頁・検索12回）"
+ }
+}

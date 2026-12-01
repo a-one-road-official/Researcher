@@ -1,0 +1,1406 @@
+{
+ "name": "United Manufacturing Hub",
+ "aliases": [],
+ "context": "旧営業リスト｜製造データ基盤｜未接触",
+ "researched_at": "2026-12-01T10:13:47.227917+00:00",
+ "official_url": "https://www.umh.app/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Produce more. Waste less.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Standardize industrial data across sites and systems to reduce infrastructure cost, accelerate execution, and improve operational performance.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Move data between machines and enterprise systems, in both directions",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn your data infrastructure into a value driver by reducing costs, shortening implementation cycles, and improving operational outcomes.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Apache 2.0 licensed core. No per-tag pricing. No proprietary runtime. You own your data and infrastructure.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "See how Böllhoff uses UMH to connect machine data, energy readings, and production orders from 20 million parts per day into a single unified data foundation.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "24/7 support, SLAs, onboarding guidance, and dedicated support for production deployments.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "UMH seamlessly integrates into the SAP ecosystem from SAP DM, S/4 HANA to the Autonomous Enterprise and Industry AI.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Data Sovereignty On-premise by default",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Your data stays on your infrastructure on-premises unless you explicitly choose otherwise.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "GDPR & ISO 27001 certified",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Standardize machine connectivity and production data across lines and manufacturing sites.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve traceability, compliance, and real-time production visibility across facilities and packaging lines.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Unify production and packaging data across brands, sites, and contract manufacturers.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect process and asset data across energy-intensive, multi-site operations.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "\"With UMH, we have a common foundation for different use cases in production. We use the platform both for specific applications on individual machines, such as SPC, and for standardized, cross-site use cases to improve OEE. For us, the key benefit is that we can bring individual requirements and global standards together on one platform.\"",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Plan-to-Produce IT Services",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "\"With UMH, we gained real-time insight into our production for the first time. The platform’s flexibility allowed us to connect all our machines and drastically reduce manual data work. This has been a game-changer for our efficiency.\"",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We finally found a product that is stable and flexible enough to connect all of our assets and sensors. Within weeks we achieved process transparency we never had before.\"",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We produce almost 20 million fasteners per day. That generates enormous amounts of data. Machine data, energy data, production orders. But it was all in separate systems. We had the data. We just couldn't use it.\"",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Processes, Digitalisation and Applications",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Choosing an IoT system can be daunting due to high costs and integration complexities. UMH stood out by seamlessly combining microservices for effortless setup and customization. Its open-source approach offered the flexibility to fully tailor our IoT system, bridging IT and OT efficiently.\"",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Development Manager",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We didn't buy a single-purpose product. We bought something we can use across all our use cases.\"",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "UMH connects your assembly stations, press lines, and paint shops into one real-time data layer. Your production, maintenance, and quality teams get the same trusted view of every line, every shift, every plant.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Template-based multi-plant rollout with production data flowing into SAP or your ERP",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by global enterprises",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "You can't protect margin on data you only see once a shift",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "\"We produce almost 20 million fasteners per day. That generates enormous amounts of data. Machine data, energy data, production orders. But it was all in separate systems. We had the data. We just couldn't use it.\"",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Processes, Digitalisation and Applications",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Live cycle time, takt adherence, micro-stop detection, quality gate monitoring, and scrap tracking. Calculated from machine signals, not operator entries. Production actuals flow directly into SAP or your ERP.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor electricity, compressed air, and thermal energy per line, including stamping presses and paint booths. Per-line attribution tells you where the cost is and where to act.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive maintenance on high-value assets",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Detect drift in cycle times, pressure curves, and vibration patterns on presses, conveyors, and critical stations. Alerts fire before failures cascade. Built on the same live production data, not a separate analytics platform.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "OEE improvement across connected manufacturing lines",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Downtime reduction with predictive alerting before cascade failures",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Faster machine connection vs. traditional integration projects",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "From kickoff to live dashboard and first production insight",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "90 seconds from plugged in to streaming data. Any machine, any protocol, any age.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "OEE & Production Visibility",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "See your real OEE, not the spreadsheet version. Machine-measured, real-time, trustworthy.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "5-10% savings from visibility alone. No new equipment, no process changes.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Work with the companies that define entire industries, across automotive, industrial products, food & beverage and many more highly automated industries.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Shape the product roadmap",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Access a vibrant, collaborative community built around our open source model. Based on your customers' needs and priorities, you can directly help us shape where the product goes next.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "You implement and we provide the open source data layer. Together we get factories connected and running.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "As a UMH partner you work alongside some of the world's most recognised manufacturers - across automotive, food & beverage, consumer goods, industrial products and many more.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Joint marketing & visibility",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Co-branded content, joint case studies, and presence in the UMH partner ecosystem.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Regular touchpoints with the product team to feed in what your customers need most.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "\"We produce almost 20 million fasteners per day. That generates enormous amounts of data. Machine data, energy data, production orders. But it was all in separate systems. We had the data. We just couldn't use it.\"",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Processes, Digitalisation and Applications",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "\"We didn't buy a single-purpose product. We bought something we can use across all our use cases.\"",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "\"We finally found a product that is stable and flexible enough to connect all of our assets and sensors. Within weeks we achieved process transparency we never had before.\"",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "\"With UMH, we gained real-time insight into our production for the first time. The platform’s flexibility allowed us to connect all our machines and drastically reduce manual data work. This has been a game-changer for our efficiency.\"",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "to discuss what you'd change to make it production-ready.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "If we find that we are a good match, we will provide you with a partnership agreement that sets out the terms of our cooperation.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "30 minutes. Real production examples. No generic pitch, no sales deck - we walk through your specific data architecture challenges.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "\"With UMH, we gained real-time insight into our production for the first time. The platform’s flexibility allowed us to connect all our machines and drastically reduce manual data work. This has been a game-changer for our efficiency.\"",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": "Jars and pouches produced annually",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "AI native industrial data platform for manufacturing | UMH",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Standardize industrial data across sites and systems to reduce infrastructure cost, accelerate execution, and improve operational performance.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "One workflow from shop floor to cloud.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for manufacturers operating at scale.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Standardize machine connectivity and production data across lines and manufacturing sites.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Unify production and packaging data across brands, sites, and contract manufacturers.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Consolidate diverse machine connectivity and standardize performance reporting across every factory.",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "\"UMH gives us one way to connect machines across our plants. With Al-assisted configuration, we integrate systems at a speed we couldn't reach before. Once the team is trained, rolling out a new machine is mostly a matter of asking the right question.\"",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Manufacturing IT",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "\"I think that the future of industrial infrastructure must be modular and open source, as this is the only way to make data easily available and components interchangeable.\"",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Director Smart Manufacturing",
+    "url": "https://www.umh.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Manufacturing Data Platform for OEMs | UMH",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Manufacturing",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "UMH connects your assembly stations, press lines, and paint shops into one real-time data layer. Your production, maintenance, and quality teams get the same trusted view of every line, every shift, every plant.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Template-based multi-plant rollout with production data flowing into SAP or your ERP",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by global enterprises",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "A heterogeneous, plant-specific technology landscape grown organically over decades.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Your experienced operators are leaving, and their knowledge is leaving with them",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Case study | Böllhoff",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "See how industrial manufacturers use UMH to connect multi-plant operations and get real-time visibility across every site.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Live machine data from every PLC and controller, visible across every line and plant.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens S7, EtherNet/IP, OPC UA, and Modbus, regardless of age or manufacturer, connected to one unified data layer. Robots and vision systems that expose data via OPC UA are included. No middleware, no per-connector fees.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Template-based multi-plant rollout",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Configuration templates replicate from plant to plant. Each subsequent site deploys faster than the last. OT-safe, outbound-only architecture under IEC 62443.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Results across automotive plants.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "OEE gains, downtime reduction, and energy savings measured across connected automotive sites.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "OEE improvement across connected manufacturing lines",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Shop Floor Connectivity",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Give AI Agents Access to Your Factory. Without Giving Up Control.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Shop Floor Data Into Your ERP. Work Orders Back to the Shop Floor. Fully Automated.",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Build the data backbone for the next generation of manufacturing.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "UMH is the open source data layer that factories run on. Join our partner ecosystem and bring the power of unified manufacturing data to your customers whether you integrate, implement, consult, or build.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Digitalize the world's leading manufacturers",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Work with the companies that define entire industries, across automotive, industrial products, food & beverage and many more highly automated industries.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Be part of the next industrial transformation",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing data is the next frontier. Get in early on the infrastructure that will power AI on the factory floor.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "You advise leading manufacturers on their digital transformation. UMH gives you the infrastructure to deliver on it.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "You implement and we provide the open source data layer. Together we get factories connected and running.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "As a UMH partner you work alongside some of the world's most recognised manufacturers - across automotive, food & beverage, consumer goods, industrial products and many more.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Be part of the open source community shaping the future of manufacturing data infrastructure.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Manufacturing IT",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Build on the open source data layer that factories run on and grow together with us.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Let's start building the data backbone for the next generation of manufacturing. Together.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "HiPP Case Study: 90% Cost Reduction for SAP DM | UMH",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": "How a leading organic food manufacturer connected every plant to a single data layer, cutting platform cost and effort by roughly 90%.",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Manufacturing IT",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": "HiPP is transitioning to SAP Digital Manufacturing, but SAP PCo will be end-of-life in 2027, leaving no reliable integration option between shop-floor assets and the new MES. Without a data layer capable of connecting existing equipment to SAP DM, the entire MES transition project was at risk.",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": "A unified namespace and reusable templates standardize tags, line identifiers, and batch metadata, giving engineers a single, searchable view across all plants. Cross-line analytics work immediately.",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": "Plant engineers now spin up Grafana dashboards, OEE widgets, and anomaly-detection alerts through UMH's interface, cutting typical use-case lead time from months to days.",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": "From shop floor to SAP Digital Manufacturing in one architecture",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": "Machines / PLCs on the shop floor → United Manufacturing Hub edge layer → real-time streams to enterprise systems (ERP, MES, SAP DM, cloud analytics).",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": "Provided shop floor data transparency to both OT and IT teams, eliminating data silos. Engineers across all sites now access production data from a single source.",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": "Through the creation of the industrial data layer, the MES can tap into the already existing data and use the same integrations to send data back.",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": "Plant engineers now spin up Grafana dashboards, OEE widgets, and anomaly-detection alerts through UMH's codeless interface. Typical use-case lead time dropped from months to days. Teams no longer wait for central IT to scope, budget, and execute each monitoring request as a standalone project.",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": "Shop Floor Connectivity",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": "Shop Floor Data Into Your ERP. Work Orders Back to the Shop Floor. Fully Automated.",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": "Give AI Agents Access to Your Factory. Without Giving Up Control.",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Data Platform Pricing | No Per-Tag Fees | UMH",
+    "url": "https://www.umh.app/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "UMH Core is always free and open source. Add enterprise management, governance, and dedicated support to scale from your first factory to hundreds of sites.",
+    "url": "https://www.umh.app/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "The data infrastructure layer. Connects, models, and contextualizes your manufacturing data.",
+    "url": "https://www.umh.app/pricing",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Automotive Manufacturing Data Platform for OEMs | UMH",
+    "url": "https://www.umh.app/solutions/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Apply to become a partner.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "System integrators are finding us through the community. OEMs are reaching out. The partners who are already on-site at manufacturers, running OT projects, integrating ERP, maintaining SCADA, are the ones who spot a UMH-shaped problem and make a warm introduction. We’re not capitalising on that at all.",
+    "url": "https://www.umh.app/careers/strategic-partnerships-manager-f-m-d",
+    "pass": 1
+   },
+   {
+    "quote": "You know what to build in month one and what to defer. You know which parts of a partner program create real leverage and which are theatre. You bring a tested methodology and apply it with discipline, not enthusiasm.",
+    "url": "https://www.umh.app/careers/strategic-partnerships-manager-f-m-d",
+    "pass": 1
+   },
+   {
+    "quote": "You have personally built partner programs and strategic relationships from scratch. Not inherited them, not supported them. Built them. The relationship depth to earn genuine trust with partner principals and directors.",
+    "url": "https://www.umh.app/careers/strategic-partnerships-manager-f-m-d",
+    "pass": 1
+   },
+   {
+    "quote": "The commercial design experience to build a referral program from zero. You’ve structured partner incentives before: fee models, attribution rules, tier economics. You know what makes a program compelling versus what looks good on paper but doesn’t change behaviour.",
+    "url": "https://www.umh.app/careers/strategic-partnerships-manager-f-m-d",
+    "pass": 1
+   },
+   {
+    "quote": "You’ve built or managed a referral or influence partner program, not just a resale channel.",
+    "url": "https://www.umh.app/careers/strategic-partnerships-manager-f-m-d",
+    "pass": 1
+   },
+   {
+    "quote": "You’re our first dedicated partner hire. You own the function end to end. Today that means building a referral network with a select group of strategic partners. Over time it means building a delivery partner program at scale. If it works, you’re building a team around it. This is a future Head of Partnerships role.",
+    "url": "https://www.umh.app/careers/strategic-partnerships-manager-f-m-d",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Be part of the next industrial transformation",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Be part of the open source community shaping the future of manufacturing data infrastructure.",
+    "url": "https://www.umh.app/partners",
+    "pass": 1
+   },
+   {
+    "quote": "3,000+ employees",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": ">1B EUR revenue",
+    "url": "https://www.umh.app/case-study/hipp",
+    "pass": 1
+   },
+   {
+    "quote": "3,000+ employees",
+    "url": "https://www.umh.app/case-study/bollhoff",
+    "pass": 1
+   },
+   {
+    "quote": "700-800M EUR revenue",
+    "url": "https://www.umh.app/case-study/bollhoff",
+    "pass": 1
+   },
+   {
+    "quote": "<1000 Employees",
+    "url": "https://www.umh.app/case-study/egon-grosshaus",
+    "pass": 1
+   },
+   {
+    "quote": "100-200M EUR Revenue",
+    "url": "https://www.umh.app/case-study/egon-grosshaus",
+    "pass": 1
+   },
+   {
+    "quote": "Production orders arrived from SAP R3, but getting the confirmations back (quantities, times, scrap reasons) required manual work. The data often came late and was not always reliable. There was no closed loop between the shop floor and the ERP: every completed order meant someone transferring numbers from one system into the other.",
+    "url": "https://www.umh.app/case-study/egon-grosshaus",
+    "pass": 1
+   },
+   {
+    "quote": "Employees log in at the machine, select jobs, report quantities and set machine status. Shift supervisors can correct wrong status entries retroactively, so the numbers stay reliable. Machine status, part counts and KPIs are available live at both sites.",
+    "url": "https://www.umh.app/case-study/egon-grosshaus",
+    "pass": 1
+   },
+   {
+    "quote": "The number arrives after the damage is done",
+    "url": "https://www.umh.app/solutions/oee",
+    "pass": 1
+   },
+   {
+    "quote": "UMH captures machine states directly via OPC UA, S7, Modbus, and other industrial protocols. Availability, Performance, and Quality are calculated automatically as data arrives, no operator entry, no spreadsheet, no delay. The number you see reflects what's happening right now.",
+    "url": "https://www.umh.app/solutions/oee",
+    "pass": 1
+   },
+   {
+    "quote": "Your ERP, MES, SCADA, and databases each connect to the UNS once. Data flows up, orders and commands flow back. Adding a new system doesn't mean building new integrations to every existing system. It means one connection to the namespace. Store-and-forward ensures data arrives even when connections drop. No gaps, no manual reconciliation.",
+    "url": "https://www.umh.app/solutions/unified-namespace",
+    "pass": 1
+   },
+   {
+    "quote": "UMH is an open-source industrial data platform. It covers the data infrastructure part of what Industrial IoT platforms offer: shop-floor connectivity, data modeling, a historian and distribution to other systems. It does not lock your applications into one vendor. Dashboards, MES, analytics and AI tools run on top of the Unified Namespace as separate applications.",
+    "url": "https://www.umh.app/solutions/unified-namespace",
+    "pass": 1
+   },
+   {
+    "quote": "Machines run in OT, the most sensitive part of the network. Giving an AI access without clear limits and control puts production at risk.",
+    "url": "https://www.umh.app/solutions/industrial-ai",
+    "pass": 1
+   },
+   {
+    "quote": "A short brainteaser (5 min). We want to see how you structure your thinking and arrive at a reasonable answer under time pressure.",
+    "url": "https://www.umh.app/careers",
+    "pass": 1
+   },
+   {
+    "quote": "A 30-minute video call with Alex on personal fit. We want to hear about your work and motivation to be part of UMH.",
+    "url": "https://www.umh.app/careers",
+    "pass": 1
+   },
+   {
+    "quote": "You don't need to work here. Employees, alumni, community members, and anyone familiar with our work can refer. If you know someone who fits, send them our way.",
+    "url": "https://www.umh.app/careers",
+    "pass": 1
+   },
+   {
+    "quote": "You’ve been part of an open-source GTM motion or a community-led growth strategy.",
+    "url": "https://www.umh.app/careers/strategic-partnerships-manager-f-m-d",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive base depending on experience, plus bonus tied to partner-sourced ARR, plus VSOP. We’ll explain the details in our first conversations.",
+    "url": "https://www.umh.app/careers/strategic-partnerships-manager-f-m-d",
+    "pass": 1
+   },
+   {
+    "quote": "We wanted to process raw sensor data, e.g., converting the distance of a light barrier into the machine status (running/not running). We also needed to store shifts, orders, and products and model the data. We did that via InfluxDB as well.",
+    "url": "https://www.tigerdata.com/blog/how-united-manufacturing-hub-is-introducing-open-source-to-manufacturing-and-using-time-series-data-for-predictive-maintenance",
+    "pass": 3
+   },
+   {
+    "quote": "The project was a nightmare. To be fair, InfluxDB was not its main driver, but it definitely was in the top five. Modeling relational data into a time-series database is a bad idea. The continuous queries were failing too often without even throwing error messages. The system could not handle the data buffered somewhere in the system and arrived late.",
+    "url": "https://www.tigerdata.com/blog/how-united-manufacturing-hub-is-introducing-open-source-to-manufacturing-and-using-time-series-data-for-predictive-maintenance",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/489096-64",
+    "pass": 3
+   },
+   {
+    "quote": "Method for controlling a device, method for transmitting operating data of a device, communication apparatus for use in such methods, computer program, computer-readable medium, and data carrier signal",
+    "url": "https://pitchbook.com/profiles/company/489096-64",
+    "pass": 3
+   },
+   {
+    "quote": "United Manufacturing Hub has 26 total employees.",
+    "url": "https://pitchbook.com/profiles/company/489096-64",
+    "pass": 3
+   },
+   {
+    "quote": "What is United Manufacturing Hub’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/489096-64",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for United Manufacturing Hub is",
+    "url": "https://pitchbook.com/profiles/company/489096-64",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Set consumption baselines per machine, line, or shift. UMH fires an alert the moment actual consumption drifts above threshold, in real time, not at the end of the month. Route alerts to Grafana, email, or Microsoft Teams. The right person gets notified before a minor anomaly becomes a major cost.",
+    "url": "https://www.umh.app/solutions/energy-resource-management",
+    "pass": 1
+   },
+   {
+    "quote": "Automated deviation alerts routed to Teams, Slack, email, or SMS",
+    "url": "https://www.umh.app/solutions/condition-monitoring-alerting",
+    "pass": 1
+   },
+   {
+    "quote": "Route every alert to the right team via Microsoft Teams, Slack, email, Telegram, or SMS. Notification policies match alerts to contact points by label, so a temperature deviation on line three goes to the maintenance team for line three, not a shared inbox that nobody checks. The right person gets notified before a minor anomaly becomes a major stoppage.",
+    "url": "https://www.umh.app/solutions/condition-monitoring-alerting",
+    "pass": 1
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/489096-64",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Before UMH was a company, we were system integrators. Alex and Jeremy spent over seven years building data infrastructure inside factories - from automotive plants in Tokyo to manufacturers in Shanghai, legacy systems in the US, and global digitization projects alongside one of the world's largest management consultancies.",
+    "url": "https://www.umh.app/about-us",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "United Manufacturing Hub - GitHubUnited Manufacturing Hub は工場の共有データ バックボーンを強化す...ジャパン マリンユナイテッド - Wikipediaユナイテッド マニュファクチャリング ハブ - 機能例United Manufacturing Hub Overview, Reviews, Pricing 2026 ...List of Best United Manufacturing Hub Alternatives ... — The United Manufacturing Hub is an Open-Source Helm chart for Kubernetes, which combines state-of -the-art IT / OT tools & technologies and brings th",
+    "url": "https://github.com/united-manufacturing-hub/united-manufacturing-hub",
+    "pass": 3
+   },
+   {
+    "quote": "United Manufacturing Hub は工場の共有データ バックボーンを強化す... — Jan 6, 2026 · 産業データ管理プラットフォームの United Manufacturing Hub (UMH) は、世界的な製造業の基盤となるデータ層を構築するという使命を加速するために、500 万ユーロの資金を調達しました。",
+    "url": "https://www3.to/united-manufacturing-hub-は工場の共有データ-バックボーンを強化す/",
+    "pass": 3
+   },
+   {
+    "quote": "United Manufacturing Hub Overview, Reviews, Pricing 2026 ... — See who uses United Manufacturing Hub before you commit. Explore verified reviews from real users, buyer data, pricing details, and feature ratings all in one place.",
+    "url": "https://www.trustradius.com/products/united-manufacturing-hub",
+    "pass": 3
+   },
+   {
+    "quote": "United Manufacturing Hub - GitHubUnited Manufacturing Hub - SaaS | Microsoft MarketplaceUnited Manufacturing Hub (UMH) - kompas.vcUnited Manufacturing Hub (UMH) - LinkedInUnified Namespace (UNS) for Manufacturing Data | UMHUnited Manufacturing Hub Overview, Reviews, Pricing 2026 ... — The United Manufacturing Hub is an Open-Source Helm chart for Kubernetes, which combines state-of -the-art IT / OT",
+    "url": "https://github.com/united-manufacturing-hub/united-manufacturing-hub",
+    "pass": 3
+   },
+   {
+    "quote": "United Manufacturing Hub - SaaS | Microsoft Marketplace — United Manufacturing Hub is the open-source, AI-native Industrial Data Management Platform. It connects shop-floor equipment and IT systems, cleans and contextualizes the data, and structures it in a Unified Namespace: one real-time source of truth for the whole plant.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/umhsystemsgmbh1637862877214.umh-saas",
+    "pass": 3
+   },
+   {
+    "quote": "United Manufacturing Hub (UMH) - kompas.vc — United Manufacturing Hub (UMH) has built an industrial data platform that unifies factory data into a real-time Unified Namespace, replacing brittle integrations with a scalable, interoperable structure.",
+    "url": "https://www.kompas.vc/portfolio/umh",
+    "pass": 3
+   },
+   {
+    "quote": "United Manufacturing Hub (UMH) - LinkedIn — UMH is an open-source AI-native data infrastructure platform designed to simplify and accelerate digital transformation in manufacturing.",
+    "url": "https://www.linkedin.com/company/united-manufacturing-hub/",
+    "pass": 3
+   },
+   {
+    "quote": "United Manufacturing Hub Overview, Reviews, Pricing 2026 ... — United Manufacturing Hub is an open-source IIoT infrastructure platform created to connect, manage, and maintain manufacturing facilities. This platform is designed to cater to companies of all sizes, from small enterprises to large corporations.",
+    "url": "https://www.trustradius.com/products/united-manufacturing-hub",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: United Manufacturing Hub achieves improved ... — United Manufacturing Hub (Computer Software) partnered with Timescale (Computer Software) to solve key challenges. \"United Manufacturing Hub - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/timescale/case-study/united-manufacturing-hub-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: United Manufacturing Hub achieves real-time ... — United Manufacturing Hub (UMH), an innovator in smart manufacturing, faced significant challenges handling vast amounts of IoT sensor time-series data with their existing database.",
+    "url": "https://www.casestudies.com/company/timescale/case-study/united-manufacturing-hub-speeds-real-time-analytics-with-timescale",
+    "pass": 3
+   },
+   {
+    "quote": "How United Manufacturing Hub Is Introducing | Tiger Data — Oct 20, 2022 · In this edition, we speak with Jeremy Theocharis, co-founder and CTO of United Manufacturing Hub, about how they are bringing open source to the world of manufacturing by combining information and operational tools and technologies in an open-source Helm chart for Kubernetes.",
+    "url": "https://www.tigerdata.com/blog/how-united-manufacturing-hub-is-introducing-open-source-to-manufacturing-and-using-time-series-data-for-predictive-maintenance",
+    "pass": 3
+   },
+   {
+    "quote": "United Manufacturing Hub 2026 Company Profile: Valuation ...United Manufacturing Hub - 2026 Company Profile & Team - TracxnUnited Manufacturing Hub - Crunchbase Company Profile & FundingUnited Manufacturing Hub — Company Profile & FundingUnited Manufacturing Hub Funding & Investors - Seed - AachenUnited Manufacturing Hub - Financial Details - CrunchbaseUnited Manufacturing Hub: Funding, Team & Inv",
+    "url": "https://pitchbook.com/profiles/company/489096-64",
+    "pass": 3
+   },
+   {
+    "quote": "United Manufacturing Hub - 2026 Company Profile & Team - Tracxn — Feb 9, 2026 · United Manufacturing Hub is a series A company based in Aachen (Germany), founded in 2021 by Alexander Krüger, Christian Proch, Alexander Kruger and Jeremy Theocharis. It operates as a Provider of IoT solutions development services. United Manufacturing Hub has raised $5.84M in funding from Freigeist Capital and Kompas",
+    "url": "https://tracxn.com/d/companies/united-manufacturing-hub/__7RzbNUO8Nl0fr81U0kzWGKlT_BSKQn2o8sq5rrmrshM",
+    "pass": 3
+   },
+   {
+    "quote": "United Manufacturing Hub - Crunchbase Company Profile & FundingUnited Manufacturing Hub — Company Profile & FundingUnited Manufacturing Hub Funding & Investors - Seed - AachenUnited Manufacturing Hub - Financial Details - CrunchbaseUnited Manufacturing Hub: Funding, Team & Investors — United Manufacturing Hub develops an open-source industrial infrastructure that connects production machines to an",
+    "url": "https://www.crunchbase.com/organization/united-manufacturing-hub",
+    "pass": 3
+   },
+   {
+    "quote": "United Manufacturing Hub — Company Profile & Funding — United Manufacturing Hub company profile with $5.83M raised across 3 funding rounds, HQ in Aachen, Germany, founded 2021. Explore its acquisitions, funding rounds, investors, key people and contacts on Acquirezy — updated 2026.",
+    "url": "https://acquirezy.com/organization/united-manufacturing-hub",
+    "pass": 3
+   },
+   {
+    "quote": "United Manufacturing Hub Funding & Investors - Seed - Aachen — United Manufacturing Hub raised $5.8M in Seed funding from 5 investors. Enterprise Software startup based in Aachen, Germany. View funding history, investors & founder contacts.",
+    "url": "https://www.vcbacked.co/company/united-manufacturing-hub",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "United Manufacturing Hub (@umh_app) / X In this episode we talk about the latest features of the United Manufacturing Hub: Management Console, HiveMQ, New documentation, Grafana Canvas and using Flatcar instead of k3os.",
+    "url": "https://x.com/umh_app",
+    "pass": 3
+   },
+   {
+    "quote": "The narrative is that L.A. is a bad place to do business ... The narrative is that L.A. is a bad place to do business. . .but the truth is not only is Los Angeles huge on business, it’s also: *the largest manufacturing hub *with the most jobs *making the most things in the United States.",
+    "url": "https://x.com/LaInaMinute/status/2101020790993113552",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "United Manufacturing Hub (UMH) - LinkedIn The AI-native data platform for manufacturing. | UMH is an open-source AI-native data infrastructure platform designed to simplify and accelerate digital transformation in manufacturing.",
+    "url": "https://www.linkedin.com/company/united-manufacturing-hub/",
+    "pass": 3
+   },
+   {
+    "quote": "Marius Berndt – United Manufacturing Hub (UMH) | LinkedIn Berufserfahrung: United Manufacturing Hub (UMH) · Ausbildung: Berufskolleg für Gestaltung & Technik Aachen · Ort: Aachen · 53 Kontakte auf LinkedIn. Sehen Sie sich das Profil von Marius...",
+    "url": "https://de.linkedin.com/in/marius-berndt-611329321",
+    "pass": 3
+   },
+   {
+    "quote": "Jeremy Theocharis – Co-Founder & CTO @ United Manufacturing ...United Manufacturing Hub has won the Industry & Construction ...United Automation Hub - LinkedInUnited Manufacturing - LinkedIn Co-Founder & CTO @ United Manufacturing Hub · I build open-source infrastructure for factories at UMH. We make data plumbing boring and reliable. I write about manufacturing tech in plain... United Manufacturi",
+    "url": "https://de.linkedin.com/in/jeremy-theocharis",
+    "pass": 3
+   },
+   {
+    "quote": "United Manufacturing Hub (UMH) - LinkedIn UMH is an open-source AI-native data infrastructure platform designed to simplify and accelerate digital transformation in manufacturing.",
+    "url": "https://www.linkedin.com/company/united-manufacturing-hub/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "United Manufacturing Hub, where... - United Elevators | Facebook Dec 7, 2025 · United Manufacturing Hub, where precision, quality, and innovation come together. Proud to share a glimpse of our factory in action, powered by our...",
+    "url": "https://www.facebook.com/united.elevators.company/posts/united-manufacturing-hub-where-precision-quality-and-innovation-come-together-pr/1297068042436969/",
+    "pass": 3
+   },
+   {
+    "quote": "Unified Manufacturing | Los Angeles CA - FacebookFacebookManufacturers United - FacebookThe Manufacturers Hub - FacebookEagle United Manufacturing (@eumfg) - Facebook Aug 25, 2026 · Unified Manufacturing, Los Angeles. 6,468 followers · 19 were here. We're here to help artists with screenprinting,DTG, Vinyl pressing, managing there... When this happens, it's usually because the owner only shared it",
+    "url": "https://www.facebook.com/unifiedmfg/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers United - FacebookThe Manufacturers Hub - FacebookEagle United Manufacturing (@eumfg) - Facebook Nov 13, 2023 · The Manufacturing Institute's workforce summit is right around the corner and offers a perfect opportunity to learn more about overcoming top industry challenges. Beyond the trainings, being part of The Manufacturers Hub community has also strengthened her mindset and remind",
+    "url": "https://www.facebook.com/MFGUnited/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.umh.app/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/solutions/automotive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/case-study/hipp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/case-study/bollhoff",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/case-study/egon-grosshaus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/solutions/shopfloor-connectivity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/solutions/oee",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/solutions/energy-resource-management",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/solutions/unified-namespace",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/solutions/mes-integration",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/solutions/erp-integration",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/solutions/industrial-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/solutions/microsoft-integration",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/solutions/condition-monitoring-alerting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/solutions/automotive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umh.app/careers/strategic-partnerships-manager-f-m-d",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/69afd93388c943a391e1e937/6a756e2d74272b590ed4f3b1_Hipp%20(1)%20(1).avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/69afd93388c943a391e1e937/6a590b25d9a3230a72603063_6001f162837861e4ff2ff2d7e3205a93_visual.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/69afd93388c943a391e1e937/6adaf5eba025f1d8c49b659a_produktion_2024%201%20(1).avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/69afd93388c943a391e1e937/69d8fccafe6cb3d93fd299ac_SAP%20DM%20(MES)%20Integration_Hero.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3_%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%A6%E3%83%8A%E3%82%A4%E3%83%86%E3%83%83%E3%83%89",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/united-manufacturing-hub/united-manufacturing-hub",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www3.to/united-manufacturing-hub-%E3%81%AF%E5%B7%A5%E5%A0%B4%E3%81%AE%E5%85%B1%E6%9C%89%E3%83%87%E3%83%BC%E3%82%BF-%E3%83%90%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%B3%E3%82%92%E5%BC%B7%E5%8C%96%E3%81%99/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AB%E3%83%A1%E3%83%83%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3_%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%A6%E3%83%8A%E3%82%A4%E3%83%86%E3%83%83%E3%83%89",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Universal_Music_Group",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/united-manufacturing-hub/united-manufacturing-hub",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/umhsystemsgmbh1637862877214.umh-saas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kompas.vc/portfolio/umh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/united-manufacturing-hub/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/company/timescale/case-study/united-manufacturing-hub-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/timescale/case-study/united-manufacturing-hub-speeds-real-time-analytics-with-timescale",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://unitedlayer.com/wp-content/uploads/2026/10/Manufacturing_Industry_CaseStudy_2026.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tigerdata.com/blog/how-united-manufacturing-hub-is-introducing-open-source-to-manufacturing-and-using-time-series-data-for-predictive-maintenance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/489096-64",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/united-manufacturing-hub/__7RzbNUO8Nl0fr81U0kzWGKlT_BSKQn2o8sq5rrmrshM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/united-manufacturing-hub",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://acquirezy.com/organization/united-manufacturing-hub",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/umh_app",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LaInaMinute/status/2101020790993113552",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/united-manufacturing-hub/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/marius-berndt-611329321",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/jeremy-theocharis",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/united.elevators.company/posts/united-manufacturing-hub-where-precision-quality-and-innovation-come-together-pr/1297068042436969/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/unifiedmfg/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MFGUnited/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/united-manufacturing-hub/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "United Manufacturing Hub 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジャパン_マリンユナイテッド",
+    "https://www.umh.app/",
+    "https://github.com/united-manufacturing-hub/united-manufacturing-hub",
+    "https://www3.to/united-manufacturing-hub-は工場の共有データ-バックボーンを強化す/",
+    "https://www.trustradius.com/products/united-manufacturing-hub",
+    "https://www.trustradius.com/products/united-manufacturing-hub/competitors",
+    "https://support.tulip.co/docs/ja/united-manufacturing-hub-functional-example"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "United Manufacturing Hub 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/バルメット",
+    "https://ja.wikipedia.org/wiki/ジャパン_マリンユナイテッド",
+    "https://en.wikipedia.org/wiki/Universal_Music_Group",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "https://www.umc.com/japanese/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "United Manufacturing Hub Japan",
+   "results": [
+    "https://github.com/united-manufacturing-hub/united-manufacturing-hub",
+    "https://marketplace.microsoft.com/ja-jp/product/umhsystemsgmbh1637862877214.umh-saas",
+    "https://www.kompas.vc/portfolio/umh",
+    "https://www.linkedin.com/company/united-manufacturing-hub/",
+    "https://www.trustradius.com/products/united-manufacturing-hub",
+    "https://www.umh.app/",
+    "https://www.umh.app/solutions/unified-namespace"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "United Manufacturing Hub manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/timescale/case-study/united-manufacturing-hub-customer-case-study",
+    "https://www.casestudies.com/company/timescale/case-study/united-manufacturing-hub-speeds-real-time-analytics-with-timescale",
+    "https://unitedlayer.com/wp-content/uploads/2026/10/Manufacturing_Industry_CaseStudy_2026.pdf",
+    "https://www.tigerdata.com/blog/how-united-manufacturing-hub-is-introducing-open-source-to-manufacturing-and-using-time-series-data-for-predictive-maintenance",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.umh.app/",
+    "https://www.tigerdata.com/case-studies/united-manufacturing"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "United Manufacturing Hub white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "United Manufacturing Hub founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/489096-64",
+    "https://tracxn.com/d/companies/united-manufacturing-hub/__7RzbNUO8Nl0fr81U0kzWGKlT_BSKQn2o8sq5rrmrshM",
+    "https://www.crunchbase.com/organization/united-manufacturing-hub",
+    "https://acquirezy.com/organization/united-manufacturing-hub",
+    "https://www.vcbacked.co/company/united-manufacturing-hub",
+    "https://www.crunchbase.com/organization/united-manufacturing-hub/financial_details",
+    "https://startupintros.com/orgs/united-manufacturing-hub"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com United Manufacturing Hub",
+   "results": [
+    "https://note.com/lumispark/n/na68b62541982?hl=en",
+    "https://note.com/team_r/n/neafcb28ef7cf?hl=en",
+    "https://note.com/tag/フランスデモ",
+    "https://note.com/okappiki3/n/nd28c5f109d0e?hl=en",
+    "https://note.com/hiroki_maji/n/ne5c4b8d9dee7?hl=en",
+    "https://note.com/math_translator/n/n5d2600a29405",
+    "https://note.com/high_city/n/ne5326c5f3291"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com United Manufacturing Hub",
+   "results": [
+    "https://x.com/umh_app",
+    "https://x.com/MFGUnited",
+    "https://x.com/LaInaMinute/status/2101020790993113552",
+    "https://x.com/Zest328117/status/2125917225815265633",
+    "https://x.com/mining_great/status/2127381633409954044",
+    "https://x.com/TheMfgInstitute",
+    "https://x.com/tcf_updates/status/2126880419840942403"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com United Manufacturing Hub",
+   "results": [
+    "https://www.linkedin.com/company/united-manufacturing-hub/",
+    "https://www.linkedin.com/company/united-manufacturing",
+    "https://de.linkedin.com/in/marius-berndt-611329321",
+    "https://de.linkedin.com/in/jeremy-theocharis",
+    "https://www.linkedin.com/posts/united-manufacturing-hub_united-manufacturing-hub-has-won-the-industry-activity-7514233480264998912-sl08",
+    "https://www.linkedin.com/company/united-automation-hub/",
+    "https://www.linkedin.com/company/unitedmanufacturinginc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com United Manufacturing Hub",
+   "results": [
+    "https://www.facebook.com/unitedmanufacturingusa/",
+    "https://www.facebook.com/united.elevators.company/posts/united-manufacturing-hub-where-precision-quality-and-innovation-come-together-pr/1297068042436969/",
+    "https://www.facebook.com/unifiedmfg/",
+    "https://www.facebook.com/MFGUnited/",
+    "https://www.facebook.com/themanufacturershub/",
+    "https://www.facebook.com/eumfg/",
+    "https://www.facebook.com/HubsManufacturing/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "United Manufacturing Hub note 社長",
+   "results": [
+    "https://www.linkedin.com/company/united-manufacturing-hub/",
+    "https://www.kompas.vc/portfolio/umh",
+    "https://tracxn.com/d/companies/united-manufacturing-hub/__7RzbNUO8Nl0fr81U0kzWGKlT_BSKQn2o8sq5rrmrshM",
+    "https://github.com/united-manufacturing-hub/united-manufacturing-hub",
+    "https://www.cbinsights.com/company/united-manufacturing-hub/people",
+    "https://www.umh.app/",
+    "https://www.kompas.vc/news/inside-umh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "United Manufacturing Hub X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部28頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部28頁・検索12回）"
+ }
+}

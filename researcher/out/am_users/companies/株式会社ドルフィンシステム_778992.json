@@ -1,0 +1,1115 @@
+{
+ "name": "株式会社ドルフィンシステム",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T10:04:32.405506+00:00",
+ "official_url": "http://www.dolphinsystem.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "東京都豊島区池袋1-8-5 ミントロンビル5F",
+    "url": "http://dolphinsystem.jp/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒170-0014 東京都豊島区池袋1-8-5 ミントロンビル5F 1-8-5-5F, Ikebukuro, Toshima-ku, Tokyo, Japan, 170-0014",
+    "url": "https://dolphinsystem.jp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "COTSで利用可能なSDR製品は、そうしたリスクを回避するための最善の策になる",
+    "url": "http://dolphinsystem.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "NICT : NIのソフトウェア無線製品を活用し、5G向け新技術の実証実験用システムを構築",
+    "url": "https://dolphinsystem.jp/wireless_services/",
+    "pass": 1
+   },
+   {
+    "quote": "JAXA : PXI 製品により、ロケットからのRF信号の長時間記録と再生に成功",
+    "url": "https://dolphinsystem.jp/wireless_services/",
+    "pass": 1
+   },
+   {
+    "quote": "フェージングシミュレータとは何か？ どういうメリットがあるのか？他社製品との違いは？ などなどのお客様の疑問を、わかりやすいイン […]",
+    "url": "https://dolphinsystem.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ドルフィンシステムのフェージングシミュレータは他社製品よりも安価です",
+    "url": "https://dolphinsystem.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "その理由は、 自社開発・直販体制による低価格 ではどのくらいコストパフォーマンスがすぐれているのでしょうか？ 同チャネル数の他社製品に比べ安価です […]",
+    "url": "https://dolphinsystem.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ナショナルインスツルメンツ製品における帯域幅とIQレートの関係",
+    "url": "https://dolphinsystem.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "IQレートとは？ USRPなどのナショナルインスツルメンツ製品でRF収録や再生を行う際に、IQレートという値を設定します",
+    "url": "https://dolphinsystem.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ドルフィンシステムではRFレコーダー・キャプチャー＆プレイバックシステムという製品を開発しています",
+    "url": "https://dolphinsystem.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "RFレコーダー・キャプチャ＆ープレイバックシステムとは何か？ どういうメリットがあるのか？他社製品との違いは？ などな […]",
+    "url": "https://dolphinsystem.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ドルフィンシステムではRFレコーダー・キャプチャー&プレイバックシステム製品をリリースするにあたり、正しく収録できる環境を構築することに時間と労力を費やしました",
+    "url": "https://dolphinsystem.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ナショナルインスツルメンツ製品における帯域幅とIQレートの関係",
+    "url": "https://dolphinsystem.jp/bandwidth_iqrate_on_niproducts/",
+    "pass": 1
+   },
+   {
+    "quote": "ナショナルインスツルメンツ製品における帯域幅とIQレートの関係 | ドルフィンシステム",
+    "url": "https://dolphinsystem.jp/bandwidth_iqrate_on_niproducts/",
+    "pass": 1
+   },
+   {
+    "quote": "USRPなどのナショナルインスツルメンツ製品でRF収録や再生を行う際に、IQレートという値を設定します",
+    "url": "https://dolphinsystem.jp/bandwidth_iqrate_on_niproducts/",
+    "pass": 1
+   },
+   {
+    "quote": "IQレートは、帯域幅に1.25を乗算した値であり、USRPやナショナルインスツルメンツ製品のデジタルダウンコンバータに対して設定するレートになります",
+    "url": "https://dolphinsystem.jp/bandwidth_iqrate_on_niproducts/",
+    "pass": 1
+   },
+   {
+    "quote": "NICT : NIのソフトウェア無線製品を活用し、5G向け新技術の実証実験用システムを構築",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "JAXA : PXI 製品により、ロケットからのRF信号の長時間記録と再生に成功",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "WLAN搭載家電製品を開発しているメーカーが、家電のWLAN性能評価を行うために使用",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "技術的な問題のトラブルシューティングや推奨製品から、見積りと注文まで、弊社がお手伝いいたします",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "すべてのソフトウェア製品のダウンロードを見る",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "プログラムを確実に成功させるためには、衛星と打ち上げロケットの製品ライフサイクル全体でテストオペレーションを最適化する必要があります",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "ミッションを確実に成功させるためには、製品ライフサイクル全体で高品質のテストソリューションを設計することが重要です",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品番号でご注文されるか、見積りをお申込みください",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2027946/catalog/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "ソフトウェア無線機(USRP)を使用した試作機開発、研究成果を実証するための実験装置、",
+    "url": "http://dolphinsystem.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ソフトウェア無線機ベースの試作機開発は、スクラッチ開発や測定器を組み合わせた通信システムよりも、柔軟で短期間に開発可能です",
+    "url": "http://dolphinsystem.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ドルフィンシステムはソフトウェア無線機を中心とするSDR技術(後述)を使って、試作機開発・実験システム構築サービスを提供している会社です",
+    "url": "https://dolphinsystem.jp/wireless_services/",
+    "pass": 1
+   },
+   {
+    "quote": "無線通信の研究開発用の試作機開発等を受託開発サービスとして提供",
+    "url": "https://dolphinsystem.jp/wireless_services/",
+    "pass": 1
+   },
+   {
+    "quote": "以上のような「ラボ向け」と呼ばれる試作機や実験システムを開発しています",
+    "url": "https://dolphinsystem.jp/wireless_services/",
+    "pass": 1
+   },
+   {
+    "quote": "ので、無線機そのものをゼロから開発したり、既に開発済の無線機を小型化したり、量産試作機を作る事は出来ません",
+    "url": "https://dolphinsystem.jp/wireless_services/",
+    "pass": 1
+   },
+   {
+    "quote": "各社のハードウェアを購入し組み合わせて試作機などを作成していましたが、工程の70%をデバッグが占めるなどとても効率が悪い開発手法でした",
+    "url": "https://dolphinsystem.jp/wireless_services/",
+    "pass": 1
+   },
+   {
+    "quote": "LabVIEW / PXI でリスク無し、ストレスフリー試作機開発",
+    "url": "https://dolphinsystem.jp/wireless_services/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社のソフトウェア無線機を使用した試作機開発では、お客様が行いたい試作・実験内容に応じた無線システムや送受信機、測定器を、短期間で開発しています",
+    "url": "https://dolphinsystem.jp/wireless_services/",
+    "pass": 1
+   },
+   {
+    "quote": "2012年 : 一般的なスピーカとマイクを使った可聴域外での通信方式の試作",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "2007年 : リコンフィギュラブルプロセッサの開発試作フィージビリティスタディ",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "8台のUSRPをOctoClockで同期させて動作させる5G OAM伝送用試作プラットフォームの開発",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "デバイス評価用のテスト信号を送出するシステムをUSRPとGNU Radioで試作",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "920MHzを用いたRFタグ(試作品)の評価装置",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "リコンフィギュラブルプロセッサの開発試作のフィージビリティースタディー",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "LabVIEW / PXI でリスク無し、ストレスフリー試作機開発",
+    "url": "https://dolphinsystem.jp/category/%E9%96%8B%E7%99%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 1
+   },
+   {
+    "quote": "LabVIEW を用いた試作機開発 開発案件を外注するとき、 「本当に期間内に仕様を満たすも […]",
+    "url": "https://dolphinsystem.jp/category/%E9%96%8B%E7%99%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "宇宙輸送プロジェクトの多様な飛行経路のミッションに機動的に対応するためには、小型で可搬性に優れた受信設備を実現する技術が求められている",
+    "url": "http://dolphinsystem.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "JAXA : ドローンを用いた長距離伝搬波の受信電力３次元測定法",
+    "url": "https://dolphinsystem.jp/wireless_services/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車電装品自動評価環境に弊社フェージングシミュレータが組み込まれています",
+    "url": "https://dolphinsystem.jp/wireless_services/",
+    "pass": 1
+   },
+   {
+    "quote": "JAXA : PXI 製品により、ロケットからのRF信号の長時間記録と再生に成功",
+    "url": "https://dolphinsystem.jp/wireless_services/",
+    "pass": 1
+   },
+   {
+    "quote": "JAXA : ドローンを用いた長距離伝搬波の受信電力３次元測定法",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車電装品自動評価環境に弊社フェージングシミュレータが組み込まれています",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "JAXA : PXI 製品により、ロケットからのRF信号の長時間記録と再生に成功",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "先行プロジェクトの「無人航空機システムのための3次元空間電波伝搬路エミュレータ」のソフトウェア部分のカスタムでの追加開発",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローンの軌跡、アンテナパターンに対応してシナリオファイルからフェージングを Riviera でリアルタイムに生成させるためのソフトウェア",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "通常の飛行機や自動車などの移動体と違い、ドローンは複雑な動きをするため（直線的に移動しないため）伝搬環境を模擬する場合は3Dで行う必要がある",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "イプシロンロケットのハイトパターン計測を行うために、小型RFキャプチャ装置をドローンに搭載しRTKGPS対応の高精度位置計測を行いながらRSSI計測を行った",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "イプシロンロケットのハイトパターン計測を行うために、小型RFキャプチャ装置をドローンに搭載し計測するために貸出と計測作業を行った",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローンが報知しているBluetoothアドバタイズ信号を活用してTDOA測位(Time Difference of Arrival「到達時間差」）を行う実験装置を開発",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "水星磁気圏探査機（MMO）のセマフォ通信を受信するための受信機を選定するにあたり、選定候補機材を受信部(美笹深宇宙探査用地上局)に接続し受信部のノイズレベルを調査する",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "リアルタイムのロケット用テレメトリ受信機が完成",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "H2ロケットは地上に向けてテレメトリ（ロケット位置やステータス情報）を地上に向けて送信しているが、打ち上げ直後は受信できない事象が以前から発生していた",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "この事象解明のためにロケットが送信しているRF信号を収録し、復調・解析するソフトウェアを開発",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "観測ロケット用地上局の動作確認および品質保証に必要なエビデンス取得を目的として、本システムが導入されました",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "観測ロケットからの電波を、右旋・左旋の両偏波で同時に収録したいというニーズに対し、ドルフィンシステムの収録再生システムが採用されました",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローンが海上艦艇の周囲を飛行し伝搬環境を測定するシステム構築を実施",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "JAXAではイプシロンをはじめとしたロケットを飛行させる際に、その飛翔体が発しているRF信号（テレメトリ)を世界各地に配置した受信局で受信しRF収録を行っている",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "H3ロケットプロジェクトにて、ドルフィンシステム製RF収録再生アプリとソフトウェア無線機によるRF収録再生を行う",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "H3ロケット追尾局でRF信号を収録するシステムを構築",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローン用無線機を経由して，高度1kmほどからダウンリンクしたテレメトリデータの表示ソフトウェアをLabVIEWにて実装を行った",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "JAXA : ドローンを用いた長距離伝搬波の受信電力３次元測定法",
+    "url": "https://dolphinsystem.jp/jaxa-%E3%83%89%E3%83%AD%E3%83%BC%E3%83%B3%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E9%95%B7%E8%B7%9D%E9%9B%A2%E4%BC%9D%E6%90%AC%E6%B3%A2%E3%81%AE%E5%8F%97%E4%BF%A1%E9%9B%BB%E5%8A%9B%EF%BC%93%E6%AC%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "JAXA : ドローンを用いた長距離伝搬波の受信電力３次元測定法 | ドルフィンシステム",
+    "url": "https://dolphinsystem.jp/jaxa-%E3%83%89%E3%83%AD%E3%83%BC%E3%83%B3%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E9%95%B7%E8%B7%9D%E9%9B%A2%E4%BC%9D%E6%90%AC%E6%B3%A2%E3%81%AE%E5%8F%97%E4%BF%A1%E9%9B%BB%E5%8A%9B%EF%BC%93%E6%AC%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローンを用いた長距離伝搬波の受信電力３次元測定法(PDF)",
+    "url": "https://dolphinsystem.jp/jaxa-%E3%83%89%E3%83%AD%E3%83%BC%E3%83%B3%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E9%95%B7%E8%B7%9D%E9%9B%A2%E4%BC%9D%E6%90%AC%E6%B3%A2%E3%81%AE%E5%8F%97%E4%BF%A1%E9%9B%BB%E5%8A%9B%EF%BC%93%E6%AC%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "JAXA : ドローンを用いた長距離伝搬波の受信電力３次元測定法",
+    "url": "https://dolphinsystem.jp/category/software/",
+    "pass": 1
+   },
+   {
+    "quote": "JAXA : ドローンを用いた長距離伝搬波の受信電力３次元測定法",
+    "url": "https://dolphinsystem.jp/category/%E9%96%8B%E7%99%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 1
+   },
+   {
+    "quote": "民間部門と政府機関が人類のために新たな技術実現を競い合う中で、宇宙産業は急速に変化しています",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙企業は、これまでにない数の衛星を生産し、新しい打ち上げロケットを使って宇宙へのアクセスを大幅に向上する必要があります",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "これらの新しい宇宙船を大規模かつ迅速に設計、製造、テストすることは、業界にとって大きな課題となっています",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "プログラムを確実に成功させるためには、衛星と打ち上げロケットの製品ライフサイクル全体でテストオペレーションを最適化する必要があります",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "打ち上げロケットを軌道に乗せるには、複雑なアビオニクス、通信、推進、構造システムの開発と統合が必要です",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "衛星と打ち上げロケットは、テストに新たな課題をもたらします",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "NIには、これらの難題やその他の宇宙アプリケーションに対応できるソリューションがあります",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "NIは、打ち上げロケットや衛星の設計、検証、製造、打ち上げの各ステップを迅速化するツールやソリューションをエンジニアリングチームに提供することに取り組んでいます",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "ステニス宇宙センターは、NASAデータ収集システム (NDAS) ソフトウェアパッケージを作成しました",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "Rocket Factory Augsburg (RFA) は、宇宙へのアクセスの民主化と打ち上げコストの削減を目指しています",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "RFAエンジニアはNIのテストツールを使用して、アビオニクス、構造、エンジンなどの多くのロケットサブシステムを効率的な小規模チームでテストすることができます",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "テキサス大学で学生が主導するグループは、液体推進ロケットを宇宙に打ち上げる最初の大学チームになることを目指しています",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "学生たちはNIデータ収集システムを使用して、ロケットのデジタルツインに対してテストを行うことで、設計の欠陥をより適切に特定することができるようになりました",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "PLD Spaceは、NIハードウェアとLabVIEWを使用してインフラストラクチャを再構築せずにロケットサブシステムを検証し、CompactRIOシステムを1台から11台のテスト装置に拡張しました",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙産業では、軌道上にある衛星の需要拡大が問題となっています",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "衛星を地球の軌道に乗せるコストが下がってきたことにより、宇宙はかつてないほどアクセスしやすくなっています",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "新しい宇宙技術は、コストを削減し、軌道へのアクセスを拡大することを目的としています",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙、防衛、官公庁",
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "pass": 1
+   },
+   {
+    "quote": "JAXA : ドローンを用いた長距離伝搬波の受信電力３次元測定法",
+    "url": "http://dolphinsystem.jp/register_sdrmailnews/",
+    "pass": 1
+   },
+   {
+    "quote": "イプシロンロケット F4 衛星分離確認信号カナダでの受信結果",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2019/11/Development-of-Extremely-Small-Telemetry-Receiver-Using-Software-Defined-Radio-in-Canada.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "†1宇宙航空研究開発機構 鹿児島宇宙センター 射場技術開発ユニット 〒891-3793 鹿児島県熊毛郡南種子町大字茎永麻 津",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2019/11/Development-of-Extremely-Small-Telemetry-Receiver-Using-Software-Defined-Radio-in-Canada.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "†2 宇宙航空研究開発機構 研究開発部門 第四研究ユニット 〒305-8505 茨城県つくば市千現 2-1-1",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2019/11/Development-of-Extremely-Small-Telemetry-Receiver-Using-Software-Defined-Radio-in-Canada.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "宇宙航空研究開発機構（JAXA）は、ロケット打上",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2019/11/Development-of-Extremely-Small-Telemetry-Receiver-Using-Software-Defined-Radio-in-Canada.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ットの状態等を把握するために、ロケットからテレ",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2019/11/Development-of-Extremely-Small-Telemetry-Receiver-Using-Software-Defined-Radio-in-Canada.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ロケットが飛んでいく方向に配置されるダウンレン",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2019/11/Development-of-Extremely-Small-Telemetry-Receiver-Using-Software-Defined-Radio-in-Canada.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "小型テレメータ受信局 を構築し、ロケット打ち上げ",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2019/11/Development-of-Extremely-Small-Telemetry-Receiver-Using-Software-Defined-Radio-in-Canada.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "め JAXA が、ロケットの状態把握及び、衛星分離確",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2019/11/Development-of-Extremely-Small-Telemetry-Receiver-Using-Software-Defined-Radio-in-Canada.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "はロケットの姿勢制御がなされておらず、地上と通",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2019/11/Development-of-Extremely-Small-Telemetry-Receiver-Using-Software-Defined-Radio-in-Canada.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "モントリオールには、カナダの宇宙機関である CSA",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2019/11/Development-of-Extremely-Small-Telemetry-Receiver-Using-Software-Defined-Radio-in-Canada.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "あたって、 ロケットの姿勢、 位置等を考慮して受信成",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2019/11/Development-of-Extremely-Small-Telemetry-Receiver-Using-Software-Defined-Radio-in-Canada.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "また、ロケットか",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2019/11/Development-of-Extremely-Small-Telemetry-Receiver-Using-Software-Defined-Radio-in-Canada.pdf",
+    "pass": 2
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "[5G] SDR​を​活用​し、​5G​向け​OAM​多重​伝送​の​実証​実験​用​プラットフォーム​を​構築",
+    "url": "http://dolphinsystem.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "NEC : NI​の​SDR​を​活用​し、​5G​向け​OAM​多重​伝送​の​実証​実験​用​プラットフォーム​を​構築",
+    "url": "https://dolphinsystem.jp/wireless_services/",
+    "pass": 1
+   },
+   {
+    "quote": "NEC : NI​の​SDR​を​活用​し、​5G​向け​OAM​多重​伝送​の​実証​実験​用​プラットフォーム​を​構築",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "8台のUSRPをOctoClockで同期させて動作させる5G OAM伝送用試作プラットフォームの開発",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "送信側は、事前にDRAMに書き込まれた送信信号をリアルタイムに連続送信",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "収録はX410搭載のDRAMに行い、各チャネル最大1秒間の収録が可能",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "送信側は、USRP N320とN321を使用して位相同期した最大8chのRFポートからDRAMに保存したIQデータを連続的に送信",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "受信側もUSRP N320とN321を使用して位相同期した最大8chのRFポートからDRAMに受信したIQデータを間欠的に収録",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "送信信号は、動作開始前にFPGA上のDRAMに書き込み、それを繰り返し連続送信を行う",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "送信データはPCからX410搭載のDRAMに書き込みを行い、USRPがDRAMから読み込んで送信を行う",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "FlexRIO+RFFAMでRF信号(IQ)を収録する装置を開発した",
+    "url": "https://dolphinsystem.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "2. 送信信号はUSRPのDRAMに書き込み、DRAM上のデータを連続送信する",
+    "url": "https://dolphinsystem.jp/transmit_a_continuous_wave_and_sychronized_capture/",
+    "pass": 1
+   },
+   {
+    "quote": "Masafumi (森山) Moriyama (雅文 氏) - National Institute of Information and Communications Technology (国立研究開発法人 情報通信研究機構)",
+    "url": "https://www.ni.com/en/solutions/academic-research/case-studies/building-a-test-bed-for-new-5g-technology-using-ni-software-defined-radio.html",
+    "pass": 1
+   },
+   {
+    "quote": "Equipment for the UE devices, which imitate five UEs using five USRP RIO devices. Each USRP RIO is combined with an external power amplifier. Transmission signals from the USRP RIO devices are amplified and then emitted from the antenna.",
+    "url": "https://www.ni.com/en/solutions/academic-research/case-studies/building-a-test-bed-for-new-5g-technology-using-ni-software-defined-radio.html",
+    "pass": 1
+   },
+   {
+    "quote": "The experiment being conducted in the anechoic chamber shows PXI, which is the base station on the left side, and five USRP RIO devices, which are the UE devices on the right side, installed.",
+    "url": "https://www.ni.com/en/solutions/academic-research/case-studies/building-a-test-bed-for-new-5g-technology-using-ni-software-defined-radio.html",
+    "pass": 1
+   },
+   {
+    "quote": "Naohiro TSUCHIYA†1 Koji SUNAMI†2 Takuji SASOH‡ Mikio FUKUSHIMA‡",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2019/11/Development-of-Extremely-Small-Telemetry-Receiver-Using-Software-Defined-Radio-in-Canada.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "受信機雑音温度 TE 67.5 K 0.9 dB Amp NF",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2019/11/Development-of-Extremely-Small-Telemetry-Receiver-Using-Software-Defined-Radio-in-Canada.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E-mail: †asamura.aya@jaxa.jp",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2021/10/3D-Measurement-Method-by-Using-a-Drone-for-RSSI-with-a-Long-Range-Propagation.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Aya ASAMURA† Eiichi MIZUTA† Izumi KAWABE† Kohtaroh SUGIZONO† Hirofumi",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2021/10/3D-Measurement-Method-by-Using-a-Drone-for-RSSI-with-a-Long-Range-Propagation.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "KAWABATA† Toshihiro SEZAI† Koji SUNAMI† Mikio FUKUSHIMA‡ and Takuji SASOH‡",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2021/10/3D-Measurement-Method-by-Using-a-Drone-for-RSSI-with-a-Long-Range-Propagation.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "drone with a small, parabolic broad beam antenna, a micromini receiver, and a highly accurate GNSS receiver. Our method",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2021/10/3D-Measurement-Method-by-Using-a-Drone-for-RSSI-with-a-Long-Range-Propagation.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "ドルフィンシステムは、毎週月曜日にメールニュースを配信しています",
+    "url": "http://dolphinsystem.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「SDRメールニュース」を読んでみませんか？",
+    "url": "https://dolphinsystem.jp/case-2015-mmwave-recording-and-analyze/",
+    "pass": 1
+   },
+   {
+    "quote": "ドルフィンシステムは、毎週月曜日にメールニュースを配信しています",
+    "url": "https://dolphinsystem.jp/case-2015-mmwave-recording-and-analyze/",
+    "pass": 1
+   },
+   {
+    "quote": "SDRメールニュース 登録フォーム | ドルフィンシステム",
+    "url": "http://dolphinsystem.jp/register_sdrmailnews/",
+    "pass": 1
+   },
+   {
+    "quote": "ドルフィンシステムは、毎週月曜日にメールニュースを配信しています",
+    "url": "http://dolphinsystem.jp/register_sdrmailnews/",
+    "pass": 1
+   },
+   {
+    "quote": "以下のフォームから登録後、登録したメールアドレス向けに登録確認メールが行きます",
+    "url": "http://dolphinsystem.jp/register_sdrmailnews/",
+    "pass": 1
+   },
+   {
+    "quote": "その登録メールの確認ボタンを押して、登録が完了となります",
+    "url": "http://dolphinsystem.jp/register_sdrmailnews/",
+    "pass": 1
+   },
+   {
+    "quote": "1,true,6,連絡先のメールアドレス,2",
+    "url": "http://dolphinsystem.jp/register_sdrmailnews/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: †asamura.aya@jaxa.jp",
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2021/10/3D-Measurement-Method-by-Using-a-Drone-for-RSSI-with-a-Long-Range-Propagation.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お問い合わせメール送信完了 | ドルフィンシステム",
+    "url": "https://dolphinsystem.jp/inquiry_thanks/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ頂き誠にありがとうございました",
+    "url": "https://dolphinsystem.jp/inquiry_thanks/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ドルフィンシステム — ドルフィンシステムは、毎週月曜日にメールニュースを配信しています。 開発中に得られたソフトウェア無線の知見や、実験で発見したソフトウェア無線機活用のポイントなどをお送りしています。 また実際のソフトウェア無線の事例もお伝えします。",
+    "url": "http://dolphinsystem.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ドルフィンシステムのカタログ一覧 | イプロスものづくり — Mar 6, 2007 · ドルフィンシステムは、お客様の「作りたい」を ソフトウェア無線機で実現する 開発サービスドルフィンシステムは、ソフトウェア無線機 (USRP)を使用した試作機開発、研究成果を実証するための実験装置、自社開発したフェージングシミュレータとRF ...",
+    "url": "https://mono.ipros.com/company/detail/2027946/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "USRPスペック比較 | 株式会社ドルフィンシステム — 出典確認：2026-09-14（既存機種）／2026-09-17（B310追加）。 未確認・対象外は「—」で表示しています。 同期の定義・確認範囲 → 選んだUSRPを、 使える収録再生システムに。 帯域・チャネル数・収録再生方式に合わせて、PCとストレージを構成します。",
+    "url": "https://rfcapture.dolphinsystem.jp/systems.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品/商品 - ドルフィンシステム — Apr 11, 2017 · 狭帯域RFキャプチャーシステムが本当に役に立つものなのか調べてみました。 弊社にある市販品の無線LANルータとクライアントでやりとりしている電波を収録し、解析を行いました。 解析はNI製無線LANツールキットを使用してEV […]",
+    "url": "https://dolphinsystem.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "ドルフィンシステムの製品・サービス一覧｜イプロスものづくり — Mar 6, 2007 · 狭帯域RFレコーダー・キャプチャ&プレイバックシステムは、50MHz～6GHz帯の20～40MHz BWをノートPCに連続収録・再生することができます。 NI-USRPとノートPCを使用することで従来品よりも数分の一の価格を実現。",
+    "url": "https://mono.ipros.com/company/detail/2027946/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・メンバー紹介 - ドルフィンシステム会社概要・メンバー紹介 | ドルフィンシステム株式会社ドルフィン－事業紹介 - dlp-jp.com会社の概要 | 株式会社ドルフィン株式会社ドルフィン｜会社概要・会社案内事業内容 - 株式会社ドルフィン — Mar 6, 2007 · 技術的な知識をベースに、営業、商品開発、プロジェクトマネージャ、マーケティング、戦略など幅広く関与。 2005年受託開発企業退職後、2007年ドルフィンシステムを立ち上げ。 代表取締役として参画。 2013年代表取締役を笹生拓児と交代。 Mar 6, 2007 · 技術的な知識をベースに、営業、商品開発、プロジェクトマネージャ、マーケティング、戦略など幅広く関与。 2005年受託開発企業退職後、2007年ドルフィンシステムを立ち上げ。 代表取締役として参画。 2013年代表取締役を笹生拓児と交代。 開発実績 ・",
+    "url": "https://dolphinsystem.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・メンバー紹介 | ドルフィンシステム — Mar 6, 2007 · 技術的な知識をベースに、営業、商品開発、プロジェクトマネージャ、マーケティング、戦略など幅広く関与。 2005年受託開発企業退職後、2007年ドルフィンシステムを立ち上げ。 代表取締役として参画。 2013年代表取締役を笹生拓児と交代。",
+    "url": "https://dolphin001.xsrv.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせメール送信完了 | ドルフィンシステム — ドルフィンシステム This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+    "url": "https://dolphinsystem.jp/inquiry_thanks/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合せ | ドルフィンシステム — お問い合せ Dolphin System 〒171-0031 東京都豊島区池袋2－45－1アークシティ池袋601 info@dolphinsystem.jp Tel/Fax: 03-6658-4949 お問い合わせ頂ければ折り返し担当者から 24時間以内 にご連絡を致します。",
+    "url": "https://dolphin001.xsrv.jp/contactus/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "地中海 on X: \"@IMPREZAVIPPER この漫画ドルフィンシステムも凄かった... 地中海 @fabu_rizu Show translation この漫画ドルフィンシステムも凄かった印象 1:10 PM · Oct 14, 2026 · 4,430 Views",
+    "url": "https://x.com/fabu_rizu/status/2110357607777288658",
+    "pass": 3
+   },
+   {
+    "quote": "t f on X: \"@minicar_love_ ドルフィンシステム作動 サンダードリフト... トミカショップ東京、間違いなく世代の店員がディスプレイしてて好きだよ。 ワタでドルフィンシステム再現してるの誰に伝わるんだよ。 5 117 520 16K t f @takef243207 ドルフィンシステム作動🐬 サンダードリフト走行でげす⚡️ 7:20 AM · Sep 21, 2026 · 412 Views 3",
+    "url": "https://x.com/takef243207/status/2101934646535790756",
+    "pass": 3
+   },
+   {
+    "quote": "すかりたん||じろう on X: \"ドルフィンシステム作動 \" / X ドルフィンシステム作動🐬 18 Oct 2026 16:49:45",
+    "url": "https://x.com/scarly_saki/status/2111862306783277335",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社ドルフィンシステム - Facebook 株式会社ドルフィンシステム",
+    "url": "https://www.facebook.com/株式会社ドルフィンシステム-387303561396939/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://dolphinsystem.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/wireless_services/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/wireless_services/sdr_development_environment_construction_support_service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/bandwidth_iqrate_on_niproducts/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/jaxa-%E3%83%89%E3%83%AD%E3%83%BC%E3%83%B3%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E9%95%B7%E8%B7%9D%E9%9B%A2%E4%BC%9D%E6%90%AC%E6%B3%A2%E3%81%AE%E5%8F%97%E4%BF%A1%E9%9B%BB%E5%8A%9B%EF%BC%93%E6%AC%A1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/transmit_a_continuous_wave_and_sychronized_capture/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/wifi-measurement-by-usrp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/matlab_to_gnuradio_on_reasonal_prise_sdr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/category/software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/category/%E9%96%8B%E7%99%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ni.com/en/solutions/academic-research/case-studies/building-a-test-bed-for-new-5g-technology-using-ni-software-defined-radio.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/case-2015-mmwave-recording-and-analyze/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ni.com/ja/solutions/aerospace-defense/space-launch-exploration.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://dolphinsystem.jp/register_sdrmailnews/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2019/11/Development-of-Extremely-Small-Telemetry-Receiver-Using-Software-Defined-Radio-in-Canada.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2016/12/Dolphin-System-Company-profile.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2021/10/3D-Measurement-Method-by-Using-a-Drone-for-RSSI-with-a-Long-Range-Propagation.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2017/04/title-bandwidth_iqrate_on_niproducts.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://dolphinsystem.sakura.ne.jp/main_wp/wp-content/uploads/2016/02/bandwidth_iqrate_on_niproducts.png",
+    "status": "network_error:ConnectionError",
+    "method": "ocr"
+   },
+   {
+    "url": "https://dolphinsystem.jp/wp-content/uploads/2017/04/title-bandwidth_iqrate_on_niproducts-800x533.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "http://dolphinsystem.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2027946/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rfcapture.dolphinsystem.jp/systems.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://dolphinsystem.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphin001.xsrv.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphinsystem.jp/inquiry_thanks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dlp-jp.com/form.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphin001.xsrv.jp/contactus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/fabu_rizu/status/2110357607777288658",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/takef243207/status/2101934646535790756",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/scarly_saki/status/2111862306783277335",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社ドルフィンシステム-387303561396939/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ドルフィンシステム 取扱製品 試作 小ロット",
+   "results": [
+    "http://dolphinsystem.jp/",
+    "https://mono.ipros.com/company/detail/2027946/catalog/",
+    "https://rfcapture.dolphinsystem.jp/systems.html",
+    "https://dolphinsystem.jp/products/",
+    "https://mono.ipros.com/company/detail/2027946/category/",
+    "https://www.ipros.jp/company/detail/2027946/catalog/",
+    "https://dolphin001.xsrv.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ドルフィンシステム 会社概要 事業内容",
+   "results": [
+    "http://dolphinsystem.jp/",
+    "https://dolphinsystem.jp/about/",
+    "https://dolphin001.xsrv.jp/about/",
+    "https://www.dolphin-tr.com/corporate/",
+    "http://dolphin-g.co.jp/business.html",
+    "https://dol-phin.jp/about/",
+    "https://dlp-jp.com/service.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ドルフィンシステム お問い合わせ メール",
+   "results": [
+    "https://dolphinsystem.jp/inquiry_thanks/",
+    "https://dlp-jp.com/form.php",
+    "https://dolphin001.xsrv.jp/contactus/",
+    "https://doloffer.com/ja/contactUs",
+    "https://collabo.din.or.jp/support/inquiry",
+    "http://www.e-kitchen.co.jp/contact.html",
+    "https://www.din.or.jp/top/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ドルフィンシステム",
+   "results": [
+    "https://note.com/dolphinmagic/n/n9c07adb6112c?hl=en",
+    "https://note.com/dolphinmagic/n/n335451cd320a?hl=en",
+    "https://note.com/deepent/n/nb0071e938cfd",
+    "https://note.com/dolphin_2026/n/na963cd2a0b55",
+    "https://note.com/lucas_san/n/ncbec6517b73d",
+    "https://note.com/cimizu/n/n9f8881d862ec",
+    "https://note.com/dolphin_jp/n/ne2192eda0175?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ドルフィンシステム",
+   "results": [
+    "https://x.com/fabu_rizu/status/2110357607777288658",
+    "https://x.com/takef243207/status/2101934646535790756",
+    "https://x.com/scarly_saki/status/2111862306783277335",
+    "https://x.com/dolphinsystech",
+    "https://blog.x.com/en/engineering/handling-five-billion-sessions-a-day-in-real-time",
+    "https://x.com/dphnAI",
+    "https://x.com/dolphinsystem"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ドルフィンシステム",
+   "results": [
+    "https://www.linkedin.com/company/dolphin-systems-",
+    "https://www.linkedin.com/company/dolphin-system-technologies",
+    "https://in.linkedin.com/company/dolphinrfid-pvt-ltd",
+    "https://au.linkedin.com/company/dolphin-solutions",
+    "https://in.linkedin.com/company/dolphin-radiators-and-cooling-systems",
+    "https://np.linkedin.com/in/subasd",
+    "https://pt.linkedin.com/in/miguelreynolds"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ドルフィンシステム",
+   "results": [
+    "https://www.facebook.com/株式会社ドルフィンシステム-387303561396939/",
+    "https://www.facebook.com/filingsystem/",
+    "https://www.facebook.com/ihmdolphinofficial/",
+    "https://www.facebook.com/dolphinsystemtechnologies/",
+    "https://www.facebook.com/Dolphin.SA/",
+    "https://www.facebook.com/DolphinSystem/",
+    "https://www.facebook.com/ihmdolphinofficial/posts/122193904340178502/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ドルフィンシステム note 社長",
+   "results": [
+    "https://dolphinsystem.jp/about/",
+    "https://dolphin001.xsrv.jp/about/",
+    "https://dolphinsystem.jp/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://compalyze.co.jp/company/9013301025053",
+    "https://www.dolphin-through.co.jp/company.html",
+    "https://www.dolphin-through.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ドルフィンシステム X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式19頁／PDF・画像6件／外部13頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式19頁／PDF・画像6件／外部13頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式19頁／PDF・画像6件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式19頁／PDF・画像6件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式19頁／PDF・画像6件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式19頁／PDF・画像6件／外部13頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式19頁／PDF・画像6件／外部13頁・検索9回）"
+ }
+}

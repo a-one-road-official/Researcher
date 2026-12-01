@@ -1,0 +1,261 @@
+{
+ "name": "NTI株式会社 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:31:06.790021+00:00",
+ "official_url": "http://nti-okinawa.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://nti-okinawa.com",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nti.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntt-me.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://group.ntt/jp/corporate/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nti.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nti.co.jp/contact-ntt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newtouch.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NTI 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://www.zen.co.jp/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://www.nti.co.jp/business/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NTI 本社 会社概要 事業内容",
+   "results": [
+    "https://www.nti.co.jp/company/",
+    "https://www.ntt-me.co.jp/company/",
+    "https://group.ntt/jp/corporate/overview/",
+    "https://www.ntt.com/about-us/company-profile.html",
+    "https://www.nti.co.jp/outline/",
+    "https://www.ntt-east.co.jp/aboutus/profile.html",
+    "https://www.ntt-claruty.co.jp/company/about/",
+    "https://www.niandc.co.jp/company/profile/",
+    "https://www.nitorihd.co.jp/about_us/corporate_data.html",
+    "https://www.nanofilm.co.jp/about_us"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NTI 本社 お問い合わせ メール",
+   "results": [
+    "https://www.nti.co.jp/contact/",
+    "https://www.nti.co.jp/contact-ntt/",
+    "https://newtouch.jp/contact/",
+    "https://www.nti.co.jp/news/info26010601/",
+    "https://www.claris.com/partners/profile/company.10000000067/?lang=ja",
+    "https://www.nisshintoaiwao.co.jp/nti/materials/index.html",
+    "http://www.nt-i.co.jp/",
+    "https://emeao.jp/search-led/25911/",
+    "https://www.nti.co.jp/request/",
+    "https://www.nttool.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com NTI 本社",
+   "results": [
+    "https://note.com/4ddig_partition/n/ncd8e65a4d656",
+    "https://note.com/fukuharatamanegi/n/nd87df1e60a66",
+    "https://note.com/china_case/n/nb88108fa70dc",
+    "https://note.com/tangity/n/n48b447369d83",
+    "https://note.com/masa_us_biz/n/nb7678e9560af",
+    "https://note.com/cheeky_crab838/n/n69037b91907b",
+    "https://note.com/biz_growth/n/n683f868e6a64?hl=ko",
+    "https://note.com/tag/%E4%B8%AD%E5%9B%BD%E3%83%86%E3%83%83%E3%82%AF",
+    "https://note.com/paguinu/n/nd3bf0a41c7fb",
+    "https://note.com/fab_kanano"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com NTI 本社",
+   "results": [
+    "https://x.com/aravagolf18",
+    "https://x.com/NTI_WMD",
+    "https://x.com/ntiaustralia",
+    "https://x.com/linear_pcm0153/status/2058169738686321067",
+    "https://x.com/ritmista_jp",
+    "https://x.com/s_g_nti/status/2097551796021719195",
+    "https://x.com/ShinsyuRen",
+    "https://x.com/wildstersxo/status/2113466760275886224"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com NTI 本社",
+   "results": [
+    "https://jp.linkedin.com/company/nti-audio-ag",
+    "https://jp.linkedin.com/company/nippon-telematique-inc-",
+    "https://jp.linkedin.com/company/newman-technology-inc.-nti",
+    "https://jp.linkedin.com/company/nippon-tradings-international-nti-",
+    "https://jp.linkedin.com/company/norsk-titanium-components-as",
+    "https://jp.linkedin.com/company/qt-medical-inc-",
+    "https://jp.linkedin.com/company/olympus-partners",
+    "https://jp.linkedin.com/company/american-public-transportation-association",
+    "https://jp.linkedin.com/company/memstar",
+    "https://jp.linkedin.com/company/日本テレマティーク（株）"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com NTI 本社",
+   "results": [
+    "https://www.facebook.com/groups/1083464386266603/posts/1844926406787060/",
+    "https://www.facebook.com/nikkansports/posts/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%EF%BC%92%EF%BC%91%E6%97%A5%E4%BB%98%E6%9D%B1%E4%BA%AC%E6%9C%AC%E7%A4%BE%E7%89%88%E3%81%AE%EF%BC%91%E9%9D%A2%E3%81%AF%E9%87%8E%E7%90%83%E3%81%A7%E3%81%99%E5%B7%A8%E4%BA%BA%E3%81%8C%E9%80%86%E8%BB%A2%E5%8B%9D%E5%88%A9%E3%82%92%E6%8C%99%E3%81%92%E3%81%9F%E9%98%AA%E7%A5%9E%E3%81%8C%E3%83%8A%E3%82%A4%E3%82%BF%E3%83%BC%E3%81%A7%E5%8B%9D%E5%88%A9%E3%81%97%E3%81%9F%E3%81%9F%E3%82%81%EF%BC%97%E6%9C%88%EF%BC%92%EF%BC%95%E6%97%A5%E4%BB%A5%E6%9D%A5%EF%BC%92%E3%82%AB%E6%9C%88%E3%81%B6%E3%82%8A%E3%81%AE%E5%8D%98%E7%8B%AC%E9%A6%96%E4%BD%8D%E6%B5%AE%E4%B8%8A%E3%81%AF%E3%81%AA%E3%82%89%E3%81%9A%E3%82%82%E3%82%B2%E3%83%BC%E3%83%A0%E5%B7%AE%E3%81%AA/1658680062934694/",
+    "https://www.facebook.com/892cbsfm/videos/bobi-wine-kyagulanyi-ayolekedde-ku-kakiiko-kebyokulonda-okwewandiis-cbsfmupdates/800086382600729/",
+    "https://www.facebook.com/JimbereMagazine/posts/-abantu-2-barakomerekeye-mwisanganya-ryumuduga-ryaraye-ribereye-ku-mutanga-ariko/868345632002766/",
+    "https://www.facebook.com/MOFPIIndia/posts/a-meeting-chaired-by-js-preet-pal-singh-mofpi-was-held-with-the-german-delegatio/1327839732707541/",
+    "https://www.facebook.com/groups/hkwanchai/posts/10164664114302387/",
+    "https://www.facebook.com/pminternationaljapan/posts/%E3%81%9F%E3%81%A0%E4%BB%8A%E6%97%A5%E6%9C%AC%E6%A9%8B%E6%9C%AC%E7%A4%BE%E3%81%AB%E3%81%A6%E7%AC%AC3%E5%9B%9Eimm%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E9%96%8B%E5%82%AC%E4%B8%AD%E3%81%A7%E3%81%99%E4%BB%8A%E5%9B%9E%E3%82%82%E6%B2%A2%E5%B1%B1%E3%81%AE%E6%96%B9%E3%80%85%E3%81%8Cimm%E4%BB%A5%E4%B8%8A%E3%81%AE%E3%82%BF%E3%82%A4%E3%83%88%E3%83%AB%E3%82%92%E7%8D%B2%E5%BE%97%E3%81%95%E3%82%8C%E6%9C%AC%E6%97%A5%E3%81%AE%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%95%E3%82%8C%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99/1454392078014753/",
+    "https://www.facebook.com/murao.takaaki/posts/%E6%9C%80%E8%BF%91%E3%83%8D%E3%82%AA%E3%82%AF%E3%83%A9%E3%82%B7%E3%83%83%E3%82%AF%E3%83%93%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B8%E5%85%B1%E3%81%AB%E5%B0%91%E3%81%97%E3%81%A7%E3%82%82%E5%AE%89%E3%81%8F%E3%82%B3%E3%83%B3%E3%83%97%E3%83%AA%E3%83%BC%E3%83%88%E3%83%9E%E3%82%B7%E3%83%B3%E3%82%92%E4%BD%9C%E3%82%8C%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E6%B5%B7%E5%A4%96%E3%81%8B%E3%82%89%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC%E7%B4%94%E6%AD%A3%E3%83%91%E3%83%BC%E3%83%84%E5%8F%96%E3%81%A3%E3%81%A6%E3%82%8B-%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC%E7%B4%94%E6%AD%A3%E3%81%A3%E3%81%A6%E3%81%8A%E3%81%8B%E3%81%97%E3%81%84%E3%81%8B%E7%AC%91%E7%B4%94%E6%AD%A3%E3%81%BD%E3%81%84%E7%A4%BE%E5%A4%96%E3%83%91%E3%83%BC%E3%83%84%E3%81%AD/39335009729478809/",
+    "https://www.facebook.com/groups/1630376027245479/posts/4627657657517286/",
+    "https://www.facebook.com/61593427997820/videos/teleported-to-cultivstion-world-season-1-viralreelschallenge-foryoupage%E3%82%B7-reelsch/1666176218442187/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "NTI 本社 note 社長",
+   "results": [
+    "https://note.com/sadaaki",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://x.com/sadaaki",
+    "https://ja.wikipedia.org/wiki/Note_(%E4%BC%81%E6%A5%AD)",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://www.nti.co.jp/message/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NTI 本社 X 投稿",
+   "results": [
+    "https://x.com/NTTPR",
+    "https://www.nti.co.jp/company/",
+    "https://www.reuters.com/article/lifestyle/-idUSKBN2ZB025/",
+    "https://www.youtube.com/watch?v=VVzTDq98b14",
+    "https://www.tiktok.com/@ntv.news/video/7221136427529080065",
+    "https://www.itmedia.co.jp/news/article/2311/17/1231117192/",
+    "https://www.ntt-west.co.jp/socialmedia/",
+    "https://newswitch.jp/p/39397",
+    "https://japan.cnet.com/article/35247987/",
+    "https://www.nti.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

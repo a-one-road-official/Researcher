@@ -1,0 +1,578 @@
+{
+ "name": "CBCオプテックス株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:49:10.760454+00:00",
+ "official_url": "http://www.cbcopt.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒143-0006 東京都大田区平和島5-6-1　アサヒビール平和島ビル9階",
+    "url": "https://www.cbcopt.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "30人",
+    "url": "https://www.cbcopt.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "キヤノンコンポーネンツ株式会社 日本電気硝子株式会社 株式会社JVCケンウッド 京セラ株式会社",
+    "url": "https://www.cbcopt.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "光学用多層膜、薄膜製品のCBCオプテックス株式会社 | 誘電体膜・金属膜・透明電極膜など多彩な製品にも高精度・高付加価値をモットーにお応え致しております",
+    "url": "https://www.cbcopt.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高度な技術が要求される誘電体膜・金属膜・透明電極膜など多彩な製品にも、",
+    "url": "https://www.cbcopt.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "FAレンズなど、光学系に関わる製品も取り扱っております",
+    "url": "https://www.cbcopt.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "光学薄膜製品を支える設計、製造、",
+    "url": "https://www.cbcopt.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品 | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/product/?ref=home",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内 | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "高度な技術が要求される誘電体膜・金属膜・透明電極膜など多彩な製品にも、高精度・高付加価値をモットーにお応え致しております",
+    "url": "https://www.cbcopt.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品 | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "その他光学薄膜 | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/product_cat/other/",
+    "pass": 1
+   },
+   {
+    "quote": "主要設備 | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "光学薄膜製品を支える設計、製造、評価・測定設備のご紹介です",
+    "url": "https://www.cbcopt.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "採⽤情報 | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "反射防止膜 | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/product_cat/antireflection/",
+    "pass": 1
+   },
+   {
+    "quote": "バンドパスフィルター | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/product_cat/bandpass/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイクロイックミラー／フィルター | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/product_cat/dichroic/",
+    "pass": 1
+   },
+   {
+    "quote": "ミラー | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/product_cat/lm/",
+    "pass": 1
+   },
+   {
+    "quote": "NDフィルター | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/product_cat/nd/",
+    "pass": 1
+   },
+   {
+    "quote": "ビームスプリッター | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/product_cat/bs/",
+    "pass": 1
+   },
+   {
+    "quote": "金属膜 | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/product_cat/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "FAレンズ | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/product_others/fa-lens/",
+    "pass": 1
+   },
+   {
+    "quote": "技術 | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "製造設備 | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/equipment/anufacturing-faclities/",
+    "pass": 1
+   },
+   {
+    "quote": "評価・測定設備 | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/equipment/measuring-faclities/",
+    "pass": 1
+   },
+   {
+    "quote": "その他設備 | 光学用多層膜、薄膜製品のCBCオプテックス株式会社",
+    "url": "https://www.cbcopt.co.jp/equipment/other-facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "光学薄膜製品 小ロットの試作も承ります！ | CBCオプテックス - Powered by イプロスものづくり",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "pass": 3
+   },
+   {
+    "quote": "光学薄膜製品に関する新製品開発や現行の品質改善、コスト削減等でお悩みの貴方、まずはお気軽にご相談下さい",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "pass": 3
+   },
+   {
+    "quote": "[PDF] 赤外線関連 取扱い製品抜粋12種(2013年度)",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "pass": 3
+   },
+   {
+    "quote": "【光学薄膜製品】通常のわずか１/３の期間で、高品質な製品を提供！",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "pass": 3
+   },
+   {
+    "quote": "【光学薄膜製品】短納期、高品質、小ロットから対応 が自慢です！",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "pass": 3
+   },
+   {
+    "quote": "高度な技術が要求される誘電体膜・透明電極膜・ハイパワーレーザー用高耐力製品など多彩な製品にも、",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (52)",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作・開発で培った25年間の技術の蓄積は多方面から多大な評価と信頼をいただいております",
+    "url": "https://www.cbcopt.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・開発で培った25年間の技術の蓄積は多方面から多大な評価と信頼をいただいております",
+    "url": "https://www.cbcopt.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット試作用から量産にいたるまで、また初めてのお客様にも誠心誠意対応させていただきます",
+    "url": "https://www.cbcopt.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "光学薄膜製品 小ロットの試作も承ります！ | CBCオプテックス - Powered by イプロスものづくり",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "pass": 3
+   },
+   {
+    "quote": "【小ロットの試作も承ります！】貴社のコスト削減にご協力致します",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "pass": 3
+   },
+   {
+    "quote": "「試作OKってあるけど1個は無理でしょ？」",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "pass": 3
+   },
+   {
+    "quote": "【光学薄膜製品】短納期、高品質、小ロットから対応 が自慢です！",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "pass": 3
+   },
+   {
+    "quote": "試作・開発で培った20年間の技術の蓄積は多方面から多大な評価と信頼をいただいております",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CBCグループは\"私たちの「共存共栄」/「Dream Together」\"を理念に掲げ、企業の永続的な発展と、社員並びに家族の繁栄をモットーにしております",
+    "url": "https://www.cbcopt.co.jp/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "弊社では、光学用多層膜分野／医療分野／半導体業界においてお客様と共に研究開発を続け、",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "pass": 3
+   },
+   {
+    "quote": "●詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "光学用多層膜、薄膜製品のCBCオプテックス株式会社 | 誘電体膜・金属... — オプトエレクトロニクス技術 弊社では、光学用多層膜分野においてお客様と共に研究開発を続け、幾多のニーズにお応えして参りました。 試作・開発で培った25年間の技術の蓄積は多方面から多大な評価と信頼をいただいております。 CBCオプテックスについて",
+    "url": "https://www.cbcopt.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "【小ロットの試作も承ります】 | 光学用多層膜、薄膜製品のCBCオプテ... — Jul 28, 2017 · 【小ロットの試作も承ります】 「試作OKってあるけど1個は無理でしょ？ 」 「高いでしょ？ 」 そんなことはありません。 薄膜成膜メーカーのCBCオプテックスならではの方法で、貴社のコストやリードタイム削減にご協力致します。",
+    "url": "https://www.cbcopt.co.jp/topics/313/",
+    "pass": 3
+   },
+   {
+    "quote": "光学薄膜製品 小ロットの試作も承ります！ | CBCオプテックス - Power... — 【小ロットの試作も承ります！ 】貴社のコスト削減にご協力致します 「試作OKってあるけど1個は無理でしょ？ 」 「高いでしょ？ 」 そんなことはありません。 薄膜成膜メーカーのCBCオプテックスならではの方法で、貴社のコスト削減にご協力致します。",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "pass": 3
+   },
+   {
+    "quote": "高品質な薄膜加工を短納期で実現！小ロット～量産に対応。 CBCオプテ... — Jul 27, 2026 · CBCオプテックスの高品質な薄膜加工を短納期で実現！小ロット～量産に対応。の技術や価格情報などをご紹介。評価・測定設備も充実！分光光度計、レーザー⼲渉計、AFM、電⼦顕微鏡等による測定が可能ですイプロスものづくりでは その他光学部品など製造業向けの情報を多数掲載。応相談応 ...",
+    "url": "https://mono.ipros.com/product/detail/2001652224/",
+    "pass": 3
+   },
+   {
+    "quote": "【光学薄膜製品】短納期、高品質、小ロットから対応 が自慢です！ | C... — CBCオプテックス の【光学薄膜製品】短納期、高品質、小ロットから対応 が自慢です！ の技術や価格情報などをご紹介。短納期（10日）で、検査の厳しい高品質な製品を、小ロットの試作から 製造！ コスト削減にご対応致します！ まずは、お気軽にお問い合わせ下さい。 応相談 応相談。",
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000148456/",
+    "pass": 3
+   },
+   {
+    "quote": "CBCオプテックス - Wikipedia — CBCオプテックス株式会社 （シービーシーオプテックス）は、 東京都 大田区 に所在する、 反射防止膜 、 バンドパスフィルター 、 ダイクロイックミラー 、 ダイクロイックフィルター 、 レーザーミラー 、 NDフィルター 、 金属膜 、 ビームスプリッター 、 透明電極膜 等の 光学フィルター を ...",
+    "url": "https://ja.wikipedia.org/wiki/CBCオプテックス",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 光学用多層膜、薄膜製品のCBCオプテックス株式会社 — 環境方針 CBCオプテックス株式会社は、光学部品製造及び付帯業務において、環境に与える影響を分析・把握し、技術的、経済的に可能な範囲で積極的に環境の維持・改善・向上の為、全員で継続的に環境保全に取り組みます。 その内容は、次の通りです。",
+    "url": "https://www.cbcopt.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "光学用多層膜、薄膜製品のCBCオプテックス株式会社 | 誘電体膜・金属... — OPTICAL COATING CBCオプテックスの光学薄膜製品 高度な技術が要求される誘電体膜・金属膜・透明電極膜など多彩な製品にも、 高精度・高付加価値をモットーにお応え致しております。",
+    "url": "https://www.cbcopt.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 光学用多層膜、薄膜製品のCBCオプテックス株式会社 — 採用情報 創造商社CBCグループ レーザー損傷試験 製品 反射防止膜 バンドパスフィルター ダイクロイックミラー／ フィルター レーザーミラー NDフィルター ビームスプリッター 金属膜 各種光学製品 FAレンズ 技術 蒸着 光学薄膜 設備 製造設備 評価・測定 ...",
+    "url": "https://www.cbcopt.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "CBCオプテックス株式会社 へのお問い合わせ — 弊社では、光学用多層膜分野においてお客様と共に研究開発を続け、幾多のニーズにお応えして参りました。 試作・開発で培った20年間の技術の蓄積は多方面から多大な評価と信頼をいただいております。",
+    "url": "https://form.evort.jp/cbcopt/contact",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cbcopt.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/product/?ref=home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/product_cat/other/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/product_cat/antireflection/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/product_cat/bandpass/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/product_cat/dichroic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/product_cat/lm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/product_cat/nd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/product_cat/bs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/product_cat/metal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/product_others/fa-lens/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/technical/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/equipment/anufacturing-faclities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/equipment/measuring-faclities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbcopt.co.jp/equipment/other-facilities/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/CBC%E3%82%AA%E3%83%97%E3%83%86%E3%83%83%E3%82%AF%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.optex.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.optexgroup.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CBCオプテックス 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.cbcopt.co.jp/",
+    "https://www.cbcopt.co.jp/topics/313/",
+    "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/",
+    "https://mono.ipros.com/product/detail/2001652224/",
+    "https://pr.mono.ipros.com/cbcopt/product/detail/2000148456/",
+    "https://mono.ipros.com/product/detail/2000242060/",
+    "https://www.cbc-optotech.co.jp/product.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CBCオプテックス 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/CBCオプテックス",
+    "https://www.cbcopt.co.jp/company/",
+    "https://www.cbcopt.co.jp/",
+    "https://www.cbc-optotech.co.jp/company.html",
+    "https://www.optex.co.jp/our-company/corporateinfo.html",
+    "https://www.cbc-optotech.co.jp/",
+    "https://www.optex.co.jp/our-company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CBCオプテックス お問い合わせ メール",
+   "results": [
+    "https://www.cbcopt.co.jp/",
+    "https://www.optex.co.jp/contact/",
+    "https://www.optexgroup.co.jp/inquiry/",
+    "https://www.cbcopt.co.jp/contact/",
+    "https://form.evort.jp/cbcopt/contact",
+    "https://www.cbc.co.jp/contact/",
+    "https://ophtecs.co.jp/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com CBCオプテックス",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-6914",
+    "https://note.com/cadiracm/n/nbdad095f441b",
+    "https://note.com/kakuka0904/n/nd5f6abd8168b",
+    "https://note.com/tatsuya_sabato/n/n8c59b1a860e4",
+    "https://note.com/ready_rose9538/n/n670feed432ea",
+    "https://note.com/sayosuke_note/n/na7a3d7c5182d",
+    "https://note.com/fasmcckd/n/nfe98a3a7d046"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CBCオプテックス",
+   "results": [
+    "https://x.com/cbc",
+    "https://x.com/TeRu0331_CBC/status/2110164473839550856",
+    "https://x.com/TeRu0331_CBC/status/2118673543588462861",
+    "https://x.com/TeRu0331_CBC/status/2111967448241180843",
+    "https://x.com/TeRu0331_CBC/status/2088454304734802411",
+    "https://x.com/TeRu0331_CBC/status/2067042148504211510",
+    "https://x.com/TeRu0331_CBC/status/2105117353528918315"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CBCオプテックス",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com CBCオプテックス",
+   "results": [
+    "https://www.facebook.com/optecs/",
+    "https://www.facebook.com/optexfa/",
+    "https://www.facebook.com/optecs/videos/新工場の上棟式を行いました気付けばあっという間に屋根工事が完了していましたさすが職人さんですね餅まきも行い大盛況でしたオプテックス工業-optecs-山形-尾花/1467304887836432/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/optecs/posts/-オプテックス工業instagram始めましたこれからものづくりの現場や社員の日常技術情報などを発信していきますフォローよろしくお願いします/1028293115767082/",
+    "https://www.facebook.com/optecs/videos/昨日は新工場の上棟式でした参加頂いた関係者の皆様有難う御座いました最後に餅まきも行い大盛況でした-オプテックス工業-尾花沢-山形-ものづくり-新工場新築上棟式餅/1133186812094994/",
+    "https://www.facebook.com/orbitex.aoyama/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CBCオプテックス note 社長",
+   "results": [
+    "https://www.cbcopt.co.jp/company/",
+    "https://www.cbc-optotech.co.jp/",
+    "https://www.cbcopt.co.jp/topics/3216/",
+    "https://www.cbc-optotech.co.jp/company.html",
+    "https://the-shashi.com/tse/6914/executives/",
+    "https://www.optex.co.jp/news/2025/0106.html",
+    "https://prtimes.jp/main/html/rd/p/000000113.000012195.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CBCオプテックス X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/CBCオプテックス",
+    "https://www.cbcopt.co.jp/",
+    "https://www.cbcopt.co.jp/product/",
+    "https://pr.mono.ipros.com/en/cbcopt/",
+    "https://www.cbc-optotech.co.jp/",
+    "https://www.cbc-optotech.co.jp/product.html",
+    "https://www.optex.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式19頁／PDF・画像0件／外部4頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式19頁／PDF・画像0件／外部4頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式19頁／PDF・画像0件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式19頁／PDF・画像0件／外部4頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式19頁／PDF・画像0件／外部4頁・検索9回）"
+ }
+}

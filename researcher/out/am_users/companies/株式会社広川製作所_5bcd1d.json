@@ -1,0 +1,916 @@
+{
+ "name": "株式会社広川製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:31:11.404382+00:00",
+ "official_url": "http://www.hirokawa-corp.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "山形県米沢市アルカディア1丁目808番34",
+    "url": "https://www.hirokawa-corp.co.jp:443/company",
+    "pass": 1
+   },
+   {
+    "label": "本社工場増築（総延床面積",
+    "value": "約124坪）",
+    "url": "https://www.hirokawa-corp.co.jp:443/company",
+    "pass": 1
+   },
+   {
+    "label": "本社工場増設（総延床面積",
+    "value": "約148坪）",
+    "url": "https://www.hirokawa-corp.co.jp:443/company",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "山形県米沢市アルカディア1丁目808番34",
+    "url": "https://hirokawa-plus.com/about",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "山形県米沢市アルカディア\n１丁目 808番34",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000155543.html",
+    "pass": 3
+   },
+   {
+    "label": "住所",
+    "value": "山形県米沢市アルカディア1丁目808番34",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000155543.html",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "広川 勝",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000155543.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "徹底した品質管理による安定した製品を提供します",
+    "url": "https://www.hirokawa-corp.co.jp:443/",
+    "pass": 1
+   },
+   {
+    "quote": "精密なプラスチック加工を得意とし、徹底した品質管理による安定した製品を提供します",
+    "url": "https://www.hirokawa-corp.co.jp:443/",
+    "pass": 1
+   },
+   {
+    "quote": "成形ではコストがかかってしまう小ロット多品種の製品や成形前の試作品なども、1点から加工できる体制が整っています",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "約40年の実績に基づき、製品の不要なコストを削減しつつ、価値を最大化するVA（Value Analysis）と、豊富な経験と高度な技術力をもとに、設計段階から最適な素材とプロセスを提案するVE（Value Engineering）を活用し、お客様に高品質で経済的な製品を提供します",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "既存製品やサービスに対して、価値(価値＝機能/コスト)を最大化するために、製品の機能とコストを分析・評価し、改善策を見つけます",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "新しい製品やサービスの設計段階で、価値を最大化するために、機能やコストを最適化する方法を計画的に考えます",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "広川製作所では、製品の品質を確保するために以下の品質管理体制を導入しています",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "各製品は出荷前に厳密な検査を行い、",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "各製品は出荷前に厳密な検査を行い、高い精度で品質基準を満たしていることを確認します",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、創業から約40年以上にわたり、数多くの加工依頼や製品製作に携わり、技術とノウハウを培ってきました",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "製品サンプル(TOP) | 広川製作所公式サイト",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "製品サンプル(TOP) | 広川製作所公式サイト 読み込まれました",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "その力をものづくりに活かすことでよりよい製品が生まれることを、プラスチックの加工を通して出会った多くの方々から勉強させていただきました",
+    "url": "https://www.hirokawa-corp.co.jp:443/company",
+    "pass": 1
+   },
+   {
+    "quote": "その力をものづくりに活かすことでよりよい製品が生まれることを、",
+    "url": "https://www.hirokawa-corp.co.jp:443/company",
+    "pass": 1
+   },
+   {
+    "quote": "高度で精密な製品をお客様にご提供いたします",
+    "url": "https://www.hirokawa-corp.co.jp:443/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "広川製作所本社工場では、同時5軸加工の複合加工機をはじめ、微細加工機、マシニングセンタ、NC旋盤などのさまざまな設備を整え、高度で精密な製品をお客様にご提供いたします",
+    "url": "https://www.hirokawa-corp.co.jp:443/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "独自に設けている検査室と各種検査機器により、精密で正確な製品をお届けする体制を整えています",
+    "url": "https://www.hirokawa-corp.co.jp:443/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "また、近年プラスチック製品の寸法公差要求が厳しくなっており、加工製作時の工場内検査では公差内だった製品が、納入先の検査では公差外で不良品となるケースもあります",
+    "url": "https://www.hirokawa-corp.co.jp:443/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "お客様から安心と信頼をいただける製品提供を目指し、今後もさらに品質向上と改善に努めます",
+    "url": "https://www.hirokawa-corp.co.jp:443/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、加工した製品を保管するための空調室を設けています",
+    "url": "https://www.hirokawa-corp.co.jp:443/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂やプラスチックは温度変化の影響を受けやすいため、素材や製品が膨張収縮しないよう空調室で品質管理をし、少しでも膨張収縮・変形を遅らせる努力をしております",
+    "url": "https://www.hirokawa-corp.co.jp:443/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "徹底した品質管理による安定した製品を提供します",
+    "url": "https://www.hirokawa-corp.co.jp:443/1-14",
+    "pass": 1
+   },
+   {
+    "quote": "精密なプラスチック加工を得意とし、徹底した品質管理による安定した製品を提供します",
+    "url": "https://www.hirokawa-corp.co.jp:443/1-14",
+    "pass": 1
+   },
+   {
+    "quote": "出荷製品の製造・検査履歴を確認できる体制を整えています",
+    "url": "https://hirokawa-plus.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2047151/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (4)",
+    "url": "https://mono.ipros.com/company/detail/2047151/",
+    "pass": 3
+   },
+   {
+    "quote": "本TVCMでは、業界でもまだ事例が少ないAIモデルを起用し、広川製作所の製品が多くの業界で活用されていることを分かりやすく伝える内容となっています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000155543.html",
+    "pass": 3
+   },
+   {
+    "quote": "広川製作所のTVCMは、同社の製品が「半導体」「医療」「航空機」など、さまざまな業界で活用されていることを文字で表現しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000155543.html",
+    "pass": 3
+   },
+   {
+    "quote": "広川製作所の製品は、半導体、自動車部品、医療機器など、さまざまな業界で採用されています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000155543.html",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "合成樹脂を含む、多数のプラスチック素材に合う刃物・加工法を実績として蓄積",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "高精度な精密部品が求められる半導体製造装置関連の樹脂部品を提供しています",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "高い透明度、優れた光透過性、耐候性、軽量性を持つ樹脂素材で、さまざまな業界で利用されています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "優れた機械的強度、耐摩耗性、自己潤滑性を持つ樹脂素材です",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "優れた耐熱性、耐薬品性、低摩擦性、そして電気絶縁性を持つ高機能樹脂で、多くの業界で利用されています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "優れた耐熱性、耐薬品性、高強度、低摩擦性を持つ高性能樹脂で、機構部品としてさまざまな業界で活用されています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "優れた耐熱性、耐薬品性、機械的強度を持つ高機能樹脂で、機構部品として多くの業界で利用されています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "非常に優れた耐熱性、耐薬品性、絶縁性、機械的強度を持つ高機能樹脂で、機構部品として多くの業界で利用されています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "優れた耐熱性、機械的強度、耐摩耗性、耐薬品性を持つ高性能樹脂で、機構部品として多様な業界で利用されています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂やプラスチックは温度変化の影響を受けやすいため、素材や製品が膨張収縮しないよう空調室で品質管理をし、少しでも膨張収縮・変形を遅らせる努力をしております",
+    "url": "https://www.hirokawa-corp.co.jp:443/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、半導体装置関連のプラスチック部品や液晶装置関連の樹脂部品、薬品槽製作など、幅広い分野でのプラスチック材の精密加工を行っております",
+    "url": "https://www.hirokawa-corp.co.jp:443/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "弊社はこれまで、約40年にわたりプラスチック（合成樹脂）の切削加工を専門に手がけてまいりました",
+    "url": "https://www.hirokawa-corp.co.jp:443/jH0hRH1R/s7hw_62E",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂素材の選び方や加工のポイント、注意すべき設計上のポイントなど、",
+    "url": "https://www.hirokawa-corp.co.jp:443/jH0hRH1R/XmrYF7fr",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | プラスチック切削加工・樹脂部品の設計製造 約40年｜HIROKAWA PLUS（広川プラス／広川製作所）",
+    "url": "https://hirokawa-plus.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "から一般樹脂まで、用途・耐性・コストに応じて最適な素材をご提案",
+    "url": "https://hirokawa-plus.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社広川製作所では各種汎用プラスチックからスーパーエンプラまで、マシニング・複合加工機・NC旋盤での樹脂切削加工、プラスチック加工を行っております",
+    "url": "https://mono.ipros.com/company/detail/2047151/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体装置関連樹脂部品・液晶装置関連樹脂部品・薬品槽製作など、幅広く合成樹脂材の精密機械加工を行っています",
+    "url": "https://mono.ipros.com/company/detail/2047151/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "成形ではコストがかかってしまう小ロット多品種の製品や成形前の試作品なども、1点から加工できる体制が整っています",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "開発段階の試作品やプロトタイプを設計・開発から迅速に対応し、",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "試作から生産、二次加工、検査までをワンストップで対応することで、",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "試作から生産、二次加工、検査までをワンストップで対応することで、リードタイムの短縮と効率的な生産を実現しています",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "このたび広川製作所は、プラスチック部品の簡易設計・試作・製造を一気通貫でサポートする新サービス 「広川プラス（HIROKAWA PLUS+）」 を開設いたしました",
+    "url": "https://www.hirokawa-corp.co.jp:443/jH0hRH1R/s7hw_62E",
+    "pass": 1
+   },
+   {
+    "quote": "「広川プラス」では、その現場知に加えて、新たに3Dプリントによる試作・製造にも対応いたします",
+    "url": "https://www.hirokawa-corp.co.jp:443/jH0hRH1R/s7hw_62E",
+    "pass": 1
+   },
+   {
+    "quote": "・FDM（熱溶解積層） … コストを抑えた試作・形状確認に",
+    "url": "https://www.hirokawa-corp.co.jp:443/jH0hRH1R/s7hw_62E",
+    "pass": 1
+   },
+   {
+    "quote": "・試作開発費 （目安）：¥3,000〜",
+    "url": "https://www.hirokawa-corp.co.jp:443/jH0hRH1R/s7hw_62E",
+    "pass": 1
+   },
+   {
+    "quote": "・試作費（目安） ：¥3,000〜",
+    "url": "https://www.hirokawa-corp.co.jp:443/jH0hRH1R/s7hw_62E",
+    "pass": 1
+   },
+   {
+    "quote": "※ 片手〜両手で扱えるサイズの部品（治具・装置パーツ・試作品など）を中心に承っています",
+    "url": "https://hirokawa-plus.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産へ、最短ルートで",
+    "url": "https://hirokawa-plus.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "・モデル、試作品",
+    "url": "https://mono.ipros.com/company/detail/2047151/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "弊社はプラスチック素材の切削加工を専門に行っており、半導体関連部品から搬送用部品まで、より精密で繊細なプラスチック部品加工を得意としています",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "高精度な精密部品が求められる半導体製造装置関連の樹脂部品を提供しています",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "高い技術と品質管理により、半導体業界での信頼を築いています",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "高精度な技術で、航空機産業のニーズに応えています",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "自動車製造ラインに使用する、組立治具部品など、",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "自動車製造ラインに使用する、組立治具部品など、高耐久性と精度を必要とする部品の製造に対応しています",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "半導体装置のプラスチック部品、薬品槽、洗浄槽、水槽タンク、",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "半導体装置のプラスチック部品、薬品槽、洗浄槽、水槽タンク、液晶装置のプラスチック部品などを製作しております",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "半導体・液晶業界において、配管、薬品タンク、バルブ、ウェットプロセス装置、排気処理システムなどに使用され、耐薬品性やクリーン性が評価されています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、医療機器や分析機器にも広く用いられ、耐久性や安全性が求められる器具、チューブ、容器、フィッティングなどに医療現場では滅菌が可能であることが、また、分析機器では化学薬品に対する耐性があることが重要となっています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "自動車や航空業界では軽量で耐衝撃性が求められる窓材やカバーに使用されています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "また、医療業界では保護シールドや機構装置部品にも用いられます",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、機械や自動車産業では、ギアやベアリング、滑り軸受けなど、摩擦や耐久性が重要な部品に使用されます",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、軽量かつ高強度な特性から、航空宇宙分野でも構造部品に採用されています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "半導体業界では、耐薬品性と低アウトガス特性を活かし、エッチング装置やウェハ搬送部品に使用され、クリーンルーム環境に適しています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "医療業界では、生体適合性を活かしてカテーテルや医療機器部品に用いられます",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "また、自動車や航空業界でも、高温環境でのシール材や絶縁材料として重宝されています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "半導体業界では、耐薬品性を活かし、薬液搬送システムのバルブやタンク、フィルターの部品として使用されます",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "医療業界では、使い捨てのシリンジやカテーテル、器具のハウジングなどに利用され、耐薬品性と生体適合性が評価されています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "半導体業界では、高温や薬品への耐性から、ウェハ搬送部品やエッチング装置の部品に使用されます",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "医療業界では、生体適合性と耐摩耗性を活かし、手術用器具やインプラント部品として用いられます",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "また、航空宇宙業界でも、軽量かつ高強度な特性から、構造部品やシール材として使用されています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "半導体業界では、耐薬品性と低アウトガス特性を活かし、クリーンルーム向けの搬送部品や精密機械部品に使用されます",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "航空業界でも、過酷な環境に耐え、軽量化を図るために機械部品として使用されます",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "半導体業界では、クリーンルーム内で使用される搬送システムのギアやスライド部品に採用されており、耐摩耗性と耐薬品性が高く評価されています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界では、ギアやベアリング、燃料系統部品として用いられ、軽量化と耐久性に寄与しています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "半導体業界では、耐熱性と耐薬品性を活かし、エッチング装置やウェハ搬送システムの部品に使用されます",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "また、航空宇宙産業でも、軽量かつ高強度な部品に用いられています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "半導体業界では、耐熱性と絶縁性を活かし、ウェハ搬送部品や高温下で使用される絶縁フィルム、治具に使用されます",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙業界では、軽量で高温に耐えるため、エンジン周辺部品や絶縁材料として採用されています",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "半導体業界では、耐熱性と耐薬品性を活かし、エッチング装置や高温環境での部品、搬送システムのコンポーネントとして使用されます",
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "pass": 1
+   },
+   {
+    "quote": "また、AI、デジタルツイン、自動化に対応する～MAZATROL SmoothAi（CNC装置）～に加え多関節ロボット、ワークストッカーを装備することで、",
+    "url": "https://www.hirokawa-corp.co.jp:443/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、半導体装置関連のプラスチック部品や液晶装置関連の樹脂部品、薬品槽製作など、幅広い分野でのプラスチック材の精密加工を行っております",
+    "url": "https://www.hirokawa-corp.co.jp:443/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "・粉末造形（SLS） … 強度・実用性が求められる治具・装置部品に",
+    "url": "https://www.hirokawa-corp.co.jp:443/jH0hRH1R/s7hw_62E",
+    "pass": 1
+   },
+   {
+    "quote": "※ 片手〜両手で扱えるサイズの部品（治具・装置パーツ・試作品など）を中心に承っています",
+    "url": "https://hirokawa-plus.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "プラスチック専業の切削加工メーカーとして、半導体・医療・航空・食品といった精度・信頼性が要求される業界に部品を供給してきました",
+    "url": "https://hirokawa-plus.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "半導体 / 医療 / 航空 / 食品 ほか",
+    "url": "https://hirokawa-plus.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "半導体装置関連樹脂部品・液晶装置関連樹脂部品・薬品槽製作など、幅広く合成樹脂材の精密機械加工を行っています",
+    "url": "https://mono.ipros.com/company/detail/2047151/",
+    "pass": 3
+   },
+   {
+    "quote": "・検査治具、ソケット治具",
+    "url": "https://mono.ipros.com/company/detail/2047151/",
+    "pass": 3
+   },
+   {
+    "quote": "広川製作所のTVCMは、同社の製品が「半導体」「医療」「航空機」など、さまざまな業界で活用されていることを文字で表現しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000155543.html",
+    "pass": 3
+   },
+   {
+    "quote": "広川製作所の製品は、半導体、自動車部品、医療機器など、さまざまな業界で採用されています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000155543.html",
+    "pass": 3
+   },
+   {
+    "quote": "地域に根ざしつつ、半導体業界、航空業界、医療機器業界などの幅広い分野でお客様のニーズに応えています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000155543.html",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "最新のCNCマシンとCAD/CAMシステムを駆使し、複雑な形状や微細な加工を得意としています",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "成形品・3Dプリンター等でも製作不可能な、高精度微細部品の加工も手がけています",
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "pass": 1
+   },
+   {
+    "quote": "MAM72 ‒ 35V",
+    "url": "https://www.hirokawa-corp.co.jp:443/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "MAM72-35V",
+    "url": "https://www.hirokawa-corp.co.jp:443/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "・光造形（SLA） … 高精細で滑らかな表面が必要な部品に",
+    "url": "https://www.hirokawa-corp.co.jp:443/jH0hRH1R/s7hw_62E",
+    "pass": 1
+   },
+   {
+    "quote": "・粉末造形（SLS） … 強度・実用性が求められる治具・装置部品に",
+    "url": "https://www.hirokawa-corp.co.jp:443/jH0hRH1R/s7hw_62E",
+    "pass": 1
+   },
+   {
+    "quote": "＜3Dプリントプラン：3Dデータから造形・後処理まで＞",
+    "url": "https://www.hirokawa-corp.co.jp:443/jH0hRH1R/s7hw_62E",
+    "pass": 1
+   },
+   {
+    "quote": "・造形費（目安） ：¥5,000〜",
+    "url": "https://www.hirokawa-corp.co.jp:443/jH0hRH1R/s7hw_62E",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリントは、形状・サイズ・素材・造形方式によって費用が変わるため、「結局いくらかかるのか」が分かりにくいもの",
+    "url": "https://www.hirokawa-corp.co.jp:443/jH0hRH1R/s7hw_62E",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ後、図面をFAXかメールにてご依頼ください",
+    "url": "https://www.hirokawa-corp.co.jp:443/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "※正確なお見積もりは、お問い合わせよりご連絡ください",
+    "url": "https://www.hirokawa-corp.co.jp:443/jH0hRH1R/s7hw_62E",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "初めての方へ | 広川製作所 公式サイト — 初めての方へ | 広川製作所 公式サイト hirokawa-corp.co.jp https://www.hirokawa-corp.co.jp > beginner",
+    "url": "https://www.hirokawa-corp.co.jp/beginner",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | 広川製作所 公式サイト — 事業内容 | 広川製作所 公式サイト hirokawa-corp.co.jp https://www.hirokawa-corp.co.jp > business",
+    "url": "https://www.hirokawa-corp.co.jp/business",
+    "pass": 3
+   },
+   {
+    "quote": "広川製作所 | 企業 情報 | イプロスものづくり — 広川製作所 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2047151/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社広川製作所 - ものづくりヤマガタ情報サイト — 株式 会社広川製作所 - ものづくりヤマガタ情報サイト ものづくりヤマガタ情報サイト https://mono.yamagata.jp > archives",
+    "url": "https://mono.yamagata.jp/archives/4696",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 広川製作所 公式サイト — お問い合わせ | 広川製作所 公式サイト hirokawa-corp.co.jp https://www.hirokawa-corp.co.jp > contactus",
+    "url": "https://www.hirokawa-corp.co.jp/contactus",
+    "pass": 3
+   },
+   {
+    "quote": "よくある質問 | 広川製作所 公式サイト — よくある質問 | 広川製作所 公式サイト hirokawa-corp.co.jp https://www.hirokawa-corp.co.jp > faq",
+    "url": "https://www.hirokawa-corp.co.jp/faq",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hirokawa-corp.co.jp:443/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hirokawa-corp.co.jp:443/business",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hirokawa-corp.co.jp:443/product_e",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hirokawa-corp.co.jp:443/company",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hirokawa-corp.co.jp:443/equipment",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hirokawa-corp.co.jp:443/recruit",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hirokawa-corp.co.jp:443/jH0hRH1R/s7hw_62E",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hirokawa-corp.co.jp:443/jH0hRH1R/XmrYF7fr",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hirokawa-corp.co.jp:443/1-14",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://hirokawa-plus.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2047151/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000155543.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirokawa-plus.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirokawa.holdings/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "広川製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.hirokawa-corp.co.jp/j44STSat/20250527",
+    "https://hirokawa-plus.com/about",
+    "https://www.hirokawa-corp.co.jp/beginner",
+    "https://hirokawa-plus.com/",
+    "https://www.hirokawa-corp.co.jp/business",
+    "https://hirokawa-plus.com/products",
+    "https://wazaari.biz/db/hirokawa/",
+    "https://mono.ipros.com/product/detail/2000220764/",
+    "https://ja.nc-net.or.jp/company/50626/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "広川製作所 会社概要 事業内容",
+   "results": [
+    "https://www.hirokawa-corp.co.jp/business",
+    "https://mono.ipros.com/company/detail/2047151/",
+    "https://prtimes.jp/main/html/rd/p/000000001.000155543.html",
+    "https://hirokawa-plus.com/about",
+    "https://mono.yamagata.jp/archives/4696",
+    "http://www.hirokawa-ss.com/company.html",
+    "https://cnavi.g-search.or.jp/detail/1122001006095.html",
+    "https://compalyze.co.jp/company/1390002013299",
+    "https://companydata.tsujigawa.com/company2/1011001019762/",
+    "https://www.hirokawa-corp.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "広川製作所 お問い合わせ メール",
+   "results": [
+    "https://www.hirokawa-corp.co.jp/contactus",
+    "https://hirokawa-plus.com/about",
+    "https://hirokawa.holdings/contact/",
+    "https://www.ikurafan.jp/contact/",
+    "https://www.hirokawa-corp.co.jp/faq",
+    "https://hirokawa.co.jp/flow/",
+    "https://sia-japan.com/company_list/562/",
+    "https://wazaari.biz/db/hirokawa/",
+    "https://www.hirayama-hmc.co.jp/contact.html",
+    "http://hirokawa-ss.com/contact/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 広川製作所",
+   "results": [
+    "https://note.com/sankituushin/n/n2dcdea56aba8",
+    "https://note.com/tomo_usami/n/n11ec8b917e48?hl=en",
+    "https://note.com/oblivion_1413/n/na6dcbddb8558",
+    "https://note.com/motomutto/n/neb980cabcf67",
+    "https://note.com/yukari_neko2/n/nd87b609e67e4",
+    "https://note.com/shirojii/n/n0361a31cb77b",
+    "https://note.com/clipcorporation/n/n265f7fe4f42f",
+    "https://note.com/sugoiinc/n/n7567ff7e5744",
+    "https://note.com/kotasnote/n/n91bdfd01de8a",
+    "https://note.com/hirogawa/n/n177948de3323"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 広川製作所",
+   "results": [
+    "https://x.com/KST_fes/status/2117940572187202008",
+    "https://x.com/jpasset_BBC",
+    "https://x.com/uradeka1",
+    "https://x.com/KST_fes",
+    "https://x.com/iidatomousimasu/all",
+    "https://x.com/takashi5055",
+    "https://x.com/JPCAShow",
+    "https://x.com/fullcomi_jp",
+    "https://x.com/hashtag/%E7%A8%B2%E3%82%80%E3%82%89%E3%81%AE%E7%81%AB",
+    "https://x.com/gensho_fujita"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 広川製作所",
+   "results": [
+    "https://jp.linkedin.com/in/hiroaki-koiwa-12023312",
+    "https://jp.linkedin.com/in/%E8%B3%80%E7%94%9F-%E5%AE%AE%E7%94%B0-46b009185",
+    "https://jp.linkedin.com/posts/atsuki-tokunaga_%E3%83%AD%E3%83%BC%E3%83%97%E3%83%AF%E3%83%BC%E3%82%AF-%E3%83%91%E3%83%A9%E3%82%B3%E3%83%BC%E3%83%89-activity-7062087337010159616-F2kd",
+    "https://jp.linkedin.com/in/hideki-somemiya-938b8863",
+    "https://jp.linkedin.com/in/yudai-hirokawa-061032a9",
+    "https://jp.linkedin.com/in/rui-hirokawa-5a224a76",
+    "https://jp.linkedin.com/in/%E5%93%B2-%E5%B2%A9%E5%B4%8E-585a32354"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 広川製作所",
+   "results": [
+    "https://www.facebook.com/unaginonedoko/posts/%E3%81%A4%E3%81%8F%E3%82%8A%E3%81%A6%E7%B4%B9%E4%BB%8B%E5%90%89%E7%94%B0%E6%9C%A8%E5%9E%8B%E8%A3%BD%E4%BD%9C%E6%89%80%E6%9C%A8%E5%9E%8B%E5%B1%8B-%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%BA%83%E5%B7%9D%E7%94%BA%E6%9C%A8%E5%9E%8B%E5%B1%8B%E3%81%95%E3%82%93%E3%81%AE%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%A2%E3%82%A6%E3%83%88%E3%83%89%E3%82%A2%E3%81%B8%E3%81%AE%E6%8C%91%E6%88%A6%E5%90%89%E7%94%B0%E6%9C%A8%E5%9E%8B%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%AF1935%E5%B9%B4%E3%81%AB%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%85%AB%E5%A5%B3%E9%83%A1%E5%BA%83%E5%B7%9D%E7%94%BA%E3%81%A7%E5%89%B5%E6%A5%AD%E3%81%97%E3%81%BE%E3%81%99%E9%8B%B3%E7%89%A9%E3%81%A7%E9%89%84%E3%82%92%E6%B5%81%E3%81%97%E8%BE%BC/1532748845564885/",
+    "https://www.facebook.com/photo.php?fbid=1758773716250116&set=a.495233652604135&type=3",
+    "https://www.facebook.com/manuffurniture/?locale=ja_JP",
+    "https://www.facebook.com/manuffurniture/photos/1437647135039170/",
+    "https://ja-jp.facebook.com/public/%E5%BA%83%E5%B7%9D%E8%AB%92",
+    "https://www.facebook.com/kasuri.tomi/videos/%E3%82%BF%E3%82%A4%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%9E%E3%82%B7%E3%83%B3%E8%B1%8A%E7%94%B0%E7%B2%BE%E6%A9%9F%E8%A3%BD%E4%BD%9C%E6%89%80-%E6%98%AD%E5%92%8C45%E5%B9%B4%E8%A3%BD/535834733956757/",
+    "https://www.facebook.com/unaginonedoko/posts/%E3%81%A4%E3%81%8F%E3%82%8A%E3%81%A6%E7%B4%B9%E4%BB%8B%E8%97%8D%E6%9F%93%E7%B5%A3%E5%B7%A5%E6%88%BF%E7%B9%94%E7%89%A9%E4%B9%85%E7%95%99%E7%B1%B3%E7%B5%A3-%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%BA%83%E5%B7%9D%E7%94%BA%E4%B9%85%E7%95%99%E7%B1%B3%E7%B5%A3%E3%81%AE%E6%9C%AC%E8%97%8D%E6%9F%93%E3%82%81%E4%BD%95%E5%BA%A6%E3%82%82%E4%BD%95%E5%BA%A6%E3%82%82%E6%9F%93%E3%82%81%E5%87%BA%E3%82%8B%E8%97%8D%E8%89%B2%E8%97%8D%E6%9F%93%E7%B5%A3%E5%B7%A5%E6%88%BF%E3%81%AF1891%E5%B9%B4%E5%89%B5%E6%A5%AD%E7%8F%BE%E5%9C%A84%E4%BB%A3%E7%9B%AE%E3%81%AE%E5%B1%B1%E6%9D%91%E5%81%A5%E3%81%95%E3%82%93%E5%A4%A9%E7%84%B6%E8%97%8D%E6%9F%93%E6%89%8B%E7%B9%94%E3%82%8A%E3%81%AE%E7%B5%A3%E3%82%92%E6%89%8B/1366460085527096/",
+    "https://www.facebook.com/groups/445456755541276/posts/28514494378210804/",
+    "https://www.facebook.com/manuffurniture/videos/-1010%E5%9C%9F12%E6%9C%88-%E5%B7%A5%E5%A0%B4%E3%81%A7%E6%9C%A8%E5%B7%A5%E3%81%BE%E3%81%A4%E3%82%8A%E9%96%8B%E5%82%AC-%E4%BB%8A%E5%9B%9E%E3%81%AF%E5%A4%A7%E5%B7%9D%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F-%E5%AE%B6%E5%85%B7%E3%82%92%E3%81%A4%E3%81%8F%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E5%BA%83%E5%B7%9D%E7%94%BA%E3%81%AE%E5%B7%A5%E5%A0%B4%E3%81%A7%E9%96%8B%E5%82%AC%E4%BC%9A%E5%A0%B4%E3%81%AF%E5%B7%A5%E5%A0%B4%E3%81%AE2%E9%9A%8E%E3%81%A7%E3%81%99%E8%A9%A6%E4%BD%9C%E5%93%81%E3%82%84%E5%B1%95%E7%A4%BA%E3%81%A7%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E5%AE%B6%E5%85%B7%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E3%82%AD%E3%82%BA%E3%81%AE/1412799166989531/",
+    "https://www.facebook.com/hirokawa.Co.Ltd/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "広川製作所 note 社長",
+   "results": [
+    "https://note.com/hirakawa_noter",
+    "https://x.com/hirakawa_noter",
+    "https://www.nikkan.co.jp/articles/view/538254",
+    "https://note.com/motomutto/n/neb980cabcf67",
+    "https://www.nikkei.com/article/DGXNASJC0300O_T00C12A4LX0000/",
+    "https://www.luvas.red/note/ai-video-production-company/",
+    "https://www.pjl.co.jp/news/personnel/",
+    "https://www.orec.co.jp/about/",
+    "https://www.hirokawa-corp.co.jp/",
+    "http://www.hirokawa-ss.com/company.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "広川製作所 X 投稿",
+   "results": [
+    "https://www.hirokawa-corp.co.jp/",
+    "https://wazaari.biz/db/hirokawa/",
+    "https://prtimes.jp/main/html/rd/p/000000001.000155543.html",
+    "https://hirokawa-plus.com/",
+    "https://mono.yamagata.jp/archives/4696",
+    "https://estate.nikkan.co.jp/news/2019/08/xvl7fxvvoquwawsc",
+    "https://mono.ipros.com/company/detail/2047151/",
+    "https://ja.nc-net.or.jp/company/50626/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部5頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

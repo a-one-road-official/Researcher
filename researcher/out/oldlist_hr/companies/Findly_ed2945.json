@@ -1,0 +1,1096 @@
+{
+ "name": "Findly",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T09:57:52.364645+00:00",
+ "official_url": "https://www.findly.ai/",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "料金プラン",
+    "value": "無料から始めるデータ分析",
+    "url": "https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "主要な連携（インテグレーション）: SlackやMicrosoft Teamsといったコミュニケーションツール上で直接Findlyを呼び出せるほか、Google Analytics、Facebook Ads、BigQuery、Snowflakeなど、主要なビジネスツールやデータウェアハウスとシームレスに連携します",
+    "url": "https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360",
+    "pass": 3
+   },
+   {
+    "quote": "Basicプラン（無料）: 最大3ユーザーまで利用可能で、Google AnalyticsとFacebook Adsに接続できます",
+    "url": "https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360",
+    "pass": 3
+   },
+   {
+    "quote": "Enterpriseプラン（カスタム価格）: 大規模な組織向けに設計されており、高度なセキュリティ要件、専用のカスタマーサポート、より多くのデータソースへの接続などが含まれます",
+    "url": "https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360",
+    "pass": 3
+   },
+   {
+    "quote": "表1: Findly AI 料金プラン比較 項目 Basicプラン Enterpriseプラン 価格 無料 カスタム（要問い合わせ） 対象ユーザー 個人、小規模チーム 中〜大規模企業 ユーザー数 最大3名 無制限（契約による） 主要な連携先 Google Analytics, Facebook Ads BigQuery, Snowflake, PostgreSQL等、多数のSQLデータベース Slack/Teams連携 ✓ ✓ セマンティックレイヤー 基本機能 高度なカスタマイズ セキュリティ 標準 SOC 2, ISO 27001準拠, SSO サポート コミュニティサポート 専任サポート Findly AIは誰のためのツールか？ Findly AIは、特定の職種だけでなく、データに基づいた意思決定を必要とするあらゆる人々にとって価値があります",
+    "url": "https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360",
+    "pass": 3
+   },
+   {
+    "quote": "表2: 主要な会話型AI分析ツールの機能比較 機能 Findly AI Julius AI Merlin BI セマンティックレイヤー ✓ (強力) - △ (限定的) Slack/Teams連携 ✓ - ✓ 無料プラン ✓ ✓ (制限付き) - エンタープライズ対応 ✓ (SOC 2, SSO) - △ 主なデータソース DB/DWH, GA, Ads ファイルアップロード中心 DB/DWH中心 Findly AIの公式デモ動画 Findly AI実践ガイド：明日から使える基本操作と応用例 理論だけでなく、実際にFindly AIをどう使えばよいのか、具体的なステップと画面イメージを交えて解説します",
+    "url": "https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360",
+    "pass": 3
+   },
+   {
+    "quote": "無料プランの場合、「Google Analytics」や「Facebook Ads」のアイコンが表示されます",
+    "url": "https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360",
+    "pass": 3
+   },
+   {
+    "quote": "【ポイント】Enterpriseプランでは、BigQuery、Snowflake、PostgreSQLなど、より多くのデータベース接続オプションが表示されます",
+    "url": "https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360",
+    "pass": 3
+   },
+   {
+    "quote": "予測と処方: 過去のデータを分析するだけでなく、未来の数値を予測（Predictive Analytics）し、さらには取るべきアクションを提案（Prescriptive Analytics）する機能が強化されていくでしょう",
+    "url": "https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360",
+    "pass": 3
+   },
+   {
+    "quote": "Part 3: The Enterprise Angle: How Findly AI Could Reimagine Japan's Travel Industry",
+    "url": "https://skywork.ai/skypage/en/findly-ai-japan-travel/1976822490346483712",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Sales Training",
+    "url": "https://theharrisconsultinggroup.com/case-study/findly/",
+    "pass": 3
+   },
+   {
+    "quote": "4-Week Online Sales Training",
+    "url": "https://theharrisconsultinggroup.com/case-study/findly/",
+    "pass": 3
+   },
+   {
+    "quote": "Sales Management Training and Coaching for B2B Leaders",
+    "url": "https://theharrisconsultinggroup.com/case-study/findly/",
+    "pass": 3
+   },
+   {
+    "quote": "Founder Led Sales Training",
+    "url": "https://theharrisconsultinggroup.com/case-study/findly/",
+    "pass": 3
+   },
+   {
+    "quote": "Online Sales Training",
+    "url": "https://theharrisconsultinggroup.com/case-study/findly/",
+    "pass": 3
+   },
+   {
+    "quote": "Hire Richard for Your Event",
+    "url": "https://theharrisconsultinggroup.com/case-study/findly/",
+    "pass": 3
+   },
+   {
+    "quote": "– The Harris Consulting Group was brought in to provide sales training customized around improving the quality of outbound prospecting efforts and filling the top of the funnel with qualified opportunities.",
+    "url": "https://theharrisconsultinggroup.com/case-study/findly/",
+    "pass": 3
+   },
+   {
+    "quote": "Richard’s training methodologies set a new bar for sales and marketing training. His direct, yet humble approach poses for a new way modern salespeople should be selling.",
+    "url": "https://theharrisconsultinggroup.com/case-study/findly/",
+    "pass": 3
+   },
+   {
+    "quote": "Director of Marketing",
+    "url": "https://theharrisconsultinggroup.com/case-study/findly/",
+    "pass": 3
+   },
+   {
+    "quote": "We understand each company has different pains. That’s why we offer customized training to help you with specific needs.",
+    "url": "https://theharrisconsultinggroup.com/case-study/findly/",
+    "pass": 3
+   },
+   {
+    "quote": "Findly 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "Business/Productivity Software",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of an influencer marketing platform intended for activating strategies for small and medium organizations to elevate their brand.",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of an influencer marketing platform intended for activating strategies for small and medium organizations to elevate their brand. The company's platform puts creativity and expertise at the service of brands to increase their online visibility, boost their sales, and establish their reputation, enabling businesses to increase sales and attract more target audience.",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "Vessoa Private Equity",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "Findly’s primary industry is Business/Productivity Software.",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "Is Findly a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "Findly is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "Findly Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/findly-1/financials",
+    "pass": 3
+   },
+   {
+    "quote": "April 9, 2024",
+    "url": "https://www.cbinsights.com/company/findly-1/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/findly-1/financials",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/findly-1/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Findly UK 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of the no-code customer data platform designed to connect companies to marketing platforms to amplify return on investment.",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   },
+   {
+    "quote": "Business/Productivity Software",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   },
+   {
+    "quote": "09-Apr-2024",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   },
+   {
+    "quote": "Findly UK’s primary industry is Media and Information Services (B2B).",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   },
+   {
+    "quote": "Is Findly UK a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   },
+   {
+    "quote": "Findly UK is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   },
+   {
+    "quote": "When I started looking into ways to strengthen my mental resilience, the word \"mindfulness\" kept popping up everywhere. But my initial impressions were more like this:",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Isn't it just something for overly self-improving, \"conscious\" types?",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mindfulness is \"paying attention to the experience of the present moment without judging it as good or bad.\"",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Before we know it, our minds tend to drift off toward regrets about the past or anxieties about the future. \"Why did I say that back then?\" \"What if things don't go well tomorrow?\" That is precisely what is happening inside our heads when we feel \"mentally weak.\"",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mindfulness is simply the practice of noticing, \"Oh, my mind has drifted,\" and gently bringing your attention back to the present.",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "the practice itself is noticing they have arisen and returning your focus",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "While it often does result in feeling calm, the true purpose is \"becoming aware of your current state.\" It is okay to notice that you are feeling down. Since it is a practice of observing yourself as you are, it is fine even if you cannot calm down easily.",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "While its roots lie in Buddhist meditation, it is currently used across healthcare, education, and business as a psychological training method stripped of religious overtones. You do not need to believe in anything; all you are doing is \"practicing directing your attention.\"",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Studies report benefits such as reduction in stress and anxiety, improved ability to navigate emotional ups and downs, decreases in rumination (getting caught in endless loops of the same thoughts), and improvements in sleep quality.",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, the effects vary from person to person, and it is not something that transforms your life after a single session. Just like strength training, please think of it as",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Findly AIに関するよくある質問（FAQ） Q1: Findly AIは日本語に対応していますか？ A: 2025年11月現在、公式サイトのデモやドキュメント、製品動画では主に英語での利用が示されており、日本語への完全対応を明言した情報は見当たりません",
+    "url": "https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360",
+    "pass": 3
+   },
+   {
+    "quote": "自然言語処理モデルの特性上、将来的には多言語対応が進む可能性は高いですが、現時点での日本語の対応状況については、公式サイトで最新情報を確認するか、直接問い合わせることを推奨します",
+    "url": "https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360",
+    "pass": 3
+   },
+   {
+    "quote": "Findly AI for Japan Travel: Your Ultimate AI Travel Planner",
+    "url": "https://skywork.ai/skypage/en/findly-ai-japan-travel/1976822490346483712",
+    "pass": 3
+   },
+   {
+    "quote": "Introduction: The AI-Powered Quest for the Perfect Japan Itinerary",
+    "url": "https://skywork.ai/skypage/en/findly-ai-japan-travel/1976822490346483712",
+    "pass": 3
+   },
+   {
+    "quote": "Part 2: The Real Contenders: Testing the Best AI Travel Planners for Japan",
+    "url": "https://skywork.ai/skypage/en/findly-ai-japan-travel/1976822490346483712",
+    "pass": 3
+   },
+   {
+    "quote": "Part 3: The Enterprise Angle: How Findly AI Could Reimagine Japan's Travel Industry",
+    "url": "https://skywork.ai/skypage/en/findly-ai-japan-travel/1976822490346483712",
+    "pass": 3
+   },
+   {
+    "quote": "Diagnosing the Pains of Japan's Tourism Sector",
+    "url": "https://skywork.ai/skypage/en/findly-ai-japan-travel/1976822490346483712",
+    "pass": 3
+   },
+   {
+    "quote": "Part 5: The Future of AI in Japan's Travel Ecosystem",
+    "url": "https://skywork.ai/skypage/en/findly-ai-japan-travel/1976822490346483712",
+    "pass": 3
+   },
+   {
+    "quote": "The Unique Japanese Context",
+    "url": "https://skywork.ai/skypage/en/findly-ai-japan-travel/1976822490346483712",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "例えば、「Revenue」という指標を作成し、それがデータベースのどのテーブルのどの列から計算されるのかをGUI上で設定します",
+    "url": "https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360",
+    "pass": 3
+   },
+   {
+    "quote": "質問例1（シンプル）: &#34;Show me monthly active users for the last 6 months.&#34; (過去6ヶ月の月間アクティブユーザーを見せて) 質問例2（比較）: &#34;Compare revenue from US and Canada in Q3.&#34; (第3四半期の米国とカナダの収益を比較して) 質問を送信すると、Findlyが思考プロセス（Thinking steps）を表示しながら分析を開始し、数秒から数十秒でグラフやテキスト形式の回答を生成します",
+    "url": "https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360",
+    "pass": 3
+   },
+   {
+    "quote": "Findly | The Harris Consulting Group",
+    "url": "https://theharrisconsultinggroup.com/case-study/findly/",
+    "pass": 3
+   },
+   {
+    "quote": "– The Harris Consulting Group was brought in to provide sales training customized around improving the quality of outbound prospecting efforts and filling the top of the funnel with qualified opportunities.",
+    "url": "https://theharrisconsultinggroup.com/case-study/findly/",
+    "pass": 3
+   },
+   {
+    "quote": "The Harris Consulting Group",
+    "url": "https://theharrisconsultinggroup.com/case-study/findly/",
+    "pass": 3
+   },
+   {
+    "quote": "Findly has 21 total employees.",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "What is Findly’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Findly is",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "Findly Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/findly-1/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/findly-1/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Findly UK has 5 total employees.",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   },
+   {
+    "quote": "What is Findly UK’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Findly UK is",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Findly、Perplexity Sonarでコモディティ取引データを確かな情報で裏... — Findly、Perplexity Sonarでコモディティトレーダーに引用元付きのリアルタイムな回答を提供 ... findly.ai ... 主要コンポーネント ... 時代遅れのツールで、断片化した膨大なコモディティデータを処理",
+    "url": "https://www.perplexity.ai/ja/hub/customers/findly",
+    "pass": 3
+   },
+   {
+    "quote": "Findly AI：会話型データ分析ツールの新常識を徹底解剖 — Findly AI vs 他の会話型AIツール（Julius AI, Merlin BIなど） Findly AI実践ガイド：明日から使える基本操作と応用例 ステップ1：アカウント作成とログイン ステップ2：データソースの接続 ステップ3：セマンティックレイヤーの構築（最重要ポイント）",
+    "url": "https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360",
+    "pass": 3
+   },
+   {
+    "quote": "Findly AI for Japan Travel: Your Ultimate AI Travel Planner — Oct 14, 2025 · Discover Findly AI, the premier AI travel planner for Japan! Simplify your itinerary planning with insights tailored to your unique preferences while exploring cultural gems and breathtaking sights.",
+    "url": "https://skywork.ai/skypage/en/findly-ai-japan-travel/1976822490346483712",
+    "pass": 3
+   },
+   {
+    "quote": "Consulting Business | Findly — Findly's AI-driven query generator delivers precise insights in real-time, whether it's patient recovery rates or inventory status of medical supplies. With Findly's seamless Slack integration, vital metrics like patient outcomes, appointment slots, or staff schedules are right at your fingertips.",
+    "url": "https://www.findly.ai/use-cases/consulting-business",
+    "pass": 3
+   },
+   {
+    "quote": "FINDLY Freelancer Finder App | UIUX Case Study | IOS — Feb 16, 2025 · Whether you're a freelancer seeking the right project or a client searching for skilled talent, Findly simplifies the process with smart search, instant communication, secure payments, and efficient project management—all in one place.",
+    "url": "https://www.behance.net/gallery/219406489/FINDLY-Freelancer-Finder-App-UIUX-Case-Study-IOS",
+    "pass": 3
+   },
+   {
+    "quote": "Findly | The Harris Consulting Group — Findly – The Harris Consulting Group was brought in to provide sales training customized around improving the quality of outbound prospecting efforts and filling the top of the funnel with qualified opportunities.",
+    "url": "https://theharrisconsultinggroup.com/case-study/findly/",
+    "pass": 3
+   },
+   {
+    "quote": "Supply Chain Optimization | Findly — Findly's AI-driven query generator delivers precise insights in real-time, whether it's patient recovery rates or inventory status of medical supplies. With Findly's seamless Slack integration, vital metrics like patient outcomes, appointment slots, or staff schedules are right at your fingertips.",
+    "url": "https://www.findly.ai/use-cases/supply-chain-optimization",
+    "pass": 3
+   },
+   {
+    "quote": "Findly 2026 Company Profile: Valuation, Funding & Investors ...Findly Stock Price, Funding, Valuation, Revenue & Financial ...Findly — Company Profile, 1 Acquisitions & FundingFindly UK 2026 Company Profile: Valuation, Funding ...Findly: Funding, Team & Investors | Startup IntrosFindly Revenue 2024: $1.4M Est. - getlatka.comFindly (YC S22 Company Profile | Management and Employees List — Informati",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "Findly Stock Price, Funding, Valuation, Revenue & Financial ... — Apr 9, 2024 · See Findly funding rounds, investors, investments, exits and more. Evaluate their financials based on Findly's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/findly-1/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Findly — Company Profile, 1 Acquisitions & Funding — Findly is a recruitment platform that acquires, manages, screens and engages candidates for immediate vacancies in companies. Findly on Acquirezy — acquisitions, funding rounds, investments, investors, key people & contacts.",
+    "url": "https://acquirezy.com/organization/findly",
+    "pass": 3
+   },
+   {
+    "quote": "Findly UK 2026 Company Profile: Valuation, Funding ...Findly: Funding, Team & Investors | Startup IntrosFindly Revenue 2024: $1.4M Est. - getlatka.comFindly (YC S22 Company Profile | Management and Employees List — Information on valuation, funding, cap tables, investors, and executives for Findly UK. Use the PitchBook Platform to explore the full profile. Jul 13, 2026 · The analytics provider cur",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   },
+   {
+    "quote": "Findly: Funding, Team & Investors | Startup Intros — Jul 13, 2026 · The analytics provider currently generates approximately $8.1 million in annual revenue and maintains a corporate headcount of 11 employees.",
+    "url": "https://startupintros.com/orgs/findly",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "FINDLY Freelancer Finder App | UIUX Case Study | IOS :: Behance",
+    "url": "https://www.behance.net/gallery/219406489/FINDLY-Freelancer-Finder-App-UIUX-Case-Study-IOS",
+    "pass": 3
+   },
+   {
+    "quote": "FINDLY Freelancer Finder App | UIUX Case Study | IOS",
+    "url": "https://www.behance.net/gallery/219406489/FINDLY-Freelancer-Finder-App-UIUX-Case-Study-IOS",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Subscribe for Email Updates",
+    "url": "https://theharrisconsultinggroup.com/case-study/findly/",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Findly｜panpot - note（ノート） Finder風ドロワー「Findly」 Findly — a Finder-style file drawer that slides in from any screen edge on Mac Press Ctrl + ~ and a Finder-style file drawer slides in from findly.rocavence.com FinderスタイルのファイルドロワーがMacの画面端からスライドして表示される、無料、オープンソースの ...",
+    "url": "https://note.com/panpot/n/ne334f8303c06",
+    "pass": 3
+   },
+   {
+    "quote": "FINDLY｜note 日々の生活に役立つ情報や、便利な商品・サービスなどをゆるりと紹介したい。",
+    "url": "https://note.com/kzstyle9426",
+    "pass": 3
+   },
+   {
+    "quote": "To You, Struggling with Your Mental Well-Being｜FINDLY Do any of these struggles sound familiar? Dwelling endlessly on minor mistakes Exhausting yourself by worrying about what others think or how they judge you Being unable to stop your thoughts once you get into bed at night Feeling like you need to be stronger, but having no idea what to do For a",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "FINDLY｜note noteプレミアム note pro ヘルプ プライバシー クリエイターへのお問い合わせ フィードバック ご利用規約 通常ポイント利用特約 加盟店規約 資金決済法に基づく表示 特商法表記 投資情報の免責事項",
+    "url": "https://note.com/kzstyle9426",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "FinderスタイルのファイルドロワーがMacの画面端からスライドして表示される、無料、オープンソースのメニューバーアプリケーション。",
+    "url": "https://note.com/panpot/n/ne334f8303c06",
+    "pass": 3
+   },
+   {
+    "quote": "メニューバーのアイコンをクリックするか、ショートカットキー",
+    "url": "https://note.com/panpot/n/ne334f8303c06",
+    "pass": 3
+   },
+   {
+    "quote": "control+option+→（右からスライド）",
+    "url": "https://note.com/panpot/n/ne334f8303c06",
+    "pass": 3
+   },
+   {
+    "quote": "control+option+↓（下からスライド）",
+    "url": "https://note.com/panpot/n/ne334f8303c06",
+    "pass": 3
+   },
+   {
+    "quote": "control+option+←（左からスライド）",
+    "url": "https://note.com/panpot/n/ne334f8303c06",
+    "pass": 3
+   },
+   {
+    "quote": "control+option+↑（上からスライド）",
+    "url": "https://note.com/panpot/n/ne334f8303c06",
+    "pass": 3
+   },
+   {
+    "quote": "表示位置や、アプリケーションに切り替えた時にドロワーを閉じたり、非表示ファイルの表示、Finderのサイドバーと同じ項目を表示などの設定ができます。",
+    "url": "https://note.com/panpot/n/ne334f8303c06",
+    "pass": 3
+   },
+   {
+    "quote": "「自分を好きになれない」まま、それでも大丈夫な理由",
+    "url": "https://note.com/kzstyle9426",
+    "pass": 3
+   },
+   {
+    "quote": "To You, Struggling with Your Mental Well-Being｜FINDLY",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "To You, Struggling with Your Mental Well-Being",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Do any of these struggles sound familiar?",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Dwelling endlessly on minor mistakes",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Exhausting yourself by worrying about what others think or how they judge you",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Being unable to stop your thoughts once you get into bed at night",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Feeling like you need to be stronger, but having no idea what to do",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For a long time, I considered myself someone who was \"mentally weak.\" I couldn't perform when it mattered most, blamed myself for being an overthinker, and spiraled right back down. It was an endless cycle.",
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Findly (@findlyai) / Posts / X \"But perhaps the most developed attempt to replace traditional quant work comes from YC backed Findly, whose Darling Analytics platform is making waves in the notoriously complex world of commodity trading.\"",
+    "url": "https://x.com/findlyai",
+    "pass": 3
+   },
+   {
+    "quote": "findlyai (@findly_ai) / X 0 followers · 0 following. Joined Jun 2026. See the latest conversations with @findly_ai",
+    "url": "https://x.com/findly_ai",
+    "pass": 3
+   },
+   {
+    "quote": "Review Findly (@ReviewFindly) / Posts / X Review Findly (@ReviewFindly) - Posts - The purpose of ReviewFindly.com is to provide broad view of a product. Finding out a product’s ev... | X (formerly Twitter)",
+    "url": "https://x.com/ReviewFindly",
+    "pass": 3
+   },
+   {
+    "quote": "Ly (@_FindLy) / X 7 followers · 14 following. Joined Jul 2026. See the latest conversations with @_FindLy",
+    "url": "https://x.com/_Findly",
+    "pass": 3
+   },
+   {
+    "quote": "Findly (@findlyai) / Posts / X Aug 10, 2022 · 📢 We are opening for free a version of Findly's base services, with CSV support, Internet research with Perplexity, and AI personas. See it in action!",
+    "url": "https://x.com/findlyai",
+    "pass": 3
+   },
+   {
+    "quote": "Ly (@_FindLy) / X Jul 31, 2026 · 7 followers · 14 following. Joined Jul 2026. See the latest conversations with @_FindLy",
+    "url": "https://x.com/_Findly",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Findly (YC S22) - LinkedIn Findly: Empowering businesses with data-driven AI Get accurate, actionable data insights in minutes without needing to learn SQL or Python. Ask questions in plain English and see results that are...",
+    "url": "https://www.linkedin.com/company/findlyai",
+    "pass": 3
+   },
+   {
+    "quote": "Findly - LinkedIn Findly | 26 followers on LinkedIn. Smart AI matching between clients and verified professionals based on experience & rating.",
+    "url": "https://www.linkedin.com/company/findlybot",
+    "pass": 3
+   },
+   {
+    "quote": "60+ \"Findly\" profiles | LinkedIn View the profiles of professionals named \"Findly\" on LinkedIn. There are 60+ professionals named \"Findly\", who use LinkedIn to exchange information, ideas, and...",
+    "url": "https://ca.linkedin.com/pub/dir/+/Findly",
+    "pass": 3
+   },
+   {
+    "quote": "Pedro Paulo Nascimento - Findly (YC S22) | LinkedInFindly Hay - Revolut | LinkedInWill Findlay - Senior Strength and Power Coach | LinkedInFindly Nonprofit Organization - Not-for-profit ... - LinkedIn Interested in creating functional teams, great culture and help people to become the best… · Experience: Findly (YC S22) · Education: Y Combinator · Location: London · 500+ connections on LinkedIn. V",
+    "url": "https://uk.linkedin.com/in/pedromnasc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Downtown Findlay | Findlay OH - FacebookFindly - Reclutamiento y seleccion - FacebookFindly - FacebookFindly - FacebookFindly - FacebookCity of Findlay- Mayor's Office - FacebookFindly - Facebook Oct 16, 2026 · Downtown Findlay, Findlay. 15,659 followers · 153 talking about this · 7,062 were here. Come enjoy Findlay's vibrant downtown; with family-owned shops, pubs, and lots of historic architect ",
+    "url": "https://www.facebook.com/DowntownFindlay/",
+    "pass": 3
+   },
+   {
+    "quote": "Findly - Reclutamiento y seleccion - Facebook Oct 16, 2024 · Si buscas estabilidad y un trabajo que marque la diferencia, ¡esta es tu oportunidad! 🌟 Para conocer la ubicación exacta y agendar tu cita, envía un WhatsApp con la palabra \"GUARDIA\" y asegúrate tu lugar. 📲 Findly - Reclutamiento y seleccion updated their profile picture.",
+    "url": "https://www.facebook.com/findlymx/",
+    "pass": 3
+   },
+   {
+    "quote": "Findly - Facebook Findly. 6,161 likes · 7,750 talking about this. Welcome to FINDLY , where sharp eyes win . Spot , solve , win . Follow, like and share videos .",
+    "url": "https://www.facebook.com/61591005797232/",
+    "pass": 3
+   },
+   {
+    "quote": "Findly - Facebook Apr 1, 2024 · Posts Step into the light with our app's fresh new look! ☀️ Findly Update: Light mode",
+    "url": "https://www.facebook.com/findlyai/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.findly.ai/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.perplexity.ai/ja/hub/customers/findly",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://findy.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itmedia.co.jp/business/articles/2511/06/news024.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.englishfriendlyjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://skywork.ai/skypage/en/findly-ai-japan-travel/1976822490346483712",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://findlayecondev.com/40-years-that-shaped-findlay-our-friendship-with-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.findlay.edu/academics/business-humanities/japanese/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.behance.net/gallery/219406489/FINDLY-Freelancer-Finder-App-UIUX-Case-Study-IOS",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://theharrisconsultinggroup.com/case-study/findly/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canva.com/partners/reseller/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.t-mobile.com/business/partner-recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/496131-94",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/findly-1/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acquirezy.com/organization/findly",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/509469-40",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/panpot/n/ne334f8303c06",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kzstyle9426",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/findlyai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/findly_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ReviewFindly",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/_Findly",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/findlyai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/findlybot",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/pub/dir/+/Findly",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/pedromnasc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DowntownFindlay/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/findlymx/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61591005797232/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/findlyai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/kzstyle9426",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/findlyai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/_Findly",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Findly 日本 導入",
+   "results": [
+    "https://www.perplexity.ai/ja/hub/customers/findly",
+    "https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360",
+    "https://findy.co.jp/",
+    "https://www.itmedia.co.jp/business/articles/2511/06/news024.html",
+    "https://findy.co.jp/3404/",
+    "https://prtimes.jp/main/html/rd/p/000000183.000045379.html",
+    "https://www.jebl.co.jp/wp/wp-content/uploads/2026/11/20261127_JRGにfind導入（連絡先記載なし）.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Findly 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Findly Japan",
+   "results": [
+    "https://www.englishfriendlyjapan.com/",
+    "https://skywork.ai/skypage/en/findly-ai-japan-travel/1976822490346483712",
+    "https://findlayecondev.com/40-years-that-shaped-findlay-our-friendship-with-japan/",
+    "https://www.findlay.edu/academics/business-humanities/japanese/",
+    "https://japanwestfindlay.com/",
+    "https://findy.co.jp/en/recruit/",
+    "https://findy.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Findly manufacturing customer case study",
+   "results": [
+    "https://www.findly.ai/use-cases/consulting-business",
+    "https://www.behance.net/gallery/219406489/FINDLY-Freelancer-Finder-App-UIUX-Case-Study-IOS",
+    "https://theharrisconsultinggroup.com/case-study/findly/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.findly.ai/use-cases/supply-chain-optimization",
+    "https://azure.microsoft.com/en-us/resources/customer-stories/",
+    "https://www.aptlyable.com/case-studies/findlay-toyota-cold-lead-reactivation"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Findly white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.canva.com/partners/reseller/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.bartendersoftware.com/partners",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.autodesk.com/support/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Findly founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/496131-94",
+    "https://www.cbinsights.com/company/findly-1/financials",
+    "https://acquirezy.com/organization/findly",
+    "https://pitchbook.com/profiles/company/509469-40",
+    "https://startupintros.com/orgs/findly",
+    "https://getlatka.com/companies/findly.ai",
+    "https://www.datanyze.com/companies/findly-yc-s22/1333814850"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Findly",
+   "results": [
+    "https://note.com/panpot/n/ne334f8303c06",
+    "https://note.com/fab_kanano",
+    "https://note.com/kzstyle9426",
+    "https://note.com/kzstyle9426/n/n5b01ef048581?hl=en",
+    "https://note.com/mako_cbrealty",
+    "https://note.com/rinkalyn/n/nf0790462fefb",
+    "https://note.com/ac_mizullie/n/n2f4d37e31ed2"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Findly",
+   "results": [
+    "https://x.com/findlyai",
+    "https://x.com/findly_ai",
+    "https://x.com/ReviewFindly",
+    "https://x.com/_Findly",
+    "https://x.com/ufindlay",
+    "https://x.com/FootballFindlay",
+    "https://x.com/FindlayFootball"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Findly",
+   "results": [
+    "https://www.linkedin.com/company/findlyai",
+    "https://www.linkedin.com/company/findlybot",
+    "https://ca.linkedin.com/pub/dir/+/Findly",
+    "https://uk.linkedin.com/in/pedromnasc",
+    "https://nz.linkedin.com/in/findly-hay-67a544323",
+    "https://uk.linkedin.com/in/will-findlay-2a876b140",
+    "https://ca.linkedin.com/in/findly"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Findly",
+   "results": [
+    "https://www.facebook.com/DowntownFindlay/",
+    "https://www.facebook.com/findlymx/",
+    "https://www.facebook.com/61591005797232/",
+    "https://www.facebook.com/findlyai/",
+    "https://www.facebook.com/61577227217504/",
+    "https://www.facebook.com/CityOfFindlayOhio/",
+    "https://www.facebook.com/FindlyFinds/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Findly note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/kzstyle9426",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/yuichiro826",
+    "https://findy.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Findly X 投稿",
+   "results": [
+    "https://x.com/findlyai",
+    "https://xfindly.com/",
+    "https://app.xfindly.com/",
+    "https://x.com/_Findly",
+    "https://github.com/Amlytn/Findly",
+    "https://docs.findly.ai/docs/app/main/getting-started",
+    "https://www.find.ly/login"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）"
+ }
+}

@@ -1,0 +1,1863 @@
+{
+ "name": "Gadget",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T09:40:23.228225+00:00",
+ "official_url": "https://gadget.dev",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$6,000",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$8,500,000",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "43 Eccles St, B, Ottawa, Ontario K1R 6S3, CA",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2020",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Product review app for Shopify stores",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "with a spreadsheet UI.",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "customized for each project.",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "pre-wired to your API.",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "with built-in previews.",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-scale infrastructure",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "+6bn webhooks processed",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "Tooling to help you build faster, wherever you prefer",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "on projects without stepping on each other’s toes.",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "Customizable plan selection pages. Just add in your pricing.",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "Each project starts with a postgres database out of the box that scales as your app grows",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "by completing more projects and eliminating maintenance.",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "with Gadget, UPEZ went from a passion project to an investment-backed company.",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "It takes away any of the orchestration we have to do to deploy to production",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "Gadget's basically a full-stack dev team in my back pocket. I get the backend best practices I need, and",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "that makes sure all of my projects are running smoothly.",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-purchase checkout UI extension",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "Product recommendation quiz",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated product tagger",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "Fork and extend one of our pre-built",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "to jump start your next project.",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "Launch a product quiz",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "“We’ve built 3 apps in the past 3 months using Gadget. Without it, this probably would have taken 6 to 8 months.”",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "“@gadget_dev is insanely good. In many years of poking away at @Shopify app dev I have never felt more expressive. Amazing docs, wonderful workflows, and it already feels like a huge superpower for our business.”",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "The last time I played around with it it was a little raw, but now it's a fully-fledged IDE, and probably the best IDE I have ever used. Lot of built-in goodies.I am bullish and excited to build some apps with it. 🔥”",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver projects 10x faster with everything you need to build and run web apps with ease, stitched together from the start.",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "With Gadget, your developers focus on what makes each project unique. They build more and maintain less, while your business earns more and burns less.",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "on projects with hosting, full-stack infra, and essential features like auth and billing built-in.",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security practices",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Move on to the next project.",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "SSL certificate provisioning and management",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Cloudflare DDoS prevention",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Build for enterprise.",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Standardize architecture practices",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "across projects, with our battle-tested framework.",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "led to more projects and increased revenue.",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Product recommendation quiz",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-scale apps to synchronize and enrich client data with external tools.",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "for the most common projects",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Launch a product quiz",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "How quickly can developers build common projects?",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Automatic Shopify product tagger",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Shopify pre-purchase upsell extension",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Product information management system",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Custom discount logic for Shopify products",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Shopify product recommendation quiz",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Join the Gadget partner program and earn 20% from every client referral.",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Personalized onboarding",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Pair programming on demand",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "See how our customers have increased revenue, improved code quality and accelerated their development speed by over 5x.",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Histora: A Shopify history tracking app that solves product management pain points",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Aligent Shifted from Custom Projects to Product-Based Development",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Uncap built a B2B app suite with Gadget AI and joined the Shopify Enterprise Solution Center",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Rewind was able to build, test, and launch a public app for their Protection Suite in less than a month",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "From side project to fully-funded business: How Upnova turned a profit in less than a year with Gadget",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How SuprImg scaled to handle 2.5x more traffic when featured on the Shopify App Store",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Not just smoke and mirrors: How Gadget automated pricing updates for products featured on Planet of the Vapes’ popular blog",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "From one-off projects to recurring revenue: How Gadget helped a freelancer become a full-stack app developer",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Alleyoop used Gadget to create a bespoke Shopify Product Customizer app",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "From first line of code to App store submission in seven days: How Alumworks used Gadget to ensure their AI-powered product was first to market",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "It's become an essential part of our toolset.",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "“We’ve been building apps for a few long-term looking, VC-backed apps and Gadget has been part of their build plans for its ease of use. We’ve been loving it and the brands we’ve worked with have too.”",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "led to more projects and increased revenue.",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "30% increase in revenue",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "See how our customers have increased revenue, improved code quality and accelerated their development speed by over 5x.",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Victoria Garland unlocked 50% revenue growth with Gadget",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Craftberry increased revenue by 30% and doubled their staff by building with Gadget",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Gadget helped Shopify Plus agency, on/Sight, increase revenue and triple its development capacity",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Stronger eCommerce increased client revenue by 17% by building a complex bundling app with Gadget",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "From one-off projects to recurring revenue: How Gadget helped a freelancer become a full-stack app developer",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Dear Digital unlocked millions in client revenue by building with Gadget",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "More money, less problems: How Media Carry used Gadget to open a new revenue stream for their agency",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "resulting in increased revenue",
+    "url": "https://gadget.dev/partners",
+    "pass": 1
+   },
+   {
+    "quote": "30% revenue increased",
+    "url": "https://gadget.dev/partners",
+    "pass": 1
+   },
+   {
+    "quote": "“We've been building apps for a few long-term looking, VC-backed apps and Gadget has been part of their build plans for its ease of use. We've been loving it and the brands we've worked with have too.”",
+    "url": "https://gadget.dev/partners",
+    "pass": 1
+   },
+   {
+    "quote": "30% revenue increase",
+    "url": "https://gadget.dev/solutions/app-developers",
+    "pass": 1
+   },
+   {
+    "quote": "Fixed a false configuration mismatch warning for Shopify apps using framework version 1.7 or later. Development and production TOML files are now compared by value, so differences in spacing, comments, key order, or array formatting won't trigger warnings in the deploy panel or",
+    "url": "https://gadget.dev/resources/changelog",
+    "pass": 1
+   },
+   {
+    "quote": "Cancelling jobs doesn’t pause the queue. New jobs arriving while cancellation is in progress may also be cancelled.",
+    "url": "https://gadget.dev/resources/changelog",
+    "pass": 1
+   },
+   {
+    "quote": "We've added drag-and-drop functionality for reordering roles directly on the access control / permissions page. This update allows you to arrange role columns by dragging headers, similar to column reordering in the data viewer. Previously, role order could only be modified by manually editing",
+    "url": "https://gadget.dev/resources/changelog",
+    "pass": 1
+   },
+   {
+    "quote": ": Select multiple rows via checkboxes and use the \"Copy records\" button to copy all selected rows as a JSON array.",
+    "url": "https://gadget.dev/resources/changelog",
+    "pass": 1
+   },
+   {
+    "quote": "Arrange columns on a model's data page",
+    "url": "https://gadget.dev/resources/changelog",
+    "pass": 1
+   },
+   {
+    "quote": "returns a flat array of records:",
+    "url": "https://gadget.dev/resources/changelog",
+    "pass": 1
+   },
+   {
+    "quote": "30% increase in revenue",
+    "url": "https://gadget.dev/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Thankfully, Gadget handles this under-the-covers part of the tech stack, reducing the amount of time and effort required for Simon to spin up these parts of an application.",
+    "url": "https://gadget.dev/blog/case-study-alleyoop",
+    "pass": 1
+   },
+   {
+    "quote": "More money, less problems: How Media Carry used Gadget to open a new revenue stream for their agency",
+    "url": "https://gadget.dev/blog/case-study-onelive",
+    "pass": 1
+   },
+   {
+    "quote": "Every merchant onboarded required the StoreLocators team to access the Shopify store and manually inject custom code. The process was not only time-consuming but created significant friction - merchants were understandably hesitant to grant store access to a third party, and would often refuse. \"We couldn’t scale revenue quickly enough because of how manual our sales process was,\" Ivan explained.",
+    "url": "https://gadget.dev/blog/storelocators-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to Gadget, we have time to invest deeply into our sales process and finally ramp up revenue",
+    "url": "https://gadget.dev/blog/storelocators-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The technical barrier of scaling on Shopify is handled by Gadget, eliminating any operational bottlenecks for growth.",
+    "url": "https://gadget.dev/blog/storelocators-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Gadget completely removed the technical barriers that had been limiting StoreLocators' growth potential. No more awkward conversations about store access or custom code injection. Instead, StoreLocators can now confidently pitch a professional Shopify app that merchants have full control over.",
+    "url": "https://gadget.dev/blog/storelocators-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Ivan said, \"Thanks to Gadget, we have time to invest deeply into our sales process and finally ramp up revenue.”",
+    "url": "https://gadget.dev/blog/storelocators-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "For the long term though, Bigside Tech is hoping to expand Smart Sections to include a revenue sharing model that any developer can take advantage of if they’re looking to learn or find a way to get into Shopify app building.",
+    "url": "https://gadget.dev/blog/smart-sections-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Shopify themes are often too restrictive for small businesses, who don’t have the resources to hire external developers to customize every part of their product pages.",
+    "url": "https://gadget.dev/blog/smart-sections-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Sankei Studio Ghibli Mini Plus+ Arrietty's Living Room Diorama Kit",
+    "url": "https://www.japantrendshop.com/",
+    "pass": 3
+   },
+   {
+    "quote": "My Neighbor Totoro Sounds of a Starry Night Lap Blanket",
+    "url": "https://www.japantrendshop.com/",
+    "pass": 3
+   },
+   {
+    "quote": ", is that they are bulky. As a result, some houses ditch washing machines entirely to rely on laundromats, saving space. But what do you do when you are traveling? For most people, the answer is to just pack extra sets of clothes. Can't exactly carry a huge washing machine along with you now, can't you? At least not a normal one. But for Japan, that's not an acceptable solution.",
+    "url": "https://www.bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": ", but they don't work that well in the sweltering sun and are only moderately effective. Not to mention, they can be expensive and a bit inconvenient to carry around.",
+    "url": "https://www.bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Hot and humid summers are a problem in many parts of the world. Air conditioners are the accepted way to deal with heat, but they only work in enclosed environments. What about the outdoors, then? For most of the world, the answer is to just grin and bear it, because it isn't like you can carry cooling gadgets with you. There are some",
+    "url": "https://www.bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "The device is relatively small, weighing only 5.9 ounces, and it consumes 10 watts of power. It comes with a controller, a carry bag, and a USB adapter. The instructions are in Japanese; however, the device is intuitive enough that you can figure it out regardless of what language you speak.",
+    "url": "https://www.slashgear.com/2242426/useful-unique-gadgets-technology-only-find-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "If you've been to a Japanese restaurant where low tables require you to sit on the ground, you might know the danger of getting cold feet, which has nothing to do with getting married. Sitting at those low tables can leave your feet feeling chilly, which is why the",
+    "url": "https://www.slashgear.com/2242426/useful-unique-gadgets-technology-only-find-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Gadget",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Gadget?",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Gadget have?",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget Software Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/gadget-software-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget Software Revenue",
+    "url": "https://prospeo.io/c/gadget-software-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Gadget Software",
+    "url": "https://prospeo.io/c/gadget-software-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/gadget-software-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/gadget-software-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/gadget-software-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Gadget Software?",
+    "url": "https://prospeo.io/c/gadget-software-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget Software generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/gadget-software-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/gadget-software-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/gadget-software-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Extensible login forms, with email and Google SSO working out of the box.",
+    "url": "https://gadget.dev/",
+    "pass": 1
+   },
+   {
+    "quote": "The older version of this app would email mockups of the desired customizations to buyers within 24 hours of completed purchases. To offer customers a better experience and increase conversion rate, the Branded team brought in",
+    "url": "https://gadget.dev/blog/case-study-alleyoop",
+    "pass": 1
+   },
+   {
+    "quote": "Without an automated onboarding flow, email sequences, or self-service configuration, every aspect of the customer journey required manual intervention. The business had hit a ceiling that only a proper Shopify app could solve.",
+    "url": "https://gadget.dev/blog/storelocators-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/gadget-software-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Craftberry case study",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Craftberry case study",
+    "url": "https://gadget.dev/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by world-class teams that want to ship fast",
+    "url": "https://gadget.dev/solutions/ecommerce-brands",
+    "pass": 1
+   },
+   {
+    "quote": "Smart Sections case study",
+    "url": "https://gadget.dev/solutions/solo-devs",
+    "pass": 1
+   },
+   {
+    "quote": "Reliable apps and extensions used by one store or thousands.",
+    "url": "https://gadget.dev/solutions/solo-devs",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent asset build failures caused by build process interruptions",
+    "url": "https://gadget.dev/resources/changelog",
+    "pass": 1
+   },
+   {
+    "quote": "during deployments, even when the underlying build completed successfully. This was caused by the build process being interrupted during routine infrastructure scaling. Builds now properly complete before the system recycles resources.",
+    "url": "https://gadget.dev/resources/changelog",
+    "pass": 1
+   },
+   {
+    "quote": "Storage used by search indexes, billed per GB per month and prorated hourly.",
+    "url": "https://gadget.dev/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "After World War II, Japan turned the industrial foundation that had sustained its war effort into a thriving consumer tech sector. Japan's tech revolution sent ripples across the globe, establishing Japan as the de facto leader of consumer technology. Gadgets like the Sony Walkman and CASIO calculator watches were some of the",
+    "url": "https://www.bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers / Brands",
+    "url": "https://www.japantrendshop.com/gadgets-c-25.html",
+    "pass": 3
+   },
+   {
+    "quote": "Japan has long been one of the leading manufacturers of robots, whether it's the latest industrial robot or a complex toy that's designed to entertain children. One such Japanese product is the",
+    "url": "https://www.slashgear.com/2242426/useful-unique-gadgets-technology-only-find-in-japan/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Join the Gadget partner program and earn 20% from every client referral.",
+    "url": "https://gadget.dev/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "The Gadget Partner Program is designed to help you build and ship faster, and get back to focusing on what matters most: your clients.",
+    "url": "https://gadget.dev/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Join leading agencies making the switch to Gadget and experience the difference a full-stack platform can make.",
+    "url": "https://gadget.dev/blog/case-study-alleyoop",
+    "pass": 1
+   },
+   {
+    "quote": "Join leading agencies making the switch to Gadget and experience the difference a full-stack platform can make.",
+    "url": "https://gadget.dev/blog/case-study-onelive",
+    "pass": 1
+   },
+   {
+    "quote": "Join leading agencies making the switch to Gadget and experience the difference a full-stack platform can make.",
+    "url": "https://gadget.dev/blog/case-study-potv",
+    "pass": 1
+   },
+   {
+    "quote": "Join leading agencies making the switch to Gadget and experience the difference a full-stack platform can make.",
+    "url": "https://gadget.dev/blog/storelocators-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Join leading agencies making the switch to Gadget and experience the difference a full-stack platform can make.",
+    "url": "https://gadget.dev/blog/smart-sections-case-study",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "GADGET公式サイト – 株式会社GADGETは『創る、をつなげる",
+    "url": "https://gadgetinc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "廉価版3D×OOHリリース＆代理店募集",
+    "url": "https://gadgetinc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "米国eleven Labs社に10種類の日本語音声を提供",
+    "url": "https://gadgetinc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "リンクス、スクウェアUSAなどを経て、株式会社4Dブレインを設立、長年に渡りデジタルコンテンツ制作の最前線を走る",
+    "url": "https://gadgetinc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "一般社団法人VFX-JAPAN創設者、株式会社スプリューム社外取締役、株式会社Punkt相談役、プロデューサー、監督、VFXスーパーバイザー",
+    "url": "https://gadgetinc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "〒150-0002 東京都渋谷区渋谷3-5-16",
+    "url": "https://gadgetinc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "経営陣、SAI Global Japan Fund I LLLP 、他",
+    "url": "https://gadgetinc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "SAI Global Japan Fund 1,LLLP等を引受先とする総額110万ドルのシード資金調達を実施",
+    "url": "https://gadgetinc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中野区より東京都渋谷区（現住所）に本社移転",
+    "url": "https://gadgetinc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Audible Inc.、Eleven labs japan合同会社、株式会社NTTドコモ、NTTテクノクロス株式会社、日本電信電話株式会社、株式会社アクロスエンタテインメント、ユニカ株式会社、株式会社電通、株式会社D2C R、株式会社電通サイエンスジャム、株式会社ジェイアール東日本企画、協立広告株式会社、株式会社東急エージェンシー、株式会社広美、株式会社クオラス、株式会社創通、株式会社テレビ東京、Famous Heart Li,ited、東京テアトル株式会社、株式会社手塚プロダクション、松竹株式会社、日鉄ソリューションズ株式会社、株式会社竹書房、株式会社ＫＡＤＯＫＡＷＡ 他",
+    "url": "https://gadgetinc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "技適なし海外ガジェットは日本で使えるか — Gadget Terminal",
+    "url": "https://gadgetterminal.com/features/giteki.html",
+    "pass": 3
+   },
+   {
+    "quote": "技適マークのない海外ガジェットを日本で使うとどうなるか",
+    "url": "https://gadgetterminal.com/features/giteki.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本で免許不要の 920MHz 帯（ARIB STD-T108）に対応した技適取得機でなければ使えません",
+    "url": "https://gadgetterminal.com/features/giteki.html",
+    "pass": 3
+   },
+   {
+    "quote": "LoRa がその典型で、EU は 868MHz、米国は 915MHz、日本は 920MHz 帯です",
+    "url": "https://gadgetterminal.com/features/giteki.html",
+    "pass": 3
+   },
+   {
+    "quote": "「技適を取っていないだけ」ではなく、そもそも日本で割り当てられていない周波数を使う設定で出荷されている",
+    "url": "https://gadgetterminal.com/features/giteki.html",
+    "pass": 3
+   },
+   {
+    "quote": "技適のない無線機を日本国内で販売するのは違法なので、メーカー公式か日本の正規代理店が国内で売っている時点で、技適は通っているとみなせます",
+    "url": "https://gadgetterminal.com/features/giteki.html",
+    "pass": 3
+   },
+   {
+    "quote": "販売元がメーカーか正規代理店かを見てください",
+    "url": "https://gadgetterminal.com/features/giteki.html",
+    "pass": 3
+   },
+   {
+    "quote": "FCC ID や CE マークなど、日本の技適に相当する海外の認証を取得している",
+    "url": "https://gadgetterminal.com/features/giteki.html",
+    "pass": 3
+   },
+   {
+    "quote": "「メーカーが日本に発送してくれるなら合法」",
+    "url": "https://gadgetterminal.com/features/giteki.html",
+    "pass": 3
+   },
+   {
+    "quote": "海外メーカーは日本の電波法を確認する義務を負いません",
+    "url": "https://gadgetterminal.com/features/giteki.html",
+    "pass": 3
+   },
+   {
+    "quote": "スマートグラス・ARグラス、日本で正規に買えるもの — Gadget Terminal",
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本の正規ルートで買えるものだけを、用途別に並べました",
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "pass": 3
+   },
+   {
+    "quote": "メガネの形をしたガジェットは、ここ1年で日本でも一気に買えるようになりました",
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "pass": 3
+   },
+   {
+    "quote": "とはいえ、海外で話題になるスマートグラスのうち、日本で正規に買えるものはまだ一部です",
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "pass": 3
+   },
+   {
+    "quote": "メーカー直販か、日本の正規代理店・ディストリビューターが国内で販売している",
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本では2026年5月21日に発売されました",
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "pass": 3
+   },
+   {
+    "quote": "ルックスオティカジャパンの発表によれば、今回の発売に合わせて日本語に対応し、ライブ翻訳の対応言語も今後増える予定です",
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "pass": 3
+   },
+   {
+    "quote": "2026年5月21日にMetaとルックスオティカジャパンが日本での販売開始を発表している",
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "pass": 3
+   },
+   {
+    "quote": "出典: 株式会社Acalie プレスリリース（PR TIMES）",
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Acalie（Even Realitiesの日本のディストリビューター）経由で、ビックカメラ・ヨドバシカメラの店頭とオンラインで販売",
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "pass": 3
+   },
+   {
+    "quote": "XREALは日本法人を持ち、日本語の公式ショップを運営しています",
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本で発売されたのはカメラとスピーカーを持つ通常のRay-Ban Meta（Gen 2）とOakley Metaで、Displayは今回の日本発売に含まれていません",
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "pass": 3
+   },
+   {
+    "quote": "— 海外では発表済みですが、掲載時点で日本向けの発売告知がありません",
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "pass": 3
+   },
+   {
+    "quote": "— 2026年9月に発表されたばかりで、ドル建ての価格しか出ておらず、日本での発売も技適も確認できていません",
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "pass": 3
+   },
+   {
+    "quote": "HUAWEIは音楽用の「HUAWEI Eyewear 2」を日本でも販売していますが、AI Glassesについては日本での発売告知を確認できませんでした",
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Gadgets, Fashion, Beauty, Snacks and more | Japan Trend Shop",
+    "url": "https://www.japantrendshop.com/",
+    "pass": 3
+   },
+   {
+    "quote": "10 Cool Gadgets You Can Only Buy In Japan",
+    "url": "https://www.bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "After World War II, Japan turned the industrial foundation that had sustained its war effort into a thriving consumer tech sector. Japan's tech revolution sent ripples across the globe, establishing Japan as the de facto leader of consumer technology. Gadgets like the Sony Walkman and CASIO calculator watches were some of the",
+    "url": "https://www.bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Doshisha/Japan Trend Shop",
+    "url": "https://www.bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": ", is that they are bulky. As a result, some houses ditch washing machines entirely to rely on laundromats, saving space. But what do you do when you are traveling? For most people, the answer is to just pack extra sets of clothes. Can't exactly carry a huge washing machine along with you now, can't you? At least not a normal one. But for Japan, that's not an acceptable solution.",
+    "url": "https://www.bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": ", but Japan likes its nifty gadgets.",
+    "url": "https://www.bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Konica Minolta/Japan Trend Shop",
+    "url": "https://www.bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "The idea of using an umbrella to shade from the sun is nothing new. But when dealing with Japanese summers, it falls short of doing anything. Simple shade can block the sun, but what about the stifling heat around you? There are other",
+    "url": "https://www.bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Robot vacuum cleaners aren't unique to Japan. They have become popular worldwide, and iRobot is one of the",
+    "url": "https://www.bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": ". But Japanese apartments pose some unique challenges that make the general iRobot Roomba unsuitable. Chiefly, the problem is size. Tokyo apartments can be really small, with the furnishings leaving little room for a Roomba to maneuver. Not to mention the amount of space the charging station takes up.",
+    "url": "https://www.bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "This is one of the products the company went on to sell globally, though its small size and relatively expensive price tag meant it was not the market favorite. Not to mention the weaker battery, compared to the larger models. But in Japan, with its smaller-than-average apartments and cultural disposition for space efficiency, the Roomba Mini is a winner.",
+    "url": "https://www.bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "We started our list with a relatively normal washing machine, and progressively touched upon more creatively Japanese gadgets. But this is probably the weirdest gadget on this list – ArchelisFX. Or, as it is more commonly known, a wearable chair. Yes, you heard that right. Crazy as it may sound, Archelis is a Japanese invention that lets you sit in midair. But how does that even work?",
+    "url": "https://www.bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Gadgets | Japan Trend Shop",
+    "url": "https://www.japantrendshop.com/gadgets-c-25.html",
+    "pass": 3
+   },
+   {
+    "quote": "The latest gadgets, toys and games from Japan",
+    "url": "https://www.japantrendshop.com/gadgets-c-25.html",
+    "pass": 3
+   },
+   {
+    "quote": "Buy the latest gadgets from Japan",
+    "url": "https://www.japantrendshop.com/gadgets-c-25.html",
+    "pass": 3
+   },
+   {
+    "quote": "Amazing, awesome, and WTF gadgets from Japan",
+    "url": "https://www.japantrendshop.com/gadgets-c-25.html",
+    "pass": 3
+   },
+   {
+    "quote": "Selected audio and camera gadgets from Japan",
+    "url": "https://www.japantrendshop.com/gadgets-c-25.html",
+    "pass": 3
+   },
+   {
+    "quote": "Buy Japanese watches and clocks",
+    "url": "https://www.japantrendshop.com/gadgets-c-25.html",
+    "pass": 3
+   },
+   {
+    "quote": "Innovative robots and models from Japan",
+    "url": "https://www.japantrendshop.com/gadgets-c-25.html",
+    "pass": 3
+   },
+   {
+    "quote": "Buy quality sports and outdoor goods from Japan",
+    "url": "https://www.japantrendshop.com/gadgets-c-25.html",
+    "pass": 3
+   },
+   {
+    "quote": "Buy Japanese emergency and safety goods for earthquake, floods, and other disasters",
+    "url": "https://www.japantrendshop.com/gadgets-c-25.html",
+    "pass": 3
+   },
+   {
+    "quote": "Unique Japanese toys for all ages and genders",
+    "url": "https://www.japantrendshop.com/gadgets-c-25.html",
+    "pass": 3
+   },
+   {
+    "quote": "Amazing games from Japan",
+    "url": "https://www.japantrendshop.com/gadgets-c-25.html",
+    "pass": 3
+   },
+   {
+    "quote": "Best Japanese design and functionality",
+    "url": "https://www.japantrendshop.com/gadgets-c-25.html",
+    "pass": 3
+   },
+   {
+    "quote": "Fine selection of home & interior items from Japan",
+    "url": "https://www.japantrendshop.com/gadgets-c-25.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ガジェット (電子機器) - Wikipedia — ガジェット (電子機器) ガジェット （英: gadget）は、「目新しい 道具」、「面白い小物」といった意味を持つ 外来語 であり [1] 、主に携帯用の小型 電子機器 類を指す用語である [2]。",
+    "url": "https://ja.wikipedia.org/wiki/ガジェット_(電子機器)",
+    "pass": 3
+   },
+   {
+    "quote": "GADGET公式サイト – 株式会社GADGETは『創る、をつなげる。』をミッシ... — お客様に提供しています。 個々の事業は絶え間なく進化し続けるとともに、 来るべき真の意味での\"リアルとバーチャルの融合\"の時代に「音」と「映像」を 高度にインテグレートした『サービス』で世界に挑戦する。 それがGADGETのミッションです。",
+    "url": "https://gadgetinc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "技適なし海外ガジェットは日本で使えるか — Gadget Terminal — Sep 2, 2026 · 現実的にはこれが最も確実です。 技適のない無線機を日本国内で販売するのは違法なので、メーカー公式か日本の正規代理店が国内で売っている時点で、技適は通っているとみなせます。 罠は2つあります。 並行輸入品 と、 マーケットプレイスの出品 です。",
+    "url": "https://gadgetterminal.com/features/giteki.html",
+    "pass": 3
+   },
+   {
+    "quote": "スマートグラス・ARグラス、日本で正規に買えるもの — Gadget Termina... — Oct 3, 2026 · メガネの形をしたガジェットは、ここ1年で日本でも一気に買えるようになりました。 2026年だけでも、1月にOWNDAYSのオーディオグラス、4月にEven G2、5月にRay-Ban Metaが国内で発売されています。",
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Gadgets, Fashion, Beauty, Snacks and more | Japan ... — Featured extensively in international media, the daily updated range of latest products includes Japanese appliances, home and kitchen items, beauty and cosmetic products, whacky gifts and much more.",
+    "url": "https://www.japantrendshop.com/",
+    "pass": 3
+   },
+   {
+    "quote": "10 Cool Gadgets You Can Only Buy In Japan - BGR — Jul 10, 2026 · Japan is packed with niche and quirky gadgets you can't buy elsewhere, and they use ingenious design to solve common problems in the home and on the road.",
+    "url": "https://bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Gadgets - Japan Trend Shop — Buy incredible and innovative gadgets, electronics, and tech items exclusive to Japan",
+    "url": "https://www.japantrendshop.com/gadgets-c-25.html",
+    "pass": 3
+   },
+   {
+    "quote": "15 Unique And Useful Gadgets You Can Only Find In Japan — Aug 25, 2026 · Japanese gadget makers have come up with some wonderfully odd ideas, from robot cats and snack dispensers to gadgets built for everyday convenience.",
+    "url": "https://www.slashgear.com/2242426/useful-unique-gadgets-technology-only-find-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "10 Best Japanese Gadgets to Buy: Your Ultimate Guide to Cool ... — Aug 3, 2026 · To save you from endless scrolling and retail confusion, we have compiled a curated list of ten must-buy gadgets that represent the absolute pinnacle of Japanese ingenuity, practicality, and fun.",
+    "url": "https://gadgetslogs.com/gadgets/best-japanese-gadgets-to-buy/",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget | Case studies — See how our customers have increased revenue, improved code quality and accelerated their development speed by over 5x.",
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "The Gadget Company - Customer Case Study — The Gadget Company partnered with Visigility to solve key challenges. \"The Gadget Company - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/visigility/case-study/the-gadget-company-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Online Gadget Store - Customer Case Study — Online Gadget Store partnered with TrendLine Global (Information Technology and Services) to solve key challenges. \"Online Gadget Store - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/trendline-global/case-study/online-gadget-store-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget Revenue, Funding & Valuation - prospeo.ioGadget Software 2026 Company Profile: Valuation, Funding ...Gadget Software Revenue, Funding & Valuation - prospeo.ioGadget – Revenue Estimate & Market Landscape – 2026 – OttawaGadget: Revenue, Competitors, Alternatives - GrowjoGadget Revenue 2023: $5.8M Est. - LATKAGadget - 2026 Company Profile, Team, Funding & Competitors ... — Gadget has revenue o",
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget Software 2026 Company Profile: Valuation, Funding ...Gadget Software Revenue, Funding & Valuation - prospeo.ioGadget – Revenue Estimate & Market Landscape – 2026 – OttawaGadget: Revenue, Competitors, Alternatives - GrowjoGadget Revenue 2023: $5.8M Est. - LATKAGadget - 2026 Company Profile, Team, Funding & Competitors ... — Information on valuation, funding, cap tables, investors, and execut",
+    "url": "https://pitchbook.com/profiles/company/484785-55",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget Software Revenue, Funding & Valuation - prospeo.io — Gadget Software has revenue of $427,775, estimated valuation of $1,400,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/gadget-software-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget – Revenue Estimate & Market Landscape – 2026 – Ottawa — According to data, Gadget has estimated revenue of $11.7M, team of around 80+ employees, centered in Ottawa, with ongoing milestones reached.",
+    "url": "https://compworth.com/company/gadget",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget: Revenue, Competitors, Alternatives - Growjo — Gadget top competitors are Bluink Ltd., Pjili and Wattpad and they have annual revenue of $11.7M and 81 employees.",
+    "url": "https://growjo.com/company/Gadget",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Today's Gadget News Summary (November 18, 2026) | RTX 50 ... Nov 18, 2026 · Hello, this is Izuriru. I have summarized the interesting news about gadgets and PC parts. Reports of RTX 50 Series Production CutsDue to memory shortages, it is reported that production of the GeForce RTX 50 series could be cut by up to 40% in early 2026. The impact is said to be particularly",
+    "url": "https://note.com/izur1ru/n/n7c0e66f0cb5f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[November 20, 2026] Latest PC & Gadget Trend News Nov 20, 2026 · A summary of this morning's notable PC gadget and peripheral announcements, detailed specs, and highlights.",
+    "url": "https://note.com/gentle_lupine925/n/nceb25dbbdd8b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget News編集部 / ガジェット紹介｜note 元家電量販店スタッフが運営するガジェット専門メディア「Gadget News」。 10年以上にわたり、実際に使って検証した家電・スマホ・便利アイテムをレビュー。 経験に基づくリアルな視点と専門的な知識を活かし、本当に信頼できる情報をお届けします。",
+    "url": "https://note.com/gadget_news",
+    "pass": 3
+   },
+   {
+    "quote": "Yodobashi Ends 11/30! Gadget Lucky Bags 2027 Arranged by ... 2 days ago · Lucky bag season is finally here! When it comes to the 2027 gadget lucky bags, they are clearly split between those already accepting applications and those that haven't even been announced yet. As of November 29, the two available to enter or buy are Yodobashi's \"Dream Otoshidama Box\" and final",
+    "url": "https://note.com/tono_gadget/n/n7edbc25a8b32?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Today's Gadget News Summary (November 18, 2026) | RTX 50 Production Cut Reports, NVIDIA Announces 'Rubin HPC'｜いずりる",
+    "url": "https://note.com/izur1ru/n/n7c0e66f0cb5f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Today's Gadget News Summary (November 18, 2026) | RTX 50 Production Cut Reports, NVIDIA Announces 'Rubin HPC'",
+    "url": "https://note.com/izur1ru/n/n7c0e66f0cb5f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello, this is Izuriru. I have summarized the interesting news about gadgets and PC parts.",
+    "url": "https://note.com/izur1ru/n/n7c0e66f0cb5f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ Reports of RTX 50 Series Production Cuts",
+    "url": "https://note.com/izur1ru/n/n7c0e66f0cb5f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Due to memory shortages, it is reported that production of the GeForce RTX 50 series could be cut by up to 40% in early 2026. The impact is said to be particularly significant for the GDDR7-equipped RTX 5070 Ti and RTX 5060 Ti 16GB. It seems that memory supply is being prioritized for AI data centers, causing a ripple effect on gaming GPUs. Those planning to build a PC should keep a close eye on p",
+    "url": "https://note.com/izur1ru/n/n7c0e66f0cb5f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ NVIDIA Announces 'Rubin HPC' at SC26",
+    "url": "https://note.com/izur1ru/n/n7c0e66f0cb5f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The next-generation GPU for scientific computing, 'Rubin HPC,' has been announced. It features over 50,000 CUDA cores, approximately three times that of Hopper, supports everything from FP64 to FP4, and is scheduled for release in 2028. Along with this, the expansion of the Vera CPU platform and quantum computing collaborations with IBM and Fermilab were also announced.",
+    "url": "https://note.com/izur1ru/n/n7c0e66f0cb5f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ RTX 5090 / 5080, Signs of Price Drops in Japan",
+    "url": "https://note.com/izur1ru/n/n7c0e66f0cb5f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[November 20, 2026] Latest PC & Gadget Trend News｜ひなたふぐ",
+    "url": "https://note.com/gentle_lupine925/n/nceb25dbbdd8b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[November 20, 2026] Latest PC & Gadget Trend News",
+    "url": "https://note.com/gentle_lupine925/n/nceb25dbbdd8b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A summary of this morning's notable PC gadget and peripheral announcements, detailed specs, and highlights.",
+    "url": "https://note.com/gentle_lupine925/n/nceb25dbbdd8b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. Kensington announces \"Expert Mouse Pro TB900 EQ\" — Featuring 55mm large ball and dual optical sensors",
+    "url": "https://note.com/gentle_lupine925/n/nceb25dbbdd8b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Kensington, the renowned maker of large-ball trackballs, has announced in the US the successor to its flagship model, which features refreshed tracking performance using two sensors.",
+    "url": "https://note.com/gentle_lupine925/n/nceb25dbbdd8b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "DIAMONDEYE Dual Optical Sensors",
+    "url": "https://note.com/gentle_lupine925/n/nceb25dbbdd8b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ": Tracks the 55mm large ball (available in silver/red) over a wide area using two sensors to improve operational precision.",
+    "url": "https://note.com/gentle_lupine925/n/nceb25dbbdd8b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Controls & Multi-Connectivity",
+    "url": "https://note.com/gentle_lupine925/n/nceb25dbbdd8b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget News編集部 / ガジェット紹介｜note",
+    "url": "https://note.com/gadget_news",
+    "pass": 3
+   },
+   {
+    "quote": "充電式カイロ おすすめ10選！冬の指先をもう凍らせない、コスパ最強・大容量・日本製のモデルを徹底比較",
+    "url": "https://note.com/gadget_news",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget News編集部 / ガジェット紹介",
+    "url": "https://note.com/gadget_news",
+    "pass": 3
+   },
+   {
+    "quote": "スマートタグ Android用 おすすめ10選！鍵・財布・見守りに本当に使えるモデルを徹底比較",
+    "url": "https://note.com/gadget_news",
+    "pass": 3
+   },
+   {
+    "quote": "デイパック メンズ向け おすすめ10選！通勤・街歩きで毎日背負いたくなる、軽くてタフな相棒を厳選",
+    "url": "https://note.com/gadget_news",
+    "pass": 3
+   },
+   {
+    "quote": "PCリュック おすすめ10選！満員電車に強い薄型から1泊出張OKの大容量まで徹底比較",
+    "url": "https://note.com/gadget_news",
+    "pass": 3
+   },
+   {
+    "quote": "Yodobashi Ends 11/30! Gadget Lucky Bags 2027 Arranged by Deadline｜TOONO｜ガジェット",
+    "url": "https://note.com/tono_gadget/n/n7edbc25a8b32?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Yodobashi Ends 11/30! Gadget Lucky Bags 2027 Arranged by Deadline",
+    "url": "https://note.com/tono_gadget/n/n7edbc25a8b32?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Lucky bag season is finally here! When it comes to the 2027 gadget lucky bags, they are clearly split between those already accepting applications and those that haven't even been announced yet. As of November 29, the two available to enter or buy are Yodobashi's \"Dream Otoshidama Box\" and final's lucky bags. The most urgent is Yodobashi, as",
+    "url": "https://note.com/tono_gadget/n/n7edbc25a8b32?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "lottery entries close on Monday, November 30 at 11:59 PM",
+    "url": "https://note.com/tono_gadget/n/n7edbc25a8b32?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Here they are in order of earliest deadline, including those that have already ended and those yet to be announced.",
+    "url": "https://note.com/tono_gadget/n/n7edbc25a8b32?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Yodobashi's \"Dream Otoshidama Box\" Is Open Until the Night of November 30",
+    "url": "https://note.com/tono_gadget/n/n7edbc25a8b32?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Lottery Application Period: Tuesday, November 24, 11:00 AM – Monday, November 30, 11:59 PM",
+    "url": "https://note.com/tono_gadget/n/n7edbc25a8b32?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Winner Announcement: Wednesday, December 2, around 9:00 AM",
+    "url": "https://note.com/tono_gadget/n/n7edbc25a8b32?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Gadget (@Gadget440) / X Gadget @Gadget440 Covering online culture, media & influencer controversies Currently being sued by Andrew Tate New investigations & videos weekly 📺 Subscribe on YouTube ⬇️ Social Media Influencer",
+    "url": "https://x.com/Gadget440",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget (@GadgetZA) / X #Gadget | Samsung's offers flagship features for less Samsung's latest Galaxy S26 FE, combines a 50MP camera, powerful processor and Galaxy AI at a lower price than its flagship models, writes GUIDO RUSSO.",
+    "url": "https://x.com/GadgetZA",
+    "pass": 3
+   },
+   {
+    "quote": "GADGETS ⚙️ (@gadgets) / X Discover the magic of gadgets through videos that provoke wonder and make you go \"wow\" 😲 The niftiest life hacks and innovative DIY tips on 𝕏 📱🛠️",
+    "url": "https://x.com/gadgets",
+    "pass": 3
+   },
+   {
+    "quote": "ガジェット好き (@X_Gadget_X) / Posts / X Mar 7, 2022 · 私のチャンネルの最も大切な目的は、視聴者の皆さんが最高の製品と出会うためのお手伝いをすることです。 そのために、信頼できる情報だけをお届けすることをお約束します。 詳細は、YouTubeコミュニティの投稿をご覧ください。",
+    "url": "https://x.com/X_Gadget_X",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Gadget - LinkedIn At Gadget, we're building a development platform designed to rid developers of the endless repetition of boilerplate and busywork, allowing them to build better software, faster.",
+    "url": "https://ca.linkedin.com/company/gadget-dev",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget Flow - LinkedIn About us Gadget Flow is the original product discovery platform for staying up to date with the latest tech, gear, and most incredible crowdfunding campaigns.",
+    "url": "https://www.linkedin.com/company/gadgetflow",
+    "pass": 3
+   },
+   {
+    "quote": "Gadget Industries, Inc. - LinkedIn Gadget Industries, Inc. | 20 followers on LinkedIn. Let’s make something! | Gadget Industries was founded to bring 20 years of knowledge and experience to young engineers entering the...",
+    "url": "https://www.linkedin.com/company/gadget-industries",
+    "pass": 3
+   },
+   {
+    "quote": "Craig Gaddie - Gadget IT | LinkedInGadget XP - Business Owner at GadgetXP | LinkedInMohammad H. - @ Gadget | LinkedInGadget48 | Gadget personalizzati - LinkedIn Experience: Gadget IT · Location: City of Johannesburg · 61 connections on LinkedIn. View Craig Gaddie’s profile on LinkedIn, a professional community of 1 billion members. Business Owner at GadgetXP · Experience: GadgetXP · Location: Hima",
+    "url": "https://za.linkedin.com/in/gadgetit",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Gadget.co.za - FacebookGadgetGuy - FacebookMoving Sale Kitchen Utensil Bundle - Cutting board, Measuring ...Watsons PH Brand Hero Community | FacebookElectro Zone | FacebookFood Peelers for sale in Dallas, Texas | Facebook MarketplaceMrgadget.ci | Cocody Abidjan - Facebook 4 days ago · Gadget.co.za. 973 followers · 11 talking about this. Gadget is South Africa's leading online magazine on consumer",
+    "url": "https://www.facebook.com/Gadget.co.za/",
+    "pass": 3
+   },
+   {
+    "quote": "GadgetGuy - FacebookMoving Sale Kitchen Utensil Bundle - Cutting board, Measuring ...Watsons PH Brand Hero Community | FacebookElectro Zone | FacebookFood Peelers for sale in Dallas, Texas | Facebook MarketplaceMrgadget.ci | Cocody Abidjan - Facebook Oct 22, 2026 · GadgetGuy. 6,204 followers · 219 talking about this. Helping you make sense of technology and gadgets with reviews, news and how-to gu",
+    "url": "https://www.facebook.com/GadgetGuySite/",
+    "pass": 3
+   },
+   {
+    "quote": "Electro Zone | Facebook Sep 6, 2025 · Hello there, ElectroZone is a place where you can find new branded Gadget products and other accessories in accurate price. We produce 100% brand new...",
+    "url": "https://business.facebook.com/groups/electrozone.bd/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://gadget.dev/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gadget.dev/solutions/agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gadget.dev/resources/customer-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gadget.dev/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gadget.dev/solutions/app-developers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gadget.dev/solutions/ecommerce-brands",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gadget.dev/solutions/solo-devs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gadget.dev/resources/changelog",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gadget.dev/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gadget.dev/blog/case-study-alleyoop",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gadget.dev/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gadget.dev/blog/case-study-onelive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gadget.dev/blog/case-study-potv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gadget.dev/blog/storelocators-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gadget.dev/blog/smart-sections-case-study",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88_(%E9%9B%BB%E5%AD%90%E6%A9%9F%E5%99%A8)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://gadgetinc.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gadgetterminal.com/features/giteki.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gadgetterminal.com/features/smart-glasses.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sidebizz.net/blog/agent/general-agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japantrendshop.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japantrendshop.com/gadgets-c-25.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.slashgear.com/2242426/useful-unique-gadgets-technology-only-find-in-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/visigility/case-study/the-gadget-company-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/trendline-global/case-study/online-gadget-store-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cisco.com/site/us/en/partners/index.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/gadget-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/484785-55",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/gadget-software-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/gadget",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/izur1ru/n/n7c0e66f0cb5f?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gentle_lupine925/n/nceb25dbbdd8b?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gadget_news",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tono_gadget/n/n7edbc25a8b32?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Gadget440",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/GadgetZA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/gadgets",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/gadget-dev",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/gadgetflow",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/gadget-industries",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://za.linkedin.com/in/gadgetit",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Gadget.co.za/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GadgetGuySite/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/electrozone.bd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/X_Gadget_X",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Gadget 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ガジェット_(電子機器)",
+    "https://gadgetinc.jp/",
+    "https://gadgetterminal.com/features/giteki.html",
+    "https://gadgetterminal.com/features/smart-glasses.html",
+    "https://daily-gadget.net/",
+    "https://www.gizmodo.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000003.000178593.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Gadget 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://www.sidebizz.net/blog/agent/general-agency/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.dell.com/ja-jp/blog/837894/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Gadget Japan",
+   "results": [
+    "https://www.japantrendshop.com/",
+    "https://bgr.com/2208150/tech-gadgets-can-only-buy-in-japan/",
+    "https://www.japantrendshop.com/gadgets-c-25.html",
+    "https://www.slashgear.com/2242426/useful-unique-gadgets-technology-only-find-in-japan/",
+    "https://gadgetslogs.com/gadgets/best-japanese-gadgets-to-buy/",
+    "https://www.japanlifelab.com/5-must-have-gadgets-only-in-japan-2026/",
+    "https://gadget-japan.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Gadget manufacturing customer case study",
+   "results": [
+    "https://gadget.dev/resources/customer-case-studies",
+    "https://www.casestudies.com/company/visigility/case-study/the-gadget-company-customer-case-study",
+    "https://www.casestudies.com/company/trendline-global/case-study/online-gadget-store-customer-case-study",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.techinsights.com/case-studies",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://peakingtech.com/electronics-manufacturing-case-studies-real-world-success-stories-for-designers-and-decision-makers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Gadget white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.seoreseller.com/",
+    "https://www.cisco.com/site/us/en/partners/index.html",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.autodesk.com/support/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Gadget founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/gadget-revenue",
+    "https://pitchbook.com/profiles/company/484785-55",
+    "https://prospeo.io/c/gadget-software-revenue",
+    "https://compworth.com/company/gadget",
+    "https://growjo.com/company/Gadget",
+    "https://getlatka.com/companies/gadget.dev",
+    "https://tracxn.com/d/companies/gadget/__9dsvvk26SatTFEESVDJWMC2tZ7iVZBQbDwmSbSq-qpc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Gadget",
+   "results": [
+    "https://note.com/izur1ru/n/n7c0e66f0cb5f?hl=en",
+    "https://note.com/gentle_lupine925/n/nceb25dbbdd8b?hl=en",
+    "https://note.com/gadget_news",
+    "https://note.com/tono_gadget/n/n7edbc25a8b32?hl=en",
+    "https://note.com/gadget",
+    "https://note.com/gadget_news/n/nd4dc808fcd36",
+    "https://note.com/gadget_news/n/nca73e3a27903"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Gadget",
+   "results": [
+    "https://x.com/Gadget440",
+    "https://x.com/GadgetZA",
+    "https://help.x.com/en/using-x/add-follow-button-to-website",
+    "https://x.com/gadgets",
+    "https://x.com/gadget_dev",
+    "https://x.com/Gadget_76",
+    "https://x.com/gadgetmatch"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Gadget",
+   "results": [
+    "https://ca.linkedin.com/company/gadget-dev",
+    "https://www.linkedin.com/company/gadgetflow",
+    "https://www.linkedin.com/company/gadget-industries",
+    "https://za.linkedin.com/in/gadgetit",
+    "https://in.linkedin.com/in/gadget-xp-859532381",
+    "https://ca.linkedin.com/in/mohashemi",
+    "https://it.linkedin.com/company/gadget48"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Gadget",
+   "results": [
+    "https://www.facebook.com/Gadget.co.za/",
+    "https://www.facebook.com/GadgetGuySite/",
+    "https://business.facebook.com/groups/watsonsbrandheroph/",
+    "https://business.facebook.com/groups/electrozone.bd/",
+    "https://l.facebook.com/marketplace/dallas/peelers/",
+    "https://www.facebook.com/mrgadget.ci/",
+    "https://l.facebook.com/marketplace/item/1821082635919634/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Gadget note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Gadget X 投稿",
+   "results": [
+    "https://x.com/X_Gadget_X",
+    "https://x-gadget.org/",
+    "https://www.gadgetx.com/",
+    "https://gadgets-x.net/submit-deal/",
+    "https://x.com/gadget_japan_pj/status/2124672963198988369",
+    "https://gadgets-x.net/",
+    "https://www.careerkoumei.jp/articles/x-gadget-account-nobashikata"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部38頁・検索12回）"
+ }
+}

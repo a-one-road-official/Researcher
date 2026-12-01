@@ -1,0 +1,419 @@
+{
+ "name": "BCODEAUTOMATION",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T09:37:03.308231+00:00",
+ "official_url": "https://bcodeautomation.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "BCodeAutomation - Automation System Integrator — BCodeAutomation - Automation System Integrator bcodeautomation.com https://bcodeautomation.com",
+    "url": "https://bcodeautomation.com/",
+    "pass": 3
+   },
+   {
+    "quote": "BCODEAUTOMATION - LinkedIn — BCODEAUTOMATION - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/bcodeautomation",
+    "pass": 3
+   },
+   {
+    "quote": "BCODEAUTOMATION - UCIMU-SISTEMI PER PRODURRE — BCODEAUTOMATION - UCIMU-SISTEMI PER PRODURRE Ucimu-Sistemi per Produrre http://www.ucimu.it > bcodeautomation",
+    "url": "http://www.ucimu.it/catalogo/imprese/v/bcodeautomation/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "BCODEAUTOMATION - LinkedIn BCODEAUTOMATION - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/bcodeautomation",
+    "pass": 3
+   },
+   {
+    "quote": "BCODEAUTOMATION - 领英 BCODEAUTOMATION - 领英 LinkedIn https://cn.linkedin.com > company",
+    "url": "https://cn.linkedin.com/company/bcodeautomation",
+    "pass": 3
+   },
+   {
+    "quote": "Marco Bagaggiolo - BCODEAUTOMATION INC. - LinkedIn Marco Bagaggiolo - BCODEAUTOMATION INC. - LinkedIn LinkedIn Italia https://it.linkedin.com > marcobagagg...",
+    "url": "https://it.linkedin.com/in/marcobagaggiolo",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://bcodeautomation.com",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.beckhoff.com/ja-jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://anymindgroup.com/news/press-release/bcode-ma-completion",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://code41.com/ja/projects/nb24/home",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.takagi-c.com/maker/beckhoff.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rockwellautomation.com/ja-jp/company/news/presentations/authorizeddistributor.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.beckhoff.com/ja-jp/company/global-presence/japan.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/bcodeautomation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.br-automation.com/en/about-us/locations/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://anymindgroup.com/news/press-release/bcode-ma-completion",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mceneryautomation.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kawasakirobotics.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rockwellautomation.com/en-us/company/news/case-studies.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://convergixautomation.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://v2cloud.com/blog/white-label-saas-software-to-resell",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.makeitfuture.com/white-label",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.outsourceaccelerator.com/articles/white-label-saas-software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fundraiseinsider.com/blog/industrial-automation-startups/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/industry/automation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.failory.com/startups/sales-automation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/bcodeautomation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/bcodeautomation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/marcobagaggiolo",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BCODEAUTOMATION 日本 導入",
+   "results": [
+    "https://bcodeautomation.com/",
+    "https://www.beckhoff.com/ja-jp/company/",
+    "https://anymindgroup.com/news/press-release/bcode-ma-completion",
+    "https://code41.com/ja/projects/nb24/home",
+    "https://www.youtube.com/watch?v=2jMbtYcQrm0",
+    "https://it.linkedin.com/company/bcodeautomation",
+    "https://www.niandc.co.jp/sol/icp-auto/",
+    "https://www.dspace.com/ja/jpn/home/company/events/dspace_events/meet-to-dspace/-btc-japa.cfm",
+    "https://www.blueprism.com/japan/guides/ai-automation/",
+    "https://www.imdb.com/name/nm0331374/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
+  },
+  {
+   "query": "BCODEAUTOMATION 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://bcodeautomation.com/",
+    "https://www.takagi-c.com/maker/beckhoff.html",
+    "https://www.rockwellautomation.com/ja-jp/company/news/presentations/authorizeddistributor.html",
+    "https://www.beckhoff.com/ja-jp/company/global-presence/japan.html",
+    "https://www.se.com/jp/ja/partners/distributors/industrial-automation/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8527",
+    "https://www.itnet.co.jp/information/news/automation_studio.html",
+    "https://www.automationanywhere.com/jp/partners/find-a-partner",
+    "https://multiversal-piece.wiki/scripts/",
+    "https://progameguides.com/roblox/multiversal-piece-codes/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 28
+  },
+  {
+   "query": "BCODEAUTOMATION Japan",
+   "results": [
+    "https://www.linkedin.com/company/bcodeautomation",
+    "https://bcodeautomation.com/",
+    "https://www.br-automation.com/en/about-us/locations/japan/",
+    "https://anymindgroup.com/news/press-release/bcode-ma-completion",
+    "http://www.ucimu.it/catalogo/imprese/v/bcodeautomation/",
+    "https://japan-dev.com/companies/tags/is-b2c",
+    "https://community.ibm.com/community/user/groups/community-home?CommunityKey=a80f199e-a0d6-43ab-bca0-7303a731ede9",
+    "https://itbusinesstoday.com/industrial-tech/japans-industrial-automation-leaders-2026-top-10-companies-driving-the-next-manufacturing-revolution/",
+    "https://codeblue.jp/en/",
+    "https://www.microsoft.com/en-us/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 39
+  },
+  {
+   "query": "BCODEAUTOMATION manufacturing customer case study",
+   "results": [
+    "https://www.mceneryautomation.com/case-studies",
+    "https://kawasakirobotics.com/case-studies/",
+    "https://www.rockwellautomation.com/en-us/company/news/case-studies.html",
+    "https://convergixautomation.com/case-studies",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.automate.org/ai/industry-insights/case-studies-ai-advanced-manufacturing",
+    "https://www.industrial-tool.com/case-studies",
+    "https://www.automationanywhere.com/resources/customer-stories",
+    "https://www.zdnet.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "BCODEAUTOMATION white label OR reseller OR partner program",
+   "results": [
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://v2cloud.com/blog/white-label-saas-software-to-resell",
+    "https://www.makeitfuture.com/white-label",
+    "https://www.outsourceaccelerator.com/articles/white-label-saas-software/",
+    "https://customgpt.ai/white-label-software-to-resell/",
+    "https://arvani-media.com/blog/white-label-lead-generation-reseller-programs-best-partners-for-agencies-in-2026",
+    "https://www.emailvendorselection.com/best-white-label-saas-software-services/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://botsailor.com/reseller",
+    "https://www.yelp.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "BCODEAUTOMATION founded funding employees revenue",
+   "results": [
+    "https://fundraiseinsider.com/blog/industrial-automation-startups/",
+    "https://www.ycombinator.com/companies/industry/automation",
+    "https://bcodeautomation.com/",
+    "https://www.failory.com/startups/sales-automation",
+    "https://getlatka.com/companies/automation-hero",
+    "https://growjo.com/company/Automation",
+    "https://www.saasrise.com/deals/copia-automation-raises-26m-in-new-funding-round-led-by-ae-ventures-and-squadra-ventures-bf344f4b-c6c1-4a90-a798-f395a586d083",
+    "https://www.linkedin.com/company/bcodeautomation",
+    "https://www.siliconrepublic.com/start-ups/automation-startups-companies-business-work",
+    "https://medlineplus.gov/encyclopedia.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 36
+  },
+  {
+   "query": "site:note.com BCODEAUTOMATION",
+   "results": [
+    "https://support.google.com/chrome/answer/95464?hl=en-GB&co=GENIE.Platform=Desktop",
+    "https://support.google.com/accounts/thread/97264249/my-husband-said-he-wasn-t-on-these-sites-but-google-history-say-he-was-i-need-to-speak-with-someone?hl=en",
+    "https://forums.penny-arcade.com/discussion/44156/most-wretched-hive-of-scum-and-4chan-is-down-again-thread/p5",
+    "https://support.google.com/accounts/answer/185833?hl=en-GB",
+    "https://support.google.com/pixelphone/answer/3388218?hl=en-GB",
+    "https://support.google.com/google-ads/supporthub?hl=en-gb",
+    "https://support.google.com/mail/thread/4863312/receiving-tons-of-sexual-emails-from-various-sources-going-directly-to-my-spam-folder-any-way-to-stop-these-permanently?hl=en",
+    "https://translate.google.com/about/",
+    "https://www.amazon.com/translate-google-com-Google-Translate/dp/B00SZ3O6M2",
+    "https://translate.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com BCODEAUTOMATION",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com BCODEAUTOMATION",
+   "results": [
+    "https://www.linkedin.com/company/bcodeautomation",
+    "https://cn.linkedin.com/company/bcodeautomation",
+    "https://it.linkedin.com/in/marcobagaggiolo",
+    "https://www.linkedin.com/in/lucasstretch",
+    "https://www.linkedin.com/in/tony-jones",
+    "https://www.linkedin.com/in/robertfariole",
+    "https://it.linkedin.com/in/giacomo-ferrario-700698162",
+    "https://it.linkedin.com/in/federico-cavalieri-6a101a137",
+    "https://it.linkedin.com/in/azzurrafilippini",
+    "https://it.linkedin.com/in/marco-maffezzoni-6932b6178"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 27
+  },
+  {
+   "query": "site:facebook.com BCODEAUTOMATION",
+   "results": [
+    "https://www.facebook.com/coboxcoworking/?locale=it_IT",
+    "https://support.google.com/analytics/answer/9304153?hl=en",
+    "https://support.google.com/admob/answer/9363762?hl=en",
+    "https://support.google.com/google-ads/answer/6397604?hl=ja",
+    "https://support.google.com/google-ads/answer/6397604?hl=en",
+    "https://support.google.com/firebase/answer/9137752?hl=en",
+    "https://support.google.com/firebase/answer/9137886?hl=en",
+    "https://support.google.com/firebase/answer/6401008?hl=en",
+    "https://support.google.com/googleplay/android-developer/answer/10787469?hl=en",
+    "https://support.google.com/cloud/answer/15549257?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "BCODEAUTOMATION note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.youtube.com/watch?v=xPafg3yYObE",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.com/wazawazapan/n/nd438d0a5bc37",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/noricode_ojisan/all",
+    "https://www.facebook.com/Bcodeautomation-104381862214733/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "BCODEAUTOMATION X 投稿",
+   "results": [
+    "https://help.x.com/ja/rules-and-policies/x-automation",
+    "https://github.com/burnworks/python-json-to-x-auto-post",
+    "https://www.youtube.com/watch?v=wE-bI707baw",
+    "https://bcodeautomation.com/",
+    "https://www.reddit.com/r/webdev/comments/1mwckii/is_it_still_possible_to_automate_posting_to_x/?tl=ja",
+    "https://kuroco.app/ja/docs/tutorials/setting-up-twitter-integration/",
+    "https://www.xautomation.dev/",
+    "https://youtu.be/GfrrEcrvYEA?si=_ram9FxUxy3Vhpch",
+    "https://zenn.dev/beachone1155/articles/20251001-x-automation"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

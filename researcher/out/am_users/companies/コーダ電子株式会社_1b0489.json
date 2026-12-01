@@ -1,0 +1,472 @@
+{
+ "name": "コーダ電子株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:58:00.721909+00:00",
+ "official_url": "http://www.coder.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "土屋さおり",
+    "url": "https://www.coder.co.jp/company/about.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "東京都西東京市田無町3-10-14 アクセス 電話：042-444-7333　FAX：042-444-7444",
+    "url": "https://www.coder.co.jp/company/about.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "SONY / 東芝 / キヤノン / ニコン / オムロン / パナソニック / 日立 / 日本電気 NICT / コクヨ / 工業系大学 / 鉄道系会社 / タニタ 他 （法人／敬称略、順不同）",
+    "url": "https://www.coder.co.jp/company/about.html",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "大手半導体メーカー・電気機器メーカー・医療機器・アミューズメントパーク等 (順不同・敬称略)",
+    "url": "https://mono.ipros.com/company/detail/2072234/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "14名",
+    "url": "https://mono.ipros.com/company/detail/2072234/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "コーダ電子の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2072234/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2072234/category/",
+    "pass": 3
+   },
+   {
+    "quote": "技術を継承しつつ新技術さらには高技術への取組みを追求した製品をご提供",
+    "url": "https://mono.ipros.com/company/detail/2072234/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2072234/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (2)",
+    "url": "https://mono.ipros.com/company/detail/2072234/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "コーダ電子株式会社 — 一緒に夢を現実しましょう！ 現場のものづくりを1日で体感。 回路設計から基板実装まで、コーダ電子のリアルに触れる時間です。 一緒に働く技術者たちの、飾らない言葉。 仕事のやりがいや入社の理由を、本人の声でお届けします。",
+    "url": "https://coder.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "コーダ電子の製品・サービス一覧｜イプロスものづくり — コーダ電子株式会社では『回路設計』を承っております。 お客様の要求を実現させるために、今年で34年の実績とノウハウと今までの 技術を継承しつつ新技術さらには高技術への取組みを追求した製品をご提供。",
+    "url": "https://mono.ipros.com/company/detail/2072234/category/",
+    "pass": 3
+   },
+   {
+    "quote": "設計 « コーダ電子株式会社 — 基板設計・回路設計から筐体設計まで全て弊社で開発・製造致します。",
+    "url": "https://www.coder.co.jp/products/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 « コーダ電子株式会社 — 会社概要 トップページ 会社概要 会社情報 Corporate Data アクセス Access 社長挨拶 Message 沿革 History 事業継続力強化計画 パートナーシップ構築宣言 情報セキュリティ方針 できないと言わない技術者集団 お問い合せ プライバシーポリシー",
+    "url": "https://www.coder.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "コーダ電子 | 企業情報 | イプロスものづくりコーダ電子株式会社 会社概要コーダ電子株式会社 会社案内 コーダ電子 | イプロスものづくりコーダ電子株式会社（東京都西東京市 / 未上場）の会社概要｜Baseconn...会社概要 - y-kodai.com — コーダ電子の企業情報や製品・サービス、関連カタログをご紹介。 私たちはできないと言わない技術者集団です！ ！！ イプロスものづくりでは、電子部品・半導体など製造業向けの情報を多数掲載。 【特徴】 モノづくりに必要な設計はすべて社内で対応可能な機器一式の開発製造ができる受託開発会社 【事業概要】 基板設計、回路設計、FPGA設計、筐体設計、ケーブル設計から製造までワンストップ で受託 Feb 25, 2026 · 計測機器等の受託技術開発を得意としています コーダ電子株式会社は、基板設計・回路設計から筐体設計まで全て当社で 開発・製",
+    "url": "https://mono.ipros.com/company/detail/2072234/",
+    "pass": 3
+   },
+   {
+    "quote": "コーダ電子株式会社 会社案内 コーダ電子 | イプロスものづくり — Feb 25, 2026 · 計測機器等の受託技術開発を得意としています コーダ電子株式会社は、基板設計・回路設計から筐体設計まで全て当社で 開発・製造致します。 計測機器等の受託技術開発を得意とし、アナログ回路・デジタル回路 どちらでも経験が豊富です。",
+    "url": "https://mono.ipros.com/product/detail/2000555620/",
+    "pass": 3
+   },
+   {
+    "quote": "コーダ電子株式会社 会社概要 — 【特徴】 モノづくりに必要な設計はすべて社内で対応可能な機器一式の開発製造ができる受託開発会社 【事業概要】 基板設計、回路設計、FPGA設計、筐体設計、ケーブル設計から製造までワンストップ で受託",
+    "url": "https://www.tamaweb.or.jp/wp6/wp-content/uploads/2025/10/tamakds-06.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合せ « コーダ電子株式会社 — ※ご入力いただいたメールに返信いたします。 お間違いの無いよう、入力してください。 お問い合せいただいた情報は、その回答以外の用途には利用いたしません。 弊社の 個人情報保護方針 をご確認いただき、確認画面へお進みください。",
+    "url": "https://www.coder.co.jp/contact/index.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "大手半導体メーカー・電気機器メーカー・医療機器・アミューズメントパーク等",
+    "url": "https://mono.ipros.com/company/detail/2072234/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "\"#コーダ電子株式会社\" - Results on X | Live Posts & Updates Results for \"#コーダ電子株式会社\" on X (Twitter). Find the latest posts, discussions, and updates about #コーダ電子株式会社. 0 results found.",
+    "url": "https://x.com/hashtag/コーダ電子株式会社",
+    "pass": 3
+   },
+   {
+    "quote": "【広報情報誌 #ARGUS (#アーガス)9月号】 表紙と #輝く企業の現場から... 【広報情報誌 #ARGUS (#アーガス)9月号】表紙と #輝く企業の現場から (WEBページ: tokyo-kosha.or.jp/argus/202.html)は #コーダ電子株式会社 代表取締役の土屋さおり氏です。",
+    "url": "https://x.com/tokyo_kosha/status/1701352415826493480",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "コーダ電子株式会社 | Nishitokyo-shi Tokyo - Facebookコーダ電子株式会社 - 明けましておめでとうございます! コーダ電子は...コーダ電子株式会社 - 本日は、社長はご挨拶に行くー！とかっとんで ...コーダ電子株式会社 - 弊社をご紹介頂きました！ 短い動画もあります...コーダ電子株式会社 - ついに、社歌CDが出来上がりましたー！！！！ ...コーダ電子株式会社 - 関東、梅雨入りしましたね 本日はコーダ電子ら...コーダ電子株式会社 - 産業交流展に出展しています！ 機-122です 社長... Nov 1, 2026 · コーダ電子株式会社, Nishitokyo. 195 followers · 2 talking about this · 1 was here. 私たちは『できない』と言わない技術者集団です！ ！ Jan 4, 2026 · コ",
+    "url": "https://www.facebook.com/coder.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "コーダ電子株式会社 - 明けましておめでとうございます! コーダ電子は... Jan 4, 2026 · コーダ電子は本日より通常営業となります 本年も元気いっぱい、開発をして参りますので 宜しくお願い致します。 1月14日 (水)12時15分から、西東京FMにて 弊社社長の土屋がメインパーソナリティを つとめるラジオ番組が放送されます！ ！！",
+    "url": "https://www.facebook.com/coder.co.jp/posts/1411137450715461/",
+    "pass": 3
+   },
+   {
+    "quote": "コーダ電子株式会社 - 本日は、社長はご挨拶に行くー！とかっとんで ... Oct 19, 2020 · モスのスフレケーキ、ホットコーヒー、各13個。 一人でモスから運んだそーで 社長はやり切った感満載。 『今日の仕事は終わったなー』 いやいや、まだっす。 まだまだっすよ、社長（笑） コーダ電子は今日も元気に開発中です Kazumi Matsumoto and 29 others 30",
+    "url": "https://www.facebook.com/coder.co.jp/posts/3462004243925757/",
+    "pass": 3
+   },
+   {
+    "quote": "コーダ電子株式会社 - 弊社をご紹介頂きました！ 短い動画もあります... 「できないと言わない」を合言葉に顧客の要望をカタチにする技術者集団 計測機器をメインに電子回路・基板設計の受託開発製造を得意とするコーダ電子株式会社。 創業以来培ってきた高い技術力に加えて、前職が舞台女.....",
+    "url": "https://www.facebook.com/coder.co.jp/posts/弊社をご紹介頂きました短い動画もありますので宜しければお時間ある時にご覧下さい社長のインタビューが載ってますコーダ電子はお盆明けでも元気に開発中ですhttpsw/3238474529612064/",
+    "pass": 3
+   },
+   {
+    "quote": "コーダ電子株式会社 | Nishitokyo-shi Tokyo - Facebook Nov 1, 2026 · コーダ電子は本日より通常営業となります 本年も元気いっぱい、開発をして参りますので 宜しくお願い致します。 1月14日 (水)12時15分から、西東京FMにて 弊社社長の土屋がメインパーソナリティを つとめるラジオ番組が放送されます！ ！！",
+    "url": "https://www.facebook.com/coder.co.jp/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.coder.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coder.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coder.co.jp/company/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coder.co.jp/company/access.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coder.co.jp/company/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coder.co.jp/company/bcp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coder.co.jp/products/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coder.co.jp/products/circuit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coder.co.jp/products/substrate.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coder.co.jp/products/fpga.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coder.co.jp/products/chassis.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coder.co.jp/products/soft.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coder.co.jp/company/message.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coder.co.jp/company/partnership.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coder.co.jp/recruit/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coder.co.jp/recruit/recruitment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coder.co.jp/recruit/carrer.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://coder.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kurodaseiki.co.jp/3-3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2072234/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://coder.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2072234/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tec-kohda.co.jp/ask/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://coder.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/コーダ電子株式会社",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tokyo_kosha/status/1701352415826493480",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/coder.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/coder.co.jp/posts/1411137450715461/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/coder.co.jp/posts/3462004243925757/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/coder.co.jp/posts/弊社をご紹介頂きました短い動画もありますので宜しければお時間ある時にご覧下さい社長のインタビューが載ってますコーダ電子はお盆明けでも元気に開発中ですhttpsw/3238474529612064/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/coder.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "コーダ電子 取扱製品 試作 小ロット",
+   "results": [
+    "https://coder.co.jp/",
+    "https://kurodaseiki.co.jp/3-3",
+    "https://mono.ipros.com/company/detail/2072234/category/",
+    "https://kurodaseiki.co.jp/3-4",
+    "https://www.coder.co.jp/products/index.html",
+    "https://denken-ec.com/trial/",
+    "http://www.kodera.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "コーダ電子 会社概要 事業内容",
+   "results": [
+    "https://coder.co.jp/",
+    "https://www.coder.co.jp/company/index.html",
+    "https://mono.ipros.com/company/detail/2072234/",
+    "https://mono.ipros.com/product/detail/2000555620/",
+    "https://www.tamaweb.or.jp/wp6/wp-content/uploads/2025/10/tamakds-06.pdf",
+    "https://baseconnect.in/companies/c3be5270-3912-48b9-9e66-6d08afa23203",
+    "https://www.y-kodai.com/company/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "コーダ電子 お問い合わせ メール",
+   "results": [
+    "https://www.coder.co.jp/contact/index.html",
+    "https://tec-kohda.co.jp/ask/",
+    "https://coder.co.jp/",
+    "https://kodera.co.jp/contact/",
+    "http://www.kouda.co.jp/main/toiawase.html",
+    "https://tec-kohda.co.jp/house/お問い合わせ/",
+    "https://www.coda.co/ja/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com コーダ電子",
+   "results": [
+    "https://note.com/codatv/",
+    "https://note.com/kodadayo",
+    "https://note.com/coda_wp",
+    "https://note.com/field_archive/n/nbe3c002c81ee",
+    "https://note.com/codatv/n/n48314307b942",
+    "https://note.com/coda_wp/n/nd3d4b5a24f49",
+    "https://note.com/coda_wp/n/n7123f0f3dd58"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com コーダ電子",
+   "results": [
+    "https://x.com/hashtag/コーダ電子株式会社",
+    "https://x.com/tokyo_kosha/status/1701352415826493480",
+    "https://x.com/Coda9941",
+    "https://x.com/coda0103",
+    "https://x.com/Kodathe2nd",
+    "https://x.com/codaryu",
+    "https://x.com/codaryu/status/2115692888298606884"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com コーダ電子",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com コーダ電子",
+   "results": [
+    "https://www.facebook.com/coder.co.jp/",
+    "https://www.facebook.com/coder.co.jp/posts/1411137450715461/",
+    "https://www.facebook.com/coder.co.jp/posts/3462004243925757/",
+    "https://www.facebook.com/coder.co.jp/posts/弊社をご紹介頂きました短い動画もありますので宜しければお時間ある時にご覧下さい社長のインタビューが載ってますコーダ電子はお盆明けでも元気に開発中ですhttpsw/3238474529612064/",
+    "https://www.facebook.com/coder.co.jp/posts/ついに社歌cdが出来上がりましたー年明けから会社hpにて販売開始となりますぜひぜひぜひお聞き下さいコーダ電子は本日が年内営業最後の日です年明けは5日からとなりま/1200054533454084/",
+    "https://www.facebook.com/coder.co.jp/posts/関東梅雨入りしましたね本日はコーダ電子らしいエピソード会社のコピー機にエラーが出てたのを見つけた社長がエラーが出てるーと言った途端に電話が鳴りエラーが出てません/1537679761394562/",
+    "https://www.facebook.com/coder.co.jp/posts/産業交流展に出展しています機-122です社長が張り切って皆様をお待ちしておりますなので今日は社内が静かです笑コーダ電子は今日は静かに開発中です/1381996483629558/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "コーダ電子 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.coder.co.jp/company/about.html",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://jp.linkedin.com/in/さおり-土屋-865326260",
+    "https://www.coder.co.jp/company/message.html",
+    "https://www.facebook.com/coder.co.jp/posts/3462004243925757/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "コーダ電子 X 投稿",
+   "results": [
+    "https://coder.co.jp/",
+    "https://www.youtube.com/@coder-w9x",
+    "https://www.facebook.com/coder.co.jp/",
+    "https://x.com/codaryu",
+    "https://x.com/codaryu/status/2106944293189701911",
+    "https://coda-cj.jp/",
+    "https://www.nintendo.com/us/store/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部14頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部14頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部14頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部14頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部14頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部14頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部14頁・検索9回）"
+ }
+}

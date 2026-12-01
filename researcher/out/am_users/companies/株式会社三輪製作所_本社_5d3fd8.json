@@ -1,0 +1,502 @@
+{
+ "name": "株式会社三輪製作所 本社",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T10:02:53.696115+00:00",
+ "official_url": "http://www.mizwa-ss.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "[本社/工場]　東京都大田区本羽田1-28-3 GoogleMap",
+    "url": "https://www.mizwa-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "食品・飲料・化粧品・医療向けステンレス製品の製作",
+    "url": "https://www.mizwa-ss.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "三輪製作所は昭和45年の創業以来、食品・医療・サニタリーなど品質基準の厳しい分野で、ステンレス製品の設計から検査まで一貫して手がけてきました",
+    "url": "https://www.mizwa-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "食品・飲料・化粧品・医療向けステンレス製品の製作",
+    "url": "https://www.mizwa-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "三輪製作所は、ステンレス製品の設計から加工、溶接、研磨、検査までを一貫して手がける会社です",
+    "url": "https://www.mizwa-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "精度が求められる製品やコスト面のご提案にもつなげます",
+    "url": "https://www.mizwa-ss.co.jp/technology/lathes/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "小ロットの試作から量産まで、",
+    "url": "https://www.mizwa-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "単品対応や製作工程間の機械加工など、NCやMCでは対応しづらい加工を汎用機で内製化しています",
+    "url": "https://www.mizwa-ss.co.jp/technology/lathes/",
+    "pass": 1
+   },
+   {
+    "quote": "特にパイプの二次加工や深絞り加工を得意分野とし、量産だけでなく単品や試作品にも柔軟に対応します",
+    "url": "https://www.mizwa-ss.co.jp/technology/press/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型、簡易金型、既存金型を活用した試作対応",
+    "url": "https://www.mizwa-ss.co.jp/technology/press/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "三輪製作所は昭和45年の創業以来、食品・医療・サニタリーなど品質基準の厳しい分野で、ステンレス製品の設計から検査まで一貫して手がけてきました",
+    "url": "https://www.mizwa-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "食品・飲料・化粧品・医療向けステンレス製品の製作",
+    "url": "https://www.mizwa-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型、簡易金型、既存金型を活用した試作対応",
+    "url": "https://www.mizwa-ss.co.jp/technology/press/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質 304 / 316L",
+    "url": "https://www.mizwa-ss.co.jp/products/product-05/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 304 / 316L",
+    "url": "https://www.mizwa-ss.co.jp/products/product-01/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 304 / 316L",
+    "url": "https://www.mizwa-ss.co.jp/products/product-03/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 304 / 316L",
+    "url": "https://www.mizwa-ss.co.jp/products/product-04/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 304 / 316L",
+    "url": "https://www.mizwa-ss.co.jp/products/product-06/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 304 / 316L",
+    "url": "https://www.mizwa-ss.co.jp/products/product-08/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 304 / 316L",
+    "url": "https://www.mizwa-ss.co.jp/products/product-02/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 304 / 316L",
+    "url": "https://www.mizwa-ss.co.jp/products/product-11/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 304 / 316L",
+    "url": "https://www.mizwa-ss.co.jp/products/product-07/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 304 / 316L",
+    "url": "https://www.mizwa-ss.co.jp/products/product-09/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 304 / 316L",
+    "url": "https://www.mizwa-ss.co.jp/products/product-10/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Consultation Examples",
+    "url": "https://www.mizwa-ss.co.jp/technology/lathes/",
+    "pass": 1
+   },
+   {
+    "quote": "Consultation Examples",
+    "url": "https://www.mizwa-ss.co.jp/technology/press/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社三輪製作所 | Ota-ku Tokyo - Facebook株式会社三輪設計 東京本社 - Facebook株式会社 三和製作所株式会社 三和製作所株式会社三輪製作所 - 下町大田区にある町工場 三輪製作所です。... |...Facebook株式会社三輪設計 東京本社 - 取締役執行役員 Feb 8, 2021 · 株式会社三輪製作所, Ota-ku. 3 likes. 下町大田区にある町工場 三輪製作所です。 食品・医療に欠かせないステ 株式会社三輪設計 東京本社 株式会社 三和製作所 株式会社 三和製作所, 江戸川区中央4-11-8. 85 likes. sanwaでは「ひとの健康と安全を守る」をコンセプトに医療機器、介護用品 Feb 8, 2021 · 下町大田区にある町工場 三輪製作所です。 食品・医療に欠かせないステンレス機器の製造をしております。溶接、研磨、機械加工",
+    "url": "https://www.facebook.com/mizwa1970/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.mizwa-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/products/product-05/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/products/product-01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/products/product-03/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/products/product-04/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/products/product-06/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/products/product-08/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/products/product-02/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/products/product-11/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/products/product-07/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/products/product-09/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/products/product-10/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/technology/lathes/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/technology/press/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.mizwa-ss.co.jp/wp/wp-content/themes/mizwa/assets/images/products-list/product-hero.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/wp/wp-content/uploads/2026/08/product-07-1024x683.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/wp/wp-content/uploads/2026/08/product-01-1024x683.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/wp/wp-content/uploads/2026/08/product-03-1024x683.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/wp/wp-content/uploads/2026/08/product-04-1024x683.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/wp/wp-content/uploads/2026/08/product-10-1024x683.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/wp/wp-content/uploads/2026/08/product-08-1024x683.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/wp/wp-content/uploads/2026/08/product-02-1024x683.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/wp/wp-content/uploads/2026/08/product-09-1024x683.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/wp/wp-content/uploads/2026/08/product-05-1024x683.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/wp/wp-content/uploads/2026/08/product-11-1024x683.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.mizwa-ss.co.jp/wp/wp-content/uploads/2026/08/product-06-1024x683.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsuwa-g.co.jp/company/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanwaseiki.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-sanwass.co.jp/contact/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsuwa-g.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/mizwa1970/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三輪製作所 本社 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.mizwa-ss.co.jp/",
+    "https://www.mizwa-ss.co.jp/company/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.few.co.jp/small-lot/",
+    "https://www.zen.co.jp/company/",
+    "https://www.sanwa-q.co.jp/",
+    "https://sanshinss.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三輪製作所 本社 会社概要 事業内容",
+   "results": [
+    "http://www.mizwa-ss.co.jp/",
+    "https://www.mitsuwa-g.co.jp/company/会社概要/",
+    "https://www.sanwaseiki.co.jp/company/outline/",
+    "https://miwasoumenkonishi.co.jp/company",
+    "https://compalyze.co.jp/company/5010801011702",
+    "https://www.kk-miwa.co.jp/company/",
+    "https://www.mizwa-ss.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三輪製作所 本社 お問い合わせ メール",
+   "results": [
+    "https://www.mizwa-ss.co.jp/contact/",
+    "https://www.kk-sanwass.co.jp/contact/index.html",
+    "https://www.mitsuwa-g.co.jp/お問い合わせ/",
+    "http://www.mizwa-ss.co.jp/",
+    "http://sanwa-s.jp/contact/",
+    "https://www.sanwa303.co.jp/contact/",
+    "https://sanwaseisakusho.com/contactus/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 三輪製作所 本社",
+   "results": [
+    "https://note.com/coten_inc/n/n53527c572cd8",
+    "https://note.com/",
+    "https://note.com/miwakaito",
+    "https://note.com/murata_pr/n/n654ef39cd8e3",
+    "https://tales.note.com/",
+    "https://note.com/nobusanchamame/n/nf7278a2a8af7",
+    "https://note.com/fond_ferret685/n/n8a7f0075baea"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 三輪製作所 本社",
+   "results": [
+    "https://x.com/mizwaseisakusyo",
+    "https://x.com/mizwaseisakusyo/status/1585419342518267905",
+    "https://x.com/mizwaseisakusyo/status/2076815323454648477",
+    "https://x.com/mizwaseisakusyo/status/2115959291010289923",
+    "https://x.com/mizwaseisakusyo/status/2111973306278858753",
+    "https://x.com/mizwaseisakusyo/status/2095655460259111305",
+    "https://about.x.com/ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 三輪製作所 本社",
+   "results": [
+    "https://www.linkedin.com/company/begunai",
+    "https://fr.linkedin.com/in/bruno-hohmann-5b08172",
+    "https://business.linkedin.com/advertise/sign-in",
+    "https://ar.linkedin.com/in/delfina-lanusse-5a225b237",
+    "https://jp.linkedin.com/company/（株）三和製作所",
+    "https://jp.linkedin.com/company/（株）三輪設計",
+    "https://www.linkedin.com/jobs/wealth-management-jobs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 三輪製作所 本社",
+   "results": [
+    "https://www.facebook.com/mizwa1970/",
+    "https://www.facebook.com/mizwa1970/posts/下町大田区にある町工場-三輪製作所です-食品医療に欠かせないステンレス機器の製造をしております溶接研磨機械加工等々ステンレスの加工はお任せくださいよろしくお願い/202120504965726/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/株式会社三輪設計-東京本社-100241212514632/",
+    "https://www.facebook.com/株式会社-三和製作所-808575066185397/",
+    "https://www.facebook.com/sanwa303.co.jp/info/?tab=page_info",
+    "https://www.facebook.com/株式会社三輪設計-東京本社-取締役執行役員-174333662427585/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三輪製作所 本社 note 社長",
+   "results": [
+    "https://compalyze.co.jp/company/5010801011702",
+    "http://www.mizwa-ss.co.jp/",
+    "https://www.mizwa-ss.co.jp/company/",
+    "https://the-shashi.com/tse/9204/executives/ceo/miwa-yoshihiro/",
+    "https://www.sanwaseiki.co.jp/company/outline/",
+    "https://the-shashi.com/tse/9204/ceo/",
+    "https://kigyo-scope.jp/company/5599/ceo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三輪製作所 本社 X 投稿",
+   "results": [
+    "https://x.com/mizwaseisakusyo/status/2125012559564829144",
+    "https://x.com/mizwaseisakusyo/status/2114872893947683162",
+    "https://x.com/mizwaseisakusyo/status/1817705343579009445",
+    "https://x.com/mizwaseisakusyo/status/2095655460259111305",
+    "https://x.com/mizwaseisakusyo/status/2107981883002990692",
+    "https://x.com/mizwaseisakusyo/status/1745232032538718410",
+    "https://x.com/NobMiwa/status/2116875447804047472"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部6頁・検索9回）"
+ }
+}

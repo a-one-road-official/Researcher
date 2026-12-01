@@ -1,0 +1,997 @@
+{
+ "name": "株式会社ナガセ 本社工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:31:10.851169+00:00",
+ "official_url": "https://www.nagase-shibori.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒208-0023 東京都武蔵村山市伊奈平3-21-3 Tel.　042-560-6253 Fax.　042-560-5185",
+    "url": "https://nagase-shibori.co.jp/akus/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "本社工場 〒208-0023　東京都武蔵村山市伊奈平3-21-3 Tel.042-560-6253　Fax.042-560-5185",
+    "url": "https://nagase-shibori.co.jp/kais/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "長瀬雄一郎",
+    "url": "https://nagase-shibori.co.jp/kais/",
+    "pass": 1
+   },
+   {
+    "label": "代表",
+    "value": "代表取締役社長 長瀬雄一郎 常務取締役 臼井　　均 最高顧問 長瀬　　透",
+    "url": "https://nagase-shibori.co.jp/kais/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金属のヘラ絞り加工、精密板金加工、機械加工",
+    "url": "https://nagase-shibori.co.jp/kais/",
+    "pass": 1
+   },
+   {
+    "label": "適格請求書発行事業者登録番号",
+    "value": "T3-0128-0100-2410",
+    "url": "https://nagase-shibori.co.jp/kais/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場敷地",
+    "value": "1,205坪",
+    "url": "https://nagase-shibori.co.jp/kais/",
+    "pass": 1
+   },
+   {
+    "label": "工場面積",
+    "value": "1,048坪",
+    "url": "https://nagase-shibori.co.jp/kais/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "83名",
+    "url": "https://nagase-shibori.co.jp/kais/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "84名",
+    "url": "https://mono.ipros.com/company/detail/2002642/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先",
+    "value": "上場企業9社含む約450社",
+    "url": "https://nagase-shibori.co.jp/kais/",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "その他約450社 (順不同・敬称略)",
+    "url": "https://mono.ipros.com/company/detail/2002642/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ヘラ絞り加工で作られる主な製品を紹介！オブジェ・生活用品など実例も",
+    "url": "https://nagase-shibori.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ヘラ絞り加工で作られる主な製品を紹介！オブジェ・生活用品など実例も | 株式会社ナガセ",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "ヘラ絞り加工で作られる主な製品を紹介！オブジェ・生活用品など実例も",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "工業製品、民生部品、果ては芸術作品に至るまで幅広い用途に使用されるヘラ絞り加工ですが、聞いた事はあっても実際にどのような製品にヘラ絞りが使われているのか、よく分からない方も多いのではないでしょうか",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "今回の記事では、ヘラ絞り・スピニング加工がどのようなシーン、製品に使われているのかに焦点を当て、その製品紹介と共に実例をあげて紹介していきたいと思います",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "「こんな製品もヘラ絞りなら加工できるかな？」といったヒントを得たい方、素材、形状や用途について知りたい方や、ヘラ絞り加工を始めとした金属加工の理解を深めたい方はぜひ参考にしてみてください",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工では実現できない薄板の曲面加工や複合Rなどの成型加工がヘラ絞りの特徴であり、基本的には軸対称の円形が製品の形状となります",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "具体的にはガス、空気、水、油、光などが通る、あるいは流れるなどの関係から曲面形状が必須なもの、圧力がかかる形状のもの、あるいは溶接レスで一体成形じゃないと製品として担保できないものなど、ありとあらゆる場面にヘラ絞り成型加工は必要とされています",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "ヘラ絞り加工が活用されている分野としては様々なものがあり、特に半導体、航空宇宙、真空、理化学、光学、食品、医療、通信、産業機器などの分野においてはその製品形状からヘラ絞り加工が有益な加工方法となってきます",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "あるいは加工できたとしても非常にコストがかかり、数が多ければ１個あたりの生産コストは下げられますが、必要な量を必要な時にだけ生産する現代のものづくりにおいては、これらの分野の製品はヘラ絞り加工やスピニング加工が現実的な加工方法となります",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "具体的には圧力容器やチャンバー、航空機や飛翔体の部品、蒸着装置のドーム類、回転体や遠心機の外殻を構成する部品、液体やスラリー液を攪拌させるための容器、ガスや水、空気を流すパイプ類、光を集めたり拡散させたりするリフレクター、パラボラアンテナなどがヘラ絞り加工で作られる製品に該当します",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちに身近な製品にもヘラ絞り加工は使われています",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "古くは洗面器や鍋、お釜やポットなどの製品を作るのに用いられており、ヘラ絞り加工は人々に密着した生活用品を加工する為に生まれた加工方法と言っても過言ではありません",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "【ヘラ絞り製品】製作のご依頼は「ナガセ」へ",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "ヘラ絞り加工・製品製作の依頼先をお探しであれば、豊富な実績と高い技術力を誇る当社「株式会社ナガセ」へぜひご相談ください",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "その特殊な加工方法と実現可能な形状の多さから、半導体、航空宇宙、攪拌機、回転体、真空機器などの分野で多くの製品がヘラ絞り加工によって生み出されています",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "ヘラ絞り加工はその特殊な加工方法もあって次世代への技術の継承がひとつの大きなテーマでもあり、皆さんにもぜひ「ヘラ絞りは様々な製品の加工に使われる身近な加工法」として知っておいていただければと思います",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "こだわりもありますが、手業でしか実現できない製品が確かにあるからです",
+    "url": "https://nagase-shibori.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "どんな加工方法であっても、大なり小なり必ず加工キズや加工痕が付いてしまうものであり、その加工品の最後を人の手でひとつひとつバフ研磨していき、最終的な製品として仕上げていきます",
+    "url": "https://nagase-shibori.co.jp/make-flow/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接ビード跡を平滑に仕上げたり、食品関連機器におけるキズ除去、光学機器部品における研磨加工など、その作業はありとあらゆる製品に関係してきます",
+    "url": "https://nagase-shibori.co.jp/make-flow/",
+    "pass": 1
+   },
+   {
+    "quote": "一見すると最後の工程と思いがちですが、溶接アッセンブリーしてしまうとバフ研磨出来なくなってしまう形状や製品も多々あり、そういったものは溶接アッセンブリー前の単体部品の段階でバフ研磨し、溶接アッセンブリーした後にまた最後の仕上げでバフ研磨工程を入れたりします",
+    "url": "https://nagase-shibori.co.jp/make-flow/",
+    "pass": 1
+   },
+   {
+    "quote": "ひとつの製品が出来るまでバフ研磨工程が何回も入るものも沢山あり、ナガセの品質向上、付加価値増加に繋がっています",
+    "url": "https://nagase-shibori.co.jp/make-flow/",
+    "pass": 1
+   },
+   {
+    "quote": "出来上がった製品に対して、要求された寸法、精度に仕上がっているかを検査し、品質を担保する工程です",
+    "url": "https://nagase-shibori.co.jp/make-flow/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的なノギスやハイトゲージから３次元測定器、レーザ形状測定器、キズ検知機などあらゆる測定器を使って品質の確認をし、外観検査に至るまで熟練した作業者が【ナガセ品質】を保証して皆様の元に付加価値のある高品質な製品をお届けします",
+    "url": "https://nagase-shibori.co.jp/make-flow/",
+    "pass": 1
+   },
+   {
+    "quote": "Ｒや曲面のヘラ絞り加工は、ガスの流れ、水流、空気の流れ、その他流動する対象物がある製品に対して非常に有効な加工方法であり、板金溶接加工では再現できない形状もヘラ絞り加工であれば実現する事が出来ます",
+    "url": "https://nagase-shibori.co.jp/make-flow/",
+    "pass": 1
+   },
+   {
+    "quote": "ヘラ絞りや板金加工など、塑性加工品に対して機械的にレーザ加工をする場合、製品の中心取り（芯出し）や基準位置の取り方など細かいノウハウが求められます",
+    "url": "https://nagase-shibori.co.jp/processing/laser/",
+    "pass": 1
+   },
+   {
+    "quote": "レーザ加工に関するご質問や製品の見積等、気になる点がございましたらお問い合わせからお気軽にご相談下さい",
+    "url": "https://nagase-shibori.co.jp/processing/laser/",
+    "pass": 1
+   },
+   {
+    "quote": "ヘラ絞り加工を中心とした金属加工において、各工程ごとのプロフェッショナルな総合力でより高品質・高付加価値な製品づくりに取り組んでいます",
+    "url": "https://nagase-shibori.co.jp/about-quality/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様から信頼していただける製品づくりを実現しております",
+    "url": "https://nagase-shibori.co.jp/about-quality/",
+    "pass": 1
+   },
+   {
+    "quote": "板金加工でつくられた製品は様々な場面で使われており、ナガセでつくられた製品も数々の分野で活躍しています",
+    "url": "https://nagase-shibori.co.jp/processing/sheet-metal/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状や加工する製品の長さにも「ロール」を使い分けることで柔軟に対応ができることができます",
+    "url": "https://nagase-shibori.co.jp/processing/sheet-metal/",
+    "pass": 1
+   },
+   {
+    "quote": "様々な大きさの「三本ロール機」を所有しており、絞り物や加工品に合わせて筒状に加工し溶接、そのあともう一度ロールし精度を高める事でより質のいい製品を提供出来るよう心がけています",
+    "url": "https://nagase-shibori.co.jp/processing/sheet-metal/",
+    "pass": 1
+   },
+   {
+    "quote": "そういったスプリングバックやベンダー機を十分に理解した作業者が加工を行うことで品質の高い製品を製作しています",
+    "url": "https://nagase-shibori.co.jp/processing/sheet-metal/",
+    "pass": 1
+   },
+   {
+    "quote": "またご質問や製品の見積等、気になる点がございましたら「お問い合わせ」からお気軽にご相談下さい",
+    "url": "https://nagase-shibori.co.jp/processing/sheet-metal/",
+    "pass": 1
+   },
+   {
+    "quote": "Tig溶接・Yag溶接・laser溶接などと種類があり、素材や製品構造、仕様によって適切な溶接方法を選択して製作します",
+    "url": "https://nagase-shibori.co.jp/column/sheet-metal-for-pharmaceutical-manufacturing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、後述する加工難易度の高さから、加工費や検査費用などが増加しやすく、製品全体のコストが膨らむケースも少なくありません",
+    "url": "https://nagase-shibori.co.jp/column/what-is-nickel-alloy/",
+    "pass": 1
+   },
+   {
+    "quote": "自らの手で、金属が製品に変わっていく",
+    "url": "https://nagase-shibori.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "素材の硬度を高めることが出来る為、強度が必要な製品では効果的です",
+    "url": "https://nagase-shibori.co.jp/wp-content/themes/nagase/pdf/nagase_corporate_profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "絞り加工された製品の高さや径を要求精度に加工致します8 展開されたブランク板をロニル加工、穴加工など",
+    "url": "https://nagase-shibori.co.jp/wp-content/themes/nagase/pdf/nagase_corporate_profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "用途に合わせてTig深接・レーザ溶接で加工ほじます KE ドル程の製品の組立作業を行うております 絞り部品などの側面に穴や切り欠き加工が可能 で9 国要求にある仕上げ加工を行います",
+    "url": "https://nagase-shibori.co.jp/wp-content/themes/nagase/pdf/nagase_corporate_profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品・サービス(5)",
+    "url": "https://mono.ipros.com/company/detail/2002642/",
+    "pass": 3
+   },
+   {
+    "quote": "私どもは、このための徹底した社員教育、設備の拡充に力を入れ高品質・高信頼製品の維持体制を確立",
+    "url": "https://mono.ipros.com/company/detail/2002642/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (5)",
+    "url": "https://mono.ipros.com/company/detail/2002642/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "よくあるのが食器類で、最近流行りの二重になっているチタン製のぐい呑みなどの食器類、カトラリーなど、ヘラ絞り加工が使われている身近な生活用品は枚挙にいとまがありません",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "異物混入や雑菌の繁殖を防ぐため、サニタリー性を優先した設計や材質になります",
+    "url": "https://nagase-shibori.co.jp/column/food-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "ナガセでは鉄、ステンレスのスポット溶接や一般的には難しいといわれているアルミのスポット溶接と、幅広い材質のスポット溶接を取り扱っています",
+    "url": "https://nagase-shibori.co.jp/processing/sheet-metal/",
+    "pass": 1
+   },
+   {
+    "quote": "■チタン（1種TP270 / 2種TP340 / 純チタン / 64チタン）",
+    "url": "https://nagase-shibori.co.jp/column/sheet-metal-for-pharmaceutical-manufacturing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンは材料価格がとても高い為、重要な部分以外はあまり使用されない傾向です",
+    "url": "https://nagase-shibori.co.jp/column/sheet-metal-for-pharmaceutical-manufacturing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス・チタンの豊富な加工実績・経験があるか",
+    "url": "https://nagase-shibori.co.jp/column/sheet-metal-for-pharmaceutical-manufacturing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "主な素材としてステンレスやチタンとなる為様々な業界に部品製造経験がある業者が望ましいです",
+    "url": "https://nagase-shibori.co.jp/column/sheet-metal-for-pharmaceutical-manufacturing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "ヘラ絞り・スピニング加工を中心にステンレス・アルミ・チタンなどの各種材料の加工が可能です",
+    "url": "https://nagase-shibori.co.jp/column/sheet-metal-for-pharmaceutical-manufacturing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス・アルミ・鉄・銅・真欠・パーマロイ・チタン・モリブデン・インコネルと様々な材料が加工可能です",
+    "url": "https://nagase-shibori.co.jp/wp-content/themes/nagase/pdf/nagase_corporate_profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "チタン チタン絞りぐい呑み「鉄魂（てっこん）」",
+    "url": "https://mono.ipros.com/company/detail/2002642/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "さらに、ヘラ絞り加工を中核に、板金・溶接・3Dレーザー加工・バフ研磨まで一貫対応できる体制を整えているため、少量多品種、長期安定供給が求められる案件でも安心してお任せいただけます",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、ヘラ絞り加工を中核に、板金・溶接・3Dレーザ加工・バフ研磨まで一貫対応できる体制を整えているため、大型品や少量多品種、長期安定供給が求められる案件でも安心してお任せいただけます",
+    "url": "https://nagase-shibori.co.jp/column/food-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、ヘラ絞り加工を中核に、板金・溶接・3Dレーザー加工・バフ研磨まで一貫対応できる体制を整えているため、大型品や少量多品種、長期安定供給が求められる案件でも安心してお任せいただけます",
+    "url": "https://nagase-shibori.co.jp/column/sheet-metal-for-pharmaceutical-manufacturing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "へら絞り加工を中核に、板金・溶接・3Dレーザー加工・バフ研磨まで一貫対応でき、複雑形状や少量多品種にも柔軟に対応可能です",
+    "url": "https://nagase-shibori.co.jp/column/what-is-nickel-alloy/",
+    "pass": 1
+   },
+   {
+    "quote": "手業技術と機械技術の融合による品質のさらなる向上とニーズに応じたフレキシブルな体制を整え、試作から量産までの総合的受注生産工場としての地位を確立ています",
+    "url": "https://mono.ipros.com/company/detail/2002642/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ヘラ絞り加工が活用されている分野としては様々なものがあり、特に半導体、航空宇宙、真空、理化学、光学、食品、医療、通信、産業機器などの分野においてはその製品形状からヘラ絞り加工が有益な加工方法となってきます",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "具体的には圧力容器やチャンバー、航空機や飛翔体の部品、蒸着装置のドーム類、回転体や遠心機の外殻を構成する部品、液体やスラリー液を攪拌させるための容器、ガスや水、空気を流すパイプ類、光を集めたり拡散させたりするリフレクター、パラボラアンテナなどがヘラ絞り加工で作られる製品に該当します",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "イプシロンロケットのフェアリング（先端部品）",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "イプシロンロケットのフェアリング（先端）はヘラ絞りで加工されています",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "フェアリングとはロケットの先っぽ部分についている“殻”のことで、空気との摩擦熱から衛星を守るためのカバーであり、非常に高度な品質基準が要求される部品です",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "飛翔体やロケットの推進装置（スラスター）の外殻や構成部品などもヘラ絞りで製作される事があります",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "また、現代社会には不可欠な半導体の製造過程における蒸着装置や真空チャンバーにもヘラ絞り加工が使われています",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体・光学・航空宇宙・理化学・真空装置など、精度と高い品質が求められる分野で数多くの実績を重ねてきた老舗企業です",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "その特殊な加工方法と実現可能な形状の多さから、半導体、航空宇宙、攪拌機、回転体、真空機器などの分野で多くの製品がヘラ絞り加工によって生み出されています",
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "pass": 1
+   },
+   {
+    "quote": "イプシロンロケットのフェアリング（先端）をヘラ絞りで加工しています",
+    "url": "https://nagase-shibori.co.jp/spinning-category/",
+    "pass": 1
+   },
+   {
+    "quote": "フェアリングとはロケットの先っぽ部分についている“殻”のことで、空気との摩擦熱から衛星を守るためのカバーであり、非常に高度な品質基準が要求される部品です",
+    "url": "https://nagase-shibori.co.jp/spinning-category/",
+    "pass": 1
+   },
+   {
+    "quote": "サニタリー性については、衛生的で汚れが残りづらく、洗浄しやすい構造のことで、食品だけではなく医薬品・半導体などの製造現場で、重要な基準とされています",
+    "url": "https://nagase-shibori.co.jp/column/food-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体・光学・航空・農機具・真空装置など、精度と高い品質が求められる分野で数多くの実績を重ねてきた老舗企業です",
+    "url": "https://nagase-shibori.co.jp/column/food-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "イプシロンロケット先端部品受注開始（継続受注中）",
+    "url": "https://nagase-shibori.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "JISQ-9100航空品質マネジメントシステム取得",
+    "url": "https://nagase-shibori.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ナガセは金属加工のなかでも特殊なへら絞り加工を中心に、半導体製造装置部品、光学機器部品、航空機器部品、農機具部品、真空部品などと、多岐にわたる領域で活動しております",
+    "url": "https://nagase-shibori.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "ナガセでは、ヘラ絞り加工をメインとする企業としては珍しくJISQ-9100(航空品質マネジメント)を保持しております",
+    "url": "https://nagase-shibori.co.jp/about-quality/",
+    "pass": 1
+   },
+   {
+    "quote": "曲げ加工とは金型を使って上下から圧力をかけ、金属の高い塑性を活かして特定の角度、形状に曲げる加工法です",
+    "url": "https://nagase-shibori.co.jp/processing/sheet-metal/",
+    "pass": 1
+   },
+   {
+    "quote": "ISO 13485は医療機器における品質マネジメントシステムの国際規格です",
+    "url": "https://nagase-shibori.co.jp/column/sheet-metal-for-pharmaceutical-manufacturing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "医薬製造機器業界だけではなく、医療機器、食品製造機器、半導体製造装置でも主に使用される素材です",
+    "url": "https://nagase-shibori.co.jp/column/sheet-metal-for-pharmaceutical-manufacturing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "耐食性・強度に関しては最高水準であり、とても医薬医療に向いている素材です",
+    "url": "https://nagase-shibori.co.jp/column/sheet-metal-for-pharmaceutical-manufacturing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "医薬製造機器よりも医療器具などの方が多く使われています",
+    "url": "https://nagase-shibori.co.jp/column/sheet-metal-for-pharmaceutical-manufacturing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "必要サイズに金型を使用して穴加工や切り欠きが加工できます",
+    "url": "https://nagase-shibori.co.jp/column/sheet-metal-for-pharmaceutical-manufacturing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "タレットパンチプレスとは違い、金型に依存しない為、好きな形にカットができるのがメリットになります",
+    "url": "https://nagase-shibori.co.jp/column/sheet-metal-for-pharmaceutical-manufacturing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "ヘラ絞り加工（スピニング加工）とは塑性加工の1つで、金属薄板を金型にヘラ棒といわれる道具で押し当てて成形していく加工方法です",
+    "url": "https://nagase-shibori.co.jp/column/sheet-metal-for-pharmaceutical-manufacturing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体・光学・航空・農機具・真空装置など、精度と高い品質が求められる分野で数多くの部品製造実績を重ねてきた企業です",
+    "url": "https://nagase-shibori.co.jp/column/sheet-metal-for-pharmaceutical-manufacturing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体・光学・航空・農機具・真空装置など、高度な品質が求められる分野で豊富な実績を有する老舗企業です",
+    "url": "https://nagase-shibori.co.jp/column/what-is-nickel-alloy/",
+    "pass": 1
+   },
+   {
+    "quote": "へら絞りとは人金属薄板を金型に、ヘラやローラを使用し、人の力で押し当てて成形していく六性加工のひとつです",
+    "url": "https://nagase-shibori.co.jp/wp-content/themes/nagase/pdf/nagase_corporate_profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "鉛筆サイズから加工が可能であり、大きなものはロケットの先端まで加工しております",
+    "url": "https://nagase-shibori.co.jp/wp-content/themes/nagase/pdf/nagase_corporate_profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "半導体製造装置部品、理化学機器、食品製造機器、電子顕微鏡部品、航空部品等で",
+    "url": "https://nagase-shibori.co.jp/wp-content/themes/nagase/pdf/nagase_corporate_profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "空、宇宙及び防衛関連の金属の絞り加工品、精密板金加工品と溶接加工品、",
+    "url": "https://nagase-shibori.co.jp/wp-content/uploads/2025/05/JISQ9100%E4%BB%98%E5%B1%9E%E6%9B%B8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "▶ 金属加工のワンストップパートナー～鍋から航空宇宙まで～",
+    "url": "https://mono.ipros.com/company/detail/2002642/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ナガセは、金属加工のなかでも特殊なへら絞り加工を中心に、エレクトロニクス・電気部品・医療機器・真空機器・農機具・航空機・通信機器・照明器等の多岐にわたる部品製造と組立加工を行ってきました",
+    "url": "https://mono.ipros.com/company/detail/2002642/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせは、このお問い合わせフォームより送信いただくか、",
+    "url": "https://nagase-shibori.co.jp/otoi/",
+    "pass": 1
+   },
+   {
+    "quote": "レーザ加工に関するご質問や製品の見積等、気になる点がございましたらお問い合わせからお気軽にご相談下さい",
+    "url": "https://nagase-shibori.co.jp/processing/laser/",
+    "pass": 1
+   },
+   {
+    "quote": "またご質問や製品の見積等、気になる点がございましたら「お問い合わせ」からお気軽にご相談下さい",
+    "url": "https://nagase-shibori.co.jp/processing/sheet-metal/",
+    "pass": 1
+   },
+   {
+    "quote": "本登録証の有効性は、当機構までお問い合わせの上、",
+    "url": "https://nagase-shibori.co.jp/wp-content/uploads/2025/05/ISO9001%E7%99%BB%E9%8C%B2%E8%A8%BC.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "本登録証の有効性は、当機構までお問い合わせの上、 理事長 Ay",
+    "url": "https://nagase-shibori.co.jp/wp-content/uploads/2025/05/ISO9001-%E4%BB%98%E5%B1%9E%E6%9B%B8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "本登録証の有効性は、当機構までお問い合わせの上、",
+    "url": "https://nagase-shibori.co.jp/wp-content/uploads/2025/05/JISQ9100%E7%99%BB%E9%8C%B2%E8%A8%BC.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "本登録証の有効性は、当機構までお問い合わせの上、 理事長 AY",
+    "url": "https://nagase-shibori.co.jp/wp-content/uploads/2025/05/JISQ9100%E4%BB%98%E5%B1%9E%E6%9B%B8.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 ナガセ 本社工場 - イプロス ものづくり — 株式会社 ナガセ 本社工場 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2002642/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ナガセ 本社工場 - イプロス ものづくり — 株式 会社ナガセ 本社工場 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2002642/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://nagase-shibori.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/column/metal-spinning-products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/otoi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/akus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/spinning-category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/otoi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/column/food-equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/kais/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/make-flow/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/processing/laser/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/about-quality/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/hoyu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/processing/sheet-metal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/processing/sheet-metal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/column/sheet-metal-for-pharmaceutical-manufacturing-equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/column/what-is-nickel-alloy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/recruit/message.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://nagase-shibori.co.jp/wp-content/themes/nagase/pdf/nagase_corporate_profile.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/wp-content/themes/nagase/pdf/nagase_corporate_profile_en.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/wp-content/uploads/2025/05/ISO9001%E7%99%BB%E9%8C%B2%E8%A8%BC.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/wp-content/uploads/2025/05/ISO9001-%E4%BB%98%E5%B1%9E%E6%9B%B8.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/wp-content/uploads/2025/05/JISQ9100%E7%99%BB%E9%8C%B2%E8%A8%BC.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/wp-content/uploads/2025/05/JISQ9100%E4%BB%98%E5%B1%9E%E6%9B%B8.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/wp-content/uploads/2026/03/img01-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/wp-content/uploads/2026/03/img02-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/wp-content/uploads/2026/03/img05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/wp-content/themes/nagase/img/index/img4b-jirei.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.nagase.com/jp/ja/services/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://nagase-co.jp/production/packaging/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.net-nagase.co.jp/actives/cate02/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://nagase-co.jp/corporate-profile/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2002642/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/kais/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-bc.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://group.nagase.com/viita/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagase-shibori.co.jp/otoi/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ナガセ 本社工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.nagase.com/jp/ja/services/manufacturing",
+    "http://nagase-co.jp/production/packaging/",
+    "https://www.net-nagase.co.jp/actives/cate02/",
+    "https://nagase-shibori.co.jp/make-flow/",
+    "https://mono.ipros.com/company/detail/2002642/",
+    "https://nagase-i.jp/",
+    "http://www.nagasetechnos.com/index.html",
+    "https://tochigi-yakuji.com/member/nagase",
+    "https://www.jetro.go.jp/ext_images/_Reports/02/2026/c463340bf185c587/n-z_202603.pdf",
+    "https://nagase-shibori.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ナガセ 本社工場 会社概要 事業内容",
+   "results": [
+    "http://nagase-co.jp/corporate-profile/",
+    "https://mono.ipros.com/company/detail/2002642/",
+    "https://nagase-shibori.co.jp/kais/",
+    "http://nagase-co.jp/",
+    "https://compalyze.co.jp/company/7060001018962",
+    "https://job.mynavi.jp/27/pc/search/corp227596/outline.html",
+    "https://www.nagase.co.jp/ir/library/pdf/annual/2020/2020IR-div6.pdf",
+    "https://tochigi-yakuji.com/member/nagase",
+    "https://www.job-j.net/company/detail/129679/",
+    "https://nagase-i.jp/info/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ナガセ 本社工場 お問い合わせ メール",
+   "results": [
+    "https://nagase-bc.jp/contact/",
+    "https://group.nagase.com/viita/contact/",
+    "https://nagase-shibori.co.jp/otoi/",
+    "https://nbc.jp/contact/",
+    "https://www.net-nagase.co.jp/contact/",
+    "https://nagase-i.jp/contact/j3/",
+    "https://nagase-co-ltd.jp/contact/",
+    "http://nagase-co.jp/",
+    "https://mono.ipros.com/company/detail/2002642/",
+    "https://nagase-web.co.jp/contact-form/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com ナガセ 本社工場",
+   "results": [
+    "https://note.com/ncx_note/n/nb531e2e8593f",
+    "https://note.com/bostoncareer/n/ncb8a242cf16a",
+    "https://note.com/irshukatsu/n/n375f6de06ad4",
+    "https://note.com/tokyoyohaku/n/nad63d30c8421",
+    "https://note.com/delchemia_japan/n/n0604aa2e30c4",
+    "https://note.com/tokyoyohaku/n/nfac86ab2fe24",
+    "https://note.com/gmf_plus/n/n11370fd577b9",
+    "https://note.com/famous_daisy3271/n/n8c22d003dcbc",
+    "https://note.com/ncx_note",
+    "https://note.com/ncx_note/n/n2eb0512e6cb8"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com ナガセ 本社工場",
+   "results": [
+    "https://x.com/nagasegroup",
+    "https://x.com/NAGASEPARTS",
+    "https://x.com/fine_oralcare/status/1758036235497644255",
+    "https://x.com/misumi_jp/reposts",
+    "https://x.com/honke_surugaya",
+    "https://x.com/na_de_shi_ko",
+    "https://x.com/nikkei_ent",
+    "https://x.com/kanagatashimbun",
+    "https://x.com/hinokibun",
+    "https://x.com/nagase_eng/status/2117842062360072611"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com ナガセ 本社工場",
+   "results": [
+    "https://jp.linkedin.com/in/tatsuya-k-94b740161",
+    "https://id.linkedin.com/in/akio-yoshimura-1a49a3195",
+    "https://jp.linkedin.com/in/noriaki-sawatari-0648b490",
+    "https://cn.linkedin.com/in/%E6%85%B6%E5%A4%AA-%E5%B1%B1%E5%8F%A3-352758202",
+    "https://jp.linkedin.com/in/yusuke-iwata-5794a246",
+    "https://ph.linkedin.com/in/masafumi-hagiwara-48b3a044",
+    "https://jp.linkedin.com/in/tomoyura",
+    "https://jp.linkedin.com/in/natsumi-nakamura-9267686a",
+    "https://jp.linkedin.com/in/%E4%BF%8A%E6%98%8E-%E8%A7%92%E5%85%8D-b21949245",
+    "https://jp.linkedin.com/in/toshi-sato-06917b9"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com ナガセ 本社工場",
+   "results": [
+    "https://www.facebook.com/nagase.technos/",
+    "https://www.facebook.com/nousaku1916/posts/%E6%9C%AC%E7%A4%BE%E5%B7%A5%E5%A0%B4%E4%BD%B5%E8%A8%AD%E3%82%AB%E3%83%95%E3%82%A7imono-kitchen%E3%81%8B%E3%82%89%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-7%E6%9C%88%E3%81%AE%E8%83%BD%E4%BD%9C%E3%81%8A%E3%82%84%E3%81%A4%E3%81%AF%E6%A1%83%E3%81%AE%E3%83%A0%E3%83%BC%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%AD-%E6%9E%9C%E5%AE%9F%E3%81%AE%E8%87%AA%E7%84%B6%E3%81%AE%E7%94%98%E3%81%BF%E3%82%92%E7%94%9F%E3%81%8B%E3%81%97%E5%9B%BD%E7%94%A3%E3%81%AE%E6%A1%83%E3%81%A7%E4%BD%9C%E3%81%A3%E3%81%9F%E8%87%AA%E5%AE%B6%E8%A3%BD%E3%82%B3%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E6%B6%BC%E3%82%84%E3%81%8B/851264583690090/",
+    "https://www.facebook.com/Mazda.Japan/posts/%E6%9C%AC%E7%A4%BE%E5%B7%A5%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%88%86%E7%99%BA%E4%BA%8B%E6%95%85%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%AC%AC2%E5%A0%B1-2012%E5%B9%B410%E6%9C%8820%E6%97%A5%E5%8D%88%E5%89%8D1%E6%99%8249%E5%88%86%E9%A0%83%E3%81%AB%E7%99%BA%E7%94%9F%E3%81%97%E3%81%9F%E3%83%9E%E3%83%84%E3%83%80%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E6%9C%AC%E7%A4%BE%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%81%AE%E7%88%86%E7%99%BA%E4%BA%8B%E6%95%85%E3%81%AB%E3%81%A4%E3%81%8D%E3%81%BE%E3%81%97%E3%81%A6%E3%81%AF%E8%BF%91%E9%9A%A3%E4%BD%8F%E6%B0%91%E3%81%AE%E7%9A%86%E6%A7%98%E9%96%A2%E4%BF%82%E5%90%84%E4%BD%8D/362558663831921/",
+    "https://www.facebook.com/nousaku1916/posts/%E6%9C%AC%E7%A4%BEfactory-shop%E9%99%90%E5%AE%9Akuzushi-yure-%E3%83%9F%E3%83%8B-%E5%A4%8F%E6%99%AF%E8%89%B2%E7%99%BA%E5%A3%B2%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E3%82%86%E3%82%89%E3%82%86%E3%82%89%E3%81%A8%E6%8F%BA%E3%82%8C%E3%82%8B%E9%8C%AB100%E3%81%AE%E4%BA%BA%E6%B0%97%E3%81%AE%E5%99%A8%E3%81%AB%E6%B6%BC%E3%81%97%E3%81%92%E3%81%AA%E3%83%96%E3%83%AB%E3%83%BC%E3%82%92%E3%81%82%E3%81%97%E3%82%89%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F-%E9%85%92%E5%99%A8%E3%81%A8/855893186560563/",
+    "https://www.facebook.com/nousaku1916/posts/%E5%A4%A7%E5%88%87%E3%81%AA%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E9%8B%B3%E7%89%A9%E8%A3%BD%E4%BD%9C%E4%BD%93%E9%A8%93%E3%82%92%E4%BA%88%E7%B4%84%E3%81%95%E3%82%8C%E3%81%9F%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%B8%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E9%8B%B3%E7%89%A9%E8%A3%BD%E4%BD%9C%E4%BD%93%E9%A8%93%E3%82%92%E3%81%94%E4%BA%88%E7%B4%84%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%81%BE%E3%81%97%E3%81%A6%E8%AA%A0%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E8%A3%BD%E4%BD%9C%E5%80%8B%E6%95%B0%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E5%A3%B0%E3%82%92%E3%81%9F%E3%81%8F%E3%81%95%E3%82%93%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97/840132058136676/",
+    "https://www.facebook.com/hiziri.travel/videos/hiziri_travel-%EF%B8%8E%E4%BB%96%E3%81%AE%E6%8A%95%E7%A8%BF%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E3%81%8B%E3%82%89%E3%81%93%E3%81%AE%E6%8A%95%E7%A8%BF%E3%81%8C%E5%8F%82%E8%80%83%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89%E4%BF%9D%E5%AD%98%E3%83%9C%E3%82%BF%E3%83%B3%E3%82%92%E3%82%BF%E3%83%83%E3%83%97%E5%BE%8C%E3%81%A7%E8%A6%8B%E8%BF%94%E3%81%9B%E3%81%A6%E4%BE%BF%E5%88%A9%E3%81%A7%E3%81%99%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%8E%9A%E6%9C%A8%E5%B8%82%E3%81%AB%E3%81%82%E3%82%8B%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%97%E3%83%AC%E3%82%B7%E3%82%A2%E3%81%AE%E6%9C%AC%E7%A4%BE%E5%B7%A5%E5%A0%B4%E7%9B%B4/2691047594648537/",
+    "https://www.facebook.com/hiziri.travel/posts/hiziri_travel-%EF%B8%8E%E4%BB%96%E3%81%AE%E6%8A%95%E7%A8%BF%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E3%81%8B%E3%82%89%E3%81%93%E3%81%AE%E6%8A%95%E7%A8%BF%E3%81%8C%E5%8F%82%E8%80%83%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89%E4%BF%9D%E5%AD%98%E3%83%9C%E3%82%BF%E3%83%B3%E3%82%92%E3%82%BF%E3%83%83%E3%83%97%E5%BE%8C%E3%81%A7%E8%A6%8B%E8%BF%94%E3%81%9B%E3%81%A6%E4%BE%BF%E5%88%A9%E3%81%A7%E3%81%99%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%8E%9A%E6%9C%A8%E5%B8%82%E3%81%AB%E3%81%82%E3%82%8B%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%97%E3%83%AC%E3%82%B7%E3%82%A2%E3%81%AE%E6%9C%AC%E7%A4%BE%E5%B7%A5%E5%A0%B4%E7%9B%B4/122110096353408900/",
+    "https://www.facebook.com/nousaku1916/posts/nhk%E5%8D%88%E5%BE%8Clive-%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%BC%E3%83%B3%E3%81%A7%E7%B4%B9%E4%BB%8B%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-12%E6%9C%8820%E6%97%A5%E9%87%91nhk%E5%8D%88%E5%BE%8Clive-%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%BC%E3%83%B3%E3%81%AB%E3%81%A6%E5%BC%8A%E7%A4%BE%E3%81%AE%E7%94%A3%E6%A5%AD%E8%A6%B3%E5%85%89%E4%BA%8B%E6%A5%AD%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E3%81%8C%E7%B4%B9%E4%BB%8B%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E5%B7%A5%E5%A0%B4%E3%82%92%E8%A8%AA%E3%82%8C%E3%82%8B%E5%A4%96/967728248710389/",
+    "https://www.facebook.com/61590423034930/videos/protecting-the-transport-plane-mother-goose-one-ace-combat-5-gameplay-ps5-acecom/1020670480549010/",
+    "https://www.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ナガセ 本社工場 note 社長",
+   "results": [
+    "http://nagase-co.jp/corporate-profile/",
+    "https://note.com/archnote/n/nbcacf746756e",
+    "https://note.com/ncx_note",
+    "https://note.com/ncx_note/n/nb531e2e8593f",
+    "https://group.nagase.com/nagasechemtex/company/outline/",
+    "https://nagase-shibori.co.jp/history/",
+    "https://note.com/ncx_note/n/n6b19ab6a933b",
+    "https://tochigi-yakuji.com/member/nagase",
+    "https://www.instagram.com/reel/DLR_d1VhTqN/",
+    "https://ja.wikipedia.org/wiki/永瀬昭幸"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ナガセ 本社工場 X 投稿",
+   "results": [
+    "https://x.com/nagasegroup",
+    "https://group.nagase.com/nagasechemtex/social-media/",
+    "https://nagase-shibori.co.jp/hello-world/",
+    "https://jisou.co.jp/casestudy/nagase",
+    "http://nagase-co.jp/",
+    "https://www.youtube.com/watch?v=YQ3AKj33JT4",
+    "https://x.com/ncx_official/highlights",
+    "https://syukatsu-kaigi.jp/companies/21840/jobhunt_prompt_reports",
+    "https://www.instagram.com/nagase_corp/",
+    "https://x.com/nagase_eng/status/2117842062360072611"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像10件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式20頁／PDF・画像10件／外部9頁・検索9回）"
+ }
+}

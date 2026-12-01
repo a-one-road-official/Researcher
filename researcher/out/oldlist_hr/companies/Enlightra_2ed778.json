@@ -1,0 +1,899 @@
+{
+ "name": "Enlightra",
+ "aliases": [],
+ "context": "旧営業リスト｜Semiconductors / Electronics｜未接触",
+ "researched_at": "2026-12-01T10:12:58.912018+00:00",
+ "official_url": "https://www.enlightra.com/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "CH / Lausanne, Vaud",
+    "url": "https://deeptech.nextblue.com/startups/enlightra",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "4. Seed Round",
+    "value": "04-Jan-2022    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Optical interconnects are photonic highways that use light to route data. They link processor units, boards and racks with bandwidth, reach and energy efficiency unmatched by copper cables. As AI training and inference workloads surge, optical interconnects must scale in bandwidth while staying cost- and energy-efficient. This is only possible utilizing multiple laser colors.",
+    "url": "https://www.enlightra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Optical interconnects are photonic highways that use light to route data. They link processor units, boards and racks with bandwidth, reach and energy efficiency unmatched by copper cables. As AI training and inference workloads surge, optical interconnects must scale in bandwidth while staying cost- and energy-efficient. This is only possible utilizing multiple laser colors.",
+    "url": "https://enlightra.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra’s products combine energy-efficient and stable comb-laser technology to deliver high-power, spectrally flat multichannel laser sources for optical interconnects and other applications.",
+    "url": "https://enlightra.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "From Local Service Provider to Regional Success TechFlow Solutions was delivering excellent technical services but struggled…",
+    "url": "https://www.enlightra.co.uk/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Helping a Popular Restaurant Scale Profitably Lucky Chef had established a loyal customer base but faced…",
+    "url": "https://www.enlightra.co.uk/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "From Product Concept to Recurring Revenue Growth Jinoby approached EnlightRA with an innovative SaaS platform but…",
+    "url": "https://www.enlightra.co.uk/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Get expert growth insights, funding opportunities, and practical business tips delivered to your inbox.",
+    "url": "https://www.enlightra.co.uk/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "By submitting this form, you consent to receive application related Email/WhatsApp from Enlightra via at the email/number provided. Unsubscribe by replying STOP.",
+    "url": "https://www.enlightra.co.uk/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "As demand for AI, cloud computing, and high-speed data infrastructure continues to grow, optical interconnects become increasingly important for moving massive amounts of data faster and more efficiently. Enlightra’s comb laser platform addresses this need by providing multiple optical channels from a compact source.",
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "Comb lasers distinguish themselves from other technologies through their precisely spaced optical lines. For Enlightra’s customers in the optical interconnect and data communication space, these lines must be clearly characterized. Key metrics include the number of channels, channel spacing, channel power, relative intensity noise (RIN), and operation across relevant telecom and datacom bands.",
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "In Enlightra’s R&D lab, two Yokogawa optical spectrum analyzers provide the resolution and dynamic range needed for microcomb testing. These instruments play a vital role in validating the number of comb lines, the line spacing, power-per-line, and power variation between lines.",
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra also regularly provides live demonstrations of its comb lasers at exhibitions, where portable field instruments may lack the optical performance of a laboratory setup.",
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "“In addition to providing the requisite number of channels at the desired power levels and flatness, our comb-lasers must also possess a large optical signal to noise ratio to support error-free data transmission in next generation AI data centers.”",
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "Achieving fast sweep speed without compromising optical resolution constitutes a key challenge. Enlightra characterizes thousands of frequency-comb chips, and long measurement times would reduce throughput. Simultaneously, high resolution enables the resolution of dense comb lines across a wide wavelength range.",
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "The challenge also lies in maintaining this level of measurement clarity and confidence outside the lab, especially when presenting the technology to potential customers. The 0.1 nm resolution and high noise floor of previously used portable field instruments could distort comb lines, suppress peak power readings, and mask low-noise performance.",
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra needed an optical spectrum analyzer to replicate its R&D lab performance and showcase the features of its O-band datacom comb lasers in a temporary, high-pressure trade show environment. For engaging, interactive demonstrations, the instrument needed to combine fast operation with high resolution, excellent optical signal-to-noise ratio (OSNR), and large dynamic range.",
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "With Yokogawa optical spectrum analyzers, Enlightra can confidently verify key laser characteristics. These measurements provide reliable quantitative feedback during development and help ensure performance aligns with customer requirements and datasheet specifications.",
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra relies on Yokogawa optical spectrum analyzers in its R&D lab to characterize and validate the spectral performance of its comb lasers throughout the development process. With 0.02 nm resolution and a 70 dB dynamic range, the instrument enables engineers to precisely analyze key laser parameters such as channel spacing and width and channel-to-channel power uniformity.",
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "For Enlightra, the primary benefit comes from measurement confidence. The AQ6370 provides the exceptional resolution and dynamic range needed to unambiguously validate spectra and make informed engineering decisions.",
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "Overall, the Yokogawa AQ6370 ensured the precise measurement of Enlightra’s advanced comb-laser technology, allowing the team to deliver high-impact live demonstrations and provide definitive performance validation.",
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "“The Yokogawa spectrum analyzer gives us the measurement clarity we rely on in our R&D lab and makes it possible to show our comb lasers with the resolution and credibility they deserve. It provides us with immediate visual proof of the performance behind our technology.”",
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "For more than 40 years, Yokogawa’s development and product teams have been listening to the needs of OSA users, refining product range to provide them with innovative and effective measurement tools.",
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "However, bringing this complex technology out of the research and development phase and into real-world deployment requires rigorous, high-precision testing. To ensure reliability and performance, Enlightra’s engineers must accurately characterize several critical metrics, including dense comb lines, power per channel, wavelength spacing, spectral stability, and overall noise performance.",
+    "url": "https://enlightra.com/news/10",
+    "pass": 3
+   },
+   {
+    "quote": "In a newly published customer story, we share an inside look at this validation process. The case study highlights how Yokogawa's advanced optical spectrum analyzers provide the exact measurements our team needs to test and refine our innovative comb-laser technology throughout every stage of development.",
+    "url": "https://enlightra.com/news/10",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/enlightra.com",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   },
+   {
+    "quote": "Calculated using Exit Type probabilities, the company’s stage, and PitchBook’s historical returns data.",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra’s primary industry is Fiberoptic Equipment.",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   },
+   {
+    "quote": "Is Enlightra a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Enlightra — This is only possible utilizing multiple laser colors. Enlightra’s comb laser engine delivers dozens of high-power laser colors from a single chip. It is ready to power terabit-class links today and is uniquely capable of addressing the rapidly growing needs of AI infrastructure in the future.",
+    "url": "https://enlightra.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra - DeepTech.NEXTBLUE — 創業の背景 Enlightraはスイスのローザンヌに本社を置くスイス・米国系のディープテック企業で、2022年に設立された。 ジョン・ヨスト氏とマキシム・カルポフ氏が共同CEOを務める。",
+    "url": "https://deeptech.nextblue.com/startups/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightraの資金調達・投資家情報 | 海外スタートアップ | FIRST CVC — Pegasus Tech Ventures、Y Combinatorのポートフォリオに掲載される海外スタートアップEnlightraの企業プロフィール。 Enlightraは、AIクラスタや次世代データセンター向けに光周波数コム（マイクロコム）技術を活用した光集積回路および多波長レーザー光源を開発する ...",
+    "url": "https://www.firstcvc.jp/global/enlightra.com",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra | Funding Rounds & Investor Information (Global ... — Enlightra AIデータセンター、ハイパフォーマンスコンピューティング（HPC）、光コンピューティング、精密計測、量子・宇宙通信市場向けに、光マイクロコム技術を用いた多波長レーザー光源および光集積回路（PIC）の設計・開発・製造を行う。 主力製品とし...",
+    "url": "https://en.firstcvc.jp/global/enlightra.com",
+    "pass": 3
+   },
+   {
+    "quote": "エンライトラ（Enlightra） | スイスの半導体企業 | Postation — Aug 24, 2026 · 一次情報からの独自分析を、日本投資家視点で「次に効く事実」だけお届けします。 確認メールを1通お送りします (ダブルオプトイン)。 いつでも解除でき、プライバシーは厳守します。",
+    "url": "https://www.postation.jp/chip/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra — Enlightra uses state-of-the-art photonics to build scalable, extreme-bandwidth and low-power optical interconnects for the future of computing and communications. Optical interconnects are photonic highways that use light to route data.",
+    "url": "https://enlightra.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra / products — Enlightra’s products combine energy-efficient and stable comb-laser technology to deliver high-power, spectrally flat multichannel laser sources for optical interconnects and other applications.",
+    "url": "https://enlightra.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra: 超高速データ伝送を実現するマルチカラーレーザー — Enlightraは、光の力を利用して極めて高速なデータ伝送を実現する画期的な技術です。 これにより、データ転送におけるボトルネックを解消し、業務効率の大幅な向上に貢献します。",
+    "url": "https://huntscreens.com/ja/products/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra | アイウェーヴ 株式会社 — I-Wave will act as your external assistant and will carefully respond to your concerns.",
+    "url": "https://i-wave.com/product_cat_en/enlightra/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Success – Enlightra — From Product Concept to Recurring Revenue Growth Jinoby approached EnlightRA with an innovative SaaS platform but…",
+    "url": "https://www.enlightra.co.uk/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra - case-study — When working with comb lasers, the ability to accurately visualize and validate output spectra is paramount. Enlightra’s expertise encompasses simulation, design, characterization, and packaging, with the shared goal of delivering a comb laser satisfying customer requirements.",
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra / news — A new customer story explores how Enlightra utilizes Yokogawa optical spectrum analyzers to validate our compact, energy-efficient comb lasers and bring them from R&D to real-world deployment.",
+    "url": "https://enlightra.com/news/10",
+    "pass": 3
+   },
+   {
+    "quote": "CarRenta – Building a Scalable Rental Business – Enlightra — EnlightRA developed a growth plan focused on customer acquisition, digital marketing, booking optimisation, and fleet management. We also introduced forecasting tools and performance metrics to support future expansion decisions.",
+    "url": "https://www.enlightra.co.uk/case-studies/carrenta-building-a-scalable-rental-business/",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra Revenue 2024: $1.5M Est. ARR - getlatka.com — Sep 2, 2026 · Enlightra 2024 estimated revenue: $1.5M ARR. 10 employees. Founded 2021. HQ: Switzerland Updated Sep 2, 2026.",
+    "url": "https://getlatka.com/companies/enlightra.com",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra — Funding, Investors & Team | Seedtable — Aug 30, 2026 · Founded in 2022 and based in the Lausanne area of Switzerland, it is an EPFL-linked spin-out led by co-founders and co-CEOs John Jost and Maxim Karpov. $15M to develop Enlightra's multicolor comb-laser optical interconnects replacing power-hungry electrical data transmission in GPU clusters.",
+    "url": "https://seedtable.com/companies/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra 2026 Company Profile: Valuation, Funding ...Enlightra Funding History: $15.0M | Indexed.vcEnlightra - 2025 Company Profile, Team, Funding & Competitors ...Enlightra: Funding, Investors & Team (Nov 2026) | FundedIQEnlightra – Funding, Valuation, Investors, News — Information on valuation, funding, cap tables, investors, and executives for Enlightra. Use the PitchBook Platform to explore t",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra Funding History: $15.0M | Indexed.vc — Sep 15, 2026 · Photonics startup that builds multicolor laser interconnects replacing… Founded 2021. 1–10 employees. Ecublens, Switzerland. $15.0M raised across 3 rounds.",
+    "url": "https://indexed.vc/companies/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra - 2025 Company Profile, Team, Funding & Competitors ... — Aug 2, 2025 · Enlightra is a funded company, having raised a total of $500K across 3 funding rounds to date. The company's 1st funding round was a $583K Grant (prize money) round, raised on Jan 01, 2021.",
+    "url": "https://tracxn.com/d/companies/enlightra/__tLHrZOmEuMyaaZn02L8RdO2RWAs8gsEbFN01dm5CTDQ",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "CarRenta – Building a Scalable Rental Business",
+    "url": "https://www.enlightra.co.uk/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Driving Higher Bookings and Fleet Utilisation CarRenta wanted to grow its market share but lacked a…",
+    "url": "https://www.enlightra.co.uk/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "From Product Concept to Recurring Revenue Growth Jinoby approached EnlightRA with an innovative SaaS platform but…",
+    "url": "https://www.enlightra.co.uk/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Excellent optical wavelength resolution, accuracy and close-in dynamic range specifications allow optical signals even in narrow bandwidth to be clearly separated and accurately measured.",
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra Revenue 2024: $1.5M Est.",
+    "url": "https://getlatka.com/companies/enlightra.com",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra has not published its revenue. GetLatka estimates it at about $1.5M a year (June 2024).",
+    "url": "https://getlatka.com/companies/enlightra.com",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra CEO, founders & employees",
+    "url": "https://getlatka.com/companies/enlightra.com",
+    "pass": 3
+   },
+   {
+    "quote": "John Jost founded Enlightra in 2021 and runs it as CEO. Enlightra had 10 employees (June 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/enlightra.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Enlightra's revenue?",
+    "url": "https://getlatka.com/companies/enlightra.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Enlightra's revenue at about",
+    "url": "https://getlatka.com/companies/enlightra.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Enlightra have?",
+    "url": "https://getlatka.com/companies/enlightra.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees in June 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/enlightra.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/enlightra.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/enlightra.com",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   },
+   {
+    "quote": "Determining the tuning characteristics of a frequency comb array",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra has 27 total employees.",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   },
+   {
+    "quote": "What is Enlightra’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Enlightra is",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "By submitting this form, you consent to receive application related Email/WhatsApp from Enlightra via at the email/number provided. Unsubscribe by replying STOP.",
+    "url": "https://www.enlightra.co.uk/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "In a newly published customer story, we share an inside look at this validation process. The case study highlights how Yokogawa's advanced optical spectrum analyzers provide the exact measurements our team needs to test and refine our innovative comb-laser technology throughout every stage of development.",
+    "url": "https://enlightra.com/news/10",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Manufacturing",
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "enlightra (@enlightra_inc) / Posts / X Enlightra Announces its Participation in the Y Combinator (YC)The innovative startup develops 100x faster and up to 10x more energy, Multicolor Lasers to transmit data in a disruptive and efficient fashion for Data Centers.",
+    "url": "https://x.com/enlightra_inc",
+    "pass": 3
+   },
+   {
+    "quote": "We are so proud to announce that @enlightra_inc is a part or ... We are so proud to announce that @enlightra_inc is a part or W22 batch of #Ycombinator 🚀Enlightra uses cutting edge photonics technologies to enable extreme bandwidth data transmission.",
+    "url": "https://x.com/enlightra_inc/status/1508908217341992968",
+    "pass": 3
+   },
+   {
+    "quote": "enlightra (@enlightra_inc) on X enlightra (@enlightra_inc). Robert Skrobakrobertskrobak Apr 5 Day 1 #vleaderstech; started with US Pitch training provided by @StuartPitch - general takeout: instead of using the term \"I want\" (emotion) use the term \"I am committed to\" (action).Afternoon spent with great former #vleaderstech @Chris_fotokite 💬0 🔄1 🤍5 0 📎 💬0 🔄0 🤍1 0 📎",
+    "url": "https://x.com/enlightra_inc/status/1513807857304616961",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra, a startup building chip-scale multiwavelength ... Enlightra, a startup building chip-scale multiwavelength lasers for next-generation data transmission, has raised $15 million to develop and demonstrate its multi-color laser technology.",
+    "url": "https://x.com/PhotonicsSpec/status/2003466248169095432",
+    "pass": 3
+   },
+   {
+    "quote": "enlightra (@enlightra_inc) / Posts / X Mar 14, 2022 · Enlightra Announces its Participation in the Y Combinator (YC)The innovative startup develops 100x faster and up to 10x more energy, Multicolor Lasers to transmit data in a disruptive and efficient fashion for Data Centers.",
+    "url": "https://x.com/enlightra_inc",
+    "pass": 3
+   },
+   {
+    "quote": "enlightra (@enlightra_inc) on X - x.com Apr 12, 2022 · enlightra (@enlightra_inc). Robert Skrobakrobertskrobak Apr 5 Day 1 #vleaderstech; started with US Pitch training provided by @StuartPitch - general takeout: instead of using the term \"I want\" (emotion) use the term \"I am committed to\" (action).Afternoon spent with great former #vleaderstech @Chris_fotokite 💬0 🔄1 🤍5 0 📎 💬0 🔄0 🤍1 0 📎",
+    "url": "https://x.com/enlightra_inc/status/1513807857304616961",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Enlightra - LinkedIn Website https://enlightra.com Industry Telecommunications Company size 11-50 employees Headquarters Lausanne, Vaud",
+    "url": "https://www.linkedin.com/company/enlightra",
+    "pass": 3
+   },
+   {
+    "quote": "John Jost – Co-Founder at Enlightra | YC W22 | LinkedInMaxim Karpov – Co-Founder at Enlightra | YC W22 | MIT ...Electronic Specifier Design Magazine, October 2026 | EnlightraEnlightra on LinkedIn: EnlightraEnlightra – Shaping the Future of Data Transmission by Light Enlightra develops multichannel lasers for optical data transmission. Our unique technology can replace up to hundred of high-quality",
+    "url": "https://ch.linkedin.com/in/john-jost",
+    "pass": 3
+   },
+   {
+    "quote": "Maxim Karpov – Co-Founder at Enlightra | YC W22 | MIT ...Electronic Specifier Design Magazine, October 2026 | EnlightraEnlightra on LinkedIn: EnlightraEnlightra – Shaping the Future of Data Transmission by Light Co-Founder at Enlightra | YC W22 | MIT Innovators under 35 | Photonics100 · Berufserfahrung: Enlightra · Ausbildung: Y Combinator · Standort: Metropolregion Lausanne · 500+ Kontakte auf...",
+    "url": "https://ch.linkedin.com/in/maximkarpov",
+    "pass": 3
+   },
+   {
+    "quote": "Enlightra on LinkedIn: Enlightra Increase your data center capacity 10X with Enlightra’s multicolor lasers enabling ultrafast data communication and optical computing.",
+    "url": "https://www.linkedin.com/posts/enlightra_enlightra-activity-6945989943173242880-PQv4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Enlightra | Stechford - Facebook Jun 30, 2026 · Enlightra, Stechford. Enlightra helps UK businesses plan, launch, and grow with expert business planning, funding support, and growth strategies designed...",
+    "url": "https://www.facebook.com/enlightra/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.enlightra.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.enlightra.com/img/partners/YC.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.enlightra.com/img/partners/esa.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.enlightra.com/img/partners/darpa.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.enlightra.com/img/partners/intel.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://enlightra.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deeptech.nextblue.com/startups/enlightra",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.firstcvc.jp/global/enlightra.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.firstcvc.jp/global/enlightra.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kimini.online/blog/archives/39927",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unival.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elight.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enlightra.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enlightra.com/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/enlightenjapan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://huntscreens.com/ja/products/enlightra",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enlightra.co.uk/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yokogawa.magazines.nu/case-study/enlightra",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enlightra.com/news/10",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enlightra.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.t-mobile.com/business/partner-recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/enlightra.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seedtable.com/companies/enlightra",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/496088-74",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://indexed.vc/companies/enlightra",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/enlightra_inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/enlightra_inc/status/1508908217341992968",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/enlightra_inc/status/1513807857304616961",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PhotonicsSpec/status/2003466248169095432",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/enlightra",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/john-jost",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/maximkarpov",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/enlightra_enlightra-activity-6945989943173242880-PQv4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/enlightra/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/enlightra_inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/enlightra_inc/status/1513807857304616961",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Enlightra 日本 導入",
+   "results": [
+    "https://enlightra.com/",
+    "https://deeptech.nextblue.com/startups/enlightra",
+    "https://www.firstcvc.jp/global/enlightra.com",
+    "https://en.firstcvc.jp/global/enlightra.com",
+    "https://www.postation.jp/chip/enlightra",
+    "https://global.honda/jp/news/2026/4260305b.html",
+    "https://response.jp/article/2026/03/05/408261.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enlightra 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://kimini.online/blog/archives/39927",
+    "https://www.unival.jp/",
+    "https://www.elight.jp/",
+    "https://www.ngl.global/",
+    "https://enlitechnology.com/",
+    "https://www.enguitar.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enlightra Japan",
+   "results": [
+    "https://enlightra.com/",
+    "https://enlightra.com/products",
+    "https://www.instagram.com/enlightenjapan/",
+    "https://huntscreens.com/ja/products/enlightra",
+    "https://i-wave.com/product_cat_en/enlightra/",
+    "https://www.postation.jp/chip/enlightra",
+    "https://i-wave.com/product_cat/enlightra/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enlightra manufacturing customer case study",
+   "results": [
+    "https://www.enlightra.co.uk/case-studies/",
+    "https://yokogawa.magazines.nu/case-study/enlightra",
+    "https://enlightra.com/news/10",
+    "https://enlightra.com/",
+    "https://www.enlightra.co.uk/case-studies/carrenta-building-a-scalable-rental-business/",
+    "https://thecreatorfund.com/case-studies/871/",
+    "https://opg.optica.org/abstract.cfm?uri=OIDA-2022-2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enlightra white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://partner.vw.com/",
+    "https://www.autodesk.com/support/partners",
+    "https://www.logicmonitor.com/partners",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enlightra founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/enlightra.com",
+    "https://seedtable.com/companies/enlightra",
+    "https://pitchbook.com/profiles/company/496088-74",
+    "https://indexed.vc/companies/enlightra",
+    "https://tracxn.com/d/companies/enlightra/__tLHrZOmEuMyaaZn02L8RdO2RWAs8gsEbFN01dm5CTDQ",
+    "https://fundediq.co/enlightra-enlightra-com-funding/",
+    "https://parsers.vc/startup/enlightra.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Enlightra",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/tag/フランス+デモ",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/sitake1010/n/ndc808e9980ce",
+    "https://note.com/thomasnano/n/nf976333576bb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Enlightra",
+   "results": [
+    "https://x.com/enlightra_inc",
+    "https://x.com/enlightra_inc/status/1508908217341992968",
+    "https://x.com/enlightra_inc/status/1513807857304616961",
+    "https://x.com/PhotonicsSpec/status/2003466248169095432",
+    "https://x.com/EPFL_Park/status/1562084490935140353",
+    "https://x.com/jeremy_lovey/status/2126297442320814361",
+    "https://x.com/EnlightaSA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Enlightra",
+   "results": [
+    "https://www.linkedin.com/company/enlightra",
+    "https://ch.linkedin.com/in/john-jost",
+    "https://ch.linkedin.com/in/maximkarpov",
+    "https://www.linkedin.com/posts/enlightra_enlightra-activity-6945989943173242880-PQv4",
+    "https://www.linkedin.com/pulse/enlightra-shaping-future-data-transmission-light-benjamin-wolba",
+    "https://www.linkedin.com/company/enlighta",
+    "https://www.linkedin.com/posts/enlightra_photonics-opticalinterconnects-microcombs-activity-7516449310549360640-JHGq"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Enlightra",
+   "results": [
+    "https://www.facebook.com/enlightra/",
+    "https://www.facebook.com/enlightainc/",
+    "https://www.facebook.com/enlightapublicschool/",
+    "https://www.facebook.com/enlightainc/photos/",
+    "https://www.facebook.com/groups/1487865015950918/",
+    "https://www.facebook.com/enlightainc/posts/enlighta-has-achieved-an-exciting-milestone-as-the-company-celebrates-20-years-o/4528771693894294/",
+    "https://www.facebook.com/enlightainc/posts/booster-shot-for-your-it-partnersupplier-ecosystem-going-beyond-a-traditional-vm/4348362608601871/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enlightra note 社長",
+   "results": [
+    "https://enlightra.com/team",
+    "https://enlightra.com/",
+    "https://www.crunchbase.com/person/john-jost-9bd4",
+    "https://www.cbinsights.com/company/enlightra/people",
+    "https://www.ycombinator.com/companies/enlightra",
+    "https://cn.linkedin.com/company/enlightra",
+    "https://www.crunchbase.com/person/maxim-karpov-396c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enlightra X 投稿",
+   "results": [
+    "https://x.com/enlightra_inc",
+    "https://enlightra.com/",
+    "https://x.com/enlightra_inc/status/1513807857304616961",
+    "https://enlightra.tumblr.com/",
+    "https://enlightra.com/products",
+    "https://www.youtube.com/watch?v=JR17uiq_Amc",
+    "https://enlightra.com/news/1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）"
+ }
+}

@@ -1,0 +1,738 @@
+{
+ "name": "3Dlook",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T09:52:12.144080+00:00",
+ "official_url": "https://3dlook.me",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "また、現在、日本において画像採寸システムを導入できている企業はほとんどありません",
+    "url": "https://www.commercepick.com/archives/48769",
+    "pass": 3
+   },
+   {
+    "quote": "日本の企業にとっては導入のハードルが高く、API連携の開発だけでなく画面や音声の翻訳などを、導入する際に考慮する必要があります",
+    "url": "https://www.commercepick.com/archives/48769",
+    "pass": 3
+   },
+   {
+    "quote": "自社サービスでの3DLOOK利用者は全てが日本人ですが、全く問題なく計測いただいています",
+    "url": "https://www.commercepick.com/archives/48769",
+    "pass": 3
+   },
+   {
+    "quote": "また、AI計測のオーダーメイド枕では、高精度に計測できる開発技術を活用し、日本中どこからでもオーダーメイドの枕が作れるサービスを提供しております",
+    "url": "https://www.commercepick.com/archives/48769",
+    "pass": 3
+   },
+   {
+    "quote": "日本のTikTok Shop、週間流通額は今年最高の39.62億円 上位の食品・飲料14商品はライブ経由が65.4％",
+    "url": "https://www.commercepick.com/archives/48769",
+    "pass": 3
+   },
+   {
+    "quote": "パリに拓く「本物の日本料理」——秋吉雄一朗が茶懐石で示す文化の懸け橋",
+    "url": "https://fashiontechnews.zozo.com/articles/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "「形」から見えてくる日本のものづくり──ザ・コンランショップ「Katachi 」の視点",
+    "url": "https://fashiontechnews.zozo.com/articles/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "スーツ不要論の時代に、あえて「洗える高級ウールスーツ」 FABRIC TOKYOの逆張りヒットはなぜ生まれた？",
+    "url": "https://fashiontechnews.zozo.com/articles/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "京都、東京、そしてパリへ：デザイナー岡本圭司、20年の覚悟と回り道",
+    "url": "https://fashiontechnews.zozo.com/articles/3dlook",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "連絡先：info@commercepick.com",
+    "url": "https://www.commercepick.com/archives/48769",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "3DLOOKに関するプレスリリース・ニュースリリースのPR TIMES",
+    "url": "https://prtimes.jp/topics/keywords/3DLOOK",
+    "pass": 3
+   },
+   {
+    "quote": "プレスリリース・ニュースリリース配信サービスのPR TIMES",
+    "url": "https://prtimes.jp/topics/keywords/3DLOOK",
+    "pass": 3
+   },
+   {
+    "quote": "動画制作・動画PRならPR TIMES TV",
+    "url": "https://prtimes.jp/topics/keywords/3DLOOK",
+    "pass": 3
+   },
+   {
+    "quote": "記者発表・イベント配信ならPR TIMES LIVE",
+    "url": "https://prtimes.jp/topics/keywords/3DLOOK",
+    "pass": 3
+   },
+   {
+    "quote": "今回、3DLOOKのビジネス・デベロップメント部門のリーダーであるAnastasia Kryloca（アナスタージャ・クリロカ）氏とPR担当のNadya Movchan（ナディア・モフチャン）氏に、サービスを可能とする技術背景及びサービス仕様や、今後の展望について伺った",
+    "url": "https://fashiontechnews.zozo.com/articles/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOK is the global leader in AI-first mobile body scanning and virtual fit solutions. With a unique patented technology, 3DLOOK is where high precision and ease of use come together.",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 2024",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "Vadim Rogovskiy founded 3DLOOK in 2016 with Whitney Cathcart and Ivan Makeev and runs it as CEO. 3DLOOK had 47 employees (April 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "employees in April 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "3DLOOK - AI-powered 3D body scanning solution — 3DLOOK is an AI-powered technology company, specializing in mobile body scanning and visualization for a diverse set of industries.",
+    "url": "https://3dlook.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "合同会社SHING、米国発の画像採寸サービスである3DLOOKの導入代行を開... — Mar 28, 2024 · 3DLOOKのAI全身採寸を使えば、顧客は自分の体型に合った服を不安なく購入できるようになったり、オンラインでオーダーメイドのスーツが作れるようになったりと、顧客に新しい価値が提案できるようになります。",
+    "url": "https://www.commercepick.com/archives/48769",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOKに関するプレスリリース・ニュースリリースのPR TIMES — Mar 28, 2024 · 【画像から全身を採寸】購入率40%増加！ 米国のアパレル企業で導入実績多数。 3DLOOKの導入代行を開始 2024年3月28日 10時00分 合同会社SHING もっと見る",
+    "url": "https://prtimes.jp/topics/keywords/3DLOOK",
+    "pass": 3
+   },
+   {
+    "quote": "採寸からアバター作成までをスマートフォンで完結、「3DLOOK」の提案... — Nov 11, 2020 · 今回、3DLOOKのビジネス・デベロップメント部門のリーダーであるAnastasia Kryloca（アナスタージャ・クリロカ）氏とPR担当のNadya Movchan（ナディア・モフチャン）氏に、サービスを可能とする技術背景及びサービス仕様や、今後の展望について伺った。",
+    "url": "https://fashiontechnews.zozo.com/articles/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "採寸からアバター作成までをスマートフォンで完結 「3DLOOK」の提案す... — Nov 11, 2020 · 今回、3DLOOKのビジネス・デベロップメント部門のリーダーであるAnastasia Kryloca（アナスタージャ・クリロカ）氏とPR担当のNadya Movchan（ナディア・モフチャン）氏に、サービスを可能とする技術背景及びサービス仕様や、今後の展望について伺った。",
+    "url": "https://ftn.zozo.com/n/nc013e0e2095c",
+    "pass": 3
+   },
+   {
+    "quote": "About Us - 3DLOOK — 3DLOOK is a computer vision company that provides mobile body scanning technology for businesses in health, fitness, wellness, weight management, uniforms, made-to-measure apparel and broader body-insight related industries.",
+    "url": "https://3dlook.ai/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOK | LinkedIn — Using patented AI-first computer vision, 3DLOOK creates accurate 3D body models, measurements, and body-composition data in under 30 seconds, without specialized hardware.",
+    "url": "https://jp.linkedin.com/company/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "採寸からアバター作成までをスマートフォンで完結、「3DLOOK」の提案... — Nov 11, 2020 · なかでも、今回紹介する 「3DLOOK（3Dルック）」 の技術は、ユーザーが正面・横向きの全身写真2枚をスマートフォンで撮影・アップロードするだけで、正確な採寸やフィットのレコメンデーションを受けられるだけではなく、自分の等身大の3Dアバターデータの作成までを可能にするというのだ。 今回、3DLOOKのビジネス・デベロップメント部門のリーダーであるAnastasia Kryloca（アナスタージャ・クリロカ）氏とPR担当のNadya Movchan（ナディア・モフチャン）氏に、サービスを可能とする技術背景及びサービス仕様や、今後の展望について伺った。",
+    "url": "https://fashiontechnews.zozo.com/articles/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOK — 3DLOOK offers advanced body measurement technology for accurate and efficient tailoring solutions.",
+    "url": "https://mtm.3dlook.me/",
+    "pass": 3
+   },
+   {
+    "quote": "Team - 3DLook — At 3DLOOK, we are dream weavers and creators extraordinaire. With unwavering passion and dedication, we take your visions and transform them into captivating realities. From innovative interior designs to breathtaking exteriors, we craft spaces that evoke emotions and tell your unique story.",
+    "url": "https://3dlook.org/team/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - 3DLOOK — Jan 18, 2024 · Explore how MADE and 3DLOOK have achieved on-demand manufacturing at scale and drastically improved production efficiency and customer satisfaction. Explore how Slø Jeans and 3DLOOK have tackled the issue of finding the right fit for denim bought online significantly, diminishing return rates.",
+    "url": "https://3dlook.ai/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOK Case Study: MADE Outdoor – How MADE and 3DLOOK have ... — MADE Outdoor (Apparel Manufacturing) partnered with 3DLOOK (Software Development) to solve key challenges. \"How MADE and 3DLOOK have achieved on-demand manufacturing at scale and drastically improved production efficiency and customer satisfaction\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/3dlook/case-study/how-made-and-3dlook-have-achieved-on-demand-manufacturing-at-scale-and-drastically-improved-production-efficiency-and-customer-satisfaction",
+    "pass": 3
+   },
+   {
+    "quote": "MADE Outdoor's Transformation Journey with 3DLOOK — Sep 21, 2023 · Explore how MADE and 3DLOOK have achieved on-demand manufacturing at scale and drastically improved production efficiency and customer satisfaction.",
+    "url": "https://3dlook.ai/content-hub/made-outdoor-3dlook-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOK Case Study: Baynes & Baker – how Baynes & Baker, an ... — Baynes & Baker (Apparel & Fashion) partnered with 3DLOOK (Computer Software) to solve key challenges. \"how Baynes & Baker, an NYC-based luxury suit brand, transformed their business with 3DLOOK's Mobile Tailor\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/3dlook/case-study/how-baynes-baker-an-nyc-based-luxury-suit-brand-transformed-their-business-with-3dlooks-mobile-tailor",
+    "pass": 3
+   },
+   {
+    "quote": "7 3DLOOK Case Studies, Success Stories, & Customer Stories ... — Narrow down 7 case studies by company size & industry to find out how 3DLOOK works for a business like yours.",
+    "url": "https://www.featuredcustomers.com/vendor/3dlook/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOK Revenue 2024: $6.7M Est., $14.7M Raised - LATKA — Oct 30, 2026 · 3DLOOK 2024 estimated revenue: $6.7M. Total funding: $14.7M across 6 rounds. 47 employees. Industry: Virtual Fitting Software. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOK 2026 Company Profile: Valuation, Funding & Investors ...3DLOOK - 2026 Company Profile, Team, Funding & Competitors ...3DLOOK – Revenue Estimate & Market Landscape – 20263dlook - Overview, News & Similar companies | ZoomInfo.com3DLOOK announces $6.5 million in Series A Round - 3DLOOK3Dlook Funding History, Valuation and Investors - aVenture — Information on valuation, funding, cap tables, in",
+    "url": "https://pitchbook.com/profiles/company/171409-69",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOK - 2026 Company Profile, Team, Funding & Competitors ... — Jun 20, 2026 · It operates as an AI-based 3D body measuring solutions for e-commerce brands. 3DLOOK has raised $11M in funding from investors like Almaz Capital, StartupNetwork and SpiderTek.",
+    "url": "https://tracxn.com/d/companies/3dlook/__DXmWSFqfmR5KyD16zh_HJq-2pU7wMmoPWYYg77CO-v4",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOK – Revenue Estimate & Market Landscape – 2026 — Discover 3DLOOK's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "3dlook - Overview, News & Similar companies | ZoomInfo.com — Gather financial insights about 3dlook, including details on funding rounds, investors, total funding, and acquisitions, to gain a comprehensive understanding of their financial strategy.",
+    "url": "https://www.zoominfo.com/c/3dlook-inc/406395490",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "3DLOOK Revenue 2024: $6.7M Est., $14.7M Raised",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOK revenue",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOK has not published its revenue. GetLatka estimates it at about $6.7M a year (June 2024).",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOK CEO, founders & employees",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "Vadim Rogovskiy founded 3DLOOK in 2016 with Whitney Cathcart and Ivan Makeev and runs it as CEO. 3DLOOK had 47 employees (April 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "What is 3DLOOK's revenue?",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates 3DLOOK's revenue at about",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does 3DLOOK have?",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "employees in April 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/3dlook",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "3d Look (@3dlook) / Posts / X 3d Look (@3dlook) - Posts - Freelance Architectural services | 3d illustrations & videos | floor plans | elevations | constructi... | X (formerly Twitter)",
+    "url": "https://x.com/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "We are thrilled to announce that @3dlook_me has successfully ... 3DLOOK (@3dlook_me). We are thrilled to announce that @3dlook_me has successfully raised $6.5 million in Series A funding, led by @almazcapital which brings the company’s total fundraising to $11.2 million! 👉https://t.co/dMLX9j2WY1 #newinvestmentraise #seriesa #funding #investor #3DLOOK #retailtech",
+    "url": "https://x.com/3dlook_me/status/1371878002611654661",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOK launched a large-scale partnership with @bershka — a ... 3DLOOK (@3dlook_me). 178 views. 🎉🔥3DLOOK launched a large-scale partnership with @bershka — a leading fashion brand and a part of Inditex, the world's biggest fast fashion group 🌎.",
+    "url": "https://x.com/3dlook_me/status/1729902001587159241",
+    "pass": 3
+   },
+   {
+    "quote": "3d Look (@3dlook) / Posts / X Jun 16, 2009 · 3d Look (@3dlook) - Posts - Freelance Architectural services | 3d illustrations & videos | floor plans | elevations | constructi... | X (formerly Twitter)",
+    "url": "https://x.com/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOK launched a large-scale partnership ... - x.com Nov 29, 2023 · 3DLOOK (@3dlook_me). 178 views. 🎉🔥3DLOOK launched a large-scale partnership with @bershka — a leading fashion brand and a part of Inditex, the world's biggest fast fashion group 🌎.",
+    "url": "https://x.com/3dlook_me/status/1729902001587159241",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "3DLOOK - LinkedIn Using patented AI-first computer vision, 3DLOOK creates accurate 3D body models, measurements, and body-composition data in under 30 seconds, without specialized hardware.",
+    "url": "https://www.linkedin.com/company/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOK | LinkedIn Using patented AI-first computer vision, 3DLOOK creates accurate 3D body models, measurements, and body-composition data in under 30 seconds, without specialized hardware.",
+    "url": "https://pl.linkedin.com/company/3dlook",
+    "pass": 3
+   },
+   {
+    "quote": "Whitney Cathcart - Co-Founder & Chief Commercial Officer ...Kate Kondakova – 3DLOOK | LinkedInMobile Tailor - LinkedInFitXpress - LinkedIn3dlook Jobs in Worldwide (15,000+ Open Roles) | LinkedIn Using patented, AI-first computer vision, 3DLOOK generates accurate 3D body models, measurements, and body-composition data from a smartphone in under 30 seconds—without specialized hardware. Doświadczenie",
+    "url": "https://www.linkedin.com/in/whitneyjoycathcart",
+    "pass": 3
+   },
+   {
+    "quote": "Kate Kondakova – 3DLOOK | LinkedIn Doświadczenie: 3DLOOK · Wykształcenie: Odessa State Economics University · Lokalizacja: Warszawa · 500+ kontaktów w LinkedIn. Wyświetl profil użytkownika Kate Kondakova w LinkedIn –...",
+    "url": "https://pl.linkedin.com/in/kate-kondakova",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "3DLOOK - Facebook3d Look - Facebook3DLOOK - At 3DLOOK we are constantly improving our... | Facebook3D LOOK | Sofia - FacebookLook creative Studio 3d - FacebookRedefine body measurement and sizing accuracy with the power ...3DLOOK - We have spent 4 years building, testing, and... 3 days ago · As part of the broader Horizon experience, FitXpress by 3DLOOK adds another layer of measurable progress: s",
+    "url": "https://www.facebook.com/3DLOOK.me/",
+    "pass": 3
+   },
+   {
+    "quote": "3DLOOK - At 3DLOOK we are constantly improving our... | Facebook Sep 14, 2020 · At 3DLOOK we are constantly improving our body-scanning technology to make the shopping experience for your customer as seamless as possible. Our...",
+    "url": "https://www.facebook.com/3DLOOK.me/posts/4389582401114577/",
+    "pass": 3
+   },
+   {
+    "quote": "3D LOOK | Sofia - FacebookLook creative Studio 3d - FacebookRedefine body measurement and sizing accuracy with the power ...3DLOOK - We have spent 4 years building, testing, and... Feb 25, 2024 · 3D LOOK, Sofia. 461 likes · 1 talking about this. Нашата дейност е дизайна проекта и визуализацията на Apr 2, 2019 · Look creative Studio 3d. 147 likes. LOOK is a studio that specialises in imaginative cr",
+    "url": "https://www.facebook.com/3DLOOK/",
+    "pass": 3
+   },
+   {
+    "quote": "Look creative Studio 3d - FacebookRedefine body measurement and sizing accuracy with the power ...3DLOOK - We have spent 4 years building, testing, and... Apr 2, 2019 · Look creative Studio 3d. 147 likes. LOOK is a studio that specialises in imaginative creative 3D, character, product, architectural desi Oct 4, 2023 · Redefine body measurement and sizing accuracy with the power of AI and 3D body s",
+    "url": "https://www.facebook.com/look3dstudio/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://3dlook.me",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://3dlook.ai/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.commercepick.com/archives/48769",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/topics/keywords/3DLOOK",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fashiontechnews.zozo.com/articles/3dlook",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dlook.ai/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://saburoku-system.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jlc3dp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dlook.ai/about-us/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/3dlook",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fashiontechnews.zozo.com/articles/3dlook",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mtm.3dlook.me/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://3dlook.ai/case-studies/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/3dlook/case-study/how-made-and-3dlook-have-achieved-on-demand-manufacturing-at-scale-and-drastically-improved-production-efficiency-and-customer-satisfaction",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://3dlook.ai/content-hub/made-outdoor-3dlook-case-study/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/3dlook/case-study/how-baynes-baker-an-nyc-based-luxury-suit-brand-transformed-their-business-with-3dlooks-mobile-tailor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/3dlook",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/171409-69",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/3dlook/__DXmWSFqfmR5KyD16zh_HJq-2pU7wMmoPWYYg77CO-v4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/3dlook",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/3dlook",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/3dlook_me/status/1371878002611654661",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/3dlook_me/status/1729902001587159241",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/3dlook",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pl.linkedin.com/company/3dlook",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/whitneyjoycathcart",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pl.linkedin.com/in/kate-kondakova",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/3DLOOK.me/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/3DLOOK.me/posts/4389582401114577/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/3DLOOK/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/look3dstudio/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/3dlook",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/3dlook_me/status/1729902001587159241",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "3Dlook 日本 導入",
+   "results": [
+    "https://3dlook.ai/",
+    "https://www.commercepick.com/archives/48769",
+    "https://prtimes.jp/topics/keywords/3DLOOK",
+    "https://fashiontechnews.zozo.com/articles/3dlook",
+    "https://ftn.zozo.com/n/nc013e0e2095c",
+    "https://prtimes.jp/main/html/rd/p/000000007.000129340.html",
+    "https://www.mapion.co.jp/news/release/000000007.000129340-all/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3Dlook 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://3dlook.ai/",
+    "https://saburoku-system.com/",
+    "https://jlc3dp.com/",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://glance.com/jp/about-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3Dlook Japan",
+   "results": [
+    "https://3dlook.ai/about-us/",
+    "https://jp.linkedin.com/company/3dlook",
+    "https://fashiontechnews.zozo.com/articles/3dlook",
+    "https://mtm.3dlook.me/",
+    "https://3dlook.org/team/",
+    "https://3dlook.ai/",
+    "https://3dlook.org/about-us/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3Dlook manufacturing customer case study",
+   "results": [
+    "https://3dlook.ai/case-studies/",
+    "https://www.casestudies.com/company/3dlook/case-study/how-made-and-3dlook-have-achieved-on-demand-manufacturing-at-scale-and-drastically-improved-production-efficiency-and-customer-satisfaction",
+    "https://3dlook.ai/content-hub/made-outdoor-3dlook-case-study/",
+    "https://www.casestudies.com/company/3dlook/case-study/how-baynes-baker-an-nyc-based-luxury-suit-brand-transformed-their-business-with-3dlooks-mobile-tailor",
+    "https://www.featuredcustomers.com/vendor/3dlook/case-studies",
+    "https://www.textileworld.com/textile-world/knitting-apparel/2022/10/3dlooks-virtual-fitting-room-yourfit-achieves-a-47-lower-return-rate-in-a-6-month-case-study/",
+    "https://www.featuredcustomers.com/vendor/3dlook"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3Dlook white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.thenationalcouncil.org/get-involved/partner-with-us/partnership-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3Dlook founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/3dlook",
+    "https://pitchbook.com/profiles/company/171409-69",
+    "https://tracxn.com/d/companies/3dlook/__DXmWSFqfmR5KyD16zh_HJq-2pU7wMmoPWYYg77CO-v4",
+    "https://compworth.com/company/3dlook",
+    "https://www.zoominfo.com/c/3dlook-inc/406395490",
+    "https://3dlook.ai/content-hub/3dlook-announces-6-5-million-series-a-round/",
+    "https://aventure.vc/companies/3dlook-san-mateo-ca-us/fundraising"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 3Dlook",
+   "results": [
+    "https://note.com/elysium3d/n/na33b91812a7f?hl=en",
+    "https://note.com/tag/工藤公康",
+    "https://note.com/dashboard",
+    "https://note.com/hyu_nisworks/n/n9bebadee1b65?hl=en",
+    "https://note.com/ponsei_blender/n/n68c1eddde484?hl=en",
+    "https://note.com/tk_ax/n/nfd0d1c6aecca?hl=en",
+    "https://note.com/adobe_design/n/nd4e1ac46b18b?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 3Dlook",
+   "results": [
+    "https://x.com/3dlook",
+    "https://x.com/3dlook_me/status/1371878002611654661",
+    "https://x.com/3dlook_me/status/1729902001587159241",
+    "https://x.com/_Mari_Art",
+    "https://x.com/ArtsReferences",
+    "https://x.com/bake3dai",
+    "https://x.com/3DWorldMag"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 3Dlook",
+   "results": [
+    "https://www.linkedin.com/company/3dlook",
+    "https://pl.linkedin.com/company/3dlook",
+    "https://www.linkedin.com/in/whitneyjoycathcart",
+    "https://pl.linkedin.com/in/kate-kondakova",
+    "https://www.linkedin.com/products/3dlook-mobile-tailor/",
+    "https://www.linkedin.com/products/3dlook-fitxpress/",
+    "https://www.linkedin.com/jobs/3dlook-jobs-worldwide"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 3Dlook",
+   "results": [
+    "https://www.facebook.com/3DLOOK.me/",
+    "https://www.facebook.com/3DLOOK.me/posts/4389582401114577/",
+    "https://www.facebook.com/3DLOOK/",
+    "https://www.facebook.com/look3dstudio/",
+    "https://www.facebook.com/3DLOOK.me/posts/we-have-spent-4-years-building-testing-and-perfecting-our-core-technology-to-get/4800969589975854/",
+    "https://www.facebook.com/3DLOOK1/",
+    "https://www.facebook.com/3DLOOK.me/videos/-redefine-body-measurement-and-sizing-accuracy-with-the-power-of-ai-and-3d-body-/1186579946078087/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3Dlook note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "3Dlook X 投稿",
+   "results": [
+    "https://x.com/3dlook",
+    "https://3dlook.ai/",
+    "https://3dlook.ai/mobile-tailor/",
+    "https://x.com/3dlook_me/status/1729902001587159241",
+    "https://3dlook.ai/content-hub/case-study-how-1822-denim-reduced-returns-by-30/",
+    "https://3dlook.ai/content-hub/",
+    "https://x.com/caleIGYOU/status/2126350493626830960"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）"
+ }
+}

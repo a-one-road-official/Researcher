@@ -1,0 +1,939 @@
+{
+ "name": "ELBO CONTROLLI",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T10:06:26.154069+00:00",
+ "official_url": "https://elbo.it",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Elbo Controlli NIKKEN Preset - Sito Ufficiale",
+    "url": "https://www.elbocontrolli.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Ottimizza la produzione",
+    "url": "https://www.elbocontrolli.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Preset - Tool Flow - TP32",
+    "url": "https://www.elbocontrolli.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Nel lontano Febbraio 1983, Danilo e Massimiliano Tasca fondarono la società Elbo Controlli, inizialmente con sede all’interno dell’azienda Nuova Affilet Srl, di proprietà del padre Danilo, in una piccola cittadina a nord di Milano, precisamente a Seregno.",
+    "url": "https://www.elbocontrolli.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Negli anni 80/90 i principali prodotti realizzati e commercializzati erano righe ottiche e visualizzatori di quote. Successivamente, verso la fine degli anni 80, vennero introdotti i \"preset\", strumenti di misura ed ispezione utensili. Tutt’ora il visualizzatore Elbo Controlli rimane un prodotto versatile e di facile utilizzo.",
+    "url": "https://www.elbocontrolli.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Oggi, siamo una delle aziende produttrici di apparecchiature elettroniche per macchine utensili a livello nazionale e internazionale più stimate e conosciute in Italia e all'estero. Questa è una storia che dura da oltre 40 anni: la passione per il nostro lavoro ci consente di sviluppare soluzioni originali e tecnologicamente all'avanguardia.",
+    "url": "https://www.elbocontrolli.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Ottimizza il processo produttivo della tua azienda con soluzioni semplici ed innovative",
+    "url": "https://www.elbocontrolli.it/",
+    "pass": 1
+   },
+   {
+    "quote": "La gestione degli utensili in officina e l'ottimizzazione dei processi produttivi sono aspetti interconnessi e fondamentali per il successo di un'attività manifatturiera. Una gestione efficiente degli utensili non solo migliora l'organizzazione, ma contribuisce anche ad ottimizzare l'intero processo produttivo.",
+    "url": "https://www.elbocontrolli.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Elbo Controlli NIKKEN, costruttore di preset da oltre 40 anni, progetta e sviluppa, internamente, tutti i sistemi di gestione dati utensile. Semplicità d'uso, integrazione delle informazioni, gestione dei flussi dati, sono le linee guida che caratterizzano la progettazione dei software Elbo Controlli NIKKEN.",
+    "url": "https://www.elbocontrolli.it/",
+    "pass": 1
+   },
+   {
+    "quote": "“La qualità di un servizio o di un prodotto non è ciò che ci mettiamo dentro. E’ ciò che i clienti riescono a tirare fuori”",
+    "url": "https://www.elbocontrolli.it/",
+    "pass": 1
+   },
+   {
+    "quote": "è un produttore di portautensili e accessori per utensili. Leader di mercato in vari settori, ovvero quello aerospaziale, automobilistico e il settore dei macchinari ad elevata precisione fin dal momento della creazione dell'azienda nel 1958.",
+    "url": "https://www.elbocontrolli.it/",
+    "pass": 1
+   },
+   {
+    "quote": "NIKKEN Works Limited, in Giappone, produce annualmente 500.000 portautensili, 8.000 tavole rotanti e 250.000 alesatori. La forza lavoro globale impiegata supera le 550 unità e si è guadagnata, e mantiene, una forte reputazione in relazione alla produzione di prodotti di elevata qualità e all'impegno totale dimostrato nei riguardi dei suoi clienti.",
+    "url": "https://www.elbocontrolli.it/",
+    "pass": 1
+   },
+   {
+    "quote": "del gruppo NIKKEN, diventando a tutti gli effetti il fornitore ufficiale di macchine di preregistrazione, ispezione e misura utensili (preset).",
+    "url": "https://www.elbocontrolli.it/",
+    "pass": 1
+   },
+   {
+    "quote": "EMO Hannover è il terreno fertile per innovazioni, dibattiti chiave e nuove partnership commerciali. Rappresentando l'interfaccia più importante tra industria e tecnolo",
+    "url": "https://www.elbocontrolli.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Configura il tuo Preset",
+    "url": "https://www.elbocontrolli.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Practical solutions for improving the performance of manual machine tools.",
+    "url": "https://elboitaly.eu/en/home",
+    "pass": 3
+   },
+   {
+    "quote": "Over 45 years' experience and a consolidated presence in Italy and Europe.",
+    "url": "https://elboitaly.eu/en/home",
+    "pass": 3
+   },
+   {
+    "quote": "with profile projectors and visual inspection systems",
+    "url": "https://elboitaly.eu/en/home",
+    "pass": 3
+   },
+   {
+    "quote": "Optical profile projectors for workshops and quality control. Useful for verifications, conformity of mechanical parts, shapes, dimensional tolerances.",
+    "url": "https://elboitaly.eu/en/home",
+    "pass": 3
+   },
+   {
+    "quote": "LAB series profile projectors for linear and 2D angular measurements »",
+    "url": "https://elboitaly.eu/en/home",
+    "pass": 3
+   },
+   {
+    "quote": "Visual Measuring Machines (VMM) or 2D visual measuring machines; visual inspection systems in various versions for use in production processes.",
+    "url": "https://elboitaly.eu/en/home",
+    "pass": 3
+   },
+   {
+    "quote": "Elbo Controlli NIKKEN Presetter - Official Website",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Optimising production",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Presetter - Tool Flow - TP32",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "The main manufactured and marketed products in the 1980s and 1990s were optical scales and digital readouts. Presetter machines for measurements and tool inspection were introduced in the late 1980s.",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Today the Elbo Controlli NIKKEN digital read-out remains a versatile and easy to use product.",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Optimise your company's production process with simple and innovative solutions",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Tool management on the workshop and production process optimisation are interconnected aspects that are crucial to the success of a manufacturing business. Efficient tool management not only improves organisation, but also helps optimise the entire production process.",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Elbo Controlli NIKKEN is able to offer a complete solution to its customers, guaranteeing increased efficiency, reduced costs, improved quality and increased productivity. These are just a few aspects that will be optimised with the introduction of our solutions. The result is guaranteed by the knowledge of production environments and the professionalism of our team.",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Elbo Controlli NIKKEN, a presetters manufactures for over 40 years, designs and develops all tool data management systems in-house. Ease of use, integration of information, data flow management, are the guidelines that characterise the design of Elbo Controlli NIKKEN software.",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "manufactures tool holders and tool accessories. Since the company's creation in 1958 they have been the market leader in aerospace, automotive and the high precision machinery sectors.",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "NIKKEN Works Ltd. in Japan produces 500,000 tool holders, 8,000 rotary tables and 250,000 reamers annually. It has over 550 employees worldwide and is hugely respected for its production of high-quality products and total commitment towards its customers.",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "of the NIKKEN group as the official supplier of pre-registration, inspection and tool measuring machines (presetter machines).",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "EMO Hannover is the breeding ground for innovations, key debates, and new business partnerships. Representing the most important interface between industry and production",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Configure your Preset",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "FeTu Maximises Machine Utilisation with the E46CX Tool Presetter",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "a versatile continuous positive displacement machine that is lightweight, highly efficient and scalable for applications including compressors, pumps, heat engines and power generation. Perceived as the world's first",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "device, the FeTu concept uses just two moving parts to operate four anti-phased compression chambers, delivering an innovative approach to fluid displacement and energy conversion. Manufacturing such innovative, high-precision components demands equally precise production processes, making accurate offline tool measurement an essential part of FeTu's manufacturing workflow.",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "As component sizes increased, FeTu encountered a common machining challenge. Large workpieces mounted on the machine often obscured the spindle probe, making it difficult to measure and set tools on the machine itself.",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "With the E46CX, operators can preset and measure tools offline while production continues uninterrupted.",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "ere on-machine measurement was previously restricted, operators can preset tools before they ever reach the machine. This has standardised the tool setting process across the workshop, reducing operator intervention and improving consistency between jobs.",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "The E46CX has also simplified the setup of boring tools, allowing operators to prepare complex tooling assemblies quickly and with complete confidence before machining begins.",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "For FeTu, the E46CX has delivered a faster, more consistent approach to tool management, allowing machines to spend more time cutting and less time preparing for the next job.",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "Offline presetting has increased machine utilisation, while intuitive software and integrated post-processing have simplified setup and reduced the potential for manual errors.",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "One of the greatest long-term benefits has been the ability to save and recall complete tool assemblies. Rather than rebuilding tools from scratch, operators can quickly recreate proven assemblies, saving valuable time and improving consistency across repeat production.",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "The company also praised the ongoing support provided by the Elbo Controlli NIKKEN team, highlighting the responsive technical assistance received from installation through to day-to-day operation.",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "\"The support has been excellent from day one. The E46CX has improved everything—from offline tool setting to rebuilding tool assemblies—and it's now an essential part of our production process.\" - FeTu team",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "Presetters | Lyndex-Nikken",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "Angle Heads and Speeders",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "Presetters and Measuring Equipment",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "» Presetters and Measuring Equipment",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "Efficiency & Precision",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "TOOL PRESETTER MAXIMIZES MACHINE UPTIME BY STREAMLINING TOOL SETUPS OFFLINE",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "Today’s most efficient machine shops integrate a tool presetter for mills and lathes to maximize machine uptime, boost accuracy, ensure consistency, and improve overall machining efficiency.",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "TOOL PRESETTER PROVIDES THERMAL STABILITY COUPLED WITH HIGH PRECISION",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "Elbo Controlli Nikken’s tool presetter from Lyndex-Nikken has a granite base, column, and scales which guarantee a high degree of long-term thermal and dimensional stability, require no software compensation, and need no periodic recalibration – ensuring precision and consistency in measurements.",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "Elbo Controlli Nikken is the only manufacturer in the world that uses natural granite for the base, column, and scales of their tool presetter. This is because granite is a natural material with one of the lowest thermal expansion coefficient in the world.",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "So, if you want machining accuracy – you need an Elbo Controlli Nikken tool presetter with granite construction that offers thermal stability and superior flatness compared to cast iron or aluminum.",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "All precision spindle systems are fully interchangeable for CAT, BT, HSK, and polygonal tapers. The one-piece cartridge eliminates the need for adapters and the errors associated with their use. This makes it easier for manufacturers to measure tools for multiple types of machines and achieve repeatable run out and perpendicularity.",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "100 Post Processors",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "株式会社日研工作所は、ツールホルダや工具関連の付属品を生産するメーカーです",
+    "url": "https://www.elbocontrolli.it/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "日研工作所では、日本国内において年間 50 万台のツールホルダや 8,000 台のロータリーテーブル、25万台のリーマを生産しており、全世界に 550 人以上のスタッフを抱え、高品質製品の生産と非の打ちどころのないカスタマーサービスにおいて、高い評価をキープしている企業です",
+    "url": "https://www.elbocontrolli.it/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "NIKKEN Works Ltd. in Japan produces 500,000 tool holders, 8,000 rotary tables and 250,000 reamers annually. It has over 550 employees worldwide and is hugely respected for its production of high-quality products and total commitment towards its customers.",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We are designers and direct manufacturers in the field of linear measuring instruments.",
+    "url": "https://elboitaly.eu/en/home",
+    "pass": 3
+   },
+   {
+    "quote": "ELBO CONTROLLI NIKKEN is one of the most respected and well-known manufacturers of electronic equipment for machine tools on a national and international level. We have been whole-heartedly in this business for over 40 years: passion for our work pushes us to develop original and technologically advanced solutions.",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Tool management on the workshop and production process optimisation are interconnected aspects that are crucial to the success of a manufacturing business. Efficient tool management not only improves organisation, but also helps optimise the entire production process.",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "manufactures tool holders and tool accessories. Since the company's creation in 1958 they have been the market leader in aerospace, automotive and the high precision machinery sectors.",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our participation in MECSPE 2026 has concluded to our great satisfaction, one of the most important events for the manufacturing and machine tool sectors. This year’s e",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "It closed on Saturday 12 October, 34.BI-MU, the biennial international exhibition dedicated to the machine tool, robot, automation, digital and additive manufacturing and",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "device, the FeTu concept uses just two moving parts to operate four anti-phased compression chambers, delivering an innovative approach to fluid displacement and energy conversion. Manufacturing such innovative, high-precision components demands equally precise production processes, making accurate offline tool measurement an essential part of FeTu's manufacturing workflow.",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "With the E46CX, operators can preset and measure tools offline while production continues uninterrupted.",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "ere on-machine measurement was previously restricted, operators can preset tools before they ever reach the machine. This has standardised the tool setting process across the workshop, reducing operator intervention and improving consistency between jobs.",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "The E46CX has also simplified the setup of boring tools, allowing operators to prepare complex tooling assemblies quickly and with complete confidence before machining begins.",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "One of the greatest long-term benefits has been the ability to save and recall complete tool assemblies. Rather than rebuilding tools from scratch, operators can quickly recreate proven assemblies, saving valuable time and improving consistency across repeat production.",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "Elbo Controlli Nikken is the only manufacturer in the world that uses natural granite for the base, column, and scales of their tool presetter. This is because granite is a natural material with one of the lowest thermal expansion coefficient in the world.",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "All precision spindle systems are fully interchangeable for CAT, BT, HSK, and polygonal tapers. The one-piece cartridge eliminates the need for adapters and the errors associated with their use. This makes it easier for manufacturers to measure tools for multiple types of machines and achieve repeatable run out and perpendicularity.",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "TID allows operators to eliminate insertion errors, each tool is uniquely identified, thus guaranteeing the transfer of its data to the CNC machine.",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "It supports data-driven decision-making with clear, detailed reports on warehouse status and usage",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "VIDEOS: WHY MANUFACTURERS CHOOSE LYNDEX-NIKKEN ELBO CONTROLLI NIKKEN CNC TOOL PRESETTERS",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "enable manufacturers to optimize spindle uptime.",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Elbo Controlli NIKKEN ツールプリセッタ - 公式ウェブサイト — その後、1980年代の終わりにかけて、測定器や工具管理システムなどのプリセッタが導入されました。 今もなお、Elbo Controlli 社の表示システムは、汎用性が高く、使いやすい製品として高い評価を受けております。",
+    "url": "https://www.elbocontrolli.it/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "ELBO CONTROLLI NIKKEN - 工具管理システムの導入 ... — ELBO CONTROLLI NIKKENは、同社のツールブリセッタに適するTID （工具自動識別システム）を提供しています。ここでは会社の特徴や工具管理システム・機能、などについてまとめました。",
+    "url": "https://www.rakukan-navi.com/list/elbocontrolli.html",
+    "pass": 3
+   },
+   {
+    "quote": "Elbo Controlli NIKKEN Preset - Sito Ufficiale — Elbo Controlli NIKKEN, costruttore di preset da oltre 40 anni, progetta e sviluppa, internamente, tutti i sistemi di gestione dati utensile. Semplicità d'uso, integrazione delle informazioni, gestione dei flussi dati, sono le linee guida che caratterizzano la progettazione dei software Elbo Controlli NIKKEN.",
+    "url": "https://www.elbocontrolli.it/",
+    "pass": 3
+   },
+   {
+    "quote": "ELBO ITALY, ELBO CONTROLLI - ELBO S.R.L. - Strumenti di ... — ELBO ITALY, ELBO CONTROLLI Multi-axis digital readouts, single-axis digital readouts, positioners, optical scales, magnetic sensors. Practical solutions for improving the performance of manual machine tools.",
+    "url": "https://elboitaly.eu/en/home",
+    "pass": 3
+   },
+   {
+    "quote": "德益達科技股份有限公司 - deyita.com — 技術の進化により、建築材料として天然花崗岩が導入されます。モデルE660は、ベースが完全に天然花崗岩で構成された初のプリセットです。現在もElbo Controlliは、この種の材料を使用する唯一のプリセット製造会社です。",
+    "url": "https://deyita.com/jp/procontent2.php?id=50",
+    "pass": 3
+   },
+   {
+    "quote": "Elbo Controlli NIKKEN Presetter - Official Website — ELBO CONTROLLI S.R.L Elbo Controlli Srl was founded by Danilo and Massimiliano Tasca in 1983 in Seregno, Italy. It was initially part of the Nuova Affilet Srl company which was owned by Danilo at the time. The main manufactured and marketed products in the 1980s and 1990s were optical scales and digital readouts. Presetter machines for measureme",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Elbo Controlli NIKKEN ツールプリセッタ - 公式ウェブサイト — Elbo Controlli NIKKENは、効率向上、コスト削減、品質向上、生産性向上を保証する完全なソリューションをお客様に提供することができます。 これらは、当社のソリューションの導入により最適化される側面のほんの一部に過ぎません。",
+    "url": "https://www.elbocontrolli.it/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "ELBO CONTROLLI NIKKENの工具管理システム — ELBO CONTROLLI NIKKENは、同社のツールブリセッタに適するTID （工具自動識別システム）を提供しています。ここでは会社の特徴や工具管理システム・機能、などについてまとめました。",
+    "url": "https://www.rakukan-navi.com/list/elbocontrolli.html",
+    "pass": 3
+   },
+   {
+    "quote": "ELBO CONTROLLIモデル、販売、オークション、探し求める、販売店、販... — ELBO CONTROLLI 会社 Elbo Controlli S.r.l. 場所 Via San Giorgio N. 21 Meda I-20036 イタリア 向こうのローカル時間 この場所を地図で見る お問い合わせ担当販売員 お問い合わせ担当販売員 新機械モデル1 メールこのブランド関連付けること ブランド ELBO CONTROLLI 会社 Elbo ...",
+    "url": "https://www.machinetools.com/ja/brands/elbo-controlli",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Success Story: FeTu | Nikken — Sep 15, 2026 · Discover how FeTu uses the Elbo Controlli NIKKEN E46CX Tool Presetter to maximise machine utilisation, standardise tool setting and simplify tooling setup.",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "elbo controlli - Nikken World — NIKKEN Kosakusho Works Limited, the industry leader in the manufacture and distribution of advanced Tool Holding Systems, CNC Rotary Tables and accessories and Elbo Controlli SRL, a major player in the fields of Tool Presetting, Inspection and Tool Management Systems, are delighted to announce that they have now commenced a new global Strategic Alliance. Both compan",
+    "url": "https://www.nikken-world.com/Downloads/Elbo+Controlli+-+NIKKEN_20170917.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Presetters | Lyndex-Nikken — Elbo Controlli Nikken tool presetters from Lyndex-Nikken are designed for rock solid precision and combine the best of both worlds for thermal stability and optical precision. This combination provides the highest level of repeatability and reproducibility, making a tool presetter ideal for most tool measuring and inspecting applications. Elbo Controlli NIKKEN tool pre",
+    "url": "https://lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "E236+ Tool Presetting Machine Overview | PDF | Icon ... - Scribd — The document describes the Elbo Controlli NIKKEN E236+ tool presetting machine. It is designed and manufactured in-house in Italy and features a granite base and column for accuracy. The machine has interchangeable spindle cartridges to measure a wide variety of tool types. It also includes an intuitive touchscreen interface and so",
+    "url": "https://www.scribd.com/document/553602676/E236-Tool-Presetting-Machine",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Elbo Controlli Srl was founded by Danilo and Massimiliano Tasca in 1983 in Seregno, Italy. It was initially part of the Nuova Affilet Srl company which was owned by Danilo at the time.",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "NIKKEN Works Ltd. in Japan produces 500,000 tool holders, 8,000 rotary tables and 250,000 reamers annually. It has over 550 employees worldwide and is hugely respected for its production of high-quality products and total commitment towards its customers.",
+    "url": "https://www.elbocontrolli.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "device, the FeTu concept uses just two moving parts to operate four anti-phased compression chambers, delivering an innovative approach to fluid displacement and energy conversion. Manufacturing such innovative, high-precision components demands equally precise production processes, making accurate offline tool measurement an essential part of FeTu's manufacturing workflow.",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "\"The support has been excellent from day one. The E46CX has improved everything—from offline tool setting to rebuilding tool assemblies—and it's now an essential part of our production process.\" - FeTu team",
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "sales@lyndexnikken.com",
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Elbo Controlli (@elbocontrolli) / Posts / X Jul 20, 2013 · Posts Elbo Controlli elbocontrolli May 8 Visit here in #ElboControlli of Korea #Nikken Ltd. staff: Mr. Shuji Wakai, Mr. Duck Whan Lee and Sun Gyu Lim 💬0 🔄0 🤍0 0 📎 Elbo Controlli elbocontrolli Dec 20 💬0 🔄0 🤍0 0 📎 Elbo Controlli elbocontrolli Dec 20",
+    "url": "https://x.com/elbocontrolli",
+    "pass": 3
+   },
+   {
+    "quote": "Lyndex-Nikken on X: \"Maximize machine uptime with Elbo ... Oct 15, 2026 · Maximize machine uptime with Elbo Controlli Nikken presetters by Lyndex-Nikken! 🔥 Granite base for thermal stability 🛠️ Interchangeable spindles (CAT, BT, HSK ...",
+    "url": "https://x.com/Lyndex_Nikken/status/2110744756594622698",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Elbo Controlli NIKKEN - LinkedIn Elbo Controlli S.r.l. is an Italian company specialising in the development and manufacture of solutions for tool presetting, measurement and data management. Founded in 1983, the company boasts ...",
+    "url": "https://www.linkedin.com/company/elbo-controlli-s-r-l-",
+    "pass": 3
+   },
+   {
+    "quote": "Elbo Controlli NIKKEN’s Post A HISTORY THAT HAS LASTED FOR MORE THAN 40 YEARS Elbo Controlli Srl was founded by Danilo and Massimiliano Tasca in 1983 in Seregno, Italy. It was initially part of the Nuova Affilet Srl company ...",
+    "url": "https://www.linkedin.com/posts/elbo-controlli-s-r-l-_elboexcellence-elbocontrollinikken-presetter-activity-7134925857202057216-IwZY",
+    "pass": 3
+   },
+   {
+    "quote": "Andrea Comi - acquisti presso elbo controlli srl | LinkedIn acquisti presso elbo controlli srl · Esperienza: elbo controlli srl · Formazione: ITIS · Località: Monza e Brianza · 217 collegamenti su LinkedIn. Vedi il profilo di Andrea Comi su LinkedIn, una community professionale di 1 miliardo di utenti.",
+    "url": "https://it.linkedin.com/in/andrea-comi-2799b640",
+    "pass": 3
+   },
+   {
+    "quote": "Massimiliano Tasca - Titolare dell'azienda presso Elbo ... Titolare dell'azienda presso Elbo Controlli NIKKEN · Nel lontano Febbraio 1983, ho fondato insieme a mio padre Danilo la società Elbo Controlli, inizialmente con sede a Seregno. Negli anni 80/90 i principali prodotti realizzati e commercializzati erano righe ottiche e visualizzatori di quote per macchine utensili. Successivamente, verso la",
+    "url": "https://it.linkedin.com/in/massimiliano-tasca",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Presetter Elbo Controlli Nikken | Meda - FacebookELBO CONTROLLI - FacebookOVER 40 YEARS OF EXPERIENCE. A VISION FOCUSED ON THE FUTURE ...AFTER SALE SERVICE:... - Presetter Elbo Controlli Nikken ...DPF – THE FORCE THAT... - Presetter Elbo Controlli Nikken ...Presetter Elbo Controlli Nikken - FacebookELBO CONTROLLI NIKKEN... - Presetter Elbo ... - Facebook Oct 16, 2026 · Presetter Elbo Controlli Nik",
+    "url": "https://www.facebook.com/elbocontrolli/",
+    "pass": 3
+   },
+   {
+    "quote": "ELBO CONTROLLI - Facebook ELBO CONTROLLI - Facebook ... ELBO CONTROLLI",
+    "url": "https://www.facebook.com/ELBO-CONTROLLI-101780773206294/",
+    "pass": 3
+   },
+   {
+    "quote": "AFTER SALE SERVICE:... - Presetter Elbo Controlli Nikken ... May 14, 2021 · The Elbo Controlli NIKKEN Service team is specialized for installation and training on all preset models, machine software, automatic warehouses and tool management software in our product range. Natural granite has high thermal stability and non structure deformity features which reduce maintenance and recalibration inter",
+    "url": "https://www.facebook.com/elbocontrolli/posts/after-sale-service-service-which-sets-up-apartelbo-controlli-nikken-takes-pride-/1601868476665624/",
+    "pass": 3
+   },
+   {
+    "quote": "Presetter Elbo Controlli Nikken - Facebook May 28, 2021 · ELBO CONTROLLI s.r.l. was founded in 1983 by a group of experienced technicians who had acquired knowledge and know-how working in various companies in the design and application of numerical controls.",
+    "url": "https://www.facebook.com/elbocontrolli/posts/our-historyelbo-controlli-srl-was-founded-in-1983-by-a-group-of-experienced-tech/1611823642336774/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.elbocontrolli.it/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.elbocontrolli.it/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rakukan-navi.com/list/elbocontrolli.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elbocontrolli.it/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elboitaly.eu/en/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elbocontrolli.it/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elbocontrolli.it/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elbocontrolli.it/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elboitaly.eu/en/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rakukan-navi.com/list/elbocontrolli.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elboitaly.eu/en/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikken-world.com/Downloads/Elbo+Controlli+-+NIKKEN_20170917.pdf",
+    "status": "http_404",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/elbocontrolli",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Lyndex_Nikken/status/2110744756594622698",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/elbo-controlli-s-r-l-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/elbo-controlli-s-r-l-_elboexcellence-elbocontrollinikken-presetter-activity-7134925857202057216-IwZY",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/andrea-comi-2799b640",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/massimiliano-tasca",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/elbocontrolli/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ELBO-CONTROLLI-101780773206294/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/elbocontrolli/posts/after-sale-service-service-which-sets-up-apartelbo-controlli-nikken-takes-pride-/1601868476665624/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/elbocontrolli/posts/our-historyelbo-controlli-srl-was-founded-in-1983-by-a-group-of-experienced-tech/1611823642336774/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/massimiliano-tasca",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/elbocontrolli",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ELBO CONTROLLI 日本 導入",
+   "results": [
+    "https://www.elbocontrolli.it/ja/",
+    "https://www.rakukan-navi.com/list/elbocontrolli.html",
+    "https://www.elbocontrolli.it/",
+    "https://elboitaly.eu/en/home",
+    "https://deyita.com/jp/procontent2.php?id=50",
+    "https://lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "https://www.deyita.com/jp/procontent2.php?id=49"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELBO CONTROLLI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.elbocontrolli.it/en/",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELBO CONTROLLI Japan",
+   "results": [
+    "https://www.elbocontrolli.it/ja/",
+    "https://www.elbocontrolli.it/",
+    "https://elboitaly.eu/en/home",
+    "https://www.rakukan-navi.com/list/elbocontrolli.html",
+    "https://www.machinetools.com/ja/brands/elbo-controlli",
+    "https://lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "https://www.nikken-world.co.uk/products/presetters-software/presetters"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELBO CONTROLLI manufacturing customer case study",
+   "results": [
+    "https://elboitaly.eu/en/home",
+    "https://www.nikken-world.co.uk/news/customer-success-story-fetu",
+    "https://www.nikken-world.com/Downloads/Elbo+Controlli+-+NIKKEN_20170917.pdf",
+    "https://lyndexnikken.com/products/presetters-and-measuring-equipment",
+    "https://www.scribd.com/document/553602676/E236-Tool-Presetting-Machine",
+    "https://www.nikken-world.co.uk/downloads/1032/ECN_general_catalogue_2025_eng.pdf",
+    "https://www.hod-industrial.hu/up/2023/06/HOD_Elbo_Controlli_khyan.pdf"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELBO CONTROLLI white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.target.com/",
+    "https://www.elastic.co/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELBO CONTROLLI founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com ELBO CONTROLLI",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com ELBO CONTROLLI",
+   "results": [
+    "https://x.com/elbocontrolli",
+    "https://x.com/weareelbo",
+    "https://x.com/Lyndex_Nikken/status/2110744756594622698",
+    "https://x.com/elboart",
+    "https://x.com/cfcelbo/status/2081745824560693469",
+    "https://x.com/ElboGlass",
+    "https://x.com/CusUtensili"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ELBO CONTROLLI",
+   "results": [
+    "https://www.linkedin.com/company/elbo-controlli-s-r-l-",
+    "https://www.linkedin.com/posts/elbo-controlli-s-r-l-_elboexcellence-elbocontrollinikken-presetter-activity-7134925857202057216-IwZY",
+    "https://it.linkedin.com/in/andrea-comi-2799b640",
+    "https://it.linkedin.com/in/massimiliano-tasca",
+    "https://www.linkedin.com/posts/elbo-controlli-s-r-l-_elboexcellence-elbocontrollinikken-presetter-activity-7084431846037438464-SXdi",
+    "https://it.linkedin.com/in/giovanni-riccobono-461753a5",
+    "https://www.linkedin.com/posts/elbo-controlli-s-r-l-_elboexcellence-elbocontrollinikken-presetter-activity-7074736061540630528-21DO"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ELBO CONTROLLI",
+   "results": [
+    "https://www.facebook.com/elbocontrolli/",
+    "https://www.facebook.com/ELBO-CONTROLLI-101780773206294/",
+    "https://www.facebook.com/elbocontrolli/posts/after-sale-service-service-which-sets-up-apartelbo-controlli-nikken-takes-pride-/1601868476665624/",
+    "https://www.facebook.com/elbocontrolli/posts/our-historyelbo-controlli-srl-was-founded-in-1983-by-a-group-of-experienced-tech/1611823642336774/",
+    "https://www.facebook.com/elbocontrolli/posts/-elbo-controlli-nikken-is-at-micronora-2026from-today-we-are-in-besançon-at-the-/2070039057282193/",
+    "https://www.facebook.com/elbocontrolli/posts/-dpf-the-force-that-makes-the-difference-at-the-heart-of-every-machine-tool-ther/1691134441839325/",
+    "https://www.facebook.com/elbocontrolli/videos/over-40-years-of-experience-a-vision-focused-on-the-futuresince-1983-we-have-bee/2205868766658684/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELBO CONTROLLI note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.elbocontrolli.it/en/",
+    "https://www.elbocontrolli.it/",
+    "https://it.linkedin.com/in/massimiliano-tasca",
+    "https://hk.linkedin.com/company/elbo-controlli-s-r-l-",
+    "https://elboitaly.eu/en/home",
+    "https://www.manualslib.com/manual/2144137/Elbo-Controlli-E236Plus.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELBO CONTROLLI X 投稿",
+   "results": [
+    "https://x.com/elbocontrolli",
+    "https://www.elbocontrolli.it/en/",
+    "https://www.elbocontrolli.it/ja/",
+    "https://www.manualslib.com/manual/2144137/Elbo-Controlli-E236Plus.html",
+    "https://www.instagram.com/elbocontrolli_nikken/",
+    "https://www.facebook.com/elbocontrolli/",
+    "https://x.com/Lyndex_Nikken/status/2110744756594622698"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）"
+ }
+}

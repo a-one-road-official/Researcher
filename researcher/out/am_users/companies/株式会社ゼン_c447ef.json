@@ -1,0 +1,1759 @@
+{
+ "name": "株式会社ゼン",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:36:25.713712+00:00",
+ "official_url": "https://www.zen.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒196-0015  東京都昭島市昭和町4-1-20 【営業所】 TEL:042-543-3311　FAX:042-543-3492 【総務・経理】 TEL:042-543-3312 【情報システム・広報】 TEL:080-7276-9140 ※採用・人事に関するお問い合わせは各事業所へご連絡ください。",
+    "url": "https://www.zen.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "代表取締役社長 川津　紀之",
+    "url": "https://www.zen.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "40名",
+    "url": "https://www.zen.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "主な事業内容",
+    "value": "精密機器・電子部品・事務機・その他プラスチック製品 金属製品の試作部品及び小ロット生産向け部品製造・工程治具 試作治具の設計製造・三次元モデリングサービス・三次元測定サービス",
+    "url": "https://www.zen.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品開発時のデザイン検討や展示/宣伝で使用する",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が所有する製品や試作部品を弊社の検査員が測定し測定結果をお渡しします",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発初期から量産化まで幅広くお客様のニーズにお応え致します",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発時のデザイン検討や展示/宣伝で使用する",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が所有する製品や試作部品を弊社の検査員が測定し測定結果をお渡しします",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "測定顕微鏡などを用いて製品の測定を行います",
+    "url": "https://www.zen.co.jp/business/11472/",
+    "pass": 1
+   },
+   {
+    "quote": "「製品の形を少し変えたものが急遽必要になった」",
+    "url": "https://www.zen.co.jp/business/393/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が所有する製品や試作部品を弊社の検査員が測定し測定結果をお渡しします",
+    "url": "https://www.zen.co.jp/business/365/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からお預かりした製品や試作部品に対して、形状確認や外観検査等の",
+    "url": "https://www.zen.co.jp/business/365/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の使用前と使用後で発生する形状変化を計測できます",
+    "url": "https://www.zen.co.jp/business/365/",
+    "pass": 1
+   },
+   {
+    "quote": "また、お預かりした製品を返却いたします",
+    "url": "https://www.zen.co.jp/business/365/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発のスタートから量産化までの試作トータルソリューションを目指し常に新しいモノ造りへの探求と技術改革に社員一丸となり挑戦してまいりました",
+    "url": "https://www.zen.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密機器・電子部品・事務機・その他プラスチック製品",
+    "url": "https://www.zen.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の試作部品及び小ロット生産向け部品製造・工程治具",
+    "url": "https://www.zen.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "元となる製品(マスター)からシリコーンで型を製作し、製作したシリコン型内に真空引きで樹脂を注ぎ込み固めて、マスターの複製品を製作します",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "軟質材料で注型製品を製作することもできます",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "インサート注型やテンキーの様な超極薄製品も対応し、納期・コストと共にお客様のニーズにお答えします",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "注型製品への2次加工も可能",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "注型製品への塗装＋レーザーエッチング・シルク印刷等の処理が可能です",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "生産工程では、製品の組み立て・加工・調整・検査・修理作業など特定の用途に合わせて製作され、目的ごとに固定治具・切断治具・挿入治具・組立治具・検査治具・検具と呼ばれます",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の検証用治具や生産効率を上げる治具などを製作しております",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発時のデザイン検討や展示/宣伝で使用する",
+    "url": "https://www.zen.co.jp/business/360/",
+    "pass": 1
+   },
+   {
+    "quote": "モックアップは、製品の内部機構を実装していない外観のみの模型を指します",
+    "url": "https://www.zen.co.jp/business/360/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発の試作段階で外観の形状/デザインを確認するために製作するデザインモデルや",
+    "url": "https://www.zen.co.jp/business/360/",
+    "pass": 1
+   },
+   {
+    "quote": "展示会・広告で製品の説明や外観確認用として使用する販促用のモックアップ(コンセプトモック)などで使用されます",
+    "url": "https://www.zen.co.jp/business/360/",
+    "pass": 1
+   },
+   {
+    "quote": "ゼンでは、製品開発時のデザインモデル／展示用のモックアップどちらも対応しており",
+    "url": "https://www.zen.co.jp/business/360/",
+    "pass": 1
+   },
+   {
+    "quote": "ゼンの加工・仕上・加飾技術を駆使し、実際の量産製品と同等の製品クオリティで質感・格好・使い勝手などをご確認いただけます",
+    "url": "https://www.zen.co.jp/business/360/",
+    "pass": 1
+   },
+   {
+    "quote": "量産前の確認や展示会などのサンプルモデルに使用するため、量産製品と同じ形状・質感・外見（色合いなど）を再現することができます",
+    "url": "https://www.zen.co.jp/business/360/",
+    "pass": 1
+   },
+   {
+    "quote": "電子機器の部品から製品カバーやケースなど幅広い分野での試作品製作や小ロット生産実績があります",
+    "url": "https://www.zen.co.jp/business/7630/",
+    "pass": 1
+   },
+   {
+    "quote": "一つの型から100ショット程度の製品を製作できますので、試作品の製作や小ロット生産用途に最適です",
+    "url": "https://www.zen.co.jp/business/7630/",
+    "pass": 1
+   },
+   {
+    "quote": "製品のCADデータを元に、樹脂型の凸側と凹側のCADデータを製作します",
+    "url": "https://www.zen.co.jp/business/7630/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコンが固まったら、樹脂型を開き出来上がった製品を取り出します",
+    "url": "https://www.zen.co.jp/business/7630/",
+    "pass": 1
+   },
+   {
+    "quote": "製品のイメージを再現する為、一色だけの塗装・印刷でもご用意いたします",
+    "url": "https://www.zen.co.jp/business/349/",
+    "pass": 1
+   },
+   {
+    "quote": "業種を問わず、多種多様な製品の経験を元に、",
+    "url": "https://www.zen.co.jp/business/349/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接でできたバリの取り除き、メッキ加工など表面処理を施し、製品に仕上げます",
+    "url": "https://www.zen.co.jp/business/358/",
+    "pass": 1
+   },
+   {
+    "quote": "電気製品等の部品として使うシールやフィルムを",
+    "url": "https://www.zen.co.jp/business/418/",
+    "pass": 1
+   },
+   {
+    "quote": "両面テープやそれぞれの製品を後の作業性を考慮して",
+    "url": "https://www.zen.co.jp/business/418/",
+    "pass": 1
+   },
+   {
+    "quote": "貼り合わせした製品を最終仕上げ用抜型で抜く",
+    "url": "https://www.zen.co.jp/business/418/",
+    "pass": 1
+   },
+   {
+    "quote": "また、既製品や手加工で製作された品物を３Dスキャナーでスキャン(リバースエンジニアリング)し、３Ｄデータ化することも出来ます",
+    "url": "https://www.zen.co.jp/business/415/",
+    "pass": 1
+   },
+   {
+    "quote": "既存の製品や部品から３Dモデルを制作(リバースエンジニアリング)するツールです",
+    "url": "https://www.zen.co.jp/business/415/",
+    "pass": 1
+   },
+   {
+    "quote": "加工機械 64台・測定機器 13台・各種CAD/CAMを取り揃え、短納期かつ高品質な製品をご提供できる体制を整えています",
+    "url": "https://www.zen.co.jp/facilities/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "試作・小ロット生産総合メーカーのゼン｜樹脂加工・金属加工・射出成形・真空注型・治工具製作・表面処理",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削・金属切削・真空注型・簡易金型・射出成形・塗装・板金・３Dプリンターなど様々な加工技術で１個から試作品・ワーキングモデルの部品を製作します！！",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度のマシニング加工で樹脂部品を製作します",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコンゴム素材の部品を樹脂型を用いた加工で製作します",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "光硬化性のあるエポキシ樹脂にUVレーザーを照射し硬化させ、",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削ってどのくらいの工期で製作可能ですか？",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "事業案内一覧｜株式会社ゼン｜試作・小ロット生産総合メーカー｜樹脂加工・金属加工・射出成形・真空注型・治工具製作",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削・金属切削・板金・真空注型・簡易金型で射出成形・３Dプリンターなどの加工を用いて試作品製作します!!",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度のマシニング加工で樹脂部品を製作します",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコンゴム素材の部品を樹脂型を用いた加工で製作します",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "光硬化性のあるエポキシ樹脂にUVレーザーを照射し硬化させ、",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "注型の材料として使用している「ウレタン樹脂」も硬化する際に収縮する特性があるため 注型加工においても射出成型と・・・",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "下の写真のような樹脂の表面が凹んでしまう現象が「ヒケ」と呼ばれています",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "材質:S45C",
+    "url": "https://www.zen.co.jp/business/11472/",
+    "pass": 1
+   },
+   {
+    "quote": "ご要望の形状や精度や材質についてヒアリングさせていただきます",
+    "url": "https://www.zen.co.jp/business/11472/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂：ABS・PC・POM・PP・PC+ABS etc",
+    "url": "https://www.zen.co.jp/business/393/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削｜マシニング加工で高精度の部品を1個から製作｜株式会社ゼン｜試作・小ロット生産総合メーカー",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂(プラスチック)の板材や棒材を削ってご希望の形状を製作します",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削加工の特徴は何と言っても加工精度が高いことです",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴムや発泡材(ウレタン・発砲スチロール)などの軟質材、炭素繊維強化プラスチック(熱可塑性CFRP)なども対応しています",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工の中でも樹脂切削は当社の代表的な加工方法で、高精度の部品を1個から製作します",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削の得意分野である高精度加工によって、ご好評をいただいております",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "炭素繊維強化プラスチック(熱可塑性CFRP)の加工事例です",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "材料の種類が豊富な樹脂(プラスチック)切削加工",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "耐熱試験や強度試験などの使用条件をもとに、適した材質のご提案をいたします",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削加工の設備は、全国全ての拠点に完備しています",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削加工では、多くの材料種で対応することが可能です",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "また、ガラス入りなど特殊な樹脂に関しましても、今までの実績とノウハウを活かし",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "形状、材質にもよりますが、1/100mmの公差保証、OA機器メーカーの試作実績から、微細形状の対応も可能です",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の試作業創立のきっかけとなった樹脂切削",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "まさに樹脂切削と歩んできたといっても過言ではありません",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削ってどのくらいの工期で製作可能ですか？",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削ってどのような場合におすすめですか？",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削は他の加工種に比べて扱っている材料の種類が多いです",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "【CFRP・CFRTP加工】 軽くて強いカーボン系素材の加工サービス",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "各種アルミニウム合金・ステンレス(SUS)のほか、アルミダイカスト(ＡＤＣ)・亜鉛合金(ＺＤＣ)の鋳物素材・マグネシウムなど幅広い材料に対応しています",
+    "url": "https://www.zen.co.jp/business/322/",
+    "pass": 1
+   },
+   {
+    "quote": "形状、材質にもよりますが、1/100mmの公差での部品製作に対応できます",
+    "url": "https://www.zen.co.jp/business/322/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型｜シリコン型で少量の樹脂部品を低コストで製作｜株式会社ゼン｜試作・小ロット生産総合メーカー",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコン型で少量の樹脂部品を低コストで製作",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型は、金型の代わりにシリコンゴム製の型を使い樹脂部品を製作する加工方法です",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "元となる製品(マスター)からシリコーンで型を製作し、製作したシリコン型内に真空引きで樹脂を注ぎ込み固めて、マスターの複製品を製作します",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "真空状態にすることで、型内の隅々まで樹脂がいき渡り気泡が出にくい加工方法です",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタン樹脂・ＡＢＳタイプ・ＰＰタイプ・ＰＭＭＡタイプ・軟質タイプといった材料から選択可能です",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型では、ウレタン樹脂を材料として使用します",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "真空状態をつくり原料樹脂を型内に注ぎ込む作業を行う機械です",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削加工・光造形等で製作したマスターは、分割ラインや造型の積層痕などの凹凸があります",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコン型を貼り合わせ、ウレタン樹脂などの原料を流し込みます",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形は金型を用いた樹脂の加工方法の一つで、量産向けの部品製作に用いられることが多い方法です",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "材料となる樹脂(プラスチック)ペレットを加熱し溶かして金型に流し込み、金型の形状に沿った部品を製作します",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的な樹脂(プラスチック)ペレット材を使用します",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "使用する材料(樹脂ペレット)、清掃・圧力調整など射出成型機の準備をします",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "射出ユニットから高温で溶かした樹脂を、金型に射出し流し込みます",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "治工具・冶具の使用用途や条件（強度や重量など）によりますが、主に樹脂・金属で製作致します",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "３Ｄモデル等を製作し概略設計や材質(処理)・購入部品を選定しご提示します",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "治工具の詳細設計を行い材質や購入部品を決定しご提示します",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "製作する装置の使用用途や条件（強度や重量など）によりますが、主に樹脂・金属で製作致します",
+    "url": "https://www.zen.co.jp/business/13039/",
+    "pass": 1
+   },
+   {
+    "quote": "３Ｄモデルの概略設計や材質(処理)・購入部品を選定しご提示します",
+    "url": "https://www.zen.co.jp/business/13039/",
+    "pass": 1
+   },
+   {
+    "quote": "こちらの例では、電卓のカバー部品から製作した３DCADデータを元に、樹脂切削加工で部品を復元しました",
+    "url": "https://www.zen.co.jp/business/14589/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削のほかにも金属切削・３Dプリンターなど様々な加工に対応しています",
+    "url": "https://www.zen.co.jp/business/14589/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂だけでなく金属やゴム部品も出来る限り対応します",
+    "url": "https://www.zen.co.jp/business/360/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作・小ロット生産総合メーカーのゼン｜樹脂加工・金属加工・射出成形・真空注型・治工具製作・表面処理",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【全国対応】で試作段階から量産までモノづくりのあらゆる場面でサポートいたします",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削・金属切削・真空注型・簡易金型・射出成形・塗装・板金・３Dプリンターなど様々な加工技術で１個から試作品・ワーキングモデルの部品を製作します！！",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、試作の工法で対応できるものであれば少量の量産にも出来る限り対応します！！検証用の治工具や治具も設計から対応します！！【創業50年】で蓄積したノウハウで皆様のモノづくりをワンストップでサポートします",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコン型を用いて少量の部品を低コストで生産します",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "成型品の試作部品や小ロット生産に簡易金型(試作金型)用いた射出成形で対応します",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "作業効率化やミス防止などに用いる治工具・治具を、特注で設計・製作しています",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "検証用装置や試験／検査作業の省力化機械など、様々な機械をオーダーメイドで製作します",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "曲げや絞り加工など板金加工全般の試作のほか",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が所有する製品や試作部品を弊社の検査員が測定し測定結果をお渡しします",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ゼンは、お客様の様々な試作ニーズに合わせ社員一丸となり技術改革に挑戦してきました",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、品質保証部門・検査スタッフから営業・製造といった試作品に関わる全ての部門がこだわり、高品質な試作品を提供できるよう取り組んでいます",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ゼンは全国に4拠点を展開する試作・小ロット生産メーカーです",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "100個や1000個と多い場合でも試作品製作は対応可能でしょうか？",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "まずは1個だけ試作したいんだけど・・・",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "事業案内一覧｜株式会社ゼン｜試作・小ロット生産総合メーカー｜樹脂加工・金属加工・射出成形・真空注型・治工具製作",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゼンは、様々な加工方法を用いて一個からの試作品の製作から小ロット生産まで幅広く承っております",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削・金属切削・板金・真空注型・簡易金型で射出成形・３Dプリンターなどの加工を用いて試作品製作します!!",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作の加工法で対応できるものであれば出来る限り少量の量産にも対応します",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコン型を用いて少量の部品を低コストで生産します",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "成型品の試作部品や小ロット生産に簡易金型(試作金型)用いた射出成形で対応します",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "作業効率化やミス防止などに用いる治工具・治具を、特注で設計・製作しています",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "検証用装置や試験／検査作業の省力化機械など、様々な機械をオーダーメイドで製作します",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "曲げや絞り加工など板金加工全般の試作のほか",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が所有する製品や試作部品を弊社の検査員が測定し測定結果をお渡しします",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット生産向けに部品を製作したいんだけど",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作の加工方法で対応できるものであれば、 「小ロット生産」向けの部品製作も対応します！！ &nb・・・",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形の試作にも対応しております！！ ゼンは量産金型より安く早くできる簡易金型（試作金型）で対応します",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "微細加工｜精密な加工で数ミリ程度の極小部品を製作｜株式会社ゼン｜試作・小ロット生産総合メーカー",
+    "url": "https://www.zen.co.jp/business/11472/",
+    "pass": 1
+   },
+   {
+    "quote": "1個から少量の精密部品が必要な場合は、ゼンにお任せください",
+    "url": "https://www.zen.co.jp/business/11472/",
+    "pass": 1
+   },
+   {
+    "quote": "追加工・二次加工｜既存部品の設計変更や形状変更に対応｜株式会社ゼン｜試作・小ロット生産総合メーカー",
+    "url": "https://www.zen.co.jp/business/393/",
+    "pass": 1
+   },
+   {
+    "quote": "他社試作品だけでなく、お客様がお持ちの量産品へ追加工も同様に対応しております",
+    "url": "https://www.zen.co.jp/business/393/",
+    "pass": 1
+   },
+   {
+    "quote": "検査・測定サービスなら株式会社ゼン｜加工サービスの特徴・メリット｜試作・小ロット生産総合メーカー",
+    "url": "https://www.zen.co.jp/business/365/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が所有する製品や試作部品を弊社の検査員が測定し測定結果をお渡しします",
+    "url": "https://www.zen.co.jp/business/365/",
+    "pass": 1
+   },
+   {
+    "quote": "検査・測定サービスは、試作品の検査や寸法測定を行っている検査員が",
+    "url": "https://www.zen.co.jp/business/365/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からお預かりした製品や試作部品に対して、形状確認や外観検査等の",
+    "url": "https://www.zen.co.jp/business/365/",
+    "pass": 1
+   },
+   {
+    "quote": "また、高品質の試作品をご提供するために日々活動している検査員が",
+    "url": "https://www.zen.co.jp/business/365/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットの部品測定を効率よく行える設備です",
+    "url": "https://www.zen.co.jp/business/365/",
+    "pass": 1
+   },
+   {
+    "quote": "【会社案内】｜株式会社ゼン｜試作・小ロット生産総合メーカーのゼン",
+    "url": "https://www.zen.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発のスタートから量産化までの試作トータルソリューションを目指し常に新しいモノ造りへの探求と技術改革に社員一丸となり挑戦してまいりました",
+    "url": "https://www.zen.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の試作部品及び小ロット生産向け部品製造・工程治具",
+    "url": "https://www.zen.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作治具の設計製造・三次元モデリングサービス・三次元測定サービス",
+    "url": "https://www.zen.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削｜マシニング加工で高精度の部品を1個から製作｜株式会社ゼン｜試作・小ロット生産総合メーカー",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "また少量の部品製作向けに蓄積してきた加工技術で、小ロット生産向けの部品もコストを抑えて製作します",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階に製作するワーキングモデルの機構部品から小ロットの量産部品まで多数の加工実績があります",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "形状、材質にもよりますが、1/100mmの公差保証、OA機器メーカーの試作実績から、微細形状の対応も可能です",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の試作業創立のきっかけとなった樹脂切削",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "まずは1個だけ試作したいんだけど・・・",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "1個からの試作はもちろん可能です！ ご希望の数量に合わせて様々な加工方法もご提案しております",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "その為、実際の使用条件下での試作に向いています",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "金属切削｜高精度・高品質の金属部品を１個から製作｜株式会社ゼン｜試作・小ロット生産総合メーカー",
+    "url": "https://www.zen.co.jp/business/322/",
+    "pass": 1
+   },
+   {
+    "quote": "量産前の試作検討時など、是非一度御相談ください",
+    "url": "https://www.zen.co.jp/business/322/",
+    "pass": 1
+   },
+   {
+    "quote": "1個でも試作品の作製は対応可能でしょうか？",
+    "url": "https://www.zen.co.jp/business/322/",
+    "pass": 1
+   },
+   {
+    "quote": "１個から試作品を作製します",
+    "url": "https://www.zen.co.jp/business/322/",
+    "pass": 1
+   },
+   {
+    "quote": "少量製作大歓迎です！！ 数量が少ない場合に適した加工法を弊社の営業より詳しくご案内・・・",
+    "url": "https://www.zen.co.jp/business/322/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型｜シリコン型で少量の樹脂部品を低コストで製作｜株式会社ゼン｜試作・小ロット生産総合メーカー",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコン型で少量の樹脂部品を低コストで製作",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "この真空注型は、高価な金属型を使用した成形と比べ短納期・低価格で少量の部品を製作できるのが特徴です",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "【シリコン成形】試作・小量向けのシリコン部品製作サービス",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形・簡易金型｜本金型より安く・早く成型品を製作｜株式会社ゼン｜試作・小ロット生産総合メーカー",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "樹脂切削・金属切削・真空注型・簡易金型・射出成形・塗装・板金・３Dプリンターなど様々な加工技術で１個から試作品・ワーキングモデルの部品を製作します！！",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、試作の工法で対応できるものであれば少量の量産にも出来る限り対応します！！検証用の治工具や治具も設計から対応します！！【創業50年】で蓄積したノウハウで皆様のモノづくりをワンストップでサポートします",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "成型品の試作部品や小ロット生産に簡易金型(試作金型)用いた射出成形で対応します",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "作業効率化やミス防止などに用いる治工具・治具を、特注で設計・製作しています",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削・金属切削・板金・真空注型・簡易金型で射出成形・３Dプリンターなどの加工を用いて試作品製作します!!",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "成型品の試作部品や小ロット生産に簡易金型(試作金型)用いた射出成形で対応します",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "作業効率化やミス防止などに用いる治工具・治具を、特注で設計・製作しています",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形の試作にも対応しております！！ ゼンは量産金型より安く早くできる簡易金型（試作金型）で対応します",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "医療用の精密部品や精密な機械部品の製作で多数の実績があります",
+    "url": "https://www.zen.co.jp/business/11472/",
+    "pass": 1
+   },
+   {
+    "quote": "「金型を起こすには時間もお金も足りない・・・」 そんな時に頼れる追加工",
+    "url": "https://www.zen.co.jp/business/393/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の試作部品及び小ロット生産向け部品製造・工程治具",
+    "url": "https://www.zen.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作治具の設計製造・三次元モデリングサービス・三次元測定サービス",
+    "url": "https://www.zen.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型は、金型の代わりにシリコンゴム製の型を使い樹脂部品を製作する加工方法です",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形・簡易金型｜本金型より安く・早く成型品を製作｜株式会社ゼン｜試作・小ロット生産総合メーカー",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "成型品の試作部品や小ロット生産に簡易金型(試作金型)用いた射出成形で対応します",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形は金型を用いた樹脂の加工方法の一つで、量産向けの部品製作に用いられることが多い方法です",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "材料となる樹脂(プラスチック)ペレットを加熱し溶かして金型に流し込み、金型の形状に沿った部品を製作します",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "ゼンでは、簡易金型と呼ばれる少量部品の製造向けの射出成形方法を用い、本金型を用いた場合よりも安く・早く成型部品の製作が可能です",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "簡易金型は、量産金型と違いアルミ等の削りやすい素材で金型を短納期で製作します",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに金型をカセット式にすることで、金型自体を小さくしモールドベースを共通化して利用できるため、量産金型と比べコストも下げられ納期も短縮できます",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミやZAS材などの素材で金型を製作するため、量産金型と比べると金型自体の寿命が短くなり、ショット数は10,000ショット程度(形状によります)となります",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "金型から製作して合計で2,000個ほど製作",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "金型から製作して成型品は500セット製作",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "モールドベースの部分は共通で、カセット式の金型をセットして使用します",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "材料を溶解して注入する射出ユニットと注入時の圧力に対し金型に圧力をかける型締めユニットと制御部からなります",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "モールドベースに金型を取り付け、型締めユニットに固定します",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "射出ユニットから高温で溶かした樹脂を、金型に射出し流し込みます",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "簡易金型・試作金型って、納期はどれ位？",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "【簡易金型】少ロット生産・試作向けの射出成形のご紹介",
+    "url": "https://www.zen.co.jp/business/402/",
+    "pass": 1
+   },
+   {
+    "quote": "治工具・治具｜作業効率化・ミス防止に特注工具を設計・製作｜株式会社ゼン｜試作・小ロット生産総合メーカー",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "作業効率化やミス防止などに用いる治工具・治具を、特注で設計・製作しています",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "治工具とは、治具・工具の総称で生産の能率を上げたり・品質のばらつきを防止する目的で使用される製造現場に欠かせない道具です",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "生産工程では、製品の組み立て・加工・調整・検査・修理作業など特定の用途に合わせて製作され、目的ごとに固定治具・切断治具・挿入治具・組立治具・検査治具・検具と呼ばれます",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "治工具製作の専門スタッフが、お打ち合わせを重ねてながらお客様の求める治工具・治具を設計しオーダーメイドで製作いたします",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "曲面形状で固定することが難しいの部品を、検査する時に使用する治具として製作",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "治具を使用することで、検査作業のスピードアップ・検査品質の安定化が図れます",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の検証用治具や生産効率を上げる治具などを製作しております",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで培ってきた経験と実績で最適な治具をご提案します",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "治具の構造／機構等を検討し、仕様書を作成します",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "完成した治具をお客様立ち合いで動作確認し納品します",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "【治具製作サービス】特注の固定・位置決め用器具の製作サービス",
+    "url": "https://www.zen.co.jp/business/410/",
+    "pass": 1
+   },
+   {
+    "quote": "仕様を元に治具の構成を検討し、見積書（概算又は正式）を提示します",
+    "url": "https://www.zen.co.jp/business/13039/",
+    "pass": 1
+   },
+   {
+    "quote": "OA機器・自動車部品・産業機器等の幅広い業種の展示会品に実績がございます",
+    "url": "https://www.zen.co.jp/business/349/",
+    "pass": 1
+   },
+   {
+    "quote": "曲げ加工はもちろんのこと、自動車部品や事務機などの複雑な絞り加工にも対応できます",
+    "url": "https://www.zen.co.jp/business/358/",
+    "pass": 1
+   },
+   {
+    "quote": "こんな部品、治具がほしいけど、図面を起こすことができない、または時間がないといった場合でも構想や簡単な絵のみでもモデリングが可能です",
+    "url": "https://www.zen.co.jp/business/415/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "粉末状の材料をレーザーで熱を加え焼結させ、一層一層積層しながら形状を作っていく工法です",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末状の材料をレーザーで熱を加え焼結させ、一層一層積層しながら形状を作っていく工法です",
+    "url": "https://www.zen.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "CAMでの指示に従い形状に合わせ最適な刃物を選択し、NC制御による自動加工を行います",
+    "url": "https://www.zen.co.jp/business/295/",
+    "pass": 1
+   },
+   {
+    "quote": "CADで読み込んだ３Dデータを用い、CAMソフトで刃物(エンドミル等)の動き、最適な加工方法を指示したNCデータを作成します",
+    "url": "https://www.zen.co.jp/business/322/",
+    "pass": 1
+   },
+   {
+    "quote": "CAMで作成した指示をもとにマシニングセンタや複合旋盤などの工作機械で削り出していきます",
+    "url": "https://www.zen.co.jp/business/322/",
+    "pass": 1
+   },
+   {
+    "quote": "一から製作する場合は３Dデータを元に切削加工や光造形等でマスターを製作します",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削加工・光造形等で製作したマスターは、分割ラインや造型の積層痕などの凹凸があります",
+    "url": "https://www.zen.co.jp/business/334/",
+    "pass": 1
+   },
+   {
+    "quote": "３Dプリンター｜造形方式・特徴・他の加工方法との違い｜株式会社ゼン｜試作・小ロット生産総合メーカー",
+    "url": "https://www.zen.co.jp/business/1919/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形法・粉末造形法・FDM法(熱溶解積層法)などの様々な造形方式があります",
+    "url": "https://www.zen.co.jp/business/1919/",
+    "pass": 1
+   },
+   {
+    "quote": "その断面図のとおりに、一層一層積み重ねるながら立体を造形していきます",
+    "url": "https://www.zen.co.jp/business/1919/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形・粉末造形については、各事業案内ページをご覧ください",
+    "url": "https://www.zen.co.jp/business/1919/",
+    "pass": 1
+   },
+   {
+    "quote": "３Dデータからダイレクトに造形するので、切削と比べ納期が短くなることが多い工法です",
+    "url": "https://www.zen.co.jp/business/1919/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://www.zen.co.jp/business/1919/",
+    "pass": 1
+   },
+   {
+    "quote": "どの3Dプリンタでも、このSTL形式のデータが利用されます",
+    "url": "https://www.zen.co.jp/business/1919/",
+    "pass": 1
+   },
+   {
+    "quote": "液体が入るため積層の隙間に注意して造形してもらえますか？",
+    "url": "https://www.zen.co.jp/business/1919/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形はちょっと弄っただけで破損するイメージがありますがどうでしょうか？",
+    "url": "https://www.zen.co.jp/business/1919/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタの1つの造形法【光造形】について",
+    "url": "https://www.zen.co.jp/business/1919/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形｜複雑な形状でも短納期で製作｜株式会社ゼン｜試作・小ロット生産総合メーカー",
+    "url": "https://www.zen.co.jp/business/370/",
+    "pass": 1
+   },
+   {
+    "quote": "３Dプリンターの代表的な造形法の光造形は、",
+    "url": "https://www.zen.co.jp/business/370/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形は、積層という特性上、アンダー部などを加味する必要がなく",
+    "url": "https://www.zen.co.jp/business/370/",
+    "pass": 1
+   },
+   {
+    "quote": "形状や外観の確認のため、車椅子を１／３に縮小し造形",
+    "url": "https://www.zen.co.jp/business/370/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型に必要になる「マスター」を光造形で製作した事例です",
+    "url": "https://www.zen.co.jp/business/370/",
+    "pass": 1
+   },
+   {
+    "quote": "マスターを加工時間の比較的短い光造形で製作することによって、",
+    "url": "https://www.zen.co.jp/business/370/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形は、一層づつ積み重ねて造形していくため、切削加工だと分割対応になってしまう、アンダー形状や難加工部など複雑な形状にも一度に３Ｄプリントしてしまいます",
+    "url": "https://www.zen.co.jp/business/370/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形用に、ＳＴＬデータ（体積を持ったデータ）に変換します",
+    "url": "https://www.zen.co.jp/business/370/",
+    "pass": 1
+   },
+   {
+    "quote": "液体が入るため積層の隙間に注意して造形してもらえますか？",
+    "url": "https://www.zen.co.jp/business/370/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形はちょっと弄っただけで破損するイメージがありますがどうでしょうか？",
+    "url": "https://www.zen.co.jp/business/370/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタの1つの造形法【光造形】について",
+    "url": "https://www.zen.co.jp/business/370/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末造形｜高耐久な複雑形状の部品を製作｜株式会社ゼン｜試作・小ロット生産総合メーカー",
+    "url": "https://www.zen.co.jp/business/386/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末状の材料をレーザーで熱を加え焼結させ、一層一層積層しながら形状を作っていく工法です",
+    "url": "https://www.zen.co.jp/business/386/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末造形は、「粉末焼結積層造形」という３Dプリンターに分類される工法の一つで、積層による一体加工（分割不要）の為、切削では加工困難な形状でも容易に造形が可能です",
+    "url": "https://www.zen.co.jp/business/386/",
+    "pass": 1
+   },
+   {
+    "quote": "また、FDMや光造形では必要なサポート材が、この粉末造形では不要となるのも特徴です",
+    "url": "https://www.zen.co.jp/business/386/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴムタイプの造形等々、目的に応じた材料で対応します",
+    "url": "https://www.zen.co.jp/business/386/",
+    "pass": 1
+   },
+   {
+    "quote": "強度が特に必要な部分となる足場を粉末造形にて製作",
+    "url": "https://www.zen.co.jp/business/386/",
+    "pass": 1
+   },
+   {
+    "quote": "ＰＰ材、ＰＰＳ材での造形も可能であり、試作の目的に沿った材料をお選びいただくことが可能です",
+    "url": "https://www.zen.co.jp/business/386/",
+    "pass": 1
+   },
+   {
+    "quote": "ナイロン１２（粉末造形）",
+    "url": "https://www.zen.co.jp/business/386/",
+    "pass": 1
+   },
+   {
+    "quote": "ナイロン１２ガラス入り（粉末造形）",
+    "url": "https://www.zen.co.jp/business/386/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末状の樹脂に高出力のレーザーを照射し加熱させて樹脂を焼結させます",
+    "url": "https://www.zen.co.jp/business/386/",
+    "pass": 1
+   },
+   {
+    "quote": "液体が入るため積層の隙間に注意して造形してもらえますか？",
+    "url": "https://www.zen.co.jp/business/386/",
+    "pass": 1
+   },
+   {
+    "quote": "【加工設備・検査設備】｜株式会社ゼン｜試作・小ロット生産総合メーカー｜樹脂加工設備・金属加工設備・真空注型設備・CAD/CAM",
+    "url": "https://www.zen.co.jp/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "加工機械 64台・測定機器 13台・各種CAD/CAMを取り揃え、短納期かつ高品質な製品をご提供できる体制を整えています",
+    "url": "https://www.zen.co.jp/facilities/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせは、各事業所の営業窓口までご連絡下さい",
+    "url": "https://www.zen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "※採用・人事に関するお問い合わせは各事業所へご連絡ください",
+    "url": "https://www.zen.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "採用のお問い合わせは、各事業所へ直接ご連絡ください",
+    "url": "https://www.zen.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "試作 ・ 小ロット 生産総合メーカーの ゼン ｜樹脂加工・金属加工 ... — 試作 ・ 小ロット 生産総合メーカーの ゼン ｜樹脂加工・金属加工 ... ゼン https://www.zen.co.jp",
+    "url": "https://www.zen.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "試作 ・ 小ロット 生産サービス - 株式会社 ゼン - NCネットワーク — 試作 ・ 小ロット 生産サービス - 株式会社 ゼン - NCネットワーク エミダス https://ja.nc-net.or.jp > company > product > detail",
+    "url": "https://ja.nc-net.or.jp/company/5288/product/detail/227563/",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内｜株式 会社ゼン ｜試作・小ロット生産総合メーカーの ... — 会社 案内｜株式 会社ゼン ｜試作・小ロット生産総合メーカーの ... ゼン https://www.zen.co.jp > company",
+    "url": "https://www.zen.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 スタジオ ゼン | Studio Zen Inc. — 株式 会社 スタジオ ゼン | Studio Zen Inc. 株式会社スタジオゼン https://studiozen.co.jp",
+    "url": "https://studiozen.co.jp/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ゼン (@Zen_guya) / X ゼン (@Zen_guya) / X X https://x.com > Zen_guya",
+    "url": "https://x.com/Zen_guya",
+    "pass": 3
+   },
+   {
+    "quote": "ゼン レスゾーンゼロ公式 (@ZZZ_JP) / X ゼン レスゾーンゼロ公式 (@ZZZ_JP) / X X https://x.com > ZZZ_JP",
+    "url": "https://x.com/ZZZ_JP",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 ゼン アーキテクツ (@zenarchitects) - Facebook 株式会社 ゼン アーキテクツ (@zenarchitects) - Facebook Facebook https://www.facebook.com > zenarchitects",
+    "url": "https://www.facebook.com/zenarchitects/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "ゼン レスゾーンゼロ公式 (@ZZZ.Official.JP) - Facebook ゼン レスゾーンゼロ公式 (@ZZZ.Official.JP) - Facebook Facebook https://www.facebook.com > ... > Brand > Video Game",
+    "url": "https://www.facebook.com/ZZZ.Official.JP/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/11472/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/393/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/365/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/295/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/322/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/334/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/402/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/410/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/13039/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/14589/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/360/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/7630/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/349/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/1919/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/370/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/386/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/358/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/418/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/415/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/news/15126/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/11472/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/wp-zen/wp-content/uploads/2024/06/%E5%BE%AE%E7%B4%B0%E5%8A%A0%E5%B7%A5.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.zen.co.jp/wp-zen/wp-content/uploads/2022/11/%E6%94%BE%E9%9B%BB%E5%8A%A0%E5%B7%A5-e1668393141647.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.zen.co.jp/business/393/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/wp-zen/wp-content/uploads/2017/07/%E8%BF%BD%E5%8A%A0%E5%B7%A5%E3%82%A2%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen-hd.co.jp/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.zenplace.co.jp/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zen.ac.jp/media-info",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zen-a.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zen-intelligence.ai/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Zen_guya",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ZZZ_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/zenarchitects/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ZZZ.Official.JP/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Zen_guya",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ZZZ_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ゼン 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.zen.co.jp/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://ja.nc-net.or.jp/company/5288/product/detail/227563/",
+    "https://mono.ipros.com/cg2/%E7%B0%A1%E6%98%93%E9%87%91%E5%9E%8B/",
+    "https://www.techno-labo.com/",
+    "https://www.xeffect.com/small/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://www.zen.co.jp/business/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ゼン 会社概要 事業内容",
+   "results": [
+    "https://www.zen.co.jp/company/",
+    "https://www.zen-hd.co.jp/outline/",
+    "https://corporate.zenplace.co.jp/about",
+    "https://studiozen.co.jp/",
+    "https://f-zen.co.jp/about/",
+    "https://z-en.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2055244/",
+    "https://tenshoku.mynavi.jp/company/421835/",
+    "https://zenco.co.jp/about"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ゼン お問い合わせ メール",
+   "results": [
+    "https://zen.ac.jp/media-info",
+    "https://zen-a.co.jp/contact/",
+    "https://zen-intelligence.ai/contact/",
+    "https://www.nnn.ed.nico/contact",
+    "https://www.zenclub.jp/otoiawase.html",
+    "https://zen.group/contact/",
+    "https://support.zenb.jp/hc/ja/requests/new",
+    "https://zenaim.com/pages/customer-contact",
+    "https://zen-camps.com/pages/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E6%83%85%E5%A0%B1-%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B?srsltid=AY6E962w70bUDms7MsT-v7WZG6hl2pIr2MbYOAcJx40Wprav62CK-Jnj",
+    "https://www.zenken.co.jp/contact/?zenkenai"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com ゼン",
+   "results": [
+    "https://note.com/clever_murre8720/n/nae5e030a8b03",
+    "https://note.com/sister_note/n/na0e70edcaaff",
+    "https://note.com/kubinashi_ai/n/nd03927d9abfa",
+    "https://note.com/yamaka01/n/n8e85b32e7e6d",
+    "https://note.com/dog1970/n/n5513807df97a",
+    "https://note.com/opinionplus/n/nf8e4fb43ae3b",
+    "https://note.com/zen_intelligence/n/ned196e36da8c",
+    "https://note.com/tag/zen",
+    "https://note.com/gentle_lupine925/n/n96a744ad7832",
+    "https://note.com/zenichi777"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com ゼン",
+   "results": [
+    "https://x.com/Zen_guya",
+    "https://x.com/ZenTN",
+    "https://x.com/zen_pk_official",
+    "https://x.com/ZZZ_JP",
+    "https://x.com/Zen_Zeen76",
+    "https://x.com/Zenmarket_kbk48",
+    "https://x.com/ZENStudy_info",
+    "https://x.com/iam_zen_1",
+    "https://x.com/ZenMarketJapan",
+    "https://x.com/178ZEN"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com ゼン",
+   "results": [
+    "https://www.linkedin.com/company/zen-tradings",
+    "https://www.linkedin.com/company/posturehealth",
+    "https://au.linkedin.com/company/zen-pty-ltd",
+    "https://www.linkedin.com/in/hackmed",
+    "https://jp.linkedin.com/in/zenchao",
+    "https://www.linkedin.com/company/zen-associates",
+    "https://www.linkedin.com/in/zen-t-492720136",
+    "https://uk.linkedin.com/company/zen-educate",
+    "https://www.linkedin.com/in/will-zen",
+    "https://www.linkedin.com/company/zen-com"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ゼン",
+   "results": [
+    "https://www.facebook.com/zenstitching/",
+    "https://www.facebook.com/zenarchitects/?locale=ja_JP",
+    "https://www.facebook.com/groups/894194971517192/",
+    "https://www.facebook.com/ZZZ.Official.JP/",
+    "https://www.facebook.com/fb-answers/what-zen-means/?locale=ja_JP",
+    "https://www.facebook.com/zenterrain/",
+    "https://www.facebook.com/zenstudios/",
+    "https://www.facebook.com/groups/2208727445/",
+    "https://www.facebook.com/groups/zenwordofficial/posts/1113350197666529/",
+    "https://www.facebook.com/zenken.official/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ゼン note 社長",
+   "results": [
+    "https://note.com/matz_0813/n/nd272f54d90ac",
+    "https://note.com/zenworks/n/nd9589237d129",
+    "https://note.com/zen_integration/n/n6a33503696c9",
+    "https://note.com/zen_intelligence/n/ned196e36da8c",
+    "https://note.com/tkrevo/n/n5acb42f7c56a",
+    "https://x.com/_suguru_yamada",
+    "https://note.com/zen_integration/n/naff5f87f0ff6",
+    "https://keiei-note.wizbiz.jp/68-1/",
+    "https://note.com/zenworks/n/nbf3131a66c98",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ゼン X 投稿",
+   "results": [
+    "https://x.com/Zen_guya",
+    "https://x.com/ZZZ_JP",
+    "https://www.instagram.com/zen__x__/",
+    "https://www.reddit.com/r/ZZZ_Official/comments/1fkh7qm/official_illustration_celebrating_30k_followers/?tl=ja",
+    "https://inforetty.zendesk.com/hc/ja/articles/208399813-%E6%8A%95%E7%A8%BF%E3%82%92Facebook%E3%82%84X-Twitter-%E3%81%AA%E3%81%A9%E3%81%AB%E3%82%B7%E3%82%A7%E3%82%A2%E3%81%97%E3%81%9F%E3%81%84",
+    "https://www.zenx.jp/",
+    "https://www.reddit.com/r/Roland/comments/1rw8o6z/roland_zencorezenology_analog_essentials_vol1/?tl=ja",
+    "https://x.com/oxwave/status/2122965280012050651",
+    "https://www.pixiv.net/artworks/152639808",
+    "https://search.yahoo.co.jp/realtime/search/ゼンレスゾーンゼロ/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部13頁・検索9回）"
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "name": "有限会社双葉鋼業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:32:43.837211+00:00",
+ "official_url": "http://www.futaba-kg.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　安永栄一",
+    "url": "http://www.futaba-kg.co.jp/profile.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒342-0005 埼玉県吉川市川藤785",
+    "url": "http://www.futaba-kg.co.jp/profile.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場敷地",
+    "value": "3,960 ㎡",
+    "url": "http://www.futaba-kg.co.jp/profile.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先 [順不同・敬称略]",
+    "value": "プレス工業株式会社 フクダエンジニアリング株式会社 ニューロング柏株式会社 株式会社浅野 株式会社ジーテクト 株式会社大西製作所 株式会社田口型範 株式会社ナンシン 株式会社武部鉄工所",
+    "url": "http://www.futaba-kg.co.jp/profile.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "当社は創業当時より自動車部品メーカーのプレス金型設計・製造を主業として発足した会社であります",
+    "url": "http://www.futaba-kg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社としても逸早くこれらに対応するための設備の改善と増強、ハイテク技術者の育成強化等社内の合理化改善を図り、主業のプレス金型製造に加え、機械部品の精密加工の工場を増設し操業いたして参りました",
+    "url": "http://www.futaba-kg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社双葉鋼業は創業当時より自動車部品メーカーのプレス金型設計・",
+    "url": "https://mono.ipros.com/company/detail/2075748/",
+    "pass": 3
+   },
+   {
+    "quote": "図り、主業のプレス金型製造に加え、機械部品の精密加工の工場を",
+    "url": "https://mono.ipros.com/company/detail/2075748/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Mastercam Ver.X9",
+    "url": "http://www.futaba-kg.co.jp/utilities.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2075748/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2075748/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "双葉鋼業 | 企業 情報 | イプロスものづくり — 双葉鋼業 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2075748/",
+    "pass": 3
+   },
+   {
+    "quote": "双葉鋼業 — 双葉鋼業 双葉鋼業 https://www.futaba-kg.co.jp",
+    "url": "https://www.futaba-kg.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 双葉鋼業 — お問い合わせ - 双葉鋼業 双葉鋼業 https://www.futaba-kg.co.jp > inquiry",
+    "url": "https://www.futaba-kg.co.jp/inquiry.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.futaba-kg.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.futaba-kg.co.jp/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.futaba-kg.co.jp/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.futaba-kg.co.jp/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.futaba-kg.co.jp/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.futaba-kg.co.jp/utilities.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sp-w.co.jp/performance/118",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp54732/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-futaba.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2075748/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.futaba.co.jp/support/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-futaba.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "双葉鋼業 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://sp-w.co.jp/performance/118",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.watanabe-mfg.co.jp/business/mold/",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "https://www.xeffect.com/small/",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "http://futaba-kg.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "双葉鋼業 会社概要 事業内容",
+   "results": [
+    "https://job.mynavi.jp/27/pc/search/corp54732/outline.html",
+    "https://www.y-futaba.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2075748/",
+    "https://www.futaba-kg.co.jp/",
+    "https://www.futaba.co.jp/corporate/outline",
+    "https://compalyze.co.jp/company/2140001078879",
+    "https://futaba-steel.co.jp/company/",
+    "https://www.buffett-code.com/company/3pgq6oryfh/",
+    "http://www.k-futaba.co.jp/info.html",
+    "http://futaba-kg.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "双葉鋼業 お問い合わせ メール",
+   "results": [
+    "https://www.futaba.co.jp/support/contact",
+    "https://www.y-futaba.co.jp/contact/",
+    "https://www.futaba-kg.co.jp/inquiry.html",
+    "https://futaba-t.jp/content/mform?pt=1",
+    "https://futabasangyo.com/contact/",
+    "https://www.futaba1971.jp/question.html",
+    "https://www.futabakinzoku.co.jp/FS-APL/FS-Form/form.cgi?Code=request-new",
+    "https://futaba-hd.com/contact/",
+    "https://futaba-steel.co.jp/contact/",
+    "https://futaba-kg.co.jp/inquiry.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 双葉鋼業",
+   "results": [
+    "https://note.com/hiro124vrc/n/n092bef608350",
+    "https://note.com/seikeitohoku/n/n65b2eed7e849",
+    "https://note.com/chikama_teppei/n/nd5b65fb5e514",
+    "https://note.com/hideonakane/n/n7eb4b63381bf",
+    "https://note.com/kabu_suki_/n/naa2735c9d947",
+    "https://note.com/may510654/n/ncfc4bc6ec722",
+    "https://note.com/clipcorporation/n/n1c9bfdb464b5",
+    "https://note.com/cocoatoaisu/n/n3cec4d3c7545",
+    "https://note.com/r_honda/n/nb33331dcc13f",
+    "https://note.com/fab_kanano"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 双葉鋼業",
+   "results": [
+    "https://x.com/futaba6986/status/2082378118401315191",
+    "https://x.com/A1CityGP/status/2122491082374361440",
+    "https://x.com/sanfrecce_SFC/status/1950049449201348801",
+    "https://x.com/hashtag/%E5%8F%8C%E8%91%89%E5%B7%A5%E6%A5%AD",
+    "https://x.com/Zeq9X0U2hHlmA3E/status/2115986077282611623",
+    "https://x.com/HayamiKei_AI/status/2087874121472569736",
+    "https://x.com/Ranhou2022",
+    "https://x.com/yutai_samurai/status/2038443777711607913",
+    "https://x.com/SEO_KO_BO_/status/2111682070422712571",
+    "https://x.com/funecone"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 双葉鋼業",
+   "results": [
+    "https://jp.linkedin.com/in/funatsuki-koji-8a8810b7",
+    "https://www.linkedin.com/pub/dir/Taka/Abe",
+    "https://www.linkedin.com/pub/dir/+/Funatsuki",
+    "https://jp.linkedin.com/pub/dir/%E6%A0%84%E4%BA%8C/%E5%B2%A1%E7%94%B0/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/in/keiji-tashiro-4951a270",
+    "https://jp.linkedin.com/in/%E4%BF%8A%E5%B9%B8-%E6%9F%8F%E6%9C%A8-a90311134",
+    "https://jp.linkedin.com/in/hiroki-itakura-46675ba9",
+    "https://jp.linkedin.com/in/ichiro-kishimoto-850a0763",
+    "https://jp.linkedin.com/in/toshihiko-nishizawa-b92080a8",
+    "https://jp.linkedin.com/company/matsuiindia"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 双葉鋼業",
+   "results": [
+    "https://www.facebook.com/futabakougyou/photos/1491362066015350/",
+    "https://www.facebook.com/futabakougyou/",
+    "https://www.facebook.com/futaba.kk/",
+    "https://www.facebook.com/yoshiaki.semikawa/",
+    "https://www.facebook.com/daiichi.video/videos/works-%E5%88%B6%E4%BD%9C%E5%AE%9F%E7%B8%BE-%E5%A4%A7%E6%A0%84%E9%8B%BC%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%A7%98%E3%81%AEtvcm%E3%82%92%E5%88%B6%E4%BD%9C%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E9%80%A0%E8%88%B9%E9%89%84%E9%8B%BC%E7%94%A3%E6%A5%AD%E6%A9%9F%E6%A2%B0%E5%88%86%E9%87%8E%E3%81%AB%E5%90%91%E3%81%91%E3%81%A6%E9%8B%BC%E6%9D%90%E3%82%92%E4%BE%9B%E7%B5%A6%E3%81%99%E3%82%8B%E9%8B%BC%E6%9D%90%E6%B5%81%E9%80%9A%E3%81%AE%E3%82%B9%E3%83%81%E3%83%BC%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%8D%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%A7%E3%81%82%E3%82%8B%E5%A4%A7%E6%A0%84%E9%8B%BC%E6%A5%AD%E6%A7%98/28461093783591809/",
+    "https://www.facebook.com/futabakougyou/posts/%E4%BB%8A%E9%80%B1%E3%82%82%E4%B8%80%E9%80%B1%E9%96%93%E3%81%8A%E7%96%B2%E3%82%8C%E6%A7%98%E3%81%A7%E3%81%97%E3%81%9F-_-%E4%BB%8A%E9%80%B1%E3%81%AE%E8%A3%BD%E5%93%81%E3%81%9F%E3%81%A1/1510481860770037/",
+    "https://www.facebook.com/sohei.miyashige/",
+    "https://www.facebook.com/pages/%E5%8F%8C%E8%91%89%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/153223674863789?locale=he_IL",
+    "https://www.facebook.com/futabaworks/?locale=ja_JP"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "双葉鋼業 note 社長",
+   "results": [
+    "https://note.com/open_azalea2045/n/n950d658c32fd",
+    "https://note.com/natty_wasp9143/n/n299be81960d7",
+    "https://note.com/tatsuya_sabato/n/nd5803c1614ad",
+    "https://note.com/mahjong_lab/n/nb635f413e7fd",
+    "https://note.com/bookrabbit888/n/n1553718979e3",
+    "https://syukatsu-kaigi.jp/companies/163548",
+    "https://www.nikkei.com/article/DGXMZO42711680Q9A320C1YZ0000/",
+    "https://www.futaba-kg.co.jp/",
+    "https://www.youtube.com/watch?v=muc9wqPrvCc",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "双葉鋼業 X 投稿",
+   "results": [
+    "https://x.com/futaba6986/status/2126143490870710317",
+    "https://www.futaba-kg.co.jp/",
+    "https://www.futaba.co.jp/socialmedia_policy",
+    "https://www.futaba-k.com/recruit/info/368/",
+    "https://www.youtube.com/@FUTABA6986",
+    "https://x.com/futaba6986",
+    "https://www.y-futaba.co.jp/",
+    "http://futaba-kg.co.jp/",
+    "https://x.com/futaba_mj/status/2116022647326904542",
+    "https://x.com/takuyafutaesaku/status/2127558478562722014"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部8頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部8頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部8頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部8頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

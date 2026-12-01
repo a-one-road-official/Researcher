@@ -1,0 +1,774 @@
+{
+ "name": "DELTA",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T09:50:29.244084+00:00",
+ "official_url": "https://delta-spa.it",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "progetta, costruisce e vende in tutto il mondo rettificatrici per superfici piane ad alta tecnologia",
+    "url": "https://delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "L'azienda è leader nella produzione di rettificatrici con oltre 70 anni di presenza sul mercato.",
+    "url": "https://delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "DELTA è specializzata nella produzione di",
+    "url": "https://delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "Assistenza pre e post venditasu misura del cliente",
+    "url": "https://delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "Puntuale e competente assistenza tecnica e ricambi pronti a magazzino, anche per la revisione di macchine datate",
+    "url": "https://delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "dalla Dun & Bradstreet ed è",
+    "url": "https://delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "è specializzata in progettazione e costruzione di rettificatrici per superfici piane ad alta tecnologia.",
+    "url": "https://delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "Grazie alla propria software house,",
+    "url": "https://delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "dota le sue rettificatrici di un software di controllo progettato e sviluppato internamente in modo da garantire la massima personalizzazione e assistenza.",
+    "url": "https://delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "La costante attenzione verso l’innovazione tecnologica e un servizio pre e post vendita di alta qualità consentono a Delta di offrire un’avanzata gamma di macchine in grado di soddisfare la clientela più esigente.",
+    "url": "https://delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "Questo indirizzo email è protetto dagli spambots. È necessario abilitare JavaScript per vederlo.",
+    "url": "https://delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "Toggle Reward programs subsection",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "Frequent-flyer program",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "The history of the predecessor companies of Delta Air Lines begins with the world's first aerial crop dusting operation called",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "frequent-flyer program",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "It emerged from bankruptcy in April 2007 after fending off a",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "was announced on April 14, 2008. It was approved and consummated on October 29, 2008. Northwest continued to operate as a wholly owned subsidiary of Delta until December 31, 2009, when the Northwest Airlines operating certificate was merged into that of Delta.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": ": One of Delta's two Midwest hubs. It is the primary Asian gateway for the Eastern United States and it also provides service to many destinations in the Americas and Europe.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": ": One of Delta's two Midwest hubs. It is the primary Canadian gateway for the airline and also serves many American metropolitan destinations, many regional destinations in the upper Midwest, and some select destinations in Europe and Asia.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": ": Delta's primary transatlantic hub. The hub also offers service on transcontinental \"prestige routes\" to Los Angeles and San Francisco.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": ": Delta's primary West Coast hub. The hub serves as an international gateway to Asia for the Western United States. Delta service also includes many major U.S. destinations as well as regional destinations in the Pacific Northwest.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "under which Delta Air Lines has air service agreements with domestic regional air carriers that feed traffic to their network by serving passengers primarily in small and medium-sized cities in the domestic market, allowing a better match of capacity with demand in these markets. These include Delta's wholly owned subsidiary",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "Prior to its 2008 merger with",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "Delta One is the airline's premier",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "product, available on long-haul international flights, as well as",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "Delta One features lie-flat seating on all aircraft types and direct aisle access from every seat on all types except the Boeing 757-200 (in which only a special sub-fleet of approximately 20 aircraft feature lie-flats) and in their 'type 35L' ex-LATAM A350s (which use a 2-2-2 layout).",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "All seats are also equipped with a personal, on-demand in-flight-entertainment (IFE) system, universal power-ports, a movable reading light, and a folding work table. Passengers also receive meals, alcoholic beverages, an amenity kit, bedding, and pre-flight Delta Sky Club access.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "In August 2016, Delta announced the introduction of Delta One Suites on select widebody fleets. The suites will feature a door to the aisle for enhanced privacy, as well as improved storage space, a larger IFE screen, and an updated design. The suites rolled out on the",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": ", which featured increased privacy and design similar to Delta One Suites, though without a privacy door.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "and longer. Certain aircraft also feature power ports at each seat and free entertainment products from Delta Studio. First Class passengers are also eligible for priority boarding.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "Delta Premium Select on an Airbus",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "In April 2016, Delta CEO Ed Bastian announced that a new Premium Economy cabin would be added. Since renamed to Premium Select, this cabin will feature extra legroom; adjustable leg rests; extra seat pitch, width, and recline; and a new premium service. Delta introduced it on its new",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "In October 2018, Delta announced that it would be selling first class seats on domestically configured Boeing 757 aircraft flying transatlantic routes as Premium Select.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "Delta's A330-900, delivered in 2019, also offers Premium Select.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "aircraft with Premium Select.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Numerosi riconoscimenti ed importanti referenze in molteplici settori industriali testimoniano la qualità del marchio",
+    "url": "https://delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "is a legal dispute stemming from a massive global outage on July 19, 2024, caused by a faulty software update from",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "\"Historic Aerospace Site: Delta Air Lines Headquarters, Atlanta, Georgia\"",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Questo indirizzo email è protetto dagli spambots. È necessario abilitare JavaScript per vederlo.",
+    "url": "https://delta-spa.it/it/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "'s trans-Atlantic routes and the Pan Am Shuttle, rebranded as the",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": ", and that same year Delta began trans-Pacific service (Atlanta to Portland, Oregon, to Tokyo). In 1990, Delta was the first airline in the United States to fly",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Growth and acquisitions",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisition of Northwest Airlines (2008–2010)",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "The airline ranks first in revenue and brand value among the",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": ", and second by number of passengers carried and passenger miles flown.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": ". In 1953, the company launched its first international routes after the acquisition of",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "By 1970, Delta had an all-jet fleet, and in 1972 it acquired",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": ". In 1987, it acquired",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "jets. In 1991, it acquired substantially all of",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "and its shares were re-listed on the",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "was announced on April 14, 2008. It was approved and consummated on October 29, 2008. Northwest continued to operate as a wholly owned subsidiary of Delta until December 31, 2009, when the Northwest Airlines operating certificate was merged into that of Delta.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "under which Delta Air Lines has air service agreements with domestic regional air carriers that feed traffic to their network by serving passengers primarily in small and medium-sized cities in the domestic market, allowing a better match of capacity with demand in these markets. These include Delta's wholly owned subsidiary",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": ", Delta mostly operated aircraft built in the United States. The merger introduced Airbus models, now the majority, into Delta’s fleet. Historically, Delta has favored used and older-generation aircraft to lower acquisition costs. Its in-house",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": ", plays a key role in efficiently managing the complexity of this diverse fleet, while also generating revenue servicing aircraft and engines for other airlines. Delta operates the world's largest passenger subfleets of",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": ", which began revenue service for the airline in July 2019, also features Delta One Suites.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "As part of Delta's Flight Fuel",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "As part of its efforts to improve customer experience, Delta introduced several service upgrades in 2025. These included free Wi-Fi access for SkyMiles members on most domestic flights, expanded Delta Sky Club lounge facilities, and new premium dining options featuring branded offerings such as Shake Shack.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": ", Georgia. Delta Global Staffing was a wholly owned subsidiary of Delta Air Lines, Inc., and a division of the internal company",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "to Argenbright Holdings on December 21, 2018. As part of the sale, Delta dissolved the staffing division of DGS.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": ", with over 12,000 employees",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "As part of the re-branding project, a",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "In 2023, Delta flights arrived at their destination on time 84.72% of the time, compared to the North American industry average of 74.45% per Cirium.",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "List of airline mergers and acquisitions",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "Carriers that operated for all/part of 1938–1978 when most were under close economic control of the",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "Certificated route carriers",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "Supplemental air carriers",
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Delta Air Lines - Wikipedia — In 1981, Delta launched a frequent-flyer program. In 1987, it acquired Western Airlines, and that same year Delta began trans-Pacific service (Atlanta to Portland, Oregon, to Tokyo). In 1990, Delta was the first airline in the United States to fly McDonnell Douglas MD-11 jets.",
+    "url": "https://en.m.wikipedia.org/wiki/Delta_Air_Lines",
+    "pass": 3
+   },
+   {
+    "quote": "Delta Air Lines - Airline Tickets and Airfare to Worldwide ... — Feb 6, 2010 · Delta Air Lines. Book a trip. Check in, change seats, track your bag, check flight status, and more.",
+    "url": "https://www.delta.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Book a Flight - Delta Air Lines — Search for a Delta flight round-trip, multi-city or more. You choose from over 300 destinations worldwide to find a flight that fits your schedule.",
+    "url": "https://www.delta.com/flightsearch/book-a-flight",
+    "pass": 3
+   },
+   {
+    "quote": "Delta (@Delta) / X — Delta is temporarily reducing flights at 40 US airports to comply with federal directives. All planned FAA-directed flight cancellations for Nov. 7 and 8 have been completed.",
+    "url": "https://x.com/Delta",
+    "pass": 3
+   },
+   {
+    "quote": "Delta (DL) - Flights, Airline Tickets & Reviews - KAYAK — Whether you’re trying to decide if Delta One is worth the splurge or just want to know how to avoid baggage fees, this is your no-nonsense guide to flying Delta.",
+    "url": "https://www.kayak.com/Delta.DL.airline.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Delta (@Delta) / X Delta is temporarily reducing flights at 40 US airports to comply with federal directives. All planned FAA-directed flight cancellations for Nov. 7 and 8 have been completed.",
+    "url": "https://x.com/Delta",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://delta-spa.it/it/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.delta.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.delta.com/flightsearch/book-a-flight",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/Delta",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.delta.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.delta.com/flightsearch/book-a-flight",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/Delta",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.delta.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.delta.com/flightsearch/book-a-flight",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/Delta",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.delta.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.delta.com/flightsearch/book-a-flight",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/Delta",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.delta.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.delta.com/flightsearch/book-a-flight",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/Delta",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.delta.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.delta.com/flightsearch/book-a-flight",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/Delta",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Delta",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Delta",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Delta",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Delta",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Delta",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DELTA 日本 導入",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Delta_Air_Lines",
+    "https://www.delta.com/",
+    "https://www.delta.com/flightsearch/book-a-flight",
+    "https://x.com/Delta",
+    "https://www.kayak.com/Delta.DL.airline.html",
+    "https://m.delta.com/my-trips/search",
+    "https://www.facebook.com/delta/",
+    "https://www.delta.com/intl/en",
+    "https://de.delta.com/",
+    "https://www.skyscanner.com/airline/airline-delta-dl.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "DELTA 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Delta_Air_Lines",
+    "https://www.delta.com/",
+    "https://www.delta.com/flightsearch/book-a-flight",
+    "https://x.com/Delta",
+    "https://www.kayak.com/Delta.DL.airline.html",
+    "https://m.delta.com/my-trips/search",
+    "https://www.facebook.com/delta/",
+    "https://www.delta.com/intl/en",
+    "https://de.delta.com/",
+    "https://www.skyscanner.com/airline/airline-delta-dl.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "DELTA Japan",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Delta_Air_Lines",
+    "https://www.delta.com/",
+    "https://www.delta.com/flightsearch/book-a-flight",
+    "https://x.com/Delta",
+    "https://www.kayak.com/Delta.DL.airline.html",
+    "https://m.delta.com/my-trips/search",
+    "https://www.facebook.com/delta/",
+    "https://www.delta.com/intl/en",
+    "https://de.delta.com/",
+    "https://www.skyscanner.com/airline/airline-delta-dl.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "DELTA manufacturing customer case study",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Delta_Air_Lines",
+    "https://www.delta.com/",
+    "https://www.delta.com/flightsearch/book-a-flight",
+    "https://x.com/Delta",
+    "https://www.kayak.com/Delta.DL.airline.html",
+    "https://m.delta.com/my-trips/search",
+    "https://www.facebook.com/delta/",
+    "https://www.delta.com/intl/en",
+    "https://de.delta.com/",
+    "https://www.skyscanner.com/airline/airline-delta-dl.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "DELTA white label OR reseller OR partner program",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Delta_Air_Lines",
+    "https://www.delta.com/",
+    "https://www.delta.com/flightsearch/book-a-flight",
+    "https://x.com/Delta",
+    "https://www.kayak.com/Delta.DL.airline.html",
+    "https://m.delta.com/my-trips/search",
+    "https://www.facebook.com/delta/",
+    "https://www.delta.com/intl/en",
+    "https://de.delta.com/",
+    "https://www.skyscanner.com/airline/airline-delta-dl.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "DELTA founded funding employees revenue",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Delta_Air_Lines",
+    "https://www.delta.com/",
+    "https://www.delta.com/flightsearch/book-a-flight",
+    "https://x.com/Delta",
+    "https://www.kayak.com/Delta.DL.airline.html",
+    "https://m.delta.com/my-trips/search",
+    "https://www.facebook.com/delta/",
+    "https://www.delta.com/intl/en",
+    "https://de.delta.com/",
+    "https://www.skyscanner.com/airline/airline-delta-dl.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com DELTA",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Delta_Air_Lines",
+    "https://www.delta.com/",
+    "https://www.delta.com/flightsearch/book-a-flight",
+    "https://x.com/Delta",
+    "https://www.kayak.com/Delta.DL.airline.html",
+    "https://m.delta.com/my-trips/search",
+    "https://www.facebook.com/delta/",
+    "https://www.delta.com/intl/en",
+    "https://de.delta.com/",
+    "https://www.skyscanner.com/airline/airline-delta-dl.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com DELTA",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Delta_Air_Lines",
+    "https://www.delta.com/",
+    "https://www.delta.com/flightsearch/book-a-flight",
+    "https://x.com/Delta",
+    "https://www.kayak.com/Delta.DL.airline.html",
+    "https://m.delta.com/my-trips/search",
+    "https://www.facebook.com/delta/",
+    "https://www.delta.com/intl/en",
+    "https://de.delta.com/",
+    "https://www.skyscanner.com/airline/airline-delta-dl.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com DELTA",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Delta_Air_Lines",
+    "https://www.delta.com/",
+    "https://www.delta.com/flightsearch/book-a-flight",
+    "https://x.com/Delta",
+    "https://www.kayak.com/Delta.DL.airline.html",
+    "https://m.delta.com/my-trips/search",
+    "https://www.facebook.com/delta/",
+    "https://www.delta.com/intl/en",
+    "https://de.delta.com/",
+    "https://www.skyscanner.com/airline/airline-delta-dl.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com DELTA",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Delta_Air_Lines",
+    "https://www.delta.com/",
+    "https://www.delta.com/flightsearch/book-a-flight",
+    "https://x.com/Delta",
+    "https://www.kayak.com/Delta.DL.airline.html",
+    "https://m.delta.com/my-trips/search",
+    "https://www.facebook.com/delta/",
+    "https://www.delta.com/intl/en",
+    "https://de.delta.com/",
+    "https://www.skyscanner.com/airline/airline-delta-dl.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "DELTA note 社長",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Delta_Air_Lines",
+    "https://www.delta.com/",
+    "https://www.delta.com/flightsearch/book-a-flight",
+    "https://x.com/Delta",
+    "https://www.kayak.com/Delta.DL.airline.html",
+    "https://m.delta.com/my-trips/search",
+    "https://www.facebook.com/delta/",
+    "https://www.delta.com/intl/en",
+    "https://de.delta.com/",
+    "https://www.skyscanner.com/airline/airline-delta-dl.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "DELTA X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

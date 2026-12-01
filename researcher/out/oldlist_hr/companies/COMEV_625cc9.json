@@ -1,0 +1,361 @@
+{
+ "name": "COMEV",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T09:46:34.911918+00:00",
+ "official_url": "https://www.comev.eu/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Comev progetta e realizza tutti i modelli di torni per garantire accuratezza e controllo del prodotto finito. Sono 10000 le macchine prodotte.",
+    "url": "https://www.comev.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "I tecnici Comev riescono a risolvere velocemente e con successo qualsiasi tipo di problema, conoscendo a fondo il tornio e le sue caratteristiche.",
+    "url": "https://www.comev.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "che si distinguono per l’estrema semplicità di programmazione e per la qualità dei componenti.",
+    "url": "https://www.comev.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Comev Spa presente alla 34 BI.MU dal 9 al 12 ottobre 2024. Hall 11 Stand E04...",
+    "url": "https://www.comev.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Comev S.p.A dal 1958 produce la più vasta gamma di torni paralleli tradizionali e CNC presente sul mercato.",
+    "url": "https://www.comev.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Attenzione: alcune funzionalità di questa pagina potrebbero essere bloccate a seguito delle tue scelte privacy:",
+    "url": "https://www.comev.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Visualizza l'Informativa Privacy",
+    "url": "https://www.comev.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "YouTube è un servizio di visualizzazione di contenuti video gestito da Google Ireland Limited e permette a questo Sito Web di integrare tali contenuti all’interno delle proprie pagine.",
+    "url": "https://www.comev.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Google Fonts è un servizio per visualizzare gli stili dei caratteri di scrittura gestito da Google Ireland Limited e serve ad integrare tali contenuti all’interno delle proprie pagine.",
+    "url": "https://www.comev.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Google Maps è un servizio di visualizzazione di mappe gestito da Google Ireland Limited. Questo servizio serve ad integrare tali contenuti all’interno delle proprie pagine.",
+    "url": "https://www.comev.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Per farlo, consenti questo sito nel blocco annunci o nelle impostazioni di privacy del browser, poi ricarica la pagina.",
+    "url": "https://www.comev.eu/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "I tecnici Comev riescono a risolvere velocemente e con successo qualsiasi tipo di problema, conoscendo a fondo il tornio e le sue caratteristiche.",
+    "url": "https://www.comev.eu/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.comev.eu/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.reddit.com/r/French/comments/4ybuuk/what_is_the_difference_between_participe_passé/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/Jokes/comments/2j95gs/the_english_cat_and_the_french_cat/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/French/comments/4f77y7/how_difficult_would_it_be_to_learn_french_if_you/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/APlagueTale/comments/dvhxud/english_or_french_voice_which_one_do_you_recommend/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.eurotopics.net/en/148580/ilta-sanomat",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eurotopics.net/fr/148580/ilta-sanomat",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eurotopics.net/de/148580/ilta-sanomat",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eurotopics.net/ru/148580/ilta-sanomat",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/lastfm/comments/etljbp/lastfm_collage_sites/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/lastfm/comments/191qa3z/i_wanna_know_how_to_make_the_famous_5x5_collage/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/investingforbeginners/comments/14jvoyv/i_want_to_start_investing_but_it_seems_so/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/lastfm/comments/15po925/where_to_acquire_a_5x5/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://casapietra.com.br/editorial/estoque-pronto-incorporadoras-descontos-investidores",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://valor.globo.com/empresas/noticia/2026/10/29/incorporadoras-recorrem-a-fundos-para-reduzir-estoque-e-aliviar-balancos.ghtml",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://portas.com.br/noticias/fundos-compram-estoque-de-incorporadoras-e-dao-folego-a-projetos-de-alto-padrao/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abrainc.org.br/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "COMEV 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "COMEV 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "COMEV Japan",
+   "results": [
+    "https://www.reddit.com/r/French/comments/4ybuuk/what_is_the_difference_between_participe_passé/",
+    "https://www.reddit.com/r/Jokes/comments/2j95gs/the_english_cat_and_the_french_cat/",
+    "https://www.reddit.com/r/French/comments/4f77y7/how_difficult_would_it_be_to_learn_french_if_you/",
+    "https://www.reddit.com/r/APlagueTale/comments/dvhxud/english_or_french_voice_which_one_do_you_recommend/",
+    "https://www.reddit.com/r/French/comments/qwh843/learning_french_as_a_fluent_english_and_spanish/",
+    "https://www.reddit.com/r/learnfrench/comments/8m0zvq/here_is_a_master_list_of_all_of_the_free_french/",
+    "https://www.reddit.com/r/eu4/comments/13f1n20/clicking_this_decision_as_england_does_nothing/",
+    "https://www.reddit.com/r/namenerds/comments/120le67/french_girl_names/",
+    "https://www.reddit.com/r/translator/comments/ds56t5/french_english_questce_que_cest_ce_custard_quon/",
+    "https://www.reddit.com/r/French/comments/18ck00z/fuguese_season_2_with_english_subtitles/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "COMEV manufacturing customer case study",
+   "results": [
+    "https://www.eurotopics.net/en/148580/ilta-sanomat",
+    "https://www.eurotopics.net/fr/148580/ilta-sanomat",
+    "https://www.eurotopics.net/de/148580/ilta-sanomat",
+    "https://www.eurotopics.net/ru/148580/ilta-sanomat",
+    "https://www.eurotopics.net/tr/148580/ilta-sanomat",
+    "https://www.eurotopics.net/de/365800/unruhen-und-proteste-wohin-steuert-frankreich",
+    "https://www.eurotopics.net/en/366022/witkoff-meets-putin-the-upshot",
+    "https://www.eurotopics.net/en/364019/google-to-invest-billions-in-finland",
+    "https://www.eurotopics.net/en/349481/little-progress-in-talks-with-moscow",
+    "https://www.eurotopics.net/de/366612/cyberangriffe-auf-supermaerkte-beunruhigen-europa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "COMEV white label OR reseller OR partner program",
+   "results": [
+    "https://www.reddit.com/r/lastfm/comments/etljbp/lastfm_collage_sites/",
+    "https://www.reddit.com/r/lastfm/comments/191qa3z/i_wanna_know_how_to_make_the_famous_5x5_collage/",
+    "https://www.reddit.com/r/investingforbeginners/comments/14jvoyv/i_want_to_start_investing_but_it_seems_so/",
+    "https://www.reddit.com/r/lastfm/comments/15po925/where_to_acquire_a_5x5/",
+    "https://www.reddit.com/r/lastfm/comments/id1nj2/how_do_you_make_a_5x5/",
+    "https://www.reddit.com/r/lastfm/",
+    "https://www.reddit.com/r/lastfm/comments/140ik2n/songstitch_now_supports_artist_and_track_collages/",
+    "https://www.reddit.com/r/spotify/comments/4w6o2p/easiest_way_to_get_a_5x5/",
+    "https://www.reddit.com/r/radiohead/comments/324h4v/lastfm_5x5_collage_thread/",
+    "https://www.reddit.com/r/lastfm/comments/svndw3/weekly_5x5/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "COMEV founded funding employees revenue",
+   "results": [
+    "https://casapietra.com.br/editorial/estoque-pronto-incorporadoras-descontos-investidores",
+    "https://valor.globo.com/empresas/noticia/2026/10/29/incorporadoras-recorrem-a-fundos-para-reduzir-estoque-e-aliviar-balancos.ghtml",
+    "https://portas.com.br/noticias/fundos-compram-estoque-de-incorporadoras-e-dao-folego-a-projetos-de-alto-padrao/",
+    "https://www.abrainc.org.br/",
+    "https://www.cnnbrasil.com.br/economia/money/negocios/apartamento-novo-e-pronto-direto-da-construtora-como-comprar-de-estoque/",
+    "https://estoqueimovel.com.br/",
+    "https://www.vasconcelosramalho.com.br/blog/estoque-recorde-imoveis-cbic-3-tri-2026-cuidados-incorporadoras",
+    "https://www.zillow.com/",
+    "https://www.reddit.com/r/NYCapartments/comments/1bz7w53/why_does_zillow_seem_to_have_more_apartments_than/",
+    "https://www.reddit.com/r/legaladvice/comments/1chxp41/zillow_keeps_listing_our_house_for_sale_its_not_pa/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:note.com COMEV",
+   "results": [
+    "https://pratibha.eenadu.net/ebooks",
+    "https://www.eenadu.net/sunday-magazine",
+    "https://www.eenadu.net/telugu-article/sunday-magazine/sunday-magazine-katha-on-27th-september-2026/7/326001171",
+    "https://www.eenadu.net/topic/eenadu-books",
+    "https://www.eenadu.net/telugu-article/sunday-magazine/sunday-item/10/325000509",
+    "https://www.eenadu.net/topic/sunday-stories",
+    "https://www.eenadu.net/telugu-article/sunday-magazine/eenadu-sunday-book-padavinodam/20/325000040",
+    "https://www.eenadu.net/kids-stories",
+    "https://www.eenadu.net/topic/sunday-magazine-cover-stories",
+    "https://www.eenadu.net/rashi-phalalu"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com COMEV",
+   "results": [
+    "https://www.britannica.com/event/Napoleonic-Wars",
+    "https://www.britannica.com/place/United-Kingdom/The-Napoleonic-Wars",
+    "https://www.britannica.com/summary/Napoleonic-Wars",
+    "https://www.britannica.com/facts/Napoleonic-Wars",
+    "https://www.britannica.com/biography/Napoleons-major-battles-2236182",
+    "https://www.britannica.com/event/Napoleonic-Wars/French-and-British-armed-forces",
+    "https://www.britannica.com/biography/Napoleon-I",
+    "https://www.britannica.com/biography/Timeline-of-the-Napoleonic-Era-2236094",
+    "https://www.britannica.com/event/Napoleonic-Wars/The-Continental-System-and-the-blockade-1807-11",
+    "https://www.britannica.com/topic/history-of-Europe/The-Napoleonic-era"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com COMEV",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com COMEV",
+   "results": [
+    "https://community.ebay.com/",
+    "https://community.ebay.com/forum/buying-57914/",
+    "https://community.ebay.com/forum/ask-a-mentor-57913/",
+    "https://community.ebay.com/forum/selling-57920/topic/funds-not-showing-in-my-account-490770/",
+    "https://community.ebay.com/forum/selling-57920/topic/listing-not-showing-up-in-search-443835/",
+    "https://community.ebay.com/forum/selling-57920/topic/for-those-sellers-looking-to-leave-auctiva-this-is-how-to-do-it-without-retaking-all-your-photos-486433/",
+    "https://community.ebay.com/forum/ask-a-mentor-57913/topic/8952-nw-24th-ter-doral-fl-33172-2422-liberty-express-193123/",
+    "https://community.ebay.com/forum/selling-57920/topic/ebay-sales-down-70-year-over-year-and-i-changed-nothing-how-can-i-fix-this-471245/",
+    "https://community.ebay.com/events/details/ebay-rva-seller-circle-presents-christmas-at-carlys-rva-inventory-rescue-amp-co-working/",
+    "https://community.ebay.com/forum/selling-57920/topic/buyer-wants-to-cancel-a-saledo-you-block-him-136798/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "COMEV note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "COMEV X 投稿",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

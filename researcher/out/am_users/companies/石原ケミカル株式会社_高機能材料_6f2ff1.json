@@ -1,0 +1,900 @@
+{
+ "name": "石原ケミカル株式会社 高機能材料",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:53:57.766939+00:00",
+ "official_url": "http://www.unicon.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　藤本昭彦",
+    "url": "https://www.unicon.co.jp/company/outline/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "292名(連結)、243名(単体)(2026年3月期)",
+    "url": "https://www.unicon.co.jp/company/outline/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "23,450百万円(連結)、22,552百万円(単体)(2026年3月期)",
+    "url": "https://www.unicon.co.jp/company/outline/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金属表面処理剤及び機器等 スズ及びはんだめっき液／化成処理液自動管理装置等 電子材料 電子材料／セラミックス／エンジニアリングプラスチック等 自動車用化学製品等 つや出し剤／塗装補修コンパウンド／洗浄剤／消臭・除菌剤／溶接スパッター付着防止剤等 工業薬品 酸／アルカリ／触媒／無機化合物等",
+    "url": "https://www.unicon.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "事業所",
+    "value": "本社 〒652-0806 神戸市兵庫区西柳原町5番26号 TEL：(078)681-4801(代表) アクセスマップ 東京支店 〒110-0016 東京都台東区台東2丁目26番11号 アクセスマップ 滋賀工場 〒520-1642 滋賀県高島市今津町北生見古野24番地の1 アクセスマップ 神戸工場 〒651-2241 神戸市西区室谷1丁目6番2 アクセスマップ 台湾支店 303036 新竹縣湖口鄉工業一路3號3樓 アクセスマップ タイ事務所 Ramaland Building, 18th Floor, 952, Rama Ⅳ Road, Bangrak, Bangkok 10500 アクセスマップ",
+    "url": "https://www.unicon.co.jp/company/outline/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "電子関連・自動車用品・工業薬品の三つの分野で、「金属表面処理剤及び機器等」、「電子材料」、「自動車用化学製品等」、「工業薬品」の四つの事業を展開し、それぞれの分野で常に新しいニーズの創造・発掘に取り組んでいます",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "金属表面処理剤とは、当社の主力製品である電子部品用めっき液です",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、ユーザーのニーズを踏まえた品質改善や、半導体、プリント基板の高機能化に対応した回路形成用電気銅めっき液等の新製品の開発にも力をいれています",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "国産初の液体カーワックスを開発したことをはじめ、自動車アフターマーケット向けに多くの新製品を開発、販売してまいりました",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "現在は、ガソリンスタンドで使用される洗車機用洗剤、自動車整備工場で車検整備や作業収益の向上をお手伝いする整備用ケミカル製品、ボディショップで使用されるFMCコンパウンドやチッピングコート等補修用ケミカル製品、各種工場で使用される環境に優しい洗浄剤等、プロユース製品を幅広く展開し、その品質は多くのユーザーから厚い信頼を得ています",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "造船、自動車、鉄道車両等、大手メーカーで使用されている製品「溶接スパッタ付着防止剤」",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "ファインセラミックス製品｜製品情報｜石原ケミカル株式会社",
+    "url": "https://www.unicon.co.jp/product/fine_ceramic/",
+    "pass": 1
+   },
+   {
+    "quote": "スーパーエンプラ製品｜製品情報｜石原ケミカル株式会社",
+    "url": "https://www.unicon.co.jp/product/super_enpla/",
+    "pass": 1
+   },
+   {
+    "quote": "カーボン製品｜製品情報｜石原ケミカル株式会社",
+    "url": "https://www.unicon.co.jp/product/carbon/",
+    "pass": 1
+   },
+   {
+    "quote": "高性能かつ高品質な製品を市場に送りだし、より高い信頼性を追及するために、私たちは創造性にこだわり続けます",
+    "url": "https://www.unicon.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "既成概念を打ち破ることは容易ではありませんが、新鮮な発想こそが技術革新を起こし、さらに高付加価値の製品開発を可能にします",
+    "url": "https://www.unicon.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "新たな時代が到来しようとする今、私たちはこれからも、独自の視点に基づいた製品開発、技術開発にベストを尽くし、さまざまなニーズの創造・発掘に取り組むことによって、日々、未来を積み重ねてまいります",
+    "url": "https://www.unicon.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "安定した事業基盤、財務基盤に基づくパートナー企業との信頼関係の上で新製品開発・新市場開発を展開しています",
+    "url": "https://www.unicon.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "気体・液体・固体などの物質と物質の境界面に関する物性現象の研究を界面化学といい、石原ケミカルはその技術を洗浄、乳化、接合、潤滑、研磨などに利用して数多くの製品を生みだしてきました",
+    "url": "https://www.unicon.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "と呼び、そこから新たな製品を誕生させています",
+    "url": "https://www.unicon.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "製品売上高の10％程度を研究開発費に投入",
+    "url": "https://www.unicon.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "10年後にスタンダードとなる製品開発を",
+    "url": "https://www.unicon.co.jp/company/report/",
+    "pass": 1
+   },
+   {
+    "quote": "金属表面処理剤｜製品情報｜石原ケミカル株式会社",
+    "url": "https://www.unicon.co.jp/product/plating/",
+    "pass": 1
+   },
+   {
+    "quote": "金属表面処理剤とは、当社の主力製品である電子部品用めっき液です",
+    "url": "https://www.unicon.co.jp/product/plating/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、ユーザーのニーズを踏まえた品質改善や、半導体、プリント基板の高機能化に対応した回路形成用電気銅めっき液等の新製品の開発にも力をいれています",
+    "url": "https://www.unicon.co.jp/product/plating/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の主力製品 ウエハバンプ用めっき液とは",
+    "url": "https://www.unicon.co.jp/product/plating/",
+    "pass": 1
+   },
+   {
+    "quote": "導電性銅ナノインク｜導電性銅ナノインク｜製品情報｜石原ケミカル株式会社",
+    "url": "https://www.unicon.co.jp/product/material/nanoink/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用ケミカル｜製品情報｜石原ケミカル株式会社",
+    "url": "https://www.unicon.co.jp/product/car/",
+    "pass": 1
+   },
+   {
+    "quote": "国産初の液体カーワックスを開発したことをはじめ、自動車アフターマーケット向けに多くの新製品を開発、販売してまいりました",
+    "url": "https://www.unicon.co.jp/product/car/",
+    "pass": 1
+   },
+   {
+    "quote": "現在は、ガソリンスタンドで使用される洗車機用洗剤、自動車整備工場で車検整備や作業収益の向上をお手伝いする整備用ケミカル製品、ボディショップで使用されるＦＭＣコンパウンドやチッピングコート等補修用ケミカル製品、各種工場で使用される環境に優しい洗浄剤等、プロユース製品を幅広く展開し、その品質は多くのユーザーから厚い信頼を得ています",
+    "url": "https://www.unicon.co.jp/product/car/",
+    "pass": 1
+   },
+   {
+    "quote": "「ユニコンメカニックシーリーズ」は、自動車の車検整備、作業収益の向上をお手伝いするケミカル製品です",
+    "url": "https://www.unicon.co.jp/product/car/",
+    "pass": 1
+   },
+   {
+    "quote": "「ユニコン門型洗車機用洗剤及び一般洗車ケミカル製品シリーズ」は、環境とコストパフォーマンスにお応えする製品です",
+    "url": "https://www.unicon.co.jp/product/car/",
+    "pass": 1
+   },
+   {
+    "quote": "FMCコンパウンド、バフ、チッピングコート等、ボデーショップの作業収益の向上をお手伝いするケミカル製品です",
+    "url": "https://www.unicon.co.jp/product/car/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接用ケミカル｜製品情報｜石原ケミカル株式会社",
+    "url": "https://www.unicon.co.jp/product/welding/",
+    "pass": 1
+   },
+   {
+    "quote": "造船、自動車、鉄道車両等、大手メーカーで使用されている製品「溶接スパッタ付着防止剤」",
+    "url": "https://www.unicon.co.jp/product/welding/",
+    "pass": 1
+   },
+   {
+    "quote": "化学製品の生産性向上や、原単価のコストダウンに対応しています",
+    "url": "https://www.unicon.co.jp/product/industry_chemical/",
+    "pass": 1
+   },
+   {
+    "quote": "[OCR] 10年後にスタンダードとなる製品開発を",
+    "url": "https://www.unicon.co.jp/company/files/201310.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "が、いまではケミカル製品が主力",
+    "url": "https://www.unicon.co.jp/company/files/201310.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "な製品開発にチャレンジし、10 年",
+    "url": "https://www.unicon.co.jp/company/files/201310.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "特徴あるファインセラミックスを多く取り扱い、装置部品や電子部品製造での困りごとにマッチした最適なものをご提案します",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "精密な切削加工ができ短納期が実現できる『マシナブルセラミックス』や、強度もあり大型サイズ対応可能な『酸化・非酸化物系セラミックス』もございます",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "高性能樹脂の中で最高の耐熱性480℃（断続）を有した『ベスペル』や低ひずみPEEKを販売",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "デュポンTM社の協力販社としてポリイミド樹脂『ベスペル』や、耐薬品性に優れ、加工時のひずみを抑えたPEEK樹脂などユニークな材料を保有しております",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRPは炭素繊維と樹脂の複合材料で剛性もあり、金属やセラミックスからの軽量化に最適です",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "電子材料／セラミックス／エンジニアリングプラスチック等",
+    "url": "https://www.unicon.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "マシナブルセラミック「マコール」の輸入、加工販売を開始",
+    "url": "https://www.unicon.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "ファインセラミックス製品｜製品情報｜石原ケミカル株式会社",
+    "url": "https://www.unicon.co.jp/product/fine_ceramic/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的な工作機械・工具を使って複雑かつ微細な切削加工が容易に行えるセラミックスです",
+    "url": "https://www.unicon.co.jp/product/fine_ceramic/",
+    "pass": 1
+   },
+   {
+    "quote": "強度・靭性に優れ、機械部品等として過酷な条件に使用されることの多いセラミックスです",
+    "url": "https://www.unicon.co.jp/product/fine_ceramic/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂とセラミックス以外に、SUSなどのメタルとも組み合わせて納品できます",
+    "url": "https://www.unicon.co.jp/product/fine_ceramic/",
+    "pass": 1
+   },
+   {
+    "quote": "スーパーエンプラ製品｜製品情報｜石原ケミカル株式会社",
+    "url": "https://www.unicon.co.jp/product/super_enpla/",
+    "pass": 1
+   },
+   {
+    "quote": "デュポン™社の協力販社としてポリイミド樹脂「ベスペル",
+    "url": "https://www.unicon.co.jp/product/super_enpla/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリイミド樹脂100%",
+    "url": "https://www.unicon.co.jp/product/super_enpla/",
+    "pass": 1
+   },
+   {
+    "quote": "従来のポリイミド樹脂と比較し、強度・耐薬品性・プラズマ耐性が向上しており、高温および吸水による劣化も抑えられています",
+    "url": "https://www.unicon.co.jp/product/super_enpla/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂とセラミックス以外に、SUSなどのメタルとも組み合わせて納品できます",
+    "url": "https://www.unicon.co.jp/product/super_enpla/",
+    "pass": 1
+   },
+   {
+    "quote": "炭素繊維とマトリックス樹脂の複合材料で、高強度かつ軽量",
+    "url": "https://www.unicon.co.jp/product/carbon/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂とセラミックス以外に、SUSなどのメタルとも組み合わせて納品できます",
+    "url": "https://www.unicon.co.jp/product/carbon/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "電子関連・自動車用品・工業薬品の三つの分野で、「金属表面処理剤及び機器等」、「電子材料」、「自動車用化学製品等」、「工業薬品」の四つの事業を展開し、それぞれの分野で常に新しいニーズの創造・発掘に取り組んでいます",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "パソコンや携帯電話、AV機器等に内蔵している半導体などの電子部品は、プリント基板と接合するために、スズ及びスズ合金めっきが施されています",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、ユーザーのニーズを踏まえた品質改善や、半導体、プリント基板の高機能化に対応した回路形成用電気銅めっき液等の新製品の開発にも力をいれています",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "軽量なのに剛性・低パーティクル性など、半導体製造装置の部品や治具用途に最適な素材です",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "どちらも半導体製造装置へ多く採用されております",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "得られた銅ナノ粒子は、スマートフォン、パソコン、自動車、通信機器などの電子機器に搭載される電子部品の回路形成に使用することができます",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "国産初の液体カーワックスを開発したことをはじめ、自動車アフターマーケット向けに多くの新製品を開発、販売してまいりました",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "現在は、ガソリンスタンドで使用される洗車機用洗剤、自動車整備工場で車検整備や作業収益の向上をお手伝いする整備用ケミカル製品、ボディショップで使用されるFMCコンパウンドやチッピングコート等補修用ケミカル製品、各種工場で使用される環境に優しい洗浄剤等、プロユース製品を幅広く展開し、その品質は多くのユーザーから厚い信頼を得ています",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "造船、自動車、鉄道車両等、大手メーカーで使用されている製品「溶接スパッタ付着防止剤」",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "代表的な商品は、自動車用鋼板や家電用鋼板の表面処理剤、化学工業における塩ビモノマー触媒、溶剤回収用特殊活性炭、上下水道の処理など",
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "国産初のクリーム状自動車用つや出し剤「ユニコン カークリーム」の製造販売を開始",
+    "url": "https://www.unicon.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用塗装補修コンパウンドの製造販売を開始",
+    "url": "https://www.unicon.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体ウエハー用電気銅めっき液の製造販売を開始",
+    "url": "https://www.unicon.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "北陸自動車道路「木之本IC」を出て、国道8号線で西浅井方面へ、西浅井で国道303号線へ左折、マキノ町野口で国道161号線へ左折、国道161号線高島市今津町弘川ランプより、国道303号線を福井県小浜方面へ約5km 左手方向",
+    "url": "https://www.unicon.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "耐熱性、電気絶縁性の高いユニークな材料を調達し、ユーザーの仕様に合わせて精密な機械加工を実施、半導体製造及び検査装置など",
+    "url": "https://www.unicon.co.jp/product/super_enpla/",
+    "pass": 1
+   },
+   {
+    "quote": "各種装置部品や治具などに幅広く利用されています",
+    "url": "https://www.unicon.co.jp/product/super_enpla/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車塗装面のつや出し剤から、電子部品のはんだめっき、工業薬品にいたるまで、界面化学はさまざまな分野に応用できるからです",
+    "url": "https://www.unicon.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "日本経済新聞社より半導体特集として当社を取材いただき、常務取締役の伊内のインタビューが掲載されました",
+    "url": "https://www.unicon.co.jp/company/report/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車優良部品 2008年1月号",
+    "url": "https://www.unicon.co.jp/company/report/",
+    "pass": 1
+   },
+   {
+    "quote": "パソコンや携帯電話、ＡＶ機器等に内蔵している半導体などの電子部品は、プリント基板と接合するために、スズ及びスズ合金めっきが施されています",
+    "url": "https://www.unicon.co.jp/product/plating/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、ユーザーのニーズを踏まえた品質改善や、半導体、プリント基板の高機能化に対応した回路形成用電気銅めっき液等の新製品の開発にも力をいれています",
+    "url": "https://www.unicon.co.jp/product/plating/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体チップとパッケージ基板を実装させる方式の1つにフリップチップ実装方式があります",
+    "url": "https://www.unicon.co.jp/product/plating/",
+    "pass": 1
+   },
+   {
+    "quote": "これは半導体チップをフリップ（反転）して、パッケージ基板の電極と直接接続する方法になります",
+    "url": "https://www.unicon.co.jp/product/plating/",
+    "pass": 1
+   },
+   {
+    "quote": "電極同士を直接接続するためには、半導体チップにめっきバンプ加工を施し、ウエハバンプと呼ばれる突起上の電極端子を形成する必要があります",
+    "url": "https://www.unicon.co.jp/product/plating/",
+    "pass": 1
+   },
+   {
+    "quote": "スマートフォン、パソコン、サーバー等に使用される半導体チップに、ウエハバンプを形成するために当社のウエハバンプ用めっき液が使われております",
+    "url": "https://www.unicon.co.jp/product/plating/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用ケミカル｜製品情報｜石原ケミカル株式会社",
+    "url": "https://www.unicon.co.jp/product/car/",
+    "pass": 1
+   },
+   {
+    "quote": "国産初の液体カーワックスを開発したことをはじめ、自動車アフターマーケット向けに多くの新製品を開発、販売してまいりました",
+    "url": "https://www.unicon.co.jp/product/car/",
+    "pass": 1
+   },
+   {
+    "quote": "現在は、ガソリンスタンドで使用される洗車機用洗剤、自動車整備工場で車検整備や作業収益の向上をお手伝いする整備用ケミカル製品、ボディショップで使用されるＦＭＣコンパウンドやチッピングコート等補修用ケミカル製品、各種工場で使用される環境に優しい洗浄剤等、プロユース製品を幅広く展開し、その品質は多くのユーザーから厚い信頼を得ています",
+    "url": "https://www.unicon.co.jp/product/car/",
+    "pass": 1
+   },
+   {
+    "quote": "「ユニコンメカニックシーリーズ」は、自動車の車検整備、作業収益の向上をお手伝いするケミカル製品です",
+    "url": "https://www.unicon.co.jp/product/car/",
+    "pass": 1
+   },
+   {
+    "quote": "造船、自動車、鉄道車両等、大手メーカーで使用されている製品「溶接スパッタ付着防止剤」",
+    "url": "https://www.unicon.co.jp/product/welding/",
+    "pass": 1
+   },
+   {
+    "quote": "代表的な商品は、自動車用鋼板や家電用鋼板の表面処理剤、化学工業における塩ビモノマー触媒、溶剤回収用特殊活性炭、上下水道の処理など",
+    "url": "https://www.unicon.co.jp/product/industry_chemical/",
+    "pass": 1
+   },
+   {
+    "quote": ":は、自動車用品、電子関連、",
+    "url": "https://www.unicon.co.jp/company/files/201310.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "までは 1C、半導体用えズ、ハンダ",
+    "url": "https://www.unicon.co.jp/company/files/201310.pdf",
+    "pass": 2
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Ramaland Building, 18th Floor, 952, Rama Ⅳ Road, Bangrak, Bangkok 10500",
+    "url": "https://www.unicon.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "Ramaland Building, 18th Floor, 952, Rama Ⅳ Road, Bangrak, Bangkok 10500",
+    "url": "https://www.unicon.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "金属塩類、金属粉末",
+    "url": "https://www.unicon.co.jp/product/industry_chemical/",
+    "pass": 1
+   },
+   {
+    "quote": "RERKWVIROUDRERI ASR OWROENESY SHINS EE UCI— amt INR ORNATE RITE CORI IR A SK is",
+    "url": "https://www.unicon.co.jp/company/files/20220401.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "MEACHAM LUO OSねねトー] ARMM? ENE RIL GE MB HINO<ERT ORK",
+    "url": "https://www.unicon.co.jp/company/files/20140104.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SEP) TEPPER) I RAMBO? OO” HIEERBIERR? mK| だ HIB ( OBERREWS",
+    "url": "https://www.unicon.co.jp/company/files/20130104.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "性 lak Fa = iW S aR am に|",
+    "url": "https://www.unicon.co.jp/company/files/20260401.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "※お問い合わせに関しては画面右上の「お問い合わせ」よりお願い致します",
+    "url": "https://www.unicon.co.jp/company/outline/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.unicon.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/company/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/product/fine_ceramic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/product/super_enpla/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/product/carbon/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/company/philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/company/report/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/product/plating/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/product/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/product/material/nanoink/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/product/car/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/product/welding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unicon.co.jp/product/industry_chemical/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.unicon.co.jp/company/files/20230103.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.unicon.co.jp/company/files/20220401.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.unicon.co.jp/company/files/20180105.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.unicon.co.jp/company/files/20140104.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.unicon.co.jp/company/files/201310.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.unicon.co.jp/company/files/20130104.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.unicon.co.jp/company/files/20260401.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.unicon.co.jp/company/files/20260105.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.unicon.co.jp/assets/img/company/img_company06.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unicon.co.jp/assets/img/company/img_company20.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unicon.co.jp/assets/img/company/img_company21.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unicon.co.jp/assets/img/product/tham_product01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unicon.co.jp/assets/img/product/tham_product02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unicon.co.jp/assets/img/product/tham_product03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unicon.co.jp/assets/img/product/tham_product07.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unicon.co.jp/assets/img/product/tham_product08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unicon.co.jp/assets/img/product/tham_product09.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unicon.co.jp/assets/img/product/tham_product04.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unicon.co.jp/assets/img/product/tham_product05.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unicon.co.jp/assets/img/product/tham_product06.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/222270/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/unicon_kinouzai/product/detail/222270013/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%8E%9F%E3%82%B1%E3%83%9F%E3%82%AB%E3%83%AB",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iskweb.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iskweb.co.jp/contact/division.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "石原ケミカル 高機能材料 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/222270/catalog/",
+    "https://www.unicon.co.jp/product/",
+    "https://pr.mono.ipros.com/en/unicon_kinouzai/product/detail/222270013/",
+    "https://www.aperza.com/catalog/page/6635/64591/",
+    "https://mono.ipros.com/company/detail/222270/category/",
+    "https://www.aperza.com/catalog/company/6635/",
+    "https://www.unicon.co.jp/product/fine_ceramic/machinableceramics/macor.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "石原ケミカル 高機能材料 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/石原ケミカル",
+    "https://www.unicon.co.jp/company/outline/",
+    "https://www.unicon.co.jp/company/profile/",
+    "https://www.iskweb.co.jp/company/profile.html",
+    "https://mono.ipros.com/company/detail/222270/",
+    "https://unicon-r.com/about/",
+    "https://www.iskweb.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "石原ケミカル 高機能材料 お問い合わせ メール",
+   "results": [
+    "https://www.unicon.co.jp/contact/",
+    "https://www.iskweb.co.jp/contact/",
+    "https://www.iskweb.co.jp/contact/division.html",
+    "https://www.ishihara-kagaku.co.jp/contact/",
+    "https://www.unicon.co.jp/contact/thanks.html",
+    "https://www.ishihara-gosei.co.jp/contact/",
+    "https://www.ishi-hara.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 石原ケミカル 高機能材料",
+   "results": [
+    "https://note.com/pocoa_420/n/n2b2174b0c163",
+    "https://note.com/kabutabi2000/n/n8c77d596a4d2",
+    "https://note.com/wise_gnu1332/n/n8dfbd67b7577",
+    "https://note.com/pocoa_420/n/nf81e8316d56e",
+    "https://note.com/happy_hebe580/n/nfae5b1029a96",
+    "https://note.com/manuru_haitou/n/n0eedbf2d72d0",
+    "https://note.com/holy_viper7334/n/n95375b4e7c6a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 石原ケミカル 高機能材料",
+   "results": [
+    "https://x.com/dym_0707/status/2109885255461351599",
+    "https://x.com/reasonshodou/status/2066345289687183398",
+    "https://x.com/t_ryoma1985/status/1977592633120706956",
+    "https://x.com/trp326/status/2066769528634425658",
+    "https://x.com/cbs_chemical/status/2074491092486250674",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/cbs_chemical/status/2078695154123497656"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 石原ケミカル 高機能材料",
+   "results": [
+    "https://jp.linkedin.com/company/石原ケミカル（株）",
+    "https://www.linkedin.com/help/linkedin/answer/a1379064?lang=es-ES",
+    "https://business.linkedin.com/br/pt/hire/recruiter",
+    "https://www.linkedin.com/posts/yoshimasa-takagi_三菱ケミｇ事業部ｒｄ一体運営-高機能材へ力-化学工業日報-電子版-activity-7206635216302477312-WEp7",
+    "https://cl.linkedin.com/in/saul-marval",
+    "https://business.linkedin.com/mx/es/hire/recruiter",
+    "https://jp.linkedin.com/posts/愛美-庄村-b22574279_石原産業高機能酸化チタン透明性維持の高屈折材-化学工業日報-電子版-activity-7178173607129358337-Jhw3"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 石原ケミカル 高機能材料",
+   "results": [
+    "https://www.facebook.com/kishiharalab/videos/石原研究室触媒有機合成学酸塩基複合化学を基盤とする高機能触媒の設計/1748632905395583/",
+    "https://www.facebook.com/kishiharalab/videos/触媒の匠工房地球に優しい高機能触媒の開発名大院工触媒合成学研究グループ石原研/801665077542457/",
+    "https://www.facebook.com/p/石原明美-100019312353477/",
+    "https://www.facebook.com/CARCAREPLUSJP.2016/posts/石原ケミカルダブルアクションポリッシャー専用の1液コンパウンドユニコン50を初披露作業効率と環境性能を両立iaae-2026記事リンクはコメント欄からチェック石/1488231679978088/",
+    "https://www.facebook.com/news.kobekeizai/posts/石原ケミカル中国で初の製造拠点-半導体の国内生産強化で投資額約75億円-20251024httpsnewskobekeizaijpno20748kobecity/1569185627804515/",
+    "https://www.facebook.com/kishiharalab/posts/酸塩基複合化学に立脚する高機能触媒の創製石原一彰有機合成化学協会誌-2017-752-98-110-doi-httpdoiorg105059yukigoseik/1867918393467033/",
+    "https://www.facebook.com/photo.php/?fbid=468925295653131"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "石原ケミカル 高機能材料 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/藤本昭彦",
+    "https://shachomeikan.jp/industry_article/5187",
+    "https://shachojp.com/p/ishihara-chemical",
+    "https://www.unicon.co.jp/company/outline/",
+    "https://kigyo-scope.jp/company/4462/ceo/",
+    "https://www.unicon.co.jp/ir/message/",
+    "https://www.wikiwand.com/ja/藤本昭彦"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "石原ケミカル 高機能材料 X 投稿",
+   "results": [
+    "https://www.unicon.co.jp/",
+    "https://www.nc-net.or.jp/up/cms/file/seisan/material/002.pdf",
+    "https://mono.ipros.com/company/detail/222270/catalog/",
+    "https://www.unicon.co.jp/product/",
+    "https://mono.ipros.com/company/detail/222270/category/",
+    "https://www.iskweb.co.jp/topics/2024/4559/",
+    "https://www.iskweb.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式18頁／PDF・画像20件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式18頁／PDF・画像20件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式18頁／PDF・画像20件／外部5頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式18頁／PDF・画像20件／外部5頁・検索9回）"
+ }
+}

@@ -1,0 +1,847 @@
+{
+ "name": "BALCONI",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T09:45:48.042222+00:00",
+ "official_url": "https://balconi.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$1,799,000",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "1900 US 41 WEST, ISHPEMING, Michigan 49849, US",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "videoタグをサポートしたブラウザで視聴ください",
+    "url": "https://www.balconia.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "KOSÉ Corporation / SEKKISEI SAVE the BLUE Ocean Project 2024",
+    "url": "https://www.balconia.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Oven-baked confectionery product with yogurt",
+    "url": "https://www.balconiuk.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We take responsibility and deliver on our promises.",
+    "url": "https://www.balconidolciaria.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "We act proactively and flexibly, adapting swiftly to change.",
+    "url": "https://www.balconidolciaria.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "We stay focused on priorities and set high performance standards.",
+    "url": "https://www.balconidolciaria.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "We drive efforts to reduce environmental impact, invest in health and safety initiatives, enhance training and development, and nurture an inclusive workplace where everyone can thrive.",
+    "url": "https://www.balconidolciaria.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "« Professionally, I’ve grown a lot over the years. I’m more self-confident and aware of my abilities. »",
+    "url": "https://www.balconidolciaria.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Go to the main content",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   },
+   {
+    "quote": "Personal Data and Privacy Policy",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   },
+   {
+    "quote": "Loyalty Marketing Blog",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   },
+   {
+    "quote": ". Always putting quality and genuineness at the forefront, Balconi uses only ingredients of high quality without genetic modification, preservatives or artificial coloring.",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   },
+   {
+    "quote": "Balconi carefully checks all ingredients, semi-finished and finished prod-ucts, as well as the manufacturing environment. It maintains BRC, IFS, ISO 9001:2015, Kosher, UTZ-MB, RSPO-MB and Bio certifications at national and international level, proving attention to quality and commitment to people.",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   },
+   {
+    "quote": "After starting a process of rapid expansion of its busi-ness on the European market, Balconi was looking for a partner that could support them to manage EDI (Electronic Data Interchange) Document Flows with several years of experience at a global level and that was able to activate the exchange of EDI messages with main European retailers, especially North European ones, under a tight schedule.",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   },
+   {
+    "quote": "Comarch was the natural choice: with its interna-tional experience and presence, Comarch could rely on a close network of EDI relations already existing with leading retailers at a global level. Therefore, in 2016 Balconi and Comarch signed a collaboration for the implementation of a EDI project that have been active for years in Italy and in Europe.",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   },
+   {
+    "quote": "Fast-paced commercial activities in confectionery industry imposed a very tight schedule for the de-velopment and implementation of the solution. In any case, the dedicated and skilled team of Comarch experts managed to start the project in due time, ensuring the continuity products supply to all business partners.",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   },
+   {
+    "quote": "is able to entirely handle following processes",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   },
+   {
+    "quote": "More About The Implemented Product",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   },
+   {
+    "quote": "System provides efficient and secure exchange of data across the supply chain. Within a few days your business can start communicating electronically with all partners regardless of their technological maturity and geographical area.",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   },
+   {
+    "quote": "\"We are proud of this technological partnership with a leading company in confectionery industry in Italy and in Europe. Comarch EDI is supporting Balconi to increase its competitiveness at an international level, digitizing and automating the exchange of information and documents with their business partners.\"",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   },
+   {
+    "quote": "\"We know that we can rely on an expert and reliable partner, who is supporting us in our business expansion process. Comarch EDI manages quickly and with multi-language support all requests for EDI connection coming from our business partners, allowing us to allocate more effi ciently our resources.\"",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   },
+   {
+    "quote": "Other Products & Services",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   },
+   {
+    "quote": "BALCONI has approximately",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Vantage Property Management",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Balconi Monuments has approximately",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "JTB Corp. / JTB Rebranding",
+    "url": "https://www.balconia.co.jp/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "バルコニアは、上海、東京、香港に拠点を持つブランディングエージェンシーです",
+    "url": "https://www.balconia.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "〒150-0002 東京都渋谷区渋谷",
+    "url": "https://www.balconia.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "balconiaの吸収合併及びAMBL株式会社への移行について",
+    "url": "https://www.balconia.co.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "balconia | Full-service Branding Agency — balconia is a branding agency with offices in Shanghai, Hong Kong, and Tokyo. We specialize in overseas brand strategy and creative production based on understanding our customers' needs.",
+    "url": "https://www.balconia.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Dolciaria Balconi - Wikipedia — Founded in 1953 as a simple artisanal pastry shop, created by pastry chef Michele Balconi, Balconi has a factory which covers an area of 20,000 square metres, employs 12,000 people and over 5,000,000 products are produced daily.",
+    "url": "https://en.wikipedia.org/wiki/Dolciaria_Balconi",
+    "pass": 3
+   },
+   {
+    "quote": "Home | Balconi — Balconi has been baking Italian sponge cakes since 1953. Discover our cake rolls, cake bars, sponge slices, sharing cakes, madeleines and wafers.",
+    "url": "https://www.balconiuk.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About us - Balconi Dolciaria — Discover the team, philosophy, and passion behind Balconi Dolciaria. We love Italian confectionery and bring innovation and authenticity to 2025.",
+    "url": "https://www.balconidolciaria.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Homepage - Balconi Dolciaria — Snacks, cookies, cakes, and desserts made with carefully selected ingredients. Artisanal tradition: quality, taste, and passion!",
+    "url": "https://www.balconidolciaria.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies by R.L. Balconi Company | Michigan - R.L ... — Explore the case studies by R.L. Balconi Company in Michigan, featuring projects that highlight our expertise in the industrial equipment sector.",
+    "url": "http://rlbalconi.116d819.netsolhost.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Balconi Uses Software & Services — Explore case studies featuring Balconi as the customer — learn how vendors and partners helped Balconi solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/balconi",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Balconi achieves streamlined EDI document flows ... — Balconi, a leading Italian confectionery manufacturer selling in more than 80 countries, was rapidly expanding across Europe and needed a partner to manage complex EDI document flows and onboard key retailers under a tight timeline.",
+    "url": "https://www.casestudies.com/company/comarch/case-study/managing-edi-document-flows-in-the-confectionery-european-market-with-comarch-edi",
+    "pass": 3
+   },
+   {
+    "quote": "Implementation of Comarch EDI at Balconi | Case Study ⚐ Comarch — Comarch EDI enables Balconi to manage the com-plex exchange of EDI messages (ORDERS, DESADV, INVOIC, APERAK) with partners in Italy and mostly in Europe. The solution was tailored on client’s needs in order to grant the integration with the existing management system.",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Equipment Supplier | Michigan - R.L. Balconi Company — We represent a wide range of manufacturers and match their unique products to customer problems in order to provide a tailored solution to help reduce cost and/or down-time. Join the ranks of satisfied customers who have trusted R.L. Balconi Company as their industrial equipment supplier.",
+    "url": "http://rlbalconi.com/",
+    "pass": 3
+   },
+   {
+    "quote": "BALCONI Revenue, Funding & Valuation - prospeo.io — What are the revenues of BALCONI? BALCONI generates an estimated annual revenue of $12,592,267. This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Balconi 2026 Company Profile: Valuation, Investors ...Balconi Monuments Revenue, Funding & ValuationBalconi — Company Profile | The Company CheckBalconi - Crunchbase Company Profile & FundingBalconi SPA Industria Dolciaria Company Profile: Financials ...Balconi (Telecommunications Service Providers) 2026 Company ... — Information on acquisition, funding, investors, and executives for Balconi. Use ",
+    "url": "https://pitchbook.com/profiles/company/56847-97",
+    "pass": 3
+   },
+   {
+    "quote": "Balconi Monuments Revenue, Funding & Valuation — Balconi Monuments & Countertops, Inc. in Sandusky, OH, offers granite countertops for kitchens, indoor/outdoor spaces, bathroom vanities, fireplaces, and tables.",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Balconi — Company Profile | The Company Check — Balconi was founded in 1953 in Nerviano, Italy, and operates in the food manufacturing sector. Pastries, cakes, biscuits, meringues, wafers, rolls, and similar products are crafted using high-quality ingredients and traditional methods.",
+    "url": "https://www.thecompanycheck.com/company/b/balconi/yjlazugmwlxsu09ps",
+    "pass": 3
+   },
+   {
+    "quote": "Balconi - Crunchbase Company Profile & Funding — Balconi - Industria Dolciaria is one of the major Italian players and a relevant European player in the production and distribution of packaged snacks, and sponge cake based products, with over 45,000 tons of products sold per year.",
+    "url": "https://www.crunchbase.com/organization/balconi",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "As part of Valeo Foods Group, we are committed to building a sustainable future for our people, clients, communities, and the planet.",
+    "url": "https://www.balconidolciaria.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "BALCONI Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At BALCONI",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of BALCONI?",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "BALCONI generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does BALCONI have?",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Balconi Monuments Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Balconi Monuments Revenue",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Balconi Monuments",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Balconi Monuments?",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Balconi Monuments generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Balconi Monuments have?",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Implementation of Comarch EDI at Balconi | Case Study ⚐ Comarch",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   },
+   {
+    "quote": "Balconi carefully checks all ingredients, semi-finished and finished prod-ucts, as well as the manufacturing environment. It maintains BRC, IFS, ISO 9001:2015, Kosher, UTZ-MB, RSPO-MB and Bio certifications at national and international level, proving attention to quality and commitment to people.",
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Balconi Top Training (@BalconiTraining) / X Take your game to the NEXT LEVEL. Balconi Top Training provides sport specific training to athletes who strive for the next level.",
+    "url": "https://x.com/BalconiTraining",
+    "pass": 3
+   },
+   {
+    "quote": "laura on X: \"Balconi d Italia in musica \" / X Balconi d Italia in musica 👇 30 Nov 2026 16:23:38",
+    "url": "https://x.com/luna20345636142/status/2127438414043652103",
+    "pass": 3
+   },
+   {
+    "quote": "Balconi Coffee (@BalconiCoffee) / X A specialty coffee shop located in Sawtelle, West Los Angeles. We specialized siphon vacuum coffee and espresso.",
+    "url": "https://x.com/BalconiCoffee",
+    "pass": 3
+   },
+   {
+    "quote": "Bernardo Balconi (@bebalconi7) / X Bernardo Balconi @bebalconi7 Show translation um dos últimos românticos 🌹 Joined July 2020",
+    "url": "https://x.com/bebalconi7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Balconi - Valeo Foods Group - LinkedIn Balconi - Valeo Foods Group | 13,509 followers on LinkedIn. Since 1953 Balconi Dolciaria is known for crafting high quality snacks, pastries and cakes, that delight the senses and are renowned for ...",
+    "url": "https://www.linkedin.com/company/balconi-s.p.a.---industria-dolciaria",
+    "pass": 3
+   },
+   {
+    "quote": "Balconi Presseccentriche - LinkedIn Balconi Presseccentriche | 2,763 followers on LinkedIn. BALCONI Presseccentriche is an Italian Company founded in 1939. The company produces mechanical presses and servopresses in its plant ...",
+    "url": "https://www.linkedin.com/company/balconi-presseccentriche-spa",
+    "pass": 3
+   },
+   {
+    "quote": "Nancy Turcios Balconi - Nutrition Intern | Clinical and Food ...Eugenio Balconi - Technical Director IMEB Power Technologies ...LinkedIn | LinkedInGuilherme Pagani - Head of Intellectual Property | LinkedInKatie Stephens - Chief People Officer at Partnering Health ... · Esperienza: BF Mulholland Ltd · Formazione: Università degli Studi di Milano · Località: Monza · 139 collegamenti su LinkedIn. Ve",
+    "url": "https://it.linkedin.com/in/nancyturciosb",
+    "pass": 3
+   },
+   {
+    "quote": "Eugenio Balconi - Technical Director IMEB Power Technologies ... Technical Director IMEB Power Technologies · Experience: IMEB s.r.l. · Location: Acqui Terme · 500+ connections on LinkedIn. View Eugenio Balconi’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://it.linkedin.com/in/eugenio-balconi-6422a294/en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Balconi Certified Hood Cleaning Services - Facebook Balconi Certified Hood Cleaning Services. 70 followers. Professional, reliable kitchen exhaust hood cleaning serving NY. Fully certified & committed to keeping your restaurant safe, compliant, and...",
+    "url": "https://www.facebook.com/61579532524345/",
+    "pass": 3
+   },
+   {
+    "quote": "Balconi | NervianoFacebook - log in or sign upLog Into FacebookBalconi Coffee Company | Los Angeles CA - FacebookBalconi | Dubai - FacebookFacebook Nov 13, 2026 · Gusto e azione in ogni pausa per il Back to school Balconi! Con HotWheels, anche la merenda prende velocità 🚕💨🚦🌀🎒🏃♂️👩🏫 #BackToSchool #BackToSchool2026 #RientroAScuola #Scuola #Scuola2026 #ZainoPronto #DiarioNuovo #Ricominciamo #balconido",
+    "url": "https://www.facebook.com/balconiofficial/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://balconi.com",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.balconia.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.autocar.jp/post/1288754",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://car.watch.impress.co.jp/docs/news/2157829.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://car.watch.impress.co.jp/docs/news/2158379.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balconia.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dolciaria_Balconi",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balconia.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.balconiuk.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balconidolciaria.com/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://rlbalconi.116d819.netsolhost.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/balconi",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/comarch/case-study/managing-edi-document-flows-in-the-confectionery-european-market-with-comarch-edi",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/balconi-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/56847-97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/balconi-monuments-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/balconi/yjlazugmwlxsu09ps",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/BalconiTraining",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/luna20345636142/status/2127438414043652103",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BalconiCoffee",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/balconi-s.p.a.---industria-dolciaria",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/balconi-presseccentriche-spa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/nancyturciosb",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/eugenio-balconi-6422a294/en",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61579532524345/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/balconiofficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/bebalconi7",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BALCONI 日本 導入",
+   "results": [
+    "https://www.balconia.co.jp/",
+    "https://www.autocar.jp/post/1288754",
+    "https://car.watch.impress.co.jp/docs/news/2157829.html",
+    "https://car.watch.impress.co.jp/docs/news/2158379.html",
+    "https://www.autocar.jp/post/1227927",
+    "https://jikayosha.jp/news/2026/09/11/331877/",
+    "https://response.jp/article/2026/03/24/409037.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BALCONI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.balconia.co.jp/",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.houjin-bangou.nta.go.jp/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BALCONI Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Dolciaria_Balconi",
+    "https://www.balconia.co.jp/",
+    "https://www.balconiuk.com/",
+    "https://www.balconidolciaria.com/en/about-us/",
+    "https://www.balconidolciaria.com/en/",
+    "https://balcon-tokyo.zetton.co.jp/",
+    "https://www.balenciaga.com/ja-jp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BALCONI manufacturing customer case study",
+   "results": [
+    "http://rlbalconi.116d819.netsolhost.com/case-studies/",
+    "https://www.casestudies.com/customer/balconi",
+    "https://www.casestudies.com/company/comarch/case-study/managing-edi-document-flows-in-the-confectionery-european-market-with-comarch-edi",
+    "https://www.comarch.com/trade-and-services/data-management/clients-success-stories/comarch-edi-at-balconi/",
+    "http://rlbalconi.com/",
+    "https://www.mckinsey.com/about-us/case-studies",
+    "https://www.psaitaly.com/en/news/psa-italy-balconi-spa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BALCONI white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BALCONI founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/balconi-revenue",
+    "https://pitchbook.com/profiles/company/56847-97",
+    "https://prospeo.io/c/balconi-monuments-revenue",
+    "https://www.thecompanycheck.com/company/b/balconi/yjlazugmwlxsu09ps",
+    "https://www.crunchbase.com/organization/balconi",
+    "https://www.privco.com/company/balconi-spa-industria-dolciaria",
+    "https://pitchbook.com/profiles/company/537294-07"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BALCONI",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/diparururun",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/sikakusiken/n/n5a35f88034a3",
+    "https://note.com/kzstock/n/n8464ba129797",
+    "https://note.com/cgbeginner/n/n5856d402f125"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BALCONI",
+   "results": [
+    "https://x.com/BalconiTraining",
+    "https://jf.x.com/images/media-preview/2124516945773076764",
+    "https://x.com/luna20345636142/status/2127438414043652103",
+    "https://x.com/BalconiCoffee",
+    "https://x.com/blaco_luca",
+    "https://x.com/ivillagewny",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BALCONI",
+   "results": [
+    "https://www.linkedin.com/company/balconi-s.p.a.---industria-dolciaria",
+    "https://www.linkedin.com/company/balconi-presseccentriche-spa",
+    "https://it.linkedin.com/in/nancyturciosb",
+    "https://it.linkedin.com/in/eugenio-balconi-6422a294/en",
+    "https://br.linkedin.com/in/guilhermepagani",
+    "https://in.linkedin.com/company/linkedin",
+    "https://uk.linkedin.com/in/katie-stephens-84b62913"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com BALCONI",
+   "results": [
+    "https://www.facebook.com/61579532524345/",
+    "https://www.facebook.com/balconiofficial/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/BalconiCoffee/",
+    "https://www.facebook.com/balconi.agency/",
+    "https://www.facebook.com/balconibeerfest/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BALCONI note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://note.com/konwkkon",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BALCONI X 投稿",
+   "results": [
+    "https://x.com/bebalconi7",
+    "https://www.twitch.tv/balconi_x7x?lang=ja",
+    "https://www.balconidolciaria.com/en/",
+    "https://www.twitch.tv/balconi_x7x?lang=zh-tw",
+    "https://x.com/_ba_ll_2/status/2126684879542993209",
+    "https://football-tribe.com/japan/2026/12/01/362082/",
+    "https://note.com/mgane/n/n1c0d7384c8a0"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

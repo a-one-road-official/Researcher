@@ -8,127 +8,21 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-11-09T21:38:37.806283+00:00",
+ "researched_at": "2026-12-01T09:31:14.204232+00:00",
  "evidence": {
-  "手順・やり方": [
-   {
-    "quote": "この記事では、LTMの計算方法、M&Aで使われる理由、年換算との違いと3つの落とし穴、黒字転換した会社の見方を、CFOの立場から解説します",
-    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "2. 一過性の大型受注が混ざる",
-    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "決算期が異なる会社をCompsで比較する方法｜CY化・スタブ期間・予想年度｜大手町プレップ",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "四半期データからLTM・NTMを実際に積み上げるExcel実装の手順は、姉妹記事の",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "EV/EBITDA​倍率と​類似会社比較法｜Comps​作成の​5ステップ",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "スタブ期間のEBITDAをComps用に年換算する際によくあるミスが、単純に「12か月 ÷ 期間月数」を掛けて引き伸ばすやり方です",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "図2：決算期ズレへの対応方法を選ぶ判断フロー",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "で揃えたか、②補正方法",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "マルチプルのレンジだけを示して補正方法を書かないと、レビューする側は数値の信頼性を判断できません",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "季節性の​ない​事業であれば​単純な​月数按分でも​大きな​誤差は​生じませんが、​季節性が​ある​事業では​実態から​離れた​数値に​なりやすいため、​前年同期の​実績や​季節指数で​補正するのが​望ましい​方法です",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "補正を行った場合は、基準日・補正方法・補正できなかった会社の有無をフットノートで開示し、レビューする側が数値の前提を検証できる状態にしておくことが実務上の作法です",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "その​AIの​使い方、",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "本記事では、LTMの計算式と数値例、日本の開示資料からの数字の拾い方、そして決算期がずれたコンプスを揃えるカレンダライゼーションまで、実務の手順を解説します",
-    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "手順自体は単純ですが、分母の期間定義が揃って初めてマルチプルは比較可能になります",
-    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "が生じた会社については、前後のFYを合成した推定12か月ベースの数値を使用した」",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "補正を行った場合は、基準日・補正方法・補正できなかった会社の有無をフットノートで開示し、レビューする側が数値の前提を検証できる状態にしておくことが実務上の作法です",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "AI×ファイナンス実務マスター講座は、AIで財務分析・モデルを作り、一次資料とExcelで検証するまでを講義動画と演習で学ぶ講座です",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "AIで作り、検証まで学ぶ8講座",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「LTMでは12倍だが来期予想では9倍」という並びは、割高と割安の矛盾ではなく、成長期待の大きさそのものです",
-    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "失敗・落とし穴": [
+   {
+    "quote": "減価償却費や交際費等の損金算入限度額など、月数で按分する計算にも注意が必要です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ここで判断を誤りやすいのが、仮決算のコストの見積りである",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "LTMとは？M&Aで直近12か月の利益を使う理由と年換算の3つの落とし穴｜M&A、中の人",
     "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
@@ -184,6 +78,56 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "突き合わせ・推定": [
+   {
+    "quote": "定時株主総会の日程表｜決算日から3か月をどう逆算するか",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "連結消去仕訳が止まる原因は照合の段取り、内部取引と未実現利益の実務",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ソフトウェアの除却は利用を終えた事実で決まる、廃止計画と固定資産台帳の照合手順",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "が生じた会社については、前後のFYを合成した推定12か月ベースの数値を使用した」",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "補正を行った場合は、基準日・補正方法・補正できなかった会社の有無をフットノートで開示し、レビューする側が数値の前提を検証できる状態にしておくことが実務上の作法です",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "AI×ファイナンス実務マスター講座は、AIで財務分析・モデルを作り、一次資料とExcelで検証するまでを講義動画と演習で学ぶ講座です",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "AIで作り、検証まで学ぶ8講座",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「LTMでは12倍だが来期予想では9倍」という並びは、割高と割安の矛盾ではなく、成長期待の大きさそのものです",
+    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "実例": [
    {
     "quote": "国内だけでComp Setを組んでも、3月決算と12月決算・9月決算の会社が混在するケースは珍しくありません",
@@ -193,6 +137,186 @@
    }
   ],
   "一次情報の探し方": [
+   {
+    "quote": "決算期の統一か仮決算か｜子会社の決算日のずれへの対応と選び方",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日が親会社と違うと、連結決算のたびに「子会社の決算をそのまま使ってよいのか」「連結決算日に仮決算を組ませるのか」「いっそ子会社の決算期をそろえるのか」という選択に迫られます",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算日の違う会社を買収したとき、海外に子会社を設立したとき、上場準備で連結の体制を整えるときに、一度は検討することになる論点です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "結論からいえば、連結上の重要性が高く、決算日を変えられる子会社は決算期を統一するのが基本です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "現地法などで決算日を変えられない子会社は仮決算とし、差異が3か月以内で親子間取引も少ない小規模な子会社は、ずれを容認して重要な取引だけを調整する、という振り分けが実務的です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算日が異なる子会社の連結｜3か月を超えると仮決算、判定表と調整仕訳",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日が違うとき、選べる方法は何か？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算期を統一すると決めたら、何をどの順で進めるか？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算日が異なる子会社の扱いを決めるチェックリスト",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "連結財務諸表は、親会社の事業年度の末日（連結決算日）を基準に作ります（連結財務諸表規則第3条第1項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日がこれと違う場合、子会社は連結決算日に正規の決算に準ずる合理的な手続により決算を行うのが原則です（企業会計基準第22号「連結財務諸表に関する会計基準」第16項、連結財務諸表規則第12条第1項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ただし、決算日の差異が3か月を超えない場合は、子会社の正規の決算を基礎として連結することができます",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "その場合は、決算日の違いから生じる連結会社間の取引に係る会計記録の重要な不一致を調整します（同基準注4、同規則第12条第1項ただし書・第2項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日が異なるときの3つの選択肢",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "毎期、決算に相当する作業が2回",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日が親会社と違うとき、決算期の統一と仮決算の比較｜CFOzine",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮決算のコストは、子会社の月次決算の質で決まる",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算期を揃えるかどうかの判断で押さえる三点",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "親会社は3月決算、子会社は12月決算",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "連結財務諸表に関する会計基準第16項は、子会社の決算日が連結決算日と異なる場合には、子会社は連結決算日に正規の決算に準ずる合理的な手続により決算を行う、と定めている",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そのうえで注4が、決算日の差異が3か月を超えない場合には子会社の正規の決算を基礎として連結決算を行うことができる、と容認している",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算日が異なることから生ずる連結会社間の取引に係る会計記録の重要な不一致について、必要な整理を行うこと",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "つまり三か月ルールを使う会社は、仮決算の手間を省く代わりに、ズレから生じる親子間の不一致を毎期調整する義務を負っている",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "IFRS第10号は、連結に用いる親会社と子会社の財務諸表を同じ日付とすることを求め、子会社の決算日が異なる場合には、実務上不可能でない限り、親会社と同じ日付の追加の財務情報を作成させる",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "期ズレのまま取り込む会社は、仮決算をしていない分だけ楽をしているように見える",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "親会社が3月決算、子会社が12月決算なら、1月から3月に親子間で行われた取引は、親会社の当期には入っているが、連結に取り込む子会社の数字には入っていない",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "親子間の取引が多いグループほど、この作業は重くなり、しかも決算の終盤、最も時間のない時期に発生する",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日から連結決算日までの三か月の間に、大口の取引先が倒産した、工場で事故が起きた、大型の契約が解約された",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会社計算規則第114条第2項は、連結注記表の重要な後発事象について、決算日の異なる子会社等については当該子会社等の事業年度の末日後に発生した事象とすると定めている",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "後発事象の評価期間は2027年4月から変わる、決算日後に拾い切る仕組み",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "日本企業なら、決算短信と半期報告書の損益計算書は期首からの累計表示が基本なので、上の式にそのまま入ります（2024年4月から第1・第3四半期の四半期報告書は廃止され、四半期決算短信に一本化されています）",
     "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
@@ -391,68 +515,332 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "本記事では、3つの方法のメリット・デメリットと、どれを選ぶかの判断の手順を、架空のA社グループの例で解説します",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日が違うとき、選べる方法は何か？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3か月以内のずれをそのまま使う方法が向くのはどんな子会社か？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どの方法を選ぶか、どう判断するか？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "は、子会社の決算日そのものを連結決算日に変える方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "は、子会社が自国の決算日で正規の決算をしたうえで、連結決算日にもう一度、決算に準じた手続で数字を締める方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "は、差異が3か月以内の場合にだけ使える方法で、子会社の決算をそのまま使い、差異期間の重要な取引を調整します",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どの方法を選んだかは、外部からも見える情報です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算期の統一・仮決算・3か月以内のずれの利用それぞれの長所と短所を、子会社ごとの事情に当てはめて比べ、統一する場合の進め方まで整理します",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算期の統一は、ずれの問題を根本からなくす方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "定款変更は特別決議です（同法第309条第2項第11号）が、完全子会社であれば、株主全員の書面による同意で決議を省略する方法も使えます（同法第319条第1項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮決算は、子会社の決算日を変えずに、連結決算日の数字を作る方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3つ目の方法は、決算日の差異が3か月以内の子会社について、子会社の正規の決算をそのまま使うものです",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会計基準は「できる」と定めており、3か月以内なら必ずこの方法による、という意味ではありません",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この方法でも、差異期間（親が3月決算・子が12月決算なら1〜3月）に起きたことを放置してよいわけではありません",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日から連結決算日までの三か月の間に、大口の取引先が倒産した、工場で事故が起きた、大型の契約が解約された",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "期ズレを解消する方法は、大きく二つある",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "差異期間の損益を連結損益計算書に含めて処理する方法と、連結損益計算書を通さずに利益剰余金で直接調整する方法",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "買収した子会社の経理統合は、人の入れ替えより締めの型を先に移す",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "変更の期の差異期間の損益は、監査法人と協議のうえ利益剰余金で直接調整する方法を選び、注記した",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2社とも、切り替えた期には差異期間の損益を米欧の2社と同じ方法で処理して注記している",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "持分法適用会社の取り込み、数字が届かない関連会社を決算に載せる方法",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ソフトウェアの除却は利用を終えた事実で決まる、廃止計画と固定資産台帳の照合手順",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この記事では、LTMの計算方法、M&Aで使われる理由、年換算との違いと3つの落とし穴、黒字転換した会社の見方を、CFOの立場から解説します",
+    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "2. 一過性の大型受注が混ざる",
+    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "決算期が異なる会社をCompsで比較する方法｜CY化・スタブ期間・予想年度｜大手町プレップ",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "四半期データからLTM・NTMを実際に積み上げるExcel実装の手順は、姉妹記事の",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "EV/EBITDA​倍率と​類似会社比較法｜Comps​作成の​5ステップ",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "スタブ期間のEBITDAをComps用に年換算する際によくあるミスが、単純に「12か月 ÷ 期間月数」を掛けて引き伸ばすやり方です",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "図2：決算期ズレへの対応方法を選ぶ判断フロー",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "で揃えたか、②補正方法",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "マルチプルのレンジだけを示して補正方法を書かないと、レビューする側は数値の信頼性を判断できません",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "季節性の​ない​事業であれば​単純な​月数按分でも​大きな​誤差は​生じませんが、​季節性が​ある​事業では​実態から​離れた​数値に​なりやすいため、​前年同期の​実績や​季節指数で​補正するのが​望ましい​方法です",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "補正を行った場合は、基準日・補正方法・補正できなかった会社の有無をフットノートで開示し、レビューする側が数値の前提を検証できる状態にしておくことが実務上の作法です",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "その​AIの​使い方、",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "本記事では、LTMの計算式と数値例、日本の開示資料からの数字の拾い方、そして決算期がずれたコンプスを揃えるカレンダライゼーションまで、実務の手順を解説します",
+    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "手順自体は単純ですが、分母の期間定義が揃って初めてマルチプルは比較可能になります",
+    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
+    "url": "https://www.ey.com/ja_jp/technical/corporate-accounting/commentary/consolidated/commentary-consolidated-2013-12-13",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/chirimo/n/n508bc5858174",
+    "url": "https://support.freee.co.jp/hc/ja/articles/50802240748441-%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%9C%9F%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E8%A9%A6%E7%AE%97%E8%A1%A8-%E5%86%85%E9%83%A8%E5%8F%96%E5%BC%95%E3%81%AE%E5%90%8C%E6%9C%9F-%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jisedai-kansa.jp/ipo-knowledge/post-1868/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tasty_hawk401/n/nbcacdf1ef763",
+    "url": "https://www.obc.co.jp/360/list/post433",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/loots/n/n087b9f4d306f",
+    "url": "https://biz.moneyforward.com/accounting/basic/68465/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelcosys.co.jp/column/monozukuri/251/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/takonove/n/ne3545384d432",
+    "url": "https://ipo-method.com/accounting/11430/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/lucky_bee22/n/n4be1125a8104",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ibinterviewquestions.com/blog/ltm-vs-ntm-multiples-calendarization",
+    "url": "https://note.com/gentle_whale205/n/nacbbb94f6294",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comp-analysis-mastering-fiscal-year-adjustments-2026-07-03",
+    "url": "https://prime-partners.co.jp/consolidation-subsidiary-different-fiscal-year-end/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.finxacademy.org/blog/ltm-vs-ntm",
+    "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/ja-jp/technical/corporate-accounting/commentary/consolidated/pdf/ey-japan-corporate-accounting-commentary-consolidated-2013-12-13.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://financetax-l.jp/%E8%A6%AA%E4%BC%9A%E7%A4%BE%E3%83%BB%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%97%A5%E3%81%AE%E5%B7%AE%E7%95%B0%EF%BC%88%E3%81%84%E3%82%8F%E3%82%86%E3%82%8B%E3%80%8C3%E3%81%8B%E6%9C%88/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://superdayreps.com/learn/valuation/ltm-and-calendarization",
+    "url": "https://smash-international.com/column/2503/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://guidingwallstreet.com/guides/investment-banking/recruiting/interviews/technical/what-is-calendarization/",
+    "url": "https://ibinterviewquestions.com/guides/valuation-investment-banking/calendarization-aligning-financial-periods",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibflash.com/guide/comparable-companies-interview-questions",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://breakingintowallstreet.com/kb/finance/last-twelve-months-ltm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wallstreetprep.com/knowledge/calendarization/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance-able.com/blog/calendarization/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wallstreetoasis.com/resources/skills/accounting/calendarization",
     "status": "ok",
     "method": "http"
    }
@@ -462,62 +850,106 @@
   {
    "query": "決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗） site:note.com",
    "results": [
-    "https://note.com/ma_nakanohito/n/nfb2926887341",
-    "https://note.com/chirimo/n/n508bc5858174",
-    "https://note.com/tasty_hawk401/n/nbcacdf1ef763",
-    "https://note.com/loots/n/n087b9f4d306f",
-    "https://note.com/takonove/n/ne3545384d432",
-    "https://note.com/lucky_bee22/n/n4be1125a8104",
-    "https://note.com/fayanasan/n/nf322d29105cb"
+    "https://www.ey.com/ja_jp/technical/corporate-accounting/commentary/consolidated/commentary-consolidated-2013-12-13",
+    "https://support.freee.co.jp/hc/ja/articles/50802240748441-%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%9C%9F%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E8%A9%A6%E7%AE%97%E8%A1%A8-%E5%86%85%E9%83%A8%E5%8F%96%E5%BC%95%E3%81%AE%E5%90%8C%E6%9C%9F-%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "https://jisedai-kansa.jp/ipo-knowledge/post-1868/",
+    "https://www.obc.co.jp/360/list/post433",
+    "https://biz.moneyforward.com/accounting/basic/68465/",
+    "https://www.kobelcosys.co.jp/column/monozukuri/251/",
+    "https://www.youtube.com/watch?v=RZr9Wz1WPKI",
+    "https://ishiomaru.com/differences/",
+    "https://globis.jp/article/7092/",
+    "https://note.com/ma_nakanohito/n/nfb2926887341"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗） note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://ipo-method.com/accounting/11430/",
+    "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "https://note.com/gentle_whale205/n/nacbbb94f6294",
+    "https://prime-partners.co.jp/consolidation-subsidiary-different-fiscal-year-end/",
+    "https://www.ey.com/content/dam/ey-unified-site/ey-com/ja-jp/technical/corporate-accounting/commentary/consolidated/pdf/ey-japan-corporate-accounting-commentary-consolidated-2013-12-13.pdf",
+    "https://support.freee.co.jp/hc/ja/articles/50802240748441-%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%9C%9F%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E8%A9%A6%E7%AE%97%E8%A1%A8-%E5%86%85%E9%83%A8%E5%8F%96%E5%BC%95%E3%81%AE%E5%90%8C%E6%9C%9F-%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "https://financetax-l.jp/%E8%A6%AA%E4%BC%9A%E7%A4%BE%E3%83%BB%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%97%A5%E3%81%AE%E5%B7%AE%E7%95%B0%EF%BC%88%E3%81%84%E3%82%8F%E3%82%86%E3%82%8B%E3%80%8C3%E3%81%8B%E6%9C%88/",
+    "https://www.youtube.com/watch?v=RZr9Wz1WPKI"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://ipo-method.com/accounting/11430/",
+    "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "https://note.com/gentle_whale205/n/nacbbb94f6294",
+    "https://prime-partners.co.jp/consolidation-subsidiary-different-fiscal-year-end/",
+    "https://www.ey.com/content/dam/ey-unified-site/ey-com/ja-jp/technical/corporate-accounting/commentary/consolidated/pdf/ey-japan-corporate-accounting-commentary-consolidated-2013-12-13.pdf",
+    "https://support.freee.co.jp/hc/ja/articles/50802240748441-%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%9C%9F%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E8%A9%A6%E7%AE%97%E8%A1%A8-%E5%86%85%E9%83%A8%E5%8F%96%E5%BC%95%E3%81%AE%E5%90%8C%E6%9C%9F-%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "https://financetax-l.jp/%E8%A6%AA%E4%BC%9A%E7%A4%BE%E3%83%BB%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%97%A5%E3%81%AE%E5%B7%AE%E7%95%B0%EF%BC%88%E3%81%84%E3%82%8F%E3%82%86%E3%82%8B%E3%80%8C3%E3%81%8B%E6%9C%88/",
+    "https://www.youtube.com/watch?v=RZr9Wz1WPKI"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗） 事例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://ipo-method.com/accounting/11430/",
+    "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "https://note.com/gentle_whale205/n/nacbbb94f6294",
+    "https://prime-partners.co.jp/consolidation-subsidiary-different-fiscal-year-end/",
+    "https://www.ey.com/content/dam/ey-unified-site/ey-com/ja-jp/technical/corporate-accounting/commentary/consolidated/pdf/ey-japan-corporate-accounting-commentary-consolidated-2013-12-13.pdf",
+    "https://smash-international.com/column/2503/",
+    "https://support.freee.co.jp/hc/ja/articles/50802240748441-%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%9C%9F%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E8%A9%A6%E7%AE%97%E8%A1%A8-%E5%86%85%E9%83%A8%E5%8F%96%E5%BC%95%E3%81%AE%E5%90%8C%E6%9C%9F-%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "https://financetax-l.jp/%E8%A6%AA%E4%BC%9A%E7%A4%BE%E3%83%BB%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%97%A5%E3%81%AE%E5%B7%AE%E7%95%B0%EF%BC%88%E3%81%84%E3%82%8F%E3%82%86%E3%82%8B%E3%80%8C3%E3%81%8B%E6%9C%88/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "calendarization fiscal year alignment LTM NTM stub period comparable companies pitfalls",
    "results": [
-    "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "https://ibinterviewquestions.com/blog/ltm-vs-ntm-multiples-calendarization",
-    "https://www.ivaluate.eu/blog/calendarization-in-comp-analysis-mastering-fiscal-year-adjustments-2026-07-03",
-    "https://www.finxacademy.org/blog/ltm-vs-ntm",
-    "https://superdayreps.com/learn/valuation/ltm-and-calendarization",
-    "https://guidingwallstreet.com/guides/investment-banking/recruiting/interviews/technical/what-is-calendarization/",
-    "https://www.sheetrank.com/resources/calendarize-financials-comps-interview"
+    "https://ibinterviewquestions.com/guides/valuation-investment-banking/calendarization-aligning-financial-periods",
+    "https://www.ibflash.com/guide/comparable-companies-interview-questions",
+    "https://breakingintowallstreet.com/kb/finance/last-twelve-months-ltm/",
+    "https://www.wallstreetprep.com/knowledge/calendarization/",
+    "https://finance-able.com/blog/calendarization/",
+    "https://www.wallstreetoasis.com/resources/skills/accounting/calendarization",
+    "https://wallstmastermind.com/comparable-company-analysis/",
+    "https://corporatefinanceinstitute.com/resources/accounting/calendarization/",
+    "https://ryanoconnellfinance.com/comparable-companies-analysis/",
+    "https://www.ivaluate.eu/blog/calendarization-in-comparable-company-analysis-timing-adjustments-2026-11-10"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "site:note.com 決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗）",
    "results": [
     "https://note.com/ma_nakanohito/n/nfb2926887341",
     "https://note.com/loots/n/n087b9f4d306f",
-    "https://note.com/tasty_hawk401/n/nbcacdf1ef763",
+    "https://note.com/real_walrus5734/n/n92a5230a1463",
     "https://note.com/lucky_bee22/n/n4be1125a8104",
+    "https://note.com/tasty_hawk401/n/n06cdeb8b4c0a",
     "https://note.com/takonove/n/ne3545384d432",
-    "https://note.com/fayanasan/n/nf322d29105cb",
     "https://note.com/shingeki_saisei/n/nbef848b1dac8"
    ],
    "engines": [
@@ -528,82 +960,463 @@
   {
    "query": "site:x.com 決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗）",
    "results": [
-    "https://x.com/otemachiprep/status/2118954179175592141",
-    "https://x.com/takumi_deveblog/status/2115397919696130243",
     "https://x.com/F380503545921/status/2098005215123546539",
-    "https://x.com/F380503545921/status/2098005206474924190",
-    "https://x.com/F380503545921/status/2098005204218400995",
     "https://x.com/MeetsDX/status/2106903972066038104",
-    "https://x.com/haru_okubo/status/2085843202184249386"
+    "https://x.com/wattawattaw",
+    "https://x.com/F380503545921/status/2098005204218400995",
+    "https://x.com/F380503545921/status/2098005206474924190",
+    "https://x.com/nagi_cpa_tax/status/2106149257397096580"
    ],
    "engines": [
     "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 6
   },
   {
    "query": "site:linkedin.com 決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗）",
    "results": [
+    "https://www.linkedin.com/pulse/同じ数字でも意味は違う-daisuke-hiraoka-j2axc",
+    "https://jp.linkedin.com/posts/宏徳-高木-69a109108_競合の決算比較は数字より先に利益の定義をそろえる-競合の決算を調べて社長-activity-7531506276581879808-6gzX",
+    "https://jp.linkedin.com/posts/駿人-大野-72878b21b_報告の種類が増えると集計よりもそろえる作業に時間がかかることがあります-activity-7526071063697571840-rw8E",
+    "https://www.linkedin.com/pulse/余命3か月でも今と同じ経営を続けますか-秀彰-鈴木-mistc/",
     "https://jp.linkedin.com/in/史果-柏原-6a0697408",
     "https://jp.linkedin.com/posts/yoshiki-kumazawa-91988713_外資系でいう-q1-は基本的に-first-quarter第1四半期-activity-7444178554004803584-pSme",
-    "https://www.linkedin.com/posts/activity-7414304935854501888-vnuj",
-    "https://www.linkedin.com/pulse/3つの違う視点ひとつの同じ問い-vol12-masa-sawamoto-vlbzc/",
-    "https://jp.linkedin.com/posts/yoshiki-kumazawa-91988713_外資系企業におけるクオーターの使われ方-ビジネスや金融業界ではクオーター-activity-7378580217256312832-TewQ",
-    "https://jp.linkedin.com/posts/俊彦-木津-16287b37a_自社では何を見える化すればよいのか-ここまで経営の見える化についてお伝えしてきました-activity-7498880784049549312--hKU",
-    "https://jp.linkedin.com/posts/義道-渡邉-820883175_月次決算の打合せで同じ課題が何度も出てくることがあります数字を見てここを改善-activity-7503569046563467264-ugFg"
+    "https://jp.linkedin.com/posts/俊彦-木津-16287b37a_自社では何を見える化すればよいのか-ここまで経営の見える化についてお伝えしてきました-activity-7498880784049549312--hKU"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:facebook.com 決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗）",
    "results": [
+    "https://www.facebook.com/pcschoolpareja/videos/-excelが苦手でも大丈夫列の幅がいつもバラバラで見づらい数字や文字が途中で切れてしまうそんなお悩みを一発で解決する方法を紹介します今回は-列幅を自動でそろえ/975623371412638/",
     "https://www.facebook.com/kodatokaikei/",
-    "https://www.facebook.com/Pragma0120/",
-    "https://www.facebook.com/BIPROGY/videos/同じ売上データなのに数字が合わない原因はデータの意味や算出ルールの違いかもデータ活用で押さえたいポイントを解説ホワイトペーパーはこちらhttpsformbipr/2031634644162769/",
-    "https://www.facebook.com/digglejp/posts/事業ごとの数字がバラバラで全社の状況が見えづらくなっていませんか事業ごとに管理方法が違う見込み更新のタイミングもバラバラ気づけば全社の着地が読めないまま月末を迎/1472942694845633/",
-    "https://www.facebook.com/musashinoacademy/photos/-武蔵野流経営計画書の構成数字編-9分でサクッと学べる動画を公開武蔵野流の経営計画書は理念-数字目標-方針-事業年度計画へと一貫して落とし込むことで社内教育の教/1284487630383603/",
-    "https://www.facebook.com/100026138222127/posts/aiは数字に弱いから経営の数字を見せるのはちょっと研修先の社長から今でもよく聞きますその思い込みのせいで毎月いちばん時間を食う作業をいまだに手で抱え込んでいない/1984071472474108/",
-    "https://www.facebook.com/yohei.nakamura.79/videos/どれが好き①②③コメントに数字で教えてhot-limittmrevolutionいい曲っぅぅなによりご本人の歌が衣装よりすごいちょっと難しいかもしれませんがプロ/1930439467936249/"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗） note 社長",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗） X 投稿",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "calendarization fiscal year alignment LTM NTM stub period comparable companies pitfalls site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/posts/-kanhaiyalal_calendarization-financialalignment-comparablecompanies-activity-7347285688414887936-fNc_",
-    "https://www.linkedin.com/advice/0/youre-navigating-merger-different-fiscal-year-ends-r5byc",
-    "https://www.linkedin.com/posts/dheepakram007_corporateactions-fiscalyear-accounting-activity-7397716634800615424-beZ9",
-    "https://www.linkedin.com/posts/smchoga_comparable-company-analysis-activity-7345916938214109184-ODZD",
-    "https://www.linkedin.com/posts/sukh-sagar-singh-587a23105_dcf-44-activity-7381967989346189312-TSNK",
-    "https://www.linkedin.com/posts/dr-bhoomi_investmentbankingcourse-wizenius-ebitda-activity-7502701296077127681-8zVV",
-    "https://www.linkedin.com/posts/ayushrawatnew_valuation-finance-learningjourney-activity-7448640356755148800-wRa_"
+    "https://www.facebook.com/Pragma0120/photos/決算書の話をしたい会計事務所経営の話をしたい社長未来会計の現場-vol26-セカンドオピニオン編③ある社長がこんな風におっしゃっていました税理士さんにはお願いし/1378860880911320/",
+    "https://www.facebook.com/61576059511092/videos/970246705332362/",
+    "https://www.facebook.com/naoko.kawabata.98/videos/今年の12月を変える️毎年12月同じことを繰り返していませんか年末ギリギリに大掃除をしてぐったりしたまま新年を迎える来年こそは早めにと思いながら計画は立てるけど/2959896291023807/",
+    "https://www.facebook.com/1vision.jp/videos/lineで経営の数字の見方をお伝えしていますプロフィールのリンクから-放デイの経営者の方へクイズです-黒字の放課後等デイサービスと赤字の放課後等デイサービスかか/29141812105499752/",
+    "https://www.facebook.com/reel/1451159796409253/"
    ],
    "engines": [
     "ddgs:google"
    ],
    "n_hits": 7
+  },
+  {
+   "query": "決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗） note 社長",
+   "results": [
+    "https://ipo-method.com/accounting/11430/",
+    "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "https://note.com/gentle_whale205/n/nacbbb94f6294",
+    "https://prime-partners.co.jp/consolidation-subsidiary-different-fiscal-year-end/",
+    "https://www.ey.com/content/dam/ey-unified-site/ey-com/ja-jp/technical/corporate-accounting/commentary/consolidated/pdf/ey-japan-corporate-accounting-commentary-consolidated-2013-12-13.pdf",
+    "https://smash-international.com/column/2503/",
+    "https://support.freee.co.jp/hc/ja/articles/50802240748441-%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%9C%9F%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E8%A9%A6%E7%AE%97%E8%A1%A8-%E5%86%85%E9%83%A8%E5%8F%96%E5%BC%95%E3%81%AE%E5%90%8C%E6%9C%9F-%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "https://financetax-l.jp/%E8%A6%AA%E4%BC%9A%E7%A4%BE%E3%83%BB%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%97%A5%E3%81%AE%E5%B7%AE%E7%95%B0%EF%BC%88%E3%81%84%E3%82%8F%E3%82%86%E3%82%8B%E3%80%8C3%E3%81%8B%E6%9C%88/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗） X 投稿",
+   "results": [
+    "https://ipo-method.com/accounting/11430/",
+    "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "https://note.com/gentle_whale205/n/nacbbb94f6294",
+    "https://prime-partners.co.jp/consolidation-subsidiary-different-fiscal-year-end/",
+    "https://www.ey.com/content/dam/ey-unified-site/ey-com/ja-jp/technical/corporate-accounting/commentary/consolidated/pdf/ey-japan-corporate-accounting-commentary-consolidated-2013-12-13.pdf",
+    "https://support.freee.co.jp/hc/ja/articles/50802240748441-%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%9C%9F%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E8%A9%A6%E7%AE%97%E8%A1%A8-%E5%86%85%E9%83%A8%E5%8F%96%E5%BC%95%E3%81%AE%E5%90%8C%E6%9C%9F-%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "https://financetax-l.jp/%E8%A6%AA%E4%BC%9A%E7%A4%BE%E3%83%BB%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%97%A5%E3%81%AE%E5%B7%AE%E7%95%B0%EF%BC%88%E3%81%84%E3%82%8F%E3%82%86%E3%82%8B%E3%80%8C3%E3%81%8B%E6%9C%88/",
+    "https://www.youtube.com/watch?v=RZr9Wz1WPKI"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "calendarization fiscal year alignment LTM NTM stub period comparable companies pitfalls site:linkedin.com",
+   "results": [
+    "https://in.linkedin.com/in/rahul-rajesh-mulchandani",
+    "https://in.linkedin.com/in/nishyads",
+    "https://in.linkedin.com/in/anushka-awasthi-540620216",
+    "https://in.linkedin.com/in/jwala-singh-",
+    "https://www.linkedin.com/in/raj18",
+    "https://in.linkedin.com/in/jalaj30",
+    "https://www.linkedin.com/in/chris-casucci-4515a1b",
+    "https://in.linkedin.com/in/nishit-shah-spjimr"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 8,
+ "new_this_run": {
+  "失敗・落とし穴": [
+   {
+    "quote": "減価償却費や交際費等の損金算入限度額など、月数で按分する計算にも注意が必要です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ここで判断を誤りやすいのが、仮決算のコストの見積りである",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "定時株主総会の日程表｜決算日から3か月をどう逆算するか",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "連結消去仕訳が止まる原因は照合の段取り、内部取引と未実現利益の実務",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ソフトウェアの除却は利用を終えた事実で決まる、廃止計画と固定資産台帳の照合手順",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "決算期の統一か仮決算か｜子会社の決算日のずれへの対応と選び方",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日が親会社と違うと、連結決算のたびに「子会社の決算をそのまま使ってよいのか」「連結決算日に仮決算を組ませるのか」「いっそ子会社の決算期をそろえるのか」という選択に迫られます",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算日の違う会社を買収したとき、海外に子会社を設立したとき、上場準備で連結の体制を整えるときに、一度は検討することになる論点です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "結論からいえば、連結上の重要性が高く、決算日を変えられる子会社は決算期を統一するのが基本です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "現地法などで決算日を変えられない子会社は仮決算とし、差異が3か月以内で親子間取引も少ない小規模な子会社は、ずれを容認して重要な取引だけを調整する、という振り分けが実務的です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算日が異なる子会社の連結｜3か月を超えると仮決算、判定表と調整仕訳",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日が違うとき、選べる方法は何か？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算期を統一すると決めたら、何をどの順で進めるか？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算日が異なる子会社の扱いを決めるチェックリスト",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "連結財務諸表は、親会社の事業年度の末日（連結決算日）を基準に作ります（連結財務諸表規則第3条第1項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日がこれと違う場合、子会社は連結決算日に正規の決算に準ずる合理的な手続により決算を行うのが原則です（企業会計基準第22号「連結財務諸表に関する会計基準」第16項、連結財務諸表規則第12条第1項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ただし、決算日の差異が3か月を超えない場合は、子会社の正規の決算を基礎として連結することができます",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "その場合は、決算日の違いから生じる連結会社間の取引に係る会計記録の重要な不一致を調整します（同基準注4、同規則第12条第1項ただし書・第2項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日が異なるときの3つの選択肢",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "毎期、決算に相当する作業が2回",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日が親会社と違うとき、決算期の統一と仮決算の比較｜CFOzine",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮決算のコストは、子会社の月次決算の質で決まる",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算期を揃えるかどうかの判断で押さえる三点",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "親会社は3月決算、子会社は12月決算",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "連結財務諸表に関する会計基準第16項は、子会社の決算日が連結決算日と異なる場合には、子会社は連結決算日に正規の決算に準ずる合理的な手続により決算を行う、と定めている",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そのうえで注4が、決算日の差異が3か月を超えない場合には子会社の正規の決算を基礎として連結決算を行うことができる、と容認している",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算日が異なることから生ずる連結会社間の取引に係る会計記録の重要な不一致について、必要な整理を行うこと",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "つまり三か月ルールを使う会社は、仮決算の手間を省く代わりに、ズレから生じる親子間の不一致を毎期調整する義務を負っている",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "IFRS第10号は、連結に用いる親会社と子会社の財務諸表を同じ日付とすることを求め、子会社の決算日が異なる場合には、実務上不可能でない限り、親会社と同じ日付の追加の財務情報を作成させる",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "期ズレのまま取り込む会社は、仮決算をしていない分だけ楽をしているように見える",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "親会社が3月決算、子会社が12月決算なら、1月から3月に親子間で行われた取引は、親会社の当期には入っているが、連結に取り込む子会社の数字には入っていない",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "親子間の取引が多いグループほど、この作業は重くなり、しかも決算の終盤、最も時間のない時期に発生する",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日から連結決算日までの三か月の間に、大口の取引先が倒産した、工場で事故が起きた、大型の契約が解約された",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会社計算規則第114条第2項は、連結注記表の重要な後発事象について、決算日の異なる子会社等については当該子会社等の事業年度の末日後に発生した事象とすると定めている",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "後発事象の評価期間は2027年4月から変わる、決算日後に拾い切る仕組み",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "本記事では、3つの方法のメリット・デメリットと、どれを選ぶかの判断の手順を、架空のA社グループの例で解説します",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日が違うとき、選べる方法は何か？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3か月以内のずれをそのまま使う方法が向くのはどんな子会社か？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どの方法を選ぶか、どう判断するか？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "は、子会社の決算日そのものを連結決算日に変える方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "は、子会社が自国の決算日で正規の決算をしたうえで、連結決算日にもう一度、決算に準じた手続で数字を締める方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "は、差異が3か月以内の場合にだけ使える方法で、子会社の決算をそのまま使い、差異期間の重要な取引を調整します",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どの方法を選んだかは、外部からも見える情報です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算期の統一・仮決算・3か月以内のずれの利用それぞれの長所と短所を、子会社ごとの事情に当てはめて比べ、統一する場合の進め方まで整理します",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算期の統一は、ずれの問題を根本からなくす方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "定款変更は特別決議です（同法第309条第2項第11号）が、完全子会社であれば、株主全員の書面による同意で決議を省略する方法も使えます（同法第319条第1項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮決算は、子会社の決算日を変えずに、連結決算日の数字を作る方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3つ目の方法は、決算日の差異が3か月以内の子会社について、子会社の正規の決算をそのまま使うものです",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会計基準は「できる」と定めており、3か月以内なら必ずこの方法による、という意味ではありません",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この方法でも、差異期間（親が3月決算・子が12月決算なら1〜3月）に起きたことを放置してよいわけではありません",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日から連結決算日までの三か月の間に、大口の取引先が倒産した、工場で事故が起きた、大型の契約が解約された",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "期ズレを解消する方法は、大きく二つある",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "差異期間の損益を連結損益計算書に含めて処理する方法と、連結損益計算書を通さずに利益剰余金で直接調整する方法",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "買収した子会社の経理統合は、人の入れ替えより締めの型を先に移す",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "変更の期の差異期間の損益は、監査法人と協議のうえ利益剰余金で直接調整する方法を選び、注記した",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2社とも、切り替えた期には差異期間の損益を米欧の2社と同じ方法で処理して注記している",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "持分法適用会社の取り込み、数字が届かない関連会社を決算に載せる方法",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ソフトウェアの除却は利用を終えた事実で決まる、廃止計画と固定資産台帳の照合手順",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ]
+ },
+ "runs": 9,
  "first_researched_at": "2026-11-07T10:53:26.370812+00:00"
 }

@@ -1,0 +1,453 @@
+{
+ "name": "有限会社ホープ・インダストリー",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T09:42:34.196560+00:00",
+ "official_url": "https://www.hopeindustry.com",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "新白河事業所",
+    "value": "17時30分まで営業いたします",
+    "url": "https://www.hopeindustry.com/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "マシニングセンタを核とする精密部品加工 多品種少量生産・試作加工及び組み立て",
+    "url": "https://www.hopeindustry.com/company.html",
+    "pass": 1
+   },
+   {
+    "label": "対象事業所",
+    "value": "本社 東京都大田区仲六郷4-2-13 新白河第一事業所 福島県白河市十三原道上3-55 新白河第二事業所 福島県白河市十三原道上3-57",
+    "url": "https://www.hopeindustry.com/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社 〒144-0055 東京都大田区仲六郷4-2-13 TEL. 03-3735-7007 FAX.03-3735-7068 新白河事業所 第一工場 〒961-0829 福島県白河市十三原道上3-55 TEL. 0248-21-6908 FAX.0248-21-6909 第二工場 〒961-0829 福島県白河市十三原道上3-57",
+    "url": "https://www.hopeindustry.com/company.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　安藤 誠治",
+    "url": "https://www.hopeindustry.com/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "74名（本社 19名、新白河事業所55名）",
+    "url": "https://www.hopeindustry.com/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "アルミニウム・マグネシウム・ステンレス・鉄・樹脂・真鍮・チタンなど、",
+    "url": "https://www.hopeindustry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウム・マグネシウム・ステンレス・鉄・樹脂・真鍮・チタンなど、",
+    "url": "https://www.hopeindustry.com/product.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作加工、多品種少量生産に対応いたします",
+    "url": "https://www.hopeindustry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作加工、多品種少量生産に対応いたします",
+    "url": "https://www.hopeindustry.com/product.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "休業中に頂いたメール・FAXによるお問い合わせにつきましては、",
+    "url": "https://www.hopeindustry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "年末年始休業中に頂いたメール・FAXによるお問い合わせにつきましては、",
+    "url": "https://www.hopeindustry.com/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "東北自動車道白河ICから約5km",
+    "url": "https://www.hopeindustry.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "南湖自動車学校の500m先です",
+    "url": "https://www.hopeindustry.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体検査装置等、産業機械向けの精密部品加工",
+    "url": "https://kigyoulist.com/ja/company/9010802013033",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "ISO9001:2015+Amd1:2024",
+    "url": "https://www.hopeindustry.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "ISO14001:2015+Amd1:2024",
+    "url": "https://www.hopeindustry.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "Gibbs(3D CAM)",
+    "url": "https://www.hopeindustry.com/machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "Mill Express(2D CAD/CAM)",
+    "url": "https://www.hopeindustry.com/machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "Lathe Professional (3D CAD/CAM)",
+    "url": "https://www.hopeindustry.com/machine.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品紹介｜有限会社 ホープ・インダストリー",
+    "url": "https://www.hopeindustry.com/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2090687/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "加工を終えた製品の梱包・出荷を行うお仕事です",
+    "url": "https://kigyoulist.com/ja/company/9010802013033",
+    "pass": 3
+   },
+   {
+    "quote": "金属部品の梱包作業、出荷事務（伝票貼付）、 在庫製品の入庫・出庫をしていただきます",
+    "url": "https://kigyoulist.com/ja/company/9010802013033",
+    "pass": 3
+   },
+   {
+    "quote": "機械加工工程を終えた製品のやすりがけや、削りくずの除去をする お仕事です",
+    "url": "https://kigyoulist.com/ja/company/9010802013033",
+    "pass": 3
+   },
+   {
+    "quote": "加工を終えた製品の出荷前検査を行う職種です",
+    "url": "https://kigyoulist.com/ja/company/9010802013033",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "製品紹介｜有限会社 ホープ・インダストリー — 有限会社 ホープ・インダストリーでは、アルミニウム・マグネシウム・ステンレス・鉄・樹脂・真鍮・チタンと幅広く、多品種少量生産に対応いたします。 試作加工はもちろん、大量生産も喜んでお引き受けいたします。",
+    "url": "https://www.hopeindustry.com/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社ホープ・インダストリー — 有限会社ホープ・インダストリーでは、アルミニウム・マグネシウム・ステンレス・鉄・樹脂・真鍮・チタンと幅広く、多品種少量生産に対応いたします。 試作加工はもちろん、大量生産も喜んでお引き受けいたします。",
+    "url": "https://www.hopeindustry.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ホープ・インダストリーのカタログ一覧 | イプロスものづくり — ホープ・インダストリーは、試作加工、多品種少量生産に対応！ 精密部品加工は当社にお任せください (マシニングセンタ)当社は、マシニングセンタを核とする精密部品加工のほか、多品種少量生産・試作加工及び組み立てを行っております。",
+    "url": "https://mono.ipros.com/company/detail/2090687/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "ホープ・インダストリーの製品・サービス一覧｜イプロスものづくり — 試作加工、多品種少量生産に対応！ 精密部品加工は当社にお任せください (マシニングセンタ) 当社は、マシニングセンタを核とする精密部品加工のほか、多品種少量生産・ 試作加工及び組み立てを行っております。",
+    "url": "https://mono.ipros.com/company/detail/2090687/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜有限会社 ホープ・インダストリー有限会社ホープ・インダストリー有限会社 ホープ・インダストリー : しらかわ企業データベース【2026最新】有限会社ホープ・インダストリー（東京都）の会社概要・...株式会社ホープインダストリー（愛知県刈谷市） 概要 - 企業情報有限会社ホープ・インダストリー（東京都大田区） 概要 - 企業情報会社概要 - 株式会社ホープ — 有限会社 ホープ・インダストリー会社概要ページ。 有限会社 ホープ・インダストリーでは、アルミニウム・マグネシウム・ステンレス・鉄・樹脂・真鍮・チタンと幅広く、多品種少量生産に対応いたします。 有限会社ホープ・インダストリーでは、アルミニウム・マグネシウム・ステンレス・鉄・樹脂・真鍮・チタンと幅広く、多品種少量生産に対応いたします。 試作加工はもちろん、大量生産も喜んでお引き受けいたします。 多品種少量生産を得意としています",
+    "url": "https://www.hopeindustry.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "【2026最新】有限会社ホープ・インダストリー（東京都）の会社概要・... — 有限会社ホープ・インダストリー（ホープインダストリー）（法人番号: 9010802013033）は、東京都大田区仲六郷4丁目2番13号に本社を置く、製造業分野の中堅企業です。 代表者は代表者の安藤誠治氏が務め、1984年に国税庁より法人番号が指定されています。",
+    "url": "https://kigyoulist.com/ja/company/9010802013033",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社ホープ・インダストリー（東京都大田区） 概要 - 企業情報 — この法人データが国税庁で更新されたのは2019年（令和元年）9月18日です。 事業内容、組織沿革、役員名簿、売上高等につきましては、当該法人の公式ウェブサイト等をご確認下さい。",
+    "url": "https://data-link-plus.com/jp/corporation/9010802013033",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "有限会社ホープ・インダストリー | Ota-ku Tokyo有限会社ホープ・インダストリー - 【新白河事業所 第二工場の建設】....Facebook - log in or sign upHope Industry - Facebook有限会社ホープ・インダストリー - 【新白河事業所紹介動画】... | Fa...有限会社ホープ・インダストリー - 【創立40周年記念パーティー】... ...有限会社ホープ・インダストリー - 【ホームページを更新しました】..... Jun 30, 2026 · 有限会社ホープ・インダストリー updated their bio. マシニングセンタを核とする精密部品加工業。 試作加工・多品種少量生産に対応。 東京都大田区の本社と福島県白河市の新白河事業所、新 白河第二事業所の3ヶ所にて製造を行っております。 Dec 15, 2022 · 有限会社ホ",
+    "url": "https://www.facebook.com/hopeindustry7007/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社ホープ・インダストリー - 【新白河事業所 第二工場の建設】.... Dec 15, 2022 · 有限会社ホープ・インダストリー Dec 15, 2022 【新白河事業所 第二工場の建設】 弊社は東京都大田区の本社と福島県白河市の新白河事 業所の2カ所で製造を行っておりますが、生産能力の 拡大のため、新白河ビジネスパーク内に所在しており",
+    "url": "https://www.facebook.com/hopeindustry7007/posts/新白河事業所-第二工場の建設弊社は東京都大田区の本社と福島県白河市の新白河事業所の２カ所で製造を行っておりますが生産能力の拡大のため新白河ビジネスパーク内に所在/557942012997090/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hopeindustry.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hopeindustry.com/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hopeindustry.com/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hopeindustry.com/machine.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.hopeindustry.com/images/product_ph01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hopeindustry.com/images/product_ph01_sp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hopeindustry.com/images/product_ph03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hopeindustry.com/images/product_ph02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hopeindustry.com/images/product_ph04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2090687/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kigyoulist.com/ja/company/9010802013033",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hope5.net/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hope-nerima.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/hopeindustry7007/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hopeindustry7007/posts/新白河事業所-第二工場の建設弊社は東京都大田区の本社と福島県白河市の新白河事業所の２カ所で製造を行っておりますが生産能力の拡大のため新白河ビジネスパーク内に所在/557942012997090/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ホープ・インダストリー 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.hopeindustry.com/product.html",
+    "https://www.hopeindustry.com/",
+    "https://mono.ipros.com/company/detail/2090687/catalog/",
+    "https://mono.ipros.com/company/detail/2090687/category/",
+    "https://hope-eng.co.jp/skill/",
+    "https://www.hope-seiko.co.jp/",
+    "https://www.hope-prototype.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ホープ・インダストリー 会社概要 事業内容",
+   "results": [
+    "https://www.hopeindustry.com/company.html",
+    "https://www.hopeindustry.com/",
+    "https://kigyoulist.com/ja/company/9010802013033",
+    "https://data-link-plus.com/jp/corporation/1180301016214",
+    "https://data-link-plus.com/jp/corporation/9010802013033",
+    "https://www.zaigenkakuho.com/company/about/",
+    "https://www.shirakawadb.jp/261090"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ホープ・インダストリー お問い合わせ メール",
+   "results": [
+    "https://www.hopeindustry.com/",
+    "https://hope5.net/contact/",
+    "https://www.hope-nerima.jp/contact/",
+    "https://hope-ltd.com/contact/",
+    "https://hope-gp.co.jp/contact/",
+    "http://hope-group.co.jp/contact/",
+    "https://hope-dk.co.jp/contract-contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ホープ・インダストリー",
+   "results": [
+    "https://note.com/minami_mitsuhiro/n/n4e391e8923ba",
+    "https://note.com/spakona_ai/n/n9ecf0606078c",
+    "https://note.com/minami_mitsuhiro/n/ndbe9fe97fe6b",
+    "https://note.com/d1takeru/n/ncc4e36b6619d",
+    "https://note.com/depcoa_/n/nccd75608c720",
+    "https://note.com/d1takeru/n/n8f47ca1ba368",
+    "https://note.com/ima_inc/n/n7802283a04d8?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ホープ・インダストリー",
+   "results": [
+    "https://x.com/HOPEINC4",
+    "https://x.com/hope_factory_jp",
+    "https://x.com/us_industrial",
+    "https://help.x.com/en/managing-your-account/connect-or-revoke-access-to-third-party-apps",
+    "https://business.x.com/en",
+    "https://x.com/bushinindustry/status/2113054244115042710",
+    "https://x.com/humilliatedTina"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ホープ・インダストリー",
+   "results": [
+    "https://www.linkedin.com/company/hope-industries-inc",
+    "https://in.linkedin.com/company/the-hope-group",
+    "https://ph.linkedin.com/company/generationhope-inc-",
+    "https://www.linkedin.com/company/hope-industry-co-ltd",
+    "https://in.linkedin.com/company/hope-education",
+    "https://et.linkedin.com/company/hopeplatform",
+    "https://cn.linkedin.com/company/jiangsu-high-hope-industry-co-limited"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ホープ・インダストリー",
+   "results": [
+    "https://www.facebook.com/hopeindustry7007/",
+    "https://www.facebook.com/hopeindustry7007/posts/新白河事業所-第二工場の建設弊社は東京都大田区の本社と福島県白河市の新白河事業所の２カ所で製造を行っておりますが生産能力の拡大のため新白河ビジネスパーク内に所在/557942012997090/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/HopeIndustryOfficial/",
+    "https://www.facebook.com/hopeindustry7007/posts/新白河事業所紹介動画この度新白河事業所の紹介動画を制作し本日から弊社ホームページにも掲載しておりますぜひご覧ください/1139776171480335/",
+    "https://www.facebook.com/hopeindustry7007/posts/ホームページを更新しました新白河事業所の隣接地に工場を増設し生産設備の増強を行いましたそれに伴いホームページの設備紹介ページに設備を追加しました/655236223267668/",
+    "https://www.facebook.com/hopeindustry7007/posts/創立40周年記念パーティー4月11日に東京本社新白河事業所合同で創立40周年記念パーティーをヒルトン東京ベイにて行いましたパーティーではコース料理を堪能しながら/1159472889510663/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ホープ・インダストリー note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.hopeindustry.com/",
+    "https://www.hopeindustry.com/company.html",
+    "https://kigyoulist.com/ja/company/9010802013033",
+    "https://compalyze.co.jp/company/9010802013033",
+    "https://jp.linkedin.com/in/yuichi-endo-993952308",
+    "https://www.nikkan.co.jp/articles/view/789105"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ホープ・インダストリー X 投稿",
+   "results": [
+    "https://www.hopeindustry.com/",
+    "https://www.hopeindustry.com/company.html",
+    "https://x.com/hopechan21/status/2108030381710844383",
+    "https://www.hopeindustry.com/machine.html",
+    "https://x.com/NIX_51/status/2119368798931403152",
+    "https://x.com/",
+    "https://x.com/supportforjhope/status/1846929394574807333",
+    "https://x.com/HOPE_moive2026/status/2097349666555965883"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像5件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像5件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像5件／外部6頁・検索9回）"
+ }
+}

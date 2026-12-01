@@ -1,0 +1,1353 @@
+{
+ "name": "HSD",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T10:10:40.287185+00:00",
+ "official_url": "https://www.hsdmechatronics.com/en/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Via Pesaro, 10A 61012 Gradara (PU) - Italy",
+    "url": "https://www.hsdmechatronics.com/en/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "HSD Mechatronics - Electrospindles, 1- and 2-axis heads and aggregates",
+    "url": "https://www.hsdmechatronics.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "HSD stands out from the crowd thanks to its cutting-edge mechatronic solutions, combined with its uncompromising engineering precision.",
+    "url": "https://www.hsdmechatronics.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Select the topic and describe the information you need. The system will direct your request to the right department, and someone will be in touch with a comprehensive answer as soon as possible.",
+    "url": "https://www.hsdmechatronics.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Power and precision for the automotive sector with ES505 spindles for Anger Machining",
+    "url": "https://www.hsdmechatronics.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Price：￥128000-（税別）",
+    "url": "http://hsd-japan.net/",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Japan is an extension of the American HSD U.S. experience. The program gives former HSD U.S. participants the opportunity to travel to Japan for a unique cultural adventure over several weeks. The trip is divided into two parts: tour and cultural exchange program.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "The first part of the adventure is a tour of Japan spanning major Japanese cities such as Tokyo, Kyoto, Osaka, Nara, and Hiroshima. Students visit famous landmarks, meet with government officials and other dignitaries, and become true diplomats representing the United States.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "After completing the tour, students arrive at an exchange program in Kyoto, where they are matched with a Japanese roommate. The students participate in a variety of activities aimed at increasing communication and forging friendships.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "All students attend language classes based on their personal language abilities. The HSD Japan academic curriculum builds on what the American students learned at HSD U.S. and provides the students with small, seminar-style learning opportunities.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "2027 Program Details",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Students who have successfully completed the HSD U.S. program the previous summer are invited to apply for HSD Japan. Children of AIG employees and their agents may not apply. We afford equal opportunity to students of all races, ethnic, and religious backgrounds.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Room, board, tour, activity costs, and round-trip airfare from the Washington D.C. area to Japan are covered by the program scholarship. Domestic travel in the U.S. (transportation costs to arrive at our orientation in D.C.) is not covered but financial assistance is available if needed.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Each year, a staff of Japanese program alumni leads students on a curated journey through Japan's rich history and unique culture. As students visit various landmarks and attractions across the Kanto and Kansai regions of Japan, shared meals and day-to-day interactions with near-peer counselors and tour guides offer an opportunity for first-hand insight into Japanese customs and daily life.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Improving Employee Engagement",
+    "url": "https://hsdmetrics.com/case-study-global-manufacturing-firm-reducing-employee-turnover/",
+    "pass": 3
+   },
+   {
+    "quote": "One of the world’s leading manufacturers of residential and commercial water heaters and boilers were in the process of expanding their global presence via the Eastern Hemisphere and wanted to focus on improving employee communication, bolstering diversity efforts, and renewing lean transformation initiatives.",
+    "url": "https://hsdmetrics.com/case-study-global-manufacturing-firm-reducing-employee-turnover/",
+    "pass": 3
+   },
+   {
+    "quote": "However, they were facing a significant uptick in employee turnover, which was affecting the health and efficacy of their workforce.",
+    "url": "https://hsdmetrics.com/case-study-global-manufacturing-firm-reducing-employee-turnover/",
+    "pass": 3
+   },
+   {
+    "quote": "feature, corporate was able to find common issues among locations and institute enterprise-wide solutions.",
+    "url": "https://hsdmetrics.com/case-study-global-manufacturing-firm-reducing-employee-turnover/",
+    "pass": 3
+   },
+   {
+    "quote": "Improving Employee Engagement",
+    "url": "https://hsdmetrics.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "See how great organizations have solved complex problems by using HSD Metrics software solutions and leveraging the right data.",
+    "url": "https://hsdmetrics.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Every six months, Polly and the rest of the team at Sheetz update key stakeholders on how they are performing against industry norm values, which allows business leaders to make the right adjustments in order to decrease turnover and increase productivity.",
+    "url": "https://hsdmetrics.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Increasing Employee Retention",
+    "url": "https://hsdmetrics.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "How does a company with consolidated revenues of more than $32 billion, operating in over 3,200 locations and employing more than 56,000 people worldwide track responses from exit interviews?",
+    "url": "https://hsdmetrics.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Addressing Insufficient Training",
+    "url": "https://hsdmetrics.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "A mechanical engineering firm with a global team of 105,000 experts in more than 150 countries approached HSD Metrics with a need to collect data on the single most important reason employees were leaving their organization.",
+    "url": "https://hsdmetrics.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "One of the world’s leading manufacturers of residential and commercial water heaters and boilers were in the process of expanding their global presence via the Eastern Hemisphere and wanted to focus on improving employee communication, bolstering diversity efforts, and renewing lean transformation initiatives.",
+    "url": "https://hsdmetrics.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Engineering Sprints Lost",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "A fast growing payments startup needed SOC 2 Type II and PCI DSS certification to close a $4M enterprise contract. Their 80 person engineering team had zero compliance infrastructure and a 12 week deadline imposed by the prospect.",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "0 Sprints",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Diverted from Product",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Deal Closed",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Our board was skeptical that we could hit both certifications before the contract deadline. HSD Cloud not only met the timeline but did it without pulling a single engineer off our product roadmap. That $4M deal closed three weeks after our auditor signed off.",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "A telehealth platform serving 200+ healthcare providers needed HIPAA compliance and SOC 2 Type II to satisfy a hospital network partnership agreement. Their cloud architecture had grown organically without security first design, and PHI data flows were poorly documented.",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Redesigned their AWS architecture to implement proper network segmentation between PHI processing environments and general workloads",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Built a complete HIPAA compliance program including administrative, physical, and technical safeguards",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Before HSD Cloud, we were terrified of a HIPAA audit. We knew our infrastructure had gaps but did not have the specialized expertise to fix them. Their team rebuilt our security architecture while keeping our platform running for 200 provider practices. Not a single minute of downtime during the entire engagement.",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Workforce Management Platform",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "A 400 person workforce management company operating across three cloud providers needed ISO 27001 certification to enter the European market. Their existing compliance efforts were fragmented across departments with no centralized ISMS, and they had 18 months of accumulated technical debt in their security controls.",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Worked with department heads across engineering, operations, HR, and legal to develop practical, enforceable security policies",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "ISO 27001 across three cloud providers felt like an impossible project. HSD Cloud broke it down into manageable phases, embedded their engineers with each of our cloud teams, and drove the entire certification through to completion. We opened our London office six weeks after certification.",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "VP of Engineering, Enterprise SaaS",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "A rapidly scaling direct to consumer marketplace processing $50M+ in annual transactions needed GDPR and DPDP compliance after expanding operations into the EU and India. Their data handling practices were built for a single market and lacked the consent management, data subject rights workflows, and cross border transfer mechanisms required by both regulations.",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Mapped all personal data processing activities across their application, marketing systems, analytics pipeline, and third party integrations",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Designed and implemented a consent management platform that handles the different requirements of GDPR and DPDP simultaneously",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Established data processing agreements with all third party processors and implemented appropriate cross border data transfer mechanisms",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Created a privacy impact assessment framework integrated into their product development lifecycle",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "We knew we needed GDPR compliance but the DPDP Act caught us off guard. HSD Cloud handled both simultaneously, built the consent infrastructure our product team needed, and automated our data subject request process. What would have taken our team a year, they delivered in three months.",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Head of Product, D2C Marketplace",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "HSD 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Systems (Healthcare)",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "Private Debt Financed",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "HSD’s primary industry is Enterprise Systems (Healthcare).",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "Is HSD a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "HSD is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "Wound Care, Pharmaceuticals, Gloves, Sterilisation, Disinfectants, Consumables, Catheters, Needles, Syringes, Veterinary Medicine, Bandages, Surgical Drapes, Surgical Gowns, Animal Remedies, Opthalmic Medication, Suture Material, Vet Bedding, X-Ray Fluid, X-Ray Protective Clothing, Waiting Room Sales",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Power and precision for the automotive sector with ES505 spindles for Anger Machining",
+    "url": "https://www.hsdmechatronics.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "HSD, a BIG PLUS certified manufacturer",
+    "url": "https://www.hsdmechatronics.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "スカイシーリング・バーチャルウィンドウ｜Sky Factory Japan 輸入総代理店 HSD Japan",
+    "url": "https://www.hsdjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Japanは、米国発の「The Sky Factory」の",
+    "url": "https://www.hsdjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Sky Factory Japanの公式サイト",
+    "url": "https://www.hsdjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Sky Factoryは、バイオフィリックデザインに基づき、室内に本物の開放感を再現します",
+    "url": "https://www.hsdjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Global Manufacturing Firm Employee Turnover Case Study - HSD Metrics",
+    "url": "https://hsdmetrics.com/case-study-global-manufacturing-firm-reducing-employee-turnover/",
+    "pass": 3
+   },
+   {
+    "quote": "Helping A Global Manufacturing Firm Reduce Employee Turnover Through Employee Surveys",
+    "url": "https://hsdmetrics.com/case-study-global-manufacturing-firm-reducing-employee-turnover/",
+    "pass": 3
+   },
+   {
+    "quote": "One of the world’s leading manufacturers of residential and commercial water heaters and boilers were in the process of expanding their global presence via the Eastern Hemisphere and wanted to focus on improving employee communication, bolstering diversity efforts, and renewing lean transformation initiatives.",
+    "url": "https://hsdmetrics.com/case-study-global-manufacturing-firm-reducing-employee-turnover/",
+    "pass": 3
+   },
+   {
+    "quote": "One of the world’s leading manufacturers of residential and commercial water heaters and boilers were in the process of expanding their global presence via the Eastern Hemisphere and wanted to focus on improving employee communication, bolstering diversity efforts, and renewing lean transformation initiatives.",
+    "url": "https://hsdmetrics.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Every case study above started with a single conversation. Tell us about your compliance challenge and we will show you how we can solve it.",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "31A Ravens Rock Road, Sandyford Industrial Estate, Dublin D18, IE",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ヨーロッパで販売実績のある「ＨＳＤショック」を日本での販売開始！！！",
+    "url": "http://hsd-japan.net/",
+    "pass": 3
+   },
+   {
+    "quote": "HSDコネクタ | 日本オートマチックマシン株式会社",
+    "url": "https://jam-net.co.jp/product/connector/highfrequencyconnectors/hsd/",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Japan — High School Diplomats",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Japan is an extension of the American HSD U.S. experience. The program gives former HSD U.S. participants the opportunity to travel to Japan for a unique cultural adventure over several weeks. The trip is divided into two parts: tour and cultural exchange program.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "From the moment students arrive, they are immersed in the rich culture and history that makes Japan one of the most fascinating and distinctive countries in the world.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "The first part of the adventure is a tour of Japan spanning major Japanese cities such as Tokyo, Kyoto, Osaka, Nara, and Hiroshima. Students visit famous landmarks, meet with government officials and other dignitaries, and become true diplomats representing the United States.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "After completing the tour, students arrive at an exchange program in Kyoto, where they are matched with a Japanese roommate. The students participate in a variety of activities aimed at increasing communication and forging friendships.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "All students attend language classes based on their personal language abilities. The HSD Japan academic curriculum builds on what the American students learned at HSD U.S. and provides the students with small, seminar-style learning opportunities.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Students who have successfully completed the HSD U.S. program the previous summer are invited to apply for HSD Japan. Children of AIG employees and their agents may not apply. We afford equal opportunity to students of all races, ethnic, and religious backgrounds.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Room, board, tour, activity costs, and round-trip airfare from the Washington D.C. area to Japan are covered by the program scholarship. Domestic travel in the U.S. (transportation costs to arrive at our orientation in D.C.) is not covered but financial assistance is available if needed.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "A Unique Introduction to Japan",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Each year, a staff of Japanese program alumni leads students on a curated journey through Japan's rich history and unique culture. As students visit various landmarks and attractions across the Kanto and Kansai regions of Japan, shared meals and day-to-day interactions with near-peer counselors and tour guides offer an opportunity for first-hand insight into Japanese customs and daily life.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "スカイシーリング・バーチャルウィンドウ｜Sky Factory Japan 輸入総代理店 HSD Japan",
+    "url": "https://www.hsdjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Japanは、米国発の「The Sky Factory」の",
+    "url": "https://www.hsdjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Sky Factory Japanの公式サイト",
+    "url": "https://www.hsdjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "まだまだ日本ではマイナーな障害で、関連文献やサイトも少ないです",
+    "url": "https://note.com/araliya/n/nf41b613f84a5",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "HSD・Japan — ヨーロッパで販売実績のある「HSDショック」を日本での販売開始！！！",
+    "url": "http://hsd-japan.net/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 - hsdmechatronics.com — 企業情報 HSDについて 30年以上にわたり、HSDは戦略的かつ技術的なパートナーとして、電動スピンドル、2軸ヘッド、スマートモーターなど、多様な分野で使用される幅広いメカトロニクスソリューションをお客様に提供してきました。",
+    "url": "https://www.hsdmechatronics.com/ja/company/",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Mechatronics - 電動スピンドル、1軸・2軸ヘッド、アグリゲート — HSD Mechatronicsは、多様な材料の加工向けに、電動スピンドル、1軸・2軸ヘッド、アグリゲート、ロータリーテーブル、ボーリングマシンを製造販売しています。",
+    "url": "https://www.hsdmechatronics.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "HSDコネクタ | 日本オートマチックマシン株式会社 — デジタルHSDコネクタシステムは、LVDS（Low Voltage Different signaling） / MHL / Flexray / USB2.0 / USB3.0 / IEEE1394 / Ethernet / APIX / CANの優れたデータ転送を可能にします。最適化されたインピーダンスのコネクターシ ステムは、外部からの干渉やクロストークを防止し、最高クラスの品質を提供します。 主要 ...",
+    "url": "https://jam-net.co.jp/product/connector/highfrequencyconnectors/hsd/",
+    "pass": 3
+   },
+   {
+    "quote": "リソース｜スカイシーリング・バーチャルウィンドウ｜HSD Japan — 医療施設向けのご相談・お見積り 次の情報をお知らせください。概算見積りを作成します。 導入時期／導入を検討中の部屋（MRI室、リニアック室、待合室など）／お部屋の平面図／導入規模や予算感",
+    "url": "https://www.hsdjapan.com/resource",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Japan - High School Diplomats — HSD Japan HSD Japan is an extension of the American HSD U.S. experience. The program gives former HSD U.S. participants the opportunity to travel to Japan for a unique cultural adventure over several weeks. The trip is divided into two parts: tour and cultural exchange program.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "スカイシーリング・バーチャルウィンドウ｜Sky Factory Japan 輸入総... — HSD Japan合同会社はSky Factory Japanの輸入総代理店です。窓のない部屋に、空を。天井や壁に空や自然の景観を取り入れ、閉鎖的な空間の閉塞感をやわらげます。",
+    "url": "https://www.hsdjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜HSD Japan合同会社（Sky Factory Japan 輸入総代理店） — HSD Japan合同会社の会社概要です。Sky Factory Japanの輸入総代理店として、スカイシーリング・バーチャルウィンドウを日本で展開しています。",
+    "url": "https://www.hsdjapan.com/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Global Manufacturing Firm reduces employee ... — Global Manufacturing Firm partnered with HSD Metrics (Human Resources Services) to solve key challenges. \"Helping A Global Manufacturing Firm Reduce Employee Turnover Through Employee Surveys\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/hsd-metrics/case-study/helping-a-global-manufacturing-firm-reduce-employee-turnover-through-employee-surveys",
+    "pass": 3
+   },
+   {
+    "quote": "Global Manufacturing Firm Employee Turnover Case Study - HSD ... — Find out how HSD Metrics helped a global manufacturing firm reduce employee turnover through employee surveys.",
+    "url": "https://hsdmetrics.com/case-study-global-manufacturing-firm-reducing-employee-turnover/",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Metrics - Case Studies – Collection Page — Case Studies See how great organizations have solved complex problems by using HSD Metrics software solutions and leveraging the right data. Read Case Studies CASE study Driving Change With Exit Data Every six months, Polly and the rest of the team at Sheetz update key stakeholders on how they are performing against industry norm values, […]",
+    "url": "https://hsdmetrics.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies · Real timelines, real auditors, real findings ... — How HSD takes engineering teams from zero to SOC 2 and ISO 27001 in weeks. Real timelines, named auditor partners, and the remediation work it took to pass.",
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Metrics B2B Case Studies & Customer Successes — HSD Metrics® has used survey-guided, fact-based data to help organizations of every size measure and achieve high performance-high retention work cultures. Beginning with employee surveys, HSD has evolved and expanded its human resource metric offerings to include thorough candidate references, new employee onboarding tools, 360-degree feedback, ",
+    "url": "https://www.casestudies.com/company/hsd-metrics",
+    "pass": 3
+   },
+   {
+    "quote": "HSD 2026 Company Profile: Valuation, Funding & Investors ...Hsd Revenue: Annual, Quarterly, and Historic - ZippiaHSD Healthcare Revenue, Funding & Valuation - prospeo.ioHSD Retail Revenue, Funding & Valuation - prospeo.ioH S D – Growth Analysis & Alternative Companies – 2026HSD Metrics LLC - $4.3 M Revenue, Employees & Growth | Kona ...HSD Corporation - $2 M Revenue, Employees & Growth | Kona Equi",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "Hsd Revenue: Annual, Quarterly, and Historic - Zippia — Jul 21, 2023 · Hsd's revenue is $22.0 Million - Learn more about Hsd's revenue by exploring their annual revenue, historical revenue, quarterly revenue, and revenue per employee.",
+    "url": "https://www.zippia.com/hsd-careers-390704/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Healthcare Revenue, Funding & Valuation - prospeo.io — HSD Healthcare has revenue of $256,665, estimated valuation of $821,328. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Retail Revenue, Funding & Valuation - prospeo.io — HSD Retail has revenue of $85,555, estimated valuation of $273,776. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/hsd-retail-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Metrics LLC - $4.3 M Revenue, Employees & Growth | Kona ... — HSD Metrics LLC has an estimated annual revenue of $4.3 M, 24 employees, headquartered in Covington, KY, founded in 1992. Explore HSD Metrics LLC revenue history, growth rate, competitors, and more in the Human Resource Consulting industry.",
+    "url": "https://www.konaequity.com/company/hsd-metrics-llc-4393793529/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "From the moment students arrive, they are immersed in the rich culture and history that makes Japan one of the most fascinating and distinctive countries in the world.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "The first part of the adventure is a tour of Japan spanning major Japanese cities such as Tokyo, Kyoto, Osaka, Nara, and Hiroshima. Students visit famous landmarks, meet with government officials and other dignitaries, and become true diplomats representing the United States.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "After completing the tour, students arrive at an exchange program in Kyoto, where they are matched with a Japanese roommate. The students participate in a variety of activities aimed at increasing communication and forging friendships.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Students who have successfully completed the HSD U.S. program the previous summer are invited to apply for HSD Japan. Children of AIG employees and their agents may not apply. We afford equal opportunity to students of all races, ethnic, and religious backgrounds.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Room, board, tour, activity costs, and round-trip airfare from the Washington D.C. area to Japan are covered by the program scholarship. Domestic travel in the U.S. (transportation costs to arrive at our orientation in D.C.) is not covered but financial assistance is available if needed.",
+    "url": "http://www.highschooldiplomats.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Leveraging Former Employees",
+    "url": "https://hsdmetrics.com/case-study-global-manufacturing-firm-reducing-employee-turnover/",
+    "pass": 3
+   },
+   {
+    "quote": "Leveraging Former Employees",
+    "url": "https://hsdmetrics.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "How does a company with consolidated revenues of more than $32 billion, operating in over 3,200 locations and employing more than 56,000 people worldwide track responses from exit interviews?",
+    "url": "https://hsdmetrics.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "A mechanical engineering firm with a global team of 105,000 experts in more than 150 countries approached HSD Metrics with a need to collect data on the single most important reason employees were leaving their organization.",
+    "url": "https://hsdmetrics.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "HSD has 48 total employees.",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "What is HSD’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for HSD is",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Healthcare Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Healthcare Revenue",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At HSD Healthcare",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of HSD Healthcare?",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Healthcare generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does HSD Healthcare have?",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Retail Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/hsd-retail-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At HSD Retail",
+    "url": "https://prospeo.io/c/hsd-retail-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/hsd-retail-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/hsd-retail-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of HSD Retail?",
+    "url": "https://prospeo.io/c/hsd-retail-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Retail generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/hsd-retail-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/hsd-retail-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/hsd-retail-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does HSD Retail have?",
+    "url": "https://prospeo.io/c/hsd-retail-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/hsd-retail-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "pass": 3
+   },
+   {
+    "quote": "Should you feel we may be of service to you or to request a product catalogue please contact us.",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Email: sales@hsdhealthcare.com",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/hsd-retail-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【統計初心者向け】TukeyのHSD法とは？多重比較で「どの群が違うか」... May 18, 2025 · 🔍 TukeyのHSD法とは？ TukeyのHSD法は、**多重比較（multiple comparisons）**の一種で、 すべてのグループのペアを比較して、有意差があるかを判定する方法 です。 HSDは \"Honest Significant Difference\" の略で、「誠実な有意差」という意味があります。 使える前提条件： 一元配置分散分析（ANOVA）の後に使う ...",
+    "url": "https://note.com/tomozaki7101/n/nefb579ef3210",
+    "pass": 3
+   },
+   {
+    "quote": "平均値の多重比較（TukeyのHSD法）｜伊藤桂 | 統計処理の実験ノート Feb 23, 2026 · 私は平均値の群間比較にTukeyのHSD法（Tukey法）を長年使ってきた。大学生のとき上回生からそう教わったからだ。しかし、研究キャリアの後半となり、長年使ってきた手法が正しいのか試してみたくなった。Bonferroniと比べて第一種の過誤をよりよく調整できているのか試してみた。 Tukey法 最小 ...",
+    "url": "https://note.com/k_i186/n/nad6a4f548dbb",
+    "pass": 3
+   },
+   {
+    "quote": "HSD（過可動性スペクトラム障害）｜あらりや Sep 4, 2026 · はじめに このポストの投稿主です。 HSD（過可動性スペクトラム障害）。 関節が異常に柔らかいのが特徴で、慢性疲労・捻挫・脱臼・胃腸障害・自律神経失調などが報告されています。 原因不明の体調不良が続く人はこれやってみて。私はよく一発芸でやってたんだけど障害だったとはwww https ...",
+    "url": "https://note.com/araliya/n/nf41b613f84a5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【統計初心者向け】TukeyのHSD法とは？多重比較で「どの群が違うか」を見極める方法｜DataStreet",
+    "url": "https://note.com/tomozaki7101/n/nefb579ef3210",
+    "pass": 3
+   },
+   {
+    "quote": "【統計初心者向け】TukeyのHSD法とは？多重比較で「どの群が違うか」を見極める方法",
+    "url": "https://note.com/tomozaki7101/n/nefb579ef3210",
+    "pass": 3
+   },
+   {
+    "quote": "分散分析（ANOVA）やKruskal-Wallis検定",
+    "url": "https://note.com/tomozaki7101/n/nefb579ef3210",
+    "pass": 3
+   },
+   {
+    "quote": "を使って「差があるかどうか」はわかります。",
+    "url": "https://note.com/tomozaki7101/n/nefb579ef3210",
+    "pass": 3
+   },
+   {
+    "quote": "どのグループとどのグループの間に差があるの？",
+    "url": "https://note.com/tomozaki7101/n/nefb579ef3210",
+    "pass": 3
+   },
+   {
+    "quote": "そんなときに登場するのが、**TukeyのHSD法（Tukey’s Honest Significant Difference）**です。",
+    "url": "https://note.com/tomozaki7101/n/nefb579ef3210",
+    "pass": 3
+   },
+   {
+    "quote": "TukeyのHSD法は、**多重比較（multiple comparisons）**の一種で、",
+    "url": "https://note.com/tomozaki7101/n/nefb579ef3210",
+    "pass": 3
+   },
+   {
+    "quote": "すべてのグループのペアを比較して、有意差があるかを判定する方法",
+    "url": "https://note.com/tomozaki7101/n/nefb579ef3210",
+    "pass": 3
+   },
+   {
+    "quote": "平均値の多重比較（TukeyのHSD法）｜伊藤桂 | 統計処理の実験ノート",
+    "url": "https://note.com/k_i186/n/nad6a4f548dbb",
+    "pass": 3
+   },
+   {
+    "quote": "私は平均値の群間比較にTukeyのHSD法（Tukey法）を長年使ってきた。大学生のとき上回生からそう教わったからだ。しかし、研究キャリアの後半となり、長年使ってきた手法が正しいのか試してみたくなった。Bonferroniと比べて第一種の過誤をよりよく調整できているのか試してみた。",
+    "url": "https://note.com/k_i186/n/nad6a4f548dbb",
+    "pass": 3
+   },
+   {
+    "quote": "df 誤差の自由度（分散分析表から得られる）",
+    "url": "https://note.com/k_i186/n/nad6a4f548dbb",
+    "pass": 3
+   },
+   {
+    "quote": "n 群あたりの標本数（ばらつきがある場合はそれらの調和平均）",
+    "url": "https://note.com/k_i186/n/nad6a4f548dbb",
+    "pass": 3
+   },
+   {
+    "quote": "あとは以下の基準の組み合わせのものは有意とする。バーのついたX_i, jは比較する群の平均値を示す。つまり、上で求めたHSDより平均値の差が大きい組み合わせを有意と判定する。",
+    "url": "https://note.com/k_i186/n/nad6a4f548dbb",
+    "pass": 3
+   },
+   {
+    "quote": "前回のBonferroni補正と同様にして、TukeyHSDの第一種の過誤を調べる。標準正規分布に従う3群の標本（n = 10）を作成し、いずれかの組み合わせで有意となる危険を判定する。すなわち、Pの最小値の分布を評価する。",
+    "url": "https://note.com/k_i186/n/nad6a4f548dbb",
+    "pass": 3
+   },
+   {
+    "quote": "一般に帰無仮説のもとではP値は一様分布をし、経験累積分布関数(ECDF）は45度の右上がりとなるので、この点で判定する。Rのコードは末尾に示した（no. 1)。",
+    "url": "https://note.com/k_i186/n/nad6a4f548dbb",
+    "pass": 3
+   },
+   {
+    "quote": "以下の図は横軸が（調整済み）P値、縦軸が累積確率である。検定が好ましい（第一種の過誤を正しく調整できている場合）は赤で示した直線にのる。",
+    "url": "https://note.com/k_i186/n/nad6a4f548dbb",
+    "pass": 3
+   },
+   {
+    "quote": "HSD（過可動性スペクトラム障害）｜あらりや",
+    "url": "https://note.com/araliya/n/nf41b613f84a5",
+    "pass": 3
+   },
+   {
+    "quote": "関節が異常に柔らかいのが特徴で、慢性疲労・捻挫・脱臼・胃腸障害・自律神経失調などが報告されています。",
+    "url": "https://note.com/araliya/n/nf41b613f84a5",
+    "pass": 3
+   },
+   {
+    "quote": "原因不明の体調不良が続く人はこれやってみて。私はよく一発芸でやってたんだけど障害だったとはwww",
+    "url": "https://note.com/araliya/n/nf41b613f84a5",
+    "pass": 3
+   },
+   {
+    "quote": "https://t.co/WlKY1fSXu3",
+    "url": "https://note.com/araliya/n/nf41b613f84a5",
+    "pass": 3
+   },
+   {
+    "quote": "pic.twitter.com/C81J72o1BX",
+    "url": "https://note.com/araliya/n/nf41b613f84a5",
+    "pass": 3
+   },
+   {
+    "quote": "私は今まで謎の体調不良を抱えてきたのですが、",
+    "url": "https://note.com/araliya/n/nf41b613f84a5",
+    "pass": 3
+   },
+   {
+    "quote": "それらを共有することで誰かの助けになるかもしれない…と考え、noteを書くことにしました。",
+    "url": "https://note.com/araliya/n/nf41b613f84a5",
+    "pass": 3
+   },
+   {
+    "quote": "あくまでも私のは一事例なので、症状が異なっても基準を満たせばHSDと診断されます。",
+    "url": "https://note.com/araliya/n/nf41b613f84a5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "HSD (@hsdaily) / X Fan account dedicated to supporting and promoting the talented actor & Grammy winning musician Harry Styles. Contact & inquiries: hsdailycontact@gmail.com",
+    "url": "https://x.com/hsdaily",
+    "pass": 3
+   },
+   {
+    "quote": "Seattle Human Services (@SeattleHSD) / X HSD's Aging and Disability Services division promotes the quality of life and independence of older people in King County via Community Living Connections. Find out how at CommunityLivingConnections.org or call 1-844-348-5464.",
+    "url": "https://x.com/SeattleHSD",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Media (@HSDMedia) / X HSD Media @HSDMedia Apr 8 “Je suis en PLS [I’m done] - Harry joking in French after finishing his performance of Carla’s Song for Blogothèque 🖤",
+    "url": "https://x.com/HSDMedia",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Together On Tour (@hsdtogethertour) / X 70 396 15K HSD Together On Tour @hsdtogethertour Nov 28 Toni Collette is at Together Together Melbourne again for Night 2 at Marvel Stadium - 28 November (via @dttgki) ️",
+    "url": "https://x.com/hsdtogethertour",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "HSD - LinkedIn HSD | 377 followers on LinkedIn. Arizona, where innovation takes root | Women in Transportation | Logistics as a Service | At HSD, we specialise in providing comprehensive logistics solutions ...",
+    "url": "https://www.linkedin.com/company/shiphsd/",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Mechatronics - LinkedIn HSD Mechatronics is a multinational company which designs and produces technologically advanced high precision components for milling, boring, and cutting operations on a wide range of materials ...",
+    "url": "https://www.linkedin.com/company/hsd-spa",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Mechatronics | LinkedIn HSD Mechatronics is a multinational company which designs and produces technologically advanced high precision components for milling, boring, and cutting operations on a wide range of materials (wood, aluminum, plastic, marble, glass and metal). Founded in 1991, HSD is today a reference point in the components sector, managing to achieve an excellent combination of hig",
+    "url": "https://it.linkedin.com/company/hsd-spa",
+    "pass": 3
+   },
+   {
+    "quote": "HSD Mechatronics - 领英 HSD Mechatronics | 在领英上有 8,314 位关注者。More value for your machine. | HSD Mechatronics is a multinational company which designs and produces technologically advanced high precision components for milling, boring, and cutting operations on a wide range of materials (wood, aluminum, plastic, marble, glass and metal). Founded in 1991, HSD is today a reference point in the ...",
+    "url": "https://cn.linkedin.com/company/hsd-spa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "HSD | Cairo - FacebookChina HSD Diy Material Mall - FacebookHochschule Düsseldorf - HSD - FacebookHSD - Help Secure Defend - Immigration Lawyer, LLCHS Design | Morristown NJ - FacebookHSD Backdrops - Studio Backdrops for Photographers - FacebookHSD Coilovers - Facebook HSD, Cairo. 2,480 followers · 2 talking about this · 75 were here. An architectural design studio specialized in architecture and ",
+    "url": "https://www.facebook.com/HSD.designhouse/",
+    "pass": 3
+   },
+   {
+    "quote": "China HSD Diy Material Mall - FacebookHochschule Düsseldorf - HSD - FacebookHSD - Help Secure Defend - Immigration Lawyer, LLCHS Design | Morristown NJ - FacebookHSD Backdrops - Studio Backdrops for Photographers - FacebookHSD Coilovers - Facebook China HSD Diy Material Mall. 55,395 followers · 38 talking about this. China HSD DIY Material Mall Your trusted DIY Material Supplier Bringing joy to ev",
+    "url": "https://www.facebook.com/hsdribboncom/",
+    "pass": 3
+   },
+   {
+    "quote": "Hochschule Düsseldorf - HSD - FacebookHSD - Help Secure Defend - Immigration Lawyer, LLCHS Design | Morristown NJ - FacebookHSD Backdrops - Studio Backdrops for Photographers - FacebookHSD Coilovers - Facebook Oct 21, 2026 · Hochschule Düsseldorf - HSD, Düsseldorf. 9,368 followers · 68 talking about this · 4,735 were here. Hochschule Düsseldorf (HSD) University of Applied Sciences HSD - Help Secur",
+    "url": "https://www.facebook.com/hsduesseldorf/",
+    "pass": 3
+   },
+   {
+    "quote": "HSD - Help Secure Defend - Immigration Lawyer, LLC HSD - Help Secure Defend - Immigration Lawyer, LLC, Chicago. 5 followers · 2 talking about this. At HSD Immigration Lawyer, LLC, we assist individuals, families and businesses with U.S. immigration...",
+    "url": "https://www.facebook.com/hsdimmigration/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hsdmechatronics.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://hsd-japan.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jam-net.co.jp/product/connector/highfrequencyconnectors/hsd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/HEY_JAPANESE!_Do_you_believe_PEACE,LOVE_and_UNDERSTANDING?_2008_2008%E5%B9%B4%E3%80%81%E3%82%A4%E3%83%9E%E3%83%89%E3%82%AD%E3%82%B8%E3%83%A3%E3%83%91%E3%83%8B%E3%83%BC%E3%82%BA%E3%82%88%E3%80%82%E6%84%9B%E3%81%A8%E5%B9%B3%E5%92%8C%E3%81%A8%E7%90%86%E8%A7%A3%E3%82%92%E4%BF%A1%E3%81%98%E3%82%8B%E3%81%8B%E3%81%84?",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "http://www.highschooldiplomats.com/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://hsd-japan.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hsdjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/hsd-metrics/case-study/helping-a-global-manufacturing-firm-reduce-employee-turnover-through-employee-surveys",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hsdmetrics.com/case-study-global-manufacturing-firm-reducing-employee-turnover/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hsdmetrics.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hsdsolution.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/436595-77",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.zippia.com/hsd-careers-390704/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/hsd-healthcare-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/hsd-retail-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tomozaki7101/n/nefb579ef3210",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/k_i186/n/nad6a4f548dbb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/araliya/n/nf41b613f84a5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hsdaily",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SeattleHSD",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HSDMedia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hsdtogethertour",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/shiphsd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/hsd-spa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/hsd-spa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/hsd-spa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HSD.designhouse/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hsdribboncom/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hsduesseldorf/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hsdimmigration/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HSD 日本 導入",
+   "results": [
+    "http://hsd-japan.net/",
+    "https://www.hsdmechatronics.com/ja/company/",
+    "https://www.hsdmechatronics.com/ja/",
+    "https://jam-net.co.jp/product/connector/highfrequencyconnectors/hsd/",
+    "https://www.hsdjapan.com/resource",
+    "https://www.hsdjapan.com/",
+    "https://docs.hsdjapan.com/customers/b/0EA7F452-5462-471C-9364-79ED8E66C079/導入までの流れ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HSD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://biz.moneyforward.com/contract/templates/990/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HSD Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/HEY_JAPANESE!_Do_you_believe_PEACE,LOVE_and_UNDERSTANDING?_2008_2008年、イマドキジャパニーズよ。愛と平和と理解を信じるかい?",
+    "http://www.highschooldiplomats.com/japan",
+    "http://hsd-japan.net/",
+    "https://www.hsdjapan.com/",
+    "https://www.hsdjapan.com/about-us",
+    "https://www.highschooldiplomats.org/contents/jp-hsd.html",
+    "https://highschooldiplomats.org/contents/jp-hsdessay.html",
+    "http://www.highschooldiplomats.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "HSD manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/hsd-metrics/case-study/helping-a-global-manufacturing-firm-reduce-employee-turnover-through-employee-surveys",
+    "https://hsdmetrics.com/case-study-global-manufacturing-firm-reducing-employee-turnover/",
+    "https://hsdmetrics.com/case-studies/",
+    "https://www.hsdsolution.com/case-studies/",
+    "https://www.casestudies.com/company/hsd-metrics",
+    "https://ansys.synopsys.com/resource-center/case-study/hsd-mechatronics",
+    "https://www.featuredcustomers.com/vendor/hsd-metrics/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HSD white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.samsung.com/us/business/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HSD founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/436595-77",
+    "https://www.zippia.com/hsd-careers-390704/revenue/",
+    "https://prospeo.io/c/hsd-healthcare-revenue",
+    "https://prospeo.io/c/hsd-retail-revenue",
+    "https://www.konaequity.com/company/hsd-metrics-llc-4393793529/",
+    "https://www.konaequity.com/company/hsd-corporation-4393760535/",
+    "https://compworth.com/company/h-s-d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HSD",
+   "results": [
+    "https://note.com/tomozaki7101/n/nefb579ef3210",
+    "https://note.com/k_i186/n/nad6a4f548dbb",
+    "https://note.com/araliya/n/nf41b613f84a5",
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/maru_mountain/n/n26ffa6113bfd",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HSD",
+   "results": [
+    "https://x.com/hsdaily",
+    "https://x.com/SeattleHSD",
+    "https://x.com/HSDMedia",
+    "https://x.com/hsdtogethertour",
+    "https://x.com/BaylorHSD",
+    "https://x.com/multco_hsd",
+    "https://x.com/hsdtogethertour/status/2116355960406979023"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HSD",
+   "results": [
+    "https://www.linkedin.com/company/shiphsd/",
+    "https://www.linkedin.com/company/hsd-spa",
+    "https://it.linkedin.com/company/hsd-spa",
+    "https://cn.linkedin.com/company/hsd-spa",
+    "https://ie.linkedin.com/company/hsd-healthcare-ltd",
+    "https://tz.linkedin.com/company/hsd-human-resource-solution-tanzania",
+    "https://kr.linkedin.com/company/hsd-spa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HSD",
+   "results": [
+    "https://www.facebook.com/HSD.designhouse/",
+    "https://www.facebook.com/hsdribboncom/",
+    "https://www.facebook.com/hsduesseldorf/",
+    "https://www.facebook.com/hsdimmigration/",
+    "https://www.facebook.com/HSDinnovation/",
+    "https://www.facebook.com/HSDBackdrops/",
+    "https://www.facebook.com/HSDNorthAmerica/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HSD note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HSD X 投稿",
+   "results": [
+    "https://www.instagram.com/hsd._x/",
+    "https://global.yamaha-motor.com/jp/news/2001/0522/im.html",
+    "https://space.bilibili.com/2086005318/video",
+    "https://www.twitch.tv/hsd_x?lang=zh-cn",
+    "https://www.instagram.com/hsd.____.x/",
+    "https://x.com/HSD_reika/status/2109152120381530201",
+    "https://x.com/hsd_Tonkotsu/status/2070349736222281939"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）"
+ }
+}

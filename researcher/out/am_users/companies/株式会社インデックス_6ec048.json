@@ -1,0 +1,1522 @@
+{
+ "name": "株式会社インデックス",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T09:57:06.495426+00:00",
+ "official_url": "http://www.index-j.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒332-0001　埼玉県川口市朝日2-27-3 TEL：048-226-6551 FAX：048-226-6553",
+    "url": "http://www.index-j.co.jp/about.php",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "清水　保雄",
+    "url": "http://www.index-j.co.jp/about.php",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金型部品の企画・販売 金型周辺機器の企画・販売 メカトロニクス用治工具の企画・販売 省力化機器の企画・販売 その他、付帯する輸出入",
+    "url": "http://www.index-j.co.jp/about.php",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "株式会社インデックスは、お客様の製品に必要な金型部品、FA用部品や生産設備関連部品、製造副資材などを企画・製造・販売しています",
+    "url": "http://www.index-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「S・B・R」の製品化はトヨタ「プリウス」の開発プロジェクトが契機でした",
+    "url": "http://www.index-j.co.jp/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜製品情報",
+    "url": "http://www.index-j.co.jp/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜製品一覧",
+    "url": "http://www.index-j.co.jp/products/list.php",
+    "pass": 1
+   },
+   {
+    "quote": "わが社の今日までの発展も、独創的な製品開発とシステムづくりに積極的に励んできた結果なのです",
+    "url": "http://www.index-j.co.jp/about.php",
+    "pass": 1
+   },
+   {
+    "quote": "経年変化する製品を材質・熱処理方法の修正提案で安定",
+    "url": "http://www.index-j.co.jp/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "窓口担当者とメール・電話のみでご希望の製品を供給可能",
+    "url": "http://www.index-j.co.jp/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "データ件数、検索条件、取得するデータの割合、データの偏り、データベース製品などによって効果は変わります",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "データベース製品によっては、主キーを設定したときに対応するインデックスが自動作成されます",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "一意制約を実現するため、内部的に一意インデックスが使われる製品もあります",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、実際の動作はデータベース製品やインデックスの種類によって異なります",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "実際の構文や動作は、使用するデータベース製品によって異なる場合があります",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "実行計画の表示内容や名称は、データベース製品によって異なります",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "主キーの設定に伴い、インデックスが自動作成されるデータベース製品もあります",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "表示内容や使用できる構文は、データベース製品によって異なります",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜TOP",
+    "url": "http://www.index-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培ってきた技術とネットワークを駆使した特注部品の製造・加工、スタッフによる丁寧で細やかな現場主義のサポートが強みです",
+    "url": "http://www.index-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特注と名のつく表面加工・部品製造の全てを当社で請け負います",
+    "url": "http://www.index-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜業務内容",
+    "url": "http://www.index-j.co.jp/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注品、オーダーメイド品に強み",
+    "url": "http://www.index-j.co.jp/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量化や短納期化、頻繁な受注変化への対応、生産リードタイムの短縮、フレキシブルかつ効率的生産体制、これらの課題に専業だからこそできるサービスでお応えします",
+    "url": "http://www.index-j.co.jp/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "標準部品から一品製作の特注まで、各分野ごとの精鋭企業120社のネットワークにより単独企業では不可能なサービスを提供いたします",
+    "url": "http://www.index-j.co.jp/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜製品情報",
+    "url": "http://www.index-j.co.jp/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "ガススプリング、フリーオーダープレート、特注ダイセット、ハードコーティング、エア・コンベア、スプリンター、高たわみ用強力ばね、海外供給と最適調達、オーダーメイド精密部品、Cadダウンロードなど",
+    "url": "http://www.index-j.co.jp/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜製品一覧",
+    "url": "http://www.index-j.co.jp/products/list.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜会社情報",
+    "url": "http://www.index-j.co.jp/about.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜特注部品製造・加工",
+    "url": "http://www.index-j.co.jp/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "インデックスの特注品大幅採用は年々増加の一途を辿っています",
+    "url": "http://www.index-j.co.jp/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜カテゴリ・事例集",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "マシニングセンター＋平研＋ワイヤー加工 特注部品",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "平研＋ワイヤ加工＋エンドミル加工 特注部品",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "平研＋プロファイル研磨加工＋コーティング 特注部品",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "超硬＋内径放電＋円筒研磨＋ラップ仕上げ 特注部品",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "溶接＋マシニングセンター＋硬質クロムメッキ＋バフ研 特注部品",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注テーパねじ（PT3/8）",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "マシニングセンター＋平研＋ワイヤー＋放電加工 特注部品",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "マシニングセンター＋平面研磨加工 特注部品",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "設計製作品 特殊精密製作品 新素材加工品 樹脂成形加工品 切削工具加工部品 各種設計治工具 半導体製造装置部品 各種装置加工部品 大型機械部品加工 自動車エンジン関連部品 一般産業機械関連装置 各種歯車製作 各種機構部品 高密度微細部品 射出成形試作 開発試作 医療器具",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "クロム銅の旋盤＋フライス＋ヘリサート 特注部品",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜技術・設備情報",
+    "url": "http://www.index-j.co.jp/order/tech.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜プレス金型部品",
+    "url": "http://www.index-j.co.jp/products/pm/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜周辺機器",
+    "url": "http://www.index-j.co.jp/products/machine.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜自動車型用部品",
+    "url": "http://www.index-j.co.jp/products/car.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜技術データ",
+    "url": "http://www.index-j.co.jp/products/date.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜採用情報",
+    "url": "http://www.index-j.co.jp/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/order/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/order/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/pm/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/pm/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/order/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/order/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/products/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/products/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/order/products/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/order/products/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/order/order/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/order/order/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/pm/order/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/pm/order/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/pm/products/order/index.php",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜TOP",
+    "url": "http://www.index-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社インデックスは、お客様の製品に必要な金型部品、FA用部品や生産設備関連部品、製造副資材などを企画・製造・販売しています",
+    "url": "http://www.index-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜業務内容",
+    "url": "http://www.index-j.co.jp/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "その他関連金型メーカー及び生産設備メーカー 600社",
+    "url": "http://www.index-j.co.jp/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "金型材、型部品の一括受注・セット納入",
+    "url": "http://www.index-j.co.jp/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "金型材、治具プレート、装置用ベースなど、鋼種、材質、メーカー、サイズに関わらず1枚でもご希望どおりに仕上げてお届けします",
+    "url": "http://www.index-j.co.jp/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "各種電子部品・精機・電子機器（蛍光表示管・金型用部品・ラジコン機器等）の製造・販売",
+    "url": "http://www.index-j.co.jp/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型部品等を金属加工・研磨、センターブレス、内外径・内径・外径・外形、平面・円筒・施盤、精密加工部品の製作加工",
+    "url": "http://www.index-j.co.jp/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工、熱処理、プレス金型、金型部品、ボール盤、タッピング盤の製作加工",
+    "url": "http://www.index-j.co.jp/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "プレス周辺機器、金型部品の製作及び輸出入（ガススプリング）",
+    "url": "http://www.index-j.co.jp/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜製品情報",
+    "url": "http://www.index-j.co.jp/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "小物部品、リフター関連部品、吊り具、自動車型用部品、パンチ、パンチガイド＆ボタンダイ、パンチリテーナ、ボールロックパンチ＆リテーナ、成形加工用パンチ＆ダイ、超硬パンチ、ダイセット用パーツ、ホルダーガイドポスト、コイルスプリング、ガススプリング、ウレタンスプリング、プレシジョンプレート、ダイセット、省力化関連機器、放電加工用周辺機器、生産関連部品など",
+    "url": "http://www.index-j.co.jp/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "スライド部品、ヘムリンク部品、ダイ・ガイド、カムユニット、金型用小物部品、樹脂金型部品、金型保管部品、吊りフック、パネル位置決め部品、ワーク先行押さえピン、ワーク搬送用リフタ、ブランク型用部品",
+    "url": "http://www.index-j.co.jp/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "金型、自動機、精密機械、実験装置など、多様なジャンルで実績多数",
+    "url": "http://www.index-j.co.jp/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜製品一覧",
+    "url": "http://www.index-j.co.jp/products/list.php",
+    "pass": 1
+   },
+   {
+    "quote": "金型、自動機、精密機械、実験装置など、多様なジャンルで実績多数",
+    "url": "http://www.index-j.co.jp/products/list.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜会社情報",
+    "url": "http://www.index-j.co.jp/about.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜特注部品製造・加工",
+    "url": "http://www.index-j.co.jp/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜カテゴリ・事例集",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "ポスト 自動車型用位置決め関連部品 自動車型用搬送関連部品 自動車型用ガイド部品 ブシュ パンチ＆ダイ リテーナ 小物・周辺部品 プレート ウレタン カム 耐摩部品 セラミック コイルガイドユニット ガイド部品 ガススプリング 仕上げプレート・ブロック 検査治具用部品 吊り具 材料ガイドリフタ関連部品",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型用加工部品 ガラス金型用加工部品 ゴム金型用加工部品 鍛造金型用加工部品 鋳造金型用加工部品 IC半導体関連部品",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "シャフト ピン 治具 充填部品 ワッシャー スペーサー ブッシュ ローラ プーリー ギヤ カバー類 パネル類 ねじ スプリング ガイド/ホルダ プレート 特殊材料 ゴムパーツ カム ジョイント ベルト",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "マシニングセンター、平面研磨、治具研加工（板厚平行度：0.02以下）",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "研磨、ワイヤー、治具研加工（±0.01）",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "設計製作品 特殊精密製作品 新素材加工品 樹脂成形加工品 切削工具加工部品 各種設計治工具 半導体製造装置部品 各種装置加工部品 大型機械部品加工 自動車エンジン関連部品 一般産業機械関連装置 各種歯車製作 各種機構部品 高密度微細部品 射出成形試作 開発試作 医療器具",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜技術・設備情報",
+    "url": "http://www.index-j.co.jp/order/tech.php",
+    "pass": 1
+   },
+   {
+    "quote": "平面研削盤 円筒研削盤 内面研削盤 成形研削盤 治具研削盤 CNCプロファイルグラインダー CNCセンターレスグラインダー デッドツール ロータリー研磨機 プラノミラー ラップ盤 鏡面加工機 エッチングマシン 特別仕様専用機",
+    "url": "http://www.index-j.co.jp/order/tech.php",
+    "pass": 1
+   },
+   {
+    "quote": "※検査治具のベース、及びピン類",
+    "url": "http://www.index-j.co.jp/order/tech.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜プレス金型部品",
+    "url": "http://www.index-j.co.jp/products/pm/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜周辺機器",
+    "url": "http://www.index-j.co.jp/products/machine.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜自動車型用部品",
+    "url": "http://www.index-j.co.jp/products/car.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜技術データ",
+    "url": "http://www.index-j.co.jp/products/date.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜採用情報",
+    "url": "http://www.index-j.co.jp/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/order/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/order/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/pm/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/pm/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/order/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/order/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/products/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/products/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/order/products/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/order/products/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/order/order/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/order/order/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/pm/order/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/pm/order/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "特注・プレス金型部品｜株式会社インデックス｜エラー",
+    "url": "http://www.index-j.co.jp/products/pm/products/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "インデックスグループは、建設、社会インフラ、医療福祉、教育、再生エネルギーの分野においてプロジェクトの川上から川下までワンストップでサービスを提供します",
+    "url": "https://www.index-group.co.jp/group.html",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "設備や対応サイズ・材質・加工などを知りたい",
+    "url": "http://www.index-j.co.jp/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "金型材、治具プレート、装置用ベースなど、鋼種、材質、メーカー、サイズに関わらず1枚でもご希望どおりに仕上げてお届けします",
+    "url": "http://www.index-j.co.jp/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "スライド部品、ヘムリンク部品、ダイ・ガイド、カムユニット、金型用小物部品、樹脂金型部品、金型保管部品、吊りフック、パネル位置決め部品、ワーク先行押さえピン、ワーク搬送用リフタ、ブランク型用部品",
+    "url": "http://www.index-j.co.jp/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "金属・非鉄・樹脂・数量に関わらず精密部品加工を承ります",
+    "url": "http://www.index-j.co.jp/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "イオン交換樹脂NH-2",
+    "url": "http://www.index-j.co.jp/products/list.php",
+    "pass": 1
+   },
+   {
+    "quote": "金属・非鉄・樹脂・数量に関わらず精密部品加工を承ります",
+    "url": "http://www.index-j.co.jp/products/list.php",
+    "pass": 1
+   },
+   {
+    "quote": "経年変化する製品を材質・熱処理方法の修正提案で安定",
+    "url": "http://www.index-j.co.jp/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "ポスト 自動車型用位置決め関連部品 自動車型用搬送関連部品 自動車型用ガイド部品 ブシュ パンチ＆ダイ リテーナ 小物・周辺部品 プレート ウレタン カム 耐摩部品 セラミック コイルガイドユニット ガイド部品 ガススプリング 仕上げプレート・ブロック 検査治具用部品 吊り具 材料ガイドリフタ関連部品",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "設計製作品 特殊精密製作品 新素材加工品 樹脂成形加工品 切削工具加工部品 各種設計治工具 半導体製造装置部品 各種装置加工部品 大型機械部品加工 自動車エンジン関連部品 一般産業機械関連装置 各種歯車製作 各種機構部品 高密度微細部品 射出成形試作 開発試作 医療器具",
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "pass": 1
+   },
+   {
+    "quote": "・高周波焼入れ、浸炭、窒化、電気メッキ、セラミックコーディングなどの硬化層が薄いもの",
+    "url": "http://www.index-j.co.jp/products/date.php",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お客様のお問い合わせに対し、電話窓口で大半を解決いたします",
+    "url": "http://www.index-j.co.jp/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "窓口担当者とメール・電話のみでご希望の製品を供給可能",
+    "url": "http://www.index-j.co.jp/order/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail：tokyo@index-j.co.jp",
+    "url": "http://www.index-j.co.jp/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜株式会社インデックス（公式ホームページ）",
+    "url": "https://index-e.jp/contents/Contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "■返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください",
+    "url": "https://index-e.jp/contents/Contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "こちらのお問い合わせフォームからのセールス・勧誘等は固くお断わりいたします",
+    "url": "https://index-e.jp/contents/Contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | インデックス株式会社【建設プロジェクトマネジメント】",
+    "url": "https://www.index-group.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "インデックスまたはグループ会社へのお問い合わせ・ご相談などはお気軽にご連絡ください",
+    "url": "https://www.index-group.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "電話やメール、当サイトのフォームを利用した当社への売り込みの一切を固くお断りしています",
+    "url": "https://www.j-index.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールアドレスを使って利用者を検索する処理",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、メールアドレスの重複を禁止する場合に使用します",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "-- 顧客テーブルの「email」列にインデックスを作成する例",
+    "url": "https://note.com/kodai_code/n/nf3ec8aa09f85",
+    "pass": 3
+   },
+   {
+    "quote": "CREATE INDEX idx_customer_email",
+    "url": "https://note.com/kodai_code/n/nf3ec8aa09f85",
+    "pass": 3
+   },
+   {
+    "quote": "ON customers (email);",
+    "url": "https://note.com/kodai_code/n/nf3ec8aa09f85",
+    "pass": 3
+   },
+   {
+    "quote": "WHERE email = 'sample@example.com';",
+    "url": "https://note.com/kodai_code/n/nf3ec8aa09f85",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "スプリングユニット、NAAMS部品、焼結スライド部品など",
+    "url": "http://www.index-j.co.jp/products/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "プレシジョンプレート ASP23(粉末ハイス鋼)(仕上プレート)",
+    "url": "http://www.index-j.co.jp/products/list.php",
+    "pass": 1
+   },
+   {
+    "quote": "粉末ハイス鋼(キッカーパンチ)□SKS/□SKL",
+    "url": "http://www.index-j.co.jp/products/list.php",
+    "pass": 1
+   },
+   {
+    "quote": "粉末ハイス鋼(キッカーパンチTic処理)T-□SKS/T-□SKL",
+    "url": "http://www.index-j.co.jp/products/list.php",
+    "pass": 1
+   },
+   {
+    "quote": "粉末ハイス鋼キッカー(パンチブランク)XSKB",
+    "url": "http://www.index-j.co.jp/products/list.php",
+    "pass": 1
+   },
+   {
+    "quote": "粉末ハイス鋼パンチ(Tic処理)T-□SPS/T-□SPL",
+    "url": "http://www.index-j.co.jp/products/list.php",
+    "pass": 1
+   },
+   {
+    "quote": "SELECT * FROM users ORDER BY name;",
+    "url": "https://note.com/it_hero__/n/nfdf7cb6c9f8d",
+    "pass": 3
+   },
+   {
+    "quote": "SELECT * FROM users WHERE name LIKE '%郎'; -- 後方一致",
+    "url": "https://note.com/it_hero__/n/nfdf7cb6c9f8d",
+    "pass": 3
+   },
+   {
+    "quote": "SELECT * FROM users WHERE name LIKE '%田%'; -- 中間一致",
+    "url": "https://note.com/it_hero__/n/nfdf7cb6c9f8d",
+    "pass": 3
+   },
+   {
+    "quote": "SELECT * FROM users WHERE name LIKE '田%'; -- 前方一致はOK",
+    "url": "https://note.com/it_hero__/n/nfdf7cb6c9f8d",
+    "pass": 3
+   },
+   {
+    "quote": "SELECT * FROM users WHERE name <> '佐藤';",
+    "url": "https://note.com/it_hero__/n/nfdf7cb6c9f8d",
+    "pass": 3
+   },
+   {
+    "quote": "SELECT customer_code, customer_name",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "names[0] → 佐藤",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "names[1] → 鈴木",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "names[2] → 高橋",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "names[3]を参照すると、4番目の要素を要求することになります",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "WHERE email = 'sample@example.com';",
+    "url": "https://note.com/kodai_code/n/nf3ec8aa09f85",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 | インデックス株式会社【建設プロジェクトマネジメント】 — OVERVIEW 会社概要 TOP 会社概要 ... トップメッセージ MESSAGE 企業理念 PHILOSOPHY 会社概要 OVERVIEW 役員紹介 OFFICER 沿革 HISTORY 情報セキュリティ基本方針 SECURITY",
+    "url": "https://index-group.co.jp/overview.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業会社 | インデックス株式会社【建設プロジェクトマネジメント】 — インデックスグループは、建設、社会インフラ、医療福祉、教育、再生エネルギーの分野においてプロジェクトの川上から川下までワンストップでサービスを提供します。プロジェクトやフェーズ毎に会社や部署の垣根を超えて最適なチームを組成し、クライアントの事業価値の最大化を目指し ...",
+    "url": "https://www.index-group.co.jp/group.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社インデックス — 株式会社インデックスは、「エンジニアが安心して挑戦できる環境をつくる」をテーマに設立しました。 IT業界は、技術のトレンドや開発手法、プロジェクトの求められるスピードまで、日々アップデートされていきます。",
+    "url": "https://index-system.co.jp/会社概要/",
+    "pass": 3
+   },
+   {
+    "quote": "㈱インデックス - 喜ばれるiT企業、㈱ ... — Jan 6, 2025 · 中小企業様のご要望に対してより良いご提案をしながらオーダーメイドでのシステム開発を収める業務ソフト工場、パソコンやネットワークの導入・運用保守を行うPCお助けマン、インデックスはお客様のIT活用をトータルでサポートいたしております。",
+    "url": "https://www.indexnet.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "インデックス | TPM上場企業データベース | TPMナビ — 2. 事業の特徴 特徴1: ライフプランニング提案 不動産購入を検討していなかった顧客に対し、ライフプランニングを通じて家計改善や資産形成の視点から持ち家購入を提案し、潜在的なニーズを掘り起こす独自のビジネスモデルを構築しています。",
+    "url": "https://tpm.ipo-navi.jp/db/in-dex",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社インデックス（公式ホームページ）お問い合わせ | インデックス株式会社【建設プロジェクトマネジメント...お問い合わせ | インデックス株式会社お問い合わせ | 株式会社インデックスお問い合わせ - Index Exchangeお問い合わせ | 株式会社INDEXインデックス | お問い合わせ — 回答に時間がかかる場合がありますので、お急ぎの方はお電話にてお問い合わせください。 返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください。 お電話でのお問い合わせ 03-6435-9933 受付時間｜9:00 - 18:00 お問い合わせ項目 貴社名 お名前 メールアドレス メールアドレス（確認用） 電話番号 お問い合わせ内容 電話やメール、当サイトのフォームを利用した当社への売り込みの一切を固くお断りしています。 当社のご提供するサービスに",
+    "url": "https://index-e.jp/contents/Contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | インデックス株式会社【建設プロジェクトマネジメント... — お電話でのお問い合わせ 03-6435-9933 受付時間｜9:00 - 18:00 お問い合わせ項目 貴社名 お名前 メールアドレス メールアドレス（確認用） 電話番号 お問い合わせ内容",
+    "url": "https://www.index-group.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | インデックス株式会社 — 電話やメール、当サイトのフォームを利用した当社への売り込みの一切を固くお断りしています。 当社のご提供するサービスに関する事以外のお問合せに関してはご対応出来かねます事、ご了承ください。",
+    "url": "https://www.j-index.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社インデックス — ご用件 お問い合わせ *お名前 *メールアドレス *電話番号 *お問い合わせ内容 当社 プライバシーポリシー にご同意頂ける場合は、 「個人情報の取り扱いに同意する」にチェックをお願いいたします。",
+    "url": "https://index-design.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "インデックスとは？SEO初心者が知っておきたい仕組みと確認方法 Oct 1, 2026 · インデックスとは何かをSEO初心者向けに解説。 クロールとの違い、登録されない原因、Google Search Consoleでの確認方法まで紹介します。 「記事を書いたのに、Google検索で見つからない……」",
+    "url": "https://note.com/hidesuke_worklab/n/n87e3425c6151",
+    "pass": 3
+   },
+   {
+    "quote": "インデックス（索引）をわかりやすく解説（B+木・ハッシュ） Jul 30, 2026 · 「B+木（ビープラスツリー）とハッシュの違い」から、「インデックスが効かなくなるNGな書き方（アンチパターン）」まで、初心者の方にもわかりやすく説明しています。 応用情報技術者試験の頻出テーマでもあるので、資格対策にもぜひ活用してください。",
+    "url": "https://note.com/it_hero__/n/nfdf7cb6c9f8d",
+    "pass": 3
+   },
+   {
+    "quote": "【SE単語】インデックスとは？データを効率よく探すための仕組みをや... Jul 9, 2026 · インデックスが設定されていれば、顧客番号とデータの場所を整理した情報を利用して、目的のデータへ効率よくたどり着けます。 プログラムにおけるインデックス プログラムでは、配列やリストに保存されたデータの位置を表す番号として使われます。",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "インデックス（DB）について｜Kou Aug 2, 2025 · こうした検索の遅延を解消するために利用されるのが インデックス です。 インデックスは、データの「探しやすさ」を飛躍的に向上させ、システム全体のパフォーマンスを支える重要な仕組みです。",
+    "url": "https://note.com/kodai_code/n/nf3ec8aa09f85",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "インデックスとは？SEO初心者が知っておきたい仕組みと確認方法｜ひですけ｜在宅ワーク実践ラボ",
+    "url": "https://note.com/hidesuke_worklab/n/n87e3425c6151",
+    "pass": 3
+   },
+   {
+    "quote": "インデックスとは？SEO初心者が知っておきたい仕組みと確認方法",
+    "url": "https://note.com/hidesuke_worklab/n/n87e3425c6151",
+    "pass": 3
+   },
+   {
+    "quote": "インデックスとは何かをSEO初心者向けに解説。クロールとの違い、登録されない原因、Google Search Consoleでの確認方法まで紹介します。",
+    "url": "https://note.com/hidesuke_worklab/n/n87e3425c6151",
+    "pass": 3
+   },
+   {
+    "quote": "「記事を書いたのに、Google検索で見つからない……」",
+    "url": "https://note.com/hidesuke_worklab/n/n87e3425c6151",
+    "pass": 3
+   },
+   {
+    "quote": "在宅ワークでWeb記事やブログを制作していると、こんな疑問を持つことがあります。",
+    "url": "https://note.com/hidesuke_worklab/n/n87e3425c6151",
+    "pass": 3
+   },
+   {
+    "quote": "SEO対策では「検索順位を上げること」に目が向きがちですが、その前に知っておきたい基本があります。",
+    "url": "https://note.com/hidesuke_worklab/n/n87e3425c6151",
+    "pass": 3
+   },
+   {
+    "quote": "せっかく時間をかけて記事を作っても、検索エンジンにページが登録されていなければ、検索結果に表示される対象になりません。",
+    "url": "https://note.com/hidesuke_worklab/n/n87e3425c6151",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、SEO初心者やひとりでWeb制作をしている人に向けて、インデックスの意味から確認方法まで、できるだけシンプルに整理します。",
+    "url": "https://note.com/hidesuke_worklab/n/n87e3425c6151",
+    "pass": 3
+   },
+   {
+    "quote": "インデックス（索引）をわかりやすく解説（B+木・ハッシュ）｜IT HERO",
+    "url": "https://note.com/it_hero__/n/nfdf7cb6c9f8d",
+    "pass": 3
+   },
+   {
+    "quote": "インデックス（索引）をわかりやすく解説（B+木・ハッシュ）",
+    "url": "https://note.com/it_hero__/n/nfdf7cb6c9f8d",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、データベースを高速化する「インデックス（索引）」の仕組みについて解説します。「B+木（ビープラスツリー）とハッシュの違い」から、「インデックスが効かなくなるNGな書き方（アンチパターン）」まで、初心者の方にもわかりやすく説明しています。応用情報技術者試験の頻出テーマでもあるので、資格対策にもぜひ活用してください。",
+    "url": "https://note.com/it_hero__/n/nfdf7cb6c9f8d",
+    "pass": 3
+   },
+   {
+    "quote": "YouTubeでも動画で解説していますので、動画で学びたい方はこちらもどうぞ！",
+    "url": "https://note.com/it_hero__/n/nfdf7cb6c9f8d",
+    "pass": 3
+   },
+   {
+    "quote": "応用情報技術者試験「データベース分野」の対策コースをUdemyで公開中です。イラストとアニメーションで仕組みから丁寧に解説しています。",
+    "url": "https://note.com/it_hero__/n/nfdf7cb6c9f8d",
+    "pass": 3
+   },
+   {
+    "quote": "【応用情報技術者試験】データベース分野・午前（科目A）完全攻略コース",
+    "url": "https://note.com/it_hero__/n/nfdf7cb6c9f8d",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.udemy.com/course/applied-information-technology-database-master-a/",
+    "url": "https://note.com/it_hero__/n/nfdf7cb6c9f8d",
+    "pass": 3
+   },
+   {
+    "quote": "1. インデックスとは「フルスキャンの絶望」を回避する仕組み",
+    "url": "https://note.com/it_hero__/n/nfdf7cb6c9f8d",
+    "pass": 3
+   },
+   {
+    "quote": "【SE単語】インデックスとは？データを効率よく探すための仕組みをやさしく解説｜エンジニアの教科書@暁詞",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "【SE単語】インデックスとは？データを効率よく探すための仕組みをやさしく解説",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "「検索が遅いので、インデックスを追加してください」",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "「この項目にはインデックスが設定されていますか？」",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "ITの現場では、このように「インデックス」という言葉が会議、チャット、設計書、ソースコード、障害調査などに登場します。",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、インデックスは使われる分野によって意味が少し異なります。",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "データベースでは、データを速く検索するための仕組みを指します。一方、プログラムでは、配列などの何番目にデータがあるかを示す番号として使われます。",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、インデックスの基本的な意味を整理したうえで、特に現場で重要になるデータベースのインデックスを中心に、仕組みや注意点を初心者向けに解説します。",
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "pass": 3
+   },
+   {
+    "quote": "システムでは、顧客情報、在庫データ、取引履歴など、大量のデータを扱うことが一般的です。",
+    "url": "https://note.com/kodai_code/n/nf3ec8aa09f85",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば顧客リストが数件ならすぐに検索できますが、数十万件・数百万件ともなると、検索に数秒以上かかり、業務のスピードや顧客対応の品質に直結します。",
+    "url": "https://note.com/kodai_code/n/nf3ec8aa09f85",
+    "pass": 3
+   },
+   {
+    "quote": "こうした検索の遅延を解消するために利用されるのが",
+    "url": "https://note.com/kodai_code/n/nf3ec8aa09f85",
+    "pass": 3
+   },
+   {
+    "quote": "です。インデックスは、データの「探しやすさ」を飛躍的に向上させ、システム全体のパフォーマンスを支える重要な仕組みです。",
+    "url": "https://note.com/kodai_code/n/nf3ec8aa09f85",
+    "pass": 3
+   },
+   {
+    "quote": "イメージとしては、本の最後にある「索引」を思い浮かべてください。索引があれば知りたい単語がどのページにあるかすぐにわかります。同じように、インデックスを使えばデータベースは必要な情報を直接特定でき、不要なデータを一つひとつ確認する必要がありません。",
+    "url": "https://note.com/kodai_code/n/nf3ec8aa09f85",
+    "pass": 3
+   },
+   {
+    "quote": "例を挙げると、電話帳を名前順に並べたリストを想像してください。名前の最初の文字ごとに分けて並んでいるため、目的の人を効率的に探せます。",
+    "url": "https://note.com/kodai_code/n/nf3ec8aa09f85",
+    "pass": 3
+   },
+   {
+    "quote": "同じ仕組みをデータベースに取り入れたものがインデックスです。",
+    "url": "https://note.com/kodai_code/n/nf3ec8aa09f85",
+    "pass": 3
+   },
+   {
+    "quote": "技術的には「B+木」や「ハッシュテーブル」などのアルゴリズムが使われていますが、初学者の段階では「データを賢く並べ替えて、最短ルートで探せる仕組み」と理解すれば十分です。",
+    "url": "https://note.com/kodai_code/n/nf3ec8aa09f85",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "あび@インデックス投資 (@abi_index) / X インデックス投資信託の基準価額【速報値】をお知らせします 基準日: 2026/11/27 MSCI (オルカン 先進国)/S&P500/NASDAQ100/FANG+/SOX/SCHD/ゴールド/その他 (ゴルプラ M7 Zテック メガ10) [ MSCI🌎 ] eMAXIS Slim全世界株式 (オール・カントリー) 予想基準価額: 35,545 +181 (+0.51%)📈",
+    "url": "https://x.com/abi_index",
+    "pass": 3
+   },
+   {
+    "quote": "ポストが表示されない場合のヘルプ | X ヘルプセンター 1週間以上経過しているポストは、インデックスの容量制限によってタイムラインや検索に表示されない場合があります。 古いポストが削除されているわけではありませんが、常に表示されるとは限りません。 プロフィールに表示されるポスト数が間違って ...",
+    "url": "https://help.x.com/ja/using-x/missing-posts",
+    "pass": 3
+   },
+   {
+    "quote": "深蒼インデックス（β） (@azure_index) / X May 2, 2026 · 深蒼インデックス（β） @azure_index Show translation ツイッター上のファンアートを検索できるWebサービス「深蒼インデックス」の運営アカウントです 掲載停止のリクエストはリプライかDMにて対応します az.mgcup.net",
+    "url": "https://x.com/azure_index",
+    "pass": 3
+   },
+   {
+    "quote": "あまり知られてないけど、かなり重要な仕様「インデックス」徹底解説 ... Aug 26, 2026 · そんな重要な仕様がありました！ その名も「インデックス Xの公開アルゴリズムを読み解くシリーズ第6回です。 まず最初に、前回のお詫びから始めさせてください。 第5回で「おすすめができるまでの9ステップ」を書きました。",
+    "url": "https://x.com/FFBuncho/article/2092442718610022666",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.index-j.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/service.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/list.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/about.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/order/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/order/case.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/order/tech.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/pm/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/machine.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/car.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/date.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/recruit.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/order/index.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/products/index.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/order/products/index.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/order/order/index.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/pm/order/index.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/pm/products/index.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/order/order/index.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/order/products/index.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/products/order/index.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/products/products/index.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/order/products/order/index.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/order/products/products/index.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/order/order/products/index.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/order/order/order/index.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/pm/order/order/index.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/pm/order/products/index.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/pm/products/order/index.php",
+    "status": "http_404",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.index-j.co.jp/products/image/h-logo.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/image/products_list.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/image/products_data.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/image/order_case_bnr.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/image/order_machine_bnr.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/image/f_logo.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/pm/image/h-logo.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/pm/image/products_pm_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/pm/image/products_pm_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/pm/image/products_pm_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/pm/image/products_pm_04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.index-j.co.jp/products/pm/image/products_pm_05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lead-ems.com/pcba-list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kiban-implementation.com/genre/small-lot-best3/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://index-group.co.jp/overview.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.index-group.co.jp/group.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://index-system.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://index-e.jp/contents/Contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.index-group.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.j-index.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hidesuke_worklab/n/n87e3425c6151",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/it_hero__/n/nfdf7cb6c9f8d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kodai_code/n/nf3ec8aa09f85",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/abi_index",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://help.x.com/ja/using-x/missing-posts",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/azure_index",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FFBuncho/article/2092442718610022666",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "インデックス 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ipros.com/cg1/成形/小ロット/",
+    "https://www.lead-ems.com/pcba-list/",
+    "https://kiban-implementation.com/genre/small-lot-best3/",
+    "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://kouno-ss.com/small-lot/",
+    "https://mono.ipros.com/cg1/試作/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "インデックス 会社概要 事業内容",
+   "results": [
+    "https://index-group.co.jp/overview.html",
+    "https://www.index-group.co.jp/group.html",
+    "https://index-system.co.jp/会社概要/",
+    "https://www.indexnet.co.jp/",
+    "https://tpm.ipo-navi.jp/db/in-dex",
+    "https://index-japan.jp/company",
+    "https://index-system.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "インデックス お問い合わせ メール",
+   "results": [
+    "https://index-e.jp/contents/Contact.html",
+    "https://www.index-group.co.jp/contact/",
+    "https://www.j-index.co.jp/contact/",
+    "https://index-design.jp/contact/",
+    "https://www.indexexchange.com/ja/contact/",
+    "https://indexgroup.co.jp/contact",
+    "http://www.index-net.co.jp/contact/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com インデックス",
+   "results": [
+    "https://note.com/hidesuke_worklab/n/n87e3425c6151",
+    "https://note.com/it_hero__/n/nfdf7cb6c9f8d",
+    "https://note.com/akatsuka_loveu/n/nf681dd42b052",
+    "https://note.com/kodai_code/n/nf3ec8aa09f85",
+    "https://note.com/super_manjirow/n/n1ae6a79c7a74",
+    "https://note.com/re_birth_ai/n/n1eba2c649627",
+    "https://note.com/legal_seal5234/n/nc81e5acb2995"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com インデックス",
+   "results": [
+    "https://x.com/abi_index",
+    "https://docs.x.com/x-for-websites/overview",
+    "https://help.x.com/ja/using-x/missing-posts",
+    "https://x.com/indexofficial1",
+    "https://help.x.com/en/using-x/how-to-use-hashtags",
+    "https://transparency.x.com/en/reports/dsa-transparency-report",
+    "https://transparency.x.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com インデックス",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com インデックス",
+   "results": [
+    "https://www.facebook.com/INDEXDubai/",
+    "https://www.facebook.com/index.php/?lang=swe",
+    "https://l.facebook.com/",
+    "https://l.facebook.com/marketplace/tampa/valve-index-virtual-reality-headsets-controllers/",
+    "https://business.facebook.com/groups/codecademylondon/",
+    "https://developers.facebook.com/docs/audience-network/reference/android/?version=v6.21.0",
+    "https://developers.facebook.com/support"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "インデックス note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://note.com/index_note/n/n20736cee9bdb",
+    "https://note.com/kunikun_boss/n/n4eea3bfd6ad9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "インデックス X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/インデックス投信",
+    "https://x.com/azure_index",
+    "https://x.com/FFBuncho/article/2092442718610022666",
+    "https://wwwainote-lab.com/entry/20260520/1779283861",
+    "https://help.x.com/ja/using-x/edit-post",
+    "https://fitly.pics/blog/x-twitter-post-tips",
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://tweetan.net/x-4k-high-quality-upload/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部17頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部17頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部17頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部17頁・検索9回）"
+ }
+}

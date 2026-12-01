@@ -1,0 +1,1187 @@
+{
+ "name": "Franka Robotics",
+ "aliases": [],
+ "context": "旧営業リスト｜Education / Childcare｜AI送信済み",
+ "researched_at": "2026-12-01T09:45:34.299433+00:00",
+ "official_url": "https://franka.de/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：2016",
+    "url": "https://robot.digirise.ai/ja/companies/franka-robotics",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Product Documentation",
+    "url": "https://franka.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is to enable the growing community of robotics and AI professionals to shape a pivotal moment in human evolution: giving AI a robot body. We achieve this by developing the reference robotics platform that facilitates big-thinkers to explore, collaborate, create and share – thereby driving continuous advancements in robotics and AI.",
+    "url": "https://franka.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Franka Robotics’ endeavor is contributing to a bright future where capable AI-powered robots coexist and work alongside us, enhancing everyone’s lives and progressing society.",
+    "url": "https://franka.de/",
+    "pass": 1
+   },
+   {
+    "quote": "research in robotics and AI to practical applications and educational resources.",
+    "url": "https://franka.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Provably safe and efficient motion planning with uncertain human dynamics",
+    "url": "https://franka.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Learning pregrasp manipulation of objects from ungraspable poses",
+    "url": "https://franka.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Documentation",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "We are proud to collaborate with a network of dedicated partners who share our passion for robotics and innovation. This page provides an overview on our current, authorized sales partners.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Partner in the field of trade and production of components for assembly technology.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Camp Tecnológico is a company specialized in robotics, Training, Sales and Support . We offer solutions with Cobots and service-robots, on sale or for rent, for Universities, Tech Centers and Companies.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Catalyx is a global leader in machine vision and automation, offering tailored solutions for life sciences, consumer goods, and logistics. With 35+ years of expertise, they enhance quality, streamline processes, and support scaling operations.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "CEIT is a tech leader driving productivity and efficiency in industrial enterprises, specializing in internal logistics automation, production optimization, and smart factory solutions for Industry 4.0.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Edu4Industry provides universities and engineering schools with advanced robotics and automation tools to enhance teaching and research. They support academic institutions in addressing Industry 4.0 challenges, preparing future engineers and fostering innovation.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Generation Robots leads in distributing programmable robots for education, research, and professionals in Europe. It also integrates autonomous robots for industries like nuclear, aerospace, and transport.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Husarion is a leading robotics company specializing in autonomous mobile robots and UGV platforms, including ROSbot series and Panther. It provides scalable solutions for research, education, and industry.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Our company has been serving all sectors of the industry since 1997 with excellent products, solutions and services.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Our company was founded to come up with appropriate solutions for the industry with equipment, service, spare parts and consumables, meant to reduce maintenance costs and costs in general.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "TOD Systems delivers innovative cobotic solutions for R&D, integrating Franka platforms to accelerate prototyping, boost productivity, and drive digital transformation in AI, automation, and Industry 4.0/5.0: full-customised, secure-connected, scalable, modular, user-friendly advanced cobots empowering research teams worldwide.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Unbound XR is a leading European supplier of Robotics, XR, VR and AR hardware, providing businesses with expert advice, fast delivery, implementation support and tailored solutions for professional use.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "WiredWorkers is a brand-independent robotics integrator based in Wehl, the Netherlands, founded in 2016. We design and implement cobot and robot automation for SMEs, including Plug and Produce cells for palletizing, case erecting and machine tending.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "GW Advanced Engineering offers machine, equipment, and full integration services for industrial automation, providing quality solutions and technical expertise to improve productivity. They ensure 24-hour support in Thailand with 10 specialized engineers.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Chenlux, with 12 years of TFT-LCD experience, offers automation solutions like AGVs, mobile robots, and warehouse management. As a Franka Robotics partner, it provides engineering and support in Taiwan.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "j-mex, based in Taiwan, develops full-body inertial motion capture systems that bridge human motion and robotic control. With 20 years of experience in motion sensing technology, we support real-time teleoperation, robot control, and simulation training workflows in NVIDIA Isaac Sim.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Ryosan contributes to your product development efforts by effectively utilizing technical expertise and system technologies that have been cultivated over many years.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Clearpath Robotics is a global leader in unmanned vehicle robotics, providing hardware, software, and services for self-driving vehicle development. They serve industries like materials handling, mining, and agriculture, working with over 500 brands in 40 countries.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Motivo Engineering specializes in rapid product development and end-to-end solutions across industries like AgTech, aerospace, and robotics. They handle design, engineering, prototyping, and low-volume production, delivering innovative solutions quickly.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "NVIDIA Corporation is a leader in visual computing technology, creating products that enhance interactive experiences on various computing platforms. Based in Santa Clara, it employs over 1,900 people globally.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Vention provides an AI-powered full-stack automation platform that combines modular hardware and intuitive software to design, program, deploy, and operate industrial automation cells in days. With more than 25,000 machines deployed globally, Vention enables manufacturers to build turnkey or custom robotic applications, now including solutions powered by Franka Robotics.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "EdNex transforms education and industry training with experiential, future-ready learning environments. Serving universities, research centers, vocational institutes, industries, and K-12, EdNex delivers advanced STEM, AI, IoT, and Industry 4.0 ecosystems—from robotics labs to digital platforms—equipping learners and educators with essential 21st-century skills.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Leader Edutech, part of the Leader Healthcare Group and based in Dubai, delivers innovative education solutions and hands-on training in AI, robotics, and engineering. Offering end-to-end services from lab setup to support, it serves schools, universities, and corporates across the Middle East, fostering practical STEM and future-ready skills aligned with regional goals like UAE Vision 2030.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Link Gulf LLC has been the ME region for over 15 years, we deliver research and educational equipment to private institutes along with government and universities across the Middle East.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Product Documentation",
+    "url": "https://franka.de/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Product Documentation",
+    "url": "https://franka.de/company",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is to enable the growing community of robotics and AI professionals to shape a pivotal moment in human evolution: giving AI a robot body. We achieve this by developing the reference robotics platform that facilitates big-thinkers to explore, collaborate, create and share – thereby driving continuous advancements in robotics and AI.",
+    "url": "https://franka.de/company",
+    "pass": 1
+   },
+   {
+    "quote": "Franka Robotics’ endeavor is contributing to a bright future where capable AI-powered robots coexist and work alongside us, enhancing everyone’s lives and progressing society.",
+    "url": "https://franka.de/company",
+    "pass": 1
+   },
+   {
+    "quote": "CONFERENCES, MILESTONES, PRODUCT LAUNCHES",
+    "url": "https://franka.de/company",
+    "pass": 1
+   },
+   {
+    "quote": "FOLLOW US AND OUR COMMUNITY’S PROGRESS",
+    "url": "https://franka.de/company",
+    "pass": 1
+   },
+   {
+    "quote": "Stay updated with the latest developments, breakthroughs, and happenings in the world of robotics. Here, you'll find information about our recent projects, upcoming events, and industry news.",
+    "url": "https://franka.de/company",
+    "pass": 1
+   },
+   {
+    "quote": "We are proud to collaborate with a network of dedicated partners who share our passion for robotics and innovation. This page provides resources and information for our current and prospective sales partners.",
+    "url": "https://franka.de/company",
+    "pass": 1
+   },
+   {
+    "quote": "Product Documentation",
+    "url": "https://franka.de/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Our robot platform is designed to support a wide range of applications, providing advanced tools and an intuitive interface that make it easy to use and integrate with various systems. With its flexibility and reliability, it enables groundbreaking possibilities across multiple fields.",
+    "url": "https://franka.de/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "https://prtimes.jp/main/html/rd/p/000000026.000162992.html",
+    "url": "https://robot.digirise.ai/ja/companies/franka-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "https://franka.de/news/franka-robotics-celebrates-production-of-1000th-fr3-robot",
+    "url": "https://robot.digirise.ai/ja/companies/franka-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "FRANKA PRODUCTION 3",
+    "url": "https://www.franka.cn/",
+    "pass": 3
+   },
+   {
+    "quote": "Franka Production 3 是获得行业认证的设备，通过简单的操作和直观的界面，将生产工艺和专业知识轻松转化为机器人自动化",
+    "url": "https://www.franka.cn/",
+    "pass": 3
+   },
+   {
+    "quote": "Franka机器人共有两大王牌产品——Franka Robotics Research 3和Franka Production 3，FR3主要应用于科研领域，FP3主要应用于工业领域",
+    "url": "https://www.pnprobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "【PNP具身风向CVPR】CVPR 2026 转变：研究焦点已经从“看懂世界”转向“理解并操作世界”",
+    "url": "https://www.pnprobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "01CVPR 2026会议概况与研究风向CVPR 2026于2026年6月3日至7日在美国丹佛（Denver）",
+    "url": "https://www.pnprobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CVPR 2026**的变化是：计算机视觉正从“感知智能”迈向“具身智能”，VLA、世界模型、空间智能和可扩展机器人学习成为未来3—5年的核心研究方向，而机器人",
+    "url": "https://www.pnprobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "【PNP具身解读】CVPR2026｜北京大学等部署 Robo‑Dopamine：给机器人奖励装上 “多巴胺奖励机制”",
+    "url": "https://www.pnprobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CVPR2026｜北京大学给机器人奖励装上 “多巴胺奖励机制”在机器人强化",
+    "url": "https://www.pnprobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We provides Franka Robots(FR3 or panda) datasets collection solution",
+    "url": "https://www.pnprobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Manus Metagloves Pro 手套",
+    "url": "https://www.pnprobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Manus Metagloves Pro Haptic",
+    "url": "https://www.pnprobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "联系邮箱：sales@pnprobotics.com",
+    "url": "https://www.pnprobotics.com/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Franka Robotics is a German, research-driven robotics company headquartered in Munich and operating globally. Founded in 2016, it is part of Agile Robots since 2023.",
+    "url": "https://franka.de/",
+    "pass": 1
+   },
+   {
+    "quote": "ERNI is a Swiss-rooted software engineering company delivering method-based, cost-efficient solutions tailored to local needs. Founded in 1994, it now operates with 800+ employees across 18 locations in 8 countries.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Leader Edutech, part of the Leader Healthcare Group and based in Dubai, delivers innovative education solutions and hands-on training in AI, robotics, and engineering. Offering end-to-end services from lab setup to support, it serves schools, universities, and corporates across the Middle East, fostering practical STEM and future-ready skills aligned with regional goals like UAE Vision 2030.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you are an engineer or a designer, a manager or a developer, become part of this group of talented people – we will further enrich our diverse set of backgrounds and expertise, and continue to grow together.",
+    "url": "https://franka.de/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Franka Robotics is a German, research-driven robotics company headquartered in Munich and operating globally. Founded in 2016, it is part of Agile Robots since 2023.",
+    "url": "https://franka.de/company",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you are an engineer or a designer, a manager or a developer, become a part of this group of talented people - we will further enrich our diverse set of backgrounds and expertise, and continue to grow together.",
+    "url": "https://franka.de/company",
+    "pass": 1
+   },
+   {
+    "quote": "Become a part of our partner network and help us shape the future of robotics together.",
+    "url": "https://franka.de/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "ベルシステム24、富士ソフトサービスビューロの完全子会社化で基本合意",
+    "url": "https://dispatchinet.com/2026/10/31/%E3%83%9F%E3%83%A9%E3%82%A4%E3%83%93%E3%83%83%E3%83%88%E3%80%81%E7%8B%ACagile-robots%E3%83%BBfranka-robotics%E3%81%A8%E5%9B%BD%E5%86%85%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84/",
+    "pass": 3
+   },
+   {
+    "quote": "非上場（Agile Robots AG傘下・2023年11月に買収）",
+    "url": "https://robot.digirise.ai/ja/companies/franka-robotics",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "CEIT is a tech leader driving productivity and efficiency in industrial enterprises, specializing in internal logistics automation, production optimization, and smart factory solutions for Industry 4.0.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Generation Robots leads in distributing programmable robots for education, research, and professionals in Europe. It also integrates autonomous robots for industries like nuclear, aerospace, and transport.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "NAS delivers advanced robotics and automation solutions for the educational, research, and industrial sectors, backed by more than 20 years of experience and ISO 9001:2015 certification. We combine cutting‑edge technology with tailor‑made system design and build long‑term partnerships that drive real innovation.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Vision is a mechanical engineering company specializing in laser technology, special plant engineering, and factory planning. With over 30 years of industry experience, they focus on innovative ideas and technologies for their customers.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "GW Advanced Engineering offers machine, equipment, and full integration services for industrial automation, providing quality solutions and technical expertise to improve productivity. They ensure 24-hour support in Thailand with 10 specialized engineers.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Chenlux, with 12 years of TFT-LCD experience, offers automation solutions like AGVs, mobile robots, and warehouse management. As a Franka Robotics partner, it provides engineering and support in Taiwan.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2017, Inrovo creates customized software and hardware solutions for businesses in manufacturing, logistics, and food & beverage sectors, specializing in robotics, AI, and IoT end-to-end solutions.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "ROAS Inc. specializes in total robot solutions, offering industrial, ROS-based, and service robot solutions. With extensive experience in ROS integration and factory/warehouse automation, they deliver tailored systems.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Motivo Engineering specializes in rapid product development and end-to-end solutions across industries like AgTech, aerospace, and robotics. They handle design, engineering, prototyping, and low-volume production, delivering innovative solutions quickly.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Vention provides an AI-powered full-stack automation platform that combines modular hardware and intuitive software to design, program, deploy, and operate industrial automation cells in days. With more than 25,000 machines deployed globally, Vention enables manufacturers to build turnkey or custom robotic applications, now including solutions powered by Franka Robotics.",
+    "url": "https://franka.de/partners",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ミライビット、Agile Robots・Franka Roboticsと国内の販売代理店契約を締結 ロボットアームやヒューマノイドなどを取り扱い | ロボスタ - ロボット･AI情報WEBマガジン",
+    "url": "https://robotstart.info/article/2026/11/02/382589.html",
+    "pass": 3
+   },
+   {
+    "quote": "ミライビット株式会社は、ドイツ・ミュンヘンを拠点とするロボティクス企業Agile Robots SE（以下、Agile Robots）、および同社グループのFranka Robotics GmbH（以下、Franka Robotics）と、日本国内における販売代理店契約を締結したと発表した",
+    "url": "https://robotstart.info/article/2026/11/02/382589.html",
+    "pass": 3
+   },
+   {
+    "quote": "本契約により、ミライビットは両社の全製品ラインを日本国内で取り扱い、機種の選定から導入、運用開始後の研究開発まで、製品サポートと技術サポートを一貫して提供する",
+    "url": "https://robotstart.info/article/2026/11/02/382589.html",
+    "pass": 3
+   },
+   {
+    "quote": "ミライビットはこれらの全製品ラインを日本国内で取り扱う",
+    "url": "https://robotstart.info/article/2026/11/02/382589.html",
+    "pass": 3
+   },
+   {
+    "quote": "上海のパートナーサミットに日本代表として参加",
+    "url": "https://robotstart.info/article/2026/11/02/382589.html",
+    "pass": 3
+   },
+   {
+    "quote": "2026年10月15日、Agile RobotsとFranka Roboticsが中国・上海で開催した「2026 APAC Strategic Partner Summit」に、ミライビット代表のGengtian Shi氏が日本のパートナーとして参加した",
+    "url": "https://robotstart.info/article/2026/11/02/382589.html",
+    "pass": 3
+   },
+   {
+    "quote": "ミライビットは両社と連携しながら、日本市場での製品導入とサポート体制の構築を進める",
+    "url": "https://robotstart.info/article/2026/11/02/382589.html",
+    "pass": 3
+   },
+   {
+    "quote": "自社のフィジカルAI研究開発で培った実機データ収集・AI学習の知見と両社の製品を組み合わせ、日本におけるフィジカルAIの研究開発と社会実装を後押しする考えだ",
+    "url": "https://robotstart.info/article/2026/11/02/382589.html",
+    "pass": 3
+   },
+   {
+    "quote": "■自民党ロボット議連・山田太郎事務局長が語る『日本のフィジカルAI開発戦略』",
+    "url": "https://robotstart.info/article/2026/11/02/382589.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本はフィジカルAIでどう勝つのか ～ロボット議連・山田太郎事務局長が語る「AIロボティクス戦略」実行フェーズ～",
+    "url": "https://robotstart.info/article/2026/11/02/382589.html",
+    "pass": 3
+   },
+   {
+    "quote": "【オンラインセミナー#30】日本はフィジカルAIでどう勝つのか ～ロボット議連・山田太郎事務局長が語る「AIロボティクス戦略」実行フェーズ～",
+    "url": "https://robotstart.info/article/2026/11/02/382589.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本が強みを持つ産業用ロボットや製造業、部品・制御技術を、ロボット基盤モデルの開発や実世界データの収集・活用にどう結びつけ、国際競争力を高めていくのか",
+    "url": "https://robotstart.info/article/2026/11/02/382589.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本では約30年前から、人と共存するヒューマノイドの研究開発が進められてきました",
+    "url": "https://robotstart.info/article/2026/11/02/382589.html",
+    "pass": 3
+   },
+   {
+    "quote": "ロボスタ・オンラインセミナーとして、警備・点検などの業務用ロボットを社会実装し、国産セミヒューマノイド「ugo Nova」の開発を進めるugo株式会社の松井健CEOをお招きして「",
+    "url": "https://robotstart.info/article/2026/11/02/382589.html",
+    "pass": 3
+   },
+   {
+    "quote": "ミライビット、独Agile Robots・Franka Roboticsと国内販売代理店契約 研究用ロボットからヒューマノイドまで全製品ラインを取り扱い - dispatchnet",
+    "url": "https://dispatchinet.com/2026/10/31/%E3%83%9F%E3%83%A9%E3%82%A4%E3%83%93%E3%83%83%E3%83%88%E3%80%81%E7%8B%ACagile-robots%E3%83%BBfranka-robotics%E3%81%A8%E5%9B%BD%E5%86%85%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84/",
+    "pass": 3
+   },
+   {
+    "quote": "ミライビット、独Agile Robots・Franka Roboticsと国内販売代理店契約 研究用ロボットからヒューマノイドまで全製品ラインを取り扱い",
+    "url": "https://dispatchinet.com/2026/10/31/%E3%83%9F%E3%83%A9%E3%82%A4%E3%83%93%E3%83%83%E3%83%88%E3%80%81%E7%8B%ACagile-robots%E3%83%BBfranka-robotics%E3%81%A8%E5%9B%BD%E5%86%85%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区に本社を置くミライビット株式会社は、ドイツ・ミュンヘンを拠点とするロボティクス企業Agile Robots SE、および同社グループのFranka Robotics GmbHの2社と、日本国内における販売代理店契約を結んだ",
+    "url": "https://dispatchinet.com/2026/10/31/%E3%83%9F%E3%83%A9%E3%82%A4%E3%83%93%E3%83%83%E3%83%88%E3%80%81%E7%8B%ACagile-robots%E3%83%BBfranka-robotics%E3%81%A8%E5%9B%BD%E5%86%85%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84/",
+    "pass": 3
+   },
+   {
+    "quote": "APACパートナーサミットに日本のパートナーとして参加",
+    "url": "https://dispatchinet.com/2026/10/31/%E3%83%9F%E3%83%A9%E3%82%A4%E3%83%93%E3%83%83%E3%83%88%E3%80%81%E7%8B%ACagile-robots%E3%83%BBfranka-robotics%E3%81%A8%E5%9B%BD%E5%86%85%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年10月15日には、Agile RobotsとFranka Roboticsが中国・上海で開いた「2026 APAC Strategic Partner Summit」に、ミライビット代表のGengtian Shi氏が日本のパートナーとして出席した",
+    "url": "https://dispatchinet.com/2026/10/31/%E3%83%9F%E3%83%A9%E3%82%A4%E3%83%93%E3%83%83%E3%83%88%E3%80%81%E7%8B%ACagile-robots%E3%83%BBfranka-robotics%E3%81%A8%E5%9B%BD%E5%86%85%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84/",
+    "pass": 3
+   },
+   {
+    "quote": "ミライビットは今後、両社と緊密に連携しながら、日本市場での製品導入とサポート体制の構築を進める",
+    "url": "https://dispatchinet.com/2026/10/31/%E3%83%9F%E3%83%A9%E3%82%A4%E3%83%93%E3%83%83%E3%83%88%E3%80%81%E7%8B%ACagile-robots%E3%83%BBfranka-robotics%E3%81%A8%E5%9B%BD%E5%86%85%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84/",
+    "pass": 3
+   },
+   {
+    "quote": "そのうえで、ロボットを届けるだけでなく、製品サポートと技術サポートの両面から、日本の顧客の研究開発や現場への導入が実際に動き出すところまで伴走していくとコメントした",
+    "url": "https://dispatchinet.com/2026/10/31/%E3%83%9F%E3%83%A9%E3%82%A4%E3%83%93%E3%83%83%E3%83%88%E3%80%81%E7%8B%ACagile-robots%E3%83%BBfranka-robotics%E3%81%A8%E5%9B%BD%E5%86%85%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84/",
+    "pass": 3
+   },
+   {
+    "quote": "アドバンスト・メディアとAISPEECHが協業、AINOTE A2を日本展開",
+    "url": "https://dispatchinet.com/2026/10/31/%E3%83%9F%E3%83%A9%E3%82%A4%E3%83%93%E3%83%83%E3%83%88%E3%80%81%E7%8B%ACagile-robots%E3%83%BBfranka-robotics%E3%81%A8%E5%9B%BD%E5%86%85%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84/",
+    "pass": 3
+   },
+   {
+    "quote": "01Booster、ウズベキスタン5社の日本進出プログラムを支援",
+    "url": "https://dispatchinet.com/2026/10/31/%E3%83%9F%E3%83%A9%E3%82%A4%E3%83%93%E3%83%83%E3%83%88%E3%80%81%E7%8B%ACagile-robots%E3%83%BBfranka-robotics%E3%81%A8%E5%9B%BD%E5%86%85%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84/",
+    "pass": 3
+   },
+   {
+    "quote": "Franka Roboticsとは｜ロボットの価格・最新動向・日本での導入｜Physical AI Labo",
+    "url": "https://robot.digirise.ai/ja/companies/franka-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Franka Research 3（FR3）など研究用ロボットの販売 | ミライビット株式会社",
+    "url": "https://www.mirai-bit.co.jp/franka",
+    "pass": 3
+   },
+   {
+    "quote": "機体の選定から導入後の研究まで、日本語で担当します",
+    "url": "https://www.mirai-bit.co.jp/franka",
+    "pass": 3
+   },
+   {
+    "quote": "セットアップから運用開始まで、日本語でサポートします",
+    "url": "https://www.mirai-bit.co.jp/franka",
+    "pass": 3
+   },
+   {
+    "quote": "研究内容に合わせた機種・構成のご提案や、調達に必要な情報のご提供も日本語で行います",
+    "url": "https://www.mirai-bit.co.jp/franka",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 理経 次世代事業開発部では企業様のDXをAIを駆使して推進しています",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ミライビット、Agile Robots・Franka Roboticsと国内の販売代理店契約... — Nov 2, 2026 · ミライビット株式会社は、ドイツ・ミュンヘンを拠点とするロボティクス企業Agile Robots SE（以下、Agile Robots）、および同社グループのFranka Robotics GmbH（以下、Franka Robotics）と、日本国内における販売代理店契約を締結したと発表した。",
+    "url": "https://robotstart.info/article/2026/11/02/382589.html",
+    "pass": 3
+   },
+   {
+    "quote": "ミライビット、独Agile Robots・Franka Roboticsと国内販売代理店契約... — Oct 31, 2026 · 今後の展開としては、大学・研究機関や企業の研究開発部門に向けてFranka Research 3をはじめとする研究用ロボットの導入を進めるほか、製造業などの産業分野に向けて、Agile Robotsの産業用ロボットアームやロボットハンドを活用した導入支援・PoCにも取り組む。",
+    "url": "https://dispatchinet.com/2026/10/31/ミライビット、独agile-robots・franka-roboticsと国内販売代理店契約/",
+    "pass": 3
+   },
+   {
+    "quote": "Franka Roboticsとは｜ロボットの価格・最新動向・日本での導入｜Phys... — どんな会社か ドイツの研究用ロボットアームメーカーでAgile Robots傘下。 Franka Research 3は全関節トルクセンサーとFCIによる低レベル制御を備え、ロボット基盤モデル研究のデータ収集で世界中の研究機関に使われている。 2025年2月にFR3の1,000台目を生産した。",
+    "url": "https://robot.digirise.ai/ja/companies/franka-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "ミライビット株式会社、Agile Robots・Franka Roboticsと日本国内にお... — Oct 31, 2026 · 本契約により、ミライビットは両社の全製品ラインを日本国内で取り扱い、機種の選定から導入、運用開始後の研究開発まで、製品サポートと ...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000007.000187363.html",
+    "pass": 3
+   },
+   {
+    "quote": "FRANKA ROBOTICS — Franka Robotics提供创新的协作机器人解决方案，包括Franka Research 3和Diana 7等产品，适用于工业自动化和科研领域。协作机器人,工业自动化,Franka Robotics,机器人技术,智能制造",
+    "url": "https://franka-robotics.cn/",
+    "pass": 3
+   },
+   {
+    "quote": "Franka — Franka机器人广泛应用于科研，具身智能，AI，手术机器人等领域。具有高敏感度力反馈的力控机器人，Franka Robotics每个关节具有力传感器，力分辨率可达0.05N，底层完美支持ROS开发，与Movieit集成。适合科研，医疗，工业等各类应用。原名为 Franka Emila。",
+    "url": "https://www.franka.cn/",
+    "pass": 3
+   },
+   {
+    "quote": "PNP机器人官方网站 集智联机器人 Franka机器人、ABB机器人官方授权伙... — PNP机器人是Franka Robotics战略合作伙伴，提供技术、渠道、市场等支持",
+    "url": "https://www.pnprobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "FRANKA RESEARCH 3 — Franka Robotics の取り組みは、能力の高いAI駆動ロボットが人間と共存し、共に働くことで、すべての人の生活を豊かにし、社会の発展を前進させる明るい未来の実現に貢献しています。",
+    "url": "https://franka.de/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "研究主導型のロボット企業 - franka.de — Franka Roboticsの取り組みは、高性能なAI搭載ロボットが私たちと共存し、共に働き、すべての人々の生活を向上させ、社会を発展させる明るい未来の実現に貢献しています。",
+    "url": "https://franka.de/ja/company",
+    "pass": 3
+   },
+   {
+    "quote": "FRANKA ROBOTICS社製協働ロボット 『FRANKA RESEARCH3』 — Franka Research 3 は全軸トルクセンサーを内蔵しており、その特長を生かしてほんのわずかな接触でも動作をストップすることが可能。 MATLAB/Simulinkとの連携も可能。 開発用PCとロボットアームはイーサネットによる高速な双方向通信を行い、 1kHz でリアルタイム制御とトルク値などの計測が可能。 「Franka Community」という専門家や同じ志を持つ人々のコミュニティの場を提供。 この中で技術的課題やお困りごとなどを誰もが共有でき、有識者から解決策などのアドバイスをもらうことが可能。",
+    "url": "https://techlabo.rers-grp.com/article/Item/CK000341_FRANKA+RESEARCH3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Franka Robotics 2026 Company Profile: Valuation, Investors ...Franka - 2026 Company Profile, Team, Funding, Competitors ...Franka Emika – Industry Ranking & Company Valuation – 2026Franka Robotics - Overview, News & Similar companies ...Franka Emika Information - RocketReachFranka Robotics - Overview, Competitors, News, and Employees ...Franka Emika Revenue 2024: $9.5M Est. - LATKA — Information o",
+    "url": "https://pitchbook.com/profiles/company/172660-78",
+    "pass": 3
+   },
+   {
+    "quote": "Franka - 2026 Company Profile, Team, Funding, Competitors ...Franka Emika – Industry Ranking & Company Valuation – 2026Franka Robotics - Overview, News & Similar companies ...Franka Emika Information - RocketReachFranka Robotics - Overview, Competitors, News, and Employees ...Franka Emika Revenue 2024: $9.5M Est. - LATKA — Jul 17, 2026 · Franka - About the company Franka is an acquired company bas",
+    "url": "https://tracxn.com/d/companies/franka/__P-r-I8BWSrCCXUHL5F2LyD56XE9YopPMTBaEaFcIzO8",
+    "pass": 3
+   },
+   {
+    "quote": "Franka Robotics - Overview, News & Similar companies ... — Franka Robotics is a German, research-driven robotics company based in Munich, specializing in robotics solutions for diverse industries. Founded in 2016 and part of Agile Robots since 2023, the company focuses on empowering robotics and AI professionals to innovate and advance the field.",
+    "url": "https://www.zoominfo.com/c/franka-robotics-gmbh/435400994",
+    "pass": 3
+   },
+   {
+    "quote": "Franka Emika Information - RocketReachFranka Robotics - Overview, Competitors, News, and Employees ...Franka Emika Revenue 2024: $9.5M Est. - LATKA — Franka Emika is an Automation Machinery Manufacturing, Artificial Intelligence, and Machinery (B2B) company located in München, Bayern with $17.4 million in revenue and 130 employees. Find top employees, contact details and business statistics at Roc",
+    "url": "https://rocketreach.co/franka-emika-profile_b45577a1fc953e1e",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "联系邮箱：sales@pnprobotics.com",
+    "url": "https://www.pnprobotics.com/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【TechBlog】国際ロボット展 Isaac SimからFranka Robotics FR3実機へ... Feb 27, 2026 · 展示内容 目的 Isaac Sim 上で実行したロボットアーム動作を、ROS 2 を介して実機（Franka Robotics FR3）へ自動的に同期すること 具体的には、以下の機能を実装： Isaac Sim 内のキューブを移動 → 仮想アームが追従 → 実機 FR3 が同一の動作を再現する",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879",
+    "pass": 3
+   },
+   {
+    "quote": "[TECHblog]국제 로봇 전시회 Isaac Sim에서 Franka Robotics FR3 실기... Feb 27, 2026 · 안녕하세요, 주식회사 리케이 차세대 사업 개발부 홍보팀입니다.이번에는 국제 로봇 전시회에서의 전시 내용에 대해, 기술 담당 멤버가 자세히 소개해 드리겠습니다.전시 내용목적 Isaac Sim 상에서 실행한 로봇 암 동작을 ROS 2를 통해 실기 (Franka Robotics FR3)로 자동 ...",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879?hl=ko",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【TechBlog】国際ロボット展 Isaac SimからFranka Robotics FR3実機へのSim2Real実現【展示内容まとめ】｜理経 | 次世代事業開発部",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879",
+    "pass": 3
+   },
+   {
+    "quote": "【TechBlog】国際ロボット展 Isaac SimからFranka Robotics FR3実機へのSim2Real実現【展示内容まとめ】",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879",
+    "pass": 3
+   },
+   {
+    "quote": "Isaac Sim 上で実行したロボットアーム動作を、ROS 2 を介して実機（Franka Robotics FR3）へ自動的に同期すること",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879",
+    "pass": 3
+   },
+   {
+    "quote": "Isaac Sim 内のキューブを移動 → 仮想アームが追従 → 実機 FR3 が同一の動作を再現する",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、将来的な「仮想空間上で作業工程を設計し、そのまま実機動作へ転用する」ワークフローを示す",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879",
+    "pass": 3
+   },
+   {
+    "quote": "Isaac Sim 内のキューブを任意方向に移動",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879",
+    "pass": 3
+   },
+   {
+    "quote": "仮想 FR3 がキューブ位置を取得し、手先を追従",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879",
+    "pass": 3
+   },
+   {
+    "quote": "仮想 FR3 の関節角度が ROS 2 ノードへ送信",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879",
+    "pass": 3
+   },
+   {
+    "quote": "[TechBlog]국제 로봇 전시회 Isaac Sim에서 Franka Robotics FR3 실기로의 Sim2Real 구현[전시 내용 요약]｜理経 | 次世代事業開発部",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "[TechBlog]국제 로봇 전시회 Isaac Sim에서 Franka Robotics FR3 실기로의 Sim2Real 구현[전시 내용 요약]",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "주식회사 리케이 차세대 사업 개발부 홍보팀",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "Isaac Sim 상에서 실행한 로봇 암 동작을 ROS 2를 통해 실기(Franka Robotics FR3)로 자동 동기화",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "Isaac Sim 내의 큐브 이동 → 가상 암이 추종 → 실기 FR3가 동일한 동작을 재현",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "이를 통해 미래의 '가상 공간에서 작업 공정을 설계하고 그대로 실기 동작으로 전용하는' 워크플로우를 제시",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "시나리오: 큐브 추종 → 실기 연동 동작",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "Isaac Sim 내의 큐브를 임의 방향으로 이동",
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879?hl=ko",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "FRANKA ROBOTICS (@FRANKAROBOTICS) / X Franka Robotics is a German, research-driven robotics company headquartered in Munich and operating globally.",
+    "url": "https://x.com/FRANKAROBOTICS",
+    "pass": 3
+   },
+   {
+    "quote": "Countdown to European Robotics Forum 2026 Meet Franka ... Mar 9, 2026 · Explore FR3 Duo teleoperation with Franka GELLO Duo via LABS—collect synchronized torque, force, and camera data. Try hands-on demos: Handguiding, DESK, SpaceMouse.",
+    "url": "https://x.com/FRANKAROBOTICS/status/2030963249248645155",
+    "pass": 3
+   },
+   {
+    "quote": "Axis Robotics on X: \"Product Update ️ We've refined how the ... Oct 19, 2026 · Product Update 🛠️ We've refined how the wheeled Franka drives and how the arm resets: 1️⃣ Wheeled Base Joystick: A new virtual joystick in the UI lets you drive the wheeled Franka forward and backward, and steer left and right. 2️⃣ Smoother Arm Reset: The arm's return-home button now controls t…",
+    "url": "https://x.com/axisrobotics/status/2112083872968331504",
+    "pass": 3
+   },
+   {
+    "quote": "FRANKA ROBOTICS (@FRANKAROBOTICS) / X Recap of #iREX2025: Franka Robotics & Agile Robots showcased advances in robotics, Physical AI & automation. Visitors explored FR3 Duo teleoperation, AI inference, and solutions for industrial & service robotics.",
+    "url": "https://x.com/FRANKAROBOTICS",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Franka Robotics - LinkedIn Franka Robotics is a German, research-driven robotics company headquartered in Munich and operating globally. Founded in 2016, it is part of the Agile Robots SE group since 2023.",
+    "url": "https://www.linkedin.com/company/frankarobotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Linkedin Franka Robotics Head Of Research Or Director Of ... Today’s top 2,000+ Linkedin Franka Robotics Head Of Research Or Director Of Research jobs in United States. Leverage your professional network, and get hired. New Linkedin Franka Robotics Head ...",
+    "url": "https://www.linkedin.com/jobs/linkedin-franka-robotics-head-of-research-or-director-of-research-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Sven Parusel – Building the Future of Robotics | Co-founder ...Corinna Linner – Product Owner @ Franka Robotics | LinkedInFranka Emika renames to Franka Robotics GmbH following the ...Franka Robotics news | Franka Robotics - LinkedInFranka Robotics’ Post - LinkedIn Building the Future of Robotics | Co-founder of Franka Robotics | Head of Research Partnerships at Agile Robots · Berufserfahrung: Fra",
+    "url": "https://de.linkedin.com/in/sven-parusel-66210494",
+    "pass": 3
+   },
+   {
+    "quote": "Corinna Linner – Product Owner @ Franka Robotics | LinkedInFranka Emika renames to Franka Robotics GmbH following the ...Franka Robotics news | Franka Robotics - LinkedInFranka Robotics’ Post - LinkedIn Product Owner @ Franka Robotics · Berufserfahrung: Franka Robotics · Ausbildung: Hochschule München · Standort: Bayern · 500+ Kontakte auf LinkedIn. Sehen Sie sich das Profil von Corinna... Togethe",
+    "url": "https://de.linkedin.com/in/corinna-linner-1a6849164",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Franka Robotics | Munich - FacebookFranka Robotics - Great news for the robotics community ...Franka Robotics - Franka Research 3 is evolving! Our ...Franka Robotics - ⏰It's time for iREX 2025 recap! Franka ...Franka Robotics - Advancing Autonomous Medical Robotics ...Franka Robotics - Control Franka robot with a SpaceMouse ...2025 was a year of milestones for Franka Robotics! As 2025 ... May 7, 2",
+    "url": "https://www.facebook.com/frankarobotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Franka Robotics - Great news for the robotics community ... Apr 17, 2026 · The IEEE Robotics and Automation Society’s flagship conference is taking place from 1-5 June 2026 in Vienna, Austria and brings together leading researchers and industry experts to exchange ideas and advanced robotics.",
+    "url": "https://www.facebook.com/frankarobotics/posts/great-news-for-the-robotics-community-we-just-open-sourced-the-full-hardware-des/1553453636780866/",
+    "pass": 3
+   },
+   {
+    "quote": "Franka Robotics - Franka Research 3 is evolving! Our ... 🚀 Franka Research 3 is evolving! Our world-class, force-sensitive robotic platform is now even more powerful - built to empower researchers: Desk API...",
+    "url": "https://www.facebook.com/frankarobotics/posts/-franka-research-3-is-evolvingour-world-class-force-sensitive-robotic-platform-i/1200195882106645/",
+    "pass": 3
+   },
+   {
+    "quote": "Franka Robotics - ⏰It's time for iREX 2025 recap! Franka ... Dec 8, 2025 · ⏰It's time for iREX 2025 recap! Franka Robotics, together with Agile Robots, showcased the latest advancements in automation and physical AI at iREX...",
+    "url": "https://www.facebook.com/frankarobotics/posts/its-time-for-irex-2025-recap-franka-robotics-together-with-agile-robots-showcase/1440102248116006/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://franka.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://franka.de/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://franka.de/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://franka.de/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://franka.de/become-a-partner",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://franka.de/hs-fs/hubfs/Partner%20Logos%202023/364184210_598450809104323_6015410371130506518_n.jpg?width=1753&name=364184210_598450809104323_6015410371130506518_n.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://franka.de/hs-fs/hubfs/Partner%20Logos%202023/kovacs-engineering-logo.0df0119%20(1).png?width=499&name=kovacs-engineering-logo.0df0119%20(1).png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://franka.de/hs-fs/hubfs/Partner%20Logos%202023/01-nvidia-logo-horiz-500x200-2c50-d.png?width=629&name=01-nvidia-logo-horiz-500x200-2c50-d.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://franka.de/hs-fs/hubfs/Partner%20Logos%202023/Toyota%20Research%20Institute%20Logo.png?width=2560&name=Toyota%20Research%20Institute%20Logo.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://robotstart.info/article/2026/11/02/382589.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dispatchinet.com/2026/10/31/%E3%83%9F%E3%83%A9%E3%82%A4%E3%83%93%E3%83%83%E3%83%88%E3%80%81%E7%8B%ACagile-robots%E3%83%BBfranka-robotics%E3%81%A8%E5%9B%BD%E5%86%85%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robot.digirise.ai/ja/companies/franka-robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mirai-bit.co.jp/franka",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://franka-robotics.cn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.franka.cn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pnprobotics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mirai-bit.co.jp/franka",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.directindustry.com/ja/prod/franka-emika/product-187686-1906234.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/172660-78",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/franka/__P-r-I8BWSrCCXUHL5F2LyD56XE9YopPMTBaEaFcIzO8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/franka-emika",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/franka-robotics-gmbh/435400994",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rikei_nbd/n/nc939dd9d6879?hl=ko",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/FRANKAROBOTICS",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FRANKAROBOTICS/status/2030963249248645155",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/axisrobotics/status/2112083872968331504",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/frankarobotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/linkedin-franka-robotics-head-of-research-or-director-of-research-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/sven-parusel-66210494",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/corinna-linner-1a6849164",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/frankarobotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/frankarobotics/posts/great-news-for-the-robotics-community-we-just-open-sourced-the-full-hardware-des/1553453636780866/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/frankarobotics/posts/-franka-research-3-is-evolvingour-world-class-force-sensitive-robotic-platform-i/1200195882106645/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/frankarobotics/posts/its-time-for-irex-2025-recap-franka-robotics-together-with-agile-robots-showcase/1440102248116006/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/frankarobotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FRANKAROBOTICS",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Franka Robotics 日本 導入",
+   "results": [
+    "https://robotstart.info/article/2026/11/02/382589.html",
+    "https://dispatchinet.com/2026/10/31/ミライビット、独agile-robots・franka-roboticsと国内販売代理店契約/",
+    "https://robot.digirise.ai/ja/companies/franka-robotics",
+    "https://www.mirai-bit.co.jp/franka",
+    "https://prtimes.jp/main/html/rd/p/000000007.000187363.html",
+    "https://www.mirai-bit.co.jp/news/franka-agile-distribution-2026",
+    "https://media.huroc.org/articles/miraibit-agile-robots-franka-japan-distribution/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Franka Robotics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://franka-robotics.cn/",
+    "https://franka.de/",
+    "https://www.franka.cn/",
+    "https://www.pnprobotics.com/",
+    "https://www.select-cobot.com/agency/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.kukacenter.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Franka Robotics Japan",
+   "results": [
+    "https://franka.de/ja/",
+    "https://franka.de/ja/company",
+    "https://www.mirai-bit.co.jp/franka",
+    "https://www.directindustry.com/ja/prod/franka-emika/product-187686-1906234.html",
+    "https://techlabo.rers-grp.com/article/Item/CK000341_FRANKA+RESEARCH3.pdf",
+    "https://robotstart.info/article/2026/11/02/382589.html",
+    "https://media.huroc.org/articles/miraibit-agile-robots-franka-japan-distribution/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Franka Robotics manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Franka Robotics white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data",
+    "https://www.autodesk.com/support/partners",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Franka Robotics founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/172660-78",
+    "https://tracxn.com/d/companies/franka/__P-r-I8BWSrCCXUHL5F2LyD56XE9YopPMTBaEaFcIzO8",
+    "https://compworth.com/company/franka-emika",
+    "https://www.zoominfo.com/c/franka-robotics-gmbh/435400994",
+    "https://rocketreach.co/franka-emika-profile_b45577a1fc953e1e",
+    "https://www.clodura.ai/directory/company/franka-robotics",
+    "https://getlatka.com/companies/franka-emika"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Franka Robotics",
+   "results": [
+    "https://note.com/rikei_nbd/n/nc939dd9d6879",
+    "https://note.com/rikei_nbd/n/n3b21d6368d41?hl=en",
+    "https://note.com/rikei_nbd/n/nc939dd9d6879?hl=ko",
+    "https://note.com/physical_ai_luna/n/n0ba8457e5386?hl=en",
+    "https://note.com/rikei_nbd/n/nc939dd9d6879?hl=en",
+    "https://note.com/prntopics/n/nc2c671611ee1",
+    "https://note.com/npaka/n/nf9ca0bac6d8e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Franka Robotics",
+   "results": [
+    "https://x.com/FRANKAROBOTICS",
+    "https://x.com/FRANKAROBOTICS/status/2030963249248645155",
+    "https://x.com/axisrobotics/status/2112083872968331504",
+    "https://x.com/ezra_hq/status/2097494470652756213",
+    "https://x.com/axisrobotics/status/2094727106584584196",
+    "https://x.com/destinydou_/status/2095323209545773179",
+    "https://x.com/Forma_Robotics"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Franka Robotics",
+   "results": [
+    "https://www.linkedin.com/company/frankarobotics/",
+    "https://www.linkedin.com/jobs/linkedin-franka-robotics-head-of-research-or-director-of-research-jobs",
+    "https://de.linkedin.com/in/sven-parusel-66210494",
+    "https://de.linkedin.com/in/corinna-linner-1a6849164",
+    "https://www.linkedin.com/posts/frankarobotics_franka-emika-renames-to-franka-robotics-gmbh-activity-7133835480739012608-R51V",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7102968220122304513/",
+    "https://www.linkedin.com/posts/frankarobotics_people-innovation-community-activity-7453482849585917952-vXtE"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Franka Robotics",
+   "results": [
+    "https://www.facebook.com/frankarobotics/",
+    "https://www.facebook.com/frankarobotics/posts/great-news-for-the-robotics-community-we-just-open-sourced-the-full-hardware-des/1553453636780866/",
+    "https://www.facebook.com/frankarobotics/posts/-franka-research-3-is-evolvingour-world-class-force-sensitive-robotic-platform-i/1200195882106645/",
+    "https://www.facebook.com/frankarobotics/posts/its-time-for-irex-2025-recap-franka-robotics-together-with-agile-robots-showcase/1440102248116006/",
+    "https://www.facebook.com/frankarobotics/posts/advancing-autonomous-medical-robotics-with-nvidia-franka-robotics-is-transformin/1205446448248255/",
+    "https://www.facebook.com/frankarobotics/posts/control-franka-robot-with-a-spacemouse-now-available-as-open-source-️were-excite/1267795338680032/",
+    "https://www.facebook.com/frankarobotics/videos/-2025-was-a-year-of-milestones-for-franka-robotics-as-2025-ends-were-reflecting-/1857289541825509/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Franka Robotics note 社長",
+   "results": [
+    "https://franka.de/ja/company",
+    "https://franka.de/",
+    "https://www.linkedin.com/company/frankarobotics/",
+    "https://zhuanlan.zhihu.com/p/15555018757",
+    "https://pitchbook.com/profiles/company/172660-78",
+    "https://franka-robotics.cn/",
+    "https://tracxn.com/d/companies/franka/__P-r-I8BWSrCCXUHL5F2LyD56XE9YopPMTBaEaFcIzO8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Franka Robotics X 投稿",
+   "results": [
+    "https://x.com/FRANKAROBOTICS",
+    "https://www.bilibili.com/video/BV13hga6BEux/",
+    "https://franka.de/",
+    "https://franka.de/ja/",
+    "https://franka-robotics.cn/",
+    "https://github.com/frankarobotics",
+    "https://www.bilibili.com/video/BV1ztqwBYEyL/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部32頁・検索12回）"
+ }
+}

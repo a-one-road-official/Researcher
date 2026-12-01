@@ -1,0 +1,574 @@
+{
+ "name": "株式会社ミナキ",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T09:50:40.381139+00:00",
+ "official_url": "http://www.minakipla.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒116-0014",
+    "url": "https://www.minakipla.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒315-0012",
+    "url": "https://www.minakipla.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "三奈木博文",
+    "url": "https://www.minakipla.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "45名",
+    "url": "https://www.minakipla.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "長年培ったアクリルをきれいに加工する技術（研磨、接着）を活かし製品が量販店向け什器やデパート、ブランド店の装飾品を手掛けています",
+    "url": "https://www.minakipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "そして、私たちの技術で創り出された製品が、国境を越えて世界に賞賛され、歓迎されるよう",
+    "url": "https://www.minakipla.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E3%81%94%E6%8C%A8%E6%8B%B6/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "機械加工、成形、溶接、接着、研磨など様々な樹脂加工に ワンストップ対応",
+    "url": "https://www.minakipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "成型、切削など機械加工と接着、溶接、研磨などの手加工まで樹脂加工全般に対応しております",
+    "url": "https://www.minakipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "加熱した熱可塑性樹脂板と型の間を真空にして成型する加工方法です",
+    "url": "https://www.minakipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑性樹脂を加熱し、型に挟みこみ成型する加工方法です",
+    "url": "https://www.minakipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "PVC（塩ビ）、PC（ポリカーボネート）からPE（ポリエチレン）、PP（ポリプロピレン）などのオレフィン系樹脂の溶接にも対応しています",
+    "url": "https://www.minakipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "部分加熱で樹脂に角度、Rをつける加工です",
+    "url": "https://www.minakipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "徹底した品質管理と確実なトレサビリティで大手航空機メーカーの内装部品として特殊難燃樹脂ミラー、ラバトリーフロアパンなどの樹脂部品を生産しています",
+    "url": "https://www.minakipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特殊難燃樹脂ミラーとラバトリー用のPVC成型品を大手航空機メーカー向けに製造しています",
+    "url": "https://www.minakipla.co.jp/%E4%BA%8B%E6%A5%AD%E7%B4%B9%E4%BB%8B-1/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "型代が安価なため小ロットの成型加工に最適です",
+    "url": "https://www.minakipla.co.jp/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "徹底した品質管理と確実なトレサビリティで大手航空機メーカーの内装部品として特殊難燃樹脂ミラー、ラバトリーフロアパンなどの樹脂部品を生産しています",
+    "url": "https://www.minakipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度の加工と高い品質管理により医療機器や半導体装置などの産業機器向けに外装用カバーや機構部品を納入しています",
+    "url": "https://www.minakipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機部品製造で実績を積んだトレサビリティ体制で対応致します",
+    "url": "https://www.minakipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特殊難燃樹脂ミラーとラバトリー用のPVC成型品を大手航空機メーカー向けに製造しています",
+    "url": "https://www.minakipla.co.jp/%E4%BA%8B%E6%A5%AD%E7%B4%B9%E4%BB%8B-1/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機向けのマネジメントシステムJIS Q 9100を取得し品質管理を行っております",
+    "url": "https://www.minakipla.co.jp/%E4%BA%8B%E6%A5%AD%E7%B4%B9%E4%BB%8B-1/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器や分析機器の機構部品、外装に使用されるアクリル成形品を生産しています",
+    "url": "https://www.minakipla.co.jp/%E4%BA%8B%E6%A5%AD%E7%B4%B9%E4%BB%8B-1/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 株式会社ミナキ プラスチック総合加工メーカー",
+    "url": "https://www.minakipla.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社ミナキ プラスチック総合加工メーカー — 店舗什器・店舗装飾 長年培ったアクリルをきれいに加工する技術（研磨、接着）を活かし製品が量販店向け什器やデパート、ブランド店の装飾品を手掛けています。 量販店向け什器 アクリル店舗装飾",
+    "url": "https://www.minakipla.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社ミナキ プラスチック総合加工メーカー — 会社概要 会社名 ：株式会社ミナキ（MINAKI.CO.,Ltd.) 代表者 ：三奈木博文 資本金 ：1000万円 設立 ：1968年11月11日 従業員 ：45名 主要取引銀行：りそな銀行日暮里支店 ：三菱UFJ銀行日暮里支店 ：常陽銀行石岡支店",
+    "url": "https://www.minakipla.co.jp/会社概要/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ミナキの会社概要・製品情報 | Metoree会社概要 ｜MiK（ミック）株式会社株式会社ナミキ｜建設・不動産をトータルサポート会社概要｜株式会社ミナルキ - minaruki.com — 株式会社ミナキは1961年に設立された東京都荒川区東日暮里2-35-5に本社が所在する会社です。 溶接加工、旋盤加工、切削加工、プレス加工、樹脂板加工、鏡面加工等を取り扱っています。 株式会社ミナキの基本情報や取り扱い製品などの情報を掲載中です 私たちは、医療、食、観光、街づくりなど、多岐に亘る事業を通じて、あらゆる既成概念にとらわれる事なく、常にグローバルな視点で困難にもチャレンジし続け、これからも『時代創造と人づくりのパイオニア集団』として前進し続けます。 1937年の設立以来、当社は賃貸事業における豊富な経験と知識を蓄積し、企画・設計施工から入居者募集、物件管理まで一気通貫でサポートする独",
+    "url": "https://metoree.com/companies/46277/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ミナキの記事一覧｜note（ノート） (INFP-T/HSP/たまにINTP) ミナキ自身、INFPやHSPなどそれぞれが持つ特性を愛おしと想いながら書いています。 いつか自分の取り扱い説明書を作ってやる！ という野望のもと、日々の気づきや発見を記していま… もっとみる フォロー",
+    "url": "https://note.com/mnkmin/all",
+    "pass": 3
+   },
+   {
+    "quote": "ミナキ｜note いつか自分の取り扱い説明書を作ってやる！ という野望のもと、日々の気づきや発見を記しています。 (INFP-T/HSP/たまにINTP) ミナキ自身、INFPやHSPなどそれぞれが持つ特性を愛おしと想いながら書いています。",
+    "url": "https://note.com/mnkmin",
+    "pass": 3
+   },
+   {
+    "quote": "ミナキの記事一覧｜note（ノート） ミナキさんの記事一覧です。 生まれた家をGoogleストリートビューで見てしまった。もう誰もいない廃屋だった… それは私の祖母が亡くなった、ということだ。 小学生の時に両親が離婚した。 それまで母の祖…",
+    "url": "https://note.com/minaki_kagawa/all",
+    "pass": 3
+   },
+   {
+    "quote": "ミナキ｜note ミナキ 45半ば。 うつで退職後、双極性障害2型+社会不安障害と診断、3年目の無職生活に突入。 とあるきっかけで「私はASDなのかもしれない」と診断に踏み切る。 2023.12.ASDとPTSDの診断確定。 「私」を、残すnote。 45半ば。",
+    "url": "https://note.com/minaki_kagawa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【3日目】ASD診断結果と降って湧いたもう一つの診断「PTSD」",
+    "url": "https://note.com/minaki_kagawa/all",
+    "pass": 3
+   },
+   {
+    "quote": "2023.12.01に生まれたよ、45歳だけどさ",
+    "url": "https://note.com/minaki_kagawa/all",
+    "pass": 3
+   },
+   {
+    "quote": "自らに、重なる父の面影が、切れない繋がりを知らしめる。",
+    "url": "https://note.com/minaki_kagawa/all",
+    "pass": 3
+   },
+   {
+    "quote": "「余計な一言」は、本当にいらない言葉なのか",
+    "url": "https://note.com/minaki_kagawa/all",
+    "pass": 3
+   },
+   {
+    "quote": "生まれた家をGoogleストリートビューで見てしまった。もう誰もいない廃屋だった。",
+    "url": "https://note.com/minaki_kagawa/all",
+    "pass": 3
+   },
+   {
+    "quote": "パワハラがPTSDになることもあるようで。",
+    "url": "https://note.com/minaki_kagawa/all",
+    "pass": 3
+   },
+   {
+    "quote": "休むことに慣れてくる→正気じゃなかったって分かってくる→苦笑いが出た。",
+    "url": "https://note.com/minaki_kagawa/all",
+    "pass": 3
+   },
+   {
+    "quote": "自分の価値を見いだせないから休むのが怖いのだろうか。",
+    "url": "https://note.com/minaki_kagawa/all",
+    "pass": 3
+   },
+   {
+    "quote": "【3日目】ASD診断結果と降って湧いたもう一つの診断「PTSD」",
+    "url": "https://note.com/minaki_kagawa",
+    "pass": 3
+   },
+   {
+    "quote": "2023.12.01に生まれたよ、45歳だけどさ",
+    "url": "https://note.com/minaki_kagawa",
+    "pass": 3
+   },
+   {
+    "quote": "自らに、重なる父の面影が、切れない繋がりを知らしめる。",
+    "url": "https://note.com/minaki_kagawa",
+    "pass": 3
+   },
+   {
+    "quote": "「余計な一言」は、本当にいらない言葉なのか",
+    "url": "https://note.com/minaki_kagawa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ミナキ (@mimiminaki) / X @mimiminaki Mar 7, 2016 TVタックルの元薬中ヤバイ ミナキ @mimiminaki Mar 5, 2016 初見です ( #NEWS 塩対応が恋バナ cas.st/ecf9aae )",
+    "url": "https://x.com/mimiminaki",
+    "pass": 3
+   },
+   {
+    "quote": "ミナキ (@minakiatm) / Posts / X ミナキ (@minakiatm) - Posts - 最近はSMAP応援してます♪新しい地図のNAKAMAにもなりました (^^)v けど、もともとは徳永英明ファンで、ここ数年はフィギュアスケーターの小塚崇彦を応援してました。 ちなみにプロフィールの猫... | X (formerly Twitter)",
+    "url": "https://x.com/minakiatm",
+    "pass": 3
+   },
+   {
+    "quote": "ミナキD (@minaki_d) / Posts / X 【キャラクター紹介】心に宿る静寂と喧騒——ニコ沈黙の「魔女」、声を捨てた「天の使い」天の力を手放し、己が心を以て示す。 #原神 #Genshin #ニコ 💬865 🔄48987 🤍168048 📊8153016 📎 🔁Reposted by ミナキD 原神（Genshin）公式 Genshin_7 Apr 10",
+    "url": "https://x.com/minaki_d",
+    "pass": 3
+   },
+   {
+    "quote": "ミナキ・コラリテ (@korariteminaki) / X 370 ミナキ・コラリテ @korariteminaki Nov 21 今回のムゲンダイナやキョダイマックスのように数十人単位でやる場合、バトル後の配置するかの判定ってどういう条件なんだろ 出来るときと出来ない時があるし",
+    "url": "https://x.com/korariteminaki",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "前田 克人 - -- | LinkedInHideki YAMAMOTO - ミナキ - 営業部長 | LinkedIn60+ \"Hideki Yamamoto\" profiles | LinkedIn株式会社牧野フライス製作所 | LinkedInLinkedIn | LinkedIn밍키넷 님 - 밍키넷 | LinkedInMichael Cole - -- | LinkedIn -- · 職歴: 株式会社ミナキ · 場所: 日本 · LinkedInのつながり5人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで前田 克人さんのプロフィールを閲覧しましょう。 ミナキ - 営業部長 · 職歴: ミナキ · 場所: 埼玉県 · LinkedInのつながり4人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでHideki",
+    "url": "https://jp.linkedin.com/in/克人-前田-6a0664135",
+    "pass": 3
+   },
+   {
+    "quote": "Hideki YAMAMOTO - ミナキ - 営業部長 | LinkedIn ミナキ - 営業部長 · 職歴: ミナキ · 場所: 埼玉県 · LinkedInのつながり4人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでHideki YAMAMOTOさんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/hideki-yamamoto-22a00881",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ミナキー倶楽部 - Facebook株式会社 ミナルキ | Fujisawa-shi Kanagawa - Facebookミナキ塗装 - FacebookMILKY SOUND | Kobe-shi Hyogo - Facebook水木翔子 - Facebookミナミナの会 Minamina no Kai - Facebook Jul 21, 2026 · 聴いてね 『2026.3.3㈫20:00～FMはつかいち【ミナキーのコ アソング・ユアソング】生放送！ 聴いてね』 おはようございます！ ひな祭りで満月の今宵は 20... 間もなく20時〜生放送スタートです！ 聴いてくださいね*\\ (^o^)/*💕🎶 Apr 16, 2026 · 株式会社 ミナルキ, Fujisawa-shi. 76 likes. 事務作業の効率化を支援するIT研修講師です。 生成AIやExcel、プログラミング研",
+    "url": "https://www.facebook.com/mi7ki/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ミナルキ | Fujisawa-shi Kanagawa - Facebookミナキ塗装 - FacebookMILKY SOUND | Kobe-shi Hyogo - Facebook水木翔子 - Facebookミナミナの会 Minamina no Kai - Facebook Apr 16, 2026 · 株式会社 ミナルキ, Fujisawa-shi. 76 likes. 事務作業の効率化を支援するIT研修講師です。 生成AIやExcel、プログラミング研修が人気で、現場で活用できる実践的な内容を提供しています。 FileMakerの開発・サポートも行い、業務改善や自動化をサポートしています。 Nov 4, 2024 · Facebook is showing information to help you better understand the purpose o",
+    "url": "https://www.facebook.com/minarukiDX/",
+    "pass": 3
+   },
+   {
+    "quote": "ミナキ塗装 - Facebook Nov 4, 2024 · Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/ミナキ塗装-500140033175879/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.minakipla.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minakipla.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minakipla.co.jp/%E4%BA%8B%E6%A5%AD%E7%B4%B9%E4%BB%8B-1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minakipla.co.jp/%E7%94%9F%E7%94%A3%E8%A8%AD%E5%82%99/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minakipla.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minakipla.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E3%81%94%E6%8C%A8%E6%8B%B6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minakipla.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mixercoltd.com/production-system/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.n-bareru.co.jp/glossarys/glossary-prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.namiki-grp.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/46277/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/mnkmin/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mnkmin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/minaki_kagawa/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/minaki_kagawa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/mimiminaki",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/minakiatm",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/minaki_d",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/korariteminaki",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/克人-前田-6a0664135",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/hideki-yamamoto-22a00881",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mi7ki/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/minarukiDX/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ミナキ塗装-500140033175879/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/mnkmin/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/mimiminaki",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ミナキ 取扱製品 試作 小ロット",
+   "results": [
+    "https://mixercoltd.com/production-system/",
+    "https://www.n-bareru.co.jp/glossarys/glossary-prototype-small-lot/",
+    "https://www.minakipla.co.jp/",
+    "https://nihonyoki.co.jp/sisaku/",
+    "https://mina-technology.co.jp/",
+    "https://minari.co.jp/develop/",
+    "https://mix-mfr.co.jp/service"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ミナキ 会社概要 事業内容",
+   "results": [
+    "https://www.minakipla.co.jp/会社概要/",
+    "https://www.namiki-grp.co.jp/company/",
+    "https://metoree.com/companies/46277/",
+    "https://www.mik-group.co.jp/company",
+    "https://minaruki.com/dx/companyoverview/",
+    "https://www.minakipla.co.jp/",
+    "https://www.namiki-grp.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ミナキ お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com ミナキ",
+   "results": [
+    "https://note.com/mnkmin/all",
+    "https://note.com/mnkmin",
+    "https://note.com/minaki_kagawa/all",
+    "https://note.com/minaki_kagawa",
+    "https://note.com/miki_minaruki/all",
+    "https://note.com/mnkmin/n/n53519f104136",
+    "https://note.com/miki_minaruki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ミナキ",
+   "results": [
+    "https://x.com/mimiminaki",
+    "https://x.com/minakiatm",
+    "https://x.com/minaki_d",
+    "https://x.com/korariteminaki",
+    "https://x.com/ssa_mina_yuri",
+    "https://x.com/minaki_tea",
+    "https://x.com/minanamoremore"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ミナキ",
+   "results": [
+    "https://jp.linkedin.com/in/克人-前田-6a0664135",
+    "https://jp.linkedin.com/in/hideki-yamamoto-22a00881",
+    "https://www.linkedin.com/pub/dir/Hideki/Yamamoto/jp-0-日本",
+    "https://www.linkedin.com/company/makinomilling/",
+    "https://za.linkedin.com/company/linkedin",
+    "https://kr.linkedin.com/in/넷-밍키-64122311b",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ミナキ",
+   "results": [
+    "https://www.facebook.com/yuya.minaki/",
+    "https://www.facebook.com/mi7ki/",
+    "https://www.facebook.com/minarukiDX/",
+    "https://www.facebook.com/ミナキ塗装-500140033175879/",
+    "https://www.facebook.com/yuuzincoco/",
+    "https://www.facebook.com/profile.php/?id=100014746778274",
+    "https://www.facebook.com/minaminanokai/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ミナキ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/mnkmin/all",
+    "https://note.com/mijinko_ol",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://minaruki.com/dx/useful/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ミナキ X 投稿",
+   "results": [
+    "https://x.com/mimiminaki",
+    "https://search.yahoo.co.jp/realtime/search/ミナキ/",
+    "https://www.youtube.com/@MINAKI-k4x",
+    "https://www.pixiv.net/tags/ミナキ",
+    "https://x.com/minoki282846",
+    "https://minaki-sake.com/",
+    "https://www.youtube.com/channel/UC4dhumTsAaMVLj94paCBeww"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部19頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部19頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部19頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部19頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部19頁・検索9回）"
+ }
+}

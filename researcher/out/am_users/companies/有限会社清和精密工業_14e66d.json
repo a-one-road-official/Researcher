@@ -1,0 +1,236 @@
+{
+ "name": "有限会社清和精密工業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:49:10.808249+00:00",
+ "official_url": "http://home.a00.itscom.net",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "清和精密工業ステンレス・難作材の加工、精密部品の制作は当社まで/to... — お問合せ (有)清和精密工業 東京工場 機械の台数が少ないですが小回りが利き 主に試作や単品ものなどを手がけ幅広い 加工ができます。 試作・単品・お見積り・お問合せはこちらへ (有)清和精密工業 東京工場 〒146-0093 東京都大田区矢口2-31-19 TEL 03-3758-6268",
+    "url": "http://home.a00.itscom.net/seiwa/",
+    "pass": 3
+   },
+   {
+    "quote": "清和精密工業ステンレス・難作材の加工、精密部品の制作は当社まで/製... — シリンダーコネクターは弊社と他社と共同特許による独自の製品で、据付時の共回りを防ぐためにベアリングを内蔵し、またダイフロンガスケットの変形を防ぐ為にステンレスリングをはめ込むなど工夫された製品でお客様に大変喜ばれています。",
+    "url": "http://home.a00.itscom.net/seiwa/004.html",
+    "pass": 3
+   },
+   {
+    "quote": "清和精密工業ステンレス・難作材の加工、精密部品の制作は当社まで/to... — 事業内容 事業内容について 弊社はステンレス加工を中心とした金属、または非鉄金属加工業者です。 主に旋盤加工、フライス加工、マシニングなどの切削技術の他にも電解研磨やバニシング加工、その他もろもろ一貫した加工ができます。",
+    "url": "http://home.a00.itscom.net/seiwa/",
+    "pass": 3
+   },
+   {
+    "quote": "清和精密工業ステンレス・難作材の加工、精密部品の制作は当社まで/会... — それに伴い作業内容も進化し続けています。 清和精密工業では古きをたずねて新しきを知る。 温故知新の精神で加工に勤め、高品質、高性能な製品をご提供できるよう迅速且つ正確にお客様のご要望にお答えできるようこれからも邁進してまいります。",
+    "url": "http://home.a00.itscom.net/seiwa/001.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 会社案内 | 清和工業株式会社 | 自動車電装関連品 OEM開発...事業内容｜株式会社清和工業（公式ホームページ）有限会社清和精密工業の会社概要とプレスリリース — HOME 会社案内 会社概要 会社概要 1. 産業廃棄物の処理 2. 作業の流れ 3. 料金体系 4. その他業務について 5. 建設業工事 6. 各種清掃工事 7. 汚染物の除去工事 6 days ago · 有限会社清和精密工業が設立登記され、法人番号が指定されました。 ※2015/10/05より前に設立された法人の法人番号は、一律で2015/10/05に指定されています。",
+    "url": "https://www.seiwa-oj.co.jp/company.html?id=2",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社清和精密工業の会社概要とプレスリリース — 6 days ago · 有限会社清和精密工業が設立登記され、法人番号が指定されました。 ※2015/10/05より前に設立された法人の法人番号は、一律で2015/10/05に指定されています。",
+    "url": "https://companydata.tsujigawa.com/company2/9010802007984/",
+    "pass": 3
+   },
+   {
+    "quote": "清和精密工業ステンレス・難作材の加工、精密部品の制作は当社まで/to... — 主に試作や単品ものなどを手がけ幅広い 加工ができます。 試作・単品・お見積り・お問合せはこちらへ (有)清和精密工業 東京工場 〒146-0093 東京都大田区矢口2-31-19 TEL 03-3758-6268 FAX 03-3758-2749 ﾒｰﾙｱﾄﾞﾚｽ seiwaseimitu@h04.itscom.net 詳細はこちら",
+    "url": "http://home.a00.itscom.net/seiwa/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://home.a00.itscom.net/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.few.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mytc.co.jp/products/precision-metal-processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seiwa-oj.co.jp/company.html?id=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seiwa-i.co.jp/pages/5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seiwa-ind.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "清和精密工業 取扱製品 試作 小ロット",
+   "results": [
+    "http://home.a00.itscom.net/seiwa/",
+    "https://www.few.co.jp/small-lot/",
+    "https://mytc.co.jp/products/precision-metal-processing/",
+    "https://tomoyukinakao.github.io/SampleHP_Manufacturing/",
+    "http://home.a00.itscom.net/seiwa/004.html",
+    "https://morpha.co.jp/work/precision/",
+    "http://www.seiwa-kg.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "清和精密工業 会社概要 事業内容",
+   "results": [
+    "http://home.a00.itscom.net/seiwa/",
+    "http://home.a00.itscom.net/seiwa/001.html",
+    "https://www.seiwa-oj.co.jp/company.html?id=2",
+    "https://companydata.tsujigawa.com/company2/9010802007984/",
+    "https://www.seiwa-i.co.jp/pages/31/",
+    "http://seiwa-industry.co.jp/",
+    "http://seiwa-industry.co.jp/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "清和精密工業 お問い合わせ メール",
+   "results": [
+    "http://home.a00.itscom.net/seiwa/",
+    "https://www.seiwa-i.co.jp/pages/5/",
+    "https://seiwa-ind.co.jp/contact/",
+    "https://www.seiwa-ind.com/contact",
+    "https://www.kohwa-grp.co.jp/contact/",
+    "https://seiwakougyoukk.com/contact/",
+    "https://www.kyowa-precision.co.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 清和精密工業",
+   "results": [
+    "https://note.com/crisp_dahlia9871",
+    "https://note.com/seiwa_audit/m/m736fde85dc51",
+    "https://note.com/seiwa_audit/m/mc8213f90febf",
+    "https://note.com/seiwa_audit/m/mf49b1a227310",
+    "https://note.com/clipcorporation/n/n375b6ab05403",
+    "https://note.com/hunter_5160/n/n4cb471478b9d",
+    "https://note.com/seiwa_audit/n/nf4f2974694a7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 清和精密工業",
+   "results": [
+    "https://x.com/fseiwa",
+    "https://x.com/seiwa_gtec_inc",
+    "https://x.com/k_toujyu",
+    "https://x.com/kuripita",
+    "https://x.com/seiwazidousya",
+    "https://x.com/nsk1949",
+    "https://x.com/alicia_seiwa"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 清和精密工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 清和精密工業",
+   "results": [
+    "https://www.facebook.com/seiwab/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/seiwa.seisakusho/",
+    "https://www.facebook.com/p/SEIWA-G-TEC-INC-100064697946325/",
+    "https://www.facebook.com/people/SEIWA-G-TEC-INC/100064697946325/",
+    "https://www.facebook.com/seiwadenshi1101/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "清和精密工業 note 社長",
+   "results": [
+    "https://compalyze.co.jp/company/9010802007984",
+    "http://home.a00.itscom.net/seiwa/",
+    "https://www.kyowa-precision.co.jp/company/message/",
+    "https://www.kyowa-precision.co.jp/company/",
+    "https://www.seiwa-seisakusho.co.jp/company/",
+    "http://www.iriso-seimitsu.co.jp/k-saito/ksaito.html",
+    "https://iriso-seimitsu.co.jp/company.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "清和精密工業 X 投稿",
+   "results": [
+    "http://home.a00.itscom.net/seiwa/",
+    "https://x.com/kuripita",
+    "https://x.com/hashtag/清和工業",
+    "https://www.instagram.com/seiwa.kk/",
+    "http://seiwa-industry.co.jp/",
+    "https://kohwa-grp.co.jp/",
+    "https://www.seimitsu-kogyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

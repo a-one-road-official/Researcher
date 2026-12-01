@@ -1,0 +1,417 @@
+{
+ "name": "CARPENTERIA COLOMBO",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T09:42:19.360321+00:00",
+ "official_url": "https://www.carpenteriacolombo.com/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We are committed to providing exceptional service to our clients while ensuring the best possible training for our employees.",
+    "url": "https://www.carpenteriacolombo.com/en/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Aerospace and Defence",
+    "url": "https://www.carpenteriacolombo.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": ": Industrial Carpentry Since 1979",
+    "url": "https://www.carpenteriacolombo.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Innovation and quality in the industrial carpentry sector, from turnkey systems to customized design.",
+    "url": "https://www.carpenteriacolombo.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "In 1979, Ferruccio Colombo founded Carpenteria Colombo, a company specializing in the construction of industrial buildings, metal carpentry, and industrial systems.",
+    "url": "https://www.carpenteriacolombo.com/en/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We are committed to providing exceptional service to our clients while ensuring the best possible training for our employees.",
+    "url": "https://www.carpenteriacolombo.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The know-how acquired over the years, supported by investments in technology and skills.",
+    "url": "https://www.carpenteriacolombo.com/en/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.carpenteriacolombo.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.bizbuysell.com/virginia/woodbridge-businesses-for-sale/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bizbuysell.com/virginia/newport-news-businesses-for-sale/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bizbuysell.com/virginia/fairfax-county-businesses-for-sale/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bizbuysell.com/virginia/restaurants-and-food-businesses-for-sale/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/WomenBendingOver/new/?feedViewType=classicView",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/SheLikesItRough/comments/oc8ccz/bent_over_the_counter_and_she_loves_it/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/WomenBendingOver/comments/z14bot/bent_over_and_spread/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/asiansbentover/about/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://docs.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/document/create?hl%3Dfr&followup=https://docs.google.com/document/create?hl%3Dfr&hl=fr&ltmpl=docs&osid=1&passive=1209600&service=wise&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1878031146:1796118192436543",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://docs.google.com/document/d/1hNOLvYKQunyFF6_AzefwtO7Si_8F0uLHOnL1yRL2fAY/edit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/document/u/0/?hl%3Dpl&followup=https://docs.google.com/document/u/0/?hl%3Dpl&hl=pl&ltmpl=docs&osid=1&passive=1209600&service=wise&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1878031146:1796118223661695",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://library.ivytech.edu/indianapolis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ivylife.ivytech.edu/events",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ivytech.edu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivytech.edu/programs/all-academic-programs/school-of-health-sciences/radiation-therapy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Wendy's",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wendys.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locations.wendys.com/united-states/oh/mansfield/1372-lexington-avenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locations.wendys.com/united-states/oh/mansfield/1145-ashland-rd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://account.microsoft.com/account",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://m365.cloud.microsoft/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CARPENTERIA COLOMBO 日本 導入",
+   "results": [
+    "https://www.bizbuysell.com/virginia/woodbridge-businesses-for-sale/",
+    "https://www.bizbuysell.com/virginia/newport-news-businesses-for-sale/",
+    "https://www.bizbuysell.com/virginia/fairfax-county-businesses-for-sale/",
+    "https://www.bizbuysell.com/virginia/restaurants-and-food-businesses-for-sale/",
+    "https://www.bizbuysell.com/virginia/online-and-technology-businesses-for-sale/",
+    "https://www.bizbuysell.com/virginia/ashburn-businesses-for-sale/",
+    "https://www.bizbuysell.com/virginia/chesapeake-businesses-for-sale/",
+    "https://www.bizbuysell.com/virginia/fredericksburg-businesses-for-sale/",
+    "https://www.bizbuysell.com/west-virginia-businesses-for-sale/",
+    "https://www.bizbuysell.com/roofing-businesses-for-sale/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "CARPENTERIA COLOMBO 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.reddit.com/r/WomenBendingOver/new/?feedViewType=classicView",
+    "https://www.reddit.com/r/SheLikesItRough/comments/oc8ccz/bent_over_the_counter_and_she_loves_it/",
+    "https://www.reddit.com/r/WomenBendingOver/comments/z14bot/bent_over_and_spread/",
+    "https://www.reddit.com/r/asiansbentover/about/",
+    "https://www.reddit.com/r/WomenBendingOver/comments/v92fke/cute_asian_take_fast/",
+    "https://www.reddit.com/r/WomenBendingOver/comments/10h489w/bent_over_and_ready_to_go_im_waiting/",
+    "https://www.reddit.com/r/WomenBendingOver/comments/og454k/would_you_bend_over_a_40_year_old_mommy_of_two/",
+    "https://www.reddit.com/r/bendheroverGIFS/about/",
+    "https://www.reddit.com/r/WomenBendingOver/comments/10a4nc6/mama_is_ready_for_you_daddy/",
+    "https://www.nhl.com/standings"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "CARPENTERIA COLOMBO Japan",
+   "results": [
+    "https://docs.google.com/",
+    "https://docs.google.com/document/create?hl=fr",
+    "https://docs.google.com/document/d/1hNOLvYKQunyFF6_AzefwtO7Si_8F0uLHOnL1yRL2fAY/edit",
+    "https://docs.google.com/document/u/0/?hl=pl",
+    "https://docs.google.com/document/create?hl=id",
+    "https://docs.google.com/spreadsheets/u/0/?ths=true",
+    "https://docs.google.com/document/d/19B-yXT9h9A1hXPugvvmo_X2esoLNWJU5ycqK6Fr65gA/edit",
+    "https://docs.google.com/document/d/1MZ7Vqub8LrD5kvRaU1fsf_i4DvVG2ea7VHebIGdQong/edit",
+    "https://docs.google.com/document/u/1/",
+    "https://docs.google.com/spreadsheets/d/1dTGapgzFstOdRr5EJEV6sAhtNSYi0QsX-Tgr2GRutWI/edit"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "CARPENTERIA COLOMBO manufacturing customer case study",
+   "results": [
+    "https://library.ivytech.edu/indianapolis",
+    "https://ivylife.ivytech.edu/events",
+    "https://www.ivytech.edu/",
+    "https://www.ivytech.edu/programs/all-academic-programs/school-of-health-sciences/radiation-therapy/",
+    "https://myivy.ivytech.edu/",
+    "https://library.ivytech.edu/c.php?g=1111978&p=9925232",
+    "https://catalog.ivytech.edu/preview_course_nopop.php?catoid=1&coid=391",
+    "https://apps.ivytech.edu/apps/ext/cnaqma/",
+    "https://whitepages.ivytech.edu/",
+    "https://ivylife.ivytech.edu/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "CARPENTERIA COLOMBO white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Wendy's",
+    "https://www.wendys.com/",
+    "https://locations.wendys.com/united-states/oh/mansfield/1372-lexington-avenue",
+    "https://locations.wendys.com/united-states/oh/mansfield/1145-ashland-rd",
+    "https://order.wendys.com/us/en/national/menu",
+    "https://order.wendys.com/us/en/delivery",
+    "https://www.wendys.com/en-ca",
+    "https://en.wikipedia.org/wiki/Poke_House",
+    "https://it.linkedin.com/in/matteopichi",
+    "https://www.cbinsights.com/company/poke-house/people"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "CARPENTERIA COLOMBO founded funding employees revenue",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://account.microsoft.com/account",
+    "https://m365.cloud.microsoft/",
+    "https://myaccount.microsoft.com/",
+    "https://myaccount.microsoft.com/login",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://account.microsoft.com/account-checkup",
+    "https://support.microsoft.com/en-us/",
+    "https://apps.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com CARPENTERIA COLOMBO",
+   "results": [
+    "https://www.microsoft.com/",
+    "https://myaccount.microsoft.com/login",
+    "https://account.microsoft.com/account-checkup",
+    "https://m365.cloud.microsoft/",
+    "https://www.microsoft.com/en-us/",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://support.microsoft.com/en-us/",
+    "https://apps.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:x.com CARPENTERIA COLOMBO",
+   "results": [
+    "https://codebeautify.org/jsvalidate",
+    "https://codebeautify.org/yaml-parser-online",
+    "https://codebeautify.org/lua-beautifier",
+    "https://codebeautify.org/sort-text-lines",
+    "https://codebeautify.org/remove-extra-spaces",
+    "https://codebeautify.org/json-fixer",
+    "https://codebeautify.org/sha256-hash-generator",
+    "https://codebeautify.org/sqlformatter",
+    "https://codebeautify.org/javascript-tester",
+    "https://codebeautify.org/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com CARPENTERIA COLOMBO",
+   "results": [
+    "https://www.t-mobile.com/support/coverage/international-roaming-services",
+    "https://www.youtube.com/watch?v=9RjjsJ_fjTI",
+    "https://esim.holafly.com/reviews/tmobile-international-esim/",
+    "https://www.t-mobile.com/coverage/prepaid-international-roaming",
+    "https://prepaid.t-mobile.com/esim-app",
+    "https://www.youtube.com/watch?v=GFhPTeuip6M",
+    "https://www.reddit.com/r/tmobile/comments/1dl6k03/how_to_activate_a_tmobile_sim_abroad/",
+    "https://prepaid.t-mobile.com/prepaid-plans/esim-usa-travel-plans",
+    "https://www.reddit.com/r/tmobile/comments/nvfons/can_a_sim_or_esim_be_activated_outside_the_us/",
+    "https://purasim.com/en/blogs/guias/como-activar-roaming-t-mobile"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:facebook.com CARPENTERIA COLOMBO",
+   "results": [
+    "https://indiatyping.com/index.php/english-to-hindi-typing",
+    "https://translate.google.co.in/",
+    "https://translate.google.com/?hl=hi",
+    "https://dictionary.cambridge.org/translate/english-hindi/",
+    "https://www.easyhindityping.com/english-to-hindi-translation",
+    "https://www.easyhindityping.com/",
+    "https://chatgpt.com/translate/english-to-hindi/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CARPENTERIA COLOMBO note 社長",
+   "results": [
+    "https://www.instagram.com/",
+    "https://www.instagram.com/alba.baptista/",
+    "https://about.instagram.com/features/direct",
+    "https://help.instagram.com/",
+    "https://about.instagram.com/features/search-and-explore",
+    "https://help.instagram.com/110121795815331/",
+    "https://www.instagram.com/20141010hero/",
+    "https://www.instagram.com/robintunney/",
+    "https://www.instagram.com/amaukisumi/",
+    "https://www.instagram.com/bumpbro/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "CARPENTERIA COLOMBO X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

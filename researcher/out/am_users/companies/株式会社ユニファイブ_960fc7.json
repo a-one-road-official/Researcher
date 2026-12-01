@@ -1,0 +1,1215 @@
+{
+ "name": "株式会社ユニファイブ",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T09:34:16.068500+00:00",
+ "official_url": "https://www.unifive.com",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "主な業務内容",
+    "value": "当社製品の販売 自社工場との打ち合わせ業務 新製品導入の為の顧客との均衡 販売戦略の策定",
+    "url": "https://www.unifive.com/company/recruit.html",
+    "pass": 1
+   },
+   {
+    "label": "主な業務内容",
+    "value": "部品業者の品質改善 トランス、DCコード、基板、IC、トランジスタ、ケース、ラベル 自社工場の生産ラインの品質改善 半田付け品質改善、生産革新活動の推進 クレーム対応 不良解析業務指導、及び報告書の査閲",
+    "url": "https://www.unifive.com/company/recruit.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "東京本社",
+    "value": "営業職",
+    "url": "https://www.unifive.com/company/recruit.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "大阪営業所",
+    "value": "営業職",
+    "url": "https://www.unifive.com/company/recruit.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ACコード不要、100Wもウォールマウント型に｜小型化が進む業務用ACアダプター［ 新製品 ］",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "【2026年度版】総合製品カタログ電子版を公開しました！［ コラム ］",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "GaN技術を採用した200Wアダプターを新発売 従来比約70％の小型化を実現［ 新製品 ］",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器、産業機器、通信機器、音響機器など、幅広い用途に向けた標準製品の中から、お客様の機器に合う電源をご提案します",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製品選定や仕様変更、開発段階での評価サンプル、量産時のお見積りについてもご相談ください",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "用途以外にも、以下の条件で最適な製品を絞り込めます",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ACアダプター・電源製品に必要な接続端子をご確認いただけます",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "S型ストレート、L型ライトアングル、EIAJ、USB Type-C、Micro USBなど、300種類以上の豊富なラインナップを取り揃えております",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ユニファイブでは、お客様のニーズに応じて、既存製品のモディファイから完全なフルカスタムまで柔軟に対応しています",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "本社、自社工場、自社開発拠点、ならびに海外拠点のご紹介や取り組み、社会的責任についてほか、沿革、代理店・当社製品取扱店のご紹介、主要取引先、採用情報を掲載しています",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製品 | 【ユニファイブ】ACアダプター＆スイッチング電源メーカー",
+    "url": "https://www.unifive.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ACコード不要、100Wもウォールマウント型に｜小型化が進む業務用ACアダプター［ 新製品 ］",
+    "url": "https://www.unifive.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "用途以外にも、以下の条件で最適な製品を絞り込めます",
+    "url": "https://www.unifive.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "既存製品のコストダウンを図りたいんだけど、良い方法はないかな？",
+    "url": "https://www.unifive.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "標準製品＋カスタム対応で、最適な電源ソリューションをご提案",
+    "url": "https://www.unifive.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "製品選定から納品後まで、経験豊富な現地スタッフがしっかりサポート",
+    "url": "https://www.unifive.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "標準製品 | 【ユニファイブ】ACアダプター＆スイッチング電源メーカー",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "ACコード不要、100Wもウォールマウント型に｜小型化が進む業務用ACアダプター［ 新製品 ］",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な標準製品のラインナップからACアダプター・スイッチング電源をご検討いただけます",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "標準製品は用途、対応電力（ワット数）、各国安全規格から探すことができます",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な標準製品のラインナップの中から、お客様の機器・用途にぴったりの電源製品をご提案いたします",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "・既存製品のコストダウンを図りたいが、良い方法が見つからない",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "・海外メーカー品で要望が伝わりにくく、思うような製品が手に入らない",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "こうした理由から、ACアダプターやスイッチング電源の採用にあたって疑問をお持ちであったり、ご満足のいかない製品をお使いのお客様も少なくありません",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は電源メーカーとして、製品選定のご相談から仕様調整、量産、アフターフォローまでを一貫してサポートいたします",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "ACアダプター・スイッチング電源の標準製品ラインナップ",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の標準製品は、対応電力5W〜450W、対応電圧3.0V〜54.0V、25種類以上の各国安全規格をカバーしています",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "規格化された製品・部品が増える一方で、市場やお客様のご要望はより多品種少量へ、要求規格や特性も多様化しています",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "既存の標準製品では対応できない場合も、標準製品をベースにした細かな仕様の微調整や、",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "標準製品は、以下の6つの切り口からお探しいただけます",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "音響機器向け・リチウム電池充電向け・広温度範囲向けなど、テーマ別のおすすめ製品をまとめて見たいとき",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "中国強制製品認証（CCCマーク） | 安全規格から探す | 【ユニファイブ】ACアダプター＆スイッチング電源メーカー",
+    "url": "https://www.unifive.com/products/standard/safety/ccc.html",
+    "pass": 1
+   },
+   {
+    "quote": "ACコード不要、100Wもウォールマウント型に｜小型化が進む業務用ACアダプター［ 新製品 ］",
+    "url": "https://www.unifive.com/products/standard/safety/ccc.html",
+    "pass": 1
+   },
+   {
+    "quote": "ユニファイブのCCCマーク取得済みACアダプターのラインナップです",
+    "url": "https://www.unifive.com/products/standard/safety/ccc.html",
+    "pass": 1
+   },
+   {
+    "quote": "中国強制製品認証、CCCマークとは",
+    "url": "https://www.unifive.com/products/standard/safety/ccc.html",
+    "pass": 1
+   },
+   {
+    "quote": "中国国内に輸入される製品に対し、中国の安全基準に適合する製品にのみ認証されます",
+    "url": "https://www.unifive.com/products/standard/safety/ccc.html",
+    "pass": 1
+   },
+   {
+    "quote": "認証された製品にはCCCマークの表示義務があります",
+    "url": "https://www.unifive.com/products/standard/safety/ccc.html",
+    "pass": 1
+   },
+   {
+    "quote": "CCCマーク取得済みACアダプターのラインナップ",
+    "url": "https://www.unifive.com/products/standard/safety/ccc.html",
+    "pass": 1
+   },
+   {
+    "quote": "ドイツの製品安全法（GSマーク） | 安全規格から探す | 【ユニファイブ】ACアダプター＆スイッチング電源メーカー",
+    "url": "https://www.unifive.com/products/standard/safety/ul_gs.html",
+    "pass": 1
+   },
+   {
+    "quote": "ACコード不要、100Wもウォールマウント型に｜小型化が進む業務用ACアダプター［ 新製品 ］",
+    "url": "https://www.unifive.com/products/standard/safety/ul_gs.html",
+    "pass": 1
+   },
+   {
+    "quote": "ユニファイブのGSマーク取得済みACアダプターのラインナップです",
+    "url": "https://www.unifive.com/products/standard/safety/ul_gs.html",
+    "pass": 1
+   },
+   {
+    "quote": "ドイツの製品安全法、GSマークとは",
+    "url": "https://www.unifive.com/products/standard/safety/ul_gs.html",
+    "pass": 1
+   },
+   {
+    "quote": "GSとはドイツ語で安全性試験済みを意味する(Geprüfte Sicherheit)の頭文字を取った物であり、ドイツの安全性基準を満たした製品に認証されるマークです",
+    "url": "https://www.unifive.com/products/standard/safety/ul_gs.html",
+    "pass": 1
+   },
+   {
+    "quote": "GSマーク取得済みACアダプターのラインナップ",
+    "url": "https://www.unifive.com/products/standard/safety/ul_gs.html",
+    "pass": 1
+   },
+   {
+    "quote": "ドイツの製品安全法（TUV GSマーク） | 安全規格から探す | 【ユニファイブ】ACアダプター＆スイッチング電源メーカー",
+    "url": "https://www.unifive.com/products/standard/safety/tuvgs.html",
+    "pass": 1
+   },
+   {
+    "quote": "ACコード不要、100Wもウォールマウント型に｜小型化が進む業務用ACアダプター［ 新製品 ］",
+    "url": "https://www.unifive.com/products/standard/safety/tuvgs.html",
+    "pass": 1
+   },
+   {
+    "quote": "ユニファイブのTUV GSマーク取得済みACアダプターのラインナップです",
+    "url": "https://www.unifive.com/products/standard/safety/tuvgs.html",
+    "pass": 1
+   },
+   {
+    "quote": "TUV GSマーク取得済みACアダプターのラインナップ",
+    "url": "https://www.unifive.com/products/standard/safety/tuvgs.html",
+    "pass": 1
+   },
+   {
+    "quote": "中国任意製品認証（CQCマーク） | 安全規格から探す | 【ユニファイブ】ACアダプター＆スイッチング電源メーカー",
+    "url": "https://www.unifive.com/products/standard/safety/cqc.html",
+    "pass": 1
+   },
+   {
+    "quote": "ACコード不要、100Wもウォールマウント型に｜小型化が進む業務用ACアダプター［ 新製品 ］",
+    "url": "https://www.unifive.com/products/standard/safety/cqc.html",
+    "pass": 1
+   },
+   {
+    "quote": "中国任意製品認証（CQCマーク）取得済みACアダプターです",
+    "url": "https://www.unifive.com/products/standard/safety/cqc.html",
+    "pass": 1
+   },
+   {
+    "quote": "中国任意製品認証、CQCマークとは",
+    "url": "https://www.unifive.com/products/standard/safety/cqc.html",
+    "pass": 1
+   },
+   {
+    "quote": "CQCマークは中国品質認証センター(China Compulsory Certificate Center)が施行している任意の製品認証サービスです",
+    "url": "https://www.unifive.com/products/standard/safety/cqc.html",
+    "pass": 1
+   },
+   {
+    "quote": "ACコード不要、100Wもウォールマウント型に｜小型化が進む業務用ACアダプター［ 新製品 ］",
+    "url": "https://www.unifive.com/products/plug/case-dcplug/",
+    "pass": 1
+   },
+   {
+    "quote": "300種類以上の標準ラインナップに加え、メーカー横断での部品選定、特殊形状への対応、複数コネクタの組み合わせなど、カタログには現れない柔軟な対応を日々行っております",
+    "url": "https://www.unifive.com/products/plug/case-dcplug/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は特定のプラグメーカーに縛られず、国内外の主要メーカーの製品を横断的に取り扱っております",
+    "url": "https://www.unifive.com/products/plug/case-dcplug/",
+    "pass": 1
+   },
+   {
+    "quote": "ACコード不要、100Wもウォールマウント型に｜小型化が進む業務用ACアダプター［ 新製品 ］",
+    "url": "https://www.unifive.com/company/reseller.html",
+    "pass": 1
+   },
+   {
+    "quote": "以下に、当社製品を取り扱う代理店・取扱店をご紹介します",
+    "url": "https://www.unifive.com/company/reseller.html",
+    "pass": 1
+   },
+   {
+    "quote": "掲載している代理店・取扱店は、当社の品質管理体制、製品トレーサビリティ、安全規格への適合状況などが評価され、当社製品を取扱製品として採用いただいているパートナーです",
+    "url": "https://www.unifive.com/company/reseller.html",
+    "pass": 1
+   },
+   {
+    "quote": "北米・欧州・その他の地域のお客様向けに、標準製品のオンライン購入、リアルタイム在庫確認、データシート閲覧に対応しています",
+    "url": "https://www.unifive.com/company/reseller.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "小ロットからのカスタムにも柔軟に対応いたします",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3W～1kW超まで、小ロット・短納期にも柔軟に対応",
+    "url": "https://www.unifive.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "規格化された製品・部品が増える一方で、市場やお客様のご要望はより多品種少量へ、要求規格や特性も多様化しています",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は試作段階・少量生産段階からのお取引にも対応しており、量産フェーズへの移行も視野に入れた長期的な伴走を行っております",
+    "url": "https://www.unifive.com/products/plug/case-dcplug/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・評価のご相談もお気軽にお寄せください",
+    "url": "https://www.unifive.com/news/newgan200w.html",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な標準モデルを設計の出発点に、出力、端子・ケーブル、使用環境などの要求を整理し、仕様調整やカスタム開発、サンプル評価、受注生産をご相談いただけます",
+    "url": "https://mono.ipros.com/company/detail/43536/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "次世代半導体(GaN/SiC) 小型ACアダプター",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器向けACアダプターのフルカスタム対応事例｜IEC60601・薬機法対応",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "商工組合 日本医療機器協会（JMIA）に加入しました［ 業界ニュース ］",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "医療用電源シリーズを豊富にラインアップしています",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代パワー半導体の採用で、100Wクラスの業務用ACアダプターも小型のウォールマウント型に",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器、産業機器、通信機器、音響機器など、幅広い用途に向けた標準製品の中から、お客様の機器に合う電源をご提案します",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "(医療規格IEC60601-1第3.2版,2xMOPP,2xMOOP,PD(パワーデリバリー))",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "(医療規格IEC60601-1-2,,2xMOPP,2xMOOP)",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "(医療規格IEC60601-1第3.2版,2xMOPP,2MOOP)",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "開発実績のある金型や設計を活用するセミカスタムでは短納期が可能で、ゼロベースからのフルカスタムでは、医療・産業・情報機器・IoTなど多様な分野に対応しています",
+    "url": "https://www.unifive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代半導体(GaN/SiC) 小型ACアダプター",
+    "url": "https://www.unifive.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器向けACアダプターのフルカスタム対応事例｜IEC60601・薬機法対応",
+    "url": "https://www.unifive.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "商工組合 日本医療機器協会（JMIA）に加入しました［ 業界ニュース ］",
+    "url": "https://www.unifive.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "(医療規格IEC60601-1第3.2版,2xMOPP,2xMOOP,PD(パワーデリバリー))",
+    "url": "https://www.unifive.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "(医療規格IEC60601-1-2,,2xMOPP,2xMOOP)",
+    "url": "https://www.unifive.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "(医療規格IEC60601-1第3.2版,2xMOPP,2MOOP)",
+    "url": "https://www.unifive.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代半導体(GaN/SiC) 小型ACアダプター",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器向けACアダプターのフルカスタム対応事例｜IEC60601・薬機法対応",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "商工組合 日本医療機器協会（JMIA）に加入しました［ 業界ニュース ］",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "医療用ACアダプター、防水ACアダプター、広温度範囲対応ACアダプター、USB PD ACアダプター、オープンフレームスイッチング電源、DC/DCコンバーター、次世代パワー半導体を採用した小型ACアダプターなど、多彩なカテゴリーをご用意しています",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器・産業機器・家電・ICT／AV・IoT機器など、ご利用の機器分野から絞り込みたいとき",
+    "url": "https://www.unifive.com/products/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代半導体(GaN/SiC) 小型ACアダプター",
+    "url": "https://www.unifive.com/products/standard/safety/ccc.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器向けACアダプターのフルカスタム対応事例｜IEC60601・薬機法対応",
+    "url": "https://www.unifive.com/products/standard/safety/ccc.html",
+    "pass": 1
+   },
+   {
+    "quote": "商工組合 日本医療機器協会（JMIA）に加入しました［ 業界ニュース ］",
+    "url": "https://www.unifive.com/products/standard/safety/ccc.html",
+    "pass": 1
+   },
+   {
+    "quote": "次世代半導体(GaN/SiC) 小型ACアダプター",
+    "url": "https://www.unifive.com/products/standard/safety/ul_gs.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器向けACアダプターのフルカスタム対応事例｜IEC60601・薬機法対応",
+    "url": "https://www.unifive.com/products/standard/safety/ul_gs.html",
+    "pass": 1
+   },
+   {
+    "quote": "商工組合 日本医療機器協会（JMIA）に加入しました［ 業界ニュース ］",
+    "url": "https://www.unifive.com/products/standard/safety/ul_gs.html",
+    "pass": 1
+   },
+   {
+    "quote": "次世代半導体(GaN/SiC) 小型ACアダプター",
+    "url": "https://www.unifive.com/products/standard/safety/tuvgs.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器向けACアダプターのフルカスタム対応事例｜IEC60601・薬機法対応",
+    "url": "https://www.unifive.com/products/standard/safety/tuvgs.html",
+    "pass": 1
+   },
+   {
+    "quote": "商工組合 日本医療機器協会（JMIA）に加入しました［ 業界ニュース ］",
+    "url": "https://www.unifive.com/products/standard/safety/tuvgs.html",
+    "pass": 1
+   },
+   {
+    "quote": "次世代半導体(GaN/SiC) 小型ACアダプター",
+    "url": "https://www.unifive.com/products/standard/safety/cqc.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器向けACアダプターのフルカスタム対応事例｜IEC60601・薬機法対応",
+    "url": "https://www.unifive.com/products/standard/safety/cqc.html",
+    "pass": 1
+   },
+   {
+    "quote": "商工組合 日本医療機器協会（JMIA）に加入しました［ 業界ニュース ］",
+    "url": "https://www.unifive.com/products/standard/safety/cqc.html",
+    "pass": 1
+   },
+   {
+    "quote": "次世代半導体(GaN/SiC) 小型ACアダプター",
+    "url": "https://www.unifive.com/products/plug/case-dcplug/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器向けACアダプターのフルカスタム対応事例｜IEC60601・薬機法対応",
+    "url": "https://www.unifive.com/products/plug/case-dcplug/",
+    "pass": 1
+   },
+   {
+    "quote": "商工組合 日本医療機器協会（JMIA）に加入しました［ 業界ニュース ］",
+    "url": "https://www.unifive.com/products/plug/case-dcplug/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代半導体(GaN/SiC) 小型ACアダプター",
+    "url": "https://www.unifive.com/company/reseller.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器向けACアダプターのフルカスタム対応事例｜IEC60601・薬機法対応",
+    "url": "https://www.unifive.com/company/reseller.html",
+    "pass": 1
+   },
+   {
+    "quote": "商工組合 日本医療機器協会（JMIA）に加入しました［ 業界ニュース ］",
+    "url": "https://www.unifive.com/company/reseller.html",
+    "pass": 1
+   },
+   {
+    "quote": "次世代半導体(GaN/SiC) 小型ACアダプター",
+    "url": "https://www.unifive.com/company/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器向けACアダプターのフルカスタム対応事例｜IEC60601・薬機法対応",
+    "url": "https://www.unifive.com/company/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "商工組合 日本医療機器協会（JMIA）に加入しました［ 業界ニュース ］",
+    "url": "https://www.unifive.com/company/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "次世代半導体(GaN/SiC) 小型ACアダプター",
+    "url": "https://www.unifive.com/news/newgan200w.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器向けACアダプターのフルカスタム対応事例｜IEC60601・薬機法対応",
+    "url": "https://www.unifive.com/news/newgan200w.html",
+    "pass": 1
+   },
+   {
+    "quote": "商工組合 日本医療機器協会（JMIA）に加入しました［ 業界ニュース ］",
+    "url": "https://www.unifive.com/news/newgan200w.html",
+    "pass": 1
+   },
+   {
+    "quote": "産業機器、医療機器、計測装置、電動モビリティなど、幅広い用途に最適な高性能電源ソリューションとしてご利用いただけます",
+    "url": "https://www.unifive.com/news/newgan200w.html",
+    "pass": 1
+   },
+   {
+    "quote": "次世代半導体(GaN/SiC) 小型ACアダプター",
+    "url": "https://www.unifive.com/products/standard/category/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器向けACアダプターのフルカスタム対応事例｜IEC60601・薬機法対応",
+    "url": "https://www.unifive.com/products/standard/category/",
+    "pass": 1
+   },
+   {
+    "quote": "商工組合 日本医療機器協会（JMIA）に加入しました［ 業界ニュース ］",
+    "url": "https://www.unifive.com/products/standard/category/",
+    "pass": 1
+   },
+   {
+    "quote": "(医療規格IEC60601-1第3.2版,2xMOPP,2xMOOP,PD(パワーデリバリー))",
+    "url": "https://www.unifive.com/products/standard/category/",
+    "pass": 1
+   },
+   {
+    "quote": "(医療規格IEC60601-1-2,,2xMOPP,2xMOOP)",
+    "url": "https://www.unifive.com/products/standard/category/",
+    "pass": 1
+   },
+   {
+    "quote": "(医療規格IEC60601-1第3.2版,2xMOPP,2MOOP)",
+    "url": "https://www.unifive.com/products/standard/category/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代半導体(GaN/SiC) 小型ACアダプター",
+    "url": "https://www.unifive.com/products/standard/special_edition/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器向けACアダプターのフルカスタム対応事例｜IEC60601・薬機法対応",
+    "url": "https://www.unifive.com/products/standard/special_edition/",
+    "pass": 1
+   },
+   {
+    "quote": "商工組合 日本医療機器協会（JMIA）に加入しました［ 業界ニュース ］",
+    "url": "https://www.unifive.com/products/standard/special_edition/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代半導体(GaN/SiC) 小型ACアダプター",
+    "url": "https://www.unifive.com/products/standard/power/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器向けACアダプターのフルカスタム対応事例｜IEC60601・薬機法対応",
+    "url": "https://www.unifive.com/products/standard/power/",
+    "pass": 1
+   },
+   {
+    "quote": "商工組合 日本医療機器協会（JMIA）に加入しました［ 業界ニュース ］",
+    "url": "https://www.unifive.com/products/standard/power/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代半導体(GaN/SiC) 小型ACアダプター",
+    "url": "https://www.unifive.com/products/standard/voltage/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器向けACアダプターのフルカスタム対応事例｜IEC60601・薬機法対応",
+    "url": "https://www.unifive.com/products/standard/voltage/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "スイッチクラフト、Molex、Phoenix Contact等のグローバルメーカーから、国内メーカーまで、お客様の機器要件に対して最適な部品を選定いたします",
+    "url": "https://www.unifive.com/products/plug/case-dcplug/",
+    "pass": 1
+   },
+   {
+    "quote": "未掲載の製品もございますので、お探しの製品がページ上で見つからない場合は、安全規格の取得状況について弊社営業までお気軽にお問い合わせをお願い致します",
+    "url": "https://www.unifive.com/products/standard/safety/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAMEO Communication Inc.",
+    "url": "https://mono.ipros.com/company/detail/43536/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社情報 | 【 ユニファイブ 】ACアダプター＆スイッチング電源 ... — 会社情報 | 【 ユニファイブ 】ACアダプター＆スイッチング電源 ... ユニファイブ https://www.unifive.com > company",
+    "url": "https://www.unifive.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ユニファイブ - イプロス — 株式 会社ユニファイブ - イプロス 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 電子部品・半導体",
+    "url": "https://mono.ipros.com/company/detail/43536/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ユニファイブ の 会社概要 ・製品情報 - Metoree — 株式会社 ユニファイブ の 会社概要 ・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/8668/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ユニファイブ （東京都）の 会社概要 ・役員 | Compalyze — 株式会社 ユニファイブ （東京都）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 電気・電子機器",
+    "url": "https://compalyze.co.jp/company/7011701008167",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ユニファイブ | ミツイワ株式 会社 — 株式 会社ユニファイブ | ミツイワ株式 会社 ミツイワ株式会社 https://www.mitsuiwa.co.jp > solution > device > unifive",
+    "url": "https://www.mitsuiwa.co.jp/solution/device/ds02-2/unifive/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ フォーム | ユニファイブ ACアダプター・GS ... — お問い合わせ フォーム | ユニファイブ ACアダプター・GS ... a-nett.info https://www.a-nett.info > contact > forms > index",
+    "url": "https://www.a-nett.info/contact/forms/index/1",
+    "pass": 3
+   },
+   {
+    "quote": "個人情報保護・クッキー利用に関する方針 - ユニファイブ — 個人情報保護・クッキー利用に関する方針 - ユニファイブ ユニファイブ https://www.unifive.com > privacy",
+    "url": "https://www.unifive.com/privacy.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ユニファイブ - イプロス — 株式会社 ユニファイブ - イプロス 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 電子部品・半導体",
+    "url": "https://mono.ipros.com/company/detail/43536/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ユニファイブ (ACアダプター&スイッチング電源) - X ユニファイブ (ACアダプター&スイッチング電源) - X X https://x.com > ACDC0410",
+    "url": "https://x.com/ACDC0410",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 ユニファイブ (@ unifive .co.jp) - Facebook 株式会社 ユニファイブ (@ unifive .co.jp) - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/unifive.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ユニファイブ (@ unifive .co.jp) Reels | Facebook 株式会社 ユニファイブ (@ unifive .co.jp) Reels | Facebook Facebook https://www.facebook.com > unifive.co.jp > reels",
+    "url": "https://www.facebook.com/unifive.co.jp/reels/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.unifive.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/safety/ccc.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/safety/ul_gs.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/safety/tuvgs.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/safety/cqc.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/plug/case-dcplug/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/company/reseller.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/company/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/news/newgan200w.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/special_edition/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/power/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/voltage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/safety/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/cross-reference.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/plug/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/power/5w.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/power/6w.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/power/8w.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/power/10w.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/power/12w.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/power/15w.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/power/18w.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/power/20w.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/products/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/products/standard/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/casestudies/full-customize/lightning-surge-protection.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/standard/products/",
+    "status": "http_404",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.unifive.com/products/common/img/header-logo.svg",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/common/img/icon-language.svg",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifive.com/products/assets/images/products/standard/pic-thumbnail-category.webp",
+    "status": "http_404",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unifive.com/products/assets/images/products/standard/pic-thumbnail-special-edition.webp",
+    "status": "http_404",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unifive.com/products/assets/images/products/standard/pic-thumbnail-power.webp",
+    "status": "http_404",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unifive.com/products/assets/images/products/standard/pic-thumbnail-voltage.webp",
+    "status": "http_404",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unifive.com/products/assets/images/products/standard/pic-thumbnail-safety.webp",
+    "status": "http_404",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unifive.com/products/assets/images/products/standard/pic-thumbnail-cross-reference.webp",
+    "status": "http_404",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unifive.com/products/assets/images/plug/plug-list.webp",
+    "status": "http_404",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unifive.com/products/assets/images/plug/dc-plug.webp",
+    "status": "http_404",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unifive.com/products/assets/images/casestudies/pic-semi-customize-thumbnail.webp",
+    "status": "http_404",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.unifive.com/products/assets/images/casestudies/pic-full-customize-thumbnail.png",
+    "status": "http_404",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/43536/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/8668/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.a-nett.info/contact/forms/index/1",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.level5.co.jp/support/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ACDC0410",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/unifive.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/unifive.co.jp/reels/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ユニファイブ 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://jp.marketplace.meviy.misumi-ec.com/info/ja/service/resin-casting/",
+    "https://www.unifive.com/products/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ユニファイブ 会社概要 事業内容",
+   "results": [
+    "https://www.unifive.com/company/",
+    "https://mono.ipros.com/company/detail/43536/",
+    "https://metoree.com/companies/8668/",
+    "https://compalyze.co.jp/company/7011701008167",
+    "https://www.mitsuiwa.co.jp/solution/device/ds02-2/unifive/index.html",
+    "https://prtimes.jp/main/html/rd/p/000000008.000061732.html",
+    "https://ja.nc-net.or.jp/company/92433/",
+    "https://www.youtube.com/watch?v=Ui3jD4lZLC4",
+    "https://www.unifive.com/",
+    "https://www.atengineer.com/pr/unifive/company"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ユニファイブ お問い合わせ メール",
+   "results": [
+    "https://www.a-nett.info/contact/forms/index/1",
+    "https://www.level5.co.jp/support/",
+    "https://www.unifive.com/privacy.html",
+    "https://www.unicharm.co.jp/ja/contact-us.html",
+    "https://mono.ipros.com/company/detail/43536/",
+    "https://www.unilever.co.jp/contact/",
+    "https://ucfcbusy5.jp/s/fc10/form/inquiry?ima=0000&link=ROBO004",
+    "https://uniworld.jp/contact/",
+    "https://support.universal-music.co.jp/hc/ja/requests/new",
+    "https://contact.unifi.me/ja/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com ユニファイブ",
+   "results": [
+    "https://note.com/matthewtoku/n/n32022e9b9151",
+    "https://note.com/colorful2/n/nbb376bc74734",
+    "https://note.com/colorful2/n/n37efa545a952",
+    "https://note.com/colorful2/n/n1ab1c77ce68e",
+    "https://note.com/reusememo/n/ncd87d31d88ac",
+    "https://note.com/colorful2/n/n3aa441513b6d",
+    "https://note.com/colorful2/n/ndc9075c6cff7",
+    "https://note.com/colorful2/n/n13a3440dc148",
+    "https://note.com/en129/n/nada747304fde",
+    "https://note.com/cute_auk415/m/m1f2ed19a8265"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com ユニファイブ",
+   "results": [
+    "https://x.com/ACDC0410",
+    "https://x.com/colorful_co2/status/2113594219638173924",
+    "https://x.com/Jungle_mecha/status/2075515609597808798",
+    "https://x.com/makotokaga/status/2042578538042396904",
+    "https://x.com/hehiwo1/status/2124886611087462712",
+    "https://x.com/kisei_boyaaa/status/2080841464704332161",
+    "https://x.com/2016gfukkatsu/status/688245326612791296",
+    "https://x.com/Sranngurenn/status/1653797788147392513",
+    "https://x.com/zest_totsuka/status/1388475414331355136",
+    "https://x.com/1gxn3rRdcaEdTWk/status/2082817893767729184"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com ユニファイブ",
+   "results": [
+    "https://jp.linkedin.com/company/unifive",
+    "https://jp.linkedin.com/in/daiki-hoshino-b85158142",
+    "https://www.linkedin.com/company/unifive-world",
+    "https://www.linkedin.com/company/unifivedigitalmedia",
+    "https://www.linkedin.com/in/rebecca-ford-0392284b",
+    "https://hk.linkedin.com/in/%E6%BD%A4-%E5%9D%82%E5%B7%BB-3a561541/en",
+    "https://in.linkedin.com/in/iam5k",
+    "https://jp.linkedin.com/in/kenichi-yoshizato-99517298",
+    "https://jp.linkedin.com/in/masaru-hoshino-55033499",
+    "https://www.linkedin.com/company/unifive"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com ユニファイブ",
+   "results": [
+    "https://www.facebook.com/unifive.co.jp/",
+    "https://www.facebook.com/unifive.co.jp/reels/",
+    "https://www.facebook.com/unifivepowersupply/",
+    "https://www.facebook.com/unifive.co.jp/posts/ac%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC%E3%81%A8%E3%81%AF%E3%81%A8%E3%81%84%E3%81%86%E3%83%86%E3%83%BC%E3%83%9E%E3%81%A7%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E8%A7%A3%E8%AA%AC%E3%82%92%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84%E3%81%99%E3%81%8F%E5%85%A8%E8%88%AC%E7%9A%84%E3%81%AB%E8%A7%A3%E8%AA%AC%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E6%98%AF%E9%9D%9E%E3%81%94%E8%A6%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%81%BE%E3%81%9B/2741298352595825/",
+    "https://www.facebook.com/unifive.co.jp/posts/%E5%B9%B3%E7%B4%A0%E3%81%AF%E6%A0%BC%E5%88%A5%E3%81%AE%E3%81%8A%E5%BC%95%E3%81%8D%E7%AB%8B%E3%81%A6%E3%82%92%E8%B3%9C%E3%82%8A%E5%8E%9A%E3%81%8F%E3%81%8A%E7%A4%BC%E7%94%B3%E3%81%97%E4%B8%8A%E3%81%92%E3%81%BE%E3%81%993%E6%9C%8813%E6%97%A5%E7%8F%BE%E5%9C%A8%E3%81%AE%E5%BD%93%E7%A4%BE%E6%B7%B1%E3%82%BB%E3%83%B3%E5%B7%A5%E5%A0%B4%E3%81%AE%E7%8A%B6%E6%B3%81%E3%82%92%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99/2943520042373654/",
+    "https://www.facebook.com/unifive.co.jp/posts/ac%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E9%9B%BB%E6%BA%90%E3%81%AE%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA%E3%83%BC%E5%88%A5%E5%B0%8F%E5%86%8A%E5%AD%90%E3%82%92%E5%85%AC%E9%96%8B%E4%B8%AD%E3%81%A7%E3%81%99%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%81%8B%E3%82%89%E3%81%AE%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E5%AF%BE%E5%BF%9C%E3%82%82%E3%81%8A%E4%BB%BB%E3%81%9B%E4%B8%8B%E3%81%95%E3%81%84/2418154841576846/",
+    "https://www.facebook.com/unifive.co.jp/posts/%E5%AE%B6%E9%9B%BB%E6%A9%9F%E5%99%A8%E5%90%91%E3%81%91ac%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC%E3%83%AA%E3%83%81%E3%82%A6%E3%83%A0%E9%9B%BB%E6%B1%A0%E5%85%85%E9%9B%BB%E5%90%91%E3%81%91ac%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC%E9%9F%B3%E9%9F%BF%E6%A9%9F%E5%99%A8%E5%90%91%E3%81%91ac%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC%E3%81%AE%E7%89%B9%E9%9B%86%E8%B3%87%E6%96%99%E3%82%92%E5%85%AC%E9%96%8B%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/2448826411843022/",
+    "https://www.facebook.com/photo.php?fbid=29748811474719843&set=gm.39568130586167736&type=3",
+    "https://www.facebook.com/unifive.co.jp/videos/ac%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E9%9B%BB%E6%BA%90%E3%81%AE%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA%E3%83%BC%E5%88%A5%E5%B0%8F%E5%86%8A%E5%AD%90%E3%82%92%E5%85%AC%E9%96%8B%E4%B8%AD%E3%81%A7%E3%81%99%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%81%8B%E3%82%89%E3%81%AE%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E5%AF%BE%E5%BF%9C%E3%82%82%E3%81%8A%E4%BB%BB%E3%81%9B%E4%B8%8B%E3%81%95%E3%81%84/1324316214411534/",
+    "https://www.facebook.com/bfivebasketball/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ユニファイブ note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://x.com/sadaaki",
+    "https://diamond.jp/articles/-/388572",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/legit_pipit4683/n/n819d44e2b66e",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.unifive.com/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "ユニファイブ X 投稿",
+   "results": [
+    "https://www.unifive.com/",
+    "https://mag.switch-science.com/2016/10/21/unifive/",
+    "https://www.mitsuiwa.co.jp/solution/device/ds02-2/unifive/index.html",
+    "https://www.a-nett.info/contents/unifive/",
+    "https://jp.misumi-ec.com/vona2/maker/unifive/?srsltid=AY6E963xsHbXkGiah8WLeSh1QYeUjZ5wf90pwTLZoNH7bW_KZkONZi7U",
+    "https://x.com/_YuNiofficial_",
+    "https://prtimes.jp/main/html/rd/p/000000008.000061732.html",
+    "https://www.buhindana.co.jp/page/maker/unifive-2/",
+    "https://x.com/i/trending/2056937586116223168",
+    "https://x.com/inaba_shin_/article/2071883073160147029"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）"
+ }
+}

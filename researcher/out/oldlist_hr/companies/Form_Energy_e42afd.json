@@ -1,0 +1,1493 @@
+{
+ "name": "Form Energy",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-01T09:31:07.292695+00:00",
+ "official_url": "https://formenergy.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Bridging Past and Present",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Form Energy is led by a seasoned leadership team with deep experience developing, scaling, and deploying new energy technologies. Grounded in technical excellence and pragmatic optimism, we’re building energy storage for a better America — and a better world.",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President, Communications & Corporate Affairs",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President, Global Supply Chain",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Vice President, People",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President & Corporate Controller",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President, Core Technology",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President, Product Engineering",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Co-founder & President",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Presence Across the U.S.",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Today, Form Energy employs over 1,000 people at facilities in West Virginia, Massachusetts, and California, and has multi-day energy storage projects underway with leading utilities and developers across the United States. It has also begun expanding globally, having announced its first international project in Ireland.",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Form Energy’s first iron-air battery prototype",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Built first battery prototypes",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Selected 100-hour, iron-air battery as first product following extensive techno-economic analysis of market needs and scientific evaluation of optimal technologies",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Closed $9 million Series A financing round led by Breakthrough Energy Ventures, Prelude Ventures, and The Engine",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated world-leading air cathodes into product design by acquiring NantEnergy, a zinc-air battery company, and demonstrated air cathode technology’s unmatched performance potential in first full-height cell",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Opened engineering facility in Berkeley, CA to support product development",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Signed agreement for first pilot project with a commercial customer – a 1.5 MW project in partnership with Great River Energy, one of the largest electricity providers in Minnesota",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Built, tested, and verified product performance on first iron-air battery module, and expanded testing to 2,450+ sub-scale cells and 17 full-scale cells total",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Added pilot manufacturing facility in Eighty-Four, PA to begin developing advanced manufacturing processes",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Launched nation-wide site selection process for first high-volume battery manufacturing facility",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Developed advanced manufacturing processes for electrodes, cells, and modules",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Signed agreement on a 15 MW project with Georgia Power, the largest utility in Georgia",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Honed and ramped pilot manufacturing processes across the full battery system",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Began trial production of Form’s iron-air batteries at Form Factory 1",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Form Energy has an engineering facility in the heart of the Bay Area. Here, our teams are primarily focused on battery design and engineering, as well as full-scale validation and testing.",
+    "url": "https://formenergy.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Form Energy’s first commercial-scale battery manufacturing facility is located in Weirton, West Virginia at the site of the former Weirton Steel plant. Once a cornerstone of American steel production, the site has been revitalized for battery manufacturing.",
+    "url": "https://formenergy.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "to tackle one of the biggest problems hindering the clean energy transition: how to",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": ", and discharges electricity by oxidizing or rusting the iron again. The company now is building out a commercial-scale factory in West Virginia to start mass-producing these novel batteries by the end of the year. But Form’s early-stage R",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "D engineers started thinking about how to decarbonize the iron that goes into those batteries, and realized the charging mechanics helped out there too: They could prepare iron using electricity rather than high heat and fossil fuels.",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "Last month, Form’s clean iron proposal was one of",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "projects selected to receive funding",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "from the Department of Energy’s Advanced Research Projects Agency-Energy (",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "We found a cheaper, more scalable, more efficient process for producing green iron,” co-founder and",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "Steel production generates approximately",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "percent of global carbon emissions, and much of that comes from the preparation of iron ores as an input. That’s because the furnaces that turn iron into steel can’t take the stuff in the form that comes out of the ground.",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "Traditionally, steel companies have prepared iron by putting ores in a scorching hot blast furnace with limestone and a purified coal called coke. More recently, some steel companies have switched to another method, called direct reduced iron (",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "It’s efficient both from the point of view of energy use and cost,” Pistorius said. But both systems depend on carbon for heat and to catalyze the necessary transformation, and the resulting greenhouse gas emissions are a big problem for the climate.",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "One of the most promising pathways for mitigating the steel industry’s carbon emissions involves running",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "facilities with clean hydrogen instead of fossil gas; hydrogen can also pull away the oxygen atoms from ores. Then the green iron can feed electric arc furnaces powered by clean electricity, producing green steel.",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "The price tag for such facilities runs in the billions of dollars, and they ultimately depend on",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "high-volume clean hydrogen production",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "Our work is centered around four values that make our industry strong and America exceptional: free enterprise, competitiveness, individual liberty and equal opportunity.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "The NAM’s comprehensive policy agenda for making America the best place in the world to manufacture.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "The leading voice of manufacturers in the courts, advancing the industry’s priorities through litigation and amicus briefs.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Member programs that strengthen your bottom line.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Practical, on-demand insight into the business and operational issues shaping manufacturing.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "A cross-industry community of innovation leaders advancing the practice of research, development and new-product innovation.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "The NAM’s workforce development and education affiliate, building tomorrow’s manufacturing workforce today.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "The NAM drives coverage and provides up-to-date information about the manufacturing industry across the United States. Find press releases here.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Together, these projects reflect accelerating demand for multiday, advanced battery storage to support grid reliability, economic growth and energy security.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy’s 100-hour batteries are a key component of Xcel Energy and Google’s recently announced project to support a new Minnesota data center, which will add 1,900 megawatts of new clean energy to the grid while protecting Xcel customers from increased costs (",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Under the agreement, Form Energy will provide a 30-gigawatt-hour, multiday battery system—“the largest battery project by gigawatt-hour energy capacity announced to date in the world.”",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "announced its first international deployment—a 10 megawatt battery project with energy developer FuturEnergy Ireland in the northwest of Ireland (",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Also in March, Form Energy and AI infrastructure provider Crusoe finalized a strategic capacity agreement “to deliver 12 gigawatt hours of multiday energy storage systems to support the rapidly growing power needs of AI data centers starting in 2027” (",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Built in just a year, the 550,000-square-foot factory already employs over 400 workers. By 2028, it will expand to over 1 million square feet, increase its workforce to at least 750 workers and produce an estimated 500 megawatts of batteries per year.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "The rapid progress at Form Factory 1—going from groundbreaking to operation in around a year—was enabled by government support at the federal, state and local levels.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Consumer confidence rose 11.4 points in November to 103.3. Among its components, the Present Situation Index and Expectations Index both strengthened as consumers’ views of current conditions and their outlook for the future improved. The Present Situation Index, reflecting current business and labor market conditions, jumped 13.7 points to 132.8. Meanwhile, the Expectations Index, which…",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "The S&P Global Flash U.S. Manufacturing PMI stepped down from 54.9 to 54.5 in November, a three-month low. New orders grew at a slightly faster pace while factory production improved at the slowest rate in three months. Meanwhile, manufacturing employment growth slowed, but was at the second-fastest rate since July 2021. Inventories decreased in November…",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Home Price Growth Holds Steady but Continues to Decline in Real Terms",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Form Factory 1",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Launched Formware™, an advanced software tool for utilities and grid operators to model the value of multi-day energy storage in their portfolios",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Added pilot manufacturing facility in Eighty-Four, PA to begin developing advanced manufacturing processes",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Launched nation-wide site selection process for first high-volume battery manufacturing facility",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Developed advanced manufacturing processes for electrodes, cells, and modules",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "After reviewing 500+ potential sites across the United States, announced plans to open Form’s first high-volume manufacturing facility in Weirton, West Virginia",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Began construction on Form Factory 1, Form’s first high-volume manufacturing facility in Weirton, WV",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Honed and ramped pilot manufacturing processes across the full battery system",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Form Factory 1 in Weirton, WV (July 2024)",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Completed construction of Form Factory 1, a state-of-the-art, one-million-square-foot manufacturing facility",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Began trial production of Form’s iron-air batteries at Form Factory 1",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Form Energy iron-air battery system leaving Form Factory 1 for deployment at first pilot site for commercial demonstration",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Announced strategic supply agreement with AI factory company Crusoe for 12 GWh of iron-air battery systems to support AI data centers",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Form Energy’s first commercial-scale battery manufacturing facility is located in Weirton, West Virginia at the site of the former Weirton Steel plant. Once a cornerstone of American steel production, the site has been revitalized for battery manufacturing.",
+    "url": "https://formenergy.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Form Energy has an R&D facility just outside of Boston. Our Somerville team of scientists, engineers, and lab technicians work to continuously innovate and push the boundaries of electrochemical battery performance.",
+    "url": "https://formenergy.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Form Energy’s first commercial-scale battery manufacturing facility will be located in Weirton, West Virginia at the site of the former Weirton Steel plant. Factory construction has already begun, and we expect to open the factory for high-volume manufacturing in 2024.",
+    "url": "https://formenergy.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": ", and discharges electricity by oxidizing or rusting the iron again. The company now is building out a commercial-scale factory in West Virginia to start mass-producing these novel batteries by the end of the year. But Form’s early-stage R",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "So far, only the Hybrit plant in Sweden has implemented",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "million grants to construct hydrogen-based iron plants in the U.S.",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy Triples Commercial Sales and Scales Manufacturing to Meet Demand for Reliable Power - NAM",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "The men and women of the NAM’s Board of Directors are committed to advancing the values that make manufacturing strong and America exceptional",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Our leadership team works every day to strengthen manufacturing and advance America’s competitiveness.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Watch: the history of manufacturing in America, and how manufacturers are shaping the next 250 years.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Council of Manufacturing Associations",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "The leading voice of manufacturers in the courts, advancing the industry’s priorities through litigation and amicus briefs.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers’ One-Stop Shop",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers Retirement 401(k)",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Practical, on-demand insight into the business and operational issues shaping manufacturing.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Digital transformation insights, research and peer networks for senior manufacturing executives leading Manufacturing 4.0.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "The NAM’s workforce development and education affiliate, building tomorrow’s manufacturing workforce today.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Leadership Council",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "The Manufacturing Institute",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "The NAM drives coverage and provides up-to-date information about the manufacturing industry across the United States. Find press releases here.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "The numbers behind modern manufacturing: jobs, output, wages and the research that tells the industry’s story.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "FACTS ABOUT MANUFACTURING",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "MANUFACTURERS’ OUTLOOK SURVEY",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Facts About Manufacturing",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers’ Outlook Survey",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "For manufacturers of every size — the same access, the same service and the full strength of the industry’s advocacy team behind your business.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "A digital subscription starting at $250 per year, delivering NAM policy news, economic insights and resources to U.S. manufacturers under $10 million in revenue.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "How the NAM Delivers for Small and Medium-Sized Manufacturers",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Small and Medium-Sized Manufacturers",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy Triples Commercial Sales and Scales Manufacturing to Meet Demand for Reliable Power",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "It’s been a busy year for Form Energy, the U.S. manufacturer of 100-hour iron-air batteries.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Charles Cooney is the Robert T. Haslam Professor Emeritus of Chemical Engineering at MIT and a pioneer in biochemical engineering and pharmaceutical manufacturing. He has authored over 250 publications, holds more than 30 patents, and has served on the boards of leading biotechnology companies including Genzyme and Biocon.",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": ", an additive manufacturing company in Boston, and",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": ", where he leads Product, Engineering, and Product Operations. Klarity’s product transforms traditional business transformation and allows enterprises to understand and improve how work actually happens. Customers include OpenAI, Zoom, Cloudflare, and Intercom. Recently named to the",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "‘s B-Side. Livvi’s work is the primary case study in both Bill Aulet’s “Disciplined Entrepreneurship” and Paul Cheek’s “Startup Tactics” best-selling books. She holds an MBA from MIT Sloan, an MPP from Harvard Kennedy School, and a BA from Middlebury College.",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "Jerry served as President of Cloud Applications, leading Google Workspace to be AI-first and building agents for customer service, sales, and automotive.",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": ", a third-generation, family-owned engineering and manufacturing company that designs, builds, and maintains some of the world’s largest industrial machines. He also serves as CEO of",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "and founded Wyoming’s Innovative Entrepreneurs, championing innovation, energy transformation, and economic growth. A two-time author, Mike writes on leadership, personal transformation, and the future of industrial technology.",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "Chris Walti is the co-founder and CEO of Mytra, a robotics company building intelligent automation systems for industrial material movement. Previously, he founded Tesla’s Mobile Robotics team and was the first lead of the Optimus humanoid robot program, helping advance large-scale robotics and automation.",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "as CTO. The team set their sights on building an iron-air battery: iron, because it’s cheap and abundant, and air, because it’s free. The goal was to turn those cheap materials into a battery that could compete with gas peaker plants on cost while delivering a clean and reliable baseload energy resource.",
+    "url": "https://sequoiacap.com/article/partnering-with-form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "The capital is being used to expand manufacturing capacity in Weirton, West Virginia, and to accelerate commercial deployments of the company’s multi-day iron-air battery systems. The company said it had begun shipping its iron-air batteries in 2026, and the new funding follows earlier commercial momentum including a major utility project with Xcel Energy and Alphabet.",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy is a U.S.-based technology company focused on long-duration energy storage systems that can store electricity for days. It operates a manufacturing facility in Weirton, West Virginia, and is building out production scale for grid battery deployments.",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Verkor builds gigafactories for low-carbon lithium-ion battery cells targeting electric vehicles from its headquarters near Grenoble, France. The company plans a 50 GWh facility in Dunkirk by 2025, reducing carbon footprints by 80% through renewable energy and recycled materials, backed by investments from Renault Group and Schneider Electric.",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Sunwoda Electronic Co Ltd is engaged in research and development, design, production, and sales of lithium-ion battery modules. The company's Li-ion battery product covers Li-ion batteries for mobile phones, digital cameras, laptops, netbooks, electronic paper books, power-driven tools, industrial mobile lighting, and medical equipment.",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Signed commercial contracts with leading utilities and energy entities, including Xcel Energy, Dominion Energy, the California Energy Commission, and NYSERDA",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "If you’re ready to be part of a dynamic team delivering breakthrough solutions to transform the electric grid, we want to hear from you!",
+    "url": "https://formenergy.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "旭化成ホームズが森組にTOB、完全子会社化で施工力確保 不動産開発強化",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/07671/",
+    "pass": 3
+   },
+   {
+    "quote": "A digital subscription starting at $250 per year, delivering NAM policy news, economic insights and resources to U.S. manufacturers under $10 million in revenue.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": ". Prior to founding HubSpot in 2006, Dharmesh was founder and CEO of Pyramid Digital Solutions, which was acquired by SunGard Data Systems in 2005.",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": ", a publishing platform for thoughtful writing, and Jelly, a social search engine acquired by Pinterest. Today, he is co-founder of",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": ", the travel search app that was acquired in 2012 by Priceline/Booking.com. The founder of",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "Paul is also the founder of five nonprofit organizations: Embrace Boston, Summits Education in Haiti, The Winter Walk for Homelessness, the Bipolar Social Club, and the Institute for Applied AI. He",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "(acquired by Amazon),",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": ". Previously, David was co-founder and CEO of Internet Solutions (IS), the largest ISP in Africa, ultimately acquired by NTT. Before Founder Collective, David provided the first capital for numerous companies including",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "where David collaborated closely with the company’s founder, Noah Glass, through IPO and acquisition by Thoma Bravo. David is the co-founder of",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": ", a publicly traded company, and served as CEO for the first 11 years of the company. Prior to Eventbrite, Kevin co-founded Xoom, a money remittance company that was acquired by PayPal in 2015 for over $1B. He is a prolific technology investor, having backed companies such as PayPal, Airbnb, Pinterest, Ramp, Palantir, Anduril, SpaceX, and Decagon at the earliest stages.",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "500 companies listed on the NYSE. Two of those companies are now both ranked among the top five microgrid companies in America (",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "strategic acquisition of Shoobx by Fidelity Investments",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "rm in Spain. He is part of the Advisory Council of the MIT Visiting Fellows Program and a mentor at the business school in EM-Lab and GLAB (taught by Nobel Laureate Simon Johnson); he’s also a member of the American Society for AI and YPO.",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "focused on investing in the U.S., Europe, and LatAm. She is a former founder and operator with experience in AI, marketplaces, and fintech. She started her career at Amazon as part of the early team of Marketplace/FBA, and one of the youngest managers in Europe. In 2017 she moved to the U.S. to get her MBA at Stanford, where she co-founded",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "Prior to Odyssey, Emily was Chief Revenue Officer of Frontier Power, a subsidiary of SunEdison, a",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": ", the most startup-friendly accelerator on the planet. While John was CEO, MassChallenge accelerated ~3,000 startups that raised well over $8.5 billion of funding, generated over $3.5 billion of revenue, and created over 200,000 jobs.",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "Steve now serves on panels for WIPO, CPR, and the UPC’s Patent Mediation and Arbitration Centre (PMAC). He is a Fellow of both the Chartered Institute of Arbitrators (CIArb) and the College of Commercial Arbitrators (CCA), and currently serves as Treasurer and Board member of the Silicon Valley Arbitration and Mediation Center (SVAMC).",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "He most recently founded and served as CEO of Sesh, a company reimagining how teams run meetings in an increasingly remote world. Before Sesh, he was head of growth at Pinterest, following the acquisition of Jelly.",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "Previously, Theo was part of the early growth team at Republic, a New York-based investment platform. During his time there, he helped the company drive over $300m in investment volume and go from Seed to a $150m Series B. Before that, he led growth for fintech app acasa (exited) and VC-backed startups in San Francisco and Las Vegas.",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "Dip Patel is a climate warrior building AI data centers that cool the planet. As Minister of Defense at",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": ", a leading pricing strategy consultancy helping high-growth companies get pricing right on the way to their first $10M and beyond. Through the Pricing Multiplier System, Ed helps founders stop leaving revenue on the table and start competing on value. Companies he has advised carry a collective valuation exceeding $1 billion.",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "Prior to founding HelloAdvisr, Ed held senior roles at Simon-Kucher, a global leader in pricing strategy consulting, and at LG Electronics, advising multinational corporations on pricing, market positioning, and revenue optimization.",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": ", alongside various advisory roles with local PE and VC firms. Brad spent over a decade at HubSpot as Chief Strategy Officer. He was one of its earliest employees, guiding the company from under $1M in ARR through its IPO to",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "$1B+ in ARR over his tenure. In that role, Brad led product strategy, pricing & packaging, partnerships, and corporate development. Brad is an active angel investor and advisor to early-stage startups. He holds a BA in Computer Science from Amherst College and an MBA from MIT Sloan.",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "Amina Bulman is the Chief Revenue Officer of",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy Revenue, Valuation, Funding & Investors | Multiples",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, Valuation, Funding & Investors",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy is valued at $2.5B as of August 2026. Form Energy revenue was $85M, as disclosed with its October 2024 round.",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy's latest recorded revenue is $85M, as of its Series F in October 2024. At a $3.4B valuation, that implies a 40.2x revenue multiple.",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue moved from $85M in November 2020 to $85M in October 2024, while the revenue multiple moved from 4.0x to 40.2x.",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy revenue by funding round",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy revenue and valuation multiple by funding round",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "* Revenue (or ARR) figures are the values recorded alongside each funding round. Typically run-rate revenue at the time of the deal, or a reported LTM (last 12 months) revenue.",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Sign up to see data on 350K+ funding rounds and disclosed revenue and EBITDA valuation multiples, from seed, through growth stage, to pre-IPO.",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy competitors include listed companies like CALB Group and SMA Solar Technology, and private ones like Antora Energy, Sungrow New Energy, Verkor and Silicon Ranch.",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Is Form Energy publicly listed?",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "What is Form Energy's revenue?",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy's latest recorded revenue is $85M (October 2024).",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "What is Form Energy's revenue multiple?",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy's latest valuation implies a 40.2x revenue multiple ($3.4B valuation on $85M of revenue).",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "これを元手に工場拡張の模様 ｜アドバンスドテクノロジーX株式会社",
+    "url": "https://www.atx-research.co.jp/contents/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "この点では、同様の目的を持ったナトリウムイオンバッテリーである日本ガイシのNAS電池がおよそ36平方メートルで1メガワットの出力となっているので、Form Energyのアイアン-エアバッテリーシステムは効率が悪いと感じられる",
+    "url": "https://www.atx-research.co.jp/contents/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "アドバンスドテクノロジーX株式会社 代表取締役",
+    "url": "https://www.atx-research.co.jp/contents/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "フィジカルAI、後追いの日本は「有利」 ウーブン・シティで家事データ収集",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/07671/",
+    "pass": 3
+   },
+   {
+    "quote": "パナもソニーもいない技術の祭典「CES」 AI時代、日本に漂う所在なさ",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/07671/",
+    "pass": 3
+   },
+   {
+    "quote": "日本流、フィジカルAIのつくり方",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/07671/",
+    "pass": 3
+   },
+   {
+    "quote": "AIエージェントがDXを「吸い取る」、解雇できない日本企業を待つ悲惨な未来",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/07671/",
+    "pass": 3
+   },
+   {
+    "quote": "決算調査で判明、日本の大規模ITプロジェクトの真実",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/07671/",
+    "pass": 3
+   },
+   {
+    "quote": "「商業施設」はJR東日本建築設計が首位独走、3桁増収の3社が順位浮上",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/07671/",
+    "pass": 3
+   },
+   {
+    "quote": "1位は「トンネル部材を無断で切削し完工、鹿島が東京都発注の下水道工事で」",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/07671/",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy, Inc.への出資について-長時間の充放電を可能とする鉄空気電池を開発・製造する米国スタートアップ企業への出資- | 株式会社日本政策投資銀行",
+    "url": "https://www.dbj.jp/news/20250110_205047.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社日本政策投資銀行（以下「DBJ」という",
+    "url": "https://www.dbj.jp/news/20250110_205047.html",
+    "pass": 3
+   },
+   {
+    "quote": "DBJは、企業理念「金融力で未来をデザインします～金融フロンティアの弛まぬ開拓を通じて、お客様及び社会の課題を解決し、日本と世界の持続的発展を実現します～」に基づき、我が国カーボンニュートラルの実現に向けたお客様の取り組みを積極的に支援してまいります",
+    "url": "https://www.dbj.jp/news/20250110_205047.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Form Energy : Energy Storage For a Better World — Form Energy : Energy Storage For a Better World Form Energy https://formenergy.com",
+    "url": "https://formenergy.com/",
+    "pass": 3
+   },
+   {
+    "quote": "鉄をベースにしたバッテリーを開発する Form Energy — 鉄をベースにしたバッテリーを開発する Form Energy アドバンスドテクノロジーX株式会社 https://www.atx-research.co.jp > contents > form-energy",
+    "url": "https://www.atx-research.co.jp/contents/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "About - Form Energy — About - Form Energy Form Energy https://formenergy.com > about",
+    "url": "https://formenergy.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy , Inc.への出資について - 日本政策投資銀行 — Form Energy , Inc.への出資について - 日本政策投資銀行 株式会社日本政策投資銀行 https://www.dbj.jp > ニュース",
+    "url": "https://www.dbj.jp/news/20250110_205047.html",
+    "pass": 3
+   },
+   {
+    "quote": "Now Form Energy is using its battery tech to clean up iron and ... — Now Form Energy is using its battery tech to clean up iron and ... NGP Energy Capital https://ngpenergy.com > news > now-...",
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy - LinkedIn — Form Energy - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy (MA) - 米国ウエストバージニア州政府 日本 代表 ... — Form Energy (MA) - 米国ウエストバージニア州政府 日本 代表 ... ウエストバージニア州日本代表事務所 https://westvirginia.or.jp > case > form-energy-ma",
+    "url": "https://westvirginia.or.jp/case/form-energy-ma/",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy Triples Commercial Sales and Scales ... — Form Energy Triples Commercial Sales and Scales ... National Association of Manufacturers - NAM https://nam.org > 6-form-energy-tripl...",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy's Visionary Growth and US Manufacturing Story — Form Energy's Visionary Growth and US Manufacturing Story LinkedIn https://www.linkedin.com > posts > ca...",
+    "url": "https://www.linkedin.com/posts/carmenpalafox_form-energys-manufacturing-breakthrough-activity-7481371920639348736-uHbx",
+    "pass": 3
+   },
+   {
+    "quote": "The bear case for Form Energy : r/EnergyStorage - Reddit — The bear case for Form Energy : r/EnergyStorage - Reddit Reddit https://www.reddit.com > comments",
+    "url": "https://www.reddit.com/r/EnergyStorage/comments/1w5odoy/the_bear_case_for_form_energy/",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy's manufacturing breakthrough - Latitude Media — Form Energy's manufacturing breakthrough - Latitude Media Latitude Media https://www.latitudemedia.com > news",
+    "url": "https://www.latitudemedia.com/news/green-blueprint-form-energys-manufacturing-breakthrough/",
+    "pass": 3
+   },
+   {
+    "quote": "Form Factory 1 Business Opportunities - Form Energy — Form Factory 1 Business Opportunities - Form Energy Form Energy https://formenergy.com > form-factor...",
+    "url": "https://formenergy.com/form-factory-1/form-factory-1-vendor-opportunities/",
+    "pass": 3
+   },
+   {
+    "quote": "Partnering with Form Energy - Sequoia Capital — Partnering with Form Energy - Sequoia Capital Sequoia Capital https://sequoiacap.com > Stories",
+    "url": "https://sequoiacap.com/article/partnering-with-form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy Revenue , Valuation, Funding & Investors — Form Energy Revenue , Valuation, Funding & Investors Multiples.vc https://multiples.vc > Companies",
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy Secures $405M in Series F Financing to Expand ... — Form Energy Secures $405M in Series F Financing to Expand ... Form Energy https://formenergy.com > form-energ...",
+    "url": "https://formenergy.com/form-energy-secures-405m-in-series-f-financing-to-expand-iron-air-battery-business-and-operations/",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy raises $750 million — Form Energy raises $750 million MIT Energy Initiative https://energy.mit.edu > news > form-...",
+    "url": "https://energy.mit.edu/news-events/news/form-energy-raises-750-million",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy Company Profile: $4B Valuation, 700 Employees — Form Energy Company Profile: $4B Valuation, 700 Employees TrueUp https://www.trueup.io > Companies",
+    "url": "https://www.trueup.io/co/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy's Competitors, Revenue , Number of Employees ... — Form Energy's Competitors, Revenue , Number of Employees ... Owler https://www.owler.com > company",
+    "url": "https://www.owler.com/company/form-energy-inc",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Enter the 6-digit code sent to your email.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Please sign in with your member email to view this resource.",
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Born and raised in Boston, Amina started her career in McKinsey & Company’s public sector practice, then helped launch the Obama Foundation as the first Chief of Staff of the program team. She joined the Washington Commanders in 2020 to support the commercial and cultural turnaround of the business, overseeing the team’s rebrand and leading strategy, analytics, marketing, and community engagement.",
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Form Energy (@FormEnergyInc) / X Form Energy (@FormEnergyInc) / X X https://x.com > FormEnergyInc",
+    "url": "https://x.com/FormEnergyInc",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy on X Form Energy on X X https://x.com > @FormEnergyInc",
+    "url": "https://x.com/FormEnergyInc/status/2087550395597881413",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy on X: \"Happy Thanksgiving! We're incredibly ... Form Energy on X: \"Happy Thanksgiving! We're incredibly ... X https://x.com > @FormEnergyInc",
+    "url": "https://x.com/FormEnergyInc/status/2125687299924967592",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy on X: \"We're pleased to welcome Navneet Govil ... Form Energy on X: \"We're pleased to welcome Navneet Govil ... X https://x.com > @FormEnergyInc",
+    "url": "https://x.com/FormEnergyInc/status/2077848851080233094",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Form Energy - LinkedIn Form Energy - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/form-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy : Jobs | LinkedIn Form Energy : Jobs | LinkedIn LinkedIn https://www.linkedin.com > jobs",
+    "url": "https://www.linkedin.com/company/form-energy/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Ted Wiley - Co-Founder + President at Form Energy , Inc Ted Wiley - Co-Founder + President at Form Energy , Inc LinkedIn https://www.linkedin.com > tedwiley",
+    "url": "https://www.linkedin.com/in/tedwiley",
+    "pass": 3
+   },
+   {
+    "quote": "Mateo Jaramillo - Form Energy , Inc. - LinkedIn Mateo Jaramillo - Form Energy , Inc. - LinkedIn LinkedIn https://www.linkedin.com > mateojara...",
+    "url": "https://www.linkedin.com/in/mateojaramillo",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "The iron-air battery energy storage system proposed by Form ... The iron-air battery energy storage system proposed by Form ... Facebook https://www.facebook.com > DailyGazette > posts > the-ir...",
+    "url": "https://www.facebook.com/DailyGazette/posts/the-iron-air-battery-energy-storage-system-proposed-by-form-energy-would-be-on-t/1773408297553335/",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy | Somerville MA - Facebook Form Energy | Somerville MA - Facebook Facebook https://www.facebook.com > ... > Energy Company",
+    "url": "https://www.facebook.com/formenergyinc/",
+    "pass": 3
+   },
+   {
+    "quote": "Form Energy Hires Wes Sloan As Chief Operating Officer Form Energy Hires Wes Sloan As Chief Operating Officer Facebook https://www.facebook.com > formenergyinc > posts > wer...",
+    "url": "https://www.facebook.com/formenergyinc/posts/were-pleased-to-welcome-wes-sloan-to-form-energy-as-chief-operating-officerwes-b/1067815255753127/",
+    "pass": 3
+   },
+   {
+    "quote": "Climate solution: Form Energy secures $405M to speed ... Climate solution: Form Energy secures $405M to speed ... Facebook https://www.facebook.com > KSAT12 > posts > climate-s...",
+    "url": "https://www.facebook.com/KSAT12/posts/climate-solution-form-energy-secures-405m-to-speed-development-of-long-awaited-1/961882612644847/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formenergy.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formenergy.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formenergy.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formenergy.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formenergy.com/careers/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://img.youtube.com/vi/kMAc-aBXD4s/maxresdefault.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.atx-research.co.jp/contents/form-energy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/07671/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dbj.jp/news/20250110_205047.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.summit-energy.co.jp/contact/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intelligent-energy.com/%E6%97%A5%E6%9C%AC-%E5%9B%BA%E4%BD%93%E9%AB%98%E5%88%86%E5%AD%90%E5%9E%8B%E7%87%83%E6%96%99%E9%9B%BB%E6%B1%A0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.energy-with.com/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/form-energy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.dbj.jp/news/20250110_205047.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/carmenpalafox_form-energys-manufacturing-breakthrough-activity-7481371920639348736-uHbx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/EnergyStorage/comments/1w5odoy/the_bear_case_for_form_energy/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.form.com/partnerships/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sequoiacap.com/article/partnering-with-form-energy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/form-energy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://energy.mit.edu/news-events/news/form-energy-raises-750-million",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trueup.io/co/form-energy",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/FormEnergyInc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FormEnergyInc/status/2087550395597881413",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FormEnergyInc/status/2125687299924967592",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FormEnergyInc/status/2077848851080233094",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/form-energy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/form-energy/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/tedwiley",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/mateojaramillo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DailyGazette/posts/the-iron-air-battery-energy-storage-system-proposed-by-form-energy-would-be-on-t/1773408297553335/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/formenergyinc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/formenergyinc/posts/were-pleased-to-welcome-wes-sloan-to-form-energy-as-chief-operating-officerwes-b/1067815255753127/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KSAT12/posts/climate-solution-form-energy-secures-405m-to-speed-development-of-long-awaited-1/961882612644847/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FormEnergyInc",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Form Energy 日本 導入",
+   "results": [
+    "https://formenergy.com/",
+    "https://www.atx-research.co.jp/contents/form-energy",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00001/07671/",
+    "https://formenergy.com/about/",
+    "https://forbesjapan.com/articles/detail/102860",
+    "https://thebridge.jp/2023/02/canvas-climate-tech-1000-storage-form-energy",
+    "https://energy-shift.com/news/c8a4700f-3035-4be0-9323-322015114103",
+    "https://www.technologyreview.jp/s/347362/2024-climate-tech-companies-to-watch-form-energy-and-its-iron-batteries/",
+    "https://gigazine.net/news/20230123-iron-air-battery/",
+    "https://www.dbj.jp/news/20250110_205047.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Form Energy 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.dbj.jp/news/20250110_205047.html",
+    "https://www.summit-energy.co.jp/contact/agency/",
+    "https://www.intelligent-energy.com/%E6%97%A5%E6%9C%AC-%E5%9B%BA%E4%BD%93%E9%AB%98%E5%88%86%E5%AD%90%E5%9E%8B%E7%87%83%E6%96%99%E9%9B%BB%E6%B1%A0/",
+    "https://www.energy-with.com/inquiry/",
+    "https://energy.panasonic.com/jp/business/inquiry",
+    "https://htb-energy.co.jp/recruit-agency/",
+    "https://jeb.jpn-energy.jp/hanbaiten",
+    "https://mori-energy.com/agency/",
+    "https://metoree.com/companies/3195/distributors/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Form Energy Japan",
+   "results": [
+    "https://ngpenergy.com/news/now-form-energy-is-using-its-battery-tech-to-clean-up-iron-and-steel/",
+    "https://formenergy.com/",
+    "https://www.linkedin.com/company/form-energy",
+    "https://www.dbj.jp/news/20250110_205047.html",
+    "https://westvirginia.or.jp/case/form-energy-ma/",
+    "https://engineventures.com/companies/form-energy",
+    "https://www.youtube.com/watch?v=wQzHjqfu6_M",
+    "https://x.com/FormEnergyInc",
+    "https://formenergy.com/about/",
+    "https://en.wikipedia.org/wiki/Form_Energy"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Form Energy manufacturing customer case study",
+   "results": [
+    "https://nam.org/6-form-energy-triples-commercial-sales-and-scales-manufacturing-to-meet-demand-for-reliable-power/",
+    "https://formenergy.com/about/",
+    "https://www.linkedin.com/posts/carmenpalafox_form-energys-manufacturing-breakthrough-activity-7481371920639348736-uHbx",
+    "https://www.reddit.com/r/EnergyStorage/comments/1w5odoy/the_bear_case_for_form_energy/",
+    "https://www.latitudemedia.com/news/green-blueprint-form-energys-manufacturing-breakthrough/",
+    "https://www.youtube.com/channel/UCPl-u8RIqIFTwp0Ot4bITyQ",
+    "https://energy.mit.edu/news-events/news/form-energy-raises-750-million",
+    "https://westvirginia.gov/form-energy-says-yes-to-west-virginia/",
+    "https://engineventures.com/companies/form-energy",
+    "https://en.wikipedia.org/wiki/Form_Energy"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Form Energy white label OR reseller OR partner program",
+   "results": [
+    "https://www.form.com/partnerships/",
+    "https://entrepreneurship.mit.edu/accelerator/partner-network/",
+    "https://formenergy.com/form-factory-1/form-factory-1-vendor-opportunities/",
+    "https://sequoiacap.com/article/partnering-with-form-energy",
+    "https://f-e-t.com/",
+    "https://kiwigrid.com/en/article/solarwatt-tibber-and-kiwigrid-form-energy-systems-alliance-new-market-opportunity-for-installers",
+    "https://formenergy.com/",
+    "https://lead-energia.com/en/sector/instaladores-solares/",
+    "https://www.emporiaenergy.com/partner/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Form Energy founded funding employees revenue",
+   "results": [
+    "https://multiples.vc/private-comps/form-energy",
+    "https://formenergy.com/form-energy-secures-405m-in-series-f-financing-to-expand-iron-air-battery-business-and-operations/",
+    "https://energy.mit.edu/news-events/news/form-energy-raises-750-million",
+    "https://www.trueup.io/co/form-energy",
+    "https://www.owler.com/company/form-energy-inc",
+    "https://formenergy.com/about/",
+    "https://growjo.com/company/Form_Energy",
+    "https://forgeglobal.com/form-energy_ipo/",
+    "https://www.facebook.com/forbes/videos/form-energy-raised-750-million-to-boost-the-output-of-iron-based-batteries-that/3028858443979090/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Form Energy",
+   "results": [
+    "https://note.com/naminoritrends/n/n5b90b5264a6d",
+    "https://note.com/whimsicast/n/n10102af0d7ea?hl=en",
+    "https://note.com/soumen115/n/nac4af432501a?hl=en",
+    "https://note.com/startup_now0708/n/nafba9223f3a3",
+    "https://note.com/notprogress/n/n1163a392bd2d?hl=en",
+    "https://note.com/whimsicast/n/n422cf5047d63",
+    "https://note.com/tyamadabioform/n/n4ced36d5c1ae?hl=en",
+    "https://note.com/pacificoenergy/n/necc006560718?hl=en",
+    "https://note.com/whimsicast/n/n80a810725f4d"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com Form Energy",
+   "results": [
+    "https://x.com/FormEnergyInc",
+    "https://x.com/FormEnergyInc/status/2087550395597881413",
+    "https://x.com/FormEnergyInc/status/2125687299924967592",
+    "https://x.com/FormEnergyInc/status/2077848851080233094",
+    "https://x.com/mateojaramill",
+    "https://x.com/wvdevo",
+    "https://x.com/YetMingChiang",
+    "https://transparency.x.com/assets/legal/whidden-free-speech-lawsuit.pdf",
+    "https://x.com/GlobalAffairs/status/1895448273139187765",
+    "https://x.com/formenergyinc"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Form Energy",
+   "results": [
+    "https://www.linkedin.com/company/form-energy",
+    "https://www.linkedin.com/company/form-energy/jobs",
+    "https://www.linkedin.com/in/tedwiley",
+    "https://www.linkedin.com/in/mateojaramillo",
+    "https://www.linkedin.com/in/claire-woo-ph-d-8b8a1913",
+    "https://www.linkedin.com/jobs/form-energy-jobs",
+    "https://www.linkedin.com/in/whwoodford",
+    "https://www.linkedin.com/jobs/form-energy-jobs-worldwide",
+    "https://www.linkedin.com/posts/breakthrough-energy_form-energys-manufacturing-breakthrough-activity-7481366919929966592-wxXF",
+    "https://www.linkedin.com/in/davidsisak"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:facebook.com Form Energy",
+   "results": [
+    "https://www.facebook.com/DailyGazette/posts/the-iron-air-battery-energy-storage-system-proposed-by-form-energy-would-be-on-t/1773408297553335/",
+    "https://www.facebook.com/formenergyinc/",
+    "https://www.facebook.com/formenergyinc/posts/were-pleased-to-welcome-wes-sloan-to-form-energy-as-chief-operating-officerwes-b/1067815255753127/",
+    "https://www.facebook.com/KSAT12/posts/climate-solution-form-energy-secures-405m-to-speed-development-of-long-awaited-1/961882612644847/",
+    "https://www.facebook.com/electricaltechnology.info/posts/form-energy-raises-750-million-to-scale-100-hour-iron-air-batteries-form-energy/1366644148974065/",
+    "https://www.facebook.com/groups/930540941927100/posts/1547575023557019/",
+    "https://www.facebook.com/formenergyinc/posts/were-looking-for-experienced-technicians-to-help-us-build-grid-scale-battery-sys/1083662370835082/",
+    "https://www.facebook.com/formenergyinc/videos/form-factory-1-virtual-tour/964441219086129/",
+    "https://www.facebook.com/formenergyinc/posts/-calling-all-job-seekers-form-energy-is-looking-for-production-associates-and-te/1033019075899412/",
+    "https://www.facebook.com/maisenergy2025/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Form Energy note 社長",
+   "results": [
+    "https://sequoiacap.com/article/partnering-with-form-energy",
+    "https://formenergy.com/about/",
+    "https://www.youtube.com/watch?v=wQzHjqfu6_M",
+    "https://energy.mit.edu/news-events/news/form-energy-raises-750-million",
+    "https://engineventures.com/companies/form-energy",
+    "https://www.facebook.com/formenergyinc/posts/were-pleased-to-welcome-wes-sloan-to-form-energy-as-chief-operating-officerwes-b/1067815255753127/",
+    "https://ngpenergy.com/news/form-energy-raises-405-million-for-its-multi-day-iron-air-batteries/",
+    "https://en.wikipedia.org/wiki/Form_Energy",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://formenergy.com/team/mateo-jaramillo/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Form Energy X 投稿",
+   "results": [
+    "https://x.com/FormEnergyInc",
+    "https://formenergy.com/",
+    "https://www.energy-storage.news/google-minnesota-data-centre-energy-deal-includes-30gwh-multi-day-iron-air-batteries-from-form-energy/",
+    "https://www.youtube.com/channel/UCPl-u8RIqIFTwp0Ot4bITyQ",
+    "https://www.facebook.com/forbes/videos/form-energy-raised-750-million-to-boost-the-output-of-iron-based-batteries-that/3028858443979090/",
+    "https://www.linkedin.com/posts/form-energy_big-news-today-form-energy-will-deploy-activity-7432072881255137281-HeD_",
+    "https://www.tpg.com/news/form-energy-secures-405m-in-series-f-financing-to-expand-iron-air-battery-business-and-operations/",
+    "https://co.my.xcelenergy.com/s/about/newsroom/press-release/form-energy-partners-with-xcel-energy-on-two-multi-day-energy-storage-projects-MC6Q2GVPIR6RAV3GGPKNNDTRH4WM",
+    "https://x.com/formenergyinc",
+    "https://formenergy.com/about/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部31頁・検索12回）"
+ }
+}

@@ -1,0 +1,751 @@
+{
+ "name": "株式会社吾嬬製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:43:30.753035+00:00",
+ "official_url": "http://azmas.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "松村 昌幸",
+    "url": "https://azmas.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社工場 〒131-0043　東京都墨田区立花4-5-7 MAP TEL:03-3617-0021 FAX:03-3612-3515 文花工場 〒131-0044 東京都墨田区文花3-21-21",
+    "url": "https://azmas.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "プラスチックの真空成型加工 規格品トレー販売 試作品作成 真空成型品の除電除塵梱包作業 3次元測定 金型・試作型の設計製作 精密部品用トレー 自動車部品トレー 食品用・医療用各種トレー その他雑貨用ブリスター",
+    "url": "https://azmas.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "7人（2024年4月3日現在）",
+    "url": "https://azmas.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "「製品を手にする人と感動を共有できる加工メーカー、製品づくり」",
+    "url": "https://azmas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "販促品など、スピードと高品質が求められる製品に最適なご提案をいたします",
+    "url": "https://azmas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "販促品など、スピードと高品質が求められる製品に最適なご提案をいたします",
+    "url": "https://azmas.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "事例紹介・製品紹介 ｜ 真空成型の吾嬬製作所",
+    "url": "https://azmas.co.jp/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "販促品など、スピードと高品質が求められる製品に最適なご提案をいたします",
+    "url": "https://azmas.co.jp/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "次はCADを使っての製品設計を覚えていきたいです",
+    "url": "https://azmas.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "販促品など、スピードと高品質が求められる製品に最適なご提案をいたします",
+    "url": "https://azmas.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "あらかじめシルク印刷を施した材料を使用した印刷成型や、材質を変えることでさまざまな質感の製品を成型することができます",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "金型はもちろん、製品や生産枚数によって、木型や3Dプリンターで作成した樹脂型でも生産可能です",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "機械のあたたまり具合、その日の天候や温度湿度、シートの素材や成型する製品により、違います",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "1枚のプラスチックシートから多くの製品が生産できる",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "機械が成型した部分をカットし、職人が丁寧にトリミングして製品が完成します",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "販促品など、スピードと高品質が求められる製品に最適なご提案をいたします",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "☆高性能、高寿命を誇る 自社開発製品の数々！全国で、そしてパリでも活躍中です ☆",
+    "url": "https://wp.azumain.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81",
+    "pass": 3
+   },
+   {
+    "quote": "高品質にこだわり、妥協しない製品づくりにこそ存在価値がある",
+    "url": "https://wp.azumain.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81",
+    "pass": 3
+   },
+   {
+    "quote": "業務用厨房機器「日本そば店関連製品」、介護・福祉にも通じる日用品の開発・製造および販売",
+    "url": "https://wp.azumain.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81",
+    "pass": 3
+   },
+   {
+    "quote": "☆高性能、高寿命を誇る 自社開発製品の数々！全国で、そしてパリでも活躍中です ☆",
+    "url": "https://wp.azumain.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/90893/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "シリコン樹脂用の型の課題であった、液漏れ・剥がしにくさ・型の劣化・鏡面仕上げという問題を全て解決",
+    "url": "https://azmas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成型とは、温め、柔らかくした板状のプラスチック材料（熱可塑性樹脂）を型に合わせて真空吸引し、形づくる成型方法です",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "あらかじめシルク印刷を施した材料を使用した印刷成型や、材質を変えることでさまざまな質感の製品を成型することができます",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "ペットボトルをリサイクルして作られた、環境にやさしい樹脂を使っています",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "金型はもちろん、製品や生産枚数によって、木型や3Dプリンターで作成した樹脂型でも生産可能です",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "☆ 線香の材質・太さ・気温湿度 等により、ごく希に線香が立ち消え",
+    "url": "https://wp.azumain.com/contact",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "真空成型で小ロット短納期は墨田区の吾嬬製作所へ！印刷成型・トレー他",
+    "url": "https://azmas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "サンプル試作・印刷成型、1個からオーダー可能です",
+    "url": "https://azmas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "年間150種以上、多品種小ロットに特化",
+    "url": "https://azmas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック真空成型により工業用部品トレー、販促用POP、印刷成型、そしてCAD/CAMでの設計、モデリング、試作、量産、と一貫した生産を行っています",
+    "url": "https://azmas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "スピード感と柔軟性が重視される販促品や、高品質なモデリング・試作で高い評価",
+    "url": "https://azmas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "スピードと高品質が求められる試作品やモデリングなど、1個から",
+    "url": "https://azmas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "年間約150種以上、多品種小ロットに特化",
+    "url": "https://azmas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドトレーや試作品等についても、スピード感をもって柔軟に対応させていただきますので、まずは",
+    "url": "https://azmas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット、1枚からOKです！",
+    "url": "https://azmas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドもスピーディーにお受けします！",
+    "url": "https://azmas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質な真空成型サンプル試作、",
+    "url": "https://azmas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質な真空成型サンプル試作、",
+    "url": "https://azmas.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "年間約150種以上、多品種小ロットに特化",
+    "url": "https://azmas.co.jp/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質な真空成型サンプル試作、",
+    "url": "https://azmas.co.jp/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質な真空成型サンプル試作、",
+    "url": "https://azmas.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成型の試作を1個から｜販促品・印刷成型にも対応｜吾嬬製作所",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "立体POPなどの販促品、ノベルティなど、スピードと高品質が求められる試作品やモデリングなど、1個から制作可能です",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット対応いたします！型代不要の規格品トレーをお探しの方はこちら",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "【販促・広告POP】試作品を真空成型で依頼するまでの流れを知りたい方はこちら",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "年間150種以上、多品種小ロットを生産する中で得た、豊富な経験に基づき、微調整していきます",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "材料自体が特注品となるため、基本的には相応の数量が必要になります",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "年間約150種以上、多品種小ロットに特化",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質な真空成型サンプル試作、",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "画期的新商品・技術の開発指導および試作品製造協力等による支援活動",
+    "url": "https://wp.azumain.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "プラスチック真空成型により工業用部品トレー、販促用POP、印刷成型、そしてCAD/CAMでの設計、モデリング、試作、量産、と一貫した生産を行っています",
+    "url": "https://azmas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD / CAMによる設計を社内で開始する",
+    "url": "https://azmas.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD / CAM 導入",
+    "url": "https://azmas.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "※3次元CAD/CAMや、",
+    "url": "https://azmas.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金型はもちろん、製品や生産枚数によって、木型や3Dプリンターで作成した樹脂型でも生産可能です",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ（24時間受付）",
+    "url": "https://azmas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ（24時間受付）",
+    "url": "https://azmas.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ（24時間受付）",
+    "url": "https://azmas.co.jp/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "お電話または下記のフォームからお問い合わせ・ご応募ください",
+    "url": "https://azmas.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ（24時間受付）",
+    "url": "https://azmas.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ（24時間受付）",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "ご希望の折り返し連絡方法： 電話 ・ メール ・ FAX",
+    "url": "https://azmas.co.jp/wp-content/themes/azuma/pdf/fax.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 吾嬬製作所 東京都 墨田区",
+    "url": "https://ja.nc-net.or.jp/company/90893/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/90893/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/90893/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/90893/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "印刷成型、自動車ホイールのダミー",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "金型はもちろん、製品や生産枚数によって、木型や3Dプリンターで作成した樹脂型でも生産可能です",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では金型からの生産も可能ですし、当社で保有している金型をお使いいただくことも可能です",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成型などの他の成型方法より金型が安価になる",
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "真空成型で小ロット短納期は墨田区の吾嬬製作所へ！印刷成型・トレー... — カタチづくる サンプル試作・印刷成型、1個からオーダー可能です。 年間150種以上、多品種小ロットに特化。 豊富な経験に基づいた加工ノウハウの蓄積があります。 販促品など、スピードと高品質が求められる 製品に最適なご提案をいたします。",
+    "url": "https://azmas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "吾嬬製作所の真空成型トレー24製品 ・人気ランキング | Metoree — 吾嬬製作所の真空成型トレー 企業: 吾嬬製作所 24 点の製品がみつかりました 株式会社吾嬬製作所 食品パッケージ クッキー用トレーの真空成型品 100人以上が見ています 最新の閲覧: 23時間前",
+    "url": "https://metoree.com/categories/8240/1002407/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社吾嬬製作所の会社概要・製品情報 | Metoree吾嬬製作所の製品・サービス一覧｜イプロスものづくり技術・製品 - 株式会社 吾嬬製作所 東京都 墨田区吾嬬製作所のカタログ一覧 | イプロスものづくり — 工業部品用トレー・販促用POP・印刷成型品などを真空成型で製作しています。 CAD・CAMを活用した設計から試作、モデリング、量産まで内製化しており、自社で一貫して対応しています。 小ロットや多品種の加工も可能で、年間150種以上の案件実績があります。 Feb 19, 2025 · 吾嬬製作所 の製品・サービス一覧です。 1個から量産まで社内一貫生産による低価格・短納期 CAD・CAMによる金型設計から製品まで、社内一貫生産。 社内一貫生産による短納期・低価格が魅力。 経験豊富なスタッフが丁寧に対応させていただきます。 Aug 29, 2023 · プラスチック真空成形加工メーカ",
+    "url": "https://metoree.com/companies/1002407/",
+    "pass": 3
+   },
+   {
+    "quote": "吾嬬製作所の製品・サービス一覧｜イプロスものづくり — Feb 19, 2025 · 吾嬬製作所 の製品・サービス一覧です。 1個から量産まで社内一貫生産による低価格・短納期 CAD・CAMによる金型設計から製品まで、社内一貫生産。 社内一貫生産による短納期・低価格が魅力。 経験豊富なスタッフが丁寧に対応させていただきます。",
+    "url": "https://mono.ipros.com/company/detail/57194/category/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社吾嬬製作所 会社概要｜東京都墨田区の真空成型メーカー会社概要 - (有) 吾嬬製作所真空成型で小ロット短納期は墨田区の吾嬬製作所へ！印刷成型・トレー...株式会社吾嬬製作所の会社概要・製品情報 | Metoree株式会社吾嬬製作所の会社概要とプレスリリース株式会社吾嬬製作所（東京都墨田区） 概要 - 企業情報株式会社吾嬬製作所の企業情報｜東京都墨田区・製造業 - 会社リサーチ... — 株式会社吾嬬製作所（東京都墨田区立花）の会社概要です。 大正13年に創業し、プラスチックの真空成型加工を行っています。 所在地・アクセス、沿革、保有機械、主要お取引先、代表者ご挨拶を掲載しています。 吾嬬製作所の概要です。 ... ・吾嬬製作所へは、東武線春日部駅 東口から徒歩15分程度です。 ・ご連絡いただけれれば駅までお迎えに参ります。 アヅマセイサクジョ メタルマン 吾嬬製作所は大正13年創業",
+    "url": "https://azmas.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - (有) 吾嬬製作所真空成型で小ロット短納期は墨田区の吾嬬製作所へ！印刷成型・トレー...株式会社吾嬬製作所の会社概要・製品情報 | Metoree株式会社吾嬬製作所の会社概要とプレスリリース株式会社吾嬬製作所（東京都墨田区） 概要 - 企業情報株式会社吾嬬製作所の企業情報｜東京都墨田区・製造業 - 会社リサーチ... — 吾嬬製作所の概要です。 ... ・吾嬬製作所へは、東武線春日部駅 東口から徒歩15分程度です。 ・ご連絡いただけれれば駅までお迎えに参ります。 アヅマセイサクジョ メタルマン 吾嬬製作所は大正13年創業。 プラスチック真空成型により工業用部品トレー、販促用POP、印刷成型、そしてCAD/CAMでの設計、モデリング、試作、量産、と一貫した生産を行っています。 株式会社吾嬬製作所は1924年に設立された東京都墨田区立花4-5-7に本社が所在する会社です。 チップ",
+    "url": "https://wp.azumain.com/会社概要",
+    "pass": 3
+   },
+   {
+    "quote": "真空成型で小ロット短納期は墨田区の吾嬬製作所へ！印刷成型・トレー... — 吾嬬製作所は大正13年創業。 プラスチック真空成型により工業用部品トレー、販促用POP、印刷成型、そしてCAD/CAMでの設計、モデリング、試作、量産、と一貫した生産を行っています。",
+    "url": "http://azmas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社吾嬬製作所の会社概要・製品情報 | Metoree株式会社吾嬬製作所の会社概要とプレスリリース株式会社吾嬬製作所（東京都墨田区） 概要 - 企業情報株式会社吾嬬製作所の企業情報｜東京都墨田区・製造業 - 会社リサーチ... — 株式会社吾嬬製作所は1924年に設立された東京都墨田区立花4-5-7に本社が所在する会社です。 チップトレイ、ブリスターパック、包装資材、電子部品トレー、真空成型トレー、食品トレー等を取り扱っています。 Nov 19, 2026 · 法人概要 株式会社吾嬬製作所（アズマセイサクショ）は、2015年設立の東京都墨田区立花4丁目5番7号に所在する法人です（法人番号: 2010601008331）。 最終登記更新は2025/11/12で、新規を実施しました。 掲載中の法令違反/処分/ブラック情報はありません。 Oct 5, 2015 · この法人データが国税庁で更",
+    "url": "https://metoree.com/companies/1002407/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社吾嬬製作所の会社概要とプレスリリース — Nov 19, 2026 · 法人概要 株式会社吾嬬製作所（アズマセイサクショ）は、2015年設立の東京都墨田区立花4丁目5番7号に所在する法人です（法人番号: 2010601008331）。 最終登記更新は2025/11/12で、新規を実施しました。 掲載中の法令違反/処分/ブラック情報はありません。",
+    "url": "https://companydata.tsujigawa.com/company2/2010601008331/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - (有) 吾嬬製作所 — Tweet 有限会社 吾嬬製作所 本社 〒344-0062 埼玉県春日部市粕壁東4-9-12 電話：048-754-3335 FAX：048-754-3336 E-mail： info @azumain.com お問い合わせメールフォーム",
+    "url": "https://wp.azumain.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜ 真空成型の吾嬬製作所 — こんなのできる？ お任せください！ 年間約150種以上、多品種小ロットに特化。 豊富な経験に基づいた加工ノウハウの蓄積があります。 守秘義務により掲載できない製品も多くありますので、「こんなのできる？ 」があれば、ぜひお問い合わせください！",
+    "url": "https://azmas.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 吾嬬製作所 東京都 墨田区 — Aug 29, 2023 · プラスチック真空成形加工メーカーです。 成型に必要な金型・木型は自社で製作可能です。 型の持ち込みも歓迎いたします。 試作・量産製作は1個から承ります。 金型不要の規格トレーもございます。 真空トレーの事なら是非一度お問い合わせください",
+    "url": "https://ja.nc-net.or.jp/company/90893/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "真空成型で小ロット短納期は墨田区の吾嬬製作所へ！印刷成型・トレー... — プラスチック真空成型の吾嬬製作所。印刷成型・販促POP等、1個からスピード対応！金型不要の規格品トレーは形や大きさで検索→最短出荷！オーダーメイドや「こんなのできる？」はぜ～んぶお任せください。職人の街すみだで創業100年。見学もお気軽に！",
+    "url": "http://azmas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - (有) 吾嬬製作所 — Tweet 有限会社 吾嬬製作所 本社 〒344-0062 埼玉県春日部市粕壁東4-9-12 電話：048-754-3335 FAX：048-754-3336 E-mail： info @azumain.com お問い合わせメールフォーム",
+    "url": "https://wp.azumain.com/会社概要",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "(有)吾嬬製作所 on X: \"【2個セット】 7インチユニバーサルバーナー（... (有)吾嬬製作所 on X: \"【2個セット】 7インチユニバーサルバーナー（混合管パイプ付）18㎝Φ ★ パイプ寸法オーダー料金込みの値段です！ ★ https://t.co/eSacIiootx\"",
+    "url": "https://x.com/metaloton/status/2119688512450736243",
+    "pass": 3
+   },
+   {
+    "quote": "(有)吾嬬製作所 on X: \"7インチユニバーサルバーナー（混合管パイプ付... ★ 鋳鉄製バーナー 業務用厨房器具 ガスバーナー ガスレンジバーナー #ガスコンロ #交換用 #調整法説明付き ¥10,500＋送料￥350- https://t.co/95L9uM93fV\" (有)吾嬬製作所 @metaloton",
+    "url": "https://x.com/metaloton/status/2091696446701805791",
+    "pass": 3
+   },
+   {
+    "quote": "スミファ@2026/11/20・21開催！ on X: \"【18吾嬬製作所ワークショップ... 【18吾嬬製作所ワークショップ開催日追加のお知らせ】 配布している冊子では、ワークショップは20日 (金)のみとなっておりますが、21日 (土)も開催いたします！ ワークショップ 《バキューム成形でお気に入りのブックマーク (しおり)を作ろう！",
+    "url": "https://x.com/sumifajp/status/2122567782898536832",
+    "pass": 3
+   },
+   {
+    "quote": "(有)吾嬬製作所 on X: \"@JunInoue20 45年ほど前、新卒でサラリーマン... (有)吾嬬製作所 on X: \"@JunInoue20 45年ほど前、新卒でサラリーマンになり2年間ほぼ毎日営業で西武百貨店渋谷店に通っていた頃を鮮やかに思い出します。",
+    "url": "https://x.com/metaloton/status/2088081675796500817",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社吾嬬製作所 | Sumida-ku Tokyo - Facebook有限会社 吾嬬製作所 | Kasukabe-shi Saitama - Facebook株式会社吾嬬製作所 - #真空成形 #プラスチック #ものづくり #町工場 ...株式会社吾嬬製作所株式会社吾嬬製作所 - 成形 #真空成形 #プラスチック #町工場 #成形 #...株式会社吾嬬製作所 - スミファ2025 14.15日最高の2日間でした！ ご来...株式会社吾嬬製作所 - あけまして おめでとうございます 6日より通常... Sep 17, 2026 · でも対 応してもらえる先が見つからない。 今回の記事では、吾嬬製作所がなぜTPU成形を断らな いのか、その技術的な背景と、実際の対応事例（工業 用スイッチカバー）をご紹介しています。 試作段階からのご相談も歓迎しています。 Mar 5, 2026 · 有限会",
+    "url": "https://www.facebook.com/vacuumformingnow/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 吾嬬製作所 | Kasukabe-shi Saitama - Facebook Mar 5, 2026 · 有限会社 吾嬬製作所, Kasukabe-shi. 29 likes · 1 was here. 「そばカマド」をメインに「業務用厨房機器」の設計・製造・販売を行っ",
+    "url": "https://www.facebook.com/有限会社-吾嬬製作所-929292417135038/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社吾嬬製作所 - #真空成形 #プラスチック #ものづくり #町工場 ... 株式会社吾嬬製作所's post 株式会社吾嬬製作所 ReelsMar 31 #真空成形#プラスチック#ものづくり#町工場#吾嬬製作所#墨田区#プラスチック加工#製造#製造業 Maki Kido and 3 others 4",
+    "url": "https://www.facebook.com/vacuumformingnow/posts/真空成形-プラスチック-ものづくり-町工場-吾嬬製作所-墨田区-プラスチック加工-製造-製造業/1055556619940781/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社吾嬬製作所 株式会社吾嬬製作所",
+    "url": "https://www.facebook.com/株式会社吾嬬製作所-369060290129928/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://azmas.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://azmas.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://azmas.co.jp/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://azmas.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://azmas.co.jp/vacuum_form/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://azmas.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://azmas.co.jp/cases/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://azmas.co.jp/wp-content/themes/azuma/pdf/fax.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://metoree.com/categories/8240/1002407/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://wp.azumain.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wp.azumain.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/90893/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/metaloton/status/2119688512450736243",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/metaloton/status/2091696446701805791",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sumifajp/status/2122567782898536832",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/metaloton/status/2088081675796500817",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/vacuumformingnow/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/有限会社-吾嬬製作所-929292417135038/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/vacuumformingnow/posts/真空成形-プラスチック-ものづくり-町工場-吾嬬製作所-墨田区-プラスチック加工-製造-製造業/1055556619940781/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社吾嬬製作所-369060290129928/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "吾嬬製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://azmas.co.jp/tray_lp/",
+    "https://azmas.co.jp/",
+    "https://metoree.com/categories/8240/1002407/",
+    "https://metoree.com/companies/1002407/",
+    "https://mono.ipros.com/company/detail/57194/category/",
+    "https://mono.ipros.com/company/detail/57194/catalog/",
+    "https://ja.nc-net.or.jp/company/90893/product/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吾嬬製作所 会社概要 事業内容",
+   "results": [
+    "https://azmas.co.jp/company/",
+    "https://wp.azumain.com/会社概要",
+    "http://azmas.co.jp/",
+    "https://metoree.com/companies/1002407/",
+    "https://companydata.tsujigawa.com/company2/2010601008331/",
+    "https://data-link-plus.com/jp/corporation/2010601008331",
+    "https://mktroots.com/c/2010601008331.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吾嬬製作所 お問い合わせ メール",
+   "results": [
+    "https://wp.azumain.com/contact",
+    "https://azmas.co.jp/inquiry/",
+    "https://ja.nc-net.or.jp/company/90893/inquiry/",
+    "http://azmas.co.jp/",
+    "https://wp.azumain.com/会社概要",
+    "https://r.goope.jp/sr-25-252012s0056/contact",
+    "https://azumagomu.com/inquiry/index.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 吾嬬製作所",
+   "results": [
+    "https://note.com/large_hebe1179/n/ne15db26c5c78",
+    "https://note.com/yujimorisawa/n/n4f77df7bc026",
+    "https://tales.note.com/",
+    "https://note.com/mikebear555jp/n/nb02421517fdd",
+    "https://note.com/sumida_kushu/n/n847cc7dd5e86",
+    "https://note.com/esashi78/n/ncda007fd3195",
+    "https://note.com/chiakiohtake/n/ndc1d53a6a9ef"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 吾嬬製作所",
+   "results": [
+    "https://x.com/metaloton/status/2119688512450736243",
+    "https://x.com/metaloton/status/2091696446701805791",
+    "https://x.com/sumifajp/status/2122567782898536832",
+    "https://x.com/metaloton/status/2088081675796500817",
+    "https://x.com/metaloton/status/2101892095766351936",
+    "https://x.com/metaloton/status/2086353394441290074",
+    "https://x.com/metaloton/status/2056597213263130840"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 吾嬬製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 吾嬬製作所",
+   "results": [
+    "https://www.facebook.com/vacuumformingnow/",
+    "https://www.facebook.com/有限会社-吾嬬製作所-929292417135038/",
+    "https://www.facebook.com/vacuumformingnow/posts/真空成形-プラスチック-ものづくり-町工場-吾嬬製作所-墨田区-プラスチック加工-製造-製造業/1055556619940781/",
+    "https://www.facebook.com/株式会社吾嬬製作所-369060290129928/",
+    "https://www.facebook.com/vacuumformingnow/photos/スミファ20251415日最高の2日間でしたご来社頂いた皆様からは沢山のお礼のお言葉も頂き励みになりましたまた多くの気付きもあり月曜日から社員一同ガンバリマスス/1245159734313801/",
+    "https://www.facebook.com/vacuumformingnow/posts/あけまして-おめでとうございます6日より通常営業となります皆様からのお問い合わせお待ちしております/988930856603358/",
+    "https://www.facebook.com/vacuumformingnow/posts/成形-真空成形-プラスチック-町工場-成形-ものづくり/811591264337319/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吾嬬製作所 note 社長",
+   "results": [
+    "https://azmas.co.jp/company/",
+    "http://azmas.co.jp/",
+    "https://compalyze.co.jp/company/2010601008331",
+    "https://wp.azumain.com/会社概要",
+    "https://houjin.jp/c/2010601008331",
+    "https://compalyze.co.jp/company/2010602028675",
+    "https://azumagomu.com/company.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吾嬬製作所 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部12頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部12頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部12頁・検索9回）"
+ }
+}

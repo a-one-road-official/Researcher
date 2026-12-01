@@ -1,0 +1,533 @@
+{
+ "name": "タイメック株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:33:15.042315+00:00",
+ "official_url": "http://www.timec.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒719-1164  岡山県総社市西郡 197-1",
+    "url": "https://timec.co.jp/information/",
+    "pass": 3
+   },
+   {
+    "label": "本社工場",
+    "value": "〒719-1164 岡山県総社市西郡 197-1 TEL：0866-93-1678（代表） FAX：0866-93-6993（総務） e-mail：somu@timec.co.jp 【本社営業】 TEL：0866-93-1269 FAX：0866-93-2540",
+    "url": "https://timec.co.jp/information/",
+    "pass": 3
+   },
+   {
+    "label": "本社（代表）TEL",
+    "value": "0866-93-1678 本社営業 TEL：0866-93-1269",
+    "url": "https://timec.co.jp/information/",
+    "pass": 3
+   },
+   {
+    "label": "本社（代表）FAX",
+    "value": "0866-93-6993 本社営業 FAX：0866-93-2540",
+    "url": "https://timec.co.jp/information/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "133名（非正規社員含）",
+    "url": "https://timec.co.jp/information/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "代表取締役社長  田中 健裕",
+    "url": "https://timec.co.jp/information/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "吉備工場",
+    "value": "〒719-1121 岡山県総社市赤浜550 （協）テクノパーク総社内 TEL：0866-92-9007 FAX：0866-93-9648 e-mail：cad@timec.co.jp",
+    "url": "https://timec.co.jp/information/",
+    "pass": 3
+   },
+   {
+    "label": "久留米工場",
+    "value": "〒830-0048 福岡県久留米市梅満町高海 1645-12 TEL：0942-31-1311 FAX：0942-33-5166",
+    "url": "https://timec.co.jp/information/",
+    "pass": 3
+   },
+   {
+    "label": "湘南工場",
+    "value": "〒254-0073 神奈川県平塚市西八幡4-4-1 TEL：0463-32-7077 FAX：0463-32-7177",
+    "url": "https://timec.co.jp/information/",
+    "pass": 3
+   },
+   {
+    "label": "さいたま営業所",
+    "value": "〒347-0068 埼玉県加須市大門町2-41 ミワビル2階 TEL：0480-31-7861 FAX：0480-31-7868",
+    "url": "https://timec.co.jp/information/",
+    "pass": 3
+   },
+   {
+    "label": "平塚工場",
+    "value": "〒254-0016 神奈川県平塚市東八幡5-9-10 TEL：0463-73-6363 FAX：0463-73-6386",
+    "url": "https://timec.co.jp/information/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "田中裕士が清音村にて自動車鈑金塗装業として開業",
+    "url": "https://timec.co.jp/information/",
+    "pass": 3
+   },
+   {
+    "quote": "金型・治具部門を分離しユーシーアイ(株)［社長 田中誠二］設立",
+    "url": "https://timec.co.jp/information/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "e-mail：somu@timec.co.jp",
+    "url": "https://timec.co.jp/information/",
+    "pass": 3
+   },
+   {
+    "quote": "e-mail：cad@timec.co.jp",
+    "url": "https://timec.co.jp/information/",
+    "pass": 3
+   },
+   {
+    "quote": "Mail：kenzai@timec-g.jp",
+    "url": "https://www.timec-g.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "製品についてのお問い合わせや、工場見学も受け付けております",
+    "url": "https://www.timec-g.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせは、下記フォームよりお願いいたします",
+    "url": "https://www.timec-g.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "製品についてのお問い合わせや、工場見学も受け付けております",
+    "url": "https://www.timec-g.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "Please feel free to contact us if you have any inquiries and questions.",
+    "url": "https://timec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "営業に関するお問い合わせ（ご相談・お見積り・ご提案など）",
+    "url": "https://timec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Concerning inquiry from overseas, we reply by email.",
+    "url": "https://timec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "郵送によるお問い合わせ 〒719-1164 岡山県総社市西郡452-1 タイメック株式会社 本社宛",
+    "url": "https://timec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "air mail 〒719-1164 Address 197-1 Nishigori, Soja City, Okayama 719-1164, Japan TIMEC Inc.",
+    "url": "https://timec.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "また、CAD展開からレーザー切断、タレパン加工、曲げ加工、溶接、塗装、機械加工、組立までを社内で一貫して対応できる体制を整えており、各工程を連携させながら高品質・高精度な製品づくりにつなげています",
+    "url": "https://www.timec-g.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "製品についてのお問い合わせや、工場見学も受け付けております",
+    "url": "https://www.timec-g.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "製品についてのお問い合わせや、工場見学も受け付けております",
+    "url": "https://www.timec-g.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "主な利用目的として、製品やサービスの開発・販売に関する業務および告知、従業員労務管理、採用選考のため、その他、弊社定款に定める事業目的を遂行するためとなります",
+    "url": "https://timec.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "溶接を起点に、塗装、機械加工、組立へと対応領域を広げ、現在では工作機械、設備機械、土木建機、特注建築金物など、幅広い分野に応えるものづくりを行っています",
+    "url": "https://www.timec-g.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "総合研究所・工場を各務原市に構え、自社ブランド展開やオーダーメイド対応を含め、金属加工とは異なる領域でも価値を広げています",
+    "url": "https://www.timec-g.jp/company",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 - タイメック 株式会社 — 会社概要 - タイメック 株式会社 タイメック株式会社 https://timec.co.jp > information",
+    "url": "https://timec.co.jp/information/",
+    "pass": 3
+   },
+   {
+    "quote": "企業 情報 ｜ タイメック 株式 会社 — 企業 情報 ｜ タイメック 株式 会社 taimec.co.jp https://www.taimec.co.jp > company",
+    "url": "https://www.taimec.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - 株式会社タイメック — 会社情報 - 株式会社タイメック 株式会社タイメック https://www.timec-g.jp > company",
+    "url": "https://www.timec-g.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "(株) タイメック の新卒採用・ 会社概要 | マイナビ2027 — (株) タイメック の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp222647 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp222647/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "タイメック 株式 会社 の中途採用・転職・求人 情報 — タイメック 株式 会社 の中途採用・転職・求人 情報 リクルートエージェント https://www.r-agent.com > company",
+    "url": "https://www.r-agent.com/company/a0954/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社タイメック — お問い合わせ - 株式会社タイメック 株式会社タイメック https://www.timec-g.jp > contact",
+    "url": "https://www.timec-g.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - タイメック 株式会社 — お問い合わせ - タイメック 株式会社 タイメック株式会社 https://timec.co.jp > contact",
+    "url": "https://timec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ | タイメック 株式会社求人サイト — お問合せ | タイメック 株式会社求人サイト timec.info http://timec.info > toiawase",
+    "url": "http://timec.info/toiawase/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合せ - タイメック株式会社 — お問い合せ - タイメック株式会社 taimec.co.jp https://www.taimec.co.jp > contact",
+    "url": "https://www.taimec.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社タイメックス — お問い合わせ - 株式会社タイメックス 株式会社タイメックス https://www.timex.co.jp > contents > mail > form",
+    "url": "https://www.timex.co.jp/contents/mail/form/?id=inquiry",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "TIMEC Inc. will strive to do proper secure management of personal information in order to prevent leakage of, loss of, or damage to personal information including acquisition, storage, and disposal.",
+    "url": "https://timec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "air mail 〒719-1164 Address 197-1 Nishigori, Soja City, Okayama 719-1164, Japan TIMEC Inc.",
+    "url": "https://timec.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "柴橋正直 岐阜市長 on X: \"株式会社 タイメック 様の新工場を ... 柴橋正直 岐阜市長 on X: \"株式会社 タイメック 様の新工場を ... X https://x.com > @shibahashi_m",
+    "url": "https://x.com/shibahashi_m/status/2121761423042953483",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "タイメック (株) 久留米工場 | Kurume-shi Fukuoka - Facebook タイメック (株) 久留米工場 | Kurume-shi Fukuoka - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/p/%E3%82%BF%E3%82%A4%E3%83%A1%E3%83%83%E3%82%AF%E6%A0%AA-%E4%B9%85%E7%95%99%E7%B1%B3%E5%B7%A5%E5%A0%B4-100075695749815/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 タイメック 様を訪問し、社員の皆さんとのラ ジオ ... 株式会社 タイメック 様を訪問し、社員の皆さんとのラ ジオ ... Facebook https://www.facebook.com > masanao.shibahashi > posts",
+    "url": "https://www.facebook.com/masanao.shibahashi/posts/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%BF%E3%82%A4%E3%83%A1%E3%83%83%E3%82%AF%E6%A7%98%E3%82%92%E8%A8%AA%E5%95%8F%E3%81%97%E7%A4%BE%E5%93%A1%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%81%A8%E3%81%AE%E3%83%A9%E3%82%B8%E3%82%AA%E4%BD%93%E6%93%8D%E5%B8%82%E6%94%BF%E5%A0%B1%E5%91%8A%E3%81%A8%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E8%8B%A5%E6%89%8B%E7%A4%BE%E5%93%A1%E3%81%AE%E6%8E%A1%E7%94%A8%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AB%E3%82%88%E3%82%8B%E5%B7%A5%E5%A0%B4%E8%A6%8B%E5%AD%A6%E3%81%A8%E4%BA%BA%E6%9D%90%E7%A2%BA%E4%BF%9D%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E3%81%AE%E6%A9%9F%E4%BC%9A%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E6%96%B0%E3%81%9F%E3%81%AA/26090572423951407/",
+    "pass": 3
+   },
+   {
+    "quote": "若手社員の採用チームによる工場見学と人材確保に関する意見 ... 若手社員の採用チームによる工場見学と人材確保に関する意見 ... Facebook https://www.facebook.com > posts > 株式会社タイメック様...",
+    "url": "https://www.facebook.com/100064403091140/posts/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%BF%E3%82%A4%E3%83%A1%E3%83%83%E3%82%AF%E6%A7%98%E3%82%92%E8%A8%AA%E5%95%8F%E3%81%97%E7%A4%BE%E5%93%A1%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%81%A8%E3%81%AE%E3%83%A9%E3%82%B8%E3%82%AA%E4%BD%93%E6%93%8D%E5%B8%82%E6%94%BF%E5%A0%B1%E5%91%8A%E3%81%A8%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E8%8B%A5%E6%89%8B%E7%A4%BE%E5%93%A1%E3%81%AE%E6%8E%A1%E7%94%A8%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AB%E3%82%88%E3%82%8B%E5%B7%A5%E5%A0%B4%E8%A6%8B%E5%AD%A6%E3%81%A8%E4%BA%BA%E6%9D%90%E7%A2%BA%E4%BF%9D%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E3%81%AE%E6%A9%9F%E4%BC%9A%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E6%96%B0%E3%81%9F%E3%81%AA/1385602840263139/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.timec.co.jp",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://timec.co.jp/information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taimec.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.timec-g.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.timec-g.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://timec.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://timec.info/toiawase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/shibahashi_m/status/2121761423042953483",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E3%82%BF%E3%82%A4%E3%83%A1%E3%83%83%E3%82%AF%E6%A0%AA-%E4%B9%85%E7%95%99%E7%B1%B3%E5%B7%A5%E5%A0%B4-100075695749815/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/masanao.shibahashi/posts/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%BF%E3%82%A4%E3%83%A1%E3%83%83%E3%82%AF%E6%A7%98%E3%82%92%E8%A8%AA%E5%95%8F%E3%81%97%E7%A4%BE%E5%93%A1%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%81%A8%E3%81%AE%E3%83%A9%E3%82%B8%E3%82%AA%E4%BD%93%E6%93%8D%E5%B8%82%E6%94%BF%E5%A0%B1%E5%91%8A%E3%81%A8%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E8%8B%A5%E6%89%8B%E7%A4%BE%E5%93%A1%E3%81%AE%E6%8E%A1%E7%94%A8%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AB%E3%82%88%E3%82%8B%E5%B7%A5%E5%A0%B4%E8%A6%8B%E5%AD%A6%E3%81%A8%E4%BA%BA%E6%9D%90%E7%A2%BA%E4%BF%9D%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E3%81%AE%E6%A9%9F%E4%BC%9A%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E6%96%B0%E3%81%9F%E3%81%AA/26090572423951407/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100064403091140/posts/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%BF%E3%82%A4%E3%83%A1%E3%83%83%E3%82%AF%E6%A7%98%E3%82%92%E8%A8%AA%E5%95%8F%E3%81%97%E7%A4%BE%E5%93%A1%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%81%A8%E3%81%AE%E3%83%A9%E3%82%B8%E3%82%AA%E4%BD%93%E6%93%8D%E5%B8%82%E6%94%BF%E5%A0%B1%E5%91%8A%E3%81%A8%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E8%8B%A5%E6%89%8B%E7%A4%BE%E5%93%A1%E3%81%AE%E6%8E%A1%E7%94%A8%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AB%E3%82%88%E3%82%8B%E5%B7%A5%E5%A0%B4%E8%A6%8B%E5%AD%A6%E3%81%A8%E4%BA%BA%E6%9D%90%E7%A2%BA%E4%BF%9D%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E3%81%AE%E6%A9%9F%E4%BC%9A%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E6%96%B0%E3%81%9F%E3%81%AA/1385602840263139/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "タイメック 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://mono.ipros.com/cg2/%E8%A9%A6%E4%BD%9C%E9%87%91%E5%9E%8B/",
+    "https://www.techno-labo.com/",
+    "https://jp.arrk.com/service/lvp/",
+    "https://ja.nc-net.or.jp/company/22325/product/detail/240893/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://www.daytech.co.jp/reason/prototype-mold",
+    "https://timec.mrc-lp.com/製品紹介/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "タイメック 会社概要 事業内容",
+   "results": [
+    "https://timec.co.jp/information/",
+    "https://www.taimec.co.jp/company.html",
+    "https://www.timec-g.jp/company",
+    "https://job.mynavi.jp/27/pc/search/corp222647/outline.html",
+    "https://www.r-agent.com/company/a0954/",
+    "https://shogakukin.jinzai-gifu.jp/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%BF%E3%82%A4%E3%83%A1%E3%83%83%E3%82%AF/",
+    "https://commu.oka-pu.ac.jp/member/membership073/index.html",
+    "https://compalyze.co.jp/company/6260001015957",
+    "https://en-gage.net/timec_saiyo/",
+    "https://t-mec.co.jp/company"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "タイメック お問い合わせ メール",
+   "results": [
+    "https://www.timec-g.jp/contact",
+    "https://timec.co.jp/contact/",
+    "http://timec.info/toiawase/",
+    "https://www.taimec.co.jp/contact.html",
+    "https://www.timex.co.jp/contents/mail/form/?id=inquiry",
+    "https://www.timexwatch.jp/c/guide/contact",
+    "https://www.timec-g.jp/kenzai/quickcontact",
+    "https://timec.co.jp/information/",
+    "https://www.tmsa.or.jp/company/%E3%82%BF%E3%82%A4%E3%83%A1%E3%83%83%E3%82%AF%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE",
+    "https://www.timec-g.jp/kenzai/contact"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com タイメック",
+   "results": [
+    "https://note.com/arcmasters/n/nb6da530d598a",
+    "https://note.com/tomoko09_writer/n/n78c2d383b331",
+    "https://note.com/mir4545/n/n27cdd9191d51",
+    "https://note.com/joyful_rue967/n/nb56a2b15602b",
+    "https://note.com/kentaro_thaihack/n/nc06db3f59ddc",
+    "https://note.com/medielite/n/n14b4a8cffc58",
+    "https://note.com/clipcorporation/n/n7e6c861e4299",
+    "https://note.com/fab_kanano",
+    "https://note.com/clipcorporation/n/nf9dfe061fce0",
+    "https://note.com/clipcorporation/n/nbd4847958816"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:x.com タイメック",
+   "results": [
+    "https://x.com/shibahashi_m/status/2121761423042953483",
+    "https://x.com/PRTIMES_FASHION/status/2072115981716251045",
+    "https://x.com/PKGHF3UTRY",
+    "https://x.com/GanbaroRacing/status/2058501342164091070",
+    "https://x.com/tryhoop_okayama/status/2124026592234238215",
+    "https://x.com/naoswift33",
+    "https://x.com/hashtag/%E4%B8%B8%E7%94%B1",
+    "https://x.com/yushi_matsuo_/status/2027995088719352219",
+    "https://x.com/JHBSPlaza",
+    "https://x.com/hashtag/タイメック"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com タイメック",
+   "results": [
+    "https://www.linkedin.com/pub/dir/%E5%81%A5%E8%A3%95/%E7%94%B0%E4%B8%AD",
+    "https://jp.linkedin.com/pub/dir/%E5%81%A5%E8%A3%95/%E7%94%B0%E4%B8%AD/jp-0-%E6%97%A5%E6%9C%AC"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "site:facebook.com タイメック",
+   "results": [
+    "https://www.facebook.com/p/%E3%82%BF%E3%82%A4%E3%83%A1%E3%83%83%E3%82%AF%E6%A0%AA-%E4%B9%85%E7%95%99%E7%B1%B3%E5%B7%A5%E5%A0%B4-100075695749815/",
+    "https://www.facebook.com/masanao.shibahashi/posts/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%BF%E3%82%A4%E3%83%A1%E3%83%83%E3%82%AF%E6%A7%98%E3%82%92%E8%A8%AA%E5%95%8F%E3%81%97%E7%A4%BE%E5%93%A1%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%81%A8%E3%81%AE%E3%83%A9%E3%82%B8%E3%82%AA%E4%BD%93%E6%93%8D%E5%B8%82%E6%94%BF%E5%A0%B1%E5%91%8A%E3%81%A8%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E8%8B%A5%E6%89%8B%E7%A4%BE%E5%93%A1%E3%81%AE%E6%8E%A1%E7%94%A8%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AB%E3%82%88%E3%82%8B%E5%B7%A5%E5%A0%B4%E8%A6%8B%E5%AD%A6%E3%81%A8%E4%BA%BA%E6%9D%90%E7%A2%BA%E4%BF%9D%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E3%81%AE%E6%A9%9F%E4%BC%9A%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E6%96%B0%E3%81%9F%E3%81%AA/26090572423951407/",
+    "https://www.facebook.com/100064403091140/posts/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%BF%E3%82%A4%E3%83%A1%E3%83%83%E3%82%AF%E6%A7%98%E3%82%92%E8%A8%AA%E5%95%8F%E3%81%97%E7%A4%BE%E5%93%A1%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%81%A8%E3%81%AE%E3%83%A9%E3%82%B8%E3%82%AA%E4%BD%93%E6%93%8D%E5%B8%82%E6%94%BF%E5%A0%B1%E5%91%8A%E3%81%A8%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E8%8B%A5%E6%89%8B%E7%A4%BE%E5%93%A1%E3%81%AE%E6%8E%A1%E7%94%A8%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AB%E3%82%88%E3%82%8B%E5%B7%A5%E5%A0%B4%E8%A6%8B%E5%AD%A6%E3%81%A8%E4%BA%BA%E6%9D%90%E7%A2%BA%E4%BF%9D%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E3%81%AE%E6%A9%9F%E4%BC%9A%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E6%96%B0%E3%81%9F%E3%81%AA/1385602840263139/",
+    "https://www.facebook.com/sekicity/posts/15%E6%97%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%BF%E3%82%A4%E3%83%A1%E3%83%83%E3%82%AF%E3%81%A8%E9%96%A2%E5%95%86%E5%B7%A5%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E5%B1%B1%E7%9C%8C%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E3%81%8C%E5%85%B1%E5%90%8C%E3%81%A7%E5%88%B6%E4%BD%9C%E3%81%97%E3%81%9F%E3%83%99%E3%83%B3%E3%83%81%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%E6%8E%B2%E7%A4%BA%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E5%B1%95%E7%A4%BA%E5%8F%B0%E3%83%95%E3%82%A9%E3%83%88%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88%E8%83%8C%E6%99%AF%E3%82%92%E9%96%A2%E5%B8%82%E3%81%B8%E5%AF%84%E8%B4%88%E3%81%97%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E5%AF%84%E8%B4%88%E5%BC%8F%E3%81%AF/1278496994303849/",
+    "https://www.facebook.com/p/%E3%82%BF%E3%82%A4%E3%83%A1%E3%83%83%E3%82%AF%E4%B8%8D%E5%8B%95%E7%94%A3-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100054371717618/",
+    "https://www.facebook.com/100064403091140/posts/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%BF%E3%82%A4%E3%83%A1%E3%83%83%E3%82%AF%E6%A7%98%E3%81%AE%E6%96%B0%E5%B7%A5%E5%A0%B4%E3%82%92%E8%A6%96%E5%AF%9F%E9%96%A2%E3%81%AE%E5%B7%A5%E5%A0%B4%E5%8F%82%E8%A6%B3%E6%97%A5%E3%81%A8%E3%81%97%E3%81%A6%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E9%96%A2%E5%B8%82%E7%AB%8B%E9%96%A2%E5%95%86%E5%B7%A5%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E3%81%AE%E7%94%9F%E5%BE%92%E3%81%AA%E3%81%A9%E9%AB%98%E6%A0%A1%E7%94%9F%E3%81%8C%E7%A4%BE%E5%93%A1%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%81%A8%E6%A7%98%E3%80%85%E3%81%AA%E3%82%B3%E3%83%A9%E3%83%9C%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E5%B1%95%E9%96%8B%E3%81%97%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AE%E9%AD%85%E5%8A%9B/1554254363397985/",
+    "https://www.facebook.com/kiyoshi.yamashita.58/posts/%E9%96%A2%E3%81%AE%E5%B7%A5%E5%A0%B4%E5%8F%82%E8%A6%B3%E6%97%A5%E2%91%A2%E5%AF%84%E8%B4%88%E5%BC%8F1112%E3%81%8B%E3%82%89%E5%A7%8B%E3%81%BE%E3%81%A3%E3%81%9F%E9%96%A2%E3%81%AE%E5%B7%A5%E5%A0%B4%E5%8F%82%E8%A6%B3%E6%97%A5%E3%81%AF%E6%9C%AC%E6%97%A5%E3%81%AF%EF%BC%93%E6%97%A5%E7%9B%AE%E3%81%A7%E6%9C%80%E7%B5%82%E6%97%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%BF%E3%82%A4%E3%83%A1%E3%83%83%E3%82%AF%E6%A7%98%E3%81%8B%E3%82%89%E4%BB%8A%E5%B9%B4%E5%BA%A6%E3%82%82%E5%9C%B0%E5%85%83%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E3%81%A8%E3%82%B3%E3%83%A9%E3%83%9C%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%97%E3%81%9F%E8%A3%BD%E5%93%81%E3%82%92%E5%AF%84%E8%B4%88%E3%81%97%E3%81%A6%E3%81%84/4148656408598417/",
+    "https://www.facebook.com/kiyoshi.yamashita.58/posts/1219%E6%9C%A8%E2%91%A0-%E5%B2%90%E9%98%9C%E4%BF%A1%E9%87%91%E3%81%8B%E3%82%89%E3%81%AE%E5%AF%84%E9%99%84%E5%B2%90%E9%98%9C%E4%BF%A1%E7%94%A8%E9%87%91%E5%BA%AB%E6%A7%98%E3%81%8C%E5%89%B5%E7%AB%8B100%E5%91%A8%E5%B9%B4%E3%82%92%E8%A8%98%E5%BF%B5%E3%81%97%E3%81%A6%E3%81%93%E3%81%AE%E5%BA%A6%E9%96%A2%E5%B8%82%E3%81%B8%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%82%A4%E3%82%B9%E3%82%92%EF%BC%93%E3%82%BB%E3%83%83%E3%83%88%E3%81%94%E5%AF%84%E4%BB%98%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E5%B2%90%E4%BF%A1%E9%87%91%E6%A7%98%E3%81%AF%E5%B8%82%E5%86%85%E3%81%AE3%E5%BA%97%E3%82%92%E5%90%AB%E3%82%81%E5%B2%90%E9%98%9C%E6%84%9B%E7%9F%A5/3327132480750818/",
+    "https://www.facebook.com/sekicity/posts/5%E6%9C%883031%E6%97%A5%E3%81%AF%E3%82%BB%E3%82%AD%E6%97%A5%E5%92%8C-%E4%BB%8A%E5%B9%B4%E3%82%82%E3%82%BB%E3%82%AD%E6%97%A5%E5%92%8C%E3%81%8C%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%BE%E3%81%99-%E9%96%A2%E5%B8%82%E6%9C%AC%E7%94%BA%E9%80%9A%E3%82%8A%E3%82%92%E3%83%A1%E3%82%A4%E3%83%B3%E4%BC%9A%E5%A0%B4%E3%81%AB2%E6%97%A5%E9%96%93%E3%81%A797%E5%BA%97%E8%88%97%E3%81%AE%E3%81%8A%E5%BA%97%E3%81%8C%E4%B8%A6%E3%81%B3%E3%81%BE%E3%81%99-%E8%A9%B3%E3%81%97%E3%81%8F%E3%81%AFsekibiyori-%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%82%BF%E3%82%92/1430344332452447/",
+    "https://www.facebook.com/p/タイメック不動産-株式会社-100054371717618/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "タイメック note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://note.com/tag/%E7%A4%BE%E9%95%B7%E3%83%96%E3%83%AD%E3%82%B0",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://timec.co.jp/information/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "タイメック X 投稿",
+   "results": [
+    "https://x.com/TimexJapan/highlights",
+    "https://hodinkee.jp/articles/take-a-break-from-your-smartwatch-with-the-timex-x-adsum-mk1",
+    "https://www.timexwatch.jp/c/topics",
+    "https://www.youtube.com/watch?v=_Df85w1n_Ns",
+    "https://www.instagram.com/timex/",
+    "https://www.pinterest.com/ideas/%E3%82%BF%E3%82%A4%E3%83%A1%E3%83%83%E3%82%AF%E3%82%B9/902851823497",
+    "https://x.com/TimexJapan",
+    "https://www.tictac-web.com/blog/shop/detail/5848",
+    "https://x.com/hashtag/タイメック",
+    "https://x.com/TMGC_net/status/2124669264254706165"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索9回）"
+ }
+}

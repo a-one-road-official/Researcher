@@ -1,0 +1,396 @@
+{
+ "name": "株式会社丸橋鉄工 東京営業所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:40:55.963018+00:00",
+ "official_url": "http://www.maruhashi.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "丸橋鉄工の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2032020/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(30)",
+    "url": "https://mono.ipros.com/company/detail/2032020/category/",
+    "pass": 3
+   },
+   {
+    "quote": "【避難施設にも好適】ベッドになる万能な椅子 ※災害対応製品",
+    "url": "https://mono.ipros.com/company/detail/2032020/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当製品は、スポーツロッカーに限らず、お客様のニーズに合った設計、",
+    "url": "https://mono.ipros.com/company/detail/2032020/category/",
+    "pass": 3
+   },
+   {
+    "quote": "椅子収納台車、万能収納台車、スタッキング収納台車、幅広万能収納台車など、用途に応じたラインナップを取り揃えております",
+    "url": "https://mono.ipros.com/company/detail/2032020/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当製品は、備品を必要時にはすぐ取り出せ、未使用時にはすっきり",
+    "url": "https://mono.ipros.com/company/detail/2032020/category/",
+    "pass": 3
+   },
+   {
+    "quote": "お手伝いさせていただき、製品図面作成や配置レイアウトを作成します",
+    "url": "https://mono.ipros.com/company/detail/2032020/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(30)",
+    "url": "https://mono.ipros.com/company/detail/2032020/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは金属スチール産業の分野で、真にその役割を果すことのできる安定した品質の製品づくりに取り組んでいます",
+    "url": "https://mono.ipros.com/company/detail/2032020/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社丸橋鉄工は金属スチール産業の分野で、真にその役割を果たすことのできる安定した品質の製品づくりに取り組み、金属製品の受注・設計・製造・組立・梱包出荷の一貫生産を目指してまいりました",
+    "url": "https://mono.ipros.com/company/detail/2032020/",
+    "pass": 3
+   },
+   {
+    "quote": "業務用スチールベッド枠・オフィス向け家具、体育館床下イス収納台車・パイプ製品全般",
+    "url": "https://mono.ipros.com/company/detail/2032020/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (30)",
+    "url": "https://mono.ipros.com/company/detail/2032020/",
+    "pass": 3
+   },
+   {
+    "quote": "【避難施設にも好適】ベッドになる万能な椅子 ※災害対応製品",
+    "url": "https://mono.ipros.com/company/detail/2032020/",
+    "pass": 3
+   },
+   {
+    "quote": "変幻自在な万能椅子『Bench×Bed』 製品の特長",
+    "url": "https://mono.ipros.com/company/detail/2032020/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(31)",
+    "url": "https://www.ipros.com/company/detail/2032020/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは金属スチール産業の分野で、真にその役割を果すことのできる安定した品質の製品づくりに取り組んでいます",
+    "url": "https://www.ipros.com/company/detail/2032020/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社丸橋鉄工は金属スチール産業の分野で、真にその役割を果たすことのできる安定した品質の製品づくりに取り組み、金属製品の受注・設計・製造・組立・梱包出荷の一貫生産を目指してまいりました",
+    "url": "https://www.ipros.com/company/detail/2032020/",
+    "pass": 3
+   },
+   {
+    "quote": "業務用スチールベッド枠・オフィス向け家具、体育館床下イス収納台車・パイプ製品全般",
+    "url": "https://www.ipros.com/company/detail/2032020/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (31)",
+    "url": "https://www.ipros.com/company/detail/2032020/",
+    "pass": 3
+   },
+   {
+    "quote": "【避難施設にも好適】ベッドになる万能な椅子 ※災害対応製品",
+    "url": "https://www.ipros.com/company/detail/2032020/",
+    "pass": 3
+   },
+   {
+    "quote": "変幻自在な万能椅子『Bench×Bed』 製品の特長",
+    "url": "https://www.ipros.com/company/detail/2032020/",
+    "pass": 3
+   },
+   {
+    "quote": "実際の製品を見て頂きながら、ご説明させて頂きました",
+    "url": "https://www.ipros.com/company/detail/2032020/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "表面はポリエステル樹脂粉体焼付塗装を施し美しく、耐食性も優れています",
+    "url": "https://mono.ipros.com/company/detail/2032020/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "■基本カラー3色、特注色も対応可能",
+    "url": "https://mono.ipros.com/company/detail/2032020/category/",
+    "pass": 3
+   },
+   {
+    "quote": "社内設備も万全で開発・試作・量産・梱包・出荷保管と一貫してますので、発注イコール完成で安心してご注文していただけると思います",
+    "url": "https://mono.ipros.com/company/detail/2032020/",
+    "pass": 3
+   },
+   {
+    "quote": "社内設備も万全で開発・試作・量産・梱包・出荷保管と一貫してますので、発注イコール完成で安心してご注文していただけると思います",
+    "url": "https://www.ipros.com/company/detail/2032020/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "商品サイクルが短くなり、様々な消費者ニーズに対応すべく、プレス板金加工・パイプ曲げ加工・溶接ＡＳＳＹ加工・金属切削加工・金属金型加工・溶接治具加工・梱包出荷等の各分野の設備増強を推進させております",
+    "url": "https://mono.ipros.com/company/detail/2032020/",
+    "pass": 3
+   },
+   {
+    "quote": "商品サイクルが短くなり、様々な消費者ニーズに対応すべく、プレス板金加工・パイプ曲げ加工・溶接ＡＳＳＹ加工・金属切削加工・金属金型加工・溶接治具加工・梱包出荷等の各分野の設備増強を推進させております",
+    "url": "https://www.ipros.com/company/detail/2032020/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式 会社丸橋鉄工 東京営業所 - NAVITIME — 株式 会社丸橋鉄工 東京営業所 - NAVITIME NAVITIME https://www.navitime.co.jp > poi",
+    "url": "https://www.navitime.co.jp/poi?spot=02022-10048317",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 丸橋鉄工 東京営業所 - NAVITIME — 株式会社 丸橋鉄工 東京営業所 - NAVITIME NAVITIME https://www.navitime.co.jp > poi",
+    "url": "https://www.navitime.co.jp/poi?spot=02022-10048317",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.maruhashi.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2032020/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2032020/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/2032020/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/2032020/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.navitime.co.jp/poi?spot=02022-10048317",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "丸橋鉄工 東京営業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2032020/category/",
+    "https://www.maruhashi.co.jp/topics.php?no=4",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.zen.co.jp/area/tokyo/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.protech-japan.jp/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "http://marubashi-ss.com/",
+    "https://mono.ipros.com/company/detail/2032020/catalog/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "丸橋鉄工 東京営業所 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2032020/",
+    "https://www.maruhashi.co.jp/topics.php?no=4",
+    "https://www.ipros.com/company/detail/2032020/",
+    "https://maruhashi-t.co.jp/company/overview/",
+    "https://www.navitime.co.jp/poi?spot=02022-10048317",
+    "https://www.atengineer.com/pr/maruhashi/company",
+    "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1057",
+    "https://www.c-c-nt.com/employers/voice/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E4%B8%B8%E6%A9%8B%E9%89%84%E5%B7%A5/",
+    "https://maruhashi.co.jp/company.html",
+    "http://maruhashi.co.jp/company.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "丸橋鉄工 東京営業所 お問い合わせ メール",
+   "results": [
+    "https://www.maruhashi.co.jp/topics.php?no=4",
+    "https://www.ipros.com/company/detail/2032020/",
+    "https://www.navitime.co.jp/poi?spot=02022-10048317",
+    "https://maruhashi.co.jp/question.php",
+    "https://www.kiw.co.jp/prod/mtools/relation-2/3454",
+    "https://www.satotekko.co.jp/news/1607/",
+    "https://www.shoho-g.co.jp/pages/4/",
+    "https://ito1925.co.jp/ask.html",
+    "https://www.ipros.com/product/detail/2000447517/",
+    "https://maruhashi.co.jp/contact.php"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 丸橋鉄工 東京営業所",
+   "results": [
+    "https://note.com/clipcorporation/n/n07d5b7147ff6",
+    "https://note.com/clipcorporation/n/nc74cb8b1c855",
+    "https://note.com/takigawa/n/nf1f53bd32d4c",
+    "https://note.com/fab_kanano",
+    "https://note.com/just_50/n/ne5aedc107f60",
+    "https://note.com/",
+    "https://note.com/maruhashi1980/n/n8100abd98b2e",
+    "https://note.com/merrycopter/n/n8a988af7cbbe",
+    "https://note.com/tsunezo_works/n/n9a9d5b1929cf",
+    "https://note.com/clipcorporation/n/n981d0c253758"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com 丸橋鉄工 東京営業所",
+   "results": [
+    "https://x.com/TONOXofficial/status/2116691919107658203",
+    "https://x.com/ToshiMaruhashi",
+    "https://x.com/m_marubashi/status/2091444097995469158",
+    "https://x.com/marubashi",
+    "https://x.com/kaneichi2014",
+    "https://x.com/maruhashitaka80",
+    "https://x.com/tkmrhs",
+    "https://x.com/hashtag/shraddha"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com 丸橋鉄工 東京営業所",
+   "results": [
+    "https://jp.linkedin.com/in/涼-丸橋-050838200",
+    "https://www.linkedin.com/pub/dir/丸橋/+",
+    "https://jp.linkedin.com/in/隆久-野村-8b34a232a",
+    "https://www.linkedin.com/pub/dir/+/丸橋",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://za.linkedin.com/in/charlotte-tibana-32626527a",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 丸橋鉄工 東京営業所",
+   "results": [
+    "https://www.facebook.com/maruhashitekko/",
+    "https://www.facebook.com/maruhashitekko/posts/1886164235032891/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/maruhashitekko/posts/東京都の幼稚園に収納台車を納入させていただきました/1769919696657346/",
+    "https://www.facebook.com/maruhashitekko/photos/1900799113569403/",
+    "https://www.facebook.com/maruhashitekko/photos/1787049988277650/",
+    "https://www.facebook.com/maruhashitekko/photos/1900799050236076/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "丸橋鉄工 東京営業所 note 社長",
+   "results": [
+    "https://www.maruhashi.co.jp/topics.php?no=4",
+    "https://www.navitime.co.jp/poi?spot=02022-10048317",
+    "https://note.com/aoki_sf/n/n998c1ae585d5",
+    "https://note.com/goodaction/n/nd7dc4bc128f5",
+    "https://en-hyouban.com/company/10200020246/",
+    "https://www.c-c-nt.com/employers/voice/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E4%B8%B8%E6%A9%8B%E9%89%84%E5%B7%A5/",
+    "https://www.youtube.com/watch?v=R-v4MeGaLvA",
+    "https://maruhashi.co.jp/company.html",
+    "https://ogata-iw.jp/recruit/interview.html",
+    "http://maruhashi.co.jp/topics.php?no=4"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "丸橋鉄工 東京営業所 X 投稿",
+   "results": [
+    "https://www.maruhashi.co.jp/topics.php?no=4",
+    "https://www.facebook.com/maruhashitekko/?locale=ja_JP",
+    "https://x.com/pitariko_tks/status/2125457045554069874",
+    "https://jp.indeed.com/q-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E4%B8%B8%E6%A9%8B%E9%89%84%E5%B7%A5-%E6%B1%82%E4%BA%BA.html",
+    "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1057",
+    "https://maruhashi.co.jp/topicslist.php",
+    "https://clients.itszai.jp/4d5449784e6a633d/recruitments/274806",
+    "https://www.c-c-nt.com/employers/voice/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E4%B8%B8%E6%A9%8B%E9%89%84%E5%B7%A5/",
+    "https://kyoritsukogyo.co.jp/construction/tentwarehouse/marubashiirontent/",
+    "http://maruhashi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

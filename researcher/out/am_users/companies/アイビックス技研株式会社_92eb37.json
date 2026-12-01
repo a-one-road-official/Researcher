@@ -1,0 +1,858 @@
+{
+ "name": "アイビックス技研株式会社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T09:48:08.525460+00:00",
+ "official_url": "http://www.ivics.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "池　将弘",
+    "url": "https://www.ivics.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "池　将弘",
+    "url": "https://www.ivics.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒116-0012 東京都荒川区東尾久8-24-2 TEL：03-3809-0581（代表）　FAX：03-3809-0585",
+    "url": "https://www.ivics.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒116-0012 東京都荒川区東尾久8-24-2 TEL：03-3809-0581（代表）　FAX：03-3809-0585",
+    "url": "https://www.ivics.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "中華人民共和国広東省 東莞市",
+    "url": "https://www.ivics.jp/product/connector-c/finecables/index.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "コネクタ・ハーネスの加工及び販売 上記に付随する業務全般",
+    "url": "https://www.ivics.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "コネクタ・ハーネスの加工及び販売 上記に付随する業務全般",
+    "url": "https://www.ivics.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社ミスミ 岩崎通信機株式会社",
+    "url": "https://www.ivics.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "株式会社ミスミ 岩崎通信機株式会社",
+    "url": "https://www.ivics.jp/company/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品カタログver7ができました",
+    "url": "https://www.ivics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "カタログは左の「製品カタログ」よりダウンロードいただけます",
+    "url": "https://www.ivics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品カタログver7",
+    "url": "https://www.ivics.jp/news/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品カタログver7ができました",
+    "url": "https://www.ivics.jp/news/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "カタログは左の「製品カタログ」よりダウンロードいただけます",
+    "url": "https://www.ivics.jp/news/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "これからも、より質の高いサービスを目指すとともに、他にはない独自製品の開発・拡充に力を入れております",
+    "url": "https://www.ivics.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "通常ですとおおよそ2ヶ月の納期を必要とする製品も、弊社でしたら短期間で納品することが可能です",
+    "url": "https://www.ivics.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "コネクタの在庫保有ラインナップは下記をご参照ください",
+    "url": "https://www.ivics.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "※JAE（日本航空電子工業株式会社）等、他社製品も取り扱っております",
+    "url": "https://www.ivics.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "これまでコネクタを専門に扱ってきた経験を生かし、さらに使いやすく高品質な製品を求めて、DDK（第一電子工業株式会社）と共同で弊社オリジナルのコネクタを開発いたしました",
+    "url": "https://www.ivics.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "オリジナル製品のラインナップは下記になります",
+    "url": "https://www.ivics.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社で取り扱っている製品は、コネクタはDDK（第一電子工業株式会社）・JAE（日本航空電子工業株式会社）など、ケーブルはOKI（沖電線株式会社）・日立電線株式会社などをはじめとした国産メーカー製品のみとなっております",
+    "url": "https://www.ivics.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "海外製品と比べて高品質で信頼性が高く、安心して導入いただけます",
+    "url": "https://www.ivics.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "ハーネス加工におきましては、独自に品質管理シートを用いて各作業工程ごとに責任を明確化し、複数回のチェック体制で製品の品質を高めております",
+    "url": "https://www.ivics.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチックフードを使用して軽量化、高密度なコンタクト配列で小型化しており、JIS-C-5432に準拠したコネクタとしてはロングセラーの製品です",
+    "url": "https://www.ivics.jp/product/connector-c/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "パネル用レセプタクル、フード付きプラグ、ノイズ対策用と品種も多く、さまざまな電子機器に使用されている角形コネクタの定番製品です",
+    "url": "https://www.ivics.jp/product/connector-s/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "リボン形・カンチレバー方式のコンタクトですので、こじりに対して変形しにくく、長寿命で信頼性も高い製品です",
+    "url": "https://www.ivics.jp/product/connector-s/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "DDK製408JEは、0.5m、1.0m、2.0m、4.0ｍ、6.0m、8.0m、10.0mを、ヒロセ電機製は0.5m、1.0m、2.0m、3.0m、4.0ｍ、5.0m、6.0m、8.0mをそれぞれ在庫にてご用意しており、ヒロセ電機製品は指定長での加工・製作も承っております",
+    "url": "https://www.ivics.jp/product/connector-s/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品ガイド Vol.7.0.1",
+    "url": "https://www.ivics.jp/product/catalog/catalog/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "M12 M8 M5 製品一覧",
+    "url": "https://www.ivics.jp/product/catalog/catalog/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "これからも、より質の高いサービスを目指すとともに、他にはない独自製品の開発・拡充に力を入れております",
+    "url": "https://www.ivics.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "取扱製品・DSM-9品名一覧：アイビックス技研株式会社｜FA用コネクタのエキスパート！DDK製コネクタ在庫常備・短納期対応！コネクタ・ハーネスの加工・販売",
+    "url": "https://www.ivics.jp/product/connector-s/dsm_hood/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチックフードを使用して軽量化、高密度なコンタクト配列で小型化しており、JIS-C-5432に準拠したコネクタとしてはロングセラーの製品です",
+    "url": "https://www.ivics.jp/product/connector-c/",
+    "pass": 1
+   },
+   {
+    "quote": "パネル用レセプタクル、フード付きプラグ、ノイズ対策用と品種も多く、さまざまな電子機器に使用されている角形コネクタの定番製品です",
+    "url": "https://www.ivics.jp/product/connector-s/",
+    "pass": 1
+   },
+   {
+    "quote": "リボン形・カンチレバー方式のコンタクトですので、こじりに対して変形しにくく、長寿命で信頼性も高い製品です",
+    "url": "https://www.ivics.jp/product/connector-s/",
+    "pass": 1
+   },
+   {
+    "quote": "DDK製408JEは、0.5m、1.0m、2.0m、4.0ｍ、6.0m、8.0m、10.0mを、ヒロセ電機製は0.5m、1.0m、2.0m、3.0m、4.0ｍ、5.0m、6.0m、8.0mをそれぞれ在庫にてご用意しており、ヒロセ電機製品は指定長での加工・製作も承っております",
+    "url": "https://www.ivics.jp/product/connector-s/",
+    "pass": 1
+   },
+   {
+    "quote": "取扱製品・DSM-9品名一覧：アイビックス技研株式会社｜FA用コネクタのエキスパート！DDK製コネクタ在庫常備・短納期対応！コネクタ・ハーネスの加工・販売",
+    "url": "https://www.ivics.jp/product/connector-s/finecables_dsub/list_dsm.html",
+    "pass": 1
+   },
+   {
+    "quote": "品 名 防水 D/MS の中継用ケーブルレセプタクルにフランジ付きの新製品が出ました",
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/leaf_DMSlong.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品カタログ 3～7頁参照",
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/leaf_DMSlong.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "表示なし：標準位置 W , X , Y , Z：キー位置変更（製品カタログ 7～8頁参照）",
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/leaf_DMSlong.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品カタログ 3～8頁参照",
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/leaf_dca_a.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "表示なし：標準位置 W , X , Y , Z：キー位置変更（製品カタログ 7～8頁参照）",
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/leaf_dca_a.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "取扱製品：アイビックス技研株式会社｜FA用コネクタのエキスパート！DDK製コネクタ在庫常備・短納期対応！コネクタ・ハーネスの加工・販売",
+    "url": "https://ivics.jp/product/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "印刷版のカタログをご希望の方は、お問い合わせよりご請求ください",
+    "url": "https://www.ivics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "印刷版のカタログをご希望の方は、お問い合わせよりご請求ください",
+    "url": "https://www.ivics.jp/news/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "※クリックするとお使いのメールソフトが起動します",
+    "url": "https://www.ivics.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "※クリックするとお使いのメールソフトが起動します",
+    "url": "https://www.ivics.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "http://www.ivics.jp/ E-mail info@ivics.jp",
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/leaf_DMSlong.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "http://www.ivics.jp/ E-mail info@ivics.jp",
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/leaf_dca_a.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "https://www.ivics.jp/ E-mail info@ivics.jp",
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/leaf_m12_ichiran.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "社内に在庫を豊富に保有する事によって、短納期や小ロット・多品目のご注文にも対応しており、多くのお客様からご信頼・ご愛顧を賜っております",
+    "url": "https://www.ivics.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "社内に在庫を豊富に保有する事によって、短納期や小ロット・多品目のご注文にも対応しており、多くのお客様からご信頼・ご愛顧を賜っております",
+    "url": "https://www.ivics.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "フジクラ製丸型・角型コネクタを中心に、JAE（日本航空電子工業株式会社）、株式会社七星科学研究所など他社メーカーのコネクタも取り扱っております",
+    "url": "https://www.ivics.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は創業以来、FA用（Factory Automation：産業用ロボット等）コネクタを専門に、数えきれないほどのコネクタを取り扱ってきた実績があります",
+    "url": "https://www.ivics.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "※JAE（日本航空電子工業株式会社）等、他社製品も取り扱っております",
+    "url": "https://www.ivics.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "現在、自動車製造ラインをはじめとする多くのFA機器に採用いただいております",
+    "url": "https://www.ivics.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社で取り扱っている製品は、コネクタはDDK（第一電子工業株式会社）・JAE（日本航空電子工業株式会社）など、ケーブルはOKI（沖電線株式会社）・日立電線株式会社などをはじめとした国産メーカー製品のみとなっております",
+    "url": "https://www.ivics.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "サビに強い自動車塗装にも使われるカチオン電着塗装を採用し屋外に対応できる仕様になっております",
+    "url": "https://www.ivics.jp/product/connector-c/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "もともとはアメリカ軍の航空機用に開発されたコネクタで、アメリカ軍規格MIL-DTL-5015のMSコネクタと互換性がある、MSコネクタの世界標準品です",
+    "url": "https://www.ivics.jp/product/connector-c/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "振動・衝撃に強い、自動車製造ライン用コネクタ",
+    "url": "https://www.ivics.jp/product/connector-c/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車製造ライン溶接ロボット用に開発された、耐振動・耐衝撃タイプのMSコネクタです",
+    "url": "https://www.ivics.jp/product/connector-c/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本航空電子工業株式会社製JL04シリーズとも互換性があります",
+    "url": "https://www.ivics.jp/product/connector-c/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "JAE（日本航空電子工業株式会社）のJL05シリーズと互換性があります",
+    "url": "https://www.ivics.jp/product/connector-c/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本では日本航空電子工業株式会社（JAE）が製造しています",
+    "url": "https://www.ivics.jp/product/connector-c/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "フジクラ製丸型・角型コネクタを中心に、JAE（日本航空電子工業株式会社）、株式会社七星科学研究所など他社メーカーのコネクタも取り扱っております",
+    "url": "https://www.ivics.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "サビに強い自動車塗装にも使われるカチオン電着塗装を採用し屋外に対応できる仕様になっております",
+    "url": "https://www.ivics.jp/product/connector-c/",
+    "pass": 1
+   },
+   {
+    "quote": "もともとはアメリカ軍の航空機用に開発されたコネクタで、アメリカ軍規格MIL-DTL-5015のMSコネクタと互換性がある、MSコネクタの世界標準品です",
+    "url": "https://www.ivics.jp/product/connector-c/",
+    "pass": 1
+   },
+   {
+    "quote": "振動・衝撃に強い、自動車製造ライン用コネクタ",
+    "url": "https://www.ivics.jp/product/connector-c/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車製造ライン溶接ロボット用に開発された、耐振動・耐衝撃タイプのMSコネクタです",
+    "url": "https://www.ivics.jp/product/connector-c/",
+    "pass": 1
+   },
+   {
+    "quote": "日本航空電子工業株式会社製JL04シリーズとも互換性があります",
+    "url": "https://www.ivics.jp/product/connector-c/",
+    "pass": 1
+   },
+   {
+    "quote": "JAE（日本航空電子工業株式会社）のJL05シリーズと互換性があります",
+    "url": "https://www.ivics.jp/product/connector-c/",
+    "pass": 1
+   },
+   {
+    "quote": "日本では日本航空電子工業株式会社（JAE）が製造しています",
+    "url": "https://www.ivics.jp/product/connector-c/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "インサートは振動・衝撃に強い高強度樹脂を使用し、保持力を強化してあります",
+    "url": "https://www.ivics.jp/product/connector-c/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、金属シェルを採用して堅牢な構造を実現、バックシェル、クランプナットを軽金属、樹脂に変更することで、従来品より軽量化を実現しています",
+    "url": "https://www.ivics.jp/product/connector-c/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、金属シェルを採用して堅牢な構造を実現し、バックシェル、クランプナットを軽金属、樹脂に変更することで、従来品より軽量化を実現しています",
+    "url": "https://www.ivics.jp/product/connector-c/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "インサートは振動・衝撃に強い高強度樹脂を使用し、保持力を強化してあります",
+    "url": "https://www.ivics.jp/product/connector-c/",
+    "pass": 1
+   },
+   {
+    "quote": "また、金属シェルを採用して堅牢な構造を実現、バックシェル、クランプナットを軽金属、樹脂に変更することで、従来品より軽量化を実現しています",
+    "url": "https://www.ivics.jp/product/connector-c/",
+    "pass": 1
+   },
+   {
+    "quote": "また、金属シェルを採用して堅牢な構造を実現し、バックシェル、クランプナットを軽金属、樹脂に変更することで、従来品より軽量化を実現しています",
+    "url": "https://www.ivics.jp/product/connector-c/",
+    "pass": 1
+   },
+   {
+    "quote": "●概要、特長、仕様、材質／処理･････････････････････ p. 1",
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/catalog_DMSbousui.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "フロントインサート ジアリルフタレート樹脂（青色）",
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/catalog_DMSbousui.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "リアインサート ジアリルフタレート樹脂（青色）",
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/catalog_DMSbousui.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "●概要、特長、仕様、材質／処理･････････････････････ p. 1",
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/catalog_DCAN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "●概要、特長、仕様、材質／処理･････････････････････ p. 1",
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/catalog_DCA.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "インサート ジアリルフタレート樹脂 UL94V-0",
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/catalog_DCA.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "●概要、特長、仕様、材質／処理･････････････････････ p. 1",
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/catalog_CE01.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "インサート ポリエステル系樹脂（UL94V-O）／灰色",
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/catalog_CE01.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "アイビックス技研株式会社｜FA用コネクタのエキスパート！DDK製コネク... — アイビックス技研株式会社は、東京・荒川区でFA用コネクタ・ハーネスの加工・販売を行っています。 DDK製コネクタ在庫常備・JAE等他社製品も取り扱いあり、ハーネスも短納期対応いたします。 コネクタに関するご相談も承っております。",
+    "url": "https://www.ivics.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "取扱製品：アイビックス技研株式会社｜FA用コネクタのエキスパート！D... — アイビックス技研株式会社は、東京・荒川区でFA用コネクタ・ハーネスの加工・販売を行っています。 DDK製コネクタ在庫常備・JAE等他社製品も取り扱いあり、ハーネスも短納期対応いたします。 コネクタに関するご相談も承っております。",
+    "url": "https://ivics.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "ロータリーコネクタ の製品一覧｜アイビックス技研｜イプロスものづく... — Jul 30, 2025 · 社内に在庫を豊富に保有する事によって、短納期や小ロット・多品目のご注文にも対応しており、多くのお客様からご信頼・ご愛顧を賜っております。 イプロスのイプロスものづくりのサイト説明",
+    "url": "https://mono.ipros.com/company/detail/2001881/category/20678/",
+    "pass": 3
+   },
+   {
+    "quote": "アイビックス技研のカタログ一覧 | イプロスものづくり — Jul 30, 2025 · 社内に在庫を豊富に保有する事によって、短納期や小ロット・多品目のご注文にも対応しており、多くのお客様からご信頼・ご愛顧を賜っております。 イプロスものづくりでは、電子部品・半導体など製造業向けの情報を多数掲載。",
+    "url": "https://mono.ipros.com/company/detail/2001881/catalog/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ivics.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/news/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-c/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-s/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-c/indexm12.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/catalog/catalog/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/howtouse/howtouse/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-c/finecables/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-s/dsm_hood/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-c/dca-a/advatise.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-c/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-s/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-c/dcan/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-c/dca-a/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/gpib/gpib/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-s/finecables_dsub/list_dsm.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-c/m12/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-c/m8/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-c/m5/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-c/dms/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-c/dms-bousui/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-c/dms-bousui_long/list_dcaxxbsshd.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-c/dms-bousui_long/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/catalog_DMSbousui.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/leaf_DMSlong.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/catalog_DCAN.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/catalog_DCA.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/leaf_dca_a.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/catalog_CE01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/leaf_m12_ichiran.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ivics.jp/product/catalog/catalog/pdf/fax_pdf.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ivics.jp/common_img/gnav2_ttl.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ivics.jp/company/img/ttl_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ivics.jp/service/img/ttl_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ivics.jp/service/img/lead03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ivics.jp/service/img/lead04.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ivics.jp/product/img/pagettl.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ivics.jp/product/connector-c/img/catimg001.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ivics.jp/product/img/ico_new.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ivics.jp/product/img/ico_ip.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ivics.jp/product/img/ico_rohs.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ivics.jp/product/img/ico_ul.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ivics.jp/product/img/ico_mil.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ivics.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://a-giken.jp/prototype-page-up/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アイビックス技研 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ivics.jp/",
+    "https://ivics.jp/product/",
+    "https://a-giken.jp/prototype-page-up/",
+    "https://mono.ipros.com/company/detail/2001881/category/20678/",
+    "https://mono.ipros.com/company/detail/2001881/catalog/",
+    "https://a-giken.jp/prototype/",
+    "https://www.higiken.com/products/prototype/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイビックス技研 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "アイビックス技研 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com アイビックス技研",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-7836",
+    "https://money.note.com/companies/3895",
+    "https://note.com/alps_giken",
+    "https://note.com/alps_giken/n/n9868ffab1dba",
+    "https://note.com/tatsuya_sabato/n/nbdecf1df5e3d",
+    "https://note.com/space_buddha/n/n95f05c351b02",
+    "https://note.com/gikenbase/n/ne589f46a7355"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アイビックス技研",
+   "results": [
+    "https://help.x.com/en/using-x",
+    "https://x.com/hamaxx21",
+    "https://x.com/HIGIKEN",
+    "https://x.com/avix_signage",
+    "https://x.com/y_takenaka0525/status/2126468084718514319",
+    "https://x.com/abiko_giken",
+    "https://x.com/tigiken",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com アイビックス技研",
+   "results": [
+    "https://www.linkedin.com/company/icom技研株式会社",
+    "https://jp.linkedin.com/in/孝雄-阿武-38a08324b",
+    "https://mx.linkedin.com/in/isaacrodr",
+    "https://www.linkedin.com/company/（株）アイビックス",
+    "https://jp.linkedin.com/company/メビックス（株）",
+    "https://ca.linkedin.com/",
+    "https://br.linkedin.com/in/karinanantes"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アイビックス技研",
+   "results": [
+    "https://www.facebook.com/ibx.corp/",
+    "https://www.facebook.com/ibis.giken/",
+    "https://www.facebook.com/avix.inc/",
+    "https://www.facebook.com/p/株式会社アイビックス-100069788538910/",
+    "https://www.facebook.com/ibx.corp/videos/3945633295517340/",
+    "https://www.facebook.com/ibx.corp/posts/727-さんより-727cosmetics-ドレスuvプロテクター-日焼け止め乳液-過酷な紫外線もしっかりカット-spf40pa-汗皮脂に強いウォータープルーフ/3945631465517523/",
+    "https://www.facebook.com/ibx.corp/posts/アイビックス株式会社は平成元年に先代社長の伊藤進士郎が計画し平成２年11月に新社屋で新社名をスタートしましたたくさんの笑顔に出会えた平成が終わり希望に満ちた令和/2209844362429584/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイビックス技研 note 社長",
+   "results": [
+    "https://ivics.jp/company/",
+    "https://www.nikkan.co.jp/articles/view/00740943",
+    "https://www.aivix.co.jp/company/summary/",
+    "https://aivix-hokuriku.co.jp/about/",
+    "https://www.aivix.co.jp/company/",
+    "https://kigyo-scope.jp/company/7836/ceo/",
+    "https://ivix-body.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイビックス技研 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式26頁／PDF・画像20件／外部2頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式26頁／PDF・画像20件／外部2頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式26頁／PDF・画像20件／外部2頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式26頁／PDF・画像20件／外部2頁・検索9回）"
+ }
+}

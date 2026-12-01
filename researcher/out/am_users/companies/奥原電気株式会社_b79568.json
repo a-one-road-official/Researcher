@@ -1,0 +1,389 @@
+{
+ "name": "奥原電気株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T10:01:09.916227+00:00",
+ "official_url": "http://www.okuhara-elec.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "奥原 宏士",
+    "url": "https://www.okuhara-elec.com/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社住所",
+    "value": "〒143-0014 東京都大田区大森中1丁目2番地10号",
+    "url": "https://www.okuhara-elec.com/company.html",
+    "pass": 1
+   },
+   {
+    "label": "本社･ショールーム住所",
+    "value": "〒143-0014 東京都大田区大森中1-2-10",
+    "url": "https://www.okuhara-elec.com/access.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要納入先",
+    "value": "株式会社アイシン Astemo株式会社 荒川化学工業株式会社 NTT株式会社 オムロン株式会社 オリエンタルモーター株式会社 オリンパス株式会社 カシオ計算機株式会社 キヤノン株式会社 京セラ株式会社 株式会社小糸製作所 KOA株式会社 株式会社小松製作所 シチズン電子株式会社 シチズン時計株式会社 スタンレー電気株式会社 住友重機械工業株式会社 住友電気工業株式会社 住友電工デバイス・イノベーション株式会社 住友電装株式会社 セイコーエプソン株式会社 積水化学工業株式会社 セラニーズエレクトロニクスマテリアル株式会社 千住金属工業株式会社 ソニー株式会社 大日本印刷株式会社 太平洋工業株式会社 太陽誘電株式会社 TDK株式会社 DIC株式会社 デクセリアルズ株式会社 テルモ株式会社 株式会社デンソー 株式会社東海理化 株式会社東芝 TOPPANエッジ株式会社 株式会社豊田自動織機 株式会社ニコン 日産自動車株式会社 日東電工株式会社 日本航空電子工業株式会社 日本光電工業株式会社 日本ゼオン株式会社 日本特殊陶業株式会社 日本電気硝子株式会社 パナソニック株式会社 浜松ホトニクス株式",
+    "url": "https://www.okuhara-elec.com/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "研究･開発･試作･少量生産に役立つ、微細部品の高精度搭載可能なマウンタ･印刷機などの実装関連機器、実装関連治具の開発･製造･販売を行う奥原電気",
+    "url": "https://www.okuhara-elec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作〜多品種少量生産ラインのニュースタンダードです",
+    "url": "https://www.okuhara-elec.com/line.html",
+    "pass": 1
+   },
+   {
+    "quote": "\"あったらいいな\"がありました を合言葉に、試作･開発〜多品種少量生産の分野でご活用いただける実装装置を展示いたします",
+    "url": "https://www.okuhara-elec.com/email/0026/index.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "奥原電気株式会社 | 実装関連機器･実装関連治具の開発･製造･販売",
+    "url": "https://www.okuhara-elec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "研究･開発･試作･少量生産に役立つ、微細部品の高精度搭載可能なマウンタ･印刷機などの実装関連機器、実装関連治具の開発･製造･販売を行う奥原電気",
+    "url": "https://www.okuhara-elec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "リワーク装置・クリーム半田印刷機・基板下反り防止・ソリ、ガブリ防止治具",
+    "url": "https://www.okuhara-elec.com/company.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "お探しの製品がありましたらまずはご連絡ください",
+    "url": "https://www.okuhara-elec.com/company.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "リフロー炉に掛けられない樹脂系基板の実装、部品点数の少ないリードフレームへの直接実装、調整抵抗など後付部品の実装などに最適です",
+    "url": "https://www.okuhara-elec.com/line.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "奥原電気株式会社 | 実装関連機器･実装関連治具の開発･製造･販売 — 奥原電気株式会社は研究･開発･少量生産に役立つ、微細部品の高精度搭載可能なマウンタ･印刷機などの実装関連機器、ディップカバー･スルホールプロテクターなどの実装関連治具の開発･製造･販売を行なっています。",
+    "url": "https://www.okuhara-elec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "製品一覧 | 奥原電気株式会社 — 研究･開発･少量生産に役立つ、微細部品の高精度搭載可能なマウンタ･印刷機などの実装関連機器、ディップカバー･スルホールプロテクターなどの実装関連治具の開発･製造･販売を行う奥原電気株式会社のホームページです。",
+    "url": "https://www.okuhara-elec.com/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "取扱い製品一覧 の製品一覧｜奥原電気｜イプロスものづくり — Mar 22, 2019 · チップマウンタなど基板実装関連装置は当社にお任せください 当社は、研究･開発･試作･少量生産に役立つ、微細部品の高精度搭載可能なマウンタ･印刷機などの実装関連機器、実装関連治具の開発･製造･販売を行っております。",
+    "url": "https://mono.ipros.com/company/detail/145459/category/153/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 奥原電気株式会社奥原電気株式会社 | 実装関連機器･実装関連治具の開発･製造･販売奥原電気株式会社（東京都大田区） 概要 - 企業情報会社概要｜株式会社 奥原電設｜沖縄の電気インフラを守る奥原電気株式会社 | OpenBizGraph会社概要 | OKI奥原電気株式会社（東京都）の会社概要・役員 | Compalyze — 研究･開発･少量生産に役立つ、微細部品の高精度搭載可能なマウンタ･印刷機などの実装関連機器、ディップカバー･スルホールプロテクターなどの実装関連治具の開発･製造･販売を行う奥原電気株式会社のホームページです。 奥原電気株式会社は研究･開発･少量生産に役立つ、微細部品の高精度搭載可能なマウンタ･印刷機などの実装関連機器、ディップカバー･スルホールプロテクターなどの実装関連治具の開発･製造･販売を行なっています。 概要 奥原電気株式会社 （オクハラデンキ）は東",
+    "url": "https://www.okuhara-elec.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "奥原電気株式会社（東京都大田区） 概要 - 企業情報 — 概要 奥原電気株式会社 （オクハラデンキ）は東京都大田区にある企業です。 法人番号は1010801002250、住所は東京都大田区大森中1丁目2番10号です。 この法人は2015年（平成27年）10月5日に法人番号が指定されました。 データと出典について",
+    "url": "https://data-link-plus.com/jp/corporation/1010801002250",
+    "pass": 3
+   },
+   {
+    "quote": "奥原電気株式会社（東京都）の会社概要・役員 | Compalyze — Jun 8, 2026 · 〒143-0014 東京都大田区に本社を置く奥原電気株式会社の企業情報。 奥原電気株式会社は、電子部品の実装関連機器および治具の開発、製造、販売を主軸とする企業です。 製造業 (電気・電子機器)、1978年設立、社会保険被保険者数11名。 代表者 奥原宏士。",
+    "url": "https://compalyze.co.jp/company/1010801002250",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 奥原電気株式会社 — お問い合わせ 各種商品のお問い合わせ、カタログのご請求は以下よりお気軽にご連絡ください。 ... 弊社ショールームにて、実機デモのほかWEB会議 (Teams/ZOOM等)での実機説明を承っております。 お探しの製品がありましたらまずはご連絡ください。",
+    "url": "https://www.okuhara-elec.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品一覧 | 奥原電気株式会社 — お電話でのお問い合わせ： 03-3763-2231 営業時間：9:00〜17:30 (土日祝祭日･年末年始を除く) FAXでのお問い合わせ： 03-3768-0568 確認可能時間：9:00〜17:30 (土日祝祭日･年末年始を除く) メールでのお問い合わせ： info@okuhara-elec.com ご回答目安：1〜2営業日",
+    "url": "https://www.okuhara-elec.com/product.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.okuhara-elec.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/line.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/email/0026/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/access.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/recruit.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.okuhara-elec.com/pdf/map.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/img/product_img_se_smt-64rh.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/img/product_img_se_mrs-850.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/img/product_img_se_mr-250.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/img/product_img_se_mr-250sp.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/img/product_img_se_mr-250m.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/img/product_img_se_mr-250l.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/img/product_img_se_mr-250minicv.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/img/product_img_se_zd5.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/img/product_img_se_st-310f.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/img/product_img_se_st-310f1g.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/img/product_img_se_st-320v.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.okuhara-elec.com/img/product_img_se_st-150.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.few.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data-link-plus.com/jp/corporation/1010801002250",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okudenso.com/contact.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "奥原電気 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.okuhara-elec.com/",
+    "https://www.okuhara-elec.com/product.html",
+    "https://www.few.co.jp/small-lot/",
+    "https://denken-ec.com/trial/",
+    "https://mono.ipros.com/company/detail/145459/category/153/",
+    "https://mono.ipros.com/company/detail/145459/category/",
+    "https://www.noma-ele.com/assy/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "奥原電気 会社概要 事業内容",
+   "results": [
+    "https://www.okuhara-elec.com/company.html",
+    "https://www.okuhara-elec.com/",
+    "https://data-link-plus.com/jp/corporation/1010801002250",
+    "https://www.oki.com/global/ja/profile/info/",
+    "https://compalyze.co.jp/company/1010801002250",
+    "https://www.okudenso.com/company.php",
+    "https://openbizgraph.com/ja/detail/349649"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "奥原電気 お問い合わせ メール",
+   "results": [
+    "https://www.okuhara-elec.com/contact.html",
+    "https://www.okudenso.com/contact.php",
+    "https://www.okuhara-elec.com/product.html",
+    "https://obrdenki.com/お問い合わせ/",
+    "https://www.okidensen.co.jp/jp/contact.html",
+    "https://www.origin.co.jp/contact/",
+    "https://www.okudenso.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 奥原電気",
+   "results": [
+    "https://note.com/warpspace/n/nbb1e76622a44",
+    "https://note.com/okutaku/all",
+    "https://note.com/okutaku/",
+    "https://note.com/h_okuhara",
+    "https://note.com/nozomi_staff/n/nf9f726c346d3",
+    "https://note.com/karadanofuchou/n/n3177103e32b9",
+    "https://note.com/okutaku/n/n77b98941e1f5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 奥原電気",
+   "results": [
+    "https://x.com/okurei1410",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/marantzparadigm",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/yukino_okuhara",
+    "https://x.com/yuusama23",
+    "https://x.com/okuPPPPP"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 奥原電気",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 奥原電気",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "奥原電気 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.okuhara-elec.com/",
+    "https://www.okuhara-elec.com/company.html",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://yokotablog.com/sadaaki-kato-profile/",
+    "https://shachomeikan.jp/industry_article/5902"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "奥原電気 X 投稿",
+   "results": [
+    "https://www.okuhara-elec.com/",
+    "https://www.okuhara-elec.com/product.html",
+    "https://x.com/tasserumarina/status/2127364121842823310",
+    "https://x.com/KatsuoOkuhara/status/2105680743926252020",
+    "https://x.com/yukino_okuhara",
+    "https://x.com/kushiroo9n/status/2126860779806949414",
+    "https://x.com/VmwMPqJgxBo3LXQ/status/2086693125284933705"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式7頁／PDF・画像13件／外部3頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像13件／外部3頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像13件／外部3頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像13件／外部3頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式7頁／PDF・画像13件／外部3頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式7頁／PDF・画像13件／外部3頁・検索9回）"
+ }
+}

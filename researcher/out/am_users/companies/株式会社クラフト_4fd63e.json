@@ -1,0 +1,849 @@
+{
+ "name": "株式会社クラフト",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:42:27.847739+00:00",
+ "official_url": "http://www.craft-metal.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "静岡県御殿場市神場646-5",
+    "url": "https://www.craft-metal.com/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "本社 〒141-0031　東京都品川区西五反田6丁目3-9［ MAP ］ 工場 〒412-0047　静岡県御殿場市神場646-5［ MAP ］",
+    "url": "https://www.craft-metal.com/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　丹下 康彦",
+    "url": "https://www.craft-metal.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "タングステン・モリブデン・タンタル・チタン・ニッケル・ステンレス・アルミ等非鉄金属材料の販売及び加工品の製造販売 各種真空装置の販売及び改造、メンテナンス 各種真空装置部品の製造販売 樹脂・ガラス・セラミック・カーボン材の加工販売 上記に関連する一切の業務",
+    "url": "https://www.craft-metal.com/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "株式会社プロスタッフ",
+    "url": "https://www.craft-metal.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "豊富なラインナップ！蒸着用フィラメントや各種装置部品など、クラフトが取扱う「蒸着部材」のご紹介です",
+    "url": "https://www.craft-metal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富なラインナップ！蒸着用フィラメントや各種装置部品など、クラフトが取扱う「蒸着部材」のご紹介です",
+    "url": "https://www.craft-metal.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "高効率・高品質をテーマに日々お客様に求められる製品作りを心掛けています",
+    "url": "https://www.craft-metal.com/service/vacuum.html",
+    "pass": 1
+   },
+   {
+    "quote": "真空蒸着装置及び排気ポンプ類を定期的にオーバーホールする事により、常に最適な量産性と高品質な製品を作り不良率の低減を実現します",
+    "url": "https://www.craft-metal.com/service/vacuum.html",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品、他社製品を問わず、設置・移設はおまかせください",
+    "url": "https://www.craft-metal.com/service/vacuum.html",
+    "pass": 1
+   },
+   {
+    "quote": "装置の基本操作や運用方法、日常的な点検・保守管理、塗装設備ラインを含めた蒸着製品製造のポイントなど、蒸着オペレーターとして必要な知識やノウハウを、貴社の担当者様にレクチャーさせていただきます",
+    "url": "https://www.craft-metal.com/service/vacuum.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品仕様（形状、サイズ）",
+    "url": "https://www.craft-metal.com/service/filament.html",
+    "pass": 1
+   },
+   {
+    "quote": "そして、あらゆる業界で使用されている、ミラー・プリズム等の接着加工からコーティングまで、光学技術を最大限に生かした製品をご提供いたします",
+    "url": "https://www.craft-metal.com/service/other.html",
+    "pass": 1
+   },
+   {
+    "quote": "海外の消費者は、単なる物を求めているのではなく、その製品の背景にある「日本の文化」や「職人の生き方」に価値を見出しています",
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "pass": 3
+   },
+   {
+    "quote": "インターネットを通じたECサイトでの海外販売は、地理的な制約をなくし、小さな工房の製品を世界のバイヤーに届けることを可能にしました",
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "pass": 3
+   },
+   {
+    "quote": "特に、北海道の雄大な自然や、特定の地域の歴史を紐解くストーリーは、海外の消費者にとって、その製品を単なる「もの」ではなく、「文化的な体験」として捉えさせる強力なフックとなります",
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "pass": 3
+   },
+   {
+    "quote": "日本のクラフトが海外販売を通じて世界にもたらすのは、単なる製品ではなく、忙しい日常に「静けさ」や「丁寧さ」を取り戻すための、精神的な豊かさであると言えるでしょう",
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "その他、弊社の技術を生かし、樹脂やガラスなどの各種部品の製作します",
+    "url": "https://www.craft-metal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "その他、弊社の技術を生かし、樹脂やガラスなどの各種部品の製作します",
+    "url": "https://www.craft-metal.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "タングステン・モリブデン・タンタル・チタン・ニッケル・ステンレス・アルミ等非鉄金属材料の販売及び加工品の製造販売",
+    "url": "https://www.craft-metal.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂・ガラス・セラミック・カーボン材の加工販売",
+    "url": "https://www.craft-metal.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ、ステンレス、真鍮、チタン、無酸素銅 etc…",
+    "url": "https://www.craft-metal.com/service/vacuum.html",
+    "pass": 1
+   },
+   {
+    "quote": "タングステン・モリブデン・タンタル・無酸素銅・カーボン・BN・Sic等ご希望の材質、形状にて製作いたします",
+    "url": "https://www.craft-metal.com/service/filament.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種コート治具・洗浄用治具を、ステンレス・アルミ・真鍮・各種樹脂材にて加工いたします",
+    "url": "https://www.craft-metal.com/service/filament.html",
+    "pass": 1
+   },
+   {
+    "quote": "ターゲット材はアルミ以外の材質にも対応し、バッキングプレートの製作・ボンディング加工も承ります",
+    "url": "https://www.craft-metal.com/service/filament.html",
+    "pass": 1
+   },
+   {
+    "quote": "タングステン・モリブデン・タンタル・チタン等、試作品から量産品まで幅広く各種加工を行っております",
+    "url": "https://www.craft-metal.com/service/raremetal.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、アルミナ・セラミック・カーボン・ガラスでも製作可能です",
+    "url": "https://www.craft-metal.com/service/raremetal.html",
+    "pass": 1
+   },
+   {
+    "quote": "クラフトの持つ技術を活かし、樹脂・ガラス・ランプ・カーボンなどの各種部品の製作もいたします",
+    "url": "https://www.craft-metal.com/service/other.html",
+    "pass": 1
+   },
+   {
+    "quote": "テフロン・ベーク・POM・アクリル・MCナイロン等、各種樹脂材料の販売及び用途に応じた製作をご提案いたします",
+    "url": "https://www.craft-metal.com/service/other.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "設定により、999アイテムが条件登録でき、多品種業務にも対応",
+    "url": "https://www.craft-metal.com/service/vacuum.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作用・開発用で小型の真空装置は必要ではありませんか？",
+    "url": "https://www.craft-metal.com/service/vacuum.html",
+    "pass": 1
+   },
+   {
+    "quote": "少量での製作やご要望に応じた処理まで対応いたします",
+    "url": "https://www.craft-metal.com/service/raremetal.html",
+    "pass": 1
+   },
+   {
+    "quote": "タングステン・モリブデン・タンタル・チタン等、試作品から量産品まで幅広く各種加工を行っております",
+    "url": "https://www.craft-metal.com/service/raremetal.html",
+    "pass": 1
+   },
+   {
+    "quote": "小型試作用・実験用、量産タイプなど、あらゆるシーンに対応した、ご提案・設計・製作をいたします",
+    "url": "https://www.craft-metal.com/service/coating.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品製作・試作・小ロット対応なら｜有限会社イズミクラフト",
+    "url": "https://www.izumi-craft.com/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットから量産、試作まで幅広く対応",
+    "url": "https://www.izumi-craft.com/",
+    "pass": 3
+   },
+   {
+    "quote": "図面や仕様に基づいた製作はもちろん、試作・小ロットから継続案件まで柔軟に対応し、",
+    "url": "https://www.izumi-craft.com/",
+    "pass": 3
+   },
+   {
+    "quote": "また、3Dプリンターなどのデジタル技術を、伝統技術の補助や、試作品制作に活用する動きも見られます",
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "発展する自動車産業・装飾業界で活躍する真空技術を、お客様のご要望に合わせ設計します",
+    "url": "https://www.craft-metal.com/service/vacuum.html",
+    "pass": 1
+   },
+   {
+    "quote": "装着用治具の製作、防着板、電極、フランジ、配管、チャンバーの製作をご要望に応じて制作いたします",
+    "url": "https://www.craft-metal.com/service/vacuum.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種コート治具・洗浄用治具を、ステンレス・アルミ・真鍮・各種樹脂材にて加工いたします",
+    "url": "https://www.craft-metal.com/service/filament.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療の世界でも必需品となっているガラス加工品",
+    "url": "https://www.craft-metal.com/service/other.html",
+    "pass": 1
+   },
+   {
+    "quote": "（例）UV乾燥ライン、熱乾燥ライン、スピンドルライン、バータイプ、固定ガン塗装、ロボット塗装",
+    "url": "https://www.craft-metal.com/service/coating.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、OA機器・自動車・電子機器分野における精密切削加工を中心に、",
+    "url": "https://www.izumi-craft.com/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "機械部品製作・試作・小ロット対応なら｜有限会社イズミクラフト — 各種機械・装置・設備に使用される機械部品の製作に対応しています。 図面や仕様に基づいた製作はもちろん、試作・小ロットから継続案件まで柔軟に対応し、 案件内容に応じた最適な加工体制をご提案します。",
+    "url": "https://www.izumi-craft.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – 株式会社クラフト — 会社名 株式会社クラフト （英文名：Craft Co.Ltd） 所在地 本社 住所：〒101-0032 東京都千代田区岩本町2-11-2 イトーピア岩本町二丁目ビル7F TEL：03-3863-6200（代表） FAX：03-3863-6201 設立 昭和61年4月10日 資本金 6,400万円 (払込資本：8,600万円) 売上高 9億48百万円 (2025年度)",
+    "url": "https://www.craft-net.co.jp/company/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 – 株式会社クラフト — 〒101-0032 東京都千代田区岩本町2-11-2 イトーピア岩本町二丁目ビル7F TEL：03-3863-6200（代表） FAX：03-3863-6201 企業情報について 会社概要 会社沿革 アクセス 採用情報 プライバシーポリシー 事業分野について 事業内容 旅行事業 金融事業 文教事業 健康事業",
+    "url": "https://www.craft-net.co.jp/solutions/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - 株式会社クラフト会社概要 | 株式会社クラフト社株式会社クラフト社 | CRAFTcompany Co.,Ltd.グループ会社概要 - さくら薬局グループ事業概要 – 株式会社クラフト — 私たち株式会社クラフトは、日々の技術の鍛錬を通して、優れた片刃であり続けます。 そしてお客様が持っている優れた片刃とかみ合ってこそ、 最高の物と価値が創造できると考えています。 Company 会社概要 社名 株式会社クラフト社（英語表記 CRAFTcompany Co.,Ltd.） 事業内容 システム運用環境の設計／構築／運用／管理（PC／サーバー機器／ネットワーク） 一般労働者派遣事業[許可番号：派13-307135] クラフト社では会社の中核を担っていただけるエンジニアを募集しています。 IT業界未経験の方もぜひ、その一歩を踏みだしてみてください。 あなたも立派なエンジニアとして活躍",
+    "url": "https://www.craftinc.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社クラフト社株式会社クラフト社 | CRAFTcompany Co.,Ltd.グループ会社概要 - さくら薬局グループ事業概要 – 株式会社クラフト — Company 会社概要 社名 株式会社クラフト社（英語表記 CRAFTcompany Co.,Ltd.） 事業内容 システム運用環境の設計／構築／運用／管理（PC／サーバー機器／ネットワーク） 一般労働者派遣事業[許可番号：派13-307135] クラフト社では会社の中核を担っていただけるエンジニアを募集しています。 IT業界未経験の方もぜひ、その一歩を踏みだしてみてください。 あなたも立派なエンジニアとして活躍することができます。 会社概要と社史沿革を掲載しています。 クラフト株式会社 会社概要 ... クラフト株式会社 役員一覧 ... 事業所一覧 ... グループ会社一覧 ... 企業情報 企業情報トップ グル",
+    "url": "https://www.crfts.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社クラフト社 | CRAFTcompany Co.,Ltd. — クラフト社では会社の中核を担っていただけるエンジニアを募集しています。 IT業界未経験の方もぜひ、その一歩を踏みだしてみてください。 あなたも立派なエンジニアとして活躍することができます。 会社概要と社史沿革を掲載しています。",
+    "url": "https://www.crfts.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – 株式会社クラフト — 送信後、入力されたメールアドレス宛にお問い合わせ内容を送信いたします。 もしメールが届かない場合、メールアドレスに間違いがないかご確認ください。 また、弊社からのメールを受け取れるようメールソフトの設定をお願いいたします。",
+    "url": "https://kk-craft.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社クラフト — CONTACT お問い合わせ お電話でのお問い合わせ 03-6909-9971 受付時間：平日 9:00～18:00 メールでのお問い合わせ メールでのお問い合わせは、下記フォームよりお問い合わせください。",
+    "url": "https://www.craft-metal.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – Kraft : クラフト — お問い合わせ contact メールでのお問い合わせはこちらのフォームより承っております。 確認次第折り返しご連絡させていただきます。 お電話でのお問い合わせにつきましては、恐れ入りますが下記の電話番号までご連絡をお願いいたします。",
+    "url": "https://toyama-kraft.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ - 株式会社クラフト — お問合せフォーム メールでのお問合せは必須事項を下記フォームに入力して送信してください。 お問合せの内容によりましては、回答にお時間をいただく場合がございます。 個人情報については こちら お客様専用のお問い合わせフォームです。",
+    "url": "https://craft-gp.com/contact/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Craft Frame2（自社独自開発環境）",
+    "url": "https://www.craftinc.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "自社独自開発のフレームワーク「Craft Frame」完成",
+    "url": "https://www.craftinc.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "縄文土器の力強い造形や、古墳時代の装飾品に見られる精緻な技術は、単なる実用品に留まらない、精神的な豊かさを表現するものでした",
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "pass": 3
+   },
+   {
+    "quote": "また、3Dプリンターなどのデジタル技術を、伝統技術の補助や、試作品制作に活用する動きも見られます",
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "クラフトの人気・新着記事まとめ｜note 【クラフト】伝統的な手工芸や身近な素材を用いた工作、さらにはゲーム内のアイテム制作まで、幅広い「つくる」活動を扱います。 制作工程の記録や道具の紹介、デジタルな試行錯誤を綴った記事が集まっています。",
+    "url": "https://note.com/hashtag/クラフト",
+    "pass": 3
+   },
+   {
+    "quote": "「アート」と「クラフト」を分ける境界線はどこ？ ｜北堂 Nov 9, 2025 · 「アート」と「クラフト」——あなたはこれら二つの言葉に、どのような違いを感じるでしょうか？ どちらも人の手から生まれる創造物ですが、その定義、歴史、そして社会における役割は、国や時代によって微妙に異なります。",
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "pass": 3
+   },
+   {
+    "quote": "クラフトビールって、そもそも何が“クラフト”なの？｜ANALOG BEER WOR... Oct 21, 2025 · 「おしゃれ」「個性的」「小さな醸造所の手作り」など、なんとなくのイメージはあるけれど、実際にはもう少し明確な定義があります。 「クラフト（craft）」という言葉は、もともと「技術」「職人技」「手仕事」といった意味を持ちます。",
+    "url": "https://note.com/analogbeerworks/n/n9ba166edfe39",
+    "pass": 3
+   },
+   {
+    "quote": "知って楽しい！クラフトビールの基礎知識｜関浩太郎 Feb 2, 2025 · 気軽に質問できる雰囲気 など、できる限りハードルを下げて、クラフトビールを楽しんでもらえるよう工夫しています。 クラフトビールは難しく考えず、まずは一度試してみることが大切。 みんなでクラフトビールの魅力を広めていきましょう！",
+    "url": "https://note.com/manabi_taiken/n/ne8e246d0e6f0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "伝統的な手工芸や身近な素材を用いた工作、さらにはゲーム内のアイテム制作まで、幅広い「つくる」活動を扱います。",
+    "url": "https://note.com/tag/%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88",
+    "pass": 3
+   },
+   {
+    "quote": "制作工程の記録や道具の紹介、デジタルな試行錯誤を綴った記事が集まっています。",
+    "url": "https://note.com/tag/%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88",
+    "pass": 3
+   },
+   {
+    "quote": "伝統的な手工芸や身近な素材を用いた工作、さらにはゲーム内のアイテム制作まで、…",
+    "url": "https://note.com/tag/%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88",
+    "pass": 3
+   },
+   {
+    "quote": "「アート」と「クラフト」を分ける境界線はどこ？ ｜北堂",
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "pass": 3
+   },
+   {
+    "quote": "「アート」と「クラフト」を分ける境界線はどこ？",
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "pass": 3
+   },
+   {
+    "quote": "日本の美しい「手の仕事」を巡る旅へようこそ。",
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "pass": 3
+   },
+   {
+    "quote": "「アート」と「クラフト」——あなたはこれら二つの言葉に、どのような違いを感じるでしょうか？ どちらも人の手から生まれる創造物ですが、その定義、歴史、そして社会における役割は、国や時代によって微妙に異なります。特に私たち日本人にとって、「用と美」が一体となったクラフトの概念は、単なる美術品とは異なる深い意味を持っています。",
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "pass": 3
+   },
+   {
+    "quote": "この旅では、古代から現代に至る日本歴史を紐解きながら、北海道から沖縄まで、風土に根差したクラフトがどのように育まれ、その系譜が現代の「アート」とどう交差しているのかを深掘りします。そして、海外販売においても注目を集める日本のクラフトが持つ、普遍的な価値とは何かを探ります。",
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "pass": 3
+   },
+   {
+    "quote": "伝統工芸品を愛する文化ファンの方々、そして仕事でクラフトに関わるすべての方へ。この深い考察を通じて、日本の美意識と創造の源泉に触れてみましょう。きっと、あなたが明日手にする「もの」の見方が変わるはずです。",
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "pass": 3
+   },
+   {
+    "quote": "第1章  定義の再確認：アートとクラフト、その根本的な違いはどこにある？",
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "pass": 3
+   },
+   {
+    "quote": "1-1. 欧米と日本における「アート」と「クラフト」の源流",
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "pass": 3
+   },
+   {
+    "quote": "クラフトビールって、そもそも何が“クラフト”なの？｜ANALOG BEER WORKS",
+    "url": "https://note.com/analogbeerworks/n/n9ba166edfe39",
+    "pass": 3
+   },
+   {
+    "quote": "クラフトビールって、そもそも何が“クラフト”なの？",
+    "url": "https://note.com/analogbeerworks/n/n9ba166edfe39",
+    "pass": 3
+   },
+   {
+    "quote": "最近はスーパーやコンビニでも「クラフトビール」という文字をよく見かけるようになりました。",
+    "url": "https://note.com/analogbeerworks/n/n9ba166edfe39",
+    "pass": 3
+   },
+   {
+    "quote": "でも、よく考えてみると──“クラフト”って何を指しているのでしょうか？",
+    "url": "https://note.com/analogbeerworks/n/n9ba166edfe39",
+    "pass": 3
+   },
+   {
+    "quote": "「おしゃれ」「個性的」「小さな醸造所の手作り」など、なんとなくのイメージはあるけれど、実際にはもう少し明確な定義があります。",
+    "url": "https://note.com/analogbeerworks/n/n9ba166edfe39",
+    "pass": 3
+   },
+   {
+    "quote": "「クラフト（craft）」という言葉は、もともと「技術」「職人技」「手仕事」といった意味を持ちます。",
+    "url": "https://note.com/analogbeerworks/n/n9ba166edfe39",
+    "pass": 3
+   },
+   {
+    "quote": "大手による大量生産ではなく、小規模で独立したブルワリーが、伝統的な手法をもとに自分たちの手で造るビール",
+    "url": "https://note.com/analogbeerworks/n/n9ba166edfe39",
+    "pass": 3
+   },
+   {
+    "quote": "アメリカではこの考え方が制度的に整理されていて、全米クラフトビール協会（Brewers Association）は、クラフトブルワリーを次のように定義しています。",
+    "url": "https://note.com/analogbeerworks/n/n9ba166edfe39",
+    "pass": 3
+   },
+   {
+    "quote": "知って楽しい！クラフトビールの基礎知識｜関浩太郎",
+    "url": "https://note.com/manabi_taiken/n/ne8e246d0e6f0",
+    "pass": 3
+   },
+   {
+    "quote": "近年、注目を集め身近になりつつあるクラフトビールですが、",
+    "url": "https://note.com/manabi_taiken/n/ne8e246d0e6f0",
+    "pass": 3
+   },
+   {
+    "quote": "もちろん、「美味しく飲めればそれでOK！」ですが、基本的な知識を知ることで、より一層ビールを楽しめるようになります。",
+    "url": "https://note.com/manabi_taiken/n/ne8e246d0e6f0",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、初心者の方にも分かりやすくクラフトビールの魅力をお伝えします！",
+    "url": "https://note.com/manabi_taiken/n/ne8e246d0e6f0",
+    "pass": 3
+   },
+   {
+    "quote": "実は「クラフトビール」という言葉自体もアメリカ発祥です。",
+    "url": "https://note.com/manabi_taiken/n/ne8e246d0e6f0",
+    "pass": 3
+   },
+   {
+    "quote": "アメリカではクラフトビールの定義が明確に定められており、以下の3つの条件を満たすブルワリーが造るビールを指します。",
+    "url": "https://note.com/manabi_taiken/n/ne8e246d0e6f0",
+    "pass": 3
+   },
+   {
+    "quote": "：大手酒造メーカーが25％以上の資本を持っていない",
+    "url": "https://note.com/manabi_taiken/n/ne8e246d0e6f0",
+    "pass": 3
+   },
+   {
+    "quote": "：昔ながらの製法や原料を活かしながら、新しい挑戦をしている",
+    "url": "https://note.com/manabi_taiken/n/ne8e246d0e6f0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "クラフトハートトーカイ (@crafthearttokai) / X 日焼けとほこりをガード！ 「ゲーム機カバー」の作り方｜手芸専門店クラフトハートトーカイのハンドメイド情報メディア ハンドメイドレシピで公開中の「ゲーム機カバー」の作り方をPDFでダウンロードできます。",
+    "url": "https://x.com/crafthearttokai",
+    "pass": 3
+   },
+   {
+    "quote": "クラフトステーション (@Craftstation_jp) / X ！！ 来たる来年2027年5月に2Dayで大規模なミニチュアゲームのイベントを行います！ 日程は5/1 (土)と5\\2 (日)の2日間！ ！ 1日目には定員40名によるウォーハンマー40kのトーナメント、題してクラフトステーションチャンピオンシップトーナメント (CCT)！ ！ Show more",
+    "url": "https://x.com/Craftstation_jp",
+    "pass": 3
+   },
+   {
+    "quote": "レザークラフトフェニックス (@LeatherPhoenix) / X 《世界一顧客満足度の高いレザークラフトショップ》を目指して奮闘中！ 1926年創業｜レザークラフト専門店です。 大阪なんば実店舗/蔵前の東京営業所/ECショップを運営中です！ 「革・金具・レザークラフト用品」を取り扱ってます。",
+    "url": "https://x.com/LeatherPhoenix",
+    "pass": 3
+   },
+   {
+    "quote": "CRAFTHOLIC【公式】 (@craftholic_2008) / X クラフトの仲間達がみんなで手を繋いでいるのがとっても可愛いー柄です ️ 巾着の紐の色と、ブランケットのパイピングの色が同じになります。 スロースは巾着の紐がオレンジ🧡なのでブランケットのパイピングもオレンジ🧡になります。",
+    "url": "https://x.com/craftholic_2008",
+    "pass": 3
+   },
+   {
+    "quote": "クラフト (@craftx_x) / X 主に視聴がメインです！",
+    "url": "https://x.com/craftx_x",
+    "pass": 3
+   },
+   {
+    "quote": "クラフト (@kraft_pcube) / X 趣味モデラー。 ガンプラをメインに、改造、カラーアレンジ、パチ組みではない素組みなど、自由に色々やってます。 作ったガンプラはバンダイ公式のガンプラコミュニティ『ビルダーズノート』に投稿しています。 アストレイにネコ耳をつける人🐱",
+    "url": "https://x.com/kraft_pcube",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社クラフト | Nagoya-shi Aichi - Facebook株式会社クラフト | Toyama-shi Toyama - FacebookFacebook合同会社クラフト Kraft LLC. | Iwaki-shi Fukushima株式会社 クラフト | Mutsu-shi Aomori - Facebookクラフトハートトーカイ - Facebookクラフトa | Kanazawa-shi Ishikawa - Facebook 株式会社クラフト, Nagoya. 1,932 followers · 25 talking about this · 3 were here. タイヤ・ホイールの専門店クラフト Mar 4, 2026 · 株式会社クラフト, Toyama-shi. 983 followers · 392 were here. 自動車販売（新車・中古車・輸入",
+    "url": "https://www.facebook.com/tirewheelcraft/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社クラフト | Toyama-shi Toyama - Facebook Mar 4, 2026 · 株式会社クラフト, Toyama-shi. 983 followers · 392 were here. 自動車販売（新車・中古車・輸入車）/整備/車検/板金/カー用品/車のこと",
+    "url": "https://www.facebook.com/p/株式会社クラフト-100053003861251/",
+    "pass": 3
+   },
+   {
+    "quote": "合同会社クラフト Kraft LLC. | Iwaki-shi Fukushima株式会社 クラフト | Mutsu-shi Aomori - Facebookクラフトハートトーカイ - Facebookクラフトa | Kanazawa-shi Ishikawa - Facebook Oct 13, 2026 · 合同会社クラフト Kraft LLC., Iwaki-shi. 109 followers · 7 talking about this · 357 were here. Kraft LLC. / クラフトのFacebookページです。 （since Oct. 1, 2014～） Web site :... May 13, 2025 · 株式会社クラフトはダイバーシティ経営と人材育成と して、性別、国籍、年齢を問わず、多様な人材を雇用 し、誰もが活躍できるダイバーシティ経営に取組",
+    "url": "https://www.facebook.com/kraft62/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.craft-metal.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.craft-metal.com/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.craft-metal.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.craft-metal.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.craft-metal.com/service/vacuum.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.craft-metal.com/service/filament.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.craft-metal.com/service/raremetal.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.craft-metal.com/service/other.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.craft-metal.com/service/purchase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.craft-metal.com/service/coating.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.izumi-craft.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newji.ai/procurement-purchasing/manufacturing-methods-and-considerations-for-small-batch-prototyping/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newji.ai/procurement-purchasing/case-studies-of-prototype-processing-for-small-lot-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.craft-net.co.jp/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.craft-net.co.jp/solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.craftinc.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kk-craft.com/contact/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://craft-official.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/analogbeerworks/n/n9ba166edfe39",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/manabi_taiken/n/ne8e246d0e6f0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/crafthearttokai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Craftstation_jp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LeatherPhoenix",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/craftholic_2008",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tirewheelcraft/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/株式会社クラフト-100053003861251/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kraft62/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/craftx_x",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kraft_pcube",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "クラフト 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.izumi-craft.com/",
+    "https://newji.ai/procurement-purchasing/manufacturing-methods-and-considerations-for-small-batch-prototyping/",
+    "https://newji.ai/procurement-purchasing/case-studies-of-prototype-processing-for-small-lot-production/",
+    "https://www.dokko.com/product.html",
+    "http://www.zen.co.jp/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.miyamaseiki.co.jp/lot/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "クラフト 会社概要 事業内容",
+   "results": [
+    "https://www.craft-net.co.jp/company/profile/",
+    "https://www.craft-net.co.jp/solutions/",
+    "https://www.craftinc.co.jp/company/",
+    "https://www.crfts.co.jp/company/",
+    "https://www.crfts.co.jp/",
+    "https://www.kraft-net.co.jp/company/about/kraft/",
+    "https://www.craft-group.jp/about_us/projects/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "クラフト お問い合わせ メール",
+   "results": [
+    "https://kk-craft.com/contact/",
+    "https://www.craft-metal.com/contact/",
+    "https://craft-official.com/お問い合わせ/",
+    "https://toyama-kraft.com/contact/",
+    "https://craft-gp.com/contact/",
+    "https://www.kraftdes.co.jp/contact",
+    "https://craft-chiba.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com クラフト",
+   "results": [
+    "https://note.com/hashtag/クラフト",
+    "https://note.com/hokudo_store/n/n8ffdf67f02fb",
+    "https://note.com/analogbeerworks/n/n9ba166edfe39",
+    "https://note.com/manabi_taiken/n/ne8e246d0e6f0",
+    "https://note.com/kawaidesign/n/n3fc410569413",
+    "https://tales.note.com/",
+    "https://tales.note.com/apps2craft/works"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com クラフト",
+   "results": [
+    "https://x.com/crafthearttokai",
+    "https://x.com/Craftstation_jp",
+    "https://x.com/LeatherPhoenix",
+    "https://x.com/craftholic_2008",
+    "https://x.com/tokyocrafts_jp",
+    "https://help.x.com/en/business-and-advertising/promoted-only-tweets",
+    "https://help.x.com/en/rules-and-policies/public-interest"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com クラフト",
+   "results": [
+    "https://www.linkedin.com/company/movewithcraft",
+    "https://mx.linkedin.com/company/craftmfg",
+    "https://uk.linkedin.com/company/movewithcraft",
+    "https://ca.linkedin.com/company/craft-public-relations",
+    "https://au.linkedin.com/in/craftingfutures",
+    "https://www.linkedin.com/company/craft",
+    "https://br.linkedin.com/company/craft"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com クラフト",
+   "results": [
+    "https://www.facebook.com/tirewheelcraft/",
+    "https://www.facebook.com/p/株式会社クラフト-100053003861251/",
+    "https://l.facebook.com/",
+    "https://www.facebook.com/kraft62/",
+    "https://www.facebook.com/p/株式会社-クラフト-100042707034025/",
+    "https://www.facebook.com/crafttownjp/",
+    "https://www.facebook.com/CraftA.kanazawa/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "クラフト note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://note.com/craftz",
+    "https://mystorymark-gov.note.jp/n/n0b5571e25b8c"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "クラフト X 投稿",
+   "results": [
+    "https://ai-crafts.com/",
+    "https://x.com/craftx_x",
+    "https://x.com/kraft_pcube",
+    "https://booth.pm/ja/items/4941730",
+    "https://note.com/noteebook/n/n5cca3d11f1e7",
+    "https://mh-story.sakura.ne.jp/craft-twix-faq/",
+    "https://www.craftx.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部21頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部21頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部21頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部21頁・検索9回）"
+ }
+}

@@ -3575,6 +3575,7 @@
   - 「Q4. 官報決算公告に前期比較の数値を載せることはできますか？」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
   - 「Q5. 官報の記載例として、特定の会社の実際の掲載内容を参考にすることはできますか？」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
 - 失敗・落とし穴：
+  - 「融資の完済を受けたので抵当権を抹消する際の抵当権者の注意点」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/）
   - 「料金目安・貸借対照表の自動連携・大会社の注意点・マネーフォワードとの違いを解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「公益社団法人の決算公告と一般社団法人の違いは？二重開示義務と過料50万円に注意」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
   - 「合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
@@ -3589,7 +3590,6 @@
   - 「合同会社は決算公告が不要？義務の有無・法的根拠・注意点を徹底解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
   - 「決算公告（電子公告）のURL変更に必要な登記手続き・費用・注意点」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
   - 「定款変更・株主総会決議は不要な手続きの流れと注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
-  - 「代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
 - 実例：
   - 「決算公告での当期純損失・貸倒引当金の表記例、由来となった大正時代の慣習、（）表記との違いまで実例つきで解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
   - 「決算公告から売上高を確認したいが見当たらない…その理由と、売上高が掲載される例外的なケース、確認できる代替の情報源までを会社法の条文に基づいて具体的に解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
@@ -6289,43 +6289,85 @@
 ## e-Stat の表の探し方と時系列のつなぎ方（統計コード・注記・改訂）（e-Stat table search statistics code time series join notes）
 - 文脈：統計
 - 手順・やり方：
-  - 「47 都道府県データを 1 コマンドで取得する — fetch-estat-data スキルの使い方｜統計で見る都道府県」（https://note.com/stats47/n/n914ee28ff773）
-  - 「47 都道府県データを 1 コマンドで取得する — fetch-estat-data スキルの使い方」（https://note.com/stats47/n/n914ee28ff773）
-  - 「statsDataId は特定できたが、そこからデータを取り出す手順で止まっている方」（https://note.com/stats47/n/n914ee28ff773）
-  - 「statsDataId と cdCat01 の 2 つを指定して 47 都道府県データを 1 コマンドで取得する手順」（https://note.com/stats47/n/n914ee28ff773）
-  - 「半日かかっていたデータ収集を 30 秒に短縮する `/fetch-estat-data` の使い方」（https://note.com/stats47/n/n914ee28ff773）
-  - 「サイト内のすべての都道府県ランキングは、本記事で扱う手順とまったく同じ流れで生成されています」（https://note.com/stats47/n/n914ee28ff773）
-  - 「Step 1: 取得対象を 2 つのパラメータに分解する」（https://note.com/stats47/n/n914ee28ff773）
-  - 「statsDataId の探し方は `/search-estat`、cdCat01 の確認方法は `/inspect-estat-meta` が担当します (本マガジン #02 で詳細解説)」（https://note.com/stats47/n/n914ee28ff773）
-  - 「Step 2: 一時スクリプトを書く (Claude Code に頼む)」（https://note.com/stats47/n/n914ee28ff773）
-  - 「: `.env.local` に `NEXT_PUBLIC_ESTAT_APP_ID=xxxx` の形で API キーを置きます (マガジン #01 で発行手順を解説)」（https://note.com/stats47/n/n914ee28ff773）
-  - 「Step 3: 47 都道府県を抽出してランク付けする」（https://note.com/stats47/n/n914ee28ff773）
-  - 「Step 4: JSON として書き出す」（https://note.com/stats47/n/n914ee28ff773）
-  - 「Step 5: なぜ全年度・全県を一括取得するのか」（https://note.com/stats47/n/n914ee28ff773）
-  - 「Step 6:」（https://note.com/stats47/n/n914ee28ff773）
-  - 「) は、ここまでの手順で作った JSON をそのまま静的配信しています」（https://note.com/stats47/n/n914ee28ff773）
+  - 「Museの使い方も、まさにこの状態」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「Shop Pay／Stripe Link／PayPalの接続状態、保存済み支払い方法・プロフィール・配送先の確認（Wallet自体は方法選択・課金・承認を行わず、決済確定はサイト上で本人承認）」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 買い物の前にShop Payに保存済みの配送先と支払い方法を確認し、住所が古くないかをチェックしてから購入手続きに進む」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 伸びている投稿を集めて冒頭フックや構成の型を抽出し、自分の投稿づくりの参考リストにする」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例② 自分の過去投稿を伸びたものと伸びなかったものの両方渡して型の抽出を頼むと、両方を見た比較メモが得られ、バズ投稿だけを見る生存者バイアスを避けた振り返りができる（共通点は相関として明記される）」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例② 「冒頭の書き出しの型ごとに分けて」と依頼し、質問形・数字入り・体験談形などフック別の反応を比較してもらう」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「自分の投稿で効きやすい型の候補が見えてくる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「型番・仕様・新品／中古・保証を揃え、税・送料・手数料込み総額で並べ、条件が揃わない項目は「条件不一致」と明記する（成果物としての比較表はVI、比較画像はV）」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 候補のノートパソコン2機種について、型番と保証条件を揃えたうえで税・送料込みの総額で比べてもらう」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「公表統計と複数調査を突き合わせ、前提・算出方法・幅を明示してTAM／SAM／SOMの目安を置く」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「TAM／SAM／SOMが前提と算出方法、幅つきで示され、事業計画の下敷きになる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「質問形・数字形・共感形など型の異なる冒頭案が並んで返ってくる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 手順が複雑な作業をチームに説明したいと流れを箇条書きで渡すと、ステップを矢印でつないだフローチャートが作成される」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「同一キャラクターの再現には揺れがあるため、採用案をもとに試行を重ねて固めていく進め方になる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 撮影した動画を縦型のショート動画向けに整えたいと素材を渡すと、カットの取捨やつなぎのテンポ、縦横変換の方針をまとめた編集指示書が作成される」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+- 突き合わせ・推定：
+  - 「調べる問い・仮説・対象範囲・採用／除外基準・比較軸・サンプル数を先に決める（旧20 アンケート設計の調査面はここに統合）」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 新サービスの市場参入を調べる前に、問い・仮説・対象範囲・比較軸・サンプル数を先に決めておくので、調査結果がぶれずに比較できる形で返ってくる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「フォロワー層は公開プロフィール・反応から読める範囲の推定に限る」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例② 新しく参入したいジャンルで競合3アカウントのフォロワー層を調べてもらうと、公開プロフィールや反応から推定した「ペルソナ仮説メモ」が得られ、自分の想定読者と重なるかの検討材料になる（推定であり断定ではない旨も明記される）」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「29. 照合・判定（ファクトチェック）」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「複数出典で照合し、一次情報で照合できた範囲だけを事実とし、確認できない点は未確認と明示する」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「出典同士が矛盾する場合は一次情報を優先しつつ不一致を併記し、単一結論にしない」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① SNSで見かけた「来月から制度が変わる」という情報が本当か確かめたくて、公式発表と報道記事を渡して照合を依頼する」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「出典と照合できた箇所はそのまま、根拠が見つからなかった箇所には要修正の印が付いた形で返ってくる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「タイトルや1枚目の構成などの共通点が、仮説として一覧化されて返ってくる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「時間・形式・フック別は上記30の内訳として扱い、少サンプルでは仮説レベルに留める」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「件数が少ない時間帯については断定ではなく仮説レベルとして注記付きで整理される」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「対象（投稿コメント／数値表／音声）で区別し、感情・テーマ別に数える（自由記述のコード化は33、頻出語・分類ルールの生成と検証はVI-93）」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「39. 市場規模・成長率の推定」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「公表統計と複数調査を突き合わせ、前提・算出方法・幅を明示してTAM／SAM／SOMの目安を置く」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
 - 一次情報の探し方：
-  - 「47 都道府県データを 1 コマンドで取得する — fetch-estat-data スキルの使い方｜統計で見る都道府県」（https://note.com/stats47/n/n914ee28ff773）
-  - 「統計担当は e-Stat の Web 画面から都道府県ごとに 47 回ダウンロードし、Excel に貼り付けて整形します」（https://note.com/stats47/n/n914ee28ff773）
-  - 「Claude Code に e-Stat を任せると、この半日が 30 秒になります」（https://note.com/stats47/n/n914ee28ff773）
-  - 「47 都道府県のデータを Web 画面から 1 県ずつ落として Excel に貼っている統計担当の職員」（https://note.com/stats47/n/n914ee28ff773）
-  - 「Claude Code で 47 都道府県の統計サイト」（https://note.com/stats47/n/n914ee28ff773）
-  - 「自治体は基幹システム + Excel + 紙の三層構造で、統計データは「ダウンロードしてきて Excel に貼る」運用が主流になっています」（https://note.com/stats47/n/n914ee28ff773）
-  - 「e-Stat (政府統計の総合窓口) は API を提供していますが、自治体の研修カリキュラムに API が含まれていないため、Web 画面からの CSV ダウンロードが事実上の標準になっています」（https://note.com/stats47/n/n914ee28ff773）
-  - 「e-Stat API はこの構造を変える起点になります」（https://note.com/stats47/n/n914ee28ff773）
-  - 「e-Stat API でランキングデータを取るのに必要な情報は、突き詰めると 2 つしかありません」（https://note.com/stats47/n/n914ee28ff773）
-  - 「`statsDataId`: 統計表の ID (例: `0003448243` = 社会・人口統計体系)」（https://note.com/stats47/n/n914ee28ff773）
-  - 「`cdCat01`: その統計表の中の「指標」コード (例: `#A03101` = 総人口)」（https://note.com/stats47/n/n914ee28ff773）
-  - 「Claude Code に「e-Stat の `0003448243` から `#A03101` の都道府県ランキングを取って」と頼めば、以下のようなスクリプトを `scripts/temp-fetch-ranking.mjs` に置いてくれます」（https://note.com/stats47/n/n914ee28ff773）
-  - 「const url = `https://api.e-stat.go.jp/rest/3.0/app/json/getStatsData?${sp}`;」（https://note.com/stats47/n/n914ee28ff773）
-  - 「2 桁コードと 5 桁コードが混在する e-Stat の取り回しを避け、stats47 でも全データを 5 桁に揃える運用にしています」（https://note.com/stats47/n/n914ee28ff773）
-  - 「出典: 政府統計の総合窓口 (e-Stat) 社会・人口統計体系」（https://note.com/stats47/n/n914ee28ff773）
+  - 「編集可能な文書・PDF・スライド・表計算・Webページ／アプリを作成し、共有・書き出し・後から編集する」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 「家計の集計表を作って」と頼むと、後から自分でも編集できるスプレッドシート形式の成果物ができ、PDFへの書き出しもできる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「調べる問い・仮説・対象範囲・採用／除外基準・比較軸・サンプル数を先に決める（旧20 アンケート設計の調査面はここに統合）」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例② アンケート結果を分析する前に、採用する回答と除外する回答の基準を決めておき、集計の前提が明記された報告書が得られる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「検索語・検索先・検索日時・採用／不採用と理由を記録し重複と見落としを防ぐ」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 調査で使った検索語・検索先・日時と、採用しなかった情報源とその理由が台帳に残るので、後日「なぜこの結論になったか」をたどれる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 集めた記事や資料が、タイトル・発行者・発表日・URL・確認日付きの出典リストに整えられ、一次情報と二次・三次情報が分けて管理される」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「15. 一次情報での確認」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① SNSで流れてきた企業の発表内容を、公式プレスリリースやIRまで遡り、一次情報で確認できた範囲で採用し、確認できなかった部分は未確認として分けてもらう」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「21. 商品・サービス・店舗・イベント・求人／案件のリサーチ（調査段階」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例② 行きたいイベントや店舗の基本情報、求人・案件の募集条件など、公開情報を調べて一覧にしてもらう（比較や購入支援は後工程として別に進める）」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「23. 特許・商標の公開情報調査」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例② 気になる技術の特許をGoogle Patentsで調べ、出願人・請求項の概要・法的状態と、その確認日を明記したメモを受け取る（権利侵害の判断はしない）」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「25. 公的統計・業界統計の調査」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「e-Stat等について定義・母集団・調査時期・分母を揃えて読む」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+- 失敗・落とし穴：
+  - 「共通点は相関であり伸びた原因とは限らない点（生存者バイアス）を明記する」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例② 自分の過去投稿を伸びたものと伸びなかったものの両方渡して型の抽出を頼むと、両方を見た比較メモが得られ、バズ投稿だけを見る生存者バイアスを避けた振り返りができる（共通点は相関として明記される）」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「40. 調査バイアスの点検」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「確証バイアス、生存者バイアス、cherry-picking、直近偏重、アルゴリズム偏り、サンプル偏りを結論前にチェックする」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「生存者バイアスやサンプル偏りなどの観点でチェックリスト形式の指摘が返ってくる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「有意水準・効果量・検出力・多重比較の注意を含む判定設計（A/B評価II-42の根拠としてVIに配置）」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① A/Bテストの結果データを渡すと、有意水準や効果量、多重比較への注意を含めた判定の設計が示され、結果の読み違いを防げる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例② リセールチケットの購入前に頼むと、転売規約・本人確認・払戻し条件を点検した注意点リストを出してくれる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「155. エラー検知と失敗時の扱い」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「実行ログで完了／未完了／失敗を切り分け、ログイン失敗・制限・警告・レートリミット時は繰り返さず即停止して理由を報告する」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 定期ジョブの実行結果を確認すると、完了・未完了・失敗が切り分けて報告され、失敗したものは理由つきで分かる状態になる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「入力→処理→本人確認→出力→保存先と、失敗時・該当なし時の分岐までを手順書／フローとして残す」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 毎週の売上集計を「データ取得→整形→本人確認→レポート出力→フォルダ保存」の流れで頼むと、失敗時や該当データがない場合の分岐まで含めた手順書ができ、毎回同じ品質で再現できる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「役割・入力形式・出力形式・禁止事項・合格基準・例外処理を含むテンプレート作成、版管理、失敗出力の原因分析と改訂（旧32をIVから移設）」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「Museのcron（146）とGAS時間トリガーの使い分け、GAS側の実行時間・呼び出し回数クォータに注意する」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
 - 実例：
-  - 「最後に整形済みの結果を JSON で保存します」（https://note.com/stats47/n/n914ee28ff773）
-  - 「`.env.local` のパスが間違っているケースが多いです」（https://note.com/stats47/n/n914ee28ff773）
-  - 「出来上がったランキングの実例 (本手順で日次更新中):」（https://note.com/stats47/n/n914ee28ff773）
-- 突き合わせ・推定：記載なし（読んだ19頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ19頁・検索12回）
+  - 「チャット内にリスト・地図・アジェンダ・HTMLウィジェット・Letter、選択肢カード、ショッピング結果／カートカードで提示する」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 商品を探すと、価格と画像付きのショッピング結果カードで提示されるので、チャット内で見比べて選べる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 新サービスの市場参入を調べる前に、問い・仮説・対象範囲・比較軸・サンプル数を先に決めておくので、調査結果がぶれずに比較できる形で返ってくる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例② アンケート結果を分析する前に、採用する回答と除外する回答の基準を決めておき、集計の前提が明記された報告書が得られる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 調査レポートの結論をまとめる前に、自分に都合の良い事例だけを拾っていないか点検を依頼する」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「母数・期間・判定基準を企画段階（III）で設計し、結果判定は基準を満たす場合のみ行う」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例② 投稿のサムネイル案AとBについて、母数と判定期間を設定してから結果を渡し、評価してもらう」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 書きたいテーマと手元の実例を渡して、ブログ記事の作成を一括で依頼する」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① フリー素材とフォントを使って商用動画を作る前に確認したいと素材一覧を渡すと、各素材のライセンスと商用利用の可否を記録したチェック結果が受け取れる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例② 動画プラットフォームへ提出するファイルの形式を確認したいと要件を渡すと、解像度・fps・コーデックや音声のラウドネス値が指定に適合しているかの確認結果が受け取れる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 完成した動画を納品前にチェックしたいとファイルを渡すと、尺・解像度・ラウドネス・字幕の同期といった測定項目と、動きの自然さなどの目視・聴取項目を分けた検品結果が返ってくる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例② 集計結果の合計突合やサンプル検算の記録と、処理手順を記した再現手順書が残り、後から同じ集計をやり直せる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「領収書・明細等の読み取り自体と、読み取り結果の数値突合、日付・金額・店名の表記統一と要確認箇所のフラグ付け（OCR精度は画像品質に依存し重要数値は人手確認が前提）」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例① 領収書の画像を渡すと、日付・金額・店名が表に読み取られ、金額の突合結果とあわせて、読み取りが怪しい箇所には要確認の印が付く」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
+  - 「活用例② エラーが出る既存のスプレッドシートを渡すと、数式の意味の解説と、循環参照や型不一致といったエラー原因の特定結果が返ってくる」（https://note.com/nyusankin893/n/n2bcd3fea0bdc）
 
 ## データ報道で数字を誤らない手順（GIJN：分母・平均と中央値・物価・小さい標本・比べる相手）（GIJN data reporting don'ts misleading numbers）
 - 文脈：検証
@@ -6580,6 +6622,7 @@
   - 「STEPS TOWARD SYSTEMATIC」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
   - 「tion to a single method. The RAND pilot project documented」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
 - 突き合わせ・推定：
+  - 「Decision Trees: Chart a range of options, estimate probability of each, show likely outcomes.」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
   - 「techniques that estimate (see Fig. 10).」（https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283）
   - 「C. S. Fleisher list the following reasons why analytic techniques are underestimated」（https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283）
   - 「Availability. Probability estimates are」（https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf）
@@ -6606,6 +6649,7 @@
   - 「a profiling exercise or a joint needs assessment.31」（https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf）
   - 「analysis processes in profiling or joint needs assessments. A description of each technique is」（https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf）
 - 失敗・落とし穴：
+  - 「System 1 thinking: intuitive, fast, efficient, often unconscious. Often accurate, but common source of cognitive biases and intuitive mistakes. System 2 thinking: analytic, slow, deliberate, conscious. Includes SATs, critical thinking, empirical and quantitative analysis.」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
   - 「Structured Analytic Techniques for CTI Guide: Reducing Bias in Threat Assessments」（https://nhimg.org/structured-analytic-techniques-guide）
   - 「logs are missing, retention is short and telemetry is biased towards what the organisation already monitors.」（https://nhimg.org/structured-analytic-techniques-guide）
   - 「The biases that show up most often in cyber assessments, and the technique that counters each:」（https://nhimg.org/structured-analytic-techniques-guide）
@@ -6620,8 +6664,9 @@
   - 「most important SATs—reduced confirmation bias only」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
   - 「mitigating the cognitive pitfalls they are designed to address,」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
   - 「・ What are the most important best practices and pitfalls in」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「・ To what extent do SATs help overcome mindset bias, satis-」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
 - 実例：
+  - 「Report conclusions and relative likelihood of each hypothesis. State items of info that have most diagnostic value, and how compelling a case they make.」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
+  - 「Devil’s Advocacy: Make the best possible case against a proposed judgment/plan/decision.」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
   - 「assuming the adversary values what you would value, for example that a criminal group would never sit quietly for months. Counter with Red Team Analysis.」（https://nhimg.org/structured-analytic-techniques-guide）
   - 「the case is "solved" before scoping is complete. Counter with Indicators of Change and a scheduled re-test.」（https://nhimg.org/structured-analytic-techniques-guide）
   - 「Builds the best case against the prevailing view」（https://nhimg.org/structured-analytic-techniques-guide）
@@ -6635,8 +6680,6 @@
   - 「have otherwise been the case. In some cases, this may be」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
   - 「on factors other than its analytic quality. For example, whether」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
   - 「In some cases, an individual might have a bias—current intel-」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「such cases, the analyst should not hesitate to give suggestions to the supervisor and」（https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283）
-  - 「methods, which, among others, include methods such as evidentiary reasoning, case」（https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283）
 
 ## DI・%ポイントと割合の取り違え（統計の読み違いの実例と防ぎ方）（diffusion index percentage points misread statistics journalism）
 - 文脈：失敗
@@ -10727,22 +10770,28 @@
 ## 官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活（government open data company list houjin bangou gBizINFO closed relocated duplicate cleanup）
 - 文脈：名寄せ
 - 手順・やり方：
-  - 「84. 新型コロナウイルス感染症オープンデータ」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「67. ごみの分別方法一覧」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「使い方はシンプルで、トップページの検索窓にキーワードを入れるか、カテゴリ・組織・タグから絞り込んでデータセットを探す、という流れ」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「個人的にありだと思うのは、このAPIを定期的にポーリングして、特定省庁や特定カテゴリのデータセットが新規追加・更新されたのを検知する監視スクリプトを組む、といった使い方ですね」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「サイト内の「SPARQL APIの概要」ページでAPI経由でのクエリ発行方法が、「SPARQL Queryのサンプル」ページで具体的なクエリ例が提供されているので、初めてなら、まずサンプルクエリをそのままエンドポイントに投げて結果の形式を確認するのが近道です」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「本格的に使うときは、小地域や地域メッシュ単位の統計データと、それに対応する境界データ（シェープファイル等）を別々にダウンロードして、統計データ側の地域コードで両者を紐づけてGISソフト上に表示する、という手順になります」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「位置座標が付いているので、GISソフトやWeb地図に読み込んでハザードマップと重ね合わせたり、避難所検索アプリの基礎データとして組み込んだり、という使い方が定番です」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「（補足: 後述の項目50も同一リポジトリを指していますが、そちらはインストール手順やDocker実行など操作面に焦点を当てて解説しています」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「サイト上で「地点を選ぶ」「項目を選ぶ」「期間を選ぶ」「表示・ダウンロード」の4ステップを画面上で操作するだけでデータが取れます」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「防災情報XMLは「PULL型」で提供されているので、事前のユーザー登録なしに任意のタイミングで最新の電文を取得する実装が可能です」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「現在はユーザー登録不要の「PULL型」のみで提供されていて、公開されているアトムフィードを任意のタイミングでポーリングして最新の電文を取得する実装になります」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「ここは既存システムの移行で引っかかりやすいポイントですが、旧来のPUSH型配信は2020年9月1日をもって終了しているため、PUSH型を前提にしているシステムは改修が必要です」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「天候、路面状態、道路形状、事故類型などの項目は数値コードで格納されているため、コード表を引きながら意味を復元する設計になっています」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「クレジット表示の具体的な方法は、ODPT開発者サイトのFAQページ（」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「なお本記事の項目14と同じリポジトリを扱っていますが、こっちではインストール・実行方法やDocker利用など、操作面を中心にまとめています（内容の重複が気になる場合は項目14とあわせて参照してください）」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
+  - 「gBizINFO（Gビズインフォ）とは｜営業リストの作り方と検索・ダウンロード手順 | ListGene」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「営業リストの作り方と検索・ダウンロード手順」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「3. 画面で法人を検索する方法」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「4. データをダウンロードする方法（形式・単位・更新の頻度）」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「8. gBizINFOのデータを営業リストに仕上げる手順」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「「法人情報 無料 検索」や「gBizINFO 使い方」と調べると、国税庁の法人番号公表サイトと並んでよく名前が挙がるのが、経済産業省の」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「データをダウンロードする方法（形式・単位・更新の頻度）」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「ヘルプの「データダウンロード画面操作マニュアル」に沿うと、手順は次のようになります」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「法令や公序良俗に反する目的・方法での利用、他人の権利の侵害、掲載企業や第三者に損害を与える（おそれのある）行為など」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「営業の連絡がすぐにこれにあたるという意味ではありませんが、断られた会社に連絡を重ねるような、相手の負担になる使い方は避けるのが無難です」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「代表者名を残したリストを事業で使う場合は、利用目的の特定や通知・公表といった個人情報保護法の扱いに沿うようにし、要らなければ列ごと外しておくのも一つの方法です」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「スタートアップ・新設法人への営業戦略：成長企業を見つけて先行アプローチする方法」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「営業リストを無料で作る方法｜企業リストの集め方7選と注意点」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「gBizINFOのデータを営業リストに仕上げる手順」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「ここからは、gBizINFOのデータを実際に営業で使えるリストに仕上げる手順です」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
 - 突き合わせ・推定：
+  - 「展示会や過去の問い合わせなどで集まった会社の一覧に法人番号を付けておけば、gBizINFOの補助金情報や、他の名簿と法人番号で突き合わせやすくなります」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「両方とも法人番号を持っているので、法人番号公表サイトで作った地域の一覧に、gBizINFOの活動情報を法人番号で突き合わせて足す、という組み合わせ方ができます」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「補助金情報や届出認定情報のCSVを、法人番号を鍵にして表計算ソフトの検索の関数などで突き合わせ、補助金名や認定名、日付の列を足します」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「手持ちの顧客名簿と合わせる場合は、法人番号付与ツールで名簿に法人番号を付けてから突き合わせる方法もあります」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「ダウンロードしたCSVの法人番号とgBizINFOの一覧を突き合わせ、電話番号や問い合わせフォーム、推奨アプローチチャネルなどの列を足します」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「地域の土台は法人番号公表サイト、営業の手がかりはgBizINFO、連絡先は公式ホームページや企業データベースで補い、法人番号で突き合わせる」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
   - 「それぞれ対応する統計データ側の地域コードと突き合わせて使う設計です」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
   - 「都道府県・年度を指定してCSV形式でダウンロードし、住所文字列と緯度経度を突き合わせるジオコーディング用の参照データとして使います」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
   - 「防災情報XML電文やアメダス観測データのCSV、数値予報のGPVサンプル、GISで使えるシェープファイル、多言語辞書のExcelデータなど、開発者が実装検証に使えるサンプルデータや仕様書がまとめて置いてあるので、実装の下調べにちょうどいいです」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
@@ -10752,29 +10801,27 @@
   - 「住所と地図上の位置を対応付けるジオコーディングの基礎データとして、防災システムや、住所情報の整備・検証作業に使われています」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
   - 「学校基本調査など他統計のデータと突き合わせる際のキー項目として活用するのが本来の役割です」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
   - 「速報性重視の「四半期別GDP速報（QE）」、より包括的な「国民経済計算年次推計」、そして「民間企業資本ストック」の3系統で構成されていて、e-Stat上では1万件超のファイルが公開されています」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「e-Statのファイル検索画面（toukei=00100409）から、四半期別GDP速報・年次推計・資本ストックのいずれかを選び、年度・四半期・系列を指定してCSV/Excel/データベース形式でダウンロードします」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「手元の顧客リストと官公データを名前で突き合わせると、表記ゆれと同名他社で破綻します」（https://gomumari.com/knowledge/koukou-data-list/）
-  - 「Excel の台帳を Notion へ移す進め方｜全件の照合までの手順」（https://gomumari.com/knowledge/koukou-data-list/）
-  - 「Excel の台帳を Notion へ移すには、表の形とキーを決め、型を決めてリレーションと一緒に取り込み、数式と集計を作り直してから、件数・キー・値・先頭のゼロ・空の値・リレーション・計算の結果の7つで照合します」（https://gomumari.com/knowledge/koukou-data-list/）
-  - 「Notion の公式ヘルプと API の文書の決まりと、弊社が管理表の約2千明細を移し、Notion で計算した残が移したすべてのロットで元の表と一致した照合の手順でまとめます」（https://gomumari.com/knowledge/koukou-data-list/）
-  - 「Notion AI で書類を作り、照合する進め方｜指示書とコードの分け方の実例」（https://gomumari.com/knowledge/koukou-data-list/）
 - 一次情報の探し方：
-  - 「地図、統計、気象、防災、不動産、企業情報、医療、交通、文化財、研究データ、法令、調達情報、衛星データ、地盤、3D都市モデルまで、普段のWebサービス開発やAIアプリ、BIダッシュボード、GIS分析にそのまま使える素材がゴロゴロ転がっています」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「3. e-Stat API」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「4. 統計LOD」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「6. 統計GIS・境界データ」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「30. 統計ダッシュボード」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「42. エネルギー消費統計調査」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「88. 財務省貿易統計」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「89. 国民経済計算 / GDP統計」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「91. 日本銀行 時系列統計データAPI」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「13. 登記所備付地図データ」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「14. mojxml2geojson（登記所備付地図データ変換コンバータ）」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「22. 交通事故統計情報のオープンデータ」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「23. 犯罪統計」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「50. mojxml2geojson（登記所備付地図データ変換コンバータ）」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「各データセットのページではCSV・Excel・PDFなど実データファイルへの直接リンクや更新履歴が確認でき、ダウンロードに会員登録は不要です」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
+  - 「gBizINFOは、国税庁の法人番号公表サイトが公表している法人番号・法人名・本店所在地に、各府省が持つ財務・特許・届出認定・補助金・調達・表彰・職場などの情報を法人番号でつないで提供する経済産業省のサイトです」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「gBizINFOは、国税庁の法人番号公表サイトで公表されている法人の基本3情報（法人番号・法人名・本店所在地）に、各府省が持っている財務情報、決算情報、特許情報、届出・認定情報、補助金情報、調達情報、表彰情報、職場情報を法人番号でひもづけて提供しています」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「法人番号・法人名・本店所在地、登記記録の閉鎖の日付と事由」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「財務、決算、特許・意匠・商標、調達、補助金、届出・認定、表彰、職場の情報」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「EDINET（日次）、特許庁のデータ（年次）、政府電子調達（GEPS）（日次）、インターネット版官報（月次）、各府省（不定期）など」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「：「データに関する留意事項」によると、法人番号の運用が始まった平成28年（2016年）1月以降に登記されている法人を掲載しており、それより前に存在して登記が抹消された法人は載っていません」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「財務情報も、金融庁に有価証券報告書を提出していない法人にはありません」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「特許（商標）、調達、補助金、届出・認定・表彰、担当府省や出典元」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「登記記録が閉鎖された法人は灰色で表示されるので、営業先を探すときはここで見分けられます」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「「PDF」ボタンでプロフィールをPDFとして保存できます」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「法人情報（一括）と決算情報はUTF-8だけの提供です」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「法人情報（一括）と決算情報はZIP形式だけの提供です」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「また、よくある質問「法人基本情報とは何ですか」は、法人登記の内容に変更があった場合、おおよそ1週間後を目途にサイトの情報も更新していると説明しています」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「公式ページ「APIの利用」によると、gBizINFOの情報提供REST APIでは、指定した条件に合う法人の法人番号を検索できるほか、指定した法人番号の法人活動情報（法人基本情報、届出・認定情報、表彰情報、財務情報、特許情報、調達情報、補助金情報、職場情報）を取得できます」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「基本3情報に、代表者名・資本金・従業員数などと、財務・特許・補助金・調達・届出認定・表彰・職場などの情報を法人番号でつないだもの」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
 - 失敗・落とし穴：
+  - 「9. 営業で使うときの注意点とチェックリスト」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「営業リストを無料で作る方法｜企業リストの集め方7選と注意点」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「AIで営業リストを作る方法｜ChatGPTの注意点と企業データベースの使い分け」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「テレアポリストの作成方法｜無料の集め方・作成ツール・AI活用の注意点」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
   - 「ここで一つ注意したいのが、個々のリソース（実データ）には提供元省庁ごとに別のライセンスが指定されている場合があること」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
   - 「注意点として、第三者が著作権等を有するコンテンツが含まれる場合は利用者側で許諾取得の責任を負います」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
   - 「ここで一つ注意しておきたいのが、同じ調査項目でも調査年によって集計区分や項目名が変わることがある点」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
@@ -10786,11 +10833,12 @@
   - 「中心となるのは気象庁防災情報XMLフォーマットで、警報・注意報や地震・津波情報などをXMLのスキーマに沿って構造化したデータです」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
   - 「気象警報・注意報、地震情報、津波情報、台風情報、火山情報などの防災気象情報を、機械可読なXML形式の電文として配信するサービスです」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
   - 「ただし一点注意で、加工せずにファイルをそのまま複製して第三者へ配布するのは禁止されており、販売目的の商用利用は事前の問い合わせが必要です」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「一点注意なのが、個人が特定されないよう件数が少ないセルは秘匿処理（マスキング）されていること」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「ひとつ落とし穴として、オープンカウンタ（少額）案件のうち個人事業主が落札した案件は収録対象外になっている点は、分析の前提として頭に入れておいたほうがいいです」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「ただし連携する外部データベースごとにメタデータ項目の粒度が違う場合があるので、そこは横断利用時の注意点です」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「ここが要注意で、連携先機関ごとに個別の利用条件が設定されている場合があるため、実際に取得した資料・画像を二次利用するときは各資料の詳細ページに書かれた権利情報も併せて確認してください」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
 - 実例：
+  - 「gBizINFOのヘルプ「検索機能・表示機能のマニュアル」をもとに、検索のしかたと結果の見方を紹介します」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「マニュアルによると、検索結果は初めは法人番号の小さい順に並び、法人名・所在地・法人活動情報の欄の▲▼ボタンで並べ替えられます」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「検索結果の画面からは、条件を変えて絞り込み直すこともできます」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「たとえば、省エネ設備を扱う会社が「県内で、省エネ関連の補助金に採択された製造業」を探す、という想定ケースでは、詳細検索で所在地と業種を選び、政府情報の補助金の条件を加えます」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
+  - 「検索結果は無料で閲覧できるので、狙いどおりかを確かめてから選びます」（https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html）
   - 「個人的に気に入っているのは、単なるファイル置き場ではない点で、複数データセットをテーマ別にまとめた「ショーケース」や、利用者による評価・意見・活用事例の投稿機能まで備えているところです」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
   - 「ショーケース機能が地味に便利で、例えば「防災」「観光」といったテーマに沿って複数省庁のデータを横断的に拾えるので、政策分野をまたいだ調査には向いています」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
   - 「データセットごとに投稿されたユーザーの活用事例を読むと、実際の分析・可視化のヒントが得られることも多いです」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
@@ -10801,11 +10849,6 @@
   - 「不動産情報ライブラリのAPI群のうち「不動産価格（取引価格・成約価格）情報取得API」（XIT001）として提供されていて、ポイントは、地価公示のような公的評価額ではなく実勢の取引事例ベースの価格情報だということ」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
   - 「で連結したURLにGETを投げるだけで結果が返ります」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
   - 「平成25年度以降から直近までの落札結果をCSVで落とせるので、行政の調達動向や取引実績の分析に使えます」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「データはUTF-8（BOM付き）のCSVで、案件名、発注機関、落札者名、落札金額、契約締結日などの落札結果に関する項目が入っています」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「複雑な条件でのセマンティック検索をやりたいならSPARQLエンドポイント、とりあえず手軽にキーワード検索結果を取りたいなら簡易Web API、というのが個人的な使い分けの目安です」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「検索結果はcontent negotiationで、HTTPヘッダでRDFやJSON-LDを指定して取得形式を切り替えられます」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「植生図、動植物分布調査、干潟・藻場・サンゴ礁分布、河川・湖沼の環境情報など、日本全国の自然環境に関する基礎的な調査結果を収録しています」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
-  - 「各レイヤーの実体は、環境省や関係機関の調査結果をもとにしたポリゴン・ポイントデータだと思ってもらえれば」（https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709）
 
 ## AIや他人が示した番号・統計・引用を原本で1件ずつ照合する手順（存在しない統計・番号は実在するが中身が違う・調べた範囲の記録）-求人 -就活（verify AI cited statistics identifiers against original source checklist scope record）
 - 文脈：検証
@@ -11196,43 +11239,49 @@
 ## 決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗）（calendarization fiscal year alignment LTM NTM stub period comparable companies pitfalls）
 - 文脈：推定
 - 手順・やり方：
-  - 「この記事では、LTMの計算方法、M&Aで使われる理由、年換算との違いと3つの落とし穴、黒字転換した会社の見方を、CFOの立場から解説します」（https://note.com/ma_nakanohito/n/nfb2926887341）
-  - 「2. 一過性の大型受注が混ざる」（https://note.com/ma_nakanohito/n/nfb2926887341）
-  - 「決算期が異なる会社をCompsで比較する方法｜CY化・スタブ期間・予想年度｜大手町プレップ」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「四半期データからLTM・NTMを実際に積み上げるExcel実装の手順は、姉妹記事の」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「EV/EBITDA​倍率と​類似会社比較法｜Comps​作成の​5ステップ」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「スタブ期間のEBITDAをComps用に年換算する際によくあるミスが、単純に「12か月 ÷ 期間月数」を掛けて引き伸ばすやり方です」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「図2：決算期ズレへの対応方法を選ぶ判断フロー」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「で揃えたか、②補正方法」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「マルチプルのレンジだけを示して補正方法を書かないと、レビューする側は数値の信頼性を判断できません」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「季節性の​ない​事業であれば​単純な​月数按分でも​大きな​誤差は​生じませんが、​季節性が​ある​事業では​実態から​離れた​数値に​なりやすいため、​前年同期の​実績や​季節指数で​補正するのが​望ましい​方法です」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「補正を行った場合は、基準日・補正方法・補正できなかった会社の有無をフットノートで開示し、レビューする側が数値の前提を検証できる状態にしておくことが実務上の作法です」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「その​AIの​使い方、」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「本記事では、LTMの計算式と数値例、日本の開示資料からの数字の拾い方、そして決算期がずれたコンプスを揃えるカレンダライゼーションまで、実務の手順を解説します」（https://finance-rice-field.com/ltm-ebitda-calendarization）
-  - 「手順自体は単純ですが、分母の期間定義が揃って初めてマルチプルは比較可能になります」（https://finance-rice-field.com/ltm-ebitda-calendarization）
+  - 「本記事では、3つの方法のメリット・デメリットと、どれを選ぶかの判断の手順を、架空のA社グループの例で解説します」（https://ipo-method.com/accounting/11430/）
+  - 「子会社の決算日が違うとき、選べる方法は何か？」（https://ipo-method.com/accounting/11430/）
+  - 「3か月以内のずれをそのまま使う方法が向くのはどんな子会社か？」（https://ipo-method.com/accounting/11430/）
+  - 「どの方法を選ぶか、どう判断するか？」（https://ipo-method.com/accounting/11430/）
+  - 「は、子会社の決算日そのものを連結決算日に変える方法です」（https://ipo-method.com/accounting/11430/）
+  - 「は、子会社が自国の決算日で正規の決算をしたうえで、連結決算日にもう一度、決算に準じた手続で数字を締める方法です」（https://ipo-method.com/accounting/11430/）
+  - 「は、差異が3か月以内の場合にだけ使える方法で、子会社の決算をそのまま使い、差異期間の重要な取引を調整します」（https://ipo-method.com/accounting/11430/）
+  - 「どの方法を選んだかは、外部からも見える情報です」（https://ipo-method.com/accounting/11430/）
+  - 「決算期の統一・仮決算・3か月以内のずれの利用それぞれの長所と短所を、子会社ごとの事情に当てはめて比べ、統一する場合の進め方まで整理します」（https://ipo-method.com/accounting/11430/）
+  - 「決算期の統一は、ずれの問題を根本からなくす方法です」（https://ipo-method.com/accounting/11430/）
+  - 「定款変更は特別決議です（同法第309条第2項第11号）が、完全子会社であれば、株主全員の書面による同意で決議を省略する方法も使えます（同法第319条第1項）」（https://ipo-method.com/accounting/11430/）
+  - 「仮決算は、子会社の決算日を変えずに、連結決算日の数字を作る方法です」（https://ipo-method.com/accounting/11430/）
+  - 「3つ目の方法は、決算日の差異が3か月以内の子会社について、子会社の正規の決算をそのまま使うものです」（https://ipo-method.com/accounting/11430/）
+  - 「会計基準は「できる」と定めており、3か月以内なら必ずこの方法による、という意味ではありません」（https://ipo-method.com/accounting/11430/）
+  - 「この方法でも、差異期間（親が3月決算・子が12月決算なら1〜3月）に起きたことを放置してよいわけではありません」（https://ipo-method.com/accounting/11430/）
 - 突き合わせ・推定：
+  - 「定時株主総会の日程表｜決算日から3か月をどう逆算するか」（https://ipo-method.com/accounting/11430/）
+  - 「連結消去仕訳が止まる原因は照合の段取り、内部取引と未実現利益の実務」（https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/）
+  - 「ソフトウェアの除却は利用を終えた事実で決まる、廃止計画と固定資産台帳の照合手順」（https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/）
   - 「が生じた会社については、前後のFYを合成した推定12か月ベースの数値を使用した」」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
   - 「補正を行った場合は、基準日・補正方法・補正できなかった会社の有無をフットノートで開示し、レビューする側が数値の前提を検証できる状態にしておくことが実務上の作法です」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
   - 「AI×ファイナンス実務マスター講座は、AIで財務分析・モデルを作り、一次資料とExcelで検証するまでを講義動画と演習で学ぶ講座です」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
   - 「AIで作り、検証まで学ぶ8講座」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
   - 「「LTMでは12倍だが来期予想では9倍」という並びは、割高と割安の矛盾ではなく、成長期待の大きさそのものです」（https://finance-rice-field.com/ltm-ebitda-calendarization）
 - 一次情報の探し方：
-  - 「日本企業なら、決算短信と半期報告書の損益計算書は期首からの累計表示が基本なので、上の式にそのまま入ります（2024年4月から第1・第3四半期の四半期報告書は廃止され、四半期決算短信に一本化されています）」（https://finance-rice-field.com/ltm-ebitda-calendarization）
-  - 「M&Aでは、決算書の数字よりも「いまの実力」に近いため、価格算定の土台として使われます」（https://note.com/ma_nakanohito/n/nfb2926887341）
-  - 「決算書は、年に1回しか締まりません」（https://note.com/ma_nakanohito/n/nfb2926887341）
-  - 「3月決算の会社を10月に検討する場合、手元の決算書は半年以上前の姿です」（https://note.com/ma_nakanohito/n/nfb2926887341）
-  - 「たとえば3月決算の会社で、今期4〜9月の6か月が締まっているなら、「前期通期 ＋ 今期4〜9月 − 前期4〜9月」です」（https://note.com/ma_nakanohito/n/nfb2926887341）
-  - 「1. 決算書が古くなっている」（https://note.com/ma_nakanohito/n/nfb2926887341）
-  - 「どちらも、前期決算だけでは実態がわかりません」（https://note.com/ma_nakanohito/n/nfb2926887341）
-  - 「直近2期の決算書と、今期・前期同期間の月次試算表がそろっているか」（https://note.com/ma_nakanohito/n/nfb2926887341）
-  - 「その場合は前期決算を土台にし、不確実な分を価格から差し引くか、後払いにします」（https://note.com/ma_nakanohito/n/nfb2926887341）
-  - 「決算期が異なる会社をCompsで比較する方法｜CY化・スタブ期間・予想年度｜大手町プレップ」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「成長率が高い会社ほど決算期ズレの影響が大きくなることを、整数の仮設例で確認」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「で複数の会社を並べるとき、各社の決算期はほぼ確実にバラバラです」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「日本企業は3月決算が多数派である一方、米国企業の多くは12月」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「決算を採用しており、国内企業同士でも3月・12月・9月・6月決算が混在します」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「本記事が扱うのは、Comps実務における決算期ズレの」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
+  - 「決算期の統一か仮決算か｜子会社の決算日のずれへの対応と選び方」（https://ipo-method.com/accounting/11430/）
+  - 「子会社の決算日が親会社と違うと、連結決算のたびに「子会社の決算をそのまま使ってよいのか」「連結決算日に仮決算を組ませるのか」「いっそ子会社の決算期をそろえるのか」という選択に迫られます」（https://ipo-method.com/accounting/11430/）
+  - 「決算日の違う会社を買収したとき、海外に子会社を設立したとき、上場準備で連結の体制を整えるときに、一度は検討することになる論点です」（https://ipo-method.com/accounting/11430/）
+  - 「結論からいえば、連結上の重要性が高く、決算日を変えられる子会社は決算期を統一するのが基本です」（https://ipo-method.com/accounting/11430/）
+  - 「現地法などで決算日を変えられない子会社は仮決算とし、差異が3か月以内で親子間取引も少ない小規模な子会社は、ずれを容認して重要な取引だけを調整する、という振り分けが実務的です」（https://ipo-method.com/accounting/11430/）
+  - 「決算日が異なる子会社の連結｜3か月を超えると仮決算、判定表と調整仕訳」（https://ipo-method.com/accounting/11430/）
+  - 「子会社の決算日が違うとき、選べる方法は何か？」（https://ipo-method.com/accounting/11430/）
+  - 「決算期を統一すると決めたら、何をどの順で進めるか？」（https://ipo-method.com/accounting/11430/）
+  - 「決算日が異なる子会社の扱いを決めるチェックリスト」（https://ipo-method.com/accounting/11430/）
+  - 「連結財務諸表は、親会社の事業年度の末日（連結決算日）を基準に作ります（連結財務諸表規則第3条第1項）」（https://ipo-method.com/accounting/11430/）
+  - 「子会社の決算日がこれと違う場合、子会社は連結決算日に正規の決算に準ずる合理的な手続により決算を行うのが原則です（企業会計基準第22号「連結財務諸表に関する会計基準」第16項、連結財務諸表規則第12条第1項）」（https://ipo-method.com/accounting/11430/）
+  - 「ただし、決算日の差異が3か月を超えない場合は、子会社の正規の決算を基礎として連結することができます」（https://ipo-method.com/accounting/11430/）
+  - 「その場合は、決算日の違いから生じる連結会社間の取引に係る会計記録の重要な不一致を調整します（同基準注4、同規則第12条第1項ただし書・第2項）」（https://ipo-method.com/accounting/11430/）
+  - 「子会社の決算日が異なるときの3つの選択肢」（https://ipo-method.com/accounting/11430/）
+  - 「毎期、決算に相当する作業が2回」（https://ipo-method.com/accounting/11430/）
 - 失敗・落とし穴：
+  - 「減価償却費や交際費等の損金算入限度額など、月数で按分する計算にも注意が必要です」（https://ipo-method.com/accounting/11430/）
+  - 「ここで判断を誤りやすいのが、仮決算のコストの見積りである」（https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/）
   - 「LTMとは？M&Aで直近12か月の利益を使う理由と年換算の3つの落とし穴｜M&A、中の人」（https://note.com/ma_nakanohito/n/nfb2926887341）
   - 「LTMとは？M&Aで直近12か月の利益を使う理由と年換算の3つの落とし穴」（https://note.com/ma_nakanohito/n/nfb2926887341）
   - 「この記事では、LTMの計算方法、M&Aで使われる理由、年換算との違いと3つの落とし穴、黒字転換した会社の見方を、CFOの立場から解説します」（https://note.com/ma_nakanohito/n/nfb2926887341）
@@ -15688,38 +15737,41 @@
 ## 国・業種をまたいだ生産性の水準の比べ方（業種の元の単価・照合できた割合・裾切りと従業者の定義をそろえる・Groningen の ICOP の手引き・4-120）（industry of origin productivity level comparison unit value ratio coverage ICOP methodology）
 - 文脈：推定
 - 手順・やり方：
-  - 「3. 研究方法とデータ」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「「人月の神話型請負」と呼ばれる、人月による見積もりを前提とした硬直的な請負契約が、柔軟な改善や効率化を阻害」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「品質管理手法、プロセス改善技術、デジタル化推進方法論」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「高橋（2024）「IT人材不足79万人の真因：生産性向上を阻む『人月の神話型請負』」Findy Tech Blog, https://tech.findy.co.jp/entry/2024/11/15/070000」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「2024 年 6 月、 「経済財政運営と改革の基本方針2024 ～賃上げと投資がけん引する成長型」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
-  - 「V ol.13（滝澤（2020））の計測方法をもとに、各国の産業別労働生産性水準の計測が可能な最」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
-  - 「次に、労働生産性の計測方法を示す」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
-  - 「労働生産性の定義や計算方法については、下記のリンクページでより詳細に解説しています」（https://plus.nbc-consul.co.jp/blog/labour-productivity-japan）
-  - 「日本の労働生産性が低い理由｜現状と向上させる方法も紹介」（https://plus.nbc-consul.co.jp/blog/labour-productivity-japan）
-  - 「採用面接で、応募者の中から「自社に合った人をどう見極めるか？」について、実践的な方法や企業が考えておかなければならないポイントを解説します」（https://apj.aidem.co.jp/current/detail/5282.html）
-  - 「「桑山さん、元芸人なんですから、ウケる話し方のコツを教えてくださいよ」講演会の懇親会で、ほぼ必ずいただくリクエストです」（https://apj.aidem.co.jp/current/detail/5282.html）
-  - 「presents the background information on data sources and methodologies used for the KILM」（https://www.ilo.org/media/305836/download）
-  - 「This paper presents background information on data sources and methodologies on」（https://www.ilo.org/media/305836/download）
-  - 「which are calculated according to a common conceptual framework, the System of National」（https://www.ilo.org/media/305836/download）
-  - 「provide employment estimates within the national accounts framework. For most countries」（https://www.ilo.org/media/305836/download）
+  - 「[なんでやねん！ クレームを伝えるコツはツッコミ!?]」（https://apj.aidem.co.jp/current/detail/5282.html）
+  - 「人の心が引き起こすさまざまなトラブルを取り上げ、その背景や解決方法、予防策などを探ります」（https://apj.aidem.co.jp/current/detail/5282.html）
+  - 「データから産業レベルの労働生産性を計算する手順をした後に、実務・政策的な議論に」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
+  - 「計測方法を踏筐しつつ、利用可能な複数の公表データを組み合わせることで、分析用のデ」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
+  - 「次に、 労働生産性の計測方法を示す」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+  - 「２．データと計測方法」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+  - 「Prasada Rao, D. S., & Timmer, M. (2000). Multilateral comparisons in the ICOP project: issues, methods」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「of manufacturing sector output and productivity within the framework of the ICOP project. A」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「depth the problem of aggregation of unit value ratios. Various aggregation methods, both well-」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「known methods and new ones, are applied and sensitivity of the results is examined. New」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「multilateral aggregation methods are developed which take into account differences in number」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「data from the Food and Agriculture Organization and the Geary-Khamis method for」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「agricultural comparisons based on multilateral methods. Pilat and Rao (1991, 1996)」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「methods using recent major developments in the area of index number methods for」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「of aggregation of price data below the branch level. Index number methods including」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
 - 突き合わせ・推定：
+  - 「産業別価格水準指数の計測を行い、併せて、生産性水準の比較と格差の要因検証を行って」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
+  - 「なお、2017 年度国民経済計算年次推計においても、これまで同様、産業を29（製造業で」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+  - 「Pilat et al (1993), Canada from De Jong (1996), Germany from ICOP/LCRA estimates (1996),」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「estimated the Laspeyres and Paasche indices by using the indirect comparison via the USA.」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「Maddison and Rao (1996). In order to estimate πj (j=1,..M) and η i (i=1,..n), it is」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「impossible to estimate all the parameters due to the presence of perfect」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「multicollinearity. So it is customary to estimate all the parameters after imposing a」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「States, all the PPPs and commodity specific effects ( ηi) are all estimated using US」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「The computational scheme to compute estimates of πj’s and ηi’s is very similar to that」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「estimates coincide with PPPs and P i’s from the Rao system. However, the Rao」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
   - 「本研究は、日本生産性本部が2024年12月に公表した「産業別労働生産性水準の国際比較2024」の最新データ（2020年基準）を用いて、日本の産業別労働生産性の実態を詳細に分析し、従来の「日本の生産性は一律に低い」という通説に対する実証的検証を行った」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
   - 「業種別の詳細分析を行い、「日本の生産性は一律に低い」という通説を実証的に検証する」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
   - 「構造的要因に対する具体的な政策介入効果の検証」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
   - 「. These estimates make use of ICOP's unit value ratios, but - in contrast to the estimates presented here - output and employment are directly taken from national accounts of individual countries instead of from industrial surveys and manufacturing censuses.」（https://www.rug.nl/ggdc/productivity/pr-projects/icop?lang=en）
   - 「measures. Some discussion focussed on the data estimates for the 31 countries included in the」（https://www.ilo.org/media/305836/download）
-  - 「estimates include 31 countries for the total economy (see Table 1) and 23 countries for」（https://www.ilo.org/media/305836/download）
-  - 「based estimates of labour productivity are obtained on the basis of purchasing power parities」（https://www.ilo.org/media/305836/download）
-  - 「with the estimates of purchasing power parities and unit value ratios.」（https://www.ilo.org/media/305836/download）
-  - 「3 In a limited number of cases the GGDC database also provides estimates of capital stock. The GGDC database is」（https://www.ilo.org/media/305836/download）
-  - 「can differ substantially, and the effect on GDP estimates can be as much as 15 to 20 per cent.」（https://www.ilo.org/media/305836/download）
-  - 「The estimates in this paper are still based on guidelines laid down in the old United」（https://www.ilo.org/media/305836/download）
-  - 「also to annual working hours. Estimates of employment are for the average number of persons」（https://www.ilo.org/media/305836/download）
-  - 「provide employment estimates within the national accounts framework. For most countries」（https://www.ilo.org/media/305836/download）
-  - 「employment estimates are derived from labour force or population surveys. Using these」（https://www.ilo.org/media/305836/download）
-  - 「Comprehensive estimates of annual working hours are difficult to obtain and their」（https://www.ilo.org/media/305836/download）
 - 一次情報の探し方：
+  - 「Download full PDF article」（https://csls.ca/ipm-archive/issue-3/the-icop-manufacturing-database-international-comparisons-of-productivity-levels/）
+  - 「IMPORTANT NOTE: You are advised to consult the publisher's version (publisher's PDF) if you wish to cite from」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「Publisher's PDF, also known as Version of record」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
   - 「マクロ経済統計の平均値による議論は、産業別の詳細な実態を覆い隠し、競争優位分野の可能性を過小評価するとともに、課題分野への適切な政策介入を困難にする」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
   - 「AI時代の採用面接メソッド〜フリートーク面接からの転換〜（曽和利光）」（https://apj.aidem.co.jp/current/detail/5282.html）
   - 「アイデム人と仕事研究所 - 人材の採用・育成・活用・定着に資する情報を提供」（https://apj.aidem.co.jp/current/detail/5282.html）
@@ -15727,29 +15779,42 @@
   - 「information are derived from the same primary source. However, production censuses and industrial surveys often」（https://www.ilo.org/media/305836/download）
   - 「primary source. For manufacturing the best source is the national census」（https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf）
 - 失敗・落とし穴：
+  - 「実際に、経済のファンダメンタルを決めるのは生産性であり、経済学において長期の経済」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
+  - 「働生産性の比較を行う際には注意が必要となる」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
+  - 「たが、 製造業において完全には対応していない部分が存在している点には注意が必要である」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+  - 「滝澤（2016、2018）などでも注意喚起されてきた通り、 産業別生産性の絶」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+  - 「対水準を国際比較する際には十分な注意が必要である」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+  - 「うした質の調整は引き続いての課題となっており、 結果の解釈に十分な注意が必要となる」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+  - 「いる業種とが混在しているという意味で高い異質性を示している点には注意が必要である」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+  - 「squares estimators of Π ’s (which are the best linear unbiased estimators) in the」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「generates quite different results although there is no uniform bias. Except for」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
   - 「ータの出典とデータの作成基準及び産業分類が異なるため、単純には比較できない点に注意」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
   - 「滝澤 （2016、2018、2020） などでも繰り返し注意喚起されてきた通り、 産」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
   - 「業別生産性の絶対水準を国際比較する際には十分な注意が必要である」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
   - 「to considerable biases. First, expenditure-based PPPs include prices of」（https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf）
   - 「high distribution margins in Japan and therefore to a substantial bias in」（https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf）
   - 「systematic bias in our UVRs across industries. 1 In branches that in-」（https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf）
-  - 「processes of factor substitution, skill-biases in technological change, etc. In addition, the dataset,」（https://www.conference-board.org/pdf_free/eco_klems_report.pdf）
 - 実例：
-  - 「分析の結果、」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「2023年12月に日本生産性本部から発表された「労働生産性の国際比較2023」によると、OECD データに基づく2022年の日本の時間当たり労働生産性は52.3ドルでOECD加盟38カ国中30位という結果が示されている*1」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「4. 分析結果」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「図2の日独比較では、対米比較とは大きく異なる結果が得られた」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「一方、サービス産業全体では65.9%と、米国との比較よりは格差が小さいものの、依然として課題が残る結果となっている」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「2000年から2021年にかけての生産性上昇率がマイナス0.1%という深刻な結果は、この構造的問題の深刻さを物語っている*5」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「この事実を無視した政策論議は、日本の強みを活かす機会を逸する結果となりかねない」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「分析結果は、全業種一律の支援策ではなく、業種別の特性を考慮した差別化アプローチの重要性を示している」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「本研究の結果は、Baumol（1967）の費用病理論だけでは説明できない、産業固有の制度的・文化的要因の重要性を示している」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「分析の結果、以下の主要な知見が得られた：」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「結果として消費者態度指数 （消費者マインド）も 50 を下回る状態が続いている」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
-  - 「新年（2020 年）までデータを更新し、その計測結果を踏まえて、米国に加えて他の先進諸国」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
-  - 「図１から、 今回の試算結果において日本の労働生産性が米国の労働生産性を超えている」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
-  - 「図２は、5 年遡った 2015 年時点のデータを用いて同様の試算結果を描画したものである」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
-  - 「今回新たな計測結果からも、サービス産業を中心とする非製造業の生産性につい」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
+  - 「第三に、 これらの結果を他国の産業別労働生産性水準でベ」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
+  - 「その結果、2005 年の」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
+  - 「るが、米国を 100 とした場合、日本は 70 との計測結果が得られている」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
+  - 「得られた結果は、1991 年以前の時期において、日本が製造業と非製造業の両方で米国」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
+  - 「おける生産性は米国の 6 割、 非製造業の生産性は同じく 45%程度であるとの結果を示して」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
+  - 「ス業といった非製造業で相対的に低い TFP 水準になっているとの結果も得られている」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
+  - 「(付加価値) が増加 した結果、生産性が向上するパターンに対応している」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
+  - 「3 次産業では、 滝澤（2018）の結果同様、 金融・保険、 専門・科学技術、 業務支援サービス（研」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+  - 「年時点の結果と比べると製造業でやや格差が縮小、サービス産業でやや格差が拡大している」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+  - 「図２は、1997 年時点のデータを用いて同様の試算結果を描画したものである」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+  - 「水準に関する日米格差が拡大している結果、サービス産業全体の日米の労働生産性格差も拡」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+  - 「結果として、 製造業全体の労働生産性格差についても、97 年から 2017 年にかけて」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+  - 「今回の結果は、 こうした先端的テクノロジーのフロンティアである米国にさ」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+  - 「次に、 ドイツとの比較の結果を示す」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+  - 「2017 年の労働生産性比較の結果を示した図３から」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+- 検索結果の抜粋：
+  - 「産業別労働生産性水準の国際比較 2024 - jpc-net.jp — ベルの生産性」にブレイクダウンした上で、その動向を観察する。これまでも、滝澤(2016、2018、2020)(生産性レポート Vol.2、Vol.7、Vol.13 で公表)において、米国および主要先進国との労働生産性水準の産業別比較が行われてきた。本レポートでは、直近の生産性レポート Vol.13(滝澤(2020))の計測方法 ...」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
+  - 「ICOP | Related Projects | Groningen Growth and Development ... — Apr 23, 2026 · The ICOP project now covers about 30 countries in Asia, East and West Europe, and North and South America. Comparisons of manufacturing output and productivity, which are based on unit value ratio comparisons and disaggregated into 16 manufacturing branches, are available for almost all of these countries.」（https://www.rug.nl/ggdc/productivity/pr-projects/icop?lang=en）
+  - 「The ICOP Manufacturing Database: International Comparisons of ... — This article describes the ICOP (International Comparisons of Output and Productivity) project’s methodology for constructing industry-of-origin international comparisons of manufacturing output and productivity using unit value ratios (UVRs) derived from manufacturing censuses. It presents benchmark results for over 30 countries 」（https://csls.ca/ipm-archive/issue-3/the-icop-manufacturing-database-international-comparisons-of-productivity-levels/）
+  - 「University of Groningen Multilateral comparisons in the ICOP ... — To date, the ICOP project has undertaken a large number of bilateral comparisons spanning several benchmark years ranging from 1975 to 1997. The main focus of the ICOP work has been the comparison of manufacturing sector output and productivity. Detailed information from country censuses are used in obtaining the basic data for com」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
 
 ## 調査報道・経済報道の数字の書き方の欄（CJR The Audit・推計の出どころの名指し・非公開の数字の扱い・4-120）（CJR The Audit reporting estimates private company numbers attribution）
 - 文脈：裏取り

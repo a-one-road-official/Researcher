@@ -8,280 +8,8 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-11-09T22:19:21.524465+00:00",
+ "researched_at": "2026-12-01T09:42:18.903406+00:00",
  "evidence": {
-  "手順・やり方": [
-   {
-    "quote": "これらの品目については、価格変動を的確に指数に反映させるため、小売物価統計調査による価格のほか品目ごとに典型的な利用事例をモデルケースとするなどにより設定した計算式（モデル式）を用いて月々の指数を算出しています",
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "モデル式による指数の作成方法については、「2025年基準消費者物価指数の解説」の「",
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "付1 モデル品目の計算方法",
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "B-2 日本の消費者物価指数の作成方法は主要国と同じですか",
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "また、消費者物価指数に関する国際的なマニュアルとして「消費者物価指数マニュアル：概念と方法（",
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Consumer Price Index Manual : Concepts and Methods",
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "そこで、何らかの方法で持家世帯の住宅費用を測れないかという問題がでてきます",
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "上記のほかには、「モデル式効果」（モデル品目の計算方法の改定及び内部ウエイトの改定などの影響）や「品目改定効果」（指数に採用する品目の追加及び廃止などによる影響）があります（モデル品目については、",
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ウエイト効果やリセット効果などの影響の計算方法については、「",
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "「パソコン（ノート型）」について、タブレット端末による価格も取り込み",
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "消費者物価指数では、調査対象の入替えの際に、オーバーラップ法、容量比による換算、単回帰式を用いた換算、オプション・コスト法、インピュート法、直接比較などの中から適切な方法を選択し、品質調整を行っています",
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ヘドニック法とは品質調整に用いられる方法のひとつで、各製品の品質がこれを構成する複数の特性（性能）に分解でき、価格は性能によって決定されると考え、これらの諸特性（例えば、パソコンなら記憶容量、メモリ容量、ディスプレイサイズなど）と各製品の価格との関係を、重回帰分析という統計的手法で解析することにより、製品間の価格差のうち品質に起因する部分を計量的に把握しようとする手法です",
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "消費者物価指数では、品質向上が著しく製品サイクルが極めて短いテレビ、パソコン及びカメラについて、品質調整済みの価格変動をヘドニック法により直接求める方法を採用しています",
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "具体的な計算方法については、「2025年基準消費者物価指数の解説」の「",
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "G-6 価格調査の対象となる商品の選定方法について、アメリカは日本と異なる方法を採用していると聞きましたが、日本の選定方法は諸外国と異なっているのですか",
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "公表時期や統計データの入手方法、照会先について教えてください",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "1-2. 公表時期や統計データの入手方法、照会先について教えてください",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "1-3. 指数の作成方法について教えてください",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "（a）市況性が強い品目における補完方法（前月比補完）",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "（b）価格変動に季節性が強い品目における補完方法（前年比補完）",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "「企業物価指数」、「企業向けサービス価格指数」、「製造業部門別投入・産出物価指数」では、速報の指数計算後に利用可能となった情報がある場合、以下の訂正方法に基づいて、指数に反映しています",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "なお、各指数の訂正方法については、2021年4月（3月速報公表時）より、見直しを行っています",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "接続指数における「年間（暦年・年度）指数」、「前年比」等の算出方法については、",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "なお、調査価格を入れ替える際は、品質調整方法についても検討しています",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "日本銀行で作成している物価指数では、現在、以下の9種類の品質調整方法を採用しています",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "新旧調査価格の品質差は無視しうると判断し、新旧調査価格の価格差をそのまま「純粋な価格変動分」として処理する方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "同一時点における新旧調査価格の価格差をすべて「品質変化による価格変動分」として処理する方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "同一数量・容量で比較した新旧調査価格の価格差を「純粋な価格変動分」として処理する方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "調査先企業からヒアリングした新旧調査価格の品質変化に要したコスト相当分を「品質変化による価格変動分」とみなし、新旧調査価格の価格差の残りを「純粋な価格変動分」として処理する方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "新旧商品の諸特性の変化から「品質変化による価格変動分」を回帰方程式により定量的に推定し、残り部分を「純粋な価格変動分」として処理する方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "準数量と相殺されており、 右辺の総和型におけるpi0 と比較時における実際の価格の違",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この方式は国連の IIP マニュアルでも推奨方法の一つとされており、ア",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "しかし、その方法はそれぞれの指数で様々な形で行われており、特に採",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "用系列の基礎データの収集方法は各指数の間で全く異なっています",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "このように、それぞれの指数の基礎データの収集方法が違っているのは、データの",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "は消費額について全体に関する価格を把握しなくても、特定の典型的な数値を観察す",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "の店舗の特定の期日の価格でその典型的な数値を得ることができるのに対し、数量調",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "そのやり方は、先ほどのローレンツ曲線の際の理論に準",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "うかの見当をつけ、過去のデータによって検証してみる以外に方法はありません",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "その方法としては、",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "② 着工と完工予定を調査し、何らかの方法でそれを月別に配分する",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "目には同一名称で呼ばれる製品であっても、様々な銘柄や型式があるため、生産様式",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "一般的には受注製品で型式等が特定できない大型の設備機械が中心であり、トン数を",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "したがって、機能変化、新型製品、複合製品等の品質変化の問題が典",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ここでは生産・出荷・在庫指数のそれぞれのウェイト作成の具体的手順について述べ",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
   "失敗・落とし穴": [
    {
     "quote": "は以下のとおりでした（ただし、比較する月ごとにこれらの影響の大きさは異なりますので御注意ください",
@@ -1003,135 +731,432 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "これらの品目については、価格変動を的確に指数に反映させるため、小売物価統計調査による価格のほか品目ごとに典型的な利用事例をモデルケースとするなどにより設定した計算式（モデル式）を用いて月々の指数を算出しています",
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "モデル式による指数の作成方法については、「2025年基準消費者物価指数の解説」の「",
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "付1 モデル品目の計算方法",
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "B-2 日本の消費者物価指数の作成方法は主要国と同じですか",
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "また、消費者物価指数に関する国際的なマニュアルとして「消費者物価指数マニュアル：概念と方法（",
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Consumer Price Index Manual : Concepts and Methods",
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "そこで、何らかの方法で持家世帯の住宅費用を測れないかという問題がでてきます",
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "上記のほかには、「モデル式効果」（モデル品目の計算方法の改定及び内部ウエイトの改定などの影響）や「品目改定効果」（指数に採用する品目の追加及び廃止などによる影響）があります（モデル品目については、",
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ウエイト効果やリセット効果などの影響の計算方法については、「",
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "「パソコン（ノート型）」について、タブレット端末による価格も取り込み",
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "消費者物価指数では、調査対象の入替えの際に、オーバーラップ法、容量比による換算、単回帰式を用いた換算、オプション・コスト法、インピュート法、直接比較などの中から適切な方法を選択し、品質調整を行っています",
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ヘドニック法とは品質調整に用いられる方法のひとつで、各製品の品質がこれを構成する複数の特性（性能）に分解でき、価格は性能によって決定されると考え、これらの諸特性（例えば、パソコンなら記憶容量、メモリ容量、ディスプレイサイズなど）と各製品の価格との関係を、重回帰分析という統計的手法で解析することにより、製品間の価格差のうち品質に起因する部分を計量的に把握しようとする手法です",
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "消費者物価指数では、品質向上が著しく製品サイクルが極めて短いテレビ、パソコン及びカメラについて、品質調整済みの価格変動をヘドニック法により直接求める方法を採用しています",
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "具体的な計算方法については、「2025年基準消費者物価指数の解説」の「",
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "G-6 価格調査の対象となる商品の選定方法について、アメリカは日本と異なる方法を採用していると聞きましたが、日本の選定方法は諸外国と異なっているのですか",
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "公表時期や統計データの入手方法、照会先について教えてください",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "1-2. 公表時期や統計データの入手方法、照会先について教えてください",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "1-3. 指数の作成方法について教えてください",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "（a）市況性が強い品目における補完方法（前月比補完）",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "（b）価格変動に季節性が強い品目における補完方法（前年比補完）",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "「企業物価指数」、「企業向けサービス価格指数」、「製造業部門別投入・産出物価指数」では、速報の指数計算後に利用可能となった情報がある場合、以下の訂正方法に基づいて、指数に反映しています",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "なお、各指数の訂正方法については、2021年4月（3月速報公表時）より、見直しを行っています",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "接続指数における「年間（暦年・年度）指数」、「前年比」等の算出方法については、",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "なお、調査価格を入れ替える際は、品質調整方法についても検討しています",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "日本銀行で作成している物価指数では、現在、以下の9種類の品質調整方法を採用しています",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "新旧調査価格の品質差は無視しうると判断し、新旧調査価格の価格差をそのまま「純粋な価格変動分」として処理する方法",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "同一時点における新旧調査価格の価格差をすべて「品質変化による価格変動分」として処理する方法",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "同一数量・容量で比較した新旧調査価格の価格差を「純粋な価格変動分」として処理する方法",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "調査先企業からヒアリングした新旧調査価格の品質変化に要したコスト相当分を「品質変化による価格変動分」とみなし、新旧調査価格の価格差の残りを「純粋な価格変動分」として処理する方法",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "新旧商品の諸特性の変化から「品質変化による価格変動分」を回帰方程式により定量的に推定し、残り部分を「純粋な価格変動分」として処理する方法",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "準数量と相殺されており、 右辺の総和型におけるpi0 と比較時における実際の価格の違",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "この方式は国連の IIP マニュアルでも推奨方法の一つとされており、ア",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "しかし、その方法はそれぞれの指数で様々な形で行われており、特に採",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "用系列の基礎データの収集方法は各指数の間で全く異なっています",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "このように、それぞれの指数の基礎データの収集方法が違っているのは、データの",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "は消費額について全体に関する価格を把握しなくても、特定の典型的な数値を観察す",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "の店舗の特定の期日の価格でその典型的な数値を得ることができるのに対し、数量調",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "そのやり方は、先ほどのローレンツ曲線の際の理論に準",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "うかの見当をつけ、過去のデータによって検証してみる以外に方法はありません",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "その方法としては、",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "② 着工と完工予定を調査し、何らかの方法でそれを月別に配分する",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "目には同一名称で呼ばれる製品であっても、様々な銘柄や型式があるため、生産様式",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "一般的には受注製品で型式等が特定できない大型の設備機械が中心であり、トン数を",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "したがって、機能変化、新型製品、複合製品等の品質変化の問題が典",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ここでは生産・出荷・在庫指数のそれぞれのウェイト作成の具体的手順について述べ",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "url": "https://bingquizzes.com/bing-homepage-quiz-today/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
+    "url": "http://www.bingweeklyquiz.com/bing-homepage-quiz/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://bingquiz.com/bing-homepage-quiz/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "url": "https://bingquizzes.com/bing-homepage-quiz-today/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bingquiz.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://studiode.azurewebsites.net/web/trivia/v2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://knowyourmeme.com/memes/elongated-muskrat",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trending.knowyourmeme.com/editorials/collections/25-boomer-humor-jokes-that-are-actually-good",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://knowyourmeme.com/memes/nice-guys",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trending.knowyourmeme.com/editorials/guides/why-are-people-editing-kylian-mbappe-as-a-dictator-the-viral-dictator-mbappe-nickname-and-memes-explained",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://knowyourmeme.com/memes/fuckboy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://knowyourmeme.com/memes/subcultures/super-mario",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/2026_Wimbledon_Championships_%E2%80%93_Day-by-day_summaries",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wimbledon.com/en_GB/draws/draws",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://note.com/tatsuya_sabato/n/nb0e5450a0325",
+    "url": "https://www.wtatennis.com/tournaments/904/the-championships-wimbledon/2026/draws",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000329.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://inochinotoride.org/pricedisguise/q10.php",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.pref.miyazaki.lg.jp/documents/37882/37882_20180725101913-1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000300669",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.stat.go.jp/naruhodo/7_shurui/chousatoukei.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000480850.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.stat.go.jp/data/guide/pdf/guideline.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.meti.go.jp/meti_lib/report/2021FY/000102.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.esri.cao.go.jp/jp/sna/data/sna_ronbun/pdf/sna_ronbun021.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.esri.cao.go.jp/jp/sna/data/reference1/sakusei_top.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jstage.jst.go.jp/article/papaios/30/1/30_21/_pdf/-char/ja",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.stat.go.jp/data/cpi/2025/sokyu.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.esri.cao.go.jp/jp/esri/about/statistical_reform/main.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000615894.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.worldeconomics.com/Concepts/BaseYears/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/114946-how-can-i-rescale-a-series-to-a-different-base-yea",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://economicsfromthetopdown.com/2019/04/29/real-gdp-the-flawed-metric-at-the-heart-of-macroeconomics/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.boj.or.jp/en/research/wps_rev/ec/data/rkt03e02.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://economics.stackexchange.com/questions/5025/how-do-i-change-the-base-year-of-real-gdp-using-the-gdp-deflator-and-nominal-gdp",
+    "url": "https://www.livetennis.com/tournaments/wimbledon/wimbledon-2026-draw",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://www.federalreserve.gov/pubs/feds/2000/200035/200035pap.pdf",
+    "url": "https://tennistale.com/tournaments/atp/2026/wimbledon",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lou_Rawls",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://m.imdb.com/name/nm0712675/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://news.amomama.com/280250-lou-rawls-funeral-was-almost-disrupted-d.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.today.com/news/singer-lou-rawls-dies-cancer-72-2D80556275",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.britannica.com/biography/Lou-Rawls",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.notablebiographies.com/newsmakers2/2007-Pu-Z/Rawls-Lou.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reproducibility",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.isixsigma.com/methodology/repeatability-vs-reproducibility-whats-the-difference/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nature.com/articles/s41591-026-04667-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMms2607020",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.news-medical.net/life-sciences/What-is-Reproducibility.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5778115/",
+    "status": "ok",
+    "method": "http"
    }
   ]
  },
@@ -1139,134 +1164,155 @@
   {
    "query": "加工統計・推計値の再現性（加工方法の公表・第三者が作り直せるか）と、物価指数・基準年の違う実質系列をつなぐときの注意（統計の利用者・エコノミストの書き手） site:note.com",
    "results": [
-    "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "https://note.com/tatsuya_sabato/n/nb0e5450a0325",
-    "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000329.html",
-    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
-    "https://www.pref.miyazaki.lg.jp/documents/37882/37882_20180725101913-1.pdf",
-    "https://inochinotoride.org/pricedisguise/q10.php",
-    "https://www.stat.go.jp/data/cpi/2025/sokyu.html",
-    "https://note.com/great_chimp5478/n/n6f109b868684"
+    "https://bingquizzes.com/bing-homepage-quiz-today/",
+    "http://www.bingweeklyquiz.com/bing-homepage-quiz/",
+    "https://bingquiz.com/bing-homepage-quiz/",
+    "https://bingquizzes.com/bing-homepage-quiz/",
+    "https://bingquiz.org/",
+    "http://studiode.azurewebsites.net/web/trivia/v2/",
+    "https://bingquiz.popularnowonbing.com/bing-homepage-quiz/",
+    "https://binghomequiz.com/",
+    "https://bing.weeklyquiz.net/bing-homepage-quiz-today/",
+    "https://www.bing.com/videos/riverview/relatedvideo?q=Bing+homepage+quiz&ajaxhist=0"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
    "n_hits": 16
   },
   {
    "query": "加工統計・推計値の再現性（加工方法の公表・第三者が作り直せるか）と、物価指数・基準年の違う実質系列をつなぐときの注意（統計の利用者・エコノミストの書き手） note",
    "results": [
-    "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "https://note.com/tatsuya_sabato/n/nb0e5450a0325",
-    "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000329.html",
-    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
-    "https://inochinotoride.org/pricedisguise/q10.php",
-    "https://www.pref.miyazaki.lg.jp/documents/37882/37882_20180725101913-1.pdf",
-    "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000300669",
-    "https://www.stat.go.jp/naruhodo/7_shurui/chousatoukei.html"
+    "https://knowyourmeme.com/memes/elongated-muskrat",
+    "https://trending.knowyourmeme.com/editorials/collections/25-boomer-humor-jokes-that-are-actually-good",
+    "https://knowyourmeme.com/memes/nice-guys",
+    "https://trending.knowyourmeme.com/editorials/guides/why-are-people-editing-kylian-mbappe-as-a-dictator-the-viral-dictator-mbappe-nickname-and-memes-explained",
+    "https://knowyourmeme.com/memes/fuckboy",
+    "https://knowyourmeme.com/memes/subcultures/super-mario",
+    "https://knowyourmeme.com/memes/nostalgia-critics-the-wall",
+    "https://knowyourmeme.com/memes/moons-haunted",
+    "https://knowyourmeme.com/memes/finland-does-not-exist",
+    "https://trending.knowyourmeme.com/editorials/guides/what-is-jestermaxxing-and-is-it-the-new-club-meta-the-viral-looksmaxxing-and-incel-slang-term-explained"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 18
+   "n_hits": 10
   },
   {
    "query": "加工統計・推計値の再現性（加工方法の公表・第三者が作り直せるか）と、物価指数・基準年の違う実質系列をつなぐときの注意（統計の利用者・エコノミストの書き手） やり方",
    "results": [
-    "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "https://note.com/tatsuya_sabato/n/nb0e5450a0325",
-    "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000329.html",
-    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
-    "https://inochinotoride.org/pricedisguise/q10.php",
-    "https://www.pref.miyazaki.lg.jp/documents/37882/37882_20180725101913-1.pdf",
-    "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000300669",
-    "https://www.stat.go.jp/naruhodo/7_shurui/chousatoukei.html"
+    "https://en.wikipedia.org/wiki/2026_Wimbledon_Championships_–_Day-by-day_summaries",
+    "https://www.wimbledon.com/en_GB/draws/draws",
+    "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+    "https://www.wtatennis.com/tournaments/904/the-championships-wimbledon/2026/draws",
+    "https://www.livetennis.com/tournaments/wimbledon/wimbledon-2026-draw",
+    "https://tennistale.com/tournaments/atp/2026/wimbledon",
+    "https://www.espn.com/tennis/wimbledon/bracket/_/season/2026",
+    "https://slamwatch.com/tournaments/wimbledon/draw/",
+    "https://www.worldtennismagazine.com/wimbledon-2026-draw-analysis-everything-you-need-to-know/",
+    "https://www.tennistv.com/tournaments/540_2026/wimbledon/draws"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing",
+    "ddgs:google"
    ],
    "n_hits": 16
   },
   {
    "query": "加工統計・推計値の再現性（加工方法の公表・第三者が作り直せるか）と、物価指数・基準年の違う実質系列をつなぐときの注意（統計の利用者・エコノミストの書き手） 事例",
    "results": [
-    "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "https://note.com/tatsuya_sabato/n/nb0e5450a0325",
-    "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000329.html",
-    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
-    "https://www.pref.miyazaki.lg.jp/documents/37882/37882_20180725101913-1.pdf",
-    "https://inochinotoride.org/pricedisguise/q10.php",
-    "https://www.stat.go.jp/data/cpi/2025/sokyu.html",
-    "https://www.stat.go.jp/naruhodo/7_shurui/chousatoukei.html"
+    "https://en.m.wikipedia.org/wiki/Lou_Rawls",
+    "https://www.youtube.com/playlist?list=PLlKQQa8mCl34qvB94eEq_wTLxBqxfWITo",
+    "https://m.imdb.com/name/nm0712675/",
+    "https://news.amomama.com/280250-lou-rawls-funeral-was-almost-disrupted-d.html",
+    "https://m.youtube.com/watch?v=BUh3Hj2-cCo",
+    "https://www.today.com/news/singer-lou-rawls-dies-cancer-72-2D80556275",
+    "https://www.britannica.com/biography/Lou-Rawls",
+    "https://www.notablebiographies.com/newsmakers2/2007-Pu-Z/Rawls-Lou.html",
+    "https://m.imdb.com/name/nm0712675/bio/",
+    "https://www.findagrave.com/memorial/12907764/lou-rawls"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 18
+   "n_hits": 10
   },
   {
    "query": "reproducibility of derived statistics deflator base year linking real series pitfalls",
    "results": [
-    "https://www.worldeconomics.com/Concepts/BaseYears/",
-    "https://datahelpdesk.worldbank.org/knowledgebase/articles/114946-how-can-i-rescale-a-series-to-a-different-base-yea",
-    "http://economicsfromthetopdown.com/2019/04/29/real-gdp-the-flawed-metric-at-the-heart-of-macroeconomics/",
-    "https://www.boj.or.jp/en/research/wps_rev/ec/data/rkt03e02.pdf",
-    "https://economics.stackexchange.com/questions/5025/how-do-i-change-the-base-year-of-real-gdp-using-the-gdp-deflator-and-nominal-gdp",
-    "https://www.federalreserve.gov/pubs/feds/2000/200035/200035pap.pdf",
-    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2306117",
-    "https://nap.nationalacademies.org/resource/25303/Reproducibility%20in%20Economics.pdf",
-    "https://www.nber.org/system/files/working_papers/w35382/w35382.pdf",
-    "https://en.wikipedia.org/wiki/Chained_volume_series"
+    "https://en.wikipedia.org/wiki/Reproducibility",
+    "https://www.isixsigma.com/methodology/repeatability-vs-reproducibility-whats-the-difference/",
+    "https://www.nature.com/articles/s41591-026-04667-1",
+    "https://www.nejm.org/doi/full/10.1056/NEJMms2607020",
+    "https://www.news-medical.net/life-sciences/What-is-Reproducibility.aspx",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5778115/",
+    "https://datamanagement.hms.harvard.edu/collect-analyze/reproducibility",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11940819/",
+    "https://plato.stanford.edu/entries/scientific-reproducibility/",
+    "https://www.nature.com/articles/s41467-024-54614-2"
    ],
    "engines": [
-    "ddgs:google",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 10
   },
   {
    "query": "site:note.com 加工統計・推計値の再現性（加工方法の公表・第三者が作り直せるか）と、物価指数・基準年の違う実質系列をつなぐときの注意（統計の利用者・エコノミストの書き手）",
-   "results": [
-    "https://note.com/ocaml/n/nb4b3368f1c7a",
-    "https://note.com/stats47/n/naf04e81afb7b",
-    "https://note.com/chuosogolpc/n/n6a29ef8287ef",
-    "https://note.com/hide_sekihara/n/nc406738de242",
-    "https://note.com/kamokita/n/n716c2b1df7ea",
-    "https://note.com/great_chimp5478/n/n6f109b868684",
-    "https://note.com/apt_daisy823/n/nb6c486c51eff",
-    "https://note.com/kamokita/n/n88b50d2c5719"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 8
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:x.com 加工統計・推計値の再現性（加工方法の公表・第三者が作り直せるか）と、物価指数・基準年の違う実質系列をつなぐときの注意（統計の利用者・エコノミストの書き手）",
    "results": [
-    "https://x.com/kataokagoushi/status/2068502116935794982",
-    "https://x.com/toushitsuuyaku/status/2107306404621029732",
-    "https://x.com/the_last_leaf/status/2040301622165917975",
-    "https://x.com/Zoukers/status/2094749354544558260",
-    "https://x.com/shinjukuacc/status/1938462294314262937",
-    "https://x.com/genkuroki/status/2059924018304786534",
-    "https://x.com/Nagapiii/status/2100396398277730466"
+    "https://www.meteomedia.com/fr/ville/ca/quebec/tingwick/actuelle",
+    "https://www.meteomedia.com/fr/ville/ca/quebec/boucherville/actuelle",
+    "https://www.meteomedia.com/fr/ville/ca/quebec/montreal/7-jours",
+    "https://www.meteomedia.com/fr/ville/ca/quebec/matane/actuelle",
+    "https://www.meteomedia.com/fr/ville/ca/quebec/riviere-du-loup/actuelle",
+    "https://www.meteomedia.com/fr/ville/ca/quebec/salaberry-de-valleyfield/actuelle",
+    "https://www.meteomedia.com/fr/ville/ca/quebec/chambly/actuelle",
+    "https://www.meteomedia.com/fr/ville/ca/ontario/toronto/actuelle",
+    "https://www.meteomedia.com/fr/ville/ca/quebec/quebec/uv",
+    "https://www.meteomedia.com/fr/ville/ca/quebec/sherbrooke/7-jours"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com 加工統計・推計値の再現性（加工方法の公表・第三者が作り直せるか）と、物価指数・基準年の違う実質系列をつなぐときの注意（統計の利用者・エコノミストの書き手）",
+   "results": [
+    "https://www.track-trace.com/",
+    "https://connect.track-trace.com/intro",
+    "https://www.track-trace.com/products",
+    "https://www.track-trace.com/help",
+    "https://www.track-trace.com/guides/how-to-track",
+    "https://www.track-trace.com/post",
+    "https://www.track-trace.com/guides/how-to-track-postal-shipments",
+    "https://touch.track-trace.com/express",
+    "https://www.track-trace.com/mobiletracking",
+    "https://www.track-trace.com/my"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 加工統計・推計値の再現性（加工方法の公表・第三者が作り直せるか）と、物価指数・基準年の違う実質系列をつなぐときの注意（統計の利用者・エコノミストの書き手）",
+   "results": [
+    "https://sattamatka-in.com/",
+    "https://mydpboss.com/",
+    "https://satta-king-fast.com/up-king/satta-result-chart/ui/",
+    "https://sattamatka.tips/",
+    "https://satta-matkaz.com/",
+    "https://www.sattalivity.com/",
+    "https://dpbossss.net/"
    ],
    "engines": [
     "ddgs:bing"
@@ -1274,101 +1320,67 @@
    "n_hits": 7
   },
   {
-   "query": "site:linkedin.com 加工統計・推計値の再現性（加工方法の公表・第三者が作り直せるか）と、物価指数・基準年の違う実質系列をつなぐときの注意（統計の利用者・エコノミストの書き手）",
+   "query": "加工統計・推計値の再現性（加工方法の公表・第三者が作り直せるか）と、物価指数・基準年の違う実質系列をつなぐときの注意（統計の利用者・エコノミストの書き手） note 社長",
    "results": [
-    "https://jp.linkedin.com/pulse/repeatability-vs-reproducibility-key-differences-baoqc?tl=ja",
-    "https://www.linkedin.com/pulse/データの正規性確認不良データのバラつきを科学的に評価する実験計画法を実践する前に知っておくべき統計的思考-鈴木-xjnbc/",
-    "https://jp.linkedin.com/pulse/statistical-analysis-formal-problem-solving-tools-enhancing-chopra-bgxkc?tl=ja",
-    "https://jp.linkedin.com/in/謙人-坂井-a01629342",
-    "https://jp.linkedin.com/posts/yutaka-takemoto-4215a389_研究実験は再現性をとることが重要-生物が対象だと結果がブレることが多い-生物統計学-activity-7351238233898278912-SKYT",
-    "https://jp.linkedin.com/pulse/reproducibility-replicability-robustness-research-why-schweinberger-iwhie?tl=ja",
-    "https://jp.linkedin.com/pulse/reproducibility-biomedical-research-traceability-systems-francis-osei-kvtee?tl=ja"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:facebook.com 加工統計・推計値の再現性（加工方法の公表・第三者が作り直せるか）と、物価指数・基準年の違う実質系列をつなぐときの注意（統計の利用者・エコノミストの書き手）",
-   "results": [
-    "https://www.facebook.com/maffjapan/posts/令和2年水産加工統計調査結果をお知らせします1-食用加工品生産量焼味付のりを除くは143万6880ｔで前年に比べ７減少しました主な加工種類別の生産量は以下のとお/4298664780218782/",
-    "https://www.facebook.com/ibaraki.tokei/posts/2023年経済構造実態調査製造業事業所調査茨城県結果を公表しました事業所数従業者数製造品出荷額等付加価値額などを従業者規模地域別市町村別などに集計しました詳細は/1014172224088803/",
-    "https://www.facebook.com/cascaobdt/posts/データ分析セミナー1月26日水の夜国立社会保障人口問題研究所の久井情在-氏を講師にお招きし将来推計人口の導き方読み解き方をテーマにセミナーを開催します久井氏は人/468100021687096/",
-    "https://www.facebook.com/maffjapan/posts/統計情報令和７年の漁業養殖業生産統計を公表しましたので概要を紹介します-令和７年の漁業養殖業の生産量は357万7400ｔで前年に比べて５万8800ｔ16減少しま/1468530048646536/",
-    "https://www.facebook.com/stat.japan/posts/7月22日総務省統計局からお知らせします人口推計2025年令和7年-7月1日現在概算値〇総人口は1億2330万人で前年同月に比べ68万人の減少人口推計2025年/1166148942215799/",
-    "https://www.facebook.com/maffjapan/posts/統計情報令和6年度野生鳥獣資源利用実態調査結果を公表しましたので概要を紹介します1-ジビエ利用量食肉処理施設が令和6年度に処理した野生鳥獣のジビエ利用量は267/1242396707926539/",
-    "https://www.facebook.com/hokensidou/posts/２５年の孤立死２万２２２２人前年比３６６人増内閣府推計-両手を組む高齢者写真はイメージ-内閣府は１４日２０２５年に誰にもみとられることなく孤立死した人が２万２２/1386912543433622/",
-    "https://www.facebook.com/naganokentokei/",
-    "https://www.facebook.com/JMPjpn/videos/gauge-rr-による計量値の測定システム分析/363486928490163/",
-    "https://www.facebook.com/kazuhiro.haraguchi/videos/科学は何故間違えるか仮説的数理統計と再現性検証を求められる科学との違いとは/1198578492233497/"
+    "https://www.bol.navy.mil/",
+    "https://www.reddit.com/r/wendys/comments/c9e90m/does_wendys_cook_their_burgers_to_order/",
+    "https://www.reddit.com/r/fastfood/comments/51noqg/why_do_wendys_burgers_taste_different_from_how/",
+    "https://www.reddit.com/r/burgers/comments/1d9vh01/mcdonalds_or_wendys/",
+    "https://www.reddit.com/r/wendys/comments/1906832/baked_potatoes/",
+    "https://www.reddit.com/r/wendys/comments/zv02lw/wendys_job_interview/",
+    "https://www.reddit.com/r/wendys/comments/186zkcx/why_is_wendys_so_bad/",
+    "https://www.reddit.com/r/wendys/comments/1dd7irs/bring_back_the_old_wendys/",
+    "https://www.reddit.com/r/unpopularopinion/comments/1demyri/dipping_fries_in_a_wendys_frosty_is_disgusting/",
+    "https://www.reddit.com/r/wendys/comments/108tvey/what_is_it_like_working_at_wendys/"
    ],
    "engines": [
     "ddgs:bing",
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
-   "n_hits": 13
-  },
-  {
-   "query": "加工統計・推計値の再現性（加工方法の公表・第三者が作り直せるか）と、物価指数・基準年の違う実質系列をつなぐときの注意（統計の利用者・エコノミストの書き手） note 社長",
-   "results": [
-    "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "https://note.com/tatsuya_sabato/n/nb0e5450a0325",
-    "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000329.html",
-    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
-    "https://www.pref.miyazaki.lg.jp/documents/37882/37882_20180725101913-1.pdf",
-    "https://inochinotoride.org/pricedisguise/q10.php",
-    "https://www.stat.go.jp/data/cpi/2025/sokyu.html",
-    "https://www.stat.go.jp/naruhodo/7_shurui/chousatoukei.html"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
+   "n_hits": 11
   },
   {
    "query": "加工統計・推計値の再現性（加工方法の公表・第三者が作り直せるか）と、物価指数・基準年の違う実質系列をつなぐときの注意（統計の利用者・エコノミストの書き手） X 投稿",
    "results": [
-    "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
-    "https://note.com/tatsuya_sabato/n/nb0e5450a0325",
-    "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000329.html",
-    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
-    "https://www.pref.miyazaki.lg.jp/documents/37882/37882_20180725101913-1.pdf",
-    "https://inochinotoride.org/pricedisguise/q10.php",
-    "https://www.stat.go.jp/data/cpi/2025/sokyu.html",
-    "https://www.meti.go.jp/meti_lib/report/2021FY/000102.pdf"
+    "https://helpwordle.com/wordle-answer/2026-09-03/",
+    "https://helpwordle.com/wordle-answer/2026-09-19/",
+    "https://helpwordle.com/start-words",
+    "https://helpwordle.com/wordle-answer/",
+    "https://helpwordle.com/",
+    "https://helpwordle.com/faq",
+    "https://helpwordle.com/wordle-answer/2026-08-29/",
+    "https://helpwordle.com/wordle-answer/2026-10-05/",
+    "https://helpwordle.com/5-letter-words/",
+    "https://helpwordle.com/wordle-answer/2026-10-21/"
    ],
    "engines": [
     "ddgs:bing",
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
    "n_hits": 20
   },
   {
    "query": "reproducibility of derived statistics deflator base year linking real series pitfalls site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/when-real-growth-outruns-nominal-why-indias-gdp-deflator-ganguly-7fdtc",
-    "https://pe.linkedin.com/posts/standard-a-097125a5_today-i-analyze-nigerias-gdp-deflator-for-activity-6729666361703849984-4jAo",
-    "https://pe.linkedin.com/pulse/reproducibility-problem-sciencewhats-scientist-do-part-stout/",
-    "https://www.linkedin.com/pulse/getting-real-gdp-why-india-must-fix-its-deflator-problem-ganguly-m6h9c",
-    "https://www.linkedin.com/advice/3/what-most-common-pitfalls-avoid-when-ensuring-reproducibility-ovlie",
-    "https://www.linkedin.com/pulse/understanding-avoiding-common-statistical-pitfalls-yashica-sharma-yzxme",
-    "https://www.linkedin.com/advice/3/how-do-you-adjust-nominal-variables-inflation-deflation"
+    "https://en.wikipedia.org/wiki/Reproducibility",
+    "https://www.isixsigma.com/methodology/repeatability-vs-reproducibility-whats-the-difference/",
+    "https://www.nature.com/articles/s41591-026-04667-1",
+    "https://www.nejm.org/doi/full/10.1056/NEJMms2607020",
+    "https://www.news-medical.net/life-sciences/What-is-Reproducibility.aspx",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5778115/",
+    "https://datamanagement.hms.harvard.edu/collect-analyze/reproducibility",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11940819/",
+    "https://plato.stanford.edu/entries/scientific-reproducibility/",
+    "https://www.nature.com/articles/s41467-024-54614-2"
    ],
    "engines": [
     "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 10
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 5,
+ "runs": 6,
  "first_researched_at": "2026-11-08T06:00:31.289687+00:00"
 }

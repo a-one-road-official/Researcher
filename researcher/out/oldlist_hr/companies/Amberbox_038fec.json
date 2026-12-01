@@ -1,0 +1,972 @@
+{
+ "name": "Amberbox",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T09:33:03.847298+00:00",
+ "official_url": "https://amberbox.lv/",
+ "identified_by": "search:ddgs:google:株式会社Amberbox",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Palīdz izvairīties no regulatīvām problēmām",
+    "url": "https://amberbox.lv/",
+    "pass": 1
+   },
+   {
+    "quote": "Mūsu tauku separatora kastes ir inovatīvs risinājums, kas jau tuvākajā nākotnē kļūs par obligātu prasību lielākajai daļai pārtikas ražotāju un ēdināšanas uzņēmumu. Tās palīdz ievērojami samazināt pārtikas eļļu un organisko atkritumu nonākšanu kanalizācijā, tādējādi mazinot piesārņojumu un negatīvo ietekmi uz vidi.",
+    "url": "https://amberbox.lv/",
+    "pass": 1
+   },
+   {
+    "quote": "Saņemt profesionālas atskaites par savāktajiem atkritumiem, kuras ērti integrēt gada pārskatos un ilgtspējas ziņojumos",
+    "url": "https://amberbox.lv/",
+    "pass": 1
+   },
+   {
+    "quote": "AmberBox piedāvā pilnu ilgtspējīgu pakalpojumu klāstu pārtikas nozarē strādājošiem uzņēmumiem. Mūsu risinājumi palīdz samazināt piesārņojumu, optimizēt atkritumu apsaimniekošanu un strādāt atbildīgāk pret vidi.",
+    "url": "https://amberbox.lv/",
+    "pass": 1
+   },
+   {
+    "quote": "Tehniskais atbalsts un problēmu novēršana",
+    "url": "https://amberbox.lv/",
+    "pass": 1
+   },
+   {
+    "quote": "Regulāru izvešanu vai pēc pieprasījuma",
+    "url": "https://amberbox.lv/",
+    "pass": 1
+   },
+   {
+    "quote": "Atbalstīt aprites ekonomiku",
+    "url": "https://amberbox.lv/",
+    "pass": 1
+   },
+   {
+    "quote": "Veicinātu izpratni par ilgtspēju",
+    "url": "https://amberbox.lv/",
+    "pass": 1
+   },
+   {
+    "quote": "Izstrādāt inovatīvus produktus, kas palīdz uzņēmumiem samazināt piesārņojumu, optimizēt procesus un atbildīgi pārvaldīt resursus.",
+    "url": "https://amberbox.lv/",
+    "pass": 1
+   },
+   {
+    "quote": "Juridiskā adrese: J. Čakstes prospekts 22A, Ogre, LV-5001",
+    "url": "https://amberbox.lv/",
+    "pass": 1
+   },
+   {
+    "quote": "Piedāvājam regulāru izvešanu vai savākšanu pēc pieprasījuma. Nodrošinām konteinerus un dokumentāciju. Viss process ir drošs, ērts un atbilstošs normatīviem.",
+    "url": "https://amberbox.lv/",
+    "pass": 1
+   },
+   {
+    "quote": "Vai varu nodot eļļu kā privātpersona?",
+    "url": "https://amberbox.lv/",
+    "pass": 1
+   },
+   {
+    "quote": "Šobrīd nē! Bet mēs pie tā strādajam, lai nākotnēarī privātpersonas varētu savāk un nodot eļļu.",
+    "url": "https://amberbox.lv/",
+    "pass": 1
+   },
+   {
+    "quote": "Visa savāktā eļļa tiek nodota otrreizējai pārstrādei mūsu partneriem – no tās tiek ražota biodegviela vai citi produkti, atkarībā no eļļas veida.",
+    "url": "https://amberbox.lv/",
+    "pass": 1
+   },
+   {
+    "quote": "Jā, mēs izsniedzam profesionālas atskaites, kuras var izmantot ilgtspējas un videspārskatos, kā arī gada atskaitēs.",
+    "url": "https://amberbox.lv/",
+    "pass": 1
+   },
+   {
+    "quote": "Mūsu risinājumi palīdz ievērot vides prasības, samazina resursu patēriņu un rada skaidru atskaites punktu jūsu ilgtspējīgas attīstības ceļā.",
+    "url": "https://amberbox.lv/",
+    "pass": 1
+   },
+   {
+    "quote": "Protecting life through",
+    "url": "https://amberbox.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Immediate and precise gunshot detection",
+    "url": "https://amberbox.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy and Data Security",
+    "url": "https://amberbox.com/",
+    "pass": 3
+   },
+   {
+    "quote": "No real-time audio transmitted, guaranteeing privacy",
+    "url": "https://amberbox.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We value your privacy",
+    "url": "https://amberbox.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AI Video Surveillance",
+    "url": "https://www.een.com/partner/amberbox/",
+    "pass": 3
+   },
+   {
+    "quote": "Remote Video Monitoring",
+    "url": "https://www.een.com/partner/amberbox/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Person & Vehicle Detection",
+    "url": "https://www.een.com/partner/amberbox/",
+    "pass": 3
+   },
+   {
+    "quote": "AmberBox integrates with the Eagle Eye platform through an API integration. The location of the AmberBox detectors are tied to the location of the Eagle Eye cameras. Should AmberBox detect a gunshot, the Eagle Eye platform will automatically annotate the event on the camera feed in that precise location, to view the perpetrator and real-time event data.",
+    "url": "https://www.een.com/partner/amberbox/",
+    "pass": 3
+   },
+   {
+    "quote": "AmberBox provides instant gunshot detection and notification in 3.6 seconds. Integration with Eagle Eye allows organizations to automatically pull the precise camera feeds of an active shooter situation. This combination delivers a real-time view of an incident, with no human intervention necessary, enabling a rapid response from police and building security.",
+    "url": "https://www.een.com/partner/amberbox/",
+    "pass": 3
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.een.com/partner/amberbox/",
+    "pass": 3
+   },
+   {
+    "quote": "This site is protected by reCAPTCHA and the Google",
+    "url": "https://www.een.com/partner/amberbox/",
+    "pass": 3
+   },
+   {
+    "quote": "Head of Marketing and Partnerships",
+    "url": "https://nyba.com/NYBA/NYBA/Profit_Solutions/Profit_Solutions_Product_Profiles/AmberBox.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "AmberBox delivers market leading indoor gunshot detection and response technology, developed to protect lives in an indoor active shooter incident, strengthening your bank’s security . By automating the emergency process, first responders arrive on scene faster, equipped with the vital information needed to contain threats and mitigate casualties.",
+    "url": "https://nyba.com/NYBA/NYBA/Profit_Solutions/Profit_Solutions_Product_Profiles/AmberBox.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Detect Gunshots Faster : Immediate and precise indoor gunshot detection and notification in under 3.6 seconds. Tri-factor authentication delivers maximum accuracy and protection from an active shooter threat.",
+    "url": "https://nyba.com/NYBA/NYBA/Profit_Solutions/Profit_Solutions_Product_Profiles/AmberBox.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Always Be In Control : Automatically link all key security personnel into a conference call with local police, and provide real-time situation notifications through SMS, email and the response platform, providing operational intelligence on rapidly evolving events.",
+    "url": "https://nyba.com/NYBA/NYBA/Profit_Solutions/Profit_Solutions_Product_Profiles/AmberBox.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Automate the Response : I ntegration with any security system vendor, respond immediately with pre-programmed security features anytime, anywhere. AmberBox is the only third generation gunshot detection technology on the market, incorporating a combination of percussion, infrared and machine learning sound, to reduce emergency response time by an average of 5 minutes and remove human error.",
+    "url": "https://nyba.com/NYBA/NYBA/Profit_Solutions/Profit_Solutions_Product_Profiles/AmberBox.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Want more information? Contact our Profit Solutions Division at 1-800-522-5607 or",
+    "url": "https://nyba.com/NYBA/NYBA/Profit_Solutions/Profit_Solutions_Product_Profiles/AmberBox.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "The Peak in Academics and Security | ProdataKey Blog",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "Discover PDK.io—ProdataKey’s advanced platform for seamless, on-the-go access control management on any device.",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "Choose from clamshell cards, printable prox cards, key fobs, stickers, bracelets, and even mobile & Bluetooth credentials.",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "PDK readers fit any credential application with Bluetooth, standard prox, vandal-proof, and keypad readers.",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "Additional products extend wireless range, power controllers, and test signal strength—all with security in mind.",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "At PDK, you’re more than an installer—you’re a partner. Our programs, products, & services are built to support your success.",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "Boost your installation skills with live access control coaching courses for partners—learn, improve, and serve customers better.",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "PDK's nationwide events bring integrators, distributors, and manufacturers together for top security training and networking.",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "Explore the ProdataKey Blog for expert insights, industry trends, and tips to enhance your access control and security knowledge.",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "Stay up to date on all the latest news from ProdataKey—from awards to new products, integration partners, and more.",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "Reach out to ProdataKey through phone, email, or our online resources. We want to hear from you!",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "ProdataKey (PDK) is a cloud-based, mobile-first access control company, known for its cutting-edge security solutions.",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "Vail Christian High School (VCHS) is Colorado’s top private Christian school, offering the best college preparatory program within Colorado’s vast mountain region. About 160 fortunate students in grades 9-12 learn, play, and pray in state-of-the-art facilities on a scenic, sprawling campus.",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "“Our school was built in 2006 with brass keys to lock all the doors. Over time, those keys have ended up all over the place, creating a security concern. Last year, we looked into having all the brass key locks refitted, and it became apparent that we could install an electronic system for close to the same price and gain a lot more features and control.”",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "Tom Kapala, CRL (Certified Registered Locksmith) and founder of Mountain Top Lock, was contracted to handle the project. The installed system combines ProdataKey’s PDK Mobile-First Access Control with AmberBox Universal Threat Detection to create an integrated, highly-effective technology solution.",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "“We’ve been concerned about what might happen if there were some sort of crime in town, which is located only about two miles away. If the perpetrator fled and headed our way, we needed a faster method to get into a lockdown mode. Especially in emergencies, we shouldn’t be running around checking doors to make sure they aren’t propped open.”",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "\"Because our readers feature keypads, I can issue a temporary PIN code that will stop working after a specified period.\"",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "The PIN keypads serve other purposes as well. Administrators can type in a code to initiate a lockdown, and first responders can then use a different code to override the lockdown to enter the building.",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "Vlaar says, \"We were particularly influenced by how seamlessly the platform integrates with PDK and establishes a connection with dispatch, as well as the many tools it provides to assist with response. The quality of information it provides is superior to other systems we looked at.\"",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "Vlaar says, “Remember, we are a private school. We don’t have the resources, like public schools, to employ our own campus police or have security guards monitoring the hallways. We do the best we can, but having this tighter connection with local law enforcement is very much appreciated.”",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "The PDK and AmberBox systems have been a game-changer for the school. Parents, teachers, students, tenants, and community members who use the building all appreciate the newfound convenience of electronic access. They know that their campus is safer and more secure than ever before.",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "Vlaar says, “The investment has already proven its worth. It’s absolutely revolutionized the way we control our campus. We’re looking forward to continuing to expand on it as budgets permit.”",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "Get the latest PDK news, upcoming live broadcasts, newly released product information, and the latest features on PDK products!",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "<b>Warning</b>: Use of undefined constant right - assumed 'right' (this will throw an Error in a future version of PHP) in <b>/home/seisec5/public_html/wp-content/themes/theme1745/header.php</b> on line <b>23</b><br />",
+    "url": "https://www.seisecure.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "Products | SEI Secure",
+    "url": "https://www.seisecure.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "Gallagher offers flexible, integrated access control solutions to meet your security and business requirements. Efficiently and reliably manage multiple access points to control risk, improve business efficiency, ensure business continuity and increase profitability. Intelligent data management keeps your information safe.",
+    "url": "https://www.seisecure.com/products/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Please use a business email address",
+    "url": "https://amberbox.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Always Be In Control : Automatically link all key security personnel into a conference call with local police, and provide real-time situation notifications through SMS, email and the response platform, providing operational intelligence on rapidly evolving events.",
+    "url": "https://nyba.com/NYBA/NYBA/Profit_Solutions/Profit_Solutions_Product_Profiles/AmberBox.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Reach out to ProdataKey through phone, email, or our online resources. We want to hear from you!",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "Please use a business email address",
+    "url": "https://amberbox.com/about/pricing",
+    "pass": 3
+   },
+   {
+    "quote": "AmberBox can immediately activate building security systems, such as access control, and alert personnel with SMS, email, and other notification methods. Real-time shooter or suspect location and data tracking can be viewed through the web or mobile platform.",
+    "url": "https://www.sf.gov/airport-gunshot-detection-solution-surveillance-impact-report",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Become a Certified Reseller",
+    "url": "https://www.een.com/partner/amberbox/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "AmberBox delivers market leading indoor gunshot detection and response technology, developed to protect lives in an indoor active shooter incident, strengthening your bank’s security . By automating the emergency process, first responders arrive on scene faster, equipped with the vital information needed to contain threats and mitigate casualties.",
+    "url": "https://nyba.com/NYBA/NYBA/Profit_Solutions/Profit_Solutions_Product_Profiles/AmberBox.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Perpetual warranty for the lifetime of the subscription",
+    "url": "https://amberbox.com/about/pricing",
+    "pass": 3
+   },
+   {
+    "quote": "AmberBox Gunshot Detection Revenue 2024: $6M Est.",
+    "url": "https://getlatka.com/companies/amberbox.com",
+    "pass": 3
+   },
+   {
+    "quote": "AmberBox Gunshot Detection revenue",
+    "url": "https://getlatka.com/companies/amberbox.com",
+    "pass": 3
+   },
+   {
+    "quote": "AmberBox Gunshot Detection has not published its revenue. GetLatka estimates it at about $6M a year (June 2024).",
+    "url": "https://getlatka.com/companies/amberbox.com",
+    "pass": 3
+   },
+   {
+    "quote": "AmberBox Gunshot Detection CEO, founders & employees",
+    "url": "https://getlatka.com/companies/amberbox.com",
+    "pass": 3
+   },
+   {
+    "quote": "James Popper founded AmberBox Gunshot Detection in 2015 and runs it as CEO. AmberBox Gunshot Detection had 44 employees (January 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/amberbox.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is AmberBox Gunshot Detection's revenue?",
+    "url": "https://getlatka.com/companies/amberbox.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates AmberBox Gunshot Detection's revenue at about",
+    "url": "https://getlatka.com/companies/amberbox.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does AmberBox Gunshot Detection have?",
+    "url": "https://getlatka.com/companies/amberbox.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees in January 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/amberbox.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/amberbox.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/amberbox.com",
+    "pass": 3
+   },
+   {
+    "quote": "By automating the emergency notification process, first responders arrive on scene faster, equipped with the vital information needed to contain threats and mitigate casualties. AmberBox provides for immediate and accurate response from internal security and law enforcement teams.",
+    "url": "https://www.sf.gov/airport-gunshot-detection-solution-surveillance-impact-report",
+    "pass": 3
+   },
+   {
+    "quote": "Data is housed in servers located in secured areas that are only accessible by approved and badged employees. Cloud access to data is administered by Airport badged employees with access to cloud services that enables continuous monitoring of the Airport account activity.",
+    "url": "https://www.sf.gov/airport-gunshot-detection-solution-surveillance-impact-report",
+    "pass": 3
+   },
+   {
+    "quote": "# of employees (per Job Classification)",
+    "url": "https://www.sf.gov/airport-gunshot-detection-solution-surveillance-impact-report",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AmberBox Indoor Gunshot Detection & Instant Notification — AmberBox Indoor Gunshot Detection & Instant Notification AmberBox https://amberbox.com",
+    "url": "https://amberbox.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AmberBox | Eagle Eye Networks — AmberBox | Eagle Eye Networks Eagle Eye Networks https://www.een.com > ... > Education",
+    "url": "https://www.een.com/partner/amberbox/",
+    "pass": 3
+   },
+   {
+    "quote": "AmberBox Gunshot Detection - LinkedIn — AmberBox Gunshot Detection - LinkedIn LinkedIn https://www.linkedin.com > amberbox",
+    "url": "https://www.linkedin.com/company/amberbox",
+    "pass": 3
+   },
+   {
+    "quote": "AmberBox - NYBA — AmberBox - NYBA NYBA https://nyba.com > NYBA > AmberBox",
+    "url": "https://nyba.com/NYBA/NYBA/Profit_Solutions/Profit_Solutions_Product_Profiles/AmberBox.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "The New AmberBox Detection System - Porterville College — The New AmberBox Detection System - Porterville College Porterville College https://www.portervillecollege.edu > a...",
+    "url": "https://www.portervillecollege.edu/pc-news/amber_box.html",
+    "pass": 3
+   },
+   {
+    "quote": "Gunshot Detection System Pricing and Plans - AmberBox — Gunshot Detection System Pricing and Plans - AmberBox AmberBox https://amberbox.com > about > pricing",
+    "url": "https://amberbox.com/about/pricing",
+    "pass": 3
+   },
+   {
+    "quote": "Amberbox 2026 Company Profile - PitchBook — Amberbox 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/164348-83",
+    "pass": 3
+   },
+   {
+    "quote": "Amberbox Gunshot Detection - Crunchbase Company Profile ... — Amberbox Gunshot Detection - Crunchbase Company Profile ... Crunchbase https://www.crunchbase.com > amber...",
+    "url": "https://www.crunchbase.com/organization/amberbox",
+    "pass": 3
+   },
+   {
+    "quote": "AmberBox Gunshot Detection Revenue 2024: $6M Est. — AmberBox Gunshot Detection Revenue 2024: $6M Est. GetLatka https://getlatka.com > amberbox",
+    "url": "https://getlatka.com/companies/amberbox.com",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "PDK's nationwide events bring integrators, distributors, and manufacturers together for top security training and networking.",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "Wireless Lockdowns - Not Mechanical Breakdowns | Case Study",
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "pass": 3
+   },
+   {
+    "quote": "Gunshot detection solutions are used by other governmental entities, including Airports, for similar purposes.",
+    "url": "https://www.sf.gov/airport-gunshot-detection-solution-surveillance-impact-report",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AmberBox Gunshot Detection - LinkedIn AmberBox Gunshot Detection - LinkedIn LinkedIn https://www.linkedin.com > amberbox",
+    "url": "https://www.linkedin.com/company/amberbox",
+    "pass": 3
+   },
+   {
+    "quote": "James Popper - CEO at AmberBox Gunshot Detection - LinkedIn James Popper - CEO at AmberBox Gunshot Detection - LinkedIn LinkedIn https://www.linkedin.com > jamespop...",
+    "url": "https://www.linkedin.com/in/jamespopper",
+    "pass": 3
+   },
+   {
+    "quote": "Trevor Clegg - AmberBox Gunshot Detection - LinkedIn Trevor Clegg - AmberBox Gunshot Detection - LinkedIn LinkedIn https://www.linkedin.com > trevorclegg",
+    "url": "https://www.linkedin.com/in/trevorclegg",
+    "pass": 3
+   },
+   {
+    "quote": "James Viotto - Senior Project Manager at AmberBox Gunshot ... James Viotto - Senior Project Manager at AmberBox Gunshot ... LinkedIn https://www.linkedin.com > james-vio...",
+    "url": "https://www.linkedin.com/in/james-viotto",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AmberBox Gunshot Detection | San Francisco CA - Facebook AmberBox Gunshot Detection | San Francisco CA - Facebook Facebook https://www.facebook.com > ... > Defense Company",
+    "url": "https://www.facebook.com/AmberBoxGunshotDetection/",
+    "pass": 3
+   },
+   {
+    "quote": "Active shooter demo at Rhinoxrg - Facebook Active shooter demo at Rhinoxrg - Facebook Facebook https://www.facebook.com > posts > amberbox-active-sho...",
+    "url": "https://www.facebook.com/rhinoxresearchgroupowner/posts/amberbox-active-shooter-demo-with-rhinox-research-group-at-goodwill-industries-o/1533082857225669/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://amberbox.lv/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://amberbox.lv/images/icons8-partnership-100-1.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.goo-net.com/magazine/newmodel/imported-car/71158/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://bestcarweb.jp/feature/column/1441363",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nepagene.jp/product_category/drug-delivery-and-transfection",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.akuvox.com/newsDisp?aid=8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgent.net/plus/list/keyword/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alpc.tokyo/pages/business-d2c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=RJgCqiSOwgs",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://products.sint.co.jp/siob/price/distributor",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amberbox.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.een.com/partner/amberbox/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/amberbox",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nyba.com/NYBA/NYBA/Profit_Solutions/Profit_Solutions_Product_Profiles/AmberBox.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seisecure.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.usitc.gov/publications/332/pub3519.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.linkedin.com/in/steven-yarbrough-46b93893",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://amberbox.com/about/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intermedia.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/164348-83",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/amberbox",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/amberbox.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sf.gov/airport-gunshot-detection-solution-surveillance-impact-report",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/amberbox",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/jamespopper",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/trevorclegg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/james-viotto",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AmberBoxGunshotDetection/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rhinoxresearchgroupowner/posts/amberbox-active-shooter-demo-with-rhinox-research-group-at-goodwill-industries-o/1533082857225669/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Amberbox",
+   "results": [
+    "https://amberbox.com/",
+    "https://www.linkedin.com/company/amberbox",
+    "https://www.kccd.edu/news/2024/0809-pc-amberbox-test-a-success.html",
+    "https://www.sf.gov/airport-gunshot-detection-solution-surveillance-impact-report",
+    "https://www.ycombinator.com/companies/amberbox-gunshot-detection",
+    "https://ja.wikipedia.org/wiki/AMBERnote",
+    "https://amberbox.com/detection/patented-gunshot-detection",
+    "https://www.een.com/partner/amberbox/",
+    "https://www.vodavitechnologies.com/amberbox",
+    "https://www.nyba.com/NYBA/NYBA/Profit_Solutions/Profit_Solutions_Product_Profiles/AmberBox.aspx"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "株式会社Amberbox",
+   "results": [
+    "https://partner-1010.c.amberbox.com/",
+    "https://www.linkedin.com/company/amberbox",
+    "https://www.facebook.com/AmberBoxGunshotDetection/",
+    "https://amberbox.com/about/locations",
+    "https://www.amber-inc.com/",
+    "https://ama-box.com/ja/",
+    "https://amberinc.jp/about",
+    "https://www.amber.bio/",
+    "https://alarmbox.co.jp/recruit",
+    "https://amberbox.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Amberbox 日本 導入",
+   "results": [
+    "https://www.goo-net.com/magazine/newmodel/imported-car/71158/",
+    "https://bestcarweb.jp/feature/column/1441363",
+    "https://nepagene.jp/product_category/drug-delivery-and-transfection",
+    "https://jp.akuvox.com/newsDisp?aid=8",
+    "https://www.youtube.com/watch?v=AbfhTIymLmU",
+    "https://av.watch.impress.co.jp/docs/news/2158305.html",
+    "https://eleminist.com/article/4199",
+    "https://www.nisshin-it.co.jp/product/watchguardfirebox/",
+    "https://www.youtube.com/watch?v=BACmJa52ybs",
+    "https://earthkey.blog/global/amberbox-2/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Amberbox 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.bgent.net/plus/list/keyword/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "https://alpc.tokyo/pages/business-d2c",
+    "https://www.youtube.com/watch?v=RJgCqiSOwgs",
+    "https://products.sint.co.jp/siob/price/distributor",
+    "https://ecnomikata.com/blog/51120/",
+    "https://fc-kamei.net/BG4/KW11",
+    "https://entrenet.jp/dokuritsu/Y1300/",
+    "https://b-seeds.com/business/use/contract/outsourcing",
+    "https://ebucks.co.jp/2025/05/26/dreambox%E4%BA%8B%E6%A5%AD%E5%A7%8B%E5%8B%95/",
+    "https://alarmbox.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Amberbox Japan",
+   "results": [
+    "https://amberbox.com/",
+    "https://www.een.com/partner/amberbox/",
+    "https://www.linkedin.com/company/amberbox",
+    "https://nyba.com/NYBA/NYBA/Profit_Solutions/Profit_Solutions_Product_Profiles/AmberBox.aspx",
+    "https://www.portervillecollege.edu/pc-news/amber_box.html",
+    "https://www.firstnet.com/industry-solutions/iot/embedded-iot-solutions/amberbox-gunshot-detection-system",
+    "https://www.ycombinator.com/companies/amberbox-gunshot-detection",
+    "https://pitchbook.com/profiles/company/164348-83",
+    "https://www.facebook.com/AmberBoxGunshotDetection/",
+    "https://earthkey.blog/global/amberbox-2/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Amberbox manufacturing customer case study",
+   "results": [
+    "https://www.pdk.com/single-post/the-peak-in-academics-and-security",
+    "https://www.seisecure.com/products/",
+    "https://www.usitc.gov/publications/332/pub3519.pdf",
+    "https://www.linkedin.com/in/steven-yarbrough-46b93893",
+    "https://www.everonsolutions.com/solutions/fire-and-life-safety/mass-notification",
+    "https://www.sec.gov/Archives/edgar/data/1351636/000104746917003134/a2232028zs-1.htm",
+    "https://www.mordorintelligence.com/industry-reports/gunshot-detection-system-market/companies",
+    "https://www.crunchbase.com/person/james-popper",
+    "https://caricom.org/documents/9781-gender_mainstreaming_in_the_multilateral_trading_system.pdf",
+    "https://amberbox.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Amberbox white label OR reseller OR partner program",
+   "results": [
+    "https://amberbox.com/about/pricing",
+    "https://www.intermedia.com/resellers",
+    "https://www.agentz.ai/partners",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://www.linkedin.com/company/amberbox",
+    "https://www.embedmyreviews.com/partners/",
+    "https://www.megameeting.com/news/use-cases-white-label-reseller-programs",
+    "https://www.buccaneers.com/news/tampa-bay-buccaneers-announce-deployment-amberbox-gunshot-detection",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Amberbox founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/164348-83",
+    "https://www.crunchbase.com/organization/amberbox",
+    "https://getlatka.com/companies/amberbox.com",
+    "https://www.sf.gov/airport-gunshot-detection-solution-surveillance-impact-report",
+    "https://www.linkedin.com/company/amberbox",
+    "https://amberbox.com/about/company",
+    "https://www.sec.gov/Archives/edgar/data/1351636/000104746917003134/a2232028zs-1.htm",
+    "https://bullfincher.io/",
+    "https://www.owler.com/company/amber-group",
+    "https://www.zoominfo.com/c/amberbox-inc/2852596"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Amberbox",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Amberbox",
+   "results": [
+    "https://x.com/addyosmani/article/2079442194449232227",
+    "https://x.com/chainsawrocks/status/1665971571662688256",
+    "https://x.com/david_schuman",
+    "https://x.com/donki_donki/status/2104481385088192805",
+    "https://x.com/opl_recruiting",
+    "https://x.com/UPSC_Notes/status/1793190800907727340",
+    "https://x.com/bto",
+    "https://x.com/hobbywatch_jp/status/1666648853062520832",
+    "https://x.com/donki_donki/status/2104481466663223517",
+    "https://x.com/amberbox"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Amberbox",
+   "results": [
+    "https://www.linkedin.com/company/amberbox",
+    "https://www.linkedin.com/in/jamespopper",
+    "https://www.linkedin.com/in/trevorclegg",
+    "https://www.linkedin.com/in/james-viotto",
+    "https://www.linkedin.com/in/christopher-egan-523055150",
+    "https://www.linkedin.com/in/cameron-munro-ba907469",
+    "https://www.linkedin.com/in/sophiesinclairkemp",
+    "https://www.linkedin.com/in/perry-webb-119a161b0",
+    "https://www.linkedin.com/in/charles-augustus-4280b8209",
+    "https://www.linkedin.com/in/amberebox"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com Amberbox",
+   "results": [
+    "https://www.facebook.com/AmberBoxGunshotDetection/",
+    "https://www.facebook.com/Reason.Magazine/posts/automatic-gunshot-detection-has-a-long-and-storied-history-and-flock-is-pretty-n/1499341452062981/",
+    "https://www.facebook.com/rhinoxresearchgroupowner/posts/amberbox-active-shooter-demo-with-rhinox-research-group-at-goodwill-industries-o/1533082857225669/",
+    "https://www.facebook.com/legacyias/posts/-wto-subsidy-boxes-explained-upsc-cse-2027india-exceeds-wtos-rice-subsidy-limit-/1547631980716945/",
+    "https://www.facebook.com/pahpnc/posts/phoenix-academy-is-installing-state-of-the-art-gun-shot-detection-technology-to/10156387295710446/",
+    "https://www.facebook.com/groups/quirkymn/posts/2882440892146370/",
+    "https://www.facebook.com/eastbysouthwest/posts/crispy-spicy-tuna-cake-a-favorite-east-by-southwest-spicytunasushi/1783588347108370/",
+    "https://www.facebook.com/groups/lowvoltagenation/posts/3992781474344985/",
+    "https://www.facebook.com/amber.flood.1989/photos/box-of-24-sharpened-pencils-8-box-of-24-unsharpened-pencils-5mins-1/10239981528978061/",
+    "https://www.facebook.com/amber.box.13/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Amberbox note 社長",
+   "results": [
+    "https://business.nikkei.com/atcl/gen/19/00339/081700002/",
+    "https://x.com/AMBERnote_pro/status/1509549775070568453",
+    "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%90%E3%83%BC%E3%83%8E%E3%83%BC%E3%83%88",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://www.youtube.com/shorts/6UyHLkt4Vz8",
+    "https://open-keieisha-db.com/executives/kato-sadaaki",
+    "https://amberbox.com/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.ambernote.net/info/",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Amberbox X 投稿",
+   "results": [
+    "https://partner-1010.c.amberbox.com/",
+    "https://amberbox.com/response-platform/amberbox-response-platform",
+    "https://x.com/DaRealAmberRose",
+    "https://support.myamberlife.com/hc/en-us/articles/7778000619277-Amber-X-OS-Importing-iCloud-Photos",
+    "https://www.facebook.com/IAMxAMBER/",
+    "https://www.instagram.com/p/DFoHCU1s9iM/",
+    "https://www.youtube.com/channel/UCJ-aEqCAeKHyYWU4QPcrr0A",
+    "https://x.com/AmberVenzBox",
+    "https://support.myamberlife.com/hc/en-us/articles/360052003172-Amber-X-OS-Release-Notes",
+    "https://www.instagram.com/amberxofficial/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索14回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索14回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索14回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索14回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索14回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索14回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索14回）"
+ }
+}

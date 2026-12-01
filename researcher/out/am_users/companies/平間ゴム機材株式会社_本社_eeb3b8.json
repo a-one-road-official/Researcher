@@ -1,0 +1,592 @@
+{
+ "name": "平間ゴム機材株式会社 本社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T09:52:03.118389+00:00",
+ "official_url": "http://www.hirama-gomu.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者取締役",
+    "value": "服部 上",
+    "url": "https://www.hirama-gomu.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒130-0022 東京都墨田区江東橋2丁目2番14号　>> 地図 TEL 03-3632-5011（代表） FAX 03-3632-5019",
+    "url": "https://www.hirama-gomu.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "工業用ゴム製品の販売 工業用プラスチック製品の販売 工業用ベルト・ホース・チューブ等の販売 各種接着剤・工業用テープ等の販売 上記に附帯する一切の業務",
+    "url": "https://www.hirama-gomu.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "長年にわたる知識と経験をもとに、単なる製品供給にとどまらず、現場ごとの課題に寄り添った最適な提案を行っています",
+    "url": "https://www.hirama-gomu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴム全般はもちろん、樹脂製品やその他の素材も多種取り扱っております",
+    "url": "https://www.hirama-gomu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の用途やコストなどをお聞きした上で、お客様のご要望に応じた素材をこちらからご提案させていただきます",
+    "url": "https://www.hirama-gomu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "郵送、もしくは直接製品をお届けいたします",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品から量産品までゴムの材質、硬度を打合せし製品を完成させます",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "長年お客様からお預かりした金型を保管し御注文時に製品を完成させます",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社はゴム・樹脂の得意工場を選別しコストに見合った製品をご提供出来ます",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "加工方法を組み合わせることで、複雑な形状の製品を製作できます",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "食品工場でカビ対策している樹脂製品はありますか？",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "抗菌性、かび抵抗性試験及び食品衛生法に適合した素材、色も自然界にはない色として青色を使用し、万が一食品に混入しても、発見が容易な製品クリンピーを販売推奨致します",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂・金属その他製品 – 平間ゴム機材株式会社",
+    "url": "https://www.hirama-gomu.co.jp/resin/",
+    "pass": 1
+   },
+   {
+    "quote": "最適な製品の調達から新規開発に至るまで、誠実、迅速、的確に",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "取扱い素材、製品は多種",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "営業スタッフは、製品知識、",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "工場設備などものづくりの現場において、工業用ゴム・構脂の製品や加工は必要不可欠なもの",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "私たちは、150 社以上の製造・加工会社と連携し、 お客様のニーズに合った最適製品",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "これからも、ものづくりに必要不可欠な製品を適宜適切に提供し、お客様に貢献していきます",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "平間ゴム機材は、O リング、指サック、オイレス製品.ベルトなど",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "工業用ゴム製品やプラスチック製品の多種ラインナップを取り揃えています",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "オイレス軸受け製品 ホース 工業用指サック",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お客様の環境のもとで製品が確実に機能するまでフォローいたします",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製造が中止になった製品や海外製品などは、",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ゴム全般はもちろん、樹脂製品やその他の素材も多種取り扱っております",
+    "url": "https://www.hirama-gomu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴムの硬さについては計測できますが、現物からの材質特定はお断りしています",
+    "url": "https://www.hirama-gomu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品から量産品までゴムの材質、硬度を打合せし製品を完成させます",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社はゴム・樹脂の得意工場を選別しコストに見合った製品をご提供出来ます",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴム、樹脂材料を切削加工によりパッキン類を製作致します",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "耐オゾン性の材質に変更しグリースを塗布し解決しました",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "食品工場でカビ対策している樹脂製品はありますか？",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴムの材質が不明なので 一度相談したいのだけど可能か",
+    "url": "https://www.hirama-gomu.co.jp/rubberrelated/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂・金属その他製品 – 平間ゴム機材株式会社",
+    "url": "https://www.hirama-gomu.co.jp/resin/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴムから樹脂、金属から樹脂へ 材質を変更したいが何かいい素材はないですか？",
+    "url": "https://www.hirama-gomu.co.jp/resin/",
+    "pass": 1
+   },
+   {
+    "quote": "食品でカビが発生するけど、 最適な材質はありますか？",
+    "url": "https://www.hirama-gomu.co.jp/resin/",
+    "pass": 1
+   },
+   {
+    "quote": "ナイロン樹脂による金属への圧入歯車の加工などにも製作可能です",
+    "url": "https://www.hirama-gomu.co.jp/resin/",
+    "pass": 1
+   },
+   {
+    "quote": "黄銅・SUS304・S45C POM 様々な材質で",
+    "url": "https://www.hirama-gomu.co.jp/resin/",
+    "pass": 1
+   },
+   {
+    "quote": "各種鉄、各種アルミ、各種ステンレス、各種樹脂等が製作可能です",
+    "url": "https://www.hirama-gomu.co.jp/resin/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂ベルト、テフロンベルト",
+    "url": "https://www.hirama-gomu.co.jp/manufacturer/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂素材、切削加工品、成型品",
+    "url": "https://www.hirama-gomu.co.jp/manufacturer/",
+    "pass": 1
+   },
+   {
+    "quote": "平間ゴム機材の営業スタッフは、ゴムや金属、樹脂などへの豊富な知識だけでなく、それらを加工した部品を作り出すことが",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "の材質選定や加工方法など含めてどんな部品でも対応できます",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "さらに、材質の選定や改良のご提案も可能です",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "環境に合った材質や耐久性のある材質など実績も多数あります",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "不明な材質の部品など、ごのようなことでもご相談くだ 問合せください",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "「ゴムから樹脂」「金属から樹脂]など材質を変更でお悩みならご相談ください",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Hiramagomu-kizai Co.,Ltd. SINCE 1972",
+    "url": "https://www.hirama-gomu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Hiramagomu-kizai Co.,Ltd. SINCE 1972",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "Hiramagomu-kizai Co.,Ltd. SINCE 1972",
+    "url": "https://www.hirama-gomu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Hiramagomu-kizai Co.,Ltd. SINCE 1972",
+    "url": "https://www.hirama-gomu.co.jp/rubberrelated/",
+    "pass": 1
+   },
+   {
+    "quote": "Hiramagomu-kizai Co.,Ltd. SINCE 1972",
+    "url": "https://www.hirama-gomu.co.jp/beltrelated/",
+    "pass": 1
+   },
+   {
+    "quote": "Hiramagomu-kizai Co.,Ltd. SINCE 1972",
+    "url": "https://www.hirama-gomu.co.jp/resin/",
+    "pass": 1
+   },
+   {
+    "quote": "Hiramagomu-kizai Co.,Ltd. SINCE 1972",
+    "url": "https://www.hirama-gomu.co.jp/manufacturer/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴム成型品 リング AMT ゴムローラー・ライニング",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SROGRECRE CEST AMEE up",
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "小ロットでも、サンプルだけでも問題ありません",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品から量産品までゴムの材質、硬度を打合せし製品を完成させます",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "長年お客様からお預かりした金型を保管し御注文時に製品を完成させます",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "線径にあわせた金型でジョイント成型する方法です",
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製造業（自動車、タイヤ）",
+    "url": "https://www.hirama-gomu.co.jp/beltrelated/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hirama-gomu.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirama-gomu.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirama-gomu.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirama-gomu.co.jp/rubberrelated/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirama-gomu.co.jp/beltrelated/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirama-gomu.co.jp/resin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirama-gomu.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirama-gomu.co.jp/rubberrelated/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirama-gomu.co.jp/beltrelated/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirama-gomu.co.jp/resin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirama-gomu.co.jp/manufacturer/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://hirama-gomu.co.jp/wp-content/uploads/2026/05/511ba412a093a6c2f87eaaac1359d8de.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/239238/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirama-gomu-co-jp.secure-web.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/239238/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/4010601014328",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/239238/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirama-gomu-co-jp.secure-web.jp/secure/cgi-bin/index.html",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "平間ゴム機材 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/239238/",
+    "https://hirama-gomu-co-jp.secure-web.jp/",
+    "https://mono.ipros.com/company/detail/239238/category/",
+    "https://metoree.com/companies/52386/",
+    "https://www.hirama-gomu.co.jp/",
+    "https://www.hirama-gomu.co.jp/product/",
+    "https://compalyze.co.jp/company/4010601014328"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "平間ゴム機材 本社 会社概要 事業内容",
+   "results": [
+    "https://www.hirama-gomu.co.jp/",
+    "https://www.hirama-gomu.co.jp/company/",
+    "https://compalyze.co.jp/company/4010601014328",
+    "https://mono.ipros.com/company/detail/239238/",
+    "https://kaisharesearch.com/company/detail/4010601014328/",
+    "https://metoree.com/companies/52386/",
+    "https://mono.ipros.com/company/detail/239238/category/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "平間ゴム機材 本社 お問い合わせ メール",
+   "results": [
+    "https://www.hirama-gomu.co.jp/contact/",
+    "https://mono.ipros.com/company/detail/239238/",
+    "https://hirama-gomu-co-jp.secure-web.jp/secure/cgi-bin/index.html",
+    "https://r.goope.jp/heima/contact",
+    "https://www.hirama-gomu.co.jp/",
+    "https://www.sagami-gomu.co.jp/contact/index.html",
+    "http://yamashita-gomu.co.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 平間ゴム機材 本社",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/syunki0910",
+    "https://note.com/hirama_kazuya_",
+    "https://note.com/sagami_rubber",
+    "https://note.com/dashboard",
+    "https://note.com/sagami_rubber/n/n65d96cefc116",
+    "https://note.com/toktok_hudosan/n/ne5403e2a68d6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 平間ゴム機材 本社",
+   "results": [
+    "https://x.com/tatsu_todoroki/status/1184327689211019265",
+    "https://x.com/polarian_husky0",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/PHOTOSTRIKE_",
+    "https://x.com/bigmonkeong/status/2125283574727282817",
+    "https://x.com/krama0120",
+    "https://x.com/itaru_jet"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 平間ゴム機材 本社",
+   "results": [
+    "https://jp.linkedin.com/company/sagami",
+    "https://jp.linkedin.com/in/誉弘-平間-86216681",
+    "https://www.linkedin.com/in/hassan-kariem",
+    "https://co.linkedin.com/in/santiagoromeroherrera-sales-manager/en",
+    "https://business.linkedin.com/hire/customer/admin-center",
+    "https://www.linkedin.com/",
+    "https://in.linkedin.com/in/niharika-kuravi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 平間ゴム機材 本社",
+   "results": [
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/public/平間徹/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/molinaribudapest/",
+    "https://www.facebook.com/terukazu.hirama/",
+    "https://www.facebook.com/p/平間直樹-100006693578737/",
+    "https://www.facebook.com/MauricioMejiaJr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "平間ゴム機材 本社 note 社長",
+   "results": [
+    "https://gomuhouchi.com/business/68808/",
+    "https://mono.ipros.com/en/company/detail/239238/",
+    "https://hirama-gomu-co-jp.secure-web.jp/access/index.html",
+    "https://www.hirama-gomu.co.jp/2026/",
+    "https://www.hirama-gomu.co.jp/blog/",
+    "https://compalyze.co.jp/company/4010601014328",
+    "https://mono.ipros.com/company/detail/239238/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "平間ゴム機材 本社 X 投稿",
+   "results": [
+    "https://www.hirama-gomu.co.jp/company/",
+    "https://www.instagram.com/hiramagomukizai/",
+    "https://mono.ipros.com/en/company/detail/239238/",
+    "https://www.hirama-gomu.co.jp/",
+    "https://mono.ipros.com/company/detail/239238/",
+    "https://host.io/hirama-gomu.co.jp",
+    "https://x.com/PRTIMES_STUP/status/2126890674540995026"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部6頁・検索9回）"
+ }
+}

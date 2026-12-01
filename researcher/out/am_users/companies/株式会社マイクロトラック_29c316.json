@@ -1,0 +1,642 @@
+{
+ "name": "株式会社マイクロトラック",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:58:30.334655+00:00",
+ "official_url": "http://www.microtrack.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒179-0076 東京都練馬区土支田1丁目28番12号 TEL：03-3975-7080 FAX：03-3975-7108 MAP",
+    "url": "https://microtrack.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　石綿　和義",
+    "url": "https://microtrack.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "セイコーエプソン株式会社グループ 加賀電子株式会社グループ 株式会社ツインバード ニデックインスツルメンツ株式会社 リンナイ株式会社 ホーチキ株式会社 ニッタン株式会社 電気卸商社、輸出商社",
+    "url": "https://microtrack.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "マイクロトラック｜ | 小型スピーカー、応用製品のOEM・ODM事業",
+    "url": "http://microtrack.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "“音の持つ力” を最大限に活用した製品やサービスを創出します",
+    "url": "http://microtrack.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は組込み用のスピーカーユニットを主軸に、OA機器や家電製品向けのハーネス加工品やAV・通信機器の接続コード、電子ブザーやマイクロホンなどの音響部品の製造・販売をおこなっており、さらにはBluetoothスピーカーやヘッドホンなどのオーディオ関連製品や、ウェルビーイングや防災関連製品のODM・OEMビジネスを展開しております",
+    "url": "http://microtrack.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "マイクロトラック｜ | 小型スピーカー、応用製品のOEM・ODM事業",
+    "url": "https://microtrack.co.jp/harness/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、OA機器や家電製品向けのワイヤーハーネスの製造・加工を中心に、電源ケーブルやAV機器、電子・通信機器の各種接続ケーブルの製造加工をおこなっております",
+    "url": "https://microtrack.co.jp/harness/",
+    "pass": 1
+   },
+   {
+    "quote": "マイクロトラック｜ | 小型スピーカー、応用製品のOEM・ODM事業",
+    "url": "https://microtrack.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "これからの30年も、経営理念 『製品の提供を通してこれまでにない価値観と幸福を社会に提案し続ける』のもと、人々がさまざまな空間で “音を自由に” 体感し、健やかに暮らせるような “音の持つ力” を最大限に活用した製品やサービスの提供に取り組み、持続可能な社会の実現に貢献できるよう企業経営に励んでまいります",
+    "url": "https://microtrack.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の提供を通してこれまでにない価値観と幸福を社会に提案し続ける",
+    "url": "https://microtrack.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "付加価値の高い製品・サービスを生み出し拡大し人々の生活を豊かにすることが、製造業にかかわる当社の存在意義をあらわすものです",
+    "url": "https://microtrack.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "法令を遵守し、製品の開発段階から環境負荷物質に配慮します",
+    "url": "https://microtrack.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "人々の健康に貢献し持続可能な社会の実現に向けて、価値ある製品・サービスを創出し提供していくことがマイクロトラックの存在価値を高めるものとして、スピーカーの新しい事業分野にチャレンジしてまいります",
+    "url": "https://microtrack.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "スピーカー応用音響製品のODMビジネス開始",
+    "url": "https://microtrack.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "マイクロトラック｜ | 小型スピーカー、応用製品のOEM・ODM事業",
+    "url": "https://microtrack.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "これからの30年も、経営理念 『製品の提供を通しここれまでにない価値観と幸福を社会に提案し続ける」の",
+    "url": "https://microtrack.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85202501.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "した製品やサービスの提供に取り組み、持続可能な社会の実現に貢献できるよう企業経営に励んいでまいります",
+    "url": "https://microtrack.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85202501.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "薄型、超小型、高効率、防滴・防水など豊富なラインナップを取り揃えております",
+    "url": "https://microtrack.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85202501.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "スを組み合わせたモジュール製品に対応いたします",
+    "url": "https://microtrack.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85202501.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "OA機器や家電製品向けのハーネス、電子・通信機器向けの接続ケーブルを取",
+    "url": "https://microtrack.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85202501.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Bluetoothスピーカーやヘッドホンなどのオーディオ関連製品をはじめ、ウェ",
+    "url": "https://microtrack.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85202501.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "粒子径・形状測定｜製品情報｜マイクロトラック・ベル株式会社|Microtrac",
+    "url": "https://www.microtrac.com/jp/products/particle-size-shape-analysis/laser-diffraction/",
+    "pass": 3
+   },
+   {
+    "quote": "装置に関する技術を継続的に改善し、粒子径測定と物性評価に最適なレーザ回折装置の製品群をお客様に提供しています",
+    "url": "https://www.microtrac.com/jp/products/particle-size-shape-analysis/laser-diffraction/",
+    "pass": 3
+   },
+   {
+    "quote": "研究では新たな材料を探索・開発し、品質管理においては、製造された製品の適合性を評価します",
+    "url": "https://www.microtrac.com/jp/products/particle-size-shape-analysis/laser-diffraction/",
+    "pass": 3
+   },
+   {
+    "quote": "マイクロトラック｜ | 小型スピーカー、応用製品のOEM・ODM事業",
+    "url": "https://microtrack.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "“音の持つ力” を最大限に活用した製品やサービスを創出します",
+    "url": "https://microtrack.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は組込み用のスピーカーユニットを主軸に、OA機器や家電製品向けのハーネス加工品やAV・通信機器の接続コード、電子ブザーやマイクロホンなどの音響部品の製造・販売をおこなっており、さらにはBluetoothスピーカーやヘッドホンなどのオーディオ関連製品や、ウェルビーイングや防災関連製品のODM・OEMビジネスを展開しております",
+    "url": "https://microtrack.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "技術革新と高品質な製品の提供こそが、MICROTRACの活動すべての中心にあります",
+    "url": "https://www.microtrac.com/jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "同社の製品は、精力的に開発が行われている粉粒体特性評価の研究 や品質管理、品質保証分野において幅広く使用されており、大阪に本社を構えています",
+    "url": "https://www.microtrac.com/jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日機装株式会社がマイクロトラック製品を日本国内にて販売開始",
+    "url": "https://www.microtrac.com/jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "本社を米国に構えペンシルベニア州Montgomeryville、Yorkにおいてすべての製品を開発・製造しています",
+    "url": "https://www.microtrac.com/jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "2024年以降、MICROTRACのフランス支社となり、フランスでMICROTRACの全製品を販売する一方、アプリケーションおよびサポートサービスを提供しています",
+    "url": "https://www.microtrac.com/jp/company/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "ワイヤーハーネスの部材はULなど様々な規格に対応し、コネクターはJST(日本圧着端子製造)やAMP(TE Connectivity)をはじめとし、数多くのアプリケーターに対応しております",
+    "url": "https://microtrack.co.jp/harness/",
+    "pass": 1
+   },
+   {
+    "quote": "革新的なCAMSIZERシリーズは画像解析に革命をもたらした独自のデュアルカメラ技術を使用しており、マイクロトラック・レッチェの分析装置はさまざまな業界の生産、品質管理、R＆Dなどで使用されています",
+    "url": "https://www.microtrac.com/jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "静的画像解析装置CAMSIZER M1を発売、シングルミクロン範囲までの正確な物性評価が可能",
+    "url": "https://www.microtrac.com/jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "継続的な技術改善により革新的な機能を備えたCAMSIZER P4、CAMSIZER X2を発売",
+    "url": "https://www.microtrac.com/jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "湿式・乾式のオプションモジュールCAMSIZER XTを発売",
+    "url": "https://www.microtrac.com/jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "CAMSIZERのAutoHeight、LEDテクノロジー、ソフトウェア、解像度、シャープネス、コントラストを改善",
+    "url": "https://www.microtrac.com/jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "CAMSIZERの新しい形状測定機能とオートサンプラーシステムの発売によるオンラインへの対応",
+    "url": "https://www.microtrac.com/jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "レッチェ傘下を経て、特許デュアルカメラシステムを備えた革新的なCAMSIZER®粒子測定装置を専門に取り扱うレッチェ・テクノロジーを設立",
+    "url": "https://www.microtrac.com/jp/company/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "振動素子を応用した聴覚サポートやハイレゾスピーカーを使った音楽療法など、スピーカー技術は医療や社会福祉に活かされています",
+    "url": "https://microtrack.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "マイクロトラックは、半導体レーザを採用することで更にメンテナンスを低減しています",
+    "url": "https://www.microtrac.com/jp/products/particle-size-shape-analysis/laser-diffraction/",
+    "pass": 3
+   },
+   {
+    "quote": "今の軽自動車よりもさらに小さく、そして驚くほど愛らしい「幻のトラック」が存在したことをご存知でしょうか？",
+    "url": "https://note.com/d1takeru/n/na10d0206e007",
+    "pass": 3
+   },
+   {
+    "quote": "軽自動車より小さい？「マイクロトラック」という挑戦",
+    "url": "https://note.com/d1takeru/n/na10d0206e007",
+    "pass": 3
+   },
+   {
+    "quote": "当時の日本は「マイカー」への憧れが爆発していた時代ですが、まだまだ自動車は高嶺の花でした",
+    "url": "https://note.com/d1takeru/n/na10d0206e007",
+    "pass": 3
+   },
+   {
+    "quote": "そこで愛知機械工業（現在の日産系）が目をつけたのが、**「軽自動車よりも手軽な、超小型の商用車」**というニッチな市場です",
+    "url": "https://note.com/d1takeru/n/na10d0206e007",
+    "pass": 3
+   },
+   {
+    "quote": "当時の大卒初任給が1万数千円の時代ですが、それでも自動車としては破格の安さ",
+    "url": "https://note.com/d1takeru/n/na10d0206e007",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "仕様策定、試作品の作製・評価、当社の協力工場を活用した量産化、工場支援、",
+    "url": "https://microtrack.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お客様からのメールや電話対応、来客応対",
+    "url": "https://microtrack.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "粒子径・形状測定｜製品情報｜マイクロトラック・ベル株式会社|Microt... — ISO13320に測定精度および再現性の要求事項について記載があり、マイクロトラックは十分にその要求を超えて優れています。 なお、ユーザによる装置のキャリブレーションは不要です。",
+    "url": "https://www.microtrac.com/jp/products/particle-size-shape-analysis/laser-diffraction/",
+    "pass": 3
+   },
+   {
+    "quote": "製品案内｜マイクロトラック・ベル株式会社 — 粉粒体物性評価 製品総合カタログ 測定・評価項目 粒子径分布測定 & 粒子形状評価 比表面積・細孔径分布評価 分散性・分散安定性評価 流動電位・ゼータ電位 触媒評価 真密度評価 測定・評価項目",
+    "url": "https://www.microtrac.com/jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "マイクロトラック｜ | 小型スピーカー、応用製品のOEM・ODM事業 — Dec 11, 2025 · 当社は組込み用のスピーカーユニットを主軸に、OA機器や家電製品向けのハーネス加工品やAV・通信機器の接続コード、電子ブザーやマイクロホンなどの音響部品の製造・販売をおこなっており、さらにはBluetoothスピーカーやヘッドホンなどのオーディオ関連 ...",
+    "url": "https://microtrack.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "マイクロトラック｜ | 小型スピーカー、応用製品のOEM・ODM事業 — 当社では中国・広東省を中心にスピーカーの仕様や生産規模に応じた開発・生産体制を構築しておりますので、企画・開発から設計、試作、量産まで一貫したサービスを提供いたします。",
+    "url": "https://microtrack.co.jp/speaker/",
+    "pass": 3
+   },
+   {
+    "quote": "マイクロトラック｜ | 小型スピーカー、応用製品のOEM・ODM事業マイクロトラック｜ | 小型スピーカー、応用製品のOEM・ODM事業会社概要 | Microtrac会社概要｜マイクロトラック・ベル株式会社｜MicrotracMRBマイクロトラック | 企業情報 | イプロスマイクロトラックの企業概要・売上・業績など｜Yahoo!しごとカタログ企業情報 | マイクロトラック・ベル - Powered by イプロスものづくり — 人々の健康に貢献し持続可能な社会の実現に向けて、価値ある製品・サービスを創出し提供していくことがマイクロトラックの存在価値を高めるものとして、スピーカーの新しい事業分野にチャレンジしてまいります。 Dec 11, 2025 · 小型スピーカーや応用製品のOEM・ODM事業を展開するマイクロトラック。多様な分野で高品質な製品を提供しています。 マイクロトラックの機",
+    "url": "https://microtrack.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "マイクロトラック｜ | 小型スピーカー、応用製品のOEM・ODM事業 — Dec 11, 2025 · 小型スピーカーや応用製品のOEM・ODM事業を展開するマイクロトラック。多様な分野で高品質な製品を提供しています。",
+    "url": "https://microtrack.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | Microtrac — マイクロトラックの機器はレーザを用いた粒子径測定装置などで各種産業での品質管理やラボでの材料開発など様々な用途に使用されています。 本社を米国に構えペンシルベニア州Montgomeryville、Yorkにおいてすべての製品を開発・製造しています。",
+    "url": "https://www.microtrac.com/jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜マイクロトラック・ベル株式会社｜MicrotracMRBマイクロトラック | 企業情報 | イプロスマイクロトラックの企業概要・売上・業績など｜Yahoo!しごとカタログ企業情報 | マイクロトラック・ベル - Powered by イプロスものづくり — マイクロトラック・ベルは、国連の推奨する持続可能な開発目標SDGs17の項目に賛同しつつ、現在、世界が直面している、環境・エネルギー、水・食糧問題の解決における粉粒体分析という分野で役立てる機器を今後も開発製造し、皆様の研究ならびに製品 ... 株式会社マイクロトラックは、組込み用のスピーカーユニットを主力に、OA機器や家電製品のワイヤーハーネス、AV・通信機器の接続コードの加工、ブザーなどの各種電子部品の輸入販売、スピーカー応用製品やイヤホン、ヘッドセット等の音響関連製品のOEM ... マイクロトラックの会社概要や売上・業",
+    "url": "https://www.microtrac.com/jp/company/bel-corporate-info/",
+    "pass": 3
+   },
+   {
+    "quote": "マイクロトラック | 企業情報 | イプロス — 株式会社マイクロトラックは、組込み用のスピーカーユニットを主力に、OA機器や家電製品のワイヤーハーネス、AV・通信機器の接続コードの加工、ブザーなどの各種電子部品の輸入販売、スピーカー応用製品やイヤホン、ヘッドセット等の音響関連製品のOEM ...",
+    "url": "https://www.ipros.com/company/detail/2073632/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【昭和の幻】わずか2年で消えた、愛らしすぎるマイクロトラック「コニ... Dec 21, 2025 · 昭和30年代、日本のモータリゼーションが夜明けを迎えていた頃。 今の軽自動車よりもさらに小さく、そして驚くほど愛らしい「幻のトラック」が存在したことをご存知でしょうか？ その名は、「コニーグッピー」。",
+    "url": "https://note.com/d1takeru/n/na10d0206e007",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【昭和の幻】わずか2年で消えた、愛らしすぎるマイクロトラック「コニーグッピー」を知っていますか？｜d1takeru",
+    "url": "https://note.com/d1takeru/n/na10d0206e007",
+    "pass": 3
+   },
+   {
+    "quote": "【昭和の幻】わずか2年で消えた、愛らしすぎるマイクロトラック「コニーグッピー」を知っていますか？",
+    "url": "https://note.com/d1takeru/n/na10d0206e007",
+    "pass": 3
+   },
+   {
+    "quote": "昭和30年代、日本のモータリゼーションが夜明けを迎えていた頃。",
+    "url": "https://note.com/d1takeru/n/na10d0206e007",
+    "pass": 3
+   },
+   {
+    "quote": "今の軽自動車よりもさらに小さく、そして驚くほど愛らしい「幻のトラック」が存在したことをご存知でしょうか？",
+    "url": "https://note.com/d1takeru/n/na10d0206e007",
+    "pass": 3
+   },
+   {
+    "quote": "1961年（昭和36年）に愛知機械工業から発売され、わずか2年強で姿を消したこの車は、今や博物館でしかお目にかかれない超レアな存在です。",
+    "url": "https://note.com/d1takeru/n/na10d0206e007",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、小さな体に当時の最先端技術と夢を詰め込んだ、コニーグッピーの物語をご紹介します。",
+    "url": "https://note.com/d1takeru/n/na10d0206e007",
+    "pass": 3
+   },
+   {
+    "quote": "軽自動車より小さい？「マイクロトラック」という挑戦",
+    "url": "https://note.com/d1takeru/n/na10d0206e007",
+    "pass": 3
+   },
+   {
+    "quote": "コニーグッピーが誕生したのは、東京オリンピックを数年後に控えた1961年5月。",
+    "url": "https://note.com/d1takeru/n/na10d0206e007",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "マイクロトラック・ベル株式会社 | LinkedIn マイクロトラック・ベル株式会社は吸着技術により多孔性機能材料の各種ガス・蒸気吸着量、比表面積・細孔分布測定装置を開発、製造、販売するリーディングカンパニーであるとともに、レーザ回折・散乱や動的光散乱、画像解析をコア技術にもつ粒子径 ...",
+    "url": "https://jp.linkedin.com/company/microtracbel-corp",
+    "pass": 3
+   },
+   {
+    "quote": "日本でのマイクロトラックの求人 (募集中のポジション4,000+件)件 | L... 日本での今日のマイクロトラックのトップ求人は4,000+件です。 プロフェッショナルネットワークを活用して採用を勝ち取りましょう。 マイクロトラックの求人は毎日追加されています。",
+    "url": "https://jp.linkedin.com/jobs/マイクロトラック-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Kazuyuki Nakai - President at MicrotracBEL Corp マイクロトラック...MICROTRAC | LinkedInマイクロトラック・ベル株式会社さんの投稿 President at MicrotracBEL Corp マイクロトラック・ベル株式会社 · 職歴: MicrotracBEL Corp · 学歴: Kwansei Gakuin University · 場所: 日本 · LinkedInのつながり241人。 MICROTRAC | LinkedInのフォロワー数4,250人。A leader in Particle Characterization | Part of Verder | At Microtrac, we have a passion for making particle analysis accurate, effec",
+    "url": "https://jp.linkedin.com/in/kazuyuki-nakai-2ba28b17",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "マイクロトラック・ベル株式会社 - Facebook マイクロトラック・ベル株式会社",
+    "url": "https://www.facebook.com/pages/マイクロトラック・ベル株式会社/777729995631307/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社セルサスレッカー - Facebookヤマト機販株式会社 - この度、ものづくり補助金制度を利用してマイク...Creativity -MODEL CAR BUILDERS SOCIETY- | アオシマの1/32楽プラハ... Nov 8, 2025 · 従業員募集します。 2輪車から大型トラックまで対応するロードサービスの 仕事です。 少人数の会社なのでお堅くは無いです笑 経験者はもちろん未経験者も1から教えます。 給料面や休日面やその他の事も含めて1度お電話下さ い。 電話番号 (075)202-8880 担当 ... Mar 14, 2019 · この度、ものづくり補助金制度を利用してマイクロトラック社製『粒子径分布測定装置MT3300EXⅡ』を導入致しました。 粉砕テスト時の評価や、造粒テスト、搬送テスト時の粒度把握の他、貴社製品の粒度確認や製品評価等でお役にたてたらと思",
+    "url": "https://www.facebook.com/cwg24/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://microtrack.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://microtrack.co.jp/harness/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://microtrack.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://microtrack.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://microtrack.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85202501.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.microtrac.com/jp/products/particle-size-shape-analysis/laser-diffraction/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.microtrac.com/jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://microtrack.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://microtrack.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microtrac.com/jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/d1takeru/n/na10d0206e007",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/microtracbel-corp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/jobs/マイクロトラック-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/kazuyuki-nakai-2ba28b17",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/マイクロトラック・ベル株式会社/777729995631307/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cwg24/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "マイクロトラック 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.microtrac.com/jp/products/particle-size-shape-analysis/laser-diffraction/",
+    "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "https://www.microtrac.com/jp/products/",
+    "https://microtrack.co.jp/",
+    "https://microtrack.co.jp/speaker/",
+    "https://www.microtrac-webshop.jp/products/list.php",
+    "https://www.microtrac-webshop.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マイクロトラック 会社概要 事業内容",
+   "results": [
+    "https://microtrack.co.jp/company/",
+    "https://microtrack.co.jp/",
+    "https://www.microtrac.com/jp/company/",
+    "https://www.microtrac.com/jp/company/bel-corporate-info/",
+    "https://www.ipros.com/company/detail/2073632/",
+    "https://jobcatalog.yahoo.co.jp/company/2000967801/information/",
+    "https://pr.mono.ipros.com/microtrac/information/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マイクロトラック お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com マイクロトラック",
+   "results": [
+    "https://note.com/d1takeru/n/na10d0206e007",
+    "https://note.com/mogura2001/n/nd27f6149ad19",
+    "https://note.com/wajohd/n/n51b914142b97",
+    "https://note.com/amgskobo/n/n39ae0e2d3ca7",
+    "https://note.com/bigdreamnet/n/nf217e6c12413",
+    "https://note.com/azek/n/n9af263df07d5",
+    "https://note.com/tsutomu_kamiohta/n/na1317b8d57af"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com マイクロトラック",
+   "results": [
+    "https://x.com/keita_sjp/status/2104818070611247614",
+    "https://x.com/NisshinboMicro/status/2107994485150101970",
+    "https://x.com/seinocorporatio/status/2108103067824697600",
+    "https://x.com/NisshinboMicro/status/2097832342484373852",
+    "https://x.com/ke_ukai/status/2124657862630846542",
+    "https://x.com/XLfLJMz5GLNEjGS",
+    "https://x.com/huruyakimiaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com マイクロトラック",
+   "results": [
+    "https://jp.linkedin.com/company/microtracbel-corp",
+    "https://jp.linkedin.com/jobs/マイクロトラック-jobs",
+    "https://jp.linkedin.com/in/kazuyuki-nakai-2ba28b17",
+    "https://jp.linkedin.com/company/microtracmrb",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7286179314125942784/",
+    "https://jp.linkedin.com/posts/microtracbel-corp_本日から開催の国際粉体工業展powtex-2026に出展しています-activity-7531163160842522624-OVqJ",
+    "https://www.linkedin.com/posts/microtracbel-corp_ウェブセミナー-ウェビナー-粒子径分布-activity-7312766456247513088-7cK0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com マイクロトラック",
+   "results": [
+    "https://www.facebook.com/pages/マイクロトラック・ベル株式会社/777729995631307/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/cwg24/",
+    "https://www.facebook.com/yamatokihan/photos/この度ものづくり補助金制度を利用してマイクロトラック社製粒子径分布測定装置mt3300exⅡを導入致しました粉砕テスト時の評価や造粒テスト搬送テスト時の粒度把握/1155490624657471/",
+    "https://www.facebook.com/RetroCarEXPO/videos/1220-特別展示軽マイクロピックアップトラック-コニーグッピー/1129612464138802/",
+    "https://www.facebook.com/groups/1451034311852255/posts/4613181515637503/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マイクロトラック note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/truck",
+    "https://microtrack.co.jp/company/",
+    "https://www.microtrac.com/jp/company/bel-corporate-info/",
+    "https://note.com/microceo",
+    "https://microtrack.co.jp/",
+    "https://www.microtrac.com/jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マイクロトラック X 投稿",
+   "results": [
+    "https://www.microtrac.com/jp/products/particle-size-shape-analysis/laser-diffraction/",
+    "https://microtrack.co.jp/",
+    "https://x.com/truckmeimei",
+    "https://x.com/takaratomytoys/status/2080850574476755132",
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://www.youtube.com/watch?v=MFwtpM21wWc",
+    "https://www.koukoku.jp/service/suketto/marketer/learn/【x｜投稿作成】xで投稿してみよう/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部12頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部12頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部12頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部12頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部12頁・検索9回）"
+ }
+}

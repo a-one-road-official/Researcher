@@ -1,0 +1,1092 @@
+{
+ "name": "株式会社シンシ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:40:17.418353+00:00",
+ "official_url": "http://www.shinshi-kk.com",
+ "identified_by": "given",
+ "profile": {
+  "拠点": [
+   {
+    "label": "拠点",
+    "value": "本社／東京工場 (敷地面積　704㎡、建屋延面積　870㎡) 〒146-0092　東京都大田区下丸子2－17－4 TEL.03-3759-7811 北関東工場 (敷地面積　12,183㎡、建屋延面積　2,939㎡) 〒327-0324　栃木県佐野市山形町1193-1 TEL.0283-65-1106",
+    "url": "https://www.shinshi-kk.com/company/overview",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プラスチック板加工とその販売 大型アクリルパネルの設計・製造・施工",
+    "url": "https://www.shinshi-kk.com/company/overview",
+    "pass": 1
+   },
+   {
+    "label": "営業品目",
+    "value": "産業機械： OA機器のハウジングなど 建築・照明： アクリル採光窓（トップライト）、アクリル建材、大型スクリーン、など 医療機器： 医療機器のハウジング、照明器具の成形など 水槽： アクリルパネル、アクリル箱水槽など アミューズメント： ゲームセンター向けゲーム機筐体など 看板（サイン）： 高速道路用道路標識、大型看板、駅構内案内板、店舗看板、など 什器・内装備品： アクリルブロックを利用した店舗什器や備品、アクリル家具など 乗り物関係： 車輌・航空機などの内装備品の成形品 実験装置： 超大型実験装置～小型実験装置の製作 石炭液化実験装置、水流実験水槽、耐震実験装置、 原子力発電所向け実験装置、大学や研究機関からの受注品 その他： 大型成形加工品、切削加工品、溶剤接着加工品、 アクリル樹脂の重合接着を用いた多岐にわたる各種形状品など",
+    "url": "https://www.shinshi-kk.com/company/overview",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "64名（男性49　女性15）、派遣社員 7名（令和5年7月現在）",
+    "url": "https://www.shinshi-kk.com/company/overview",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役会長",
+    "value": "加納 識顕",
+    "url": "https://www.shinshi-kk.com/company/overview",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "髙島 健二",
+    "url": "https://www.shinshi-kk.com/company/overview",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒146-0092 東京都大田区下丸子2-17-4",
+    "url": "https://www.shinshi-kk.com/company/access",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒327-0324 栃木県佐野市山形町1193-1",
+    "url": "https://www.shinshi-kk.com/company/access",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "シンシでは、世界の水族館、医療機械のカバー、実験器具、海の防潮堤、乗り物のカバー、ビル・トンネルの建材、オブジェなどあらゆる製品を製作してきました",
+    "url": "https://www.shinshi-kk.com/",
+    "pass": 1
+   },
+   {
+    "quote": "思いがけない企業様からのお声がけや海外企業への製品提供などあり、今後もますます企業として成長できる可能性を秘めています",
+    "url": "https://www.shinshi-kk.com/company/overview",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは長年にわたり培ってきた経験とノウハウに増長することなく、このような変化に迅速に対応すべく飽くなき探求心のもと、常に新技術・開発に努めお客様の要望に応え魅了的な製品・サービスを提供し地域社会においても貢献できる企業を目指してまいります",
+    "url": "https://www.shinshi-kk.com/company/overview",
+    "pass": 1
+   },
+   {
+    "quote": "70年以上続いた企業風土を変えることは容易ではありませんが、シンシの経営理念「全社員のより豊かで安定した生活を追求するとともに、法を遵守しフェアな企業活動を通じ、新技術・開発に努め、お客様の要望に応え魅力ある製品・サービスを提供し、長期安定的な成長・拡大を目指す」を実現するため、新商品開発をはじめ自らメーカー機能を兼ね備えた会社を目指しています",
+    "url": "https://www.shinshi-kk.com/archives/news/2530",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチックの軽量性、透明性、高強度といった特性を最大限に活かし、大型プレス成形、真空・圧空成形、部品接着、研磨といったシンシの持つ複合技術を駆使することで、高精度かつ安全性の高い製品を提供しております",
+    "url": "https://www.shinshi-kk.com/business-areas/medical-care",
+    "pass": 1
+   },
+   {
+    "quote": "その他、医療用分析装置、新生児用ベッド、介護用浴槽など製品について「こんなことには活用できるか？」という",
+    "url": "https://www.shinshi-kk.com/business-areas/medical-care",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル加工製品は、デパートのディスプレイはもちろん、オブジェなどアート作品にまで対応可能です",
+    "url": "https://www.shinshi-kk.com/business-areas/spatial-displays",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル製品・プラスチック製品の建材には屋外の紫外線にも強い素材、熱に強い素材・加工方法などがございますのでご相談ください",
+    "url": "https://www.shinshi-kk.com/business-areas/construction-materials",
+    "pass": 1
+   },
+   {
+    "quote": "シンシで加工された製品は、多種多様にその設備に組みこまれております",
+    "url": "https://www.shinshi-kk.com/business-areas/construction-materials",
+    "pass": 1
+   },
+   {
+    "quote": "その他、製品について「こんなことには活用できるか？」という",
+    "url": "https://www.shinshi-kk.com/business-areas/construction-materials",
+    "pass": 1
+   },
+   {
+    "quote": "その他、製品について「こんなことには活用できるか？」という",
+    "url": "https://www.shinshi-kk.com/business-areas/industry",
+    "pass": 1
+   },
+   {
+    "quote": "街を走る救急車に始まり、日本だけでなく世界で走るジャパンブランドの新幹線や飛行機・深海を探索する潜水艇しんかい6500まで、人間が利用するあらゆる「乗り物」には、いろいろな樹脂製品が使われています",
+    "url": "https://www.shinshi-kk.com/business-areas/vehicles",
+    "pass": 1
+   },
+   {
+    "quote": "その他、製品について「こんなことには活用できるか？」という",
+    "url": "https://www.shinshi-kk.com/business-areas/vehicles",
+    "pass": 1
+   },
+   {
+    "quote": "その他、屋外でも紫外線に強い製品はないか、わかりやすさと強度を持った製品はないかなど製品について「こんなことには活用できるか？」という",
+    "url": "https://www.shinshi-kk.com/business-areas/signboards",
+    "pass": 1
+   },
+   {
+    "quote": "私たちが扱うプラスチック製品は、アミューズメント業界においても多種多様なカタチで組み込まれております",
+    "url": "https://www.shinshi-kk.com/business-areas/amusement",
+    "pass": 1
+   },
+   {
+    "quote": "その他、中型・大型のアミューズメント製品について「こんなことには活用できるか？」という",
+    "url": "https://www.shinshi-kk.com/business-areas/amusement",
+    "pass": 1
+   },
+   {
+    "quote": "シンシでは、世界の水族館、医療機械のカバー、実験器具、海の防潮堤、乗り物のカバー、ビル・トンネルの建材、オブジェなどあらゆる製品を製作してきました",
+    "url": "https://www.shinshi-kk.com/archives/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の要望に応え魅力ある製品・サービスを提供し",
+    "url": "https://www.shinshi-kk.com/company/philosophy-conduct",
+    "pass": 1
+   },
+   {
+    "quote": "現在では上記の４つの技術を融合し、お客様のニーズにあった様々な製品を創ることが可能となりました",
+    "url": "https://www.shinshi-kk.com/company/philosophy-conduct",
+    "pass": 1
+   },
+   {
+    "quote": "私たち株式会社シンシは、「株式会社シンシは全社員のより豊かで安定した生活を追求するとともに、法を遵守しフェアな企業活動を通じ新技術・開発に努め、お客様の要望に応え魅力ある製品・サービスを提供し、長期安定的な成長・拡大を目指す",
+    "url": "https://www.shinshi-kk.com/company/philosophy-conduct",
+    "pass": 1
+   },
+   {
+    "quote": "「あの製品が作れるんだ」 ものづくりのシンシだからこそ誇りが持てます",
+    "url": "https://www.shinshi-kk.com/recruitment",
+    "pass": 1
+   },
+   {
+    "quote": "シンシの社員は、ひとり一人が自分の制作した製品に誇りを持っています",
+    "url": "https://www.shinshi-kk.com/recruitment",
+    "pass": 1
+   },
+   {
+    "quote": "皆さんも誇りを持った製品づくりをしてみませんか？",
+    "url": "https://www.shinshi-kk.com/recruitment",
+    "pass": 1
+   },
+   {
+    "quote": "製造部で面取りや外観検査、バフ研磨、製品の梱包をしているHさんの声",
+    "url": "https://www.shinshi-kk.com/recruitment",
+    "pass": 1
+   },
+   {
+    "quote": "製造部で多数の製品の成形を行っているTさんの声",
+    "url": "https://www.shinshi-kk.com/recruitment",
+    "pass": 1
+   },
+   {
+    "quote": "コンタクトレンズ製品に関するよくあるご質問",
+    "url": "https://www.sincere-vision.com/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "株式会社シンシ：アクリル樹脂・プラスチック加工のトップメーカー",
+    "url": "https://www.shinshi-kk.com/",
+    "pass": 1
+   },
+   {
+    "quote": "シンシは、アクリル樹脂・プラスチック加工のトップメーカーです",
+    "url": "https://www.shinshi-kk.com/",
+    "pass": 1
+   },
+   {
+    "quote": "シンシの事業分野は、アクリル樹脂やプラスチックの大型成形技術を中心に、さまざまなシーンで役立てられています",
+    "url": "https://www.shinshi-kk.com/",
+    "pass": 1
+   },
+   {
+    "quote": "シンシでは、大型アクリル樹脂・プラスチック加工における主な4つの技術（曲げる、切る・削る、貼る、磨く・かざる）全ての対応が可能です",
+    "url": "https://www.shinshi-kk.com/",
+    "pass": 1
+   },
+   {
+    "quote": "1952年会社設立当時、アクリル加工の草分けと評され、そのころからずっと変わらず大型アクリル樹脂・プラスチック加工を続けています",
+    "url": "https://www.shinshi-kk.com/",
+    "pass": 1
+   },
+   {
+    "quote": "シンシの事業分野は、アクリル樹脂やプラスチックの大型成形技術を中心に、さまざまなシーンで役立てられています",
+    "url": "https://www.shinshi-kk.com/business-areas",
+    "pass": 1
+   },
+   {
+    "quote": "1952年（昭和27年）会社設立当時、アクリル加工の草分けと評され、そのころからずっと変わらず大型アクリル樹脂・プラスチック加工を続けています",
+    "url": "https://www.shinshi-kk.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は創業者である田中信二が戦時中に戦闘機の風防ガラス開発に関わったことを機にアクリル樹脂に出会い昭和27年11月にアクリル樹脂を中心とした樹脂成形加工業の会社を興したのが始まりです",
+    "url": "https://www.shinshi-kk.com/company/overview",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂の重合接着を用いた多岐にわたる各種形状品など",
+    "url": "https://www.shinshi-kk.com/company/overview",
+    "pass": 1
+   },
+   {
+    "quote": "シンシは創業70年を超えるアクリル樹脂・プラスチック加工の老舗企業として高い技術力と実績を積み上げてきたものの、それが足かせとなり、時代の変化に対応できない企業風土が形成されつつありました",
+    "url": "https://www.shinshi-kk.com/archives/news/2530",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形・圧空成形は、「夢」を「カタチ」にかえるといわれるほど斬新な成形方法であり、産業部材ハウジング部門において比較される射出成形（インジェクション）とともに熱可塑性樹脂を成形する代表的な手法になっております",
+    "url": "https://www.shinshi-kk.com/business-areas/industry",
+    "pass": 1
+   },
+   {
+    "quote": "街を走る救急車に始まり、日本だけでなく世界で走るジャパンブランドの新幹線や飛行機・深海を探索する潜水艇しんかい6500まで、人間が利用するあらゆる「乗り物」には、いろいろな樹脂製品が使われています",
+    "url": "https://www.shinshi-kk.com/business-areas/vehicles",
+    "pass": 1
+   },
+   {
+    "quote": "特に今日では透過性がよく、軽量化や強度が求められる「乗り物」の世界では弊社が得意とするアクリル樹脂や難燃性を併せ持つポリカーボネイトが重宝されております",
+    "url": "https://www.shinshi-kk.com/business-areas/vehicles",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂・プラスチック加工の総合メーカー",
+    "url": "https://www.shinshi-kk.com/company/philosophy-conduct",
+    "pass": 1
+   },
+   {
+    "quote": "シンシは、アクリル樹脂やプラスチックを素材として、世界の水族館にある大型水槽、車のカバー、潜水艦カバー、トンネルカバー、駅の看板、建物の建材、医療器具のカバー、オブジェなどたくさんの分野で活躍しています",
+    "url": "https://www.shinshi-kk.com/recruitment",
+    "pass": 1
+   },
+   {
+    "quote": "シンシでは、大型アクリル樹脂・プラスチック加工における主な4つの技術（曲げる、切る・削る、貼る、磨く・かざる）全ての対応が可能です",
+    "url": "https://www.shinshi-kk.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "アクリロニトリル・ブタジエン・スチレン共重合樹脂、ポリエチレンテレフタレート樹脂(PET)、ポリエチレン樹脂(PE)、ポリカーボネート樹脂(PC)、ポリスチレン樹脂(PS)、ポリプロピレン樹脂(PP)、ポリ塩化ビニール樹脂(PVC)、メタクリル樹脂(PMMA)",
+    "url": "https://www.shinshi-kk.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂・プラスチック加工のトップメーカー",
+    "url": "https://www.shinshi-kk.com/archives/case-studiescat/business-areas",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "新幹線、潜水艇、自動車、電車、飛行機",
+    "url": "https://www.shinshi-kk.com/",
+    "pass": 1
+   },
+   {
+    "quote": "シンシでは、世界の水族館、医療機械のカバー、実験器具、海の防潮堤、乗り物のカバー、ビル・トンネルの建材、オブジェなどあらゆる製品を製作してきました",
+    "url": "https://www.shinshi-kk.com/",
+    "pass": 1
+   },
+   {
+    "quote": "新幹線、潜水艇、自動車、電車、飛行機",
+    "url": "https://www.shinshi-kk.com/business-areas",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器： 医療機器のハウジング、照明器具の成形など",
+    "url": "https://www.shinshi-kk.com/company/overview",
+    "pass": 1
+   },
+   {
+    "quote": "乗り物関係： 車輌・航空機などの内装備品の成形品",
+    "url": "https://www.shinshi-kk.com/company/overview",
+    "pass": 1
+   },
+   {
+    "quote": "創業者 田中信二が三菱航空機製造（現 三菱重工）入社",
+    "url": "https://www.shinshi-kk.com/company/overview",
+    "pass": 1
+   },
+   {
+    "quote": "医療分野では、プラスチックを使った医療用分析装置、新生児用ベッド、介護用浴槽など多岐にわたり対応しています",
+    "url": "https://www.shinshi-kk.com/business-areas/medical-care",
+    "pass": 1
+   },
+   {
+    "quote": "このページでは、医療分野のご説明をいたします",
+    "url": "https://www.shinshi-kk.com/business-areas/medical-care",
+    "pass": 1
+   },
+   {
+    "quote": "シンシは、手術室用ライトカバーをはじめ、医療用分析装置、新生児用ベッド、介護用浴槽など、多岐にわたる医療機器の部品を製造しております",
+    "url": "https://www.shinshi-kk.com/business-areas/medical-care",
+    "pass": 1
+   },
+   {
+    "quote": "特に医療機器のカバーは、患者様の生命を支える機器の重要な構成要素として、その品質が医療現場に大きな影響を与えます",
+    "url": "https://www.shinshi-kk.com/business-areas/medical-care",
+    "pass": 1
+   },
+   {
+    "quote": "その他、医療用分析装置、新生児用ベッド、介護用浴槽など製品について「こんなことには活用できるか？」という",
+    "url": "https://www.shinshi-kk.com/business-areas/medical-care",
+    "pass": 1
+   },
+   {
+    "quote": "成形の際、必要な型代は射出成形の金型より安く、市場では価値ある成形方法として位置づけられております",
+    "url": "https://www.shinshi-kk.com/business-areas/industry",
+    "pass": 1
+   },
+   {
+    "quote": "シンシでは、世界の水族館、医療機械のカバー、実験器具、海の防潮堤、乗り物のカバー、ビル・トンネルの建材、オブジェなどあらゆる製品を製作してきました",
+    "url": "https://www.shinshi-kk.com/archives/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "シンシは、アクリル樹脂やプラスチックを素材として、世界の水族館にある大型水槽、車のカバー、潜水艦カバー、トンネルカバー、駅の看板、建物の建材、医療器具のカバー、オブジェなどたくさんの分野で活躍しています",
+    "url": "https://www.shinshi-kk.com/recruitment",
+    "pass": 1
+   },
+   {
+    "quote": "2004 新潟医療福祉大学プール 新潟県",
+    "url": "https://www.shinshi-kk.com/wp/wp-content/uploads/2025/11/%E3%80%90%E6%B0%B4%E6%A7%BD%E3%83%91%E3%83%8D%E3%83%AB%E7%B4%8D%E5%85%A5%E5%AE%9F%E7%B8%BE%E8%A1%A8%E3%80%91%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89%E6%9C%80%E6%96%B0%E9%A0%86_20251118rev1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・医療機器製造業 13BZ201476",
+    "url": "https://www.sincere-vision.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "・第一種医療機器製造販売業 13B1X10069",
+    "url": "https://www.sincere-vision.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "・高度管理医療機器等販売業 2020文文生薬第1227号",
+    "url": "https://www.sincere-vision.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "カミオロシ！――幼馴染は異世界で万能魔法使い、僕は地球で宇宙人のお世話係",
+    "url": "https://tales.note.com/shiny_bee923/wzseobr6iy2su",
+    "pass": 3
+   },
+   {
+    "quote": "中国がフローライトを手にして半導体の世界シェアで覇権を握るつもりなのか？",
+    "url": "https://note.com/kotairaha/n/nfa9ad644a03b",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "5軸制御用CAM",
+    "url": "https://www.shinshi-kk.com/technology/production-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "2.5軸制御用CAM",
+    "url": "https://www.shinshi-kk.com/technology/production-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "『Volatility（変動）、Uncertainty（不確実）、Complexity（複雑）、Ambiguity（曖昧）』VUCAの時代「予想が困難で不確実性が高く、先が見通しづらい時代」が訪れております",
+    "url": "https://www.shinshi-kk.com/company/overview",
+    "pass": 1
+   },
+   {
+    "quote": "UnderWater World Guam",
+    "url": "https://www.shinshi-kk.com/business-areas/aquarium-tanks",
+    "pass": 1
+   },
+   {
+    "quote": "CADソフト、CAMソフト、NC機、パネルソー、プレス成形機、三次元測定器、予備加熱炉、加熱炉、真空・圧空成形機、真空成形機、鏡面機",
+    "url": "https://www.shinshi-kk.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "そして最後に夜ごはんとして、「Samuel Adams」に行きました",
+    "url": "https://note.com/miikue/n/n9ae29aad083e",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "建材部門においては、大手ゼネコンからはじめ有名デザイナー、設計事務所からの特注品まで私たちに出来る限りのお手伝いさせて頂いております",
+    "url": "https://www.shinshi-kk.com/business-areas/construction-materials",
+    "pass": 1
+   },
+   {
+    "quote": "素材のご相談から可能で、一貫生産体制により小ロット短納期もご相談できます",
+    "url": "https://www.shinshi-kk.com/business-areas/industry",
+    "pass": 1
+   },
+   {
+    "quote": "シンシではこの成形技術に接着や切削技術の組み合わせる事によって、大型なモノから小さいものまで、小ロットや短納期など様々な事がタイトに求められるこの時代のニーズに丁寧にお応えしております",
+    "url": "https://www.shinshi-kk.com/business-areas/industry",
+    "pass": 1
+   },
+   {
+    "quote": "様々なニーズをカタチにし、軽くて大型なフロント窓の成形や小ロットで特殊な材料の加工など、そこにはシンシの曲げる技術や接着する技術などが活かされております",
+    "url": "https://www.shinshi-kk.com/business-areas/vehicles",
+    "pass": 1
+   },
+   {
+    "quote": "当初は多品種小ロットを得意としてきましたが、昭和50年代中頃からアミューズメント関係の筐体等の大ロットの受注が増え、新たに「真空・圧空成形」技術を導入しました",
+    "url": "https://www.shinshi-kk.com/company/philosophy-conduct",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社シンシ：アクリル樹脂・プラスチック加工のトップメーカー — 実績・事例 シンシでは、世界の水族館、医療機械のカバー、実験器具、海の防潮堤、乗り物のカバー、ビル・トンネルの建材、オブジェなどあらゆる製品を製作してきました。 その中の一部をご紹介します。",
+    "url": "https://www.shinshi-kk.com/",
+    "pass": 3
+   },
+   {
+    "quote": "産業 - 株式会社シンシ — シンシではこの成形技術に接着や切削技術の組み合わせる事によって、大型なモノから小さいものまで、小ロットや短納期など様々な事がタイトに求められるこの時代のニーズに丁寧にお応えしております。",
+    "url": "https://www.shinshi-kk.com/business-areas/industry",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社シンシ — お問い合わせ お問い合わせいただきありがとうございます。 Thank you for your inquiry. お問い合せは下記 お問い合わせフォーム 、またはお電話：03-3759-7811 （平日8：30～17：30） にて受け付けております。",
+    "url": "https://www.shinshi-kk.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせをありがとうございました。 - 株式会社シンシ — (お問い合わせ) お問い合わせいただきありがとうございました。 自動返信メールをお送りしました。 お客様からのお問合せ内容を確認しまして、 近日中に担当者から改めてご連絡（メール返信又はお電話）をさせていただきます。",
+    "url": "https://www.shinshi-kk.com/contact/contact-thanks",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "※迷惑メール対策等の受信設定をされている場合は、当社からのお返事が届かない場合がございます",
+    "url": "https://www.sincere-vision.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "「@sincere-vision.com」からのメールが受信できるように設定をお願いいたします",
+    "url": "https://www.sincere-vision.com/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【VIVANT考察】シンシーの本当の目的は「ベキの後継者探し」？別班拉... Sep 27, 2026 · エリシャが核融合技術を単純にシンシーへ渡したいだけなら、ここまでテント周辺を探る必要があるのか、という疑問がある。 そこで考えたのが、 エリシャは本来、その技術をベキ、あるいはベキが認めた後継者に託したかったのではないか という説だ。",
+    "url": "https://note.com/universe315/n/n2198a0d2e172",
+    "pass": 3
+   },
+   {
+    "quote": "シンシのお告げ | TALES 物語・小説 Oct 20, 2026 · わたしは「シンシ」という言葉を口の中で転がし、ハッと彼女を見た。 「もしかして、噂の？ 」 「そうよ。 私が恋のお告げをする神使よ」 あの噂って紳士じゃなくて神使だったのか。 「じゃあ、女子限定っていうのは？ 」 少女は頬に手を当て溜息を ...",
+    "url": "https://tales.note.com/shiny_bee923/wzseobr6iy2su",
+    "pass": 3
+   },
+   {
+    "quote": "シンシナッティ旅行記①｜miik - note（ノート） Apr 7, 2025 · 3月15日・16日にシンシナッティに行ってきました。 どこやねん、って話だと思うのでまずはそこから。 場所としてはオハイオ州にあり、またケンタッキー州との境目の都市にもなっています。",
+    "url": "https://note.com/miikue/n/n9ae29aad083e",
+    "pass": 3
+   },
+   {
+    "quote": "VIVANT14話考察:野崎と中国の別班シンシーの狙いとは?ネタバレ感想 ド... Aug 16, 2026 · 野崎（阿部寛）が中国の別班と呼ばれるシンシーという組織に接触！ 話がめちゃくちゃ壮大になってきた。 世界をまたにかけたドラマ！ 14話の内容・あらすじをまとめ！ 果たして野崎とシンシーの狙いはなんなのか？ 徹底考察していきます。",
+    "url": "https://note.com/kotairaha/n/nfa9ad644a03b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【VIVANT考察】シンシーの本当の目的は「ベキの後継者探し」？別班拉致・孤児院・エリシャが全部つながる説｜ぽそぽそサンバ",
+    "url": "https://note.com/universe315/n/n2198a0d2e172",
+    "pass": 3
+   },
+   {
+    "quote": "【VIVANT考察】シンシーの本当の目的は「ベキの後継者探し」？別班拉致・孤児院・エリシャが全部つながる説",
+    "url": "https://note.com/universe315/n/n2198a0d2e172",
+    "pass": 3
+   },
+   {
+    "quote": "※この記事は『VIVANT』第18話までの内容をもとにした考察です。ネタバレを含みます。",
+    "url": "https://note.com/universe315/n/n2198a0d2e172",
+    "pass": 3
+   },
+   {
+    "quote": "※本文の文章作成・整理には生成AIを使用しています。作中で確認できる「事実」と、そこから筆者が推測した「考察」はなるべく分けて記載しています。考察部分は公式情報ではありません。",
+    "url": "https://note.com/universe315/n/n2198a0d2e172",
+    "pass": 3
+   },
+   {
+    "quote": "シンシーが探しているものは、本当に「人」なのか？",
+    "url": "https://note.com/universe315/n/n2198a0d2e172",
+    "pass": 3
+   },
+   {
+    "quote": "第2シーズンを見ていて気になっているのが、シンシーの一連の行動だ。",
+    "url": "https://note.com/universe315/n/n2198a0d2e172",
+    "pass": 3
+   },
+   {
+    "quote": "作中では黒須を含む5人の別班員が拉致され、乃木は仲間を救うために各地を奔走している。第12話では乃木がバルカにいるノコルを訪ね、その後アリにも接触している。(",
+    "url": "https://note.com/universe315/n/n2198a0d2e172",
+    "pass": 3
+   },
+   {
+    "quote": "一方、第18話では櫻井司令から別班員の奪還断念を告げられた乃木が、長野専務の叱咤を受けてノコルへ連絡。ノコルは「テントは全勢力をかけて、兄さんに協力する」と応じ、実際にテントを動かしている。(",
+    "url": "https://note.com/universe315/n/n2198a0d2e172",
+    "pass": 3
+   },
+   {
+    "quote": "シンシのお告げ | TALES 物語・小説",
+    "url": "https://tales.note.com/shiny_bee923/wzseobr6iy2su",
+    "pass": 3
+   },
+   {
+    "quote": "その体験は夢か現か。恋に悩む彼女に授けられたお告げとは――",
+    "url": "https://tales.note.com/shiny_bee923/wzseobr6iy2su",
+    "pass": 3
+   },
+   {
+    "quote": "舞台は福井県鯖江市。わたしの中学校では、定期的に流れる噂があって――「第10回さばえ近松文学賞～恋話 2026～」に応募していた作品。",
+    "url": "https://tales.note.com/shiny_bee923/wzseobr6iy2su",
+    "pass": 3
+   },
+   {
+    "quote": "物語を読むのも観るのも好き。ある歌詞に共感し、仕事にするなら書くことにしようと思い、転職。小売業→地方出版社営業→不動産広報（いまココ）。転勤族。書ける仕事をしながら、小説の勉強中。バレー・駅伝好き。",
+    "url": "https://tales.note.com/shiny_bee923/wzseobr6iy2su",
+    "pass": 3
+   },
+   {
+    "quote": "その危険な好奇心は、少年をどこへ導くのか。",
+    "url": "https://tales.note.com/shiny_bee923/wzseobr6iy2su",
+    "pass": 3
+   },
+   {
+    "quote": "その男はユートピアに辿り着くことができるのかーーその先に待つものとは。",
+    "url": "https://tales.note.com/shiny_bee923/wzseobr6iy2su",
+    "pass": 3
+   },
+   {
+    "quote": "3月15日・16日にシンシナッティに行ってきました。",
+    "url": "https://note.com/miikue/n/n9ae29aad083e",
+    "pass": 3
+   },
+   {
+    "quote": "どこやねん、って話だと思うのでまずはそこから。",
+    "url": "https://note.com/miikue/n/n9ae29aad083e",
+    "pass": 3
+   },
+   {
+    "quote": "にあり、またケンタッキー州との境目の都市にもなっています。またドイツからの移民が過去多かったため、ドイツらしい街並みやドイツビールが多いという情報を聞いて行ってみました。",
+    "url": "https://note.com/miikue/n/n9ae29aad083e",
+    "pass": 3
+   },
+   {
+    "quote": "ニューヨークからは約2時間くらいで到着。空港からダウンタウンへのアクセスもよく、お昼ごろシンシナッティ、ダウンタウンには到着しました。",
+    "url": "https://note.com/miikue/n/n9ae29aad083e",
+    "pass": 3
+   },
+   {
+    "quote": "マリオット系列にしました。観光で栄えている都市でもないので、ホテル代は＄100でいけるかと思いましたが、意外にも相場は＄150～。あまり治安のよくない地域に＄80くらいのホテルがありましたが、今回は1泊2日ということもあり、治安・アクセス良しの場所をセレクト。",
+    "url": "https://note.com/miikue/n/n9ae29aad083e",
+    "pass": 3
+   },
+   {
+    "quote": "まずはお昼ご飯を食べることに。シンシナッティといえば、チリドッグ。SKYLINE CHILIというファストフード店が有名だそうです。",
+    "url": "https://note.com/miikue/n/n9ae29aad083e",
+    "pass": 3
+   },
+   {
+    "quote": "中に入るとオープンキッチン(笑)でこねこね。",
+    "url": "https://note.com/miikue/n/n9ae29aad083e",
+    "pass": 3
+   },
+   {
+    "quote": "もう写真からも伝わるカロリー爆弾。そしてB級感。安そうな麺。給食のソフト麺を思い出しました。味はというと、見た目の割りに美味しく頂けました。まぁこれを毎日食べていたらダメだけど、旅行中くらいいいのでは？ということで、帰り道飛行機乗る前にも食べました。",
+    "url": "https://note.com/miikue/n/n9ae29aad083e",
+    "pass": 3
+   },
+   {
+    "quote": "VIVANT14話考察:野崎と中国の別班シンシーの狙いとは?ネタバレ感想 ドラマ｜シネマグ/映画のラストネタバレ考察(伊良波航太)",
+    "url": "https://note.com/kotairaha/n/nfa9ad644a03b",
+    "pass": 3
+   },
+   {
+    "quote": "VIVANT14話考察:野崎と中国の別班シンシーの狙いとは?ネタバレ感想 ドラマ",
+    "url": "https://note.com/kotairaha/n/nfa9ad644a03b",
+    "pass": 3
+   },
+   {
+    "quote": "シネマグ/映画のラストネタバレ考察(伊良波航太)",
+    "url": "https://note.com/kotairaha/n/nfa9ad644a03b",
+    "pass": 3
+   },
+   {
+    "quote": "2026年8月16日放送のVIVANT14話！",
+    "url": "https://note.com/kotairaha/n/nfa9ad644a03b",
+    "pass": 3
+   },
+   {
+    "quote": "野崎（阿部寛）が中国の別班と呼ばれるシンシーという組織に接触！話がめちゃくちゃ壮大になってきた。世界をまたにかけたドラマ！",
+    "url": "https://note.com/kotairaha/n/nfa9ad644a03b",
+    "pass": 3
+   },
+   {
+    "quote": "14話の内容・あらすじをまとめ！果たして野崎とシンシーの狙いはなんなのか？徹底考察していきます。",
+    "url": "https://note.com/kotairaha/n/nfa9ad644a03b",
+    "pass": 3
+   },
+   {
+    "quote": "（新庄は生きている？野崎の目的はリュウ・ミンシュエンの復讐：VIVANT14話の徹底考察はこちら↓）",
+    "url": "https://note.com/kotairaha/n/nfa9ad644a03b",
+    "pass": 3
+   },
+   {
+    "quote": "『VIVANT』14話ネタバレあらすじ解説&感想",
+    "url": "https://note.com/kotairaha/n/nfa9ad644a03b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "カイシンシ (@kaishinshi) / X カイシンシ @kaishinshi Nov 25 金曜月曜で映画館行って今日もはどうだろうとは思ったけど気になったので楽園追放観てきた めっちゃ楽しかったし良い感じのキャラと世界観に程よく難解なSFで良い映画だった",
+    "url": "https://x.com/kaishinshi",
+    "pass": 3
+   },
+   {
+    "quote": "シンシ (@fossilAnopth3) / X シンシ @fossilAnopth3 17h 薄い本沢山 ️お菓子やノベルティもいっぱいいただきました🥰 改めてサークル参加の皆様お疲れ様でした‼️&ありがとうございました‼️",
+    "url": "https://x.com/fossilAnopth3",
+    "pass": 3
+   },
+   {
+    "quote": "シンシ on X: \"今日のご飯はチルドの商品でアレンジ ハンバーグとソー... Post シンシ @xunqz8 Show translation 今日のご飯はチルドの商品でアレンジ ハンバーグとソーセージ😄 ソースだけをアレンジしてみた🫶 #チルド食品 #ご飯",
+    "url": "https://x.com/xunqz8/status/2114646375711604942",
+    "pass": 3
+   },
+   {
+    "quote": "シンシ (@xunqz8) / X 主に料理 日常を載せてます(^o^) よければ、見て行ってください！ ブログも更新してるので よければそちらも(≧∀≦)",
+    "url": "https://x.com/xunqz8",
+    "pass": 3
+   },
+   {
+    "quote": "シンシ (@xunqz8) / X Jul 27, 2026 · 主に料理 日常を載せてます(^o^) よければ、見て行ってください！ ブログも更新してるので よければそちらも(≧∀≦)",
+    "url": "https://x.com/xunqz8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "株式会社シンシア | LinkedIn 株式会社シンシア | LinkedInのフォロワー数4人。映像・デザイン・WEB・SNSを駆使するデジタルエージェンシー。独自のアイデアと技術で課題を解決し、ビジネスの可能性を最大限に引き出します。 | 【LUMIDESIGN（ルミデザイン）】 株式会社シンシアが運営する、全国対応のイルミネーション事業 ...",
+    "url": "https://jp.linkedin.com/company/sinthia",
+    "pass": 3
+   },
+   {
+    "quote": "三上 龍志 - 株式会社シンシエイト - 代表取締役 | LinkedIn 株式会社シンシエイト - 代表取締役 · 職歴: 株式会社シンシエイト · 学歴: 青山学院大学 · 場所: 東京 · LinkedInのつながり14人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで三上 龍志さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/ryushi-mikami",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "シンシア | Nagoya-shi Aichi - Facebookシンシア / Sincere - Facebook株式会社シンシア - FacebookFacebookシンシ青果 - Facebookおおたオープンファクトリー - 【おおたオープンファクトリー新田丸エ...シンシアジャパン 静岡市清水区にある介護付き有料老人ホーム、シンシ ア清水です😊 \\シンシア清水での暮らし🥰／ 🏅 レクリエーション 楽しみながら身体を動かし、みんなで盛り上がります ！ ア マゾンカカオのテリーヌやバスクチーズケーキ、シン シアのディナーチケットもありますのでこのタイミン グでぜひ！ 今週末10月10日土曜日のランチ\"シンシアプラス\" ですが、お天気が良さそうなのでテラス席を開放いた しました！ 人気ブランド「macaroni edge（マカロニエッジ）」の「毛糸のマスコット」シ リーズに、新作のテ",
+    "url": "https://www.facebook.com/sinceregri/",
+    "pass": 3
+   },
+   {
+    "quote": "シンシア / Sincere - Facebook株式会社シンシア - FacebookFacebookシンシ青果 - Facebookおおたオープンファクトリー - 【おおたオープンファクトリー新田丸エ...シンシアジャパン ア マゾンカカオのテリーヌやバスクチーズケーキ、シン シアのディナーチケットもありますのでこのタイミン グでぜひ！ 今週末10月10日土曜日のランチ\"シンシアプラス\" ですが、お天気が良さそうなのでテラス席を開放いた しました！ 人気ブランド「macaroni edge（マカロニエッジ）」の「毛糸のマスコット」シ リーズに、新作のティッシュカバーが登場。 ふわふわ とした優しい肌触りの毛糸で編み上げられており、思 わず触れたくなる立体感と温かみが魅力です。 Connect and share with friends, family, and the world o",
+    "url": "https://www.facebook.com/fr.sincere/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社シンシア - FacebookFacebookシンシ青果 - Facebookおおたオープンファクトリー - 【おおたオープンファクトリー新田丸エ...シンシアジャパン 人気ブランド「macaroni edge（マカロニエッジ）」の「毛糸のマスコット」シ リーズに、新作のティッシュカバーが登場。 ふわふわ とした優しい肌触りの毛糸で編み上げられており、思 わず触れたくなる立体感と温かみが魅力です。 Connect and share with friends, family, and the world on Facebook. Sep 5, 2025 · 〒230-0061 Kanagawa, Yokohama, Tsurumi Ward, Tsukunocho, 23−48 文栄ビルNo1 〒210-0805 Kanagawa, Kawasaki, Kawasaki Ward,",
+    "url": "https://www.facebook.com/Sincere.inc/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.shinshi-kk.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/business-areas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/technology/production-equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/company/overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/company/access",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/business-areas/aquarium-tanks/techlite",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/archives/news/2530",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/business-areas/aquarium-tanks",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/business-areas/disaster-mitigation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/business-areas/lab-equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/business-areas/medical-care",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/business-areas/spatial-displays",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/business-areas/construction-materials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/business-areas/industry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/business-areas/vehicles",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/business-areas/signboards",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/business-areas/amusement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/archives/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/company/philosophy-conduct",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/company/security",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/business-areas/aquarium-tanks/story",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/archives/case-studiescat/spatial-displays",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/archives/case-studiescat/business-areas",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.shinshi-kk.com/wp/wp-content/uploads/2025/08/%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE%E5%86%99%E7%9C%9F%E9%9B%86_TECHLITE_PhotosPDF%E4%BF%AE%E6%AD%A3%E7%89%88.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.shinshi-kk.com/wp/wp-content/uploads/2025/11/%E3%80%90%E6%B0%B4%E6%A7%BD%E3%83%91%E3%83%8D%E3%83%AB%E7%B4%8D%E5%85%A5%E5%AE%9F%E7%B8%BE%E8%A1%A8%E3%80%91%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89%E6%9C%80%E6%96%B0%E9%A0%86_20251118rev1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://shinge.co/apparel-sample-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sincere-vision.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/universe315/n/n2198a0d2e172",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tales.note.com/shiny_bee923/wzseobr6iy2su",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/miikue/n/n9ae29aad083e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kotairaha/n/nfa9ad644a03b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kaishinshi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fossilAnopth3",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/xunqz8/status/2114646375711604942",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/xunqz8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/sinthia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/ryushi-mikami",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sinceregri/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fr.sincere/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Sincere.inc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fossilAnopth3",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/xunqz8",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "シンシ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.shinshi-kk.com/",
+    "https://www.shinshi-kk.com/business-areas/industry",
+    "https://shinge.co/apparel-sample-production/",
+    "https://nissili.co.jp/",
+    "https://www.shingy.co.jp/cosmetic/",
+    "https://www.shinzu.co.jp/",
+    "https://www.sinnsei.co.jp/precision/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シンシ 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "シンシ お問い合わせ メール",
+   "results": [
+    "https://www.shinshi-kk.com/contact",
+    "https://www.shinshi-kk.com/contact/contact-thanks",
+    "https://www.sincere-vision.com/contact/",
+    "https://www.sinfo-t.jp/contact/",
+    "https://www.shinseicorp.com/contact",
+    "https://www.shingi.co.jp/contact/",
+    "https://jp.shein.com/contact-us.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com シンシ",
+   "results": [
+    "https://note.com/universe315/n/n2198a0d2e172",
+    "https://tales.note.com/shiny_bee923/wzseobr6iy2su",
+    "https://note.com/miikue/n/n9ae29aad083e",
+    "https://note.com/kotairaha/n/nfa9ad644a03b",
+    "https://note.com/bkk553/n/n642058ca8b54",
+    "https://note.com/korean_idol/n/nf54d1f4e530c",
+    "https://tales.note.com/famous_cosmos822/ware09shqvqx0"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com シンシ",
+   "results": [
+    "https://x.com/kaishinshi",
+    "https://x.com/fossilAnopth3",
+    "https://x.com/xunqz8/status/2114646375711604942",
+    "https://x.com/xunqz8",
+    "https://x.com/UsuiCynthia",
+    "https://x.com/AgohigeSinzi",
+    "https://x.com/takao_shinji"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com シンシ",
+   "results": [
+    "https://jp.linkedin.com/company/sinthia",
+    "https://jp.linkedin.com/in/ryushi-mikami",
+    "https://in.linkedin.com/in/gurjot-singh-562168102",
+    "https://za.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/",
+    "https://ro.linkedin.com/in/silvia-maican-0989a117",
+    "https://www.linkedin.com/posts/薄井シンシア-cynthia-usui-003b8755_breaking-through-the-wall-of-no-precedent-share-7533366188127703041-fMMk"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com シンシ",
+   "results": [
+    "https://www.facebook.com/sinceregri/",
+    "https://www.facebook.com/fr.sincere/",
+    "https://www.facebook.com/Sincere.inc/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/sincerejapan.jp/",
+    "https://www.facebook.com/groups/462946172786635/",
+    "https://www.facebook.com/otaopenfactory/posts/おおたオープンファクトリー新田丸エリア-工場紹介５株シンシプラスチックシート加工のパイオニア-数ある樹脂素材の中でもアクリル加工を得意としていますアクリルは/2107776272658702/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シンシ note 社長",
+   "results": [
+    "https://note.com/shin_governance",
+    "https://corp.xincere.jp/message",
+    "https://www.shinshi-kk.com/company/overview",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/shin_ai_biz/n/n67f680a5a822",
+    "https://x.com/shin_ceo7"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シンシ X 投稿",
+   "results": [
+    "https://x.com/fossilAnopth3",
+    "https://voice-scope.com/circles/1907",
+    "https://x.com/xunqz8",
+    "https://xmypage.syosetu.com/x6262cj/",
+    "https://www.pixiv.net/user/97840050/series",
+    "https://www.nicovideo.jp/user/12443139/",
+    "https://tool.okushinblog.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式26頁／PDF・画像2件／外部17頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式26頁／PDF・画像2件／外部17頁・検索9回）"
+ }
+}

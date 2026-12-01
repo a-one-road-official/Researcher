@@ -1,0 +1,1386 @@
+{
+ "name": "PLD Space",
+ "aliases": [],
+ "context": "旧営業リスト｜Aerospace / Advanced Manufacturing｜AI送信済み",
+ "researched_at": "2026-12-01T09:31:07.428064+00:00",
+ "official_url": "https://www.pldspace.com/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2011",
+    "url": "https://lightsource.ai/m/suppliers/pld-space",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue",
+    "value": "$100-250M (estimated)",
+    "url": "https://lightsource.ai/m/suppliers/pld-space",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "PLD Space raises $209 million to shift into serial rocket production - SpaceNews",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space raises $209 million to shift into serial rocket production",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "TAMPA, Fla. — PLD Space has raised 180 million euros ($209 million) to ramp up production of the Spanish startup’s Miura 5 launch vehicle, marking the largest funding round for a European space business announced this year.",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "New subscriptions only. Renews at full price.",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Jason Rainbow writes about satellite telecom, finance and commercial markets for SpaceNews. He has spent more than a decade covering the global space industry as a business journalist. Previously, he was Group Editor-in-Chief for Finance Information Group,...",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Origin’s surprise TeraWave constellation jolts LEO broadband race",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "All Points Logistics Announces Partnership with Expeditors for Space Prep Logistics Center at Kennedy Space Center",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Get Magazine Reprints",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "By creating a SpaceNews.com account, you acknowledge that you have read our privacy policy and agree to our terms and conditions.",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "This site is protected by reCAPTCHA and the Google",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "2025年にPLD SpaceはELCの5社の1つとして予備選定（preselected）されました",
+    "url": "https://sorabatake.jp/45421/",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsubishi Electric Invests in Spanish Service Provider PLD Space | MITSUBISHI ELECTRIC Europe",
+    "url": "https://europe.mitsubishielectric.com/en/pr/global/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsubishi Electric Invests in Spanish Service Provider PLD Space",
+    "url": "https://europe.mitsubishielectric.com/en/pr/global/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "(TOKYO: 6503) announced today that it has invested 50 million euros in PAYLOAD AEROSPACE, S.A. (PLD Space), a Spanish launch service provider, to collaborate on small-satellite launch services. By securing launch resources for small satellites, Mitsubishi Electric aims to expand its involvement in this sector.",
+    "url": "https://europe.mitsubishielectric.com/en/pr/global/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 2011, PLD Space successfully launched its in-house developed MIURA 1 rocket in 2023. In 2025, the company was approved for funding from the European Space Agency as a new commercial launch-service provider selected through the agency’s",
+    "url": "https://europe.mitsubishielectric.com/en/pr/global/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "initiative. Currently, PLD Space is preparing for the first launch of its MIURA 5 rocket this year.",
+    "url": "https://europe.mitsubishielectric.com/en/pr/global/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsubishi Electric is planning to provide satellite data solution services to support customers’ problem-solving and decision-making processes with data acquired by satellites. To prepare for the full-scale rollout of services utilizing satellite constellations,",
+    "url": "https://europe.mitsubishielectric.com/en/pr/global/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "strategic collaboration with rocket-launch providers and other partners is essential to ensure Mitsubishi Electric can secure small-satellite launch services and can use them when needed and at the appropriate time. Accordingly, this investment will enable Mitsubishi Electric to secure small-satellite launch resources from PLD Space.",
+    "url": "https://europe.mitsubishielectric.com/en/pr/global/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "Led by Japanese manufacturer Mitsubishi Electric Corporation, joining the project as a strategic launch client, this funding round accelerates PLD Space’s industrial ramp-up and supports new commercial contracts for MIURA 5 in Japan and the broader Asian market.",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "MIURA 5 has been designed to address a clear and growing gap in market capacity, and this financial backing reinforces our ability to move to commercial operations. It accelerates the deployment of industrial and launch infrastructure necessary to provide reliable space access to an increasing number of international clients",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": ": “The closing of this Series consolidates a globally strategic project born in our country, further strengthening Spain’s key position in the space economy. The Spanish government has supported PLD Space’s growth plans because investing in space means investing in technological sovereignty, strategic autonomy, and the creation of skilled jobs.”",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "This new capital injection allows PLD Space to accelerate its industrial development and increase production and testing capacities. Leveraging its strategic global presence, the company is establishing an international launch infrastructure and consolidates its position among the most advanced private space launch companies worldwide.",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space is preparing to become a commercial launch provider conducting regular missions to deliver satellites and payloads. MIURA 5 is on track for its first inaugural flight this year from Kourou, and commercial activity is expected to reach and exceed 30 launches per year by 2030.",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "In this regard, Ezequiel Sánchez added: “As demand for reliable access to space continues to grow, we are reinforcing redundancy, test cadence, and flight cadence to maintain continuity across multiple launch sites. This approach strengthens operating margins and assurance frameworks increasingly relied upon by global operators to secure their long-term access strategies to orbit.”",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "Substantial progress has also been made in civil engineering works for the launch complex at CSG in Kourou (French Guiana), and PLD Space has been selected for the European Launcher Challenge (ELC) program by ESA, valued at €169 million.",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "These achievements confirm the company’s strong momentum and the trust of markets and institutions in its roadmap. PLD Space demonstrates progress and consolidates its industrial leadership through a vertically integrated model based on unprecedented efficiency and reliability in Europe.",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "With a team of over 400 employees, PLD Space operates more than 188,000 m² of facilities in Elche, Teruel (Spain), Kourou (French Guiana), and Duqm (Oman), allowing it to provide comprehensive satellite and payload launch services to space.",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "PLD is aiming to launch 30+ times per year by the end of the decade. To get there, Executive President Ezequiel Sánchez told Payload that the company has a few activities underway:",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   },
+   {
+    "quote": "PLD is also working to hit “semi-serial” production rates of Miura 5, aiming to produce four rockets this year, and six next year. The company plans to move to a larger production facility in 2028 to increase output into the double digits.",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   },
+   {
+    "quote": "For PLD, Mitsubishi’s backing provides a name-brand stamp of approval, and optional technical support from a company with decades of experience in scaled deep-tech manufacturing.",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   },
+   {
+    "quote": "Sánchez said Mitsubishi’s willingness to commit to launches—at market prices—validated his company’s business plan without requiring any strategic concessions. It also helps PLD attract a more global customer base.",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   },
+   {
+    "quote": "“We see a polarization of the market,” Sánchez told Payload. “Some players will be low-cadence and subsidized by governments, and very few commercial players will have the opportunity to compete at the global scale. We prefer to be at that [global] access.”",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   },
+   {
+    "quote": "The company announced Tuesday morning that the mission was lost 10 minutes into the flight, but that the problems started just after liftoff.",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   },
+   {
+    "quote": "ICEYE announced the launch yesterday of a new deforestation monitoring tool, which uses SAR imaging to provide near-real-time insights into illegal deforestation of the world’s largest rainforests.",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy Policy & Data Security",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   },
+   {
+    "quote": "is a Spanish deep tech scale-up that was founded in 2011 to design, develop, manufacture, and operate space rockets to deliver a payload into orbit. Today, with over 350 employees, validated technology, and a private rocket test range, PLD Space is a European leader in space technology.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "Based in the southeast of Spain, PLD Space boasts expansive facilities. Their main location in Elche, Alicante, where the rockets are designed and manufactured, spans 18,000 square meters. Further inland, in Teruel, lies their 150,000 square meter private test range – the largest in Europe. This commitment to rigorous in-house testing is a cornerstone of their approach.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "This private test range enables a full engineering cycle within a single day, from design and manufacturing in the morning to testing and data analysis in the afternoon.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "In 2023, PLD Space made history by launching Miura 1, the first private rocket in Europe's history, from Spain. This single-stage, single-engine rocket served to demonstrate and validate their technology, paving the way for the development of the larger Miura 5.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "Having won a Spanish government contract for 42 million euro, PLD Space has to deliver the Miura 5 – their first commercial rocket – by end of year, and it’s to be launched in 2026. Though they’re pre-revenue, the company is at a crucial turning point, as customers are lining up.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "For these future launches, PLD Space has two locations already in agreement. They expect to continue making history and be the first private company to launch a rocket from Kourou, French Guiana, as well as have a signed agreement with a new spaceport in Oman. Mariano hints that there’s one more spaceport agreement in the works.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": ", the CEO/acting CTO, leads the technical side, while",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "In 2017, Ezequiel Sanchez – a local business heavyweight – joined as executive president, bringing extensive manufacturing and business experience. He has been instrumental in the company's growth, helping to more than double the team size since the Miura 1 launch and securing vital funding and permits.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "Today, the team has surpassed 350 people. But, early on, talent used to be a problem, according to Mariano.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "This proved to be problematic early on, before the company had made a name for itself – people weren’t particularly keen to relocate. But “after the successful demo launch in 2023, hiring became much easier,” says Mariano.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "Regulation has also proved to be a challenge, explains Mariano. Or, rather the lack of it, which meant that they had to participate and dedicate energy to shaping it.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "“As you can imagine, before us, there was no regulation for private rocket test ranges in Spain.”",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "While the successful launch of Miura 1 is the company’s most notable and visible achievement, Mariano also highlights the various aspects of business growth as major points of pride – from enlarging their manufacturing capabilities and growing the team to establishing themselves as an international company and gaining customer trust.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "\"It's the European Commission that promotes launching contracts, not the European Space Agency. The latter is a stakeholder, but the EC holds the purse.”",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "For Mariano and his team, the EIC Scaling Club provides a vital \"foot in the door\" within this complex ecosystem, enabling them to be part of key conversations and contribute to the development of the European space sector.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "The top 120+ European deep tech companies will be carefully selected from a pool of high-growth scale-ups that have benefitted from EIC financial schemes, other European and national innovation programmes, and beyond.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "This project has received funding from the European Union, under Grant Agreement Nº 101114582.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "Add as preferred source on Google",
+    "url": "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "pass": 3
+   },
+   {
+    "quote": "encountered an engineering environment where progress depends less on speed than on sequencing. Every subsystem - propulsion, structure, avionics - must work together under conditions that cannot be simulated away.",
+    "url": "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "pass": 3
+   },
+   {
+    "quote": "The visit forms part of the MXT program, delivered under the",
+    "url": "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "pass": 3
+   },
+   {
+    "quote": "framework, where technical training is paired with venture and strategic decision-making. In this context, PLD Space becomes more than a case study in aerospace; it is a working example of how deep tech ventures take shape.",
+    "url": "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "pass": 3
+   },
+   {
+    "quote": "\"I couldn’t believe how a young guy from Valencia could end up launching rockets into space, all produced and put into orbit from Elche.\"",
+    "url": "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Mitsubishi-led investment fuels industrial scaling ahead of maiden orbital flight",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "宙畑メモ：PERTE Aerospaceとは",
+    "url": "https://sorabatake.jp/45421/",
+    "pass": 3
+   },
+   {
+    "quote": "スペインのロケット打ち上げ事業者 PAYLOAD AEROSPACE へ出資",
+    "url": "https://sorabatake.jp/45421/",
+    "pass": 3
+   },
+   {
+    "quote": "小型ロケット開発のFirefly AerospaceがL3Harrisと複数回の打ち上げ契約を締結【宇宙ビジネスニュース】",
+    "url": "https://sorabatake.jp/45421/",
+    "pass": 3
+   },
+   {
+    "quote": "Firefly Aerospace、米宇宙軍の指示から27時間での即時打ち上げに成功【宇宙ビジネスニュース】",
+    "url": "https://sorabatake.jp/45421/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年3月4日、三菱電機株式会社（以下、三菱電機）はスペインのロケット打ち上げ企業 PAYLOAD AEROSPACE（以下、PLD Space） に出資したことを発表した",
+    "url": "https://space-connect.jp/mitsubishi-pld/",
+    "pass": 3
+   },
+   {
+    "quote": "スペインのロケット打ち上げ事業者 PAYLOAD AEROSPACE へ出資（三菱電機, 2026-03-09閲覧）",
+    "url": "https://space-connect.jp/mitsubishi-pld/",
+    "pass": 3
+   },
+   {
+    "quote": "三菱電機がスペインのロケット打ち上げ企業 PAYLOAD AEROSPACE（PLD Space） に出資",
+    "url": "https://space-connect.jp/mitsubishi-pld/",
+    "pass": 3
+   },
+   {
+    "quote": "スペインのロケット打ち上げ事業者PAYLOAD AEROSPACEへ出資 | 三菱電機",
+    "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "スペインのロケット打ち上げ事業者PAYLOAD AEROSPACEへ出資",
+    "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "三菱電機株式会社は、スペインのロケット打ち上げ事業者PAYLOAD AEROSPACE, S.A.（ペイロード・エアロスペース、本社：スペイン王国バレンシア州、以下：PLD Space）と小型衛星の打ち上げサービスに関する協業に合意し、同社に対し5,000万ユーロを出資しました",
+    "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "(TOKYO: 6503) announced today that it has invested 50 million euros in PAYLOAD AEROSPACE, S.A. (PLD Space), a Spanish launch service provider, to collaborate on small-satellite launch services. By securing launch resources for small satellites, Mitsubishi Electric aims to expand its involvement in this sector.",
+    "url": "https://europe.mitsubishielectric.com/en/pr/global/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "Led by Japanese manufacturer Mitsubishi Electric Corporation, joining the project as a strategic launch client, this funding round accelerates PLD Space’s industrial ramp-up and supports new commercial contracts for MIURA 5 in Japan and the broader Asian market.",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "With over €350 million raised to date, PLD Space strengthens its technological and industrial leadership, accelerating its vision for sovereign and competitive access to space globally.",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "Elche (Spain), March 4, 2026 – PLD Space, an international space transportation company, has closed a €180 million Series C equity funding round, led by the renowned Japanese manufacturer Mitsubishi Electric Corporation, alongside other investors.",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "This funding strengthens our technological and industrial leadership in the launcher market, allowing us to implement the next phase of our strategic roadmap with the speed and scale needed to remain competitive globally",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "MIURA 5 has been designed to address a clear and growing gap in market capacity, and this financial backing reinforces our ability to move to commercial operations. It accelerates the deployment of industrial and launch infrastructure necessary to provide reliable space access to an increasing number of international clients",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "This new capital injection allows PLD Space to accelerate its industrial development and increase production and testing capacities. Leveraging its strategic global presence, the company is establishing an international launch infrastructure and consolidates its position among the most advanced private space launch companies worldwide.",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "In this regard, Ezequiel Sánchez added: “As demand for reliable access to space continues to grow, we are reinforcing redundancy, test cadence, and flight cadence to maintain continuity across multiple launch sites. This approach strengthens operating margins and assurance frameworks increasingly relied upon by global operators to secure their long-term access strategies to orbit.”",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space Strengthens its Technological and Industrial Leadership",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "These achievements confirm the company’s strong momentum and the trust of markets and institutions in its roadmap. PLD Space demonstrates progress and consolidates its industrial leadership through a vertically integrated model based on unprecedented efficiency and reliability in Europe.",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "For PLD, Mitsubishi’s backing provides a name-brand stamp of approval, and optional technical support from a company with decades of experience in scaled deep-tech manufacturing.",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   },
+   {
+    "quote": "Q&A With Aerospacelab CEO Benoît Deper",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   },
+   {
+    "quote": "Payload spoke with Aerospacelab CEO Benoît Deper about what its new factory means for Aerospacelab, and Europe’s space sector as a whole.",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   },
+   {
+    "quote": "ICEYE just one-upped the Lorax. Instead of speaking for the trees, the SAR satellite manufacturer is letting the trees speak for themselves.",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   },
+   {
+    "quote": "This private test range enables a full engineering cycle within a single day, from design and manufacturing in the morning to testing and data analysis in the afternoon.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "In 2017, Ezequiel Sanchez – a local business heavyweight – joined as executive president, bringing extensive manufacturing and business experience. He has been instrumental in the company's growth, helping to more than double the team size since the Miura 1 launch and securing vital funding and permits.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "While the successful launch of Miura 1 is the company’s most notable and visible achievement, Mariano also highlights the various aspects of business growth as major points of pride – from enlarging their manufacturing capabilities and growing the team to establishing themselves as an international company and gaining customer trust.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "An MXT immersion in Elche examines how aerospace ventures scale under constraint and what that reveals about deep tech ambition.",
+    "url": "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "pass": 3
+   },
+   {
+    "quote": "During a recent visit to the Spanish aerospace firm, students from the",
+    "url": "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "pass": 3
+   },
+   {
+    "quote": "framework, where technical training is paired with venture and strategic decision-making. In this context, PLD Space becomes more than a case study in aerospace; it is a working example of how deep tech ventures take shape.",
+    "url": "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "pass": 3
+   },
+   {
+    "quote": "For MXT students, this reframes familiar ideas about venture growth. In digital environments, scale often precedes stability. In aerospace, stability must come first.",
+    "url": "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace engineering does not allow for simplification. Physical laws, regulatory requirements, and material constraints impose boundaries that shape every decision. These are not variables that can be optimized away; they define the system itself.",
+    "url": "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "pass": 3
+   },
+   {
+    "quote": "In 2011, three aerospace engineers in Spain had a bold idea: build a family of reusable rockets that could offer sustainable, cost-effective access to space. It sounded like the kind of ambition that fills university whiteboards. More than a decade later, PLD Space has more than 450 engineers and specialists, a successful launch behind it, and a commercial launch vehicle on the pad.",
+    "url": "https://www.ni.com/en/solutions/aerospace-defense/space-launch-exploration/pld-space-rocket-testing-strategy.html?srsltid=AY6E96197xbWJ1ZalYWRk6iJq4mD5T6RQPfzARh9RlsLY8nKn027D-U-",
+    "pass": 3
+   },
+   {
+    "quote": "“What started as a university project has grown into a company of more than 450 engineers and specialists working across design, testing, manufacturing, and launch operations,” says Pablo Gallego, Senior Vice President at PLD Space.",
+    "url": "https://www.ni.com/en/solutions/aerospace-defense/space-launch-exploration/pld-space-rocket-testing-strategy.html?srsltid=AY6E96197xbWJ1ZalYWRk6iJq4mD5T6RQPfzARh9RlsLY8nKn027D-U-",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space duplicará su plantilla en Teruel hasta 2029 para consolidar su capacidad para Europa",
+    "url": "https://www.youtube.com/watch?v=DXcE42nspsU",
+    "pass": 3
+   },
+   {
+    "quote": "TERAFAB | The Largest Chip Manufacturing Facility Ever",
+    "url": "https://www.youtube.com/watch?v=DXcE42nspsU",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://pitchbook.com/profiles/company/100654-48",
+    "pass": 3
+   },
+   {
+    "quote": "Operator of reusable space launch systems designed to provide orbital and suborbital access to space. The company's platform offers vertically integrated engineering, testing, manufacturing and operations of reusable and sustainable rockets, enabling commercial space operators and government agencies reliable access to space and greater mission flexibility.",
+    "url": "https://pitchbook.com/profiles/company/100654-48",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space’s primary industry is Aerospace and Defense.",
+    "url": "https://pitchbook.com/profiles/company/100654-48",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "小型ロケット開発のFirefly AerospaceがL3Harrisと複数回の打ち上げ契約を締結【宇宙ビジネスニュース】",
+    "url": "https://sorabatake.jp/45421/",
+    "pass": 3
+   },
+   {
+    "quote": "アストロスケール仏子会社、約23.6億円の契約獲得｜OneWeb衛星を軌道離脱へ",
+    "url": "https://space-connect.jp/mitsubishi-pld/",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsubishi Electric is planning to provide satellite data solution services to support customers’ problem-solving and decision-making processes with data acquired by satellites. To prepare for the full-scale rollout of services utilizing satellite constellations,",
+    "url": "https://europe.mitsubishielectric.com/en/pr/global/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "With a team of over 400 employees, PLD Space operates more than 188,000 m² of facilities in Elche, Teruel (Spain), Kourou (French Guiana), and Duqm (Oman), allowing it to provide comprehensive satellite and payload launch services to space.",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "Europe’s space industry is heating up, and it’s starting to attract outside attention. CUBECOM, the South African company developing RF communications systems for satellites, today announced it’s opening a new office in Delft, the Netherlands as part of an effort to lock down more deals across the continent. The new office will initially host the…",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   },
+   {
+    "quote": "is a Spanish deep tech scale-up that was founded in 2011 to design, develop, manufacture, and operate space rockets to deliver a payload into orbit. Today, with over 350 employees, validated technology, and a private rocket test range, PLD Space is a European leader in space technology.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "Having won a Spanish government contract for 42 million euro, PLD Space has to deliver the Miura 5 – their first commercial rocket – by end of year, and it’s to be launched in 2026. Though they’re pre-revenue, the company is at a crucial turning point, as customers are lining up.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "For Mariano and his team, the EIC Scaling Club provides a vital \"foot in the door\" within this complex ecosystem, enabling them to be part of key conversations and contribute to the development of the European space sector.",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "The visit forms part of the MXT program, delivered under the",
+    "url": "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "pass": 3
+   },
+   {
+    "quote": "In this context, the task is not to optimize in the abstract, but to arrive at a configuration that holds under real conditions.",
+    "url": "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space does not scale like a software company. Growth is not driven by user acquisition or rapid iteration, but by the resolution of tightly coupled technical challenges.",
+    "url": "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "pass": 3
+   },
+   {
+    "quote": "The company recently secured significant backing, including a €180 million funding round supported by international investors, demonstrating both the capital intensity and strategic relevance of launch capabilities in Europe. This level of investment reflects a commitment to long development cycles with high barriers to entry.",
+    "url": "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "pass": 3
+   },
+   {
+    "quote": "In 2023, the company became the first private European company to successfully launch a rocket of its class with MIURA 1, a milestone that marked not just PLD Space’s maturity but a meaningful shift in Europe’s commercial space sector. Now the focus is MIURA 5, a dedicated launch vehicle designed to carry payloads of up to 1,000 kilograms to orbit for customers worldwide.",
+    "url": "https://www.ni.com/en/solutions/aerospace-defense/space-launch-exploration/pld-space-rocket-testing-strategy.html?srsltid=AY6E96197xbWJ1ZalYWRk6iJq4mD5T6RQPfzARh9RlsLY8nKn027D-U-",
+    "pass": 3
+   },
+   {
+    "quote": "Technology infrastructure is only part of PLD Space’s growth story. The other part is people. Through its Ad Astra program, PLD Space actively recruits young engineers and trains them in the technologies they use, including LabVIEW, turning student projects into real testing tools that run in production facilities.",
+    "url": "https://www.ni.com/en/solutions/aerospace-defense/space-launch-exploration/pld-space-rocket-testing-strategy.html?srsltid=AY6E96197xbWJ1ZalYWRk6iJq4mD5T6RQPfzARh9RlsLY8nKn027D-U-",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/100654-48",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space has 600 total employees.",
+    "url": "https://pitchbook.com/profiles/company/100654-48",
+    "pass": 3
+   },
+   {
+    "quote": "What is PLD Space’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/100654-48",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for PLD Space is",
+    "url": "https://pitchbook.com/profiles/company/100654-48",
+    "pass": 3
+   },
+   {
+    "quote": "The company's own launch vehicles include the Miura 1 suborbital rocket and the Miura 5 two-stage orbital launcher, which is rated to carry up to 540 kg to orbit, and its facilities are listed in Elche, Spain.",
+    "url": "https://lightsource.ai/m/suppliers/pld-space",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space is a privately held company with an estimated revenue band of $100-250 million, and it has received financing from the European Investment Bank and COFIDES. PLD Space was founded in 2011, and has an estimated 200-500 employees.",
+    "url": "https://lightsource.ai/m/suppliers/pld-space",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space has an estimated 200-500 employees, with revenue in the $100-250M range (estimated).",
+    "url": "https://lightsource.ai/m/suppliers/pld-space",
+    "pass": 3
+   },
+   {
+    "quote": "This profile is part of a public-data sample of the full LightSource directory. Book a demo to see the full LightSource marketplace and supplier discovery platform — 1M+ credible suppliers, with AI-run sourcing events.",
+    "url": "https://lightsource.ai/m/suppliers/pld-space",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email a link to a friend (Opens in new window)",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Enter the code sent to your email",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": ", or clicking the magic link in the email.",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Email me a one-time code instead",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Periodic emails about company news and events",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   },
+   {
+    "quote": "Check your inbox for an email from",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/100654-48",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "一方PLD Spaceは、三菱電機との複数打上げ契約を通じて日本およびアジア地域への打上げサービス提供機会を得ることになります",
+    "url": "https://sorabatake.jp/45421/",
+    "pass": 3
+   },
+   {
+    "quote": "今回の三菱電機の出資は、PLD Spaceの供給基盤強化に対し、日本企業が将来の打上げアクセス確保の観点から先回りして関与した動きである可能性があります",
+    "url": "https://sorabatake.jp/45421/",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Spaceとしても、日本やアジア市場への足がかりを得ることで、欧州発の打上げ供給網をグローバルに広げる一歩となります",
+    "url": "https://sorabatake.jp/45421/",
+    "pass": 3
+   },
+   {
+    "quote": "日本が小型衛星用ロケットElectronを8回利用で最多利用国に【宇宙ビジネスニュース】",
+    "url": "https://sorabatake.jp/45421/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年3月4日、三菱電機株式会社（以下、三菱電機）はスペインのロケット打ち上げ企業 PAYLOAD AEROSPACE（以下、PLD Space） に出資したことを発表した",
+    "url": "https://space-connect.jp/mitsubishi-pld/",
+    "pass": 3
+   },
+   {
+    "quote": "三菱電機はこれまで、日本の宇宙産業を代表する企業の一つとして、多くの人工衛星の開発や製造に関わってきた",
+    "url": "https://space-connect.jp/mitsubishi-pld/",
+    "pass": 3
+   },
+   {
+    "quote": "三菱電機によるPLD Spaceへの出資は、日本企業がグローバルな宇宙輸送ネットワークにアクセスするための取り組みともいえる",
+    "url": "https://space-connect.jp/mitsubishi-pld/",
+    "pass": 3
+   },
+   {
+    "quote": "Pale Blueが量産化に向けて東京計器と協業",
+    "url": "https://space-connect.jp/mitsubishi-pld/",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙デブリ除去などの軌道上サービスを手掛ける株式会社アストロスケールホールディングスが2026年4月期第3四半期（Q3）決算を発表",
+    "url": "https://space-connect.jp/mitsubishi-pld/",
+    "pass": 3
+   },
+   {
+    "quote": "三菱電機株式会社は、スペインのロケット打ち上げ事業者PAYLOAD AEROSPACE, S.A.（ペイロード・エアロスペース、本社：スペイン王国バレンシア州、以下：PLD Space）と小型衛星の打ち上げサービスに関する協業に合意し、同社に対し5,000万ユーロを出資しました",
+    "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "三菱電機株式会社 防衛・宇宙システム事業本部 防衛・宇宙ソリューション事業部",
+    "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "〒100-8310 東京都千代田区丸の内二丁目7番3号",
+    "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "Space BD、韓国のロケットベンチャーINNOSPACEと販売代理店契約を締結【宇宙ビジネスニュース】",
+    "url": "https://sorabatake.jp/topics/transport/page/18/?popular_sort=1",
+    "pass": 3
+   },
+   {
+    "quote": "TOKYO, March 4, 2026",
+    "url": "https://europe.mitsubishielectric.com/en/pr/global/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "(TOKYO: 6503) announced today that it has invested 50 million euros in PAYLOAD AEROSPACE, S.A. (PLD Space), a Spanish launch service provider, to collaborate on small-satellite launch services. By securing launch resources for small satellites, Mitsubishi Electric aims to expand its involvement in this sector.",
+    "url": "https://europe.mitsubishielectric.com/en/pr/global/2026/0304-b/",
+    "pass": 3
+   },
+   {
+    "quote": "Led by Japanese manufacturer Mitsubishi Electric Corporation, joining the project as a strategic launch client, this funding round accelerates PLD Space’s industrial ramp-up and supports new commercial contracts for MIURA 5 in Japan and the broader Asian market.",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "Elche (Spain), March 4, 2026 – PLD Space, an international space transportation company, has closed a €180 million Series C equity funding round, led by the renowned Japanese manufacturer Mitsubishi Electric Corporation, alongside other investors.",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsubishi Electric’s support goes beyond funding. The Japanese company can secure access to a new supply of launch capabilities to support satellite deployments across Japan and Asia. Mitsubishi appears highly interested in these deployments, and also announced yesterday an",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "PLD Space raises $209 million to shift into serial rocket ... — PLD Space raises $209 million to shift into serial rocket ... SpaceNews https://spacenews.com > pld-space-rai...",
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "pass": 3
+   },
+   {
+    "quote": "三菱電機が PLD Space に約90億円出資、小型衛星の打上げ枠 ... — 三菱電機が PLD Space に約90億円出資、小型衛星の打上げ枠 ... 宙畑 https://sorabatake.jp > ...",
+    "url": "https://sorabatake.jp/45421/",
+    "pass": 3
+   },
+   {
+    "quote": "スペインの PLD Space に出資｜小型衛星の「打ち上げ争奪戦」 — スペインの PLD Space に出資｜小型衛星の「打ち上げ争奪戦」 space-connect.jp https://space-connect.jp > News",
+    "url": "https://space-connect.jp/mitsubishi-pld/",
+    "pass": 3
+   },
+   {
+    "quote": "スペインの PLD Space が三菱電機と商業打ち上げ契約 「Miura ... — スペインの PLD Space が三菱電機と商業打ち上げ契約 「Miura ... sorae 宇宙へのポータルサイト https://sorae.info > 宇宙開発",
+    "url": "https://sorae.info/space/20261119-pld-space-mitsubishi-electric.html",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space secures €180M Series C to accelerate global ... — PLD Space secures €180M Series C to accelerate global ... PLD Space https://www.pldspace.com > news > p...",
+    "url": "https://www.pldspace.com/en/news/pld-space-secures-180-million-euros-series-c-accelerate-global-access-space.html",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space Raises €180 Million in Series C to Accelerate ... — PLD Space Raises €180 Million in Series C to Accelerate ... AeroMorning.com https://aeromorning.com > pld-space-...",
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space Closes €180M Series C, Eyes Flight Test This Year — PLD Space Closes €180M Series C, Eyes Flight Test This Year Payload Space https://payloadspace.com > News",
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space - Wikipedia — PLD Space - Wikipedia Wikipedia https://en.wikipedia.org > PLD_Space",
+    "url": "https://en.wikipedia.org/wiki/PLD_Space",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space Advances Rapidly and Reliably in the ... — PLD Space Advances Rapidly and Reliably in the ... PLD Space https://www.pldspace.com > news > p...",
+    "url": "https://www.pldspace.com/en/news/pld-space-advances-development-miura-5.html",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space : A launcher company making European space ... — PLD Space : A launcher company making European space ... EIC Scaling Club https://eicscalingclub.eu > news > pld-...",
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "pass": 3
+   },
+   {
+    "quote": "Inside PLD Space : Scaling a European Launch Company — Inside PLD Space : Scaling a European Launch Company ie.edu https://www.ie.edu > Home > News",
+    "url": "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "pass": 3
+   },
+   {
+    "quote": "Test Like You Fly: PLD Space's Rocket Testing Strategy - NI — Test Like You Fly: PLD Space's Rocket Testing Strategy - NI National Instruments https://www.ni.com > solutions > pld-...",
+    "url": "https://www.ni.com/en/solutions/aerospace-defense/space-launch-exploration/pld-space-rocket-testing-strategy.html?srsltid=AY6E96197xbWJ1ZalYWRk6iJq4mD5T6RQPfzARh9RlsLY8nKn027D-U-",
+    "pass": 3
+   },
+   {
+    "quote": "How PLD Space Scales Its “Test like You Fly” Approach with ... — How PLD Space Scales Its “Test like You Fly” Approach with ... YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=Qt5rLhL5EAA",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space renews its role as primary partner of Space Camp ... — PLD Space renews its role as primary partner of Space Camp ... PLD Space https://www.pldspace.com > news > p...",
+    "url": "https://www.pldspace.com/en/news/pld-space-renews-role-primary-partner-space-camp-commitment-young-talent.html",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space - LinkedIn — PLD Space - LinkedIn LinkedIn https://www.linkedin.com > pld-space",
+    "url": "https://www.linkedin.com/company/pld-space/",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing PLD Space Testing Facilities - YouTube — Introducing PLD Space Testing Facilities - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=DXcE42nspsU",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space - Valuation, Funding & Investors - PitchBook — PLD Space - Valuation, Funding & Investors - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/100654-48",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space — Other, | LightSource — PLD Space — Other, | LightSource LightSource https://lightsource.ai > pld-space",
+    "url": "https://lightsource.ai/m/suppliers/pld-space",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space - 2026 Company Profile & Team - Tracxn — PLD Space - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/pld-space/__2GYq54b4nyaWZD3Z0ayyBLrQPuFLWqkmEJWIvant9bY",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space closes a Series B investment round of $28 million — PLD Space closes a Series B investment round of $28 million PLD Space https://www.pldspace.com > news > p...",
+    "url": "https://www.pldspace.com/en/news/pld-space-closes-a-series-b-investment-round-of-28-million.html",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Operator of reusable space launch systems designed to provide orbital and suborbital access to space. The company's platform offers vertically integrated engineering, testing, manufacturing and operations of reusable and sustainable rockets, enabling commercial space operators and government agencies reliable access to space and greater mission flexibility.",
+    "url": "https://pitchbook.com/profiles/company/100654-48",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "PLD Space (@PLD_Space) / X PLD Space (@PLD_Space) / X X https://x.com > PLD_Space",
+    "url": "https://x.com/PLD_Space",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space on X: \"MIURA 5: FTS performance ... PLD Space on X: \"MIURA 5: FTS performance ... X https://x.com > @PLD_Space",
+    "url": "https://x.com/PLD_Space/status/2116088911092990386",
+    "pass": 3
+   },
+   {
+    "quote": "Reuters on X: \" PLD Space signs first commercial launch deal ... Reuters on X: \" PLD Space signs first commercial launch deal ... X https://x.com > @Reuters",
+    "url": "https://x.com/Reuters/status/2123036031804997926",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space on X PLD Space on X X https://x.com > @PLD_Space",
+    "url": "https://x.com/PLD_Space/status/2092920031252251004",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "PLD Space - LinkedIn PLD Space - LinkedIn LinkedIn https://www.linkedin.com > pld-space",
+    "url": "https://www.linkedin.com/company/pld-space/",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space | LinkedIn PLD Space | LinkedIn LinkedIn Australia https://au.linkedin.com > pld-space",
+    "url": "https://au.linkedin.com/company/pld-space?trk=ppro_cprof",
+    "pass": 3
+   },
+   {
+    "quote": "Pld Space Jobs in Worldwide (21,000+ Open Roles) | LinkedIn Pld Space Jobs in Worldwide (21,000+ Open Roles) | LinkedIn LinkedIn https://www.linkedin.com > jobs > pl...",
+    "url": "https://www.linkedin.com/jobs/pld-space-jobs-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "PLD Space raises €180M for MIURA 5 reusable rocket PLD Space raises €180M for MIURA 5 reusable rocket LinkedIn https://www.linkedin.com > posts > te...",
+    "url": "https://www.linkedin.com/posts/tech-funding-news_pld-space-lands-180m-to-orbit-europes-next-activity-7434880169196105728-EC68",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "PLD SPACE (@PLDSPACE) - Community - Facebook PLD SPACE (@PLDSPACE) - Community - Facebook Facebook https://www.facebook.com > ... > PLD SPACE",
+    "url": "https://www.facebook.com/PLDSPACE/community/",
+    "pass": 3
+   },
+   {
+    "quote": "INSIDE PLD SPACE'S MIURA ROCKET ASSEMBLY LINES! A ... INSIDE PLD SPACE'S MIURA ROCKET ASSEMBLY LINES! A ... Facebook https://www.facebook.com > SpaceFP > posts > inside-pld...",
+    "url": "https://www.facebook.com/SpaceFP/posts/inside-pld-spaces-miura-rocket-assembly-lines-a-look-inside-the-facilities-where/1155449033669818/",
+    "pass": 3
+   },
+   {
+    "quote": "PLD SPACE SUCCESSFULLY COMPLETES MIURA 5 ... PLD SPACE SUCCESSFULLY COMPLETES MIURA 5 ... Facebook https://www.facebook.com > SpaceFP > posts > pld-space-...",
+    "url": "https://www.facebook.com/SpaceFP/posts/pld-space-successfully-completes-miura-5-flight-termination-system-testing-pld-s/1173079508573437/",
+    "pass": 3
+   },
+   {
+    "quote": "Human for scale of the PLD Space TEPREL-C engine MIURA ... Human for scale of the PLD Space TEPREL-C engine MIURA ... Facebook https://www.facebook.com > SpaceFP > posts > human-fo...",
+    "url": "https://www.facebook.com/SpaceFP/posts/human-for-scale-of-the-pld-space-teprel-c-engine-miura-5-rocket-human-scale-engi/941880991693291/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.pldspace.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sorabatake.jp/45421/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://space-connect.jp/mitsubishi-pld/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/0304-b/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.giievent.jp/euc1497820/partners-and-sponsors.shtml",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sorabatake.jp/topics/transport/page/18/?popular_sort=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://masc-jp.com/wp-content/uploads/2021/07/MASC%E5%80%89%E6%95%B7%E5%B8%822018%E5%B9%B44%E6%9C%8828%E6%97%A5-ilovepdf-compressed_compressed.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://cornestech.co.jp/manufacturer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://europe.mitsubishielectric.com/en/pr/global/2026/0304-b/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eicscalingclub.eu/news/pld-space-interview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ni.com/en/solutions/aerospace-defense/space-launch-exploration/pld-space-rocket-testing-strategy.html?srsltid=AY6E96197xbWJ1ZalYWRk6iJq4mD5T6RQPfzARh9RlsLY8nKn027D-U-",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/pld-space/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=DXcE42nspsU",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/100654-48",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://lightsource.ai/m/suppliers/pld-space",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/pld-space/__2GYq54b4nyaWZD3Z0ayyBLrQPuFLWqkmEJWIvant9bY",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PLD_Space",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PLD_Space/status/2116088911092990386",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Reuters/status/2123036031804997926",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PLD_Space/status/2092920031252251004",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/pld-space/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/company/pld-space?trk=ppro_cprof",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/pld-space-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/tech-funding-news_pld-space-lands-180m-to-orbit-europes-next-activity-7434880169196105728-EC68",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PLDSPACE/community/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SpaceFP/posts/inside-pld-spaces-miura-rocket-assembly-lines-a-look-inside-the-facilities-where/1155449033669818/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SpaceFP/posts/pld-space-successfully-completes-miura-5-flight-termination-system-testing-pld-s/1173079508573437/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SpaceFP/posts/human-for-scale-of-the-pld-space-teprel-c-engine-miura-5-rocket-human-scale-engi/941880991693291/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PLD_Space",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "PLD Space 日本 導入",
+   "results": [
+    "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "https://sorabatake.jp/45421/",
+    "https://space-connect.jp/mitsubishi-pld/",
+    "https://www.mitsubishielectric.co.jp/ja/pr/2026/0304-b/",
+    "https://sorae.info/space/20261119-pld-space-mitsubishi-electric.html",
+    "https://www.nikkei.com/article/DGXZRSP703916_U6A300C2000000/",
+    "https://note.com/tadah_fujimoto/n/nb5f857aa4a87",
+    "https://mezha.net/jp/news/mezha-28f093f6d563a24660caebc9_pld-space-signs-first-commercial-launch/",
+    "https://ja.empresaexterior.com/pld-space社は、将来のメガコンステレーションにおける重要な衛星の打ち上げに関して、三菱電機と初の商業契約を締結した。/",
+    "https://www.pldspace.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "PLD Space 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.giievent.jp/euc1497820/partners-and-sponsors.shtml",
+    "https://sorabatake.jp/topics/transport/page/18/?popular_sort=1",
+    "https://masc-jp.com/wp-content/uploads/2021/07/MASC%E5%80%89%E6%95%B7%E5%B8%822018%E5%B9%B44%E6%9C%8828%E6%97%A5-ilovepdf-compressed_compressed.pdf",
+    "https://cornestech.co.jp/manufacturer",
+    "https://spedia.co.jp/company/",
+    "https://sorae.info/biz/20261019-elevationspace-ssc-space.html",
+    "https://www.glpjp.com/topics/press/427/",
+    "https://www.ascotkk.co.jp/manufacturers.html",
+    "https://www.tod.co.jp/news/222/",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "PLD Space Japan",
+   "results": [
+    "https://www.pldspace.com/en/news/pld-space-secures-180-million-euros-series-c-accelerate-global-access-space.html",
+    "https://europe.mitsubishielectric.com/en/pr/global/2026/0304-b/",
+    "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "https://en.wikipedia.org/wiki/PLD_Space",
+    "https://europeanspaceflight.com/pld-space-investor-selects-miura-5-to-launch-demo-mission/",
+    "https://www.instagram.com/p/Df5tjm5jMPE/",
+    "https://finance.yahoo.com/news/pld-space-signs-first-commercial-071208594.html",
+    "https://aviationweek.com/space/launch-vehicles-propulsion/pld-space-investor-mitsubishi-buys-ride",
+    "https://www.reuters.com/business/aerospace-defense/pld-space-signs-first-commercial-launch-deal-with-mitsubishi-electric-2026-11-18/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "PLD Space manufacturing customer case study",
+   "results": [
+    "https://www.pldspace.com/en/news/pld-space-advances-development-miura-5.html",
+    "https://eicscalingclub.eu/news/pld-space-interview",
+    "https://www.ie.edu/school-science-technology/news/inside-pld-space-what-it-takes-build-launch-company-europe/",
+    "https://www.ni.com/en/solutions/aerospace-defense/space-launch-exploration/pld-space-rocket-testing-strategy.html?srsltid=AY6E96197xbWJ1ZalYWRk6iJq4mD5T6RQPfzARh9RlsLY8nKn027D-U-",
+    "https://www.youtube.com/watch?v=Qt5rLhL5EAA",
+    "https://sifted.eu/articles/pld-space-growth-plan-brnd",
+    "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "https://spaceflightnow.com/2026/03/05/spanish-launch-startup-pld-space-raises-209-million-to-scale-its-rocket-production/",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.casestudies.com/customer/pld-space"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "PLD Space white label OR reseller OR partner program",
+   "results": [
+    "https://www.pldspace.com/en/news/pld-space-renews-role-primary-partner-space-camp-commitment-young-talent.html",
+    "https://www.linkedin.com/company/pld-space/",
+    "https://www.youtube.com/watch?v=DXcE42nspsU",
+    "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "https://webinone.com/reseller-program",
+    "https://lightsource.ai/m/suppliers/pld-space",
+    "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "https://novobrief.com/pld-space-and-the-privatization-of-europes-space-sector/11447/",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "PLD Space founded funding employees revenue",
+   "results": [
+    "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "https://pitchbook.com/profiles/company/100654-48",
+    "https://lightsource.ai/m/suppliers/pld-space",
+    "https://tracxn.com/d/companies/pld-space/__2GYq54b4nyaWZD3Z0ayyBLrQPuFLWqkmEJWIvant9bY",
+    "https://www.pldspace.com/en/news/pld-space-closes-a-series-b-investment-round-of-28-million.html",
+    "https://growjo.com/company/PLD_SPACE",
+    "https://equityzen.com/company/pldspace/",
+    "https://www.trueup.io/co/pld-space",
+    "https://eicscalingclub.eu/news/pld-space-interview",
+    "https://en.wikipedia.org/wiki/PLD_Space"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com PLD Space",
+   "results": [
+    "https://note.com/tadah_fujimoto/n/nb5f857aa4a87",
+    "https://note.com/hikaru_96_1104/n/n9b8688f77f24?hl=en",
+    "https://note.com/startup_now0708/n/nfbf3abd656be?hl=en",
+    "https://note.com/hikaru_96_1104/n/n776b2681a871",
+    "https://note.com/hikaru_96_1104/n/ndacb5b051427",
+    "https://note.com/hikaru_96_1104/n/nd661fd62a476?hl=en",
+    "https://note.com/warpspace/n/n75eb1da257de",
+    "https://note.com/satellite_tombo/n/n6d59e0037ed0",
+    "https://note.com/good_dill292/n/nc5ac3a1c895e",
+    "https://note.com/satellite_tombo/n/nceb9b2d88384"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com PLD Space",
+   "results": [
+    "https://x.com/PLD_Space",
+    "https://x.com/PLD_Space/status/2116088911092990386",
+    "https://x.com/Reuters/status/2123036031804997926",
+    "https://x.com/PLD_Space/status/2092920031252251004",
+    "https://x.com/PLD_Space/status/2123720669363839152",
+    "https://x.com/PLD_Space/status/2098004872792592505",
+    "https://x.com/PLD_Space/status/2098099865897054609",
+    "https://x.com/PLD_Space/status/2127352706993955172",
+    "https://x.com/PLD_Space/status/2013599716177596664",
+    "https://x.com/PLD_Space/status/2061365999681536430"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com PLD Space",
+   "results": [
+    "https://www.linkedin.com/company/pld-space/",
+    "https://au.linkedin.com/company/pld-space?trk=ppro_cprof",
+    "https://www.linkedin.com/jobs/pld-space-jobs-worldwide",
+    "https://www.linkedin.com/posts/tech-funding-news_pld-space-lands-180m-to-orbit-europes-next-activity-7434880169196105728-EC68",
+    "https://www.linkedin.com/in/pablo-gallego-sanmiguel-7032108",
+    "https://es.linkedin.com/in/raultorrespld",
+    "https://www.linkedin.com/posts/pld-space_at-pld-space-we-are-building-a-strategic-activity-7503865436686675968-4CzU",
+    "https://es.linkedin.com/jobs/pld-space-empleos",
+    "https://es.linkedin.com/in/ingverdu",
+    "https://it.linkedin.com/in/francesco-spalletta-308503a3"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:facebook.com PLD Space",
+   "results": [
+    "https://www.facebook.com/PLDSPACE/community/",
+    "https://www.facebook.com/SpaceFP/posts/inside-pld-spaces-miura-rocket-assembly-lines-a-look-inside-the-facilities-where/1155449033669818/",
+    "https://www.facebook.com/SpaceFP/posts/pld-space-successfully-completes-miura-5-flight-termination-system-testing-pld-s/1173079508573437/",
+    "https://www.facebook.com/SpaceFP/posts/human-for-scale-of-the-pld-space-teprel-c-engine-miura-5-rocket-human-scale-engi/941880991693291/",
+    "https://www.facebook.com/PLDSPACE/",
+    "https://www.facebook.com/NASASpaceflight/posts/pld-space-has-updated-its-progress-with-its-miura-5-orbital-launch-vehicle-the-c/1536800925112606/",
+    "https://www.facebook.com/SpaceFP/posts/the-esa-has-chosen-pld-space-to-develop-the-next-generation-of-european-private-/1114147601133295/",
+    "https://www.facebook.com/SpaceFP/posts/big-news-from-pld-space-the-miura-9-is-here-as-an-evolution-of-the-miura-5-block/1126319816582740/",
+    "https://www.facebook.com/NASASpaceflight/posts/pld-space-unveiled-an-aggressive-10-year-plan-last-month-at-the-companys-new-hea/1143835477742488/",
+    "https://www.facebook.com/PLDSPACE/posts/️-𝐂𝐎𝐌𝐔𝐍𝐈𝐂𝐀𝐃𝐎-𝐎𝐅𝐈𝐂𝐈𝐀𝐋-️-suplantación-de-perfil-en-facebook-pld-space-ha-detectado/1466012998512163/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "PLD Space note 社長",
+   "results": [
+    "https://www.pldspace.com/en/about-us.html",
+    "https://note.com/tadah_fujimoto/n/nb5f857aa4a87",
+    "https://www.youtube.com/watch?v=fbIr0ti2lYw",
+    "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "https://spacenews.com/pld-space-raises-209-million-to-shift-into-serial-rocket-production/",
+    "https://eicscalingclub.eu/news/pld-space-interview",
+    "https://europe.mitsubishielectric.com/en/pr/global/2026/0304-b/",
+    "https://aeromorning.com/en/pld-space-raises-e180-million-in-series-c-to-accelerate-global-access-to-space/",
+    "https://en.wikipedia.org/wiki/PLD_Space",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "PLD Space X 投稿",
+   "results": [
+    "https://x.com/PLD_Space",
+    "https://www.reddit.com/r/SpaceXLounge/comments/1fy6k3n/spanish_launch_company_pld_space_announces/",
+    "https://www.pldspace.com/en/news/former-spacex-pablo-gallego-sanmiguel-joins-pld-space-team-as-senior-vice-president-sales-customers.html",
+    "https://www.spacex.com/",
+    "https://payloadspace.com/pld-space-closes-e180m-series-c-eyes-flight-test-this-year/",
+    "https://www.youtube.com/@PLDSPACE",
+    "https://spacenews.com/pld-space-delays-miura-5-debut-to-2027/",
+    "https://equityzen.com/company/pldspace/",
+    "https://www.reddit.com/r/space/comments/40qf5l/spacex_releases_neverbeforeseen_footage_of_last/?tl=ja"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

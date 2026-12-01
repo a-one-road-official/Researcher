@@ -2394,6 +2394,11 @@
 - 「日本語WordNet(英和)での「firmly,--」の意味」（https://ejje.weblio.jp/content/firmly,--）
 - 「firmly - ウィクショナリー日本語版」（https://ja.wiktionary.org/wiki/firmly）
 
+## Findly（https://www.findly.ai/）
+- 「Findly AIに関するよくある質問（FAQ） Q1: Findly AIは日本語に対応していますか？ A: 2025年11月現在、公式サイトのデモやドキュメント、製品動画では主に英語での利用が示されており、日本語への完全対応を明言した情報は見当たりません」（https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360）
+- 「自然言語処理モデルの特性上、将来的には多言語対応が進む可能性は高いですが、現時点での日本語の対応状況については、公式サイトで最新情報を確認するか、直接問い合わせることを推奨します」（https://skywork.ai/skypage/ja/findly-ai-conversational-data-analysis/1985527933445263360）
+- 「Findly AI for Japan Travel: Your Ultimate AI Travel Planner」（https://skywork.ai/skypage/en/findly-ai-japan-travel/1976822490346483712）
+
 ## Fernride（https://www.fernride.com/）
 - 「：日本最大の問題と解決策：縮小、債務、停滞 - 世界第3位の経済大国は衰退の危機に瀕しているのか？」（https://xpert.digital/ja/%E8%87%AA%E5%8B%95%E9%81%8B%E8%BB%A2%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/）
 
@@ -2597,6 +2602,10 @@
 - 「AR features on display in 3000 shops in Japan」（https://www.banuba.com/solutions/ar-photo-booth）
 - 「Jewelry is listed on every Easy Virtual Try-On plan, so it is included from $99 a month, and larger jewelry catalogs usually run as a custom Banuba integration quoted on monthly try-on sessions. Jewelry is not part of the Banuba Shopify app. See the」（https://www.banuba.com/blog/banuba-tint-virtual-try-on-pricing-guide）
 
+## Axdraft（https://axdraft.com）
+- 「AXDRAFT offers a proprietary algorithm with streamlined and extensible document drafting in multiple languages, including Chinese and Japanese. It supports live document preview and data integrations. With the algorithm, a document of any complexity can be transformed into a simple Q&A process.」（https://www.onit.com/news/onit-acquires-axdraft/）
+- 「What sets AXDRAFT apart is its proprietary algorithm that drafts contracts in multiple languages, including Chinese and Japanese. It also supports live document preview and data integrations.」（https://theygotacquired.com/saas/axdraft-acquired-by-onit/）
+
 ## Autocalls.ai（https://autocalls.ai）
 - 「Yes. The AI supports 100+ languages with auto-detection — it identifies the caller's language within seconds and switches naturally mid-call. Critical for restaurants in tourist-heavy locations where French, Spanish, Mandarin, Japanese, or other languages represent a significant share of your guests」（https://autocalls.ai/industries/restaurant）
 - 「アシスタントの役割を定義するプロンプトを、平易な日本語で入力します」（https://skywork.ai/skypage/ja/autocaller-ai-guide/1985212028135854080）
@@ -2640,6 +2649,10 @@
 - 「配達追跡 - 日本郵便, 佐川急便, ヤマト & 2000+ 国際配送サービス」（https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja）
 - 「配達追跡 - 日本郵便 佐川急便, ヤマト, 宅急便,ヤマト, DHL, UPS, Fedex, TNT & 600+国際配送サービス」（https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja）
 
+## Aerofs（http://aerofs.com）
+- 「【取引条件あり】JR西日本、湖西線・小浜線を並行在来線とない旨を明言も、国交省との綱引きになるか？」（https://www.youtube.com/watch?v=XJt8WQBT87Y）
+- 「【新千歳空港→那覇空港】F22新千歳→那覇タイムアタック 日本最長路線を一体何分で飛行できるのか？（MSFS2024)」（https://www.youtube.com/watch?v=XJt8WQBT87Y）
+
 ## Adaptional（https://www.adaptional.com/）
 - 「Adaptionalの公式サイトに日本語ページはありますか？」（https://www.chinouken.com/tools/adaptional）
 - 「公式サイトを取得しましたが、日本語ページは確認できていません」（https://www.chinouken.com/tools/adaptional）
@@ -2673,6 +2686,11 @@
 ## Simmonds Marshall Limited（https://simmondsmarshall.com/）
 - 「The company has been augmenting its cold forming capacity and can produce over 500 million nuts per annum in a wide range from M4 to M48 diameter and equivalent imperial sizes. These nuts are manufactured either to American, British, Japanese, ISO or Indian Standards in a variety of thread forms and」（https://simmondsmarshall.com/aboutus/）
 
+## Fill Gesellschaft m.b.H.（https://www.fill.co.at/）
+- 「Austrian products in Japan (online stores)」（https://www.advantageaustria.org/jp/company/en/fill-gesellschaft-mbh）
+- 「Enjoy Austrian products available in Japan for your daily life.」（https://www.advantageaustria.org/jp/company/en/fill-gesellschaft-mbh）
+- 「over 1,000 employees, its custom-built data management」（https://cdn.featuredcustomers.com/CustomerCaseStudy.document/birst_fill_867367.pdf）
+
 ## AMDT（https://amdt.com/en/）
 - 「- Japan factory security guidance」（https://amdt.com/solutions/ot-compliance-and-regulatory-readiness/）
 - 「Australia's SOCI framework requires applicable critical-infrastructure organizations to manage risks, report cyber incidents and maintain evidence, with enhanced requirements introduced in 2026. Singapore's Cybersecurity Act establishes obligations around Critical Information Infrastructure, while J」（https://amdt.com/solutions/ot-compliance-and-regulatory-readiness/）
@@ -2694,14 +2712,45 @@
 - 「中国、韓国、日本」（https://note.com/coreinsights_75/n/naea742912f65）
 - 「3,000の子会社」（https://note.com/coreinsights_75/n/naea742912f65）
 
+## AB MACH（https://abmach.it）
+- 「AB Mach has been in the field of numerically controlled work centers for more than 20 years, and is specialized in the servicing, revision, maintenance and re-building of all types of CNCs, with particular regard to the Japanese ones.」（https://www.machinetools.com/en/companies/8418-ab-mach-srl）
+
+## BIGLIA（https://www.bigliaspa.it/）
+- 「European Dealers Visit Brother’s Kariya Factory in Japan」（https://mtdcnc.com/case-studies/whitehouse-machine-tools/joe-describes-his-biglia-machine-as-a-milling-machine-with-so-much-flexibility/）
+
+## BONETTI（https://www.bonettigroup.eu/）
+- 「Dedicated Asian representative of Bonetti and Briganto — world-class aluminium cutting machinery from Italy and Austria. Built for the most demanding operations across Korea, Japan, China, Singapore and the wider Asia-Pacific region.」（https://bonettibriganto.com/）
+- 「South Korea · Singapore · Japan · China · India · Malaysia · Indonesia · Vietnam · SE Asia」（https://bonettibriganto.com/）
+
 ## BOTECO（https://boteco.it）
 - 「YouTubeでコシーニャ（ブラジル風チキンコロッケ）作りを覚えた日本人女性が、金沢でブラジル風ボテコを開いた - YouTube」（https://www.youtube.com/watch?v=08TYFEr0elA）
 - 「YouTubeでコシーニャ（ブラジル風チキンコロッケ）作りを覚えた日本人女性が、金沢でブラジル風ボテコを開いた」（https://www.youtube.com/watch?v=08TYFEr0elA）
 - 「Japanese Food Noodles」（https://www.youtube.com/watch?v=08TYFEr0elA）
 
+## BRETON（https://breton.it）
+- 「アルゼンチン産馬革と日本のハンドクラフトの融合」（https://www.bagzn.com/breton/）
+- 「もちろん有効利用のためだけではなく、アルゼンチン産の馬革には独特な表情があり、その良さを日本に広めたいという思いもあった」（https://www.bagzn.com/breton/）
+- 「作りはすべて日本のハンドメイドで、馬の手綱をイメージしたハンドルとショルダーは、国産の馬革を使用したレインズ・ノットという独自の編み方で作り込まれたもの」（https://www.bagzn.com/breton/）
+
+## CERIN（https://cerin.it）
+- 「Cerin – Sagae City, Yamagata｜Yuru Character — Japanese Mascot Guide」（https://yuru-character.com/en/character/204）
+- 「Cerin is a mascot listed in our Japanese character catalog for Sagae City, Yamagata.」（https://yuru-character.com/en/character/204）
+- 「English translation of the source profile. Names are display translations, not necessarily official English names. Original Japanese names are retained for identification; check official sources for current activity.」（https://yuru-character.com/en/character/204）
+
 ## COMAT（https://comat.it）
 - 「Are you looking for quality and low prices? Comat Releco's products are perfect for your needs!Yusaki LLC is an importer of the brand Comat Releco for Japan.Comat Releco offer products, which are widely used in the industry.Buy only quality products of the brand Comat Releco from Yusaki LLC in Japan」（https://www.ontrium.com/en/japan/brands/comat-releco）
 - 「Tokyo, Japan 160-0023」（https://cdn.featuredcustomers.com/CustomerCaseStudy.document/msc-software_comat-aerospace_None.pdf）
+
+## COMI（https://www.selfgroupcomi.it/）
+- 「Free Manga in Japanese | cominavi」（https://cominavi.com/en/）
+- 「Free manga in Japanese from official services」（https://cominavi.com/en/）
+- 「Every title here is the official Japanese edition, free to read on Japanese services. Names are shown in romaji to help you find them.」（https://cominavi.com/en/）
+
+## Zozio（https://zozio.tech/en/services/track-and-trace/）
+- 「ので（zozioの代表の方が是非日本企業に宣伝してくれ！と言っていました）、ソリューションの導入のみならず、投資先や協業先を考えている方も是非ご覧ください」（https://eu-startup.ashita-dl.com/zozio/）
+- 「冒頭でも述べましたが、日本の企業とも相性が良いように思えますし、本記事の筆者がzozioの方にコンタクトしたところ、日本進出に関してかなり積極的な印象を受けたので、この技術に興味のある方、投資先を探している方は是非コンタクトしてみてください」（https://eu-startup.ashita-dl.com/zozio/）
+- 「私たちはAshita Data Labといって、欧州在住者と日本在住者の両方で編成されたチームで、ヨーロッパと日本のSDGsやAIスタートアップ情報を発信しています」（https://eu-startup.ashita-dl.com/zozio/）
+- 「【SDGs】日本の上場企業における女性役員割合は7.5%・・欧米諸国に周回遅れ」（https://eu-startup.ashita-dl.com/zozio/）
 
 ## Metalpine GmbH（https://www.metalpine.at）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）

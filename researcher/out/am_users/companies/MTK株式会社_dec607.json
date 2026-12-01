@@ -1,0 +1,993 @@
+{
+ "name": "MTK株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:46:58.545300+00:00",
+ "official_url": "https://www.office-mtk.tokyo",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 松江登久",
+    "url": "https://www.office-mtk.tokyo/company.htm",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役 松江登久",
+    "url": "https://office-mtk.tokyo/company.htm",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "特注機器の設計・製作 製品開発の受託・請負 機器開発コンサルタント・R&Dプロジェクトマネジメント その他ものづくりに関する支援業務",
+    "url": "https://www.office-mtk.tokyo/company.htm",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "特注機器の設計・製作 製品開発の受託・請負 機器開発コンサルタント・R&Dプロジェクトマネジメント その他ものづくりに関する支援業務",
+    "url": "https://office-mtk.tokyo/company.htm",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒144-0052　東京都大田区蒲田1丁目-23-6 ホワイトバーディハウス105",
+    "url": "https://www.office-mtk.tokyo/company.htm",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒144-0052　東京都大田区蒲田1丁目-23-6 ホワイトバーディハウス105",
+    "url": "https://office-mtk.tokyo/company.htm",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "機器開発・試作・特注製作・樹脂成型品の設計製作・ものつくりコンサルタント・メンタルケアに関する支援",
+    "url": "https://www.office-mtk.tokyo/",
+    "pass": 1
+   },
+   {
+    "quote": "耐薬品性製品／フッ素樹脂製品 - MTK株式会社",
+    "url": "https://www.office-mtk.tokyo/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂バルブ、継手、フローメータ（短納期！）",
+    "url": "https://www.office-mtk.tokyo/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素系樹脂による特注製作をお受けいたします",
+    "url": "https://www.office-mtk.tokyo/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素系樹脂材料の、特注加工もお受けいたします",
+    "url": "https://www.office-mtk.tokyo/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成型品の設計製作及び生産技術コンサルタント",
+    "url": "https://www.office-mtk.tokyo/service01.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂・プレス品の設計製作 及び コンサルタント",
+    "url": "https://www.office-mtk.tokyo/service01.html",
+    "pass": 1
+   },
+   {
+    "quote": "原発などから放出された放射性ストロンチウムを測定するのに必要となる工程を自動化した装置で、耐薬品性の定量送液ポンプにより、海水試料と薬液を、陽イオン交換樹脂が充填されたカラム容器に自動的に送液し、最終的にストロンチウムを回収するための装置です",
+    "url": "https://www.office-mtk.tokyo/product00.html",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素系樹脂製品／フッ素系樹脂の特注加工サービス",
+    "url": "https://www.office-mtk.tokyo/product00.html",
+    "pass": 1
+   },
+   {
+    "quote": "理化学機器や半導体製造装置等に使用される、フッ素樹脂やステンレスで製作された耐薬品製の製品です",
+    "url": "https://www.office-mtk.tokyo/product00.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種フッ素系樹脂での、特注加工もお受けいたします",
+    "url": "https://www.office-mtk.tokyo/product00.html",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素系樹脂ネジ、耐薬品性ベアリング等",
+    "url": "https://www.office-mtk.tokyo/product00.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品選定の際は O-Ring 材質を確認してください",
+    "url": "https://www.office-mtk.tokyo/valve01_pfa_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■優秀な耐化学性、優れたフッ素樹脂使用",
+    "url": "https://www.office-mtk.tokyo/valve01_pfa_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "機器開発・試作・特注製作・樹脂成型品の設計製作・ものつくりコンサルタント・メンタルケアに関する支援",
+    "url": "https://office-mtk.tokyo/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "機器開発・試作・特注製作・樹脂成型品の設計製作・ものつくりコンサルタント・メンタルケアに関する支援",
+    "url": "https://www.office-mtk.tokyo/",
+    "pass": 1
+   },
+   {
+    "quote": "アイデアなどの構想段階からの仕様設計や試作製作",
+    "url": "https://www.office-mtk.tokyo/",
+    "pass": 1
+   },
+   {
+    "quote": "PFA等の特注加工を短納期で必要とされている方は,、是非弊社にご相談ください！！",
+    "url": "https://www.office-mtk.tokyo/",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素系樹脂による特注製作をお受けいたします",
+    "url": "https://www.office-mtk.tokyo/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素系樹脂材料の、特注加工もお受けいたします",
+    "url": "https://www.office-mtk.tokyo/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "アイデアなどの構想段階からの仕様設計や試作開発",
+    "url": "https://www.office-mtk.tokyo/service01.html",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素系樹脂製品／フッ素系樹脂の特注加工サービス",
+    "url": "https://www.office-mtk.tokyo/product00.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種フッ素系樹脂での、特注加工もお受けいたします",
+    "url": "https://www.office-mtk.tokyo/product00.html",
+    "pass": 1
+   },
+   {
+    "quote": "■適正在庫保有、特注仕様可能",
+    "url": "https://www.office-mtk.tokyo/valve03_pvc_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "機器開発・試作・特注製作・樹脂成型品の設計製作・ものつくりコンサルタント・メンタルケアに関する支援",
+    "url": "https://office-mtk.tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "アイデアなどの構想段階からの仕様設計や試作製作",
+    "url": "https://office-mtk.tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "PFA等の特注加工を短納期で必要とされている方は,、是非弊社にご相談ください！！",
+    "url": "https://office-mtk.tokyo/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "耐薬品性製品／フッ素樹脂製品 - MTK株式会社",
+    "url": "https://www.office-mtk.tokyo/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品のモデリングから金型設計、成型品の製作までをシームレスにサポート致します",
+    "url": "https://www.office-mtk.tokyo/service01.html",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素系樹脂製品／フッ素系樹脂の特注加工サービス",
+    "url": "https://www.office-mtk.tokyo/product00.html",
+    "pass": 1
+   },
+   {
+    "quote": "理化学機器や半導体製造装置等に使用される、フッ素樹脂やステンレスで製作された耐薬品製の製品です",
+    "url": "https://www.office-mtk.tokyo/product00.html",
+    "pass": 1
+   },
+   {
+    "quote": "■コネクションはイノディス製品（チューブ拡管タイプ）",
+    "url": "https://www.office-mtk.tokyo/valve02_ptfe_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■Connection はイノディス製品（Tube 拡管 Type）",
+    "url": "https://www.office-mtk.tokyo/valve02_ptfe_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■本製品は薬液が O-Ring に接触する製品のため、",
+    "url": "https://www.office-mtk.tokyo/valve01_pfa_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品選定の際は O-Ring 材質を確認してください",
+    "url": "https://www.office-mtk.tokyo/valve01_pfa_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "C-PVC（5～60℃） ■製品サイズ：20～150A",
+    "url": "https://www.office-mtk.tokyo/valve03_pvc_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "4.自社製品在庫（丸棒/",
+    "url": "https://www.mtk.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "私達は絶えず創意工夫をして技術の向上に取り組み、顧客から期待される高品質な製品を適正価格で安定供給することに生きがいを見い出し、製品を通じて社会に貢献できる価値ある企業づくりを目指しております",
+    "url": "https://www.mtk.jp/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "※半導体やLCD装備用のクリーニング、エッチング、ポジティブレジスト用ケミカルバスの製作も可能です",
+    "url": "https://www.office-mtk.tokyo/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "既存装置の改造、部品や治具の設計製作",
+    "url": "https://www.office-mtk.tokyo/service01.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、機械加工技術や電気・電子回路、マイコンやソフトウエア、金型成型などの幅広い技術やノウハウ、関係する複数の協力企業様とも連携し、弊社の学際技術者（ゼネラリストエンジニア）が、それらを統合的にマネジメントして開発機器の完成をめざします",
+    "url": "https://www.office-mtk.tokyo/service01.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品のモデリングから金型設計、成型品の製作までをシームレスにサポート致します",
+    "url": "https://www.office-mtk.tokyo/service01.html",
+    "pass": 1
+   },
+   {
+    "quote": "理化学機器や半導体製造装置等に使用される、フッ素樹脂やステンレスで製作された耐薬品製の製品です",
+    "url": "https://www.office-mtk.tokyo/product00.html",
+    "pass": 1
+   },
+   {
+    "quote": "３．クライアントがカウンセラーに対し、医療過誤に対する訴訟を起こしたとき",
+    "url": "https://www.office-mtk.tokyo/mental_top.htm",
+    "pass": 1
+   },
+   {
+    "quote": "MEGA LOCK TYPE（半導体及び LCD 装置で使用される薬液（純水を含む）の流れを制御する(ON、OFF) 三方バルブです",
+    "url": "https://www.office-mtk.tokyo/valve02_ptfe_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "MEGA LOCK TYPE（半導体及び LCD 装置で使用される薬液（純水を含む）の流れを制御する（ON,OFF）三方バルブです",
+    "url": "https://www.office-mtk.tokyo/valve02_ptfe_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "半導体及び LCD 装置で使用される薬液の流れを制御し、狭いスペースに複数のバルブを設置するのに適した（ON、OFF）マニホールドバルブです",
+    "url": "https://www.office-mtk.tokyo/valve02_ptfe_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "オゾン用（半導体及び LCD 装置で使用される薬液（純水を含む）の 流れを制御する（ON、OFF）エアオートバルブです",
+    "url": "https://www.office-mtk.tokyo/valve02_ptfe_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "MEGA LOCK TYPE（半導体及び LCD 装置で使用される薬液（純水を含む）の圧力を調整する Manual Regulator Valve です",
+    "url": "https://www.office-mtk.tokyo/valve02_ptfe_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "MEGA LOCK TYPE（半導体及び LCD 装置で使用される薬液（純水を含む）の流れを制御する（ON、OFF）低価格ボールバルブです",
+    "url": "https://www.office-mtk.tokyo/valve02_ptfe_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（半導体及び LCD 装置で使用される薬液（純水を含む）の流れを制御し、スラリーの凝集を最小限にする（ON、OFF）スラリーバルブです",
+    "url": "https://www.office-mtk.tokyo/valve02_ptfe_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（半導体及び LCD 装置で使用される薬液（純水を含む）の流れを細かく制御し、温度上昇の影響が少なくて吐出量を段階的に調整するのに従来のニードル",
+    "url": "https://www.office-mtk.tokyo/valve02_ptfe_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "MEGA LOCK TYPE（半導体及び LCD 装置で使用される薬液（純水を含む）の流量を微細に調整する（ON,OFF）ニードルバルブです",
+    "url": "https://www.office-mtk.tokyo/valve02_ptfe_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "MEGA LOCK TYPE（半導体及び LCD 装置で使用される薬液（純水を含む）の流れを制御する（ON,OFF）エアオペバルブです",
+    "url": "https://www.office-mtk.tokyo/valve01_pfa_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SENSOR TYPE（半導体及び LCD 装置で使用される薬液（純水を含む）の流れを制御する（ON,OFF）エアオペバルブです",
+    "url": "https://www.office-mtk.tokyo/valve01_pfa_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "大口径（半導体及び LCD 装置で使用される薬液（純水を含む）の流れを制御する（ON,OFF）エアオペバルブです",
+    "url": "https://www.office-mtk.tokyo/valve01_pfa_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "MEGA LOCK TYPE（半導体及び LCD 装置で使用される薬液（純水を含む）の流れを制御する（ON,OFF）マニュアルバルブです",
+    "url": "https://www.office-mtk.tokyo/valve01_pfa_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "MEGA LOCK TYPE（半導体及び LCD 装置で使用される薬液（純水を含む）の流れを制御する（ON,OFF）高圧エアオペバルブです",
+    "url": "https://www.office-mtk.tokyo/valve01_pfa_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "大口径（半導体及び LCD 装置で使用される薬液（純水を含む）の流れを制御する（ON,OFF）ニードルバルブです",
+    "url": "https://www.office-mtk.tokyo/valve01_pfa_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "MEGA LOCK TYPE（半導体及び LCD 装置で使用される薬液（純水を含む）の流れを制御する（ON,OFF）高圧マニュアルバルブです",
+    "url": "https://www.office-mtk.tokyo/valve01_pfa_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "MEGA LOCK TYPE（半導体及び LCD 装置で使用される薬液（純水を含む）の流量を微細に調整する（ON,OFF）ニードルバルブです",
+    "url": "https://www.office-mtk.tokyo/valve01_pfa_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "MEGA LOCK TYPE（半導体及び LCD 装置で使用される薬液（純水を含む）の流れを制御する（ON,OFF）トグルバルブです",
+    "url": "https://www.office-mtk.tokyo/valve01_pfa_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "半導体及び LCD 装置で使用される薬液（純水を含む）の流れを細かく調整し、狭いスペースに適したニードルフィッティングバルブです",
+    "url": "https://www.office-mtk.tokyo/valve01_pfa_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "半導体及び LCD 装置で使用される薬液（純水を含む）の流れを流体の滴が落ちることを防止する(ON、OFF)サックバックバルブです",
+    "url": "https://www.office-mtk.tokyo/valve01_pfa_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（半導体及び LCD 装置で使用される D.I - Water の流れを制御する(ON, OFF)エアーオートバルブです",
+    "url": "https://www.office-mtk.tokyo/valve03_pvc_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SENSOR TYPE（半導体及び LCD 装置で使用される D.I - Water の流れを制御する(ON, OFF)エアーオートバルブです",
+    "url": "https://www.office-mtk.tokyo/valve03_pvc_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（半導体及び LCD 装置で使用される D.I - Water の流れを制御する（ON,OFF）コックバルブです",
+    "url": "https://www.office-mtk.tokyo/valve03_pvc_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（半導体及び LCD 装置で使用される D.I - Water の流れを細かく制御する（ON,OFF）ニードルバルブです",
+    "url": "https://www.office-mtk.tokyo/valve03_pvc_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "半導体及び LCD 装置に使用される薬液（純水を含む）の流れを迅速に大流量を排出、制御（ON、OFF）する QDR バルブです",
+    "url": "https://www.office-mtk.tokyo/valve03_pvc_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（半導体及び LCD 装置に使用される薬液（純水を含む）の流れを迅速に大流量を排出、制御（ON、OFF）する QDR バルブです",
+    "url": "https://www.office-mtk.tokyo/valve03_pvc_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（半導体及び LCD 装置で使用される薬液（純水を含む）の流れを制御するステンレススティールボディーの（ON,OFF）エアオペバルブです",
+    "url": "https://www.office-mtk.tokyo/valve04_sus_R00.pdf",
+    "pass": 2
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CERAMIC / PPS / ETC（Polvimide）",
+    "url": "https://www.office-mtk.tokyo/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "CERAMIC / PPS / ETC（Polvimide）",
+    "url": "https://www.office-mtk.tokyo/product00.html",
+    "pass": 1
+   },
+   {
+    "quote": "Ambient temperature renge：-15～60℃",
+    "url": "https://www.office-mtk.tokyo/fitting00_fitting%20function_R00.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "{name = \"Bjoern Kerler\", email = \"info@revskills.de\"}",
+    "url": "https://note.com/reindex/n/n1d70a4383cd6",
+    "pass": 3
+   },
+   {
+    "quote": "\"colorama\",",
+    "url": "https://note.com/reindex/n/n1d70a4383cd6",
+    "pass": 3
+   },
+   {
+    "quote": "\"Programming Language :: Python :: 3\",",
+    "url": "https://note.com/reindex/n/n1d70a4383cd6",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "※お問い合わせいただければ詳細資料をお送りします！",
+    "url": "https://www.office-mtk.tokyo/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "「メールカウンセリング実践実技プログラム修了認定：登録番号154103827」",
+    "url": "https://www.office-mtk.tokyo/service01.html",
+    "pass": 1
+   },
+   {
+    "quote": "「メールカウンセリング実践実技プログラム修了認定：登録番号154103827」",
+    "url": "https://www.office-mtk.tokyo/mental_top.htm",
+    "pass": 1
+   },
+   {
+    "quote": "{name = \"Bjoern Kerler\", email = \"info@revskills.de\"}",
+    "url": "https://note.com/reindex/n/n1d70a4383cd6",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "特注製作・試作開発 1個からの試作製作をお受けします (MTK株式会社) ... — 一つの商品を開発・製造するためには、様々な分野の技術が必要となり、我々は、それらの技術（複数の協力企業等）を、総合的にマネジメントすることが可能で、開発プロジェクトを策定して、ものづくりのネットワークを構築し、総合的にマネジメントしながら製品の完成を目指していきます。",
+    "url": "https://metoree.com/catalogs/LhpNH6iydS/",
+    "pass": 3
+   },
+   {
+    "quote": "特注製作・試作開発 1個からの試作製作をお受けします MTK | イプロス — 当社は経験豊富なR&Dエンジニアが「ものづくり」を設計～製作まで行う会社です。 長年の機器開発の経験と知識を生かし、お客様の目的や用途に合わせて、ゼロから構想を立案し、仕様設計から試作、製品の製作までを行っております。",
+    "url": "https://www.ipros.com/product/detail/2000808741/",
+    "pass": 3
+   },
+   {
+    "quote": "MTK株式会社 プリンターシャフト国内シェアNo，1 - MTK株式会社 異形... — MTKは、異形シャフトのトップメーカーであり、プリンターシャフトの国内シェア№1の会社です。 弊社の強みは豊富な形状 (丸棒,六角,四角,平鋼,異形)が製造可能。 MTKは切削レス/歩留まりレスによるコストダウンを提案しております。",
+    "url": "https://www.mtk.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "MTK株式会社 — トップページ 企業概要 代表者紹介 事業内容 製品情報 アクセス MTK株式会社 〒144-0052 東京都大田区蒲田1-23-6-105 Tweets by office_MTK",
+    "url": "https://office-mtk.tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - MTK株式会社 — 会社概要 名称 MTK株式会社（エムティーケイ株式会社） Management of Technology and Knowledge 英語社名 MTK Co., Ltd. 代表者 代表取締役 松江登久 業種分類 製造業 精密機械器具 理化学機器製造業 事業内容 特注機器の設計・製作 製品開発の受託・請負",
+    "url": "https://office-mtk.tokyo/company.htm",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - MTK — 事業継続・発展の過程で発生する煩雑な業務の一部を安心してお任せいただける「信頼性の高いビジネスパートナー」として、今後もクライアント様のニーズに的確に応える業務運営を推進してまいります。",
+    "url": "https://mtk-jp.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社MTK株式会社MTK 一級建築士事務所｜マンション大規模修繕コンサルタントMTK株式会社 建材事業部 - MTK株式会社 異形シャフトのトップメーカー — 半導体洗浄装置 | 高性能で低価格・カスタマイズ可能・独自の手法でウエハ両面を同時に洗浄する技術を実現しました | Siウェハ | SiCウェハ 建物の状況や課題に応じて、調査・設計・監理を通して支援します。 建物調査診断から改修設計・積算、施工会社選定補助、工事監理、アフター点検まで、大規模修繕を円滑に進めるための支援を行います。 建材事業部では鋼製下地材（壁・天井），天井吊りボルト，コンクリートセパレーター等、建築用資材の製造販売を行っております。 即日生産・即日納入を実現し多くの お客様からご好評をいただいております。",
+    "url": "https://www.mtk-2.com/company/outline.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "最新の Smart Phone Flash Tool（MTKツール）をダウンロード May 26, 2020 · SmartPhone FlashToolは、MediaTek Androidスマートフォン（MTKベース）で動作します。 MTKベースのデバイスを機能させるには、スキャッタファイルをロードする必要があります。",
+    "url": "https://note.com/odin3/n/n1cacd7ff5dcf",
+    "pass": 3
+   },
+   {
+    "quote": "MTKClientのインストールで色々悩まされた件。｜Re*Index. (ot_inc) Dec 12, 2024 · はい、長時間悩まされました。 同じ被害者が出ないように記しておきます、自分はWindows 11を使っているのでMS Store版のPythonをインストールしています。(設定やら管理しやすいんで MTKClientは「requirements.txt」を指定することでセットアップがされます。Pythonを知らん人は何それとなりますが ...",
+    "url": "https://note.com/reindex/n/n1d70a4383cd6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "最新の Smart Phone Flash Tool（MTKツール）をダウンロード｜Red Panda",
+    "url": "https://note.com/odin3/n/n1cacd7ff5dcf",
+    "pass": 3
+   },
+   {
+    "quote": "最新の Smart Phone Flash Tool（MTKツール）をダウンロード",
+    "url": "https://note.com/odin3/n/n1cacd7ff5dcf",
+    "pass": 3
+   },
+   {
+    "quote": "SPフラッシュツールは、主にストックROMのフラッシュ、カスタムリカバリ、極端な場合の修正（ファームウェアの更新、フラッシュリカバリ、ブリックされていないAndroidデバイスなど）に役立つアプリケーションです。 SmartPhone FlashToolは、MediaTek Androidスマートフォン（MTKベース）で動作します。 MTKベースのデバイスを機能させるには、スキャッタファイルをロードする必要があります。",
+    "url": "https://note.com/odin3/n/n1cacd7ff5dcf",
+    "pass": 3
+   },
+   {
+    "quote": "ダウンロード 最新バージョン (Latest Version) -",
+    "url": "https://note.com/odin3/n/n1cacd7ff5dcf",
+    "pass": 3
+   },
+   {
+    "quote": "フラッシュリカバリファームウェアのアップグレードまたはフラッシュスペシャルROMストックROMへのダウングレード、およびシステムファイルを修正するためのバックアップファームウェア、個人データの遅いバグバックアップのアンインストールとインストール",
+    "url": "https://note.com/odin3/n/n1cacd7ff5dcf",
+    "pass": 3
+   },
+   {
+    "quote": "1. Flash Mediatekチップベースのデバイス",
+    "url": "https://note.com/odin3/n/n1cacd7ff5dcf",
+    "pass": 3
+   },
+   {
+    "quote": "2. Windows XP、7、10、またはLinuxコンピューター",
+    "url": "https://note.com/odin3/n/n1cacd7ff5dcf",
+    "pass": 3
+   },
+   {
+    "quote": "3. USBケーブル（USBポートの種類はデバイスによって異なります）",
+    "url": "https://note.com/odin3/n/n1cacd7ff5dcf",
+    "pass": 3
+   },
+   {
+    "quote": "MTKClientのインストールで色々悩まされた件。｜Re*Index. (ot_inc)",
+    "url": "https://note.com/reindex/n/n1d70a4383cd6",
+    "pass": 3
+   },
+   {
+    "quote": "MTKClientのインストールで色々悩まされた件。",
+    "url": "https://note.com/reindex/n/n1d70a4383cd6",
+    "pass": 3
+   },
+   {
+    "quote": "同じ被害者が出ないように記しておきます、自分はWindows 11を使っているのでMS Store版のPythonをインストールしています。(設定やら管理しやすいんで",
+    "url": "https://note.com/reindex/n/n1d70a4383cd6",
+    "pass": 3
+   },
+   {
+    "quote": "MTKClientは「requirements.txt」を指定することでセットアップがされます。Pythonを知らん人は何それとなりますが、単純に言うと",
+    "url": "https://note.com/reindex/n/n1d70a4383cd6",
+    "pass": 3
+   },
+   {
+    "quote": "単純に必要なパッケージの名前だけ書かれています。Pythonはrequirements.txtに書かれたパッケージを自動で拾いに行きます。",
+    "url": "https://note.com/reindex/n/n1d70a4383cd6",
+    "pass": 3
+   },
+   {
+    "quote": "cd C:\\MTKClient (C直下の場合)",
+    "url": "https://note.com/reindex/n/n1d70a4383cd6",
+    "pass": 3
+   },
+   {
+    "quote": "pip install -r requirements.txt",
+    "url": "https://note.com/reindex/n/n1d70a4383cd6",
+    "pass": 3
+   },
+   {
+    "quote": "を実行すると完了後にそのまま使えるようになるのですが、自分は見事にコケました。",
+    "url": "https://note.com/reindex/n/n1d70a4383cd6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Mark Kennedy (@mtk@cloud) (@mtk) / X what do you know? i created a mastodon account back in 2017! it is @mtk@mastodon.cloud and my only (what do they call it there? :-)) 'post' was 'first... what?? tusk? stampede?' :-).",
+    "url": "https://x.com/mtk",
+    "pass": 3
+   },
+   {
+    "quote": "Android MTK (@androidmtk) / X Mar 30, 2025 How to install Firmware using MultiPort QLoader - androidmtk.com/use-multiport-… #qualcomm #flashtool #wingtech #Android 93 Android MTK @androidmtk Mar 28, 2025 How to install Firmware using Sunstone Bfloader - androidmtk.com/use-sunstone-b… #samsung #firmware #flashtool",
+    "url": "https://x.com/androidmtk",
+    "pass": 3
+   },
+   {
+    "quote": "MTK_1733) / X These posts are protected Only approved followers can see @MTK_1733’s posts. To request access, click Follow. Learn more",
+    "url": "https://x.com/MTK_1733",
+    "pass": 3
+   },
+   {
+    "quote": "mtk on X: \"次の投稿したいけど、ちょっと待ってね。\" / X Jul 24, 2026 · mtk on X: \"次の投稿したいけど、ちょっと待ってね。 \" / X mtk on X: \"次の投稿したいけど、ちょっと待ってね。 mtk @mtkofinfo Show translation",
+    "url": "https://x.com/mtkofinfo/status/2080624488732144026",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "MTK | Technology & Cybersecurity | LinkedIn MTK (Multinational Technology of Kishan) is a technology and innovation company focused on Cybersecurity, Software Development, Artificial Intelligence, and emerging technologies.",
+    "url": "https://www.linkedin.com/company/mtksecure",
+    "pass": 3
+   },
+   {
+    "quote": "MTK Electronics, Inc. - LinkedIn MTK Electronics, Inc. | 154 followers on LinkedIn. MTK Electronics, Inc. is a company dedicated to the manufacture of EMI filters, High Voltage Magnetics, EMC testing and value added services.",
+    "url": "https://www.linkedin.com/company/mtk-electronics-inc.",
+    "pass": 3
+   },
+   {
+    "quote": "MTK | LinkedIn MTK | 623 followers on LinkedIn. World Class Mold Maker. | We are one of global leading mold manufacturer. We provide World class tool quality, Rapid tool building time.",
+    "url": "https://in.linkedin.com/company/www.mtkiw.com",
+    "pass": 3
+   },
+   {
+    "quote": "MTK Technologies | LinkedIn MTK TECHNOLOGIES was established with the sole aim of providing quality and skilled manpower, which is relevant to the industry. We understand that the success of any organization hinges upon...",
+    "url": "https://in.linkedin.com/company/mtk-technologies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Mad Tatter Kustoms | Peoria AZ - FacebookMuay Thai Kickboxing Gym | North Hollywood CA - FacebookLog Into FacebookFacebook - log in or sign upDas ist Schwalbach 65824 - FacebookMTK - FacebookMTK Auto | Richmond VA - Facebook Jul 23, 2026 · We take our work very seriously here at MTK. Creating the best experience for you is our top priority. We spend time researching the best Inks and Jewelry to us",
+    "url": "https://www.facebook.com/MTKTattoo13/",
+    "pass": 3
+   },
+   {
+    "quote": "Muay Thai Kickboxing Gym | North Hollywood CA - Facebook Nov 11, 2026 · Coach Aaron is bringing his experience to MTK, helping students sharpen their clinch, knees, technique, and fight IQ. 🔥 Whether you're developing your skills or looking to take your Muay Thai to the next level, come put in work! 📍 MTK North Hollywood & Glendale 📩 DM us for class information!",
+    "url": "https://www.facebook.com/mtkgymla/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.office-mtk.tokyo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/product03.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/service01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/product00.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/company.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/mental_top.htm",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.office-mtk.tokyo/valve02_ptfe_R00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/fitting00_fitting%20function_R00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/valve01_pfa_R00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/valve03_pvc_R00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/valve04_sus_R00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/fitting01_TUBE%20TO%20MALE%20PIPE%20THREAD_R00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/fitting02_TUBE%20TO%20FEMALE%20PIPE%20THREAD_R00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/fitting03_TUBE%20TO%20TUBE_R00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/product03010111.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/product0302011111.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/product03030111.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/product030401211.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/product030401111111121.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/product03040111111111111.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.office-mtk.tokyo/product03000111.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.lead-ems.com/pcba-list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mtk.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://office-mtk.tokyo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://office-mtk.tokyo/company.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/odin3/n/n1cacd7ff5dcf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/reindex/n/n1d70a4383cd6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/mtk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/androidmtk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MTK_1733",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/mtksecure",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/mtk-electronics-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/www.mtkiw.com",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/mtk-technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MTKTattoo13/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mtkgymla/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mtkofinfo/status/2080624488732144026",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MTK 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "https://www.lead-ems.com/pcba-list/",
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://metoree.com/catalogs/LhpNH6iydS/",
+    "https://www.ipros.com/product/detail/2000808741/",
+    "https://mono.ipros.com/product/detail/2000808741/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MTK 会社概要 事業内容",
+   "results": [
+    "https://www.mtk.jp/",
+    "https://office-mtk.tokyo/",
+    "https://office-mtk.tokyo/company.htm",
+    "https://mtk-jp.co.jp/about/",
+    "https://www.mtk-2.com/company/outline.html",
+    "https://www.m-tk.co.jp/",
+    "https://www.mtk.jp/kenzai/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MTK お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com MTK",
+   "results": [
+    "https://note.com/odin3/n/n1cacd7ff5dcf",
+    "https://note.com/reindex/n/n1d70a4383cd6",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/mtk_note/m/mf8a145d06149",
+    "https://note.com/n82mtk/n/nd2a4fb2e7a0a",
+    "https://note.com/n82mtk/n/n055385f0b244"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MTK",
+   "results": [
+    "https://x.com/mtk",
+    "https://about.x.com/en",
+    "https://x.com/androidmtk",
+    "https://x.com/MTK_1733",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/MTKGlobal"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MTK",
+   "results": [
+    "https://www.linkedin.com/company/mtksecure",
+    "https://www.linkedin.com/company/mtk-electronics-inc.",
+    "https://in.linkedin.com/company/www.mtkiw.com",
+    "https://in.linkedin.com/company/mtk-technologies",
+    "https://tw.linkedin.com/company/amtk-co-ltd",
+    "https://uk.linkedin.com/company/themtkgroup",
+    "https://fi.linkedin.com/company/mtkry"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MTK",
+   "results": [
+    "https://www.facebook.com/MTKTattoo13/",
+    "https://www.facebook.com/mtkgymla/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/thisismtk/",
+    "https://www.facebook.com/mtkauto1/",
+    "https://business.facebook.com/groups/schwalbach65824/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MTK note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MTK X 投稿",
+   "results": [
+    "https://x.com/mtkofinfo/status/2080624488732144026",
+    "https://www.instagram.com/mtk__.x/",
+    "https://x.com/mtk_iyo/status/2124032748910420261",
+    "https://www.pixiv.net/artworks/151009814",
+    "https://addness.co.jp/media/x-publishing-post/",
+    "https://www.mtkxjs.com.cn/",
+    "https://note.com/tac_life/n/nb9e62d48b0d4"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像15件／外部18頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像15件／外部18頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像15件／外部18頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像15件／外部18頁・検索9回）"
+ }
+}

@@ -1,0 +1,1035 @@
+{
+ "name": "プラスエンジニアリング株式会社",
+ "aliases": [],
+ "context": "ipros_all:受注生産",
+ "researched_at": "2026-12-01T09:34:12.467910+00:00",
+ "official_url": "https://sol.pluseng.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "多彩な材料での製作事例をラインナップしています",
+    "url": "https://sol.pluseng.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の自動旋盤は、単純な2軸加工のみのものから、4軸同時制御加工が可能なものまで多彩なラインナップとなっています",
+    "url": "https://sol.pluseng.co.jp/technology/automatic_lathe/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の微細化が進む中、治工具部品には寸法精度だけでなく、面粗さや平坦度の要求が高くなっています",
+    "url": "https://sol.pluseng.co.jp/technology/plane/",
+    "pass": 1
+   },
+   {
+    "quote": "石英ガラスは数あるガラス素材の中でも耐食性、耐熱性、透明度に優れていることから様々な工業製品に利用されています",
+    "url": "https://sol.pluseng.co.jp/feature/970/",
+    "pass": 1
+   },
+   {
+    "quote": "汎用的なパーツであるがゆえに様々なノズルが市販されていますが、お客様が扱う製品の変化に合わせて特注での製作ニーズも高いメニューです",
+    "url": "https://sol.pluseng.co.jp/feature/1105/",
+    "pass": 1
+   },
+   {
+    "quote": "吸い付ける製品の形状に応じてノズルの吸い口の形状や精度が厳しく求められるのが吸着ノズルです",
+    "url": "https://sol.pluseng.co.jp/feature/1105/",
+    "pass": 1
+   },
+   {
+    "quote": "また、効果的に吸い付けるために穴形状を丸穴ではなく長穴や十字穴、４つ穴とするなど、製品に応じたハンドリングがポイントになってきます",
+    "url": "https://sol.pluseng.co.jp/feature/1105/",
+    "pass": 1
+   },
+   {
+    "quote": "先端が繰り返し製品に接触することから耐摩耗性が求められ、吸う相手が硬ければ硬いほどノズルの硬度も硬い材質を要求されるほか、DLCコーティングなどの耐摩耗対策を施して寿命対策を行います",
+    "url": "https://sol.pluseng.co.jp/feature/1105/",
+    "pass": 1
+   },
+   {
+    "quote": "多彩な材料での製作事例をラインナップしています",
+    "url": "https://sol.pluseng.co.jp/product/%E8%B6%85%E9%9F%B3%E6%B3%A2%E6%8F%B4%E7%94%A8%E3%81%A7%E5%8A%A0%E5%B7%A5%E3%81%97%E3%81%9F%E3%82%AC%E3%83%A9%E3%82%B9%E3%82%B3%E3%83%AC%E3%83%83%E3%83%88/",
+    "pass": 1
+   },
+   {
+    "quote": "生産設備用特注部品、製品用試作開発部品の製造",
+    "url": "https://www.pluseng.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "生産設備用特注部品、製品用試作開発部品の製造",
+    "url": "https://tenshoku.mynavi.jp/company/431222/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "お客様の目的とする機能を治工具や金型に持たせるアイデアをまとめています",
+    "url": "https://sol.pluseng.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の目的とする機能を治工具や金型に持たせるアイデアをまとめています",
+    "url": "https://sol.pluseng.co.jp/product/%E8%B6%85%E9%9F%B3%E6%B3%A2%E6%8F%B4%E7%94%A8%E3%81%A7%E5%8A%A0%E5%B7%A5%E3%81%97%E3%81%9F%E3%82%AC%E3%83%A9%E3%82%B9%E3%82%B3%E3%83%AC%E3%83%83%E3%83%88/",
+    "pass": 1
+   },
+   {
+    "quote": "カナック処理は金型部品や半導体製造関連部品などで濃い茶褐色の色はカナック処理特有の色",
+    "url": "https://sol.pluseng.co.jp/product/1129/",
+    "pass": 1
+   },
+   {
+    "quote": "おかげ様で、電子部品・半導体・医療機器業界をはじめとする約 1,000 社のお客様、協力業者様、そし",
+    "url": "https://www.pluseng.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・電子部品、医療機器、自動車部品業界 等",
+    "url": "https://www.pluseng.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "東北新幹線・仙台駅 ⇒ 東北自動車道（仙台宮城IC～村田IC） ⇒ 仙台事業所",
+    "url": "https://www.pluseng.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "東北新幹線・白石蔵王駅 ⇒ 東北自動車道（白石IC～村田IC） ⇒ 仙台事業所",
+    "url": "https://www.pluseng.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "仙台空港 ⇒ 仙台東部道路・仙台空港IC ～ 東北自動車道・村田IC ⇒ 仙台事業所",
+    "url": "https://www.pluseng.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "昼間に段取りした機械を夜間に無人稼働させる仕組みを構築し、治具開発など改善を重ねて全工程で1直化を実現",
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "pass": 3
+   },
+   {
+    "quote": "交代勤務を廃止し、夜間無人稼働を支える治具開発や工程の短縮に挑んだ、試行錯誤の現場",
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "pass": 3
+   },
+   {
+    "quote": "ツールを運ぶ「配膳テーブル」の導入で移動ロスを削り、治具を増設して無人時間を延長する",
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "pass": 3
+   },
+   {
+    "quote": "★ Ｐ社は、高級金型部品の製造、販売を業とする会社である",
+    "url": "https://note.com/legal_literacy/n/n5c53af8b30ea",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂、その他",
+    "url": "https://sol.pluseng.co.jp/cate/",
+    "pass": 1
+   },
+   {
+    "quote": "ニッケル合金系やチタン合金の精密加工に威力を発揮しています",
+    "url": "https://sol.pluseng.co.jp/technology/automatic_lathe/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SKD11、焼入れ",
+    "url": "https://sol.pluseng.co.jp/technology/plane/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS303",
+    "url": "https://sol.pluseng.co.jp/technology/plane/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SKD61（焼入れ）",
+    "url": "https://sol.pluseng.co.jp/technology/cylinder/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス素材やセラミックス素材は脆性材と呼ばれ、硬くて脆いのが特徴です",
+    "url": "https://sol.pluseng.co.jp/technology/ultrasound/",
+    "pass": 1
+   },
+   {
+    "quote": "この工法の特徴は、高硬度脆性材料（ガラスやセラミックス等）を高速で加工できる点にあります",
+    "url": "https://sol.pluseng.co.jp/technology/ultrasound/",
+    "pass": 1
+   },
+   {
+    "quote": "この工法を使うことで、ガラスやセラミックスにアスペクト比100程度の深穴加工やタップ加工を可能にしています",
+    "url": "https://sol.pluseng.co.jp/technology/ultrasound/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：左 石英ガラス、中央 ジルコニアセラミック、右 超硬",
+    "url": "https://sol.pluseng.co.jp/technology/ultrasound/",
+    "pass": 1
+   },
+   {
+    "quote": "右：ジルコニアセラミックにM2タップ加工",
+    "url": "https://sol.pluseng.co.jp/technology/ultrasound/",
+    "pass": 1
+   },
+   {
+    "quote": "材質変更（ＨＰＭ３８）による剛性向上事例",
+    "url": "https://sol.pluseng.co.jp/vave/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では材質、形状、用途、使用される業界も多種多様なノズルの取り扱いがありますが、ノズル加工の観点から設計のヒントとしていただける基礎知識、各種製作事例や関連する技術資料を以下にまとめてみました",
+    "url": "https://sol.pluseng.co.jp/feature/1105/",
+    "pass": 1
+   },
+   {
+    "quote": "御社でお困りのケースへの解決アイデアや、材質や表面処理などの選定による効果など参考にしていただければと思います",
+    "url": "https://sol.pluseng.co.jp/feature/1105/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂でもφ0.15の精密ノズルが作れます",
+    "url": "https://sol.pluseng.co.jp/feature/1105/",
+    "pass": 1
+   },
+   {
+    "quote": "先端が繰り返し製品に接触することから耐摩耗性が求められ、吸う相手が硬ければ硬いほどノズルの硬度も硬い材質を要求されるほか、DLCコーティングなどの耐摩耗対策を施して寿命対策を行います",
+    "url": "https://sol.pluseng.co.jp/feature/1105/",
+    "pass": 1
+   },
+   {
+    "quote": "当サイトではステンレスや工具鋼を用いた一般的な特注ノズルをはじめとして、様々な超硬合金やガラス、セラミックスなど硬度の高い難削材を用いたノズルまで対応しております",
+    "url": "https://sol.pluseng.co.jp/feature/1105/",
+    "pass": 1
+   },
+   {
+    "quote": "温度変化が大きい製造工程においてはポテンシャルのある材質です",
+    "url": "https://sol.pluseng.co.jp/product/236/",
+    "pass": 1
+   },
+   {
+    "quote": "硬くて脆いため加工には金属よりも時間・コストともに必要としますが、金属材料には無い特性を持つことから今後注目される材質になっていく可能性があります",
+    "url": "https://sol.pluseng.co.jp/product/236/",
+    "pass": 1
+   },
+   {
+    "quote": "どちらも機械加工での加工は易しくない材質ではありますが、超音波援用を用いたマシニング加工を使っての製作など、様々な工法を用いて行っております",
+    "url": "https://sol.pluseng.co.jp/product/301/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "２．CAMによる加工シュミレーションと加工プログラム製作",
+    "url": "https://sol.pluseng.co.jp/technology/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "三次元CAD・CAMを使って加工形状（モデル）を作成した後、工具の選定、ツールパスを作成していきます",
+    "url": "https://sol.pluseng.co.jp/technology/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "いずれも加工プログラムが必要になりますが、比較的形状が単純なものは実機への直接入力でプログラミングし、形状が複雑なものは３次元CAD・CAMを使用して加工プログラムを作成します",
+    "url": "https://sol.pluseng.co.jp/technology/lathe/",
+    "pass": 1
+   },
+   {
+    "quote": "加工品の形状の複雑さと要求精度に合わせ最適な加工機を選択し、必要に応じて3D CAD/CAMも活用し対応しています",
+    "url": "https://sol.pluseng.co.jp/technology/automatic_lathe/",
+    "pass": 1
+   },
+   {
+    "quote": "VEvol7 自動盤による3D CADCAMを活用した製作事例",
+    "url": "https://sol.pluseng.co.jp/technology/automatic_lathe/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD・CAM（Cam Magic AD）",
+    "url": "https://sol.pluseng.co.jp/technology/discharge/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAM",
+    "url": "https://sol.pluseng.co.jp/technology/list/",
+    "pass": 1
+   },
+   {
+    "quote": "TopSolid’ cam7",
+    "url": "https://sol.pluseng.co.jp/technology/list/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAM",
+    "url": "https://sol.pluseng.co.jp/technology/list/",
+    "pass": 1
+   },
+   {
+    "quote": "2D CAD/CAM",
+    "url": "https://sol.pluseng.co.jp/technology/list/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末ハイス鋼ＨＡＰ１０による部品寿命向上事例",
+    "url": "https://sol.pluseng.co.jp/vave/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "大物加工には向かず、φ32以下の小物精密部品の量産向け加工機ですが、小ロットの加工品でも生産性の高い加工が出来ることから弊社の主力加工機群となっています",
+    "url": "https://sol.pluseng.co.jp/technology/automatic_lathe/",
+    "pass": 1
+   },
+   {
+    "quote": "多様な特注部品に社内一貫加工で対応するため、１００台を超える多種多様な加工機と多彩な検査・測定機器を社内に整備しています",
+    "url": "https://sol.pluseng.co.jp/technology/list/",
+    "pass": 1
+   },
+   {
+    "quote": "特注部品の世界でも石英ガラスでの部品製作ニーズは多々存在していましたが、これまでは加工出来る形状が限定的だったためあまり活用が進んでいませんでした",
+    "url": "https://sol.pluseng.co.jp/feature/970/",
+    "pass": 1
+   },
+   {
+    "quote": "特注ノズル加工特集 | 精密部品のVA/VEギャラリー",
+    "url": "https://sol.pluseng.co.jp/feature/1105/",
+    "pass": 1
+   },
+   {
+    "quote": "汎用的なパーツであるがゆえに様々なノズルが市販されていますが、お客様が扱う製品の変化に合わせて特注での製作ニーズも高いメニューです",
+    "url": "https://sol.pluseng.co.jp/feature/1105/",
+    "pass": 1
+   },
+   {
+    "quote": "VEvol31 工業用特注ノズルの製作事例",
+    "url": "https://sol.pluseng.co.jp/feature/1105/",
+    "pass": 1
+   },
+   {
+    "quote": "当サイトではステンレスや工具鋼を用いた一般的な特注ノズルをはじめとして、様々な超硬合金やガラス、セラミックスなど硬度の高い難削材を用いたノズルまで対応しております",
+    "url": "https://sol.pluseng.co.jp/feature/1105/",
+    "pass": 1
+   },
+   {
+    "quote": "VEvol31 工業用特注ノズルの製作事例",
+    "url": "https://sol.pluseng.co.jp/product/1129/",
+    "pass": 1
+   },
+   {
+    "quote": "生産設備用特注部品、製品用試作開発部品の製造",
+    "url": "https://www.pluseng.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスエンジニアリング株式会社仙台事業所は精密機械加工・特注部品加工を行う上で以下の事業活動を行う",
+    "url": "https://www.pluseng.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "生産設備用特注部品、製品用試作開発部品の製造",
+    "url": "https://tenshoku.mynavi.jp/company/431222/",
+    "pass": 3
+   },
+   {
+    "quote": "特注品専門メーカーの【技術営業】《経験者募集》★年休125日",
+    "url": "https://tenshoku.mynavi.jp/company/431222/",
+    "pass": 3
+   },
+   {
+    "quote": "特注品専門メーカーの【技術営業】《未経験者OK》★年休125日",
+    "url": "https://tenshoku.mynavi.jp/company/431222/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は年間1万8000件の注文を受け、その多くが1個、2個の特注品",
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "pass": 3
+   },
+   {
+    "quote": "7割が1万円以下という多品種少量生産です",
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "pass": 3
+   },
+   {
+    "quote": "年間1万8000件、そのほとんどが1個、2個の特注品",
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "pass": 3
+   },
+   {
+    "quote": "この膨大な『多品種少量生産』の原価を1円単位で管理することが出発点",
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "のお問い合わせ内容より「ハンドブック類ダウンロードPASS発行希望」にチェックをつけていただき、必須項目入力の上、送信いただく必要があります",
+    "url": "https://sol.pluseng.co.jp/handbook_dl/",
+    "pass": 1
+   },
+   {
+    "quote": "「掲載お知らせ」に登録しておくと、この企業が求人を再開した際にメールでお知らせします",
+    "url": "https://tenshoku.mynavi.jp/company/431222/",
+    "pass": 3
+   },
+   {
+    "quote": "この企業の「掲載お知らせ」メールを受けとる",
+    "url": "https://tenshoku.mynavi.jp/company/431222/",
+    "pass": 3
+   },
+   {
+    "quote": "質問・お問い合わせ・中途の方は経験年数、資格など",
+    "url": "https://www.pluseng.co.jp/recruit/manufacture/entry/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "企業 情報 | プラスエンジニアリング 株式 会社 — 企業 情報 | プラスエンジニアリング 株式 会社 プラスエンジニアリング株式会社 http://www.pluseng.co.jp > company",
+    "url": "http://www.pluseng.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスエンジニアリング 株式 会社 — プラスエンジニアリング 株式 会社 宮城県 https://monodukuri.pref.miyagi.jp > 企業 > 機械加工",
+    "url": "https://monodukuri.pref.miyagi.jp/company/cp-052/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスエンジニアリング 株式会社の 会社概要 - マイナビ転職 — プラスエンジニアリング 株式会社の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/431222/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスエンジニアリング | 企業 情報 - イプロス ものづくり — プラスエンジニアリング | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/2031921/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスエンジニアリング 株式会社の 会社情報 - Wantedly — プラスエンジニアリング 株式会社の 会社情報 - Wantedly Wantedly https://www.wantedly.com > company_3949627",
+    "url": "https://www.wantedly.com/companies/company_3949627",
+    "pass": 3
+   },
+   {
+    "quote": "エントリーシート | プラスエンジニアリング 株式会社 — エントリーシート | プラスエンジニアリング 株式会社 プラスエンジニアリング株式会社 https://www.pluseng.co.jp > recruit > manufacture > entry",
+    "url": "https://www.pluseng.co.jp/recruit/manufacture/entry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - アイ プラスエンジニアリング — お問い合わせ - アイ プラスエンジニアリング アイプラスエンジニアリング http://www.iplus-eng.co.jp > category04",
+    "url": "http://www.iplus-eng.co.jp/category04/index.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "利益率を上げ、働き方を変える。（ プラスエンジニアリング ... 利益率を上げ、働き方を変える。（ プラスエンジニアリング ... note https://note.com > ビジネス > 経営・マネジメント",
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "pass": 3
+   },
+   {
+    "quote": "39 「 プラスエンジニアリング 事件」東京地裁 - note 39 「 プラスエンジニアリング 事件」東京地裁 - note note https://note.com > 社会問題・時事 > 社会課題",
+    "url": "https://note.com/legal_literacy/n/n5c53af8b30ea",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "利益率を上げ、働き方を変える。（プラスエンジニアリング株式会社）｜Mirai DX",
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "pass": 3
+   },
+   {
+    "quote": "利益率を上げ、働き方を変える。（プラスエンジニアリング株式会社）",
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "pass": 3
+   },
+   {
+    "quote": "――DXに取り組むことになったきっかけを教えてください。",
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "pass": 3
+   },
+   {
+    "quote": "当社は年間1万8000件の注文を受け、その多くが1個、2個の特注品。7割が1万円以下という多品種少量生産です。当時は個々の注文で利益が出ているか分からず、月次や半期で締めて初めて黒字か赤字かが判明する状態。利益が上がらず離職も続き、危機感を抱いていました。まだDXという言葉が広まる前の2013年頃のことです。",
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "pass": 3
+   },
+   {
+    "quote": "」が必要だと考えました。市販のERP（統合業務システム）では当社の複雑な生産に合わず、自社でMES（製造実行システム）に相当するシステムをスクラッチ開発することに。私自身、過去のキャリアを通じてコンピューター技術に深く携わっていたため、その経験を活かし、業務を熟知した社員と3名体制で約1年かけて構築しました。",
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "pass": 3
+   },
+   {
+    "quote": "会社の屋台骨である会計や経営の仕組みをどうするかを明確にすることが出発点。そのうえで、目的達成のために「何を変えるべきか」を業務プロセスに沿って設計し、システムを作る人に正しく伝える。試行錯誤の連続でしたが、この「自前で作る」という選択が、後に大きな変化を生む土台になったのだと思います。",
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "pass": 3
+   },
+   {
+    "quote": "年間1万8000件、そのほとんどが1個、2個の特注品。この膨大な『多品種少量生産』の原価を1円単位で管理することが出発点。",
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "pass": 3
+   },
+   {
+    "quote": "正確な原価把握と「夜勤廃止」で生産性10％向上",
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "pass": 3
+   },
+   {
+    "quote": "#39 「プラスエンジニアリング事件」東京地裁｜会社にケンカを売った社員たち by LL-inc",
+    "url": "https://note.com/legal_literacy/n/n5c53af8b30ea",
+    "pass": 3
+   },
+   {
+    "quote": "#39 「プラスエンジニアリング事件」東京地裁",
+    "url": "https://note.com/legal_literacy/n/n5c53af8b30ea",
+    "pass": 3
+   },
+   {
+    "quote": "会社にケンカを売った社員たち by LL-inc",
+    "url": "https://note.com/legal_literacy/n/n5c53af8b30ea",
+    "pass": 3
+   },
+   {
+    "quote": "」第39号で取り上げた労働判例を紹介します。",
+    "url": "https://note.com/legal_literacy/n/n5c53af8b30ea",
+    "pass": 3
+   },
+   {
+    "quote": "■ 【プラスエンジニアリング(以下Ｐ社)事件・東京地裁判決】(2001年9月10日)",
+    "url": "https://note.com/legal_literacy/n/n5c53af8b30ea",
+    "pass": 3
+   },
+   {
+    "quote": "就業規則に定められた退職手続き違反、業務の引き継ぎを行わなかったことによる退職金不支給",
+    "url": "https://note.com/legal_literacy/n/n5c53af8b30ea",
+    "pass": 3
+   },
+   {
+    "quote": "本件は、Ｐ社には「退職するときは３ヵ月前までに退職届を提出する」旨の就業規則があるが、これは退職の自由に反し無効であるとして、自己都合退職したＸが同社に対して、退職金等の支払いを求めた。これに対し、Ｐ社は、Ｘは後任者に引き継ぎもせず退職したもので、この行為は就業規則の懲戒解雇事由に該当し、懲戒解雇の場合は退職金を支給しないとの規定により、退職金の支給を拒むことができる旨を主張したもの。",
+    "url": "https://note.com/legal_literacy/n/n5c53af8b30ea",
+    "pass": 3
+   },
+   {
+    "quote": "★ Ｐ社は、高級金型部品の製造、販売を業とする会社である。",
+    "url": "https://note.com/legal_literacy/n/n5c53af8b30ea",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "プラスエンジニアリング 株式会社 (@pecofficial1974) / X プラスエンジニアリング 株式会社 (@pecofficial1974) / X X https://x.com > pecofficial1974",
+    "url": "https://x.com/pecofficial1974",
+    "pass": 3
+   },
+   {
+    "quote": "外野フェンス模型@ プラスエンジニアリング (@PECofficial1) / X 外野フェンス模型@ プラスエンジニアリング (@PECofficial1) / X X https://x.com > PECofficial1",
+    "url": "https://x.com/PECofficial1",
+    "pass": 3
+   },
+   {
+    "quote": "外野フェンス模型@ プラスエンジニアリング - X 外野フェンス模型@ プラスエンジニアリング - X X https://x.com > @PECofficial1",
+    "url": "https://x.com/PECofficial1/status/1388645521628094466",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "岡崎 克也 - プラスエンジニアリング 株式会社 - なし - LinkedIn 岡崎 克也 - プラスエンジニアリング 株式会社 - なし - LinkedIn LinkedIn https://jp.linkedin.com > 克也-岡崎-679a2b349",
+    "url": "https://jp.linkedin.com/in/%E5%85%8B%E4%B9%9F-%E5%B2%A1%E5%B4%8E-679a2b349",
+    "pass": 3
+   },
+   {
+    "quote": "坂本 雅和 - プラスエンジニアリング （株）のNCプログラマー 坂本 雅和 - プラスエンジニアリング （株）のNCプログラマー LinkedIn https://jp.linkedin.com > 雅和-坂本-308764347",
+    "url": "https://jp.linkedin.com/in/%E9%9B%85%E5%92%8C-%E5%9D%82%E6%9C%AC-308764347",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "初の県外遠征！ 8/6 プラスエンジニアリング の工場見学をさせ ... 初の県外遠征！ 8/6 プラスエンジニアリング の工場見学をさせ ... Facebook https://www.facebook.com > HYperNetAkita > photos",
+    "url": "https://www.facebook.com/HYperNetAkita/photos/1072884091753665/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sol.pluseng.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/technology/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/cate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/technology/machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/technology/lathe/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/technology/automatic_lathe/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/technology/wire/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/technology/discharge/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/technology/hole/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/technology/plane/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/technology/cylinder/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/technology/ultrasound/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/technology/list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/vave/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/feature/970/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/feature/1105/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/vave/120/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/vave/327/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/vave/136/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/handbook_dl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/product/%E8%B6%85%E9%9F%B3%E6%B3%A2%E6%8F%B4%E7%94%A8%E3%81%A7%E5%8A%A0%E5%B7%A5%E3%81%97%E3%81%9F%E3%82%AC%E3%83%A9%E3%82%B9%E3%82%B3%E3%83%AC%E3%83%83%E3%83%88/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/product/236/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/product/301/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/product/1129/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://sol.pluseng.co.jp/assets/images/product/index/cate3-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/assets/images/product/index/cate3-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/assets/images/product/index/cate3-3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/assets/images/product/index/cate3-4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/assets/images/product/index/cate3-5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/assets/images/product/index/cate3-6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/assets/images/product/index/cate3-7.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/assets/images/product/index/cate3-8.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/assets/images/product/index/cate3-9.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/assets/images/product/index/cate3-10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/assets/images/product/index/cate2-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sol.pluseng.co.jp/assets/images/product/index/cate2-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pluseng.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://monodukuri.pref.miyagi.jp/company/cp-052/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/431222/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pluseng.co.jp/recruit/manufacture/entry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.b-en-g.co.jp/jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trseng.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/legal_literacy/n/n5c53af8b30ea",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/pecofficial1974",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PECofficial1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PECofficial1/status/1388645521628094466",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E5%85%8B%E4%B9%9F-%E5%B2%A1%E5%B4%8E-679a2b349",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E9%9B%85%E5%92%8C-%E5%9D%82%E6%9C%AC-308764347",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HYperNetAkita/photos/1072884091753665/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/legal_literacy/n/n5c53af8b30ea",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/pecofficial1974",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "プラスエンジニアリング 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://shinko56.com/plastic.html",
+    "https://www.techno-labo.com/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.aperza.com/catalog/page/10007931/53672/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "プラスエンジニアリング 会社概要 事業内容",
+   "results": [
+    "http://www.pluseng.co.jp/company/",
+    "https://monodukuri.pref.miyagi.jp/company/cp-052/",
+    "https://tenshoku.mynavi.jp/company/431222/",
+    "https://mono.ipros.com/company/detail/2031921/",
+    "https://www.wantedly.com/companies/company_3949627",
+    "http://www.pluseng.co.jp/business_model/",
+    "https://www.joho-miyagi.or.jp/support/%E3%83%97%E3%83%A9%E3%82%B9%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%8C%E4%BB%A4%E5%92%8C%EF%BC%96%E5%B9%B4%EF%BC%99%E6%9C%88",
+    "https://compalyze.co.jp/company/2013301010788",
+    "https://miyagi-k-k.jimdofree.com/%E4%BC%9A%E5%93%A1%E4%BC%81%E6%A5%AD/%E3%83%97%E3%83%A9%E3%82%B9%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0/",
+    "https://www.pluseng.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "プラスエンジニアリング お問い合わせ メール",
+   "results": [
+    "https://www.pluseng.co.jp/recruit/manufacture/entry/",
+    "https://www.b-en-g.co.jp/jp/contact/",
+    "https://trseng.jp/contact.html",
+    "http://www.iplus-eng.co.jp/category04/index.html",
+    "https://www.m-ep.co.jp/contact/input/ja/8",
+    "https://www.mhi.com/jp/group/mhinseng/inquiry.html",
+    "https://www.toyo-eng.com/jp/ja/contacts/",
+    "https://www.plus.co.jp/contact/",
+    "https://mono.ipros.com/company/detail/2031921/",
+    "https://www.pluseng.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com プラスエンジニアリング",
+   "results": [
+    "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "https://note.com/legal_literacy/n/n5c53af8b30ea",
+    "https://note.com/fisco_jp/n/n6494e919ea65",
+    "https://note.com/c_label/n/n448ce9f8bcce",
+    "https://note.com/mystar_group/n/n16443ac67bee",
+    "https://note.com/grooves/n/nd1d8d920f347",
+    "https://note.com/fresh_robin5703/n/nf7b0a2d8db04",
+    "https://note.com/adsol_ir/n/n2736bf282775",
+    "https://note.com/mcd3_inc/n/nd16ed7842002",
+    "https://note.com/yooooz/n/n4cb8b887310c"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com プラスエンジニアリング",
+   "results": [
+    "https://x.com/pecofficial1974",
+    "https://x.com/PECofficial1",
+    "https://x.com/kosen_plus/status/2118146528552341707",
+    "https://x.com/PECofficial1/status/1388645521628094466",
+    "https://x.com/kosen_plus/status/2112710710501441856",
+    "https://x.com/yokothin0107/status/1556232090802262016",
+    "https://x.com/TimeeDev/status/2079413115247329410",
+    "https://x.com/blaublitz_akita/status/1794572090798227700",
+    "https://x.com/towaeng_jpn",
+    "https://x.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com プラスエンジニアリング",
+   "results": [
+    "https://jp.linkedin.com/in/%E5%85%8B%E4%B9%9F-%E5%B2%A1%E5%B4%8E-679a2b349",
+    "https://www.linkedin.com/pub/dir/%E9%9B%85%E5%92%8C/+",
+    "https://jp.linkedin.com/in/%E9%9B%85%E5%92%8C-%E5%9D%82%E6%9C%AC-308764347",
+    "https://www.linkedin.com/pub/dir/+/Harase",
+    "https://jp.linkedin.com/jobs/view/%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95-%E3%83%95%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AF%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%EF%BC%88%E5%B9%B4%E5%8F%8E%E6%9C%80%E5%A4%A73-500%E4%B8%87%E5%86%86%E3%80%81%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%AC%E3%83%99%E3%83%AB%E3%81%AE%E8%8B%B1%E8%AA%9E%E3%83%BB%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%BF%85%E9%A0%88%E3%80%81%E6%97%A5%E6%9C%AC%E5%88%9D%E3%81%AE%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%EF%BC%89-at-build%2B-4479117505",
+    "https://jp.linkedin.com/in/tdsimmons/ja",
+    "https://jp.linkedin.com/jobs/%E3%83%81%E3%83%BC%E3%83%95%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2-jobs",
+    "https://jp.linkedin.com/pub/dir/%E9%9B%85%E5%92%8C/+/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://ro.linkedin.com/jobs/view/%E3%80%90aix%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC%E3%80%91%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E9%83%A8%E9%96%80-%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2-at-mc-digital%EF%BD%9C%E3%82%A8%E3%83%A0%E3%82%B7%E3%83%BC%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB-4271701875"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com プラスエンジニアリング",
+   "results": [
+    "https://www.facebook.com/HYperNetAkita/photos/1072884091753665/",
+    "https://www.facebook.com/kazuhiro.yokota.7186/",
+    "https://www.facebook.com/yoshihiko.kumagai1/",
+    "https://www.facebook.com/FECOfukunaga/posts/jica%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%A72%E9%80%B1%E9%96%93ethiopia%E4%BA%BA%E3%81%AEyibe%E3%81%95%E3%82%93%E3%81%8C%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97%E3%81%AB%E6%9D%A5%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E4%BA%8C%E9%80%B1%E9%96%93%E3%81%A8%E3%81%84%E3%81%86%E7%9F%AD%E3%81%84%E6%9C%9F%E9%96%93%E3%81%A0%E3%81%8C%E3%83%95%E3%82%AF%E3%83%8A%E3%82%AC%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0/1236019365202071/",
+    "https://www.facebook.com/eng.nipponsteel/",
+    "https://www.facebook.com/eng.nipponsteel/posts/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E5%AD%90%E8%82%B2%E3%81%A6%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E4%BC%81%E6%A5%AD%E3%81%A8%E3%81%97%E3%81%A6%E3%83%97%E3%83%A9%E3%83%81%E3%83%8A%E3%81%8F%E3%82%8B%E3%81%BF%E3%82%93%E3%83%97%E3%83%A9%E3%82%B9%E8%AA%8D%E5%AE%9A%E3%82%92%E5%8F%96%E5%BE%97/921463014319810/",
+    "https://www.facebook.com/mimakiengineering/posts/%E8%9B%8D%E5%85%89%E3%82%A4%E3%83%B3%E3%82%AF%E3%81%A7%E5%85%89%E3%82%8B%E4%BE%A1%E5%80%A4%E3%82%92%E3%83%97%E3%83%A9%E3%82%B9-%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88%E3%81%AB%E5%8F%8D%E5%BF%9C%E3%81%97%E3%81%A6%E5%85%89%E3%82%8B%E8%9B%8D%E5%85%89%E8%89%B2%E3%81%AE%E3%82%A2%E3%83%91%E3%83%AC%E3%83%AB%E3%82%B0%E3%83%83%E3%82%BA%E3%81%AF-%E3%83%A9%E3%82%A4%E3%83%96%E3%82%84%E3%83%8A%E3%82%A4%E3%83%88%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E3%83%8E%E3%83%99%E3%83%AB%E3%83%86%E3%82%A3%E3%82%84%E8%B2%A9%E4%BF%83%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E3%81%AB%E6%96%B0%E3%81%9F%E3%81%AA%E4%BB%98%E5%8A%A0%E4%BE%A1%E5%80%A4%E3%82%92%E6%8F%90%E6%A1%88%E3%81%A7%E3%81%8D%E3%81%BE/1651140956601181/",
+    "https://www.facebook.com/HYperNetAkita/photos/880080004367409/",
+    "https://www.facebook.com/beng.recruit/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "プラスエンジニアリング note 社長",
+   "results": [
+    "https://note.com/like_pony3823/n/n01c21e5bd50f",
+    "https://onlystory.co.jp/stories/3177",
+    "https://note.com/legal_literacy/n/n5c53af8b30ea",
+    "https://hrnote.jp/contents/soshiki-ub-playengineering-20220815/",
+    "https://note.com/mystar_group/n/n71657bc63530",
+    "http://www.pluseng.co.jp/company/",
+    "https://www.pref.miyagi.jp/site/zuutto_miyagi/company/2502010.html",
+    "https://note.com/mystar_group/m/mba91700a1639",
+    "https://www.youtube.com/channel/UC7S6x0CxkjXT8k4Njdd11FA",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "プラスエンジニアリング X 投稿",
+   "results": [
+    "https://x.com/pecofficial1974",
+    "https://www.instagram.com/pecofficial/",
+    "http://pluseng.co.jp/",
+    "https://www.instagram.com/p/DdIvoA0ieXP/",
+    "https://www.youtube.com/channel/UC7S6x0CxkjXT8k4Njdd11FA",
+    "https://www.pref.miyagi.jp/site/zuutto_miyagi/company/2502010.html",
+    "https://www.openwork.jp/company.php?m_id=a0C1000000m9yIT",
+    "https://syukatsu-kaigi.jp/companies/77300/word_mouths",
+    "https://www.pluseng.co.jp/",
+    "https://x.com/PECofficial1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式24頁／PDF・画像12件／外部20頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式24頁／PDF・画像12件／外部20頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式24頁／PDF・画像12件／外部20頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式24頁／PDF・画像12件／外部20頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式24頁／PDF・画像12件／外部20頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式24頁／PDF・画像12件／外部20頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式24頁／PDF・画像12件／外部20頁・検索9回）"
+ }
+}

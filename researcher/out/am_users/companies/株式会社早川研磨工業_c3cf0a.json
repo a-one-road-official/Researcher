@@ -1,0 +1,725 @@
+{
+ "name": "株式会社早川研磨工業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:58:13.765791+00:00",
+ "official_url": "https://www.hayakawa-inc.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒",
+    "url": "https://hayakawa-inc.co.jp/pages/5/",
+    "pass": 1
+   },
+   {
+    "label": "本社・工場",
+    "value": "〒131-0043 東京都墨田区立花4-14-3 ※連絡は第二工場へお願いします。",
+    "url": "https://hayakawa-inc.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "東武亀戸線東あづま駅より徒歩3分",
+    "url": "https://hayakawa-inc.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "丸八通り、東吾嬬小学校そば",
+    "url": "https://hayakawa-inc.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "日本 東京都 墨田区 [地図を見る] 担当者 早川昌彦",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "第二工場",
+    "value": "〒131-0043 東京都墨田区立花5-37-2 Tel.03-3617-1128／Fax.03-3612-8327",
+    "url": "https://hayakawa-inc.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "label": "第二工場",
+    "value": "東武亀戸線小村井駅より徒歩5分",
+    "url": "https://hayakawa-inc.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "label": "第二工場",
+    "value": "平井街道沿い河内屋さんそば",
+    "url": "https://hayakawa-inc.co.jp/pages/19/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "代表取締役　早川 和宏",
+    "url": "https://hayakawa-inc.co.jp/pages/19/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "15名",
+    "url": "https://hayakawa-inc.co.jp/pages/19/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社レゾナック/／松本興産株式会社／吉川工業株式会社/株式会社アライパーツ/THK株式会社 （順不同・敬称略）他取引先220社",
+    "url": "https://hayakawa-inc.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "㈱レゾナック 吉川工業㈱ ㈱アライパーツ",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "年間売上高",
+    "value": "5億円",
+    "url": "https://hayakawa-inc.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "label": "年間売上高",
+    "value": "20,000 万円 エミダス会員番号 83307",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "お客様のご希望に沿った製品とするためにも、丁寧にヒアリングを実施し、その後はご満足頂けるまで試作加工を繰り返し行います",
+    "url": "https://hayakawa-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "より多くお客様に満足して頂けるバレル製品を提供し続けていくために、品質はもちろん環境のことや未来のことも見据えたものづくりを行っています",
+    "url": "https://hayakawa-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様：納期の無い案件なので、直接製品を持ち込んで今すぐ研磨して欲しい",
+    "url": "https://hayakawa-inc.co.jp/pages/61/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のお気持ちもわかりますが、テストをしないで研磨加工をすると、お客様の大切な製品を最終段階で傷つけてしまうこともある為、お断りさせて頂くケースもあります",
+    "url": "https://hayakawa-inc.co.jp/pages/61/",
+    "pass": 1
+   },
+   {
+    "quote": "これからもお客様に信頼される高品質な製品のご提供を継続し、更なる品質向上と技術向上に努めて参ります",
+    "url": "https://hayakawa-inc.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "quote": "早川研磨工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2025981/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(8)",
+    "url": "https://mono.ipros.com/company/detail/2025981/category/",
+    "pass": 3
+   },
+   {
+    "quote": "今後も長年の技術を守ると共に、新しい技術開発にも力を入れて参りますので、新規開発製品等の加工に関するお問い合わせをお待ちしております",
+    "url": "https://mono.ipros.com/company/detail/2025981/category/",
+    "pass": 3
+   },
+   {
+    "quote": "デザイン製品の外観の向上、耐食性の向上が見込めます",
+    "url": "https://mono.ipros.com/company/detail/2025981/category/",
+    "pass": 3
+   },
+   {
+    "quote": "光沢仕上げを施した部分も表面強化が実現し、磨耗に強い製品",
+    "url": "https://mono.ipros.com/company/detail/2025981/category/",
+    "pass": 3
+   },
+   {
+    "quote": "デザイン製品には外観の向上、機能製品には摺動性(動き)の向上を見込めます",
+    "url": "https://mono.ipros.com/company/detail/2025981/category/",
+    "pass": 3
+   },
+   {
+    "quote": "表面強化が実現し、磨耗にも強い製品となります",
+    "url": "https://mono.ipros.com/company/detail/2025981/category/",
+    "pass": 3
+   },
+   {
+    "quote": "デザイン製品には外観の向上、機能製品には摺動性(動き)の向上が見込めます",
+    "url": "https://mono.ipros.com/company/detail/2025981/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(8)",
+    "url": "https://mono.ipros.com/company/detail/2025981/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "熟練の職人技と最新設備で、品質・納期・コストのバランスを最適化し、信頼される製品を提供しています",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "多数の製品を一度に処理できるバレル研磨の利点を活かし、バラツキのない安定した品質を実現します",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "製品表面にくっきり映り込みが発生するまで仕上げます",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "この工程では、焼結素材特有の性質を考慮しながら、製品の精度を最大限に高めています",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "オイルポンプ用焼結ギヤの加工では、箔状バリの除去と端面研磨によって、エンジン性能を最大限に引き出す高品質な製品を提供します",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "これからも精密で信頼性の高い加工技術を追求し、自動車産業を支える製品づくりを目指していきます",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "社内の管理システムで各工程を徹底監視し、ISO9001に準じた品質管理体制のもと、高品質な製品を提供",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "SUS304の強靭な素材特性を最大限に活かし、御社の製品に信頼と耐久性をプラスします",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/83307/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "お客様のご希望に沿った製品とするためにも、丁寧にヒアリングを実施し、その後はご満足頂けるまで試作加工を繰り返し行います",
+    "url": "https://hayakawa-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "バレル研磨専門の早川研磨工業では、試作から量産まで幅広く対応いたします",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "試作段階から加工条件を何度も見直し、最適なプロセスを確立しました",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜バレル研磨加工の早川研磨工業（公式）",
+    "url": "https://hayakawa-inc.co.jp/pages/5/",
+    "pass": 1
+   },
+   {
+    "quote": "なお、お問い合わせの前には下記のよくある質問を必ずお読みください",
+    "url": "https://hayakawa-inc.co.jp/pages/5/",
+    "pass": 1
+   },
+   {
+    "quote": "今後も長年の技術を守ると共に、新しい技術開発にも力を入れて参りますので、新規開発製品等の加工に関するお問い合わせをお待ちしております",
+    "url": "https://mono.ipros.com/company/detail/2025981/category/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 早川研磨工業 東京都 墨田区",
+    "url": "https://ja.nc-net.or.jp/company/83307/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/83307/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/83307/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/83307/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車部品、精密機器部品等のバレル研磨加工",
+    "url": "https://hayakawa-inc.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "quote": "《事例ダウンロード可》自動車部品、文具関連の部品等のバレル研磨加工も対応",
+    "url": "https://mono.ipros.com/company/detail/2025981/category/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、ギヤの歯数12枚に対して適切な研磨材と治具を使用し、加工中の傷や変形を防ぎます",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、効率的な大量処理を実現するための治具開発や、スタッフの技術向上にも注力しています",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "これからも精密で信頼性の高い加工技術を追求し、自動車産業を支える製品づくりを目指していきます",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "この加工には30ℓ遠心バレル機を使用し、特殊治具を用いることで一つひとつ丁寧にR付けを行っています",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "SUS304製の曲げパーツは、耐久性と柔軟性を兼ね備えたパーツで、主に精密機器や医療機器の部品として使用されます",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "- 特殊治具を使用して微細なR0.1の均一な仕上がりを確保",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "30ℓ遠心バレル機を使用し、特殊治具を用いて先端部にR付けを施します",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "パーツの細さと長さに合わせた専用治具を使うことで、回転による摩擦の影響を最小限に抑えながら、均一なR0.1の仕上がりを実現",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "早川研磨工業の製品・サービス一覧｜イプロスものづくり — Dec 4, 2023 · バレル研磨専門会社としての強み、東京スカイツリー近くという好立地を活かし、1個からの試作、小ロット、多品種、量産まで、お客様のさまざまなご要望にお応えしています。 バレル研磨に特化した技術力はお客様からも高く評価を頂いております。",
+    "url": "https://mono.ipros.com/company/detail/2025981/category/",
+    "pass": 3
+   },
+   {
+    "quote": "早川研磨工業のカタログ一覧 | イプロスものづくり — Dec 4, 2023 · 早川研磨工業は、バレル研磨に特化した技術力！ 試作、小ロット、多品種、量産まで幅広く対応できます。 バレル研磨加工の専門加工会社。 弊社では、鏡面仕上げ、光沢仕上げ、面精度向上、バリ取り、スケール除去のバレル研磨加工を行っております。",
+    "url": "https://mono.ipros.com/company/detail/2025981/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社早川研磨工業（公式ホームページ） — Oct 21, 2024 · お客様のご希望に沿った製品とするためにも、丁寧にヒアリングを実施し、その後はご満足頂けるまで試作加工を繰り返し行います。 加工して終わるのではなく、アフターフォロ―の体制も整え、お客様に寄り添った対応を目指します。",
+    "url": "https://hayakawa-inc.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "技術・製品 - 株式会社 早川研磨工業 東京都 墨田区 — Mar 16, 2026 · バレル研磨加工（光沢仕上げ） 粉末… ... バレル研磨加工（鏡面仕上げ） 粉末… ... テフロン樹脂製Oリングのシール面平… ... オイルポンプ用焼結ギヤのバリ除去と… ... SUS製産業機械部品の狭小バリ除去！ …",
+    "url": "https://ja.nc-net.or.jp/company/83307/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Q&A｜バレル研磨加工の早川研磨工業（公式） — 試作から量産までの情報を社内共有サーバにて保管しております。 加工条件もデータ保管していますので担当者や作業者が代わったとしても前回と同様の品質をご提供できます。 随時バックアップを行い、緊急停電時に備えてUPSも導入しております。",
+    "url": "https://hayakawa-inc.co.jp/pages/99/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜バレル研磨加工の早川研磨工業（公式）株式会社早川研磨工業（公式ホームページ）会社概要｜東京都墨田区のバレル研磨専門 株式会社早川研磨工業 – バ...株式会社 早川研磨工業 東京都 墨田区 - NCNetwork会社案内 | 株式会社アサヒ研磨 - 工業用刃物の研磨株式会社早川研磨工業（東京都）の会社概要・役員 | Compalyze会社概要 早川工業 | アルミ・ステンレス加工、部品製造の早川工業 — 本社：東武亀戸線東あづま駅より徒歩3分 第二工場：東武亀戸線小村井駅より徒歩5分 Oct 21, 2024 · 創業40周年を超える弊社では、一貫してバレル研磨加工を行う会社として歩んでまいりました。 下町の中小企業という利点を生かし、大手メーカーにはない独自性、迅速な対応、そして細やかな製品造りを心がけております。 01 Quality & Productivity 私たちは、",
+    "url": "https://hayakawa-inc.co.jp/pages/19/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 早川研磨工業 東京都 墨田区 - NCNetwork — Aug 6, 2026 · バレル研磨専門の早川研磨工業では、試作から量産まで幅広く対応いたします。 成型・プレス・切削加工で生じたバリ取りをはじめ、光沢仕上げや鏡面仕上げによる外観向上、表面粗さの改善による摺動性向上も可能です。",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 株式会社アサヒ研磨 - 工業用刃物の研磨株式会社早川研磨工業（東京都）の会社概要・役員 | Compalyze会社概要 早川工業 | アルミ・ステンレス加工、部品製造の早川工業 — こちらのページでは、代表挨拶、会社概要、主要設備、工場、沿革について掲載しております。 株式会社アサヒ研磨は優れた技術の創出と、限りない技術の追求で、お客様に信頼される会社であることを目標としています。 〒131-0043 東京都墨田区に本社を置く株式会社早川研磨工業の企業情報。 株式会社早川研磨工業は、東京都墨田区に本社・工場を構え、創業40年以上にわたりバレル研磨加工を専門とする企業です。 製造業 (鉄鋼・金属)、1984年設立、社会保険被保険者数14名。 「世の中の動向考え、見極め、“早く、安く、確実に社会のニーズに満足するものを提供し、あわせて地域社会との“和”を図り、社会の発展に貢献する",
+    "url": "https://asahikenma.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社早川研磨工業（東京都）の会社概要・役員 | Compalyze — 〒131-0043 東京都墨田区に本社を置く株式会社早川研磨工業の企業情報。 株式会社早川研磨工業は、東京都墨田区に本社・工場を構え、創業40年以上にわたりバレル研磨加工を専門とする企業です。 製造業 (鉄鋼・金属)、1984年設立、社会保険被保険者数14名。",
+    "url": "https://compalyze.co.jp/company/2010601040020",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社早川研磨工業（公式ホームページ） — Oct 21, 2024 · 創業40周年を超える弊社では、一貫してバレル研磨加工を行う会社として歩んでまいりました。 下町の中小企業という利点を生かし、大手メーカーにはない独自性、迅速な対応、そして細やかな製品造りを心がけております。",
+    "url": "https://hayakawa-inc.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜バレル研磨加工の早川研磨工業（公式）お問合せ - 早川工業お問い合わせ - バレル研磨加工の早川研磨工業 ｜ 東京都墨田区株式会社早川研磨工業（公式ホームページ）お問い合わせ・ご相談 – バレル研磨加工ドットコムお問い合わせ | 精密部品加工の早川精機工業お問い合わせフォーム – 株式会社 早川工作所 — お問い合わせ お問合せについて 当社へのお仕事のご依頼、ご相談、その他各種お問合せはお電話もしくは下記 お問合せフォーム よりお願い致します。 なお、お問い合わせの前には下記のよくある質問を必ずお読みください。 早川工業のお問い合わせページ。 メール24時間受付中。 TEL:0575-22-5022。 FAX:0575-24-5528。 お急ぎの方はお電話にてお問合せください。 当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な",
+    "url": "https://hayakawa-inc.co.jp/pages/5/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - バレル研磨加工の早川研磨工業 ｜ 東京都墨田区 — 当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします。 かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします。",
+    "url": "https://ja.nc-net.or.jp/company/83307/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社早川研磨工業（公式ホームページ） — Oct 21, 2024 · 独自性と迅速な対応で、真摯に向き合います。 株式会社早川研磨工業は、東京都墨田区にある研磨加工を行う会社です。 中小企業ならではの独自性と小回りの利く対応で、これからもお客様のご希望に添えるよう、ものづくりに真摯に向き合ってまいります。",
+    "url": "https://hayakawa-inc.co.jp/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "粉末冶金・ステンレス・鉄・アルミ・樹脂など多様な材質に対応",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "テフロン樹脂製Oリングのシール面平滑化！回転バレル機で高精度仕上げ",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "テフロン樹脂のOリングは、柔軟性と耐薬品性がある反面、表面に傷が付きやすいという難点も",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "テフロン（PTFE）樹脂製のOリングは、薬品耐性が高く、摩耗にも強いことで知られます",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "- 耐薬品性と耐久性に優れたテフロン樹脂製",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "テフロン樹脂製のOリングで、シール性能が求められるなら、平滑化技術が強み",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "粉末冶金・ステンレス・鉄・アルミ・樹脂など多様な材質に対応",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "バレル研磨加工（鏡面仕上げ） 粉末冶金/ SUS304・430/鉄",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "バレル研磨加工（光沢仕上げ） 粉末冶金/SUS304・430/鉄/アルミ",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   },
+   {
+    "quote": "バレル研磨加工によるステンレス（SUS304）、鉄材（粉末冶金等）の光沢研磨です",
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社早川研磨工業 | Sumida-ku Tokyo - Facebook Jun 20, 2012 · Kenji Yokota and Tetsu Naka 2 株式会社早川研磨工業 May 25, 2012 今日は自動車のオイルポンプに使われているスペーサ ーの特急対応があるため一部の製造と選別チームが稼",
+    "url": "https://www.facebook.com/株式会社早川研磨工業-104140283041634/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社早川研磨工業 | Sumida-ku Tokyo - Facebook Jun 20, 2012 · Kenji Yokota and Tetsu Naka 2 株式会社早川研磨工業 May 26, 2012 今日は自動車のオイルポンプに使われているスペーサ ーの特急対応があるため一部の製造と選別チームが稼",
+    "url": "https://www.facebook.com/p/株式会社早川研磨工業-100070995258492/",
+    "pass": 3
+   },
+   {
+    "quote": "早川研磨工業 - Facebook 早川研磨工業",
+    "url": "https://www.facebook.com/早川研磨工業-101275791575605/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社早川研磨工業 | Sumida-ku Tokyo - Facebook 株式会社早川研磨工業, Sumida, Tokyo. 10 likes. バレル研磨加工の専門企業",
+    "url": "https://www.facebook.com/people/株式会社早川研磨工業/100070995258492/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://hayakawa-inc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hayakawa-inc.co.jp/pages/5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hayakawa-inc.co.jp/pages/61/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hayakawa-inc.co.jp/pages/94/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hayakawa-inc.co.jp/pages/19/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hayakawa-inc.co.jp/pages/64/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2025981/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2025981/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hayakawa-inc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hayakawa-inc.co.jp/pages/19/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/83307/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asahikenma.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hayakawa-inc.co.jp/pages/5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/83307/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hayakawa-inc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/株式会社早川研磨工業-104140283041634/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/株式会社早川研磨工業-100070995258492/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/早川研磨工業-101275791575605/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社早川研磨工業/100070995258492/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "早川研磨工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2025981/category/",
+    "https://mono.ipros.com/company/detail/2025981/catalog/",
+    "https://hayakawa-inc.co.jp/",
+    "https://ja.nc-net.or.jp/company/83307/product/",
+    "https://hayakawa-inc.co.jp/pages/99/",
+    "https://ja.nc-net.or.jp/company/83307/product/1/",
+    "https://barrel-polish.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "早川研磨工業 会社概要 事業内容",
+   "results": [
+    "https://hayakawa-inc.co.jp/pages/19/",
+    "https://ja.nc-net.or.jp/company/83307/",
+    "https://asahikenma.jp/company/",
+    "https://compalyze.co.jp/company/2010601040020",
+    "https://hayakawa-inc.co.jp/",
+    "https://barrel-polish.com/company/",
+    "http://www.hayakawa.biz-web.jp/company/company.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "早川研磨工業 お問い合わせ メール",
+   "results": [
+    "https://hayakawa-inc.co.jp/pages/5/",
+    "https://ja.nc-net.or.jp/company/83307/inquiry/input/",
+    "https://hayakawa-inc.co.jp/",
+    "https://barrel-polish.com/contact/",
+    "https://www.hayakawaseiki.co.jp/contact/",
+    "https://hayakawaironworks.jp/お問い合わせフォーム/",
+    "http://hykw.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 早川研磨工業",
+   "results": [
+    "https://note.com/hykwindustry",
+    "https://note.com/tabijinji/n/nf5b1ec77629d",
+    "https://note.com/tabijinji/n/nd266aee44e60",
+    "https://note.com/hykwindustry/n/n1b32e1c9754f",
+    "https://note.com/hykwindustry/n/nf6455d49fcb6",
+    "https://note.com/hykwindustry/n/n970d3a8eb30e",
+    "https://note.com/hykwindustry/n/na7721ab4cd9c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 早川研磨工業",
+   "results": [
+    "https://x.com/Ud2Z555/status/2056257359895511332",
+    "https://x.com/hykw_official",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/Ud2Z555/status/2055672377204527185",
+    "https://x.com/HayakawaRebrast",
+    "https://x.com/Rainbow_Expo/status/980739894208163840",
+    "https://x.com/S100PZHFG/status/2126674379568492594"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 早川研磨工業",
+   "results": [
+    "https://jp.linkedin.com/in/hiroaki-hayakawa-46323a406",
+    "https://www.linkedin.com/company/アイサワ工業（株）",
+    "https://jp.linkedin.com/company/naniwa-abrasive-mfg-co-ltd",
+    "https://tw.linkedin.com/company/jiannrongmaterial",
+    "https://fr.linkedin.com/in/guillaume-piqueras",
+    "https://www.linkedin.com/jobs/土肥研磨工業-ベトナム工場-稼働-2025-jobs",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 早川研磨工業",
+   "results": [
+    "https://www.facebook.com/株式会社早川研磨工業-104140283041634/",
+    "https://www.facebook.com/p/株式会社早川研磨工業-100070995258492/",
+    "https://www.facebook.com/早川研磨工業-101275791575605/",
+    "https://www.facebook.com/people/株式会社早川研磨工業/100070995258492/",
+    "https://www.facebook.com/p/株式会社廣川研磨工業-100063497557486/",
+    "https://www.facebook.com/hykw.net/",
+    "https://www.facebook.com/asahikenma/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "早川研磨工業 note 社長",
+   "results": [
+    "https://hayakawa-inc.co.jp/pages/62/",
+    "https://compalyze.co.jp/company/2010601040020",
+    "https://hayakawa-inc.co.jp/",
+    "https://barrel-polish.com/company/",
+    "https://note.com/hykwindustry/n/n1b32e1c9754f",
+    "https://shachojp.com/p/acsl",
+    "https://note.com/tabijinji/n/nf5b1ec77629d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "早川研磨工業 X 投稿",
+   "results": [
+    "https://hayakawa-inc.co.jp/pages/19/",
+    "https://hayakawa-inc.co.jp/",
+    "https://barrel-polish.com/news/",
+    "https://x.com/Ud2Z555/status/2055672377204527185",
+    "https://x.com/hykw_official",
+    "https://hayakawaironworks.jp/",
+    "http://hykw.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部13頁・検索9回）"
+ }
+}

@@ -1,0 +1,734 @@
+{
+ "name": "Aerofs",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T09:41:29.333877+00:00",
+ "official_url": "http://aerofs.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Comprehensive Overview & Aircraft Capabilities",
+    "url": "https://aerofs.net/",
+    "pass": 3
+   },
+   {
+    "quote": ". Designed for instant browser play with WebGL, AeroFS allows you to take command of realistic aircraft, take off from detailed airfields, navigate open skies, and land across scenic destinations — requiring zero downloads or plugins.",
+    "url": "https://aerofs.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Choose from three distinct flight models calibrated for training, cross-country cruising, or high-speed intercept simulation:",
+    "url": "https://aerofs.net/",
+    "pass": 3
+   },
+   {
+    "quote": ". Agile, responsive, and ideal for precision landings.",
+    "url": "https://aerofs.net/",
+    "pass": 3
+   },
+   {
+    "quote": "2. Intellectual Property Rights",
+    "url": "https://aerofs.net/",
+    "pass": 3
+   },
+   {
+    "quote": "are the exclusive intellectual property of",
+    "url": "https://aerofs.net/",
+    "pass": 3
+   },
+   {
+    "quote": "certified by the FAA, EASA, or any civil aviation authority for actual real-world pilot training or certified flight instruction.",
+    "url": "https://aerofs.net/",
+    "pass": 3
+   },
+   {
+    "quote": "FacheStudios reserves the right to modify, update, suspend, or discontinue any aspect of AeroFS at any time without prior notice. These terms may be updated periodically to reflect software improvements.",
+    "url": "https://aerofs.net/",
+    "pass": 3
+   },
+   {
+    "quote": "AEROFS — OFFICIAL GAMEPLAY VIDEO",
+    "url": "https://aerofs.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Your browser does not support HTML5 video playback.",
+    "url": "https://aerofs.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Preparing your aircraft...",
+    "url": "https://aerofs.net/",
+    "pass": 3
+   },
+   {
+    "quote": "「Preferences - AeroFS」という画面",
+    "url": "https://www.gigafree.net/internet/share/AeroFS.html",
+    "pass": 3
+   },
+   {
+    "quote": "RFS Real Flight Simulator - Pt 1 DEN➡️YVR CRJ900 Air Canada Express | Aviation Spotters",
+    "url": "https://www.youtube.com/watch?v=XJt8WQBT87Y",
+    "pass": 3
+   },
+   {
+    "quote": "Fox News Can't Defend Trump's Jensen Huang Scandal, Dems Promise to Probe NVIDIA Ties: A Closer Look",
+    "url": "https://www.youtube.com/watch?v=XJt8WQBT87Y",
+    "pass": 3
+   },
+   {
+    "quote": "Bridging Slurm & Kubernetes for AI Training on HPC | aerofs.tech",
+    "url": "https://www.aerofs.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "HPC / AI Training / Architecture",
+    "url": "https://www.aerofs.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "Bridging Slurm & Kubernetes for AI Training on HPC",
+    "url": "https://www.aerofs.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "A production-grade architectural walkthrough of orchestrating GPU workloads across a hybrid HPC environment — anchored by RoCEv2 fabric and IBM Spectrum Scale.",
+    "url": "https://www.aerofs.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "The result is scheduling determinism with cloud-native flexibility — on your own hardware, under your own SLAs. This is particularly relevant for shops running LLM pre-training, multi-node NCCL-based gradient synchronization, and mixed-precision distributed fine-tuning on clusters anchored by IBM Spectrum Scale.",
+    "url": "https://www.aerofs.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "RoCEv2 enables GPU memory to be read and written directly across the network, bypassing the CPU — cutting latency to microseconds and enabling NCCL collective operations (AllReduce, AllGather) to approach InfiniBand speeds over standard Ethernet infrastructure.",
+    "url": "https://www.aerofs.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "before running any training job. A misconfigured PFC causes head-of-line blocking that can silently degrade AllReduce throughput by 40–60%.",
+    "url": "https://www.aerofs.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "The integration relies on Slurm prolog/epilog scripts that orchestrate the Kubernetes API — creating and destroying PyTorchJob CRDs as Slurm allocates and releases nodes. Slurm remains the authoritative scheduler; nodes are cordoned by default and un-cordoned by prolog scripts only when a job is actually dispatched.",
+    "url": "https://www.aerofs.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "\\# prolog.sh (excerpt)",
+    "url": "https://www.aerofs.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "kubectl delete pytorchjob training-${SLURM_JOB_ID}",
+    "url": "https://www.aerofs.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "GPFS provides a POSIX-compliant parallel filesystem serving thousands of clients at multi-terabyte-per-second aggregate throughput. The IBM Spectrum Scale CSI driver provisions PersistentVolumes backed directly by GPFS filesets, with ReadWriteMany access for concurrent multi-node training — critical for checkpoint writes and shared dataset reads across a distributed job.",
+    "url": "https://www.aerofs.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "Running this stack across 8-node × 8×H100 clusters over sustained 72-hour training runs:",
+    "url": "https://www.aerofs.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "AeroFS is an enterprise file sync and share solution.",
+    "url": "https://coverager.com/company/aerofs/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": ", you agree to be bound by these Terms and Conditions. If you do not agree with any part of these terms, you may not access or use the application.",
+    "url": "https://aerofs.net/",
+    "pass": 3
+   },
+   {
+    "quote": "コンピューター間でマウスとキーボードを共有するための Barrier のインストール/セットアップ",
+    "url": "https://ja.linux-terminal.com/?p=3019",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "のページにアクセスし、上部の「email address」というフォームにメールアドレスを入力 → 「Sign UP」ボタンをクリックします",
+    "url": "https://www.gigafree.net/internet/share/AeroFS.html",
+    "pass": 3
+   },
+   {
+    "quote": "「Please check your email」というダイアログ",
+    "url": "https://www.gigafree.net/internet/share/AeroFS.html",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "【取引条件あり】JR西日本、湖西線・小浜線を並行在来線とない旨を明言も、国交省との綱引きになるか？",
+    "url": "https://www.youtube.com/watch?v=XJt8WQBT87Y",
+    "pass": 3
+   },
+   {
+    "quote": "【新千歳空港→那覇空港】F22新千歳→那覇タイムアタック 日本最長路線を一体何分で飛行できるのか？（MSFS2024)",
+    "url": "https://www.youtube.com/watch?v=XJt8WQBT87Y",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AeroFS — Free 3D Flight Simulator — Designed for instant browser play with WebGL, AeroFS allows you to take command of realistic aircraft, take off from detailed airfields, navigate open skies, and land across scenic destinations — requiring zero downloads or plugins.",
+    "url": "https://aerofs.net/",
+    "pass": 3
+   },
+   {
+    "quote": "AeroFS を使用してセルフホスト型 Dropbox の代替をセットアップする... — AeroFS は、Dropbox に代わる興味深い代替手段を提供します。 中央のクラウド サーバーでファイルをホストする代わりに、ピアツーピア テクノロジを利用して、あるコンピュータから別のコンピュータにファイルを同期します。",
+    "url": "https://ja.linux-terminal.com/?p=3019",
+    "pass": 3
+   },
+   {
+    "quote": "AeroFS - k本的に無料ソフト・フリーソフト — 実際に使う 他のデバイスと同期させたいファイルやフォルダを、パソコン内に作られた「AeroFS」フォルダ内にコピーします。 すると、該当のファイルやフォルダが、他のデバイス内の「AeroFS」フォルダ内にもコピーされます。",
+    "url": "https://www.gigafree.net/internet/share/AeroFS.html",
+    "pass": 3
+   },
+   {
+    "quote": "Aerofs 2023 Airbus A321 Allnippon - YouTube — Aerofs 2023 Airbus A321 Allnippon - YouTube",
+    "url": "https://www.youtube.com/watch?v=XJt8WQBT87Y",
+    "pass": 3
+   },
+   {
+    "quote": "AeroFS、1,000万ドルを確保 – Investocracy News — そのため、当社では、安全性が高く、世界中のオンプレミスまたはプライベートクラウドプラットフォームに簡単に導入または移行できるワークグループ生産性ツールを含む製品群を継続的に拡大しています。",
+    "url": "https://www.invc.news/ja/aerofs、1000万ドルを確保/",
+    "pass": 3
+   },
+   {
+    "quote": "AeroFS — Free 3D Flight Simulator — AeroFS (Aero Flight Simulator) is a free online 3D flight simulator developed by FacheStudios. Fly realistic airplanes, explore open skies with AI air traffic, land at airports, and experience flight simulation in your browser.",
+    "url": "https://aerofs.net/",
+    "pass": 3
+   },
+   {
+    "quote": "www.aerofs.com — www.aerofs.com",
+    "url": "https://www.aerofs.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Bridging Slurm & Kubernetes for AI Training on HPC | aerofs.tech — Mar 5, 2026 · Running this stack across 8-node × 8×H100 clusters over sustained 72-hour training runs: A production-grade architectural walkthrough of orchestrating GPU workloads across a hybrid HPC environment with RoCEv2 and IBM Spectrum Scale.",
+    "url": "https://www.aerofs.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "AeroFS - coverager.com — Insurance companies Funding Headquarters Palo Alto, California, United States Founded 2010 Operating Status Active Ownership Type Private Links Number of funding rounds 3 Number of investors7 Total funding amount$15.5M",
+    "url": "https://coverager.com/company/aerofs/",
+    "pass": 3
+   },
+   {
+    "quote": "AeroFS — Company Profile | The Company Check — AeroFS is a company based in Palo Alto (United States) founded in 2010. AeroFS has raised $20 million across 4 funding rounds from investors including Avalon Ventures, NHN Investment and Y Combinator.",
+    "url": "https://www.thecompanycheck.com/company/b/aerofs/btzn1dleped2m24fc",
+    "pass": 3
+   },
+   {
+    "quote": "AeroFS - 2026 Company Profile, Team, Funding & Competitors ...AeroFS 2026 Company Profile: Valuation, Investors ... - PitchBookAeroFS Information - RocketReachAeroFS Company Profile: Financials, Valuation, and GrowthAeroFS Stock Price, Funding, Valuation, Revenue & Financial ...AeroFS: Funding, Team & Investors | Startup Intros — Nov 7, 2026 · AeroFS is a series B company based in Palo Alto (Unite",
+    "url": "https://tracxn.com/d/companies/aerofs/__2ymBfnYL9sfBIKxJkRgavpKDVbqo1UPkcTH29a6wnPM",
+    "pass": 3
+   },
+   {
+    "quote": "AeroFS 2026 Company Profile: Valuation, Investors ... - PitchBookAeroFS Information - RocketReachAeroFS Company Profile: Financials, Valuation, and GrowthAeroFS Stock Price, Funding, Valuation, Revenue & Financial ...AeroFS: Funding, Team & Investors | Startup Intros — Information on acquisition, funding, cap tables, investors, and executives for AeroFS. Use the PitchBook Platform to explore the f",
+    "url": "https://pitchbook.com/profiles/company/54036-28",
+    "pass": 3
+   },
+   {
+    "quote": "AeroFS Information - RocketReachAeroFS Company Profile: Financials, Valuation, and GrowthAeroFS Stock Price, Funding, Valuation, Revenue & Financial ...AeroFS: Funding, Team & Investors | Startup Intros — AeroFS is a Software, Collaboration, and Software Development company located in Palo Alto, California with $7 million in revenue and 1 employees. Find top employees, contact details and business",
+    "url": "https://rocketreach.co/aerofs-profile_b5cac9a3f42e1437",
+    "pass": 3
+   },
+   {
+    "quote": "AeroFS Company Profile: Financials, Valuation, and Growth — AeroFS is a privately-held company that operates in the software & internet services industry. AeroFS headquarters are located in Palo Alto, California.",
+    "url": "https://www.privco.com/company/aerofs",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Container placement, PyTorchJob / Kubeflow operators",
+    "url": "https://www.aerofs.tech/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "FSエアロミディ (@AeroFS_m) / X 中国人さんも1000万円ゲットに向けてアップを始めました 22 FSエアロミディ @AeroFS_m Nov 28 どちらも많이 먹어文化🤣 박선달 | Park Sundal",
+    "url": "https://x.com/AeroFS_m",
+    "pass": 3
+   },
+   {
+    "quote": "BBA ... AeroFS_m (FS??????????????????). 1 likes 0 replies. BBA??????????????????????????????????????????????????????????????? https://t.co/Kn4xdJD2b7",
+    "url": "https://x.com/AeroFS_m/status/2127039303985574068",
+    "pass": 3
+   },
+   {
+    "quote": "?????????????????????????????????????????????????????????????????... AeroFS_m (FS??????????????????). 1 likes 0 replies. ????????????????????????????????????????????????????????????????????????????????????????????????????????????????????? https://t.co/KlKjd7S71U",
+    "url": "https://x.com/AeroFS_m/status/2124825697973862696",
+    "pass": 3
+   },
+   {
+    "quote": "https://t.co/qt5va9zJ9P AeroFS_m (FS??????????????????). 0 likes 0 replies. ????????????????????????藍 https://t.co/qt5va9zJ9P",
+    "url": "https://x.com/AeroFS_m/status/2127192333146108000",
+    "pass": 3
+   },
+   {
+    "quote": "@aerofs | X The latest posts from @aerofs",
+    "url": "https://x.com/aerofs",
+    "pass": 3
+   },
+   {
+    "quote": "FSエアロミディ (@AeroFS_m) / X 【悲報】清水寺で無許可ダンスバトルしたYouTuber・ガミックス、寺が弁護士に相談する事態になった模様 11月10日、登録者114万人のガミックスが清水寺境内での横バウンスニキとのダンスバトル動画を投稿、動画では寺の関係者に注意され、その場は謝って ...",
+    "url": "https://x.com/AeroFS_m",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AeroFS (acquired by Redbooth) - LinkedIn AeroFS (acquired by Redbooth) | 851 followers on LinkedIn. AeroFS enterprise file sync and share & collaboration solution deploys on your infrastructure.",
+    "url": "https://www.linkedin.com/company/aerofs",
+    "pass": 3
+   },
+   {
+    "quote": "Yuri Sagalov - Managing Director at General Catalyst | LinkedInJeff Miller – Asana | LinkedInLinkedIn: Log In or Sign Up On Hold / Incomplete Masters of Applied Science Electrical and Computer Engineering, focus in Distributed Systems and Security. Left to co-found AeroFS I was a full stack engineer on the team that built a chat and collaboration experience on top of AeroFS private-cloud file sync",
+    "url": "https://www.linkedin.com/in/yurisagalov",
+    "pass": 3
+   },
+   {
+    "quote": "Jeff Miller – Asana | LinkedIn I was a full stack engineer on the team that built a chat and collaboration experience on top of AeroFS private-cloud file sync and share technology to bring a new, SaaS collaboration tool to...",
+    "url": "https://pl.linkedin.com/in/jeffreyfrederickmiller",
+    "pass": 3
+   },
+   {
+    "quote": "AeroFS (acquired by Redbooth) on LinkedIn: Learn how to Avoid ... Learn how to Avoid The Top 7 Risks of Cloud File Sync and Share. Get the guide! #EFSS #PrivateCloud",
+    "url": "https://www.linkedin.com/posts/aerofs_how-to-avoid-the-top-7-risks-of-cloud-file-activity-6019574792284356608-do3i",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Aerofs by Redbooth | Palo Alto CA - FacebookAeroFS is now free up to 30 users! - Aerofs by RedboothFacebookAnnouncing the AeroFS Auditing... - Aerofs by Redbooth | FacebookGaining usage insights for your... - Aerofs by RedboothOur Co-Founder and CEO Yuri Sagalov's... - Aerofs ... - FacebookOur co-founder and CEO, Yuri Sagalov... - Aerofs by Redbooth ... Sep 13, 2017 · Yesterday we launched Amium, ",
+    "url": "https://www.facebook.com/AeroFS/",
+    "pass": 3
+   },
+   {
+    "quote": "AeroFS is now free up to 30 users! - Aerofs by Redbooth AeroFS is now free up to 30 users. Existing trial accounts, including accounts below 30 users, will automatically be converted to free accounts. All reactions: 9 2 shares Like Comment Share",
+    "url": "https://www.facebook.com/AeroFS/posts/aerofs-is-now-free-up-to-30-users/893340494021353/",
+    "pass": 3
+   },
+   {
+    "quote": "Facebook Wentworth of MWD Advisors and AeroFS Co- Founder Yuri Sagalov as they discuss the evolving cloud-based digital world and how it has changed expectations of how people engage with each other – particularly how content is 'put to work' across an extended enterprise that often encompasses consultants, partners, suppliers,",
+    "url": "https://www.facebook.com/AeroFS/photos/1018377934850941/",
+    "pass": 3
+   },
+   {
+    "quote": "Announcing the AeroFS Auditing... - Aerofs by Redbooth | Facebook Feb 11, 2014 · Announcing the AeroFS Auditing Service and Content API! http://blog.aerofs.com/auditing-and-content-api/",
+    "url": "https://www.facebook.com/AeroFS/posts/announcing-the-aerofs-auditing-service-and-content-api-httpblogaerofscomauditing/10102390935468232/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://aerofs.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://aerofs.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.linux-terminal.com/?p=3019",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gigafree.net/internet/share/AeroFS.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=XJt8WQBT87Y",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aerofs.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphin-s.co.jp.siteindices.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerfin.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.aereos.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aerofs.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerofs.com/about/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.aerofs.tech/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://coverager.com/company/aerofs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.infor.com/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.infosys.com/industries/industrial-manufacturing/case-studies/smart-factory-ecosystem.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/aerofs/btzn1dleped2m24fc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/aerofs/__2ymBfnYL9sfBIKxJkRgavpKDVbqo1UPkcTH29a6wnPM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/54036-28",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/aerofs-profile_b5cac9a3f42e1437",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AeroFS_m",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AeroFS_m/status/2127039303985574068",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AeroFS_m/status/2124825697973862696",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AeroFS_m/status/2127192333146108000",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aerofs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/yurisagalov",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pl.linkedin.com/in/jeffreyfrederickmiller",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/aerofs_how-to-avoid-the-top-7-risks-of-cloud-file-activity-6019574792284356608-do3i",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AeroFS/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AeroFS/posts/aerofs-is-now-free-up-to-30-users/893340494021353/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AeroFS/photos/1018377934850941/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AeroFS/posts/announcing-the-aerofs-auditing-service-and-content-api-httpblogaerofscomauditing/10102390935468232/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aerofs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AeroFS_m",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aerofs 日本 導入",
+   "results": [
+    "https://aerofs.net/",
+    "https://ja.linux-terminal.com/?p=3019",
+    "https://www.gigafree.net/internet/share/AeroFS.html",
+    "https://www.youtube.com/watch?v=XJt8WQBT87Y",
+    "https://www.invc.news/ja/aerofs、1000万ドルを確保/",
+    "https://x.com/AeroFS_m/status/2107964824978358507",
+    "https://kuruma-news.jp/post/1035055"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aerofs 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://aerofs.net/",
+    "https://dolphin-s.co.jp.siteindices.com/",
+    "https://www.aerfin.com/",
+    "https://www.aereos.com/",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.jiosaerogel.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aerofs Japan",
+   "results": [
+    "https://aerofs.net/",
+    "https://www.aerofs.com/about/",
+    "https://www.aerofs.tech/",
+    "https://coverager.com/company/aerofs/",
+    "https://www.aerofly.com/",
+    "https://www.geo-fs.com/",
+    "https://www.aerofly.com/shop/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aerofs manufacturing customer case study",
+   "results": [
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.infor.com/customer-stories",
+    "https://www.infosys.com/industries/industrial-manufacturing/case-studies/smart-factory-ecosystem.html",
+    "https://www.3ds.com/insights/customer-stories/",
+    "https://27026468.fs1.hubspotusercontent-eu1.net/hubfs/27026468/Case+Studies+-+Aerospace+Manufacturing+(1).pdf",
+    "https://azure.microsoft.com/en-us/resources/customer-stories/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aerofs white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aerofs founded funding employees revenue",
+   "results": [
+    "https://www.thecompanycheck.com/company/b/aerofs/btzn1dleped2m24fc",
+    "https://tracxn.com/d/companies/aerofs/__2ymBfnYL9sfBIKxJkRgavpKDVbqo1UPkcTH29a6wnPM",
+    "https://pitchbook.com/profiles/company/54036-28",
+    "https://rocketreach.co/aerofs-profile_b5cac9a3f42e1437",
+    "https://www.privco.com/company/aerofs",
+    "https://www.cbinsights.com/company/aerofs/financials",
+    "https://startupintros.com/orgs/aerofs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Aerofs",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tag/GIF生成",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/nikkyo/n/n72fbc5c51f5e",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Aerofs",
+   "results": [
+    "https://x.com/AeroFS_m",
+    "https://x.com/AeroFS_m/status/2127039303985574068",
+    "https://x.com/AeroFS_m/status/2124825697973862696",
+    "https://x.com/AeroFS_m/status/2127192333146108000",
+    "https://x.com/AeroFS_m/status/2125741811838927016",
+    "https://x.com/AeroFS_m/status/2120081401513136352",
+    "https://x.com/AeroFS_m/status/2125513346346553764"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Aerofs",
+   "results": [
+    "https://www.linkedin.com/company/aerofs",
+    "https://www.linkedin.com/in/yurisagalov",
+    "https://pl.linkedin.com/in/jeffreyfrederickmiller",
+    "https://www.linkedin.com/posts/aerofs_how-to-avoid-the-top-7-risks-of-cloud-file-activity-6019574792284356608-do3i",
+    "https://www.linkedin.com/",
+    "https://ca.linkedin.com/",
+    "https://www.linkedin.com/posts/aerofs_join-the-tens-of-thousands-of-businesses-activity-5809703273162100736-hIWY"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Aerofs",
+   "results": [
+    "https://www.facebook.com/AeroFS/",
+    "https://www.facebook.com/AeroFS/posts/aerofs-is-now-free-up-to-30-users/893340494021353/",
+    "https://www.facebook.com/AeroFS/photos/1018377934850941/",
+    "https://www.facebook.com/AeroFS/posts/announcing-the-aerofs-auditing-service-and-content-api-httpblogaerofscomauditing/10102390935468232/",
+    "https://www.facebook.com/AeroFS/posts/931008566921212/",
+    "https://www.facebook.com/AeroFS/posts/883466598342076/",
+    "https://www.facebook.com/AeroFS/posts/our-co-founder-and-ceo-yuri-sagalov-on-immigration/955201964501872/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aerofs note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Aerofs X 投稿",
+   "results": [
+    "https://aerofs.net/",
+    "https://x.com/aerofs",
+    "https://x.com/AeroFS_m",
+    "https://x.com/AeroFS_m/status/2123219730626748710",
+    "https://x.com/AeroFS_m/status/2109253536706158903",
+    "https://x.com/AeroFS_m/status/2113559870066552959",
+    "https://x.com/AeroFS_m/status/2103458436839243838"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）"
+ }
+}

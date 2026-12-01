@@ -1,0 +1,447 @@
+{
+ "name": "株式会社トクヨシ精機 本社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T09:53:51.268800+00:00",
+ "official_url": "https://www.tokuyosi.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒332-0001埼玉県川口市朝日4丁目21番62号 TEL 048-223-1159 FAX 048-224-0530",
+    "url": "https://www.tokuyosi.co.jp/company/profile",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "日付装置、ラベリングマシン等の表示機器製造 上記に付帯する一切の事業産業機器の切削加工から組み立てまでの一貫製造",
+    "url": "https://www.tokuyosi.co.jp/company/profile",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "142名（2024年5月現在）",
+    "url": "https://www.tokuyosi.co.jp/company/profile",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "その姿勢を持って、お客様が真に必要とする製品を作ることを使命とし、活動しています",
+    "url": "https://www.tokuyosi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様から「トクヨシ精機に頼んでよかった」と思っていただける製品、そして次も選ばれる仕事をお届けいたします",
+    "url": "https://www.tokuyosi.co.jp/company/profile",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お気軽にお問い合わせ、",
+    "url": "https://www.tokuyosi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お気軽にお問い合わせ、",
+    "url": "https://www.tokuyosi.co.jp/company/profile",
+    "pass": 1
+   },
+   {
+    "quote": "お気軽にお問い合わせ、",
+    "url": "https://www.tokuyosi.co.jp/english_company_profile",
+    "pass": 1
+   },
+   {
+    "quote": "お気軽にお問い合わせ、",
+    "url": "https://www.tokuyosi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "お気軽にお問い合わせ、",
+    "url": "https://www.tokuyosi.co.jp/company/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "お気軽にお問い合わせ、",
+    "url": "https://www.tokuyosi.co.jp/cases",
+    "pass": 1
+   },
+   {
+    "quote": "お気軽にお問い合わせ、",
+    "url": "https://www.tokuyosi.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "お気軽にお問い合わせ、",
+    "url": "https://www.tokuyosi.co.jp/news/923",
+    "pass": 1
+   },
+   {
+    "quote": "お気軽にお問い合わせ、",
+    "url": "https://www.tokuyosi.co.jp/cases?post_cat=processing",
+    "pass": 1
+   },
+   {
+    "quote": "お気軽にお問い合わせ、",
+    "url": "https://www.tokuyosi.co.jp/cases/business-reduction",
+    "pass": 1
+   },
+   {
+    "quote": "お気軽にお問い合わせ、",
+    "url": "https://www.tokuyosi.co.jp/cases/discontinuation-of-production",
+    "pass": 1
+   },
+   {
+    "quote": "お気軽にお問い合わせ、",
+    "url": "https://www.tokuyosi.co.jp/cases/equipment-assembly",
+    "pass": 1
+   },
+   {
+    "quote": "お気軽にお問い合わせ、",
+    "url": "https://www.tokuyosi.co.jp/cases/material-supply-cost-down",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "4 Chome 21-62, Asahi, Kawaguchi City, Saitama 332-0001",
+    "url": "https://www.tokuyosi.co.jp/english_company_profile",
+    "pass": 1
+   },
+   {
+    "quote": "Saitama Resona Bank (Kawaguchi Branch)",
+    "url": "https://www.tokuyosi.co.jp/english_company_profile",
+    "pass": 1
+   },
+   {
+    "quote": "From Saitama Railway Minami Hatogaya Station",
+    "url": "https://www.tokuyosi.co.jp/english_company_profile",
+    "pass": 1
+   },
+   {
+    "quote": "三次元測定機 DuraMax5/5/5",
+    "url": "https://www.tokuyosi.co.jp/company/equipment",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "さらに、少ロット多品種に対応してまいります",
+    "url": "https://www.tokuyosi.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "1個の試作から量産まで、切削、板金、製缶、 市販品（追加工含む）の調達をしています",
+    "url": "https://www.tokuyosi.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット専門装置メーカの強みを活かして、装置制作・課題解決した事例を",
+    "url": "https://www.tokuyosi.co.jp/news/923",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "『00194_産業用ロボットLIVE 2024 Spring』のウエービナーに登壇",
+    "url": "https://www.tokuyosi.co.jp/news/923",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "難作材や樹脂の材料支給も確実に加工しコストダウン",
+    "url": "https://www.tokuyosi.co.jp/cases?post_cat=processing",
+    "pass": 1
+   },
+   {
+    "quote": "難作材や樹脂の材料支給も確実に加工しコストダウン｜課題解決事例｜埼玉県川口市 | 千葉茨城など関東近郊実績多数 | トクヨシ精機",
+    "url": "https://www.tokuyosi.co.jp/cases/material-supply-cost-down",
+    "pass": 1
+   },
+   {
+    "quote": "難作材や樹脂の材料支給も確実に加工しコストダウン",
+    "url": "https://www.tokuyosi.co.jp/cases/material-supply-cost-down",
+    "pass": 1
+   },
+   {
+    "quote": "硬い難作材や樹脂の材料支給での加工で、規格がわからなくても断らずに製作",
+    "url": "https://www.tokuyosi.co.jp/cases/material-supply-cost-down",
+    "pass": 1
+   },
+   {
+    "quote": "難作材も樹脂もトクヨシに発注でき、ラクになった",
+    "url": "https://www.tokuyosi.co.jp/cases/material-supply-cost-down",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tokuyosi.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuyosi.co.jp/company/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuyosi.co.jp/english_company_profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuyosi.co.jp/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuyosi.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuyosi.co.jp/company/equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuyosi.co.jp/cases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuyosi.co.jp/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuyosi.co.jp/news/923",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuyosi.co.jp/cases?post_cat=processing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuyosi.co.jp/cases/business-reduction",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuyosi.co.jp/cases/discontinuation-of-production",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuyosi.co.jp/cases/equipment-assembly",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuyosi.co.jp/cases/material-supply-cost-down",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuyosi.co.jp/cases?post_cat=processing",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://evort.jp/presenters/tokuyosi/solutions/agv-amr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evort.jp/presenters/tokuyosi/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tokuyosi.mercury.bindcloud.jp/company_profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tokuyosi.mercury.bindcloud.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toyoseiki.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "トクヨシ精機 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.tokuyosi.co.jp/",
+    "https://evort.jp/presenters/tokuyosi/solutions/agv-amr",
+    "https://evort.jp/presenters/tokuyosi/solutions",
+    "https://mono.ipros.com/product/detail/2000565220/",
+    "https://mono.ipros.com/company/detail/2085467/catalog/",
+    "https://www.tokuyosi.co.jp/business/machining",
+    "https://www.toyoseiki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トクヨシ精機 本社 会社概要 事業内容",
+   "results": [
+    "https://www.tokuyosi.co.jp/company/profile",
+    "https://www.tokuyosi.co.jp/",
+    "http://tokuyosi.mercury.bindcloud.jp/company_profile.html",
+    "https://www.toyo-sk.co.jp/company/profile/",
+    "https://form.evort.jp/tokuyosi/business",
+    "https://metoree.com/companies/4503/",
+    "https://compalyze.co.jp/company/4030001076355"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トクヨシ精機 本社 お問い合わせ メール",
+   "results": [
+    "http://tokuyosi.mercury.bindcloud.jp/contact.html",
+    "https://www.tokuyosi.co.jp/thanks",
+    "https://www.toyoseiki.co.jp/inquiry/",
+    "https://www.toyo-sk.co.jp/contact/",
+    "http://toyoseiki-k.co.jp/contact/contact.html",
+    "https://www.tokuyosi.co.jp/form/contact/",
+    "https://takayoshi-inc.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com トクヨシ精機 本社",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tokuyoshi/archives",
+    "https://note.com/takuzona",
+    "https://note.com/shoeiseiki/n/n549dd52ccae4",
+    "https://note.com/shoeiseiki/n/n044b2c35211e",
+    "https://note.com/sankituushin/n/n9f380fa67f5f",
+    "https://note.com/kksng/n/n4c1582d96bd1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com トクヨシ精機 本社",
+   "results": [
+    "https://x.com/Tokuyosi_Seiki/status/2127537016191795562",
+    "https://x.com/Tokuyosi_Seiki/status/2107605863796298000",
+    "https://x.com/Tokuyosi_Seiki/status/2069917179617960424",
+    "https://x.com/Tokuyosi_Seiki",
+    "https://x.com/Tokuyosi_Seiki/with_replies",
+    "https://x.com/Tokuyosi_Seiki/status/2127308573210558594",
+    "https://x.com/Tokuyosi_Seiki/status/2127558823019950168"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com トクヨシ精機 本社",
+   "results": [
+    "https://jp.linkedin.com/company/（株）トクヨシ精機",
+    "https://jp.linkedin.com/in/havanlam98",
+    "https://br.linkedin.com/learning-login/",
+    "https://business.linkedin.com/fr/fr/advertise/linkedin-pages",
+    "https://www.linkedin.com/login-cap",
+    "https://www.linkedin.com/",
+    "https://www.linkedin.com/jobs/sports-2027-internships-jobs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com トクヨシ精機 本社",
+   "results": [
+    "https://www.facebook.com/株式会社トクヨシ精機-195843720587757/",
+    "https://www.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/profile.php/?id=100084802434496",
+    "https://www.facebook.com/tokiwaseiki/",
+    "https://www.facebook.com/sotaro.inoue/",
+    "https://www.facebook.com/miyoshiseikikogyo.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トクヨシ精機 本社 note 社長",
+   "results": [
+    "https://www.tokuyosi.co.jp/company/profile",
+    "https://compalyze.co.jp/company/4030001076355",
+    "http://tokuyosi.mercury.bindcloud.jp/company_profile.html",
+    "https://houjin.jp/c/4030001076355",
+    "https://www.tokuyosi.co.jp/company",
+    "https://machinemate.or.jp/machinemate/mm_office_detail.cgi?n_office=154",
+    "https://kotuyosi.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トクヨシ精機 本社 X 投稿",
+   "results": [
+    "https://x.com/Tokuyosi_Seiki",
+    "https://x.com/Tokuyosi_Seiki/status/1635509471165431808",
+    "https://x.com/jabara_info/status/2125104985679773827",
+    "https://x.com/Tokuyosi_Seiki/status/2084471793780404275",
+    "https://x.com/Tokuyosi_Seiki/with_replies",
+    "https://x.com/Tokuyosi_Seiki/status/2126138057833529570",
+    "https://x.com/kandai_industry/status/2016345488354611202"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

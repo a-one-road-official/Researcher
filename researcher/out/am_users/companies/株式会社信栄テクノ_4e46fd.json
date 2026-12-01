@@ -1,0 +1,515 @@
+{
+ "name": "株式会社信栄テクノ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:53:49.095538+00:00",
+ "official_url": "http://www.shinei-tecno.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "高橋健太",
+    "url": "http://www.shinei-tecno.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒144-0046 東京都大田区東六郷1-13-10",
+    "url": "http://www.shinei-tecno.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "材質のごくわずかな変化を抑えるため、常に室温を23度±1度に保ち、より精密で高度な加工技術を獲得",
+    "url": "http://www.shinei-tecno.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属のみならず高機能樹脂、脆性材料他各種材料に対応します",
+    "url": "http://www.shinei-tecno.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "レアメタル(チタン、タンタル、白金等)",
+    "url": "http://www.shinei-tecno.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属・樹脂はもとより脆性材での加工も可能で、0.01ｍｍから対応致します",
+    "url": "http://www.shinei-tecno.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質のごくわずかな変化を抑えるため、常に室温を23度±1度に保ち、より精密で高度な加工技術を獲得",
+    "url": "http://www.shinei-tecno.co.jp/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "最小径φ0.01mmのドリル加工、最小幅0.01mmのエンドミル加工に対応し、ノズル加工を中心に微細治具、半導体製造装置部品、医療機器関連部品、試作品を金属・高機能樹脂・脆性材料で加工している",
+    "url": "https://bizexpo.jp/companies/shinei-tecno",
+    "pass": 3
+   },
+   {
+    "quote": "金属のほか高機能樹脂や脆性材料など各種材料に対応している",
+    "url": "https://bizexpo.jp/companies/shinei-tecno",
+    "pass": 3
+   },
+   {
+    "quote": "材質のわずかな変化を抑えるため室温を23度±1度に管理している",
+    "url": "https://bizexpo.jp/companies/shinei-tecno",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体機器や電子機器はもちろん、最近では医療機や分析検査機器などの分野へも対応しています",
+    "url": "http://www.shinei-tecno.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容を半導体製造装置小物部品加工及びノズル加工に専念",
+    "url": "http://www.shinei-tecno.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種微細治具、製造装置関連部品、 医療機器関連部品加工、",
+    "url": "http://www.shinei-tecno.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種微細治具、",
+    "url": "http://www.shinei-tecno.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "製造装置関連部品、 医療機器関連部品加工、",
+    "url": "http://www.shinei-tecno.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体機器や電子機器はもちろん、最近では医療機や分析検査機器などの分野へも対応しています",
+    "url": "http://www.shinei-tecno.co.jp/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "最小径φ0.01mmのドリル加工、最小幅0.01mmのエンドミル加工に対応し、ノズル加工を中心に微細治具、半導体製造装置部品、医療機器関連部品、試作品を金属・高機能樹脂・脆性材料で加工している",
+    "url": "https://bizexpo.jp/companies/shinei-tecno",
+    "pass": 3
+   },
+   {
+    "quote": "各種微細治具や、半導体機器・電子機器などの製造装置関連部品を加工する",
+    "url": "https://bizexpo.jp/companies/shinei-tecno",
+    "pass": 3
+   },
+   {
+    "quote": "医療機器や分析検査機器の分野に向けた部品加工のほか、研究所向けの部品や新規開発品の試作加工にも、切削による微細加工で対応している",
+    "url": "https://bizexpo.jp/companies/shinei-tecno",
+    "pass": 3
+   },
+   {
+    "quote": "切削による超微細加工を中心に、吸着・吐出・開閉用ノズル、微細治具、医療機器関連部品、試作品の加工を行う",
+    "url": "https://bizexpo.jp/companies/shinei-tecno",
+    "pass": 3
+   },
+   {
+    "quote": "道路表示板の組立・特殊電池製造・半導体洗浄装置配管など、様々な分野に挑戦し続けている会社です",
+    "url": "https://www.shynos.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "研究所、新規開発品の試作加工を得意としておりますが",
+    "url": "http://www.shinei-tecno.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "多品種、小ロット、高精度な試作部品加工、難易度の高い加工もご相談下さい",
+    "url": "http://www.shinei-tecno.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "多品種、小ロットで1個からでも対応可能です",
+    "url": "http://www.shinei-tecno.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "最小径φ0.01mmのドリル加工、最小幅0.01mmのエンドミル加工に対応し、ノズル加工を中心に微細治具、半導体製造装置部品、医療機器関連部品、試作品を金属・高機能樹脂・脆性材料で加工している",
+    "url": "https://bizexpo.jp/companies/shinei-tecno",
+    "pass": 3
+   },
+   {
+    "quote": "医療機器や分析検査機器の分野に向けた部品加工のほか、研究所向けの部品や新規開発品の試作加工にも、切削による微細加工で対応している",
+    "url": "https://bizexpo.jp/companies/shinei-tecno",
+    "pass": 3
+   },
+   {
+    "quote": "切削による超微細加工を中心に、吸着・吐出・開閉用ノズル、微細治具、医療機器関連部品、試作品の加工を行う",
+    "url": "https://bizexpo.jp/companies/shinei-tecno",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "ドリルでの穴加工により、高品質を求められる製品を作ることが出来ます",
+    "url": "http://www.shinei-tecno.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "徹底した温度管理のもと加工された製品は顕微鏡はじめいろいろな測定機器によって直ぐに確認できる環境で",
+    "url": "http://www.shinei-tecno.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "徹底した温度管理のもと加工された製品は顕微鏡はじめいろいろな測定機器によって直ぐに確認できる環境で加工を行っています",
+    "url": "http://www.shinei-tecno.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "ご満足いただける製品づくりを心掛けています",
+    "url": "http://www.shinei-tecno.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "図面スペックはもちろんのこと、お打合せの中でお客様が求める品質をくみ取りながら、ご満足いただける製品づくりを心掛けています",
+    "url": "http://www.shinei-tecno.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社信栄テクノ｜出展展示会・製品情報（高精度・難加工技術展2026出展）｜BizExpo.jp",
+    "url": "https://bizexpo.jp/companies/shinei-tecno",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "様々なサイズや形状の工具の選択から3D CAD/CAMソフトウェアを使った加工プログラムで制御することにより、",
+    "url": "http://www.shinei-tecno.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "様々なサイズや形状の工具の選択から3D CAD/CAMソフトウェアを使った加工プログラムで制御することにより、さらに複雑な形状の加工にも対応出来ます",
+    "url": "http://www.shinei-tecno.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "japanischen Kameraindustrie im Stadtteil Ota City in Tokyo.",
+    "url": "http://www.shinei-tecno.co.jp/SHINEI%20TECNO%20CO.%20LTD.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■ Spröde Materialien wie Quarzglas, Keramiken (Aluminiumoxid)",
+    "url": "http://www.shinei-tecno.co.jp/SHINEI%20TECNO%20CO.%20LTD.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Beispiele für Bohrungen in Keramik",
+    "url": "http://www.shinei-tecno.co.jp/SHINEI%20TECNO%20CO.%20LTD.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail. info@shinei-tecno.co.jp",
+    "url": "http://www.shinei-tecno.co.jp/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "Tokio 144-0046 Japan MAIL: info@shinei-tecno.jp FAX. ++88-3-3739-3129",
+    "url": "http://www.shinei-tecno.co.jp/SHINEI%20TECNO%20CO.%20LTD.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社信栄テクノ／ホーム — POSSIBILITY 難易度の高い加工に挑戦し、 限界と可能性を追求、 常に技術向上に心掛け全員でモノづくりの感動を求める、少数精鋭の技術集団です。 ULTRA-FINE PROCESSING 信栄テクノが創りだす 超微細加工の世界 さまざまな加工事例をご覧下さい。 View More",
+    "url": "http://www.shinei-tecno.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社信栄テクノ｜出展展示会・製品情報（高精度・難加工技術展202... — Nov 18, 2026 · 最小径φ0.01mmのドリル加工、最小幅0.01mmのエンドミル加工に対応し、ノズル加工を中心に微細治具、半導体製造装置部品、医療機器関連部品、試作品を金属・高機能樹脂・脆性材料で加工している。",
+    "url": "https://bizexpo.jp/companies/shinei-tecno",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 信栄テクノス ーSHINYEI TECHNOSー京都府宇治市 — グループ企業連携による製品開発にも取り組み、 最近では医薬品の保冷コンテナをグループ企業の客先から試作を経て 量産受注し、グループ企業の連携と外部企業の協力で生産を開始しました。 仲間と共に想いを形にできた喜びは何事にも代えがたく、",
+    "url": "https://www.shynos.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - shinei-tecno.co.jp事業内容 - 株式会社シンエイテクノ会社概要 | SHINYEI TECHNOS株式会社シンエイテクノ - 三重県四日市市の総合建設会社株式会社信栄テクノの会社概要|転職・求人・中途採用情報サイトのマイ... — 有限会社信栄製作所として組織変更。 流量計部品などの精密小物部品加工に特化。 事業内容を半導体製造装置小物部品加工及び ノズル加工に専念。 株式会社に組織変更。 大田区優工場「総合部門賞」に認定される。 代表取締役 高橋健太就任。 地域の生活を支え、皆様がより住みやすい環境を創るため、様々な事業を展開しています。 当社が今まで培ってきた技術を活かし、発展途上国のインフラ整備にも取り組んでいます。 株式会社 信栄テクノス 昭和31年10月の創業以来、 大手メーカー様の協力工場として 道路表示板の組立・特殊電池製造・半導体洗浄装置配管",
+    "url": "http://www.shinei-tecno.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | SHINYEI TECHNOS — 株式会社 信栄テクノス 昭和31年10月の創業以来、 大手メーカー様の協力工場として 道路表示板の組立・特殊電池製造・半導体洗浄装置配管など、様々な分野に挑戦し続けている会社です。 所在地 代表者",
+    "url": "https://www.shynos.co.jp/会社概要",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社信栄テクノの会社概要|転職・求人・中途採用情報サイトのマイ... — 「株式会社信栄テクノ」の企業情報ページです。 株式会社信栄テクノで募集中の求人（1件）や会社概要などの企業情報を掲載しています。 マイナビ転職の企業情報ページでは、さまざまな業種・職種で求人を募集している企業の情報を探せます。",
+    "url": "https://tenshoku.mynavi.jp/company/438311/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 信栄テクノス ーSHINYEI TECHNOSー京都府宇治市 — “変化”を続けられてきたことで現在展開する複数の事業構成に至ります。 複数事業展開は経営効率が悪いとも言われますが、分散型の展開により仲間たちの 多能工化を実現し、リスクを抑え現在の安定した経営へと繋がりました。",
+    "url": "https://www.shynos.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | SHINYEI TECHNOS — 株式会社 信栄テクノスは大手メーカー様を中心に、防衛機器搭載の特殊電池の製造、道路用電光表示板の組立配線、半導体洗浄装置の薬液配管組立のほか、様々なサービスや製品を提供している会社です。",
+    "url": "https://www.shynos.co.jp/contact-10",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "勇気ある経営大賞（東京商工会議所）【公式】 on X: \"／ 展示会のお知... ／ 📢展示会のお知らせ \\ 第2回優秀賞の #EBINAX （@hiramekki_lab） と第17回奨励賞の #信栄テクノ が、第13回超専門技術ミニ展示会「穴あけ展リローデッド」に出展します💁💡 日時：2026年7月23日 (木) 13:00～16:00 場所：大田区産業プラザ (PiO) 2F 小展示ホール ...",
+    "url": "https://x.com/tcci_yuuki/status/2079507255771435365",
+    "pass": 3
+   },
+   {
+    "quote": "勇気ある経営大賞（東京商工会議所）【公式】 on X: \"／ 展示会のお知... ／ 📢展示会のお知らせ \\ 「#第15回おおた研究・開発フェア」に、受賞企業が出展します💁💡 出展企業：#日進精機（第11回優秀賞） #信栄テクノ（第17回奨励賞） 🗓️日時：10月30日 (木)～31日 (金)10:00～17:00 ※31日は16:45まで 📍会場：コングレスクエア羽田 ...",
+    "url": "https://x.com/tcci_yuuki/status/1982623516190195828",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.shinei-tecno.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinei-tecno.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinei-tecno.co.jp/example.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinei-tecno.co.jp/technology.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinei-tecno.co.jp/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinei-tecno.co.jp/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinei-tecno.co.jp/sample_image/akuriru-naname.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.shinei-tecno.co.jp/sample_image/0609kt-05-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.shinei-tecno.co.jp/img/glassball.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.shinei-tecno.co.jp/SHINEI%20TECNO%20CO.%20LTD.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizexpo.jp/companies/shinei-tecno",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shynos.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shynos.co.jp/contact-10",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinyei-techno.com/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinei-techno.co.jp/contact/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/tcci_yuuki/status/2079507255771435365",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tcci_yuuki/status/1982623516190195828",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "信栄テクノ 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.shinei-tecno.co.jp/",
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://bizexpo.jp/companies/shinei-tecno",
+    "https://denken-ec.com/trial/",
+    "https://www.shynos.co.jp/",
+    "http://www.shinei-tecno.co.jp/technology.html",
+    "https://siliconpallete.shinei-model.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "信栄テクノ 会社概要 事業内容",
+   "results": [
+    "http://www.shinei-tecno.co.jp/",
+    "http://www.shinei-tecno.co.jp/company.html",
+    "https://www.shynos.co.jp/会社概要",
+    "https://tenshoku.mynavi.jp/company/438311/",
+    "https://www.shynos.co.jp/",
+    "https://shineitechno.co.jp/business/",
+    "https://shineitechno.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "信栄テクノ お問い合わせ メール",
+   "results": [
+    "https://www.shynos.co.jp/contact-10",
+    "http://www.shinyei-techno.com/contact.html",
+    "https://shinei-techno.co.jp/contact/",
+    "http://www.shinei-tecno.co.jp/",
+    "https://shineitechno.co.jp/contact/",
+    "https://shin-techno.co.jp/inquiry/form/",
+    "http://www.he-shina.co.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 信栄テクノ",
+   "results": [
+    "https://note.com/muscle_gyoza/n/nf26d03d9df45",
+    "https://note.com/",
+    "https://note.com/muscle_gyoza/",
+    "https://note.com/tsugiyuki_toppa/n/n49e149ecfb61",
+    "https://note.com/apm0703bkm/n/nfb38f477ea65",
+    "https://note.com/cinqcom/n/nca2a20806b62",
+    "https://note.com/kaigoyouhin1/n/n00f56f8bc51c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 信栄テクノ",
+   "results": [
+    "https://x.com/tcci_yuuki/status/2079507255771435365",
+    "https://x.com/tcci_yuuki/status/1982623516190195828",
+    "https://x.com/shineijapan",
+    "https://x.com/shineicorpolate",
+    "https://x.com/shineihome_hasu",
+    "https://x.com/shinei_shokai",
+    "https://x.com/shige3t"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 信栄テクノ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 信栄テクノ",
+   "results": [
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/shineisystem/",
+    "https://www.facebook.com/shineifactory3/",
+    "https://www.facebook.com/mickeystopsirloin/",
+    "https://www.facebook.com/shinei.nov/",
+    "https://www.facebook.com/sisakubisai/posts/出展者紹介２７信栄テクノ東京都-httpwwwshinei-tecnocojp切削による微細加工にて皆様の物づくりをお手伝いしますみどころφ001-の微細孔加工/842015045846142/",
+    "https://www.facebook.com/nikkan.BusinessLine/posts/ガラス球体に直径01mm深さ10mmの深穴切削加工-信栄テクノが技術確立-アスペクト比は100/4031454573553616/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "信栄テクノ note 社長",
+   "results": [
+    "https://compalyze.co.jp/company/9010801005147",
+    "http://www.shinei-tecno.co.jp/",
+    "https://www.tokyo-cci.or.jp/market/keieitaisyo/award_company_list/17/07/",
+    "https://www.shynos.co.jp/",
+    "https://houjin.jp/c/9010801005147",
+    "https://www.nikkan.co.jp/articles/view/276220",
+    "https://www.tokyo-np.co.jp/article/316960"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "信栄テクノ X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部8頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部8頁・検索9回）"
+ }
+}

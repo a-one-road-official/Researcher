@@ -1,0 +1,445 @@
+{
+ "name": "長尾工業株式会社 東京",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T10:02:09.576644+00:00",
+ "official_url": "http://www.nagao-inck.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地：",
+    "value": "〒152-0002　東京都目黒区目黒本町2-21-19 長尾ビル",
+    "url": "http://www.nagao-inck.co.jp/office_list.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地：",
+    "value": "〒339-0032　埼玉県さいたま市岩槻区南下新井939-1",
+    "url": "http://www.nagao-inck.co.jp/office_list.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地：",
+    "value": "〒023-0806　岩手県奥州市水沢区日高西80-1",
+    "url": "http://www.nagao-inck.co.jp/office_list.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地：",
+    "value": "〒323-0807　323-0807栃木県小山市城東7-18-15",
+    "url": "http://www.nagao-inck.co.jp/office_list.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地：",
+    "value": "大阪府岸和田市下松町5058番地　MM88ビル301号",
+    "url": "http://www.nagao-inck.co.jp/office_list.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地：",
+    "value": "〒963-0215　福島県郡山市待池台1-36",
+    "url": "http://www.nagao-inck.co.jp/office_list.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地：",
+    "value": "〒963-0551　福島県郡山市喜久田町字松ケ作16",
+    "url": "http://www.nagao-inck.co.jp/office_list.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場顕微鏡",
+    "value": "ニコン MM11/100-50 2台 データ処理ユニット(DP-302)仕様",
+    "url": "http://www.nagao-inck.co.jp/equipment.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品・技術を多数展示しておりますので、どうぞお気軽にお立ち寄りくださいませ",
+    "url": "http://www.nagao-inck.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "極小径のミクロン単位の精度を要求される製品の",
+    "url": "http://www.nagao-inck.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Φ0.3~Φ200までの幅広い製品に対応致します",
+    "url": "http://www.nagao-inck.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "微細から大物まで、幅広いご要望にお応えする切削加工のプロフェッショナル・長尾工業製品紹介 / 製品紹介",
+    "url": "http://www.nagao-inck.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "微細から大物まで、幅広いご要望にお応えする切削加工のプロフェッショナル・長尾工業製品紹介 / 製品紹介",
+    "url": "http://www.nagao-inck.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "微細から大物まで、幅広いご要望にお応えする切削加工のプロフェッショナル・長尾工業製品紹介 / 製品紹介",
+    "url": "http://www.nagao-inck.co.jp/complex.html",
+    "pass": 1
+   },
+   {
+    "quote": "微細から大物まで、幅広いご要望にお応えする切削加工のプロフェッショナル・長尾工業製品紹介 / 製品紹介",
+    "url": "http://www.nagao-inck.co.jp/micro.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "通信機器・油圧空圧機器・メディカル機器・光学機器等の分野での確かな実績、試作・単品からメガ量産まで、長尾工業にお任せください！",
+    "url": "http://www.nagao-inck.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "通信機器・油圧空圧機器・メディカル機器・光学機器等の分野での確かな実績、試作・単品からメガ量産まで、長尾工業にお任せください！",
+    "url": "http://www.nagao-inck.co.jp/equipment.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "saitama@nagao-inck.co.jp",
+    "url": "http://www.nagao-inck.co.jp/office_list.html",
+    "pass": 1
+   },
+   {
+    "quote": "isami.k@nagao-inck.co.jp",
+    "url": "http://www.nagao-inck.co.jp/office_list.html",
+    "pass": 1
+   },
+   {
+    "quote": "ＮＣ自動旋盤、ＮＣ旋盤、ＭＣ等のオペレーター及び、CAD/CAM経験者",
+    "url": "http://www.nagao-inck.co.jp/recruit.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "C3604+SUS+樹脂",
+    "url": "http://www.nagao-inck.co.jp/development.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.nagao-inck.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/office_list.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/equipment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/development.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/complex.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/micro.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.nagao-inck.co.jp/pdf/map.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/dcms_media/image/product_img01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/dcms_media/image/product_img02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/dcms_media/image/product_img03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/dcms_media/image/product_img04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/dcms_media/image/product_img05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/dcms_media/image/product_img06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/dcms_media/image/product_img07.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/dcms_media/image/product_img08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/dcms_media/image/product_img09.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/dcms_media/image/product_img10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/dcms_media/image/product_img11.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.nagao-inck.co.jp/dcms_media/image/product_img12.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/11375/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/11375/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nagaokogyo.co.jp/info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagao-kogyosyo.jp/about/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/71905/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nagaokogyo.co.jp/mf/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kk-nagao.co.jp/contact.htm",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "長尾工業 東京 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/11375/catalog/",
+    "https://mono.ipros.com/company/detail/11375/category/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://ja.nc-net.or.jp/company/71905/product/",
+    "https://ja.nc-net.or.jp/company/71905/equipment/",
+    "http://www.nagao-inck.co.jp/development.html",
+    "http://www.nagao-inck.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "長尾工業 東京 会社概要 事業内容",
+   "results": [
+    "https://www.nagaokogyo.co.jp/info/",
+    "http://www.nagao-inck.co.jp/information.html",
+    "https://nagao-kogyosyo.jp/about/",
+    "https://mono.ipros.com/company/detail/11375/",
+    "https://baseconnect.in/companies/92fb5e83-72cd-40aa-838f-95be87f4271a",
+    "https://www.city.meguro.tokyo.jp/sangyoukeizai/shigoto/sangyou/nagao.html",
+    "http://www.nagao-inck.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "長尾工業 東京 お問い合わせ メール",
+   "results": [
+    "https://ja.nc-net.or.jp/company/71905/inquiry/input/",
+    "https://www.nagaokogyo.co.jp/mf/",
+    "http://www.kk-nagao.co.jp/contact.htm",
+    "https://www.nagao-ss.co.jp/contact.html",
+    "https://nagao-kogyosyo.jp/contact/",
+    "http://www.nagao-inck.co.jp/contact.html",
+    "http://www.nagao-inck.co.jp/office_list.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 長尾工業 東京",
+   "results": [
+    "https://note.com/akiranagao",
+    "https://note.com/nagao_yawara",
+    "https://note.com/ngo2023",
+    "https://note.com/momimomiji_nagao/n/nef7faada6728",
+    "https://note.com/nagao_yawara/n/n121bbc7c6018",
+    "https://note.com/akiranagao/n/nee333f40d435",
+    "https://note.com/nekono_emily/n/n5007cebdab76"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 長尾工業 東京",
+   "results": [
+    "https://x.com/yumesuta_kouhou/status/2069735224691614138",
+    "https://x.com/gfnagao",
+    "https://x.com/FactoryBossNT/status/2126489191198728494",
+    "https://x.com/nagao_kanda_730",
+    "https://x.com/nagaogakou",
+    "https://x.com/nagaomitsuki50",
+    "https://x.com/nagao_im"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 長尾工業 東京",
+   "results": [
+    "https://jp.linkedin.com/in/泰成-長尾-77ba88195",
+    "https://jp.linkedin.com/in/誠-長尾-638663172",
+    "https://www.linkedin.com/pub/dir/浩志/長尾",
+    "https://www.linkedin.com/pub/dir/誠/長尾/jp-0-日本",
+    "https://ro.linkedin.com/in/madalina-feraru/en",
+    "https://ar.linkedin.com/in/danielsasia",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 長尾工業 東京",
+   "results": [
+    "https://www.facebook.com/長尾工業-661690263850135/",
+    "https://www.facebook.com/pages/株式会社長尾工業/191253014262332/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/people/長尾工業/100067380165122/",
+    "https://www.facebook.com/nagaokougyou/",
+    "https://www.facebook.com/長尾工業所-415535805169533/",
+    "https://www.facebook.com/people/有限会社長尾工業/100086549928651/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "長尾工業 東京 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://yumesuta.com/reports/2026-06-24-nagao-kogyo-shuzai",
+    "https://www.nagaokogyo.co.jp/info/",
+    "https://x.com/yumesuta_kouhou/status/2069735224691614138",
+    "https://www.nagaokogyo.co.jp/",
+    "https://note.com/nagao_yawara",
+    "https://yumesuta.com/stars/ikuse-takashi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "長尾工業 東京 X 投稿",
+   "results": [
+    "https://www.instagram.com/p/DeGvsGHiUAC/",
+    "https://www.nagaokogyo.co.jp/info/",
+    "https://www.nagaokogyo.co.jp/",
+    "https://www.instagram.com/p/DQ6KHHlEju4/",
+    "https://x.com/naga_o_1224/status/2096696616866701618",
+    "https://x.com/naga_o_1224/status/2096696393411014757",
+    "https://search.yahoo.co.jp/realtime/search/長尾/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式8頁／PDF・画像13件／外部8頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式8頁／PDF・画像13件／外部8頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像13件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像13件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式8頁／PDF・画像13件／外部8頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式8頁／PDF・画像13件／外部8頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式8頁／PDF・画像13件／外部8頁・検索9回）"
+ }
+}

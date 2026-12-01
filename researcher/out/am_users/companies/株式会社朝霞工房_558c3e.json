@@ -1,0 +1,969 @@
+{
+ "name": "株式会社朝霞工房",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:39:45.623649+00:00",
+ "official_url": "http://www.asaka-koubou.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社工場",
+    "value": "〒351-0014　埼玉県朝霞市膝折町3-2-7 TEL：048-464-5491 FAX：048-465-3407 URL：www.asaka-koubou.co.jp E-mail : takuro@asaka-koubou.co.jp",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒351-0014　埼玉県朝霞市膝折町3-2-7 TEL：048-464-5491 FAX：048-465-3407 URL：www.asaka-koubou.co.jp E-mail : takuro@asaka-koubou.co.jp",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "西牧拓朗",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役",
+    "value": "西牧拓朗",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "12名",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "12名",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "トランスポーテーションデザイン（二輪車・四輪車等）、 インダストリアルデザイン（一般工業製品）におけるデザインモデルの制作。 真空注型（シリコン型、ＦＲＰ型等） CADCAM　NC加工 クレイモデル モックアップモデル カタログ撮影用モデル 上記工業製品における開発・研究用製品・部品の試作。 CAD/CAM FRP・CFRP（カーボン）の成形加工全般。 エコランカーの制作・販売",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "トランスポーテーションデザイン（二輪車・四輪車等）、 インダストリアルデザイン（一般工業製品）におけるデザインモデルの制作。 真空注型（シリコン型、ＦＲＰ型等） CADCAM　NC加工 クレイモデル モックアップモデル カタログ撮影用モデル 上記工業製品における開発・研究用製品・部品の試作。 CAD/CAM FRP・CFRP（カーボン）の成形加工全般。 エコランカーの制作・販売",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "株式会社ニュースタジオ",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "関連会社",
+    "value": "株式会社ニュースタジオ",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先",
+    "value": "株式会社タカギセイコー 株式会社本田技術朝霞研究所 株式会社本田技術和光研究所 ホンダエンジニアリング�� 株式会社日立製作所  中央研究所 株式会社日立製作所　機械研究所 株式会社日立産機システム 住友重機械工業株式会社 三甲株式会社 オリンパスメディカルシステムズ株式会社 東芝電子管デバイス株式会社 東京大学地震研究所 東北大学地震研究所 北海道大学地震研究所 九州大学地震研究所 早稲田大学理工学部機械研究室 プライム・ストラテジー株式会社",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "取引先",
+    "value": "株式会社タカギセイコー 株式会社本田技術朝霞研究所 株式会社本田技術和光研究所 ホンダエンジニアリング�� 株式会社日立製作所  中央研究所 株式会社日立製作所　機械研究所 株式会社日立産機システム 住友重機械工業株式会社 三甲株式会社 オリンパスメディカルシステムズ株式会社 東芝電子管デバイス株式会社 東京大学地震研究所 東北大学地震研究所 北海道大学地震研究所 九州大学地震研究所 早稲田大学理工学部機械研究室 プライム・ストラテジー株式会社",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "「モノ作りを一貫として行う」というコンセプトのもと、低コスト・高品質のＦＲＰ製品製作、バイク・自動車・電子部品等の試作開発＆少量生産、エコカーの試作、制作を行っております",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "朝霞工房は、デザインから試作、さらに製品化という、 「モノ作りを一貫として行う」ということをコンセプトとして1970年に創業いたしました",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「FRPとは？」「FRPによる製品製作方法」「FRPについての質問インタビュー」「価格表」このほか実績などもご覧いただけます",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "を用いて従来のハンドレイアップ成形に比べ、形状・ロットにもよりますが、低コスト&高品質の製品が製作可能となりました",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "一般プラスチック製品の試作開発＆少量生産を行います",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自転車からスクスクーター、中型、大型バイク等のプラスチック製品の試作開発＆少量生産を行います",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ＧＰＳアンテナカバー、リモコンキーカバーetc、、、電子部品のプラスチック製品製作を行っております",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社オリジナルのGFRP、CFRP型を使用して、モデルの複製品を製作いたします",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の低コスト真空注型技術を使用して、モデルの複製品を製作いたします",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形技術を使用して、簡易的な複製品を短時間で製作いたします",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「モノ作りを一貫として行う」というコンセプトのもと、低コスト・高品質のＦＲＰ製品製作、バイク・自動車・電子部品等の試作開発＆少量生産、エコランカーの制作・販売を行っております",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "朝霞工房は、デザインから試作さらに製品化という、 「モノ作りを一貫として行う」ということをコンセプトとして1970年に創業いたしました",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "エコランカーに集約された軽量化をはじめとする様々な技術は、あらゆる製品に応用の利くものでございます",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "インダストリアルデザイン（一般工業製品）におけるデザインモデルの制作",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "上記工業製品における開発・研究用製品・部品の試作",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社ではFRPを用いて一般製品、バイク、自動車、電子部品etcのプラスチック部品を高品質、低コストで製作致しております",
+    "url": "https://www.asaka-koubou.co.jp/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "FRPによる製品製作方法(ハンドレイアップ成形",
+    "url": "https://www.asaka-koubou.co.jp/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "「モノ作りを一貫として行う」というコンセプトのもと、低コスト・高品質のＦＲＰ製品製作、バイク・自動車・電子部品等の試作開発＆少量生産、エコランカーの制作・販売を行っております",
+    "url": "https://www.asaka-koubou.co.jp/company/company_equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "FRPによる製品製作方法(ハンドレイアップ成形)/FRP",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品表面は平滑ですが裏面はあまり綺麗ではありません",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "/ 制作手法・料金 / FRP / FRPによる製品製作方法(ハンドレイアップ成形)",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "FRPによる製品製作方法(ハンドレイアップ成形",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品のＣＡＤデータ（ﾌｪｲｽﾃﾞｰﾀ）の支給（基本形態）",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社通常行程で１台FRP製品を製作した場合の合計総額（Ｂ仕上げ相当品で計算）",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "10台FRP製品を製作した場合の合計総額",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "FRP-04（FRP製品）",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "FRP-05（FRP製品）",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "４行程で熱を加え硬化したFRP製品を常温まで自然冷却する",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインまでカット、サンディングをした後に穴加工や板厚調整をする",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "FRP-06（FRP製品）",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "５行程まで作業を進めた製品の意匠面をチェックして、デフォームや歪みをパテ等で修正加工する",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "FRP-06-01（FRP製品）",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "FRP-07（FRP製品）",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "現存するFRP製品を改修や改造したり、FRPを使用してABS等の接着可能な材質品を加工や改造も可能ですので御相談下さい",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "上記の行程で製作したFRP製品の裏面にも面仕上げを行う事により裏側から見てもｶﾞﾗｽ繊維目がわからない様にする事が出来ます",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "約\\28,000〜35,000が製品単価にプラスされます",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "◎ 10行程作業をしないで製作されたFRP製品は、表面（意匠面）のみの仕上げ品となりますので裏面はｶﾞﾗｽ繊維目が出たままの状態となります",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "◎ 製作する製品の大きさや個数は、弊社内で製作と取り回しが可能なサイズと個数に限らせて頂きます",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "意匠面修正やサフェーサー仕上げの段階で２〜３度作業工程を繰り返した特上級製品",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "サフェーサーの仕上げの行程を２〜３度行い磨きをした上級製品（ﾎﾟﾘｴｽﾃﾙ系ｻﾌｪｰｻｰ仕上げをした後、",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "サフェーサー仕上げを１度行う弊社一般行程製品（主にﾎﾟﾘｴｽﾃﾙ系ｻﾌｪｰｻｰ仕上げとなります）",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "５行程を行わずに処理をﾎﾟﾘｴｽﾃﾙ系ｻﾌｪｰｻｰし研ぎ仕上げをした製品",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "ラッカーグレーサフェーサーのみを使用したＢ仕上げ品より面精度を必要としない製品",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "「モノ作りを一貫として行う」というコンセプトのもと、低コスト・高品質のＦＲＰ製品製作、バイク・自動車・電子部品等の試作開発＆少量生産、エコランカーの制作・販売を行っております",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "朝霞工房は、デザインから試作さらに製品化という、 「モノ作りを一貫として行う」ということをコンセプトとして1970年に創業いたしました",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "エコランカーに集約された軽量化をはじめとする様々な技術は、あらゆる製品に応用の利くものでございます",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "インダストリアルデザイン（一般工業製品）におけるデザインモデルの制作",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "上記工業製品における開発・研究用製品・部品の試作",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "=- FRPによる製品製作方法(ハンドレイアップ成形)",
+    "url": "https://www.asaka-koubou.co.jp/img/frp/handley.gif",
+    "pass": 2
+   },
+   {
+    "quote": "会社概要 | FRP製品開発 株式会社朝霞工房",
+    "url": "https://asaka-koubou.com/kaisyagaiyou",
+    "pass": 3
+   },
+   {
+    "quote": "3次元測定器を使用しての製品測定から3Dデータ化",
+    "url": "https://asaka-koubou.com/kaisyagaiyou",
+    "pass": 3
+   },
+   {
+    "quote": "朝霞工房は、デザインから試作さらに製品化という、 「モノ作りを一貫として行う」ということをコンセプトとして1973年に創業いたしました",
+    "url": "https://asaka-koubou.com/kaisyagaiyou",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | FRP製品開発 株式会社朝霞工房",
+    "url": "https://asaka-koubou.com/otoiawase",
+    "pass": 3
+   },
+   {
+    "quote": "3次元測定器を使用しての製品測定から3Dデータ化",
+    "url": "https://asaka-koubou.com/otoiawase",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/75707/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "弊社が樹脂カバー部分の試作開発を協力させて頂きました",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社オリジナルのGFRP、CFRP型を使用して、モデルの複製品を製作いたします",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "FRP・CFRP（カーボン）の成形加工全般",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "繊維と樹脂を用いてプラスチックを補強することによって、強度を著しく向上し、宇宙・航空産業をはじめバイク、自動車、鉄道、建設産業、医療分野等さまざまな分野で用いられています",
+    "url": "https://www.asaka-koubou.co.jp/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "FRPは使用する繊維の違いによって、CFRP、GFRP、KFRPと呼ばれています",
+    "url": "https://www.asaka-koubou.co.jp/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "指定されたガラス繊維に樹脂を染み込ませて脱泡していく",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "部分的に板厚が必要な場合は、FRP樹脂板で部分的に加工する事も出来ます",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "現存するFRP製品を改修や改造したり、FRPを使用してABS等の接着可能な材質品を加工や改造も可能ですので御相談下さい",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "◎ ＦＲＰ反転用マスターモデルの材質は、一般的なケミカルウッド以外に 木型（姫子松など）、硬質発砲ウレタン、クレイ（デザイン用粘土）、ＡＢＳ、ＰＰ、石膏、",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "複合材など いろいろな材質のマスターモデルから反転が可能ですので御相談下さい",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "◎ 成型樹脂の種類やガラス繊維の積層方法、特殊な処理や補強を行う事により変形や反りをある程度まで抑える事も可能です",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "FRP・CFRP（カーボン）の成形加工全般",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "「モノ作りを一貫として行う」というコンセプトのもと、低コスト・高品質のＦＲＰ製品製作、バイク・自動車・電子部品等の試作開発＆少量生産、エコカーの試作、制作を行っております",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "朝霞工房は、デザインから試作、さらに製品化という、 「モノ作りを一貫として行う」ということをコンセプトとして1970年に創業いたしました",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社が樹脂カバー部分の試作開発を協力させて頂きました",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "一般プラスチック製品の試作開発＆少量生産を行います",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自転車からスクスクーター、中型、大型バイク等のプラスチック製品の試作開発＆少量生産を行います",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「モノ作りを一貫として行う」というコンセプトのもと、低コスト・高品質のＦＲＰ製品製作、バイク・自動車・電子部品等の試作開発＆少量生産、エコランカーの制作・販売を行っております",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "朝霞工房は、デザインから試作さらに製品化という、 「モノ作りを一貫として行う」ということをコンセプトとして1970年に創業いたしました",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "によるモデルの試作、加工」の技術は創業以来３０年にわたり研究開発し、蓄積してきたものでございます",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "上記工業製品における開発・研究用製品・部品の試作",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "「モノ作りを一貫として行う」というコンセプトのもと、低コスト・高品質のＦＲＰ製品製作、バイク・自動車・電子部品等の試作開発＆少量生産、エコランカーの制作・販売を行っております",
+    "url": "https://www.asaka-koubou.co.jp/company/company_equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作対応用FRP雌型製作費は（ｱﾝﾀﾞｰｶｯﾄ形状無しの場合）",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "◎ 上記で記載しているＦＲＰ雌型は、試作製作用として成型可能台数を１０台前後に設定していますが御希望により１０台を越える成型が可能な強度のある雌型の製作も可能です",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "◎ ＦＲＰ成型や製作につきましては、弊社における長年の経験と試作という特殊な分野で携わった技術がありますので いろいろと御相談して頂ければと思います",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "「モノ作りを一貫として行う」というコンセプトのもと、低コスト・高品質のＦＲＰ製品製作、バイク・自動車・電子部品等の試作開発＆少量生産、エコランカーの制作・販売を行っております",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "朝霞工房は、デザインから試作さらに製品化という、 「モノ作りを一貫として行う」ということをコンセプトとして1970年に創業いたしました",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "によるモデルの試作、加工」の技術は創業以来３０年にわたり研究開発し、蓄積してきたものでございます",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "上記工業製品における開発・研究用製品・部品の試作",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "朝霞工房は、デザインから試作さらに製品化という、 「モノ作りを一貫として行う」ということをコンセプトとして1973年に創業いたしました",
+    "url": "https://asaka-koubou.com/kaisyagaiyou",
+    "pass": 3
+   },
+   {
+    "quote": "当社が誇りとする「ＦＲＰによるモデルの試作、加工」の技術は創業以来50年にわたり研究開発し、蓄積してきたものでございます",
+    "url": "https://asaka-koubou.com/kaisyagaiyou",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "「モノ作りを一貫として行う」というコンセプトのもと、低コスト・高品質のＦＲＰ製品製作、バイク・自動車・電子部品等の試作開発＆少量生産、エコカーの試作、制作を行っております",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「モノ作りを一貫として行う」というコンセプトのもと、低コスト・高品質のＦＲＰ製品製作、バイク・自動車・電子部品等の試作開発＆少量生産、エコランカーの制作・販売を行っております",
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社ではFRPを用いて一般製品、バイク、自動車、電子部品etcのプラスチック部品を高品質、低コストで製作致しております",
+    "url": "https://www.asaka-koubou.co.jp/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "繊維と樹脂を用いてプラスチックを補強することによって、強度を著しく向上し、宇宙・航空産業をはじめバイク、自動車、鉄道、建設産業、医療分野等さまざまな分野で用いられています",
+    "url": "https://www.asaka-koubou.co.jp/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型に比べ短納期、低コストで形状等にもよりますが、ロット数も比較的多くとれます",
+    "url": "https://www.asaka-koubou.co.jp/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "「モノ作りを一貫として行う」というコンセプトのもと、低コスト・高品質のＦＲＰ製品製作、バイク・自動車・電子部品等の試作開発＆少量生産、エコランカーの制作・販売を行っております",
+    "url": "https://www.asaka-koubou.co.jp/company/company_equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "ボス、リブ等の数や位置や治具、ゲージ製作の有無で幅が出てきますので打合せにより別途御見積となります",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "Cor形状のある3Dや支給図面などより裏加工をする部分を抜き出し、加工用治具やゲージを製作します",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "ボスやリブ形状を3Dや図面より割り出して、FRP板材やABSなどで加工製作後に治具やゲージで位置決めをして接着します",
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "pass": 1
+   },
+   {
+    "quote": "「モノ作りを一貫として行う」というコンセプトのもと、低コスト・高品質のＦＲＰ製品製作、バイク・自動車・電子部品等の試作開発＆少量生産、エコランカーの制作・販売を行っております",
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "電動車椅子、ドローン、ロボット、ドライブシュミレーター等のカバー製作",
+    "url": "https://asaka-koubou.com/kaisyagaiyou",
+    "pass": 3
+   },
+   {
+    "quote": "電動車椅子、ドローン、ロボット、ドライブシュミレーター等のカバー製作",
+    "url": "https://asaka-koubou.com/otoiawase",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "光造形技術を使用して、モデルのマスターモデルを製作いたします",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "本サイトの内容に関するお問い合わせ、技術的なご質問はこちらです",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | FRP製品開発 株式会社朝霞工房",
+    "url": "https://asaka-koubou.com/otoiawase",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 朝霞工房 埼玉県 朝霞市",
+    "url": "https://ja.nc-net.or.jp/company/75707/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/75707/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/75707/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/75707/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社朝霞工房/試作＆少量生産会社 — 「モノ作りを一貫として行う」というコンセプトのもと、低コスト・高品質のFRP製品製作、バイク・自動車・電子部品等の試作開発＆少量生産、エコカーの試作、制作を行っております。",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "FRP製品製作 開発 株式会社朝霞工房 — FRP製品の 試作開発 ＆ 少量生産 3Dスキャン /3D CADデータ作成 ／ NCマシニング加工 ／ 職人による手仕上げ 一貫したものつくりで50年の技術力を提供します 詳細はこちら",
+    "url": "https://asaka-koubou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "FRPによる試作開発＆少量生産 | FRP製品開発 株式会社朝霞工房 — 形状に自由度があるFRP成形法によりさまざまな製品の試作開発を低コスト、短納期にて対応させて頂いております。 FRPは加工性、接着性に優れているために製作後の製品改造にも対応しています。 また簡易型による少量生産にも対応しています。",
+    "url": "https://asaka-koubou.com/frpnitsuite/frpsisakuhinseisaku",
+    "pass": 3
+   },
+   {
+    "quote": "朝霞工房 会社概要 - asaka-koubou.co.jp会社概要 | FRP製品開発 株式会社朝霞工房FRP製品製作 開発 株式会社朝霞工房株式会社朝霞工房/試作＆少量生産会社朝霞工房 | 企業情報 | イプロスものづくり株式会社朝霞工房 - 埼玉県・化学業界の企業情報 | Baseconnect株式会社朝霞工房 | 加工会社ナビ — 朝霞工房の会社概要を紹介し、試作開発や少量生産に特化したFRP技術を活用する企業について説明します。 Copyright © FRP製品開発 株式会社朝霞工房 All Rights Reserved. Powered by WordPress with Lightning Theme & VK All in One Expansion Unit 創業以来500以上に及ぶ企業・公的機関のお客様の課題解決をお手伝いしています タカギセイコー、本田朝霞研究所、",
+    "url": "https://www.asaka-koubou.co.jp/hp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | FRP製品開発 株式会社朝霞工房FRP製品製作 開発 株式会社朝霞工房株式会社朝霞工房/試作＆少量生産会社朝霞工房 | 企業情報 | イプロスものづくり株式会社朝霞工房 - 埼玉県・化学業界の企業情報 | Baseconnect株式会社朝霞工房 | 加工会社ナビ — Copyright © FRP製品開発 株式会社朝霞工房 All Rights Reserved. Powered by WordPress with Lightning Theme & VK All in One Expansion Unit 創業以来500以上に及ぶ企業・公的機関のお客様の課題解決をお手伝いしています タカギセイコー、本田朝霞研究所、ホンダエンジニアリング、本田栃木研究所、日立製作所、住友重機、先進モビリティ株式会社、日建設計、東京大学IRT研究機構、東京大学 ... 朝霞工房は2022年に創",
+    "url": "https://asaka-koubou.com/kaisyagaiyou",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社朝霞工房/試作＆少量生産会社 — 朝霞工房は2022年に創業50周年を迎えました。 プリウスに装着する 計測器カバー の製作協力をさせて頂きました。 Yahoo!Japanニュース に、弊社の 人工ヒレ製作工程 が紹介されました。 弊社が樹脂カバー部分の試作開発を協力させて頂きました",
+    "url": "https://www.asaka-koubou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "朝霞工房 | 企業情報 | イプロスものづくり — Dec 6, 2017 · 朝霞工房の会社概要 一貫したモノ作りの元で33年の実績と技術力を提供します 株式会社朝霞工房は、低コスト・高品質のFRP製品製作、バイク・自動車・ 電子部品等の試作開発＆少量生産、エコランカーの制作・販売を行っております。",
+    "url": "https://mono.ipros.com/company/detail/2064171/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社朝霞工房 | 加工会社ナビ — 株式会社朝霞工房の 概要 同社はFRP製品の開発、試作、少量生産を手がけています。 自動運転車両向けセンサーカバーや通信機器用アンテナカバー、医療機器カバーなどを製造しています。",
+    "url": "https://eigyo-mfg.com/service/navi/company/iKHFisgFN2da",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ/プロトタイプ・モデリング・サーブ株式会社お問い合わせ | FRP製品開発 株式会社朝霞工房お問い合わせ - 株式会社 朝霞工房 埼玉県 朝霞市プロトタイプ・モデリング・サーブ（旧社名：朝霞工房） お問い合わせお問い合わせ｜埼玉県朝霞市の足場仮設工事は株式会社朝霞工業お問い合わせ - すやま憲雅公式サイトお問合せ | あすか工房***Fashion Design — お名前 ご住所 TEL E-mail お問い合わせ・ご質問 Copyright © FRP製品開発 株式会社朝霞工房 All Rights Reserved. Powered by WordPress with Lightning Theme & VK All in One Expansion Unit 株式会社 朝霞工房へのお問い合わせ 会員の方はこちら ログイン後、お問い合わせ頂けます。 電話でお問合せ メール",
+    "url": "https://www.asaka-koubou.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | FRP製品開発 株式会社朝霞工房 — Copyright © FRP製品開発 株式会社朝霞工房 All Rights Reserved. Powered by WordPress with Lightning Theme & VK All in One Expansion Unit",
+    "url": "https://asaka-koubou.com/otoiawase",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 朝霞工房 埼玉県 朝霞市 — 株式会社 朝霞工房へのお問い合わせ 会員の方はこちら ログイン後、お問い合わせ頂けます。 電話でお問合せ メールでのお問い合わせ お問い合わせ内容 区分 (必須) 資料請求 お見積り依頼 お問い合わせ その他 件名 (必須) 本文 (必須) 添付ファイル",
+    "url": "https://ja.nc-net.or.jp/company/75707/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "プロトタイプ・モデリング・サーブ（旧社名：朝霞工房） お問い合わせ — プロトタイプ・モデリング・サーブ株式会社（旧社名：朝霞工房） 担当：藤林 TEL：048-467-8911 FAX：048-465-3407 h.fuji@asaka-koubou.co.jp",
+    "url": "https://www.asaka-koubou.co.jp/hp/form.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 朝霞工房 - Facebook 株式会社 朝霞工房",
+    "url": "https://www.facebook.com/株式会社-朝霞工房-107313498070120/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.asaka-koubou.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asaka-koubou.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asaka-koubou.co.jp/frp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asaka-koubou.co.jp/company/company_equipment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asaka-koubou.co.jp/frp/frp_how.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asaka-koubou.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.asaka-koubou.co.jp/img/menu/icon_s1.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asaka-koubou.co.jp/img/menu/icon_s2.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asaka-koubou.co.jp/img/menu/icon_s3.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asaka-koubou.co.jp/img/menu/icon_s4.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asaka-koubou.co.jp/img/menu/icon_infob.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asaka-koubou.co.jp/img/company/tt_company.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asaka-koubou.co.jp/img/company/tt_company2.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asaka-koubou.co.jp/img/menu/icon_info.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asaka-koubou.co.jp/img/frp/handley.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asaka-koubou.co.jp/img/si_1.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asaka-koubou.co.jp/img/si_2.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asaka-koubou.co.jp/img/si_3.gif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.asuka-kobo.com/general-8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asaka-koubou.com/kaisyagaiyou",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asaka-koubou.com/otoiawase",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/75707/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/株式会社-朝霞工房-107313498070120/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "朝霞工房 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.asuka-kobo.com/general-8",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.asaka-koubou.co.jp/",
+    "https://asaka-koubou.com/",
+    "https://asaka-koubou.com/frpnitsuite/frpsisakuhinseisaku",
+    "https://image-khobho.jp/home/list-of-services/prototypes-smalllots-models/",
+    "https://www.asaka-koubou.co.jp/page_all.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "朝霞工房 会社概要 事業内容",
+   "results": [
+    "https://www.asaka-koubou.co.jp/hp/company.html",
+    "https://asaka-koubou.com/kaisyagaiyou",
+    "https://www.asaka-koubou.co.jp/",
+    "https://mono.ipros.com/company/detail/2064171/",
+    "https://eigyo-mfg.com/service/navi/company/iKHFisgFN2da",
+    "https://asaka-koubou.com/",
+    "https://baseconnect.in/companies/cecace86-3282-446c-8ce3-82cfc0d4e11a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "朝霞工房 お問い合わせ メール",
+   "results": [
+    "https://www.asaka-koubou.co.jp/contact/",
+    "https://asaka-koubou.com/otoiawase",
+    "https://ja.nc-net.or.jp/company/75707/inquiry/",
+    "https://www.asaka-koubou.co.jp/hp/form.html",
+    "https://www.asakakougyo.co.jp/contact/",
+    "https://suyama-kenga.jp/contact/",
+    "https://www.asuka-kobo.com/blank"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 朝霞工房",
+   "results": [
+    "https://note.com/yamat0fab/n/nc80e94c6bed6",
+    "https://note.com/kichikukoubou",
+    "https://tales.note.com/",
+    "https://note.com/ki_45kai_nick/n/n2b3e726b5ef7",
+    "https://note.com/ryo_sora/n/na53b023d2d10",
+    "https://note.com/youkoso_dairy/n/n3a0907d14a64",
+    "https://note.com/asaka_club/n/n7dc9f00055e2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 朝霞工房",
+   "results": [
+    "https://jf.x.com/images/media-preview/2123001181245186273",
+    "https://jf.x.com/images/media-preview/2121444234058490314",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/repair_kitasaka",
+    "https://x.com/syogai_asaka/status/2109787699620000140",
+    "https://x.com/feretto777/status/2126633015707361540",
+    "https://x.com/mature_perc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 朝霞工房",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 朝霞工房",
+   "results": [
+    "https://www.facebook.com/株式会社-朝霞工房-107313498070120/",
+    "https://www.facebook.com/paletteleatherworkshop/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/shiki3110/",
+    "https://www.facebook.com/あさか麺工房-朝霞本店-515309488482917/",
+    "https://www.facebook.com/kanekoings/",
+    "https://www.facebook.com/お直し工房マルエツ朝霞店-592400960965649/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "朝霞工房 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://compalyze.co.jp/company/4030001044551",
+    "https://yokotablog.com/sadaaki-kato-profile/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "朝霞工房 X 投稿",
+   "results": [
+    "https://www.asaka-koubou.co.jp/",
+    "https://asaka-koubou.com/",
+    "https://x.com/Asaka_0z/status/2127218730535109085",
+    "https://x.com/ASAKA_haru123/status/2116866082917191691",
+    "https://x.com/ASAKA_haru123/status/2108189576061997410",
+    "https://x.com/ASAKA_haru123/with_replies",
+    "https://x.com/ASAKA_haru123/status/2099845102491537514"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部6頁・検索9回）"
+ }
+}

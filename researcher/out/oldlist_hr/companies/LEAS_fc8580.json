@@ -1,0 +1,651 @@
+{
+ "name": "LEAS",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T09:58:11.541768+00:00",
+ "official_url": "https://leas.eu/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "xCognition integrates technology capable of modeling the physics of motion in production processes, adapting it to process variables to improve precision, repeatability and operational flexibility.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Most industrial AI systems analyze historical data, predict anomalies, or suggest optimizations. Physics AI, on the other hand, works on the physical behavior of the robot and the process: it interprets variables such as elasticity, inertia, friction, vibrations, tooling dynamics, and operating conditions.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "xCognition uses physics-informed neural networks to guide the robot more adaptively and precisely. LEAS brings this technology to real-world plants, integrating it with its expertise in welding, industrial automation, and turnkey systems.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The robot doesn't just execute trajectories: it interprets its own physical behavior and compensates in real time for variables that affect quality and precision.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The system reduces reliance on manual point-by-point programming, enabling faster setups, smoother batch changes, and greater production flexibility.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The technology can be integrated into existing industrial robots and cobots, leveraging existing production investments and reducing adoption risk.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The performance figures shown are from applications validated by Xaba in highly complex industrial settings, including aerospace and advanced manufacturing. Results may vary based on process, robot, materials, geometry, and operating conditions.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Improved trajectory accuracy and relative positioning.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For setup and adaptation of the robot to new production variants.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For structural components, supports, metal fabrications, and applications where quality, repeatability, and process traceability are essential.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For racks, chassis, and metal structures that require flexible production, controlled tolerances, and operational continuity.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For machining complex structures and critical joints in highly variable production environments.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For mass production with frequent batch changes and the need to reduce setup and reprogramming times.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For high-precision robotic applications, such as drilling, assembly, and complex machining.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For critical components, complex geometries, and production processes requiring constant process control.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For companies seeking to increase production flexibility by leveraging existing robots and equipment.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "AI that acts during the process",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Physics AI doesn't just analyze historical data: it directly affects robot behavior, improving trajectory, precision, and operational adaptation in real time.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "From autonomous welding to precision drilling, from intelligent assembly to retrofitting existing systems: a new generation of industrial automation for those who need to produce better, faster, and with less reliance on manual programming.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial AI integrated by those who know production",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For the customer, this means introducing an integrated solution, designed around the process, materials, tolerances, and real-world production objectives.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how xCognition transforms a traditional robot into a system capable of understanding the physical behavior of the process and adapting its actions in real time.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Valutazione di robot, materiali, tolleranze e obiettivi produttivi.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous production",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "One of the most significant advantages of Physics AI is the ability to intervene on robots and cells already in production. This allows for increasing the potential of existing assets, reducing the impact of the investment and reducing adoption times.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "From the humble Novice to transcendent beings — all await you in this epic journey. 7 tiers of progression with unique roles and mechanics.",
+    "url": "https://playleas.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "A shared progression tree where every class contributes. Socket talents, unlock strategic nodes, and craft your perfect build.",
+    "url": "https://playleas.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "See the Profession Tree",
+    "url": "https://playleas.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "From Apprentice to Grandmaster",
+    "url": "https://playleas.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Apprentice · Lv. 2",
+    "url": "https://playleas.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Apprentice Forging Precision",
+    "url": "https://playleas.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Grants +10% success for Apprentice recipes.",
+    "url": "https://playleas.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "30-day Premium Seal",
+    "url": "https://playleas.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "5x Seal of Duality + 30-day Premium Seal",
+    "url": "https://playleas.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "30-day Premium Seal, Founder's Satchel and Discord role",
+    "url": "https://playleas.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Follow development progress, share feedback, and connect with other players. Watch gameplay on YouTube and chat with us on Discord.",
+    "url": "https://playleas.com/en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Most industrial AI systems analyze historical data, predict anomalies, or suggest optimizations. Physics AI, on the other hand, works on the physical behavior of the robot and the process: it interprets variables such as elasticity, inertia, friction, vibrations, tooling dynamics, and operating conditions.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "xCognition uses physics-informed neural networks to guide the robot more adaptively and precisely. LEAS brings this technology to real-world plants, integrating it with its expertise in welding, industrial automation, and turnkey systems.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The technology can be integrated into existing industrial robots and cobots, leveraging existing production investments and reducing adoption risk.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Performance validated in advanced industrial applications",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The performance figures shown are from applications validated by Xaba in highly complex industrial settings, including aerospace and advanced manufacturing. Results may vary based on process, robot, materials, geometry, and operating conditions.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial robot and cobot models compatible with xCognition.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "From autonomous welding to precision drilling, from intelligent assembly to retrofitting existing systems: a new generation of industrial automation for those who need to produce better, faster, and with less reliance on manual programming.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial AI integrated by those who know production",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The partnership between LEAS and Xaba combines LEAS's industrial automation expertise with Xaba's cognitive technology to develop concrete, integrated, and results-oriented solutions.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Installation of xCognition on new islands or existing plants.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For over 50 years LEAS has been providing innovative solutions in the field of welding and industrial automation.",
+    "url": "https://leas.eu/en/physics-ai/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "LEAS - definition of LEAS by The Free Dictionary — (Units) a unit for measuring lengths of yarn, usually taken as 80 yards for wool, 120 yards for cotton and silk, and 300 yards for linen. 2. (Units) a measure of yarn expressed as the length per unit weight, usually the number of leas per pound.",
+    "url": "https://www.thefreedictionary.com/LEAS",
+    "pass": 3
+   },
+   {
+    "quote": "Leas Online — Classic MMORPG — Leas Online is in development. If you want to be the first to hear about the launch date, beta phase, Founder's Pack and everything coming your way — this is the moment.",
+    "url": "https://playleas.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "leas - Wiktionary, the free dictionary — Nov 18, 2026 · Noun leas m (genitive singular leasa, uncountable) interest welfare, well-being benefit",
+    "url": "https://en.wiktionary.org/wiki/leas",
+    "pass": 3
+   },
+   {
+    "quote": "Medford Leas — At Medford Leas, there is no shortage of activities and opportunities to choose from to pursue an active, independent lifestyle. The Medford Leas Resident Association sponsors over 90 self-directed activities and interest groups.",
+    "url": "https://medfordleas.org/",
+    "pass": 3
+   },
+   {
+    "quote": "LEAS | Login — Welcome to LEAS! Forgot Password?",
+    "url": "https://www.leasvip.com/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://leas.eu/en/physics-ai/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.thefreedictionary.com/LEAS",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://playleas.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wiktionary.org/wiki/leas",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://medfordleas.org/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thefreedictionary.com/LEAS",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://playleas.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wiktionary.org/wiki/leas",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://medfordleas.org/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thefreedictionary.com/LEAS",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://playleas.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wiktionary.org/wiki/leas",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://medfordleas.org/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thefreedictionary.com/LEAS",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://playleas.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wiktionary.org/wiki/leas",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://medfordleas.org/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thefreedictionary.com/LEAS",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://playleas.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wiktionary.org/wiki/leas",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://medfordleas.org/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thefreedictionary.com/LEAS",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://playleas.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wiktionary.org/wiki/leas",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://medfordleas.org/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "LEAS 日本 導入",
+   "results": [
+    "https://www.thefreedictionary.com/LEAS",
+    "https://playleas.com/en",
+    "https://en.wiktionary.org/wiki/leas",
+    "https://medfordleas.org/",
+    "https://www.leasvip.com/",
+    "https://www.merriam-webster.com/dictionary/leas",
+    "https://leasllc.com/",
+    "https://leas.training/",
+    "https://www.leasfloral.com/",
+    "https://leas.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "LEAS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.thefreedictionary.com/LEAS",
+    "https://playleas.com/en",
+    "https://en.wiktionary.org/wiki/leas",
+    "https://medfordleas.org/",
+    "https://www.leasvip.com/",
+    "https://www.merriam-webster.com/dictionary/leas",
+    "https://leasllc.com/",
+    "https://leas.training/",
+    "https://www.leasfloral.com/",
+    "https://leas.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "LEAS Japan",
+   "results": [
+    "https://www.thefreedictionary.com/LEAS",
+    "https://playleas.com/en",
+    "https://en.wiktionary.org/wiki/leas",
+    "https://medfordleas.org/",
+    "https://www.leasvip.com/",
+    "https://www.merriam-webster.com/dictionary/leas",
+    "https://leasllc.com/",
+    "https://leas.training/",
+    "https://www.leasfloral.com/",
+    "https://leas.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "LEAS manufacturing customer case study",
+   "results": [
+    "https://www.thefreedictionary.com/LEAS",
+    "https://playleas.com/en",
+    "https://en.wiktionary.org/wiki/leas",
+    "https://medfordleas.org/",
+    "https://www.leasvip.com/",
+    "https://www.merriam-webster.com/dictionary/leas",
+    "https://leasllc.com/",
+    "https://leas.training/",
+    "https://www.leasfloral.com/",
+    "https://leas.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "LEAS white label OR reseller OR partner program",
+   "results": [
+    "https://www.thefreedictionary.com/LEAS",
+    "https://playleas.com/en",
+    "https://en.wiktionary.org/wiki/leas",
+    "https://medfordleas.org/",
+    "https://www.leasvip.com/",
+    "https://www.merriam-webster.com/dictionary/leas",
+    "https://leasllc.com/",
+    "https://leas.training/",
+    "https://www.leasfloral.com/",
+    "https://leas.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "LEAS founded funding employees revenue",
+   "results": [
+    "https://www.thefreedictionary.com/LEAS",
+    "https://playleas.com/en",
+    "https://en.wiktionary.org/wiki/leas",
+    "https://medfordleas.org/",
+    "https://www.leasvip.com/",
+    "https://www.merriam-webster.com/dictionary/leas",
+    "https://leasllc.com/",
+    "https://leas.training/",
+    "https://www.leasfloral.com/",
+    "https://leas.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com LEAS",
+   "results": [
+    "https://www.thefreedictionary.com/LEAS",
+    "https://playleas.com/en",
+    "https://en.wiktionary.org/wiki/leas",
+    "https://medfordleas.org/",
+    "https://www.leasvip.com/",
+    "https://www.merriam-webster.com/dictionary/leas",
+    "https://leasllc.com/",
+    "https://leas.training/",
+    "https://www.leasfloral.com/",
+    "https://leas.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com LEAS",
+   "results": [
+    "https://www.thefreedictionary.com/LEAS",
+    "https://playleas.com/en",
+    "https://en.wiktionary.org/wiki/leas",
+    "https://medfordleas.org/",
+    "https://www.leasvip.com/",
+    "https://www.merriam-webster.com/dictionary/leas",
+    "https://leasllc.com/",
+    "https://leas.training/",
+    "https://www.leasfloral.com/",
+    "https://leas.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com LEAS",
+   "results": [
+    "https://www.thefreedictionary.com/LEAS",
+    "https://playleas.com/en",
+    "https://en.wiktionary.org/wiki/leas",
+    "https://medfordleas.org/",
+    "https://www.leasvip.com/",
+    "https://www.merriam-webster.com/dictionary/leas",
+    "https://leasllc.com/",
+    "https://leas.training/",
+    "https://www.leasfloral.com/",
+    "https://leas.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com LEAS",
+   "results": [
+    "https://www.thefreedictionary.com/LEAS",
+    "https://playleas.com/en",
+    "https://en.wiktionary.org/wiki/leas",
+    "https://medfordleas.org/",
+    "https://www.leasvip.com/",
+    "https://www.merriam-webster.com/dictionary/leas",
+    "https://leasllc.com/",
+    "https://leas.training/",
+    "https://www.leasfloral.com/",
+    "https://leas.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "LEAS note 社長",
+   "results": [
+    "https://www.thefreedictionary.com/LEAS",
+    "https://playleas.com/en",
+    "https://en.wiktionary.org/wiki/leas",
+    "https://medfordleas.org/",
+    "https://www.leasvip.com/",
+    "https://www.merriam-webster.com/dictionary/leas",
+    "https://leasllc.com/",
+    "https://leas.training/",
+    "https://www.leasfloral.com/",
+    "https://leas.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "LEAS X 投稿",
+   "results": [
+    "https://www.thefreedictionary.com/LEAS",
+    "https://playleas.com/en",
+    "https://en.wiktionary.org/wiki/leas",
+    "https://medfordleas.org/",
+    "https://www.leasvip.com/",
+    "https://www.merriam-webster.com/dictionary/leas",
+    "https://leasllc.com/",
+    "https://leas.training/",
+    "https://www.leasfloral.com/",
+    "https://leas.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "name": "吉田電材工業株式会社 吉田電材工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:45:21.752536+00:00",
+ "official_url": "http://www.yoshida-denzai.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "自動巻線機なら吉田電材工業株式会社 - Facebook Mar 22, 2026 · 自動巻線機なら吉田電材工業株式会社. 207 likes. 吉田電材工業株式会社では巻線工場として巻線機を自社開発してきました。 その過程の中で、ユーザーの立場に立って、生産性、操作性、経済性を追求して生まれたのが自動巻線機です。",
+    "url": "https://www.facebook.com/100054242120077/",
+    "pass": 3
+   },
+   {
+    "quote": "吉田電材工業株式会社 | Taito-ku Tokyo - Facebook Dec 1, 2024 · 医療機器製品セキュリティポリシー 本文書は、吉田電材工業株式会社（以下「当社」とい う）が開発・製造・販売する医療機器製品のサイバー セキュリティに関する基本方針を定めたものです。",
+    "url": "https://www.facebook.com/医療機器-レントゲン撮影装置-製造-販売-開発-吉田電材工業株式会社-345492728903296/",
+    "pass": 3
+   },
+   {
+    "quote": "吉田電材工業株式会社 - Facebook 吉田電材工業株式会社",
+    "url": "https://www.facebook.com/吉田電材工業株式会社-1412256349034848/",
+    "pass": 3
+   },
+   {
+    "quote": "吉田電材工業株式会社 | Taito-ku Tokyo - Facebook 吉田電材工業株式会社, Taito. 92 likes · 1 talking about this · 10 were here. 一般X線撮影機器にこだわり続ける吉田電材工業。 X線撮影機器をはじめ関",
+    "url": "https://www.facebook.com/p/吉田電材工業株式会社-100054401384452/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "松本 匡史 - 吉田電材工業株式会社 - 代表取締役社長 | LinkedIn私達について - 吉田電材工業株式会社松本 匡史（吉田電材蒸留所 代表取締役社長） - CELLARR®︎吉田電材工業株式会社 | 企業インタビュー | 日本が誇る伝統と挑戦の...吉田電材工業株式会社 松本匡史 | いいかも皆様はじめまして！ - 吉田電材蒸留所 その後、吉田電材工業に入社。 2014年に代表取締役社長に就任。 2017年に吉田電材工業【新潟事業所】を株式会社ヨシデンに分社、代表取締役社長就任。 2022年に国内クラフト初のグレーンウイスキー専業蒸留所である。 「吉田電材蒸留所」を設立。 吉田電材工業ならびにヨシデンは、創業100周年に向けて、これまで培ったモノづくりの技術をもとに、様々なニーズやアイデアを事業として形にすることでモノづくり企業として力強く歩んで参ります。 日本のクラフト蒸留所と",
+    "url": "https://jp.linkedin.com/in/匡史-松本-00a8552bb",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.yoshida-denzai.co.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://zetsuenbutsu-kakou.com/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/5035/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://makisenki.com/contact/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zetsuenbutsu-kakou.com/contact/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thermosettinglaminate.com/contact/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/100054242120077/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/医療機器-レントゲン撮影装置-製造-販売-開発-吉田電材工業株式会社-345492728903296/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/吉田電材工業株式会社-1412256349034848/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/吉田電材工業株式会社-100054401384452/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/匡史-松本-00a8552bb",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "吉田電材工業 吉田電材工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.yoshida-denzai.co.jp/yoshida-denzai/",
+    "https://zetsuenbutsu-kakou.com/technology/",
+    "https://www.yoshida-denzai.co.jp/yoshida-denzai/products/",
+    "https://mono.ipros.com/company/detail/2051346/catalog/",
+    "https://www.ipros.com/company/detail/2051346/catalog/",
+    "http://thermosettinglaminate.com/",
+    "https://thermosettinglaminate.com/feature/onestop.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉田電材工業 吉田電材工業 会社概要 事業内容",
+   "results": [
+    "https://www.yoshida-denzai.co.jp/yoshida-denzai/aboutus/",
+    "http://www.yoshida-denzai.co.jp/",
+    "https://metoree.com/companies/5035/",
+    "https://mono.ipros.com/company/detail/2051346/",
+    "https://compalyze.co.jp/company/6010501014285",
+    "https://www.ipros.com/company/detail/2051346/",
+    "https://www.iis-net.or.jp/e-info/kigyou/show?id=11590"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉田電材工業 吉田電材工業 お問い合わせ メール",
+   "results": [
+    "http://makisenki.com/contact/index.html",
+    "https://zetsuenbutsu-kakou.com/contact/contact.html",
+    "https://thermosettinglaminate.com/contact/contact.html",
+    "https://www.yoshida-denzai.co.jp/yoshida-denzai/contact3/",
+    "https://www.yoshida-denzai.co.jp/yoshida-denzai/contact/",
+    "http://ymetics.co.jp/contact/Inquiry.html",
+    "http://nansakuzai-kakou.com/contact/index.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 吉田電材工業 吉田電材工業",
+   "results": [
+    "https://note.com/unpetitpas/n/nbd329d14a194",
+    "https://note.com/hr0402/n/n9085cd2afa7e",
+    "https://note.com/omochi_3685/n/n592c6843bb27",
+    "https://note.com/charlie_244/n/ne1173360568e",
+    "https://note.com/charlie_244/n/nac34c041199d",
+    "https://note.com/omochi_3685/n/nb182a283948c",
+    "https://note.com/lovelyhiro622/n/n033669c65e3d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 吉田電材工業 吉田電材工業",
+   "results": [
+    "https://x.com/yoshida_denzai",
+    "https://x.com/yoshida_denzai/status/2061239202227032170",
+    "https://x.com/yoshida_denzai/status/2035876681106501891",
+    "https://x.com/yoshida_denzai/status/2069948186949767649",
+    "https://x.com/yoshida_denzai/status/2094229135598231576",
+    "https://x.com/yoshida_denzai/status/2064147213048295433",
+    "https://x.com/yd_distillery/status/2126858866889805989"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 吉田電材工業 吉田電材工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 吉田電材工業 吉田電材工業",
+   "results": [
+    "https://www.facebook.com/100054242120077/",
+    "https://www.facebook.com/医療機器-レントゲン撮影装置-製造-販売-開発-吉田電材工業株式会社-345492728903296/",
+    "https://www.facebook.com/吉田電材工業株式会社-1412256349034848/",
+    "https://www.facebook.com/p/吉田電材工業株式会社-100054401384452/",
+    "https://www.facebook.com/pages/変圧器-絶縁物加工-医療機器-吉田電材工業株式会社/367758696676270/",
+    "https://www.facebook.com/people/難削材加工なら吉田電材工業株式会社/100047381576226/",
+    "https://www.facebook.com/denzai.yoshida/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉田電材工業 吉田電材工業 note 社長",
+   "results": [
+    "https://www.yoshida-denzai.co.jp/rec/greeting",
+    "https://jp.linkedin.com/in/匡史-松本-00a8552bb",
+    "https://www.yoshida-denzai.co.jp/yoshida-denzai/aboutus/",
+    "https://dentou-chousen.jp/company/495/",
+    "https://www.jozo.or.jp/iikamo/吉田電材工業株式会社松本匡史/",
+    "https://yoshidadenzai-distillery.com/archives/32",
+    "https://cellarr365.com/people/koji-matsumoto/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉田電材工業 吉田電材工業 X 投稿",
+   "results": [
+    "https://www.yoshida-denzai.co.jp/yoshida-denzai/aboutus/",
+    "https://www.instagram.com/yoshidadenzai_distillery/",
+    "http://www.yoshida-denzai.co.jp/",
+    "https://medical-x-ray.jp/",
+    "https://www.facebook.com/people/吉田電材工業株式会社/100054401384452/",
+    "https://www.youtube.com/@YoshidaDenzaiKogyo/videos",
+    "https://www.facebook.com/zetsuenbutsu.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）"
+ }
+}

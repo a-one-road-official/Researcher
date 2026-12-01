@@ -1,0 +1,527 @@
+{
+ "name": "タカラ樹脂工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T10:01:17.674297+00:00",
+ "official_url": "http://takara.jp.net",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "東京都足立区青井３-32-23",
+    "url": "http://takara.jp.net/company.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "海宝 善昭",
+    "url": "http://takara.jp.net/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "70名",
+    "url": "http://takara.jp.net/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "タカラ工業株式会社 / タカラ樹脂工業株式会社",
+    "url": "http://takara.jp.net/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では建設機械部品を始め、金属加工、樹脂加工、射出成形や金型、検査治工具の設計製作等のあらゆる分野の加工を手掛けております",
+    "url": "http://takara.jp.net/",
+    "pass": 1
+   },
+   {
+    "quote": "東京都足立区の本社でマシニングセンター、NC旋盤などの設備で金属及び樹脂の部品加工",
+    "url": "http://takara.jp.net/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形型は長年培ってきた技術でマシニングセンタ、グラファイト加工機、ワイヤーカット加工機等を駆使し、設計から製作まで自社で一貫して行う事で、短納期、低コストを実現しております",
+    "url": "http://takara.jp.net/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "※ケミカルウッドとは切削加工性、接着性、寸法特性に優れた材質です",
+    "url": "http://takara.jp.net/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "一般部品の販路拡大に伴いタカラ樹脂工業株式会社を分立",
+    "url": "http://takara.jp.net/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "TEL：03-3886-3187 FAX：03-3889-0455 (タカラ樹脂工業株式会社)",
+    "url": "http://takara.jp.net/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "TEL：03-3886-3187 FAX：03-3889-0455 (タカラ樹脂工業株式会社)",
+    "url": "http://takara.jp.net/information/detail/183.html",
+    "pass": 1
+   },
+   {
+    "quote": "TEL：03-3886-3187 FAX：03-3889-0455 (タカラ樹脂工業株式会社)",
+    "url": "http://takara.jp.net/information/detail/174.html",
+    "pass": 1
+   },
+   {
+    "quote": "TEL：03-3886-3187 FAX：03-3889-0455 (タカラ樹脂工業株式会社)",
+    "url": "http://takara.jp.net/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "タカラ樹脂工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2059722/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■使用ゴムの材質は弾性が高く、へたり（疲労）の少ない",
+    "url": "https://mono.ipros.com/company/detail/2059722/category/",
+    "pass": 3
+   },
+   {
+    "quote": "タカラ樹脂工業のカタログ一覧 | イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2059722/catalog/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社では建設機械部品を始め、金属加工、樹脂加工、射出成形や金型、検査治工具の設計製作等のあらゆる分野の加工を手掛けております",
+    "url": "http://takara.jp.net/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形金型、プレス金型、検査治工具の設計製作などを行っております",
+    "url": "http://takara.jp.net/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、プレス金型の製作も行っており双方の金型製作技術により、完成度の高い金型製作を目指しております",
+    "url": "http://takara.jp.net/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、ロボット溶接等の量産設備で、納期、コストの面でお客様の声に答える様努力しております",
+    "url": "http://takara.jp.net/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "PAT 893404 365727 陸上･海上･航空コンテナー用封印",
+    "url": "http://takara.jp.net/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "Ｌ８型封印錠（ロケットシール）",
+    "url": "http://takara.jp.net/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "簡易型に依る射出成形技術を導入、主として自動車部品、事務機等の試作品の生産を開始",
+    "url": "http://takara.jp.net/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品製作 射出成形金型・プレス型製作 検具・治具製作CAD・CAM設計 封印環・封印錠販売 レーザー加工 溶接 各種試作 ナイトハルトゴム",
+    "url": "http://takara.jp.net/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品製作 射出成形金型・プレス型製作 検具・治具製作CAD・CAM設計 封印環・封印錠販売 レーザー加工 溶接 各種試作 ナイトハルトゴム",
+    "url": "http://takara.jp.net/information/detail/183.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品製作 射出成形金型・プレス型製作 検具・治具製作CAD・CAM設計 封印環・封印錠販売 レーザー加工 溶接 各種試作 ナイトハルトゴム",
+    "url": "http://takara.jp.net/information/detail/174.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品製作 射出成形金型・プレス型製作 検具・治具製作CAD・CAM設計 封印環・封印錠販売 レーザー加工 溶接 各種試作 ナイトハルトゴム",
+    "url": "http://takara.jp.net/recruit.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "射出成形機は100t、350t、450tを完備し、大型製品に対応しており、夜間無人運転なども行っております",
+    "url": "http://takara.jp.net/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "タカラ樹脂工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2059722/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2059722/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2059722/catalog/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "より良い技術と更なる向上心で小ロットの試作品から量産品まで短納期、 低価格で対応致します",
+    "url": "http://takara.jp.net/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金、部品製作、各種試作",
+    "url": "http://takara.jp.net/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "簡易型に依る射出成形技術を導入、主として自動車部品、事務機等の試作品の生産を開始",
+    "url": "http://takara.jp.net/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品製作 射出成形金型・プレス型製作 検具・治具製作CAD・CAM設計 封印環・封印錠販売 レーザー加工 溶接 各種試作 ナイトハルトゴム",
+    "url": "http://takara.jp.net/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品製作 射出成形金型・プレス型製作 検具・治具製作CAD・CAM設計 封印環・封印錠販売 レーザー加工 溶接 各種試作 ナイトハルトゴム",
+    "url": "http://takara.jp.net/information/detail/183.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品製作 射出成形金型・プレス型製作 検具・治具製作CAD・CAM設計 封印環・封印錠販売 レーザー加工 溶接 各種試作 ナイトハルトゴム",
+    "url": "http://takara.jp.net/information/detail/174.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品製作 射出成形金型・プレス型製作 検具・治具製作CAD・CAM設計 封印環・封印錠販売 レーザー加工 溶接 各種試作 ナイトハルトゴム",
+    "url": "http://takara.jp.net/recruit.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "機械部品製作 射出成形金型・プレス型製作 検具・治具製作CAD・CAM設計 封印環・封印錠販売 レーザー加工 溶接 各種試作 ナイトハルトゴム",
+    "url": "http://takara.jp.net/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品製作 射出成形金型・プレス型製作 検具・治具製作CAD・CAM設計 封印環・封印錠販売 レーザー加工 溶接 各種試作 ナイトハルトゴム",
+    "url": "http://takara.jp.net/information/detail/183.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品製作 射出成形金型・プレス型製作 検具・治具製作CAD・CAM設計 封印環・封印錠販売 レーザー加工 溶接 各種試作 ナイトハルトゴム",
+    "url": "http://takara.jp.net/information/detail/174.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品製作 射出成形金型・プレス型製作 検具・治具製作CAD・CAM設計 封印環・封印錠販売 レーザー加工 溶接 各種試作 ナイトハルトゴム",
+    "url": "http://takara.jp.net/recruit.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "タカラ工業株式会社 / タカラ樹脂工業株式会社 — 会社概要 採用情報 個人情報保護方針 お問い合わせはこちら 〒120-0012 東京都足立区青井3-32-23 TEL：03-3886-3184 FAX：03-3840-9079 (タカラ工業株式会社) TEL：03-3886-3187 FAX：03-3889-0455 (タカラ樹脂工業株式会社)",
+    "url": "http://takara.jp.net/",
+    "pass": 3
+   },
+   {
+    "quote": "タカラ樹脂工業の製品・サービス一覧｜イプロスものづくり — Jul 12, 2017 · より良い技術と更なる向上心で小ロットの試作品から量産品まで短納期、 低価格で対応致します。 当社では建設機械部品を始め、金属加工、樹脂加工、射出成形や金型、 検査治工具の設計製作等のあらゆる分野の加工を手掛けております。",
+    "url": "https://mono.ipros.com/company/detail/2059722/category/",
+    "pass": 3
+   },
+   {
+    "quote": "タカラ樹脂工業のカタログ一覧 | イプロスものづくり — Jul 12, 2017 · タカラ樹脂工業のカタログ一覧です。 無料でダウンロードできます。 タカラ樹脂工業は、より良い技術と更なる向上心で小ロットの試作品から量産品まで短納期、 低価格で対応致します。",
+    "url": "https://mono.ipros.com/company/detail/2059722/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - タカラ工業株式会社会社案内 -Company- – 【公式】タカラ工業 株式会社会社概要｜企業情報｜セキュリティラベル・ラベリングマシンなどシー...タカラ工業株式会社タカラ樹脂工業株式会社（東京都）の会社概要・役員 | Compalyze — 独創性と高品質を追求し「水と共に歩む」 昭和23年タカラ冷凍工業所として当地に発足いたしましたタカラ工業株式会社は、酪農用冷水クーラーの開発を経て昭和42年現在のタカラ・ウォータークリーナーを製造・販売するに至りました。 Company 会社案内 タカラ工業では、専門知識と豊富な経験を活かし、お客様のニーズを理解し、 お客様の信頼に応えられるよう、高品質・適正価格・丁寧な作業を心掛けています。 会社概要の紹介ページです。 タカラは人間尊重をモットーに明日の包装を創造します。 商品を改ざんや荷抜きから守り安心・安全を提供する技術と商品を",
+    "url": "https://takarakougyou.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜企業情報｜セキュリティラベル・ラベリングマシンなどシー...タカラ工業株式会社タカラ樹脂工業株式会社（東京都）の会社概要・役員 | Compalyze — 会社概要の紹介ページです。 タカラは人間尊重をモットーに明日の包装を創造します。 商品を改ざんや荷抜きから守り安心・安全を提供する技術と商品を持っています。 地球環境に配慮した商品群を持っています。 タカラ工業株式会社 ABOUT US 昭和23年の創業以来、独創性と高品質を追求し、 飲料用水から池水濾過・産業廃水の処理まで、独自開発の製品でお応えします。 詳しい情報へ 〒120-0012 東京都足立区に本社を置くタカラ樹脂工業株式会社の企業情報。 タカラ樹脂工業株式会社は、タカラ工業株式会社と同一グループで、金属・樹脂部品の加工、射出成形。 製造業 (鉄鋼・金属)、1984年設立、社会保険被保険者数33名。 代表者 海宝善昭",
+    "url": "https://www.takarapac.com/company/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "タカラ樹脂工業株式会社（東京都）の会社概要・役員 | Compalyze — 〒120-0012 東京都足立区に本社を置くタカラ樹脂工業株式会社の企業情報。 タカラ樹脂工業株式会社は、タカラ工業株式会社と同一グループで、金属・樹脂部品の加工、射出成形。 製造業 (鉄鋼・金属)、1984年設立、社会保険被保険者数33名。 代表者 海宝善昭。",
+    "url": "https://compalyze.co.jp/company/9011801013263",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | タカラ工業株式会社 - jp — Oct 3, 2016 · お問い合わせ 「タカラ工業株式会社/タカラ樹脂工業株式会社」へのお問合せは、以下の電話番号、または下記メッセージフォームから受け付けております。 （※印は必須項目です。 ） Tel. 03-3886-3184",
+    "url": "http://takara.jp.net/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "タカラ樹脂工業（株） - Facebook タカラ樹脂工業（株）",
+    "url": "https://www.facebook.com/タカラ樹脂工業株-1568478746565441/",
+    "pass": 3
+   },
+   {
+    "quote": "タカラ樹脂工業 - Facebook タカラ樹脂工業",
+    "url": "https://www.facebook.com/タカラ樹脂工業-146211258799067/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://takara.jp.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takara.jp.net/service.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takara.jp.net/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takara.jp.net/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takara.jp.net/equipment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takara.jp.net/access.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takara.jp.net/information/detail/183.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takara.jp.net/information/detail/174.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takara.jp.net/recruit.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2059722/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2059722/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takarakougyou.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takarapac.com/company/company-profile/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://takara-industry.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/タカラ樹脂工業株-1568478746565441/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/タカラ樹脂工業-146211258799067/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/タカラ樹脂工業株-1568478746565441/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "タカラ樹脂工業 取扱製品 試作 小ロット",
+   "results": [
+    "http://takara.jp.net/",
+    "https://mono.ipros.com/company/detail/2059722/category/",
+    "https://mono.ipros.com/company/detail/2059722/catalog/",
+    "http://www.plus-atlas.co.jp/trial.php",
+    "http://takara.jp.net/service.html",
+    "https://www.takaraglobal.jp/products/index.html",
+    "https://sakaegom.com/resin"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タカラ樹脂工業 会社概要 事業内容",
+   "results": [
+    "http://takara.jp.net/",
+    "https://takarakougyou.com/about/",
+    "https://www.takarapac.com/company/company-profile/",
+    "https://compalyze.co.jp/company/9011801013263",
+    "http://takara.jp.net/service.html",
+    "https://takara-industry.com/company/",
+    "https://takarakougyou.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タカラ樹脂工業 お問い合わせ メール",
+   "results": [
+    "http://takara.jp.net/contact.html",
+    "https://takara-industry.com/contact/",
+    "http://takara.jp.net/",
+    "https://takara-kougyou.com/contact.php",
+    "http://www.takaraglobal.jp/contact/",
+    "https://shop.takarakougyou.com/pages/contact",
+    "http://takarakogyo.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com タカラ樹脂工業",
+   "results": [
+    "https://note.com/takaratoryo_p/n/n8981e29ec5f1",
+    "https://note.com/takaratoryo_p/n/n8a4344683ab1",
+    "https://tales.note.com/alert_orca1489/w4yg3vwym872a",
+    "https://tales.note.com/brave_hebe285/wgsznozib2xlm/episodes/eismabtpy6f5e",
+    "https://note.com/aru343/n/n5658b114e6b2",
+    "https://note.com/harizury/n/n648b7bc0bf10",
+    "https://note.com/takaratoryo_p/n/n9ba937fab3cc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com タカラ樹脂工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com タカラ樹脂工業",
+   "results": [
+    "https://tw.linkedin.com/company/yuwinscientific",
+    "https://ch.linkedin.com/in/dr-stefan-m-toth-2520481ba",
+    "https://jp.linkedin.com/company/タカラ食品工業（株）",
+    "https://jp.linkedin.com/company/takara-bio-inc",
+    "https://www.linkedin.com/",
+    "https://ca.linkedin.com/in/tayloralana",
+    "https://cz.linkedin.com/in/bartlomiej-zbigniew-bornus-663579133"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com タカラ樹脂工業",
+   "results": [
+    "https://www.facebook.com/タカラ樹脂工業株-1568478746565441/",
+    "https://www.facebook.com/タカラ樹脂工業-146211258799067/",
+    "https://www.facebook.com/p/タカラ-工業-61585095239363/",
+    "https://www.facebook.com/people/有タカラプラスチック/100079665330865/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/takaratoryo/",
+    "https://www.facebook.com/アシボ公式/videos/550865947002618/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タカラ樹脂工業 note 社長",
+   "results": [
+    "https://compalyze.co.jp/company/9011801013263",
+    "http://takara.jp.net/",
+    "https://note.com/takaratoryo_p/n/n7bcf5a533056",
+    "https://note.com/takaratoryo_p/n/nbe074616b43f",
+    "https://www.takaranet.co.jp/company.html",
+    "https://www.takara-company.co.jp/company/outline/officer.html",
+    "https://www.takaraglobal.jp/corporation/corp01.html",
+    "http://takara.jp.net/company.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "タカラ樹脂工業 X 投稿",
+   "results": [
+    "http://takara.jp.net/",
+    "https://prtimes.jp/main/html/rd/p/000000026.000136487.html",
+    "https://www.facebook.com/タカラ樹脂工業株-1568478746565441/",
+    "https://x.com/tarako_oekakisp",
+    "https://x.com/sinyokogyo/status/2127650628600316011",
+    "http://takarakougyou.com/",
+    "https://www.takarakasei.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部8頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

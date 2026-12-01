@@ -1,0 +1,504 @@
+{
+ "name": "株式会社ワカ製作所 本社　西日本支店　麻績工場　松本工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:50:12.605697+00:00",
+ "official_url": "https://www.waka-product.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "株式会社ワカ製作所製品サイト 高周波コネクタ・デジタルインターフェースなどの開発・製造・試作",
+    "url": "https://www.waka-product.com/",
+    "pass": 1
+   },
+   {
+    "quote": "その精神は、ワカ製作所の全ての製品に",
+    "url": "https://www.waka-product.com/",
+    "pass": 1
+   },
+   {
+    "quote": "周波数帯の使用状況とそれに対応するワカ製品のコネクタ",
+    "url": "https://www.waka-product.com/",
+    "pass": 1
+   },
+   {
+    "quote": "1.85mm V | 株式会社ワカ製作所製品サイト",
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-mmwave/1-85mm-v/",
+    "pass": 1
+   },
+   {
+    "quote": "2.92mm K | 株式会社ワカ製作所製品サイト",
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-mmwave/2-92mm-k/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工 | 株式会社ワカ製作所製品サイト",
+    "url": "https://www.waka-product.com/product_category/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "「挽き物加工」…高周波製品用部品に対応した超精密加工技術を活かしお客様のニーズにお応えします",
+    "url": "https://www.waka-product.com/product_category/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "「成形加工」…自社コネクタ用部品から圧力計関連部品や車載関連部品まで幅広い製品に対応しています",
+    "url": "https://www.waka-product.com/product_category/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "「アッセンブリ」…組立から検査まで多岐にわたる豊富な生産実績から新製品の立上げにもスピーディーに対応します",
+    "url": "https://www.waka-product.com/product_category/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "製品検索 | 株式会社ワカ製作所製品サイト",
+    "url": "https://www.waka-product.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "導入事例 | 株式会社ワカ製作所製品サイト",
+    "url": "https://www.waka-product.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "1.85mm V | 株式会社ワカ製作所製品サイト",
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-mmwave/1-85mm-v/?field=prd_name",
+    "pass": 1
+   },
+   {
+    "quote": "1.85mm V | 株式会社ワカ製作所製品サイト",
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-mmwave/1-85mm-v/?field=prd_no",
+    "pass": 1
+   },
+   {
+    "quote": "2.92mm K | 株式会社ワカ製作所製品サイト",
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-mmwave/2-92mm-k/?field=prd_name",
+    "pass": 1
+   },
+   {
+    "quote": "2.92mm K | 株式会社ワカ製作所製品サイト",
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-mmwave/2-92mm-k/?field=prd_no",
+    "pass": 1
+   },
+   {
+    "quote": "WPLコネクタ | 株式会社ワカ製作所製品サイト",
+    "url": "https://www.waka-product.com/case/wpl%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "シンプルな構造で簡単確実なロック作業を実現しつつ、SMAコネクタをベースに開発を行い、SMAとほぼ同等の電気的特性並びに優れた各種信頼性をもつ製品となっています",
+    "url": "https://www.waka-product.com/case/wpl%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "変換アダプタのラインナップも各種充実しております",
+    "url": "https://www.waka-product.com/case/wpl%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "ハンディフォーミングケーブル | 株式会社ワカ製作所製品サイト",
+    "url": "https://www.waka-product.com/case/%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB/",
+    "pass": 1
+   },
+   {
+    "quote": "ソフトリジッドケーブル | 株式会社ワカ製作所製品サイト",
+    "url": "https://www.waka-product.com/case/%E3%82%BD%E3%83%95%E3%83%88%E3%83%AA%E3%82%B8%E3%83%83%E3%83%89%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB/",
+    "pass": 1
+   },
+   {
+    "quote": "ケーブル・コネクタ共に弊社内製品であり、300mmから標準長を設定しており、短納期対応も可能、",
+    "url": "https://www.waka-product.com/case/%E3%82%BD%E3%83%95%E3%83%88%E3%83%AA%E3%82%B8%E3%83%83%E3%83%89%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB/",
+    "pass": 1
+   },
+   {
+    "quote": "WAKAフレックスケーブル（SWF-18/30） | 株式会社ワカ製作所製品サイト",
+    "url": "https://www.waka-product.com/case/waka%E3%83%95%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%EF%BC%88swf-18-30%EF%BC%89/",
+    "pass": 1
+   },
+   {
+    "quote": "アイソレーションが良い為、アンテナ基板評価用や、量産製品の内部配線用としても広く採用実績があります",
+    "url": "https://www.waka-product.com/case/waka%E3%83%95%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%EF%BC%88swf-18-30%EF%BC%89/",
+    "pass": 1
+   },
+   {
+    "quote": "ケーブル外径1.8mm/3.0mmの2種類をラインナップしており、様々な用途にご使用いただけます",
+    "url": "https://www.waka-product.com/case/waka%E3%83%95%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%EF%BC%88swf-18-30%EF%BC%89/",
+    "pass": 1
+   },
+   {
+    "quote": "看板用LED照明 | 株式会社ワカ製作所製品サイト",
+    "url": "https://www.waka-product.com/case/%E7%9C%8B%E6%9D%BF%E7%94%A8led%E7%85%A7%E6%98%8E/",
+    "pass": 1
+   },
+   {
+    "quote": "可搬式非常用電源装置 | 株式会社ワカ製作所製品サイト",
+    "url": "https://www.waka-product.com/case/%E5%8F%AF%E6%90%AC%E5%BC%8F%E9%9D%9E%E5%B8%B8%E7%94%A8%E9%9B%BB%E6%BA%90%E8%A3%85%E7%BD%AE/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "株式会社ワカ製作所製品サイト 高周波コネクタ・デジタルインターフェースなどの開発・製造・試作",
+    "url": "https://www.waka-product.com/",
+    "pass": 1
+   },
+   {
+    "quote": "その時、信濃毎日新聞社に取り上げて頂いた当社 DAIGOROU 試作機を目にとめられ看板照明に再生可能",
+    "url": "https://www.waka-product.com/case/%E7%9C%8B%E6%9D%BF%E7%94%A8led%E7%85%A7%E6%98%8E/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の充電モジュールを以前からご採用頂いてますオリオンオートクラフト様より信濃毎日新聞社掲載の当社DIGOROU試作機の記事をご覧頂き、コラボ企画の提案を頂きました",
+    "url": "https://www.waka-product.com/case/%E5%8F%AF%E6%90%AC%E5%BC%8F%E9%9D%9E%E5%B8%B8%E7%94%A8%E9%9B%BB%E6%BA%90%E8%A3%85%E7%BD%AE/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "詳細は、お問い合わせ願います",
+    "url": "https://www.waka-product.com/",
+    "pass": 1
+   },
+   {
+    "quote": "MOQ（最低発注数量）が決まっておりますので、ご検討の際には弊社までお問い合わせをお願いします",
+    "url": "https://www.waka-product.com/product/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "製造の上で必要な各種加工（切削加工、樹脂射出成形加工）にも対応しており、部品の設計製作だけでなく、電子回路設計、基板実装、組立まで一貫体制をとっています",
+    "url": "https://www.waka-product.com/product_category/machining/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "国内自社工場において、治工具、金型、省力化機器の設計製作を幅広く行っています",
+    "url": "https://www.waka-product.com/product_category/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "従来のネジ締め型の同軸コネクタは、半導体デバイスの開発や通信・測定機器の量産試験等の場面では、評価箇所の多ポート化により取付作業が非効率となっていました",
+    "url": "https://www.waka-product.com/case/wpl%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体デバイスの開発評価、量産用検査治工具、半導体製造装置、列車無線向け通信装置、測定機器、等",
+    "url": "https://www.waka-product.com/case/wpl%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "通信機器装置内でケーブル接続する際、フレキケーブルやセミフレキケーブルよりもセミリジッドケーブルの方が特性も良く安定していますが、セミリジッドケーブルは硬く、機械や治具を使用して曲げ加工をする必要がありました",
+    "url": "https://www.waka-product.com/case/%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB/",
+    "pass": 1
+   },
+   {
+    "quote": "内部配線、通信基地局・半導体テストセット等の各種通信機器・計測機器の内部及び外部配線",
+    "url": "https://www.waka-product.com/case/%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB/",
+    "pass": 1
+   },
+   {
+    "quote": "通信速度の高速化に伴い、半導体デバイスや無線装置の評価において、ケーブルの曲げや温度変化により位相特性が変動する為、測定ケーブルの再現性・安定性が重要視されていました",
+    "url": "https://www.waka-product.com/case/%E3%82%BD%E3%83%95%E3%83%88%E3%83%AA%E3%82%B8%E3%83%83%E3%83%89%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB/",
+    "pass": 1
+   },
+   {
+    "quote": "5Gアンテナモジュール量産検査治具、電波暗室、シールドボックス、ベクトルネットワークアナライザ、高周波試験装置",
+    "url": "https://www.waka-product.com/case/%E3%82%BD%E3%83%95%E3%83%88%E3%83%AA%E3%82%B8%E3%83%83%E3%83%89%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.waka-product.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-mmwave/1-85mm-v/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-mmwave/2-92mm-k/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-adapter/sma/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-adapter/n/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/product_category/machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-mmwave/1-85mm-v/?field=prd_name",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-mmwave/1-85mm-v/?field=prd_no",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-mmwave/2-92mm-k/?field=prd_name",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-mmwave/2-92mm-k/?field=prd_no",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-adapter/sma/?field=prd_name",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-adapter/sma/?field=prd_no",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-adapter/n/?field=prd_name",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/product_category/millimeter-wave-rf-high-frequency/coax-connector-adapter/n/?field=prd_no",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/case/%E6%B0%B4%E4%BD%8D%E8%A8%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/case/wpl%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%BF/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/case/%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/case/%E3%82%BD%E3%83%95%E3%83%88%E3%83%AA%E3%82%B8%E3%83%83%E3%83%89%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/case/waka%E3%83%95%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%EF%BC%88swf-18-30%EF%BC%89/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/case/%E7%9C%8B%E6%9D%BF%E7%94%A8led%E7%85%A7%E6%98%8E/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waka-product.com/case/%E5%8F%AF%E6%90%AC%E5%BC%8F%E9%9D%9E%E5%B8%B8%E7%94%A8%E9%9B%BB%E6%BA%90%E8%A3%85%E7%BD%AE/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.waka-product.com/wp-content/themes/wakamark/dist/img/common/logo_01.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.waka-product.com/wp-content/themes/wakamark/dist/img/top/img_category_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.waka-product.com/wp-content/themes/wakamark/dist/img/top/img_category_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.waka-product.com/wp-content/themes/wakamark/dist/img/top/img_category_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.waka-product.com/wp-content/themes/wakamark/dist/img/top/img_category_04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.waka-product.com/wp-content/themes/wakamark/dist/img/common/icon_ar_bl_02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.waka-product.com/wp-content/uploads/2022/04/img_cat_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.waka-product.com/wp-content/uploads/2022/04/img_cat_02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.waka-product.com/wp-content/uploads/2022/04/img_cat_03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.waka-product.com/wp-content/uploads/2022/04/img_cat_04.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.waka-product.com/wp-content/uploads/2022/04/img_cat_05.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.waka-product.com/wp-content/uploads/2022/04/img_cat_06.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "ワカ製作所 本社 西日本支店 麻績工場 松本工場 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ワカ製作所 本社 西日本支店 麻績工場 松本工場 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ワカ製作所 本社 西日本支店 麻績工場 松本工場 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com ワカ製作所 本社 西日本支店 麻績工場 松本工場",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/wakaruku",
+    "https://note.com/keigosakatsume",
+    "https://note.com/tonymjapan/n/n93349f210c62",
+    "https://note.com/witty_willet952/n/n1de773607e6e",
+    "https://note.com/kens_reading1/n/n011964b20255",
+    "https://note.com/himiko239ru/n/n8b22c22b7bc7"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ワカ製作所 本社 西日本支店 麻績工場 松本工場",
+   "results": [
+    "https://x.com/hashtag/ワカ製作所",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://help.x.com/en/using-x",
+    "https://x.com/Shinrasaburo/status/2124801503491953127",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/wagashizeimu/status/2052881569090801789",
+    "https://x.com/phoenix_hero/status/2044426045345218642"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ワカ製作所 本社 西日本支店 麻績工場 松本工場",
+   "results": [
+    "https://jp.linkedin.com/in/慶二-田積-1715711b0",
+    "https://jp.linkedin.com/posts/funaisoken_株式会社ワカ製作所tokyo-pro-market新規上場申請を公表-船井総研-activity-7064077220729786368-7qVA",
+    "https://www.linkedin.com/in/ramnath-venkataraman",
+    "https://www.linkedin.com/in/samcrombie",
+    "https://uk.linkedin.com/in/katarina-strupinska-89b3a7b",
+    "https://admincenter.linkedin.com/",
+    "https://business.linkedin.com/learn/career-hub"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ワカ製作所 本社 西日本支店 麻績工場 松本工場",
+   "results": [
+    "https://www.facebook.com/ワカ製作所松本工場-774299449322763/",
+    "https://www.facebook.com/株式会社ワカ製作所-106625378995919/",
+    "https://www.facebook.com/株ワカ製作所-199419803408453/",
+    "https://www.facebook.com/ワカ製作所-1414076082225605/",
+    "https://www.facebook.com/ワカ製作所株式会社-111625927054429/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/people/株式会社-ワカタ製作所/100051033837263/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワカ製作所 本社 西日本支店 麻績工場 松本工場 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ワカ製作所 本社 西日本支店 麻績工場 松本工場 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式23頁／PDF・画像12件／外部0頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式23頁／PDF・画像12件／外部0頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式23頁／PDF・画像12件／外部0頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式23頁／PDF・画像12件／外部0頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式23頁／PDF・画像12件／外部0頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式23頁／PDF・画像12件／外部0頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式23頁／PDF・画像12件／外部0頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式23頁／PDF・画像12件／外部0頁・検索9回）"
+ }
+}

@@ -1,0 +1,1779 @@
+{
+ "name": "株式会社ワイ・デー・ケー",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T09:38:58.111150+00:00",
+ "official_url": "https://ydkinc.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "弊社の取り扱い事業をご紹介",
+    "url": "https://ydkinc.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "事業内容TOP 産業用設備設計・組立 精密切削加工 電子機器組立 電子機器受託設計 研究開発・自社開発 ネットワークエンジニアリング",
+    "url": "https://ydkinc.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "弊社の取り扱い事業をご紹介",
+    "url": "https://ydkinc.co.jp/company/about.php",
+    "pass": 1
+   },
+   {
+    "label": "適格請求書発行事業者登録番号(T番号)",
+    "value": "T3013401002164",
+    "url": "https://ydkinc.co.jp/company/about.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "事業内容TOP 産業用設備設計・組立 精密切削加工 電子機器組立 電子機器受託設計 研究開発・自社開発 ネットワークエンジニアリング",
+    "url": "https://ydkinc.co.jp/company/about.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "弊社の取り扱い事業をご紹介",
+    "url": "https://ydkinc.co.jp/business/index.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "事業内容TOP 産業用設備設計・組立 精密切削加工 電子機器組立 電子機器受託設計 研究開発・自社開発 ネットワークエンジニアリング",
+    "url": "https://ydkinc.co.jp/business/index.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "弊社の取り扱い事業をご紹介",
+    "url": "https://ydkinc.co.jp/business/industrial.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "事業内容TOP 産業用設備設計・組立 精密切削加工 電子機器組立 電子機器受託設計 研究開発・自社開発 ネットワークエンジニアリング",
+    "url": "https://ydkinc.co.jp/business/industrial.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "弊社の取り扱い事業をご紹介",
+    "url": "https://ydkinc.co.jp/business/ultraprecision.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "事業内容TOP 産業用設備設計・組立 精密切削加工 電子機器組立 電子機器受託設計 研究開発・自社開発 ネットワークエンジニアリング",
+    "url": "https://ydkinc.co.jp/business/ultraprecision.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "弊社の取り扱い事業をご紹介",
+    "url": "https://ydkinc.co.jp/business/design-service.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "事業内容TOP 産業用設備設計・組立 精密切削加工 電子機器組立 電子機器受託設計 研究開発・自社開発 ネットワークエンジニアリング",
+    "url": "https://ydkinc.co.jp/business/design-service.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "弊社の取り扱い事業をご紹介",
+    "url": "https://ydkinc.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "事業内容TOP 産業用設備設計・組立 精密切削加工 電子機器組立 電子機器受託設計 研究開発・自社開発 ネットワークエンジニアリング",
+    "url": "https://ydkinc.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "弊社の取り扱い事業をご紹介",
+    "url": "https://ydkinc.co.jp/business/ems.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "事業内容TOP 産業用設備設計・組立 精密切削加工 電子機器組立 電子機器受託設計 研究開発・自社開発 ネットワークエンジニアリング",
+    "url": "https://ydkinc.co.jp/business/ems.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "弊社の取り扱い事業をご紹介",
+    "url": "https://ydkinc.co.jp/business/in-house.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "事業内容TOP 産業用設備設計・組立 精密切削加工 電子機器組立 電子機器受託設計 研究開発・自社開発 ネットワークエンジニアリング",
+    "url": "https://ydkinc.co.jp/business/in-house.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "弊社の取り扱い事業をご紹介",
+    "url": "https://ydkinc.co.jp/business/nwe.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "事業内容TOP 産業用設備設計・組立 精密切削加工 電子機器組立 電子機器受託設計 研究開発・自社開発 ネットワークエンジニアリング",
+    "url": "https://ydkinc.co.jp/business/nwe.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "弊社の取り扱い事業をご紹介",
+    "url": "https://ydkinc.co.jp/introduce/index.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "事業内容TOP 産業用設備設計・組立 精密切削加工 電子機器組立 電子機器受託設計 研究開発・自社開発 ネットワークエンジニアリング",
+    "url": "https://ydkinc.co.jp/introduce/index.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "弊社の取り扱い事業をご紹介",
+    "url": "https://ydkinc.co.jp/company/greeting.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "事業内容TOP 産業用設備設計・組立 精密切削加工 電子機器組立 電子機器受託設計 研究開発・自社開発 ネットワークエンジニアリング",
+    "url": "https://ydkinc.co.jp/company/greeting.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "弊社の取り扱い事業をご紹介",
+    "url": "https://ydkinc.co.jp/company/philosophy.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "事業内容TOP 産業用設備設計・組立 精密切削加工 電子機器組立 電子機器受託設計 研究開発・自社開発 ネットワークエンジニアリング",
+    "url": "https://ydkinc.co.jp/company/philosophy.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "弊社の取り扱い事業をご紹介",
+    "url": "https://ydkinc.co.jp/company/compliance.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "事業内容TOP 産業用設備設計・組立 精密切削加工 電子機器組立 電子機器受託設計 研究開発・自社開発 ネットワークエンジニアリング",
+    "url": "https://ydkinc.co.jp/company/compliance.php",
+    "pass": 1
+   },
+   {
+    "label": "適格請求書発行事業者登録番号(T番号)",
+    "value": "T8300001006396",
+    "url": "https://ydkinc.co.jp/company/profile-kyushu.html",
+    "pass": 1
+   },
+   {
+    "label": "合志事業所 (熊本県)",
+    "value": "技術職 （3）設計",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/kyushu.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "半導体製造装置等の設計開発・製造・修理",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "機械・装置の設計組立",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "機械設計、電子設計、ソフト開発の技術サービスを提供するアウトソーシング事業",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "機械設計開発技術者の派遣 電気・電子回路設計技術者の派遣ソフトウェア開発技術者の派遣機械設計開発および情報システム開発の受託・請負業務 専用機・自働機・省力化装置の設計製作 試作・加工品の製作",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "拠点・工場案内",
+    "value": "工場設備などご覧いただけます",
+    "url": "https://ydkinc.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "事業拠点一覧 本社 技術本部 東北工場 東京工場 宮城工場 ワイ・デー・ケー九州 旺天凱精密機器（中国） 堀内製作所",
+    "url": "https://ydkinc.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "工場設備などご覧いただけます",
+    "url": "https://ydkinc.co.jp/company/about.php",
+    "pass": 1
+   },
+   {
+    "label": "東京工場",
+    "value": "〒215-0033 神奈川県川崎市麻生区栗木2-7-5 TEL 044-981-6315 多摩境事業所 〒194-0215 東京都町田市小山ヶ丘2-3-12 TEL 042-860-1126",
+    "url": "https://ydkinc.co.jp/company/about.php",
+    "pass": 1
+   },
+   {
+    "label": "東北工場 / 電子機器組立・装置組立",
+    "value": "〒028-0541 岩手県遠野市松崎町白岩20-35 TEL 0198-62-6711",
+    "url": "https://ydkinc.co.jp/company/about.php",
+    "pass": 1
+   },
+   {
+    "label": "東北工場 / 精密切削加工",
+    "value": "〒028-0541 岩手県遠野市松崎町白岩20-40 TEL 0198-62-5850",
+    "url": "https://ydkinc.co.jp/company/about.php",
+    "pass": 1
+   },
+   {
+    "label": "宮城工場",
+    "value": "〒981-3629 宮城県黒川郡大和町テクノヒルズ55番 TEL 022-346-8088 大和事業所 〒981-3627 宮城県黒川郡大和町吉岡東三丁目６－２ TEL 022-346-8753",
+    "url": "https://ydkinc.co.jp/company/about.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "事業拠点一覧 本社 技術本部 東北工場 東京工場 宮城工場 ワイ・デー・ケー九州 旺天凱精密機器（中国） 堀内製作所",
+    "url": "https://ydkinc.co.jp/company/about.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "工場設備などご覧いただけます",
+    "url": "https://ydkinc.co.jp/business/index.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "事業拠点一覧 本社 技術本部 東北工場 東京工場 宮城工場 ワイ・デー・ケー九州 旺天凱精密機器（中国） 堀内製作所",
+    "url": "https://ydkinc.co.jp/business/index.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "工場設備などご覧いただけます",
+    "url": "https://ydkinc.co.jp/business/industrial.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "事業拠点一覧 本社 技術本部 東北工場 東京工場 宮城工場 ワイ・デー・ケー九州 旺天凱精密機器（中国） 堀内製作所",
+    "url": "https://ydkinc.co.jp/business/industrial.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "工場設備などご覧いただけます",
+    "url": "https://ydkinc.co.jp/business/ultraprecision.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "事業拠点一覧 本社 技術本部 東北工場 東京工場 宮城工場 ワイ・デー・ケー九州 旺天凱精密機器（中国） 堀内製作所",
+    "url": "https://ydkinc.co.jp/business/ultraprecision.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "工場設備などご覧いただけます",
+    "url": "https://ydkinc.co.jp/business/design-service.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "事業拠点一覧 本社 技術本部 東北工場 東京工場 宮城工場 ワイ・デー・ケー九州 旺天凱精密機器（中国） 堀内製作所",
+    "url": "https://ydkinc.co.jp/business/design-service.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "工場設備などご覧いただけます",
+    "url": "https://ydkinc.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "事業拠点一覧 本社 技術本部 東北工場 東京工場 宮城工場 ワイ・デー・ケー九州 旺天凱精密機器（中国） 堀内製作所",
+    "url": "https://ydkinc.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "工場設備などご覧いただけます",
+    "url": "https://ydkinc.co.jp/business/ems.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "事業拠点一覧 本社 技術本部 東北工場 東京工場 宮城工場 ワイ・デー・ケー九州 旺天凱精密機器（中国） 堀内製作所",
+    "url": "https://ydkinc.co.jp/business/ems.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "工場設備などご覧いただけます",
+    "url": "https://ydkinc.co.jp/business/in-house.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "事業拠点一覧 本社 技術本部 東北工場 東京工場 宮城工場 ワイ・デー・ケー九州 旺天凱精密機器（中国） 堀内製作所",
+    "url": "https://ydkinc.co.jp/business/in-house.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "工場設備などご覧いただけます",
+    "url": "https://ydkinc.co.jp/business/nwe.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "事業拠点一覧 本社 技術本部 東北工場 東京工場 宮城工場 ワイ・デー・ケー九州 旺天凱精密機器（中国） 堀内製作所",
+    "url": "https://ydkinc.co.jp/business/nwe.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "工場設備などご覧いただけます",
+    "url": "https://ydkinc.co.jp/introduce/index.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "事業拠点一覧 本社 技術本部 東北工場 東京工場 宮城工場 ワイ・デー・ケー九州 旺天凱精密機器（中国） 堀内製作所",
+    "url": "https://ydkinc.co.jp/introduce/index.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "工場設備などご覧いただけます",
+    "url": "https://ydkinc.co.jp/company/greeting.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "事業拠点一覧 本社 技術本部 東北工場 東京工場 宮城工場 ワイ・デー・ケー九州 旺天凱精密機器（中国） 堀内製作所",
+    "url": "https://ydkinc.co.jp/company/greeting.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "工場設備などご覧いただけます",
+    "url": "https://ydkinc.co.jp/company/philosophy.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "事業拠点一覧 本社 技術本部 東北工場 東京工場 宮城工場 ワイ・デー・ケー九州 旺天凱精密機器（中国） 堀内製作所",
+    "url": "https://ydkinc.co.jp/company/philosophy.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "工場設備などご覧いただけます",
+    "url": "https://ydkinc.co.jp/company/compliance.php",
+    "pass": 1
+   },
+   {
+    "label": "拠点・工場案内",
+    "value": "事業拠点一覧 本社 技術本部 東北工場 東京工場 宮城工場 ワイ・デー・ケー九州 旺天凱精密機器（中国） 堀内製作所",
+    "url": "https://ydkinc.co.jp/company/compliance.php",
+    "pass": 1
+   },
+   {
+    "label": "第二工場",
+    "value": "〒841-0202 佐賀県三養基郡基山町大字長野965-3 TEL　0942-81-0260 FAX　0942-81-0262",
+    "url": "https://ydkinc.co.jp/company/profile-kyushu.html",
+    "pass": 1
+   },
+   {
+    "label": "東京工場 (神奈川県川崎市)",
+    "value": "設計職【終了】 電気・電子工学系、情報工学系",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/index.html",
+    "pass": 1
+   },
+   {
+    "label": "東北工場 (岩手県遠野市)",
+    "value": "製造職 理系　※文系学生も応募可能",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/index.html",
+    "pass": 1
+   },
+   {
+    "label": "宮城工場 (宮城県黒川郡)",
+    "value": "設計職 機械工学系",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/index.html",
+    "pass": 1
+   },
+   {
+    "label": "工場見学 及び 選考申込",
+    "value": "会社説明会の日程はマイナビの「説明会・セミナー」タブをご参照ください。工場見学ご希望の方やその他ご質問等ございましたら、下記にあります採用担当者までお気軽にお問い合わせください。 【本社、技術本部ビル、東京工場】 〒206-0811 東京都稲城市押立1705 ■本社 総務部 採用担当 TEL：042-377-3831 【東北工場】 〒028-0541 岩手県遠野市松崎町白岩20-35 ■東北工場 総務経理部 採用担当 TEL：0198-62-6711 【宮城工場】 〒981-3629 宮城県黒川郡大和町テクノヒルズ55 ■宮城工場 管理部 採用担当 TEL：022-346-8088 会社説明会・工場見学は マイナビ の「説明会・セミナー」をご参照ください。 参加ご希望の方は、マイナビエントリーフォーム、新卒採用エントリーフォームよりエントリー、またはお電話でお問い合わせください。",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/index.html",
+    "pass": 1
+   },
+   {
+    "label": "工場見学 及び 選考申込",
+    "value": "工場見学ご希望の方やその他ご質問等ございましたら、下記にあります採用担当者までお気軽にお問い合わせください。 〒841-0201 佐賀県三養基郡基山町小倉 29-5 人事部 採用担当 TEL：0942-92-7811",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/kyushu.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒206-0811　東京都稲城市押立1705番地 TEL 042-377-3831",
+    "url": "https://ydkinc.co.jp/company/about.php",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒206-0811 東京都稲城市押立1705 TEL 042-377-3831",
+    "url": "https://ydkinc.co.jp/company/about.php",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒841-0201 佐賀県三養基郡基山町大字小倉29-5 TEL　0942-92-7811 FAX　0942-92-7815",
+    "url": "https://ydkinc.co.jp/company/profile-kyushu.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒841-0201 佐賀県三養基郡基山町大字小倉34-4",
+    "url": "https://ydkinc.co.jp/company/profile-kyushu.html",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒024-0321 岩手県北上市和賀町岩崎21地割117番地 TEL　0197-73-7005 FAX　0197-73-7117",
+    "url": "https://ydkinc.co.jp/company/profile-horiuchi.html",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "中国　江蘇省昆山 郵便番号　215313 江蘇省昆山市周市鎮陸楊友誼北路136号 136,LUYANG YOUYI NORTH ROAD, ZHOUSHI TOWN,KUNSHAN CITY, JIANGSU, CHINA 215313 TEL　+86-512-5764-7572 FAX　+86-512-5764-7573",
+    "url": "https://ydkinc.co.jp/company/profile-china.html",
+    "pass": 1
+   },
+   {
+    "label": "本社 (東京都稲城市)",
+    "value": "品質保証職【終了】 学部・学科不問",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/index.html",
+    "pass": 1
+   },
+   {
+    "label": "本社 (佐賀県)",
+    "value": "営業職 調達職 情報システム職 総務職 経理職 学部不問 （高卒以上）",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/kyushu.html",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "東京都稲城市押立1705番地",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "label": "電話番号（本社）",
+    "value": "042-377-3831",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "大阪市港区福崎3丁目1番100号",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "label": "電話番号（本社）",
+    "value": "06-6573-0453",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "神奈川県横浜市西区楠町8-8",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "label": "電話番号（本社）",
+    "value": "045-328-1000",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "名古屋市中村区名駅南1丁目18番19号 第二原ビル7階",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "label": "電話番号（本社）",
+    "value": "052-485-5671",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "137億円（2026年3月期）　<連結>195億円",
+    "url": "https://ydkinc.co.jp/company/about.php",
+    "pass": 1
+   },
+   {
+    "label": "売上高",
+    "value": "49億円（2026年3月期）",
+    "url": "https://ydkinc.co.jp/company/profile-kyushu.html",
+    "pass": 1
+   },
+   {
+    "label": "売上高",
+    "value": "1億6千万円（2025年8月期）",
+    "url": "https://ydkinc.co.jp/company/profile-horiuchi.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "坂本　洋子",
+    "url": "https://ydkinc.co.jp/company/about.php",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "澤木　道德",
+    "url": "https://ydkinc.co.jp/company/profile-kyushu.html",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "坂本　洋子（非常勤）",
+    "url": "https://ydkinc.co.jp/company/profile-horiuchi.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "採用人員",
+    "value": "32名",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/index.html",
+    "pass": 1
+   },
+   {
+    "label": "採用人員",
+    "value": "1-5名",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/kyushu.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "637名",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "80名",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "857人",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "OEM、ODM製品の企画開発から設計、製造(EMS)までワンストップでお引き受けします",
+    "url": "https://ydkinc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM、ODM製品の企画開発から設計、製造(EMS)までワンストップでお引き受けします",
+    "url": "https://ydkinc.co.jp/business/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "ODM製品の企画開発から設計、製造(EMS)までワンストップでお引き受けします",
+    "url": "https://ydkinc.co.jp/business/design-service.php",
+    "pass": 1
+   },
+   {
+    "quote": "個々の設計からOEM、ODM製品の企画開発から製造までトータルにサポートいたします",
+    "url": "https://ydkinc.co.jp/business/design-service.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品企画から開発・設計、試作、量産まで一気通貫での対応が可能です",
+    "url": "https://ydkinc.co.jp/business/design-service.php",
+    "pass": 1
+   },
+   {
+    "quote": "構想から製品化へのワンストップの中には最適化設計によるコストダウンや型打合せを含めた対応も可能です",
+    "url": "https://ydkinc.co.jp/business/design-service.php",
+    "pass": 1
+   },
+   {
+    "quote": "トレーサビリティーシステムを導入しており、部品情報と製品情報の情物一致が可能となります",
+    "url": "https://ydkinc.co.jp/business/ems.php",
+    "pass": 1
+   },
+   {
+    "quote": "またシステムを活用することで製品の追跡調査や生産履歴の早期調査を行うことが可能です",
+    "url": "https://ydkinc.co.jp/business/ems.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品企画から回路設計、基板実装設計、組み込みソフトウエアの開発・製造、装置の試作評価まで、幅広くお客様の開発・設計をサポートいたします",
+    "url": "https://ydkinc.co.jp/business/ems.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品によってライン化、セル化が可能でフレキシブルな体制を整えております",
+    "url": "https://ydkinc.co.jp/business/ems.php",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品の仕様に合わせ梱包設計から梱包作業まで行い、輸送体制で確実にお届けいたします",
+    "url": "https://ydkinc.co.jp/business/ems.php",
+    "pass": 1
+   },
+   {
+    "quote": "それは、磨き抜いた技術と「確かなモノづくりのチカラ」を糧として、私たちの製品・サービスを「世界へ」「未来へ」つなぎ、豊かな社会の実現に貢献することです",
+    "url": "https://ydkinc.co.jp/company/philosophy.php",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは英知と技術を結集し、そして創業以来培った「モノづくり」に徹底的にこだわり、私たちの製品・サービス(OEM,ODM)を、お客様であるお取引先企業様を通して、「世界の様々な国々と地域の人々へ」つなぎ、そして「未来の発展の礎へ」つなぐことにより、安全で快適な生活、豊かな社会の実現に貢献していきます",
+    "url": "https://ydkinc.co.jp/company/philosophy.php",
+    "pass": 1
+   },
+   {
+    "quote": "社員とその家族が幸せになるような会社こそが、真にすぐれた製品・サービスを提供することができるはずです",
+    "url": "https://ydkinc.co.jp/company/philosophy.php",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、FPD、LCD専用生産機器等電子専用設備、測定計器の研究開発および組立、デジタル伝送設備、通信システム設備、医療電子設備の研究開発及び製造、以上の生産設備のソフトウェアの開発及び関連部品の製造、精密金型、金型標準の生産、自社製造製品の販売と据付、組立、人材派遣による技術指導等関連技術サービスの提供",
+    "url": "https://ydkinc.co.jp/company/profile-china.html",
+    "pass": 1
+   },
+   {
+    "quote": "・半導体製造装置などの各種装置ユニットについて、組み上がった製品が設計どおりに動作し、安全性や品質基準を満たしているかを確認（検査）する業務",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "・既存顧客に対する受注売上の対応活動、新規顧客獲得に向けた展示会や問い合わせ対応、訪問活動などを通じて当社の技術や製品を紹介する業務",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの製品・サービスを 「世界へ」 「未来へ」 つなぎ、豊かな社会",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "徹底的にこだわり、私たちの製品・サービス （OEM、 ODM） を、お客",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "営業品目 半導体製造装置、 FPD製造装置、 伝送通信装置、 コンピュータ制御機器の設計、 開発、 製造、 修理",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "品質保証部品質保証部管理部管理部製品開発部製品開発部開発研究部開発研究部",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "OEM、 ODM製品の企画開発から設",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品企画から回路設計、基板実装設計、組み込み ソ フ ト ウ ェ アの 開",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "半導体製造装置関連、 制御盤、 操作盤な どユニ ッ ト製品の組立や配線作業",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "個々の設計から、 OEM、 ODM製品の企画開発から製造まで",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "開発まで、 仕様検討から製品化に至るまでご相談に応じます",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "なり、製品の追跡調査、生産履歴の早期",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "個々の設計からOEM、ODM製品の企画開発から製造ま",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "＜製品開発部/研究開発部/ネッ トワークSI部＞",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "営業品目 半導体洗浄装置、 FPD製造装置",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "営業品目 半導体製造装置、 衛星搭載部品、 光学部品、",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製造品目 半導体・液晶各種製造装置の製造および",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "私たちは、お客様からの要請に基づき、製品から「紛争鉱物」を排除するための活動を継",
+    "url": "https://ydkinc.co.jp/company/pdf/compliance-20140711.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ワイ・デー・ケー株式会社は、あえて自社製品をつくっていない受託製造のプロフェッショナルです",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "quote": "回路設計などのハードウェア開発に加え、制御ソフトウェアを含めた設計を行うことで、製品全体を見据えた提案が可能です",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、トレーサビリティーシステムを導入しており、製品情報や流通状況、生産履歴を一元的に把握できます",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、万一の際にも迅速な追跡調査や原因確認が可能となり、信頼性の高い製品供給を支えています",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "quote": "製品や設備に関する設計、開発、技術検討などを担い、事業の競争力を高める役割を果たしています",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "quote": "精密性が求められる製品や部品の製造を中心に、安定した品質を確保する体制を整えています",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "quote": "高度化するサイバー脅威や情報漏えいリスクに対応するため、独自技術を活かした製品開発が進められています",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "quote": "研究開発と製品化を一体で進める体制が、次世代セキュリティ機器としての信頼性を支えています",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "quote": "機械・製品設計開発から加工までの一貫した体制が整っているため、エンジニア派遣や受託製造に対応しています",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "quote": "マネージャーと呼ばれる担当者と綿密な打ち合わせを重ねた上で製品開発に移るため、納品された機械やソフトに満足度を感じやすいのが魅力です",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "quote": "新製品開発や機械の設計に自社のリソースを割けない方や、初期費用や設備投資費用を抑えて産業機械を設計・組み立てしたい方は、ぜひ相談先候補の一つとしましょう",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "quote": "大和精工株式会社の会社概要や強みと取り扱い製品も紹介",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/73530/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "FPGA設計、電子回路設計、試作のみといった個々の対応も可能です",
+    "url": "https://ydkinc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "FPGA設計、電子回路設計、試作のみといった個々の対応も可能です",
+    "url": "https://ydkinc.co.jp/business/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "最近では、ファブレス企業様の新規開発、試作生産の拠点としてご活用いただいています",
+    "url": "https://ydkinc.co.jp/business/industrial.php",
+    "pass": 1
+   },
+   {
+    "quote": "設計～試作・評価～量産設計～量産まで一気通貫で対応",
+    "url": "https://ydkinc.co.jp/business/design-service.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品企画から開発・設計、試作、量産まで一気通貫での対応が可能です",
+    "url": "https://ydkinc.co.jp/business/design-service.php",
+    "pass": 1
+   },
+   {
+    "quote": "試作や量産対応では、基板・卓上機器は東北工場で生産します",
+    "url": "https://ydkinc.co.jp/business/design-service.php",
+    "pass": 1
+   },
+   {
+    "quote": "機能ブロック単位あるいはボード開発、試作、量産まで対応可能です",
+    "url": "https://ydkinc.co.jp/business/design-service.php",
+    "pass": 1
+   },
+   {
+    "quote": "強力な生産革新と幅広い部品調達力で、試作から大量ロットまで多品種・変量生産に海外よりも安く、早く、確実に対応いたします",
+    "url": "https://ydkinc.co.jp/business/ems.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品企画から回路設計、基板実装設計、組み込みソフトウエアの開発・製造、装置の試作評価まで、幅広くお客様の開発・設計をサポートいたします",
+    "url": "https://ydkinc.co.jp/business/ems.php",
+    "pass": 1
+   },
+   {
+    "quote": "大型基板から多層、高密度基板、また多品種少量・変量生産に迅速に柔軟に対応いたします",
+    "url": "https://ydkinc.co.jp/business/ems.php",
+    "pass": 1
+   },
+   {
+    "quote": "FPGA設計、 電子回路設計、 試作の",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "発・製造、装置の試作評価ま で、幅広 く お客様の開発・設計をサポー ト い",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "多品種少量・変量生産に迅速に対応いた し ます",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "開発、試作生産の拠点としてご 活 用いただいています",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "LCD用大型部品量産加工、 試作加工、 微細加工等、 国内 （東北工場） と関連会社 （国内・海外）",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "試作、 量産まで対応可能です",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "試作や検証を重ねることで、量産時の安定性や精度向上につなげています",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "quote": "多品種少量生産や短納期案件にも柔軟に対応できる体制を構築しており、変化の多いニーズに応えています",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "企画から設置まで、半導体やネットワークの分野において",
+    "url": "https://ydkinc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置、各種生産設備、制御機器装置、分析機器など、産業用設備の設計・製造・検査までを一貫体制でお引き受けします",
+    "url": "https://ydkinc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置用部品や衛星搭載部品、海底中継部品、光学系精密部品まで、高信頼かつ高精度の精密切削加工を行っています",
+    "url": "https://ydkinc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置、FPD製造装置、産業用設備の設計開発、製造、修理",
+    "url": "https://ydkinc.co.jp/company/about.php",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、半導体/液晶製造・検査装置、産業用設備、放送・伝送通信機器、制御機器、CATV装置など社会のインフラ、産業の基盤を支える様々な機器・装置を製造しています",
+    "url": "https://ydkinc.co.jp/business/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置、各種生産設備、制御機器装置、分析機器など、産業用設備の設計・製造・検査までを一貫体制でお引き受けします",
+    "url": "https://ydkinc.co.jp/business/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置用部品や衛星搭載部品、海底中継部品、光学系精密部品まで、高信頼かつ高精度の精密切削加工を行っています",
+    "url": "https://ydkinc.co.jp/business/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "これら最新の医療技術を安定したシステムで支えています",
+    "url": "https://ydkinc.co.jp/business/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置で製作されたICチップは、スマートフォン、自動車など多くの電子機器に使用されています",
+    "url": "https://ydkinc.co.jp/business/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "信頼性を求められる半導体製造装置を中心とした設備産業、お客様の生産ラインで活躍する生産設備、制御機器装置、医療分野で使用される分析機器など、技術革新の激しい当分野で設計・製造・検査・スタートアップ業務までの一貫体制を整え、事業を行っています",
+    "url": "https://ydkinc.co.jp/business/industrial.php",
+    "pass": 1
+   },
+   {
+    "quote": "・半導体・ＦＰＤ製造・検査装置の設計、各種治工具の設計",
+    "url": "https://ydkinc.co.jp/business/industrial.php",
+    "pass": 1
+   },
+   {
+    "quote": "半導体・FPD／製造・検査装置のユニット製造から装置製造",
+    "url": "https://ydkinc.co.jp/business/industrial.php",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙へ広がる衛星搭載部品から海深く敷設する海底中継部品、5軸を多用する光学部品、半導体製造装置を支える高精度部品、真空チャンバー部品など、高信頼度の精密切削部品加工を行っています",
+    "url": "https://ydkinc.co.jp/business/ultraprecision.php",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置、FPD製造装置、その他産業用製造装置用部品",
+    "url": "https://ydkinc.co.jp/business/ultraprecision.php",
+    "pass": 1
+   },
+   {
+    "quote": "・半導体、FPD系装置の高精度部品",
+    "url": "https://ydkinc.co.jp/business/ultraprecision.php",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご要望にお応えし、半導体／液晶製造・検査装置、産業用設備、放送・伝送通信機器、制御機器などの設計・製造を承って参りました",
+    "url": "https://ydkinc.co.jp/company/greeting.php",
+    "pass": 1
+   },
+   {
+    "quote": "YDKおよびそのグループ企業の事業範囲は、半導体/液晶製造・検査装置、産業用設備、放送・伝送通信機器、制御機器、CATV装置など社会のインフラ、産業の基盤を支える様々な分野に及んでいます",
+    "url": "https://ydkinc.co.jp/company/philosophy.php",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置、衛星搭載部品、光学部品、",
+    "url": "https://ydkinc.co.jp/company/profile-horiuchi.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、FPD、LCD専用生産機器等電子専用設備、測定計器の研究開発および組立、デジタル伝送設備、通信システム設備、医療電子設備の研究開発及び製造、以上の生産設備のソフトウェアの開発及び関連部品の製造、精密金型、金型標準の生産、自社製造製品の販売と据付、組立、人材派遣による技術指導等関連技術サービスの提供",
+    "url": "https://ydkinc.co.jp/company/profile-china.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体・FPDに関する製造/検査装置、各生産設備装置の製造および精密機械部品の切削加工",
+    "url": "https://ydkinc.co.jp/company/profile-china.html",
+    "pass": 1
+   },
+   {
+    "quote": "・FA装置、検査装置、半導体装置など当社が手掛ける各種装置の開発において、機械、電気、制御（ソフト）の設計業務を担当",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "・2D、3DCADを使用し装置のフレームや可動部、治具などの構造を設計、動作の仕組みや安全性を考えながら図面を作成",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "・半導体製造装置のメカ設計、設計ドキュメントの作成",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "・半導体製造装置の組立に関する生産設備の設計",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "・半導体、FPD関連装置や産業用機械などの装置の組立から調整、検査に関わる業務",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "・工具を使用して半導体製造装置の組立を全て手作業で行う業務",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "・半導体製造装置などの各種装置ユニットについて、組み上がった製品が設計どおりに動作し、安全性や品質基準を満たしているかを確認（検査）する業務",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置、産業機器のメカ設計、エレキ設計の業務に携わっていただきます",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/kyushu.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置、生産設備、産業用設備の製造、検査、現地立ち上げ及び電子機器の製造、検査並びに精密切削加工などの業務に携わっていただきます",
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/kyushu.html",
+    "pass": 1
+   },
+   {
+    "quote": "皆さんの日常に無くてはならない半導体ICチップ",
+    "url": "https://ydkinc.co.jp/recruit/work/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "スマートフォンや、パソコン、電気自動車などあらゆるところで使われています",
+    "url": "https://ydkinc.co.jp/recruit/work/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "YDKはこの半導体ICチップを作るための「半導体製造装置」を作っています",
+    "url": "https://ydkinc.co.jp/recruit/work/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体ICチップは超微細加工を行うため、極度に塵埃を排除したクリーンルーム内で製造されます",
+    "url": "https://ydkinc.co.jp/recruit/work/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置はクリーンルーム内へ設置されるので、組立の段階から塵埃を排除するため、塵埃除去施設のある専用クリーンルーム内で組立てを行います",
+    "url": "https://ydkinc.co.jp/recruit/work/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体ICチップは「シリコンウェハー」と呼ばれる円盤状の板上に何工程もの加工処理を施して製造されます",
+    "url": "https://ydkinc.co.jp/recruit/work/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ウェハー搬送ロボットは各処理工程の装置へウェハーを搬入出したり、工程間のウェハー搬送を行う装置です",
+    "url": "https://ydkinc.co.jp/recruit/work/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ウェハー搬送ロボットの組立てと調整作業（東京工場）",
+    "url": "https://ydkinc.co.jp/recruit/work/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置を作動させるための頭脳となる電子基板です",
+    "url": "https://ydkinc.co.jp/recruit/work/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置以外にも様々な装置を設計/組み立てています",
+    "url": "https://ydkinc.co.jp/recruit/work/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "検査用治具を交換することでサイズ違いなど様々な部品を検査することができます",
+    "url": "https://ydkinc.co.jp/recruit/work/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "必要な免許、資格：普通自動車免許（AT可）あれば尚可",
+    "url": "https://ydkinc.co.jp/recruit/recruit_career/recruit_kawasaki.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造・検査装置の国内組立、調整、立上げ",
+    "url": "https://ydkinc.co.jp/recruit/recruit_career/recruit_kawasaki.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造・検査装置の海外組立、調整、立上げ",
+    "url": "https://ydkinc.co.jp/recruit/recruit_career/recruit_kawasaki.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置部品の調達業務（主に加工品）",
+    "url": "https://ydkinc.co.jp/recruit/recruit_career/recruit_kawasaki.html",
+    "pass": 1
+   },
+   {
+    "quote": "・事業内容は、注目されている半導体関連事業です",
+    "url": "https://ydkinc.co.jp/recruit/recruit_career/recruit_kawasaki.html",
+    "pass": 1
+   },
+   {
+    "quote": "必要な免許、資格：普通自動車免許（AT可）",
+    "url": "https://ydkinc.co.jp/recruit/recruit_career/recruit_iwate.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の ご要望にお応え し、 半導体／液晶製造・検査装置、",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "YDKおよびそのグルー プ企業の事業範囲は、半導体/液晶製造・検",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "営業品目 半導体製造装置、 FPD製造装置、 伝送通信装置、 コンピュータ制御機器の設計、 開発、 製造、 修理",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "半導体製造装置、 各種生産設備、 制",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "半導体製造装置関連、 制御盤、 操作盤な どユニ ッ ト製品の組立や配線作業",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "信頼性を求め られる半導体製造装置を中心と し た設備産業、お客様",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "の生産ラ イ ンで活躍す る生産設備、制御機器装置、医療分野で使用",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "各種治工具、 半導体/FPD製造・検査装置の設計",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "半導体/FPD製造・検査装置のユニ ッ ト製造から装置製造",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "半導体製造装置をは じ め、各種生産設備、制御機器装置、分析機器",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "宇宙へ広がる衛星搭載部品から海深く 敷設する海底中継部品、",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "５軸を多用する光学部品、 半導体製造装置を支え る高精度部品、",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・半導体製造装置、 FPD製造装置、",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・半導体、 FPD系装置の高精度部品",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "アルミ、SUS、チタン、エンプラ等の高精度、高品質の切削パーツ",
+    "url": "https://ydkinc.co.jp/business/ultraprecision.php",
+    "pass": 1
+   },
+   {
+    "quote": "放熱や防水防滴など様々な要素技術の経験を背景に、板金筐体や樹脂筐体など、3次元CADを利用して高品質な設計を行います",
+    "url": "https://ydkinc.co.jp/business/design-service.php",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ、 SUS、 チタン、 エンプラ等の高精",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Quartus, Vivado, Diamond",
+    "url": "https://ydkinc.co.jp/business/design-service.php",
+    "pass": 1
+   },
+   {
+    "quote": "32 3Dプリンター Form 4L Formlabs 1",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "33 3Dプリンター K2 Plus Combo Creality 1",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "17 CAM Gibbs CAM 松浦機械 1台 CAM2.5D",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "18 CAM Gibbs CAM2023 松浦機械 1台 CAM3D",
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "出社、メールチェック",
+    "url": "https://ydkinc.co.jp/recruit/about/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ＰＣスキルは、エクセル・ワード・パワーポイント及び電子メール程度",
+    "url": "https://ydkinc.co.jp/recruit/recruit_career/recruit_iwate.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 ワイ・デー・ケー 東京都 稲城市",
+    "url": "https://ja.nc-net.or.jp/company/73530/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ワイ・デー・ケーへのお問い合わせ",
+    "url": "https://ja.nc-net.or.jp/company/73530/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/73530/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/73530/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/73530/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ワイ・デー・ケー - Wikipedia — ワイ・デー・ケー ... 株式会社ワイ・デー・ケー （英: YDK Co.,LTD）は、 東京都 稲城市 押立 に本社を置き、 半導体 / 液晶 製造・検査装置、 産業機械 /産業用設備、放送・伝送 通信機器 、制御機器などの設計・製造する モノづくり 会社である。",
+    "url": "https://ja.wikipedia.org/wiki/ワイ・デー・ケー",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ワイ・デー・ケー — Jun 15, 2026 · ワイ・デー・ケー九州 旺天凱精密機器（中国） 堀内製作所 会社案内 経営者ご挨拶 社是・経営理念 会社概要 企業コンプライアンス 沿革 アクセス サステナビリティ SDGs ISO活動 地域未来牽引企業 省エネルギー・脱炭素活動方針 震災から復興への歩み お ...",
+    "url": "https://ydkinc.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ワイ・デー・ケーとは？会社概要・事業内容とおすすめ受託製造企業を... — ワイ・デー・ケー（YDK）の会社概要と事業内容、強みを解説。 受託製造を検討する方に向けて、あわせて比較したいおすすめ企業も紹介。 委託先選びで失敗しないための確認ポイントも整理しました。",
+    "url": "https://jutaku-seizo.net/contents/024",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜会社案内｜株式会社ワイ・デー・ケー — 株式会社 ワイ・デー・ケー YDK Co.,LTD 本社所在地 〒206-0811 東京都稲城市押立1705番地 TEL 042-377-3831 創立年月日 1952 (昭和27)年11月18日 資本金 1億円（2026年3月末現在） 決算期 毎年3月末日 売上高 137億円（2026年3月期） 195億円 適格請求書発行事業者登録番号 ...",
+    "url": "https://ydkinc.co.jp/company/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "(株)ワイ・デー・ケーの新卒採用・会社概要 | マイナビ2027(株)ワイ・デー・ケーの会社概要 | マイナビ2028ワイ・デー・ケー - 百科事典 — Oct 15, 2026 · 磨き抜かれた「確かなモノづくり」で、「品質」「価格」「納期」を重視し、東京・神奈川・岩手・宮城にある国内4拠点と九州・中国にある関連会社2社の技術者や営業担当者を中心にお客さまのニーズに対応しています。 2 days ago · 磨き抜かれた「確かなモノづくり」で、「品質」「価格」「納期」を重視し、東京・神奈川・岩手・宮城にある国内4拠点と岩手・佐賀・中国にある関連会社3社の技術者や営業担当者を中心にお客さまのニーズに対応しています。 株式会社ワイ・デー・ケー（英文社名: YDK Co., Ltd.）は、東京都稲城市押立に本社を置き、半導体／液晶製造・検査装置、産業機械/産業用設備、放送・伝送通信機器、制御機",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245379/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株)ワイ・デー・ケーの会社概要 | マイナビ2028 — 2 days ago · 磨き抜かれた「確かなモノづくり」で、「品質」「価格」「納期」を重視し、東京・神奈川・岩手・宮城にある国内4拠点と岩手・佐賀・中国にある関連会社3社の技術者や営業担当者を中心にお客さまのニーズに対応しています。",
+    "url": "https://job.mynavi.jp/28/pc/search/corp245379/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社ワイ・デー・ケー — お問い合わせ 以下の入力フォームにご連絡先、お問い合わせ内容をご入力ください。 折り返し担当者よりご連絡いたします。 お送り頂いた個人情報は、利用目的以外には一切使用することはありません。 [ プライバシーポリシー ] * は必須入力項目です。",
+    "url": "https://ydkinc.co.jp/contact/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 ワイ・デー・ケー 東京都 稲城市 — May 2, 2024 · 当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします。 かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします。",
+    "url": "https://ja.nc-net.or.jp/company/73530/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "遠野テレビ【公式】 (@tonotv) / X 【#とおのタイム 2026年11月23日（月）放送分】 ️効率的な農業に「農地コネクト入力会」 ️ワイ・デー・ケー東北工場 イルミネーション点灯式 ️遠野市ふれあい交流会 〇求人情報 〇パススルー化切り替え工事のご案内 〇となりまちトピック tonotv.com/html ...",
+    "url": "https://x.com/tonotv",
+    "pass": 3
+   },
+   {
+    "quote": "遠野しごと展2023参加企業の紹介！④ 参加企業の詳細はウェブサイトの... ④ 参加企業の詳細はウェブサイトの「参加企業」ページからご覧いただけます。 どんな企業が出展するのかぜひ事前にご確認ください！ ・株式会社遠野ふるさと商社 ・株式会社立石工務店 ・社会福祉法人遠野保育協会 ・株式会社ワイ・デー・ケー",
+    "url": "https://x.com/tonoshigototen/status/1724345226972864599",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "（株）ワイ・デー・ケー - LinkedIn 稲城市, 東京都 2 followers About us Website http://www.ydkinc.co.jp External link for （株）ワイ・デー・ケー Industry Retail Company size 201-500 employees Headquarters 稲城市 ...",
+    "url": "https://www.linkedin.com/company/（株）ワイ・デー・ケー",
+    "pass": 3
+   },
+   {
+    "quote": "Zi Yang Lim - （株）ワイ・デー・ケー | LinkedIn My expected availability is April 2027. · Experience: （株）ワイ・デー・ケー · Education: Fukui University of Technology · Location: Singapore · 5 connections on LinkedIn. View Zi Yang Lim’s profile...",
+    "url": "https://sg.linkedin.com/in/zi-yang-lim-71a4a7419",
+    "pass": 3
+   },
+   {
+    "quote": "Shinichiro Hori - YDK CO.,LTD. Executive Officer | LinkedInhirohito suzuki - 株式会社ワイ・デー・ケー - エンジニア | LinkedI...0 株式会社ワイ・デー・ケー (ydk Co. Ltd.) jobs in United StatesYAICHI - LinkedInLinkedIn | LinkedIn · 職歴: 株式会社 ワイ・デー・ケー · 学歴: 明治大学 · 場所: 東京 · LinkedInのつながり171人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでShinichiro Horiさんのプロフィールを閲覧しましょう。 株式会社ワイ・デー・ケー - エンジニア · 職歴: 株式会社ワイ・デー・ケー · 場所: 日本。 10億人のメンバーを擁するプロフェ",
+    "url": "https://jp.linkedin.com/in/shinichiro-hori-76417698",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ydkinc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/company/about.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/business/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/business/industrial.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/business/ultraprecision.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/business/design-service.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/company/history.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/business/ems.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/business/in-house.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/business/nwe.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/introduce/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/company/greeting.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/company/philosophy.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/company/compliance.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/recruit/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/company/profile-kyushu.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/company/profile-horiuchi.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/company/profile-china.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/recruit/recruit_fresh/kyushu.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/recruit/recruit_career/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/recruit/work/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/recruit/about/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/recruit/news/news-detail.php?id=12",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/recruit/news/news-detail.php?id=11",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/recruit/entry_fresh/kyushu/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/recruit/recruit_career/recruit_kawasaki.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/recruit/recruit_career/recruit_iwate.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ydkinc.co.jp/recruit/entry_career/ydk-hq/index.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://ydkinc.co.jp/company/pdf/company_brochureW_202610.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ydkinc.co.jp/company/pdf/compliance-20140711.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ydkinc.co.jp/business/images/design-service/icon_outline.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ydkinc.co.jp/business/images/ems/ems_overview.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AF%E3%82%A4%E3%83%BB%E3%83%87%E3%83%BC%E3%83%BB%E3%82%B1%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ytc-eng.com/silicon_tsukuru2_try",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dokko.com/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AF%E3%82%A4%E3%83%BB%E3%83%87%E3%83%BC%E3%83%BB%E3%82%B1%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://jutaku-seizo.net/contents/024",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/73530/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ydk12747.com/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/tonotv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tonoshigototen/status/1724345226972864599",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/（株）ワイ・デー・ケー",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/in/zi-yang-lim-71a4a7419",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/shinichiro-hori-76417698",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ワイ・デー・ケー 取扱製品 試作 小ロット",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ワイ・デー・ケー",
+    "https://ytc-eng.com/silicon_tsukuru2_try",
+    "https://www.dokko.com/product.html",
+    "https://denken-ec.com/trial/",
+    "https://ydkinc.co.jp/",
+    "https://ydkinc.co.jp/business/ems.php",
+    "https://makerzukan.jp/m/ydkinc/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワイ・デー・ケー 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ワイ・デー・ケー",
+    "https://jutaku-seizo.net/contents/024",
+    "https://ydkinc.co.jp/company/about.php",
+    "https://job.mynavi.jp/27/pc/search/corp245379/outline.html",
+    "https://job.mynavi.jp/28/pc/search/corp245379/outline.html",
+    "https://ydkinc.co.jp/",
+    "https://ja.wikid.org/ワイ・デー・ケー"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワイ・デー・ケー お問い合わせ メール",
+   "results": [
+    "https://ydkinc.co.jp/contact/index.php",
+    "https://ja.nc-net.or.jp/company/73530/inquiry/input/",
+    "http://www.ydk12747.com/inquiry/",
+    "https://ydk-hd.co.jp/contact/",
+    "https://www.kdc.co.jp/contactform",
+    "https://ydk-inc.co.jp/contact/",
+    "https://ydkinc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ワイ・デー・ケー",
+   "results": [
+    "https://note.com/hashtag/サッカー部",
+    "https://note.com/fashion_ec/n/n1fdb391e9ec4",
+    "https://note.com/spron/n/na071a4b2a18a",
+    "https://note.com/clipcorporation/n/na436b705ea10",
+    "https://note.com/otona_arukikata/n/n83c33aaa043c",
+    "https://note.com/yassan2025/n/n7a5e12b1020a",
+    "https://note.com/chansonorganic/n/n0e410cb38195"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ワイ・デー・ケー",
+   "results": [
+    "https://x.com/tonotv",
+    "https://help.x.com/en",
+    "https://x.com/hashtag/ワイデーケー",
+    "https://x.com/tonoshigototen/status/1724345226972864599",
+    "https://x.com/Len_SoLo1018/status/2126910033833386279",
+    "https://x.com/triority/status/2094965535473873385",
+    "https://x.com/nacp_sk"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ワイ・デー・ケー",
+   "results": [
+    "https://www.linkedin.com/company/（株）ワイ・デー・ケー",
+    "https://sg.linkedin.com/in/zi-yang-lim-71a4a7419",
+    "https://jp.linkedin.com/in/shinichiro-hori-76417698",
+    "https://in.linkedin.com/company/linkedin",
+    "https://hk.linkedin.com/company/yaichi_offical",
+    "https://jp.linkedin.com/in/hirohito-suzuki-982803353",
+    "https://www.linkedin.com/jobs/株式会社ワイ・デー・ケー-(ydk-co.-ltd.)-jobs"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ワイ・デー・ケー",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ワイ・デー・ケー note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ワイ・デー・ケー",
+    "https://ydkinc.co.jp/company/greeting",
+    "https://ydkinc.co.jp/",
+    "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/071/633/ydkkitakami2025.2.21.pdf",
+    "https://www.biglife21.com/companies/6861/",
+    "https://www.biglife21.com/companies/11020/",
+    "https://www.furusato-i.or.jp/fsystem/fit_search/view_company/129372119"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワイ・デー・ケー X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ワイ・デー・ケー",
+    "https://x.com/hashtag/ワイデーケー",
+    "https://ydkinc.co.jp/",
+    "https://www.instagram.com/p/DST_YWSEm1z/",
+    "https://www.instagram.com/p/DamYlp0n9L1/",
+    "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=5lg-t&corpId=245379",
+    "https://ydkinc.co.jp/introduce/index.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像4件／外部12頁・検索9回）"
+ }
+}
