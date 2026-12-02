@@ -8,8 +8,160 @@
  ],
  "context": "突き合わせ・推定",
  "kind": "market",
- "researched_at": "2026-11-11T04:07:25.693343+00:00",
+ "researched_at": "2026-12-02T04:17:14.583548+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "commonly-used performance estimators are biased (Wang et al., 2022; Binette et al., 2022). This can lead to",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "the true precision for the entire data set may be much lower. When combining biased precision estimates",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "bias-adjusted estimator and variance estimator described in Binette et al. (2022). Similarly, the homonymy",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "adapting the performance bias module of the Deepchecks Python package (Chorev et al., 2023) to include",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "reduce bias in the ratio estimator and its variance estimator using the approach described in Binette et al.",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ground truth for the RLData10000 data set, we can compute the bias and root mean square error (RMSE)",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Figure 9 summarizes the results of 1,000 runs. The empirical bias is always smaller than 0 .4% and always",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "less than 0 .2% when going up to samples of size at least 400. This validates the near unbiasedness of the",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In terms of bias, uniform sampling weights are unreliable for estimating pairwise precision in this simu-",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "cluster sizes with many errors may not be observed frequently in the sample. On the other hand, the bias",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Ventura, S. L., R. Nugent, and E. R. Fuchs (2015). Seeing the non-stars: (Some) sources of bias in past",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "precision and 97% pairwise recall. Note that bias is below 0.4% in all cases.",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "of the algorithm, specifically, 91% pairwise precision and 94% pairwise recall. Note that bias is essentially",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Typical evaluation procedures used in entity resolution can result in misleading conclusions, as some commonly-used performance estimators are biased",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ", even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ", we also can use the bias-adjusted estimator and variance estimator described in",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ") within subgroups. We visualize the results by adapting the performance bias module of the Deepchecks Python package",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ". We make further adjustments to reduce bias in the ratio estimator and its variance estimator using the approach described in",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "pairwise recall. Note that bias is below",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The empirical bias is always smaller than",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "when going up to samples of size at least 400. This validates the near unbiasedness of the estimators.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "pairwise recall. Note that bias is essentially zero when sampling with probability proportional to cluster size (the default approach), and only substantial for pairwise precision estimates when sampling clusters with uniform probabilities.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Seeing the non-stars: (Some) sources of bias in past disambiguation",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "手順・やり方": [
    {
     "quote": "How to Evaluate Entity Resolution Systems:",
@@ -412,158 +564,6 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "失敗・落とし穴": [
-   {
-    "quote": "commonly-used performance estimators are biased (Wang et al., 2022; Binette et al., 2022). This can lead to",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "the true precision for the entire data set may be much lower. When combining biased precision estimates",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "bias-adjusted estimator and variance estimator described in Binette et al. (2022). Similarly, the homonymy",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "adapting the performance bias module of the Deepchecks Python package (Chorev et al., 2023) to include",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "reduce bias in the ratio estimator and its variance estimator using the approach described in Binette et al.",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ground truth for the RLData10000 data set, we can compute the bias and root mean square error (RMSE)",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Figure 9 summarizes the results of 1,000 runs. The empirical bias is always smaller than 0 .4% and always",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "less than 0 .2% when going up to samples of size at least 400. This validates the near unbiasedness of the",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In terms of bias, uniform sampling weights are unreliable for estimating pairwise precision in this simu-",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "cluster sizes with many errors may not be observed frequently in the sample. On the other hand, the bias",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Ventura, S. L., R. Nugent, and E. R. Fuchs (2015). Seeing the non-stars: (Some) sources of bias in past",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "precision and 97% pairwise recall. Note that bias is below 0.4% in all cases.",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "of the algorithm, specifically, 91% pairwise precision and 94% pairwise recall. Note that bias is essentially",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Typical evaluation procedures used in entity resolution can result in misleading conclusions, as some commonly-used performance estimators are biased",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ", even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ", we also can use the bias-adjusted estimator and variance estimator described in",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ") within subgroups. We visualize the results by adapting the performance bias module of the Deepchecks Python package",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ". We make further adjustments to reduce bias in the ratio estimator and its variance estimator using the approach described in",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "pairwise recall. Note that bias is below",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The empirical bias is always smaller than",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "when going up to samples of size at least 400. This validates the near unbiasedness of the estimators.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "pairwise recall. Note that bias is essentially zero when sampling with probability proportional to cluster size (the default approach), and only substantial for pairwise precision estimates when sampling clusters with uniform probabilities.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Seeing the non-stars: (Some) sources of bias in past disambiguation",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "突き合わせ・推定": [
    {
     "quote": "2. Global Performance Metric Estimates: To obtain estimates of global performance metrics such",
@@ -751,154 +751,139 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/kagawatomo/n/nb60fdfc4d236",
-    "status": "ok",
+    "url": "https://en.wikipedia.org/wiki/Amazon_(company)",
+    "status": "http_429",
     "method": "http"
    },
    {
-    "url": "https://note.com/kagawatomo/n/n5425654d0f5d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/comix_ceo162230/n/nf7c25a363588",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kagawatomo/n/n235c187d6f80",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/gtminami/n/n208e4b4bd110",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/comix_ceo162230/n/n1ee1c5b22738",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/materialdx/n/na4cc0df7efeb",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ja",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tnishimaki/n/n6e244572e076",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://tech-blog.optim.co.jp/entry/2021/05/31/100000",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/study963/n/nf1487e3ce02b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://cryptul.co.jp/insights/articles/236-precision-recall-threshold-design",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://repos.env.go.jp/web/dat/report/r03-01/r03-01_chpt3_Part2.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://otsumu.co.jp/knowledge/glossary/terms/precision-recall.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://since2020.jp/media/f1-precision-recall/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AYCX9vJbAsWz2H9ZWcNlueq57luwxfqZrtRKQZO1qIu7lW02RIa81CW7",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://cryptul.co.jp/insights/articles/242-accuracy-baseline-imbalanced-data",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AYCX9vKBoADHlxdzLDH_5tvBD0QA-q0G6whwwXYPzyhIVJWjnwT8ceAQ",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://milab.mi-6.co.jp/article/t0017",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.cybernet.co.jp/ncs/column_glossary/glossary/recall/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kikaben/n/nc457443773b7",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://techsword.co.jp/column/how-to-evaluate-ai",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://qiita.com/anoiro/items/887525b0a1d3c8af462f",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://dl.acm.org/doi/10.1145/3721985",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.researchgate.net/publication/262312289_Evaluating_entity_resolution_results",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.reddit.com/r/semanticweb/comments/1i2yaie/question_entity_resolution_how_would_i_design_a/",
+    "url": "https://www.facebook.com/Amazon/",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://medium.com/aimonks/exploring-entity-resolution-techniques-challenges-and-implementation-with-a-synthetic-dataset-d6641a63999e",
+    "url": "https://www.amazon.jobs/en/",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
+   },
+   {
+    "url": "https://www.hollisterco.com/shop/us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hollisterco.com/shop/us/mens-long-sleeve-tops-tops",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hollisterco.com/shop/us/womens-shorts-bottoms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hollisterco.com/shop/us/womens-bottoms-curvy-jeans-jeans",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hollisterco.com/shop/us/hidden-gift-cards",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hollisterco.com/shop/us/mens-sweaters-tops",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.g2a.com/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.g2a.com/category/games-c189",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://login.g2a.com/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://login.g2a.com/register-page",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://supporthub.g2a.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://supporthub.g2a.com/marketplace/en/Buying/our-sellers-return-policies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.speedtest.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/rigorous-testing/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://search.google.com/test/rich-results",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.labcorp.com/search",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fast.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.speedtest.net/run",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Entity",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/entity",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english/entity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thefreedictionary.com/entity",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dictionary.com/browse/entity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/entity",
+    "status": "ok",
+    "method": "http"
    }
   ]
  },
@@ -906,231 +891,225 @@
   {
    "query": "照合（同じ会社の判定）の精度を少ない正解例で幅つきで測る方法（再現率は落とした側を抜き取る・重み付きの抜き取り） site:note.com",
    "results": [
-    "https://note.com/kagawatomo/n/nb60fdfc4d236",
-    "https://note.com/kagawatomo/n/n5425654d0f5d",
-    "https://note.com/comix_ceo162230/n/nf7c25a363588",
-    "https://note.com/kagawatomo/n/n235c187d6f80",
-    "https://note.com/gtminami/n/n208e4b4bd110",
-    "https://note.com/comix_ceo162230/n/n1ee1c5b22738",
-    "https://note.com/door13/n/nb61e017dabb7",
-    "https://note.com/nob75note/n/n052803f42d1f",
-    "https://note.com/zenkok/n/n5ffc34269a5f",
-    "https://note.com/kagawatomo/n/nb08177c47fd0"
+    "https://en.wikipedia.org/wiki/Amazon_(company)",
+    "https://www.facebook.com/Amazon/",
+    "https://www.amazon.com/",
+    "https://www.amazon.com/stores/Homepage/page/1C97BE5A-7354-49E3-828D-1A49B8513E5E",
+    "https://hiring.amazon.com/",
+    "https://amc.amazon.com/",
+    "https://music.amazon.com/",
+    "https://pharmacy.amazon.com/",
+    "https://www.amazon.jobs/",
+    "https://hiring.amazon.com/locations"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 10
   },
   {
    "query": "照合（同じ会社の判定）の精度を少ない正解例で幅つきで測る方法（再現率は落とした側を抜き取る・重み付きの抜き取り） note",
    "results": [
-    "https://note.com/materialdx/n/na4cc0df7efeb",
-    "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
-    "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ja",
-    "https://note.com/tnishimaki/n/n6e244572e076",
-    "https://tech-blog.optim.co.jp/entry/2021/05/31/100000",
-    "https://note.com/study963/n/nf1487e3ce02b",
-    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AYCX9vK0fWNGDow9ynTt5pQQiZi7SJYjWB44vHBSTMYGy0sQCsveTQM2",
-    "https://note.com/kikaben/n/nb62d7c37cb6e",
-    "https://www.youtube.com/watch?v=0kS-8vaAvRo",
-    "https://note.com/tsunobuchi/n/nbd110dd5513a"
+    "https://www.hollisterco.com/shop/us",
+    "https://www.hollisterco.com/shop/us/mens-long-sleeve-tops-tops",
+    "https://www.hollisterco.com/shop/us/womens-shorts-bottoms",
+    "https://www.hollisterco.com/shop/us/womens-bottoms-curvy-jeans-jeans",
+    "https://www.hollisterco.com/shop/us/hidden-gift-cards",
+    "https://www.hollisterco.com/shop/us/mens-sweaters-tops",
+    "https://www.hollisterco.com/shop/wd/womens-clearance",
+    "https://www.hollisterco.com/shop/uk/sale--1",
+    "https://www.hollisterco.com/shop/am-ja/",
+    "https://www.hollisterco.com/shop/us/mens-bottoms-baggy-jeans-jeans"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing",
+    "ddgs:yahoo"
    ],
-   "n_hits": 15
+   "n_hits": 20
   },
   {
    "query": "照合（同じ会社の判定）の精度を少ない正解例で幅つきで測る方法（再現率は落とした側を抜き取る・重み付きの抜き取り） やり方",
    "results": [
-    "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ja",
-    "https://cryptul.co.jp/insights/articles/236-precision-recall-threshold-design",
-    "https://repos.env.go.jp/web/dat/report/r03-01/r03-01_chpt3_Part2.pdf",
-    "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
-    "https://otsumu.co.jp/knowledge/glossary/terms/precision-recall.html",
-    "https://since2020.jp/media/f1-precision-recall/",
-    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AYCX9vJbAsWz2H9ZWcNlueq57luwxfqZrtRKQZO1qIu7lW02RIa81CW7",
-    "https://www.youtube.com/watch?v=FywetXSZPG0",
-    "https://tech-blog.optim.co.jp/entry/2021/05/31/100000",
-    "https://cryptul.co.jp/insights/articles/242-accuracy-baseline-imbalanced-data"
+    "https://www.g2a.com/",
+    "https://www.g2a.com/category/games-c189",
+    "https://login.g2a.com/",
+    "https://login.g2a.com/register-page",
+    "https://supporthub.g2a.com/",
+    "https://supporthub.g2a.com/marketplace/en/Buying/our-sellers-return-policies",
+    "https://www.g2a.com/call-of-duty-modern-warfare-4-pc-steam-gift-global-i10000514854004",
+    "https://www.g2a.com/news/safehub/g2a-cashback-discount-and-coupon-codes/",
+    "https://www.g2a.com/best-deals/bitcoin-gift-cards",
+    "https://www.g2a.com/forza-horizon-5-p10000256484"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 10
   },
   {
    "query": "照合（同じ会社の判定）の精度を少ない正解例で幅つきで測る方法（再現率は落とした側を抜き取る・重み付きの抜き取り） 事例",
    "results": [
-    "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ja",
-    "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
-    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AYCX9vKBoADHlxdzLDH_5tvBD0QA-q0G6whwwXYPzyhIVJWjnwT8ceAQ",
-    "https://www.youtube.com/watch?v=FywetXSZPG0",
-    "https://tech-blog.optim.co.jp/entry/2021/05/31/100000",
-    "https://milab.mi-6.co.jp/article/t0017",
-    "https://www.cybernet.co.jp/ncs/column_glossary/glossary/recall/",
-    "https://note.com/kikaben/n/nc457443773b7",
-    "https://techsword.co.jp/column/how-to-evaluate-ai",
-    "https://qiita.com/anoiro/items/887525b0a1d3c8af462f"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "entity resolution evaluation precision recall confidence interval importance sampling few labels",
-   "results": [
-    "https://arxiv.org/pdf/2404.05622",
-    "https://dl.acm.org/doi/10.1145/3721985",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "https://www.researchgate.net/publication/262312289_Evaluating_entity_resolution_results",
-    "https://www.reddit.com/r/semanticweb/comments/1i2yaie/question_entity_resolution_how_would_i_design_a/",
-    "https://medium.com/aimonks/exploring-entity-resolution-techniques-challenges-and-implementation-with-a-synthetic-dataset-d6641a63999e",
-    "https://www.scitepress.org/Papers/2025/130774/130774.pdf",
-    "http://home.cse.ust.hk/~leichen/courses/mscit6000d/notes/entityresolution.pdf",
-    "https://vldb.org/pvldb/vol3/R18.pdf",
-    "https://arxiv.org/abs/1703.00617"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "site:note.com 照合（同じ会社の判定）の精度を少ない正解例で幅つきで測る方法（再現率は落とした側を抜き取る・重み付きの抜き取り）",
-   "results": [
-    "https://note.com/zenkok/n/n9883e45a6e8b",
-    "https://note.com/vast_elk830/n/nf2777bcd3267",
-    "https://note.com/rd_analytics_hub/n/n5bd93bd7aa33",
-    "https://note.com/tsunobuchi/n/nbd110dd5513a",
-    "https://note.com/kikaben/n/nc457443773b7",
-    "https://note.com/ict_mogishiken/n/n67680cae92c9",
-    "https://note.com/kazu_sales_ai/n/n52b26e655aa7",
-    "https://note.com/tsutomu_runrun/n/nb74f30247487"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 8
-  },
-  {
-   "query": "site:x.com 照合（同じ会社の判定）の精度を少ない正解例で幅つきで測る方法（再現率は落とした側を抜き取る・重み付きの抜き取り）",
-   "results": [
-    "https://x.com/gembashift_jp/status/2115413324007628889",
-    "https://x.com/gembashift_jp/status/2115413322321510663",
-    "https://x.com/ecojojo24/status/2107630025491255662",
-    "https://x.com/ecojojo24/status/2107442936090956140",
-    "https://x.com/ashikari_nb/status/2102238960118542520",
-    "https://x.com/kaikei_ai/status/2080047307937251726",
-    "https://x.com/gembashift_jp/status/2100917816899862634"
+    "https://www.speedtest.net/",
+    "https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/rigorous-testing/",
+    "https://search.google.com/test/rich-results",
+    "https://www.labcorp.com/search",
+    "https://fast.com/",
+    "https://www.speedtest.net/run",
+    "https://www.questdiagnostics.com/healthcare-professionals/test-directory",
+    "https://help.usertesting.com/hc/en-us/articles/11880331320861-Test-search-SEO-and-search-results",
+    "https://testdirectory.questdiagnostics.com/",
+    "https://www.bioreference.com/physicians/resources/test-directory/"
    ],
    "engines": [
     "ddgs:yahoo"
    ],
-   "n_hits": 7
+   "n_hits": 10
+  },
+  {
+   "query": "entity resolution evaluation precision recall confidence interval importance sampling few labels",
+   "results": [
+    "https://en.wikipedia.org/wiki/Entity",
+    "https://www.merriam-webster.com/dictionary/entity",
+    "https://dictionary.cambridge.org/dictionary/english/entity",
+    "https://www.thefreedictionary.com/entity",
+    "https://www.dictionary.com/browse/entity",
+    "https://dictionary.cambridge.org/us/dictionary/english/entity",
+    "https://www.definitions.net/definition/Entity",
+    "https://entitybeauty.com/",
+    "https://corporatefinanceinstitute.com/resources/management/entity/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 照合（同じ会社の判定）の精度を少ない正解例で幅つきで測る方法（再現率は落とした側を抜き取る・重み付きの抜き取り）",
+   "results": [
+    "https://www.instagram.com/reels/",
+    "https://www.instagram.com/",
+    "https://www.instagram.com/alba.baptista/",
+    "https://about.instagram.com/features/direct",
+    "https://help.instagram.com/",
+    "https://about.instagram.com/features/search-and-explore",
+    "https://help.instagram.com/581066165581870",
+    "https://www.instagram.com/robintunney/",
+    "https://www.instagram.com/amaukisumi/",
+    "https://www.instagram.com/bumpbro/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com 照合（同じ会社の判定）の精度を少ない正解例で幅つきで測る方法（再現率は落とした側を抜き取る・重み付きの抜き取り）",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:linkedin.com 照合（同じ会社の判定）の精度を少ない正解例で幅つきで測る方法（再現率は落とした側を抜き取る・重み付きの抜き取り）",
    "results": [
-    "https://www.linkedin.com/posts/harakan_記事掲載経理情報実務解説親子会社間で会計ソフトが異なる際の照合差額の検証-activity-7191370890947747842-0_xL",
-    "https://jp.linkedin.com/learning/g-certificate-cert-prep-mathematics-and-statistics-for-ai/30075066",
-    "https://www.linkedin.com/posts/issei-takahashi-233022172_生成aiが自社の決算の数字を間違えていないかを継続して確かめるための照合テストの-activity-7520742180177498112-L8fK",
-    "https://jp.linkedin.com/pulse/how-reconciliation-automation-saves-time-improves-accuracy-koshai-fclyc?tl=ja",
-    "https://jp.linkedin.com/pulse/maximize-accuracy-reconciliation-automation-solutions-10decoders-eoi6c?tl=ja",
-    "https://jp.linkedin.com/pulse/how-i-revolutionized-bank-reconciliation-ai-from-30-balasubramanian-zrrhc?tl=ja",
-    "https://jp.linkedin.com/posts/yuukimiyake_生成aiによるoffice資料作成で本当に難しいのは生成ではなく検収かもしれません-activity-7509301211054129152-jmkz"
+    "https://eslforums.com/synonyms/",
+    "https://eslforums.com/adverbs-of-frequency/",
+    "https://eslforums.com/good-synonym/",
+    "https://eslforums.com/strong-synonym/",
+    "https://eslforums.com/big-synonym/",
+    "https://eslforums.com/good-luck-synonym/",
+    "https://eslforums.com/but-synonym/",
+    "https://eslforums.com/opportunity-synonym/",
+    "https://eslforums.com/however-synonym/",
+    "https://eslforums.com/nice-synonym/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
-   "n_hits": 7
+   "n_hits": 20
   },
   {
    "query": "site:facebook.com 照合（同じ会社の判定）の精度を少ない正解例で幅つきで測る方法（再現率は落とした側を抜き取る・重み付きの抜き取り）",
    "results": [
-    "https://www.facebook.com/necjapan/posts/1813130145376382/",
-    "https://www.facebook.com/yu.yokoyama.92/videos/在留カードが本物ならどんな仕事でもできるわけではありません外国人採用時は原本の表裏読取アプリ在留資格と仕事内容の照合までを会社の標準手順にしましょう採用担当者向/905155692352114/",
-    "https://www.facebook.com/reel/25863109499964426/",
-    "https://www.facebook.com/MitsubishiElectricFA.JP/posts/課題解決ガイドブック照合機能でラクラク解決変更したプログラムやパラメータの箇所が分からないそんなお悩みはございませんかシーケンサ用のエンジニアリングツール-gx/711581991127674/",
-    "https://www.facebook.com/hisashi.ando.583/photos/確定申告の医療費領収書の山を見るだけでhp削られますそこで仕組み化しました医療費明細をpdfcsvにしてexcelにコピペできるプロンプト作りました筋トレと同じ/25800477036282424/",
-    "https://www.facebook.com/onosokki/posts/faqより指示精度と分解能って何が違うのリニアゲージセンサに関して指示精度と分解能って何が違うのとよく聞かれますこれはリニアゲージセンサに限ったことではなく計測/3805920176152142/",
-    "https://www.facebook.com/smbccard/videos/公式三井住友パーチェシングカード/1349206409750812/"
+    "https://forum.popjustice.com/",
+    "https://www.foodnetwork.com/recipes/emerils-lasagna-3645136",
+    "https://www.foodnetwork.com/shows/a-z",
+    "https://www.foodnetwork.com/recipes/canned-salad-5271198",
+    "https://www.foodnetwork.com/recipes/food-network-kitchen/quick-bread-and-butter-pickles-5458473",
+    "https://www.foodnetwork.com/recipes/katie-lee/pumpkin-protein-waffles-7457396",
+    "https://www.foodnetwork.com/recipes/ina-garten/apple-cake-tatin-recipe-1916306",
+    "https://www.foodnetwork.com/recipes/photos/pulled-pork-recipes",
+    "https://www.foodnetwork.com/recipes/giada-de-laurentiis/pork-milanese-recipe-1916606",
+    "https://www.foodnetwork.com/recipes/food-network-kitchen/apple-fries-6607082"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "ddgs:yahoo"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "照合（同じ会社の判定）の精度を少ない正解例で幅つきで測る方法（再現率は落とした側を抜き取る・重み付きの抜き取り） note 社長",
    "results": [
-    "https://note.com/materialdx/n/na4cc0df7efeb",
-    "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ja",
-    "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
-    "https://note.com/tnishimaki/n/n6e244572e076",
-    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AYCX9vJI4cU7VRv9PbEnsg9RIhWv3if2cUiRUHm7a96RAxOUJ0zjCsua",
-    "https://tech-blog.optim.co.jp/entry/2021/05/31/100000",
-    "https://note.com/trust_dx/n/n2d67406648ed",
-    "https://www.ultralytics.com/ja/blog/accuracy-precision-recall",
-    "https://buildersbox.corp-sansan.com/entry/2019/10/17/110000",
-    "https://note.com/tsunobuchi/n/nbd110dd5513a"
+    "https://nhs-inc.com/jobs",
+    "https://nhs-inc.com/",
+    "https://museum.nhs-inc.com/",
+    "https://nhs-inc.com/jobs/application",
+    "https://nhs-inc.com/info/warranty",
+    "https://nhs-inc.com/info",
+    "https://nhs-inc.com/info/terms-of-use",
+    "https://nhs-inc.com/info/skate-safe",
+    "https://nhs-inc.com/info/patents",
+    "https://nhs-inc.com/info/privacy-policy"
    ],
    "engines": [
     "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 14
+   "n_hits": 17
   },
   {
    "query": "照合（同じ会社の判定）の精度を少ない正解例で幅つきで測る方法（再現率は落とした側を抜き取る・重み付きの抜き取り） X 投稿",
    "results": [
-    "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ja",
-    "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
-    "https://repos.env.go.jp/web/dat/report/r03-01/r03-01_chpt3_Part2.pdf",
-    "https://tech-blog.optim.co.jp/entry/2021/05/31/100000",
-    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AYCX9vIqTUF4rbha1YoZfVvoofCrM-QrSkS3FzNmIJ_zO5UzSwL_8DrQ",
-    "https://note.com/kikaben/n/nc457443773b7",
-    "https://www.cybernet.co.jp/ncs/column_glossary/glossary/recall/",
-    "https://milab.mi-6.co.jp/article/t0017",
-    "https://kentei.ai/blog/archives/1610",
-    "https://qiita.com/anoiro/items/887525b0a1d3c8af462f"
+    "https://www.facebook.com/fb-answers/lost-lands-2027-tickets/",
+    "https://festt.io/en/festivals/lost-lands-2027",
+    "https://seatgeek.com/lost-lands-festival-tickets",
+    "https://froligo.com/festival/lost-lands.html",
+    "https://festdna.com/festival/lost-lands",
+    "https://www.musicfestivalwizard.com/festivals/lost-lands-2027/",
+    "https://www.lostlandsfestival.com/",
+    "https://www.lostlandsfestival.com/on-sale-purchase-tips/",
+    "https://www.startickets.com/lost-lands-festival-tickets",
+    "https://www.ticketdata.com/performer/lost-lands-festival"
    ],
    "engines": [
+    "ddgs:bing",
     "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 15
+   "n_hits": 27
   },
   {
    "query": "entity resolution evaluation precision recall confidence interval importance sampling few labels site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/oluwanifemi-o-abimbola_featureengineering-frauddetection-machinelearning-activity-7518971835745742848-WBie",
-    "https://il.linkedin.com/in/gurevichvladimir",
-    "https://www.linkedin.com/in/samuel30",
-    "https://www.linkedin.com/in/aditeyabaral",
-    "https://www.linkedin.com/in/mayesha-maliha-8b90521b0",
-    "https://www.linkedin.com/in/sada-kakarla",
-    "https://www.linkedin.com/in/wenwen-xie-a175a018",
-    "https://www.linkedin.com/in/prateekchhikara",
-    "https://in.linkedin.com/in/himanshugoel9725",
-    "https://fr.linkedin.com/in/preejababu"
+    "https://en.wikipedia.org/wiki/Entity",
+    "https://www.merriam-webster.com/dictionary/entity",
+    "https://dictionary.cambridge.org/dictionary/english/entity",
+    "https://www.thefreedictionary.com/entity",
+    "https://www.dictionary.com/browse/entity",
+    "https://dictionary.cambridge.org/us/dictionary/english/entity",
+    "https://www.definitions.net/definition/Entity",
+    "https://entitybeauty.com/",
+    "https://corporatefinanceinstitute.com/resources/management/entity/"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 10
+   "n_hits": 9
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 14,
+ "runs": 15,
  "first_researched_at": "2026-11-06T10:17:19.580496+00:00"
 }

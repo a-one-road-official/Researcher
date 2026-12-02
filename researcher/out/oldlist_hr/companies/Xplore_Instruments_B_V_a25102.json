@@ -1,0 +1,394 @@
+{
+ "name": "Xplore Instruments B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜POLYMER_PROCESS_EQUIPMENT｜未接触",
+ "researched_at": "2026-12-02T04:18:48.665141+00:00",
+ "official_url": "https://www.xplore-together.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Fast, reliable and reproducible results",
+    "url": "https://www.xplore-together.com/",
+    "pass": 1
+   },
+   {
+    "quote": "IM 12 Pro Injection Moulder",
+    "url": "https://www.xplore-together.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How Can You Process PVC Successfully on an Xplore Micro-Compounder?",
+    "url": "https://www.xplore-together.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how an efficient polymer compound development workflow can help researchers move from formulation screening to sample production, testing, and scale-up while reducing material use and development time.",
+    "url": "https://www.xplore-together.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Degradation in polymer processing",
+    "url": "https://www.xplore-together.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Polymer degradation during processing can affect viscosity, molecular weight, colour, and performance. Explore its key mechanisms and how controlled micro-compounding helps study and minimise its effects.",
+    "url": "https://www.xplore-together.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Does purchasing one of our instruments make sense? Do you want to check the latest model of our product portfolio? Or get a quotation for a maintenance contract?",
+    "url": "https://www.xplore-together.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Xplore Instruments BV has been at the forefront of polymer innovation since the 1990s. Initially founded as part of DSM Research, we transformed the field of polymer R&D by introducing micro-compounding technology, which revolutionized the process of developing new formulations. This innovation reduced costs and sample sizes while ensuring reliable results.",
+    "url": "https://www.xplore-together.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "At Xplore, we aspire to lead the global field of micro-compounding and downstream instruments for polymer R&D. By blending our deep expertise with customer needs, we provide innovative solutions that drive cost-effective and accelerated material development.",
+    "url": "https://www.xplore-together.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "At Xplore Instruments BV, we envision a world where polymer innovation accelerates global progress and sustainability. Our tools empower R&D teams to create breakthroughs with minimal material and maximum impact, transforming the way polymer formulations are developed.",
+    "url": "https://www.xplore-together.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We are always happy to arrange an online instrument demonstration or connect you with our local distributor.",
+    "url": "https://www.xplore-together.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Xplore Instruments BV has been at the forefront of polymer innovation since the 1990s. Initially founded as part of DSM Research, we transformed the field of polymer R&D by introducing micro-compounding technology, which revolutionized the process of developing new formulations. This innovation reduced costs and sample sizes while ensuring reliable results.",
+    "url": "https://www.xplore-together.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Xplore Instruments B.V. | LinkedIn — Xplore Instruments BV has been at the forefront of polymer innovation since the 1990s. Initially founded as part of DSM Research, we transformed the field of polymer R&D by introducing micro-compounding technology, which revolutionized the process of developing new formulations. This innovation reduced costs and sample sizes while ensuring reliable results. In ",
+    "url": "https://jp.linkedin.com/company/xplore-instruments",
+    "pass": 3
+   },
+   {
+    "quote": "Xplore Instruments B.V. - LinkedIn — At Xplore, innovation, quality ,and a world-class customer experience are at the heart of everything we do. At Xplore Instruments, we envision a world where polymer innovation accelerates global ...",
+    "url": "https://www.linkedin.com/company/xplore-instruments/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Xplore Instruments B.V. - Facebook Xplore Instruments B.V.",
+    "url": "https://www.facebook.com/Xplore-Instruments-BV-326515308041108/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Xplore Instruments B.V. | 领英 - 领英 (中国) Xplore Instruments B.V. | 在领英上有 1,241 位关注者。Xcelerate Your Polymer Innovation | Xplore Instruments BV has been at the forefront of polymer innovation since the 1990s. Initially founded as part of DSM Research, we transformed the field of polymer R&D by introducing micro-compounding technology, which revolutionized the process of developing new formulations. Th",
+    "url": "https://cn.linkedin.com/company/xplore-instruments",
+    "pass": 3
+   },
+   {
+    "quote": "Guralp Ozkoc - CEO & CTO at Xplore Instruments B.V. - LinkedInHome - Xplore Instruments | Guralp Ozkoc - LinkedInXplore Instruments B.V. full company profile on CreditsafeXplore Instruments BV 60040114 - datocapital.nl CEO & CTO at Xplore Instruments B.V. | PhD in Polymer Science and Tech | Professor at Istinye University | · Locatie: Sittard · 500+ connecties op LinkedIn. Bekijk het profiel van G",
+    "url": "https://nl.linkedin.com/in/guralpozkoc",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.xplore-together.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xplore-together.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.rheolabo.jp/product/xplore-instruments/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nano.oxinst.jp/product/xplore-30",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heidelberg-instruments.com/ja/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xylem.com/ja-jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.instrumentx.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rheolabo.jp/product/xplore-instruments/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/xplore",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/xplore-instruments/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.axeco.nl/en/portfolio/xplore",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/customers/indirect-provider-tasks-in-partner-center",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hpe.com/us/en/partners.html",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Xplore-Instruments-BV-326515308041108/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/xplore-instruments",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/guralpozkoc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/xplore-instruments",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Xplore Instruments B.V. 日本 導入",
+   "results": [
+    "https://www.xplore-together.com/",
+    "https://www.rheolabo.jp/product/xplore-instruments/",
+    "https://nano.oxinst.jp/product/xplore-30",
+    "https://www.xplore-together.com/products/",
+    "https://nano.oxinst.jp/products/xplore",
+    "https://www.linkedin.com/posts/xplore-instruments_ipfjapan2026-polymerweek2026-xploreinstruments-activity-7531663201252601856-KRln",
+    "https://www.rheolabo.jp/info/202602_xplore_product/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xplore Instruments B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "https://heidelberg-instruments.com/ja/会社概要/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.xylem.com/ja-jp/",
+    "https://www.intuitive.com/ja-jp/about-us/company/legal/corporate-profile",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.parker.com/jp/ja/home.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xplore Instruments B.V. Japan",
+   "results": [
+    "https://www.xplore-together.com/",
+    "http://www.instrumentx.com/",
+    "https://www.rheolabo.jp/product/xplore-instruments/",
+    "https://www.xplore-together.com/about-us/",
+    "https://jp.linkedin.com/company/xplore-instruments",
+    "https://www.linkedin.com/posts/xplore-instruments_ipfjapan2026-polymerweek2026-xploreinstruments-activity-7531663201252601856-KRln",
+    "https://www.antpedia.com/corp/1844/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xplore Instruments B.V. manufacturing customer case study",
+   "results": [
+    "https://www.xplore-together.com/",
+    "https://www.casestudies.com/customer/xplore",
+    "https://www.linkedin.com/company/xplore-instruments/",
+    "https://www.axeco.nl/en/portfolio/xplore",
+    "https://www.xplore-technology.com/en",
+    "https://www.elastocon.se/en/xplore",
+    "https://www.xplore-together.com/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xplore Instruments B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://learn.microsoft.com/en-us/partner-center/customers/indirect-provider-tasks-in-partner-center",
+    "https://www.hpe.com/us/en/partners.html",
+    "https://partner.microsoft.com/en-us/surface",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.exagrid.com/reseller-partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xplore Instruments B.V. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Xplore Instruments B.V.",
+   "results": [
+    "https://note.com/satellite_tombo/n/ne6fb0e6a1c34",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/thomasnano/n/nf976333576bb",
+    "https://note.com/dx_ai_tools/n/nc61c836d8253",
+    "https://note.com/math_translator/n/n5d2600a29405",
+    "https://note.com/modern_ferret431/n/nf58eee214a52"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Xplore Instruments B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Xplore Instruments B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Xplore Instruments B.V.",
+   "results": [
+    "https://www.facebook.com/Xplore-Instruments-BV-326515308041108/",
+    "https://www.facebook.com/Xplore-Instruments-BV-1203349473155546/",
+    "https://www.facebook.com/VMCSelect/posts/xplore-instruments-bv-is-een-sterk-groeiend-bedrijf-dat-precisie-instrumenten-zo/2842475415786980/",
+    "https://www.facebook.com/groups/682194828523704/posts/2614755818600919/",
+    "https://www.facebook.com/XploreGroup.be/",
+    "https://www.facebook.com/xplor3/",
+    "https://www.facebook.com/vxplore/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xplore Instruments B.V. note 社長",
+   "results": [
+    "https://www.xplore-together.com/",
+    "https://www.xplore-together.com/reference/simon-hermans-cco/",
+    "https://cn.linkedin.com/company/xplore-instruments",
+    "https://nl.linkedin.com/in/guralpozkoc",
+    "https://www.linkedin.com/posts/guralpozkoc_xplore-instruments-activity-7008120417143914496-sG4P",
+    "https://www.creditsafe.com/business-index/en-gb/company/xplore-instruments-bv-nl03644568",
+    "https://www.datocapital.nl/companies/Xplore-Instruments-Bv.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xplore Instruments B.V. X 投稿",
+   "results": [
+    "https://www.xplore-together.com/",
+    "https://www.xplore-together.com/products/micro-compounders/mc-15-ht/",
+    "http://www.instrumentx.com/",
+    "https://cn.linkedin.com/company/xplore-instruments",
+    "https://www.290171.com/",
+    "https://www.xplore.com/",
+    "https://www.nanoscience.com/press-releases/nanoscience-xplore-instruments-announce-strategic-partnership-for-distribution-of-polymer-micro-compounding-equipment/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

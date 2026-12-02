@@ -8,8 +8,126 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-11-11T04:04:51.453247+00:00",
+ "researched_at": "2026-12-02T04:13:57.264190+00:00",
  "evidence": {
+  "突き合わせ・推定": [
+   {
+    "quote": "alternative hypotheses, explanations or estimates need to be weighed. Essentially, it helps users",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Structured Analytic Techniques for CTI Guide: Reducing Bias in Threat Assessments",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "logs are missing, retention is short and telemetry is biased towards what the organisation already monitors.",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The biases that show up most often in cyber assessments, and the technique that counters each:",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "increased objectivity and reduced bias.",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "to help mitigate the adverse impact on analysis of one's cognitive limitations and pitfalls. 7",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "JSAT can thus help to avoid cognitive limitations, pitfalls, and groupthink as the structure guides",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "limitations, analytic pitfalls and mindset problems.16 As of 2011, the intelligence community had at",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "intuition, JSATs employ a systematic method that mitigates cognitive biases by rendering the",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "distances intuitive reasoning and its accompanying pitfalls.46",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "4. Lastly, mental models or cognitive biases must be identified and addressed early on.",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "cognitive limitations or pitfalls. Below are eight categories, or families, of techniques developed",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "events or indicators can be a pitfall in analysis. In the context of lacking or ambiguous",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "pitfalls later on in the process.63 In addition, the indicated time and training required will decrease",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "assumptions and biases, as well as to generate new ideas to adapt plans with new information",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "effects of human cognitive limitations and analytic pitfalls 108, techniques can range from simple to",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Structured Analytic Techniques to Mitigate Cognitive Bias.",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "through_the_Use_of_Structured_Analytic_Techniques_to_Mitigate_Cognitive_Bias",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ACAPS. (2016). Cognitive Biases. Assessment Capacities Project.",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
   "手順・やり方": [
    {
     "quote": "Analysis of Competing Hypotheses step by step",
@@ -351,176 +469,133 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "Structured Analytic Techniques for CTI Guide: Reducing Bias in Threat Assessments",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "logs are missing, retention is short and telemetry is biased towards what the organisation already monitors.",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The biases that show up most often in cyber assessments, and the technique that counters each:",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "increased objectivity and reduced bias.",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "to help mitigate the adverse impact on analysis of one's cognitive limitations and pitfalls. 7",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "JSAT can thus help to avoid cognitive limitations, pitfalls, and groupthink as the structure guides",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "limitations, analytic pitfalls and mindset problems.16 As of 2011, the intelligence community had at",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "intuition, JSATs employ a systematic method that mitigates cognitive biases by rendering the",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "distances intuitive reasoning and its accompanying pitfalls.46",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "4. Lastly, mental models or cognitive biases must be identified and addressed early on.",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "cognitive limitations or pitfalls. Below are eight categories, or families, of techniques developed",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "events or indicators can be a pitfall in analysis. In the context of lacking or ambiguous",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "pitfalls later on in the process.63 In addition, the indicated time and training required will decrease",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "assumptions and biases, as well as to generate new ideas to adapt plans with new information",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "effects of human cognitive limitations and analytic pitfalls 108, techniques can range from simple to",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Structured Analytic Techniques to Mitigate Cognitive Bias.",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "through_the_Use_of_Structured_Analytic_Techniques_to_Mitigate_Cognitive_Bias",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ACAPS. (2016). Cognitive Biases. Assessment Capacities Project.",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "alternative hypotheses, explanations or estimates need to be weighed. Essentially, it helps users",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://nvs.nikkei.co.jp/research/20251014-column/",
+    "url": "https://proxia-hd.com/dictionary/structured-analysis/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_analysis/",
+    "url": "https://www.rde.ac/journal/view.php?doi=10.5395/rde.2010.35.2.126",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rs.usaco.co.jp/column/qualitative-research/structured-vs-unstructured-qualitative-data-understanding-the-differences.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.morihamada.com/ja/insights/newsletters/o66093",
+    "url": "https://ximix.niandc.co.jp/column/structured-and-unstructured-data-analysis",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://mazrica.com/product/businesslab/management/sales-strategy-frameworks/",
+    "url": "https://www.missiondrivenbrand.jp/entry/thinking__Structured",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.dm-insight.jp/column/market-opportunity/",
+    "url": "https://trexlabel.com/ja/glossary/516/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://bbank.jp/blog/president/3c-analysis/",
+    "url": "https://synq-ps.co.jp/useful/blog-offer-structured-markup/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://shindancloud.com/trend/835",
+    "url": "https://biz.kddi.com/content/column/smartwork/what-is-data-analysis/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.shanon.co.jp/blog/entry/market_analysis/",
+    "url": "https://www.g-f-consulting.com/problem-structuring-genba-kaizen/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ninout.ai/blog/posts/%E5%B8%82%E5%A0%B4%E8%AA%BF%E6%9F%BB%E3%81%AE%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95%EF%BD%9C%E5%AE%9A%E9%87%8F%E3%83%BB%E5%AE%9A%E6%80%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%88%86%E6%9E%90%E3%81%97/",
+    "url": "https://www.microsoft.com/en-us/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "url": "https://www.microsoft.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://account.microsoft.com/account",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.biblegateway.com/passage/?search=Mark+12:28-34&version=NIV",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.biblegateway.com/passage/?search=Mark+12:28-34&version=NLT",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://classic.biblegateway.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.biblegateway.com/passage/?search=Mark+12:28-44,Matthew+22:34-23:39,Luke+20:41-21:4&version=NIV",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.biblegateway.com/passage/?search=mark+12:28-31&version=ESV",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.biblegateway.com/passage/?search=Mark+12:28-34,Luke+10:25-28&version=ESV",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indo18.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dicrotin.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://id.xhamster.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tiava.com/blocked-us-virginia/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://edd.ca.gov/en/Disability/integration-coordination",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231eb.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -530,9 +605,9 @@
     "method": "http"
    },
    {
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "status": "ok",
-    "method": "pdf"
+    "url": "https://themindcollection.com/structured-analytic-techniques/",
+    "status": "http_403",
+    "method": "http"
    },
    {
     "url": "https://nhimg.org/structured-analytic-techniques-guide",
@@ -540,14 +615,14 @@
     "method": "http"
    },
    {
-    "url": "https://warnerchad.medium.com/structured-analytic-techniques-in-cti-e66f9b8dddb4",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://themindcollection.com/structured-analytic-techniques/",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://cmn-cdn-001.sagepub.com/books/titles/242321/att_sb1_123769.pdf",
+    "status": "ok",
+    "method": "pdf"
    }
   ]
  },
@@ -555,224 +630,254 @@
   {
    "query": "構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説） site:note.com",
    "results": [
-    "https://nvs.nikkei.co.jp/research/20251014-column/",
-    "https://www.asmarq.co.jp/column/column-cat/how_to/market_analysis/",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://mazrica.com/product/businesslab/management/sales-strategy-frameworks/",
-    "https://www.dm-insight.jp/column/market-opportunity/",
-    "https://bbank.jp/blog/president/3c-analysis/",
-    "https://www.shanon.co.jp/blog/entry/market_analysis/",
-    "https://shindancloud.com/trend/835",
-    "https://www.ninout.ai/blog/posts/%E5%B8%82%E5%A0%B4%E8%AA%BF%E6%9F%BB%E3%81%AE%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95%EF%BD%9C%E5%AE%9A%E9%87%8F%E3%83%BB%E5%AE%9A%E6%80%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%88%86%E6%9E%90%E3%81%97/",
-    "https://note.com/everprogress/n/n28fc53b2c5cc"
+    "https://proxia-hd.com/dictionary/structured-analysis/",
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://rs.usaco.co.jp/column/qualitative-research/structured-vs-unstructured-qualitative-data-understanding-the-differences.html",
+    "https://ximix.niandc.co.jp/column/structured-and-unstructured-data-analysis",
+    "https://www.missiondrivenbrand.jp/entry/thinking__Structured",
+    "https://trexlabel.com/ja/glossary/516/",
+    "https://synq-ps.co.jp/useful/blog-offer-structured-markup/",
+    "https://biz.kddi.com/content/column/smartwork/what-is-data-analysis/",
+    "https://www.g-f-consulting.com/problem-structuring-genba-kaizen/",
+    "https://247sports.com/college/oklahoma/"
    ],
    "engines": [
+    "ddgs:bing",
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 25
   },
   {
    "query": "構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説） note",
    "results": [
-    "https://nvs.nikkei.co.jp/research/20251014-column/",
-    "https://www.asmarq.co.jp/column/column-cat/how_to/market_analysis/",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://mazrica.com/product/businesslab/management/sales-strategy-frameworks/",
-    "https://www.dm-insight.jp/column/market-opportunity/",
-    "https://shindancloud.com/trend/835",
-    "https://bbank.jp/blog/president/3c-analysis/",
-    "https://www.shanon.co.jp/blog/entry/market_analysis/",
-    "https://www.ninout.ai/blog/posts/%E5%B8%82%E5%A0%B4%E8%AA%BF%E6%9F%BB%E3%81%AE%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95%EF%BD%9C%E5%AE%9A%E9%87%8F%E3%83%BB%E5%AE%9A%E6%80%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%88%86%E6%9E%90%E3%81%97/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説） やり方",
-   "results": [
-    "https://nvs.nikkei.co.jp/research/20251014-column/",
-    "https://www.asmarq.co.jp/column/column-cat/how_to/market_analysis/",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://mazrica.com/product/businesslab/management/sales-strategy-frameworks/",
-    "https://www.dm-insight.jp/column/market-opportunity/",
-    "https://shindancloud.com/trend/835",
-    "https://bbank.jp/blog/president/3c-analysis/",
-    "https://www.shanon.co.jp/blog/entry/market_analysis/",
-    "https://www.ninout.ai/blog/posts/%E5%B8%82%E5%A0%B4%E8%AA%BF%E6%9F%BB%E3%81%AE%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95%EF%BD%9C%E5%AE%9A%E9%87%8F%E3%83%BB%E5%AE%9A%E6%80%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%88%86%E6%9E%90%E3%81%97/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説） 事例",
-   "results": [
-    "https://nvs.nikkei.co.jp/research/20251014-column/",
-    "https://www.asmarq.co.jp/column/column-cat/how_to/market_analysis/",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://mazrica.com/product/businesslab/management/sales-strategy-frameworks/",
-    "https://www.dm-insight.jp/column/market-opportunity/",
-    "https://shindancloud.com/trend/835",
-    "https://bbank.jp/blog/president/3c-analysis/",
-    "https://www.shanon.co.jp/blog/entry/market_analysis/",
-    "https://www.ninout.ai/blog/posts/%E5%B8%82%E5%A0%B4%E8%AA%BF%E6%9F%BB%E3%81%AE%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95%EF%BD%9C%E5%AE%9A%E9%87%8F%E3%83%BB%E5%AE%9A%E6%80%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%88%86%E6%9E%90%E3%81%97/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "structured analytic techniques business research key assumptions check quality of information check devil's advocacy practitioner",
-   "results": [
-    "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
-    "https://quizlet.com/study-guides/structured-analytic-techniques-in-intelligence-analysis-meth-2aa71e5d-3003-46b5-90b6-b69be2b50de7",
-    "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "https://nhimg.org/structured-analytic-techniques-guide",
-    "https://warnerchad.medium.com/structured-analytic-techniques-in-cti-e66f9b8dddb4",
-    "https://themindcollection.com/structured-analytic-techniques/",
-    "https://www.sojubear.dev/blog/a-field-guide-to-structured-analytic-techniques",
-    "https://www.youtube.com/watch?v=IAHjwop8BE0",
-    "https://www.scribd.com/document/554459164/Structured-Analytic-Techniques-for-Intelligence-Analysis-by-Richards-and-Randolph",
-    "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "site:note.com 構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説）",
-   "results": [
-    "https://note.com/tatsuya_sabato/n/ne6231483ebc7",
-    "https://note.com/zum_ism/n/n7f78eeb21871",
-    "https://note.com/loyal_ivy9071/n/n0b50824d612c",
-    "https://note.com/ichi_twnovel/n/n53b5aa039a0c",
-    "https://note.com/small_innovation/n/nb80757a0a75b",
-    "https://note.com/loyal_ivy9071/n/ndc1fe571ae59",
-    "https://note.com/loyal_ivy9071/n/nf5e9824eb19a",
-    "https://note.com/loyal_ivy9071/n/nf5227f7a4b5c",
-    "https://note.com/platypus2000jp/n/ne3a95ffaa0a2",
-    "https://note.com/platypus2000jp/n/nfce7ab9ebca1"
+    "https://proxia-hd.com/dictionary/structured-analysis/",
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://rs.usaco.co.jp/column/qualitative-research/structured-vs-unstructured-qualitative-data-understanding-the-differences.html",
+    "https://ximix.niandc.co.jp/column/structured-and-unstructured-data-analysis",
+    "https://www.missiondrivenbrand.jp/entry/thinking__Structured",
+    "https://trexlabel.com/ja/glossary/516/",
+    "https://synq-ps.co.jp/useful/blog-offer-structured-markup/",
+    "https://biz.kddi.com/content/column/smartwork/what-is-data-analysis/",
+    "https://www.g-f-consulting.com/problem-structuring-genba-kaizen/",
+    "https://www.microsoft.com/en-us/"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 19
+  },
+  {
+   "query": "構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説） やり方",
+   "results": [
+    "https://proxia-hd.com/dictionary/structured-analysis/",
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://rs.usaco.co.jp/column/qualitative-research/structured-vs-unstructured-qualitative-data-understanding-the-differences.html",
+    "https://ximix.niandc.co.jp/column/structured-and-unstructured-data-analysis",
+    "https://www.missiondrivenbrand.jp/entry/thinking__Structured",
+    "https://trexlabel.com/ja/glossary/516/",
+    "https://synq-ps.co.jp/useful/blog-offer-structured-markup/",
+    "https://biz.kddi.com/content/column/smartwork/what-is-data-analysis/",
+    "https://www.g-f-consulting.com/problem-structuring-genba-kaizen/",
+    "https://www.biblegateway.com/passage/?search=Mark+12:28-34&version=NIV"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 28
+  },
+  {
+   "query": "構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説） 事例",
+   "results": [
+    "https://proxia-hd.com/dictionary/structured-analysis/",
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://rs.usaco.co.jp/column/qualitative-research/structured-vs-unstructured-qualitative-data-understanding-the-differences.html",
+    "https://ximix.niandc.co.jp/column/structured-and-unstructured-data-analysis",
+    "https://www.missiondrivenbrand.jp/entry/thinking__Structured",
+    "https://trexlabel.com/ja/glossary/516/",
+    "https://synq-ps.co.jp/useful/blog-offer-structured-markup/",
+    "https://biz.kddi.com/content/column/smartwork/what-is-data-analysis/",
+    "https://www.g-f-consulting.com/problem-structuring-genba-kaizen/",
+    "https://www.indo18.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 23
+  },
+  {
+   "query": "structured analytic techniques business research key assumptions check quality of information check devil's advocacy practitioner",
+   "results": [
+    "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "https://quizlet.com/study-guides/structured-analytic-techniques-in-intelligence-analysis-meth-2aa71e5d-3003-46b5-90b6-b69be2b50de7",
+    "https://themindcollection.com/structured-analytic-techniques/",
+    "https://nhimg.org/structured-analytic-techniques-guide",
+    "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "https://cmn-cdn-001.sagepub.com/books/titles/242321/att_sb1_123769.pdf",
+    "https://warnerchad.medium.com/structured-analytic-techniques-in-cti-e66f9b8dddb4",
+    "https://www.studocu.com/en-us/document/university-at-albany/technical-foundations-of-cyber/tradecraft-primer-structured-analytic-techniques-for-intelligence-analysis/152917642",
+    "https://osintverse.com/resources/ebooks/tradecraft-primer",
+    "https://structured.app/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:note.com 構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説）",
+   "results": [
+    "https://note.com/zum_ism/n/n7f78eeb21871",
+    "https://note.com/ichi_twnovel/n/n53b5aa039a0c",
+    "https://note.com/loyal_ivy9071/n/n3318a2c62e33",
+    "https://note.com/352_shokando/n/n6e6b30daa953",
+    "https://note.com/loyal_ivy9071/n/ndc1fe571ae59",
+    "https://note.com/loyal_ivy9071/n/n0b50824d612c",
+    "https://note.com/tatsuya_sabato/n/ne6231483ebc7",
+    "https://note.com/small_innovation/n/nb80757a0a75b",
+    "https://note.com/platypus2000jp/n/ne3a95ffaa0a2",
+    "https://note.com/loyal_ivy9071/n/nf5227f7a4b5c"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 33
   },
   {
    "query": "site:x.com 構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説）",
    "results": [
-    "https://x.com/company_hack",
-    "https://x.com/yuhikimura_lab/status/2067759265054679390",
-    "https://x.com/centeredcojp/status/2064637312127115275",
-    "https://x.com/sa_hiraoka/status/2036950758671999155",
-    "https://x.com/kawai_design/status/2117753692384276826",
-    "https://x.com/HinjakuGunsou/status/2062342207865229632",
-    "https://x.com/ClaudeCode_UT/status/2057423681018794392"
+    "https://x.com/KagawaTomo/status/2127337291266060705",
+    "https://x.com/1747PPP",
+    "https://x.com/KJYEr8bhimDcUGu",
+    "https://x.com/TOW_group_union",
+    "https://x.com/37quaidorsay",
+    "https://x.com/fx_de_entaro",
+    "https://images.google.com/",
+    "https://images.google.com/preferences?hl=en",
+    "https://images.google.com/advanced_image_search",
+    "https://images.google.com/m"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 26
   },
   {
    "query": "site:linkedin.com 構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説）",
    "results": [
-    "https://jp.linkedin.com/pulse/structured-analytic-techniques-sats-explanation-relevance-shawn-riley-fglec?tl=ja",
-    "https://jp.linkedin.com/pulse/lesson-3-market-research-techniques-kalbhor-mba-csm-cspo-pmp-9u0ef?tl=ja",
-    "https://jp.linkedin.com/pulse/applying-structured-analysis-drive-enterprise-korede-oluwamola?tl=ja",
-    "https://jp.linkedin.com/pulse/overview-need-convergence-unstructured-structured-data-trevor-horwitz?tl=ja",
-    "https://jp.linkedin.com/pulse/research-consultation-strategic-business-growth-2026-jxzne?tl=ja",
-    "https://jp.linkedin.com/pulse/what-business-research-methods-comprehensive-guide-primary-gxeqf?tl=ja",
-    "https://jp.linkedin.com/pulse/here-what-i-learned-from-google-data-analysis-6-steps-lopes-carvalho-tnzdf?tl=ja"
+    "https://help.barnesandnoble.com/hc/en-us/articles/5353676928795-Sell-DVDs-on-bn-com",
+    "https://help.barnesandnoble.com/hc/en-us/articles/5472790283675-Find-Local-Barnes-Noble-Events-and-Readings",
+    "https://help.barnesandnoble.com/hc/en-us",
+    "https://help.barnesandnoble.com/hc/en-us/articles/12159656576539-About-Rewards-Membership",
+    "https://help.barnesandnoble.com/hc/en-us/articles/5354016607515-About-Author-Events",
+    "https://help.barnesandnoble.com/hc/en-us/categories/4520846706075-Store-Pickup",
+    "https://help.barnesandnoble.com/hc/en-us/sections/5350407620507-Publisher-Author",
+    "https://help.barnesandnoble.com/hc/en-us/articles/5327261059099-Accepted-Payment-Methods",
+    "https://help.barnesandnoble.com/hc/en-us/articles/5380208360987-Trouble-Accessing-eBooks-Refresh-Your-Library",
+    "https://help.barnesandnoble.com/hc/en-us/articles/5324799233819-Listening-to-B-N-Audiobooks"
    ],
    "engines": [
+    "ddgs:google",
     "ddgs:yahoo"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com 構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説）",
    "results": [
-    "https://www.facebook.com/kasumi26/",
-    "https://www.facebook.com/okinawashindan/photos/フレームワーク研究会の記事が公開されました会員の新里さんの記事が公開されましたaiは情報量じゃなく文脈の構造で答えが変わる3c分析をプロンプトの型として使う発想/1470702101526903/",
-    "https://www.facebook.com/Sumikawa.Brewery.Limited/posts/明日から出張の前に調べ物をしていた齋藤です-国税の資料にいろんなお酒の定義が載っているのですがこの中で発泡酒の定義を見るとホップまたは苦味料を原料の一部とした酒/1708039131329837/",
-    "https://www.facebook.com/tokyo.smeca.johtoh/posts/2023430城東地区5区の産業構造等の概要について更新城東地区5区の産業構造等の概要についての第5版を作成しました今回第5版を作成するにあたるメンバー間で議論/704157815048103/",
-    "https://www.facebook.com/nitsjapan/videos/講義動画校内研修シリーズの紹介その１講義動画校内研修シリーズhttpwwwnitsgojpmaterialsintramuralは各学校で実施する校内研修を60/1513689192015562/",
-    "https://www.facebook.com/KPMG.JP/posts/小売企業の顧客データとデジタル技術を活用したマーケティング手法であるリテールメディアはデータアナリティクスの進展にともないさらに進化したメディアに変容しつつあり/1136450045168858/",
-    "https://www.facebook.com/casterjp/videos/昭和平成的なノリはai時代にも通用するのでしょうか株式会社キャスター代表の中川祥太はaiを前提にした新しい企業がこれまでの経済界のルールやセオリーとは関係なく攻/28306503599043204/"
+    "https://en.wikipedia.org/wiki/Soundtrap",
+    "https://support.soundtrap.com/hc/en-us",
+    "https://www.soundtrap.com/login",
+    "https://www.soundtrap.com/musicmakers",
+    "https://schools.soundtrap.com/edu/",
+    "https://blog.soundtrap.com/create-a-song-with-soundtrap/",
+    "https://blog.soundtrap.com/new-soundtrap/",
+    "https://support.soundtrap.com/hc/en-us/articles/36832868861714-How-to-Download-and-Use-the-Soundtrap-Desktop-App-for-Windows",
+    "https://edu.soundtrap.com/",
+    "https://edu.soundtrap.com/teacher-resources/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
-   "n_hits": 7
+   "n_hits": 20
   },
   {
    "query": "構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説） note 社長",
    "results": [
-    "https://nvs.nikkei.co.jp/research/20251014-column/",
-    "https://www.asmarq.co.jp/column/column-cat/how_to/market_analysis/",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://mazrica.com/product/businesslab/management/sales-strategy-frameworks/",
-    "https://www.dm-insight.jp/column/market-opportunity/",
-    "https://shindancloud.com/trend/835",
-    "https://bbank.jp/blog/president/3c-analysis/",
-    "https://www.shanon.co.jp/blog/entry/market_analysis/",
-    "https://www.ninout.ai/blog/posts/%E5%B8%82%E5%A0%B4%E8%AA%BF%E6%9F%BB%E3%81%AE%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95%EF%BD%9C%E5%AE%9A%E9%87%8F%E3%83%BB%E5%AE%9A%E6%80%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%88%86%E6%9E%90%E3%81%97/"
+    "https://proxia-hd.com/dictionary/structured-analysis/",
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://rs.usaco.co.jp/column/qualitative-research/structured-vs-unstructured-qualitative-data-understanding-the-differences.html",
+    "https://ximix.niandc.co.jp/column/structured-and-unstructured-data-analysis",
+    "https://www.missiondrivenbrand.jp/entry/thinking__Structured",
+    "https://trexlabel.com/ja/glossary/516/",
+    "https://synq-ps.co.jp/useful/blog-offer-structured-markup/",
+    "https://biz.kddi.com/content/column/smartwork/what-is-data-analysis/",
+    "https://www.g-f-consulting.com/problem-structuring-genba-kaizen/",
+    "https://en.wikipedia.org/wiki/Maryland_Terrapins"
    ],
    "engines": [
+    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 26
   },
   {
    "query": "構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説） X 投稿",
    "results": [
-    "https://nvs.nikkei.co.jp/research/20251014-column/",
-    "https://www.asmarq.co.jp/column/column-cat/how_to/market_analysis/",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://mazrica.com/product/businesslab/management/sales-strategy-frameworks/",
-    "https://www.dm-insight.jp/column/market-opportunity/",
-    "https://shindancloud.com/trend/835",
-    "https://bbank.jp/blog/president/3c-analysis/",
-    "https://www.shanon.co.jp/blog/entry/market_analysis/",
-    "https://www.ninout.ai/blog/posts/%E5%B8%82%E5%A0%B4%E8%AA%BF%E6%9F%BB%E3%81%AE%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95%EF%BD%9C%E5%AE%9A%E9%87%8F%E3%83%BB%E5%AE%9A%E6%80%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%88%86%E6%9E%90%E3%81%97/"
+    "https://proxia-hd.com/dictionary/structured-analysis/",
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://rs.usaco.co.jp/column/qualitative-research/structured-vs-unstructured-qualitative-data-understanding-the-differences.html",
+    "https://ximix.niandc.co.jp/column/structured-and-unstructured-data-analysis",
+    "https://www.missiondrivenbrand.jp/entry/thinking__Structured",
+    "https://synq-ps.co.jp/useful/blog-offer-structured-markup/",
+    "https://trexlabel.com/ja/glossary/516/",
+    "https://biz.kddi.com/content/column/smartwork/what-is-data-analysis/",
+    "https://www.g-f-consulting.com/problem-structuring-genba-kaizen/",
+    "https://www.zhihu.com/question/21919264/answers/updated"
    ],
    "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 29
   },
   {
    "query": "structured analytic techniques business research key assumptions check quality of information check devil's advocacy practitioner site:linkedin.com",
    "results": [
-    "https://sg.linkedin.com/in/aleena-ahmad-",
-    "https://uk.linkedin.com/in/adelaideau",
-    "https://www.linkedin.com/in/andrii-babii-82a36a11",
+    "https://www.linkedin.com/in/simin-li-63847553",
+    "https://www.linkedin.com/in/sarah-wozniak",
+    "https://ca.linkedin.com/in/louis-t-6233501b8",
+    "https://in.linkedin.com/in/bismaatrunkwala-4-risk-intelligence",
+    "https://www.linkedin.com/in/carriepitzulo",
     "https://www.linkedin.com/in/korede-oluwamola",
-    "https://www.linkedin.com/in/gabriellepperry",
-    "https://www.linkedin.com/in/rachitsrivastavaa",
-    "https://www.linkedin.com/in/kimberly-chen-b94241169",
-    "https://www.linkedin.com/in/sophia-terenik",
-    "https://uk.linkedin.com/in/lillyevans",
-    "https://www.linkedin.com/in/kumar-singaram-22ba0a141"
+    "https://cn.linkedin.com/in/shuo-xu-osu",
+    "https://www.linkedin.com/in/angel-tsai-hsuan-chung-b78246111",
+    "https://www.linkedin.com/in/simryn-chiniwalla",
+    "https://www.linkedin.com/in/hilary-jewhurst"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 20
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 4,
+ "runs": 5,
  "first_researched_at": "2026-11-08T16:00:50.707508+00:00"
 }

@@ -8,158 +8,90 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-11-11T05:09:12.628292+00:00",
+ "researched_at": "2026-12-02T04:15:28.451039+00:00",
  "evidence": {
-  "失敗・落とし穴": [
+  "実例": [
    {
-    "quote": "\\text{史料批判} = \\text{データ来歴の確認} + \\text{誤差モデルの推定} + \\text{バイアスの評価} + \\text{独立データによる検証}",
+    "quote": "後半では、今井登志喜『歴史学研究法』が方法的作業の実例として取り上げた天文17年（1548年）の塩尻峠の合戦を素材に、実際に数値を動かした感度分析の試行を紹介する[1]",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "これは測定精度・バイアス・モデルの妥当性の評価に対応する",
+    "quote": "9. 実例：塩尻峠の合戦",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "さらに、書き手のバイアスは除去すべきノイズであると同時に、史料を生み出した社会についての信号でもある",
+    "quote": "以上の枠組みを、具体的な史料批判の古典的な実例に当ててみよう",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "第三に共通の制度的バイアス（別々に観察したが、同じ宣伝方針・検閲・報告様式に従った）",
+    "quote": "本稿では、この事例の条件付き確率を経験的に推定できる校正データを用意していない",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "写本の系統関係を、共有される誤り（共通の書き間違い）を手がかりに樹形図（ステンマ）として復元するラハマン法は、系統推定のアルゴリズムそのものだった",
+    "quote": "前節の独立性の原理が、この事例では結論の反転として現れる",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "そしてこの問題は、生物の系統推定と、誤りを伴う複製から系統を推定するという点でよく似ている",
+    "quote": "後者を扱うには、内応がなければ戦闘結果が変わったか、内応が敗北確率をどれだけ上げたかという反実仮想の評価、たとえば",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "遺伝子は誤りを伴う複製によって伝わり、その変異から系統樹を復元できる",
+    "quote": "[7] Adrian C. Barbrook, Christopher J. Howe, Norman Blake and Peter Robinson, \"The phylogeny of The Canterbury Tales\", Nature, vol. 394, 1998, p. 839. 進化生物学の系統解析手法を『カンタベリー物語』中「バースの女房の序」の15世紀写本58点に適用し、分岐ネットワーク（split decomposition）による解析結果を示した",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "写本も筆写者による誤りを伴う複製によって伝わる",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "quote": "この結果、モデルにとって重要な変数は、対象クラスターを説明する通説と違和感はなく機械学習モデ",
+    "url": "https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-21K19998/21K19998seika.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "これは、撃墜されずに帰還した機体の被弾箇所だけを見て装甲を決めてはいけない、という生存者バイアスの問題と同じ形をしている",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "quote": "それぞれのシミュレーション結果最終世代の遺構情報を実際",
+    "url": "https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-21K19998/21K19998seika.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "われわれは原理的に「生き残った史料」に条件づけて推論しており、保存機構が史料内容にも依存するなら、この条件付けは見かけ上の相関やバイアスを生む",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "quote": "の 9期遺構データと比較した結果、設定値 2が要素が一致する件数は多い結果となった",
+    "url": "https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-21K19998/21K19998seika.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "別の日付、複数の戦闘、文書同定の誤りといった可能性を含む仮説空間全体についての確率ではない",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "quote": "実験結果の比較のため、二種類のア",
+    "url": "https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-21K19998/21K19998seika.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "今井の言う感状の「絶対的」証拠力は、ベイズ的には強すぎる表現で、年月日の書き誤りや文書同定の誤りの確率を論理的にゼロにはできない以上、「大きいが有限なベイズ因子」に置き換えるのが適切である",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "quote": "この結果は、対象クラスター",
+    "url": "https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-21K19998/21K19998seika.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "ここで「実効」ベイズ因子には、文書の真正性、「不起合体」の語義解釈、その陣が小笠原方のどの範囲を指すか、作成者の情報アクセス、写本上の誤りの可能性がすべて畳み込まれている",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "quote": "この結果、モデルにとって重要な変数は、対象クラスターを説明する通説と違和感はなく機械学習モデルの有用性が示唆された",
+    "url": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-21K19998/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "しかし第5節で区別した第三の依存型、共通の制度的・社会的バイアスがここで効いてくる",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "両家記が互いを写していなくても、名門主家の敗北を指揮の失敗ではなく家臣の裏切りで説明する、という",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "＞注意：年号だけを置き換え、月日をそのままにしておくことが間違い",
-    "url": "https://www.nijl.ac.jp/pages/cijproject/sougoushomotsu.web/text/nichibun_13_cryns.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "• ビネガーシンドロームでダメになってしまうことも",
+    "quote": "のリポジトリに掲載して公開する事例が増えて",
     "url": "https://ocw.u-tokyo.ac.jp/lecture_files/11407/3/notes/ja/03nagasaki20180423_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "SNS・note（note・本文）": [
-   {
-    "quote": "理系にも分かる史料批判――ベイズ推論と情報生成モデルによる再構成｜Reading Monkey",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "理系にも分かる史料批判――ベイズ推論と情報生成モデルによる再構成",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "史料批判と聞くと、古文書の真贋を見抜く職人芸や、歴史家が文書を疑ってかかる態度を思い浮かべるかもしれない。しかし史料批判の本質は、疑うことそのものではない。史料を",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "として扱い、そのデータの生成・伝達・保存の全過程を推論の対象に含めることである。",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "\\text{史料批判} = \\text{データ来歴の確認} + \\text{誤差モデルの推定} + \\text{バイアスの評価} + \\text{独立データによる検証}",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これは計測の世界で、センサーの表示値をそのまま真値とせず、校正・測定環境・ノイズ・サンプリング・データ処理・測定者の選択を確認する作業と、似た構造をもつ。本稿では、19世紀以来の古典的史料批判の骨格を確認したうえで、それがベイズ推論・グラフィカルモデル・欠損データ理論といった現代の統計的道具立てでどこまで形式化できるか、そして形式化の限界はどこにあるかを論じる。後半では、今井登志喜『歴史学研究法』が方法的作業の実例として取り上げた天文17年（1548年）の塩尻峠の合戦を素材に、実際に数値を動かした感度分析の試行を紹介する[1]。",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "本稿に登場する数値は、史実についての客観的確率でも専門家の合意でもない。前提を明示し、前提を動かしたときに結論がどれだけ動くかを見るための、感度分析用の仮定値である。ベイズ的史料批判の価値は、歴史的真実を機械的に算出できることにあるのではない。どの結論が、どの仮定に依存しているかを可視化できることにある。",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "1. 史料は「答え」ではなく「観測データ」である",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-08"
    }
@@ -376,14 +308,6 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "SNS・note（note・検索結果の抜粋）": [
-   {
-    "quote": "理系にも分かる史料批判――ベイズ推論と情報生成モデルによる再構成 Oct 18, 2026 · 2. 古典的史料批判の骨格：外的批判と内的批判 この方法論は19世紀ドイツで体系化された。ランケ（Leopold von Ranke, 1795–1886）は、1824年の著作に付した『近世歴史家批判』で先行する歴史著述の情報源と信頼性を詳細に吟味し、史料批判の基準を大きく引き上げた。後世、近代的史料批判を代表 ...",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
   "検索結果の抜粋": [
    {
     "quote": "理系にも分かる史料批判――ベイズ推論と情報生成モデルによる再構成 — Oct 18, 2026 · 2. 古典的史料批判の骨格：外的批判と内的批判 この方法論は19世紀ドイツで体系化された。ランケ（Leopold von Ranke, 1795–1886）は、1824年の著作に付した『近世歴史家批判』で先行する歴史著述の情報源と信頼性を詳細に吟味し、史料批判の基準を大きく引き上げた。後世、近代的史料批判を代表 ...",
@@ -400,6 +324,194 @@
    {
     "quote": "KAKEN — 研究課題をさがす | 機械学習による外的史資料批判モデルの検... — Aug 30, 2021 · 人文社会学研究では、特に史資料批判が研究の根幹をなす。この史資料批判は、外的批判と内的批判に類型化され、外的批判を科学的に行う方法論は確立されていない。考古学分野でおきた様々な捏造や偽造事件はその方法論の確立が急務だといえる。本申請では、外的批判を科学的に行う方法 ...",
     "url": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-21K19998/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "本稿では、19世紀以来の古典的史料批判の骨格を確認したうえで、それがベイズ推論・グラフィカルモデル・欠損データ理論といった現代の統計的道具立てでどこまで形式化できるか、そして形式化の限界はどこにあるかを論じる",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "統計学で同じ標本を複製してサンプルサイズを水増ししてはいけないのと同じである",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "史料が保存される確率は、権力者にとって都合がよいか、公的機関が作成したか、大量に複製されたか、後世に正統とされたか、寺社や役所に保管されたか、といった条件に依存する",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "本格的に構築するなら、統計学・機械学習の既存の道具立てがそのまま使える",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "\\text{史料批判} = \\text{データ来歴の確認} + \\text{誤差モデルの推定} + \\text{バイアスの評価} + \\text{独立データによる検証}",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これは測定精度・バイアス・モデルの妥当性の評価に対応する",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "さらに、書き手のバイアスは除去すべきノイズであると同時に、史料を生み出した社会についての信号でもある",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "第三に共通の制度的バイアス（別々に観察したが、同じ宣伝方針・検閲・報告様式に従った）",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "写本の系統関係を、共有される誤り（共通の書き間違い）を手がかりに樹形図（ステンマ）として復元するラハマン法は、系統推定のアルゴリズムそのものだった",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "そしてこの問題は、生物の系統推定と、誤りを伴う複製から系統を推定するという点でよく似ている",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "遺伝子は誤りを伴う複製によって伝わり、その変異から系統樹を復元できる",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "写本も筆写者による誤りを伴う複製によって伝わる",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これは、撃墜されずに帰還した機体の被弾箇所だけを見て装甲を決めてはいけない、という生存者バイアスの問題と同じ形をしている",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "われわれは原理的に「生き残った史料」に条件づけて推論しており、保存機構が史料内容にも依存するなら、この条件付けは見かけ上の相関やバイアスを生む",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "別の日付、複数の戦闘、文書同定の誤りといった可能性を含む仮説空間全体についての確率ではない",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "今井の言う感状の「絶対的」証拠力は、ベイズ的には強すぎる表現で、年月日の書き誤りや文書同定の誤りの確率を論理的にゼロにはできない以上、「大きいが有限なベイズ因子」に置き換えるのが適切である",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ここで「実効」ベイズ因子には、文書の真正性、「不起合体」の語義解釈、その陣が小笠原方のどの範囲を指すか、作成者の情報アクセス、写本上の誤りの可能性がすべて畳み込まれている",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "しかし第5節で区別した第三の依存型、共通の制度的・社会的バイアスがここで効いてくる",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "両家記が互いを写していなくても、名門主家の敗北を指揮の失敗ではなく家臣の裏切りで説明する、という",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "＞注意：年号だけを置き換え、月日をそのままにしておくことが間違い",
+    "url": "https://www.nijl.ac.jp/pages/cijproject/sougoushomotsu.web/text/nichibun_13_cryns.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "• ビネガーシンドロームでダメになってしまうことも",
+    "url": "https://ocw.u-tokyo.ac.jp/lecture_files/11407/3/notes/ja/03nagasaki20180423_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "理系にも分かる史料批判――ベイズ推論と情報生成モデルによる再構成｜Reading Monkey",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "理系にも分かる史料批判――ベイズ推論と情報生成モデルによる再構成",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "史料批判と聞くと、古文書の真贋を見抜く職人芸や、歴史家が文書を疑ってかかる態度を思い浮かべるかもしれない。しかし史料批判の本質は、疑うことそのものではない。史料を",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "として扱い、そのデータの生成・伝達・保存の全過程を推論の対象に含めることである。",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "\\text{史料批判} = \\text{データ来歴の確認} + \\text{誤差モデルの推定} + \\text{バイアスの評価} + \\text{独立データによる検証}",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これは計測の世界で、センサーの表示値をそのまま真値とせず、校正・測定環境・ノイズ・サンプリング・データ処理・測定者の選択を確認する作業と、似た構造をもつ。本稿では、19世紀以来の古典的史料批判の骨格を確認したうえで、それがベイズ推論・グラフィカルモデル・欠損データ理論といった現代の統計的道具立てでどこまで形式化できるか、そして形式化の限界はどこにあるかを論じる。後半では、今井登志喜『歴史学研究法』が方法的作業の実例として取り上げた天文17年（1548年）の塩尻峠の合戦を素材に、実際に数値を動かした感度分析の試行を紹介する[1]。",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "本稿に登場する数値は、史実についての客観的確率でも専門家の合意でもない。前提を明示し、前提を動かしたときに結論がどれだけ動くかを見るための、感度分析用の仮定値である。ベイズ的史料批判の価値は、歴史的真実を機械的に算出できることにあるのではない。どの結論が、どの仮定に依存しているかを可視化できることにある。",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "1. 史料は「答え」ではなく「観測データ」である",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "理系にも分かる史料批判――ベイズ推論と情報生成モデルによる再構成 Oct 18, 2026 · 2. 古典的史料批判の骨格：外的批判と内的批判 この方法論は19世紀ドイツで体系化された。ランケ（Leopold von Ranke, 1795–1886）は、1824年の著作に付した『近世歴史家批判』で先行する歴史著述の情報源と信頼性を詳細に吟味し、史料批判の基準を大きく引き上げた。後世、近代的史料批判を代表 ...",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-08"
    }
@@ -549,125 +661,13 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "本稿では、19世紀以来の古典的史料批判の骨格を確認したうえで、それがベイズ推論・グラフィカルモデル・欠損データ理論といった現代の統計的道具立てでどこまで形式化できるか、そして形式化の限界はどこにあるかを論じる",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "統計学で同じ標本を複製してサンプルサイズを水増ししてはいけないのと同じである",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "史料が保存される確率は、権力者にとって都合がよいか、公的機関が作成したか、大量に複製されたか、後世に正統とされたか、寺社や役所に保管されたか、といった条件に依存する",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "本格的に構築するなら、統計学・機械学習の既存の道具立てがそのまま使える",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "後半では、今井登志喜『歴史学研究法』が方法的作業の実例として取り上げた天文17年（1548年）の塩尻峠の合戦を素材に、実際に数値を動かした感度分析の試行を紹介する[1]",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "9. 実例：塩尻峠の合戦",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "以上の枠組みを、具体的な史料批判の古典的な実例に当ててみよう",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "本稿では、この事例の条件付き確率を経験的に推定できる校正データを用意していない",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "前節の独立性の原理が、この事例では結論の反転として現れる",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "後者を扱うには、内応がなければ戦闘結果が変わったか、内応が敗北確率をどれだけ上げたかという反実仮想の評価、たとえば",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "[7] Adrian C. Barbrook, Christopher J. Howe, Norman Blake and Peter Robinson, \"The phylogeny of The Canterbury Tales\", Nature, vol. 394, 1998, p. 839. 進化生物学の系統解析手法を『カンタベリー物語』中「バースの女房の序」の15世紀写本58点に適用し、分岐ネットワーク（split decomposition）による解析結果を示した",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この結果、モデルにとって重要な変数は、対象クラスターを説明する通説と違和感はなく機械学習モデ",
-    "url": "https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-21K19998/21K19998seika.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "それぞれのシミュレーション結果最終世代の遺構情報を実際",
-    "url": "https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-21K19998/21K19998seika.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "の 9期遺構データと比較した結果、設定値 2が要素が一致する件数は多い結果となった",
-    "url": "https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-21K19998/21K19998seika.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "実験結果の比較のため、二種類のア",
-    "url": "https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-21K19998/21K19998seika.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この結果は、対象クラスター",
-    "url": "https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-21K19998/21K19998seika.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この結果、モデルにとって重要な変数は、対象クラスターを説明する通説と違和感はなく機械学習モデルの有用性が示唆された",
-    "url": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-21K19998/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "のリポジトリに掲載して公開する事例が増えて",
-    "url": "https://ocw.u-tokyo.ac.jp/lecture_files/11407/3/notes/ja/03nagasaki20180423_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/tsunobuchi/n/n8a38e368c99c",
+    "url": "https://note.com/ego_station/n/n98463170a81f",
     "status": "ok",
     "method": "http"
    },
@@ -677,19 +677,14 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/to_maechan/n/n57bd84c50747",
+    "url": "https://note.com/kamoshika_en/n/nc1ddb6d00c56",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/jack4manastalk/n/n1bdb80a03e67",
+    "url": "https://note.com/to_maechan/n/n57bd84c50747",
     "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://note.com/jack4manastalk/n/neeebe40afbde",
-    "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
     "url": "https://note.com/firm_yarrow4967/n/ne350cdd4f22c",
@@ -697,64 +692,19 @@
     "method": "http"
    },
    {
-    "url": "https://ja.wikipedia.org/wiki/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4",
+    "url": "https://note.com/taotao_marudora/n/n2647aa6a0dc1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/reading_monkey/n/nd296c3a4db64",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kotobank.jp/word/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4-81003",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kakuyomu.jp/users/hepoan/news/11054822665752292694",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://tsukuba.repo.nii.ac.jp/records/2019212",
+    "url": "https://cir.nii.ac.jp/crid/1390282679293656576",
     "status": "ok",
     "method": "browser"
-   },
-   {
-    "url": "https://eprints.lib.hokudai.ac.jp/dspace/handle/2115/28626",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "http://houki.yonago-kodaisi.com/F-M-Siryouhihan.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jp.edanz.com/blog/thorough-explanation-how-to-write-a-systematic-review-bias-and-how-to-deal-with-it",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.library.tachikawa.tokyo.jp/themacontents?pid=124&listid=344",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://researchmap.jp/blogs/blog_entries/view/109782/4db5d2112d2d281da801bbf87302aa47",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.tsuji.ac.jp/about/publication/?2009%2C09%2C09=",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ja.wikipedia.org/wiki/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4",
-    "status": "ok",
-    "method": "http"
    },
    {
     "url": "https://kunitomo-lab.sakura.ne.jp/2021-3-3Open(S).pdf",
@@ -762,9 +712,54 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.ism.ac.jp/editsec/toukei/pdf/74-1-all.pdf",
+    "url": "https://univ.osaka-seikei.jp/students/syllabus/pdf/syllabus_06.pdf?ver=260422",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://www.hosei.ac.jp/application/files/8516/2252/7370/SS-2012.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.dld.nihon-u.ac.jp/pdf/syllabus/r3_04.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://kotobank.jp/word/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4-81003",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://researchmap.jp/blogs/blog_entries/view/109782/4db5d2112d2d281da801bbf87302aa47",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://houki.yonago-kodaisi.com/F-M-Siryouhihan.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ouj.ac.jp/reasons-to-choose-us/anytime-anyone-can-learn-freely/schooling/6_2026-2_mensetsu_b_tyusikoku.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://edulab.t.u-tokyo.ac.jp/wp-content/uploads/2026/04/OECD-Digital-Education-Outlook-2026-Japanese.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://researchmap.jp/7000012183/published_papers/54099002?lang=ja",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
@@ -772,19 +767,29 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.mext.go.jp/content/20260704-mxt_syogai01-000046146_2.pdf",
+    "url": "http://journal.takushoku-u.ac.jp/bri/bri_092.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://iris.unive.it/retrieve/e4239dde-9fd6-7180-e053-3705fe0a3322/kosh_053_all.pdf",
+    "url": "https://www.yokkaichi-u.ac.jp/life/pdf/2021/Sougou/SouSyllabus2021s.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.rieti.go.jp/jp/about/Highlight_44/Highlight_44.pdf",
+    "url": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-21K19998/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jstage.jst.go.jp/article/jjsai/31/6/31_769/_pdf/-char/ja",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://quizlet.com/study-guides/historical-source-criticism-external-and-internal-analysis-t-4b5b3be5-8748-4f71-b314-8090530fe3b5",
+    "status": "http_403",
+    "method": "http"
    },
    {
     "url": "https://journalofdigitalhumanities.org/3-2/provenance-meets-source-criticism/",
@@ -792,14 +797,9 @@
     "method": "http"
    },
    {
-    "url": "https://www.quora.com/How-do-you-apply-external-and-internal-criticism-to-make-your-research-more-authentic-and-reliable-in-historical-research",
+    "url": "https://www.quora.com/What-is-the-difference-between-internal-and-external-criticism-of-repositories-of-primary-sources",
     "status": "robots_disallowed",
     "method": ""
-   },
-   {
-    "url": "https://researchbasics.education.uconn.edu/historical_research/",
-    "status": "ok",
-    "method": "http"
    },
    {
     "url": "https://www.slideshare.net/slideshow/ic-external-and-internal-criticism-repositories-of-primary-sources-and-different-kinds-of-primary-sourcespptx/266346495",
@@ -807,14 +807,14 @@
     "method": "http"
    },
    {
-    "url": "https://www.scribd.com/presentation/607871680/External-and-Internal-Criticism-on-the-Readings-in-Philippine-History-1",
+    "url": "https://josephsmithfoundation.org/how-to-understand-the-provenance-internal-and-external-evidence-of-sources/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://thomasleibundgut.com/wp-content/uploads/Romans_Handout_Source-Criticism.pdf",
+    "url": "https://www.scribd.com/document/509744250/EXTERNAL-AND-Internal-criticism",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    }
   ]
  },
@@ -822,16 +822,16 @@
   {
    "query": "史料批判（外的批判と内的批判）を企業・統計の調べ物に使う実務（来歴・写しからの復元・誤りの型・出版バイアス） site:note.com",
    "results": [
-    "https://note.com/tsunobuchi/n/n8a38e368c99c",
+    "https://note.com/ego_station/n/n98463170a81f",
     "https://note.com/kagawatomo/n/n802f5e82b9d1",
-    "https://note.com/to_maechan/n/n57bd84c50747",
-    "https://note.com/jack4manastalk/n/n1bdb80a03e67",
-    "https://note.com/jack4manastalk/n/neeebe40afbde",
-    "https://note.com/firm_yarrow4967/n/ne350cdd4f22c",
-    "https://note.com/jack4manastalk/n/n81f611b08ce5",
-    "https://note.com/suzacque/n/n24733c14397e",
     "https://note.com/kamoshika_en/n/nc1ddb6d00c56",
-    "https://note.com/jack4manastalk/n/n8bdaa740d64c"
+    "https://note.com/to_maechan/n/n57bd84c50747",
+    "https://note.com/firm_yarrow4967/n/ne350cdd4f22c",
+    "https://note.com/taotao_marudora/n/n2647aa6a0dc1",
+    "https://note.com/create_agent/n/n95e8abc4d8fe",
+    "https://note.com/ego_station/n/nf3a2411b4a6e",
+    "https://note.com/352_shokando/n/neb736463506d",
+    "https://note.com/tyousannboshi/n/n612623cfdd18"
    ],
    "engines": [
     "ddgs:google",
@@ -842,79 +842,77 @@
   {
    "query": "史料批判（外的批判と内的批判）を企業・統計の調べ物に使う実務（来歴・写しからの復元・誤りの型・出版バイアス） note",
    "results": [
-    "https://ja.wikipedia.org/wiki/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4",
-    "https://note.com/reading_monkey/n/nd296c3a4db64",
-    "https://kotobank.jp/word/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4-81003",
-    "https://kakuyomu.jp/users/hepoan/news/11054822665752292694",
-    "https://tsukuba.repo.nii.ac.jp/records/2019212",
-    "https://eprints.lib.hokudai.ac.jp/dspace/handle/2115/28626",
-    "https://researchmap.jp/read0153103/works/7763885?lang=ja",
+    "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "https://ci.nii.ac.jp/naid/130000303317",
     "https://kunitomo-lab.sakura.ne.jp/2021-3-3Open(S).pdf",
-    "https://library.naist.jp/opac/article/100513989?locale=ja",
-    "https://note.com/reading_monkey/n/nb4523f84f3df"
+    "https://univ.osaka-seikei.jp/students/syllabus/pdf/syllabus_06.pdf?ver=260422",
+    "https://www.hosei.ac.jp/application/files/8516/2252/7370/SS-2012.pdf",
+    "https://www.dld.nihon-u.ac.jp/pdf/syllabus/r3_04.pdf",
+    "https://www.yokkaichi-u.ac.jp/life/pdf/2021/Sougou/SouSyllabus2021s.pdf",
+    "https://www.mext.go.jp/content/20260704-mxt_syogai01-000046146_2.pdf",
+    "https://aiit.ac.jp/documents/jp/about/education/r8_syllabus_260707.pdf"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "史料批判（外的批判と内的批判）を企業・統計の調べ物に使う実務（来歴・写しからの復元・誤りの型・出版バイアス） やり方",
    "results": [
     "https://ja.wikipedia.org/wiki/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4",
+    "https://note.com/reading_monkey/n/nb4523f84f3df",
     "https://kotobank.jp/word/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4-81003",
-    "https://note.com/reading_monkey/n/nd296c3a4db64",
-    "http://houki.yonago-kodaisi.com/F-M-Siryouhihan.html",
-    "https://jp.edanz.com/blog/thorough-explanation-how-to-write-a-systematic-review-bias-and-how-to-deal-with-it",
-    "https://tsukuba.repo.nii.ac.jp/records/2019212",
-    "https://www.library.tachikawa.tokyo.jp/themacontents?pid=124&listid=344",
     "https://researchmap.jp/blogs/blog_entries/view/109782/4db5d2112d2d281da801bbf87302aa47",
-    "https://www.tsuji.ac.jp/about/publication/?2009%2C09%2C09=",
+    "http://houki.yonago-kodaisi.com/F-M-Siryouhihan.html",
+    "https://www.dld.nihon-u.ac.jp/pdf/syllabus/r3_04.pdf",
+    "https://www.ouj.ac.jp/reasons-to-choose-us/anytime-anyone-can-learn-freely/schooling/6_2026-2_mensetsu_b_tyusikoku.pdf",
+    "https://edulab.t.u-tokyo.ac.jp/wp-content/uploads/2026/04/OECD-Digital-Education-Outlook-2026-Japanese.pdf",
+    "https://www.mext.go.jp/content/20260704-mxt_syogai01-000046146_2.pdf",
     "https://ja.wikipedia.org/wiki/史料批判"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "史料批判（外的批判と内的批判）を企業・統計の調べ物に使う実務（来歴・写しからの復元・誤りの型・出版バイアス） 事例",
    "results": [
+    "https://note.com/reading_monkey/n/nb4523f84f3df",
     "https://ja.wikipedia.org/wiki/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4",
-    "https://tsukuba.repo.nii.ac.jp/records/2019212",
-    "https://eprints.lib.hokudai.ac.jp/dspace/handle/2115/28626",
+    "https://researchmap.jp/7000012183/published_papers/54099002?lang=ja",
+    "https://kotobank.jp/word/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4-81003",
     "https://kunitomo-lab.sakura.ne.jp/2021-3-3Open(S).pdf",
-    "https://www.ism.ac.jp/editsec/toukei/pdf/74-1-all.pdf",
     "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
-    "https://www.mext.go.jp/content/20260704-mxt_syogai01-000046146_2.pdf",
-    "https://iris.unive.it/retrieve/e4239dde-9fd6-7180-e053-3705fe0a3322/kosh_053_all.pdf",
-    "https://www.rieti.go.jp/jp/about/Highlight_44/Highlight_44.pdf",
-    "https://note.com/reading_monkey/n/nb4523f84f3df"
+    "https://univ.osaka-seikei.jp/students/syllabus/pdf/syllabus_06.pdf?ver=260422",
+    "http://journal.takushoku-u.ac.jp/bri/bri_092.pdf",
+    "https://www.yokkaichi-u.ac.jp/life/pdf/2021/Sougou/SouSyllabus2021s.pdf",
+    "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-21K19998/"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "source criticism external internal provenance applied to business research",
    "results": [
-    "https://journalofdigitalhumanities.org/3-2/provenance-meets-source-criticism/",
-    "https://www.quora.com/How-do-you-apply-external-and-internal-criticism-to-make-your-research-more-authentic-and-reliable-in-historical-research",
-    "https://researchbasics.education.uconn.edu/historical_research/",
-    "https://www.slideshare.net/slideshow/ic-external-and-internal-criticism-repositories-of-primary-sources-and-different-kinds-of-primary-sourcespptx/266346495",
-    "https://www.scribd.com/presentation/607871680/External-and-Internal-Criticism-on-the-Readings-in-Philippine-History-1",
-    "https://thomasleibundgut.com/wp-content/uploads/Romans_Handout_Source-Criticism.pdf",
     "https://quizlet.com/study-guides/historical-source-criticism-external-and-internal-analysis-t-4b5b3be5-8748-4f71-b314-8090530fe3b5",
-    "https://www.researchgate.net/figure/nternal-and-External-Criticism-from-Neuman-2003-p421_fig1_279943052",
-    "https://www.facebook.com/fb-answers/external-criticism-in-historical-research/",
+    "https://journalofdigitalhumanities.org/3-2/provenance-meets-source-criticism/",
+    "https://www.quora.com/What-is-the-difference-between-internal-and-external-criticism-of-repositories-of-primary-sources",
+    "https://www.slideshare.net/slideshow/ic-external-and-internal-criticism-repositories-of-primary-sources-and-different-kinds-of-primary-sourcespptx/266346495",
+    "https://josephsmithfoundation.org/how-to-understand-the-provenance-internal-and-external-evidence-of-sources/",
+    "https://www.scribd.com/document/509744250/EXTERNAL-AND-Internal-criticism",
+    "https://thomasleibundgut.com/wp-content/uploads/Romans_Handout_Source-Criticism.pdf",
+    "https://www.researchgate.net/publication/337211728_Methodology_methods_and_historical_source_criticism",
+    "https://researchbasics.education.uconn.edu/historical_research/",
     "https://distancelearning.institute/research/validating-research-documents-criticism-explained/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 13
@@ -924,29 +922,29 @@
    "results": [
     "https://note.com/wattson496/n/n853a10f28714",
     "https://note.com/kagawatomo/n/n802f5e82b9d1",
-    "https://note.com/jack4manastalk/n/n1bdb80a03e67",
-    "https://note.com/jack4manastalk/n/neeebe40afbde",
+    "https://note.com/create_agent/n/n95e8abc4d8fe",
     "https://note.com/firm_yarrow4967/n/ne350cdd4f22c",
-    "https://note.com/suzacque/n/n24733c14397e",
     "https://note.com/ego_station/n/nf3a2411b4a6e",
-    "https://note.com/jack4manastalk/n/n81f611b08ce5",
-    "https://note.com/jack4manastalk/n/n8bdaa740d64c",
-    "https://note.com/create_agent/n/n95e8abc4d8fe"
+    "https://note.com/352_shokando/n/neb736463506d",
+    "https://note.com/get_unstuck/n/n4a2a31eb8659",
+    "https://note.com/ichi_twnovel/n/nc49098104ba2",
+    "https://note.com/ocaml/n/n25a2c177afc3",
+    "https://note.com/reading_monkey/n/nb4523f84f3df"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 16
   },
   {
    "query": "site:x.com 史料批判（外的批判と内的批判）を企業・統計の調べ物に使う実務（来歴・写しからの復元・誤りの型・出版バイアス）",
    "results": [
+    "https://x.com/okibiRX/status/2126188194240819279",
     "https://x.com/Clunio/status/2059261776748007625",
-    "https://x.com/i/status/2097559675172724859",
-    "https://x.com/soubi422/status/2101289615789539789",
-    "https://x.com/adamtakahashi/status/2073254462647607434",
-    "https://x.com/urakkun26/status/2100125874540720214",
+    "https://x.com/grok/status/2127572099703226591",
+    "https://x.com/dimyauwin/status/2097561020936126661",
+    "https://x.com/uchidahiroki/status/2105878414670578107",
     "https://x.com/machi82175302/status/2067568230705906038",
     "https://x.com/002Quantum/status/2097176737046306862"
    ],
@@ -957,19 +955,9 @@
   },
   {
    "query": "site:linkedin.com 史料批判（外的批判と内的批判）を企業・統計の調べ物に使う実務（来歴・写しからの復元・誤りの型・出版バイアス）",
-   "results": [
-    "https://az.linkedin.com/company/queensite?trk=ppro_cprof",
-    "https://in.linkedin.com/company/abc-consultants",
-    "https://sa.linkedin.com/company/satorp-saudi-aramco-refining-petrolchemical-&-co.",
-    "https://www.linkedin.com/pulse/245-aiとの共創を支える内的宇宙-陽-佐藤-gfpfc",
-    "https://jp.linkedin.com/pulse/navigating-ethical-challenges-academic-statistical-awe-ph-d-mba-dazqf?tl=ja",
-    "https://jp.linkedin.com/pulse/case-study-critical-thinking-corporate-failures-netish-sharma-q84wc?tl=ja",
-    "https://www.linkedin.com/posts/norikazu68_外的妥当性分析知見の応用範囲を広げるためのデザインと評価の指針-activity-7184348189158699008-eAQd"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:facebook.com 史料批判（外的批判と内的批判）を企業・統計の調べ物に使う実務（来歴・写しからの復元・誤りの型・出版バイアス）",
@@ -977,10 +965,10 @@
     "https://www.facebook.com/kigyoushiryou/",
     "https://www.facebook.com/kigyoushiryou/posts/資料紹介ワーキングペーパー社風に応じた企業アーカイブを歴史資料を現在と将来に活かす佐藤政則麗澤大学教授本協議会主催ビジネスアーキビスト研修講座講師本協議会主催ビ/517693021686538/",
     "https://www.facebook.com/tdbshiryokan3333/posts/学芸員室の雑記帳企業が経験したそのときの記録を掲載しています2026年ではなく2036年完成が楽しみですねhttpswwwtdb-musejpblog2226/808440617751604/",
+    "https://www.facebook.com/kigyoushiryou/posts/-企業アーカイブズの理論と実践反響-その２-企業アーカイブズの理論と実践が専門図書館協議会機関誌専門図書館264号2014年1月の資料紹介の欄同号63-64ペー/514909415298232/",
     "https://bs-ba.facebook.com/businessarchiveslab/videos/ビジネスアーカイブズ事業とは企業団体の足跡を記録した文書画像その他史料を適切に整理保存記録活用する方法を提案しその作業の代行をはじめ企業アーカイブズ全般にかかわ/116347095699764/",
     "https://www.facebook.com/kigyoushiryou/posts/-企業アーカイブズの理論と実践反響-その３-当協議会編企業アーカイブズの理論と実践が全国歴史資料保存利用機関連絡協議会全史料協の会誌記録と史料24号2014年3/514910088631498/",
-    "https://www.facebook.com/kigyoushiryou/photos/企業と史料-第8集-拡がるアーカイブズの世界目次ご挨拶-企業史料協議会会長-歌田勝弘味の素株式会社-特別顧問3企業史料協議会平成24年度の活動概況-5企業史料協/356042507851591/",
-    "https://www.facebook.com/kigyoushiryou/posts/-企業アーカイブズの理論と実践反響-その２-企業アーカイブズの理論と実践が専門図書館協議会機関誌専門図書館264号2014年1月の資料紹介の欄同号63-64ペー/514909415298232/"
+    "https://www.facebook.com/kigyoushiryou/photos/企業と史料-第8集-拡がるアーカイブズの世界目次ご挨拶-企業史料協議会会長-歌田勝弘味の素株式会社-特別顧問3企業史料協議会平成24年度の活動概況-5企業史料協/356042507851591/"
    ],
    "engines": [
     "ddgs:google"
@@ -990,35 +978,33 @@
   {
    "query": "史料批判（外的批判と内的批判）を企業・統計の調べ物に使う実務（来歴・写しからの復元・誤りの型・出版バイアス） note 社長",
    "results": [
+    "https://note.com/reading_monkey/n/nb4523f84f3df",
     "https://ja.wikipedia.org/wiki/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4",
-    "https://note.com/reading_monkey/n/nd296c3a4db64",
-    "https://kotobank.jp/word/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4-81003",
-    "https://kakuyomu.jp/users/hepoan/news/11054822665752292694",
-    "http://houki.yonago-kodaisi.com/F-M-Siryouhihan.html",
-    "https://tsukuba.repo.nii.ac.jp/records/2019212",
-    "https://honsuki.jp/pickup/9219/index.html",
-    "https://note.com/kamokita/n/n09b053ec0a9c",
-    "https://sitereports.nabunken.go.jp/ja/search-article/item/123740?academic_category%5B%5D=%E6%96%87%E7%8C%AE%E5%8F%B2%E5%AD%A6&sort=id%3Ar",
-    "https://ja.wikipedia.org/wiki/史料批判"
+    "https://note.com/jiraygyo/n/ne2e866503f1b",
+    "https://ci.nii.ac.jp/naid/110008508758",
+    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
+    "https://aiit.ac.jp/documents/jp/about/education/r8_syllabus_261117.pdf",
+    "https://univ.osaka-seikei.jp/students/syllabus/pdf/syllabus_06.pdf?ver=260422",
+    "https://www.kanazawa-gu.ac.jp/wp-content/uploads/2025/02/kgu_kiyou202503.pdf",
+    "http://journal.takushoku-u.ac.jp/bri/bri_092.pdf"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "史料批判（外的批判と内的批判）を企業・統計の調べ物に使う実務（来歴・写しからの復元・誤りの型・出版バイアス） X 投稿",
    "results": [
     "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "https://ja.wikipedia.org/wiki/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4",
     "https://kotobank.jp/word/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4-81003",
-    "https://kakuyomu.jp/users/hepoan/news/11054822665752292694",
-    "http://houki.yonago-kodaisi.com/F-M-Siryouhihan.html",
-    "https://waseda-jp.libguides.com/47317002",
-    "https://tsukuba.repo.nii.ac.jp/records/2019212",
-    "https://researchmap.jp/rmzn/research_interests/54327641",
+    "https://researchmap.jp/blogs/blog_entries/view/109782/4db5d2112d2d281da801bbf87302aa47",
+    "https://mypage.syosetu.com/mypageblog/view/userid/2964555/blogkey/3733644/",
+    "https://ipsj.ixsq.nii.ac.jp/records/91615",
     "https://www.ism.ac.jp/editsec/toukei/pdf/74-1-all.pdf",
+    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
+    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
     "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-21K19998/"
    ],
    "engines": [
@@ -1030,16 +1016,16 @@
   {
    "query": "source criticism external internal provenance applied to business research site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/chriseastlandjones_niso-to-develop-metadata-model-for-provenance-activity-7518972203590287360-Uuio",
+    "https://www.linkedin.com/pulse/research-integrity-question-we-asking-backwards-rod-b-mcnaughton-zxeve",
+    "https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fpubsonline.informs.org%2Fdoi%2F10.1287%2Fmnsc.1100.1270&urlhash=D4Ka&mt=rmhmHKN23o-NtUesuhxov1BCi52fGEGM1JEaxaeZ79GqFyvsxy5KhaI0KYhgYiEyqqcQ27fqWam2pAP1DOzVPaSyygiz44kmdKm-Q6CCA87LWmj-cQcG5rSp0nhRe0jf-vXb-3Y7sA5ZeElKKC8gziu-qUXl8w&isSdui=true",
+    "https://www.linkedin.com/posts/fernando-e-garc%C3%ADa-mui%C3%B1a-41b8a12a_fernando-garc%C3%ADa-mui%C3%B1a-full-professor-activity-7498323618968543233-tD6W",
+    "https://www.linkedin.com/posts/traceyarmstrong_results-of-the-new-copyrighted-content-activity-7505274743676092416-2JLQ",
+    "https://www.linkedin.com/posts/martintronquit_mit-document-activity-7505958851901374464-JaaN",
+    "https://www.linkedin.com/top-content/science/best-practices-for-data-management/maintaining-data-integrity-throughout-the-research-process/",
     "https://www.linkedin.com/pulse/ultimate-guide-swot-analysis-using-generative-ai-hacking-hr-9xroc",
-    "https://www.linkedin.com/in/llakata",
-    "https://uk.linkedin.com/company/thebusinessresearchcompany",
-    "https://www.linkedin.com/posts/daniel-w-hook_is-up-to-80-of-the-content-of-the-research-activity-7513249255596158976-vvhl",
-    "https://uk.linkedin.com/in/mnksaunders",
-    "https://ch.linkedin.com/in/stephanieegli/en",
-    "https://in.linkedin.com/company/brainyplus",
-    "https://www.linkedin.com/in/chelseaforgenie",
-    "https://in.linkedin.com/in/mohit-dhar-a944134"
+    "https://www.linkedin.com/in/dylan-o-berry",
+    "https://au.linkedin.com/in/gareth-fletcher-a4a8b651",
+    "https://www.linkedin.com/pulse/updated-pt-2-interview-unusual-people-analytics-expert-rosenow-ezu0e"
    ],
    "engines": [
     "ddgs:google",
@@ -1049,16 +1035,7 @@
   }
  ],
  "missing": {},
- "new_this_run": {
-  "手順・やり方": [
-   {
-    "quote": "小型の家庭用ヒューム管製，中型の煉瓦・鉄板製，大型の鉄筋コンクリート製，また船舶用など種々あるが，ここでは工業用について説明する",
-    "url": "https://kotobank.jp/word/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4-81003",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   }
-  ]
- },
- "runs": 6,
+ "new_this_run": {},
+ "runs": 7,
  "first_researched_at": "2026-11-08T02:03:16.649570+00:00"
 }

@@ -1,0 +1,385 @@
+{
+ "name": "EROFIO - Engenharia e Fabricacao de Moldes S.A.",
+ "aliases": [],
+ "context": "旧営業リスト｜Mold/tooling｜未接触",
+ "researched_at": "2026-12-02T04:14:55.385821+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.erofio.pt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spaceagenda.com/directory/erofio-engenharia-e-fabricacao-de-moldes-sa/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matilogistics.com/supplier/erofio-engenharia-e-fabricacao-de-moldes-s-a",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pt.linkedin.com/company/erofio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ageokogyo.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yolo-japan.com/pt/login?callbackUrl=%2Fwork%2Fcompany%2F599",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compalyze.co.jp/api/company/9010001197652/export",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fudohsan.jp/company/10561",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erofio.pt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pt.linkedin.com/company/erofio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/associacaoindustrialportuguesa/posts/fundado-em-1990-a-erofio-engenharia-e-fabrica%C3%A7%C3%A3o-de-moldes-sa-e-erofio-atl%C3%A2ntico/1112685894213382/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/reel/DKzAFG3t0Q4/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/erofio_formnext-where-ideas-take-shape-started-activity-7127625419268210688-gsBV",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.erofio.pt/about?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://weadd.com/project-co-financed-by-the-eu-inov-am/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remofirst.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekahau.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/erofio",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2364838D:PL",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/erofio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://xk.kompass.com/c/erofio-engenharia-e-fabricacao-de-moldes-s-a/pt045253/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EROFIO - Engenharia e Fabricacao de Moldes S.A. 日本 導入",
+   "results": [
+    "https://www.erofio.pt/",
+    "https://www.spaceagenda.com/directory/erofio-engenharia-e-fabricacao-de-moldes-sa/",
+    "https://www.matilogistics.com/supplier/erofio-engenharia-e-fabricacao-de-moldes-s-a",
+    "https://pt.linkedin.com/company/erofio",
+    "https://www.instagram.com/erofiogroup/",
+    "https://www.facebook.com/AgendaINOVAM/posts/no-%C3%A2mbito-do-pps01-wp04-%F0%9D%97%A0%F0%9D%97%BC%F0%9D%97%B9%F0%9D%97%B1%F0%9D%97%B2-%F0%9D%9F%B1%F0%9D%97%9A-a-erofio-engenharia-e-fabrica%C3%A7%C3%A3o-de-moldes-sa-p/122173947938107896/",
+    "https://lb.kompass.com/c/erofio-engenharia-e-fabricacao-de-moldes-s-a/pt045253/",
+    "https://additive.erofio.pt/?lang=en",
+    "https://www.intermolde.pt/projetos/19",
+    "https://erofio.pt/about/erofio?lang=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "EROFIO - Engenharia e Fabricacao de Moldes S.A. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ageokogyo.com/company/",
+    "https://www.yolo-japan.com/pt/work/company/599",
+    "https://compalyze.co.jp/api/company/9010001197652/export",
+    "https://www.fudohsan.jp/company/10561",
+    "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "https://confit.atlas.jp/guide/event/jgs58/exhibitor/1070/list/ja?page=2&initial=&&lang=ja",
+    "https://life-design.enfactory.co.jp/company/company-3549/",
+    "https://www.ecareer.ne.jp/companies/00033446001",
+    "https://www.oerlikon.com/balzers/jp/ja/about/oerlikon-balzers-in-japan/",
+    "https://ja.wikipedia.org/wiki/TOYOイノベックス"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EROFIO - Engenharia e Fabricacao de Moldes S.A. Japan",
+   "results": [
+    "https://www.erofio.pt/",
+    "https://pt.linkedin.com/company/erofio",
+    "https://www.facebook.com/associacaoindustrialportuguesa/posts/fundado-em-1990-a-erofio-engenharia-e-fabrica%C3%A7%C3%A3o-de-moldes-sa-e-erofio-atl%C3%A2ntico/1112685894213382/",
+    "https://www.instagram.com/reel/DKzAFG3t0Q4/",
+    "https://www.instagram.com/erofiogroup/",
+    "https://www.racius.com/erofio-engenharia-e-fabricacao-de-moldes-s-a/",
+    "https://erofio.pt/about/erofio",
+    "https://www.einforma.pt/servlet/app/portal/ENTP/prod/ETIQUETA_EMPRESA_CONTRIBUINTE/nif/502370890/contribuinte/502370890",
+    "https://www.intermetal.pt/Artigos/573375-Podera-fabricacao-aditiva-alterar-forma-como-conceptualizamos-moldes-pecas-plasticas.html",
+    "https://www.erofio.pt/about"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "EROFIO - Engenharia e Fabricacao de Moldes S.A. manufacturing customer case study",
+   "results": [
+    "https://www.linkedin.com/posts/erofio_formnext-where-ideas-take-shape-started-activity-7127625419268210688-gsBV",
+    "https://www.erofio.pt/about?lang=en",
+    "https://weadd.com/project-co-financed-by-the-eu-inov-am/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.instagram.com/reel/DKzAFG3t0Q4/",
+    "https://www.exone.com/en/ressources/case-studies/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://thed2mco.com/case-study",
+    "https://www.caracol-am.com/resources/case-studies",
+    "https://www.erofio.pt/projects"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EROFIO - Engenharia e Fabricacao de Moldes S.A. white label OR reseller OR partner program",
+   "results": [
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.remofirst.com/reseller",
+    "https://www.ekahau.com/partners/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.efax.com/partners/white-label-fax-service",
+    "https://www.nutanix.com/ja/partners/resellers"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EROFIO - Engenharia e Fabricacao de Moldes S.A. founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/erofio",
+    "https://www.bloomberg.com/profile/company/2364838D:PL",
+    "https://www.linkedin.com/company/erofio",
+    "https://xk.kompass.com/c/erofio-engenharia-e-fabricacao-de-moldes-s-a/pt045253/",
+    "https://gb.kompass.com/c/erofio-engenharia-e-fabricacao-de-moldes-s-a/pt045253/",
+    "https://www.ampulse.online/company/erofio-engenharia-e-fabricacao-de-moldes-sa",
+    "https://www.racius.com/erofio-engenharia-e-fabricacao-de-moldes-s-a/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com EROFIO - Engenharia e Fabricacao de Moldes S.A.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7",
+    "https://note.com/yucky_39/n/n93507c1e3026",
+    "https://note.com/cocoa369/n/nd7c786c96918",
+    "https://note.com/neo_blood/n/n65ed1a483b8f"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com EROFIO - Engenharia e Fabricacao de Moldes S.A.",
+   "results": [
+    "https://x.com/EFabricacao",
+    "https://jf.x.com/images/media-preview/2124751049135399268",
+    "https://x.com/hashtag/TheHaloSeries",
+    "https://x.com/financialjuice/status/2118638537734005046",
+    "https://x.com/ByRobertMurray/status/2126423613406691718",
+    "https://x.com/NFLSTROUD/status/2123533406470545762",
+    "https://x.com/NateAtkins_/status/2121320362768298030"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com EROFIO - Engenharia e Fabricacao de Moldes S.A.",
+   "results": [
+    "https://pt.linkedin.com/company/erofio",
+    "https://pt.linkedin.com/company/erofio-atlântico",
+    "https://www.linkedin.com/posts/erofio_erofio-fabricaçãoaditiva-additivemanufacturing-activity-7198980164834234368-AY4P",
+    "https://www.linkedin.com/posts/erofio_erofio-is-at-formnext-2026-activity-7528458092368424960-NOpF",
+    "https://www.linkedin.com/posts/erofio_erofio-moldes-moulds-activity-7192176126142668802-qptT",
+    "https://www.linkedin.com/posts/erofio-atlântico_meet-the-erofio-group-at-fip-2026-activity-7452303622647918592-z9ff",
+    "https://pt.linkedin.com/in/luis-sá-96ba715a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com EROFIO - Engenharia e Fabricacao de Moldes S.A.",
+   "results": [
+    "https://www.facebook.com/erofioSA/",
+    "https://www.facebook.com/pages/Erofio-Engenharia-e-Fabricação-de-Moldes-SA/510346362382293/",
+    "https://www.facebook.com/moldeonline/posts/a-erofiosa-empresa-dedicada-à-fabricação-de-moldes-para-as-indústrias-de-eletrón/331790085317770/",
+    "https://www.facebook.com/EROFIO/",
+    "https://www.facebook.com/pages/Erofio-Industria-e-Comercio/1159607574051705/",
+    "https://www.facebook.com/pages/EROFIO-IND-E-COM-LTDA/559776160754704/",
+    "https://www.facebook.com/associacaoindustrialportuguesa/posts/fundado-em-1990-a-erofio-engenharia-e-fabricação-de-moldes-sa-e-erofio-atlântico/1112685894213382/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EROFIO - Engenharia e Fabricacao de Moldes S.A. note 社長",
+   "results": [
+    "https://www.erofio.pt/",
+    "https://www.erofio.pt/about",
+    "https://kr.kompass.com/c/erofio-engenharia-e-fabricacao-de-moldes-s-a/pt045253/",
+    "https://pt.linkedin.com/company/erofio",
+    "https://www.ampulse.online/company/erofio-engenharia-e-fabricacao-de-moldes-sa",
+    "https://www.bloomberg.com/profile/company/2364838D:PL",
+    "https://omirante.pt/economia/2025-06-16-roteiro-pela-industria-transformadora-leva-o-presidente-da-aip-ao-grupo-erofio-3a13e7b5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EROFIO - Engenharia e Fabricacao de Moldes S.A. X 投稿",
+   "results": [
+    "https://www.erofio.pt/",
+    "https://www.linkedin.com/company/erofio",
+    "https://www.bloomberg.com/profile/company/2364838D:PL",
+    "https://www.erofio.pt/about/erofio",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/erofio---engenharia-e-fabricacao-de-moldes-sa.html",
+    "https://www.crunchbase.com/organization/erofio",
+    "https://www.einforma.pt/servlet/app/portal/ENTP/prod/ETIQUETA_EMPRESA/nif/453079766/source/fichaemp/campaign/out_emp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

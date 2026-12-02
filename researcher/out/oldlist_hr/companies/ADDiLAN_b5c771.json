@@ -1,0 +1,668 @@
+{
+ "name": "ADDiLAN",
+ "aliases": [],
+ "context": "旧営業リスト｜Compact WAAM｜未接触",
+ "researched_at": "2026-12-02T04:35:07.385075+00:00",
+ "official_url": "https://www.addilan.com/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": ". Our machines are fitted with a closed loop control system and an inert chamber with a special loading and unloading system. All of this ensures the top quality of the piece during the manufacturing process.",
+    "url": "https://www.addilan.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "of metal preforms complying with the required mechanic standards in a dependable and repetitive way.",
+    "url": "https://www.addilan.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "To provide a competitive manufacturing alternative for consumers and manufacturers of",
+    "url": "https://www.addilan.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "To this end, ADDILAN focuses its efforts on process development, machine design and mechanical characterisation.",
+    "url": "https://www.addilan.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Capital Improvement Programs",
+    "url": "https://addilangroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We bring our special expertise to a wide range of commercial industries, generating unique insights and comprehensive solutions that deliver a fresh approach.",
+    "url": "https://addilangroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Professional & Accountable Facility Maintenance",
+    "url": "https://addilangroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Addilan Group offers a full range of facility maintenance services, project management, and construction related services. We work at the intersection of strategies, solutions, and services to deliver collaborative and customized programs to meet the ever-evolving needs of our clients.",
+    "url": "https://addilangroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehensive & Collaborative Solutions",
+    "url": "https://addilangroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Day or night, you can count on our team to respond to any facility emergency or issue. We know that facility problems don’t always occur during the workday so we offer uninterrupted peace of mind.",
+    "url": "https://addilangroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our client online dashboard provides you access to the real-time status of work in process or completed. Additionally, our vendor partners utilize our mobile app to check-in/check-out, upload photos, and confirm work completion.",
+    "url": "https://addilangroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We believe in full program",
+    "url": "https://addilangroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "visibility which is why we provide",
+    "url": "https://addilangroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "provide a superior level of",
+    "url": "https://addilangroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "facility management processes",
+    "url": "https://addilangroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "in order to deliver true cost savings while improving operational efficiencies with our",
+    "url": "https://addilangroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Communication is our #1 priority. Whatever you need, whenever you need us, we are here 24/7/365 to answer your questions and solve any issues. By having one point of contact for all of your facility needs, we streamline your facility management services and deliver outstanding client service.",
+    "url": "https://addilangroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Capital Improvement Programs",
+    "url": "https://addilangroup.com/industries-markets/",
+    "pass": 3
+   },
+   {
+    "quote": "Addilan Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/addilanaddilan/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/addilanaddilan/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Tailored Alloys develops metal alloys and manufacturing processes within the metallurgy sector. The company provides alloys for hypersonic vehicle applications and custom jewelry, supported by sales from the latter. Tailored Alloys works on advancements in manufacturing technology. It was founded in 2019 and is based in Youngstown, Ohio.",
+    "url": "https://www.cbinsights.com/company/addilanaddilan/financials",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/addilanaddilan/financials",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "AddilanAddilan - High deposition rate additive manufacturing machines using WAAM",
+    "url": "https://www.addilan.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "High deposition rate additive manufacturing machines using WAAM",
+    "url": "https://www.addilan.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "(Wire Arc Additive Manufacturing)",
+    "url": "https://www.addilan.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Our target market is that of high value added components and medium to large components, in a variety of industrial sectors such as",
+    "url": "https://www.addilan.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "aeronautics, aerospace, energy and shipbuilding, among others",
+    "url": "https://www.addilan.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": ". Our machines are fitted with a closed loop control system and an inert chamber with a special loading and unloading system. All of this ensures the top quality of the piece during the manufacturing process.",
+    "url": "https://www.addilan.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "additive manufacturing system",
+    "url": "https://www.addilan.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "To provide a competitive manufacturing alternative for consumers and manufacturers of",
+    "url": "https://www.addilan.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "agreements with universities, technology centres and end users. As a result, we are in a position to offer an innovative solution using additive manufacturing to such demanding sectors as aeronautics, aerospace, energy and shipbuilding.",
+    "url": "https://www.addilan.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Tailored Alloys develops metal alloys and manufacturing processes within the metallurgy sector. The company provides alloys for hypersonic vehicle applications and custom jewelry, supported by sales from the latter. Tailored Alloys works on advancements in manufacturing technology. It was founded in 2019 and is based in Youngstown, Ohio.",
+    "url": "https://www.cbinsights.com/company/addilanaddilan/financials",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@addilangroup.com",
+    "url": "https://addilangroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "info@addilangroup.com",
+    "url": "https://addilangroup.com/industries-markets/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AddilanAddilan - Addilan Machine — They are fitted with a closed loop control system and an inert chamber with a special loading and unloading system. The unit guarantees top-quality of the piece during the manufacturing process. Among the materials we work with at ADDILAN are steel, titanium alloys, superalloys and aluminium alloys. ADDILAN ARCLAN 1000-5X ADDILAN ARCLAN P1200-4X",
+    "url": "https://www.addilan.com/en/addilan-machine/",
+    "pass": 3
+   },
+   {
+    "quote": "Multi-Site Facility Management Company | Addilan Group — Addilan Group offers a full range of facility maintenance services, project management, and construction related services. We work at the intersection of strategies, solutions, and services to deliver collaborative and customized programs to meet the ever-evolving needs of our clients.",
+    "url": "https://addilangroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Addilan - 2026 Company Profile & Team - TracxnMulti-Industry Facility Management Services | Addilan GroupAddilan Fabricacion Aditiva SL - Company Profile and NewsAddilan - F6S — Nov 18, 2026 · Explore Addilan's in-depth company profile, including funding details, key investors, leadership, and competitors. Every business needs the peace of mind that they are clean and in compliance. At Addilan Gro",
+    "url": "https://tracxn.com/d/companies/addilan/___x07Rb2qByF4hGHyFsAramp7Sv6gWRVTVAvHrJ_6Z4c",
+    "pass": 3
+   },
+   {
+    "quote": "Multi-Industry Facility Management Services | Addilan Group — Every business needs the peace of mind that they are clean and in compliance. At Addilan Group, we bring our special expertise to a wide range of commercial industries.",
+    "url": "https://addilangroup.com/industries-markets/",
+    "pass": 3
+   },
+   {
+    "quote": "Addilan Fabricacion Aditiva SL - Company Profile and News — Company profile page for Addilan Fabricacion Aditiva SL including stock price, company news, executives, board members, and contact information",
+    "url": "https://www.bloomberg.com/profile/company/1892386D:SM",
+    "pass": 3
+   },
+   {
+    "quote": "Addilan Stock Price, Funding, Valuation, Revenue & Financial ... — May 10, 2021 · The company serves asset-intensive industries such as steel, railway, aerospace, petrochemical, oil & gas, ports & maritime, mining, and energy utilities. It was founded in 2019 and is based in Zelzate, Belgium.",
+    "url": "https://www.cbinsights.com/company/addilanaddilan/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Addilan 2026 Company Profile: Valuation, Funding & Investors ...Addilan - 2026 Company Profile, Team, Funding & Competitors ...Addilan Group - Crunchbase Company Profile & FundingAddilan Group Information - RocketReachAddilan Group - Overview, News & Similar companies - ZoomInfoAddilan - Products, Competitors, Financials, Employees ... — Information on valuation, funding, cap tables, investors, an",
+    "url": "https://pitchbook.com/profiles/company/438814-81",
+    "pass": 3
+   },
+   {
+    "quote": "Addilan - 2026 Company Profile, Team, Funding & Competitors ...Addilan Group - Crunchbase Company Profile & FundingAddilan Group Information - RocketReachAddilan Group - Overview, News & Similar companies - ZoomInfoAddilan - Products, Competitors, Financials, Employees ... — Nov 18, 2026 · Explore Addilan's in-depth company profile, including funding details, key investors, leadership, and competi",
+    "url": "https://tracxn.com/d/companies/addilan/___x07Rb2qByF4hGHyFsAramp7Sv6gWRVTVAvHrJ_6Z4c",
+    "pass": 3
+   },
+   {
+    "quote": "Addilan Group - Crunchbase Company Profile & FundingAddilan Group Information - RocketReachAddilan Group - Overview, News & Similar companies - ZoomInfoAddilan - Products, Competitors, Financials, Employees ... — Addilan Group offers facility maintenance services, project management services, and construction services. Addilan Group is a Facilities Services, Food, Beverages & Tobacco, and Manufact",
+    "url": "https://www.crunchbase.com/organization/addilan-group",
+    "pass": 3
+   },
+   {
+    "quote": "Addilan Group Information - RocketReachAddilan Group - Overview, News & Similar companies - ZoomInfoAddilan - Products, Competitors, Financials, Employees ... — Addilan Group is a Facilities Services, Food, Beverages & Tobacco, and Manufacturing company located in Lansdale, Pennsylvania with $1 million in revenue and 20 employees. Addilan Group is expanding and recently hired new employees. Here a",
+    "url": "https://rocketreach.co/addilan-group-profile_b42c551ffe8c2c02",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Addilan Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/addilanaddilan/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/addilanaddilan/financials",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Addilan Group (@AddilanGroup) / Posts / X Addilan Group’s team of experts is here to help you navigate ADA compliance, making necessary upgrades and renovations to keep your building or parking lot compliant.",
+    "url": "https://x.com/AddilanGroup",
+    "pass": 3
+   },
+   {
+    "quote": "\"Excellent communication doesn't just happen naturally. It is ... Addilan Group (@AddilanGroup). 4 views. \"Excellent communication doesn't just happen naturally. It is a product of process, skill, climate, relationship, and hard work.\" Pat McMillan At Addilan Group, we keep in touch every step of the way. Learn more about our client-centered approach: https://t.co/upsF47VHcl #addilan",
+    "url": "https://x.com/AddilanGroup/status/1646526934552281091",
+    "pass": 3
+   },
+   {
+    "quote": "#ADDILAN - Search / X See posts about #ADDILAN on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/ADDILAN",
+    "pass": 3
+   },
+   {
+    "quote": "In just over a month, The Addilan Group will be participating ... In just over a month, The Addilan Group will be participating in RFMA Gives! Join us on September 21, 2024, at the Restoration and Recovery Foundation in Las Vegas, NV.",
+    "url": "https://x.com/AddilanGroup/status/1820524951071264896",
+    "pass": 3
+   },
+   {
+    "quote": "Addilan Group (@AddilanGroup) / Posts / X Exciting news—The Addilan Group is expanding, and we’re looking for talented individuals to join our team! If you’re passionate about delivering exceptional service and want to grow with us, apply today through our website.",
+    "url": "https://x.com/AddilanGroup",
+    "pass": 3
+   },
+   {
+    "quote": "#ADDILAN - Search / X See posts about #ADDILAN on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/ADDILAN?f=list",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Addilan Group - LinkedIn Working at the intersection of strategies, solutions, and services, Addilan Group delivers collaborative and customized programs to meet the ever-evolving needs of our clients.",
+    "url": "https://www.linkedin.com/company/addilan-group",
+    "pass": 3
+   },
+   {
+    "quote": "ADDILAN - LinkedIn ADDILAN | 698 followers on LinkedIn. Desarrollamos soluciones en tecnología WAAM, fabricación aditiva de alta tasa de aporte | Diseñamos, fabricamos y comercializamos máquinas aditivas de alta ...",
+    "url": "https://www.linkedin.com/company/addilan",
+    "pass": 3
+   },
+   {
+    "quote": "Justin Yaskowski - Co-Founder at Addilan Group | LinkedInMilissa Garrity - Director of Business Development at Addilan ...Addilan Group on LinkedIn: Addilan Group is unwaveringly ...Director of Business Analytics and Pricing at Addilan Group ...Gavin Gallagher - Account Manager at Addilan Group | LinkedIn Co-Founder at Addilan Group · Experience: Addilan Group · Education: GAA - Campus of the Caro",
+    "url": "https://www.linkedin.com/in/justin-yaskowski-b3012724",
+    "pass": 3
+   },
+   {
+    "quote": "Milissa Garrity - Director of Business Development at Addilan ...Addilan Group on LinkedIn: Addilan Group is unwaveringly ...Director of Business Analytics and Pricing at Addilan Group ...Gavin Gallagher - Account Manager at Addilan Group | LinkedIn Director of Business Development at Addilan Group · Experience: Addilan Group · Location: Boston · 500+ connections on LinkedIn. Addilan Group is unwa",
+    "url": "https://www.linkedin.com/in/milissa-garrity-b077006",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Addilan Group - Facebook Jul 27, 2026 · Addilan Group simplifies backflow testing with reliable inspections, documentation, and ongoing maintenance to help keep your facilities protected and compliant.",
+    "url": "https://www.facebook.com/p/Addilan-Group-100090849052744/",
+    "pass": 3
+   },
+   {
+    "quote": "Addilan - Facebook Addilan is on Facebook. Join Facebook to connect with Addilan and others you may know. Facebook gives people the power to share and makes the world more...",
+    "url": "https://www.facebook.com/addilan.addilan/",
+    "pass": 3
+   },
+   {
+    "quote": "Addilan Magouirk - Facebook Addilan Magouirk is on Facebook. Join Facebook to connect with Addilan Magouirk and others you may know. Facebook gives people the power to share and...",
+    "url": "https://www.facebook.com/addilan.magouirk.14/",
+    "pass": 3
+   },
+   {
+    "quote": "Addilan Group - Facebook Addilan Group - Facebook ... Addilan Group",
+    "url": "https://www.facebook.com/Addilan-Group-113797551675762/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.addilan.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.daidan.co.jp/english/index.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.adm.com/en-us/standalone-pages/adm-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://addilangroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/addilan/___x07Rb2qByF4hGHyFsAramp7Sv6gWRVTVAvHrJ_6Z4c",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://addilangroup.com/industries-markets/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/addilanaddilan/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/438814-81",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/addilan/___x07Rb2qByF4hGHyFsAramp7Sv6gWRVTVAvHrJ_6Z4c",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/addilan-group",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AddilanGroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AddilanGroup/status/1646526934552281091",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/ADDILAN",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AddilanGroup/status/1820524951071264896",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/addilan-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/addilan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/justin-yaskowski-b3012724",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/milissa-garrity-b077006",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Addilan-Group-100090849052744/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/addilan.addilan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/addilan.magouirk.14/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Addilan-Group-113797551675762/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AddilanGroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/ADDILAN?f=list",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ADDiLAN 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ADDiLAN 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.daidan.co.jp/english/index.html",
+    "https://www.adm.com/en-us/standalone-pages/adm-japan/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.analog.com/jp/who-we-are/corporate-information.html",
+    "https://aladdin-corp.co.jp/",
+    "https://www.advan.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADDiLAN Japan",
+   "results": [
+    "https://www.addilan.com/en/addilan-machine/",
+    "https://addilangroup.com/",
+    "https://tracxn.com/d/companies/addilan/___x07Rb2qByF4hGHyFsAramp7Sv6gWRVTVAvHrJ_6Z4c",
+    "https://addilangroup.com/industries-markets/",
+    "https://www.bloomberg.com/profile/company/1892386D:SM",
+    "https://www.addilan.com/en/",
+    "https://www.f6s.com/company/addilan"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADDiLAN manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ADDiLAN white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.teachable.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADDiLAN founded funding employees revenue",
+   "results": [
+    "https://www.cbinsights.com/company/addilanaddilan/financials",
+    "https://pitchbook.com/profiles/company/438814-81",
+    "https://tracxn.com/d/companies/addilan/___x07Rb2qByF4hGHyFsAramp7Sv6gWRVTVAvHrJ_6Z4c",
+    "https://www.crunchbase.com/organization/addilan-group",
+    "https://rocketreach.co/addilan-group-profile_b42c551ffe8c2c02",
+    "https://www.zoominfo.com/c/addilan-group/473488923",
+    "https://www.cbinsights.com/company/addilanaddilan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ADDiLAN",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/glad_zephyr7709/n/n55317e6098ee",
+    "https://note.com/rk611/n/n56e6db823eb1",
+    "https://note.com/wealthinc_fp/n/n3f7577780a93",
+    "https://note.com/clever_worm4902/n/n0fa6d6239cbd",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ADDiLAN",
+   "results": [
+    "https://x.com/AddilanGroup",
+    "https://x.com/AddilanGroup/status/1646526934552281091",
+    "https://x.com/hashtag/ADDILAN",
+    "https://x.com/AddilanGroup/status/1820524951071264896",
+    "https://x.com/AddilanGroup/status/1219371655635652608",
+    "https://x.com/AddilanGroup/status/1215717638116118529",
+    "https://x.com/addilan_info/status/966751039075569665"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ADDiLAN",
+   "results": [
+    "https://www.linkedin.com/company/addilan-group",
+    "https://www.linkedin.com/company/addilan",
+    "https://www.linkedin.com/in/justin-yaskowski-b3012724",
+    "https://www.linkedin.com/in/milissa-garrity-b077006",
+    "https://www.linkedin.com/posts/addilan-group_addilan-group-is-unwaveringly-dedicated-to-activity-7161449870917001216-8MJk",
+    "https://www.linkedin.com/jobs/view/director-of-business-analytics-and-pricing-at-addilan-group-4484230729",
+    "https://www.linkedin.com/in/gavin-gallagher-4970a5283"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ADDiLAN",
+   "results": [
+    "https://www.facebook.com/p/Addilan-Group-100090849052744/",
+    "https://www.facebook.com/addilan.addilan/",
+    "https://www.facebook.com/addilan.magouirk.14/",
+    "https://www.facebook.com/Addilan-Group-113797551675762/",
+    "https://www.facebook.com/pages/The+Addilan+Group/102543825883771/",
+    "https://www.facebook.com/mashir.addilan/",
+    "https://www.facebook.com/jai.addilan/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADDiLAN note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://www.addilan.com/en/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADDiLAN X 投稿",
+   "results": [
+    "https://x.com/AddilanGroup",
+    "https://x.com/hashtag/ADDILAN?f=list",
+    "https://x.com/aladdinx_jp/status/2070643275145633921",
+    "https://x.com/aladdinx_jp/status/2110714862989127803",
+    "https://x.com/aladdinx_jp/status/2099677174047691144",
+    "https://x.com/aladdinx_jp/status/2117089327079665840",
+    "https://x.com/aladdinx_jp/status/2088168346294620630"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

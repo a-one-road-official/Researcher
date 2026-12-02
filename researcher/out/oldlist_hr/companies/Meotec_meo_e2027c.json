@@ -1,0 +1,928 @@
+{
+ "name": "Meotec / meo.",
+ "aliases": [],
+ "context": "旧営業リスト｜②③｜Mg・Zn合金×LPBF・表面処理・材料工程｜未接触",
+ "researched_at": "2026-12-02T04:37:35.367820+00:00",
+ "official_url": "https://www.meodot.com/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Meotec GmbH is your partner in innovative technologies concerning absorbable and non-absorbable implant materials, surface technology, turnkey process automation, contract manufacturing of sophisticated products, and implant system development.",
+    "url": "https://www.meodot.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "End-to-end process automation",
+    "url": "https://www.meodot.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Custom manufacturing of high-end products",
+    "url": "https://www.meodot.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere Kunden profitieren von mehr als 10 Jahren Erfahrung im Bereich der Entwicklung, Zulassung und Fertigung von Medizinprodukten bis hin zur höchsten Risikoklasse. Dieses Wissen lassen wir stetig in unser Portfolio einfließen, um unseren Kunden bestmögliche Lösungen für Ihre Probleme zu liefern.",
+    "url": "https://www.meodot.com/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "Im 1. Quartal 2018 wurden weitere Räumlichkeiten für eine voll integrierte Prozesskette zur Herstellung unserer Legierungs- und Implantatsysteme aus Magnesium erschlossen. Es entsteht eine Produktionshalle mit 1.000 m² Nutzfläche. Die Mitarbeiterzahl ist kontiniuierlich gewachsen.",
+    "url": "https://www.meodot.com/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "Im April 2018 wurde ein Joint-Venture zwischen der Meotec GmbH & Co. KG und einem Familienunternehmen gegründet. Ziel ist es, die Entwicklung und Zertifizierung resorbierbarer Magnesiumimplantate zu beschleunigen: Die Medical Magnesium GmbH wurde ins Leben gerufen.",
+    "url": "https://www.meodot.com/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "Um die Aktivitäten der Meotec GmbH besser und einheitlich nach außen repräsentieren zu können wird die Marke meo. etabliert.",
+    "url": "https://www.meodot.com/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "Meotec schließt einen Mietvertrag mit der TRIWO AG ab, um die Produktionsflächen um ca. 1.600 m² zu erweitern. In dieser Fläche entstehen 300 m² großer Reinraum der ISO7-Klasse und eine “gläserne” Produktion, sowie Büro-, Konferenz- und Lagerflächen. Die Betriebsflächen wachsen damit auf ca. 4.000 m². Die Mitarbeiterzahl ist auf 45 angestiegen.",
+    "url": "https://www.meodot.com/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktion & Vertrieb",
+    "url": "https://www.meodot.com/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir unterstützen Sie gezielt bei der Auslagerung von komplexen Prozessen rund um medizintechnische Anwendungen.",
+    "url": "https://www.meodot.com/portfolio/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "meo. integriert Ihre Produkte ganz oder teilweise in die hauseigene Fertigung und qualifiziert notwendige neue Prozesse gemäß DIN EN ISO 13485. Unser Ziel ist es, Ihr Produkt sicher und wirtschaftlich in Verkehr zu bringen. Dabei zögern wir nicht, wenn es um anspruchsvolle Qualitätsanforderungen und hohe Stückzahlen geht.",
+    "url": "https://www.meodot.com/portfolio/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktion & Vertrieb",
+    "url": "https://www.meodot.com/portfolio/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir unterstützen Sie von der Entwicklung bis zur Zulassung Ihres Medizinproduktes – ob resorbierbar oder nicht.",
+    "url": "https://www.meodot.com/portfolio/implant-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktion & Vertrieb",
+    "url": "https://www.meodot.com/portfolio/implant-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Invent, progress and win together",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "MEOTEC is an operational consulting firm that assists its clients in the management of their projects and transformations.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our consultants assist our clients in translating strategic decisions into operational action plans and then in project management.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Meotec secures the success of projects and the achievement of their strategic objectives through its project management skills.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our consultants provide operational methods and tools to improve the performance of Management Control.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our consultants provide operational methods and tools to improve purchasing performance.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our consultants provide operational methods and tools to improve Supply Chain performance.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our consultants provide operational methods and tools to improve the performance of IS & Technologies.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our consultants provide operational methods and tools to improve Quality & Process performance.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We propose 3 modes of intervention",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "for the realisation of diagnoses and the formulation of recommendations to improve the performance of our customers on our trades.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "to take charge of all or part of a client’s operations, whether in a “project platform” Organisation, service centre, or even on a time-sharing basis.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "MEOTEC is a consulting firm that secures the success of projects by providing method and operational resources, adapted and committed.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our offer has found its place in an increasingly competitive market that is undergoing profound transformation. It has demonstrated its relevance in",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "selective recruitment",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": ", our business model has proven its robustness in the face of ups and downs, cycles and market downturns. It has also made its mark in the various professions we practice, from",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "IT project management",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Last but not least, our company attracts both young and experienced managers who find demanding projects in a variety of environments to develop their skills. Our consultants have the possibility to",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "to develop internal projects, but also new offers or new locations.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "And it’s not over, our DNA is entrepreneurial.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our raison d’être is to invent, progress and win together with humanity and determination.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Inventer, progresser et gagner ensemble",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MEOTEC est un cabinet de conseil opérationnel qui accompagne ses clients dans la gestion de leurs projets et leurs transformations.",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Nos consultants accompagnent nos clients dans la déclinaison des décisions stratégiques en plans d’actions opérationnels puis dans le pilotage des projets.",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Meotec sécurise la réussite des projets et l’atteinte de leurs objectifs stratégiques à travers ses compétences en gestion de projets.",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Nos consultants apportent des méthodes et outils opérationnels au service de l’amélioration de la performance de la Qualité & des Processus.",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Nous proposons 3 modes d’intervention",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MEOTEC est un cabinet de conseil qui sécurise la réussite des projets par l’apport de méthode et de ressources opérationnelles, adaptées et engagées.",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": ". Depuis lors, MEOTEC développe son activité auprès de ses clients",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Notre offre a trouvé sa place dans un marché de plus en plus concurrentiel et en profonde transformation. Elle a démontré sa pertinence dans",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": ", auprès de structures de",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": ", notre business model a démontré sa robustesse devant les aléas, les cycles et les retournements de marché. Il a également su s’imposer dans les différents métiers que nous pratiquons, du",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "gestion des projets informatiques",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Enfin et surtout, notre entreprise séduit les cadres jeunes comme expérimentés qui y trouvent des projets exigeants dans des environnements variés afin de développer leurs compétences. Nos consultants ont la possibilité de",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "prendre des initiatives",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Et ce n’est pas fini, notre ADN est d’entreprendre.",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Notre raison d’être est d’inventer, progresser et gagner ensemble avec humanité et détermination.",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "tant dans l’entreprise que chez nos clients.",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "L’esprit d’équipe, l’intelligence",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Comment animer et réussir son projet de transformation d’entreprise ? On dit souvent qu’il faut 21 jours pour qu’une entreprise devienne un automatisme.",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": ", de l’Institut des hautes études en gestion de crise, partage son mode d’emploi afin d’établir son plan de transformation. MEOTEC est fier d’avoir contribué à ce beau projet en partageant quelques retours d’expériences projets, aux côtés également de :",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Lire notre article « 4 problèmes d’entreprises et 4 solutions de dirigeants »",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": ", de l’Institut des hautes études en gestion de crise, partage son mode d’emploi afin d’établir son plan de transformation. MEOTEC est fier d’avoir contribué à ce beau projet en partageant quelques retours d’expériences projets, aux côtés également de : Delville Management, De Gaulle Fleurance & Associés, k-ciopé, Groupe Sebbin, GLASSEO.",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Gestion De Projets, Finance, Supply Chain, Logistique, Conseil Opérationnel, Achats, Contrôle De Gestion",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "This intermediary positioning, the robustness of our business model and the quality of our recruitment have enabled us to achieve €35M in turnover in 2018 and between 20 and 30% organic growth each year since our creation.",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Quality and processes",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Meotec GmbH is your partner in innovative technologies concerning absorbable and non-absorbable implant materials, surface technology, turnkey process automation, contract manufacturing of sophisticated products, and implant system development.",
+    "url": "https://www.meodot.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Resorbable and non-resorbable implant materials / Surface modification",
+    "url": "https://www.meodot.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Contract Manufacturing",
+    "url": "https://www.meodot.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Custom manufacturing of high-end products",
+    "url": "https://www.meodot.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Design and certification of implant systems",
+    "url": "https://www.meodot.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Im 1. Quartal 2018 wurden weitere Räumlichkeiten für eine voll integrierte Prozesskette zur Herstellung unserer Legierungs- und Implantatsysteme aus Magnesium erschlossen. Es entsteht eine Produktionshalle mit 1.000 m² Nutzfläche. Die Mitarbeiterzahl ist kontiniuierlich gewachsen.",
+    "url": "https://www.meodot.com/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "Im April 2018 wurde ein Joint-Venture zwischen der Meotec GmbH & Co. KG und einem Familienunternehmen gegründet. Ziel ist es, die Entwicklung und Zertifizierung resorbierbarer Magnesiumimplantate zu beschleunigen: Die Medical Magnesium GmbH wurde ins Leben gerufen.",
+    "url": "https://www.meodot.com/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "Um die Bereiche Contract Manufacturing und Implant Solutions weiter ausbauen zu können, wird während der COVID-19-Pandemie ein Reinraum in Betrieb genommen.",
+    "url": "https://www.meodot.com/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "Die Bereiche Performance Materials und Contract Manufacturing wachsen kontinuierlich. Meotec beschäftigt fast 40 Mitarbeiter.",
+    "url": "https://www.meodot.com/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "Contract Manufacturing – meodot",
+    "url": "https://www.meodot.com/portfolio/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Contract Manufacturing",
+    "url": "https://www.meodot.com/portfolio/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Implant Solutions – meodot",
+    "url": "https://www.meodot.com/portfolio/implant-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Innovative Lösungen für Implantate",
+    "url": "https://www.meodot.com/portfolio/implant-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "AEROSPACE - DEFENSE - SECURITY",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "pour développer des chantiers internes, mais aussi de nouvelles offres ou de nouvelles implantations.",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "WebFactory Maintenance",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "15 agencies in France and abroad.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "to take charge of all or part of a client’s operations, whether in a “project platform” Organisation, service centre, or even on a time-sharing basis.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "MEOTEC Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At MEOTEC",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of MEOTEC?",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "MEOTEC generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does MEOTEC have?",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "MEOTEC: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/MEOTEC",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/MEOTEC",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/MEOTEC",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/MEOTEC",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/MEOTEC",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MEOTEC - Operational Consulting Firm — MEOTEC is a consulting firm that secures the success of projects by providing method and operational resources, adapted and committed. I created MEOTEC in 2005, driven by the desire to make it a unique and recognised player in the consulting market.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "meodot — Meotec GmbH is your partner in innovative technologies concerning absorbable and non-absorbable implant materials, surface technology, turnkey process automation, contract manufacturing of sophisticated products, and implant system development.",
+    "url": "https://www.meodot.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "MEOTEC - Operational Consulting Firm — MEOTEC is an operational consulting firm which supports its clients in the management of their projects and their transformations.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Company – meodot — Company About meo. meo. is a technology company founded in Aachen in 2011, specializing in the development, manufacturing, processing, and marketing of bioabsorbable magnesium and zinc alloys of medical grade.",
+    "url": "https://www.meodot.com/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "MEOTEC - Cabinet de Conseil Opérationnel — MEOTEC est un cabinet de conseil opérationnel qui accompagne ses clients dans la gestion de leurs projets et leurs transformations.",
+    "url": "https://meotec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Portfolio EN – meodot — Telephon +49 241 475718-0 Fax: +49 241 475718-90 info@meotec.eu Mailing address: Meotec GmbH Postfach 10 01 56 52001 Aachen Portfolio Performance Materials Engineered Systems Contract Manufacturing Implant Solutions Downloads Instructions for Use (IFU) Certificates Publications Member of:",
+    "url": "https://www.meodot.com/en/portfolio/",
+    "pass": 3
+   },
+   {
+    "quote": "MEOTEC - Operational Consulting Firm — MEOTEC is a consulting firm that secures the success of projects by providing method and operational resources, adapted and committed. I created MEOTEC in 2005, driven by the desire to make it a unique and recognised player in the consulting market. Since then, MEOTEC has been developing its activity with its customers in France and abroad.",
+    "url": "https://meotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "MEOTEC Revenue, Funding & Valuation - prospeo.io — MEOTEC has revenue of $37,500,000, estimated valuation of $120,000,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "MEOTEC – Company Profile & Market Insights – 2026 — The company competes with 5 similar businesses in its market segment. MEOTEC expanded its team by 30% over the tracked period. MEOTEC is a Consulting company headquartered in Boulogne - Billancourt. With 315 employees generating $275K in revenue per person, the company shows strong productivity metrics. Founded 21 years ago, MEOTEC is an establis",
+    "url": "https://compworth.com/company/meotec",
+    "pass": 3
+   },
+   {
+    "quote": "Meotec 2026 Company Profile: Valuation, Funding & Investors ...MEOTEC: Revenue, Competitors, Alternatives - growjo.comMEO Technologies Revenue, Funding & ValuationMEOTEC Information - RocketReachMeotec Stock Price, Funding, Valuation, Revenue & Financial ... — What is the size of Meotec? Meotec has 1,000 total employees. What industry is Meotec in? Meotec’s primary industry is Consulting Services ",
+    "url": "https://pitchbook.com/profiles/company/214371-82",
+    "pass": 3
+   },
+   {
+    "quote": "MEOTEC: Revenue, Competitors, Alternatives - growjo.com — MEOTEC top competitors are Gateway Management Company, MIRACORP and Credere Group and they have annual revenue of $86.6M and 315 employees.",
+    "url": "https://growjo.com/company/MEOTEC",
+    "pass": 3
+   },
+   {
+    "quote": "MEO Technologies Revenue, Funding & Valuation — MEO Technologies has revenue of $256,665, estimated valuation of $821,328. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/meo-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/MEOTEC",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/MEOTEC",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "meotec x (@micdin39405) / X AI🖼🧠 | Cybersecurity 👮♂️| Mentorship👩🏫👨🏫 Empowering the next generation of tech innovators. Learn. Build. Secure. Lead. Born February 27 Joined January 2024 108 Following 13 Followers Mention Follow meotec x @micdin39405 Oct 21, 2025",
+    "url": "https://x.com/micdin39405",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by meotec x (@micdin39405) / X - x.com 65K meotec x @micdin39405 Jul 16 Yt 11 meotec x @micdin39405 Jul 16 Replying to @raycrypto_1 Am interested boss 2 T Prince @T0kenPrince Jul 12 Outlier is now 12hrs a day 🔥🔥🔥 What a time to be alive If you know you are good with tasking and can work the whole 12hrs a day without excuses Dm me asap 🫡 246 50 1.4K 109K meotec x ...",
+    "url": "https://x.com/micdin39405/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "MEO (@MEOpt) / X MEO @MEOpt Show translation Regressar às rotinas com a MEO cai mesmo bem 🪂 meo.pt Joined February 2009 546 Following",
+    "url": "https://x.com/meopt",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Meotec - Facebook Mar 20, 2021 · Meotec. Local service When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted.",
+    "url": "https://www.facebook.com/Meotec-103502851832255/",
+    "pass": 3
+   },
+   {
+    "quote": "MEO - FacebookShenzhen Meotec Technology Co. - FacebookMaui Economic Opportunity, Inc. | Wailuku HI - FacebookMèo Us - FacebookMeotec_Oficial - FacebookMéO - Facebook Sep 23, 2024 · MEO. 3,503 likes. Breathe cleaner air with MEO, an anti-pollution mask that offers genuine protection. Shenzhen Meotec Technology Co. Nov 10, 2026 · On Saturday, Oct. 24, Maui Economic Opportunity (MEO) joined Roots Re",
+    "url": "https://www.facebook.com/meoair/",
+    "pass": 3
+   },
+   {
+    "quote": "Shenzhen Meotec Technology Co. - Facebook Shenzhen Meotec Technology Co.",
+    "url": "https://www.facebook.com/Shenzhen-Meotec-Technology-Co-251780918195877/",
+    "pass": 3
+   },
+   {
+    "quote": "Maui Economic Opportunity, Inc. | Wailuku HI - FacebookMèo Us - FacebookMeotec_Oficial - FacebookMéO - Facebook Nov 10, 2026 · On Saturday, Oct. 24, Maui Economic Opportunity (MEO) joined Roots Reborn for their Día de los Muertos celebration! 🌼💀 Alongside a community ofrenda, live mariachi, local vendors and keiki activities, MEO did face painting and gave out goodie bags while sharing information",
+    "url": "https://www.facebook.com/MEOINC/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.meodot.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meodot.com/unternehmen/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meodot.com/portfolio/contract-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meodot.com/portfolio/implant-solutions/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.meodot.com/wp-content/uploads/2023/07/Contract-Manufacturing-Header-01-1024x461.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://meo-jp.com/2026/09/30/meo-tool-katsuyou/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itreview.jp/products/nippon-meo/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://meotec.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smart-meo.com/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://meotec.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meitec.co.jp/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://meotec.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://meotec.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/pushvfx/case-study/meo-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://meotec.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/meotec-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/meotec",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/214371-82",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/MEOTEC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/micdin39405",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/micdin39405/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/meopt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Meotec-103502851832255/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/meoair/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Shenzhen-Meotec-Technology-Co-251780918195877/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MEOINC/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Meotec / meo. 日本 導入",
+   "results": [
+    "https://meo-jp.com/2026/09/30/meo-tool-katsuyou/",
+    "https://www.itreview.jp/products/nippon-meo/profile",
+    "https://meotec.com/en/",
+    "https://smart-meo.com/case-study/",
+    "https://www.meodot.com/en/",
+    "https://it-trend.jp/meo_tool/article/905-5362",
+    "https://it-trend.jp/meo_tool/article/905-11307"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Meotec / meo. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://meotec.com/en/",
+    "https://www.meodot.com/en/",
+    "https://www.meodot.com/",
+    "https://www.meitec.co.jp/about",
+    "https://mektec.nokgrp.com/en/",
+    "https://www.meikoh.com/",
+    "https://mektec.de/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Meotec / meo. Japan",
+   "results": [
+    "https://meotec.com/en/",
+    "https://www.meodot.com/en/",
+    "https://www.meodot.com/en/company/",
+    "https://meotec.com/",
+    "https://meogroup-partners.com/",
+    "https://www.meitec.co.jp/about/company",
+    "https://mektec.nokgrp.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Meotec / meo. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/pushvfx/case-study/meo-customer-case-study",
+    "https://www.meodot.com/en/portfolio/",
+    "https://www.meodot.com/en/",
+    "https://meotec.com/en/",
+    "https://www.casestudies.com/customer/meo-projects",
+    "https://www.scribd.com/document/362255524/meo-case-study-docx",
+    "https://www.meo.io/category/case-study"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Meotec / meo. white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Meotec / meo. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/meotec-revenue",
+    "https://compworth.com/company/meotec",
+    "https://pitchbook.com/profiles/company/214371-82",
+    "https://growjo.com/company/MEOTEC",
+    "https://prospeo.io/c/meo-technologies-revenue",
+    "https://rocketreach.co/answers/what-is-the-annual-revenue-of-meotec_b5c41aa0f42e0d80",
+    "https://www.cbinsights.com/company/meotec/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Meotec / meo.",
+   "results": [
+    "https://note.com/maesta/n/naea6f68b4cd6",
+    "https://note.com/akariinvest/n/n609655e8054f",
+    "https://note.com/motec_online/n/n171fdce48ec5",
+    "https://note.com/motec_online/n/n226ebd176095",
+    "https://note.com/motec_online/n/n07be67ded368",
+    "https://note.com/motec_online/n/nb00168b61bf6",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Meotec / meo.",
+   "results": [
+    "https://x.com/micdin39405",
+    "https://x.com/micdin39405/with_replies",
+    "https://x.com/meopt",
+    "https://x.com/WaMEOIL1",
+    "https://x.com/MEOjobs",
+    "https://x.com/meotec/status/1264437941436375040",
+    "https://x.com/MoTeC_USA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Meotec / meo.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Meotec / meo.",
+   "results": [
+    "https://www.facebook.com/Meotec-103502851832255/",
+    "https://www.facebook.com/meoair/",
+    "https://www.facebook.com/Shenzhen-Meotec-Technology-Co-251780918195877/",
+    "https://www.facebook.com/MEOINC/",
+    "https://www.facebook.com/MeotecOficial/followers/",
+    "https://www.facebook.com/MeOLaFenetreEmotion/",
+    "https://www.facebook.com/Meous99/reels/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Meotec / meo. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://meotec.com/en/",
+    "https://www.meodot.com/en/",
+    "https://www.meodot.com/en/company/",
+    "https://meotec.com/",
+    "https://www.linkedin.com/company/meotec-gmbh",
+    "https://luminarychiefs.com/interviews/ceo-of-consultancy-firm-meotec-richard-caron/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Meotec / meo. X 投稿",
+   "results": [
+    "https://meotec.com/en/",
+    "https://www.meodot.com/en/",
+    "https://meotec.com/",
+    "https://www.meodot.com/",
+    "https://meo.tech/accounts/login/",
+    "https://x.com/1kWjqGBVVzi2NsA/status/2127344145811509375",
+    "https://x.com/meomxeu2/status/2119239110812639697"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部21頁・検索12回）"
+ }
+}

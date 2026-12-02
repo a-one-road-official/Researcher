@@ -3102,6 +3102,9 @@
 - 「: 11/24 (Tue) 09:30 JST — Japan's November Purchasing Managers' Index preliminary report (au Jibun Bank)[*3]. 11/25 (Wed) 14:00 JST — Bank of Japan's underlying consumer price index[*4]. 11/25 (Wed) 22:30 JST — US October Personal Consumption Expenditures[*3]. 11/26 (Thu) — US markets closed for Tha」（https://note.com/tokyotickertape/n/n57a8e14c93fa?hl=en）
 - 「[*4] Bank of Japan (Source)」（https://note.com/tokyotickertape/n/n57a8e14c93fa?hl=en）
 
+## BOYTEK（https://boytek.com.tr/）
+- 「Boyrazoğlu Group is a worldwide exporter and offers all its products worldwide (Europe, America, Africa, Australia, Japan, Russia, Middle East, Central Asia)」（https://www.bcct.org.tr/bcct-member/boytek-tekstil-ve-dis-tic-ltd-sti）
+
 ## CARBOSCREEN（https://www.carboscreen.com/）
 - 「Zeon starts building bio-butadiene demo plant in Japan」（https://www.yushengmax.com/carboscreen-sensor-monitoring-for-complex-carbon-fibre-production.html）
 - 「Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.」（https://www.compositesworld.com/news/carboscreen-project-to-develop-multimodal-sensor-based-monitoring-of-carbon-fiber-production-process）
@@ -3111,10 +3114,18 @@
 - 「The Japan Diabetes Society」（https://www.jds.or.jp/modules/en/index.php?content_id=1）
 - 「Diab is since 2009 owned by Ratos, a Swedish publicly listed long-term investment company owning both majority and minority holdings in Nordic companies. Ratos’ mission is long-term active ownership for value creation. Ratos has approximately 9,100 employees and is headquartered in Stockholm, Sweden」（https://www.diabgroup.com/about/）
 
+## DUQUEINE（https://www.duqueine.com/）
+- 「From Burgundy to the 24 Hours of Le Mans: Enzo Peugeot, the 20-Year-Old European Champion with a Japanese Mother｜石黒かおり/KAORI ISHIGURO 仏在住｜ワイン執筆・コンサルティング」（https://note.com/winenokaori/n/n801632351055?hl=en）
+- 「From Burgundy to the 24 Hours of Le Mans: Enzo Peugeot, the 20-Year-Old European Champion with a Japanese Mother」（https://note.com/winenokaori/n/n801632351055?hl=en）
+- 「. Born to a French father and a Japanese mother, he is a 20-year-old who grew up in Burgundy.」（https://note.com/winenokaori/n/n801632351055?hl=en）
+
 ## FIBRECOAT（https://www.fibrecoat.com/）
 - 「When partnering with international startups, the biggest challenge is rarely discovering new technologies. The real challenge is determining whether both the technology and the company behind it are the right fit for the Japanese market—before your competitors do.」（https://www.start2.group/customer-stories/fibrecoat-accelerating-market-entry-into-japan-how-early-access-reduced-risk-and-accelerated-market-entry）
 - 「This case study explores how FibreCoat, a German deep-tech materials company, successfully entered the Japanese market with support from Start2 Group through the German Accelerator Japan program.」（https://www.start2.group/customer-stories/fibrecoat-accelerating-market-entry-into-japan-how-early-access-reduced-risk-and-accelerated-market-entry）
 - 「Through the German Accelerator Japan program, Start2 Group supported FibreCoat throughoutits market entry journey by providing:」（https://www.start2.group/customer-stories/fibrecoat-accelerating-market-entry-into-japan-how-early-access-reduced-risk-and-accelerated-market-entry）
+
+## FUTURE MATERIALS（https://futurematerials.co/）
+- 「Japan – Future Materials Bank」（https://www.futurematerialsbank.com/country/japan/）
 
 ## ICOMAT（https://www.icomat.co.uk/）
 - 「(内 日本 か らは3人))を 越 え,ま た 発 表 論 文 数 も130件 を 越」（https://www.jstage.jst.go.jp/article/materia1994/42/2/42_2_141/_pdf/-char/ja）
@@ -3124,6 +3135,11 @@
 ## ILIUM COMPOSITES（https://iliumcomposites.com/）
 - 「Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.」（https://www.compositesworld.com/products/ilium-composites-launches-industrial-grade-amplify-surface-veil）
 - 「as a wholly owned subsidiary of BFG International」（https://www.bfginternational.com/about-us/ilium-composites）
+
+## Top Glass（https://www.topglass.com/）
+- 「が出来ない場合は、日本では誰もガラス修理出来ませんので諦めて下さい」（https://www.topglass.co.jp/）
+- 「日本でNO.1です」（https://www.topglass.co.jp/）
+- 「日本一のトップガラスで早めにリペアしましょう」（https://www.topglass.co.jp/）
 
 ## TeXtreme / Oxeon（https://textreme.com/）
 - 「The store shows prices automatically in your local currency, so you do not need to convert anything. We support the euro (EUR), the US dollar (USD), the Canadian dollar (CAD), the British pound (GBP), the New Zealand dollar (NZD), the Japanese yen (JPY) and the Australian dollar (AUD).」（https://textreme.it/en）
@@ -3140,6 +3156,21 @@
 - 「24時間365日の日本語サポートは、リアルタイム性が求められる金融機関にとって生命線です」（https://www.fortify.jp/）
 - 「FORTIFY in Japanese - Cambridge Dictionary」（https://dictionary.cambridge.org/dictionary/english-japanese/fortify）
 - 「– English–Japanese dictionary」（https://dictionary.cambridge.org/dictionary/english-japanese/fortify）
+
+## Avanzare Innovacion Tecnologica S.L.（https://www.avanzarematerials.com/）
+- 「日本の市場規模は2035年までに1億4,900万米ドルに達すると予測され、2025年のアジア太平洋地域の売上高に占める割合は20.0%であった」（https://www.gminsights.com/ja/industry-analysis/self-sensing-nanocomposites-market）
+- 「日本の購入企業は、低コストよりも信頼性や統合品質を重視する用途で、自己センシング材料を活用できる立場にある」（https://www.gminsights.com/ja/industry-analysis/self-sensing-nanocomposites-market）
+
+## Composite Integration Ltd（https://www.composite-integration.co.uk/）
+- 「DSEI Japan 2027」（https://www.adsgroup.org.uk/members/composite-integration-ltd-2/）
+- 「』【世界情勢理解】【英語スピーチ】 リスニング 日本語字幕」（https://www.youtube.com/watch?v=XiBgGibcEfI）
+- 「Safran has a global presence, with 92,000 employees and sales of 23.2 billion euros in 2023, and holds, alone or in partnership, world or regional leadership positions in its core markets. Safran undertakes research and development programs to maintain the environmental priorities of its R&T and inn」（https://www.composite-integration.co.uk/case-studies/safran/）
+
+## Alma（https://almacam.com/）
+- 「Signature of distribution agreements for CAD/CAM software in Japan and Korea.」（https://almacam.com/company/history/）
+- 「New distribution agreement for CAD/CAM software (Vietnam, Japan, New-Zealand, Malaysia, etc.).」（https://almacam.com/company/history/）
+- 「 日本にシステムを通じた図書館コミュニティを作りたい」（https://www.daitoken.com/kyoto/event/pdf/20210110-2.pdf）
+- 「Harry Ritter founded Alma in 2018 and led it as CEO. Alma had 1,282 employees (November 2025, LinkedIn).」（https://getlatka.com/companies/helloalma.com）
 
 ## LÖMI GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Neue Handels­vertretung für Japan, Korea und Taiwan | LÖMI」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）

@@ -8,7 +8,7 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-11-11T04:01:49.280996+00:00",
+ "researched_at": "2026-12-02T04:11:35.856741+00:00",
  "evidence": {
   "検索結果の抜粋": [
    {
@@ -172,6 +172,12 @@
   ],
   "実例": [
    {
+    "quote": "The E grade carries no negative connotation. A police officer receiving a call from a member of the public who has never provided information before assigns an E. A corporate compliance team receiving a whistleblower tip through an anonymous hotline assigns the same grade. In both cases, the grade signals “we don’t yet know how reliable this source is” rather than “this source is unreliable.”",
+    "url": "https://pangearesearch.substack.com/p/the-5x5x5-system",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
     "quote": "\" case management, these practices are vital for success and help avoid \"",
     "url": "https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint",
     "pass": 3,
@@ -285,49 +291,54 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/chokuzen_note/n/nc2a0ea35150c",
+    "url": "https://www.nba.com/games?nav=scoreboardhome",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tetsu777/n/n0ab1dcaa0192",
+    "url": "https://www.nba.com/en",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ityougonet/n/nae94913434e8",
+    "url": "https://sports.yahoo.com/nba/?fr=sycsrp_catchall",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/cbrdfsmktr/n/n5913ea9ace79",
+    "url": "https://www.espn.com/nba/scoreboard",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cbssports.com/nba/scoreboard/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/calm_frog5235/n/n7444bf15811e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/minato74_/n/nfa6fcfdf7d49",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.iadb.org/ja/viewer/EZIDB0000171-1375635338-35037",
+    "url": "https://sports.yahoo.com/nba/scoreboard/?fr=sycsrp_catchall",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.pdf",
-    "status": "ok",
+    "status": "http_404",
     "method": "pdf"
    },
    {
-    "url": "https://note.com/searchfield/n/n7cd7b3499698",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://note.com/tetsato/n/n82d0c23e0857",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thrive.trellix.com/s/article/KB90825?language=ja",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/kenji_tocho/n/n2c60480396d6",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
@@ -335,24 +346,39 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/miraikyoso/n/nf613b2573554",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.docomosolutions.co.jp/dscb/column/m365-sensitivity-labels/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.iadb.org/ja/viewer/EZSHARE-1603335645-4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ja.na4.teamsupport.com/knowledgeBase/17792522",
+    "url": "https://digital-gov.note.jp/n/na8a658bf5ff8/comments?gs=afaa944ada10c128e2fce8a7ef475413",
     "status": "ok",
     "method": "browser"
+   },
+   {
+    "url": "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115939",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.lrm.jp/security_magazine/scs-evaluation-system-checklist/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.na4.teamsupport.com/knowledgeBase/19944130",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://support.alphatheta.com/ja/articles/16240718993305",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://netanswer.t-card.co.jp/PC-TA/USC0102UIP01SCR.do",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
     "url": "https://www.meti.go.jp/shingikai/mono_info_service/sangyo_cyber/wg_seido/wg_supply_chain/pdf/004_s01_00.pdf",
@@ -360,14 +386,9 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.se.com/jp/ja/faqs/FA53016?r=58&other.LCC_KnowledgeEditAsDraft.knowledgeEditAsDraft=1/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://thrive.trellix.com/s/article/KB85438?language=ja",
+    "url": "https://codebook.machinarecord.com/threatreport/silobreaker-cyber-alert/33690/",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
     "url": "https://www.nri-secure.co.jp/blog/security-rating",
@@ -375,39 +396,29 @@
     "method": "http"
    },
    {
-    "url": "https://www.iadb.org/ja/viewer/EZIDB0000171-1375635338-39231?contdisp=inline",
-    "status": "ok",
-    "method": "table"
+    "url": "https://jp.linkedin.com/pulse/information-security-third-party-evaluation-checklist-singh-i8syc?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://www.cyber.go.jp/pdf/press/taiou.pdf",
+    "url": "http://israting.com/rating/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nids.mod.go.jp/publication/commentary/pdf/commentary179.pdf",
     "status": "ok",
     "method": "pdf"
-   },
-   {
-    "url": "https://search.criminalip.io/ja/asset/report/186.16.16.203",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://codebook.machinarecord.com/info-security/information-security-cia/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.josis365.com/blog/scs-post-acquisition-maintenance-guide/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.college.police.uk/app/intelligence-management/completing-intelligence-report",
-    "status": "http_403",
-    "method": "http"
    },
    {
     "url": "https://www.local.gov.uk/sites/default/files/documents/Intelligence%20Management%20Training.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://www.college.police.uk/app/intelligence-management/completing-intelligence-report",
+    "status": "http_403",
+    "method": "http"
    },
    {
     "url": "https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint",
@@ -416,7 +427,7 @@
    },
    {
     "url": "https://pangearesearch.substack.com/p/the-5x5x5-system",
-    "status": "http_403",
+    "status": "ok",
     "method": "http"
    },
    {
@@ -435,169 +446,199 @@
   {
    "query": "情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価） site:note.com",
    "results": [
-    "https://note.com/chokuzen_note/n/nc2a0ea35150c",
-    "https://note.com/tetsu777/n/n0ab1dcaa0192",
-    "https://note.com/ityougonet/n/nae94913434e8",
-    "https://note.com/cbrdfsmktr/n/n5913ea9ace79",
-    "https://note.com/calm_frog5235/n/n7444bf15811e",
-    "https://note.com/minato74_/n/nfa6fcfdf7d49",
-    "https://note.com/bidnavi/n/n618e07951fc1"
+    "https://www.nba.com/games?nav=scoreboardhome",
+    "https://www.nba.com/en",
+    "https://sports.yahoo.com/nba/?fr=sycsrp_catchall",
+    "https://www.espn.com/nba/scoreboard",
+    "https://www.cbssports.com/nba/scoreboard/",
+    "https://sports.yahoo.com/nba/scoreboard/?fr=sycsrp_catchall",
+    "https://www.espn.com.sg/nba/scoreboard",
+    "https://www.cbssports.com/nba/",
+    "https://www.covers.com/sports/nba/matchups",
+    "https://www.sofascore.com/basketball/tournament/usa/nba/132"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
-   "n_hits": 7
+   "n_hits": 30
   },
   {
    "query": "情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価） note",
    "results": [
-    "https://www.iadb.org/ja/viewer/EZIDB0000171-1375635338-35037",
     "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.pdf",
-    "https://note.com/searchfield/n/n7cd7b3499698",
+    "https://note.com/tetsato/n/n82d0c23e0857",
+    "https://thrive.trellix.com/s/article/KB90825?language=ja",
+    "https://note.com/kenji_tocho/n/n2c60480396d6",
     "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
-    "https://note.com/miraikyoso/n/nf613b2573554",
-    "https://www.nttcom.co.jp/dscb/column/m365-sensitivity-labels/",
-    "https://www.nids.mod.go.jp/publication/commentary/pdf/commentary179.pdf",
-    "https://internet.watch.impress.co.jp/docs/column/security/1438180.html",
-    "https://learn.microsoft.com/ja-jp/purview/encryption-sensitivity-labels"
+    "https://digital-gov.note.jp/n/na8a658bf5ff8/comments",
+    "https://www.meti.go.jp/shingikai/mono_info_service/sangyo_cyber/wg_seido/wg_supply_chain/pdf/004_s01_00.pdf",
+    "https://www.akamai.com/ja/blog/security-research/patch-wednesday-root-cause-analysis-with-llms",
+    "https://learn.microsoft.com/ja-jp/security-exposure-management/codename-mdash-faq",
+    "https://energychoice.ohio.gov/"
    ],
    "engines": [
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 19
   },
   {
    "query": "情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価） やり方",
    "results": [
-    "https://www.iadb.org/ja/viewer/EZSHARE-1603335645-4",
-    "https://ja.na4.teamsupport.com/knowledgeBase/17792522",
-    "https://www.meti.go.jp/shingikai/mono_info_service/sangyo_cyber/wg_seido/wg_supply_chain/pdf/004_s01_00.pdf",
-    "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.pdf",
-    "https://www.se.com/jp/ja/faqs/FA53016?r=58&other.LCC_KnowledgeEditAsDraft.knowledgeEditAsDraft=1/",
-    "https://thrive.trellix.com/s/article/KB85438?language=ja",
-    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
-    "https://www.nri-secure.co.jp/blog/security-rating",
-    "https://www.ppc.go.jp/legal/assessment/"
+    "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115939",
+    "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.1.pdf",
+    "https://www.lrm.jp/security_magazine/scs-evaluation-system-checklist/",
+    "https://ja.na4.teamsupport.com/knowledgeBase/19944130",
+    "https://support.alphatheta.com/ja/articles/16240718993305?",
+    "https://netanswer.t-card.co.jp/PC-TA/USC0102UIP01SCR.do",
+    "https://code41.com/ja/projects/unify/steps/chap72",
+    "https://www8.cao.go.jp/koubuniinkai/iinkaisai/2025/0115/sankoushiryou4.pdf",
+    "https://fixit.co.jp/insights/security-check-sheet-guide/",
+    "https://en.wikipedia.org/wiki/Bow_Lake_(SeaTac,_Washington)"
    ],
    "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 36
   },
   {
    "query": "情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価） 事例",
    "results": [
-    "https://www.iadb.org/ja/viewer/EZIDB0000171-1375635338-39231",
-    "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.pdf",
-    "https://www.cyber.go.jp/pdf/press/taiou.pdf",
     "https://www.meti.go.jp/shingikai/mono_info_service/sangyo_cyber/wg_seido/wg_supply_chain/pdf/004_s01_00.pdf",
+    "https://codebook.machinarecord.com/threatreport/silobreaker-cyber-alert/33690/",
     "https://www.nri-secure.co.jp/blog/security-rating",
-    "https://www.criminalip.io/ja/asset/report/186.16.16.203",
-    "https://codebook.machinarecord.com/info-security/information-security-cia/",
-    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
-    "https://www.josis365.com/blog/scs-post-acquisition-maintenance-guide/"
+    "https://jp.linkedin.com/pulse/information-security-third-party-evaluation-checklist-singh-i8syc?tl=ja",
+    "http://israting.com/rating/index.html",
+    "https://www.nids.mod.go.jp/publication/commentary/pdf/commentary179.pdf",
+    "https://internet.watch.impress.co.jp/docs/column/security/1438180.html",
+    "https://www.tokyo-keizai.co.jp/consult/iso/cases1.html",
+    "https://www.cybersecurity.metro.tokyo.lg.jp/security/KnowLedge/567/index.html",
+    "https://www.indeed.com/l-Seattle,-WA-jobs.html"
    ],
    "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 29
   },
   {
    "query": "intelligence grading 3x5x2 handling code dissemination OSINT",
    "results": [
-    "https://www.college.police.uk/app/intelligence-management/completing-intelligence-report",
     "https://www.local.gov.uk/sites/default/files/documents/Intelligence%20Management%20Training.pdf",
+    "https://www.college.police.uk/app/intelligence-management/completing-intelligence-report",
     "https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint",
     "https://pangearesearch.substack.com/p/the-5x5x5-system",
     "https://www.bvifsc.vg/sites/default/files/L007IntelligenceManagementandGradings.pdf",
     "https://www.foodstandards.gov.scot/sites/default/files/migration/downloads/Guide_to_submitting_intelligence.docx",
-    "https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint",
     "https://www.youtube.com/watch?v=oGZUyHnICGg",
     "https://anticitizenone.medium.com/source-reliability-grading-and-analysis-483eeb57df1a",
-    "https://theosintvault.io/osint-handbook"
+    "https://assets.publishing.service.gov.uk/media/6afadeb1740e16c0699ca884/intelligece-collection-analysis-pf.pdf",
+    "https://en.m.wikipedia.org/wiki/Intelligence"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 12
+   "n_hits": 19
   },
   {
    "query": "site:note.com 情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価）",
    "results": [
-    "https://note.com/chokuzen_note/n/nc2a0ea35150c",
-    "https://note.com/tetsu777/n/n0ab1dcaa0192",
-    "https://note.com/cbrdfsmktr/n/n5913ea9ace79",
-    "https://note.com/pn3/n/nd5ce5222f709",
-    "https://note.com/chokuzen_note/n/n5168e2203734",
-    "https://note.com/ityougonet/n/nae94913434e8",
-    "https://note.com/calm_frog5235/n/n7444bf15811e"
+    "https://www.reddit.com/r/HungerGamesSimulation/comments/cwwhfj/heres_a_compilation_of_some_events_that_happened/",
+    "https://www.reddit.com/r/BrantSteele/comments/edvylz/d_hunger_games_simulator_relationship_impact/",
+    "https://www.reddit.com/r/OpenAI/comments/103cw5z/oc_hunger_games_in_chatgpt/",
+    "https://www.reddit.com/r/BattleForDreamIsland/comments/s730ea/i_put_bfdi_and_some_bfdia_characters_in_the/",
+    "https://www.reddit.com/r/gamedesign/comments/4zjq9n/hunger_system_and_other_survival_mechanics_in_rpg/",
+    "https://www.reddit.com/r/HappyTreeFriendsRP/comments/1b3i3vn/updated_the_hunger_games_simulator_thing_now_with/",
+    "https://www.reddit.com/r/roguelikes/comments/zo7xh5/hunger_eww_hunger_the_mechanic_we_all_hate_but/",
+    "https://www.reddit.com/r/BrantSteele/",
+    "https://www.reddit.com/r/BrantSteele/comments/2yzboe/d_how_can_i_put_custom_images_on_hunger_games/",
+    "https://www.reddit.com/r/BrantSteele/comments/1asjowx/thg_image_loading_issue/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
-   "n_hits": 7
+   "n_hits": 30
   },
   {
    "query": "site:x.com 情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価）",
    "results": [
-    "https://jf.x.com/images/media-preview/2117919755260830154",
-    "https://jf.x.com/images/media-preview/2117050043543044256",
-    "https://x.com/Keke965610Ke/status/2071191985898266690",
-    "https://x.com/shoshoism/status/2109536530234831346",
-    "https://x.com/shoshoism/status/2109539009911525442",
-    "https://x.com/grok/status/2109536690943496208",
-    "https://x.com/grok/status/2109539178912375005"
+    "https://www.aarpmedicaresupplement.com/content/dam/aarpmedicaresupplement/redesign/pdfs/plan-comparison/WB26150NY_05-21_IHD_2022_VF_wc.pdf",
+    "https://www.aarpmedicaresupplement.com/content/dam/aarpmedicaresupplement/redesign/pdfs/plan-comparison/WB26150NJ_IHD_2022_VF_wc.pdf",
+    "https://www.aarpmedicaresupplement.com/content/dam/aarpmedicaresupplement/redesign/pdfs/plan-comparison/WB27440PA_VF.pdf",
+    "https://www.aarpmedicaresupplement.com/content/dam/aarpmedicaresupplement/aarp-pdfs/WB26150MN_VF.pdf",
+    "https://www.aarpmedicaresupplement.com/content/dam/aarpmedicaresupplement/aarp-pdfs/WB26150ST+(03-19)_ART.pdf",
+    "https://www.aarpmedicaresupplement.com/content/dam/aarpmedicaresupplement/redesign/pdfs/plan-comparison/WB26150S3_AHD.pdf",
+    "https://www.aarpmedicaresupplement.com/content/dam/aarpmedicaresupplement/redesign/pdfs/value-added-services/SA26038ST_ITI_WB_VF.pdf",
+    "https://origin.aarpmedicaresupplement.com/",
+    "https://origin.aarpmedicaresupplement.com/value.html",
+    "https://www.aarpmedicaresupplement.com/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
-   "n_hits": 7
+   "n_hits": 30
   },
   {
    "query": "site:linkedin.com 情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価）",
    "results": [
-    "https://www.linkedin.com/pulse/assessing-source-credibility-osint-applying-admiralty-matthias-wilson-chqif",
-    "https://www.linkedin.com/pulse/navigating-information-jungle-how-admiralty-code-can-your-jan-novák-qllrf",
-    "https://www.linkedin.com/posts/cosive_the-admiralty-system-nato-ajp-21-gives-activity-7307552088933183488-J1wr",
-    "https://www.linkedin.com/posts/jessicastutzman_osint-osint-intelligencefundamentals-activity-7432466365699141632-NFI8",
-    "https://jp.linkedin.com/pulse/2026年度日本企業の格付け開始-セキュリティは品質から取引免許へ-和宏-高島-fqyzc",
-    "https://www.linkedin.com/posts/osintuk_how-do-you-manage-the-credibility-and-activity-7278804412427300865-qT5l",
-    "https://www.linkedin.com/posts/nathanielfried_how-do-you-grade-and-distribute-your-osint-activity-7278806710528446465-WWkO"
+    "https://www.mckinsey.com/capabilities/sustainability/our-insights/sustainability-blog/the-sustainability-reset-decarbonization-as-a-competitive-advantage",
+    "https://www.linkedin.com/pulse/sustainability-careers-consulting-vs-in-house-kealy-herman",
+    "https://clenergize.com/industrial-decarbonization-a-new-competitive-advantage/",
+    "https://reports.weforum.org/docs/WEF_Decarbonizing_Manufacturing_and_Supply_Chains_for_Growth_2026.pdf",
+    "https://www.arcadis.com/en-us/expertise/solutions/resilience/energy-transition/industrial-decarbonization",
+    "https://www.rmagreen.com/rma-blog/hiring-an-environmental-consultant-vs.-building-an-in-house-environmental-team-whats-better",
+    "https://www.greenbusinessbenchmark.com/resources/use-sustainability-consultant-vs-in-house-expert",
+    "https://www.bcg.com/capabilities/climate-change-sustainability/decarbonization",
+    "https://businessoutstanders.com/green-energy/independent-sustainability-consultant-business-guide",
+    "https://www.ey.com/en_us/services/assurance/decarbonization-transformation-services"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "site:facebook.com 情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価）",
    "results": [
-    "https://graph.facebook.com/v2.8/3106561832752946/picture/",
-    "https://www.facebook.com/kittyquick/",
-    "https://www.facebook.com/AdmiraltyTrilogy/",
-    "https://www.facebook.com/SUPERDELIVERY/videos/お料理やお菓子作りに安心して使えるサニーファーム有機黒砂糖取り扱い企業富士貿易掲載商品サニーファーム有機黒砂糖300ghttpswwwsuperdelivery/759095512493246/",
-    "https://www.facebook.com/picturesstudioakasaka/photos/2154296121538536/",
-    "https://www.facebook.com/groups/400841766956686/posts/2689646941409479/",
-    "https://www.facebook.com/kanko.city.tomi.nagano/posts/禰津城外山城政所城の御城印と海野宿御宿場印のお取り扱いを東御市観光情報ステーションで始めました禰津城外山城政所城の３種類１枚330円税込み東御市観光ステーション/1497307737281406/"
+    "https://byucougars.com/sports/womens-soccer/schedule",
+    "https://byucougars.com/staff-directory",
+    "https://byucougars.com/sports/softball/schedule",
+    "https://byucougars.com/all-sports-schedule",
+    "https://byucougars.com/sports/womens-basketball/schedule",
+    "https://byucougars.com/sports/womens-volleyball/schedule",
+    "https://byucougars.com/",
+    "https://byucougars.com/sports/mens-basketball",
+    "https://byucougars.com/sports/womens-basketball/roster",
+    "https://byucougars.com/sports/womens-basketball/roster/player/sydney-benally"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価） note 社長",
    "results": [
-    "https://note.com/searchfield/n/n7cd7b3499698",
-    "https://note.com/miraikyoso/n/nf613b2573554",
-    "https://note.com/slash_level/n/nfbb11e248c02",
+    "https://www.sailpoint.com/ja/identity-library/cia-triad",
+    "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.pdf",
+    "https://note.com/kenji_tocho/n/n2c60480396d6",
+    "https://note.com/tetsato/n/n82d0c23e0857",
+    "https://sanko-ib.co.jp/mail/blog-nw_14-supply-chain/",
+    "https://group.nec/jp/ja/solutions/cybersecurity/intelligence/250530",
+    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
     "https://www.meti.go.jp/shingikai/mono_info_service/sangyo_cyber/wg_seido/wg_supply_chain/pdf/004_s01_00.pdf",
-    "https://info.microsoft.com/rs/157-GQE-382/images/JA-CNTNT-Whitepaper-SRGCM10984.pdf",
-    "https://www.israting.com/basicpolicy.html",
-    "https://www.nri-secure.co.jp/blog/security-rating",
-    "https://www.amiya.co.jp/column/4308/",
-    "https://www.nids.mod.go.jp/publication/commentary/pdf/commentary179.pdf"
+    "https://www.cyber.go.jp/news/press/tyuuikanki.html"
    ],
    "engines": [
     "yahoo_jp"
@@ -607,47 +648,59 @@
   {
    "query": "情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価） X 投稿",
    "results": [
+    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
     "https://www.maxmouse.co.jp/tips/2020/0618_1/",
-    "https://www.reddit.com/r/bugbounty/comments/1j4f82h/should_i_submit_a_new_report_if_my_issue_was/?tl=ja",
-    "https://help.x.com/ja/rules-and-policies/enforcement-options",
-    "https://tatap.jp/knowledge/x-pr-notation/",
-    "https://www.bureauveritas.jp/media/22986",
-    "https://www.lexology.com/library/detail.aspx?g=00fb4551-01ec-4f75-b1b0-3e0b18bf8cc9",
-    "https://group.nec/jp/ja/solutions/cybersecurity/blog/210924",
+    "https://help.x.com/ja/rules-and-policies/personal-information",
+    "https://www.reddit.com/r/Military/comments/1918d0a/please_be_aware_several_of_these_twitter_osint/?tl=ja",
+    "https://unit42.paloaltonetworks.com/ja/github-actions-supply-chain-attack/",
     "https://docs.hexagonppm.com/r/ja-JP/HxGN-EAM-Help/12.1/1291865",
-    "https://ecompliance.co.jp/category/csv/data-integrity/"
+    "https://www.lexology.com/library/detail.aspx?g=00fb4551-01ec-4f75-b1b0-3e0b18bf8cc9",
+    "https://learn.microsoft.com/ja-jp/defender-xdr/entity-page-threat-intelligence",
+    "https://note.com/munou_ac/n/nf221c404fc36",
+    "https://www.gadgets360.com/"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 19
   },
   {
    "query": "intelligence grading 3x5x2 handling code dissemination OSINT site:linkedin.com",
    "results": [
     "https://www.linkedin.com/pulse/information-evaluation-stephen-berry",
-    "https://www.linkedin.com/in/gretakwagner",
-    "https://www.linkedin.com/posts/nathanielfried_how-do-you-grade-and-distribute-your-osint-activity-7278806710528446465-WWkO",
-    "https://www.linkedin.com/posts/cybercrimeinvestigations_osint-intelligence-grading-activity-7278894303219736576-LJ3N",
-    "https://pe.linkedin.com/pulse/methodology-helped-me-learn-osint-miguel-morello-f4egf",
-    "https://pe.linkedin.com/posts/stephen-berry-000001_information-evaluation-5x5x5-to-3x5x2-activity-7216470102764830720-4zYK",
-    "https://uk.linkedin.com/company/osint-industries",
-    "https://www.linkedin.com/posts/the-coalition-of-cyber-investigators_osint-cybercrime-intelligenceanalysis-activity-7278890173013118977-q7T_",
-    "https://www.linkedin.com/posts/osintuk_how-do-you-manage-the-credibility-and-activity-7278804412427300865-qT5l"
+    "https://nl.linkedin.com/in/reuser",
+    "https://en.m.wikipedia.org/wiki/Intelligence",
+    "https://en.m.wikipedia.org/wiki/Human_intelligence",
+    "https://www.merriam-webster.com/dictionary/intelligence",
+    "https://www.simplypsychology.org/intelligence.html",
+    "https://www.apa.org/topics/intelligence/",
+    "https://www.psychologytoday.com/us/blog/hide-and-seek/201811/what-is-intelligence",
+    "https://dictionary.cambridge.org/dictionary/english/intelligence",
+    "https://www.britannica.com/science/human-intelligence-psychology"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 12
   }
  ],
  "missing": {
-  "突き合わせ・推定": "記載なし（読んだ29頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ29頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ29頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）"
  },
- "new_this_run": {},
- "runs": 7,
+ "new_this_run": {
+  "実例": [
+   {
+    "quote": "The E grade carries no negative connotation. A police officer receiving a call from a member of the public who has never provided information before assigns an E. A corporate compliance team receiving a whistleblower tip through an anonymous hotline assigns the same grade. In both cases, the grade signals “we don’t yet know how reliable this source is” rather than “this source is unreliable.”",
+    "url": "https://pangearesearch.substack.com/p/the-5x5x5-system",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
+ },
+ "runs": 8,
  "first_researched_at": "2026-11-07T19:51:37.147261+00:00"
 }

@@ -1,0 +1,425 @@
+{
+ "name": "Avanzare Innovacion Tecnologica S.L.",
+ "aliases": [],
+ "context": "旧営業リスト｜MATERIAL_SUPPLY｜送付済み",
+ "researched_at": "2026-12-02T04:08:45.731200+00:00",
+ "official_url": "https://www.avanzarematerials.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Authors. \"A Comprehensive Review on Fiber-Based Self-Sensing Polymer Composites for In Situ SHM.\" springer.com",
+    "url": "https://www.gminsights.com/ja/industry-analysis/self-sensing-nanocomposites-market",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Ogunleye, A.O., et al. \"Advanced Sensors and Sensing Systems for SHM in Aerospace Composites.\" wiley.com",
+    "url": "https://www.gminsights.com/ja/industry-analysis/self-sensing-nanocomposites-market",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "同地域の厳しい規制要件とエンジニアリング要件は、初期の商用化を遅らせる可能性があるものの、価値の高い導入事例につながることもある",
+    "url": "https://www.gminsights.com/ja/industry-analysis/self-sensing-nanocomposites-market",
+    "pass": 3
+   },
+   {
+    "quote": "日本の市場規模は2035年までに1億4,900万米ドルに達すると予測され、2025年のアジア太平洋地域の売上高に占める割合は20.0%であった",
+    "url": "https://www.gminsights.com/ja/industry-analysis/self-sensing-nanocomposites-market",
+    "pass": 3
+   },
+   {
+    "quote": "日本の購入企業は、低コストよりも信頼性や統合品質を重視する用途で、自己センシング材料を活用できる立場にある",
+    "url": "https://www.gminsights.com/ja/industry-analysis/self-sensing-nanocomposites-market",
+    "pass": 3
+   },
+   {
+    "quote": "インフラと航空活動が集中しているため、湾岸地域で認知度の高い商業導入事例を求めるサプライヤーにとって重要な市場である",
+    "url": "https://www.gminsights.com/ja/industry-analysis/self-sensing-nanocomposites-market",
+    "pass": 3
+   },
+   {
+    "quote": "その情報を一次調査と市場規模推計に活用し、販売代理店、メーカー、業界団体などの主要関係者による検証を受けます",
+    "url": "https://www.gminsights.com/ja/industry-analysis/self-sensing-nanocomposites-market",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Is your requirement urgent? Please give us your business email",
+    "url": "https://www.gminsights.com/ja/industry-analysis/self-sensing-nanocomposites-market",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Avanzare Innovación Tecnológica, Pyme del Año 2019 en La ... Jan 9, 2020 · La internacionalización es uno de los pilares de Avanzare Innovacion Tecnologica S.L., la #PymeDelAño2019 de La Rioja. Comparte si ya votaste por esta #pyme y estás participando para ganar un viaje a New York.",
+    "url": "https://www.facebook.com/SanEmpresasEs/videos/avanzare-innovación-tecnológica-pyme-del-año-2019-en-la-rioja/459751394706404/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.avanzarematerials.com/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.h2020sunshine.eu/consortium/blog-post-title-one-9xp7g-spgk2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/avanzare-innovaci%C3%B3n-tecnol%C3%B3gica/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sbd4nano.eu/theconsortium/avanzare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pando.life/article/4848857",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.gminsights.com/ja/industry-analysis/self-sensing-nanocomposites-market",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intuitive.com/ja-jp/about-us/company/legal/corporate-profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://avanzare.es/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=16226",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/avanzare-innovaci%C3%B3n-tecnol%C3%B3gica/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/avanzare-innovaci%C3%B3n-tecnol%C3%B3gica/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.h2020sunshine.eu/consortium/blog-post-title-one-9xp7g-spgk2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantive.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/avanzare-innovaci%C3%B3n-tecnol%C3%B3gica/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.h2020sunshine.eu/consortium/blog-post-title-one-9xp7g-spgk2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=16226",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=16226",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sbd4nano.eu/theconsortium/avanzare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://avanzare.es/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/SanEmpresasEs/videos/avanzare-innovación-tecnológica-pyme-del-año-2019-en-la-rioja/459751394706404/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Avanzare Innovacion Tecnologica S.L. 日本 導入",
+   "results": [
+    "https://www.avanzarematerials.com/",
+    "https://www.h2020sunshine.eu/consortium/blog-post-title-one-9xp7g-spgk2",
+    "https://www.linkedin.com/company/avanzare-innovaci%C3%B3n-tecnol%C3%B3gica/",
+    "https://www.sbd4nano.eu/theconsortium/avanzare",
+    "https://www.avanzarematerials.com/legal-notice/",
+    "https://empresite.eleconomista.es/AVANZARE-INNOVACION-TECNOLOGICA.html",
+    "https://www.infojobs.net/avanzare-innovacion-tecnologica-sl/em-i98505451554856658665780018304202712254",
+    "https://www.einforma.com/informacion-empresa/avanzare-innovacion-tecnologica",
+    "https://www.avanzare-japan.co.jp/",
+    "https://avanzare.es/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Avanzare Innovacion Tecnologica S.L. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://pando.life/article/4848857",
+    "https://www.gminsights.com/ja/industry-analysis/self-sensing-nanocomposites-market",
+    "https://www.intuitive.com/ja-jp/about-us/company/legal/corporate-profile",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.analog.com/jp/who-we-are/corporate-information.html",
+    "https://sml-t.com/",
+    "https://www.ptc.com/ja/About/",
+    "https://www.sobi.com/japan/ja/about"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Avanzare Innovacion Tecnologica S.L. Japan",
+   "results": [
+    "https://www.avanzarematerials.com/",
+    "https://avanzare.es/",
+    "https://www.azom.com/suppliers.aspx?SupplierID=16226",
+    "https://www.linkedin.com/company/avanzare-innovaci%C3%B3n-tecnol%C3%B3gica/",
+    "https://www.avanzarematerials.com/avanzare/",
+    "https://www.re-la.com.tr/representations/98/avanzare.html",
+    "https://www.h2020sunshine.eu/consortium/blog-post-title-one-9xp7g-spgk2",
+    "https://www.sbd4nano.eu/theconsortium/avanzare",
+    "https://www.ulprospector.com/additives/en/datasheet/382583/avanstatic-rubber",
+    "https://www.avanzarematerials.com/es/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Avanzare Innovacion Tecnologica S.L. manufacturing customer case study",
+   "results": [
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.linkedin.com/company/avanzare-innovaci%C3%B3n-tecnol%C3%B3gica/",
+    "https://www.h2020sunshine.eu/consortium/blog-post-title-one-9xp7g-spgk2",
+    "https://www.advantive.com/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.advantech.com/en-us/resources/case-study/explore-success-stories-for-smart-manufacturing",
+    "https://manufacturo.com/resources/case-studies/",
+    "https://www.diva-portal.org/smash/get/diva2:1779357/FULLTEXT01.pdf",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.avanzarematerials.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Avanzare Innovacion Tecnologica S.L. white label OR reseller OR partner program",
+   "results": [
+    "https://www.linkedin.com/company/avanzare-innovaci%C3%B3n-tecnol%C3%B3gica/",
+    "https://www.avanzarematerials.com/",
+    "https://www.h2020sunshine.eu/consortium/blog-post-title-one-9xp7g-spgk2",
+    "https://www.azom.com/suppliers.aspx?SupplierID=16226",
+    "https://www.sbd4nano.eu/theconsortium/avanzare",
+    "https://www.re-la.com.tr/representations/98/avanzare.html",
+    "https://www.youtube.com/user/AvanzareSpain",
+    "https://avanzare.es/",
+    "https://www.avanzarematerials.com/legal-notice/",
+    "https://www.text.com/blog/saas-reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Avanzare Innovacion Tecnologica S.L. founded funding employees revenue",
+   "results": [
+    "https://www.azom.com/suppliers.aspx?SupplierID=16226",
+    "https://www.sbd4nano.eu/theconsortium/avanzare",
+    "https://www.avanzarematerials.com/latest-news/",
+    "https://avanzare.es/",
+    "https://dealroom.co/news/156011-spanish-ai-startup-reply-next-raises-400-000-pre-seed/",
+    "https://pitchbook.com/profiles/company/459308-44",
+    "https://www.l-i.co.uk/avanzare/",
+    "https://www.tresmarescapital.com/en/portfolios/avanzare/",
+    "https://www.alantra.com/wp-content/uploads/2019/11/2014-dinamia.pdf",
+    "https://pitchbook.com/profiles/company/183157-75"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Avanzare Innovacion Tecnologica S.L.",
+   "results": [
+    "https://note.com/eplusidolschool",
+    "https://note.com/naru797574",
+    "https://note.com/serita_const/n/n42b7cf893456",
+    "https://tales.note.com/",
+    "https://note.com/srmy_tcg/n/n5d305b192a7a",
+    "https://note.com/nyapuca/n/ne35919f9df1c",
+    "https://note.com/tori_1980/n/n21037c205ade"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Avanzare Innovacion Tecnologica S.L.",
+   "results": [
+    "https://x.com/avanzare_gr",
+    "https://jf.x.com/images/media-preview/2122169476028522776",
+    "https://x.com/JAvanzare",
+    "https://x.com/CDTI_innovacion/status/2109975548260749315",
+    "https://x.com/AvanzareV",
+    "https://x.com/AvanzareSea",
+    "https://x.com/innovacionar"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Avanzare Innovacion Tecnologica S.L.",
+   "results": [
+    "https://es.linkedin.com/company/avanzare-innovaci%C3%B3n-tecnol%C3%B3gica",
+    "https://www.linkedin.com/company/avanzare-innovaci%C3%B3n-tecnol%C3%B3gica/",
+    "https://es.linkedin.com/in/julio-gomez-cordon-aa226377",
+    "https://es.linkedin.com/in/sheila-gil-alcolea",
+    "https://es.linkedin.com/in/lucia-san-jose",
+    "https://es.linkedin.com/in/elvira-villaro-%C3%A1balos-3b332369",
+    "https://es.linkedin.com/in/alberto-diez-hervias-a6648ba7",
+    "https://www.linkedin.com/company/artigum-gmbh",
+    "https://www.linkedin.com/pub/dir/+/Cord%C3%B3n+G%C3%B3mez",
+    "https://www.linkedin.com/company/avanzare-innovación-tecnológica"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Avanzare Innovacion Tecnologica S.L.",
+   "results": [
+    "https://www.facebook.com/RubberPlasticAdditives/",
+    "https://www.facebook.com/groups/1242809302449253/posts/8014299011966881/",
+    "https://www.facebook.com/archivodeautos/posts/historia-del-d%C3%ADadic-y-sus-carrocer%C3%ADas-para-colectivosla-empresa-rosarina-dic-dec/1313438863573900/",
+    "https://www.facebook.com/SanEmpresasEs/videos/avanzare-innovación-tecnológica-pyme-del-año-2019-en-la-rioja/459751394706404/",
+    "https://www.facebook.com/avanzare.py/",
+    "https://www.facebook.com/RubberPlasticAdditives/posts/148775267403418/",
+    "https://www.facebook.com/innovacionate/",
+    "https://www.facebook.com/institutoavanzare/",
+    "https://www.facebook.com/RubberPlasticAdditives/videos/anvanzare-innovacion-tecnologica-slgraphene-production-plant/852390475643530/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Avanzare Innovacion Tecnologica S.L. note 社長",
+   "results": [
+    "https://www.avanzarematerials.com/",
+    "https://www.azom.com/suppliers.aspx?SupplierID=16226",
+    "https://avanzare.es/",
+    "https://note.com/standage/n/n1ec9248b11b2",
+    "https://www.avanzarematerials.com/legal-notice/",
+    "https://www.larioja.org/internacionalizacion/en/actualidad-internacional-internacionalizacion-rioja/consejero-desarrollo-autonomico-visita-empresa-riojana-avan",
+    "https://note.com/activarch_press/n/ne18eff63c728",
+    "https://empresite.eleconomista.es/AVANZARE-INNOVACION-TECNOLOGICA.html",
+    "https://note.com/tag/%E5%85%88%E4%BB%A3%E7%A4%BE%E9%95%B7",
+    "https://www.bloomberg.com/profile/company/1520816D:SM"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Avanzare Innovacion Tecnologica S.L. X 投稿",
+   "results": [
+    "https://www.avanzarematerials.com/",
+    "https://www.h2020sunshine.eu/consortium/blog-post-title-one-9xp7g-spgk2",
+    "https://www.linkedin.com/company/avanzare-innovaci%C3%B3n-tecnol%C3%B3gica/",
+    "https://www.azom.com/suppliers.aspx?SupplierID=16226",
+    "https://www.sbd4nano.eu/theconsortium/avanzare",
+    "https://www.youtube.com/user/AvanzareSpain",
+    "https://avanzare.es/",
+    "https://www.avanzarematerials.com/legal-notice/",
+    "https://www.avanzarematerials.com/es/",
+    "https://www.linkedin.com/company/avanzare-innovación-tecnológica"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

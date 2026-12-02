@@ -1,0 +1,550 @@
+{
+ "name": "GEO Nation Co. Ltd",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-02T04:08:56.044578+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.geo-nation.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.geo-nation.co.jp/us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2057805/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/42142/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.geo-nation.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2057805/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.geo-nation.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koba.or.jp/member/member_list.php?mb_id=0362689501",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.geo-nation.co.jp/us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/en/company/detail/2057805/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.geo-nation.co.jp/us/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://geonationc.koreafree.co.kr/main/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.geo-nation.co.jp/us/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiantelephant.com/geo-case-study-national-b2b-manufacturer-dominates-ai-search/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.athenaswc.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://generativeengineoptimization.solutions/white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://signalto.ai/white-label-geo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://posirank.com/blog/top-5-white-label-aeo-geo-partners-for-web-design-agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://geneo.app/blog/best-white-label-geo-tools-agencies-2025-comparison/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://investors.geogroup.com/news-releases/news-release-details/geo-group-reports-first-quarter-results-and-increases-full-year/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.geo-nation.co.jp/us/about/hstry.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.geofunders.org/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brennancenter.org/our-work/analysis-opinion/private-prison-companies-enormous-windfall-who-stands-gain-ice-expands",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GEO Nation Co. Ltd",
+   "results": [
+    "https://www.geo-nation.co.jp/us/",
+    "https://www.geo-nation.co.jp/",
+    "https://mono.ipros.com/en/company/detail/2057805/",
+    "http://geonationc.koreafree.co.kr/m/pc_index.html",
+    "https://prtimes.jp/main/html/searchrlp/company_id/164652",
+    "https://www.geo-nation.co.jp/about/",
+    "http://www.geo-nation.co.jp/us/",
+    "https://www.emis.com/php/company-profile/KR/Geo_Nation_Co_Ltd_en_14622018.html",
+    "https://www.geo-nation.co.jp/us/about/",
+    "http://geonationc.koreafree.co.kr/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "株式会社GEO Nation Co. Ltd",
+   "results": [
+    "https://www.geo-nation.co.jp/",
+    "https://www.geo-nation.co.jp/about/",
+    "https://www.geo-nation.co.jp/us/",
+    "https://mono.ipros.com/company/detail/2057805/",
+    "https://metoree.com/companies/42142/",
+    "https://prtimes.jp/main/html/searchrlp/company_id/164652",
+    "https://www.instagram.com/geonation_japan/",
+    "http://geonationa.koreafree.co.kr/m/pc_index.html",
+    "https://app.mitsu-ri.net/pblc/profiles/CG4MDRKJ3",
+    "http://www.geo-nation.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GEO Nation Co. Ltd 株式会社",
+   "results": [
+    "https://www.geo-nation.co.jp/",
+    "https://mono.ipros.com/company/detail/2057805/",
+    "https://metoree.com/companies/42142/",
+    "https://prtimes.jp/main/html/searchrlp/company_id/164652",
+    "https://www.instagram.com/geonation_japan/",
+    "http://geonationa.koreafree.co.kr/m/pc_index.html",
+    "http://www.geo-nation.co.jp/",
+    "http://www.geo-nation.co.jp/us/",
+    "http://www.geo-nation.co.jp/about/",
+    "https://www.geo-nation.co.jp/us/about/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ＧＥＯ　Ｎａｔｉｏｎ　Ｃｏ．　Ｌｔｄ",
+   "results": [
+    "https://www.geo-nation.co.jp/us/",
+    "https://www.geo-nation.co.jp/",
+    "https://mono.ipros.com/en/company/detail/2057805/",
+    "http://geonationc.koreafree.co.kr/m/pc_index.html",
+    "https://prtimes.jp/main/html/searchrlp/company_id/164652",
+    "https://www.geo-nation.co.jp/about/",
+    "http://www.geo-nation.co.jp/us/",
+    "https://www.geo-nation.co.jp/us/about/",
+    "http://geonationc.koreafree.co.kr/",
+    "https://www.emis.com/php/company-profile/KR/Geo_Nation_Co_Ltd_en_14622018.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "GEONationCo.Ltd",
+   "results": [
+    "https://www.geo-nation.co.jp/us/",
+    "https://www.material-expo.jp/tokyo/en-gb/search/2026mwt0930/directory/details.org-632995bc-eab2-4733-a7ed-e78558ac51f3.html",
+    "https://www.youtube.com/@geonationjapan",
+    "https://www.geo-nation.co.jp/",
+    "http://geonationa.koreafree.co.kr/m/pc_index.html",
+    "https://uk.linkedin.com/company/geonationai",
+    "https://www.facebook.com/p/%E3%82%B8%E3%82%AA%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-61558656594710/",
+    "https://eureka.patsnap.com/materials/extruded-graphite-analysis",
+    "https://www.emis.com/php/company-profile/KR/Geo_Nation_Co_Ltd_en_14622018.html",
+    "https://linkonbiz.com/en/seller/428"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "GEO Nation Co. Ltd Japan",
+   "results": [
+    "https://www.geo-nation.co.jp/us/",
+    "https://www.material-expo.jp/tokyo/en-gb/search/2026mwt0930/directory/details.org-632995bc-eab2-4733-a7ed-e78558ac51f3.html",
+    "https://mono.ipros.com/en/company/detail/2057805/",
+    "https://jgoodtech.smrj.go.jp/corp/info/JC0000000022888?preview=false&createdLocale=en_US",
+    "https://www.geo-nation.co.jp/us/about/g_network.html",
+    "https://www.youtube.com/@geonationjapan",
+    "http://geonationc.koreafree.co.kr/m/pc_index.html",
+    "https://www.geo-nation.co.jp/us/about/",
+    "https://compalyze.co.jp/company/1010501027250",
+    "http://www.geo-nation.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "GEO Nation Co. Ltd 日本",
+   "results": [
+    "https://www.geo-nation.co.jp/",
+    "https://www.geo-nation.co.jp/about/",
+    "https://www.material-expo.jp/tokyo/en-gb/search/2026mwt0930/directory/details.org-632995bc-eab2-4733-a7ed-e78558ac51f3.html",
+    "https://www.geo-nation.co.jp/us/",
+    "https://metoree.com/companies/42142/",
+    "https://mono.ipros.com/company/detail/2057805/",
+    "https://prtimes.jp/main/html/searchrlp/company_id/164652",
+    "https://www.youtube.com/@geonationjapan",
+    "https://jgoodtech.smrj.go.jp/corp/info/JC0000000022888?preview=false&createdLocale=en_US",
+    "http://www.geo-nation.co.jp/us/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "GEO Nation Co. Ltd K.K.",
+   "results": [
+    "https://www.geo-nation.co.jp/",
+    "https://www.geo-nation.co.jp/us/",
+    "http://geonationa.koreafree.co.kr/m/pc_index.html",
+    "https://mono.ipros.com/en/company/detail/2057805/",
+    "https://www.youtube.com/@geonationjapan",
+    "https://www.geo-nation.co.jp/us/about/hstry.html",
+    "https://kr.kompass.com/c/geo-nation-co-ltd/kr121561/",
+    "https://www.geonationglobal.com/index",
+    "https://geonation.ai/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "GEO Nation Co. Ltd 日本 導入",
+   "results": [
+    "https://www.geo-nation.co.jp/",
+    "https://www.geo-nation.co.jp/us/",
+    "https://mono.ipros.com/company/detail/2057805/",
+    "https://metoree.com/companies/42142/",
+    "https://www.geo-nation.co.jp/about/",
+    "https://app.mitsu-ri.net/pblc/profiles/CG4MDRKJ3",
+    "https://prtimes.jp/main/html/searchrlp/company_id/164652",
+    "http://geonationa.koreafree.co.kr/m/pc_index.html",
+    "https://eigyo-mfg.com/service/navi/company/SE2QyXkKjptk",
+    "http://www.geo-nation.co.jp/us/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "GEO Nation Co. Ltd 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.geo-nation.co.jp/",
+    "https://mono.ipros.com/company/detail/2057805/",
+    "https://www.geo-nation.co.jp/about/",
+    "https://www.koba.or.jp/member/member_list.php?mb_id=0362689501",
+    "https://app.mitsu-ri.net/pblc/profiles/CG4MDRKJ3",
+    "https://metoree.com/companies/42142/",
+    "http://geonationa.koreafree.co.kr/m/pc_index.html",
+    "https://prtimes.jp/main/html/searchrlp/company_id/164652",
+    "https://clip-corporation.com/company-matching/company-details/?corporate_number=1010501027250",
+    "http://www.geo-nation.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GEO Nation Co. Ltd Japan",
+   "results": [
+    "https://www.geo-nation.co.jp/us/",
+    "https://mono.ipros.com/en/company/detail/2057805/",
+    "https://www.geo-nation.co.jp/us/about/",
+    "http://geonationc.koreafree.co.kr/m/pc_index.html",
+    "https://www.geo-nation.co.jp/us/about/g_network.html",
+    "https://prtimes.jp/main/html/searchrlp/company_id/164652",
+    "https://app.mitsu-ri.net/pblc/profiles/CG4MDRKJ3",
+    "https://www.facebook.com/pages/GEO-Nation%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/1017769884960411",
+    "https://en.wikipedia.org/wiki/Geo_Corporation",
+    "http://www.geo-nation.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "GEO Nation Co. Ltd manufacturing customer case study",
+   "results": [
+    "https://www.geo-nation.co.jp/us/about/",
+    "https://www.radiantelephant.com/geo-case-study-national-b2b-manufacturer-dominates-ai-search/",
+    "https://www.athenaswc.com/case-studies/",
+    "https://c3.ai/customers",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.glean.com/resources/customer-stories",
+    "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "https://www.servicenow.com/customers.html",
+    "http://www.geo-nation.co.jp/us/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "GEO Nation Co. Ltd white label OR reseller OR partner program",
+   "results": [
+    "https://generativeengineoptimization.solutions/white-label/",
+    "https://signalto.ai/white-label-geo/",
+    "https://posirank.com/blog/top-5-white-label-aeo-geo-partners-for-web-design-agencies",
+    "https://geneo.app/blog/best-white-label-geo-tools-agencies-2025-comparison/",
+    "https://www.gnsdf.com/blog-posts/white-label-geo-for-agencies",
+    "https://bigfinseo.com/agency-partnership/?srsltid=AY6E963A_OCkMH4IOHyScVFUJbtO3pdt68hSFTOmultgtxZrmrbr2aWE",
+    "https://aisearch.agency/partnerships/",
+    "https://propellantmediapartners.com/white-label-reseller-geofencing/",
+    "https://www.e2msolutions.com/white-label-geo-services/",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GEO Nation Co. Ltd founded funding employees revenue",
+   "results": [
+    "https://investors.geogroup.com/news-releases/news-release-details/geo-group-reports-first-quarter-results-and-increases-full-year/",
+    "https://www.geo-nation.co.jp/us/about/hstry.html",
+    "https://www.geofunders.org/",
+    "https://www.brennancenter.org/our-work/analysis-opinion/private-prison-companies-enormous-windfall-who-stands-gain-ice-expands",
+    "https://www.sec.gov/Archives/edgar/data/923796/000119312526116047/d923550dars.pdf",
+    "https://dealroom.co/news/158294-kassan-backs-geo-startup-optimizegeo-at-80m-valuation/",
+    "https://investors.geogroup.com/news-releases/news-release-details/geo-group-reports-fourth-quarter-and-full-year-2025-results/",
+    "https://www.heospace.com/resources/stories/heo-raises-us-25-million-to-expand-the-worlds-largest-commercial-non-earth-imaging-network-into-geo",
+    "https://www.geosi.com/news/geo-closes-110m-series-b-financing-round/",
+    "https://www.emis.com/php/company-profile/KR/Geo_Nation_Co_Ltd_en_14622018.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com GEO Nation Co. Ltd",
+   "results": [
+    "https://note.com/pokobara/n/ne4924c3c1148?hl=en",
+    "https://note.com/yotugidol1/n/n1bf82f1ba1a4?hl=en",
+    "https://note.com/daradara_game/n/n925746552bf0?hl=en",
+    "https://note.com/warpspace/n/nd82119b41bc3",
+    "https://note.com/patesalo/n/neb9e3517b001",
+    "https://note.com/reona0721/n/n788fa9a5cd2c",
+    "https://note.com/clipcorporation/n/n5b2a79f3d6ba",
+    "https://note.com/clipcorporation/n/n99c00c474995",
+    "https://note.com/zawazaw82972183/n/n0587f1db91fc?hl=en",
+    "https://note.com/dakudhigura/n/n366befca911a"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com GEO Nation Co. Ltd",
+   "results": [
+    "https://x.com/axelspace/with_replies",
+    "https://x.com/tenderkart",
+    "https://x.com/MapmyIndia",
+    "https://x.com/rahulmunjal14",
+    "https://x.com/heospace",
+    "https://x.com/sling_shot_aero",
+    "https://x.com/Imranmuhdz/status/1942863061515116987",
+    "https://x.com/THAICOMPLC",
+    "https://x.com/pauljira",
+    "https://x.com/mufarowangu2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com GEO Nation Co. Ltd",
+   "results": [
+    "https://uk.linkedin.com/company/geonationai",
+    "https://www.linkedin.com/company/the-geo-group-inc",
+    "https://in.linkedin.com/company/geo-planet-solution-pvt-ltd",
+    "https://www.linkedin.com/pub/dir/Geo/Kim",
+    "https://ca.linkedin.com/in/sanjayaeron",
+    "https://in.linkedin.com/in/nitingoyalspargeo",
+    "https://uk.linkedin.com/in/geowest",
+    "https://il.linkedin.com/company/geo-logic-associates-inc",
+    "https://www.linkedin.com/posts/solaosinoiki_nigeria-is-not-late-a-nation-rising-in-its-activity-7488513121129635840-k2O-",
+    "https://ca.linkedin.com/in/ezaz-qazi-77b5aa23"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com GEO Nation Co. Ltd",
+   "results": [
+    "https://www.facebook.com/geopomona/posts/geo-pomona-waste-management-pvt-ltd-joins-the-nation-in-celebrating-heroes-day-a/122341836512067261/",
+    "https://www.facebook.com/geopomona/videos/under-the-leadership-of-ceo-and-executive-chairman-dr-dilesh-nguwaya-geo-pomona/1058523460268457/",
+    "https://www.facebook.com/ibicapital/posts/earlier-this-week-we-were-proud-to-sponsor-the-geo-israel-equity-forum-2026-the/1682338413895177/",
+    "https://www.facebook.com/BitmapBureau/posts/final-vendetta-neo-geo-is-getting-closer-the-dry-run-assembly-has-been-completed/1652104963587079/",
+    "https://www.facebook.com/nsrmea/photos/shandong-geo-mineral-international-investment-co-ltd-of-china-expl-mining-outfit/1050236614995248/",
+    "https://www.facebook.com/thecolumbian/posts/announced-last-week-the-sale-would-transfer-the-washington-facility-with-roughly/1855386386595161/",
+    "https://www.facebook.com/geopomona/videos/the-geo-pomona-waste-management-pvt-ltd-ceo-executive-chairman-and-special-advis/3986080428195312/",
+    "https://www.facebook.com/BitmapBureau/posts/some-good-news-final-vendetta-neo-geo-started-final-checks-tests-more-details-fr/1583537447110498/",
+    "https://www.facebook.com/ITCgge/posts/on-25th-may-2023-faculty-of-geo-resources-and-geotechnical-engineering-visited-c/748185553977044/",
+    "https://www.facebook.com/geopomona/posts/the-ceo-and-executive-chairman-of-geo-pomona-waste-management-pvt-ltd-dr-dilesh-/122325631094067261/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "GEO Nation Co. Ltd note 社長",
+   "results": [
+    "https://www.geo-nation.co.jp/us/",
+    "https://mono.ipros.com/company/detail/2057805/",
+    "https://app.mitsu-ri.net/pblc/profiles/CG4MDRKJ3",
+    "http://geonationa.koreafree.co.kr/m/pc_index.html",
+    "https://www.geo-nation.co.jp/about/",
+    "https://prtimes.jp/main/html/searchrlp/company_id/164652",
+    "https://gakuseishinbun.jp/en/President-and-Representative-Director--Geo-Holdings-Co.--Ltd./",
+    "https://www.facebook.com/pages/GEO-Nation%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/1017769884960411",
+    "https://www.instagram.com/geonation_japan/",
+    "https://www.geo-nation.co.jp/us/about/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "GEO Nation Co. Ltd X 投稿",
+   "results": [
+    "https://www.geo-nation.co.jp/",
+    "https://www.geo-nation.co.jp/us/",
+    "https://prtimes.jp/main/html/searchrlp/company_id/164652",
+    "http://geonationa.koreafree.co.kr/m/pc_index.html",
+    "https://geonationglobal.com/",
+    "https://geonation.ai/",
+    "https://www.instagram.com/geonation_japan/",
+    "https://www.facebook.com/pages/GEO-Nation%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/1017769884960411",
+    "https://help.x.com/en/business-and-advertising/geo-gender-and-language-targeting"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

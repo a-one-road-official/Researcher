@@ -1,0 +1,1026 @@
+{
+ "name": "CARBON CLEANUP",
+ "aliases": [],
+ "context": "旧営業リスト｜CFRP / Composite materials｜未接触",
+ "researched_at": "2026-12-02T04:17:40.209382+00:00",
+ "official_url": "https://www.carbon-cleanup.com/",
+ "identified_by": "search:yahoo_jp:CARBON CLEANUP",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Wiener-Bundesstraße 196, Traun, Upper Austria 4050, AT",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2020",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Instead of waiting years to permit and build costly centralized recycling plants, CARB-E operates as a pre-authorized, plug-and-play microfactory—deployed directly at composite manufacturers or at regional waste-management hubs (Cleanup Camps) for instant 90% volume reduction.",
+    "url": "https://www.carbon-cleanup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From production scrap to recovered material: make a practical route for carbon that would otherwise leave your operation as waste.",
+    "url": "https://www.carbon-cleanup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Build routes for recycled carbon in prototypes, tooling, lightweight products and selected low-volume parts.",
+    "url": "https://www.carbon-cleanup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get a plan to solve your composite-waste problem.",
+    "url": "https://www.carbon-cleanup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Production offcuts and end-of-life composites can be assessed for new automotive materials. Recycled-carbon compounds are a possible route for injection-molded parts when performance requirements are met.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Lightweight trim and housings with recycled content.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Prototypes that test the part before a production decision.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace production generates valuable composite offcuts. A controlled recycling route can turn suitable streams into feedstock for tooling and other applications that pass their own qualification process.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Production aids and assembly supports.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Sporting goods use carbon for light weight and a distinctive material feel. Recovered fibers can be explored in accessories, protective parts and product concepts where durability is validated for the intended use.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Visible prototypes that make material circularity tangible.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Selected components after product-level testing.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Wind energy, pressure vessels & Cleanup Camps.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond automotive and aerospace, high-volume composite scrap arises in wind turbine manufacturing, hydrogen pressure vessels and industrial production. Regional waste managers can also operate CARB-E as a Cleanup Camp to bundle volumes from multiple smaller producers.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "On-site recovery of carbon and glass fiber from pressure vessels, rotor blades and 2.2m+ printed molds.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Large-format 3D printing (LFAM), injection-molded housings and panel production from secondary fiber.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "We develop suitable recycled materials and test how they can work in manufacturing processes and new products.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Once the route is qualified, process data and AI-assisted optimization help scale output and improve efficiency.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Each project begins with a different waste stream and a different end use. The common thread is matching recovered material with a suitable manufacturing route.",
+    "url": "https://www.carbon-cleanup.com/case-studies.html",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon Cleanup and KTM Technologies explored recovered carbon fiber and polypropylene for compounds and demonstrator components. The work connects material recovery with part design and validation.",
+    "url": "https://www.carbon-cleanup.com/case-studies.html",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon Cleanup and KTM Technologies documented a route from composite and polypropylene waste to engineered compounds evaluated for mobility components.",
+    "url": "https://www.carbon-cleanup.com/case-studies.html",
+    "pass": 1
+   },
+   {
+    "quote": "An ongoing CARB-E qualification project explores composite streams with different glass-fiber and carbon-fiber reinforcements before defining the recovered-material route.",
+    "url": "https://www.carbon-cleanup.com/case-studies.html",
+    "pass": 1
+   },
+   {
+    "quote": "The commercial question is whether a recovered material can be specified, processed and used in a real product. That takes material characterization, application development and customer validation.",
+    "url": "https://www.carbon-cleanup.com/case-studies.html",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon Cleanup develops mobile, scalable approaches for composite recycling. Its published focus includes carbon- and glass-fiber-reinforced materials, material recovery and application development.",
+    "url": "https://www.carbon-cleanup.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Our role in a project is to help qualify the input, examine a processing route and identify where the resulting material could be used. A viable circular route depends on the specific material and application.",
+    "url": "https://www.carbon-cleanup.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Evaluate processing and secondary material options for the specific case.",
+    "url": "https://www.carbon-cleanup.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Match the material with a suitable product, partner or manufacturing process.",
+    "url": "https://www.carbon-cleanup.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon Cleanup brings together composite know-how, industrial engineering, digital systems and market experience to make CARB-E a practical answer to a persistent waste problem.",
+    "url": "https://www.carbon-cleanup.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Dr. Thomas Antretter",
+    "url": "https://www.carbon-cleanup.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "We can start with a practical conversation about your stream, goals and possible next steps.",
+    "url": "https://www.carbon-cleanup.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Our work stretches from robotics and automation to serial production, international sales and marketing. Whether you design a machine, help a customer adopt it or tell the story behind it, your work contributes to a practical route for composite waste.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Take our recycling robots and material products into international markets.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Sell carbon fiber recycling robots and plastic products internationally, advising customers on suitable solutions.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Own the sales process and work with the technical team on market insights and product innovation.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Proven experience in international B2B sales of complex machinery, ideally in plastics, recycling or composites.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Confidence with decision makers, strong negotiation and communication skills, and a service-oriented approach.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Technical education in electrical engineering, automation or mechatronics, with practical PLC experience, preferably Siemens SIMATIC S7 / TIA Portal.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Independent, structured work, hands-on problem solving, reliability and teamwork.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "03 / Production",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Industrialization & Series Production Engineer",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Help move our recycling machines from prototypes into series production.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Lead the transition from pre-series machines to repeatable production.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Improve components for manufacture and assembly together with the development team.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Build teams, workflows, layouts and workstations using lean principles, and support customers after delivery.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Technical training or a degree in mechanical or production engineering, or a related field.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Experience with industrialization, production planning or series launch in machine building.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Practical, structured working style, enthusiasm for greentech, very good German and good English.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Work on sustainability-focused technology, broad scope to shape production, flexible hours, flat structures and pay above the applicable collective minimum where appropriate.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Strong CAD skills, particularly Autodesk Inventor, and an organized, independent approach.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Create short videos, copy, social posts, storyboards, photography and image edits.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon Cleanup developed CARB-E micro factory (Carbon eater) to guarantee a sustainable use of carbon fiber materials. Our unique and especially developed recycling process fits into a mobile micro factory. It enables valuable carbon fiber residues to be reused instead of being landfilled as done for >90% today.",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Prudential Northeast Properties",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Cleanup has approximately",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Instead of waiting years to permit and build costly centralized recycling plants, CARB-E operates as a pre-authorized, plug-and-play microfactory—deployed directly at composite manufacturers or at regional waste-management hubs (Cleanup Camps) for instant 90% volume reduction.",
+    "url": "https://www.carbon-cleanup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "01 / Automotive",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Production offcuts and end-of-life composites can be assessed for new automotive materials. Recycled-carbon compounds are a possible route for injection-molded parts when performance requirements are met.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Discuss an automotive application ↓",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "02 / Aerospace",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace production generates valuable composite offcuts. A controlled recycling route can turn suitable streams into feedstock for tooling and other applications that pass their own qualification process.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Discuss an aerospace application ↓",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond automotive and aerospace, high-volume composite scrap arises in wind turbine manufacturing, hydrogen pressure vessels and industrial production. Regional waste managers can also operate CARB-E as a Cleanup Camp to bundle volumes from multiple smaller producers.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial tooling & panels",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Discuss an industrial application ↓",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "We develop suitable recycled materials and test how they can work in manufacturing processes and new products.",
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "pass": 1
+   },
+   {
+    "quote": "Each project begins with a different waste stream and a different end use. The common thread is matching recovered material with a suitable manufacturing route.",
+    "url": "https://www.carbon-cleanup.com/case-studies.html",
+    "pass": 1
+   },
+   {
+    "quote": "A collaboration with Caracol explored recycled-carbon-fiber feedstock for large-format additive manufacturing of wind-blade tooling.",
+    "url": "https://www.carbon-cleanup.com/case-studies.html",
+    "pass": 1
+   },
+   {
+    "quote": "Match the material with a suitable product, partner or manufacturing process.",
+    "url": "https://www.carbon-cleanup.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon Cleanup brings together composite know-how, industrial engineering, digital systems and market experience to make CARB-E a practical answer to a persistent waste problem.",
+    "url": "https://www.carbon-cleanup.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Research depth. Industrial perspective.",
+    "url": "https://www.carbon-cleanup.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Make recycling work at industrial scale.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Industrialization & Series Production Engineer",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Experience with industrialization, production planning or series launch in machine building.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical or plant engineering education at HTL, university of applied sciences or university level.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon Cleanup developed CARB-E micro factory (Carbon eater) to guarantee a sustainable use of carbon fiber materials. Our unique and especially developed recycling process fits into a mobile micro factory. It enables valuable carbon fiber residues to be reused instead of being landfilled as done for >90% today.",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Integrated Warehouse Solutions West",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Five roles are listed on the current company site. Choose one to see the work, the skills and how to apply.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon Cleanup Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Cleanup Revenue",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Carbon Cleanup",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Carbon Cleanup?",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Cleanup generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Carbon Cleanup have?",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Choose a role and share your details. You can upload your CV as a PDF right away or send it later by email.",
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CARBON EATER — Mobile composite recycling | Carbon Cleanup — Instead of waiting years to permit and build costly centralized recycling plants, CARB-E operates as a pre-authorized, plug-and-play microfactory—deployed directly at composite manufacturers or at regional waste-management hubs (Cleanup Camps) for instant 90% volume reduction.",
+    "url": "https://www.carbon-cleanup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Case studies — Carbon Cleanup — Carbon Cleanup and KTM Technologies explored recovered carbon fiber and polypropylene for compounds and demonstrator components. The work connects material recovery with part design and validation.",
+    "url": "https://www.carbon-cleanup.com/case-studies.html",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies & Resources | Carbon Fiber Recycling Insights — Discover how Carbon Cleanup and KTM transformed automotive End-of-Life parts into high-performance materials, reusing rCF and rPP in Serial Parts. Read more on how Carbon Cleanup and Caracol used recycled carbon fiber and LFAM to 3D-print wind blade tooling-cutting waste, emissions, and lead time.",
+    "url": "https://www.carbon-cleanup.com/en/resources",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Cleanup Revenue, Funding & Valuation - prospeo.io — Carbon Cleanup has revenue of $1,026,660, estimated valuation of $3,300,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Cleanup 2026 Company Profile: Valuation, Funding ...Carbon - 2026 Company Profile, Team, Funding & Competitors ...Carbon Cleanup - 2026 Company Profile, Funding & Competitors ...Carbon Cleanup - Crunchbase Company Profile & FundingALT CARBON — Funding, Revenue & Investors (2026) | Inc42Carbon Cleanup - Financial Details - Crunchbase — Information on valuation, funding, cap tables, investors",
+    "url": "https://pitchbook.com/profiles/company/517015-00",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon - 2026 Company Profile, Team, Funding & Competitors ...Carbon Cleanup - 2026 Company Profile, Funding & Competitors ...Carbon Cleanup - Crunchbase Company Profile & FundingALT CARBON — Funding, Revenue & Investors (2026) | Inc42Carbon Cleanup - Financial Details - Crunchbase — Oct 10, 2026 · Carbon is a series E company based in Redwood City (United States), founded in 2013 by Nikita Ermosh",
+    "url": "https://tracxn.com/d/companies/carbon/__-v6nRCRKFiXBSZ9r8T0Bxs_SgQB8tsOJwvSerV-AytI",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Cleanup - 2026 Company Profile, Funding & Competitors ... — Apr 9, 2026 · Carbon Cleanup - About the company Carbon Cleanup is a seed company based in Linz (Austria), founded in 2020. It operates as a Provider of mobile carbon fiber waste material recycling services. Carbon Cleanup has raised $755K in funding from Austria Wirtschaftsservice.",
+    "url": "https://tracxn.com/d/companies/carboncleanup/__iWmiHjkpTQOcu8cg6eyoHG4yxAgIoJXLXLn_UzbCEq4",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Cleanup - Crunchbase Company Profile & Funding — Carbon Cleanup offers a software component of the Carbon Cleanup Recycling System that maps all processes in terms of logistics and material quality, creating a large digital data set with significant added value for the industry.",
+    "url": "https://www.crunchbase.com/organization/carbon-cleanup",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "carboncleanup (@carboncleanup) / Posts / X Nov 9, 2019 · carboncleanup (@carboncleanup) - Posts - Mobile carbon fiber recycling program. Recycled carbon fiber materials. | X (formerly Twitter)",
+    "url": "https://x.com/carboncleanup",
+    "pass": 3
+   },
+   {
+    "quote": "What does this cleanup look like? Pressure washing carbon ... May 29, 2026 · Oracle Park Seagull (@OracleSeagull). 407 views. What does this cleanup look like? Pressure washing carbon scoring and scorch marks?",
+    "url": "https://x.com/OracleSeagull/status/2060199563542307026",
+    "pass": 3
+   },
+   {
+    "quote": "Alt Carbon (@AltCarbonIndia) / X Aug 3, 2026 · Age of AI demands a massive carbon cleanup. Learn how frontier geochemistry is turning rainwater and volcanic rock into a permanent carbon storage solution.",
+    "url": "https://x.com/altcarbonindia",
+    "pass": 3
+   },
+   {
+    "quote": "LIL TOP on X: \"@xysist Proper carbon cleanup requires ... Let me get this straight, to clean these carbon deposits you have to take the engine apart, remove head gasket and all of that?",
+    "url": "https://x.com/BrianVags/status/2090323207014510770",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Carbon Cleanup - LinkedIn Our unique and especially developed recycling process fits into a mobile micro factory. It enables valuable carbon fiber residues to be reused instead of being landfilled as done for >90% today.",
+    "url": "https://www.linkedin.com/company/carbon-cleanup-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Katharina Christine Herman – Carbon Cleanup | LinkedIn Berufserfahrung: Carbon Cleanup · Ausbildung: SAE Institute UK · Ort: Österreich · 500+ Kontakte auf LinkedIn. Sehen Sie sich das Profil von Katharina Christine Herman Katharina Christine...",
+    "url": "https://at.linkedin.com/in/katharina-christine-herman-93a969139",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Carbon Cleanup - Facebook Sep 29, 2026 · Every widely recycled material in modern history succeeded for the exact same reasons - economic viability and simplicity. High-performance materials like carbon fiber have historically been hard to keep in the loop. The Carbon Eater was built to solve that challenge.",
+    "url": "https://www.facebook.com/carboncleanup/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.carbon-cleanup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon-cleanup.com/industries.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon-cleanup.com/case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon-cleanup.com/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon-cleanup.com/careers.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.carbon-cleanup.com/assets/client-logos/logo-4.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.carbon-cleanup.com/assets/client-logos/logo-6.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.carbon-cleanup.com/assets/client-logos/logo-2.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.carbon-cleanup.com/assets/client-logos/logo-1.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://osakikamijima-carbon-recycling.nedo.go.jp/en/carbon-recycling/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbonbusinesscouncil.org/news/public-opinion-research-japan-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renewable-ei.org/pdfdownload/activities/REI_EmbodiedCarbonUS_2411.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://techblitz.com/startup-interview/carbon-clean-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.good1-inc.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%B0%E3%83%83%E3%83%89%E3%83%AF%E3%83%B3-100031908745013/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://litongoodone.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://air-space.site/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan.go.jp/kizuna/2022/06/clean_energy_strategy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan.go.jp/kizuna/2024/01/together_for_action_japan_initiatives.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mofa.go.jp/files/100153687.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.calgoncarbon.com/media/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cecoenviro.com/wp-content/uploads/2024/02/CECO-Case-Study-Carbon-Prod-FacilityFINAL.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/benefits/benefits-at-a-glance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/carbon-cleanup-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/517015-00",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/carbon/__-v6nRCRKFiXBSZ9r8T0Bxs_SgQB8tsOJwvSerV-AytI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tracxn.com/d/companies/carboncleanup/__iWmiHjkpTQOcu8cg6eyoHG4yxAgIoJXLXLn_UzbCEq4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/carboncleanup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/OracleSeagull/status/2060199563542307026",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/altcarbonindia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BrianVags/status/2090323207014510770",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/carbon-cleanup-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://at.linkedin.com/in/katharina-christine-herman-93a969139",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/carboncleanup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/carboncleanup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/carboncleanup/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CARBON CLEANUP",
+   "results": [
+    "https://www.carbon-cleanup.com/",
+    "https://www.reddit.com/r/GolfGTI/comments/1ftnae6/what_exactly_is_carbon_cleaning/",
+    "https://www.briggsandstratton.com/en-us/support/faqs/removing-carbon-buildup",
+    "https://www.fuelox.com/how-to-remove-carbon-buildup-in-an-engine/?srsltid=AY6E9625vcYeEKsbIjl2wLb37_opUJAoxiMdUVROWhBFivVQofp1kcum",
+    "https://www.hhokitsdirect.com/blogs/news/best-ways-to-clean-engine-carbon?srsltid=AY6E960p4jywk4aSyNFxlndQPHZV8eD9dgzDOyVSu1YJ3lEdBVyOJ5gN",
+    "https://www.carbonclean.com/",
+    "https://www.carbon-cleanup.com/en/aboutus",
+    "https://www.linkedin.com/company/carbon-cleanup-gmbh",
+    "https://www.facebook.com/carboncleanup/",
+    "https://www.anthropocenemagazine.org/2026/03/five-fixes-for-carbon-cleanup/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "CARBON CLEANUP 日本 導入",
+   "results": [
+    "https://osakikamijima-carbon-recycling.nedo.go.jp/en/carbon-recycling/",
+    "https://www.carbonbusinesscouncil.org/news/public-opinion-research-japan-jp",
+    "https://www.renewable-ei.org/pdfdownload/activities/REI_EmbodiedCarbonUS_2411.pdf",
+    "https://techblitz.com/startup-interview/carbon-clean-solutions/",
+    "https://www.carbon.co.jp/info/environment.html",
+    "https://www.tokyo-gas.co.jp/brand-hub/contents/article_13.html",
+    "https://www.env.go.jp/earth/ondanka/blue-carbon-jp/pdf/materials/03_en_1.pdf",
+    "https://www.janus.co.jp/markets/environment/climate_change/ccus/4639/",
+    "https://www.jstage.jst.go.jp/article/coj/59/9/59_764/_pdf",
+    "https://www.env.go.jp/earth/ccs/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CARBON CLEANUP 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.good1-inc.jp/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%B0%E3%83%83%E3%83%89%E3%83%AF%E3%83%B3-100031908745013/?locale=ja_JP",
+    "https://litongoodone.com/",
+    "https://air-space.site/company/",
+    "https://www.nagoya-kouhoku.com/sub2_7.html",
+    "https://carbon-cleaning-good-one.webnode.jp/l/%E5%B9%B3%E6%88%9018%E5%B9%B4%E5%BC%8F-%E3%81%84%E3%81%99%E3%81%9A%E3%82%AE%E3%82%AC/",
+    "https://autooltech.com/ja/product/autool-wd616-walnut-shell-blasting-carbon-cleaner/",
+    "https://www.instagram.com/p/DScQtGDj6ma/",
+    "https://mrcartools.com/ja/products/automotive-repair-tools/carbon-cleaning-machine/",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CARBON CLEANUP Japan",
+   "results": [
+    "https://www.japan.go.jp/kizuna/2022/06/clean_energy_strategy.html",
+    "https://www.carbon-cleanup.com/",
+    "https://www.japan.go.jp/kizuna/2024/01/together_for_action_japan_initiatives.html",
+    "https://www.mofa.go.jp/files/100153687.pdf",
+    "https://www.jcoal.or.jp/eng/",
+    "https://www.japantimes.co.jp/environment/2025/01/26/energy/carbon-capture-projects/",
+    "https://www.meti.go.jp/english/policy/energy_environment/global_warming/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CARBON CLEANUP manufacturing customer case study",
+   "results": [
+    "https://www.carbon-cleanup.com/case-studies.html",
+    "https://www.carbon-cleanup.com/en/resources",
+    "https://www.calgoncarbon.com/media/case-studies/",
+    "https://www.cecoenviro.com/wp-content/uploads/2024/02/CECO-Case-Study-Carbon-Prod-FacilityFINAL.pdf",
+    "https://www.jobaajlearnings.com/casestudies/Case-Study-How-Leading-Manufacturers-are-Cutting-Carbon-Footprints",
+    "https://www.researchgate.net/publication/392748154_Decarbonisation_of_manufacturing_operations_a_case_study_in_automotive_manufacturing",
+    "https://www.tandfonline.com/doi/pdf/10.1080/21693277.2025.2514613"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CARBON CLEANUP white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://learn.microsoft.com/en-us/partner-center/benefits/benefits-at-a-glance",
+    "https://www.seoreseller.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.sap.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CARBON CLEANUP founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/carbon-cleanup-revenue",
+    "https://pitchbook.com/profiles/company/517015-00",
+    "https://tracxn.com/d/companies/carbon/__-v6nRCRKFiXBSZ9r8T0Bxs_SgQB8tsOJwvSerV-AytI",
+    "https://tracxn.com/d/companies/carboncleanup/__iWmiHjkpTQOcu8cg6eyoHG4yxAgIoJXLXLn_UzbCEq4",
+    "https://www.crunchbase.com/organization/carbon-cleanup",
+    "https://inc42.com/company/alt-carbon/",
+    "https://www.crunchbase.com/organization/carbon-cleanup/financial_details"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com CARBON CLEANUP",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com CARBON CLEANUP",
+   "results": [
+    "https://x.com/carboncleanup",
+    "https://x.com/OracleSeagull/status/2060199563542307026",
+    "https://x.com/altcarbonindia",
+    "https://x.com/BrianVags/status/2090323207014510770",
+    "https://x.com/SmartScience/status/2079742724048294158",
+    "https://x.com/xysist/status/2090317009934250052",
+    "https://x.com/DeepSkyCorp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CARBON CLEANUP",
+   "results": [
+    "https://www.linkedin.com/company/carbon-cleanup-gmbh",
+    "https://www.linkedin.com/company/carbon-clean-solutions-pvt.-ltd.",
+    "https://at.linkedin.com/in/katharina-christine-herman-93a969139",
+    "https://uk.linkedin.com/in/aniruddhasharma",
+    "https://uk.linkedin.com/in/laura-gillions",
+    "https://in.linkedin.com/company/cleancarbon-ai",
+    "https://at.linkedin.com/in/jörg-radanitsch-15445560"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CARBON CLEANUP",
+   "results": [
+    "https://www.facebook.com/carboncleanup/",
+    "https://www.facebook.com/carboncleanusa/",
+    "https://www.facebook.com/carboncleaningsa/",
+    "https://www.facebook.com/HHOCarbonCleanSystems/",
+    "https://www.facebook.com/carboncleanup/videos/the-dynamic-duo-of-carbon-fiber-recycling-carb-e-is-designed-for-one-of-the-most/1657137925470835/",
+    "https://www.facebook.com/carboncleaningservices/",
+    "https://www.facebook.com/enginecarboncleanirl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CARBON CLEANUP note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.carbon-cleanup.com/",
+    "https://www.carbon-cleanup.com/en/aboutus",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.linkedin.com/company/carbon-cleanup-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CARBON CLEANUP X 投稿",
+   "results": [
+    "https://x.com/carboncleanup",
+    "https://www.carbon-cleanup.com/",
+    "https://www.instagram.com/carboncleanup/",
+    "https://www.facebook.com/carboncleanup/",
+    "https://www.carbon-cleanup.com/about.html",
+    "https://www.carbonclean.com/",
+    "https://www.instagram.com/reel/C53pUoFIBsI/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部30頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部30頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部30頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部30頁・検索13回）"
+ }
+}

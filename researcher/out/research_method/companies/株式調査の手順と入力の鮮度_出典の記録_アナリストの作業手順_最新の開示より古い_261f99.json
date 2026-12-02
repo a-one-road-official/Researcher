@@ -8,54 +8,8 @@
  ],
  "context": "裏取り",
  "kind": "market",
- "researched_at": "2026-11-11T04:19:56.729372+00:00",
+ "researched_at": "2026-12-02T04:09:23.317789+00:00",
  "evidence": {
-  "失敗・落とし穴": [
-   {
-    "quote": "If every positive item strengthens your thesis but every negative item is dismissed as temporary, the process is probably biased. My recommendation is to…",
-    "url": "https://equityresearchbase.com/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "What do the top 10 customers represent as a percentage of total revenue? A single customer at 20%+ of revenue is a risk that requires explicit modeling. If the 10-K discloses that \"no single customer exceeded 10% of revenue,\" note that — it's the best case scenario.",
-    "url": "https://minalyst.com/blog/research-guides/due-diligence-checklist",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is the business worth if the bear case materializes? If the largest risk identified in Stage 4 plays out at full severity, does the downside fit within the portfolio's risk tolerance? Asymmetric situations — where the downside is bounded and the upside is open — earn capital. Symmetric situations need a larger margin of safety.",
-    "url": "https://minalyst.com/blog/research-guides/due-diligence-checklist",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Run the bear case before the bull case.",
-    "url": "https://minalyst.com/blog/research-guides/due-diligence-checklist",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The bull case in most investment situations is the obvious thesis. The bear case is where the work is. Stress-testing the thesis against Stage 4 risks before building valuation assumptions forces intellectual honesty about the entry price required.",
-    "url": "https://minalyst.com/blog/research-guides/due-diligence-checklist",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Cisco is a selective buy at $102.97, with a stronger case than a networking stock purchased only for AI excitement. AI infrastructure orders are…",
-    "url": "https://equityresearchbase.com/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Separate reported facts, assumptions and examples.",
-    "url": "https://equityresearchbase.com/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "手順・やり方": [
    {
     "quote": "Small fund analysts feel this most directly. No compliance team writes your research framework. No research director reviews your process. You run 10–15 positions across sectors with no institutional support structure — and the depth of your due diligence is exactly as good as the discipline you bring to it.",
@@ -136,6 +90,14 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "失敗・落とし穴": [
+   {
+    "quote": "If every positive item strengthens your thesis but every negative item is dismissed as temporary, the process is probably biased. My recommendation is to…",
+    "url": "https://equityresearchbase.com/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "一次情報の探し方": [
    {
     "quote": "The primary sources for Stage 1 are the 10-K Item 1 (Business), the MD&A narrative, and the most recent four earnings call transcripts. Understanding",
@@ -209,38 +171,101 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
+  ],
+  "実例": [
+   {
+    "quote": "What do the top 10 customers represent as a percentage of total revenue? A single customer at 20%+ of revenue is a risk that requires explicit modeling. If the 10-K discloses that \"no single customer exceeded 10% of revenue,\" note that — it's the best case scenario.",
+    "url": "https://minalyst.com/blog/research-guides/due-diligence-checklist",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is the business worth if the bear case materializes? If the largest risk identified in Stage 4 plays out at full severity, does the downside fit within the portfolio's risk tolerance? Asymmetric situations — where the downside is bounded and the upside is open — earn capital. Symmetric situations need a larger margin of safety.",
+    "url": "https://minalyst.com/blog/research-guides/due-diligence-checklist",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Run the bear case before the bull case.",
+    "url": "https://minalyst.com/blog/research-guides/due-diligence-checklist",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The bull case in most investment situations is the obvious thesis. The bear case is where the work is. Stress-testing the thesis against Stage 4 risks before building valuation assumptions forces intellectual honesty about the entry price required.",
+    "url": "https://minalyst.com/blog/research-guides/due-diligence-checklist",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Cisco is a selective buy at $102.97, with a stronger case than a networking stock purchased only for AI excitement. AI infrastructure orders are…",
+    "url": "https://equityresearchbase.com/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Separate reported facts, assumptions and examples.",
+    "url": "https://equityresearchbase.com/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/midnight_wisdom/n/n901a5b7978cf",
+    "url": "https://note.com/s_line/n/nc621590e2063",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/basb/n/nfb7f34f1a847",
+    "url": "https://www.help-note.com/hc/ja/articles/360008882834-%E5%BC%95%E7%94%A8%E8%A1%A8%E7%A4%BA%E3%81%AB%E3%81%99%E3%82%8B",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=4575e46cf6e9adf3dd0543b781be55ec",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/startai/n/ndb06480c210c",
+    "url": "https://note.com/jdex/n/n03b8cfab517c",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/investorbird/n/nb99adfbfb37e",
+    "url": "https://note.com/x402inc/n/n57b734ceaa72",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/margin_journal/n/nb0efc02fd55b",
+    "url": "https://note.com/noted_jacana411/n/n2b7472ede716",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/alert_acacia4933/n/nbf93523330b5",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=04d614d601d0f2320e0dd7a41a8b29bf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsr-net.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/release-notes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tdbcaree/n/n9653a2bf266e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rakurip.com/ec/dataforseo/",
     "status": "ok",
     "method": "http"
    },
@@ -250,69 +275,84 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/mainichi_ai_new/n/ndbf1b0e423f0",
+    "url": "https://www.e-stat.go.jp/help/surveyitems/search-3-5",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kabuken.club/investment-record-note-template-free/",
+    "url": "https://www.stat.go.jp/data/kokusei/2015/riyou.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.bitget.com/ja/wiki/1203666",
-    "status": "http_404",
-    "method": "http"
-   },
-   {
-    "url": "https://luxury-digest-japan.com/2747/",
+    "url": "https://www.usaco.co.jp/endnote/reference_report.html?srsltid=AY6E96026ZA2HeksuW9MAwn-cQjozPM_X48ugaLlQtmw0t0tHfPg0jAC",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://portfolio-journal.com/guides/investment-note-howto",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://yoshin.mugenkaitaku.com/a/torihikisaki-chosahyo-kakikata",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://tokyo-souzoku.or.jp/souzoku-tyousa-qa/qa39-3/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jasdec.com/procedure/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://action-hub.jp/topics/methods-of-stock-research/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.clauder-navi.com/claude-f66264d24b/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.fsa.go.jp/news/r7/singi/20260327.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.fsa.go.jp/news/r7/singi/20260327/08.pdf",
+    "url": "https://www.clib.kindai.ac.jp/search/pdf/guide_quote.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.finmonkeys.com/blog/source-linked-stock-research-workflow",
+    "url": "https://alc.chiba-u.jp/eyr/2020/03/16/03quote.html",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
+   },
+   {
+    "url": "https://campus.seisen-u.ac.jp/guideline/guide_2011/guide_18.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://pantograph.co.jp/blog/seo/primary-information.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://report.prism-ai.jp/report-writing-statistical-data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jpx.co.jp/regulation/public/nlsgeu000001igbj-att/1-04index_pdf_08.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mlit.go.jp/links/wp-content/uploads/open-data-guideline-v1.0_1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.koukoku.jp/service/suketto/marketer/aio/%E7%8B%AC%E8%87%AA%E3%83%87%E3%83%BC%E3%82%BF%E3%83%BB%E8%AA%BF%E6%9F%BB%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%82%92ai%E3%81%AB%E5%BC%95%E7%94%A8%E3%81%95%E3%81%9B%E3%82%8B%E4%B8%80%E6%AC%A1%E6%83%85/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kanagata-kenpo.or.jp/UploadedFiles/kenshin/ke-03-a.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kingstonautomation.com/workflows/investment-research",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fincatch.io/blog/How-We-Built-an-Agentic-Equity-Research-Pipeline",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hebbia.com/resources/equity-research-report",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marvin-labs.com/resources/equity-research-automation/",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://equityanalysislab.com/en/investor-decision-making/research-workflows/",
@@ -320,22 +360,7 @@
     "method": "http"
    },
    {
-    "url": "https://equityresearchbase.com/",
-    "status": "http_522",
-    "method": "http"
-   },
-   {
-    "url": "https://www.finmonkeys.com/guides/stock-research-workflow",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.scribd.com/document/1058037556/Equity-Research-Workflow-Template",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://github.com/UnitedDiagram/Doxa",
+    "url": "https://www.stockrover.com/guide-fundamental-stock-research-workflow/",
     "status": "ok",
     "method": "http"
    }
@@ -345,200 +370,246 @@
   {
    "query": "株式調査の手順と入力の鮮度・出典の記録（アナリストの作業手順・最新の開示より古い入力を使わない） site:note.com",
    "results": [
-    "https://note.com/midnight_wisdom/n/n901a5b7978cf",
-    "https://note.com/basb/n/nfb7f34f1a847",
-    "https://note.com/startai/n/ndb06480c210c",
-    "https://note.com/investorbird/n/nb99adfbfb37e",
-    "https://note.com/margin_journal/n/nb0efc02fd55b",
-    "https://note.com/alert_acacia4933/n/nbf93523330b5",
-    "https://note.com/mydayai/n/na86f04240f78"
+    "https://note.com/s_line/n/nc621590e2063",
+    "https://help.note.com/hc/ja/articles/360008882834-%E5%BC%95%E7%94%A8%E8%A1%A8%E7%A4%BA%E3%81%AB%E3%81%99%E3%82%8B",
+    "https://note.com/intimatemerger/n/n9012095e7eac",
+    "https://note.com/jdex/n/n03b8cfab517c",
+    "https://note.com/x402inc/n/n57b734ceaa72",
+    "https://note.com/noted_jacana411/n/n2b7472ede716",
+    "https://note.com/daigo_miyoshi/n/n73853ff710c7",
+    "https://note.com/miuraandpartners/n/n7872fce9fa20",
+    "https://note.com/coten_inc/n/nbaa2c8588039",
+    "https://note.com/daigo_miyoshi/n/n3fc0aef7b8d2"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "株式調査の手順と入力の鮮度・出典の記録（アナリストの作業手順・最新の開示より古い入力を使わない） note",
    "results": [
-    "https://inuiwan.com/archives/3299",
-    "https://note.com/mainichi_ai_new/n/ndbf1b0e423f0",
-    "https://note.com/midnight_wisdom/n/n901a5b7978cf",
-    "https://kabuken.club/investment-record-note-template-free/",
-    "https://www.bitget.com/ja/wiki/1203666",
-    "https://luxury-digest-japan.com/2747/",
-    "https://portfolio-journal.com/guides/investment-note-howto"
+    "https://note.com/s_line/n/nc621590e2063",
+    "https://note.com/x402inc/n/n57b734ceaa72",
+    "https://note.intimatemerger.com/n/n9012095e7eac",
+    "https://note.com/noted_jacana411/n/n2b7472ede716",
+    "https://note.com/jdex/n/n03b8cfab517c",
+    "https://www.tsr-net.co.jp/",
+    "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/release-notes",
+    "https://note.com/tdbcaree/n/n9653a2bf266e",
+    "https://rakurip.com/ec/dataforseo/",
+    "https://inuiwan.com/archives/3299"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "株式調査の手順と入力の鮮度・出典の記録（アナリストの作業手順・最新の開示より古い入力を使わない） やり方",
    "results": [
-    "https://yoshin.mugenkaitaku.com/a/torihikisaki-chosahyo-kakikata",
-    "https://www.bitget.com/ja/wiki/1203666",
-    "https://luxury-digest-japan.com/2747/",
-    "https://tokyo-souzoku.or.jp/souzoku-tyousa-qa/qa39-3/",
-    "https://www.jasdec.com/procedure/",
-    "https://action-hub.jp/topics/methods-of-stock-research/",
-    "https://www.clauder-navi.com/claude-f66264d24b/"
+    "https://www.e-stat.go.jp/help/surveyitems/search-3-5",
+    "https://www.stat.go.jp/data/kokusei/2015/riyou.html",
+    "https://www.usaco.co.jp/endnote/reference_report.html?srsltid=AY6E96026ZA2HeksuW9MAwn-cQjozPM_X48ugaLlQtmw0t0tHfPg0jAC",
+    "https://www.clib.kindai.ac.jp/search/pdf/guide_quote.pdf",
+    "https://alc.chiba-u.jp/eyr/2020/03/16/03quote.html",
+    "https://campus.seisen-u.ac.jp/guideline/guide_2011/guide_18.pdf",
+    "https://townwork.net/magazine/skill/130866/",
+    "https://guides.lib.kyushu-u.ac.jp/citation-guide/page5",
+    "https://www.ritsumei.ac.jp/lib/pub/d08/010/14_quote.pdf",
+    "https://otemachiprep.com/er-001-equity-research/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "株式調査の手順と入力の鮮度・出典の記録（アナリストの作業手順・最新の開示より古い入力を使わない） 事例",
    "results": [
-    "https://www.bitget.com/ja/wiki/1203666",
-    "https://note.com/midnight_wisdom/n/n901a5b7978cf",
-    "https://inuiwan.com/archives/3299",
-    "https://luxury-digest-japan.com/2747/",
-    "https://tokyo-souzoku.or.jp/souzoku-tyousa-qa/qa39-3/",
-    "https://www.fsa.go.jp/news/r7/singi/20260327.html",
-    "https://www.fsa.go.jp/news/r7/singi/20260327/08.pdf"
+    "https://www.e-stat.go.jp/help/surveyitems/search-3-5",
+    "https://pantograph.co.jp/blog/seo/primary-information.html",
+    "https://report.prism-ai.jp/report-writing-statistical-data/",
+    "https://www.jpx.co.jp/regulation/public/nlsgeu000001igbj-att/1-04index_pdf_08.pdf",
+    "https://www.tsr-net.co.jp/",
+    "https://www.mlit.go.jp/links/wp-content/uploads/open-data-guideline-v1.0_1.pdf",
+    "https://www.koukoku.jp/service/suketto/marketer/aio/%E7%8B%AC%E8%87%AA%E3%83%87%E3%83%BC%E3%82%BF%E3%83%BB%E8%AA%BF%E6%9F%BB%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%82%92ai%E3%81%AB%E5%BC%95%E7%94%A8%E3%81%95%E3%81%9B%E3%82%8B%E4%B8%80%E6%AC%A1%E6%83%85/",
+    "https://note.intimatemerger.com/n/n9012095e7eac",
+    "https://www.kanagata-kenpo.or.jp/UploadedFiles/kenshin/ke-03-a.pdf"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "equity research workflow source tracking stale inputs checklist",
    "results": [
-    "https://www.finmonkeys.com/blog/source-linked-stock-research-workflow",
+    "https://www.kingstonautomation.com/workflows/investment-research",
+    "https://www.fincatch.io/blog/How-We-Built-an-Agentic-Equity-Research-Pipeline",
+    "https://www.hebbia.com/resources/equity-research-report",
+    "https://www.marvin-labs.com/resources/equity-research-automation/",
     "https://equityanalysislab.com/en/investor-decision-making/research-workflows/",
-    "https://equityresearchbase.com/",
-    "https://www.finmonkeys.com/guides/stock-research-workflow",
-    "https://www.scribd.com/document/1058037556/Equity-Research-Workflow-Template",
-    "https://github.com/UnitedDiagram/Doxa",
-    "https://docket.capital/articles/private-equity-research-handoff-evidence-packet"
+    "https://www.stockrover.com/guide-fundamental-stock-research-workflow/",
+    "https://www.linkedin.com/pulse/ai-equity-research-how-investment-teams-automating-i6pbc",
+    "https://weconvene.com/buy-side-research-playbook-process-access-workflow-guide/",
+    "https://www.alpha-sense.com/resources/equity-research-guide/",
+    "https://equityresearchbase.com/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "site:note.com 株式調査の手順と入力の鮮度・出典の記録（アナリストの作業手順・最新の開示より古い入力を使わない）",
    "results": [
-    "https://note.com/midnight_wisdom/n/n901a5b7978cf",
-    "https://note.com/startai/n/ndb06480c210c",
-    "https://note.com/basb/n/nfb7f34f1a847",
-    "https://note.com/godago/n/nf67730c523d0",
-    "https://note.com/alert_acacia4933/n/nbf93523330b5",
-    "https://note.com/mydayai/n/na86f04240f78",
-    "https://note.com/lovely_gerbil487/n/nefcdfc4d566a"
+    "https://note.com/s_line/n/nc621590e2063",
+    "https://help.note.com/hc/ja/articles/360008882834-%E5%BC%95%E7%94%A8%E8%A1%A8%E7%A4%BA%E3%81%AB%E3%81%99%E3%82%8B",
+    "https://note.com/intimatemerger/n/n9012095e7eac",
+    "https://note.com/x402inc/n/n57b734ceaa72",
+    "https://note.com/noted_jacana411/n/n2b7472ede716",
+    "https://note.com/daigo_miyoshi/n/n73853ff710c7",
+    "https://note.com/miuraandpartners/n/n7872fce9fa20",
+    "https://note.com/daigo_miyoshi/n/n3fc0aef7b8d2",
+    "https://note.com/coten_inc/n/nbaa2c8588039",
+    "https://note.com/tatsuya_sabato/n/n43abde540edc"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 18
   },
   {
    "query": "site:x.com 株式調査の手順と入力の鮮度・出典の記録（アナリストの作業手順・最新の開示より古い入力を使わない）",
    "results": [
-    "https://x.com/timeismoney55/status/2034585686792396842",
-    "https://x.com/timeismoney55/status/2032592067503985085",
-    "https://x.com/keitaro_aigc/status/2084020068107874340",
-    "https://x.com/timeismoney55/status/2033099057220989351",
-    "https://x.com/2okutameo/status/2051852980727828951",
-    "https://x.com/AIjitan_sokuhou/status/2117746169128288407",
-    "https://x.com/i/status/2080538500945109405"
+    "https://x.com/nkinvestigation",
+    "https://x.com/Nikkei_r",
+    "https://x.com/UpwardInc/status/2000482308890231222",
+    "https://x.com/nkinvestigation/status/2126048959588397412",
+    "https://x.com/TDCsoft_1962/status/2125829842520396183",
+    "https://x.com/legalontech_jp/status/2126088612605259994",
+    "https://x.com/AtlassianJapan/status/2125864134315049158",
+    "https://x.com/MalwareBibleJP/status/2126454024014815384",
+    "https://x.com/neomarketing_jp/status/2127190870470562288",
+    "https://x.com/sakanaction/status/2118946828804907274"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:linkedin.com 株式調査の手順と入力の鮮度・出典の記録（アナリストの作業手順・最新の開示より古い入力を使わない）",
    "results": [
-    "https://jp.linkedin.com/pulse/equity-research-basics-bhavya-singhare?tl=ja",
-    "https://jp.linkedin.com/pulse/equity-research-in-depth-guide-aditi-singh-tharran-y1p7c?tl=ja",
-    "https://jp.linkedin.com/pulse/top-5-equity-research-techniques-smarter-investments-2025-dwivedi-7fshf?tl=ja",
-    "https://jp.linkedin.com/pulse/art-science-financial-statement-analysis-equity-hemangi-bhuva--vifaf?tl=ja",
-    "https://jp.linkedin.com/pulse/10-steps-becoming-equity-research-analyst-hemangi-bhuva-asqlf?tl=ja",
-    "https://jp.linkedin.com/pulse/equity-research-from-traditional-valuation-0kwtf?tl=ja",
-    "https://jp.linkedin.com/pulse/day-84-building-blocks-equity-research-analysis-part-bhosekar-czwac?tl=ja"
+    "https://www.linkedin.com/company/%E3%83%99%E3%83%AB%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/?originalSubdomain=jp",
+    "https://uy.linkedin.com/company/nttdata?trk=ppro_cprof",
+    "https://uk.linkedin.com/company/astrazeneca",
+    "https://jp.linkedin.com/company/nttdata",
+    "https://ec.linkedin.com/company/nttdata?trk=public_post_share-update_actor-image",
+    "https://www.linkedin.com/in/vargas-alyssa",
+    "https://ie.linkedin.com/company/accenture",
+    "https://ch.linkedin.com/company/genedata",
+    "https://www.linkedin.com/posts/ntt_kazuhiko-nakayama-becomes-president-and-ceo-activity-7471211837523619841-2ZoU",
+    "https://jp.linkedin.com/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 18
   },
   {
    "query": "site:facebook.com 株式調査の手順と入力の鮮度・出典の記録（アナリストの作業手順・最新の開示より古い入力を使わない）",
    "results": [
-    "https://www.facebook.com/61591313470754/videos/1336609905337074/",
-    "https://www.facebook.com/61592505311021/videos/2540254199758222/",
-    "https://www.facebook.com/61592848079970/videos/2003994883583563/",
-    "https://www.facebook.com/61592550818380/videos/1671362803952117/",
-    "https://www.facebook.com/ndagijimana.jacques.609347/videos/動画内の株式情報はすでに準備ができています必要な方はフォローいいねそしてコメントをお願いします318と入力していただければその情報を送信いたします高配当株投資初/1371103171849716/",
-    "https://www.facebook.com/61592502610814/videos/1747484576599738/",
-    "https://www.facebook.com/takafumi.eguro/posts/ブログを更新しました今日は東証より公表された株式分布調査のご紹介です個人株主数は過去最高へ/27668657872755282/"
+    "https://www.facebook.com/privacy/policy/?locale=ja_JP",
+    "https://www.facebook.com/Synopsys/",
+    "https://www.facebook.com/JapanExchangeGroup/videos/%E4%BD%90%E7%94%B0%E5%BF%97%E6%AD%A9%E3%81%95%E3%82%93%E3%81%A8%E4%B8%80%E7%B7%92%E3%81%AB%E6%9D%B1%E4%BA%AC%E8%A8%BC%E5%88%B8%E5%8F%96%E5%BC%95%E6%89%80%E3%81%AE%E8%A6%8B%E5%AD%A6%E3%82%92%E3%81%97%E3%81%BE%E3%81%97%E3%82%87%E3%81%86-%E6%9D%B1%E4%BA%AC%E8%A8%BC%E5%88%B8%E5%8F%96%E5%BC%95%E6%89%80%E3%81%AE%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%AA%E8%A6%8B%E5%AD%A6%E3%81%AE%E6%A7%98%E5%AD%90%E3%82%84%E6%9D%B1%E4%BA%AC%E8%A8%BC%E5%88%B8%E5%8F%96%E5%BC%95%E6%89%80%E3%81%AE%E8%B1%86%E7%9F%A5%E8%AD%98%E3%82%84%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%E3%81%AE%E6%83%85%E5%A0%B1%E3%82%92%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E7%9A%86%E6%A7%98%E3%81%8C%E6%A5%BD%E3%81%97%E3%82%81%E3%82%8B%E5%86%85/1469141221467936/",
+    "https://www.facebook.com/WashiyaGroup/posts/%E3%83%AF%E3%82%B7%E5%B1%8B%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%A7%E4%B8%80%E7%B7%92%E3%81%AB%E5%83%8D%E3%81%8D%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B-%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%89%E3%82%AF%E3%82%BF%E3%83%BC%E3%82%92%E9%81%8B%E5%96%B6%E3%81%99%E3%82%8B-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%AF%E3%82%B7%E5%B1%8B%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%A7%E3%81%AF-%E6%9C%AC%E7%A4%BE%E3%81%A7%E5%83%8D%E3%81%8F%E4%B8%80%E8%88%AC%E4%BA%8B%E5%8B%99%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%E3%82%92%E5%8B%9F%E9%9B%86%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E3%81%8A%E4%BB%95%E4%BA%8B%E5%86%85%E5%AE%B9%E3%81%AF-%E4%BC%9D%E7%A5%A8%E5%87%A6/1632346981921636/",
+    "https://www.facebook.com/satoyukari.japan/",
+    "https://ja-jp.facebook.com/ads/library/",
+    "https://www.facebook.com/help/109378269482053",
+    "https://www.facebook.com/?locale=ja_JP",
+    "https://www.facebook.com/amano.co.jp/",
+    "https://www.facebook.com/jal.japan/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "株式調査の手順と入力の鮮度・出典の記録（アナリストの作業手順・最新の開示より古い入力を使わない） note 社長",
    "results": [
-    "https://inuiwan.com/archives/3299",
-    "https://note.com/mainichi_ai_new/n/ndbf1b0e423f0",
-    "https://note.com/hiro_investor/n/n36ac9eb06d81",
-    "https://luxury-digest-japan.com/2747/",
-    "https://kabuken.club/investment-record-note-template-free/",
-    "https://www.bitget.com/ja/wiki/1203666",
-    "https://crexgroup.com/ja/sec/stock-investment/stock-note-guide/"
+    "https://note.com/s_line/n/nc621590e2063",
+    "https://note.com/gocchan/n/n46da9f63e172",
+    "https://note.com/comix_ceo162230/n/n7ab5479bf3a1",
+    "https://note.com/comix_ceo162230/n/n46c59a285da3",
+    "https://note.com/comix_ceo162230/n/nefd203dbeca4",
+    "https://rakurip.com/ec/dataforseo/",
+    "https://note.com/jdex/n/n03b8cfab517c",
+    "https://note.com/comix_ceo162230/n/ne426022ec829",
+    "https://note.aldagram.com/magazines",
+    "https://inuiwan.com/archives/3299"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "株式調査の手順と入力の鮮度・出典の記録（アナリストの作業手順・最新の開示より古い入力を使わない） X 投稿",
    "results": [
-    "https://www.bitget.com/ja/wiki/1203666",
-    "https://2slides.com/ja/blog/how-to-create-equity-research-investment-decks-with-ai",
-    "https://manabinoba.blog/grok-x-research-report/",
-    "https://luxury-digest-japan.com/2747/",
-    "https://sisanunyou.org/stock/start_joho_record.html",
-    "https://www.sbineotrade.jp/stock/column/excel01/",
-    "https://www.jpx.co.jp/rules-participants/rules/doc/domestic-stock/index.html"
+    "https://ha-lu.jp/column/x-operation-getting-started",
+    "https://xn--q6vw15bczbg0p.com/knowhow/u4_x/",
+    "https://note.com/ogataka/n/n51f144be23b1",
+    "https://www.e-stat.go.jp/help/surveyitems/search-3-5",
+    "https://erevista.co.jp/column/x-marketing/",
+    "https://dxpo.jp/college/front/x-algorithm.html",
+    "https://s--line.co.jp/x-twitter-business-2026/",
+    "https://japanexchangegroup.github.io/J-Quants-Tutorial/",
+    "https://prtimes.com/magazine/twitter-operation/",
+    "https://dipping.ai/ja/articles/how-to-research-stocks-evidence-workflow"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "equity research workflow source tracking stale inputs checklist site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/vinayak-thakur-finance_4-the-complete-7-step-equity-research-workflow-activity-7508348127544979456-CEK2",
-    "https://www.linkedin.com/pulse/complete-guide-equity-research-md-razzaque-khan-ievef",
-    "https://in.linkedin.com/in/karinapais",
-    "https://qa.linkedin.com/in/kennymcmillan76",
-    "https://www.linkedin.com/pulse/ai-equity-research-how-investment-teams-automating-i6pbc/",
-    "https://www.linkedin.com/feed/update/urn:li:activity:7437189975109959680/",
-    "https://ro.linkedin.com/pulse/complete-guide-chatbots-2026-how-work-what-can-do-best-platforms-vijrf?tl=ro"
+    "https://www.linkedin.com/posts/dr-ryan-ahmed_watch-claude-build-a-mckinsey-level-financial-activity-7432093493206024192-LmoX",
+    "https://www.linkedin.com/posts/davewangmia_how-can-claude-code-build-a-1-man-hedge-fund-activity-7440396721874026496-wFVw",
+    "https://www.linkedin.com/posts/a-banks_claude-style-skills-just-landed-in-excel-activity-7478417528633925632-i-gW",
+    "https://www.linkedin.com/in/michaelha89",
+    "https://www.linkedin.com/jobs/equity-research-associate-jobs",
+    "https://de.linkedin.com/showcase/deutsche-bank-investment-bank/",
+    "https://uk.linkedin.com/company/generation-investment-management",
+    "https://ca.linkedin.com/in/rainbowchik",
+    "https://www.linkedin.com/in/jeff-dean-8b212555",
+    "https://www.linkedin.com/posts/andrewbolis_most-people-treat-perplexity-like-google-activity-7513929841985912832-C9rv"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {
-  "突き合わせ・推定": "記載なし（読んだ25頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 10,
+ "runs": 11,
  "first_researched_at": "2026-11-07T03:19:43.919757+00:00"
 }

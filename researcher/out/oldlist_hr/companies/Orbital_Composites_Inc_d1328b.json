@@ -1,0 +1,1007 @@
+{
+ "name": "Orbital Composites Inc.",
+ "aliases": [],
+ "context": "旧営業リスト｜CONTINUOUS_FIBER_AM｜未接触",
+ "researched_at": "2026-12-02T04:59:27.368860+00:00",
+ "official_url": "https://www.orbitalcomposites.com/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "1. Seed Round",
+    "value": "30-Sep-2019 $6.6M $6.6M  Completed Product Development",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "label": "Seed",
+    "value": "",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The problem has never been the material. The problem has been producing it at rate.",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Orbital is engineering the factory that changes that. Robotic production cells, closed-loop physical AI, and advanced materials — designed and built together, in-house, from first principles. The goal is not incremental improvement on hand layup. It's a new industrial capability: composite parts produced at the volumes, costs, and tolerances that defense and aerospace actually need.",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Orbital builds autonomous systems that 3D print high-performance parts at scale",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Robotics + AI",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High-resolution motion control with AI-driven sensing enables precise, repeatable 3D printing — no tooling, no post-processing.",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Print mission-critical structures in aerospace-grade materials — from polymer to ceramic composites — ready for orbit, impact, or extreme environments.",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Thermal Protection Systems",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built to take advantage of 100% digital workflow with Robotics + AI to rapidly iterate and build a variety of products with the same robots.",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Seamless path from prototype to high volume production via a family of robotics systems and variety of materials to support wide range of products.",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "to bring your visionary products to market using our state-of-the-art AI robotics and advanced materials. We have the ability to run proof-of-concepts, pilot and high-volume production.",
+    "url": "https://www.orbitalcomposites.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Orbital has helped us build the highest performing bike shoe in the world from an idea to proof-on-concept to pilot production.",
+    "url": "https://www.orbitalcomposites.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We help customers develop their applications by building proof-of-concept demonstrations.",
+    "url": "https://www.orbitalcomposites.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "After the initial demonstration, we help customers ramp up to pilot production and develop cost models for high-volume production.",
+    "url": "https://www.orbitalcomposites.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "High Volume Production",
+    "url": "https://www.orbitalcomposites.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We design and build a dedicated production line for customers who want high-volume production.",
+    "url": "https://www.orbitalcomposites.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have a project?",
+    "url": "https://www.orbitalcomposites.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Building breakthrough products by redefining Composite Manufacturing for Mission-Critical Applications, with a dedicated team of dreamers and doers; looking to create better solutions for mankind.",
+    "url": "https://www.orbitalcomposites.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Anisoprint、産業規模3DプリンターPROM IS 500発表、ベータテスター募集開始",
+    "url": "https://ja.mfgrobots.com/material/resin/1007018060.html",
+    "pass": 3
+   },
+   {
+    "quote": "Anisoprint（ルクセンブルク・エシュ・シュル・アルゼット、英国）は、連続繊維3Dプリント対応の産業規模高温ポリマー機「PROM IS 500」を発表し、初期ベータテスターの募集を開始しました",
+    "url": "https://ja.mfgrobots.com/material/resin/1007018060.html",
+    "pass": 3
+   },
+   {
+    "quote": "PROM IS 500は同社最大の産業用3Dプリンターで、造形ボリューム600×420×300mm、高温ポリマーと繊維強化複合材の両方に対応可能です",
+    "url": "https://ja.mfgrobots.com/material/resin/1007018060.html",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth（ドイツ・ロア・アム・マイン）のMTX CNCシステム採用により、PROM IS 500は信頼性、安全性、公差の全産業基準を満たし、必要な全認証と量産グレードMTBFを備え、ノンストップ工場生産に対応すると同社は述べてい",
+    "url": "https://ja.mfgrobots.com/material/resin/1007018060.html",
+    "pass": 3
+   },
+   {
+    "quote": "Customers evaluate the quality of Orbital Composites’s products using the following success metrics.",
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "pass": 3
+   },
+   {
+    "quote": "See why customers chose Orbital Composites's products and services. Orbital Composites's customers include",
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Virtus Solis is a company focused on providing space-based solar power solutions within the renewable energy sector. The company offers a technology d…",
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composite's manufacturing as a service capability will accelerate the development of Virtus Solis's tile satellite architecture and progress it towards mass manufacture with a first on orbit test in 36 months of 100+ satellites.",
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "pass": 3
+   },
+   {
+    "quote": "University of Minnesota operates as an institution of higher education providing undergraduate, graduate, and professional degrees in various fields. …",
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "pass": 3
+   },
+   {
+    "quote": "National Renewable Energy Laboratory conducts research and development in renewable energy and energy efficiency across various sectors. It provides s…",
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Virtus Solis is a company focused on providing space-based solar power solutions within the renewable energy sector. The company offers a technology designed to generate and deliver energy from space to various locations on Earth. The company's primary customers are sectors that require scalable and dispatchable energy solutions. It was founded in 2019 and is based in Troy, Michigan.",
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Seriforge focuses on the automation of carbon fiber fabrication within the manufacturing sector. The company develops machinery and production lines that create carbon fiber components from CAD models, using a 3D preforming process. It is based in San Francisco, California.",
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Relativity Space specializes in reusable launch vehicle technology within the aerospace industry. It develops reusable rockets for launching payloads into various orbits. It primarily serves commercial, scientific, defense, and space exploration organizations requiring orbital launch services. It was founded in 2015 and is based in Long Beach, California.",
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of advanced carbon fiber and wire three-dimensional printing robots designed for applications in space additive manufacturing.",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Other Commercial Products",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "19-Apr-2021",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Calculated using Exit Type probabilities, the company’s stage, and PitchBook’s historical returns data.",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing technique for thin-wall pressure vessels",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "30-Apr-2020",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites’s primary industry is Other Hardware.",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Is Orbital Composites a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy Preference Center",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/orbital-composites/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/orbital-composites/financials",
+    "pass": 3
+   },
+   {
+    "quote": "The Catalyst Accelerator Colorado Springs",
+    "url": "https://www.cbinsights.com/company/orbital-composites/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Seriforge focuses on the automation of carbon fiber fabrication within the manufacturing sector. The company develops machinery and production lines that create carbon fiber components from CAD models, using a 3D preforming process. It is based in San Francisco, California.",
+    "url": "https://www.cbinsights.com/company/orbital-composites/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Relativity Space specializes in reusable launch vehicle technology within the aerospace industry. It develops reusable rockets for launching payloads into various orbits. It primarily serves commercial, scientific, defense, and space exploration organizations requiring orbital launch services. It was founded in 2015 and is based in Long Beach, California.",
+    "url": "https://www.cbinsights.com/company/orbital-composites/financials",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/orbital-composites/financials",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Orbital is engineering the factory that changes that. Robotic production cells, closed-loop physical AI, and advanced materials — designed and built together, in-house, from first principles. The goal is not incremental improvement on hand layup. It's a new industrial capability: composite parts produced at the volumes, costs, and tolerances that defense and aerospace actually need.",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Robotic Manufacturing for Advanced Polymers and Composites",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Print mission-critical structures in aerospace-grade materials — from polymer to ceramic composites — ready for orbit, impact, or extreme environments.",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Scale from 1 to 100,000+ units/year in autonomous robotic factories. Lighter, stronger parts — with 75% less labor.",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From UAVs to orbital infrastructure, Orbital’s platform delivers autonomous manufacturing across air, sea, and space.",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The robotic systems are designed to be forward deployable in micro factories - requiring minimal logistics and no fixed infrastructure.",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "75% labor reduction in high-volume manufacturing of unmanned systems with composites.",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With relentless focus on cost-reduction, the Orbital manufacturing is cost-competitive with sheet metal, but with performance benefits of composites.",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Leaders in",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Defense and Aerospace",
+    "url": "https://www.orbitalcomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Orbital Manufacturing — Orbital Composites",
+    "url": "https://www.orbitalcomposites.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Orbital #Manufacturing",
+    "url": "https://www.orbitalcomposites.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about Orbital Manufacturing",
+    "url": "https://www.orbitalcomposites.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Services",
+    "url": "https://www.orbitalcomposites.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We design and build a dedicated production line for customers who want high-volume production.",
+    "url": "https://www.orbitalcomposites.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Building breakthrough products by redefining Composite Manufacturing for Mission-Critical Applications, with a dedicated team of dreamers and doers; looking to create better solutions for mankind.",
+    "url": "https://www.orbitalcomposites.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "See why customers chose Orbital Composites's products and services. Orbital Composites's customers include",
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composite's manufacturing as a service capability will accelerate the development of Virtus Solis's tile satellite architecture and progress it towards mass manufacture with a first on orbit test in 36 months of 100+ satellites.",
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Seriforge focuses on the automation of carbon fiber fabrication within the manufacturing sector. The company develops machinery and production lines that create carbon fiber components from CAD models, using a 3D preforming process. It is based in San Francisco, California.",
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Relativity Space specializes in reusable launch vehicle technology within the aerospace industry. It develops reusable rockets for launching payloads into various orbits. It primarily serves commercial, scientific, defense, and space exploration organizations requiring orbital launch services. It was founded in 2015 and is based in Long Beach, California.",
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of advanced carbon fiber and wire three-dimensional printing robots designed for applications in space additive manufacturing.",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Manufacturing",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing technique for thin-wall pressure vessels",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Seriforge focuses on the automation of carbon fiber fabrication within the manufacturing sector. The company develops machinery and production lines that create carbon fiber components from CAD models, using a 3D preforming process. It is based in San Francisco, California.",
+    "url": "https://www.cbinsights.com/company/orbital-composites/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Relativity Space specializes in reusable launch vehicle technology within the aerospace industry. It develops reusable rockets for launching payloads into various orbits. It primarily serves commercial, scientific, defense, and space exploration organizations requiring orbital launch services. It was founded in 2015 and is based in Long Beach, California.",
+    "url": "https://www.cbinsights.com/company/orbital-composites/financials",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Orbital Composites｜宇宙企業データベース — Orbital Compositesは、米国に本社を置く先進製造企業。 ロボティクスとAIを先進複合材（ポリマー・セラミック・金属マトリックス）に組み合わせ、金型や手作業に頼らず高性能部品を量産するロボット積層造形プラットフォームを開発する。",
+    "url": "https://astronavi.jp/companies/orbital-composites/",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites、先進Orbital S 3Dプリントシステムの商用化を加... — OCのOrbital Sロボット3Dプリントプラットフォームを用いたスキャン・トゥ・プリント炭素技術により、LoreOneシューズは各サイクリストの固有の足形に合わせて連続繊維コンポジットで造形されます。",
+    "url": "https://ja.mfgrobots.com/material/resin/1007017696.html",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites、産業グレード・モジュラー型ロボット3Dプリンタ... — Orbital Compositesが産業グレード・モジュラー型ロボット3Dプリンター「Orb 1」発表。 Orb OSでCADから最終用途熱可塑性複合材部品を直接造形、1m×1mビルドエリア、KUKAロボット採用、クラウド同期対応。 2020年Q1出荷予定、予約受付中。",
+    "url": "https://ja.mfgrobots.com/material/resin/1007018060.html",
+    "pass": 3
+   },
+   {
+    "quote": "Updates - Orbital Composites — “I started Orbital to build the fastest helicopter ever built,” said Cole Nielsen, founder and CTO of Orbital Composites. “We took a detour to build the necessary machines to build the factory. Now we are ready to start building disruptive products, starting with the Starfighter drones.\"",
+    "url": "https://www.orbitalcomposites.com/updates?format=rss",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites - LinkedIn 日本 — Orbital Composites | LinkedInのフォロワー数4,278人。 Robotic 3D Printing with Continuous Fiber | AI Robotic Factories for the most advanced products. Contact: info@orbitalcomposites.com",
+    "url": "https://jp.linkedin.com/company/orbital-composites",
+    "pass": 3
+   },
+   {
+    "quote": "Space — Orbital CompositesOrbital Composites｜宇宙企業データベースOrbital F — Orbital CompositesOrbital Composites - LinkedInジャパンコンポジット株式会社Orbital Composites | Manufacturing & Industrial | F4米宇宙軍SpaceWERX、Orbital Compositesに190万ドル契約 極限環境向け... — Multi-material Composites optimized to be able to handle the most extreme radiation environments in various orbits. Orbital Compositesは、米国に本社を置く先進製造企業。 ロボティクスとAIを先進複合",
+    "url": "https://www.orbitalcomposites.com/space",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital F — Orbital CompositesOrbital Composites - LinkedInジャパンコンポジット株式会社Orbital Composites | Manufacturing & Industrial | F4米宇宙軍SpaceWERX、Orbital Compositesに190万ドル契約 極限環境向け... — Mobile factory for the largest structures. More questions? Get in touch. Manufacturing interceptors cost-effectively and at a high rate is one of the defining challenges of the modern battlefield. Solving this problem is ",
+    "url": "https://www.orbitalcomposites.com/machines/orbital-f",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites - LinkedIn — Manufacturing interceptors cost-effectively and at a high rate is one of the defining challenges of the modern battlefield. Solving this problem is our #1 priority at Orbital Composites.",
+    "url": "https://www.linkedin.com/company/orbital-composites",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites | Manufacturing & Industrial | F4 — Orbital Composites is a factory for advanced composites, focusing on modular, autonomous, and digital production methods for aerospace applications, including drones, hypersonics, and satellites.",
+    "url": "https://f4.fund/startups/orbitalcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites Customers - CB Insights — Customers evaluate the quality of Orbital Composites’s products using the following success metrics. See why customers chose Orbital Composites's products and services. Orbital Composites's customers include Virtus Solis, University of Minnesota, and National Renewable Energy Laboratory.",
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "pass": 3
+   },
+   {
+    "quote": "US Space Force supports Orbital Composites in 3D printing ... — Aug 30, 2023 · The award of the SBIR contract to Orbital Composites underlines the growing interest in innovative communication technologies for space. The combination of 3D printing and quantum technology could dramatically reduce costs while increasing the performance of antenna systems.",
+    "url": "https://3druck.com/en/case-studies/us-space-force-supports-orbital-composites-in-3d-printing-technology-for-quantum-antennas-07121186/",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites 2026 Company Profile: Valuation, Funding ...Orbital Composites Stock Price, Funding, Valuation, Revenue ...Orbital Composites - 2026 Company Profile, Team, Funding ...Orbital Composites Funding History, Valuation and Investors ...Orbital Composites Valuation & Funding History | CaplightOrbital Composites - Crunchbase Company Profile & FundingOrbital Composites Company Profile: F",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites Stock Price, Funding, Valuation, Revenue ... — May 4, 2023 · It develops reusable rockets for launching payloads into various orbits. It primarily serves commercial, scientific, defense, and space exploration organizations requiring orbital launch services. It was founded in 2015 and is based in Long Beach, California.",
+    "url": "https://www.cbinsights.com/company/orbital-composites/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites - 2026 Company Profile, Team, Funding ... — Mar 16, 2026 · Orbital Composites is a funded company based in San Francisco (United States), founded in 2013 by Cole Nielsen-Cole and Cole Nielsen-Cole. It operates as an Autonomous manufacturing systems for aerospace, defense, energy, and media industries.",
+    "url": "https://tracxn.com/d/companies/orbitalcomposites/__-riNEZJvuXL5Yz-LfMxR2WK8uFwUp2PsS11412NR5Bk",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites Funding History, Valuation and Investors ... — Funding rounds, valuation history, and investor coverage across 3 investors for Orbital Composites.",
+    "url": "https://aventure.vc/companies/orbital-composites-san-jose-ca-us/fundraising",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites Valuation & Funding History | Caplight — Jun 25, 2026 · Its latest recorded funding round was a Grant round in June 2026. Orbital Composites is an advanced manufacturing company that develops robotic 3D printing systems with composite materials for the aerospace, defense, and space sectors.",
+    "url": "https://www.caplight.com/company/orbitalcomposites",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Orbital Composites vs. ARRIS Composites",
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites has 11 total employees.",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "What is Orbital Composites’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Orbital Composites is",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/orbital-composites/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/orbital-composites/financials",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Orbital Composites, Inc. (@OrbitalSays) / Posts / X Jun 20, 2023 · Two innovative startups, Orbital Composites and Virtus Solis Technologies have joined forces to create the world’s first commercial space-based solar power (SBSP) station.",
+    "url": "https://x.com/OrbitalSays",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Orbital Composites - LinkedIn Orbital Composites | 4,309 followers on LinkedIn. Robotic 3D Printing with Continuous Fiber | AI Robotic Factories for the most advanced products. Contact: info@orbitalcomposites.com",
+    "url": "https://www.linkedin.com/company/orbital-composites",
+    "pass": 3
+   },
+   {
+    "quote": "Amolak B. - Orbital Composites | LinkedInStephen Crawford - Orbital Composites. Printing the Future in ...Darrell Stevens - Chief Engineer & Cofounder at Orbital ...Cole Nielsen-Cole - CTO and Founder at Orbital Composites ...Amolak Badesha - Orbital Composites | LinkedInMatthew Gallelo - Engineer | LinkedIn I am the CEO and co-founder of Orbital Composites, a company that is revolutionizing the… ",
+    "url": "https://www.linkedin.com/in/amolak",
+    "pass": 3
+   },
+   {
+    "quote": "Stephen Crawford - Orbital Composites. Printing the Future in ...Darrell Stevens - Chief Engineer & Cofounder at Orbital ...Cole Nielsen-Cole - CTO and Founder at Orbital Composites ...Amolak Badesha - Orbital Composites | LinkedInMatthew Gallelo - Engineer | LinkedIn Stephen Crawford Orbital Composites. Printing the Future in 3D Alajuela, Alajuela, Costa Rica 82 seguidores 74 contactos Ver tus co",
+    "url": "https://cr.linkedin.com/in/stephen-crawford-760408a8",
+    "pass": 3
+   },
+   {
+    "quote": "Darrell Stevens - Chief Engineer & Cofounder at Orbital ...Cole Nielsen-Cole - CTO and Founder at Orbital Composites ...Amolak Badesha - Orbital Composites | LinkedInMatthew Gallelo - Engineer | LinkedIn Jul 14, 2013 · Darrell Stevens is the Chief Engineer & Co-Founder of Orbital Composites where he leads system integration, hardware development, and process engineering across Orbital’s advanced r",
+    "url": "https://www.linkedin.com/in/darrell-stevens-2994a618",
+    "pass": 3
+   },
+   {
+    "quote": "Amolak B. - Orbital Composites | LinkedInOrbital Composites Management Team | Org Chart - RocketReachAmolak Badesha - Orbital Composites | LinkedInOrbital Composites CEO, Founder, Key Executive Team, Board of ...Orbital Composites - LinkedInAmolak Badesha - CEO and Co-Founder @ Orbital Composites ...Chief Executive Officer & Co-Founder at Orbital Composites I am the CEO and co-founder of Orbital C",
+    "url": "https://www.linkedin.com/in/amolak",
+    "pass": 3
+   },
+   {
+    "quote": "Amolak Badesha - Orbital Composites | LinkedIn I am the CEO and co-founder of Orbital Composites, a company that is revolutionizing the…",
+    "url": "https://www.linkedin.com/in/amolak/hi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Orbital Composites - Facebook Sep 3, 2021 · Orbital shipped its first robotic additive and subtractive composite platform, Orbital S, to the University of Minnesota Duluth (UMD)! Orbital S provides a multidisciplinary learning experience for students, such as programming, mechanical design, and many other subjects.",
+    "url": "https://www.facebook.com/people/orbital-composites/100063449276261/",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Composites - Facebook Orbital Composites",
+    "url": "https://www.facebook.com/Orbital-Composites-112069423819680/",
+    "pass": 3
+   },
+   {
+    "quote": "At CAMX 2022, Orbital Composites demonstrated their Orbital S ... Jan 19, 2023 · I'm the head of automation at Orbital Composites and we're at Cam X 2022 demonstrating our Orbital S robotic-3D printing platform. You see behind me two robots collaborating in our twelve axis printing system printing an unmanned aerial drone at the moment. You can see a segmented printing strategy where we're actuall",
+    "url": "https://www.facebook.com/CompositesWorld/videos/703398101432948/",
+    "pass": 3
+   },
+   {
+    "quote": "#NVIDIAInception startup Orbital Composites is building the ...A little sneak peek of our coaxial nozzle and robots at work ... May 30, 2024 · #NVIDIAInception startup Orbital Composites is building the next generation of autonomous manufacturing to enable advanced composites production on earth, and in space. Follow A little sneak peek of our coaxial nozzle and robots at work . . . #manufacturing",
+    "url": "https://www.facebook.com/NVIDIAAI/videos/startup-spotlight-orbital-composites/826124119394516/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.orbitalcomposites.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orbitalcomposites.com/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orbitalcomposites.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orbitalcomposites.com/about-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://astronavi.jp/companies/orbital-composites/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.mfgrobots.com/material/resin/1007017696.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.mfgrobots.com/material/resin/1007018060.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.compositesworld.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orbitaluav.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphin-s.co.jp.siteindices.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://orbitjp.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://astronavi.jp/companies/orbital-composites/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/orbital-composites",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.synchrono.com/customer-case-study-orbital-atk-5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dev.synchrono.com/customer-case-study-orbital-atk-3/",
+    "status": "http_401",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/orbital-composites/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3druck.com/en/case-studies/us-space-force-supports-orbital-composites-in-3d-printing-technology-for-quantum-antennas-07121186/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/277911-28",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/orbital-composites/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/orbitalcomposites/__-riNEZJvuXL5Yz-LfMxR2WK8uFwUp2PsS11412NR5Bk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://aventure.vc/companies/orbital-composites-san-jose-ca-us/fundraising",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/OrbitalSays",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/orbital-composites",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/amolak",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cr.linkedin.com/in/stephen-crawford-760408a8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/darrell-stevens-2994a618",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/orbital-composites/100063449276261/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Orbital-Composites-112069423819680/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CompositesWorld/videos/703398101432948/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NVIDIAAI/videos/startup-spotlight-orbital-composites/826124119394516/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/amolak",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/amolak/hi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/OrbitalSays",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/orbital-composites",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Orbital Composites 日本 導入",
+   "results": [
+    "https://astronavi.jp/companies/orbital-composites/",
+    "https://ja.mfgrobots.com/material/resin/1007017696.html",
+    "https://ja.mfgrobots.com/material/resin/1007018060.html",
+    "https://www.orbitalcomposites.com/updates?format=rss",
+    "https://jp.linkedin.com/company/orbital-composites",
+    "https://drone.jp/news/2024091622322497873.html",
+    "https://news.sharelab.jp/cases/aerospace/orbital-composites-starfighter-x-241007/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Orbital Composites 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.compositesworld.com/",
+    "https://www.orbitaluav.com/",
+    "https://dolphin-s.co.jp.siteindices.com/",
+    "https://orbitjp.com/",
+    "https://www.orbit.com/?locale=ja",
+    "https://www.orbis.co.jp/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Orbital Composites Japan",
+   "results": [
+    "https://www.orbitalcomposites.com/space",
+    "https://astronavi.jp/companies/orbital-composites/",
+    "https://www.orbitalcomposites.com/machines/orbital-f",
+    "https://www.linkedin.com/company/orbital-composites",
+    "https://f4.fund/startups/orbitalcomposites",
+    "https://astronavi.jp/news/2026-25-0025/",
+    "https://www.j-comp.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Orbital Composites manufacturing customer case study",
+   "results": [
+    "https://www.synchrono.com/customer-case-study-orbital-atk-5/",
+    "https://dev.synchrono.com/customer-case-study-orbital-atk-3/",
+    "https://www.cbinsights.com/company/orbital-composites/customers",
+    "https://3druck.com/en/case-studies/us-space-force-supports-orbital-composites-in-3d-printing-technology-for-quantum-antennas-07121186/",
+    "https://www.casestudies.com/company/orbital/case-study/capgemini-customer-case-study",
+    "https://www.ata-e.com/wp-content/uploads/2024/11/Composite-Satellite-Reflectors-Case-Study_2020.pdf",
+    "https://resources.sw.siemens.com/en-US/case-study-orbital-atk/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Orbital Composites white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://aws.amazon.com/partners/programs/",
+    "https://partner.vw.com/partner",
+    "https://www.samsung.com/us/business/partners/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.seoreseller.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Orbital Composites founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/277911-28",
+    "https://www.cbinsights.com/company/orbital-composites/financials",
+    "https://tracxn.com/d/companies/orbitalcomposites/__-riNEZJvuXL5Yz-LfMxR2WK8uFwUp2PsS11412NR5Bk",
+    "https://aventure.vc/companies/orbital-composites-san-jose-ca-us/fundraising",
+    "https://www.caplight.com/company/orbitalcomposites",
+    "https://www.crunchbase.com/organization/orbital-composites",
+    "https://www.privco.com/company/orbital-composites"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Orbital Composites",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Orbital Composites",
+   "results": [
+    "https://x.com/OrbitalSays",
+    "https://x.com/reflectorbital/status/1933608161279422946",
+    "https://x.com/reflectorbital",
+    "https://x.com/orbitalworks_co",
+    "https://x.com/OrbitalCorpASX",
+    "https://x.com/OrbitalSays/status/1681000046949703680",
+    "https://x.com/astrorahul_/status/2123586055253201011"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Orbital Composites",
+   "results": [
+    "https://www.linkedin.com/company/orbital-composites",
+    "https://www.linkedin.com/in/amolak",
+    "https://cr.linkedin.com/in/stephen-crawford-760408a8",
+    "https://www.linkedin.com/in/darrell-stevens-2994a618",
+    "https://www.linkedin.com/in/cole-nielsen-cole-82224b10",
+    "https://www.linkedin.com/in/amolak/hi",
+    "https://www.linkedin.com/in/matthew-gallelo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Orbital Composites",
+   "results": [
+    "https://www.facebook.com/people/orbital-composites/100063449276261/",
+    "https://www.facebook.com/Orbital-Composites-112069423819680/",
+    "https://www.facebook.com/CompositesWorld/videos/703398101432948/",
+    "https://www.facebook.com/NVIDIAAI/videos/startup-spotlight-orbital-composites/826124119394516/",
+    "https://www.facebook.com/Orbital-Composites-103370128163327/videos/you-can-see-the-modularity-of-our-orb-system-every-time-we-set-one-up-heres-a-fl/161823262318013/",
+    "https://www.facebook.com/Orbital-Composites-103370128163327/videos/weve-had-our-eyes-on-the-skies-since-day-one-heres-a-little-throwback-video-of-o/296159268884411/",
+    "https://www.facebook.com/Orbital-Composites-103370128163327/videos/a-little-sneak-peek-of-our-coaxial-nozzle-and-robots-at-work-manufacturing-3dpri/330850778748593/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Orbital Composites note 社長",
+   "results": [
+    "https://www.linkedin.com/in/amolak",
+    "https://rocketreach.co/orbital-composites-management_b40dd638ffab3602",
+    "https://www.linkedin.com/in/amolak/hi",
+    "https://www.cbinsights.com/company/orbital-composites/people",
+    "https://tw.linkedin.com/company/orbital-composites",
+    "https://www.crunchbase.com/person/amolak-badesha",
+    "https://www.zoominfo.com/p/Amolak-Badesha/1757728952"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Orbital Composites X 投稿",
+   "results": [
+    "https://x.com/OrbitalSays",
+    "https://www.orbitalcomposites.com/space",
+    "https://www.orbitalcomposites.com/updates?format=rss",
+    "https://www.linkedin.com/company/orbital-composites",
+    "https://news.sharelab.jp/cases/aerospace/orbital-composites-starfighter-x-241007/",
+    "https://astronavi.jp/companies/orbital-composites/",
+    "https://www.jeccomposites.com/news/by-jec/spacex-wins-approval-for-orbital-data-centres/?news_type=announcement,applications&end_use_application=aerospace&tax_product=carbon-fiber"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

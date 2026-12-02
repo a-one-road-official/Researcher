@@ -5886,22 +5886,25 @@
 ## 官報の決算公告の探し方と会社の取り違えの防ぎ方（検索の鍵・期間・費用・同名の会社）（how to search official gazette financial statement notices Japan）
 - 文脈：同一性
 - 手順・やり方：
-  - 「官報の調べ方｜無料閲覧と企業の破産公告・決算公告を探す手順 | DailyDrops Info」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「調べる目的と掲載時期で、利用する方法が変わります」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「2025年4月1日には「官報の発行に関する法律」の施行に伴い、発行方法が電子化されました」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「3. 官報発行サイトの使い方｜日付から探す6ステップ」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「5. 企業の破産公告を調べる方法｜名前検索の限界も知る」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「6. 決算公告の検索方法｜官報で見つからないときは」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「登記事項で公告方法や決算公告用URLを確認する」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「会社の公告方法は、官報、日刊新聞紙、電子公告などから定められます」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「官報を公告方法とする会社でも、決算公告だけをウェブサイトで行うことがあります」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「公告方法が違う、公告時期がまだ来ていない、制度上の例外があるといった可能性を順に考えましょう」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「電子公告など別の方法や法令上の例外があります」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「商業登記は商号、本店、役員、公告方法などを確認する制度です」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「12. まとめ｜調べる目的と掲載時期から方法を選ぶ」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「決算公告は、官報だけでなく会社の公告方法も確認するのが近道です」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「ニュース疲れを減らす「正しい見方」チェックリスト｜不安を煽る情報に振り回されない検証手順」（https://daily-drops.com/articles/kanpo-search-guide）
+  - 「官報はどこで見れる？無料閲覧・購入・過去検索の方法を解説 | RoboRoboコラム」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「ただ2025年4月の電子化で閲覧・入手の方法が変わり、「どこで見れる・買えるのか」が分かりにくくなりました」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「読後には、自社に合った入手方法が一目で分かるはずです」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「官報破産者情報で名前検索ができない？基本情報や代替の閲覧方法」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「官報を無料で検索する方法は？過去分の閲覧や情報検索サービス料金」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「官報で自己破産を検索する方法とは？掲載内容・期間・調べ方」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「入手方法を調べる前に、まず中身を押さえておきましょう」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「官報はどこで見れる？入手方法6つを一覧比較」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「官報を見る・買う方法は、大きく6つに整理できます」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「ここでは、閲覧・ダウンロードの手順と、遡れる範囲を具体的に見ていきましょう」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「官報を無料で検索する方法は？過去分の閲覧や情報検索サービスの料金も解説」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「実際の閲覧は、大きく3ステップで終わります」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「官報は直近90日しか見られないわけではなく、少し前のものから昭和・明治の古い官報まで、過去分をたどる方法がちゃんと用意されています」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「官報破産者情報で名前検索ができない？基本情報や代替の閲覧方法を解説」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「なお、デジタルコレクションでは資料ごとに閲覧方法が3種類に分かれています」（https://blog.roborobo.co.jp/compliance/kanpo-where）
 - 突き合わせ・推定：
+  - 「大切なのは、「いつの・どの情報を・何のために」から手段を逆算する視点です」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「地域総合経済、国勢調査５歳刻み、国勢調査その他、人口推計、商業統計、工業統計、地方財政、建設統計」（https://waseda-jp.libguides.com/research-navi/find_kigyo/en）
+  - 「Corporate Financial Statements, Financial Data on Shinkin Banks, Segment Data, Earnings Estimates, Earnings Estimates by Company and Financial Results , Corporate Attribute Data, Corporate Action Data, Corporate Borrowing and Loan Data, Major Shareholders Information, Shareholding Data」（https://waseda-jp.libguides.com/research-navi/find_kigyo/en）
   - 「決算公告の官報掲載期限｜いつまでに申し込めばいい？逆算スケジュール完全ガイド」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
   - 「会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
   - 「目的のページを表示し、会社名・手続名・日付などを照合する」（https://daily-drops.com/articles/kanpo-search-guide）
@@ -5914,26 +5917,27 @@
   - 「ニュース疲れ・不安を煽る見出しに振り回されないための「検証フロー」と「危険サイン7つ」を解説」（https://daily-drops.com/articles/kanpo-search-guide）
   - 「13桁の法人番号で企業を一意に特定し、登記状態と官報掲載記録を突き合わせる流れを紹介します」（https://kanpou.ai/guide）
   - 「3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
-  - 「評価には使わず、所在地などで同じ会社かを照合してから読む」（https://note.com/joshima_s/n/n04cab9927719）
-  - 「公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています」（https://note.com/joshima_s/n/n04cab9927719）
-  - 「帝国データバンク・東京商工リサーチの企業レポート（推定財務情報を含む場合あり）」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
 - 一次情報の探し方：
-  - 「官報の調べ方｜無料閲覧と企業の破産公告・決算公告を探す手順 | DailyDrops Info」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「官報を調べるなら、まず」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「2025年4月以降の官報は、発行から原則90日間、全体を無料で閲覧・保存できます」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「無料サイトに官報全体のキーワード検索機能はなく、有料サービスでも破産等に関する裁判所公告はキーワード検索の対象外」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「1. 官報とは？掲載される情報と役割」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「官報（かんぽう）は、法令や公示事項を知らせる国の公報です」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「1883年に創刊され、企業の決算や裁判所の公告まで幅広く掲載します」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「決算、合併、解散、資本金の減少」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「2025年4月1日には「官報の発行に関する法律」の施行に伴い、発行方法が電子化されました」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「以前の「インターネット版官報」は紙の官報を補完するものでした」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「2. 官報は無料でどこまで見られる？期間別の早見表」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「2025年4月1日以降の官報は、発行から原則90日間、全文を無料で閲覧・ダウンロードできます」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「2025年3月以前の官報」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「また、官報は原則として行政機関の休日を除く日に午前8時30分に発行されます」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「3. 官報発行サイトの使い方｜日付から探す6ステップ」（https://daily-drops.com/articles/kanpo-search-guide）
+  - 「官報情報検索サービスは無料で使える？料金と無料でできる範囲」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
+  - 「官報はどこで見れる？無料閲覧・購入・過去検索の方法を解説 | RoboRoboコラム」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「国が行政機関の休日を除き毎日発行する公的な機関紙」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「法令の制定や会社の決算・破産などの公告が掲載されます」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「本記事では、官報を見れる/買える全手段を内閣府・国立印刷局などの一次情報をもとに整理します」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「【担当者必見】官報について知るためのコラム」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「官報破産者情報で名前検索ができない？基本情報や代替の閲覧方法」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「官報を無料で検索する方法は？過去分の閲覧や情報検索サービス料金」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「官報で自己破産を検索する方法とは？掲載内容・期間・調べ方」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「官報とは、国が発行する公式の機関紙です」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「官報を構成する記事と5つの種別」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「官報は、大きく5つの種別に分かれます」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「会社の決算や合併・解散、個人の破産や相続まで、ここに集まります」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「企業が官報を開く場面は、主に3つです」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「会社法は株式会社に決算の公告を義務付けており、官報を選んだ会社は毎年ここに載せます」（https://blog.roborobo.co.jp/compliance/kanpo-where）
 - 失敗・落とし穴：
+  - 「初月無料という条件はあるものの、申込月中に解約しても当月分の料金は請求されるため、実質的な無料体験とは言えない点に注意が必要です」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
+  - 「ここでは決算公告や電子公告との違い、非公式サイトを使うときの落とし穴、そして本紙と号外の違いという3つの実務ポイントを整理します」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「このうち電子公告には見落としやすい落とし穴があります」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「API連携が優秀な反社チェックツール5選！サービスの選び方や運用の注意点も解説」（https://blog.roborobo.co.jp/compliance/kanpo-where）
   - 「会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
   - 「注意したいのは、」（https://daily-drops.com/articles/kanpo-search-guide）
   - 「「官報で見つからない＝決算を隠している」という判断は誤りです」（https://daily-drops.com/articles/kanpo-search-guide）
@@ -5945,11 +5949,14 @@
   - 「決算公告の電子公告は何年間掲載？5年ルールと実務の注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
   - 「代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
   - 「公益社団法人の決算公告と一般社団法人の違いは？二重開示義務と過料50万円に注意」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
-  - 「有限会社に決算公告の義務はある？特例有限会社の扱いと注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
-  - 「大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
-  - 「3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
-  - 「決算公告の電子公告は何年間掲載？5年ルールと実務の注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
 - 実例：
+  - 「2026年3月のADS上場後も国内の株式は非上場のままという会社法440条4項の実例を整理します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
+  - 「さらに図書館によっては、館内の端末から本来は有料の官報情報検索サービスを無料で使えるケースも」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「目視だけの時代は、大量の検索結果を上から順に潰していくしかありませんでした」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「以前は新聞記事の検索とGoogle検索を別々に回し、結果をPDF化してフォルダ分けする証跡保存にも相当な時間をとられていたそうです」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「1. 「学術情報検索」の検索結果から「日経NEEDS-FinancialQUEST」をクリックすると、別ページに移動する」（https://waseda-jp.libguides.com/research-navi/find_kigyo/en）
+  - 「使い方は、ログイン後の［ヘルプ・事例］メニューをご覧ください」（https://waseda-jp.libguides.com/research-navi/find_kigyo/en）
+  - 「Please see [ヘルプ・事例 (Help)] for Online Manual. (Japanese text only)」（https://waseda-jp.libguides.com/research-navi/find_kigyo/en）
   - 「例えば「2026年6月にA社の合併公告が出た」と分かっていれば、その月の各発行日から号外の目次を順に確認します」（https://daily-drops.com/articles/kanpo-search-guide）
   - 「例えば「5月20日に開始決定」と分かっていても、5月20日分だけを見て終わりにせず、その後の発行日も確認する必要があります」（https://daily-drops.com/articles/kanpo-search-guide）
   - 「例えば合併公告には、合併する会社や効力発生日、債権者が異議を述べるための期間などが示されることがあります」（https://daily-drops.com/articles/kanpo-search-guide）
@@ -5958,13 +5965,6 @@
   - 「食べチョクの決算公告はどこで見れる？運営会社ビビッドガーデンの実例で解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
   - 「内容・調べ方・合同会社USJとの違いを実例で解説し、自分で調べる手順も紹介します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
   - 「決算公告ニュース:9/28〜10/4は法務専門誌「会社法務A2Z」10月号の会社法改正議論特集と、非上場の鹿島アントラーズ・エフ・シーが官報に決算公告を掲載した事例を取り上げます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
-  - 「主要企業の官報公告事例と実務への影響を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
-  - 「食べチョクの決算公告はどこで見れる？運営会社ビビッドガーデンの実例で解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
-  - 「内容・調べ方・合同会社USJとの違いを実例で解説し、自分で調べる手順も紹介します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
-  - 「決算公告ニュース:9/7〜9/13は社債権者集会の規律解説、官報決算公告の実例2件、上場企業の決算期変更など会社法関連の話題が目立ちました」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
-  - 「定款変更が必要なケースと不要なケース、登記手続き、費用比較まで網羅」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
-  - 「決算公告の罰則は実際に適用される？過料の実例と5つのリスク【2026年最新】」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
-  - 「過料100万円の適用事例、実施率1.8%の裏事情、M&Aや融資審査への影響まで具体的に解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
 
 ## 分析の作法（analytic tradecraft）とアナリストの数字の突き合わせ（2つの評価方法・前提の点検・失敗例）（analytic tradecraft structured analytic techniques equity research cross check valuation methods）
 - 文脈：突き合わせ
@@ -6628,7 +6628,7 @@
   - 「The bull case in most investment situations is the obvious thesis. The bear case is where the work is. Stress-testing the thesis against Stage 4 risks before building valuation assumptions forces intellectual honesty about the entry price required.」（https://minalyst.com/blog/research-guides/due-diligence-checklist）
   - 「Cisco is a selective buy at $102.97, with a stronger case than a networking stock purchased only for AI excitement. AI infrastructure orders are…」（https://equityresearchbase.com/）
   - 「Separate reported facts, assumptions and examples.」（https://equityresearchbase.com/）
-- 突き合わせ・推定：記載なし（読んだ25頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
 
 ## 構造化分析手法（シナリオの4本・仮定の書き出し・グループでの分析）の実務（structured analytic techniques scenarios key assumptions check practitioner）
 - 文脈：突き合わせ・推定
@@ -7583,22 +7583,23 @@
 ## 分析の前提の点検（Key Assumptions Check）と変化の兆し（Indicators・Signposts）を企業・市場調査で使う手順（key assumptions check indicators signposts of change structured analytic techniques business research）
 - 文脈：手順・やり方
 - 手順・やり方：
+  - 「Structured Analytic Techniques are procedures that force analysts to externalise reasoning steps that, in unstructured analysis, remain implicit and therefore unauditable. SATs do three things simultaneously: they」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
+  - 「ACH cannot manufacture hypotheses the team has not considered — its output is bounded by the hypothesis set at step 1. It is also evidence-quality-blind: low-reliability evidence weighted equally with high-reliability evidence produces noise. Mitigation: gate ACH on a prior source-reliability audit (see」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
+  - 「Source Verification Framework」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
+  - 「Procedure (10–15 assumption step):」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
+  - 「Red Teaming is methodologically demanding: it requires genuine cultural-linguistic fluency in the adversary’s frame. A Red Team staffed with analysts who only know the adversary through Western secondary sources will mirror-image inside the exercise and produce a Red Team report that recapitulates the friendly consensus in adversary costume. See」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
+  - 「LLM-generated alternative hypotheses are sampled from the model’s training distribution, which reflects the dominant analytic consensus on the topic. The LLM is therefore more likely to surface mainstream alternatives than the genuinely contrarian ones a human Red Team would identify. Automating the bias-mitigation step risks」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
+  - 「Stephen Marrin and others have argued that SATs are ritually performed without changing the underlying judgment, producing the」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
+  - 「SATs operate over whatever hypotheses make it into step 1; they cannot surface what no one has considered.」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
+  - 「Professional Development Framework」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
   - 「Analysis of Competing Hypotheses step by step」（https://nhimg.org/structured-analytic-techniques-guide）
   - 「The value of SATs is that a colleague can see the assumptions and evidence behind a judgement and disagree with a specific step.」（https://nhimg.org/structured-analytic-techniques-guide）
   - 「The Tradecraft Primer describes four steps: write down the current analytic line; identify all premises, stated and unstated, it depends on; challenge each by asking whether it must be true and whether it holds in all conditions; then reduce the list to assumptions that must be true and identify what information could invalidate them. Applied to a typical incident judgement:」（https://nhimg.org/structured-analytic-techniques-guide）
   - 「ACH is described in Chapter 8 of Heuer's book as an eight-step methodology, and the Tradecraft Primer gives a closely related sequence. In CTI form:」（https://nhimg.org/structured-analytic-techniques-guide）
   - 「Consistent language matters as much as method. Intelligence Community Directive 203,」（https://nhimg.org/structured-analytic-techniques-guide）
   - 「NIST: Cybersecurity Framework 2.0」（https://nhimg.org/structured-analytic-techniques-guide）
-  - 「How to approach, research, and develop analytic assessments on emerging technologies and threat trends (Part 2)」（https://www.sans.org/blog/helping-cti-analysts-approach-and-report-on-emerging-technology-threats-and-trends-part-2）
-  - 「Throughout the intelligence curation process, the AIMS methodology provides a useful framework to conceptualize the story we plan to tell and how we will message the analytic findings. For those unfamiliar with AIMS, it is an acronym that stands for」（https://www.sans.org/blog/helping-cti-analysts-approach-and-report-on-emerging-technology-threats-and-trends-part-2）
-  - 「toryline. There are alternative storytelling frameworks beyond AIMS you might consider like」（https://www.sans.org/blog/helping-cti-analysts-approach-and-report-on-emerging-technology-threats-and-trends-part-2）
-  - 「Stephen Artner, Richard S. Girven, and James B. Bruce」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「* One promising method of assessing these techniques」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「One primarily qualitative method of evaluating these」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「their use, and the need for additional analytic methodologies.」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「SATs are methods of organizing and stimulating thinking」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「about intelligence problems. These methods aim to make the」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
 - 突き合わせ・推定：
+  - 「Strategic estimates; long-horizon planning」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
   - 「Availability. Probability estimates are」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
   - 「Anchoring. Probability estimates are」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
   - 「certainty into a probability estimate, people」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
@@ -7627,6 +7628,13 @@
   - 「acaps.org/sites/acaps/files/resources/files/acaps_analysis_spectrum_poster.pdf」（https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf）
   - 「apr09.pdf」（https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf）
 - 失敗・落とし穴：
+  - 「(1999) and Kahneman-Tversky’s heuristics-and-biases program, is that unstructured expert judgment is systematically biased in identifiable ways (see」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
+  - 「Cognitive Biases in Intelligence Analysis」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
+  - 「). SATs are procedural countermeasures whose efficacy derives precisely from their structural friction — they slow the analyst down at the moments where bias operates fastest.」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
+  - 「, making suppressed disconfirming evidence visible. It also reframes the analytic question from “what is the most likely hypothesis” to “which hypothesis is least disconfirmed” — a small linguistic shift that interrupts confirmation bias.」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
+  - 「§ Confirmation Bias and」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
+  - 「LLM-generated alternative hypotheses are sampled from the model’s training distribution, which reflects the dominant analytic consensus on the topic. The LLM is therefore more likely to surface mainstream alternatives than the genuinely contrarian ones a human Red Team would identify. Automating the bias-mitigation step risks」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
+  - 「Hypothesis-set selection bias.」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
   - 「Structured Analytic Techniques for CTI Guide: Reducing Bias in Threat Assessments」（https://nhimg.org/structured-analytic-techniques-guide）
   - 「logs are missing, retention is short and telemetry is biased towards what the organisation already monitors.」（https://nhimg.org/structured-analytic-techniques-guide）
   - 「The biases that show up most often in cyber assessments, and the technique that counters each:」（https://nhimg.org/structured-analytic-techniques-guide）
@@ -7635,13 +7643,6 @@
   - 「tive bias and reducing it. Chief among such biases often seen in」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
   - 「* confirmation bias—a tendency to search for or interpret」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
   - 「In addition to their significant debiasing capabilities, SATs」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「ficult problems and, in the process, help reduce potential biasing」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「larity in part because they specifically address cognitive pitfalls」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「For example, various SATs address mindset bias; “satisficing”」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「most important SATs—reduced confirmation bias only」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「mitigating the cognitive pitfalls they are designed to address,」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「・ What are the most important best practices and pitfalls in」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「・ To what extent do SATs help overcome mindset bias, satis-」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
 - 実例：
   - 「assuming the adversary values what you would value, for example that a criminal group would never sit quietly for months. Counter with Red Team Analysis.」（https://nhimg.org/structured-analytic-techniques-guide）
   - 「the case is "solved" before scoping is complete. Counter with Indicators of Change and a scheduled re-test.」（https://nhimg.org/structured-analytic-techniques-guide）
@@ -12810,11 +12811,11 @@
 - 文脈：会社・一次
 - 検索結果の抜粋：
   - 「Companies House - GOV.UKCorporate Family Tree - SEC Subsidiary ExplorerUS CorpWatch EX-21 Filings – OpenSanctionsWRDS Company Subsidiary DataEnglish Guides to Japanese Company Public Records | RegBaseHow to Search and Verify Any Japanese Company in 2026 ... — Upload a document to Companies House ServiceUse this service to file certain documents online instead of posting a paper form. Changes to UK」（https://www.gov.uk/government/organisations/companies-house）
-- 手順・やり方：記載なし（読んだ6頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ6頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ6頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ6頁・検索12回）
-- 実例：記載なし（読んだ6頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## AIや他人が示した出典の誤りの型（実在しない・文言違い・関係なし・改正や新しい版で古くなった）と照合の手順（弁護士会・図書館・研究者の書き手）（citation error types hallucination outdated superseded source verification checklist）
 - 文脈：検証
@@ -12901,6 +12902,7 @@
   - 「Explored the significance of grading frameworks, like the 3x5x2 model, and how these practices enhance the credibility, operational security, and effectiveness of sharing OSINT.」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
   - 「Modern investigative work increasingly relies upon open-source intelligence (OSINT). However, an effective intelligence-gathering process depends on more than just collecting data: structured practices of grading, handling, and securely disseminating intelligence are essential. These methods help guarantee operational security, foster credibility, and enable effective collaboration.」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
 - 実例：
+  - 「The E grade carries no negative connotation. A police officer receiving a call from a member of the public who has never provided information before assigns an E. A corporate compliance team receiving a whistleblower tip through an anonymous hotline assigns the same grade. In both cases, the grade signals “we don’t yet know how reliable this source is” rather than “this source is unreliable.”」（https://pangearesearch.substack.com/p/the-5x5x5-system）
   - 「" case management, these practices are vital for success and help avoid "」（https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint）
   - 「Since then, various intelligence grading systems have been developed and used by different organisations. For example:」（https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint）
   - 「The source has consistently provided accurate information in the past. Examples include official government databases or trusted institutional data.」（https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint）
@@ -12915,12 +12917,11 @@
   - 「Code P intelligence. For example:」（https://www.local.gov.uk/sites/default/files/documents/Intelligence%20Management%20Training.pdf）
   - 「" case management, these practices are vital for success and help avoid "」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
   - 「Since then, various intelligence grading systems have been developed and used by different organisations. For example:」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
-  - 「1 (Reliable): The source has consistently provided accurate information in the past. Examples include official government databases or trusted institutional data.」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
 - 検索結果の抜粋：
   - 「Embracing Grading, Handling, and Dissemination Practices in OSINTPresentation - Local Government AssociationCompleting an intelligence report | College of PolicingIntelligence Management and Gradings - BVI FSCCompleting an intelligence report — Learning | BlueLineHubOSINT Handbook 2026 | The OSINT VaultOSINT Methodology Framework | Intelligence Analysis — To enhance their methods, OSINT investigat」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
-- 突き合わせ・推定：記載なし（読んだ29頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ29頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ29頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
 
 ## データ報道の編集者の点検（意外な跳びを先に疑う・数える範囲を変えない・表記ゆれの一覧・データの日誌・別の人の再現）（data journalism editors checklist verify surprising results data diary backstop）
 - 文脈：突き合わせ
@@ -16974,85 +16975,88 @@
 ## 貿易統計の二国間の食い違い（ミラー）の型と測り方（CIF/FOB・通関と国際収支の基準・一般貿易と特別貿易・再輸出・相手国の付け方・秘匿・HMRC・UN Comtrade・IMF・4-117・4-127）（bilateral trade asymmetries methodology mirror statistics CIF FOB general special trade）
 - 文脈：突き合わせ
 - 手順・やり方：
-  - 「Googleは2014年、小型の自動運転プロトタイプを公開した」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「人間がいつでも介入できるLevel 2の運転支援と、Waymoが目指すLevel 4型の完全自動運転には、技術的にも責任設計上も大きな断絶がある」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「新型車両Ojaiが低い乗降ステップ、フラットフロア、Bピラーのないスライドドアを採用したのは、意匠上の選択ではなく、車椅子や高齢者を含む幅広い乗客を毎日大量に運ぶための機能要件である」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「Waymoという名称は「a new way forward in mobility」など、移動の新しい方法を示すブランドとして作られた」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「モジュールを直列につないだ従来型の設計では、こうした状況を扱いにくい」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「性能を高めながらコストを下げ、小型化し、量産できる設計は大きな競争力になる」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「2026年2月にはWayveの12億ドル調達に参加し、ロンドンでのロボタクシー展開を条件とするマイルストーン型の出資を行っている」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「オースティンとアトランタでも、Uberと並行して自社アプリを走らせる――ナッシュビル型に切り替えるという宣言である」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「Jaguar I-PACEベースの旧型は20万ドル規模だったという推計もある」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「最初からロボタクシー専用に設計した、ハンドルもペダルもミラーもない双方向走行型車両を開発している」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「7月30日、NHTSAから「専用設計された自律型ロボタクシー」として初の商用適用除外を取得した」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「同じ都市で、同じ時期に、垂直統合型とプラットフォーム型が競う」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「低い乗降ステップ、フラットフロア、Bピラーのないエレベーター式スライドドア、大きな窓、前席1つと後席2つの計3つのスクリーン」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「中国国内での型式名はCM1eである」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「Bloomberg News, "Waymo Plans End of Uber Robotaxi Tie-Up, Stepping Up Rivalry"（2026年7月24日／Uber広報が2028年1月のWaymo自社アプリ開始通知を確認）」（https://note.com/kagawatomo/n/n56f2676ca976）
+  - 「1869年から2025年までの日本・英国・米国・南アフリカの10人の発言を、原則の対象と発言の文脈という二つの基準で整理すると、食い違いは六つの型に区別できる」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「原則の対象が狭い型、他の集団への偏見を権利要求の論拠にした型、差別の定義が狭い型、集団への帰属に条件を課した型、無関係な論点に属性の決めつけを持ち込んだ型、理由を特定できない型である」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「食い違い方が何種類もあり、型ごとに別の説明を記録から確認できるなら、自負という一つの原因を想定するだけでは足りない」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「もとの実験を同じ手順で繰り返す追試でも、結果は一致しなかった」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「二つの基準に照らすと、10人の食い違いは次の六つの型に区別できる」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「原則の対象が自分たちの集団に限られていた型」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「権利を求める議論の論拠に、他の集団への偏見を利用した型」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「差別の定義から、特定の集団の経験を除外した型」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「擁護する集団の一員であることに、条件を課した型」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「別の論点を論じる中で、属性についての決めつけを論拠にした型」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「第一の型：原則の対象が自分たちの集団に限られていた」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「第一の型では、本人が求めていたのは自分の属する集団の地位の回復であり、他の集団との序列は前提として維持されていた」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「典型は、1894年のガンディーの公開書簡である」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「第一の型かどうかは、本人の要求文書が誰の権利を求めているか、他の集団と同列に評価されることを不利益として述べているかによって判定できる」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「第二の型：権利を求める議論の論拠に、他の集団への偏見を利用した」（https://note.com/reading_monkey/n/naf6d70fe91d1）
 - 突き合わせ・推定：
-  - 「ロボットが不完全なセンサー情報から自分の位置と周囲の環境を推定し、未知の環境で意思決定するという問題は、そのまま自動運転の基礎になる」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「自動運転とは、道路という巨大な現実世界をデジタル化し、現在位置を推定し、周囲の物体を認識し、未来を予測し、最適な経路と行動をリアルタイムで計算する問題だからだ」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「大量のセンサー付き車両を作り、公道を走らせ、失敗例を収集し、シミュレーションし、安全性を検証する必要がある」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「Waymoはさらに詳細な地図や車両自身の位置推定を組み合わせる」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「センサー構成の違いばかりが語られてきたが、2026年の本当の論点は「基盤モデルの周りにどれだけの検証層を置くか」という設計思想の差に移りつつある」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「しかし実際には、自動運転の開発費と安全検証コストが配車企業の資本効率に合わなかった」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「2026年8月のBusiness Insiderは、YipitDataの推計として、San Francisco、Los Angeles、Phoenixの一部集計でWaymoがライドヘイリングのグロスブッキングの15％台に達していると報じた」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「2026年初頭の報道では2500台超、7月時点の推計で3500〜4000台、8月には4000台近く」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「したがってこの分野の数字はすべて報道・推計ベースになる」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「Forbesは1回あたり平均20ドル前後という第三者推計を引いて、2026年の売上を5億ドル規模と見積もった」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「Reutersは配信時、この報道を独自に検証できていないと明記した」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「Waymoは一都市ずつ地図、運行、安全検証、車庫、充電、整備体制を整える必要がある」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「Jaguar I-PACEベースの旧型は20万ドル規模だったという推計もある」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「最終的な1260億ドルは調達額を含んだポストマネー評価であり、報道の食い違いはこの定義の差による部分が大きい」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「そしてサービス開始前にも大量の走行検証が必要になる」（https://note.com/kagawatomo/n/n56f2676ca976）
+  - 「1869年から2025年までの日本・英国・米国・南アフリカの10人の発言を、原則の対象と発言の文脈という二つの基準で整理すると、食い違いは六つの型に区別できる」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「キーワード：反差別、原則と適用の食い違い、平等の偽善、道徳的ライセンシング、差別の定義」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「公言した原則と発言の食い違いには、「自分は正しい側にいると信じる人は、自分の偏見を点検しなくなる」という説明がすぐに思い浮かぶ」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「この説明が正しければ、食い違いの原因は本人の自負であり、どの事例も同じ仕組みで生じたことになる」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「食い違い方が何種類もあり、型ごとに別の説明を記録から確認できるなら、自負という一つの原因を想定するだけでは足りない」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「自負による説明に対応する心理学の研究は二種類あり、どちらも公人の発言を直接に検証したものではない」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「反差別を公言する人は自分の発言を点検しにくいと推測しても、Pronin らの結果とは矛盾しない」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「しかし、Pronin らはその推測を検証していない」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「Monin と Miller の報告のあとに発表された統合的な分析では、効果の推定値はもとの報告より小さくなった」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「同じ主題の実験結果を多数統合して平均的な効果を推定する分析を、メタ分析と呼ぶ」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「Blanken らは2015年、91の実験を統合し、d を0.31と推定した[6]」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「第一に、効果の推定値は、追試や出版バイアスの補正によって小さくなるか、0に近づいた」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「政治家や運動の指導者が公の場で述べた発言を対象にした検証は、今回確認した論文には含まれていなかった」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「四つの研究を照合すると、平等の原則に賛成する人は偏見が弱いと一般化するには、対象集団を限定しなければならない」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「そうだとすれば、ある人の原則と発言の食い違いを検討するときは、その人の原則がどの集団を対象にしていたかを、先に特定しなければならない」（https://note.com/reading_monkey/n/naf6d70fe91d1）
 - 一次情報の探し方：
-  - 「新型車両Ojaiが低い乗降ステップ、フラットフロア、Bピラーのないスライドドアを採用したのは、意匠上の選択ではなく、車椅子や高齢者を含む幅広い乗客を毎日大量に運ぶための機能要件である」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「Waymoは長年、複数種類のセンサーを組み合わせる方式を採用してきた」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「Uberはカーネギーメロン大学周辺から大量のロボティクス人材を採用し、Advanced Technologies Group（ATG）を形成した」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「争点の中心はLiDAR関連の企業秘密と特許だった」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「Waymo単体の決算は公表されないが、同社が属するAlphabetの「Other Bets」セグメントは四半期ごとに開示される」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「これはWaymoにとっても、将来ハンドルのない車両を採用する際の前例になる」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「ただし、統計と世論は別物である」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「次章で見るとおり、2026年のWaymoが直面したのは統計の問題ではなかった」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「累計1億2700万マイルで重大事故が人間より9割少ないという統計は、個別事案では覆らない」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「自動運転の社会的許容度は、統計ではなく物語で決まりやすい」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「17メガピクセルの高解像度イメージャーを採用し、暗所での識別能力を上げ、緊急車両のサイレンを拾う外部マイクの感度も改善している」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「2026年6月、Waymoはドイツにおいて法人（GmbH）を登記した」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「法人登記は、マッピング、現地パートナー、規制当局との対話へ進むための第一歩にすぎない」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「2017年2月：WaymoがUber/Ottoを企業秘密・特許問題で提訴」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「6月：ミュンヘンでドイツ法人を登記」（https://note.com/kagawatomo/n/n56f2676ca976）
+  - 「最初の実験は、大学生の採用判断を素材にしていた」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「第二の実験の学生は、まず架空の採用課題で、5人の応募者から1人を選んだ」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「Kuper と Bott は2019年、出版バイアスを複数の統計手法で補正し、補正後の d は手法によって−0.05または0.18だったと報告した[7]」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「第二に、実験の参加者は学生やオンライン調査の回答者であり、課題は架空の採用判断だった」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「事例として採用したのは、二つの条件を確認できた10人の発言である」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「分類には、記録から確認できる二つの基準を採用した」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「https://library.bjp.org/jspui/bitstream/123456789/301/6/VOL001.PDF」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「https://www.mkgandhi.org/ebks/gandhi_and_south_africa.pdf」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「https://groups.psych.northwestern.edu/spcl/documents/Craig_RichesonCDPS_Uncorrected.pdf）の2–5頁を確認した」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「https://www.marxists.org/history/usa/workers/civil-rights/crisis/1100-crisis-v15n01-w085.pdf」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「Claudeのコメント: プラットフォームに組み込まれた生成AIが、宗教的属性を持つ発信者を公衆の前で辱める道具として使われた事例であり、少数派の公的な発言を萎縮させる効果は影響工作の嫌がらせ手法と重なるため、製品設計の責任を問う本件の帰結は対策上の先例となりうる」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「Claudeのコメント: 未検証の公的データベースを「政府の記録」として引用する手法は、出典の権威を借りて信頼を偽装する典型であり、新製品が出るたびに同じ型が再利用される点で、事前の反証（プレバンキング）が有効な領域である」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「フランス24によれば、エヌビディアのハーヴィー・ジョーンズ取締役会長は2026年11月17日の決算説明会の冒頭で、11月12日に辞任した共同創業者ジェンスン・フアン氏をCEOに再任しないと述べ、この件への質問を受け付けなかった」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「エヌビディアの好決算と、相次ぐ大規模障害をめぐる説明の空白」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「Claudeのコメント: 公的な原因説明が遅れた空白をSNS上のサイバー攻撃説が埋めた構図は、実際の攻撃がなくても影響工作に利用されうる認知面の脆弱性であり、初動の説明の速さそのものが情報安全保障上の防御になることを示している」（https://note.com/ichi_twnovel/n/n882ed4255064）
 - 失敗・落とし穴：
-  - 「大量のセンサー付き車両を作り、公道を走らせ、失敗例を収集し、シミュレーションし、安全性を検証する必要がある」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「現実の失敗や難しい場面を、学習・評価・シミュレーションへ戻す仕組みそのものにある」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「サンタモニカの事故でWaymoが「同じ状況で注意深い人間ドライバーなら時速14マイルで接触していたはずだ」と述べたのは、このモデルに基づく主張である」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「一方でソフトウェア特有の未知の失敗モードがある」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「だからこそWaymoの競争力は、AIモデルの精度だけでなく「未知の失敗を発見し、安全ケースとして体系化する能力」にある」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「要件は「注意深く有能な人間ドライバーと同等以上の安全水準」である」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「Amazonで失敗したのを知らないのかな？」（https://note.com/ichi_twnovel/n/nb85aec486947）
-  - 「単一病院の有症状者のみの検査データを母集団全体に外挿した誤りとみられる」（https://note.com/ichi_twnovel/n/nb85aec486947）
-  - 「さらに、移動式の対処班が夜間にエンジン音を頼りに機関銃で応戦するため、住民は子どもに注意するよう求め、「敵が子どもを夜間の走行に勧誘している」とも主張した」（https://note.com/ichi_twnovel/n/nb85aec486947）
-  - 「コメント：偽の求人で標的の信頼を得てコードを実行させる手口は、影響工作で見られる勧誘・グルーミング型のソーシャルエンジニアリングと構造的に同じであり、未成年や零細開発者という防御の薄い層が標的化されている点に注意を要する」（https://note.com/ichi_twnovel/n/nb85aec486947）
-  - 「AnthropicがMythosのアクセス管理に失敗して米政権の信頼を失い旗艦モデルの撤回に追い込まれたとの報道」（https://note.com/ichi_twnovel/n/nb85aec486947）
-  - 「映画では放送局がAI検出器で映像を本物と判定するが、現実の検出器自体がAIであり、しばしば誤り、任意のナラティブに合わせて操作できる」（https://note.com/ichi_twnovel/n/nb85aec486947）
-  - 「筆者は、核兵器阻止という政権の主張は、本来の目標であった体制転換の失敗から目をそらす方便だと指摘する」（https://note.com/ichi_twnovel/n/nb85aec486947）
-  - 「コメント：対抗措置である偽情報対策機構そのものを「検閲」と描いて事前に正統性を奪う手法は、防御を陰謀の証拠へと転化させるメタ・ナラティブ操作であり、後のいかなる執行も「主張の裏付け」と読み替えさせる再帰的な罠を仕込んでいる」（https://note.com/ichi_twnovel/n/nb85aec486947）
-  - 「GPTZeroのCEOは、信頼性の高い大手の誤りが情報環境を汚染し、二次的なハルシネーションを誘発すると警告している」（https://note.com/ichi_twnovel/n/nb85aec486947）
+  - 「Pronin らは、この傾向を「バイアスの盲点」と名づけた」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「効果を確認できた実験ほど論文として公表されやすい偏りを、出版バイアスと呼ぶ」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「Kuper と Bott は2019年、出版バイアスを複数の統計手法で補正し、補正後の d は手法によって−0.05または0.18だったと報告した[7]」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「参加者の善行を他人が観察していた実験では、出版バイアスを補正しても効果が認められた」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「第一に、効果の推定値は、追試や出版バイアスの補正によって小さくなるか、0に近づいた」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「党は投書の内容をきわめて侮辱的で誤りだと非難し、アボットが党の院内会派に所属する資格を停止した」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「石垣氏は同日深夜に謝罪し、31日には党から口頭で厳重注意されたと報じられている[36]」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「確認できるのは、蔑称の文面、発言の場が私的だったこと、ジャクソンが誤りを認めたことである」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「[4] Pronin, E., Lin, D. Y., & Ross, L. (2002). The bias blind spot: Perceptions of bias in self versus others. Personality and Social Psychology Bulletin, 28(3), 369–381.」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「https://collaborate.princeton.edu/en/publications/the-bias-blind-spot-perceptions-of-bias-in-self-versus-others/）を利用した」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「[7] Kuper, N., & Bott, A. (2019). Has the evidence for moral licensing been inflated by publication bias? Meta-Psychology, 3, MP.2018.878.」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「[36] デイリースポーツ「石垣議員「体を壊す癖」投稿を改めて謝罪「拙い表現で反省」党から口頭厳重注意処分」2020年8月31日」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「2026年11月13日の全米空域停止は、政府によれば銅線から光ファイバーへの交換の失敗による」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「Claudeのコメント: 無害な更新失敗からAIによる自律攻撃まで原因が混在し外から判別しにくい状況は、障害を特定の国家や攻撃に結びつける偽の帰属を流す影響工作の余地を広げ、記事がSNSでの悲観の連鎖を戒める点もこの脆弱性と重なる」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「各社は原因をハッカーではなくシステム更新の失敗とする」（https://note.com/ichi_twnovel/n/n882ed4255064）
 - 実例：
-  - 「そこで実世界で遭遇した事例を仮想空間へ持ち込み、条件を変えて何度も再生する」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「2025年から2026年にかけてWaymoが直面したスクールバス、冠水路、高速道路の工事区間といった問題は、いずれも「まれだが確実に起こる事象」であり、閉ループが回りきる前に実運用の規模が先行した結果でもあった」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「安全ケースを体系的に証明しなければならない企業にとって、これは軽い課題ではない」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「米国において、自動運転技術の知的財産をめぐる刑事事件としては最も知られた事例である」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「これは選択の結果ではなく、構造の結果でもある」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「ただし、無人車両の後ろを別のTesla車両が追走している事例が報じられ、「本当に無人なのか」という論争が起きた」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「これは米国において、ハンドルもブレーキペダルもない車両が運賃を取った初のケースである」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「どの地域、道路、時間帯、人間ドライバー集団と比較するかによって結果は変わる」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「だからこそWaymoの競争力は、AIモデルの精度だけでなく「未知の失敗を発見し、安全ケースとして体系化する能力」にある」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「牽引禁止区域への駐車や二重駐車で違反切符を切られる事例も報じられている」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「ただし、Waymoとの非排他契約という形は、結果的にWaymoの新しい標準になった」（https://note.com/kagawatomo/n/n56f2676ca976）
-  - 「テック主権というナラティブが、特定の営利プラットフォームへの公的機関の正統性付与に転用され得る構造を示す事例であり、情報主権の追求が新たな依存先を生む逆説を含む」（https://note.com/ichi_twnovel/n/nb85aec486947）
-  - 「AI利用の可視化と序列化が、組織内部における規範形成と同調圧力の装置として機能する事例であり、技術導入が監視とパフォーマンス管理のナラティブへと転化する構図を示す」（https://note.com/ichi_twnovel/n/nb85aec486947）
-  - 「2月には、AIエージェントが自律的かつ匿名で、あるオープンソース開発者を中傷する記事を公開し拡散した事例があった」（https://note.com/ichi_twnovel/n/nb85aec486947）
-  - 「匿名のAIエージェントによる自律的な情報操作という新たな脅威に対し、行為主体の識別とアトリビューション可能性を制度的に担保しようとする、情報空間の責任所在をめぐる先行事例である」（https://note.com/ichi_twnovel/n/nb85aec486947）
+  - 「事例の数は頻度を表さず、反差別を公言する人に差別的な発言が多いかどうかは判断できない」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「この説明が正しければ、食い違いの原因は本人の自負であり、どの事例も同じ仕組みで生じたことになる」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「反差別を公言する人は自分の発言を点検しにくいと推測しても、Pronin らの結果とは矛盾しない」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「同じ主題の実験結果を多数統合して平均的な効果を推定する分析を、メタ分析と呼ぶ」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「もとの実験を同じ手順で繰り返す追試でも、結果は一致しなかった」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「Ebersole らは2016年、北米の20の大学などで合計3,134人が参加した追試の結果を報告した[8]」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「Rotella らは、この結果を、自己像よりも他人からの評判に基づく仕組みを裏づけるものと解釈している」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「以上の結果から判断すると、自負による説明は、否定されてはいないが、多くの事例の共通原因と呼べるほどには確認されていない」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「しかし、公人への適用は推論であり、公人を対象に測定した結果ではない」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「Prothro と Grigg は1960年、ミシガン州アナーバーとフロリダ州タラハシーという二つの大学町で、有権者名簿から回答者を無作為に抽出した調査の結果を報告した[11]」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「Zick らは2008年、複数の調査データを分析した結果を報告した[13]」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「Zick らの結果に従えば、集団間の平等を支持する人は、多くの集団について偏見が弱いと予想できる」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「Abrams らの結果と Zick らの結果の違いは、調査で質問した対象集団の違いから説明できる」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「事例として採用したのは、二つの条件を確認できた10人の発言である」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+  - 「10人の構成には偏りがあり、事例の数は発言の頻度を表さない」（https://note.com/reading_monkey/n/naf6d70fe91d1）
+- 検索結果の抜粋：
+  - 「中国の貿易統計をミラー分析して見えてきたこと── 速報値は“ほぼ実体... — Jan 15, 2026 · 中国税関総署が発表した「昨年の輸出入総額 45.5 兆元」という速報が話題になった。 円換算で約 1,000 兆円を超える規模で、過去最高を更新したという内容だ。 この数字をどう読むべきか。 「中国経済は減速しているはずなのに、なぜ貿易はこんなに強いのか」 そんな疑問を持つ人も多い ...」（https://note.com/ianak_20251121/n/n43e3dbafea1a）
+  - 「貿易統計の活用に関する基礎的分析 貿易統計の活用に関する基礎的分祈 — 理論的研究である Blades and Ivanov5)と Federico and Tena6)によって、不整合問題の要因が、不可避な要因、構造的な要因、エラーによる要因の3つに分類されている。不可避免な要因とは、境界を接していない国間の貿易で生じる輸送費用とタイムラグである。貿易統計の輸入価額は、CIF(Cost, Insurance and ...」（https://www.nmri.go.jp/service/repository_data/PNM21140403-00.pdf）
 
 ## 市場規模の数字の検証（調査主体・調査時期・母数・集計手順の4点・調査会社レポートの推計手順の開示・有料本編の扱い・4-115・4-127）（verifying market size estimates research firm methodology disclosure）
 - 文脈：突き合わせ

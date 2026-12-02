@@ -1,0 +1,547 @@
+{
+ "name": "BOYTEK",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-02T04:14:50.054378+00:00",
+ "official_url": "https://boytek.com.tr/",
+ "identified_by": "search:yahoo_jp:BOYTEK",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Skip to the primary sidebar.",
+    "url": "https://www.bcct.org.tr/bcct-member/boytek-tekstil-ve-dis-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Boyrazoğlu Group, is one of the sector leaders and is a production-based exporter company.",
+    "url": "https://www.bcct.org.tr/bcct-member/boytek-tekstil-ve-dis-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Having started its commercial activities in Malatya in 1982, our company, one of the first organic farmers in Turkey. We have switched to organic products in 1991 and has continued its development in this field.",
+    "url": "https://www.bcct.org.tr/bcct-member/boytek-tekstil-ve-dis-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Boyrazoğlu Group is a worldwide exporter and offers all its products worldwide (Europe, America, Africa, Australia, Japan, Russia, Middle East, Central Asia)",
+    "url": "https://www.bcct.org.tr/bcct-member/boytek-tekstil-ve-dis-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Boyrazoğlu Group, which has very well-established customers based on the past, offers 28 types of products, especially Apricot, Fig, Grape, Fruit Juices and Pulses. Boyrazoğlu Family is also active in animal husbandry and arboriculture.",
+    "url": "https://www.bcct.org.tr/bcct-member/boytek-tekstil-ve-dis-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Boyrazoğlu Group is a worldwide exporter and offers all its products worldwide (Europe, America, Africa, Australia, Japan, Russia, Middle East, Central Asia)",
+    "url": "https://www.bcct.org.tr/bcct-member/boytek-tekstil-ve-dis-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Boytek Resins - LinkedIn — Boytek Resins - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/boytek-resins",
+    "pass": 3
+   },
+   {
+    "quote": "Distribution | Boytek — Distribution | Boytek Boytek https://boytek.com.tr > distribution",
+    "url": "https://boytek.com.tr/en/project/distribution/",
+    "pass": 3
+   },
+   {
+    "quote": "Boytek Tekstil ve Dış Tic. Ltd. Şti. — Boytek Tekstil ve Dış Tic. Ltd. Şti. The British Chamber of Commerce in Turkey https://www.bcct.org.tr > bcct-member",
+    "url": "https://www.bcct.org.tr/bcct-member/boytek-tekstil-ve-dis-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Kate Boytek on X: \"the boys & country music #tour ... Kate Boytek on X: \"the boys & country music #tour ... X https://x.com > @BoytekKate",
+    "url": "https://x.com/BoytekKate/status/1589854002937991170",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Boytek Resins - LinkedIn Boytek Resins - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/boytek-resins",
+    "pass": 3
+   },
+   {
+    "quote": "Jenna Boytek MS RD LD - Vice President of Clinical Nutrition ... Jenna Boytek MS RD LD - Vice President of Clinical Nutrition ... LinkedIn https://www.linkedin.com > jenna-bo...",
+    "url": "https://www.linkedin.com/in/jenna-boytek-ms-rd-ld-ab44b6178",
+    "pass": 3
+   },
+   {
+    "quote": "Boytek Resins - Something's cooking - LinkedIn Boytek Resins - Something's cooking - LinkedIn LinkedIn https://www.linkedin.com > posts > b...",
+    "url": "https://www.linkedin.com/posts/boytek-resins_somethings-cooking-activity-7300077280515530752-sLFs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Kate Boytek (@kateboytek) - Facebook Kate Boytek (@kateboytek) - Facebook Facebook https://www.facebook.com > Pages > Public figure > Author",
+    "url": "https://www.facebook.com/kateboytek/",
+    "pass": 3
+   },
+   {
+    "quote": "Patrick Boytek - Facebook Patrick Boytek - Facebook Facebook https://www.facebook.com > patrick.boytek",
+    "url": "https://www.facebook.com/patrick.boytek/",
+    "pass": 3
+   },
+   {
+    "quote": "Stevie Boytek -Hall - Facebook Stevie Boytek -Hall - Facebook Facebook https://www.facebook.com > stevie.boytek",
+    "url": "https://www.facebook.com/stevie.boytek/",
+    "pass": 3
+   },
+   {
+    "quote": "Bryan Boytek - Facebook Bryan Boytek - Facebook Facebook https://www.facebook.com > bryan.boytek",
+    "url": "https://www.facebook.com/bryan.boytek/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://boytek.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.bostik.com/sites/shared_bostik/contents/news/construction/apac/japan/news-1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOUC129LV0S6A610C2000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.evsmart.net/t/chinese-auto-manufacturer-byd-to-enter-the-japanese-market-with-three-electric-vehicles/1941",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.covestro.com/ja/company/covestro-worldwide/japan/covestro-in-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://born2bond.bostik.com/ja/become-a-distributor",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgent.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/3134/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.byk.com/ja/company-news/locations-distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/boytek-resins",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.bcct.org.tr/bcct-member/boytek-tekstil-ve-dis-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arkema.com/global/en/media/newslist/news/global/corporate/2020/20200917-bostik-inaugure-s/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://markforged.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shapeways.com/resources/case-studies?srsltid=AY6E962WSGg48QOmkpyxjVr40dBw44z_fp0cSsz-fP7t90UB2rXmHu-c",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://highqa.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/thevoytek",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://boynecapital.com/perspectives/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inc.com/boynecapital/a-private-equity-firm-that-values-and-nurtures-long-term-relationships.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.business.uc.edu/about/centers-partnerships/entrepreneurship/venturelab/masterclass-madness.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/BoytekKate/status/1589854002937991170",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/boytek-resins",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/jenna-boytek-ms-rd-ld-ab44b6178",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/boytek-resins_somethings-cooking-activity-7300077280515530752-sLFs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kateboytek/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/patrick.boytek/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/stevie.boytek/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/bryan.boytek/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BOYTEK",
+   "results": [
+    "https://boytek.com.tr/en/home/",
+    "https://www.chemeurope.com/en/companies/1042833/boytek-recine-boya-ve-kimya-sanayi-ticaret-a-s.html",
+    "https://boytek.lookchem.com/",
+    "https://in.linkedin.com/company/boytek-resins?trk=similar-pages_result-card_full-click",
+    "https://www.instagram.com/boytekrecine/",
+    "https://kompozit.org.tr/en/member/boytek-resin-paint-and-chemical-industry-trade-inc/",
+    "https://www.facebook.com/andrew.boytek/",
+    "https://boytek.com.tr/en/project/history/",
+    "https://www.bloomberg.com/profile/company/6112287Z:TI",
+    "https://ja.wikipedia.org/wiki/BOYNEXTDOOR"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BOYTEK 日本 導入",
+   "results": [
+    "https://www.bostik.com/sites/shared_bostik/contents/news/construction/apac/japan/news-1",
+    "https://www.nikkei.com/article/DGXZQOUC129LV0S6A610C2000000/",
+    "https://blog.evsmart.net/t/chinese-auto-manufacturer-byd-to-enter-the-japanese-market-with-three-electric-vehicles/1941",
+    "https://www.covestro.com/ja/company/covestro-worldwide/japan/covestro-in-japan",
+    "https://www.nipponpaint-holdings.com/global_topics/20210630_global/",
+    "https://eneken.ieej.or.jp/data/pdf/1697.pdf",
+    "https://bqey.com/news/archives/category/introduction",
+    "https://jwba.or.jp/wp/wp-content/uploads/2022/03/%E5%B0%8F%E8%A6%8F%E6%A8%A1%E6%9C%A8%E8%B3%AA%E3%83%8F%E3%82%99%E3%82%A4%E3%82%AA%E3%83%9E%E3%82%B9%E7%99%BA%E9%9B%BB%E3%83%BB%E7%86%B1%E9%9B%BB%E4%BD%B5%E7%B5%A6%E5%B0%8E%E5%85%A5%E6%94%AF%E6%8F%B4%E7%AD%96%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%B5%B7%E5%A4%96%E8%AA%BF%E6%9F%BB%E3%80%80%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "https://montipowerjapan.com/pages/robotics",
+    "https://www.amazon.co.jp/s?i=merchant-items&me=A2E0IA6NNQK15Z&page=3"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BOYTEK 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://born2bond.bostik.com/ja/become-a-distributor",
+    "https://www.bgent.net/",
+    "https://metoree.com/companies/3134/distributors/",
+    "https://www.byk.com/ja/company-news/locations-distributors",
+    "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "https://www.bizloop.jp/c00001132/",
+    "https://fokist.jp/oldsite/business_summary/index.html",
+    "https://boe.co.jp/en/",
+    "https://dairitenboshu.com/company/page_23",
+    "https://ja.wikipedia.org/wiki/ナイアンティック"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BOYTEK Japan",
+   "results": [
+    "https://www.linkedin.com/company/boytek-resins",
+    "https://boytek.com.tr/en/project/distribution/",
+    "https://www.bcct.org.tr/bcct-member/boytek-tekstil-ve-dis-tic-ltd-sti",
+    "https://www.arkema.com/global/en/media/newslist/news/global/corporate/2020/20200917-bostik-inaugure-s/",
+    "https://info.boydcorp.com/hubfs/Company/Boyd-Intro-One-Pager-Japanese.pdf",
+    "https://www.boyteks.com/innovation/vegan",
+    "https://www.bostik.com/sites/shared_bostik/contents/news/construction/apac/japan/news-1",
+    "https://www.boyden.com/japan/",
+    "https://binks.com/locations/binks-japan-office/",
+    "https://boytek.com.tr/en/home/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BOYTEK manufacturing customer case study",
+   "results": [
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://markforged.com/resources/case-studies",
+    "https://www.shapeways.com/resources/case-studies?srsltid=AY6E962WSGg48QOmkpyxjVr40dBw44z_fp0cSsz-fP7t90UB2rXmHu-c",
+    "https://highqa.com/case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.biamp.com/company/case-studies",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://bostondynamics.com/case-studies/",
+    "https://fourjaw.com/tell-your-manufacturing-story",
+    "https://boytek.com.tr/en/home/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BOYTEK white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://www.agentz.ai/partners",
+    "https://wayfront.com/features/resellers",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.agencyplatform.com/seo-reseller-program/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.makeitapp.com/en/reseller",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BOYTEK founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/in/thevoytek",
+    "https://boynecapital.com/perspectives/",
+    "https://www.inc.com/boynecapital/a-private-equity-firm-that-values-and-nurtures-long-term-relationships.html",
+    "https://www.business.uc.edu/about/centers-partnerships/entrepreneurship/venturelab/masterclass-madness.html",
+    "https://www.linkedin.com/in/markvoytek",
+    "https://dced.pa.gov/download/2021-09-01-pida-board-minutes/?ind=1637766644811&filename=2021-09-01_PIDA-Board-Minutes.pdf&wpdmdl=107686&refresh=692d3280dbd101764569728",
+    "https://en.wikipedia.org/wiki/Corporation_for_Public_Broadcasting",
+    "https://www.crunchbase.com/person/voytek-siewierski-2",
+    "https://www.crunchbase.com/organization/boytek",
+    "https://www.emis.com/php/company-profile/TR/Boytek_Recine_Boya_Ve_Kimya_Sanayii_Ticaret_AS_en_3335400.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com BOYTEK",
+   "results": [
+    "https://note.com/ample_godwit1081/n/n107cc36120cb",
+    "https://note.com/",
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com BOYTEK",
+   "results": [
+    "https://x.com/BoytekKate/status/1589854002937991170",
+    "https://x.com/vitorsergio/status/2125346097510133981",
+    "https://x.com/ACMilan_Brasil/status/2125282970961359291",
+    "https://x.com/arsenal_brasuca/status/2126703701620318241",
+    "https://x.com/1Feridee",
+    "https://x.com/atalantabrasil/status/2126055787806240851",
+    "https://x.com/CentralASRoma/status/2099958867748684215",
+    "https://x.com/voytekvpn",
+    "https://x.com/SyllaElHadjiMa1",
+    "https://x.com/kaitboytek"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com BOYTEK",
+   "results": [
+    "https://www.linkedin.com/company/boytek-resins",
+    "https://www.linkedin.com/in/jenna-boytek-ms-rd-ld-ab44b6178",
+    "https://www.linkedin.com/posts/boytek-resins_somethings-cooking-activity-7300077280515530752-sLFs",
+    "https://www.linkedin.com/posts/jenna-boytek-ms-rd-ld-ab44b6178_foodismedicine-dietitian-healthcareinnovation-activity-7457726542077640704-lDZa",
+    "https://tr.linkedin.com/in/erkanozdemir93",
+    "https://www.linkedin.com/posts/keiymurofushi_i-am-excited-about-the-brand-announcement-activity-7491555706052063232-1Qfm",
+    "https://tr.linkedin.com/in/deniz-kolat-921464330",
+    "https://tr.linkedin.com/in/feride-a-7b625582",
+    "https://tr.linkedin.com/in/yasir-boyraz-5614612b1",
+    "https://www.linkedin.com/in/josie-boytek-6b0259b6"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com BOYTEK",
+   "results": [
+    "https://www.facebook.com/kateboytek/",
+    "https://www.facebook.com/patrick.boytek/",
+    "https://www.facebook.com/stevie.boytek/",
+    "https://www.facebook.com/bryan.boytek/",
+    "https://www.facebook.com/kateboytek/posts/heres-a-snippet-of-an-excerpt-i-posted-to-my-substack-excerpt-the-grass-gave-no/1700101468789180/",
+    "https://www.facebook.com/meganand.chad.boytek/",
+    "https://www.facebook.com/boytekrecine/?locale=tr_TR",
+    "https://www.facebook.com/groups/9228442200560864/posts/26764479356530544/",
+    "https://www.facebook.com/hairbyjosie/posts/my-gorgeous-client-dana-taylors-hair-testimony-dana-said-non-scarring-alopecia-o/567758932021731/",
+    "https://www.facebook.com/boytekrecine/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "BOYTEK note 社長",
+   "results": [
+    "https://note.com/next1_reo/m/md1fe5dfcff4c",
+    "https://x.com/sadaaki",
+    "https://note.com/masanori_hotsuki/m/m34dea557ad6e",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/borderless_japan/n/n951e110e8651",
+    "https://note.com/monovate/m/ma3a154c406f5",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.sonybn.co.jp/n/n078654b50e0f",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://shachojp.com/p/note/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "BOYTEK X 投稿",
+   "results": [
+    "https://x.com/boardyai/photo",
+    "https://x.com/itsdefent98",
+    "https://www.pixiv.net/users/74099993",
+    "https://www.instagram.com/boytenx/",
+    "https://x.com/Brotetsu",
+    "https://twitter.com/boyaki2023/status/1837025981422522513?ref_src=twsrc%5Etfw",
+    "https://ww.twstalker.com/boyonppe",
+    "https://www.twstalker.com/B_OX_MOD1",
+    "https://x.com/backupdraft",
+    "https://x.com/BoytekKate"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索13回）"
+ }
+}

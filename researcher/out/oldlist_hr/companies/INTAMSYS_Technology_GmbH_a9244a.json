@@ -1,0 +1,444 @@
+{
+ "name": "INTAMSYS Technology GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜High-temp polymer AM｜未接触",
+ "researched_at": "2026-12-02T04:47:43.019870+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "FUNMAT PRO 610HT",
+    "url": "https://site.intamsys.com/zh/contact-us-intamsys",
+    "pass": 3
+   },
+   {
+    "quote": "FUNMAT PRO 610LT",
+    "url": "https://site.intamsys.com/zh/contact-us-intamsys",
+    "pass": 3
+   },
+   {
+    "quote": "FUNMAT PRO 310 APOLLO",
+    "url": "https://site.intamsys.com/zh/contact-us-intamsys",
+    "pass": 3
+   },
+   {
+    "quote": "FUNMAT PRO 310 NEO",
+    "url": "https://site.intamsys.com/zh/contact-us-intamsys",
+    "pass": 3
+   },
+   {
+    "quote": "FUNMAT PRO 410",
+    "url": "https://site.intamsys.com/zh/contact-us-intamsys",
+    "pass": 3
+   },
+   {
+    "quote": "1884 Berkshire Lane N",
+    "url": "https://site.intamsys.com/zh/contact-us-intamsys",
+    "pass": 3
+   },
+   {
+    "quote": "Whether you build your own landing page layout or use one of our included landing page templates, you can launch your page and start gathering performance data quickly with Sprocket Rocket.",
+    "url": "https://site.intamsys.com/zh/contact-us-intamsys",
+    "pass": 3
+   },
+   {
+    "quote": "Easy-to-use ensures new users learn to use prototyping tools.",
+    "url": "https://site.intamsys.com/zh/contact-us-intamsys",
+    "pass": 3
+   },
+   {
+    "quote": "Product Designer, Google",
+    "url": "https://site.intamsys.com/zh/contact-us-intamsys",
+    "pass": 3
+   },
+   {
+    "quote": "Ive had the pleasure of working with Sprocket Rocket since its inception and find it to be an invaluable tool in helping modernize our HubSpot build process.",
+    "url": "https://site.intamsys.com/zh/contact-us-intamsys",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Intamsys Technology GmbH, Ostfildern, Germany - North Data — Intamsys Technology GmbH, Ostfildern, Germany, District Court of Stuttgart HRB 770921: Network, Financial information",
+    "url": "https://www.northdata.com/Intamsys+Technology+GmbH,+Ostfildern/Amtsgericht+Stuttgart+HRB+770921",
+    "pass": 3
+   },
+   {
+    "quote": "Intamsys Technology GmbH, Ostfildern, Amtsgericht Stuttgart ... — Intamsys Technology GmbH, Ostfildern, Amtsgericht Stuttgart HRB 770921: Netzwerk, Wirtschaftsinfos Die Informationen dieser Seite wurden durch Analyse öffentlicher Quellen mittels eines voll-automatischen Algorithmus erstellt, und können teils oder weitgehend fehlerbehaftet sein.",
+    "url": "https://www.northdata.de/Intamsys+Technology+GmbH,+Ostfildern/Amtsgericht+Stuttgart+HRB+770921",
+    "pass": 3
+   },
+   {
+    "quote": "About INTAMSYS | Industrial FFF 3D Printing CompanyIndustrial 3D Printing Filaments & Materials | INTAMSYSINTAMSYS - 3Dプリンター サンステラ3DモールINTAMSYS Technology Company Profile - Office Locations ...Intamsys Technology GmbH - hiindustryexpo.comContact INTAMSYS - Industrial 3D Printer Solutions & SupportLatest 3D Printing News & Innovations | INTAMSYS — Specializing in FFF technology, INTAMSYS empowers c",
+    "url": "https://www.intamsys.com/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "INTAMSYS Technology Company Profile - Office Locations ...Intamsys Technology GmbH - hiindustryexpo.comContact INTAMSYS - Industrial 3D Printer Solutions & SupportLatest 3D Printing News & Innovations | INTAMSYS — INTAMSYS Technology (上海远铸智能技术有限公司) is a company that specializes in additive manufacturing solutions and manufactures 3D printers. It offers large format, industrial, and flexible materi",
+    "url": "https://craft.co/intamsys-technology",
+    "pass": 3
+   },
+   {
+    "quote": "About INTAMSYS | Industrial FFF 3D Printing CompanyINTAMSYS - Crunchbase Company Profile & FundingINTAMSYS Technology Co. Ltd Valuation & Funding History ...Intamsys Technology GmbH - Implisense — Learn about INTAMSYS, a global provider of industrial FFF 3D printing solutions for high-performance polymers and advanced manufacturing applications. It is co-founded by a team of engineers from world-c",
+    "url": "https://www.intamsys.com/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "INTAMSYS - Crunchbase Company Profile & FundingINTAMSYS Technology Co. Ltd Valuation & Funding History ...Intamsys Technology GmbH - Implisense — It is co-founded by a team of engineers from world-class high-tech companies engaged in precision equipment development and high-performance materials research for many years. Explore INTAMSYS Technology Co. Ltd valuation and funding history on Caplight.",
+    "url": "https://www.crunchbase.com/organization/intamsys",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://intamsys.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sunstella.co.jp/collections/intamsys",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fusiontechnology.co.jp/case_study_product_category/funmat/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intamsys.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/Intamsys+Technology+GmbH,+Ostfildern/Amtsgericht+Stuttgart+HRB+770921",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intamsys.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.de/Intamsys+Technology+GmbH,+Ostfildern/Amtsgericht+Stuttgart+HRB+770921",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://site.intamsys.com/zh/contact-us-intamsys",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intamsys.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intamsys.com/materials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sunstella.co.jp/collections/intamsys",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/intamsys-technology",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intamsys.com/learn-resource",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://site.intamsys.com/3d-printed-cubesats-aerospace-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/en/product/detail/2000628082/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://page.intamsys.com/pc-printing-whitepaper",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/459825-22",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/intamsys/__4VMuI0ECVGv8vx-IHZHXtBdNHyTuQWkgBiYOwFzy9zc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cbinsights.com/company/intamsys/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intamsys.com/about-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "INTAMSYS Technology GmbH 日本 導入",
+   "results": [
+    "https://intamsys.jp/",
+    "https://sunstella.co.jp/collections/intamsys",
+    "https://fusiontechnology.co.jp/case_study_product_category/funmat/",
+    "https://www.intamsys.com/about-us",
+    "https://metoree.com/companies/677/distributors/",
+    "https://news.sharelab.jp/cases/industrial/intamsys-230912/",
+    "https://fusiontechnology.co.jp/funmat/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INTAMSYS Technology GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.northdata.com/Intamsys+Technology+GmbH,+Ostfildern/Amtsgericht+Stuttgart+HRB+770921",
+    "https://www.intamsys.com/",
+    "https://www.northdata.de/Intamsys+Technology+GmbH,+Ostfildern/Amtsgericht+Stuttgart+HRB+770921",
+    "https://site.intamsys.com/zh/contact-us-intamsys",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/intamsys-technology-gmbh.html",
+    "https://www.intematix.com/",
+    "https://intantech.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INTAMSYS Technology GmbH Japan",
+   "results": [
+    "https://www.intamsys.com/about-us",
+    "https://www.intamsys.com/materials/",
+    "https://sunstella.co.jp/collections/intamsys",
+    "https://craft.co/intamsys-technology",
+    "https://site.intamsys.com/contact-us-intamsys",
+    "https://intamsys.jp/news/",
+    "https://www.hiindustryexpo.com/suppliers/supplier/intamsys-technology-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INTAMSYS Technology GmbH manufacturing customer case study",
+   "results": [
+    "https://www.intamsys.com/learn-resource",
+    "https://site.intamsys.com/3d-printed-cubesats-aerospace-case-study",
+    "https://mono.ipros.com/en/product/detail/2000628082/",
+    "https://page.intamsys.com/pc-printing-whitepaper",
+    "https://3druck.com/en/case-studies/intamsys-3d-printing-for-automotive-accessories-51125006/",
+    "https://page.intamsys.com/automotive-rubber-hose-mold-manufacturing"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "INTAMSYS Technology GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner",
+    "https://www.teachable.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INTAMSYS Technology GmbH founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/459825-22",
+    "https://tracxn.com/d/companies/intamsys/__4VMuI0ECVGv8vx-IHZHXtBdNHyTuQWkgBiYOwFzy9zc",
+    "https://www.cbinsights.com/company/intamsys/financials",
+    "https://www.intamsys.com/about-us",
+    "https://www.crunchbase.com/organization/intamsys",
+    "https://www.caplight.com/company/intamsys",
+    "https://implisense.com/en/companies/intamsys-technology-gmbh-ostfildern-DEZI3YSARJ01"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com INTAMSYS Technology GmbH",
+   "results": [
+    "https://note.com/newspeak/n/n59090e921f5d",
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/eager_tiger5557",
+    "https://note.com/winracingclub",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com INTAMSYS Technology GmbH",
+   "results": [
+    "https://x.com/intamsys_3d",
+    "https://x.com/Intamsys",
+    "https://x.com/hashtag/intamsys",
+    "https://x.com/",
+    "https://x.com/CDG_3DTech",
+    "https://x.com/humilliatedTina",
+    "https://x.com/BriannJanuary"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com INTAMSYS Technology GmbH",
+   "results": [
+    "https://www.linkedin.com/company/intamsys",
+    "https://in.linkedin.com/company/intamsys",
+    "https://www.linkedin.com/posts/intamsys_additivemanufacturing-3dprinting-intamsys-activity-7213446258462441474-TwvA",
+    "https://pk.linkedin.com/jobs/view/business-development-5-sales-intern-at-ähdus-technology-gmbh-4494639491",
+    "https://hu.linkedin.com/jobs/view/sales-manager-m-w-d-at-martin-technology-gmbh-4488916253",
+    "https://bg.linkedin.com/jobs/view/information-security-grc-consultant-iso-27001-at-7security-gmbh-–-pci-built-for-fintech-4493426173",
+    "https://br.linkedin.com/in/carlanesi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com INTAMSYS Technology GmbH",
+   "results": [
+    "https://www.facebook.com/intamsys/",
+    "https://www.facebook.com/groups/intamsys/",
+    "https://www.facebook.com/intamsys/posts/were-thrilled-to-announce-the-latest-update-to-intamsuite-neo-our-cutting-edge-s/899192325539391/",
+    "https://www.facebook.com/intamsys/posts/ready-to-dive-into-the-future-of-technology-and-innovation-explore-hi-tech-indus/812318037560154/",
+    "https://www.facebook.com/intamsys/posts/breaking-boundaries-in-uav-technology-introducing-our-latest-achievement-outer-c/913981867393770/",
+    "https://www.facebook.com/intamsys/posts/discover-how-fff-technology-is-advancing-aerospace-with-3d-printed-pekk-wing-pla/1004813391643950/",
+    "https://www.facebook.com/intamsys/posts/meet-the-inspection-drone-core-compartment-integrating-multiple-payloads-while-m/1510687174389900/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INTAMSYS Technology GmbH note 社長",
+   "results": [
+    "https://www.intamsys.com/about-us",
+    "https://cn.linkedin.com/in/charles-han-8741b5135",
+    "https://www.crunchbase.com/person/charles-han-0fbf",
+    "https://intamsys.jp/about-us/",
+    "https://evertiq.com/news/2026-11-26-note-ceo-steps-down-with-immediate-effect-as-cfo-also-prepares-to-leave",
+    "https://www.emsnow.com/note-announces-management-changes/",
+    "https://site.intamsys.com/zh/contact-us-intamsys",
+    "https://www.cbinsights.com/company/intamsys/people",
+    "https://www.intamsys.com/funmat-pro-310/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "INTAMSYS Technology GmbH X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}
