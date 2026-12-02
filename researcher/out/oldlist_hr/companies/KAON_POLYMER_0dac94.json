@@ -1,0 +1,490 @@
+{
+ "name": "KAON POLYMER",
+ "aliases": [],
+ "context": "旧営業リスト｜CFRP / Composite materials｜未接触",
+ "researched_at": "2026-12-02T00:57:22.399754+00:00",
+ "official_url": "https://www.kaonpns.com/",
+ "identified_by": "search:yahoo_jp:KAON POLYMER",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "From low temp to high temp, we can provide you a full range of tapes that you are looking for .",
+    "url": "https://www.kaonpns.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Accessories for composite process ...",
+    "url": "https://www.kaonpns.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are a manufacturer of sealant tapes for vacuum bagging process in aerospace, military, wind power, automotive and other industries.",
+    "url": "https://www.kaonpns.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide full service to our customers as OEM, ODM and other conditions.",
+    "url": "https://www.kaonpns.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are a manufacturer of sealant tapes for vacuum bagging process in aerospace, military, wind power, automotive and other industries. We also manufacturing butyl sealant tape for Window & fascade, Automotive, Roofing and HVAC industries.",
+    "url": "https://www.glassonweb.com/directory/kaon-polymer-and-sealants-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.glasstec-online.com/vis/v1/en/exhprofiles/azjpmwCtQnaZn39XKec37g",
+    "pass": 3
+   },
+   {
+    "quote": "All Exhibitor & Products",
+    "url": "https://www.glasstec-online.com/vis/v1/en/exhprofiles/azjpmwCtQnaZn39XKec37g",
+    "pass": 3
+   },
+   {
+    "quote": "bird protection forum",
+    "url": "https://www.glasstec-online.com/vis/v1/en/exhprofiles/azjpmwCtQnaZn39XKec37g",
+    "pass": 3
+   },
+   {
+    "quote": "Digital press kit 2026",
+    "url": "https://www.glasstec-online.com/vis/v1/en/exhprofiles/azjpmwCtQnaZn39XKec37g",
+    "pass": 3
+   },
+   {
+    "quote": "Digital Trade Press Stand",
+    "url": "https://www.glasstec-online.com/vis/v1/en/exhprofiles/azjpmwCtQnaZn39XKec37g",
+    "pass": 3
+   },
+   {
+    "quote": "Find exhibitors & products",
+    "url": "https://www.glasstec-online.com/vis/v1/en/exhprofiles/azjpmwCtQnaZn39XKec37g",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We are a manufacturer of sealant tapes for vacuum bagging process in aerospace, military, wind power, automotive and other industries.",
+    "url": "https://www.kaonpns.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We also manufacturing butyl sealant tape for Window & fascade, Automotive, Roofing and HVAC industries.",
+    "url": "https://www.kaonpns.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are a manufacturer of sealant tapes for vacuum bagging process in aerospace, military, wind power, automotive and other industries. We also manufacturing butyl sealant tape for Window & fascade, Automotive, Roofing and HVAC industries.",
+    "url": "https://www.glassonweb.com/directory/kaon-polymer-and-sealants-co-ltd",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "We provide full service to our customers as OEM, ODM and other conditions.",
+    "url": "https://www.kaonpns.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "vacuum bag sealant tape kaon polymer and sealant, butyl tape — vacuum bag sealant tape kaon polymer and sealant, butyl tape kaonpns.com https://www.kaonpns.com",
+    "url": "https://www.kaonpns.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Kaon Polymer and Sealants Co., Ltd. - glassonweb.com — Kaon Polymer and Sealants Co., Ltd. - glassonweb.com glassonweb.com http://www.glassonweb.com > directory",
+    "url": "http://www.glassonweb.com/directory/kaon-polymer-and-sealants-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Kaon Polymer and Sealants Co., Ltd. - Glasstec 2026 — Kaon Polymer and Sealants Co., Ltd. - Glasstec 2026 Glasstec 2026 https://www.glasstec-online.com > vis",
+    "url": "https://www.glasstec-online.com/vis/v1/en/exhprofiles/azjpmwCtQnaZn39XKec37g",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "john um 님 - C.E.O at Kaon Polymer and Sealants | LinkedIn john um 님 - C.E.O at Kaon Polymer and Sealants | LinkedIn LinkedIn https://kr.linkedin.com > john-um-12...",
+    "url": "https://kr.linkedin.com/in/john-um-12648222",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kaonpns.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.kaon.jp/company/companyAbout.do?lang=jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kaonbroadband.com/product/routerAndrepeater.do?lang=jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hcltech.com/ja-jp/white-papers/pragmatic-reimagination-commercial-underwriting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chemicaldaily.com/archives/770433",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kraton.com/ja/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wakkaon.com/contact",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.flon.co.jp/agent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.glassonweb.com/directory/kaon-polymer-and-sealants-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.glasstec-online.com/vis/v1/en/exhprofiles/azjpmwCtQnaZn39XKec37g",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaon.com/customers/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://polymercorporation.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omniseal-solutions.com/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://keypolymer.com/private-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/polymer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/kaon",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://variety.com/2026/digital/news/ai-startup-kaon-ai-raises-60-million-funding-round-1236803914/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiweekly.co/alerts/kaon-ai-raises-60m-as-emochi-hits-2m-daily-users-45m-arr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kr.linkedin.com/in/john-um-12648222",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KAON POLYMER",
+   "results": [
+    "https://www.kaonpns.com/",
+    "http://www.glassonweb.com/directory/kaon-polymer-and-sealants-co-ltd",
+    "https://www.glasstec-online.com/vis/v1/en/exhprofiles/azjpmwCtQnaZn39XKec37g",
+    "https://panjiva.com/Kaon-Polymer-And-Sealants-Co-Ltd/38465728",
+    "https://www.importgenius.com/suppliers/kaon-polymer-and-sealants-co-ltd",
+    "https://www.kaonpns.com/overview",
+    "https://compositesone.com/en-us/products/vacuum-bagging-infusion-products/sealant-tape",
+    "https://www.trademo.com/companies/kaon-polymer-and-sealants-company/28803425",
+    "https://en.wikipedia.org/wiki/Kaon",
+    "https://www.emis.com/php/company-profile/KR/Kaon_Polymer___Sealants_Co_Ltd_en_17410500.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "KAON POLYMER 日本 導入",
+   "results": [
+    "http://www.kaon.jp/company/companyAbout.do?lang=jp",
+    "https://www.kaonbroadband.com/product/routerAndrepeater.do?lang=jp",
+    "https://www.hcltech.com/ja-jp/node/808641",
+    "https://chemicaldaily.com/archives/770433",
+    "https://www.integra-biosciences.com/japan/ja/node/2236",
+    "https://xtech.nikkei.com/dm/atcl/mag/15/122200087/122700011/",
+    "https://portal.brexa-tech.jp/node/5838",
+    "https://jvn.jp/jp/JVN46288336/index.html",
+    "https://cs.myjcom.jp/1626_000/articles/jcom-net/kaon-kcm3101net%E6%A9%9F%E5%99%A8%E3%81%94%E5%88%A9%E7%94%A8%E3%82%AC%E3%82%A4%E3%83%89/6790bf3c63f0175c4c0edbe7",
+    "https://www.kaon.jp/company/companyAbout.do?lang=jp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "KAON POLYMER 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.kaonpns.com/",
+    "https://kraton.com/ja/contact/",
+    "https://www.wakkaon.com/contact",
+    "https://www.flon.co.jp/agent/",
+    "http://www.kaon.jp/company/greenManage01.do?lang=jp&lang=jp",
+    "https://www.kaonpns.com/overview",
+    "https://cannon.com/ja/contact-us/",
+    "https://kaonjp.com/pages/contact",
+    "https://corp.kaonmusic.jp/",
+    "https://www.glasstec-online.com/vis/v1/en/exhprofiles/azjpmwCtQnaZn39XKec37g/details"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KAON POLYMER Japan",
+   "results": [
+    "https://www.kaonpns.com/",
+    "http://www.glassonweb.com/directory/kaon-polymer-and-sealants-co-ltd",
+    "https://www.glasstec-online.com/vis/v1/en/exhprofiles/azjpmwCtQnaZn39XKec37g",
+    "https://www.kaonpns.com/overview",
+    "https://cannon.com/japan/",
+    "https://www.shokubai.co.jp/en/products/type_polymer/",
+    "https://www.kejianinc.com/",
+    "http://www.kaon.jp/company/globalNetworks.do?lang=jp",
+    "https://kr.linkedin.com/in/um-john-296584107",
+    "https://www.kaon.jp/company/companyAbout.do?lang=jp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "KAON POLYMER manufacturing customer case study",
+   "results": [
+    "https://kaon.com/customers/case-studies",
+    "https://polymercorporation.com/case-studies/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.omniseal-solutions.com/case-studies",
+    "https://www.productiveplastics.com/case-studies/",
+    "https://nextlevelpartners.com/case-studies/",
+    "https://www.campoly.com/resources/case-studies/",
+    "https://www.asaclean.com/case-studies",
+    "https://www.kdimfg.com/projects/case-studies/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "KAON POLYMER white label OR reseller OR partner program",
+   "results": [
+    "https://keypolymer.com/private-label-program/",
+    "https://www.kaonpns.com/",
+    "https://webinone.com/reseller-program",
+    "https://www.agentz.ai/partners",
+    "https://r2sealants.com/services/",
+    "https://www.conquestgraphics.com/about-us/resellers-brokers?srsltid=AY6E961aIoRELgmspS6eWE7jlEyHayZEBr2aZgSVc2jEXR-d817ywvMM",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "KAON POLYMER founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/polymer",
+    "https://www.owler.com/company/kaon",
+    "https://variety.com/2026/digital/news/ai-startup-kaon-ai-raises-60-million-funding-round-1236803914/",
+    "https://aiweekly.co/alerts/kaon-ai-raises-60m-as-emochi-hits-2m-daily-users-45m-arr",
+    "https://tracxn.com/d/companies/kaon/__3aYjI2VfV4xVWkDr_rKsfdwKGQkCJHJFJEPk54yOYVI",
+    "https://pulse2.com/kaon-ai-raises-series-b-to-build-a-vertically-integrated-customization-engine-for-ai-native-entertainment/",
+    "https://www.linkedin.com/posts/pymnts-com_kaon-prev-flowgpt-ai-just-raised-60-million-activity-7488655176686444545-cXcb",
+    "https://www.alchedek.com/news/articleView.html?idxno=779",
+    "https://www.crunchbase.com/organization/flowgpt",
+    "https://www.privco.com/company/kaon-polymer-sealants"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com KAON POLYMER",
+   "results": [
+    "https://note.com/regal_ixora2218/n/ne6d961eae7e6",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/dashboard",
+    "https://note.com/kang",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/minam_oto/n/n6e436359bf96",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com KAON POLYMER",
+   "results": [
+    "https://x.com/moco_happy104/status/2017561977070227595?lang=ar-x-fm",
+    "https://x.com/KoroJAMJAM0413/status/2017214476798640366",
+    "https://x.com/i/trending/2012902677223522640",
+    "https://x.com/kaonlabs",
+    "https://x.com/KAONGROUP/",
+    "https://x.com/kaonizer",
+    "https://x.com/hashtag/kaon",
+    "https://x.com/kaonthana",
+    "https://x.com/kaon_umr",
+    "https://x.com/kaon_zz"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com KAON POLYMER",
+   "results": [
+    "https://kr.linkedin.com/in/um-john-296584107",
+    "https://kr.linkedin.com/in/john-um-12648222",
+    "https://www.linkedin.com/pub/dir/John/Um",
+    "https://www.linkedin.com/jobs/view/research-engineer-llm-post-training-agents-at-kaon-prev-flowgpt-4463577142",
+    "https://ie.linkedin.com/in/cillian-middleton-7a3ba5233",
+    "https://kr.linkedin.com/pub/dir/David/Um/kr-0-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD",
+    "https://ir.linkedin.com/in/amirsoheyl-pirayeshfar-47389355",
+    "https://www.linkedin.com/posts/argina-mardiyan-592a156b_12-extra-bushels-per-acre-on-their-corn-yield-activity-7457790785451724800-kaOn",
+    "https://www.linkedin.com/in/runco",
+    "https://pa.linkedin.com/pub/dir/David/Um"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com KAON POLYMER",
+   "results": [
+    "https://www.facebook.com/KaonAutomation/",
+    "https://www.facebook.com/kaongroup/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/KAONAust/",
+    "https://www.facebook.com/KAONbyKAON.ph/",
+    "https://www.facebook.com/KaonPh/",
+    "https://www.facebook.com/kaonnasad888/reels/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KAON POLYMER note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.kaonpns.com/",
+    "https://www.kaonpns.com/overview",
+    "https://www.alchedek.com/news/articleView.html?idxno=779",
+    "https://kr.linkedin.com/in/um-john-296584107",
+    "https://kr.linkedin.com/in/kaonpnsdavid",
+    "https://www.glasstec-online.com/vis/v1/en/exhprofiles/azjpmwCtQnaZn39XKec37g/details"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KAON POLYMER X 投稿",
+   "results": [
+    "https://www.kaonpns.com/",
+    "https://www.kaonpns.com/overview",
+    "https://x.com/kaon81828",
+    "https://kaon.fanbox.cc/posts",
+    "https://polymerhk.com/投稿/",
+    "https://www.youtube.com/watch?v=d8XRxsXfM7M",
+    "https://x.com/kaon81828/status/2124436756749832483"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）"
+ }
+}

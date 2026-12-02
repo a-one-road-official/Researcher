@@ -1,0 +1,369 @@
+{
+ "name": "Technologies Comet Canada Inc.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial equipment｜未接触",
+ "researched_at": "2026-12-02T01:25:06.207006+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://comet.tech/ja/pct/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://comet.tech/ja/pct/news/24-12-expansion-in-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.comet-group.cn/zh/news-zh/yxlon-international-kk-becomes-comet-technologies-japan-kk",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/yxlon/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tecnocanada.ca/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://comet.tech/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canadacomputersbusiness.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcscanada.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://comet.tech/news/25-years-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/en/company/detail/104049/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://comet.tech/ja/xray/comet-x-ray-offices",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/en/company/detail/104049/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://telcomet.com/case-study-manufacturing.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northcomet.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.comet.com/site/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/chernoff-newman/case-study/the-comet-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.carahsoft.com/partners/resellers-service-providers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/comet",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/tsxv/CMU/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/tsxv/CMU/financials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/comet-revenue-2",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Technologies Comet Canada 日本 導入",
+   "results": [
+    "https://comet.tech/ja/pct/home",
+    "https://comet.tech/ja/pct/news/24-12-expansion-in-japan",
+    "https://www.comet-group.cn/zh/news-zh/yxlon-international-kk-becomes-comet-technologies-japan-kk",
+    "https://www.atengineer.com/pr/yxlon/company",
+    "https://xray.comet.tech/ja/comet-x-ray-offices-ja",
+    "https://note.com/light_pansy388/n/n5ea573f26a10",
+    "https://portal2026.semiconjapan.org/exhibitors/exhibitor/401"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technologies Comet Canada 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.tecnocanada.ca/",
+    "https://comet.tech/",
+    "https://www.canadacomputersbusiness.com/en/",
+    "https://www.tcscanada.com/",
+    "https://comtest.ca/",
+    "https://www.tld.com/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technologies Comet Canada Japan",
+   "results": [
+    "https://comet.tech/en/news/25-years-japan",
+    "https://mono.ipros.com/en/company/detail/104049/",
+    "https://xray.comet.tech/ja/comet-x-ray-offices-ja",
+    "https://mono.ipros.com/en/company/detail/104049/catalog/",
+    "https://www.bloomberg.com/profile/company/0555775D:JP",
+    "https://www.aperza.com/en/company/page/2714/",
+    "https://pr.mono.ipros.com/en/yxlon/information/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technologies Comet Canada manufacturing customer case study",
+   "results": [
+    "https://telcomet.com/case-study-manufacturing.html",
+    "https://www.northcomet.com/case-studies/",
+    "https://www.comet.com/site/customers/",
+    "https://www.casestudies.com/company/chernoff-newman/case-study/the-comet-customer-case-study",
+    "https://www.casestudies.com/customer/comet-industries",
+    "https://cdn.prod.website-files.com/629e066a49b4951148703c2e/668e441945ccf1be536ef12d_McDermott+Case+Study.pdf",
+    "https://comet.tech/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technologies Comet Canada white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.carahsoft.com/partners/resellers-service-providers",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.shopify.com/partners",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technologies Comet Canada founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/comet",
+    "https://stockanalysis.com/quote/tsxv/CMU/revenue/",
+    "https://stockanalysis.com/quote/tsxv/CMU/financials/",
+    "https://prospeo.io/c/comet-revenue-2",
+    "https://www.cbinsights.com/company/comet-5",
+    "https://compworth.com/company/cometco",
+    "https://comet.tech/investors/key-financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Technologies Comet Canada",
+   "results": [
+    "https://note.com/saitohtm/n/n7111dc51d6b7",
+    "https://note.com/yamashita_0363/n/ndc88ff400e88",
+    "https://note.com/buchi_gadget/n/n1e5b67ae387e",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/taida_reizi/n/ncf7255a9db72"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Technologies Comet Canada",
+   "results": [
+    "https://x.com/BlackSea_Tech/status/2045625714888654883",
+    "https://x.com/COMETINDIA",
+    "https://about.x.com/en",
+    "https://x.com/COMET",
+    "https://x.com/navalnewscom/status/2053464070087418194",
+    "https://x.com/dronesdeguerra/status/2050520934650433715",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Technologies Comet Canada",
+   "results": [
+    "https://ca.linkedin.com/company/comet-technologies",
+    "https://www.linkedin.com/company/comet-ag/",
+    "https://ca.linkedin.com/company/comet-ag",
+    "https://www.linkedin.com/company/comet-bio",
+    "https://in.linkedin.com/company/comet-ag",
+    "https://in.linkedin.com/company/comet-technologies-india",
+    "https://na.linkedin.com/company/comet-plasma-control-technologies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Technologies Comet Canada",
+   "results": [
+    "https://www.facebook.com/p/Comet-Technologies-100063830477234/",
+    "https://www.facebook.com/people/Comet-Technologies/100063830477234/",
+    "https://www.facebook.com/people/Comet-Canada/61571992414093/",
+    "https://www.facebook.com/people/COMET-Technologies/100091537721869/",
+    "https://www.facebook.com/COMET-Technologies-343848582436102/",
+    "https://www.facebook.com/cometcoretech/",
+    "https://www.facebook.com/Cometmediaproduction/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technologies Comet Canada note 社長",
+   "results": [
+    "https://comet.tech/careers/locations/montreal",
+    "https://b2bhint.com/en/company/ca-qc/technologies-comet-canada-inc--1175660332",
+    "https://reports.comet-group.com/24/statement-chairman-and-ceo",
+    "https://sam.directory/contractors/comet-technologies-canada-inc-nw1sa99ll9b5",
+    "https://www.canadacompanyregistry.com/companies/memotec-inc-2/",
+    "https://b2bhint.com/fr/company/ca-qc/technologies-comet-canada-inc--1175660332",
+    "https://comet.tech/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technologies Comet Canada X 投稿",
+   "results": [
+    "https://x.com/TechnologyComet",
+    "https://comet.tech/careers/locations/montreal",
+    "https://x.com/BlackSea_Tech/status/2045625714888654883",
+    "https://huggingface.co/DragonflyCTC",
+    "https://comet.tech/",
+    "https://www.highergov.com/awardee/comet-technologies-canada-inc-170205203/",
+    "https://www.theobjects.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

@@ -1,0 +1,465 @@
+{
+ "name": "MX3D B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜WAAM/robotic AM｜未接触",
+ "researched_at": "2026-12-02T00:50:16.536201+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to elevate your manufacturing projects?",
+    "url": "https://mx3d.com/contact/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "press@mx3d.com",
+    "url": "https://mx3d.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Ready to elevate your manufacturing projects?",
+    "url": "https://mx3d.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://mx3d.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "This site is protected by reCAPTCHA and the Google",
+    "url": "https://mx3d.com/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@mx3d.com",
+    "url": "https://mx3d.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Thank you for leaving your email address. You can now download the leaflet.",
+    "url": "https://mx3d.com/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MX3D B.V. _其他服务,机器人零部件企业资料| 盖世具身智能 — MX3D B.V. _其他服务,机器人零部件企业资料| 盖世具身智能 gasgoo.com https://www.gasgoo.com > ... > 产业库",
+    "url": "https://www.gasgoo.com/robot/data/8538-mx3d-b-v/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Nurseli Kuyucuklu - Sales Engineer at @ MX3D B.V. - LinkedIn Nurseli Kuyucuklu - Sales Engineer at @ MX3D B.V. - LinkedIn LinkedIn https://nl.linkedin.com > nurselikuyuc...",
+    "url": "https://nl.linkedin.com/in/nurselikuyucuklu/tr",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mx3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mx3d.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hdc3d.com/ja/mx3d/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shimoda-flg.co.jp/en/2022/03/the-3d-metal-printer-will-be-installed-in-our-plant-in-this-summer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mx3d.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mx3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hdc3d.com/mx3d/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gasgoo.com/robot/data/8538-mx3d-b-v/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mx3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.designboom.com/architecture/mx3d-takenaka-3d-print-structural-steel-connector-12-12-2019/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=9kprXUodSG8",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mx3d.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960bjeqPkCdk42_kQRkMPw7gG9wY25pJCsZiCtuGtnc_MV-UNdt1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mx3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mx3d.com/become-a-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mx3d.com/about/invest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.materialise.com/en/industrial/software/partnerships/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hdc3d.com/portfolio-item/mx3d-partners-with-phillips-corporation-to-expand-waam-access-across-the-united-states/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mx3d.com/mx3d-secures-e7-million-to-accelerate-global-growth-in-robotic-metal-3d-printing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/MX3D",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabbaloo.com/news/mx3d-doubles-revenue-as-demand-for-large-scale-waam-systems-grows",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxelmatters.com/mx3d-secures-e7-million-to-accelerate-global-growth-in-robotic-metal-3d-printing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/in/nurselikuyucuklu/tr",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MX3D B.V. 日本 導入",
+   "results": [
+    "https://mx3d.com/",
+    "https://mx3d.com/contact/",
+    "https://hdc3d.com/ja/mx3d/",
+    "https://shimoda-flg.co.jp/en/2022/03/the-3d-metal-printer-will-be-installed-in-our-plant-in-this-summer/",
+    "https://www.jgc.com/jp/news/2023/20231116.html",
+    "https://www.linkedin.com/posts/mx3d_%E9%87%91%E5%B1%9E3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%81%AE%E6%9C%AC%E6%A0%BC%E7%9A%84%E5%B0%8E%E5%85%A5%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E9%81%A9%E7%94%A8%E6%A4%9C%E8%A8%BC%E3%81%A7%E6%88%90%E6%9E%9C-2023%E5%B9%B4%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9-activity-7132636833628213248-GtTy",
+    "https://news.sharelab.jp/tag/mx3d/",
+    "https://www.japanmetaldaily.com/articles/-/102097",
+    "https://3dprinter.co.jp/",
+    "https://hdc3d.com/ja/portfolio-item/mx3dはアディティブ・マニュファクチャリング分野/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "MX3D B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://mx3d.com/contact/",
+    "https://mx3d.com/",
+    "https://hdc3d.com/mx3d/",
+    "https://www.gasgoo.com/robot/data/8538-mx3d-b-v/",
+    "https://news.sharelab.jp/cases/other-fields/mx3d-whalepass-221017/",
+    "https://hdc3d.com/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%BB%E9%80%A3%E7%B5%A1%E5%85%88/",
+    "https://shimoda-flg.co.jp/2022/03/%E9%87%91%E5%B1%9E%EF%BC%93d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%99%E3%80%82/",
+    "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=686893289984_1793318400165",
+    "https://idarts.co.jp/3dp/mx3d-takenaka-3d-prints-steel-connector/?srsltid=AY6E963yvAWaSQ1UgLUgWszWnGM8Yl5tVl4ygFJvYSDLMbfaJnNLiE1r"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "MX3D B.V. Japan",
+   "results": [
+    "https://mx3d.com/",
+    "https://www.designboom.com/architecture/mx3d-takenaka-3d-print-structural-steel-connector-12-12-2019/",
+    "https://www.youtube.com/watch?v=9kprXUodSG8",
+    "https://mx3d.com/contact/",
+    "https://www.phillipscorp.com/mx3d/",
+    "https://www.researchgate.net/figure/MX3D-Bridge-under-Construction-MX3D-BV-2017_fig19_325747398",
+    "https://jp.linkedin.com/company/mx3d?trk=public_profile_experience-item_profile-section-card_subtitle-click",
+    "https://www.3dnatives.com/en/mx3d-interview-300720204/",
+    "https://hdc3d.com/mx3d/",
+    "https://mx3d.com/geo/robotic-metal-3d-printing-japan/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "MX3D B.V. manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960bjeqPkCdk42_kQRkMPw7gG9wY25pJCsZiCtuGtnc_MV-UNdt1",
+    "https://mx3d.com/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://proto3000.com/resources/case_studies/",
+    "https://markforged.com/resources/case-studies",
+    "https://www.youtube.com/watch?v=Up_Vb9nmuwQ",
+    "https://www.voxelmatters.com/category/industry/case-study/",
+    "https://www.sciencedirect.com/science/article/pii/S2405896322019152",
+    "https://mx3d.com/who-are-mx3ds-main-clients-and-industries-served/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "MX3D B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://mx3d.com/become-a-reseller/",
+    "https://mx3d.com/about/invest/",
+    "https://www.materialise.com/en/industrial/software/partnerships/reseller",
+    "https://hdc3d.com/portfolio-item/mx3d-partners-with-phillips-corporation-to-expand-waam-access-across-the-united-states/",
+    "https://www.linkedin.com/posts/phillips-corporation_phillipscorporation-additivemanufacturing-activity-7397257832766746624-Hne9",
+    "https://www.metal-am.com/wp-content/uploads/sites/4/2021/12/Metal-AM-Winter-2021.pdf",
+    "https://3dprintingindustry.com/news/additive-manufacturing-advantage-aerospace-space-and-defense-2026-speakers-announced-252218/",
+    "https://www.mordorintelligence.com/industry-reports/3d-printing-materials-and-services-market",
+    "https://www.3dnatives.com/en/lp/formnext/formnext-exhibitors-list/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "MX3D B.V. founded funding employees revenue",
+   "results": [
+    "https://mx3d.com/mx3d-secures-e7-million-to-accelerate-global-growth-in-robotic-metal-3d-printing/",
+    "https://growjo.com/company/MX3D",
+    "https://www.fabbaloo.com/news/mx3d-doubles-revenue-as-demand-for-large-scale-waam-systems-grows",
+    "https://www.voxelmatters.com/mx3d-secures-e7-million-to-accelerate-global-growth-in-robotic-metal-3d-printing/",
+    "https://3dprintingindustry.com/news/mx3d-raises-e7m-to-expand-metal-3d-printing-globally-239581/",
+    "https://www.linkedin.com/company/mx3d/?originalSubdomain=nl",
+    "https://www.trysignalbase.com/news/funding/mx3d-raises-7m-to-revolutionize-robotic-3d-metal-printing-and-construction-innovation",
+    "https://tracxn.com/d/companies/mx3d/__5U9_ep685JgGcbXithltCiUOUcnu-IhkyQYfJ3k5KFk/funding-and-investors",
+    "https://rominwest.nl/en/news/mx3d-global-scale-up-with-pdenh-investment-seo-slug/",
+    "https://pitchbook.com/profiles/company/121562-47"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com MX3D B.V.",
+   "results": [
+    "https://note.com/xence/n/n73ffee428ab1",
+    "https://note.com/creativebear/n/n882edd927f50",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/caffelover/n/n0e6fee367342",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com MX3D B.V.",
+   "results": [
+    "https://x.com/MX3D_AM",
+    "https://x.com/3dprintingcom/status/2107168967877931416",
+    "https://x.com/timgeurtjens",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/Arup/status/1545090428114030592",
+    "https://x.com/the_hindu/status/1418184056563507200",
+    "https://x.com/jorislaarman"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MX3D B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/mx3d",
+    "https://nl.linkedin.com/in/nurselikuyucuklu/tr",
+    "https://nl.linkedin.com/in/jellevankleef",
+    "https://nl.linkedin.com/in/gijs-van-der-velden-2b795112",
+    "https://nl.linkedin.com/in/renebackx",
+    "https://nl.linkedin.com/in/max-peek-2a400b1a5",
+    "https://nl.linkedin.com/in/tim-geurtjens-0b64b0b",
+    "https://www.linkedin.com/posts/fame-ecosystem_fame3d-tridiam-waam-activity-7437460149528690688-ao6O",
+    "https://nl.linkedin.com/in/andre-kudjerski-7a1976",
+    "https://www.linkedin.com/posts/airliquide_meet-gijs-van-der-velden-ceo-and-co-founder-activity-6879817161527844864-U1VG"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com MX3D B.V.",
+   "results": [
+    "https://www.facebook.com/ANYCUBIC3dprinter/posts/meet-anycubic-at-ifa-2026-get-a-closer-look-at-the-latest-3d-printers-and-discov/1418581217036189/",
+    "https://www.facebook.com/universityofgroningen/posts/how-can-a-swarm-of-tiny-robots-save-our-aging-infrastructure-assistant-professor/1547013720788486/",
+    "https://www.facebook.com/61578612324496/posts/see-you-at-ifa-2026-in-berlin-flashforge-is-teaming-up-with-ufp-deutschland-gmbh/122180027564953744/",
+    "https://www.facebook.com/hightechcampus/posts/is-it-a-picnic-table-or-art-installation-how-about-thoughtfully-designed-and-su/1044052167716850/",
+    "https://www.facebook.com/arcstructures/posts/fantastic-to-see-our-newly-installed-cable-suspension-system-at-the-design-museu/840665146606209/",
+    "https://www.facebook.com/p/Betrans-100057424330252/",
+    "https://www.facebook.com/perimeterbooks/posts/a-few-of-this-classic-still-in-stock-karel-martens-small-prints-roma-publication/1160014552792204/",
+    "https://www.facebook.com/EscaparateDurango/posts/en-nuestra-nueva-edici%C3%B3n-de-mayo-ilse-dinkel-y-cinthia-garza-protagonizan-nuestr/1263394479121406/",
+    "https://www.facebook.com/Kalfsvel.Coating/",
+    "https://www.facebook.com/revistaimagenes/posts/portada-interior-especial-d%C3%ADa-de-las-madres-motherhood-mujeres-empresarias-empre/682685550532186/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "MX3D B.V. note 社長",
+   "results": [
+    "https://mx3d.com/",
+    "https://nl.linkedin.com/in/jellevankleef",
+    "https://hdc3d.com/ja/mx3d/",
+    "https://www.3dnatives.com/en/mx3d-interview-300720204/",
+    "https://mx3d.com/about/",
+    "https://www.instagram.com/p/CcGombXDLHj/",
+    "https://www.rabobank.nl/en/business/startups-and-scale-ups/articles/011523719-mx3d-scales-up-3d-metal-production-worldwide-with-support-from-rabobank",
+    "https://3dprintingindustry.com/news/mx3d-raises-e7m-to-expand-metal-3d-printing-globally-239581/",
+    "https://www.fabbaloo.com/news/mx3d-from-early-development-to-the-production-stage",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "MX3D B.V. X 投稿",
+   "results": [
+    "https://mx3d.com/",
+    "https://www.youtube.com/c/MX3D-videos",
+    "https://www.youtube.com/watch?v=uqKBxvB3tQk",
+    "https://jp.linkedin.com/company/mx3d?trk=public_profile_experience-item_profile-section-card_subtitle-click",
+    "https://www.facebook.com/mx3d.metal.printing/",
+    "https://www.voxelmatters.com/mx3d-launches-new-mx-metal-am-system-at-formnext-forum-austin/",
+    "https://www.youtube.com/watch?v=1U99aN6exhg",
+    "https://www.instagram.com/mx3d.official/",
+    "https://www.facebook.com/mx3d.metal.printing/videos/mx3d-brings-metal-additive-manufacturing-to-an-industrial-scale-a-proud-example/1589509525468582/",
+    "https://mx3d.com/industries/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）"
+ }
+}

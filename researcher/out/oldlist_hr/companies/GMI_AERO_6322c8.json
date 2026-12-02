@@ -1,0 +1,747 @@
+{
+ "name": "GMI AERO",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-02T01:14:23.207044+00:00",
+ "official_url": "https://www.gmi-aero.com/",
+ "identified_by": "search:ddgs:google:GMI AERO",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Faites un tour sur notre page Youtube pour voir les différentes vidéos de présentation des équipements GMI Aero comme notre console de collage Anita EZ ou encore le Kit d'outillages Innovant Leslie. De plus, nos dernières actualités, séminaires et participations aux projets européens y sont aussi disponibles.",
+    "url": "https://www.gmi-aero.com/fr",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Processes and Digital Tools for More Sustainable Composite Aerostructures...",
+    "url": "https://www.gmi-aero.com/fr",
+    "pass": 1
+   },
+   {
+    "quote": "project, co-funded by",
+    "url": "https://www.gmi-aero.com/fr/actualites/bideba-63.html",
+    "pass": 1
+   },
+   {
+    "quote": ". Together with four more prestigious entities from a total of three EU countries –",
+    "url": "https://www.gmi-aero.com/fr/actualites/bideba-63.html",
+    "pass": 1
+   },
+   {
+    "quote": "circular economy's waste hierarchy principles",
+    "url": "https://www.gmi-aero.com/fr/actualites/bideba-63.html",
+    "pass": 1
+   },
+   {
+    "quote": "1) they are primarily produced from fossil fuels and are therefore non-renewable.",
+    "url": "https://www.gmi-aero.com/fr/actualites/bideba-63.html",
+    "pass": 1
+   },
+   {
+    "quote": "novel approach draws inspiration from historical materials and integrates recent developed",
+    "url": "https://www.gmi-aero.com/fr/actualites/bideba-63.html",
+    "pass": 1
+   },
+   {
+    "quote": "into existing pilot-scale debonding and composite repair setups from the project’s partners. Finally, this will result in one pilot scale demonstrator. Through",
+    "url": "https://www.gmi-aero.com/fr/actualites/bideba-63.html",
+    "pass": 1
+   },
+   {
+    "quote": "on a representative use case,",
+    "url": "https://www.gmi-aero.com/fr/actualites/bideba-63.html",
+    "pass": 1
+   },
+   {
+    "quote": "will showcase the applicability of this novel approach for non-structural composite parts. The project focuses on the",
+    "url": "https://www.gmi-aero.com/fr/actualites/bideba-63.html",
+    "pass": 1
+   },
+   {
+    "quote": ". Via these demonstrations in the region that represents the largest market share,",
+    "url": "https://www.gmi-aero.com/fr/actualites/bideba-63.html",
+    "pass": 1
+   },
+   {
+    "quote": "aims to convince companies to adopt these technologies in their products and processes, and hence to",
+    "url": "https://www.gmi-aero.com/fr/actualites/bideba-63.html",
+    "pass": 1
+   },
+   {
+    "quote": "Nos capacités et nos solutions propriétaires incluent :",
+    "url": "https://www.gmi-aero.com/fr/services/solutions-d-ingenierie.html",
+    "pass": 1
+   },
+   {
+    "quote": "Ingénierie de Production Autoclave et Four, installations clé en main",
+    "url": "https://www.gmi-aero.com/fr/services/solutions-d-ingenierie.html",
+    "pass": 1
+   },
+   {
+    "quote": "Contrôle des procédés pour l'aluminium et le titane, super plastique formant et collage",
+    "url": "https://www.gmi-aero.com/fr/services/solutions-d-ingenierie.html",
+    "pass": 1
+   },
+   {
+    "quote": "Logiciel de gestion de production",
+    "url": "https://www.gmi-aero.com/fr/services/solutions-d-ingenierie.html",
+    "pass": 1
+   },
+   {
+    "quote": "Olga - Système de pressurisation",
+    "url": "https://www.gmi-aero.com/fr/support/support-client.html",
+    "pass": 1
+   },
+   {
+    "quote": "April - Accélérateur de durcissement",
+    "url": "https://www.gmi-aero.com/fr/support/support-client.html",
+    "pass": 1
+   },
+   {
+    "quote": "Salons Professionnels",
+    "url": "https://www.gmi-aero.com/fr/support/support-client.html",
+    "pass": 1
+   },
+   {
+    "quote": "Olga - Système de pressurisation",
+    "url": "https://www.gmi-aero.com/fr/support-client.html",
+    "pass": 1
+   },
+   {
+    "quote": "April - Accélérateur de durcissement",
+    "url": "https://www.gmi-aero.com/fr/support-client.html",
+    "pass": 1
+   },
+   {
+    "quote": "Salons Professionnels",
+    "url": "https://www.gmi-aero.com/fr/support-client.html",
+    "pass": 1
+   },
+   {
+    "quote": "Nos actualités - Tosca project",
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Processes and Digital Tools for More Sustainable Composite Aerostructures",
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "pass": 1
+   },
+   {
+    "quote": "The TOSCA project is leading the way toward more sustainable aviation by improving composite production efficiency and recyclability. With €4.5 million in funding from Horizon Europe, it brings together top research institutions and industry partners. By 2027, the project aims to develop solutions that will significantly reduce aviation's environmental impact.",
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "pass": 1
+   },
+   {
+    "quote": "Fiber-reinforced composites are crucial for lightweight aircraft but pose recycling challenges, with only 15% being reused while the rest is incinerated or landfilled. Additionally, current production methods generate excessive waste and CO₂ emissions. New technologies are required to improve sustainability without compromising performance.",
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "pass": 1
+   },
+   {
+    "quote": "Innovative Solutions: A Smarter, More Sustainable Processing Chain",
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "pass": 1
+   },
+   {
+    "quote": "TOSCA is developing a new composite processing chain using epoxy vitrimer resin, an advanced material that retains traditional composites’ strength while being repairable and recyclable. This innovation allows materials to be reshaped and reused, enabling a circular economy. The project also integrates automation and digital monitoring to create a zero-defect manufacturing process.",
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "pass": 1
+   },
+   {
+    "quote": "TOSCA unites European research institutions and industry partners, each contributing expertise to tackle composite manufacturing and recycling challenges. PROFACTOR leads automation and AI-driven inspections, while other partners focus on specialized developments. GMI Aero is developing smart monitoring and repair adaptation technologies to optimize composite lifecycle management.",
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "pass": 1
+   },
+   {
+    "quote": "By the end of the project, the",
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "pass": 1
+   },
+   {
+    "quote": "consortium aims to deliver a fully optimized, sustainable manufacturing process that will shape the future of aerospace composites—reducing waste, lowering emissions and increasing Europe's strategic autonomy in advanced materials. Stay tuned as we take the next steps towards a more sustainable aerospace industry.",
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "pass": 1
+   },
+   {
+    "quote": "through the Project Coordinator /",
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "pass": 1
+   },
+   {
+    "quote": "Christian.Eitzinger@profactor.at",
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "pass": 1
+   },
+   {
+    "quote": "Providing the best possible technical and commercial solutions for your company",
+    "url": "https://panairllc.com/partner/gmi-aero/",
+    "pass": 3
+   },
+   {
+    "quote": "CEV – Rodovia Presidente Dutra, Km 154,7 – Portaria 3, Prédio 21, Ala F.",
+    "url": "https://panairllc.com/partner/gmi-aero/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Manufacturing Processes and Digital Tools for More Sustainable Composite Aerostructures...",
+    "url": "https://www.gmi-aero.com/fr",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Processes and Digital Tools for More Sustainable Composite Aerostructures",
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "pass": 1
+   },
+   {
+    "quote": "The Challenge: Composite Recycling in Aerospace",
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "pass": 1
+   },
+   {
+    "quote": "TOSCA is developing a new composite processing chain using epoxy vitrimer resin, an advanced material that retains traditional composites’ strength while being repairable and recyclable. This innovation allows materials to be reshaped and reused, enabling a circular economy. The project also integrates automation and digital monitoring to create a zero-defect manufacturing process.",
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "pass": 1
+   },
+   {
+    "quote": "TOSCA unites European research institutions and industry partners, each contributing expertise to tackle composite manufacturing and recycling challenges. PROFACTOR leads automation and AI-driven inspections, while other partners focus on specialized developments. GMI Aero is developing smart monitoring and repair adaptation technologies to optimize composite lifecycle management.",
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "pass": 1
+   },
+   {
+    "quote": "consortium aims to deliver a fully optimized, sustainable manufacturing process that will shape the future of aerospace composites—reducing waste, lowering emissions and increasing Europe's strategic autonomy in advanced materials. Stay tuned as we take the next steps towards a more sustainable aerospace industry.",
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Expertise & Innovation for Composite Repair - GMI Aero — Since more than 30 years, GMI Aero is supporting you in finding and implementing the best composite repair solutions. We offer a full range of equipment, services, methodologies for repair & manufacturing, for the maintenance of composite structures in aeronautics.",
+    "url": "https://www.gmi-aero.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "CATALOGUE GMI - Version 2025 - GMI Aero — CATALOGUE GMI - Version 2025 Address : CAP 19 - #410 - 13 Rue George Auric | 75019 Paris | France | +33 1 42 82 11 44",
+    "url": "https://www.gmi-aero.com/en/support/catalogue.html",
+    "pass": 3
+   },
+   {
+    "quote": "Engineering solutions - GMI Aero — GMI AERO develops and manufactures high technology equipment and instrumentation for the industries of composite aeronautical structures manufacturing and repair.",
+    "url": "https://www.gmi-aero.com/en/services/engineering-solutions.html",
+    "pass": 3
+   },
+   {
+    "quote": "GMI AERO - Panair LLC — As the pioneer in the integrated equipment for advanced process control, GMI AERO evolved to be a key player in the composite repair market and today provides full range of repair equipment and products in the aeronautical and wind energy industry.",
+    "url": "https://panairllc.com/partner/gmi-aero/",
+    "pass": 3
+   },
+   {
+    "quote": "GMI AERO - LinkedIn — GMI Aero is an applied sciences company for fabrication and repair processes in the area of advanced composite structures. GMI Aero offers engineering solutions for autoclave and oven...",
+    "url": "https://www.linkedin.com/company/gmi-aero",
+    "pass": 3
+   },
+   {
+    "quote": "GMI AERO - Melchers Industrial — Today, the business activity of the company is worldwide, cooperating with major aeronautical stakeholders in Europe, the USA, Canada, and China. Together with Melchers, GMI Aero operates a calibration laboratory in Shanghai.",
+    "url": "https://melchers-industrial.com/en/brand/gmi-aero",
+    "pass": 3
+   },
+   {
+    "quote": "Expertise & Innovation for Composite Repair - GMI Aero — Take a tour on our Youtube page to see the various videos presenting GMI Aero equipment such as our Anita EZ bonding console or the Leslie Innovative Tool Kit. In addition, our latest news, seminars and participation in European projects are also available.",
+    "url": "https://www.gmi-aero.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "GMI Revenue, Funding & ValuationGMI Group Revenue, Funding & ValuationGMI Corporation – Revenue, Valuation & Top Competitors – 2026GMI Cloud 2026 Company Profile: Valuation, Funding ...Gmi-Aero - Crunchbase Company Profile & FundingGmi-Aero - Financial Details - CrunchbaseGMI Aero - Overview, News & Similar companies | ZoomInfo.com — What are the revenues of GMI? GMI generates an estimated annual ",
+    "url": "https://prospeo.io/c/gmi-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "The @GMI_AERO team will be pleased to welcome you at their ... The @GMI_AERO team will be pleased to welcome you at their booth #370C in the French Pavilion of @AviationWeekMRO Middle East. Visit them there to get introduced to innovative solutions for the digitalization of bonded composite repairs and to Anita 4.0!",
+    "url": "https://x.com/genex_eu/status/1888849555283726572",
+    "pass": 3
+   },
+   {
+    "quote": "AVIATION GMI (@aviation_GMI) / Posts / X - x.com Aug 12, 2012 · En GMI somos un grupo comprometido con el desarrollo e innovación tecnológica, líder en el diseño, fabricación y edificación de hangares e infraestructura física para la aeronáutica.",
+    "url": "https://x.com/aviation_GMI",
+    "pass": 3
+   },
+   {
+    "quote": "GMI Group (@gmimachining) / Posts / X Aug 9, 2015 · GMI manufactures precision-machined parts for Aerospace, Oil & Gas, and Tooling industries.",
+    "url": "https://x.com/gmimachining",
+    "pass": 3
+   },
+   {
+    "quote": "@gmi_aero | X The latest posts from @gmi_aero",
+    "url": "https://x.com/gmi_aero",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "GMI AERO - LinkedIn GMI Aero offers engineering solutions for autoclave and oven control and innovative techniques for processes out of autoclave.",
+    "url": "https://www.linkedin.com/company/gmi-aero",
+    "pass": 3
+   },
+   {
+    "quote": "Roland Chemama - President chez GMI Aero | LinkedInGMI Aero is proud to announce that Muhammad Zaki Hauna ...GMI Group | LinkedInGrupo GMI - LinkedInAggelos Christopoulos - Researcher at GMI AERO | LinkedInMathieu Lin - Ingénieur Full Stack chez GMI AERO | LinkedIn President chez GMI Aero · Expérience : GMI Aero · Lieu : Paris et périphérie · 105 relations sur LinkedIn. Consultez le profil de Rola",
+    "url": "https://fr.linkedin.com/in/roland-chemama-8a50369a",
+    "pass": 3
+   },
+   {
+    "quote": "GMI Aero is proud to announce that Muhammad Zaki Hauna ... His innovative work will help GMI address challenges in composite repairs, particularly with achieving temperature homogeneity for all-composite aircraft like the A350 and B787.",
+    "url": "https://www.linkedin.com/posts/gmi-aero_gmi-aero-is-proud-to-announce-that-muhammad-activity-7290035004389158913-BIM2",
+    "pass": 3
+   },
+   {
+    "quote": "GMI AERO - 领英 GMI Aero is an applied sciences company for fabrication and repair processes in the area of advanced composite structures. GMI Aero offers engineering solutions for autoclave and oven...",
+    "url": "https://cn.linkedin.com/company/gmi-aero",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Gmi Aero (@gmi.aero) • Facebook, Connect with friends Gmi Aero is on Facebook. Join Facebook to connect with Gmi Aero and others you may know. Facebook gives people the power to share and makes the world...",
+    "url": "https://www.facebook.com/gmi.aero/",
+    "pass": 3
+   },
+   {
+    "quote": "GMI AERO | Paris - Facebook Mar 8, 2017 · GMI AERO, Paris. 73 followers · 2 were here. Technology for Composite Structures Repair and Fabrication",
+    "url": "https://www.facebook.com/p/GMI-AERO-100069884612601/",
+    "pass": 3
+   },
+   {
+    "quote": "GMI AERO - Facebook GMI AERO - Facebook ... GMI AERO",
+    "url": "https://www.facebook.com/GMI-AERO-1635331510041566/",
+    "pass": 3
+   },
+   {
+    "quote": "GMI Co. - FacebookGMI - Since entering the market, GMi has been a go-to ...GMI Engineering - FacebookKKIPAerospace - 18th to 22nd October 2021 GMI Aero... - Facebook GMI Co. 9,889 followers · 77 talking about this. Custom embroidery & printing services working closely with customers to ensure their specific needs are... Aug 11, 2025 · As a CNC manufacturing partner, GMI works to avoid downtime set",
+    "url": "https://www.facebook.com/GMI.Co07/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.gmi-aero.com/fr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gmi-aero.com/fr/actualites/bideba-63.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gmi-aero.com/fr/services/solutions-d-ingenierie.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gmi-aero.com/fr/support/support-client.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gmi-aero.com/fr/support-client.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gmi-aero.com/fr/actualites/tosca-project-66.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.gmicloud.ai/ja/blog/gmi-cloud-announces-1gw-sovereign-ai-infrastructure-in-japan-accelerated-by-nvidia-vera-rubin-nvl72-tm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://optage.co.jp/press/2025/press_12.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gmitec.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gmicloud.ai/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gmiforum.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://panairllc.com/partner/gmi-aero/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/gmi-aero",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://gmicorp.com/category/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gmicorp.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/Boxmodel/case-study/gmi-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.gmi-intl.com/case-study/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/gmi-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/gmi-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/gmi-corporation",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/608849-02",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/genex_eu/status/1888849555283726572",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aviation_GMI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/gmimachining",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/gmi-aero",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/in/roland-chemama-8a50369a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/gmi-aero_gmi-aero-is-proud-to-announce-that-muhammad-activity-7290035004389158913-BIM2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gmi.aero/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/GMI-AERO-100069884612601/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GMI-AERO-1635331510041566/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GMI.Co07/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/gmi-aero",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/gmi_aero",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GMI AERO",
+   "results": [
+    "https://www.gmi-aero.com/en",
+    "http://www.gmi-aero.com/",
+    "https://melchers-industrial.com/en/brand/gmi-aero",
+    "https://www.linkedin.com/company/gmi-aero",
+    "https://panairllc.com/partner/gmi-aero/",
+    "http://files.gmi-aero.com/support/catalogues/gmi_catalogue_VEng2501Web.pdf",
+    "https://theflyingengineer.com/listing/gmi-aero/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GMI AERO 日本 導入",
+   "results": [
+    "https://www.gmicloud.ai/ja/blog/gmi-cloud-announces-1gw-sovereign-ai-infrastructure-in-japan-accelerated-by-nvidia-vera-rubin-nvl72-tm",
+    "https://www.gmi-aero.com/en",
+    "https://www.gmi-aero.com/en/support/catalogue.html",
+    "https://optage.co.jp/press/2025/press_12.html",
+    "https://kyodonewsprwire.jp/release/202603256309",
+    "https://ja.gminternational.com/",
+    "https://gminternational.com/?p=home&lang=jp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GMI AERO 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.gmitec.com/en/",
+    "https://www.gmicloud.ai/ja",
+    "https://www.gmiforum.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GMI AERO Japan",
+   "results": [
+    "https://www.gmi-aero.com/en",
+    "https://www.gmi-aero.com/en/services/engineering-solutions.html",
+    "https://panairllc.com/partner/gmi-aero/",
+    "https://www.linkedin.com/company/gmi-aero",
+    "https://melchers-industrial.com/en/brand/gmi-aero",
+    "https://www.gmiaero.com/",
+    "https://ja.gminternational.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GMI AERO manufacturing customer case study",
+   "results": [
+    "https://gmicorp.com/category/case-studies/",
+    "https://gmicorp.com/case-studies/",
+    "https://www.casestudies.com/company/Boxmodel/case-study/gmi-customer-case-study",
+    "https://www.gmi-intl.com/case-study/",
+    "https://www.gmi-aero.com/en",
+    "https://gmi.com/case-study-wi-fi-enabled/",
+    "https://www.gmi-aero.com/en/services/engineering-solutions.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GMI AERO white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.samsung.com/us/business/partners/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GMI AERO founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/gmi-revenue",
+    "https://prospeo.io/c/gmi-group-revenue",
+    "https://compworth.com/company/gmi-corporation",
+    "https://pitchbook.com/profiles/company/608849-02",
+    "https://www.crunchbase.com/organization/gmi-aero",
+    "https://www.crunchbase.com/organization/gmi-aero/financial_details",
+    "https://www.zoominfo.com/c/gmi-aero/365426880"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com GMI AERO",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/diparururun",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/dsm_niigata/n/n8640134d27c2",
+    "https://note.com/math_translator/n/n5d2600a29405",
+    "https://note.com/tbola/n/nfb0cb0948651"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com GMI AERO",
+   "results": [
+    "https://x.com/genex_eu/status/1888849555283726572",
+    "https://x.com/aviation_GMI",
+    "https://x.com/Global_Mil_Info",
+    "https://x.com/gmimachining",
+    "https://x.com/_GrupoGMI",
+    "https://x.com/Global_Mil_Info/status/2040647571949879760",
+    "https://x.com/genex_eu"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com GMI AERO",
+   "results": [
+    "https://www.linkedin.com/company/gmi-aero",
+    "https://fr.linkedin.com/in/roland-chemama-8a50369a",
+    "https://www.linkedin.com/posts/gmi-aero_gmi-aero-is-proud-to-announce-that-muhammad-activity-7290035004389158913-BIM2",
+    "https://in.linkedin.com/company/gmi-group",
+    "https://ml.linkedin.com/company/grupogmioficial",
+    "https://gr.linkedin.com/in/aggelos-christopoulos-30564854",
+    "https://fr.linkedin.com/in/mathieu-lin/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com GMI AERO",
+   "results": [
+    "https://www.facebook.com/gmi.aero/",
+    "https://www.facebook.com/p/GMI-AERO-100069884612601/",
+    "https://www.facebook.com/GMI-AERO-1635331510041566/",
+    "https://www.facebook.com/GMI.Co07/",
+    "https://www.facebook.com/GMICORPINDIANA/photos/since-entering-the-market-gmi-has-been-a-go-to-precision-manufacturer-for-aerosp/1166727505499580/",
+    "https://www.facebook.com/profile.php/?id=61560751160730",
+    "https://www.facebook.com/KKIPAerospace/posts/18th-to-22nd-october-2021gmi-aero-familiarization-of-aircraft-composite-repair-e/412950350271034/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GMI AERO note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.gmi-aero.com/en",
+    "http://www.gmi-aero.com/",
+    "https://cn.linkedin.com/company/gmi-aero",
+    "https://fr.linkedin.com/in/roland-chemama-8a50369a",
+    "https://melchers-industrial.com/en/brand/gmi-aero",
+    "https://www.gmiaero.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GMI AERO X 投稿",
+   "results": [
+    "https://www.gmi-aero.com/en",
+    "https://x.com/gmi_aero",
+    "http://www.gmi-aero.com/",
+    "https://www.youtube.com/watch?v=Qg4cQT8bKWA",
+    "https://x.com/genex_eu/status/1888849555283726572",
+    "https://www.instagram.com/popular/gmi-aero/",
+    "https://www.gmiaero.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索13回）"
+ }
+}

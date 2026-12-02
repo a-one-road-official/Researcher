@@ -1,0 +1,318 @@
+{
+ "name": "Renishaw GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜AM/metrology｜未接触",
+ "researched_at": "2026-12-02T00:58:30.576523+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "B2B Case Studies Featuring Renishaw GmbH as the Customer — Explore case studies featuring Renishaw GmbH as the customer — learn how vendors and partners helped Renishaw GmbH solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/renishaw-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Heiko Müller – Geschäftsführer bei Renishaw GmbH | LinkedInRenishaw Italia | LinkedInRenishaw India | LinkedInRainer Lotz – President EMEA, Aufsichtsrat, Beirat | LinkedIn Geschäftsführer bei Renishaw GmbH · International erfahrener Geschäftsführer · Berufserfahrung: Renishaw GmbH und Renishaw Austria GmbH · Ausbildung: Universität Stuttgart · Standort:... Renishaw è un'azienda che opera in tutto ",
+    "url": "https://de.linkedin.com/in/heiko-müller-b6932020",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.renishaw.com/ja-JP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki.ne.jp/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89/Renishaw",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki-japan.com/renishaw",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com.cn/contacts/zh/%E5%85%A8%E7%90%83%E5%88%86%E6%94%AF%E6%9C%BA%E6%9E%84?/JP/Position-and-motion-control/Sales-and-support/Tokyo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AB%E3%83%A1%E3%83%83%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/jp/corporate-information--6410",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.renishaw.com/en/case-studies--44560",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/renishaw-gmbh",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/renishaw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/in/heiko-müller-b6932020",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Renishaw GmbH 日本 導入",
+   "results": [
+    "https://www.renishaw.com/ja-JP",
+    "https://www.yusaki.ne.jp/ブランド/Renishaw",
+    "https://www.yusaki-japan.com/renishaw",
+    "https://www.renishaw.com.cn/contacts/zh/全球分支机构?/JP/Position-and-motion-control/Sales-and-support/Tokyo",
+    "https://www.renishaw.com.cn/contacts/zh/全球分支机构?/JP/Precision-measurement/Sales-and-support/Tokyo",
+    "https://www.visioneng.jp/resources/case-studies/renishaw-gets-the-perfect-dental-fit",
+    "https://www.renishaw.com/jp/corporate-information--6410"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Renishaw GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/バルメット",
+    "https://www.renishaw.com/jp/corporate-information--6410",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.co-sansyo.co.jp/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Renishaw GmbH Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Renishaw GmbH manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/case-studies--44560",
+    "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176",
+    "https://www.casestudies.com/customer/renishaw-gmbh",
+    "https://www.casestudies.com/company/renishaw",
+    "https://www.ukas.com/resources/resources/case-study-renishaw/",
+    "https://pg.info.renishaw.net/AM-Nurture-Industry-Autodesk.html?trk=test",
+    "https://www.element.com/resources/case-studies/renishaw-case-study"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Renishaw GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.seoreseller.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Renishaw GmbH founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Renishaw GmbH",
+   "results": [
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/kentabright",
+    "https://note.com/tag/南田南弁護士は天才肌",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Renishaw GmbH",
+   "results": [
+    "https://x.com/RenishawMFG",
+    "https://x.com/RenishawUSA",
+    "https://x.com/RenishawAM",
+    "https://x.com/RenishawMedical",
+    "https://x.com/RenishawFC",
+    "https://x.com/",
+    "https://x.com/SchuetzDental"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Renishaw GmbH",
+   "results": [
+    "https://www.linkedin.com/company/renishaw",
+    "https://www.linkedin.com/company/renishaw-gmbh",
+    "https://ch.linkedin.com/company/renishaw-gmbh",
+    "https://de.linkedin.com/in/heiko-müller-b6932020",
+    "https://it.linkedin.com/company/renishaw-italia",
+    "https://in.linkedin.com/company/renishaw-in",
+    "https://de.linkedin.com/in/rainer-lotz-78751076"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Renishaw GmbH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Renishaw GmbH note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.renishaw.com/jp/47241--47241",
+    "https://www.renishaw.com/en/leadership-team--21969",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.theofficialboard.com/org-chart/renishaw",
+    "https://de.linkedin.com/in/rainer-lotz-78751076",
+    "https://de.linkedin.com/in/heiko-müller-b6932020"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Renishaw GmbH X 投稿",
+   "results": [
+    "https://x.com/RenishawMedical",
+    "https://x.com/RenishawUSA",
+    "https://www.renishaw.com/en-US",
+    "https://www.renishaw.com/en/renishaws-equator-x-gauge-wins-amb-award-for-measuring-technology-and-quality-assurance--50297",
+    "https://www.linkedin.com/company/renishaw",
+    "https://x.com/RenishawMFG",
+    "https://www.renishaw.com/de/renishaw-in-deutschland--19932"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部17頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部17頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部17頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部17頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部17頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部17頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部17頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部17頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部17頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部17頁・検索12回）"
+ }
+}

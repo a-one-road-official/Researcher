@@ -3020,6 +3020,9 @@
 - 「單軸向碳纖維補強材料是以臺灣塑膠工業股份有限公司生產之700ksi等級碳纖維（TC36S）與玻璃纖維為原材料，並引進全球最先進的德國機械設備和日本復合材料技術生產而成之高性能碳纖維補強材料」（https://vip.arch-world.com.tw/Intro_82390.html）
 - 「單軸向碳纖維補強材料是以臺灣塑膠工業股份有限公司生產之700ksi等級碳纖維（TC36S）與玻璃纖維為原材料，並引進全球最先進的德國機械設備和日本復合材料技術生產而成之高性能碳纖維補強材料」（https://www.arch-world.com.tw/Company/82390.html）
 
+## Additive Flow（）
+- 「Additive Flow社が3Dプリントワークフロー最適化ソフトウェアプラットフォーム「FormFlow」を発表 | CAD Japan.com（大塚商会）」（https://www.cadjapan.com/news/2020/d20200228_02.html）
+
 ## AMFREE（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Stream Japan (Extended Mix) by Amfree | Listen online for free on SoundCloud」（https://soundcloud.com/amfree-official/japan-extended-mix）
 - 「Stream Japan by Amfree | Listen online for free on SoundCloud」（https://soundcloud.com/amfree-official/japan）
@@ -3063,6 +3066,10 @@
 ## MR Chemie GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Bangladesh, Bhutan, Brunei Darussalam, Cambodia, Taiwan, Indonesia, Japan, Korea, Laos, Mongolia, Myanmar, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Vietnam, India, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan」（https://www.mr-chemie.de/en/mr-chemie-international/asia-mr/）
 
+## Rovalma S.A.（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「Japan - Rovalma S.A.Rovalma S.A.」（https://rovalma.com/map_maps/japan/）
+- 「Osaka, 590-0007, Japan」（https://rovalma.com/map_maps/japan/）
+
 ## Tethon Corporation（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin | Tethon 3D」（https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/）
 - 「Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin」（https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/）
@@ -3092,6 +3099,20 @@
 - 「The Japan Diabetes Society | The Japan Diabetes Society」（https://www.jds.or.jp/modules/en/index.php?content_id=1）
 - 「The Japan Diabetes Society」（https://www.jds.or.jp/modules/en/index.php?content_id=1）
 - 「Diab is since 2009 owned by Ratos, a Swedish publicly listed long-term investment company owning both majority and minority holdings in Nordic companies. Ratos’ mission is long-term active ownership for value creation. Ratos has approximately 9,100 employees and is headquartered in Stockholm, Sweden」（https://www.diabgroup.com/about/）
+
+## FIBRECOAT（https://www.fibrecoat.com/）
+- 「When partnering with international startups, the biggest challenge is rarely discovering new technologies. The real challenge is determining whether both the technology and the company behind it are the right fit for the Japanese market—before your competitors do.」（https://www.start2.group/customer-stories/fibrecoat-accelerating-market-entry-into-japan-how-early-access-reduced-risk-and-accelerated-market-entry）
+- 「This case study explores how FibreCoat, a German deep-tech materials company, successfully entered the Japanese market with support from Start2 Group through the German Accelerator Japan program.」（https://www.start2.group/customer-stories/fibrecoat-accelerating-market-entry-into-japan-how-early-access-reduced-risk-and-accelerated-market-entry）
+- 「Through the German Accelerator Japan program, Start2 Group supported FibreCoat throughoutits market entry journey by providing:」（https://www.start2.group/customer-stories/fibrecoat-accelerating-market-entry-into-japan-how-early-access-reduced-risk-and-accelerated-market-entry）
+
+## ICOMAT（https://www.icomat.co.uk/）
+- 「(内 日本 か らは3人))を 越 え,ま た 発 表 論 文 数 も130件 を 越」（https://www.jstage.jst.go.jp/article/materia1994/42/2/42_2_141/_pdf/-char/ja）
+- 「て財 政 的 に可 能 な らば 日本 開催 の方 向 で準 備 を進 め る こ とに」（https://www.jstage.jst.go.jp/article/materia1994/42/2/42_2_141/_pdf/-char/ja）
+- 「記 念 事 業 を検 討 し,大 規 模 国際 会 議(JIMIC)を 日本 で5-6年」（https://www.jstage.jst.go.jp/article/materia1994/42/2/42_2_141/_pdf/-char/ja）
+
+## ILIUM COMPOSITES（https://iliumcomposites.com/）
+- 「Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.」（https://www.compositesworld.com/products/ilium-composites-launches-industrial-grade-amplify-surface-veil）
+- 「as a wholly owned subsidiary of BFG International」（https://www.bfginternational.com/about-us/ilium-composites）
 
 ## Fortify（https://www.3dfortify.com）
 - 「24時間365日の日本語サポートは、リアルタイム性が求められる金融機関にとって生命線です」（https://www.fortify.jp/）

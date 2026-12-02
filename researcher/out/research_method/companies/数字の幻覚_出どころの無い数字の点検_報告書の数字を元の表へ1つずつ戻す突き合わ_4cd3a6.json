@@ -8,7 +8,7 @@
  ],
  "context": "裏取り",
  "kind": "market",
- "researched_at": "2026-11-11T01:56:58.815630+00:00",
+ "researched_at": "2026-12-02T00:53:01.453473+00:00",
  "evidence": {
   "突き合わせ・推定": [
    {
@@ -97,98 +97,6 @@
    },
    {
     "quote": "この「合理性バイアス」の指摘は、後述する構造化分析技法において、生成AIに相手の非合理的な行動の仮説も立てさせる必要があることを示している",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "エージェントは、Shodan、Censys、Maltego、VirusTotal、MISPといった外部ツールを自分で選んで呼び出し、結果を見て推論を更新し、目的を達成するか停止条件に達するまで作業を繰り返す(Palmieri et al., 2026)",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "同プロジェクトは「AIはツールの呼び出しを指示するだけで、実際のプログラムは利用者側のコードが実行するため、幻覚による調査結果は構造的に生じない」という原則を掲げる(OpenOSINT, 2026)",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "国内の事例では、公開情報と企業情報を大規模なデータベース上で名寄せして整理し、営業活動に活かす取り組みにより、年間約1,300時間の情報収集の工数削減が報告されている(ユーソナー, 2023)",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "情報機関のOSINT自動化と企業の競争インテリジェンスの自動化が、方法論としてほぼ同じ線上にあることを示す実例である",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "第二に、HavocSecが挙げる事例(銀行がフィッシング用ドメイン3件を47分で特定、ジャーナリストが47のボットアカウントを特定)は、AIを用いたOSINTの効果が調査の速さに最もはっきり現れることを示している(HavocSec, 2026)",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "GCHQの倫理文書は、AIを自ら判断する主体ではなく、人間の分析官が審査するためのデータを抽出する「拡張知能」と位置づけ、データ、設計、結果の各段階で偏りを抑えることを求めている(GCHQ, 2021)",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2.3.3 イスラエルの事例と証拠の限界",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "イスラエルの事例が示しているのは、AIが信号情報、計測・痕跡情報、人的情報の境界を溶かす統合運用の可能性である",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "衛星、無人機、電波の傍受によって収集能力が飛躍的に高まった結果、「情報が多すぎると情報が死ぬ」という処理能力の限界が課題になっていると指摘する",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "企業での応用としては、農業関連企業が衛星のスペクトルデータで広い地域の作物の収量を評価し、商品取引や供給計画に活かす事例や、競合他社の工場周辺の熱の放出や環境データを観察して生産量や稼働率を推定する「間接計測」の手法がある",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Khalid & Witmer(2025)は、大規模言語モデルを使った帰納的な主題分析に関する12本の研究を体系的に検討し、モデルの結果は人間の分析とおおむね一致するものの、わずかなプロンプトの違いで出力が大きく変わる再現性の低さが最大の限界だと結論づけた",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Schulhoff他(2024)が第6章で示した事例研究は、支援を求める文章の中から自殺の危険を示す「切迫した絶望感」を検出するという課題に対し、プロンプトの設計を繰り返し改善していく過程を詳しく記している",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "公開情報を大量に取り込むOSINTエージェントはこの攻撃に構造的に弱く、敵対勢力が公開情報源に仕込んだ指示によって分析結果が操作されうる",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "データ、設計、結果の各段階で偏りを抑えること、必要性と比例性を評価すること、多様な人材でチームを構成すること、説明可能なAI技術を使うことが掲げられている",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2.8.2 中国の事例が示す対照的な型",
     "url": "https://note.com/everprogress/n/nc066813442e3",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -286,98 +194,6 @@
     "first_seen": "2026-11-09"
    }
   ],
-  "一次情報の探し方": [
-   {
-    "quote": "：求人情報の急増、規制当局への提出書類の変化、SNS上の感情の変化など、公開情報に現れる小さな兆候をAIが検出し、分析官に示す",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "この論文の主題は国防の調達、組織改革、訓練、採用という公共行政上の課題であり、作戦の技術的な詳細は扱っていない",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Massive社の分類は、金融犯罪と暗号資産の追跡分析をOSINTツールの独立した分野として位置づけ、Chainalysisなどの事業者を挙げるとともに、2025年の不正な暗号資産取引が409億ドルに上るという統計を引いている(Turner, 2026)",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2025年2月から5月の軍の調達文書にはDeepSeekへの言及が150件以上あり、兵器工業集団傘下の兵器科学研究院の特許は、公開情報、人的情報、信号情報、地理空間情報、技術情報のデータで軍用大規模言語モデルを訓練し、情報サイクルの全段階を支援する構想を示している(Insikt Group, 2025)",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "この段階では「人間とAIの協働モデル」を明示的な設計原則として採用し、AIが収集と優先順位づけを、人間が検証と意思決定を担う役割分担を制度化する(Palmieri et al., 2026)",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "本稿の調査範囲では、日本の公的機関が生成AIのインテリジェンス活用に関する公式方針や倫理原則を公表した文書は確認できなかった",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://aclanthology.org/2023.eval4nlp-1.7.pdf",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://www.cia.gov/resources/csi/static/643e18ba5bf779749a14059019db53b2/Article-The-Promise-and-Peril-of-Artificial-Intelligence-Studies-68-1-March-2024.pdf",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://www.cimic-coe.org/wp-content/uploads/2025/03/factsheet-ai.pdf",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://assets.recordedfuture.com/insikt-report-pdfs/2025/ta-cn-2025-0617.pdf",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://www.defense.gouv.fr/sites/default/files/drm/Esprit%20d%C3%A9fense%20n%C2%B0%2017%20-%20Automne%202025-24-43.pdf",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://www.cia.gov/resources/csi/static/Article-Espionage-in-Our-AI-Future-Studies-70-1-Mar2026.pdf",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://docs.house.gov/meetings/BA/BA10/20230427/115822/HHRG-118-BA10-Wstate-NelsonB-20230427.pdf",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://cdn.asp.events/CLIENT_Defence__8EE24275_D70D_4386_936BB8991B847FF8/sites/Navy-Leaders-2022/media/libraries/cne24-presentations/Day-3-UDSA-1115-OPTION-1-_PUBLIC_CNE_NATO_Data_and_AI_Policies.pdf",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://www.dni.gov/files/documents/ICD/ICD-203.pdf",
-    "url": "https://note.com/everprogress/n/nc066813442e3",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
   "手順・やり方": [
    {
     "quote": "本稿は、世界の主要な情報機関が生成AI(大規模言語モデル、エージェント型AI、マルチモーダルAI)をどのように実際の業務に取り入れているかを調べ、その知見を実務向けにまとめたものである",
@@ -469,6 +285,190 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
+  ],
+  "実例": [
+   {
+    "quote": "エージェントは、Shodan、Censys、Maltego、VirusTotal、MISPといった外部ツールを自分で選んで呼び出し、結果を見て推論を更新し、目的を達成するか停止条件に達するまで作業を繰り返す(Palmieri et al., 2026)",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "同プロジェクトは「AIはツールの呼び出しを指示するだけで、実際のプログラムは利用者側のコードが実行するため、幻覚による調査結果は構造的に生じない」という原則を掲げる(OpenOSINT, 2026)",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "国内の事例では、公開情報と企業情報を大規模なデータベース上で名寄せして整理し、営業活動に活かす取り組みにより、年間約1,300時間の情報収集の工数削減が報告されている(ユーソナー, 2023)",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "情報機関のOSINT自動化と企業の競争インテリジェンスの自動化が、方法論としてほぼ同じ線上にあることを示す実例である",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "第二に、HavocSecが挙げる事例(銀行がフィッシング用ドメイン3件を47分で特定、ジャーナリストが47のボットアカウントを特定)は、AIを用いたOSINTの効果が調査の速さに最もはっきり現れることを示している(HavocSec, 2026)",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "GCHQの倫理文書は、AIを自ら判断する主体ではなく、人間の分析官が審査するためのデータを抽出する「拡張知能」と位置づけ、データ、設計、結果の各段階で偏りを抑えることを求めている(GCHQ, 2021)",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2.3.3 イスラエルの事例と証拠の限界",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "イスラエルの事例が示しているのは、AIが信号情報、計測・痕跡情報、人的情報の境界を溶かす統合運用の可能性である",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "衛星、無人機、電波の傍受によって収集能力が飛躍的に高まった結果、「情報が多すぎると情報が死ぬ」という処理能力の限界が課題になっていると指摘する",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "企業での応用としては、農業関連企業が衛星のスペクトルデータで広い地域の作物の収量を評価し、商品取引や供給計画に活かす事例や、競合他社の工場周辺の熱の放出や環境データを観察して生産量や稼働率を推定する「間接計測」の手法がある",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Khalid & Witmer(2025)は、大規模言語モデルを使った帰納的な主題分析に関する12本の研究を体系的に検討し、モデルの結果は人間の分析とおおむね一致するものの、わずかなプロンプトの違いで出力が大きく変わる再現性の低さが最大の限界だと結論づけた",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Schulhoff他(2024)が第6章で示した事例研究は、支援を求める文章の中から自殺の危険を示す「切迫した絶望感」を検出するという課題に対し、プロンプトの設計を繰り返し改善していく過程を詳しく記している",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "公開情報を大量に取り込むOSINTエージェントはこの攻撃に構造的に弱く、敵対勢力が公開情報源に仕込んだ指示によって分析結果が操作されうる",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "データ、設計、結果の各段階で偏りを抑えること、必要性と比例性を評価すること、多様な人材でチームを構成すること、説明可能なAI技術を使うことが掲げられている",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2.8.2 中国の事例が示す対照的な型",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "：求人情報の急増、規制当局への提出書類の変化、SNS上の感情の変化など、公開情報に現れる小さな兆候をAIが検出し、分析官に示す",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "この論文の主題は国防の調達、組織改革、訓練、採用という公共行政上の課題であり、作戦の技術的な詳細は扱っていない",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Massive社の分類は、金融犯罪と暗号資産の追跡分析をOSINTツールの独立した分野として位置づけ、Chainalysisなどの事業者を挙げるとともに、2025年の不正な暗号資産取引が409億ドルに上るという統計を引いている(Turner, 2026)",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2025年2月から5月の軍の調達文書にはDeepSeekへの言及が150件以上あり、兵器工業集団傘下の兵器科学研究院の特許は、公開情報、人的情報、信号情報、地理空間情報、技術情報のデータで軍用大規模言語モデルを訓練し、情報サイクルの全段階を支援する構想を示している(Insikt Group, 2025)",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "この段階では「人間とAIの協働モデル」を明示的な設計原則として採用し、AIが収集と優先順位づけを、人間が検証と意思決定を担う役割分担を制度化する(Palmieri et al., 2026)",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "本稿の調査範囲では、日本の公的機関が生成AIのインテリジェンス活用に関する公式方針や倫理原則を公表した文書は確認できなかった",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://aclanthology.org/2023.eval4nlp-1.7.pdf",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://www.cia.gov/resources/csi/static/643e18ba5bf779749a14059019db53b2/Article-The-Promise-and-Peril-of-Artificial-Intelligence-Studies-68-1-March-2024.pdf",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://www.cimic-coe.org/wp-content/uploads/2025/03/factsheet-ai.pdf",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://assets.recordedfuture.com/insikt-report-pdfs/2025/ta-cn-2025-0617.pdf",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://www.defense.gouv.fr/sites/default/files/drm/Esprit%20d%C3%A9fense%20n%C2%B0%2017%20-%20Automne%202025-24-43.pdf",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://www.cia.gov/resources/csi/static/Article-Espionage-in-Our-AI-Future-Studies-70-1-Mar2026.pdf",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://docs.house.gov/meetings/BA/BA10/20230427/115822/HHRG-118-BA10-Wstate-NelsonB-20230427.pdf",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://cdn.asp.events/CLIENT_Defence__8EE24275_D70D_4386_936BB8991B847FF8/sites/Navy-Leaders-2022/media/libraries/cne24-presentations/Day-3-UDSA-1115-OPTION-1-_PUBLIC_CNE_NATO_Data_and_AI_Policies.pdf",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://www.dni.gov/files/documents/ICD/ICD-203.pdf",
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
   ]
  },
  "figures": {},
@@ -490,6 +490,11 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/tank_ai/n/ne9579d309a49",
     "status": "ok",
     "method": "http"
@@ -500,17 +505,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "url": "https://note.com/mobiusring/n/n5cafdba554a3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ai_kotsukotsu/n/nb0b985e4efc6",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/t_note_memo/n/n5f463357da7f",
+    "url": "https://note.com/notelabsota/n/n366bff347d81",
     "status": "ok",
     "method": "http"
    },
@@ -520,12 +520,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/xba_business/n/nd6700454dd34",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/sky2022sky/n/nf20d1f96509d",
+    "url": "https://note.com/nandemo_oboeru/n/nb3c1060c1245",
     "status": "ok",
     "method": "http"
    },
@@ -535,7 +530,17 @@
     "method": "http"
    },
    {
-    "url": "https://www.toyo.ac.jp/link-toyo/social/mental-health-malfunction/",
+    "url": "https://toyokeizai.net/articles/-/668713?page=3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/learnmath/comments/1t8qd6t/how_to_do_mental_math_when_you_cant_mentally_hold/?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://happy-terrace.com/blog/kids-nakano_20230128/",
     "status": "ok",
     "method": "http"
    },
@@ -545,64 +550,54 @@
     "method": "http"
    },
    {
-    "url": "https://pc-clinic.co.jp/keyboard-numbers-not/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://medi-face.co.jp/mental_disorders/general/symptoms/numerical-obsession/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURSdktuYmJ3EAE!2m1!1s0x0:0xecc6a9d7bdbb4e77!3m1!1s2@1:CIHM0ogKEICAgIDRvKnbbw%7CCgsIw_OEogYQsLzqbQ%7C?hl=ja",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kitakoshigaya-mental.com/blog/%E5%B9%BB%E8%A6%9A%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%81%AF%EF%BC%9F%E7%97%87%E7%8A%B6%E3%82%84%E7%99%BA%E7%97%87%E3%81%97%E3%81%9F%E5%A0%B4%E5%90%88%E3%81%AE%E5%AF%BE%E5%87%A6%E6%B3%95%E3%82%92%E8%A7%A3/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://shi-so.com/column/3666",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jp.linkedin.com/pulse/when-numbers-arent-how-show-impact-anyway-philip-briscoe-mkide?tl=ja",
+    "url": "https://www.ixcoach.com/ja/concerns/how-to-memorize-numbers",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://urawasanatorium.com/2024/07/28/suuryou1/",
+    "url": "https://www.ss-1.net/success/faq_07_1/nichinoken-kanto_06_001466.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://mhlw-grants.niph.go.jp/system/files/1999/000115/199900166A/199900166A0005.pdf",
+    "url": "https://studyhacker.net/number-image-conversion-method",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techplay.jp/column/426",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.neuropsychology.gr.jp/journal/archive/1993_09_04_02.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://note.com/bunsekiya_tech/n/na479fc9a2e9b",
+    "url": "https://www.cps-jp.org/~lisa/LISA_database_files/povpic.result-001_1_5.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://zenn.dev/hakari_labs/articles/maintenance-rag-hallucination-4types",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/gemba_ax_lab/n/n6c0e203869de",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://trullion.com/blog/ai-hallucination-in-accounting-and-audit/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.facebook.com/jhunter101/posts/an-ai-made-up-analytics-data-for-3-monthsnobody-noticedthis-is-what-happens-when/3894907220810161/",
+    "url": "https://www.reddit.com/r/OCD/comments/1e3hn9y/people_with_counting_compulsions_how_did_it_start/?tl=ja",
     "status": "robots_disallowed",
     "method": ""
+   },
+   {
+    "url": "https://www.emotiv.com/ja/neuroscience/dyslexia-for-numbers?srsltid=AY6E960fXV-GaGu-a4QxOMtoZLHJbyUbdVqylsadPgmDx-qkQsY0lCob",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.contentoo.com/blog/ai-fact-checking",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://arxiv.org/html/2508.03860v2",
@@ -610,17 +605,22 @@
     "method": "http"
    },
    {
-    "url": "https://nextflywebdesign.com/blog/how-to-fact-check-generated-content/",
+    "url": "https://www.amazon.science/blog/automated-fact-checking-using-evidence-from-tables-and-text",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.prdaily.com/4-fact-checking-tips-for-the-age-of-misinformation-and-ai-hallucinations/",
+    "url": "https://www.yesh.world/ai-fact-checking-workflow/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.textsight.ai/blog/what-is-ai-hallucination-how-to-detect/",
+    "url": "https://www.facebook.com/jhunter101/posts/an-ai-made-up-analytics-data-for-3-months-nobody-noticed-this-is-what-happens-wh/3894907220810161/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://davenport.libguides.com/ai/fact-checking",
     "status": "ok",
     "method": "http"
    }
@@ -633,16 +633,16 @@
     "https://note.com/interesting_news/n/nbc9e41310e64",
     "https://note.com/hirokimiyano/n/n6eb4f1d067b6",
     "https://note.com/noted_jacana411/n/n2b7472ede716",
+    "https://note.com/everprogress/n/nc066813442e3",
     "https://note.com/tank_ai/n/ne9579d309a49",
     "https://note.com/ai_tofumaru/n/nd9674100ea80",
-    "https://note.com/everprogress/n/nc066813442e3",
-    "https://note.com/ideal_slug1407/n/nccfb669ad562",
-    "https://note.com/csfive/n/n5c9abde2a13e",
+    "https://note.com/gtminami/n/nc6f059698c64",
     "https://note.com/gtminami/n/n677cf70d10a2",
-    "https://note.com/yuukimattari/n/n652a612d3564"
+    "https://note.com/csfive/n/n5c9abde2a13e",
+    "https://note.com/kawano_hiroki/n/n1c2524b7459f"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -650,19 +650,19 @@
   {
    "query": "数字の幻覚・出どころの無い数字の点検（報告書の数字を元の表へ1つずつ戻す突き合わせ・数字の台帳・AIの書いた数字の照合の手順・4-126） note",
    "results": [
-    "https://note.com/ai_kotsukotsu/n/nb0b985e4efc6",
-    "https://note.com/t_note_memo/n/n5f463357da7f",
+    "https://note.com/mobiusring/n/n5cafdba554a3",
+    "https://note.com/notelabsota/n/n366bff347d81",
     "https://www.asahi.com/articles/ASV8P2WD5V8PUTFL018M.html",
-    "https://note.com/xba_business/n/nd6700454dd34",
-    "https://note.com/sky2022sky/n/nf20d1f96509d",
+    "https://note.com/nandemo_oboeru/n/nb3c1060c1245",
     "https://note.com/gifted_myrtle162/n/n62f441b49230",
-    "https://note.com/ryo_hsl/n/nb3dd0a5c55e3",
-    "https://www.toyo.ac.jp/link-toyo/social/mental-health-malfunction/",
-    "https://note.com/cheeky_jacana360/n/n711c1900a4bb",
-    "https://www.youtube.com/watch?v=mDkRV4D58kg"
+    "https://toyokeizai.net/articles/-/668713?page=3",
+    "https://note.com/oo4oo4/n/n7bef7f4546b0",
+    "https://note.com/mayuko_33/n/nfc2ce5d3a08a",
+    "https://note.com/masarusekido/n/nfcb2fb1abdbc",
+    "https://note.com/voice_works/n/ndd78ca1437e3"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -671,35 +671,15 @@
    "query": "数字の幻覚・出どころの無い数字の点検（報告書の数字を元の表へ1つずつ戻す突き合わせ・数字の台帳・AIの書いた数字の照合の手順・4-126） やり方",
    "results": [
     "https://www.asahi.com/articles/ASV8P2WD5V8PUTFL018M.html",
-    "https://www.toyo.ac.jp/link-toyo/social/mental-health-malfunction/",
+    "https://www.reddit.com/r/learnmath/comments/1t8qd6t/how_to_do_mental_math_when_you_cant_mentally_hold/?tl=ja",
+    "https://happy-terrace.com/blog/kids-nakano_20230128/",
     "https://www.risu-japan.com/math-weakness/know-weakness-reason/no-number-concept/",
-    "https://pc-clinic.co.jp/keyboard-numbers-not/",
-    "https://medi-face.co.jp/mental_disorders/general/symptoms/numerical-obsession/",
-    "https://g.co/kgs/auXqBg",
-    "https://www.youtube.com/shorts/pehteqgdAlY",
-    "https://kitakoshigaya-mental.com/blog/%E5%B9%BB%E8%A6%9A%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%81%AF%EF%BC%9F%E7%97%87%E7%8A%B6%E3%82%84%E7%99%BA%E7%97%87%E3%81%97%E3%81%9F%E5%A0%B4%E5%90%88%E3%81%AE%E5%AF%BE%E5%87%A6%E6%B3%95%E3%82%92%E8%A7%A3/",
-    "https://designing-for-dementia.jp/database/dysfunction/st-7/",
-    "https://mke3idiot.hateblo.jp/entry/2026/10/02/090000"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "数字の幻覚・出どころの無い数字の点検（報告書の数字を元の表へ1つずつ戻す突き合わせ・数字の台帳・AIの書いた数字の照合の手順・4-126） 事例",
-   "results": [
-    "https://www.asahi.com/articles/ASV8P2WD5V8PUTFL018M.html",
-    "https://shi-so.com/column/3666",
-    "https://www.toyo.ac.jp/link-toyo/social/mental-health-malfunction/",
-    "https://jp.linkedin.com/pulse/when-numbers-arent-how-show-impact-anyway-philip-briscoe-mkide?tl=ja",
-    "https://www.youtube.com/shorts/pehteqgdAlY",
-    "https://urawasanatorium.com/2024/07/28/suuryou1/",
-    "https://www.youtube.com/watch?v=cmWm2P3tdnQ",
-    "https://mhlw-grants.niph.go.jp/system/files/1999/000115/199900166A/199900166A0005.pdf",
-    "https://note.com/bunsekiya_tech/n/na479fc9a2e9b",
-    "https://www.youtube.com/watch?v=mDkRV4D58kg"
+    "https://www.youtube.com/watch?v=FCmKep0rieM",
+    "https://www.ixcoach.com/ja/concerns/how-to-memorize-numbers",
+    "https://www.ss-1.net/success/faq_07_1/nichinoken-kanto_06_001466.html",
+    "https://studyhacker.net/number-image-conversion-method",
+    "https://note.com/forestpub/n/n8d2e3b4d625b",
+    "https://kodachi.jp/column/claude-data-anomaly-check/"
    ],
    "engines": [
     "ddgs:bing",
@@ -708,67 +688,75 @@
    "n_hits": 16
   },
   {
-   "query": "number fact-checking trace every figure back to source table hallucinated numbers audit newsroom",
+   "query": "数字の幻覚・出どころの無い数字の点検（報告書の数字を元の表へ1つずつ戻す突き合わせ・数字の台帳・AIの書いた数字の照合の手順・4-126） 事例",
    "results": [
-    "https://trullion.com/blog/ai-hallucination-in-accounting-and-audit/",
-    "https://www.facebook.com/jhunter101/posts/an-ai-made-up-analytics-data-for-3-monthsnobody-noticedthis-is-what-happens-when/3894907220810161/",
-    "https://arxiv.org/html/2508.03860v2",
-    "https://nextflywebdesign.com/blog/how-to-fact-check-generated-content/",
-    "https://www.prdaily.com/4-fact-checking-tips-for-the-age-of-misinformation-and-ai-hallucinations/",
-    "https://www.textsight.ai/blog/what-is-ai-hallucination-how-to-detect/",
-    "https://gst.touro.edu/blogs/articles/akiva/hallucination-fact-check-your-ai-coworker.php",
-    "https://www.niemanlab.org/2022/12/the-year-of-the-fact-check-no-really/",
-    "https://www.forbes.com/sites/technology/article/how-to-fact-check-ai/",
-    "https://joshwp.com/chatgpt-hallucination-statistics/"
+    "https://www.youtube.com/watch?v=zlkHziawBHw",
+    "https://www.asahi.com/articles/ASV8P2WD5V8PUTFL018M.html",
+    "https://techplay.jp/column/426",
+    "http://www.neuropsychology.gr.jp/journal/archive/1993_09_04_02.pdf",
+    "https://www.cps-jp.org/~lisa/LISA_database_files/povpic.result-001_1_5.pdf",
+    "https://www.youtube.com/watch?v=nbZQHCKK9jI",
+    "https://zenn.dev/hakari_labs/articles/maintenance-rag-hallucination-4types",
+    "https://www.reddit.com/r/OCD/comments/1e3hn9y/people_with_counting_compulsions_how_did_it_start/?tl=ja",
+    "https://www.emotiv.com/ja/neuroscience/dyslexia-for-numbers?srsltid=AY6E960fXV-GaGu-a4QxOMtoZLHJbyUbdVqylsadPgmDx-qkQsY0lCob",
+    "https://note.com/gemba_ax_lab/n/n6c0e203869de"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
+  },
+  {
+   "query": "number fact-checking trace every figure back to source table hallucinated numbers audit newsroom",
+   "results": [
+    "https://www.contentoo.com/blog/ai-fact-checking",
+    "https://www.youtube.com/watch?v=ODc6gl6nIjY",
+    "https://arxiv.org/html/2508.03860v2",
+    "https://www.amazon.science/blog/automated-fact-checking-using-evidence-from-tables-and-text",
+    "https://www.yesh.world/ai-fact-checking-workflow/",
+    "https://www.facebook.com/jhunter101/posts/an-ai-made-up-analytics-data-for-3-months-nobody-noticed-this-is-what-happens-wh/3894907220810161/",
+    "https://davenport.libguides.com/ai/fact-checking",
+    "https://www.wsj.com/tech/ai/ai-fact-checking-8fbfaa35",
+    "https://nextflywebdesign.com/blog/how-to-fact-check-generated-content/",
+    "https://www.techrepublic.com/article/news-ai-hallucinations-check-facts-quotes-sources/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   },
   {
    "query": "site:note.com 数字の幻覚・出どころの無い数字の点検（報告書の数字を元の表へ1つずつ戻す突き合わせ・数字の台帳・AIの書いた数字の照合の手順・4-126）",
    "results": [
     "https://note.com/interesting_news/n/nbc9e41310e64",
     "https://note.com/hirokimiyano/n/n6eb4f1d067b6",
+    "https://note.com/everprogress/n/nc066813442e3",
     "https://note.com/noted_jacana411/n/n2b7472ede716",
     "https://note.com/tank_ai/n/ne9579d309a49",
-    "https://note.com/everprogress/n/nc066813442e3",
-    "https://note.com/ai_tofumaru/n/nd9674100ea80",
     "https://note.com/gtminami/n/n677cf70d10a2",
+    "https://note.com/ai_tofumaru/n/nd9674100ea80",
+    "https://note.com/gtminami/n/nc6f059698c64",
     "https://note.com/csfive/n/n5c9abde2a13e",
-    "https://note.com/ideal_slug1407/n/nccfb669ad562",
-    "https://note.com/yuukimattari/n/n652a612d3564"
+    "https://note.com/lifestylepro/n/nd69259ac46dd"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 17
   },
   {
    "query": "site:x.com 数字の幻覚・出どころの無い数字の点検（報告書の数字を元の表へ1つずつ戻す突き合わせ・数字の台帳・AIの書いた数字の照合の手順・4-126）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:linkedin.com 数字の幻覚・出どころの無い数字の点検（報告書の数字を元の表へ1つずつ戻す突き合わせ・数字の台帳・AIの書いた数字の照合の手順・4-126）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:facebook.com 数字の幻覚・出どころの無い数字の点検（報告書の数字を元の表へ1つずつ戻す突き合わせ・数字の台帳・AIの書いた数字の照合の手順・4-126）",
    "results": [
-    "https://www.facebook.com/100048573592129/photos/1から15までで無い数字はひらめきクイス/1524543602508078/",
-    "https://www.facebook.com/waraeru88/videos/2000年間も数学者が探し続けている存在しないかもしれない幻の数字の謎がヤバすぎる-数学-雑学-ミステリー-面白/856560377475211/",
-    "https://www.facebook.com/aihasegawa1010/posts/その数字出どころは添えられていますか-マイクロスコープの保有率は全国で34こうした数字がサイトに載っているのを拝見することがあります載せてはいけないというわけで/28780971658220155/",
-    "https://www.facebook.com/akiyama.moriyuki/posts/チームみらいの得票率は666この数字で出どころがわかる人にはわかる/25924991550488103/",
-    "https://www.facebook.com/SuKattoHell/posts/4と6の間にいるのに5ではありません答えは何でしょう娘が夕食中に突然私たち家族に謎の問題を出してきたこれが分かる人はiq180らしいよそう言って見せてきたのはた/1464654542508215/",
-    "https://www.facebook.com/utsumindocumentaly/videos/177-数値化される物がだけが科学でありそれ以外は全てオカルト-現代人は数字や物質など目に見えるものだけを科学と信じそれ以外をオカルトとして切り捨てていますしか/1564062868476027/",
-    "https://www.facebook.com/reel/425940403293058/"
+    "https://x.com/ds100jp/status/2103388053129888134",
+    "https://x.com/akiokondo1976/status/2126089840555143497",
+    "https://x.com/Smallstep_Play/status/2108024289161249130",
+    "https://x.com/compacii/status/2123159313266987225",
+    "https://x.com/kazeho2106/status/2116314900872257695",
+    "https://x.com/jidoka_kensho/status/2126284915704840575",
+    "https://x.com/romromm_06/status/2052731445458964522"
    ],
    "engines": [
     "ddgs:google"
@@ -776,18 +764,50 @@
    "n_hits": 7
   },
   {
+   "query": "site:linkedin.com 数字の幻覚・出どころの無い数字の点検（報告書の数字を元の表へ1つずつ戻す突き合わせ・数字の台帳・AIの書いた数字の照合の手順・4-126）",
+   "results": [
+    "https://uk.linkedin.com/in/louise-slark-186a9131",
+    "https://ch.linkedin.com/jobs/view/corporate-events-trainee-at-international-olympic-committee-–-ioc-4460194930",
+    "https://jp.linkedin.com/pulse/unveiling-data-hallucinations-when-numbers-mislead-shawndra-tobias-u8skc?tl=ja",
+    "https://jp.linkedin.com/pulse/hallucination-just-number-doesnt-tie-out-jacob-krogue-cpa-4pmec?tl=ja",
+    "https://www.linkedin.com/posts/issei-takahashi-233022172_決算短信のpdfをaiが取得できても中の数字を正しく取り出せているとは限りません-activity-7525815613437448192-ZT3M",
+    "https://www.linkedin.com/pulse/aiモデルの信頼性に関する新たな研究幻覚問題とその課題-netko-solution-jdu9c",
+    "https://de.linkedin.com/in/heiner-pollert"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 数字の幻覚・出どころの無い数字の点検（報告書の数字を元の表へ1つずつ戻す突き合わせ・数字の台帳・AIの書いた数字の照合の手順・4-126）",
+   "results": [
+    "https://www.facebook.com/100048573592129/photos/1から15までで無い数字はひらめきクイス/1524543602508078/",
+    "https://www.facebook.com/aihasegawa1010/posts/その数字出どころは添えられていますか-マイクロスコープの保有率は全国で34こうした数字がサイトに載っているのを拝見することがあります載せてはいけないというわけで/28780971658220155/",
+    "https://www.facebook.com/smartbooks.jp/videos/数字で報告しては思考停止の合言葉-数値化中毒-なぜ手段が目的に変わるのか小塩真司-著php新書-テストの点数偏差値gpa売上評価点snsのフォロワー数私たちの社/2424020238136878/",
+    "https://www.facebook.com/waraeru88/videos/2000年間も数学者が探し続けている存在しないかもしれない幻の数字の謎がヤバすぎる-数学-雑学-ミステリー-面白/856560377475211/",
+    "https://www.facebook.com/katagiri.pasha/videos/広告の数字だけでは判断しづらい案件でどこまでの数字を拾いに行けばいいのかが分かります-広告でどこまで深く関われているかで見れる範囲が変わるんですよねlpへのアク/1001679366335133/",
+    "https://www.facebook.com/masato.sakai.948/videos/科学の出発点は必ずしも一つの授業から始まるわけではありません時にはほんの小さな疑問から始まることがあります動画の中では子どもの頃にゲームで遊んでいたときあるゲー/2468923483617454/",
+    "https://www.facebook.com/outdo.jp/videos/電圧が低いもう交換したほうがいいその前にいつ測った数字かを思い出してみてください停止しているときとセルを回している最中では同じバッテリーでも数字は変わります点検/1072450525666222/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
    "query": "数字の幻覚・出どころの無い数字の点検（報告書の数字を元の表へ1つずつ戻す突き合わせ・数字の台帳・AIの書いた数字の照合の手順・4-126） note 社長",
    "results": [
     "https://note.com/comix_ceo162230/n/nb10ce42b8773",
-    "https://note.com/taxcom/n/n4b4e3514ac72",
-    "https://note.com/human_fennel1152/all",
-    "https://note.com/kodaiando/n/n6d833763fe4d",
+    "https://note.com/tobe_pass/n/n30370b5a5acc",
+    "https://note.com/stargazek/n/n612eb347e1e4",
+    "https://diamond.jp/articles/-/132676?page=3",
+    "https://note.com/globis_mba/n/nb74c2c01df1b",
     "https://www.asahi.com/articles/ASV8P2WD5V8PUTFL018M.html",
-    "https://note.com/t_note_memo/n/n5f463357da7f",
-    "https://business.nikkei.com/atcl/gen/19/00585/112100006/",
-    "https://toyokeizai.net/articles/-/770936?display=b",
-    "https://note.com/limber_hound8202/n/n0e2dc40acfe2",
-    "https://note.jp/n/n147d6ef47c22"
+    "https://business.nikkei.com/atcl/seminar/19nv/120500136/022400373/",
+    "https://note.com/m_warmode/n/nac3b64e3495c",
+    "https://toyokeizai.net/articles/-/668713?page=3",
+    "https://note.com/kimo9/n/n0eff7679c5b6"
    ],
    "engines": [
     "ddgs:google",
@@ -798,15 +818,15 @@
   {
    "query": "数字の幻覚・出どころの無い数字の点検（報告書の数字を元の表へ1つずつ戻す突き合わせ・数字の台帳・AIの書いた数字の照合の手順・4-126） X 投稿",
    "results": [
-    "https://note.com/sane_mink364/n/n963e7cbc19d0",
-    "https://x.com/trickcal_jp/article/2117542310758207749/media/2117504721053429760",
-    "https://www.youtube.com/watch?v=QAI6GqQiU6g",
-    "https://www.threads.com/@meta.ai/post/DZ9conmgqOY/%E7%AA%81%E7%84%B6%E7%9C%8B%E5%88%B0%E5%88%A5%E4%BA%BA%E9%A0%AD%E4%B8%8A%E6%9C%89%E6%95%B8%E5%AD%97%E9%80%99%E7%A8%AE%E8%A6%96%E8%A6%BA%E8%AE%8A%E5%8C%96%E5%8F%AF%E8%83%BD%E6%9C%83%E8%AE%93%E4%BA%BA%E5%BE%88%E4%B8%8D%E5%AE%89%E5%BB%BA%E8%AD%B0%E4%BD%A0%E5%84%98%E5%BF%AB%E5%92%8C%E7%B2%BE%E7%A5%9E%E7%A7%91%E9%86%AB%E5%B8%AB%E6%88%96%E8%BA%AB%E5%BF%83%E7%A7%91%E5%B0%88%E6%A5%AD%E4%BA%BA%E5%93%A1%E8%AB%87%E8%AE%93%E5%B0%88%E6%A5%AD%E8%A9%95%E4%BC%B0%E6%9C%80%E5%AE%89%E5%85%A8%E5%9C%A8%E5%8F%B0%E7%81%A3%E5%8F%AF%E4%BB%A5%E6%92%A5%E6%89%93%E8%A1%9B%E7%94%9F%E7%A6%8F%E5%88%A9%E9%83%A8%E5%AE%89%E5%BF%83%E5%B0%88%E7%B7%9A1925%E6%88%96%E7%94%9F%E5%91%BD%E7%B7%9A199/?hl=ja",
-    "https://www.reddit.com/r/MachineLearning/comments/1tens5n/backlash_against_arxivs_proposed_1_year_ban_is/?tl=ja",
-    "https://www.youtube.com/shorts/Md0T9tC2S_E",
-    "http://twitter.com/404hzl",
-    "https://youtu.be/ge488k-7eEI",
-    "https://x.com/kakinotane_life/status/2116636354180481149",
+    "https://x.com/TatsuyaKitani/status/1992956681232453976",
+    "https://www.reddit.com/r/dyscalculia/comments/ms10w6/mixing_up_numbers_both_in_my_head_and_aloud/?tl=ja",
+    "https://www.salesanalytics.co.jp/column/no00461/",
+    "https://abema.tv/video/episode/89-158_s2_p452",
+    "https://www.youtube.com/shorts/4oOo3RX6OqE",
+    "https://zenn.dev/hakari_labs/articles/maintenance-rag-hallucination-4types",
+    "http://twitter.com/mushitake/statuses/7614944100",
+    "https://digiday.jp/platforms/6-charts-twitters-troll-problem-by-the-numbers/",
+    "https://x.com/yuki_ai_eigyo/status/2125723454443766118",
     "https://x.com/bonjin009/status/2114969025696723420"
    ],
    "engines": [
@@ -818,16 +838,16 @@
   {
    "query": "number fact-checking trace every figure back to source table hallucinated numbers audit newsroom site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/top-content/communication/combating-disinformation/fact-checking-in-news-production/",
     "https://www.linkedin.com/posts/lorrainesotas_did-you-know-aspe-is-the-rulebook-most-of-activity-7513251831792230400-NHzz",
-    "https://www.linkedin.com/in/mike-stucka",
-    "https://www.linkedin.com/in/ebsmartin",
-    "https://uk.linkedin.com/in/markriley",
+    "https://www.linkedin.com/in/kyawkyawtin",
+    "https://www.linkedin.com/in/sujanchand",
+    "https://www.linkedin.com/in/zhangyingying",
     "https://www.linkedin.com/in/todd-smith-5115b5",
-    "https://uk.linkedin.com/in/alex-dolia-866b9958",
-    "https://www.linkedin.com/in/roopsinghsood",
-    "https://sg.linkedin.com/in/ketan-wani-5187a820",
-    "https://www.linkedin.com/directory/articles/j"
+    "https://uk.linkedin.com/in/wlugoloobi",
+    "https://www.linkedin.com/in/i-preeti-singh",
+    "https://www.linkedin.com/in/david-klasovsky-45a115222",
+    "https://ch.linkedin.com/in/noahhermann",
+    "https://au.linkedin.com/in/rzmarshall"
    ],
    "engines": [
     "ddgs:google",
@@ -838,6 +858,6 @@
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 2,
+ "runs": 3,
  "first_researched_at": "2026-11-09T09:59:37.201369+00:00"
 }

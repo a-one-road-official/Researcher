@@ -1,0 +1,769 @@
+{
+ "name": "EPOTECH",
+ "aliases": [],
+ "context": "旧営業リスト｜Composite manufacturing equipment｜未接触",
+ "researched_at": "2026-12-02T00:57:25.752123+00:00",
+ "official_url": "https://epotech.org/",
+ "identified_by": "search:yahoo_jp:EPOTECH",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Applying AI and emerging technologies to solve real business problems.",
+    "url": "https://www.epotech.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Working closely with businesses to transform ideas into successful digital products.",
+    "url": "https://www.epotech.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade systems engineered around how your business actually works — robust, secure, and built to scale.",
+    "url": "https://www.epotech.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise applications",
+    "url": "https://www.epotech.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Native-quality iOS and Android products, built cross-platform where it makes sense and native where it matters.",
+    "url": "https://www.epotech.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Practical AI — LLM integrations, agents, and intelligent automation applied to real business problems.",
+    "url": "https://www.epotech.org/",
+    "pass": 1
+   },
+   {
+    "quote": "We choose tools for longevity and fit — proven foundations, with emerging technology applied where it creates a real advantage.",
+    "url": "https://www.epotech.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Technologies we work with. Product names are trademarks of their respective owners; no partnership or endorsement is implied.",
+    "url": "https://www.epotech.org/",
+    "pass": 1
+   },
+   {
+    "quote": "A transparent, iterative process that keeps you close to the work and turns uncertainty into momentum.",
+    "url": "https://www.epotech.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy, optimize, and deliver a polished product.",
+    "url": "https://www.epotech.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuously improve and support long-term growth.",
+    "url": "https://www.epotech.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Solving Complex Problems",
+    "url": "https://www.epotech.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Areas where our disciplines combine to solve whole problems — not isolated tasks.",
+    "url": "https://www.epotech.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Digital Platforms",
+    "url": "https://www.epotech.org/",
+    "pass": 1
+   },
+   {
+    "quote": "EPOTECH is a technology solutions company focused on helping businesses turn ambitious ideas into powerful digital products.",
+    "url": "https://www.epotech.org/",
+    "pass": 1
+   },
+   {
+    "quote": "From initial strategy to development and deployment, we approach every challenge with a commitment to quality, innovation, and long-term value.",
+    "url": "https://www.epotech.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Real business problems rarely fit a single discipline. These are the solution areas where we bring software, AI, cloud, and product thinking together.",
+    "url": "https://www.epotech.org/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Digital Platforms",
+    "url": "https://www.epotech.org/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Turning a product idea into a dependable subscription business.",
+    "url": "https://www.epotech.org/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Multi-tenant products engineered for growth — from first release to billing, onboarding, analytics, and scale.",
+    "url": "https://www.epotech.org/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Self-serve onboarding",
+    "url": "https://www.epotech.org/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Moving money and data with precision, security, and trust.",
+    "url": "https://www.epotech.org/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Repetitive processes consuming skilled people's time.",
+    "url": "https://www.epotech.org/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "into powerful digital products.",
+    "url": "https://www.epotech.org/about",
+    "pass": 1
+   },
+   {
+    "quote": "From initial strategy to development and deployment, we approach every challenge with a commitment to quality, innovation, and long-term value.",
+    "url": "https://www.epotech.org/about",
+    "pass": 1
+   },
+   {
+    "quote": "Applying AI and emerging technologies to solve real business problems.",
+    "url": "https://www.epotech.org/about",
+    "pass": 1
+   },
+   {
+    "quote": "Working closely with businesses to transform ideas into successful digital products.",
+    "url": "https://www.epotech.org/about",
+    "pass": 1
+   },
+   {
+    "quote": "We measure progress by the business results software enables, not lines of code or features shipped.",
+    "url": "https://www.epotech.org/about",
+    "pass": 1
+   },
+   {
+    "quote": "Great products depend on infrastructure that is secure, observable, and cost-efficient. We design cloud architectures and delivery pipelines that let your teams ship frequently and sleep well.",
+    "url": "https://www.epotech.org/services/cloud-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you are migrating to the cloud, containerising workloads, or optimising an existing estate, we bring infrastructure-as-code discipline and pragmatic DevOps practice.",
+    "url": "https://www.epotech.org/services/cloud-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "Over-provisioned resources and unclear ownership inflate monthly bills.",
+    "url": "https://www.epotech.org/services/cloud-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "Reproducible, reviewed, version-controlled environments.",
+    "url": "https://www.epotech.org/services/cloud-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "CI/CD with testing, security scanning, and progressive delivery.",
+    "url": "https://www.epotech.org/services/cloud-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "Docker and Kubernetes platforms sized for your real workloads.",
+    "url": "https://www.epotech.org/services/cloud-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "A clear path from first conversation to production",
+    "url": "https://www.epotech.org/services/cloud-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "Codify infrastructure and move workloads with minimal disruption.",
+    "url": "https://www.epotech.org/services/cloud-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "Observability, cost reviews, and continuous reliability improvements.",
+    "url": "https://www.epotech.org/services/cloud-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "Decentralised systems, engineered with production discipline.",
+    "url": "https://www.epotech.org/services/blockchain-web3",
+    "pass": 1
+   },
+   {
+    "quote": "We also help businesses integrate blockchain capabilities into existing products, bridging decentralised infrastructure with conventional systems and user experiences.",
+    "url": "https://www.epotech.org/services/blockchain-web3",
+    "pass": 1
+   },
+   {
+    "quote": "Protocols and tooling change quickly, making technical choices harder.",
+    "url": "https://www.epotech.org/services/blockchain-web3",
+    "pass": 1
+   },
+   {
+    "quote": "Pragmatic technology choices",
+    "url": "https://www.epotech.org/services/blockchain-web3",
+    "pass": 1
+   },
+   {
+    "quote": "A clear path from first conversation to production",
+    "url": "https://www.epotech.org/services/blockchain-web3",
+    "pass": 1
+   },
+   {
+    "quote": "Audit preparation, deployment procedures, and monitoring.",
+    "url": "https://www.epotech.org/services/blockchain-web3",
+    "pass": 1
+   },
+   {
+    "quote": "Practical perspectives on engineering, AI, and cloud — written for leaders and teams building digital products.",
+    "url": "https://www.epotech.org/insights",
+    "pass": 3
+   },
+   {
+    "quote": "From AI Prototype to Production: What Actually Changes",
+    "url": "https://www.epotech.org/insights",
+    "pass": 3
+   },
+   {
+    "quote": "A convincing demo is the beginning, not the end. The engineering work that turns an LLM prototype into a dependable business system.",
+    "url": "https://www.epotech.org/insights",
+    "pass": 3
+   },
+   {
+    "quote": "Most systems are not rewritten because they were too simple. A practical guide to making technical choices your future team will thank you for.",
+    "url": "https://www.epotech.org/insights",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Testing, code review, and observability are part of how we work, not a phase at the end.",
+    "url": "https://www.epotech.org/about",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "EPOTECH — Engineering Tomorrow, Today. — EPOTECH is a technology solutions company focused on helping businesses turn ambitious ideas into powerful digital products. We combine engineering expertise, thoughtful design, and emerging technologies to build solutions that are scalable, intelligent, and ready for the future.",
+    "url": "https://www.epotech.org/",
+    "pass": 3
+   },
+   {
+    "quote": "Epotech Composite Corporation — Low temperature cure system, designed for large-size structures. VBO process is available... details. Copyright ©2004, 2026 Epotech Composite, All rights reserved.",
+    "url": "https://www.epotechcorp.com/?lang=english",
+    "pass": 3
+   },
+   {
+    "quote": "About Us — EPOTECH — Who we are EPOTECH is a technology solutions company focused on helping businesses turn ambitious ideas into powerful digital products. We combine engineering expertise, thoughtful design, and emerging technologies to build solutions that are scalable, intelligent, and ready for the future.",
+    "url": "https://www.epotech.org/about",
+    "pass": 3
+   },
+   {
+    "quote": "Insights — EPOTECH — Perspectives from EPOTECH on software engineering, AI in production, cloud infrastructure, and building digital products that last.",
+    "url": "https://www.epotech.org/insights",
+    "pass": 3
+   },
+   {
+    "quote": "Epotech Composite Corporation — Title | [Post-Event Recap] Epotech Composite Corporation Wraps Up a Successful TASTI 2026!",
+    "url": "https://www.epotechcorp.com/?lang=english",
+    "pass": 3
+   },
+   {
+    "quote": "About Us — EPOTECH — EPOTECH is a technology solutions company helping businesses turn ambitious ideas into powerful, scalable, and intelligent digital products.",
+    "url": "https://www.epotech.org/about",
+    "pass": 3
+   },
+   {
+    "quote": "Epoch Biodesign 2026 Company Profile: Valuation, Funding ...EPOTECH - Overview, News & Similar companies | ZoomInfo.comEpotec Stock Price, Funding, Valuation, Revenue & Financial ...Epotec - Products, Competitors, Financials, Employees ... — Information on valuation, funding, cap tables, investors, and executives for Epoch Biodesign. Use the PitchBook Platform to explore the full profile. View EPO",
+    "url": "https://pitchbook.com/profiles/company/439187-59",
+    "pass": 3
+   },
+   {
+    "quote": "EPOTECH - Overview, News & Similar companies | ZoomInfo.com — View EPOTECH (www.epotech.com.vn) location , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/epotech-co-ltd/472532292",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "IPO Investor Academy on X: \"HOW BIG IS THE ADITYA BIRLA GROUP ... Financial Services: Aditya Birla Capital, Aditya Birla Sun Life 5. Paints: Birla Opus 6. Chemicals: Epotech, Corino, CeTePox 7. Carbon Black: Birla Carbon, Raven, Continua 8. Fibre & Textiles: Liva, Linen Club, Raysil 9. Jewellery: Indriya 10. Telecom: Vodafone Idea (Vi) (FOR INFORMATION PURPOSE ONLY) 29 Nov 2026 11:40:00",
+    "url": "https://x.com/IPOACADEMY001/status/2127004647345050006",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Epotech 350 Jobs in United States (6,000+ Open Roles) | LinkedIn Today’s top 6,000+ Epotech 350 jobs in United States. Leverage your professional network, and get hired. New Epotech 350 jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/epotech-350-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Engr. Ephraim M. Ezeugo - CEO/PRESIDENT at EPOTECH HYDRO ...Ept Cho Yong 님 - CEO at Epotech | LinkedInTung Vu - CEO at EPOTECH LIMITED | LinkedInEphraim monday Ezeugo - Water Engineer at EPOTECH HYDRO TECH ...Joe Shih - Managing Director at Epotech Composite Corporation ... As the CEO and President of Epotech Hydro Technology Limited, I have been leading a team of professionals in the water treatm",
+    "url": "https://ng.linkedin.com/in/engr-ephraim-m-ezeugo-3ba15664",
+    "pass": 3
+   },
+   {
+    "quote": "Ept Cho Yong 님 - CEO at Epotech | LinkedInTung Vu - CEO at EPOTECH LIMITED | LinkedInEphraim monday Ezeugo - Water Engineer at EPOTECH HYDRO TECH ...Joe Shih - Managing Director at Epotech Composite Corporation ... CEO at Epotech · 경력: Epotech · 지역: 대한민국 · LinkedIn에서 Ept Cho Yong님 프로필 조회, 10억 명의 회원이 있는 전문가 커뮤니티. CEO at EPOTECH LIMITED · Kinh nghiệm: EPOTECH LIMITED · Vị trí: Vietnam · 1 kết nối tr",
+    "url": "https://kr.linkedin.com/in/ept-cho-yong-758a393a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "EpoTech | Edmonton AB - FacebookEpotech Composite Corp - 莘茂複合材料股份有限公司Epotech Epoxy - FacebookAdhya EpoTech - FacebookEpotech Composite Corp - 莘茂複合材料股份有限公司 | FacebookEpotech Hydro Technology Limited - FacebookEPOTECH-Iq | Baghdad - Facebook Mar 17, 2025 · EpoTech, Edmonton. 87 followers. Epo-Tech is an Alberta Based Compnay , that Is specialized in concrete finishes such as Epoxy coatin Jun 10, 202",
+    "url": "https://www.facebook.com/EpoTech.ca/",
+    "pass": 3
+   },
+   {
+    "quote": "Epotech Composite Corp - 莘茂複合材料股份有限公司 Jun 10, 2026 · Epotech Composite will join the JEC World 2025 in Paris. With continuous efforts in the field of thermoset plastic composites, we are honored to introduce our new breakthrough material for aerospace application at 60ᵗʰ anniversary of JEC world.",
+    "url": "https://www.facebook.com/p/Epotech-Composite-Corp-莘茂複合材料股份有限公司-100047734526218/",
+    "pass": 3
+   },
+   {
+    "quote": "Epotech Epoxy - Facebook Epotech Epoxy is on Facebook. Join Facebook to connect with Epotech Epoxy and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/epotech.epoxy/",
+    "pass": 3
+   },
+   {
+    "quote": "Adhya EpoTech - Facebook Sep 27, 2026 · Adhya EpoTech is in Nagpur, Maharashtra, India. Some floors don't just shine… they steal the spotlight. 💙 Every swirl tells a story. Every reflection speaks luxury. 😍 Walk on art, not just flooring.",
+    "url": "https://www.facebook.com/p/Adhya-EpoTech-61589739445973/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.epotech.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epotech.org/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epotech.org/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epotech.org/services/cloud-infrastructure",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epotech.org/services/blockchain-web3",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.rikei.co.jp/product/598/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/rikei/product/detail/2000399348/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://epotekeurope.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rikei.co.jp/product/599/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rikei.co.jp/news/2010-8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.prism.co.jp/item/10049216/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/rikei/product/detail/2000399348/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://epc-co.com/epc/jp/epc%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/%E9%80%A3%E7%B5%A1%E5%85%88/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epotech.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epotechcorp.com/?lang=english",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epotech.org/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rikei.co.jp/product/598/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epotech.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epotech.org/insights",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epectec.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epotech.org/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acquirezy.com/organization/epotec",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epotech.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/439187-59",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/IPOACADEMY001/status/2127004647345050006",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/epotech-350-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ng.linkedin.com/in/engr-ephraim-m-ezeugo-3ba15664",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kr.linkedin.com/in/ept-cho-yong-758a393a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EpoTech.ca/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Epotech-Composite-Corp-莘茂複合材料股份有限公司-100047734526218/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/epotech.epoxy/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Adhya-EpoTech-61589739445973/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EPOTECH",
+   "results": [
+    "https://epo-tech.com/",
+    "https://meridianadhesives.com/epoxy-technology/",
+    "https://epotech.org/",
+    "https://www.instagram.com/epotechcanada/",
+    "https://www.linkedin.com/company/epo-technologies",
+    "https://epotekeurope.com/",
+    "https://www.facebook.com/EpoTech.ca/reels/",
+    "https://www.epotechsolutions.com/",
+    "https://www.adityabirla.com/businesses/brands/epotec/",
+    "https://ja.wikipedia.org/wiki/Epocha_1980-1986"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EPOTECH 日本 導入",
+   "results": [
+    "https://www.rikei.co.jp/product/598/",
+    "https://pr.mono.ipros.com/rikei/product/detail/2000399348/",
+    "https://epotekeurope.com/",
+    "https://www.rikei.co.jp/product/599/",
+    "https://www.prism.co.jp/item/10049216/",
+    "https://www.nordson.com/ja-jp/about-us/nordson-blog/efd-blogs/021423-797pcp-2k-series-application-story",
+    "https://www.nscm.nipponsteel.com/epoxy/index.html",
+    "https://www.youtube.com/watch?v=zFSlW7HqAVg",
+    "https://apmc-mwe.org/mwe2015/kigyo/data/B10008.html",
+    "https://www.epotech.org/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "EPOTECH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.rikei.co.jp/news/2010-8/",
+    "https://www.prism.co.jp/item/10049216/",
+    "https://pr.mono.ipros.com/rikei/product/detail/2000399348/",
+    "https://epc-co.com/epc/jp/epc%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/%E9%80%A3%E7%B5%A1%E5%85%88/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97",
+    "https://metoree.com/products/81193/",
+    "https://www.ecotec-g.co.jp/recruiting-agents/",
+    "https://www.bgent.net/",
+    "https://www.monotaro.com/s/q-%E6%8E%A5%E7%9D%80%E5%89%A4%20epo%252Dtek/?srsltid=AY6E9620BxHxrKROgvW5rXDNhAJeoQW_ycHl6q8MRlOqTSb9pE5Jgbql",
+    "https://www.rikei.co.jp/product/595/",
+    "https://ja.wikipedia.org/wiki/秦英之"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EPOTECH Japan",
+   "results": [
+    "https://www.epotech.org/",
+    "https://www.epotechcorp.com/?lang=english",
+    "https://www.epotech.org/about",
+    "https://www.rikei.co.jp/product/598/",
+    "https://www.epotechcorp.com/",
+    "https://www.exotec.com/ja/",
+    "https://www.rikei.co.jp/product/599/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EPOTECH manufacturing customer case study",
+   "results": [
+    "https://www.epotech.org/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.epotech.org/insights",
+    "https://www.epectec.com/case-studies/",
+    "https://www.epotechcorp.com/?lang=english",
+    "https://www.gep.com/knowledge-bank/case-studies",
+    "https://www.epicor.com/en-us/resources/success-stories/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EPOTECH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.teachable.com/partners"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EPOTECH founded funding employees revenue",
+   "results": [
+    "https://www.epotech.org/about",
+    "https://acquirezy.com/organization/epotec",
+    "https://www.epotech.org/",
+    "https://pitchbook.com/profiles/company/439187-59",
+    "https://www.zoominfo.com/c/epotech-co-ltd/472532292",
+    "https://www.cbinsights.com/company/epotec/financials",
+    "https://www.cbinsights.com/company/epotec"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com EPOTECH",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/303geos/n/nf81713d54c41",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/osirius3150/n/n164c9a6f7cf8"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com EPOTECH",
+   "results": [
+    "https://jf.x.com/images/media-preview/2124819597530652969",
+    "https://jf.x.com/images/media-preview/2124506547124638127",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://x.com/IPOACADEMY001/status/2127004647345050006",
+    "https://x.com/sunilgurjar01/status/2126964633449972214",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/create-x-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com EPOTECH",
+   "results": [
+    "https://www.linkedin.com/company/epotech",
+    "https://www.linkedin.com/jobs/epotech-350-jobs",
+    "https://ng.linkedin.com/in/engr-ephraim-m-ezeugo-3ba15664",
+    "https://kr.linkedin.com/in/ept-cho-yong-758a393a",
+    "https://vn.linkedin.com/in/tung-vu-17b44baa",
+    "https://ng.linkedin.com/in/ephraim-monday-ezeugo-33b158124",
+    "https://tw.linkedin.com/in/joe-shih-962a4293"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com EPOTECH",
+   "results": [
+    "https://www.facebook.com/EpoTech.ca/",
+    "https://www.facebook.com/p/Epotech-Composite-Corp-莘茂複合材料股份有限公司-100047734526218/",
+    "https://www.facebook.com/epotech.epoxy/",
+    "https://www.facebook.com/p/Adhya-EpoTech-61589739445973/",
+    "https://www.facebook.com/100047734526218/posts/1402596364674834/",
+    "https://www.facebook.com/people/Epotech-Hydro-Technology-Limited/100067542430791/",
+    "https://www.facebook.com/p/EPOTECH-Iq-61565432995460/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EPOTECH note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.epotech.org/",
+    "https://www.epotech.org/about",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.epotechcorp.com/?lang=english"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EPOTECH X 投稿",
+   "results": [
+    "https://www.epotechcorp.com/?lang=english",
+    "https://github.com/epotech/",
+    "http://epotech.com.cn/",
+    "https://www.epotechcorp.com/",
+    "https://x.com/AION2_JP/status/2125515241861922839",
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://note.com/yaoyoroztech/n/n818fbc6e2477"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部32頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部32頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部32頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部32頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部32頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部32頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部32頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部32頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部32頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部32頁・検索13回）"
+ }
+}

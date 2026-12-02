@@ -2860,8 +2860,8 @@
 - 一次情報の探し方：
   - 「follow each citation to its citation until the original appears — the survey, the paper, the filing, the dataset. The questions at the origin: who made it, with what method, what sample, when, and」（https://skillmd.com/skills/mohitagw15856/source-triangulation）
   - 「1. **Trace to the birth certificate:** follow each citation to its citation until the original appears — the survey, the paper, the filing, the dataset. The questions at the origin: who made it, with what method, what sample, when, and *with what incentive* (vendor research isn't wrong by default, but its selection pressure is part of the record).」（https://skillmd.com/skills/mohitagw15856/source-triangulation）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
+- 実例：記載なし（読んだ20頁・検索12回）
 
 ## コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告）（consulting desk research hypothesis expected answer association reports）
 - 文脈：分析の型
@@ -4726,21 +4726,21 @@
 ## 1人あたり売上の規模別ベンチマーク（中央値と四分位・規模で山になる・帯だけでは弱い信号）（revenue per employee benchmark by company size median quartile）
 - 文脈：推定
 - 手順・やり方：
+  - 「The average U.S. company brings in about $375,000 per employee. A mid-size manufacturer brings in $456,000. Here are the benchmarks for 17 industries by company size, and how to move your own number.」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「, released April 2025. Revenue per employee is total receipts divided by paid employment. See the methodology notes at the end.」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「You can check this in one step. Walmart, the largest general retailer in the country, reported about」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「Most companies carry products and customers that take the same effort to serve and return a fraction of the profit. Shifting sales and marketing toward your highest-margin offer raises revenue and profit per person without adding anyone. This is the first step in our」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「How to Run Your Number in 15 Minutes」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「Step 1」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「Step 2」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「Step 3」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「Step 4」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「Step 5」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「shows how to connect that spending to this number. And if you'd like help finding the highest-profit path to a better number, that's the work our」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「Methodology and Sources」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「Local Industry Opportunity Assessment: How to Run One」（https://bizminer.com/revenue-per-employee-benchmarks/）
   - 「Data in this article draws from SaaS Capital's annual private SaaS survey, KeyBanc Capital Markets' Private SaaS Company Survey, Bessemer Venture Partners State of the Cloud, OpenView SaaS Benchmarks, ICONIQ Growth's SaaS benchmarks research, Scale Venture Partners capital efficiency frameworks, and Carta's startup compensation and headcount data.」（https://stealthagents.com/research/startup-arr-per-employee-benchmarks-2026）
   - 「Sources: ICONIQ Growth SaaS Benchmarks 2024; Bessemer Venture Partners State of the Cloud 2024; Scale Venture Partners Capital Efficiency Framework 2024」（https://stealthagents.com/research/startup-arr-per-employee-benchmarks-2026）
-  - 「OpenView's 2024 data shows that private SaaS companies with Rule of 40 scores above 40 commanded median revenue multiples 1.9x higher than peers below 30, holding ARR band constant. For operators, the chain runs: leaner headcount relative to ARR, better EBITDA margin, higher Rule of 40 score, higher revenue multiple. Each step is measurable.」（https://stealthagents.com/research/startup-arr-per-employee-benchmarks-2026）
-  - 「7. How to improve a weak ARR per employee metric」（https://stealthagents.com/research/startup-arr-per-employee-benchmarks-2026）
-  - 「Common Size Analysis: Formulas, Examples and How to Read Results」（https://bizminer.com/revenue-per-employee-benchmarks/）
-  - 「SaaS CAC Ratio | How to Calculate and Why It Matters」（https://www.thesaascfo.com/arr-per-employee-benchmarks/）
-  - 「How to Calculate Your Renewal and Upsell Rate」（https://www.thesaascfo.com/arr-per-employee-benchmarks/）
-  - 「The Rule of 40 SaaS | How to Calculate and Why It Matters in 2025? (Updated)」（https://www.thesaascfo.com/arr-per-employee-benchmarks/）
-  - 「How to Calculate and Understand the SaaS Quick Ratio」（https://www.thesaascfo.com/arr-per-employee-benchmarks/）
-  - 「How to Correctly Calculate your SaaS Gross Profit Margin」（https://www.thesaascfo.com/arr-per-employee-benchmarks/）
-  - 「How to Calculate Customer Lifetime Value (CLTV)」（https://www.thesaascfo.com/arr-per-employee-benchmarks/）
-  - 「How to Create the Dreaded Excel Waterfall Chart」（https://www.thesaascfo.com/arr-per-employee-benchmarks/）
-  - 「How to Prepare for Preliminary SaaS Due Diligence」（https://www.thesaascfo.com/arr-per-employee-benchmarks/）
-  - 「How to Prepare for M&A Management Presentations」（https://www.thesaascfo.com/arr-per-employee-benchmarks/）
-  - 「How to Forecast Your Sales Team Headcount While Scaling Bookings」（https://www.thesaascfo.com/arr-per-employee-benchmarks/）
 - 突き合わせ・推定：
   - 「The AI infrastructure companies sit above even that. Epoch AI estimates Anthropic at roughly」（https://www.thesaascfo.com/arr-per-employee-benchmarks/）
   - 「peppereffect measurement, September 2026. Medians, not averages. Quartile spread on the full set: current visits per employee 38 at the 25th percentile, 135 median, 577 at the 75th. Our figures are estimated monthly organic visits, which is close to but not identical with a GA4 session count.」（https://peppereffect.com/blog/revenue-per-employee-benchmarks）
@@ -4753,8 +4753,8 @@
   - 「This metric becomes less useful at a narrow departmental level unless revenue can be credibly attributed. Sales teams may influence revenue more directly than HR or finance, so department-level comparisons need care. In most cases, it is better to use function-specific KPIs and reserve revenue per employee for the company level or business unit level.」（https://strategize.cloud/revenue-per-employee-benchmarks-by-company-size-and-industry）
 - 検索結果の抜粋：
   - 「Revenue Per Employee 2026: $130K-$249K by Stage — Jul 7, 2026 · Startup revenue per employee benchmarks for 2026: median and top-quartile figures by funding stage, sector, and headcount band, what the metric」（https://stealthagents.com/research/startup-revenue-per-employee-benchmarks）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ20頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
 
 ## 統計の改訂の大きさの測り方（速報と確報の差・改訂の出どころを定義の変更と新しい情報に分ける・リアルタイムの値）（statistical data revisions analysis real-time vintages revision size bias preliminary final）
 - 文脈：改訂
@@ -5088,6 +5088,11 @@
 ## 競合・非上場の売上の調べ方を手順で書いた実務記事（公開情報の組み合わせ・推定の式・失敗例）（how to research competitor revenue private company step by step sources）
 - 文脈：推定
 - 手順・やり方：
+  - 「売上に対する比率を見る場合は同じ範囲の売上を分母にし、他社と集計方法が違う項目を同じ費用として並べないようにします」（https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/）
+  - 「大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
+  - 「電子公告とは、決算公告などの法定公告をインターネット上で公開する方法です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
+  - 「帝国データバンクの決算公告を無料で検索する方法｜有料サービスとの違いも解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
+  - 「帝国データバンクで決算公告を無料検索する方法を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
   - 「官報で非上場会社の決算公告を調べる方法｜電子官報・DBの活用法まで解説 | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
   - 「官報で非上場会社の決算公告を調べる方法｜電子官報・DBの活用法まで解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
   - 「本記事では「官報 決算公告 非上場」というニーズに応えるため、電子官報・有料データベース・民間サービスを使い分けて非上場会社の決算公告を調べる方法を、実務担当者向けに体系的に解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
@@ -5098,11 +5103,6 @@
   - 「方法3：民間データベース・官報AIサービス」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
   - 「会社法939条4項は「公告方法についての定款の定めがないときは、公告方法は官報に掲載する方法とする」と定めています」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
   - 「つまり、定款に電子公告や日刊新聞公告の方法を定めていない会社は、自動的に「官報」が公告方法になります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「設立時に定款をひな形通り作った中小企業の多くは公告方法を「官報」と定めているか、もしくは定めていない状態で放置していることが多く、その結果、決算公告は官報に掲載することになります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「非上場会社の決算公告を官報で調べるには、主に以下の3つの方法があります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「ここまで「他社の決算公告を調べる」視点で解説してきましたが、ここでは逆に「自社の決算公告を官報に掲載する側」の手順を整理します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「自社の決算公告をどの方法で行うかを検討している方のために、官報と電子公告の主な違いを整理します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「官報で決算公告を探す方法｜無料サービスから有料データベースまで徹底解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
 - 突き合わせ・推定：
   - 「A defensible estimate whose assumptions you can show and defend」（https://www.flares.tech/sources/competitor-revenue）
   - 「Data provider estimates」（https://www.flares.tech/sources/competitor-revenue）
@@ -5136,6 +5136,7 @@
   - 「方法3：民間データベース・官報AIサービス」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
   - 「官報の決算公告に何が書いてあるのか——記載内容と「見方」」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
 - 失敗・落とし穴：
+  - 「大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
   - 「注意点として、電子官報は無料ですが、2004年7月1日より前に掲載されたものは閲覧できません」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
   - 「官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
   - 「Common Mistakes to Avoid」（https://targetcompanyresearch.com/how-to-estimate-a-private-company's-revenue-(2026)/）
@@ -5150,7 +5151,6 @@
   - 「注意したいのは、書かれている数字がいつ時点のものかです」（https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/）
   - 「In this guide, we’ll cover 12 sources, show how to match them to a decision, and explain how to stay ethical, measure results, and avoid common mistakes.」（https://www.questionpro.com/blog/competitive-intelligence-sources/）
   - 「What common mistakes make competitive intelligence sources useless?」（https://www.questionpro.com/blog/competitive-intelligence-sources/）
-  - 「Personal bias and scattered records」（https://www.questionpro.com/blog/competitive-intelligence-sources/）
 - 実例：
   - 「その結果、多くの非上場会社が官報（国が発行する公文書）に貸借対照表またはその要旨を掲載しています」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
   - 「設立時に定款をひな形通り作った中小企業の多くは公告方法を「官報」と定めているか、もしくは定めていない状態で放置していることが多く、その結果、決算公告は官報に掲載することになります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
@@ -6815,22 +6815,27 @@
 ## アンカリング（最初に見つけた数字に引っ張られる）を調査の手順で防ぐ方法（アナリスト・情報分析）（anchoring bias analyst research first number prevention）
 - 文脈：失敗
 - 手順・やり方：
-  - 「評価シートの配布・回収・集計の負担を減らす方法を解説資料で確認できます」（https://hrmos.co/trend/talent-management/10187/）
-  - 「社員情報や評価、スキルを一元管理し、戦略人事に活かす方法がわかります」（https://hrmos.co/trend/talent-management/10187/）
-  - 「Once you've identified your patterns, here's how to build anchoring out of your process:」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
-  - 「アンカリング効果を実践するための5ステップ」（https://hrmos.co/trend/talent-management/10187/）
-  - 「本記事では、アンカリング効果の定義や仕組み、具体例やビジネスでの活用方法について詳しく解説します」（https://hrmos.co/trend/talent-management/10187/）
-  - 「1on1の進め方」（https://hrmos.co/trend/talent-management/10187/）
-  - 「・従業員の育成方法や、どこに配置すれば事業成長が加速するのかが分からない」（https://hrmos.co/trend/talent-management/10187/）
-  - 「先ほど紹介した「通常価格」と「割引後の価格」を併記する二重価格表示も、アンカリング効果を利用した価格設定の典型的な例です」（https://hrmos.co/trend/talent-management/10187/）
-  - 「ブラインド選考は、アンカリング効果を最小限に抑える効果的な方法です」（https://hrmos.co/trend/talent-management/10187/）
-  - 「具体的には保有資格や職務経歴書を最初に見て、その後に履歴書を見る方法です」（https://hrmos.co/trend/talent-management/10187/）
-  - 「【事例付き】タレントマネジメントとは？目的、システム導入や比較・活用方法」（https://hrmos.co/trend/talent-management/10187/）
-  - 「フレーミング効果は、同じ情報であっても提示方法によって判断や意思決定が変化する現象です」（https://hrmos.co/trend/talent-management/10187/）
-  - 「アンカリング効果が最初に提示された情報に影響されるのに対し、フレーミング効果は情報の「枠組み」（フレーム）によって受け取り方が変わることを指します」（https://hrmos.co/trend/talent-management/10187/）
-  - 「アンカリング効果を効果的に活用するためには、適切なステップで実施することが重要です」（https://hrmos.co/trend/talent-management/10187/）
-  - 「ステップ通りに進めることで、アンカリング効果を最大限に引き出せます」（https://hrmos.co/trend/talent-management/10187/）
+  - 「まだ、従来のやり方で消耗してるの❓ NotebookLMに「10人の専門家による最強の円卓会議」を作る方法——あらゆる課題に同時に10の視点が集まる仕組みの全手順｜☕️サクラ｜カフェ気分でサクッと読める3分株＆読書メモ」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「まだ、従来のやり方で消耗してるの❓ NotebookLMに「10人の専門家による最強の円卓会議」を作る方法——あらゆる課題に同時に10の視点が集まる仕組みの全手順」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「NotebookLMに「10人の専門家による最強の円卓会議」を作る方法——あらゆる課題に同時に10の視点が集まる仕組みの全手順」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「本記事で紹介するのは、その問題を根本から解決する方法です」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「NotebookLMの中に「10人の専門家が同時に発言する円卓会議」を構築し、あらゆる課題を多角的に分解する仕組み——その全手順を、初心者でも再現できるレベルで解説します」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「この方法で何が変わるか——具体的なイメージから始める」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「• 財務コンサルタントの視点が「値上げ幅と解約率のトレードオフをシミュレーションする方法」を示す」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「つまり——「10人の専門家の思考法・フレームワーク・優先事項」をテキストドキュメントとして書いて読み込ませれば、NotebookLMはそのドキュメントに沿って回答するようになる」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「ステップ１：10人の専門家ペルソナを設計する」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「施策が社内でどう受け取られるか、チームのモチベーションへの影響、変化管理の方法を考える」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「ステップ２：ペルソナドキュメントを書く」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「主な専門はPLG（プロダクト主導型成長）とコンテンツマーケティング、」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「ステップ３：NotebookLMにドキュメントを読み込ませる」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「ステップ４：課題の投げ方——ここが9割の人が損しているポイント」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「発展的な使い方——円卓をさらに強化する3つのテクニック」（https://note.com/fair_godwit545/n/n1c98a48aa681）
 - 突き合わせ・推定：
+  - 「「なぜこの機能か」「誰のためか」「どう検証するか」を必ず問う」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「・「最小限（MVP）で何を検証できるか？」」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「・「この意思決定で最も重要な仮定は何か？ それは検証できるか？」」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「期限：6ヶ月でMVP、12ヶ月でPMF検証」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「①この意思決定の背景にある「本当の理由」の仮説」（https://note.com/fair_godwit545/n/n1c98a48aa681）
   - 「アンカリング効果は、直前に与えられた数値情報が後続の数量推定に影響を与える認知バイアスです」（https://hrmos.co/trend/talent-management/10187/）
   - 「研究では、その説を検証するため、以下の2つの条件でアンカリング効果の強さを比較しました」（https://hrmos.co/trend/talent-management/10187/）
   - 「Aグループには「術後1か月の生存率は90％である」と伝え、Bグループには「術後1か月の死亡率は10％である」と伝え、手術を選択する割合を検証した実験です」（https://hrmos.co/trend/talent-management/10187/）
@@ -6841,48 +6846,54 @@
   - 「無料6問では能力判定・推定スコア・ランクは表示しません」（https://gmap-taisaku.org/blog/gmap-ct-anchoring.html）
   - 「Triangulation in Research: Combining Methods for Stronger, More Credible Insights (2026)」（https://www.koji.so/docs/anchoring-bias-research）
   - 「Propensity Score Matching and the Pruning Paradox: When Better Balance Makes Your Estimate Worse (2026)」（https://www.koji.so/docs/anchoring-bias-research）
-  - 「. In the classic experiment, participants spun a wheel of fortune that landed on a number between 0 and 100, then estimated the percentage of African nations in the United Nations. The wheel was rigged. Participants who saw 10 gave a median estimate of 25%; those who saw 65 gave a median estimate of 45% (」（https://www.koji.so/docs/anchoring-bias-research）
-  - 「The number was visibly random and had nothing to do with Africa or the UN — yet it pulled estimates toward it. We anchor on whatever number is in front of us and adjust insufficiently from there.」（https://www.koji.so/docs/anchoring-bias-research）
-  - 「Asking "How many hours per week do you spend on this — more or less than 20?" anchors the estimate near 20.」（https://www.koji.so/docs/anchoring-bias-research）
-  - 「Drop "more or less than X" framings; ask for the estimate cold.」（https://www.koji.so/docs/anchoring-bias-research）
-  - 「reference point that pulls quantitative estimates toward it.」（https://www.koji.so/docs/anchoring-bias-research）
 - 一次情報の探し方：
-  - 「人材データ、採用・評価・育成でバラバラになっていませんか？」（https://hrmos.co/trend/talent-management/10187/）
-  - 「アンカリング効果は、採用においても大きな影響を与えます」（https://hrmos.co/trend/talent-management/10187/）
-  - 「ブラインド選考を実施することで、公平な採用はもちろん、潜在能力の高い人材や異なる背景を持つ人材の採用ができ、新しいアイデアの創造にもつながります」（https://hrmos.co/trend/talent-management/10187/）
-  - 「ブラインド採用とは？メリットとデメリット、実行の際のポイントを徹底解説！」（https://hrmos.co/trend/talent-management/10187/）
+  - 「実際の使用例——「採用ブランディングの強化」を円卓にかける」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「「エンジニア採用に苦戦している（月に3名応募、内定承諾率40%）」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「6ヶ月以内にエンジニア5名を採用したい」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「採用広報予算は月30万円」」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「面接で何を感じて辞退しているのか——辞退者へのアンケートを取ったことはありますか？ 採用ブランディングより先に、現在の選考プロセスの体験設計を見直すことを提案します」」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「「採用広報の文脈で見落とされがちなのが、既存社員の満足度です」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「社員が自社をどう語るかが、採用ブランドの実態です」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「今すぐ5名採用が必要なら、この施策は補助として考え、リファラル採用を主軸にすべきです」」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「CAC回収期間、NPS、A/Bテストの設計と統計的有意性、」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「大企業の組織変革から、スタートアップの採用・文化設計まで幅広く支援」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「・採用は組織の未来への最大の投資——妥協は複利で悪化する」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「採用のコンピテンシーモデル、」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「・チームの採用・育成・定着に関わるリスクを先回りして指摘する」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「・採用・営業・IR・採用のメッセージを一貫したブランド軸で整合させる」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「「この人を採用すべきか」という判断は、職種を超えた複合的な視点が必要です」（https://note.com/fair_godwit545/n/n1c98a48aa681）
 - 失敗・落とし穴：
+  - 「• 法務・コンプライアンスの視点が「契約上の注意点と通知義務」を確認する」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「失敗①：ペルソナが薄くて全員が同じことを言う」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「失敗②：課題が抽象的すぎて提言が一般論になる」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「失敗③：同じノートブックで全く別のテーマを扱おうとする」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「・施策の失敗パターンと回避策を先に提示する」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「・「作ってみたら誰も使わなかった」という失敗を構造的に防ぐ」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「社会的証明・権威バイアス・希少性の原理、」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「・「完璧を求めて動かない」という罠から引き出す」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「・リソース配分の誤りを大局的な視点で指摘する」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「「この施策のリスクは？」ではなく「この施策が失敗するとしたら、最初の兆候は何か？」のように、問いの立て方を変えると出力が変わります」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「最もよくある失敗は「何でも自由に答えてください」という投げ方です」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「しかし人間の認知バイアスで最も危険なのは確証バイアス——自分が信じたい情報しか集めない傾向です」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「各専門家は「なぜこの施策は失敗するか」という反証の立場から」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「③この意思決定が失敗するとしたら、最初の兆候は何か」（https://note.com/fair_godwit545/n/n1c98a48aa681）
   - 「自己評価の書き方とは？職種・業種別の例文や注意点、活用方法を解説」（https://hrmos.co/trend/talent-management/10187/）
-  - 「Stop Anchoring Bias Using Automated Trading Decisions Prevention」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
-  - 「Stop letting past prices dictate your future profits. Automation neutralizes anchoring bias by using objective data to ensure rational exits and better timing.」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
-  - 「Anchoring bias makes traders fixate on arbitrary price points like their entry price, recent highs, or round numbers, distorting rational decision-making」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
-  - 「What Is Anchoring Bias in Trading?」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
-  - 「How Does Anchoring Bias Damage Trading Decisions?」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
-  - 「How Automation Prevents Anchoring Bias」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
-  - 「A cognitive bias where individuals over-rely on an initial piece of information (the anchor) when making decisions. In trading, this causes fixation on irrelevant price levels like entry prices, recent highs/lows, or round numbers that distort objective analysis.」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
-  - 「Anchoring bias damages trading decisions by causing traders to evaluate market conditions relative to arbitrary reference points instead of current data. This affects entries, exits, position sizing, and risk management in measurable ways. A 2006 study published in the」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
-  - 「Automated trading systems prevent anchoring bias by executing trades based on predefined rules that reference objective market data, not a trader's psychological reference points. An algorithm doesn't know what price you entered at, what round number is nearby, or what an analyst predicted. It processes current price, volume, and indicator values, then acts accordingly.」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
-  - 「Building a system that prevents anchoring bias automated trading decisions prevention starts with identifying where anchoring affects your specific trading. A」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
-  - 「When evaluating your strategy, look at statistical metrics (win rate, expectancy, max drawdown) over a meaningful sample size, not at the last 5 trades. Recency bias is a close cousin of anchoring, and it makes traders overhaul strategies based on small samples. The」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
-  - 「recency bias and automation article」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
-  - 「Stress management also plays a role here. Fatigued traders are more susceptible to cognitive biases including anchoring. If you've been staring at screens for 8 hours, your mental defenses against anchoring are weaker. Automation handles execution when you're tired, distracted, or emotionally compromised, which is when anchoring does its worst damage.」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
-  - 「1. What is anchoring bias in futures trading?」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
 - 実例：
+  - 「・成功事例の「再現性」を作ることがCSの最重要任務」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「・顧客の成功事例を再現可能な形にパッケージ化する」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「② 業種・職種別のペルソナカスタマイズ事例」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「各シナリオの「最良の結果」と「最悪の結果」も合わせて示してください」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「PART 2｜業種別・職種別のペルソナカスタマイズ事例」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「カスタマイズ事例①｜スタートアップ創業期（シード〜シリーズA）」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「カスタマイズ事例③｜個人クリエイター・フリーランス」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「カスタマイズ事例④｜製造業・ものづくり企業」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「自分の課題だけでなく、ニュースや事例の他者の意思決定を円卓にかけることで、思考体力が鍛えられます」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「事例：〇〇社が△△という意思決定をした（ニュース記事の内容を貼り付け）」（https://note.com/fair_godwit545/n/n1c98a48aa681）
   - 「導入企業の事例もまとめた資料はこちらからご覧ください」（https://hrmos.co/trend/talent-management/10187/）
   - 「独自の分析を行うことでアンカリング効果を防ぎ、より客観的で信頼性の高い判断につながり、よりよい結果を得られるでしょう」（https://hrmos.co/trend/talent-management/10187/）
   - 「Consider this practical example with ES futures:」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
   - 「All trade examples presented for compensation purposes are hypothetical and should not be expected to reflect live trading results. It is important to note that hypothetical and simulated trades do not fully represent the financial risks associated with actual trading. FjordPath, Inc makes no representation that any account will achieve profits or losses similar to those shown.」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
   - 「実験の結果「10」と記録したグループは、国連加盟国のうちアフリカ諸国が占める割合は、平均で25%と回答しました」（https://hrmos.co/trend/talent-management/10187/）
-  - 「その結果、数字を提示した場合に比べ、意味情報のみを提示した場合のアンカリング効果は非常に弱いことが分かりました」（https://hrmos.co/trend/talent-management/10187/）
-  - 「例えば、待ち合わせに20分遅刻してしまうとします」（https://hrmos.co/trend/talent-management/10187/）
-  - 「事前に「20分くらい遅れそう」と伝えておく場合と「30分くらい遅れそう」と伝えておく場合では、どちらも結果としては同じ「20分の遅刻」にも関わらず、「30分くらい遅れそう」と伝えた場合の方が「30分」がアンカーとなり10分早く到着した事になり「30分遅れると言っていたのに、急いできてくれた」と印象が良くなることがあります」（https://hrmos.co/trend/talent-management/10187/）
-  - 「たとえば、株式投資の銘柄を決める際に、過去の株価がアンカーになるケースです」（https://hrmos.co/trend/talent-management/10187/）
-  - 「そのため、リスクを過小評価しすぎたり、過度な期待を抱いてしまったりして失敗するケースがあります」（https://hrmos.co/trend/talent-management/10187/）
-  - 「商品ラインナップにアンカリング効果を活用するケースもあります」（https://hrmos.co/trend/talent-management/10187/）
-  - 「中間の「竹」をアンカーにすることで「松」と「梅」を比較しやすくなり、結果的に「竹」を購入してもらう心理操作です」（https://hrmos.co/trend/talent-management/10187/）
-  - 「三菱重工業株式会社、川崎重工業株式会社、キリンホールディングス株式会社など、どのような効果が得られたのか分かる事例をご紹介中」（https://hrmos.co/trend/talent-management/10187/）
-  - 「【事例付き】タレントマネジメントとは？目的、システム導入や比較・活用方法」（https://hrmos.co/trend/talent-management/10187/）
-  - 「キリンホールディングス株式会社、三菱重工業株式会社、川崎重工業株式会社など、どのような効果が得られたのか分かる事例をご紹介中」（https://hrmos.co/trend/talent-management/10187/）
 
 ## 市場の定義・範囲がずれた数字の照合（合算・含む・除く・狭義と広義）の実務（market definition scope mismatch reconcile figures）
 - 文脈：突き合わせ
@@ -11118,26 +11129,32 @@
 ## 1人あたりの分母の換算（常勤換算・FTE・延べ人数）と所定労働時間の違いで値が変わる例（full-time equivalent conversion denominator per employee comparison pitfalls）
 - 文脈：推定
 - 手順・やり方：
-  - 「Step2. 職員全員の「1ヶ月の合計勤務時間」を算出する」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「Step3. 計算式に当てはめて計算する」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「最後に、Step1とStep2で算出した数値を計算式に当てはめます」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「ここでは、具体的な事業所の例を使って、計算方法をシミュレーションしてみましょう」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「新型コロナウイルス感染症の流行をきっかけに、介護業界でもテレワークの活用が注目されています」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「なお、2024年度の改定では、生産性向上に先進的に取り組む特定施設入居者生活介護や地域密着型特定施設入居者生活介護において、一定の要件の下で人員配置基準の特例的な柔軟化が認められました」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「ここでは、その負担を軽減し、正確な管理を実現する方法を紹介します」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「最も効果的な方法が、」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「この計算方法により、常勤の従業者の必要数を算出できます」（https://osaka-kaigo.com/column/column-5120/）
-  - 「・ 「常勤換算方法」の計算に当たり、職員が育児・介護休業法による短時間勤務制度等を利用する場合、週30時間以上の勤務で常勤換算での計算上も１（常勤）と扱うことを認める」（https://osaka-kaigo.com/column/column-5120/）
-  - 「訪問介護・訪問看護の労務管理とは？効率化する方法も紹介」（https://osaka-kaigo.com/column/column-5120/）
-  - 「【2026年最新】常勤換算とは？計算方法を具体例付きでわかりやすく解説｜介護事業所の人員配置基準 | 介護のコミミ」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「【2026年最新】常勤換算とは？計算方法を具体例付きでわかりやすく解説｜介護事業所の人員配置基準」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「介護事業所の管理者やサービス提供責任者にとって、この計算方法を正しく理解し、適切に運用することは最も基本的かつ重要なスキルと言えるでしょう」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「常勤換算方法とは、非常勤の従業者について「事業所の従業者の勤務延時間数を当該事業所において常勤の従業者が勤務すべき時間数で除することにより、常勤の従業者の員数に換算する方法」である」（https://comimi.jp/archives/column/fte-kaigo）
+  - 「また、常勤換算方法の計算に当たり、職員が」（https://note.com/yuwa_office/n/ndd4f1677286a）
+  - 「の計算に当たり、職員が育児・介護休業法等による育児・介護等の短時間勤務制度を利用する場合に加えて、「治療と仕事の両立ガイドライン」に沿って事業者が設ける短時間勤務制度等を利用する場合にも、週30時間以上の勤務で「常勤」として扱うことを認めるとされ、あわせて「常勤換算方法」の計算に当たり、職員が「治療と仕事の両立ガイドライン」に沿って事業者が設ける短時間勤務制度等を利用する場合、週30時間以上の勤務で常勤換算での計算上も1（常勤）と扱うことを認めるという見直しが行われました(令和6年2月時点で公表されている資料に基づく内容です)」（https://note.com/yuwa_office/n/n6e51e9503644）
+  - 「常勤換算方法という計算式自体は難しくないのですが、」（https://note.com/yuwa_office/n/n2b5ac9c7e2be）
+  - 「常勤換算方法は、非常勤職員の勤務時間を積み上げて常勤1人分に換算する考え方ですが、これはあくまで」（https://note.com/yuwa_office/n/n2b5ac9c7e2be）
+  - 「「勤務表を見ると職員は揃っているはずなのに、実地指導で人員基準の不足を指摘された」「常勤換算の計算方法はわかっているつもりなのに、数値が合わない」——こうした経験を持つ介護施設の管理者・採用担当者は少なくありません」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「この記事では、よくある計算ミスのパターンと、自施設の基準充足状況を正しく確認する方法を具体的に解説します」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「常勤換算（フルタイム換算・FTE）とは、パートタイム職員の勤務時間を常勤職員の人数に置き換えて計算する方法です（」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「確認の手順：実施すべき5ステップ」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「ステップ3の結果がステップ4以上か確認する」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「特に地域密着型サービスは市区町村が指定権者となるため、詳しくは」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「「人員配置基準」とは？3：1のルールや常勤換算の計算方法を、具体例を交えて解説 - チャームPOINT（チャームポイント）｜介護で働くリアルを伝える情報メディア」（https://point.charmcc.jp/trivia/Fk9gX）
+  - 「「人員配置基準」とは？3：1のルールや常勤換算の計算方法を、具体例を交えて解説」（https://point.charmcc.jp/trivia/Fk9gX）
+  - 「介護職員及び看護職員の総数は、常勤換算方法で、入所者の数が三又はその端数を増すごとに一以上とすること」（https://point.charmcc.jp/trivia/Fk9gX）
+  - 「介護付き有料老人ホームは、介護スタッフが24時間常駐し、日常生活のサポートが受けられる入居型の介護施設です」（https://point.charmcc.jp/trivia/Fk9gX）
+  - 「また、新型ウィルスの感染拡大などの緊急事態時にも、厚生労働省から例外的に特別措置が発表されています」（https://point.charmcc.jp/trivia/Fk9gX）
 - 突き合わせ・推定：
+  - 「複数名いる場合は、非常勤全員の週勤務時間を合計してから割り算します」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
   - 「計算シートには、職種ごとの常勤換算数を自動集計する機能や、人員配置基準との照合機能が備わっているものもあります」（https://comimi.jp/archives/column/fte-kaigo）
   - 「認知・リード獲得に加え、事業開発の仮説検証や講演・勉強会など、」（https://comimi.jp/archives/column/fte-kaigo）
   - 「常勤換算では、対象業務や休暇の扱いをそろえたうえで、シフトの予定時間と勤怠実績を照合します」（https://shiftta.com/blog/jokin-kanzan-calculation/）
 - 一次情報の探し方：
+  - 「「勤務表を見ると職員は揃っているはずなのに、実地指導で人員基準の不足を指摘された」「常勤換算の計算方法はわかっているつもりなのに、数値が合わない」——こうした経験を持つ介護施設の管理者・採用担当者は少なくありません」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「ただし、休業者の代替として採用した職員の勤務時間は算入できます」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「求人票や施設パンフレットに「介護職員2.5:1」と書いてあるのを見て、「うちの施設や、他の求人にある『3:1』とは何が違うのか」「そもそも比率はどう出すのか」と気になった管理者・採用担当者は少なくありません」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「「人手不足を補うために介護助手を採用すれば、人員配置基準もクリアできるのでは」と考える施設は少なくありません」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「現場を経験して得た介護の楽しさを、採用担当として求職者...」（https://point.charmcc.jp/trivia/Fk9gX）
   - 「例えば、月64時間以上勤務できる非常勤看護職員を1名採用すれば、64÷160＝0.4人が加算され、合計2.7人となります」（https://comimi.jp/archives/column/fte-kaigo）
   - 「月112時間以上勤務できる非常勤看護職員を1名採用すれば、112÷160＝0.7人が加算され、合計3.0人となり、ようやく基準を満たすことができます」（https://comimi.jp/archives/column/fte-kaigo）
   - 「具体的には、産休・育休に入った常勤職員の代わりに、複数のパート職員を採用し、その合計勤務時間が常勤1人分以上になるように配置すれば、人員配置基準を満たすことができます」（https://comimi.jp/archives/column/fte-kaigo）
@@ -11148,28 +11165,31 @@
   - 「また、採用活動を継続して新たに人員を確保できた際の報告が必要かどうかについても、あらかじめ確認しておきましょう」（https://zest.jp/column/personnel-standards）
   - 「基準を下回らないよう、日ごろから看護職員の採用や定着に取り組んでおくことも大切です」（https://zest.jp/column/personnel-standards）
   - 「採用や定着に向けた取り組みの全体像は、以下の記事で解説しています」（https://zest.jp/column/personnel-standards）
-  - 「希望に合った求人”だけ”を厳選してお届け！」（https://www.co-medical.com/knowledge/article543/）
-  - 「主にクリニックを中心に医療介護向け求人メディア「コメディカルドットコム」の採用課題のサポートを行う」（https://www.co-medical.com/knowledge/article543/）
-  - 「https://www.mhlw.go.jp/content/12401000/001204019.pdf」（https://note.com/yuwa_office/n/n2b5ac9c7e2be）
-  - 「https://www.mhlw.go.jp/bunya/shougaihoken/service/dl/qa08.pdf」（https://note.com/yuwa_office/n/n2b5ac9c7e2be）
-  - 「希望に合った求人”だけ”を厳選してお届け！」（https://www.co-medical.com/knowledge/article704/）
 - 失敗・落とし穴：
+  - 「人員配置基準の計算でよくある間違いとその対処法 | 介護施設の運営ガイド」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「人員配置基準の計算ミスは、①常勤換算（FTE）の計算式の誤りと②誰を人数に算入してよいかの誤解の2つにほぼ集約されます」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「人員配置基準の計算は、一見シンプルに見えて見落としやすい落とし穴がいくつもあります」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「結論：最も多い間違いは「常勤換算の誤り」と「算入対象の誤解」」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「「月160時間勤務だから週40時間換算」という考え方は誤りで、実際の週当たりの所定労働時間を用います」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「長期の休業者が重なる時期は特に注意が必要です」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「「最低配置基準」と「加算要件の基準」は別物であり、混同しないよう注意する」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「人員配置基準の考え方や注意点に触れながら、ルールを遵守したうえで、質の高い介護サービスを実現するチャームケアの取り組みをご紹介します」（https://point.charmcc.jp/trivia/Fk9gX）
+  - 「常勤換算は、実際に介護の仕事に携わっている時間が計算の基準になる点に注意が必要です」（https://point.charmcc.jp/trivia/Fk9gX）
+  - 「介護施設や介護サービスを提供する事業所において、人員配置を考える際、注意すべき点を確認します」（https://point.charmcc.jp/trivia/Fk9gX）
   - 「有休・産休・兼務など、間違いやすいケースの扱い」（https://comimi.jp/archives/column/fte-kaigo）
   - 「この点を誤解すると、計算結果が大きく変わってしまうため、注意が必要です」（https://comimi.jp/archives/column/fte-kaigo）
   - 「労働基準法で定められた法定労働時間（週40時間）とは異なる場合がありますので注意してください」（https://comimi.jp/archives/column/fte-kaigo）
   - 「ここで注意したいのは、Gさんのように看護職員と介護職員を兼務している場合の扱いです」（https://comimi.jp/archives/column/fte-kaigo）
   - 「ここでは、特に間違いやすいポイントを解説します」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「同様に、訪問介護事業所でヘルパーが移動に費やした時間についても注意が必要です」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「ここでは、主要なサービスの人員配置基準と、常勤換算における特有の注意点を解説します」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「なお、この基準はサービス提供時間帯を通じて満たす必要があるため、利用者の送迎時間帯や入浴介助の時間帯など、業務量が集中する時間帯には特に注意が必要です」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「一度指定を取り消されると、その後5年間は再指定を受けることができないため、事業所にとっては致命的なダメージとなります」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「今回は、介護事業所の運営に不可欠な「常勤換算」について、基本的な計算方法から、サービス別の注意点、運営指導対策、効率化の方法までを網羅的に解説しました」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「有休・産休・兼務・残業など、間違いやすいケースのルールを正確に理解することが重要」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「【2025年義務化】介護BCP研修は何から始める？効率的な進め方と失敗しない方法」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「常勤換算とは？人員配置基準などの確認に必要な指標の計算方法や注意事項をわかりやすく解説 | 経営者から担当者にまで役立つバックオフィス基礎知識 | クラウド会計ソフト freee」（https://www.freee.co.jp/kb/kb-payroll/conversion-full-time/）
-  - 「常勤換算とは？人員配置基準などの確認に必要な指標の計算方法や注意事項をわかりやすく解説」（https://www.freee.co.jp/kb/kb-payroll/conversion-full-time/）
-  - 「常勤換算する際の3つの注意点もまとめているので、参考にしてください」（https://www.freee.co.jp/kb/kb-payroll/conversion-full-time/）
 - 実例：
+  - 「という言葉を雇用形態(正社員かどうか)だと思い込んでしまうケースです」（https://note.com/yuwa_office/n/n6e51e9503644）
+  - 「「兼務したときにどこまでカウントしてよいのか」という前提部分でつまずくケースが少なくありません」（https://note.com/yuwa_office/n/n2b5ac9c7e2be）
+  - 「「どちらも切り捨て」や「どちらも四捨五入」としてしまうと、実態とは異なる結果になります」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「ステップ3の結果がステップ4以上か確認する」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「例えば週30時間が3名なら「（30×3）÷ 40 ＝ 2.25人」となります」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
+  - 「違反した場合、罰則を受けるケースも」（https://point.charmcc.jp/trivia/Fk9gX）
+  - 「関連法の改正が行われる場合は、経過期間が設けられ一時的に人員配置基準が緩和されるケースがあります」（https://point.charmcc.jp/trivia/Fk9gX）
+  - 「今回の記事では、チャームケアで行っている取り組み事例を5つご紹介します」（https://point.charmcc.jp/trivia/Fk9gX）
   - 「常勤換算でよくある計算ミスと運営指導での指摘事例」（https://comimi.jp/archives/column/fte-kaigo）
   - 「有休・産休・兼務など、間違いやすいケースの扱い」（https://comimi.jp/archives/column/fte-kaigo）
   - 「例えば、常勤職員が1人、常勤職員の半分の時間だけ働く非常勤職員が2人いる事業所の場合、直感的には3人の職員がいるように見えます」（https://comimi.jp/archives/column/fte-kaigo）
@@ -11177,14 +11197,6 @@
   - 「例えば、就業規則で「週40時間」が常勤の勤務時間と定められている事業所の場合、」（https://comimi.jp/archives/column/fte-kaigo）
   - 「この点を誤解すると、計算結果が大きく変わってしまうため、注意が必要です」（https://comimi.jp/archives/column/fte-kaigo）
   - 「例えば、就業規則で「週35時間」と定めている事業所であれば、月の常勤勤務時間は35時間×4週＝140時間となります」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「この基準時間が異なれば、同じ勤務時間の非常勤職員でも常勤換算の結果が変わってきます」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「計算結果に小数点以下の端数が出た場合、」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「例えば、計算結果が「3.75人」となった場合、常勤換算人数は「3.7人」として扱います」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「人員配置基準ギリギリの事業所では、この端数処理によって基準を下回ってしまうケースもあるため、常に余裕を持った人員配置を心がけることが大切です」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「なお、常勤換算の計算結果は、職種ごとに算出します」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「例えば、「介護職員」「看護職員」「生活相談員」など、人員配置基準で定められた職種ごとに別々に計算し、それぞれの基準を満たしているかを確認します」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「例えば、月64時間以上勤務できる非常勤看護職員を1名採用すれば、64÷160＝0.4人が加算され、合計2.7人となります」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「このように、施設サービスでは必要な人員数が多いため、常勤換算の計算結果が基準をわずかに下回るだけでも大きな問題となります」（https://comimi.jp/archives/column/fte-kaigo）
 
 ## 競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ（analysis of competing hypotheses limitations hypothesis mapping empirical evidence）
 - 文脈：突き合わせ
@@ -15036,6 +15048,13 @@
 ## 悪いデータの型と直し方の一覧（Quartz の bad-data-guide の GitHub 版・ProPublica の Guide to bulletproofing your data・既定の日付・先頭のゼロ・合計の不一致・4-108）（Quartz bad data guide github ProPublica bulletproofing data guide checklist）
 - 文脈：検証
 - 手順・やり方：
+  - 「Check your methodology (if necessary) against other similar research.」（https://github.com/propublica/guides/blob/master/data-bulletproofing.md）
+  - 「Get the questionnaire and the methodology. If they won’t give it to you, that’s a red flag.」（https://github.com/propublica/guides/blob/master/data-bulletproofing.md）
+  - 「Beware of nonscientific methods: Web surveys, man on the street or other self-selection.」（https://github.com/propublica/guides/blob/master/data-bulletproofing.md）
+  - 「Find the Right Methodology」（https://github.com/propublica/guides/blob/master/data-bulletproofing.md）
+  - 「Finding an existing data model - There are some accepted methodologies for dealing with certain types of data.」（https://github.com/propublica/guides/blob/master/data-bulletproofing.md）
+  - 「Find an expert to bounce your methodology off during the process.」（https://github.com/propublica/guides/blob/master/data-bulletproofing.md）
+  - 「How to Lie with Statistics by Darrell Huff. W. W. Norton & Company, New York. 1954 (renewed 1984)」（https://github.com/propublica/guides/blob/master/data-bulletproofing.md）
   - 「GitHub - Quartz/bad-data-guide: An exhaustive reference to problems seen in real-world data along with suggestions on how to resolve them. · GitHub」（https://github.com/Quartz/bad-data-guide）
   - 「An exhaustive reference to problems seen in real-world data along with suggestions on how to resolve them.」（https://github.com/Quartz/bad-data-guide）
   - 「Worse than a missing value is when an arbitrary value is used instead. This can be the result of a human not thinking through the implications or it can happen as the result of automated processes that simply don't know how to handle null values. In any case, if you see zeros in a series of numbers you should ask yourself if those values are really the number」（https://github.com/Quartz/bad-data-guide）
@@ -15044,7 +15063,6 @@
   - 「Your editor and expert sources will be able to check your work and follow all the steps you took to get to your results.」（https://miguelpaz.github.io/checklist-to-work-with-data.html）
   - 「☑ When you access or request data, always get the methodology」（https://miguelpaz.github.io/checklist-to-work-with-data.html）
   - 「Get the methodology. If they won’t give it to you, that’s a red flag.」（https://miguelpaz.github.io/checklist-to-work-with-data.html）
-  - 「Beware of nonscientific methods: Web surveys, man on the street or other self-selection.」（https://miguelpaz.github.io/checklist-to-work-with-data.html）
 - 突き合わせ・推定：
   - 「). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is」（https://github.com/Quartz/bad-data-guide）
   - 「Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory's emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it's important to be transparent about estimates. They are often wrong.」（https://github.com/Quartz/bad-data-guide）
@@ -15063,6 +15081,9 @@
   - 「If something looks weird or too good to be true, there is a chance there is a mistake. Talk with experts.」（https://miguelpaz.github.io/checklist-to-work-with-data.html）
   - 「Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. Watch out for data where this has happened before it was given to you.」（https://miguelpaz.github.io/checklist-to-work-with-data.html）
 - 実例：
+  - 「Consistency-check all fields. Are all city names spelled the same way? How about other important fields? Check by running a GROUP BY and sorting alphabetically by every important field. Check it for spelling inconsistencies. For example, if you’re analyzing a database of highway accidents, GROUP BY and sort ascending on the road name to check for inconsistencies.」（https://github.com/propublica/guides/blob/master/data-bulletproofing.md）
+  - 「Other basic checks: make sure all states/cities/counties are included. Check the range of fields. (For example, check for DOBs that would make people too old or too young.)」（https://github.com/propublica/guides/blob/master/data-bulletproofing.md）
+  - 「Maintain a consistent universe of cases. If you have to filter or redefine your universe, be able to explain why you isolated certain records or cases.」（https://github.com/propublica/guides/blob/master/data-bulletproofing.md）
   - 「Worse than a missing value is when an arbitrary value is used instead. This can be the result of a human not thinking through the implications or it can happen as the result of automated processes that simply don't know how to handle null values. In any case, if you see zeros in a series of numbers you should ask yourself if those values are really the number」（https://github.com/Quartz/bad-data-guide）
   - 「may be represented in another way. For example a false」（https://github.com/Quartz/bad-data-guide）
   - 「can help streamline the spelling correction process by suggesting close matches between inconsistent values within a column (for example, matching」（https://github.com/Quartz/bad-data-guide）
@@ -15075,9 +15096,6 @@
   - 「? There is no one definitive answer. In general, if you're going to compute aggregates on columns that are missing data, you can safely do so by filtering out the missing rows first, but be careful not to compare aggregates from two different columns where different rows were missing values! In some cases the missing values might also be legitimately interpreted as」（https://github.com/Quartz/bad-data-guide）
   - 「). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is」（https://github.com/Quartz/bad-data-guide）
   - 「, where 2004 = 100). In either of these cases, 2004 may or may not be an appropriate year for comparison. It could have been an unusually high crime year.」（https://github.com/Quartz/bad-data-guide）
-  - 「seconds. This is a major red flag that something has gone wrong in the production of the data. In this particular case an error in the code I wrote caused some failures to continue counting while all other messages were being sent and received.」（https://github.com/Quartz/bad-data-guide）
-  - 「For example, the United Nations」（https://github.com/Quartz/bad-data-guide）
-  - 「P-hacking is intentionally altering the data, changing the statistical analysis, or selectively reporting results in order to have statistically significant findings. Examples of this include: stop collecting data once you have a significant result, remove observations to get a significant result, or perform many analyses and only report the few that are significant. There has been some」（https://github.com/Quartz/bad-data-guide）
 
 ## 構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説）（structured analytic techniques business research key assumptions check quality of information check devil's advocacy practitioner）
 - 文脈：検証
@@ -16846,11 +16864,11 @@
 
 ## 会社の実在の確かめ方（偽の会社・ペーパーカンパニーを登記・住所・電話・登録簿で見抜く調査報道の手順・自称と登記の食い違い・4-125）（verify company exists ghost firm shell company investigative journalism registry address checks）
 - 文脈：会社の確かめ
-- 手順・やり方：記載なし（読んだ21頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ21頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ21頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ21頁・検索12回）
-- 実例：記載なし（読んだ21頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 統計の手法変更と連続性の報じ方（統計所得・毎月勤労統計の段差を整理した記事・新旧の併記と参考値・4-125）（statistics method change continuity reporting reference values Japan wage statistics）
 - 文脈：統計の読み方

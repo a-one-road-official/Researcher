@@ -1,0 +1,376 @@
+{
+ "name": "龍捷工業股份有限公司",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon Composite/CFRP｜未接触",
+ "researched_at": "2026-12-02T01:18:14.691951+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "MAJORIN INDUSTRIAL CORPORATION",
+    "url": "https://factory.codecity.com.tw/f/86660162",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "龍捷工業股份有限公司龍捷工業股份有限公司｜公司簡介－104人力銀行龍捷工業股份有限公司 | CENS.comMAJORIN INDUSTRIAL CORPORATION龍捷工業股份有限公司 - 苗栗縣竹南鎮其他製造業廠商｜找工廠龍捷工業股份有限公司 - alltwcompany.comDAIICHI JITSUGYO CO., LTD. — 統編 92857023 苗栗縣竹南鎮大埔里15鄰仁愛路1201號 負責人 富達零售股份有限公司竹南仁愛分公司 統編 51319330 苗栗縣竹南鎮大埔里15鄰仁愛路1221巷1號1樓 負責人 邱光隆 公司簡介 龍台工業成立於 1974 年，以生產各類網拍、羽拍等複合產品為主要業務，並供應歐美主要商。 現已更名為龍捷工業股份有限公司。 至今不但已具有 25 年的營運歷史，而且在台灣該產業當中我們更是極具規模之球拍製造供應商。 公司介紹及聯絡資訊 中經社廣",
+    "url": "https://www.findcompany.com.tw/龍捷工業股份有限公司",
+    "pass": 3
+   },
+   {
+    "quote": "龍捷工業股份有限公司｜公司簡介－104人力銀行 — 公司簡介 龍台工業成立於 1974 年，以生產各類網拍、羽拍等複合產品為主要業務，並供應歐美主要商。 現已更名為龍捷工業股份有限公司。 至今不但已具有 25 年的營運歷史，而且在台灣該產業當中我們更是極具規模之球拍製造供應商。",
+    "url": "https://www.104.com.tw/company/13t780y8",
+    "pass": 3
+   },
+   {
+    "quote": "龍捷工業股份有限公司 | CENS.com — 公司介紹及聯絡資訊 中經社廣告頁 立即詢問 中經社全球通 多國語言型錄 產品 RSS 快訊 分享此頁 公司簡介及相關資訊 龍捷工業股份有限公司致力於Frame, Rim等產品及服務。",
+    "url": "https://www.cens.com/cens/html/zh/supplier/supplier_home_11518.html",
+    "pass": 3
+   },
+   {
+    "quote": "龍捷工業股份有限公司 - 苗栗縣竹南鎮其他製造業廠商｜找工廠 — 龍捷工業股份有限公司（統編 86660162）位於苗栗縣竹南鎮大埔里十五鄰仁愛路一二八三號。 工廠登記、產業類別、主要產品、經營年資與出進口資格，整理自經濟部與國際貿易署公開資料。",
+    "url": "https://factory.codecity.com.tw/f/86660162",
+    "pass": 3
+   },
+   {
+    "quote": "龍捷工業股份有限公司 - alltwcompany.com — 龍捷工業股份有限公司位於苗栗縣竹南鎮，營業登記地址:苗栗縣竹南鎮大埔里一五鄰仁愛路1283號，龍捷工業股份有限公司的統一編號:86660162，營業稅籍分類屬於自行車製造，龍捷工業股份有限公司的負責人是蔡明仁，資本額:20,000,000元，商業司營業登記狀態 ...",
+    "url": "https://alltwcompany.com/nd-C-86660162-龍捷工業股份有限公司.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.findcompany.com.tw/%E9%BE%8D%E6%8D%B7%E5%B7%A5%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.104.com.tw/company/13t780y8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cens.com/cens/html/zh/supplier/supplier_home_11518.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://factory.codecity.com.tw/f/86660162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pressbooks.ulib.csuohio.edu/applyingleansixsigmaoe/chapter/chapter-14-case-studies-and-success-stories-of-lean-six-sigma/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.infor.com/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Lego_Group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/DJI",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://corpdigest.com/company/lego",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corpdigest.com/company/xiaomi",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "龍捷工業股份有限公司",
+   "results": [
+    "https://www.findcompany.com.tw/龍捷工業股份有限公司",
+    "https://www.104.com.tw/company/13t780y8",
+    "https://www.cens.com/cens/html/zh/supplier/supplier_home_11518.html",
+    "https://www.twincn.com/86660162",
+    "https://factory.codecity.com.tw/f/86660162",
+    "https://www.findcompany.com.tw/en/龍捷工業股份有限公司",
+    "http://www.dragonjet.com.tw/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社龍捷工業股份有限公司",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "龍捷工業股份有限公司 株式会社",
+   "results": [
+    "https://www.findcompany.com.tw/龍捷工業股份有限公司",
+    "https://www.104.com.tw/company/13t780y8",
+    "https://www.cens.com/cens/html/zh/supplier/supplier_home_11518.html",
+    "https://www.twincn.com/86660162",
+    "https://factory.codecity.com.tw/f/86660162",
+    "https://mygov.tw/company/86660162",
+    "http://www.dragonjet.com.tw/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "龍捷工業股份有限公司 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "龍捷工業股份有限公司 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://gcis.nat.gov.tw/mainNew/classNAction.do?method=list&pkGcisClassN=10",
+    "https://fbfh.trade.gov.tw/fb/web/queryENamef.do",
+    "https://www.twincn.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "龍捷工業股份有限公司 Japan",
+   "results": [
+    "https://www.findcompany.com.tw/龍捷工業股份有限公司",
+    "https://www.104.com.tw/company/13t780y8",
+    "https://www.cens.com/cens/html/zh/supplier/supplier_home_11518.html",
+    "https://factory.codecity.com.tw/f/86660162",
+    "https://alltwcompany.com/nd-C-86660162-龍捷工業股份有限公司.html",
+    "https://www.findcompany.com.tw/en/龍捷工業股份有限公司",
+    "https://www.djk.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "龍捷工業股份有限公司 manufacturing customer case study",
+   "results": [
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://pressbooks.ulib.csuohio.edu/applyingleansixsigmaoe/chapter/chapter-14-case-studies-and-success-stories-of-lean-six-sigma/",
+    "https://www.infor.com/customer-stories",
+    "https://www.microsoft.com/en-us/customers/",
+    "https://www.kingdee.com/global/2026/09/23/5-successful-erp-implementation-case-studies/",
+    "https://www.researchgate.net/publication/327963681_Adoption_of_Lean_Manufacturing_for_Improving_Productivity_A_Review_of_Case_studies",
+    "https://azure.microsoft.com/en-us/resources/customer-stories/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "龍捷工業股份有限公司 white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://partners.adobe.com/digitalexperience/",
+    "https://www.salesforce.com/partners/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "龍捷工業股份有限公司 founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/The_Lego_Group",
+    "https://en.wikipedia.org/wiki/DJI",
+    "https://corpdigest.com/company/lego",
+    "https://corpdigest.com/company/xiaomi",
+    "https://getlatka.com/companies/laurel",
+    "https://www.sec.gov/edgar/search/",
+    "https://www.irs.gov/forms-pubs/about-form-w-9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 龍捷工業股份有限公司",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/seigo77",
+    "https://note.com/diparururun",
+    "https://note.com/light_coot554",
+    "https://note.com/bigdreamnet/n/nd043b2d09a7b",
+    "https://tales.note.com/",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 龍捷工業股份有限公司",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 龍捷工業股份有限公司",
+   "results": [
+    "https://tw.linkedin.com/in/玉卿-吳-383593110",
+    "https://www.linkedin.com/company/lgchem",
+    "https://cn.linkedin.com/in/永龍-陳-5083ab108",
+    "https://jp.linkedin.com/in/龍聖-瀧谷-82863a27a",
+    "https://www.linkedin.com/company/龍巖股份有限公司",
+    "https://tw.linkedin.com/company/嘉捷科技企業",
+    "https://ca.linkedin.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 龍捷工業股份有限公司",
+   "results": [
+    "https://www.facebook.com/GrandVic/",
+    "https://www.facebook.com/people/賀捷工業股份有限公司/100065127994249/",
+    "https://www.facebook.com/61559001235213/",
+    "https://business.facebook.com/groups/594159250606113/",
+    "https://www.facebook.com/p/賀捷工業股份有限公司-100065127994249/",
+    "https://www.facebook.com/people/龍鋒工業股份有限公司/61559627797206/",
+    "https://www.facebook.com/p/龍易工業股份有限公司-100071220045556/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "龍捷工業股份有限公司 note 社長",
+   "results": [
+    "https://www.twincn.com/86660162",
+    "https://opengovtw.com/ban/86660162",
+    "https://www.findcompany.com.tw/龍捷工業股份有限公司",
+    "https://inc.com.tw/c/86660162",
+    "https://www.taiwansee.com/company/86660162",
+    "https://data.zhupiter.com/oddt/18143886/蔡明仁/",
+    "https://www.findcompany.com.tw/index.php/en/龍捷工業股份有限公司"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "龍捷工業股份有限公司 X 投稿",
+   "results": [
+    "https://www.104.com.tw/company/13t780y8",
+    "https://www.cens.com/cens/html/zh/supplier/supplier_home_11518.html",
+    "https://www.findcompany.com.tw/龍捷工業股份有限公司",
+    "https://factory.codecity.com.tw/f/86660162",
+    "https://data.zhupiter.com/search/86660162/od886/",
+    "http://www.dragonjet.com.tw/",
+    "https://www.ejee.com.tw/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）"
+ }
+}

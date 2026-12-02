@@ -9,150 +9,8 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-11-11T03:01:11.433853+00:00",
+ "researched_at": "2026-12-02T00:58:10.552063+00:00",
  "evidence": {
-  "失敗・落とし穴": [
-   {
-    "quote": "You cannot possibly review every dataset you encounter for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "is one very common mistake.) If you find those, you can be pretty sure the data were compiled or edited by hand and that is always a reason to be skeptical of it. Data that have been edited by hand are the most likely to have mistakes. This doesn't mean you shouldn't use them but you may need to manually correct those mistakes or otherwise account for them in your reporting.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "This problem tends to crop up in subjects where people have a strong confirmation bias. (\"Just as I thought, crime is up!\") Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "You can not possibly review every dataset you encounter with for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.",
-    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "is one very common mistake.) If you find those, you can be pretty sure the data was compiled or edited by hand and that is always a reason to be skeptical of it. Data that has been edited by hand is the most likely to have mistakes. This doesn’t mean you shouldn’t use it but you may need to manually correct those mistakes or otherwise account for them in your reporting.",
-    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.",
-    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "This problem tends to crop up in subjects where people have a strong confirmation bias. (“Just as I thought, crime is up!”) Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,",
-    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "You cannot possibly review every dataset you encounter for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "is one very common mistake.) If you find those, you can be pretty sure the data were compiled or edited by hand and that is always a reason to be skeptical of it. Data that have been edited by hand are the most likely to have mistakes. This doesn’t mean you shouldn’t use them but you may need to manually correct those mistakes or otherwise account for them in your reporting.",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "This problem tends to crop up in subjects where people have a strong confirmation bias. (“Just as I thought, crime is up!”) Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "<li><a href=\"https://github.com/Quartz/bad-data-guide#sample-is-biased\">Sample is biased</a></li>",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "jury strikes, one of the leading experts on bias in jury selection reviewed all of the reporting teams’ findings.",
-    "url": "https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory's emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it's important to be transparent about estimates. They are often wrong.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Beware any data that purport to represent something that you could not possibly know. It's not data. It's somebody's estimate and it's probably wrong. Then again...it could be a story, so ask an expert to check it out.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is",
-    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory’s emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it’s important to be transparent about estimates. They are often wrong.",
-    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Beware any data that purports to represent something that you could not possibly know. It’s not data. It’s somebody’s estimate and it’s probably wrong. Then again… it could be a story, so ask an expert to check it out.",
-    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory’s emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it’s important to be transparent about estimates. They are often wrong.",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Beware any data that purport to represent something that you could not possibly know. It’s not data. It’s somebody’s estimate and it’s probably wrong. Then again… it could be a story, so ask an expert to check it out.",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "手順・やり方": [
    {
     "quote": "WEBINAR: How to Edit Data Stories in the Age of AI?",
@@ -376,6 +234,148 @@
    },
    {
     "quote": "<li><a href=\"https://github.com/Quartz/bad-data-guide#data-are-in-a-pdf\">Data are in a PDF</a></li>",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "You cannot possibly review every dataset you encounter for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "is one very common mistake.) If you find those, you can be pretty sure the data were compiled or edited by hand and that is always a reason to be skeptical of it. Data that have been edited by hand are the most likely to have mistakes. This doesn't mean you shouldn't use them but you may need to manually correct those mistakes or otherwise account for them in your reporting.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "This problem tends to crop up in subjects where people have a strong confirmation bias. (\"Just as I thought, crime is up!\") Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "You can not possibly review every dataset you encounter with for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.",
+    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "is one very common mistake.) If you find those, you can be pretty sure the data was compiled or edited by hand and that is always a reason to be skeptical of it. Data that has been edited by hand is the most likely to have mistakes. This doesn’t mean you shouldn’t use it but you may need to manually correct those mistakes or otherwise account for them in your reporting.",
+    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.",
+    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "This problem tends to crop up in subjects where people have a strong confirmation bias. (“Just as I thought, crime is up!”) Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,",
+    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "You cannot possibly review every dataset you encounter for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "is one very common mistake.) If you find those, you can be pretty sure the data were compiled or edited by hand and that is always a reason to be skeptical of it. Data that have been edited by hand are the most likely to have mistakes. This doesn’t mean you shouldn’t use them but you may need to manually correct those mistakes or otherwise account for them in your reporting.",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "This problem tends to crop up in subjects where people have a strong confirmation bias. (“Just as I thought, crime is up!”) Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "<li><a href=\"https://github.com/Quartz/bad-data-guide#sample-is-biased\">Sample is biased</a></li>",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "jury strikes, one of the leading experts on bias in jury selection reviewed all of the reporting teams’ findings.",
+    "url": "https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory's emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it's important to be transparent about estimates. They are often wrong.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Beware any data that purport to represent something that you could not possibly know. It's not data. It's somebody's estimate and it's probably wrong. Then again...it could be a story, so ask an expert to check it out.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is",
+    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory’s emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it’s important to be transparent about estimates. They are often wrong.",
+    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Beware any data that purports to represent something that you could not possibly know. It’s not data. It’s somebody’s estimate and it’s probably wrong. Then again… it could be a story, so ask an expert to check it out.",
+    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory’s emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it’s important to be transparent about estimates. They are often wrong.",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Beware any data that purport to represent something that you could not possibly know. It’s not data. It’s somebody’s estimate and it’s probably wrong. Then again… it could be a story, so ask an expert to check it out.",
     "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -700,122 +700,112 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/relmea/n/n2806c9df136d",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://note.com/shiodome_098/n/n8089d2fb4f47",
+    "url": "https://note.com/report_check_lab",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ajiris/n/ndc54e2d62b99",
+    "url": "https://note.com/ai_kotsukotsu/n/nb0b985e4efc6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kazukio/n/n52d5abe57ef2",
+    "url": "https://note.com/report_check_lab/n/n710cbd0ecc36",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/pr_analytics_lab/n/nd2c23aeecfea",
+    "url": "https://note.com/barumskit/n/n1100704d8255",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kazukio/n/nedb9fb057839",
+    "url": "https://note.com/taiki_kaizen_ai/n/naa7d6036d9c4",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/t_note_memo/n/n5f463357da7f",
+    "url": "https://note.com/ai_company30/n/n36c20b984d9e",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://vdata.nikkei.com/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://note.com/jyaga0716/m/m0f42ee5c96fb",
+    "url": "https://www.saycom.jp/product/see-note",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/fuku_create/n/n9a02fba670f5",
+    "url": "https://kodachi.jp/column/claude-data-anomaly-check/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://tbs-mri.com/all?gs=f26ca42e3a8dac13bd6e75c815c1eba3",
+    "url": "https://sns-unyo-note.jp/tools/data-suji-toukou-misekata/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.jp/n/n7917dc1cdfe9?gs=e738ddfefb5d7eb9d3feb00d2422135e",
+    "url": "https://debono.co.jp/media/ai-usecase/rd-report-number-consistency-check/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://machikoba-kaizen.com/daily-inspection-sheet/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://i-reporter.jp/column/15903/",
+    "url": "https://www.trash-b.tech/tenken-hyo-tsukurikata-2026/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.jbec.or.jp/c/wp-content/uploads/2025/01/%E9%81%93%E8%B7%AF%E6%A9%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9-%E6%93%8D%E4%BD%9C%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB77%E6%9D%A1%E8%AA%BF%E6%9F%BB_%E7%82%B9%E6%A4%9C%E7%B5%90%E6%9E%9C%E3%81%AE%E8%BF%BD%E5%8A%A0%E3%83%BB%E7%B7%A8%E9%9B%86.pdf",
+    "url": "https://note.com/shinshujihen6/n/n4981fe62ca8e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maebashi-data.com/method/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japankaikei.com/blog/report-template.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenkenban.com/column/tenkenhyou-tsukurikata/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://numtr.jp/team-report-numbers-system-fix/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/000644846.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://nipo-plus-doc.sndbox.jp/lp/checksheet/",
+    "url": "https://data.journalism.columbia.edu/content/quartz-guide-bad-data",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://setsubi-takumi.com/blog/inspection-sheet/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://sai31.co.jp/blog/genai-fact-check",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.bil.jp/blog/details/149",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kaminashi.jp/media/electronic-maintenance-log",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.hcs.co.jp/casestudy/223-maintenance-streamlining-paperless-case/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mlit.go.jp/common/001067486.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://business.nikkei.com/atcl/seminar/19/00067/122300019/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kazukio/n/n2a704557e23c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://logixcel.co.jp/art-20261107000151-8140/",
+    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
     "status": "ok",
     "method": "http"
    },
@@ -825,27 +815,7 @@
     "method": "http"
    },
    {
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.bls.gov/cpi/factsheets/calculating-percent-changes.htm",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors",
+    "url": "https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur",
     "status": "ok",
     "method": "http"
    }
@@ -855,254 +825,198 @@
   {
    "query": "データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め） site:note.com",
    "results": [
-    "https://note.com/relmea/n/n2806c9df136d",
-    "https://note.com/shiodome_098/n/n8089d2fb4f47",
-    "https://note.com/ajiris/n/ndc54e2d62b99",
-    "https://note.com/kazukio/n/n52d5abe57ef2",
-    "https://note.com/pr_analytics_lab/n/nd2c23aeecfea",
-    "https://note.com/kazukio/n/nedb9fb057839",
-    "https://note.com/asahi_ictrad/n/n47f391a81015",
-    "https://note.com/kazukio/n/n2fccd4795353",
-    "https://note.com/yomi_tokyo_saiyo/n/nc665acccdcd7",
-    "https://note.com/kazukio/n/n813f3f0e673b"
+    "https://note.com/report_check_lab",
+    "https://note.com/ai_kotsukotsu/n/nb0b985e4efc6",
+    "https://note.com/report_check_lab/n/n710cbd0ecc36",
+    "https://note.com/barumskit/n/n1100704d8255",
+    "https://note.com/taiki_kaizen_ai/n/naa7d6036d9c4",
+    "https://note.com/ai_company30/n/n36c20b984d9e",
+    "https://note.com/report_check_lab/n/n778340086601"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め） note",
    "results": [
-    "https://note.com/t_note_memo/n/n5f463357da7f",
-    "https://note.com/shiodome_098/n/n8089d2fb4f47",
-    "https://note.com/relmea/n/n2806c9df136d",
-    "https://vdata.nikkei.com/",
-    "https://note.com/jyaga0716/m/m0f42ee5c96fb",
-    "https://note.com/fuku_create/n/n9a02fba670f5",
-    "https://tbs-mri.com/all",
-    "https://note.jp/n/n7917dc1cdfe9",
-    "https://www.help-note.com/hc/ja/articles/40855099018777-%E3%82%A2%E3%83%8A%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9-%CE%B2-%E8%A8%98%E4%BA%8B%E3%82%92%E5%88%86%E6%9E%90%E3%81%99%E3%82%8B",
-    "https://www.saycom.jp/product/see-note"
+    "https://www.saycom.jp/product/see-note",
+    "https://note.com/report_check_lab",
+    "https://note.com/barumskit/n/n1100704d8255",
+    "https://kodachi.jp/column/claude-data-anomaly-check/",
+    "https://sns-unyo-note.jp/tools/data-suji-toukou-misekata/",
+    "https://debono.co.jp/media/ai-usecase/rd-report-number-consistency-check/",
+    "https://machikoba-kaizen.com/daily-inspection-sheet/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め） やり方",
    "results": [
-    "https://i-reporter.jp/column/15903/",
-    "https://www.jbec.or.jp/c/wp-content/uploads/2025/01/%E9%81%93%E8%B7%AF%E6%A9%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9-%E6%93%8D%E4%BD%9C%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB77%E6%9D%A1%E8%AA%BF%E6%9F%BB_%E7%82%B9%E6%A4%9C%E7%B5%90%E6%9E%9C%E3%81%AE%E8%BF%BD%E5%8A%A0%E3%83%BB%E7%B7%A8%E9%9B%86.pdf",
-    "https://nipo-plus-doc.sndbox.jp/lp/checksheet/",
-    "https://setsubi-takumi.com/blog/inspection-sheet/",
-    "https://sai31.co.jp/blog/genai-fact-check",
-    "https://www.bil.jp/blog/details/149",
-    "https://www.stat.go.jp/naruhodo/12_ppdac/data.html",
-    "https://kaminashi.jp/media/equipment-inspection-checklist",
-    "https://www.hcs.co.jp/casestudy/223-maintenance-streamlining-paperless-case/",
-    "https://career-survival.com/columns/daily-inspection-checklist/"
+    "https://kodachi.jp/column/claude-data-anomaly-check/",
+    "https://www.trash-b.tech/tenken-hyo-tsukurikata-2026/",
+    "https://note.com/shinshujihen6/n/n4981fe62ca8e",
+    "https://maebashi-data.com/method/",
+    "https://japankaikei.com/blog/report-template.html",
+    "https://tenkenban.com/column/tenkenhyou-tsukurikata/",
+    "https://note.com/taiki_kaizen_ai/n/naa7d6036d9c4"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め） 事例",
    "results": [
-    "https://i-reporter.jp/column/15903/",
-    "https://kaminashi.jp/media/electronic-maintenance-log",
-    "https://www.hcs.co.jp/casestudy/223-maintenance-streamlining-paperless-case/",
-    "https://www.mlit.go.jp/common/001067486.pdf",
-    "https://business.nikkei.com/atcl/seminar/19/00067/122300019/",
-    "https://note.com/kazukio/n/n2a704557e23c",
-    "https://www.bil.jp/blog/details/149",
-    "https://logixcel.co.jp/art-20261107000151-8140/",
-    "https://hirosta.com/articles/personal-data-breach-weekly-check/",
-    "https://note.com/report_check_lab/n/n710cbd0ecc36"
+    "https://numtr.jp/team-report-numbers-system-fix/",
+    "https://note.com/barumskit/n/n1100704d8255",
+    "https://kodachi.jp/column/claude-data-anomaly-check/",
+    "https://note.com/ai_company30/n/n36c20b984d9e",
+    "https://www.trash-b.tech/tenken-hyo-tsukurikata-2026/",
+    "https://japankaikei.com/blog/report-template.html",
+    "https://www.soumu.go.jp/main_content/000644846.pdf"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "data journalism bad data guide checklist percent change percentage points inflation adjustment",
    "results": [
-    "https://journalistsresource.org/home/percent-change-math-for-journalists/",
+    "https://data.journalism.columbia.edu/content/quartz-guide-bad-data",
     "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "https://github.com/Quartz/bad-data-guide",
-    "https://www.bls.gov/cpi/factsheets/calculating-percent-changes.htm",
-    "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php/",
-    "https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors",
-    "https://onlinejournalismblog.com/2023/04/18/what-is-dirty-data-and-how-do-i-clean-it-a-great-big-guide-for-data-journalists/",
-    "https://www.facebook.com/axiosnews/posts/inflation-measurement-tweaks-make-for-sunnier-data/1404091334914165/",
-    "https://metopio.com/blog/3-key-considerations-for-using-inflation-adjusted-numbers-in-data-analysis",
-    "https://data.journalism.columbia.edu/content/quartz-guide-bad-data"
+    "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "https://qz.com/572338/the-quartz-guide-to-bad-data",
+    "https://journalistsresource.org/home/percent-change-math-for-journalists/",
+    "https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur",
+    "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 13
+   "n_hits": 7
   },
   {
    "query": "site:note.com データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め）",
    "results": [
-    "https://note.com/relmea/n/n2806c9df136d",
-    "https://note.com/shiodome_098/n/n8089d2fb4f47",
-    "https://note.com/ajiris/n/ndc54e2d62b99",
-    "https://note.com/kazukio/n/n52d5abe57ef2",
-    "https://note.com/pr_analytics_lab/n/nd2c23aeecfea",
-    "https://note.com/kazukio/n/nedb9fb057839",
-    "https://note.com/asahi_ictrad/n/n47f391a81015",
-    "https://note.com/kazukio/n/n2fccd4795353",
-    "https://note.com/yomi_tokyo_saiyo/n/nc665acccdcd7",
-    "https://note.com/kazukio/n/n813f3f0e673b"
+    "https://note.com/report_check_lab",
+    "https://note.com/ai_kotsukotsu/n/nb0b985e4efc6",
+    "https://note.com/holy_deer1748/n/n32cb78b1c993",
+    "https://note.com/barumskit/n/n1100704d8255",
+    "https://note.com/taiki_kaizen_ai/n/naa7d6036d9c4",
+    "https://note.com/ai_company30/n/n36c20b984d9e",
+    "https://note.com/report_check_lab/n/n778340086601"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 10
+   "n_hits": 7
   },
   {
    "query": "site:x.com データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め）",
    "results": [
-    "https://x.com/DataYomiuri",
-    "https://x.com/nkinvestigation",
-    "https://x.com/shukatuteku/status/2008526723344957699",
-    "https://x.com/JMA_kishou/status/2094971001033588795",
-    "https://x.com/GIS_MLIT/status/2038869287927251412",
-    "https://x.com/nadanews_com/status/2114129815964160199",
-    "https://x.com/kaz_ogiwara",
-    "https://x.com/FABYMETAL4/status/2080921365088280710",
-    "https://x.com/HYT4ALL/status/2020457433684906252",
-    "https://x.com/nkinvestigation/status/2117900173900996621"
+    "https://x.com/kanautechjp/status/2113472984295862644",
+    "https://x.com/h_engineer08/status/2120537009358020638",
+    "https://x.com/digital_jpn/status/2117081044860154331",
+    "https://x.com/gomachandakedo/status/2127243081766273130",
+    "https://x.com/issei_vaigate/status/2120480259359523055",
+    "https://x.com/jidoka_kensho/status/2126284915704840575",
+    "https://x.com/shigotoraku_ai7/status/2121858235569213566"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め）",
    "results": [
-    "https://www.linkedin.com/in/kenjiasada",
-    "https://www.linkedin.com/posts/hirotoshi-nakahara-a573616a_%E3%83%AA%E3%83%86%E3%83%BC%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%81%AF%E5%8F%8E%E7%9B%8A%E6%A7%8B%E9%80%A0%E3%82%92%E3%81%A9%E3%81%86%E5%A1%97%E3%82%8A%E6%9B%BF%E3%81%88%E3%82%8B-%E7%B1%B3-nrf-2026-%E3%81%8B%E3%82%89%E8%A6%8B%E3%81%88%E3%81%9F%E6%97%A5%E6%9C%AC%E4%BC%81%E6%A5%AD-activity-7435672968908701696-WQNv",
-    "https://jp.linkedin.com/pulse/traditional-journalism-artificial-intelligence-dr-naureen-aleem-7yjef?tl=ja",
-    "https://www.linkedin.com/posts/blueprint-data-centers_datacenters-digitalinfrastructure-supplychain-activity-7449532694079889408-g_1s",
-    "https://jp.linkedin.com/pulse/traditional-journalism-artificial-intelligence-dr-naureen-aleem-m25uf?tl=ja",
-    "https://jp.linkedin.com/pulse/new-rules-getting-media-coverage-2026-autumn-enoch--5cuzc?tl=ja",
-    "https://jp.linkedin.com/pulse/data-terminologies-get-asked-interviews-explained-simply-omuta-kelef?tl=ja",
-    "https://jp.linkedin.com/posts/makoto-mizuguchi-b9a59a43_anthropic-%E7%94%9F%E6%88%90ai-%E8%B2%A1%E5%8B%99%E5%88%86%E6%9E%90-activity-7524122085359812608-9Gpx",
-    "https://jp.linkedin.com/pulse/stop-reporting-start-delivering-why-output-metrics-failing-degollon-cnzmc?tl=ja",
-    "https://www.linkedin.com/posts/nogami_journalismawards-datajournalism-geopolitics-activity-7475747430328651776-FkKh"
+    "https://au.linkedin.com/in/rheeley",
+    "https://www.linkedin.com/showcase/monoscope-media-ja/",
+    "https://th.linkedin.com/in/hiroki-ito-b970b312b",
+    "https://ca.linkedin.com/in/kathleen-mochnacki-a4589b52",
+    "https://jp.linkedin.com/pulse/提案書の数字どれが最新か迷わないために食い違いを溜めないai活用4つのコツ-hiroaki-mori-vlj2c",
+    "https://jp.linkedin.com/pulse/data-storytelling-how-turn-numbers-narratives-drive-adebola-a--weynf?tl=ja",
+    "https://www.linkedin.com/posts/issei-takahashi-233022172_決算短信のpdfをaiが取得できても中の数字を正しく取り出せているとは限りません-activity-7525815613437448192-ZT3M"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め）",
    "results": [
-    "https://www.facebook.com/cgtnjapanese/videos/%E4%B8%AD%E5%9B%BD%E5%A4%96%E4%BA%A4%E9%83%A8%E6%97%A5%E6%9C%AC%E3%81%AE%E5%8F%B3%E7%BF%BC%E5%8B%A2%E5%8A%9B%E3%81%AB%E3%82%88%E3%82%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%83%9D%E3%82%A4%E3%82%BA%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%92%E6%89%B9%E5%88%A4%E5%A4%96%E4%BA%A4%E9%83%A8%E3%81%AE%E6%AF%9B%E5%AF%A7%E5%A0%B1%E9%81%93%E5%AE%98%E3%81%AF10%E6%9C%889%E6%97%A5%E3%81%AE%E5%AE%9A%E4%BE%8B%E8%A8%98%E8%80%85%E4%BC%9A%E8%A6%8B%E3%81%A7%E6%97%A5%E6%9C%AC%E3%81%AE%E5%8F%B3%E7%BF%BC%E5%8B%A2%E5%8A%9B%E3%81%8C%E4%B8%83%E4%B8%83%E4%BA%8B%E5%A4%89%E7%9B%A7%E6%BA%9D%E6%A9%8B%E4%BA%8B%E5%A4%89%E3%82%92%E6%97%A5%E4%B8%AD%E9%96%93%E3%81%AE%E8%BB%8D%E4%BA%8B%E8%A1%9D%E7%AA%81%E5%8D%97%E4%BA%AC%E5%A4%A7%E8%99%90/1417971783053495/",
-    "https://www.facebook.com/Reporterssansfrontieres/videos/-rsfindex2026-press-freedom-is-at-its-lowest-level-in-25-yearsfor-the-first-time/1760200388679357/",
-    "https://www.facebook.com/marugamesports/posts/%E6%97%A5%E9%A0%83%E3%82%88%E3%82%8A%E4%B8%B8%E4%BA%80%E5%B8%82%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E5%8D%94%E4%BC%9A%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E3%81%94%E5%88%A9%E7%94%A8%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E5%90%84%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%81%A7%E5%A0%B1%E9%81%93%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E9%80%9A%E3%82%8A%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E8%A8%80%E8%AA%9Ephp%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E6%B7%B1%E5%88%BB%E3%81%AA%E8%84%86%E5%BC%B1%E6%80%A7%E3%81%8C%E7%A2%BA%E8%AA%8D%E3%81%95%E3%82%8C%E3%81%BE/1617449903512094/",
-    "https://www.facebook.com/kankyo.metro.tokyo.jp/posts/%E5%A0%B1%E9%81%93%E7%99%BA%E8%A1%A8%E9%83%BD%E4%BA%8B%E6%A5%AD%E6%89%80%E3%81%AE%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E9%AB%98%E5%BA%A6%E5%8C%96%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E5%BB%83%E6%A3%84%E7%89%A9%E3%83%87%E3%83%BC%E3%82%BF%E7%AE%A1%E7%90%86dx%E3%83%84%E3%83%BC%E3%81%AE%E5%B0%8E%E5%85%A5%E8%A9%B3%E3%81%97%E3%81%8F%E3%81%AF%E4%BB%A5%E4%B8%8Burl%E3%82%92%E3%81%94%E8%A6%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84/1599050952264940/",
-    "https://www.facebook.com/NewDiplomacyInitiative/posts/%E7%8C%BF%E7%94%B0%E4%BD%90%E4%B8%96nd%E4%BB%A3%E8%A1%A8%E3%81%AF%E6%9D%B1%E4%BA%AC%E6%96%B0%E8%81%9E%E6%96%B0%E8%81%9E%E5%A0%B1%E9%81%93%E3%81%AE%E3%81%82%E3%82%8A%E6%96%B9%E5%A7%94%E5%93%A1%E4%BC%9A%E3%81%AB%E5%87%BA%E5%B8%AD%E3%81%97%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%81%A8%E5%A0%B1%E9%81%93%E3%81%AA%E3%81%A9%E3%81%AE%E3%83%86%E3%83%BC%E3%83%9E%E3%81%A7%E8%AD%B0%E8%AB%96%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%92%E5%8F%96%E3%82%8A%E4%B8%8A%E3%81%92%E3%81%9F%E8%A8%98%E4%BA%8B%E3%81%ABai%E3%81%AF%E3%82%82%E3%81%A1%E3%82%8D%E3%82%93%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%AF%E7%B1%B3%E5%9B%BD%E3%81%A7%E5%A4%A7%E3%81%8D/1546243880879093/",
-    "https://www.facebook.com/tbsnewsdig/videos/%E3%83%95%E3%82%B8%E7%94%A3%E7%B5%8C-%E4%B8%96%E8%AB%96%E8%AA%BF%E6%9F%BB%E3%81%AB%E4%B8%8D%E6%AD%A3%E3%81%AA%E5%85%A5%E5%8A%9B%E8%AA%BF%E6%9F%BB%E4%BC%9A%E7%A4%BE%E3%81%8C%E6%9E%B6%E7%A9%BA%E3%83%87%E3%83%BC%E3%82%BF/880906159101145/",
-    "https://www.facebook.com/Gakuwana/posts/%E6%9C%AC%E6%97%A5%E3%81%AE%E4%BF%A1%E6%BF%83%E6%AF%8E%E6%97%A5%E6%96%B0%E8%81%9E%E3%81%A7%E5%A0%B1%E9%81%93%E3%81%95%E3%82%8C%E3%81%9F%E5%BF%97%E8%B3%80%E9%AB%98%E5%8E%9F%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%E3%81%AE%E6%9D%A5%E5%A0%B4%E8%80%85%E6%95%B0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%B1%B1%E3%83%8E%E5%86%85%E7%94%BA%E3%81%A7%E3%81%AF%E5%BF%97%E8%B3%80%E9%AB%98%E5%8E%9F%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%E6%9D%A5%E5%A0%B4%E8%80%85%E6%95%B0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E3%81%AE%E3%83%AA%E3%83%95%E3%83%88%E4%B9%97%E8%BB%8A%E5%9B%9E%E6%95%B0%E3%82%92%E5%9F%BA%E3%81%AB%E3%81%97%E3%81%9F%E6%8E%A8%E8%A8%88%E6%95%B0%E5%80%A4%E3%81%8B%E3%82%89%E3%82%B2%E3%83%BC/10244102638603852/",
-    "https://www.facebook.com/jxpresscorp/?locale=ja_JP",
-    "https://www.facebook.com/kanazawa.tabine/posts/%E5%90%84%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%81%A7%E5%A0%B1%E9%81%93%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E9%80%9A%E3%82%8A%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E8%A8%80%E8%AA%9Ephp%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E6%B7%B1%E5%88%BB%E3%81%AA%E8%84%86%E5%BC%B1%E6%80%A7%E3%81%8C%E7%A2%BA%E8%AA%8D%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%81%93%E3%81%AE%E8%84%86%E5%BC%B1%E6%80%A7%E3%81%AF%E5%A4%96%E9%83%A8%E3%81%8B%E3%82%89%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%81%AA%E3%82%B3%E3%83%BC%E3%83%89%E5%AE%9F%E8%A1%8C%E3%81%AB%E3%82%88%E3%82%8A%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E7%AA%83%E5%8F%96%E3%82%84web%E3%82%B5%E3%82%A4%E3%83%88/1712308224236020/",
-    "https://www.facebook.com/city.miyakonojo/posts/%E5%B8%82%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E4%B8%80%E9%83%A8%E6%A9%9F%E8%83%BD%E5%81%9C%E6%AD%A2%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E5%90%84%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%81%A7%E5%A0%B1%E9%81%93%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%81%A8%E3%81%8A%E3%82%8A%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E8%A8%80%E8%AA%9Ephp%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E6%B7%B1%E5%88%BB%E3%81%AA%E8%84%86%E5%BC%B1%E6%80%A7%E3%81%8C%E7%A2%BA%E8%AA%8D%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%93%E3%81%AE%E8%84%86%E5%BC%B1%E6%80%A7%E3%81%AF%E5%A4%96%E9%83%A8%E3%81%8B%E3%82%89%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%81%AA%E3%82%B3/1493050429539124/"
+    "https://ka-ge.facebook.com/tbs.houtoku/videos/21日の-報道特集-後半は入管女性死見過ごされた異常数値スリランカ人女性の死を巡って新たに明らかになった事実見過ごされた重要な証拠こんなことは誰にも起きて欲しく/356941102645253/",
+    "https://www.facebook.com/toacorporation.jp/posts/非常用放送設備-点検報告書作成サービス-β版の無償提供を開始しました-使い方は簡単スマホに点検データをアップロードするだけ業務効率化-の第一歩としてぜひこの機会/1580906970705680/",
+    "https://www.facebook.com/61566400814756/posts/紙やfaxの点検表の集計作業も日報dxで効率化日報dxでエレベーター点検表をocrする動画を公開しました日報dxを使えば紙やfaxで受け取った点検表の集計作業が/122119578566546693/",
+    "https://www.facebook.com/takenori.furuya/photos/threadsを眺めていたらマンジャロがトレンドに上がっていました目に留まったのは大阪のジム関係者が貼っていた日本のニュース番組が韓国のジム事情を報じた画面そこ/29629316733353077/",
+    "https://www.facebook.com/shiga.datasience/posts/エレベータ保全データを分析し異常検知時の点検内容通知アプリを構築httpswwwdsshiga-uacjpdscenter_infop4735滋賀大ds/3301865349838748/",
+    "https://www.facebook.com/mbsdnews/",
+    "https://www.facebook.com/SOGOHODO.Page/photos/新聞総合報道1月5日号を発刊しました1面トップは今年4月から刷新して運用開始となる東京都の屋外広告物点検報告書について報じます周知の現状を東京都の担当課長にイン/1488786256584514/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め） note 社長",
    "results": [
-    "https://note.com/t_note_memo/n/n5f463357da7f",
-    "https://note.com/shiodome_098/n/n8089d2fb4f47",
-    "https://note.com/fuku_create/n/n9a02fba670f5",
-    "https://vdata.nikkei.com/",
-    "https://note.com/pokemimi/n/nc4b6cfd25f67",
-    "https://note.jp/n/n7917dc1cdfe9",
-    "https://sai31.co.jp/blog/genai-fact-check",
-    "https://www.help-note.com/hc/ja/articles/40855099018777-%E3%82%A2%E3%83%8A%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9-%CE%B2-%E8%A8%98%E4%BA%8B%E3%82%92%E5%88%86%E6%9E%90%E3%81%99%E3%82%8B",
-    "https://note.com/autumn522aki/n/nf068451f0afc",
-    "https://note.com/report_check_lab/n/n710cbd0ecc36"
+    "https://note.com/dokugakulog/n/n6778e3bccf25",
+    "https://library.libecity.com/articles/01M2A5WFP1CENZGE032V4H839J",
+    "https://note.com/ai_kotsukotsu/n/nb0b985e4efc6",
+    "https://partnersense.co.jp/media/funding/1035/",
+    "https://board.untrois.co.jp/system-to-detect-anomaly/",
+    "https://kodachi.jp/column/claude-data-anomaly-check/",
+    "https://sns-unyo-note.jp/tools/data-suji-toukou-misekata/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め） X 投稿",
    "results": [
-    "https://help.x.com/ja/using-x/articles",
-    "https://news.nicovideo.jp/watch/nw19893487",
-    "https://taga-tame.com/blog/how-to-use-twitter-analytics-and-5-effective-analysis-methods/",
-    "https://vdata.nikkei.com/",
-    "https://coplus-one.jp/shadow-ai-keishicho/",
-    "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
-    "https://prtimes.jp/main/html/rd/p/000000236.000137731.html",
-    "https://note.com/ogataka/n/n51f144be23b1",
-    "https://sinis-x.tetemarche.co.jp/blog/X-report",
-    "https://x.com/kanautechjp/status/2113472984295862644"
+    "https://note.com/barumskit/n/n1100704d8255",
+    "https://x.com/h_engineer08/status/2120537009358020638",
+    "https://x.com/kanautechjp/status/2113472984295862644",
+    "https://digital-supporter.net/giin/0840.html",
+    "https://snsschool.net/column/sns-marketing/check-list",
+    "https://www.comnico.jp/we-love-social/how-to-use-twitter-analytics",
+    "https://note.com/hearty_peony3806/n/n4b6091d9c19b"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "data journalism bad data guide checklist percent change percentage points inflation adjustment site:linkedin.com",
    "results": [
-    "https://uk.linkedin.com/in/joel-suss-b2451156",
-    "https://www.linkedin.com/in/elizabethrenter",
-    "https://www.linkedin.com/in/clara-harter-a70200115",
-    "https://www.linkedin.com/in/jacktmwalker",
-    "https://www.linkedin.com/in/catelizabethmurphy",
-    "https://www.linkedin.com/in/kelciepegher",
-    "https://www.linkedin.com/in/matthustiles",
-    "https://www.linkedin.com/in/cahogan",
-    "https://www.linkedin.com/in/jodibeggs",
-    "https://www.linkedin.com/in/nic-dawes-15081694"
+    "https://www.linkedin.com/advice/3/what-most-common-data-journalism-pitfalls-avoid-skills-journalism-vmswc",
+    "https://www.linkedin.com/pulse/bad-data-doesnt-happen-magically-guide-finding-fixing-beth-hegland-xcpse",
+    "https://in.linkedin.com/posts/bdoremus_bad-data-in-risk-adjustment-root-causes-activity-7051966892185419776-935A",
+    "https://www.linkedin.com/advice/0/how-do-you-adjust-economic-data-skills-economics",
+    "https://www.linkedin.com/advice/0/whats-your-strategy-handling-bad-data-skills-data-analytics",
+    "https://www.linkedin.com/pulse/phantom-inflation-problem-how-statistical-agencies-handle-bo-xu-lp0cc",
+    "https://www.linkedin.com/pulse/how-bad-data-sneaks-your-insights-common-mistakes-avoid-amol-pawar-s7pne"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {},
- "new_this_run": {
-  "手順・やり方": [
-   {
-    "quote": "WEBINAR: How to Edit Data Stories in the Age of AI?",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   }
-  ]
- },
- "runs": 10,
+ "new_this_run": {},
+ "runs": 11,
  "first_researched_at": "2026-11-07T03:57:50.447625+00:00"
 }

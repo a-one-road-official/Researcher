@@ -8,9 +8,51 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-11-11T02:04:33.628274+00:00",
+ "researched_at": "2026-12-02T00:50:13.418075+00:00",
  "evidence": {
   "手順・やり方": [
+   {
+    "quote": "Check your methodology (if necessary) against other similar research.",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Get the questionnaire and the methodology. If they won’t give it to you, that’s a red flag.",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Beware of nonscientific methods: Web surveys, man on the street or other self-selection.",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Find the Right Methodology",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Finding an existing data model - There are some accepted methodologies for dealing with certain types of data.",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Find an expert to bounce your methodology off during the process.",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "How to Lie with Statistics by Darrell Huff. W. W. Norton & Company, New York. 1954 (renewed 1984)",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "GitHub - Quartz/bad-data-guide: An exhaustive reference to problems seen in real-world data along with suggestions on how to resolve them. · GitHub",
     "url": "https://github.com/Quartz/bad-data-guide",
@@ -66,7 +108,115 @@
     "first_seen": "2026-11-08"
    }
   ],
+  "一次情報の探し方": [
+   {
+    "quote": "A tremendous amount of data—especially government data—are only available in PDF format. If you have real, textual data inside the PDF then there are several good options for extracting them. (If you've got",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ". However, if you have Adobe Creative Cloud then you also have access to Acrobat Pro, which has an excellent feature for exporting tables in PDFs to Excel. Either solution should be able to extract most tabular data from a PDF.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Thanks to FOIA laws it is frequently the case that governments are required to give you data—even though they really don't want to. A very common tactic in these cases is for them to give you scans or photographs of the pages. These may be actual image files or, more likely, they will be gathered up into a PDF.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "You cannot possibly review every dataset you encounter for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "is one very common mistake.) If you find those, you can be pretty sure the data were compiled or edited by hand and that is always a reason to be skeptical of it. Data that have been edited by hand are the most likely to have mistakes. This doesn't mean you shouldn't use them but you may need to manually correct those mistakes or otherwise account for them in your reporting.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "This problem tends to crop up in subjects where people have a strong confirmation bias. (\"Just as I thought, crime is up!\") Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Checklist to work with data and avoid mistakes",
+    "url": "https://miguelpaz.github.io/checklist-to-work-with-data.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "If you make a mistake and want to trace back the error, your notes in the data diary will help you find it.",
+    "url": "https://miguelpaz.github.io/checklist-to-work-with-data.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "If something looks weird or too good to be true, there is a chance there is a mistake. Talk with experts.",
+    "url": "https://miguelpaz.github.io/checklist-to-work-with-data.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. Watch out for data where this has happened before it was given to you.",
+    "url": "https://miguelpaz.github.io/checklist-to-work-with-data.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory's emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it's important to be transparent about estimates. They are often wrong.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Beware any data that purport to represent something that you could not possibly know. It's not data. It's somebody's estimate and it's probably wrong. Then again...it could be a story, so ask an expert to check it out.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
   "実例": [
+   {
+    "quote": "Consistency-check all fields. Are all city names spelled the same way? How about other important fields? Check by running a GROUP BY and sorting alphabetically by every important field. Check it for spelling inconsistencies. For example, if you’re analyzing a database of highway accidents, GROUP BY and sort ascending on the road name to check for inconsistencies.",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Other basic checks: make sure all states/cities/counties are included. Check the range of fields. (For example, check for DOBs that would make people too old or too young.)",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Maintain a consistent universe of cases. If you have to filter or redefine your universe, be able to explain why you isolated certain records or cases.",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "Worse than a missing value is when an arbitrary value is used instead. This can be the result of a human not thinking through the implications or it can happen as the result of automated processes that simply don't know how to handle null values. In any case, if you see zeros in a series of numbers you should ask yourself if those values are really the number",
     "url": "https://github.com/Quartz/bad-data-guide",
@@ -181,108 +331,23 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "You cannot possibly review every dataset you encounter for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "is one very common mistake.) If you find those, you can be pretty sure the data were compiled or edited by hand and that is always a reason to be skeptical of it. Data that have been edited by hand are the most likely to have mistakes. This doesn't mean you shouldn't use them but you may need to manually correct those mistakes or otherwise account for them in your reporting.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "This problem tends to crop up in subjects where people have a strong confirmation bias. (\"Just as I thought, crime is up!\") Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Checklist to work with data and avoid mistakes",
-    "url": "https://miguelpaz.github.io/checklist-to-work-with-data.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "If you make a mistake and want to trace back the error, your notes in the data diary will help you find it.",
-    "url": "https://miguelpaz.github.io/checklist-to-work-with-data.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "If something looks weird or too good to be true, there is a chance there is a mistake. Talk with experts.",
-    "url": "https://miguelpaz.github.io/checklist-to-work-with-data.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. Watch out for data where this has happened before it was given to you.",
-    "url": "https://miguelpaz.github.io/checklist-to-work-with-data.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory's emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it's important to be transparent about estimates. They are often wrong.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Beware any data that purport to represent something that you could not possibly know. It's not data. It's somebody's estimate and it's probably wrong. Then again...it could be a story, so ask an expert to check it out.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "A tremendous amount of data—especially government data—are only available in PDF format. If you have real, textual data inside the PDF then there are several good options for extracting them. (If you've got",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ". However, if you have Adobe Creative Cloud then you also have access to Acrobat Pro, which has an excellent feature for exporting tables in PDFs to Excel. Either solution should be able to extract most tabular data from a PDF.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Thanks to FOIA laws it is frequently the case that governments are required to give you data—even though they really don't want to. A very common tactic in these cases is for them to give you scans or photographs of the pages. These may be actual image files or, more likely, they will be gathered up into a PDF.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/mtta61124/n/nb6690221bf9c",
+    "url": "https://note.com/sawatchi_gengoka/n/n5dd42625e3d1",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://note.com/codesco/n/nb93842b67be9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mtta61124/n/nb6690221bf9c",
     "status": "ok",
     "method": "http"
    },
@@ -297,12 +362,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/miyachi0730/n/ne7afd109f6cd",
+    "url": "https://note.com/watawatan1984/n/na4203eab768d",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/cheeky_sable461/n/ndffe1c26d009",
+    "url": "https://note.com/morikita/n/nedf0e34c1f4b",
     "status": "ok",
     "method": "http"
    },
@@ -312,17 +377,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/tag/%E3%83%87%E3%83%BC%E3%82%BF%E5%88%86%E6%9E%90",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/ku2t/n/n73300b122872",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/shun0718/n/nc8c36a17391d",
+    "url": "https://note.com/jyaga0716/n/n90a6b4ee2e9f",
     "status": "ok",
     "method": "http"
    },
@@ -332,12 +392,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/primalcolors/n/n995575d5fcb8",
+    "url": "https://cacco.co.jp/datascience/media/data-analysis/6761/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.datarobot.com/jp/blog/inbalanceddata/",
+    "url": "https://www.integrate.io/jp/blog/how-to-make-bad-data-healthier-ja/",
     "status": "ok",
     "method": "http"
    },
@@ -347,17 +407,7 @@
     "method": "http"
    },
    {
-    "url": "https://support.microsoft.com/ja-jp/access/modify-or-change-the-data-type-setting-for-a-field",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.skillupai.com/blog/ai-knowledge/data-analysis-methods/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.gixo.jp/blog/508/",
+    "url": "https://www.datarobot.com/jp/blog/inbalanceddata/",
     "status": "ok",
     "method": "http"
    },
@@ -367,7 +417,7 @@
     "method": "http"
    },
    {
-    "url": "https://www.tdse.jp/blog/tech/8223/",
+    "url": "https://www.gixo.jp/blog/508/",
     "status": "ok",
     "method": "http"
    },
@@ -377,22 +427,32 @@
     "method": "http"
    },
    {
-    "url": "https://data-viz-lab.com/8-examples-of-data-conversion",
+    "url": "https://biz.nuro.jp/column/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kuroco.team/blog-data-jireishu/",
+    "url": "https://www.4900.co.jp/smarticle/10536/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ari-jp.blog/posts/data-utilization-failure",
+    "url": "https://www.tdse.jp/blog/tech/8223/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://proactive.jp/resources/columns/data-driven-success/",
+    "url": "https://www.gixo.jp/blog/3606/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it-trend.jp/data_mining/article/153-121",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://analytics.leverages.jp/entry/2025/01/20/160000",
     "status": "ok",
     "method": "http"
    },
@@ -402,13 +462,13 @@
     "method": "http"
    },
    {
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "status": "http_403",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://github.com/propublica/guides",
-    "status": "ok",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "status": "http_403",
     "method": "http"
    },
    {
@@ -417,12 +477,12 @@
     "method": "http"
    },
    {
-    "url": "https://github.com/datopian/bad-data",
+    "url": "https://kb.blackbaud.com/articles/Article/38361",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
-    "url": "https://github.com/propublica",
+    "url": "https://datagrid.com/guides",
     "status": "ok",
     "method": "http"
    }
@@ -432,16 +492,16 @@
   {
    "query": "悪いデータの型と直し方の一覧（Quartz の bad-data-guide の GitHub 版・ProPublica の Guide to bulletproofing your data・既定の日付・先頭のゼロ・合計の不一致・4-108） site:note.com",
    "results": [
-    "https://note.com/mtta61124/n/nb6690221bf9c",
+    "https://note.com/sawatchi_gengoka/n/n5dd42625e3d1",
     "https://note.com/codesco/n/nb93842b67be9",
+    "https://note.com/mtta61124/n/nb6690221bf9c",
     "https://note.com/ren_webstep/n/n94ecdd35475b",
     "https://note.com/yusuke_motoyama/n/n40a63005fc19",
-    "https://note.com/miyachi0730/n/ne7afd109f6cd",
-    "https://note.com/cheeky_sable461/n/ndffe1c26d009",
+    "https://note.com/watawatan1984/n/na4203eab768d",
     "https://note.com/ibnet_ir/n/n2bb8cb311f73",
-    "https://note.com/lofty_gnu3873/n/n2c8051ade48c",
-    "https://note.com/kauche/n/n2d3cc9123812",
-    "https://note.com/watawatan1984/n/na4203eab768d"
+    "https://note.com/sikaku_rakutoru/n/n47d0f614c3df",
+    "https://note.com/digital_jpn/n/n56aaf580bfb6",
+    "https://note.com/hikarut/n/n8c9d4358faba"
    ],
    "engines": [
     "ddgs:google",
@@ -452,19 +512,19 @@
   {
    "query": "悪いデータの型と直し方の一覧（Quartz の bad-data-guide の GitHub 版・ProPublica の Guide to bulletproofing your data・既定の日付・先頭のゼロ・合計の不一致・4-108） note",
    "results": [
+    "https://note.com/morikita/n/nedf0e34c1f4b",
     "https://note.com/phione04/n/nfc7bd41820ad",
-    "https://note.com/tag/%E3%83%87%E3%83%BC%E3%82%BF%E5%88%86%E6%9E%90",
     "https://note.com/ku2t/n/n73300b122872",
-    "https://note.com/shun0718/n/nc8c36a17391d",
+    "https://note.com/jyaga0716/n/n90a6b4ee2e9f",
     "https://azby.fmworld.net/support/repair/",
-    "https://note.com/primalcolors/n/n995575d5fcb8",
-    "https://dataaicareer.com/data-analysis-pitfalls/",
-    "https://note.com/skobayashi/n/nbf9e42c47b53",
-    "https://note.com/qiqumo/n/n9ffe4b0998ed",
+    "https://cacco.co.jp/datascience/media/data-analysis/6761/",
+    "https://note.com/tag/%E3%83%87%E3%83%BC%E3%82%BF%E5%88%86%E6%9E%90",
+    "https://note.com/tag/%E9%9D%9E%E6%A7%8B%E9%80%A0%E5%8C%96%E3%83%87%E3%83%BC%E3%82%BF",
+    "https://note.com/copipeai_koubou/n/n6e338b827ee7",
     "https://note.com/ms_article/n/n2657b04baa4b"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -472,16 +532,16 @@
   {
    "query": "悪いデータの型と直し方の一覧（Quartz の bad-data-guide の GitHub 版・ProPublica の Guide to bulletproofing your data・既定の日付・先頭のゼロ・合計の不一致・4-108） やり方",
    "results": [
-    "https://www.youtube.com/watch?v=kO_qiHXTyro",
-    "https://www.datarobot.com/jp/blog/inbalanceddata/",
+    "https://www.integrate.io/jp/blog/how-to-make-bad-data-healthier-ja/",
     "https://data-viz-lab.com/analyticalmethod-list",
-    "https://support.microsoft.com/ja-jp/access/modify-or-change-the-data-type-setting-for-a-field",
-    "https://www.skillupai.com/blog/ai-knowledge/data-analysis-methods/",
-    "https://www.gixo.jp/blog/508/",
+    "https://www.datarobot.com/jp/blog/inbalanceddata/",
     "https://www.ai-lab.app/994/",
-    "https://dataaicareer.com/data-analysis-pitfalls/",
-    "https://www.playstation.com/ja-jp/support/hardware/repairs/?srsltid=AYCX9vIocegba-DyHIukhg9Y8uR_99DNL6zmzuM2pv7op_yoKc4lyW5m",
-    "https://tomedataanalyst.com/date-cleaning/"
+    "https://www.gixo.jp/blog/508/",
+    "https://www.nttdata-kansai.co.jp/media/099/",
+    "https://jfs.or.jp/cs-shibu/sql-01/",
+    "https://uribo.github.io/practical-ds/03/handling-missing-data.html",
+    "https://note.com/ku2t/n/n73300b122872",
+    "https://bizzrepo.com/blog/data-cleansing-excel/"
    ],
    "engines": [
     "ddgs:google",
@@ -492,39 +552,37 @@
   {
    "query": "悪いデータの型と直し方の一覧（Quartz の bad-data-guide の GitHub 版・ProPublica の Guide to bulletproofing your data・既定の日付・先頭のゼロ・合計の不一致・4-108） 事例",
    "results": [
-    "https://www.tdse.jp/blog/tech/8223/",
     "https://www.nttdata-kansai.co.jp/media/099/",
-    "https://data-viz-lab.com/8-examples-of-data-conversion",
-    "https://kuroco.team/blog-data-jireishu/",
-    "https://ari-jp.blog/posts/data-utilization-failure",
-    "https://proactive.jp/resources/columns/data-driven-success/",
-    "https://dataaicareer.com/data-analysis-pitfalls/",
-    "https://www.integrate.io/jp/blog/how-to-make-bad-data-healthier-ja/",
-    "https://custle.hatenablog.com/entry/2019/11/10/113746",
-    "https://data-viz-lab.com/data-quality"
+    "https://data-viz-lab.com/analyticalmethod-list",
+    "https://biz.nuro.jp/column/089/",
+    "https://www.4900.co.jp/smarticle/10536/",
+    "https://www.tdse.jp/blog/tech/8223/",
+    "https://www.gixo.jp/blog/3606/",
+    "https://it-trend.jp/data_mining/article/153-121",
+    "https://www.datarobot.com/jp/blog/inbalanceddata/",
+    "https://analytics.leverages.jp/entry/2025/01/20/160000"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "Quartz bad data guide github ProPublica bulletproofing data guide checklist",
    "results": [
     "https://github.com/Quartz/bad-data-guide",
+    "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
     "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "https://github.com/propublica/guides",
     "https://miguelpaz.github.io/checklist-to-work-with-data.html",
-    "https://github.com/datopian/bad-data",
-    "https://github.com/propublica",
-    "https://docs.github.com/code-security/getting-started/best-practices-for-preventing-data-leaks-in-your-organization",
-    "https://www.facebook.com/GitHub/videos/using-the-new-github-issues-for-project-tracking/1306248919812204/",
-    "https://gitprotect.io/resources.html",
-    "https://www.bugcrowd.com/resources/levelup/github-recon-and-sensitive-data-exposure-module/"
+    "https://kb.blackbaud.com/articles/Article/38361",
+    "https://datagrid.com/guides",
+    "https://app.hubspot.com/documents/5933397/preview/5845882",
+    "https://documentation.campus.barracuda.com/wiki/spaces/BRMM202431/pages/79270397",
+    "https://blobforge.io/blog/test-data-generation-guide",
+    "https://internalauditguide.com/data/"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -532,19 +590,19 @@
   {
    "query": "site:note.com 悪いデータの型と直し方の一覧（Quartz の bad-data-guide の GitHub 版・ProPublica の Guide to bulletproofing your data・既定の日付・先頭のゼロ・合計の不一致・4-108）",
    "results": [
-    "https://note.com/mtta61124/n/nb6690221bf9c",
+    "https://note.com/sawatchi_gengoka/n/n5dd42625e3d1",
     "https://note.com/codesco/n/nb93842b67be9",
+    "https://note.com/mtta61124/n/nb6690221bf9c",
     "https://note.com/ren_webstep/n/n94ecdd35475b",
     "https://note.com/yusuke_motoyama/n/n40a63005fc19",
-    "https://note.com/miyachi0730/n/ne7afd109f6cd",
-    "https://note.com/cheeky_sable461/n/ndffe1c26d009",
+    "https://note.com/watawatan1984/n/na4203eab768d",
     "https://note.com/ibnet_ir/n/n2bb8cb311f73",
-    "https://note.com/lofty_gnu3873/n/n2c8051ade48c",
-    "https://note.com/kauche/n/n2d3cc9123812",
-    "https://note.com/watawatan1984/n/na4203eab768d"
+    "https://note.com/sikaku_rakutoru/n/n47d0f614c3df",
+    "https://note.com/hikarut/n/n8c9d4358faba",
+    "https://note.com/datamix/n/n91732510623b"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -553,35 +611,15 @@
    "query": "site:x.com 悪いデータの型と直し方の一覧（Quartz の bad-data-guide の GitHub 版・ProPublica の Guide to bulletproofing your data・既定の日付・先頭のゼロ・合計の不一致・4-108）",
    "results": [
     "https://x.com/flashagt",
-    "https://x.com/Ts_Network/status/2119730885977383173",
-    "https://x.com/HaitouKing0205/status/2108091652539908285",
-    "https://x.com/fujikururi/status/2117180695466725502",
-    "https://x.com/tetumemo/status/2115806117188325613",
-    "https://x.com/sumika45379/status/2107455808090821086",
+    "https://x.com/223Works0709/status/2126803870643073053",
     "https://x.com/SuguruKun_ai/article/2076856036712186270",
-    "https://x.com/kumazawacotalow/status/2117597880018178343",
-    "https://x.com/ClaudeCode_love/status/2064226860096250126",
-    "https://x.com/uchita_success/status/2065745668539650494"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:linkedin.com 悪いデータの型と直し方の一覧（Quartz の bad-data-guide の GitHub 版・ProPublica の Guide to bulletproofing your data・既定の日付・先頭のゼロ・合計の不一致・4-108）",
-   "results": [
-    "https://jp.linkedin.com/pulse/mutable-vs-immutable-data-types-choosing-right-one-manish-joshi?tl=ja",
-    "https://jp.linkedin.com/pulse/data-blind-spot-why-good-systems-produce-bad-stefano-stef-masiello-1xyvc?tl=ja",
-    "https://jp.linkedin.com/pulse/data-cleaning-fundamentals-part-3-handling-missing-david-langer-5tkxc?tl=ja",
-    "https://www.linkedin.com/help/linkedin/answer/a187046/talent-insights-?lang=ja-JP",
-    "https://jp.linkedin.com/pulse/when-use-mean-median-mode-handling-missing-values-data-ahmed-tebje?tl=ja",
-    "https://jp.linkedin.com/pulse/most-expensive-data-pipeline-one-you-have-fix-twice-rautaray-70bzc?tl=ja",
-    "https://jp.linkedin.com/pulse/power-asking-questions-enhancing-analyst-stakeholder-emeklioglu-biqef?tl=ja",
-    "https://jp.linkedin.com/pulse/support-has-data-problem-fix-first-prove-value-next-tom-sweeny-s9xfe?tl=ja",
-    "https://jp.linkedin.com/pulse/how-we-built-robust-ecosystem-dataset-development-duolingo-kzjte?tl=ja",
-    "https://jp.linkedin.com/pulse/how-reframe-data-governance-practical-guide-leaders-who-tlmqc?tl=ja"
+    "https://x.com/biz_arts1",
+    "https://x.com/official_kddi/status/2082352982180741214",
+    "https://x.com/masahirochaen",
+    "https://x.com/InternGuide",
+    "https://x.com/rS_alonewolf/status/2106335598042644540",
+    "https://x.com/itarutomy/status/2126481202085318944",
+    "https://x.com/endoh_taichi/status/2122348035225370845"
    ],
    "engines": [
     "ddgs:google",
@@ -590,18 +628,18 @@
    "n_hits": 17
   },
   {
-   "query": "site:facebook.com 悪いデータの型と直し方の一覧（Quartz の bad-data-guide の GitHub 版・ProPublica の Guide to bulletproofing your data・既定の日付・先頭のゼロ・合計の不一致・4-108）",
+   "query": "site:linkedin.com 悪いデータの型と直し方の一覧（Quartz の bad-data-guide の GitHub 版・ProPublica の Guide to bulletproofing your data・既定の日付・先頭のゼロ・合計の不一致・4-108）",
    "results": [
-    "https://www.facebook.com/RakutenMobile/videos/%E6%96%B0web-cm%E5%85%AC%E9%96%8B%E5%AE%89%E3%81%95%E3%81%A7%E5%BC%B7%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%A6%E4%BD%95%E3%81%8C%E6%82%AA%E3%81%84%E6%A2%B6%E8%A3%95%E8%B2%B4%E3%81%95%E3%82%93%E3%81%AB%E3%81%94%E5%87%BA%E6%BC%94%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E6%A5%BD%E5%A4%A9%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E6%9C%80%E5%BC%B7%E5%AE%B6%E6%97%8F%E5%89%B2%E3%81%AE%E6%96%B0web-cm%E3%81%8C%E5%85%AC%E9%96%8B%E4%B8%AD%EF%B8%8F%E6%9C%80%E5%BC%B7%E5%AE%B6%E6%97%8F%E5%89%B2%E3%81%AE%E8%A9%B3%E7%B4%B0%E3%81%AFhttpsxgdh1je/907329675473026/",
-    "https://www.facebook.com/dialoguebar/posts/%E6%80%9D%E3%81%86%E3%81%8C%E3%81%BE%E3%81%BE%E3%81%AB%E6%A7%8B%E7%AF%89%E3%81%97%E3%81%A6%E3%81%8D%E3%81%9F%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E7%BE%A4%E3%82%92%E4%B8%80%E5%9B%9E%E6%95%B4%E7%90%86%E3%81%97%E3%82%88%E3%81%86%E3%81%A8%E3%81%84%E3%81%86%E3%81%AE%E3%81%A7%E3%81%A9%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%81%8C%E3%81%A9%E3%81%AE%E9%83%A8%E5%88%86%E3%82%92%E6%8B%85%E3%81%88%E3%82%8B%E3%81%AE%E3%81%8B%E3%82%92%E8%80%83%E3%81%88%E7%9B%B4%E3%81%97%E3%81%A6%E9%85%8D%E7%BD%AE%E3%82%92%E6%B1%BA%E3%82%81%E3%81%A6%E9%85%8D%E7%BD%AE%E3%81%94%E3%81%A8%E3%81%AB%E5%BD%B9%E5%89%B2%E3%81%8C%E3%81%82%E3%82%8B%E3%81%AE%E3%81%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E6%95%B4%E5%82%99%E3%82%92%E3%81%97/26524973230446480/",
-    "https://www.facebook.com/help/instagram/381579045265733?locale=ja_JP",
-    "https://www.facebook.com/YatsushiroCity/videos/1630240365207647/",
-    "https://www.facebook.com/drdataokayama/",
-    "https://ja-jp.facebook.com/business/help/606443329504150",
-    "https://www.facebook.com/help/289066827791446?locale=ja_JP",
-    "https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/overview/billing-events",
-    "https://www.facebook.com/YatsushiroCity/posts/11%E6%9C%8810%E6%97%A5%E7%81%AB%E5%B0%8F%E9%87%8E%E5%B8%82%E9%95%B7%E3%81%8B%E3%82%89%E5%B8%82%E6%B0%91%E3%81%AE%E7%9A%86%E3%81%95%E3%81%BE%E3%81%B8%E3%81%AE%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%99/1651449753688300/",
-    "https://developers.facebook.com/m/developer-tutorials/?locale=ja_JP"
+    "https://jp.linkedin.com/pulse/mutable-vs-immutable-data-types-choosing-right-one-manish-joshi?tl=ja",
+    "https://www.linkedin.com/help/linkedin/answer/a187046/talent-insights-?lang=ja-JP",
+    "https://www.linkedin.com/help/lms/answer/a420306?lang=ja-JP",
+    "https://jp.linkedin.com/pulse/sinking-boat-approach-revops-data-quality-ed-king-etwkc?tl=ja",
+    "https://cn.linkedin.com/company/nttdata",
+    "https://jp.linkedin.com/pulse/optimizing-data-transformation-dbt-insights-from-our-project-s-5ofvc?tl=ja",
+    "https://jp.linkedin.com/pulse/%E3%82%AA%E3%83%BC%E3%83%88%E3%83%90%E3%82%A4%E3%82%AF%E3%83%A9%E3%83%83%E3%83%81%E5%B8%82%E5%A0%B4%E3%81%AE%E6%9C%AA%E6%9D%A52026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E6%A7%8B%E9%80%A0%E7%9A%84%E6%B4%9E%E5%AF%9F%E3%81%A8cagr%E4%BA%88%E6%B8%AC-pharmaaxis-insights-zv2de",
+    "https://jp.linkedin.com/pulse/power-asking-questions-enhancing-analyst-stakeholder-emeklioglu-biqef?tl=ja",
+    "https://www.linkedin.com/help/linkedin/answer/a423102?lang=ja",
+    "https://www.linkedin.com/help/linkedin/answer/a1342669?lang=ja"
    ],
    "engines": [
     "yahoo_jp"
@@ -609,18 +647,38 @@
    "n_hits": 10
   },
   {
+   "query": "site:facebook.com 悪いデータの型と直し方の一覧（Quartz の bad-data-guide の GitHub 版・ProPublica の Guide to bulletproofing your data・既定の日付・先頭のゼロ・合計の不一致・4-108）",
+   "results": [
+    "https://www.facebook.com/dialoguebar/posts/%E6%80%9D%E3%81%86%E3%81%8C%E3%81%BE%E3%81%BE%E3%81%AB%E6%A7%8B%E7%AF%89%E3%81%97%E3%81%A6%E3%81%8D%E3%81%9F%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E7%BE%A4%E3%82%92%E4%B8%80%E5%9B%9E%E6%95%B4%E7%90%86%E3%81%97%E3%82%88%E3%81%86%E3%81%A8%E3%81%84%E3%81%86%E3%81%AE%E3%81%A7%E3%81%A9%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%81%8C%E3%81%A9%E3%81%AE%E9%83%A8%E5%88%86%E3%82%92%E6%8B%85%E3%81%88%E3%82%8B%E3%81%AE%E3%81%8B%E3%82%92%E8%80%83%E3%81%88%E7%9B%B4%E3%81%97%E3%81%A6%E9%85%8D%E7%BD%AE%E3%82%92%E6%B1%BA%E3%82%81%E3%81%A6%E9%85%8D%E7%BD%AE%E3%81%94%E3%81%A8%E3%81%AB%E5%BD%B9%E5%89%B2%E3%81%8C%E3%81%82%E3%82%8B%E3%81%AE%E3%81%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E6%95%B4%E5%82%99%E3%82%92%E3%81%97/26524973230446480/",
+    "https://www.facebook.com/help/instagram/381579045265733?locale=ja_JP",
+    "https://www.facebook.com/toshihito.kumagai/posts/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%998%E6%9C%88%E5%8D%83%E8%91%89%E8%B1%AA%E9%9B%A8%E3%81%AB%E3%82%88%E3%82%8A%E4%BD%8F%E5%AE%85%E3%81%AB%E7%94%9A%E5%A4%A7%E3%81%AA%E8%A2%AB%E5%AE%B3%E3%82%92%E5%8F%97%E3%81%91%E3%82%89%E3%82%8C%E3%81%9F%E6%96%B9%E3%80%85%E5%90%91%E3%81%91%E3%81%AB%E7%81%BD%E5%AE%B3%E6%95%91%E5%8A%A9%E6%B3%95%E3%81%AB%E5%9F%BA%E3%81%A5%E3%81%8D%E8%B3%83%E8%B2%B8%E5%9E%8B%E5%BF%9C%E6%80%A5%E4%BD%8F%E5%AE%85%E3%81%AE%E4%BE%9B%E4%B8%8E%E3%82%92%E5%AE%9F%E6%96%BD%E3%81%97%E7%9C%8C%E3%81%8C%E5%AE%B6%E8%B3%83%E7%AD%89%E3%82%92%E8%B2%A0%E6%8B%85%E3%81%97%E3%81%BE%E3%81%99-%E4%BD%8F%E5%AE%B6%E3%81%8C%E5%85%A8%E5%A3%8A%E8%AA%8D%E5%AE%9A%E3%81%AE/28420464217596383/",
+    "https://www.facebook.com/YatsushiroCity/videos/1630240365207647/",
+    "https://www.facebook.com/help/289066827791446?locale=ja_JP",
+    "https://ai.facebook.com/datasets/segment-anything/",
+    "https://developers.facebook.com/devpolicy/?locale=ja_JP",
+    "https://developers.facebook.com/documentation/ads-commerce/conversions-api/parameters/customer-information-parameters",
+    "https://developers.facebook.com/documentation/business-messaging/whatsapp/data-privacy-and-security",
+    "https://www.facebook.com/rakrakwebdatabase.sis/posts/%E3%81%BF%E3%81%AA%E3%81%95%E3%82%93%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF-%E6%A5%BD%E3%80%85%E3%83%87%E3%82%A3%E3%83%99%E3%83%AD%E3%83%83%E3%83%91%E3%83%BC-%E5%87%BA%E7%BE%8E%E6%B2%A2%E3%81%A7%E3%81%B3%E3%81%95%E3%82%8F%E3%81%8B%E3%82%93%E3%81%AA-%E3%81%A7%E3%81%99-%E6%9C%9D%E6%96%B9%E3%81%AE%E5%AF%92%E3%81%95%E3%81%8C%E3%81%8D%E3%81%A4%E3%81%8F%E6%84%9F%E3%81%98%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%AA%E3%82%8A%E5%B8%83%E5%9B%A3%E3%81%8B%E3%82%89%E3%81%AA%E3%81%8B%E3%81%AA%E3%81%8B%E5%87%BA%E3%82%89%E3%82%8C%E3%81%BE%E3%81%9B%E3%82%93-%E3%82%B9%E3%83%91%E3%81%A3%E3%81%A8%E8%B5%B7%E3%81%8D%E3%82%89%E3%82%8C%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%AA%E3%82%8A/1666055931985864/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
    "query": "悪いデータの型と直し方の一覧（Quartz の bad-data-guide の GitHub 版・ProPublica の Guide to bulletproofing your data・既定の日付・先頭のゼロ・合計の不一致・4-108） note 社長",
    "results": [
     "https://note.com/comix_ceo162230/n/nbf98f370e634",
+    "https://note.com/wazawazapan/n/nd438d0a5bc37",
+    "https://note.com/comix_ceo162230/n/neddaad0bc02d",
+    "https://www.instagram.com/p/DgWEEXnuTy5/",
     "https://note.com/phione04/n/nfc7bd41820ad",
-    "https://note.com/tag/%E3%83%87%E3%83%BC%E3%82%BF%E5%88%86%E6%9E%90",
     "https://note.com/ku2t/n/n73300b122872",
-    "https://note.com/shun0718/n/nc8c36a17391d",
-    "https://note.com/comix_ceo162230/n/nd497ca00342a",
-    "https://jp.plaud.ai/?srsltid=AYCX9vLQFqYA2NynUBIaroJ4OpdRYo5Lo9aOAvgDwl3yd0o-k_5hwCLA",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://www.youtube.com/watch?v=zoBfLSMvIfI",
-    "https://data-viz-lab.com/data-dirty"
+    "https://www.youtube.com/watch?v=xpRSLJORQ8Y",
+    "https://note.com/jyaga0716/n/n90a6b4ee2e9f",
+    "https://www.integrate.io/jp/blog/how-to-make-bad-data-healthier-ja/",
+    "https://note.com/keitai_kai/n/n01b5c89991d2"
    ],
    "engines": [
     "ddgs:google",
@@ -631,42 +689,107 @@
   {
    "query": "悪いデータの型と直し方の一覧（Quartz の bad-data-guide の GitHub 版・ProPublica の Guide to bulletproofing your data・既定の日付・先頭のゼロ・合計の不一致・4-108） X 投稿",
    "results": [
-    "https://cacco.co.jp/frauddetection/media/for-consumers/20134/",
-    "https://yoshikazunomori.com/blog/digitalmarketing/x-algorithm/?srsltid=AYCX9vLQZLC96waAHjS6H-28VbGUT_qSwemG0noVXv4bp8c6f_2UQSm8",
     "https://help.x.com/ja/using-x/edit-post",
-    "https://apps.apple.com/jp/app/x/id333903271",
-    "https://note.com/aikachan_ai/n/nb85992f9c0b6",
-    "https://sogyotecho.jp/x-algorithm/",
+    "https://blog.astha.jp/post-4057/",
     "https://hep.eiz.jp/x-twitter/fix-twitter-problems/",
-    "https://sns.userlocal.jp/column/how-to-twitter-analytics/",
-    "https://www.careerkoumei.jp/articles/x-toukou-kakikata-complete-guide",
-    "https://note.com/x_unyou/n/n24058026021f"
+    "https://note.com/x_unyou/n/n24058026021f",
+    "https://sogyotecho.jp/x-algorithm/",
+    "https://beak-promo.jp/news/x-post-templates-7/",
+    "https://camtsuku.com/document_archive/x_algorithm",
+    "https://s--line.co.jp/x-twitter-business-2026/",
+    "https://note.com/eightlab/n/nca38b0692103",
+    "https://kamitter.tokyo/blog/how-to-twitter/x-error-message-guide/"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 13
   },
   {
    "query": "Quartz bad data guide github ProPublica bulletproofing data guide checklist site:linkedin.com",
    "results": [
     "https://www.linkedin.com/posts/mark-farrington_github-quartzbad-data-guide-an-exhaustive-activity-6430474539934765056-yEiY",
     "https://www.linkedin.com/posts/samer-hayel-36ba68a7_github-quartzbad-data-guide-an-exhaustive-activity-7315609297445359616-fdfX",
+    "https://www.linkedin.com/top-content/writing/research-paper-writing-guide/bulletproofing-research-papers-checklist/",
     "https://www.linkedin.com/posts/jhon-gomez-higuera-96711a102_github-quartzbad-data-guide-an-exhaustive-activity-7065800612679970816-2hYF",
-    "https://www.linkedin.com/advice/0/whats-your-strategy-handling-bad-data-skills-data-analytics",
-    "https://www.linkedin.com/advice/0/whats-your-strategy-dealing-bad-data-skills-data-analysis",
     "https://www.linkedin.com/pulse/how-build-bullet-proof-data-teams-maaike-siegel",
+    "https://www.linkedin.com/advice/0/whats-your-strategy-handling-bad-data-skills-data-analytics",
     "https://www.linkedin.com/posts/lizmassey68_great-opportunity-im-particularly-intrigued-activity-7517930472493092864-TO_D"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 4,
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "Check your methodology (if necessary) against other similar research.",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Get the questionnaire and the methodology. If they won’t give it to you, that’s a red flag.",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Beware of nonscientific methods: Web surveys, man on the street or other self-selection.",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Find the Right Methodology",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Finding an existing data model - There are some accepted methodologies for dealing with certain types of data.",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Find an expert to bounce your methodology off during the process.",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "How to Lie with Statistics by Darrell Huff. W. W. Norton & Company, New York. 1954 (renewed 1984)",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Consistency-check all fields. Are all city names spelled the same way? How about other important fields? Check by running a GROUP BY and sorting alphabetically by every important field. Check it for spelling inconsistencies. For example, if you’re analyzing a database of highway accidents, GROUP BY and sort ascending on the road name to check for inconsistencies.",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Other basic checks: make sure all states/cities/counties are included. Check the range of fields. (For example, check for DOBs that would make people too old or too young.)",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Maintain a consistent universe of cases. If you have to filter or redefine your universe, be able to explain why you isolated certain records or cases.",
+    "url": "https://github.com/propublica/guides/blob/master/data-bulletproofing.md",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
+ },
+ "runs": 5,
  "first_researched_at": "2026-11-08T16:00:56.176873+00:00"
 }
