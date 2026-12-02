@@ -1,0 +1,901 @@
+{
+ "name": "Xiris Automation GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-02T13:02:18.893207+00:00",
+ "official_url": "https://www.xiris.com",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "sales@xiris.com",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "sales@xiris.eu",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Get complete visibility into your welding process with advanced machine vision technology. From real-time monitoring to in-depth analysis, our solutions empower your team to make better decisions and optimize quality.",
+    "url": "https://www.xiris.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced imaging systems designed to capture crystal-clear views of the arc, melt pool, and surrounding areas, even in the darkest welding conditions. Xiris Welding cameras provide the foundation for intelligent weld monitoring.",
+    "url": "https://www.xiris.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Simplify mill setup and reduce downtime with real-time process feedback. Our inspection systems give operators the data they need to make immediate adjustments and maintain consistent quality across every tube.",
+    "url": "https://www.xiris.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Record every weld, analyze trends, predict issues, and optimize continuously. Our software ecosystem builds a digital record of every weld, turning insight into action, and action into performance.",
+    "url": "https://www.xiris.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our modular enhancement approach means you can scale your monitoring system with your operation, adding capabilities as your requirements evolve without major reinvestment.",
+    "url": "https://www.xiris.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What is the real impact of weld monitoring systems on our production costs?",
+    "url": "https://www.xiris.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Use factual language such as “supports,” “helps improve,” “enables visibility,” “may assist with,” etc.",
+    "url": "https://www.xiris.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Do we need to retrain our operators or change our processes?",
+    "url": "https://www.xiris.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What makes you different from other weld monitoring providers?",
+    "url": "https://www.xiris.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How long does implementation of weld monitoring systems take without disrupting our production?",
+    "url": "https://www.xiris.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A privately-held company since 1989, located in Burlington, Ontario, Canada, Xiris Automation specializes in developing weld inspection and monitoring products for the global welding community.",
+    "url": "https://www.xiris.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We earn our customer’s business every day by making their satisfaction our priority with the best possible products, services and support.",
+    "url": "https://www.xiris.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We are relentless in our goal to deliver the highest quality products and services that exceed our customer’s expectations.",
+    "url": "https://www.xiris.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Through innovation, resourcefulness, flexibility, dedication, passion and tenacity, we strive to deliver on our promises to our clients.",
+    "url": "https://www.xiris.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "At Xiris we are always looking for talented, educated, experienced, and passionate people to join our team. If you have a desire to be involved in a growing technology driven company that focuses its efforts on creating the most innovative and advanced machine vision products, then Xiris is a perfect work environment for you.",
+    "url": "https://www.xiris.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Xiris specialized machine vision products are transforming industries with smarter ways to improve process and quality control.",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "In Additive Manufacturing, Xiris products have been used for:",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Measuring alignment between the previously deposited layer and the current deposited layer",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitoring powder flow in a powder spray application",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "How to make metal additive process adjustments in real-time",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Improving Metal Additive Manufacturing Using Cameras",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "In Automotive, Xiris products have been used for:",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Measuring profile geometry of roof/door seam welds",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Inspecting weld bead geometry, forming issues and scarfing quality on structural and exhaust tubing during production",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitoring weld processes during car battery electrode fabrication",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Weld inspection helps tube producers meet weight reduction for automotive sector",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "TLA, the French automotive parts supplier, realizes quality improvement after implementing weld inspection system",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "In Aerospace, Xiris products have been used for:",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitoring precise welding processes on mission critical parts",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitoring quality of critical welds on turbine blades during production",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "For Power Generation, Xiris products have been used for:",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Remote monitoring of automated welding processes from a safe low radiation control room in nuclear plants",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitoring weld processes that are too high or difficult to reach",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "For Heavy Fabrication, Xiris products have been used for:",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor cladding/overlay processes on high wear surfaces to ensure correct material deposition",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Measuring mismatch of both sides of seam in spiral or longitudinally welded heavy wall pipe during production.",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "For the Medical Device/Electronics sector, Xiris products have been used for:",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Micro welding of small parts used for precision function",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Get better quality from your laser additive manufacturing process",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Education / Research / Training",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "International Representatives",
+    "url": "https://www.use-expo.com/vis/v1/en/exhprofiles/Ln0aqzxlSSSkk5cg0nZJAg",
+    "pass": 3
+   },
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.use-expo.com/vis/v1/en/exhprofiles/Ln0aqzxlSSSkk5cg0nZJAg",
+    "pass": 3
+   },
+   {
+    "quote": "All Exhibitors & Products 2027",
+    "url": "https://www.use-expo.com/vis/v1/en/exhprofiles/Ln0aqzxlSSSkk5cg0nZJAg",
+    "pass": 3
+   },
+   {
+    "quote": "Live events & Programme",
+    "url": "https://www.use-expo.com/vis/v1/en/exhprofiles/Ln0aqzxlSSSkk5cg0nZJAg",
+    "pass": 3
+   },
+   {
+    "quote": "Find exhibitors & products",
+    "url": "https://www.use-expo.com/vis/v1/en/exhprofiles/Ln0aqzxlSSSkk5cg0nZJAg",
+    "pass": 3
+   },
+   {
+    "quote": "Education / Research / Training",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Weld Monitoring Videos",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Weld Inspection Videos",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Preheat & Interpass Measurement",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Recertification Program",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "How to measure Preheat and Interpass Temperatures in Welding",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Lack of Fusion vs. Lack of Penetration in Welding – Key Differences and How to Prevent Them",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "15 Apr 2025",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "What Is Slag Inclusion in Welding? and How to Prevent it",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "WeldStudio™ Video Tutorials",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "In this company's full profile: revenue estimate, multi-year financial figures, representation rules, 7 more similar companies, and 2 more. A free account opens 20 full profiles to start with and 5 every month.",
+    "url": "https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732",
+    "pass": 3
+   },
+   {
+    "quote": "a) der Handel mit und der Vertrieb von Produkten der Xiris Automation Inc. mit Sitz in Ontario/Canada, insbesondere von Kamerasystemen und -zubehör, sowie dazugehöriger Software, b) die Erbringung von Beratungs- und Servicedienstleistungen, die in direktem Zusammenhang mit Absatz a) stehen.",
+    "url": "https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732",
+    "pass": 3
+   },
+   {
+    "quote": "Stability assessment in the full profile",
+    "url": "https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732",
+    "pass": 3
+   },
+   {
+    "quote": "Financial figures, signals and the complete history are in the full profile.",
+    "url": "https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732",
+    "pass": 3
+   },
+   {
+    "quote": "Available in the full profile",
+    "url": "https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Upgrade your welding and additive manufacturing systems.",
+    "url": "https://www.xiris.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Simplify mill setup and reduce downtime with real-time process feedback. Our inspection systems give operators the data they need to make immediate adjustments and maintain consistent quality across every tube.",
+    "url": "https://www.xiris.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Do we need to retrain our operators or change our processes?",
+    "url": "https://www.xiris.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Manufacturing",
+    "url": "https://www.xiris.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "In Additive Manufacturing, Xiris products have been used for:",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Weld Cameras with angled optics optimize additive manufacturing monitoring",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Ensuring Quality in Metal Additive Manufacturing",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Improving Metal Additive Manufacturing Using Cameras",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal Additive Manufacturing Like You Have Never Seen It Before",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive / Transport",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "In Automotive, Xiris products have been used for:",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Weld inspection helps tube producers meet weight reduction for automotive sector",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "TLA, the French automotive parts supplier, realizes quality improvement after implementing weld inspection system",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Using a Weld Camera to monitor automotive body laser welds",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "In Aerospace, Xiris products have been used for:",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Remote monitoring of automated welding processes from a safe low radiation control room in nuclear plants",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Get better quality from your laser additive manufacturing process",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Using Weld Cameras to engage young welders",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Detecting bead ripple during pipe manufacturing",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated Inspection Blog | Xiris Automation | Case Study",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "additive manufacturing",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "High-Tech Manufacturing Research",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "laser additive manufacturing",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "optical disc manufacturing",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Nuclear Welders Turn to Remote Monitoring to Enhance Safety in High-Risk Environments",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Working in nuclear manufacturing poses significant risks due to handling...",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Monitoring deep narrow gap welding from root pass, multiple mid passes and cap passes for end to end pipe joining",
+    "url": "https://www.xiris.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Narrow Groove Welding",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "In this company's full profile: revenue estimate, multi-year financial figures, representation rules, 7 more similar companies, and 2 more. A free account opens 20 full profiles to start with and 5 every month.",
+    "url": "https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, result, equity and the multi-year history are in the full profile.",
+    "url": "https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732",
+    "pass": 3
+   },
+   {
+    "quote": "A revenue estimate is on file for this company, in the full profile.",
+    "url": "https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, result and equity across every available year",
+    "url": "https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Xiris Automation GmbH - Germany company - 4464212 | B2BHint — Xiris Automation GmbH German company. Company number: 4464212, Officers: Cameron Garner Serles. See directors, owners, financials & registration status — free on B2BHint.",
+    "url": "https://b2bhint.com/en/company/de/xiris-automation-gmbh--4464212",
+    "pass": 3
+   },
+   {
+    "quote": "Xiris Automation GmbH of Ratingen at Urban Steel Expo 2027 in ... — Visit Xiris Automation GmbH from Ratingen at Urban Steel Expo 2027 in Düsseldorf in Hall 6 / D33",
+    "url": "https://www.use-expo.com/vis/v1/en/exhprofiles/Ln0aqzxlSSSkk5cg0nZJAg",
+    "pass": 3
+   },
+   {
+    "quote": "Xiris Automation GmbH of Ratingen at Tube 2026 in Düsseldorf — Visit Xiris Automation GmbH from Ratingen at Tube 2026 in Düsseldorf in Hall 6 / H22",
+    "url": "https://www.wire-tradefair.com/vis/v1/en/exhprofiles/Az8pok62QUa3YmKeD1gjFQ",
+    "pass": 3
+   },
+   {
+    "quote": "Xiris Automation Inc. Information - RocketReachXiris Automation - Overview, News & Similar companies ...Xiris Automation GmbH - ImplisenseXiris Automation - Crunchbase Company Profile & FundingxIris Stock Price, Funding, Valuation, Revenue & Financial ...Iris Automation - 2026 Company Profile, Funding | The Company ... — Xiris Automation Inc. is an Appliances, Electrical, and Electronics Manufactu",
+    "url": "https://rocketreach.co/xiris-automation-inc-profile_b5cf08adf42e09f5",
+    "pass": 3
+   },
+   {
+    "quote": "Xiris Automation GmbH - Implisense — The key figures on balance sheet total, revenue, profit and number of employees were generated by a fully automatic extraction from published annual financial statements.",
+    "url": "https://implisense.com/en/companies/xiris-automation-gmbh-ratingen-DEZJWKJY8732",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Subscribe to Email Updates",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Email: sales@xiris.com",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Email: sales@xiris.eu",
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "AI-powered research for publicly available contacts: name, role, phone, email, LinkedIn.",
+    "url": "https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732",
+    "pass": 3
+   },
+   {
+    "quote": "The tasks work without an account; the assistant then sees only the public information. With a free account you connect Implisense directly to Claude or ChatGPT, and it also gets e-mail, VAT ID and financials. 100 Implicents to start.",
+    "url": "https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Cameron Serles - Xiris Automation Inc. | LinkedInCarsten Gerau – Sales and Service Manager, EMEA bei Xiris ...LinkedInRoboter-Programmierer (w/m/d) in Lübeck at IBG Automation ...Manufacturing Automation Operator, Transfer-Line SystemsRoboter-Programmierer (w/m/d) in Neuenrade at IBG Automation ... · Experience: Xiris Automation Inc. · Education: University of Toronto · Location: Burlington · 500+",
+    "url": "https://ca.linkedin.com/in/cserles",
+    "pass": 3
+   },
+   {
+    "quote": "Carsten Gerau – Sales and Service Manager, EMEA bei Xiris ...LinkedInRoboter-Programmierer (w/m/d) in Lübeck at IBG Automation ...Manufacturing Automation Operator, Transfer-Line SystemsRoboter-Programmierer (w/m/d) in Neuenrade at IBG Automation ... Sales and Service Manager, EMEA bei Xiris Automation GmbH · Berufserfahrung: Xiris Automation GmbH · Standort: Voerde (Niederrhein) · 317 Kontakte au",
+    "url": "https://de.linkedin.com/in/carsten-gerau-17a50715b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Xiris Automation Inc | Burlington ON - FacebookXiris Automation - FacebookXiris Automation Inc. - FacebookAre you at Tube Düsseldorf? We're releasing new measurement ...Xiris - Facebook️ We have landed in Chicago, USA... - Xiris Automation Inc ...Xiris Automation Inc. is pleased to... - Xiris Automation Inc ... This month, we're taking you inside a closed workcell. It's a composite view of a KUKA ",
+    "url": "https://www.facebook.com/XirisAutomationInc/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.xiris.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xiris.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xiris.com/careers/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.xiris.com/industries/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ictsol.altech.jp/maker/xiris-automation.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ictsol.altech.jp/solution/xiris-automation-inc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ictsol.altech.jp/solution/xiris-automation-inc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b2bhint.com/en/company/de/xiris-automation-gmbh--4464212",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://www.xiris.com.cn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iris-automation.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ictsol.altech.jp/maker/xiris-automation.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.use-expo.com/vis/v1/en/exhprofiles/Ln0aqzxlSSSkk5cg0nZJAg",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/xiris-automation",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://blog.xiris.com/blog/topic/case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/optiproerp/case-study/optical-qc-systems-manufacturer-xiris-selects-optiproerp-to-consolidate-data-into-a-single-system-of-record",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/xiris-automation-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/xiris-automation-inc-profile_b5cf08adf42e09f5",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/xiris-automation-inc/131104770",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ca.linkedin.com/in/cserles",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/carsten-gerau-17a50715b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/XirisAutomationInc/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Xiris Automation GmbH 日本 導入",
+   "results": [
+    "https://www.xiris.com/",
+    "https://ictsol.altech.jp/maker/xiris-automation.html",
+    "https://ictsol.altech.jp/solution/xiris-automation-inc/",
+    "https://advanced.altech.jp/xiris-automation-inc/",
+    "https://www.sbbit.jp/article/st/188813",
+    "https://www.logi-today.com/1026589",
+    "https://kyodonewsprwire.jp/release/202611271185"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xiris Automation GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.xiris.com/",
+    "https://www.xiris.com/contact-2/",
+    "https://b2bhint.com/en/company/de/xiris-automation-gmbh--4464212",
+    "http://www.xiris.com.cn/",
+    "https://www.use-expo.com/vis/v1/en/exhprofiles/Ln0aqzxlSSSkk5cg0nZJAg",
+    "https://www.linkedin.com/company/xiris-automation-inc/",
+    "https://www.companyhouse.de/en/Xiris-Automation-GmbH-Muenchen"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xiris Automation GmbH Japan",
+   "results": [
+    "https://www.xiris.com/contact-2/",
+    "https://www.iris-automation.com/",
+    "https://ictsol.altech.jp/maker/xiris-automation.html",
+    "https://www.use-expo.com/vis/v1/en/exhprofiles/Ln0aqzxlSSSkk5cg0nZJAg",
+    "https://www.wire-tradefair.com/vis/v1/en/exhprofiles/Az8pok62QUa3YmKeD1gjFQ",
+    "https://www.xiris.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/xiris-automation-gmbh.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xiris Automation GmbH manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/xiris-automation",
+    "https://blog.xiris.com/blog/topic/case-study",
+    "https://www.casestudies.com/company/optiproerp/case-study/optical-qc-systems-manufacturer-xiris-selects-optiproerp-to-consolidate-data-into-a-single-system-of-record",
+    "https://www.xiris.com/",
+    "https://blog.xiris.com/blog/xiris-automation-let-our-customers-do-the-talking",
+    "https://www.linkedin.com/posts/xiris-automation-inc_this-is-how-you-turn-a-visibility-challenge-activity-7420497953456336896-6Y-Q",
+    "https://www.optiproerp.com/news/optical-qc-systems-manufacturer-xiris-selects-erp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xiris Automation GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.xiris.com/",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.upcounsel.com/reseller-agreement"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xiris Automation GmbH founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/xiris-automation-revenue",
+    "https://rocketreach.co/xiris-automation-inc-profile_b5cf08adf42e09f5",
+    "https://www.zoominfo.com/c/xiris-automation-inc/131104770",
+    "https://implisense.com/en/companies/xiris-automation-gmbh-ratingen-DEZJWKJY8732",
+    "https://www.crunchbase.com/organization/xiris-automation",
+    "https://www.cbinsights.com/company/xiris/financials",
+    "https://www.thecompanycheck.com/company/b/iris-automation/9r89jovov67j28vbd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Xiris Automation GmbH",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Xiris Automation GmbH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Xiris Automation GmbH",
+   "results": [
+    "https://de.linkedin.com/company/xiris-automation-inc",
+    "https://ca.linkedin.com/in/cserles",
+    "https://de.linkedin.com/in/carsten-gerau-17a50715b",
+    "https://www.linkedin.com/check/en",
+    "https://in.linkedin.com/jobs/view/roboter-programmierer-w-m-d-in-lübeck-at-ibg-automation-gmbh-4477013652",
+    "https://www.linkedin.com/jobs/view/manufacturing-automation-operator-transfer-line-systems-at-felss-group-gmbh-4496568066",
+    "https://in.linkedin.com/jobs/view/roboter-programmierer-w-m-d-in-neuenrade-at-ibg-automation-gmbh-4480034435"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Xiris Automation GmbH",
+   "results": [
+    "https://www.facebook.com/XirisAutomationInc/",
+    "https://www.facebook.com/Xiris-Automation-449940851784838/",
+    "https://www.facebook.com/Xiris-Automation-Inc-621027207919235/",
+    "https://www.facebook.com/xIrisCorp/about/",
+    "https://www.facebook.com/XirisAutomationInc/posts/️-we-have-landed-in-chicago-usa-for-fabtech-and-️-essen-germany-for-schweissen-s/775178311277675/",
+    "https://www.facebook.com/XirisAutomationInc/posts/472691324859710/",
+    "https://www.facebook.com/XirisAutomationInc/videos/are-you-at-tube-düsseldorf-were-releasing-new-measurement-algorithms-for-the-hf-/1331372402304824/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xiris Automation GmbH note 社長",
+   "results": [
+    "https://www.xiris.com/cameron-serles/",
+    "https://b2bhint.com/en/company/de/xiris-automation-gmbh--4464212",
+    "https://www.xiris.com/",
+    "https://www.companyhouse.de/en/Xiris-Automation-GmbH-Muenchen",
+    "https://blog.xiris.com/xiris-news-releases/xiris-appoints-new-president",
+    "https://ca.linkedin.com/in/cserles",
+    "https://rocketreach.co/xiris-automation-inc-management_b5cf08adf42e09f5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xiris Automation GmbH X 投稿",
+   "results": [
+    "https://x.com/XirisAutomation",
+    "https://www.xiris.com/",
+    "https://www.xiris.com/contact-2/",
+    "https://www.instagram.com/xirisautomation/",
+    "https://blog.xiris.com/blog",
+    "https://www.youtube.com/XirisAutomationInc",
+    "https://blog.xiris.com/blog/xiris-automation-let-our-customers-do-the-talking"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

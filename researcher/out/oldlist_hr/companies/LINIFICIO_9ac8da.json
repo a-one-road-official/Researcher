@@ -1,0 +1,871 @@
+{
+ "name": "LINIFICIO",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-02T13:12:29.916538+00:00",
+ "official_url": "https://www.linificio.it/",
+ "identified_by": "search:ddgs:google:LINIFICIO",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$250,000",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "via Ghiaie, 55 Villa d'Almè, Villa d'Almè, BG 24018, IT",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Linen, precious as the future",
+    "url": "https://www.linificio.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Filiamo e nobilitiamo il lino grazie a un’esperienza secolare, a una conoscenza e una passione uniche per renderlo un prodotto di estrema qualità e bellezza.",
+    "url": "https://www.linificio.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Siamo innovatori per tradizione: non solo progettiamo e creiamo filati sempre nuovi e dagli impieghi più sorprendenti, ma progettiamo anche i macchinari tessili all’avanguardia per realizzarli in modo perfetto.",
+    "url": "https://www.linificio.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Lavorare ogni giorno con la fibra naturale più sostenibile al mondo ci fa sentire tutt’uno con essa. Condividiamo l’innato e profondo rispetto per l’ambiente, il pianeta e contribuiamo a costruire un futuro migliore per le generazioni che verranno.",
+    "url": "https://www.linificio.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Grazie a queste troviamo soluzioni sempre nuove e attuali per anticipare e realizzare, insieme, anche le tue idee.",
+    "url": "https://www.linificio.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Scopri il nostro reparto di ricerca",
+    "url": "https://www.linificio.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Il forte senso di responsabilità nei confronti del pianeta e delle generazioni che verranno, sono nel DNA del Linificio e Canapificio Nazionale e ciò si riflette nelle scelte e nelle azioni pratiche di ogni giorno.",
+    "url": "https://www.linificio.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Scopri cosa facciamo per la sostenibilità",
+    "url": "https://www.linificio.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Tradizione, Ricerca, Innovazione e Sostenibilità sono alla base di tutti i nostri progetti.",
+    "url": "https://www.linificio.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Garanzia di un prodotto tessile naturale e responsabile, interamente coltivato e trasformato in Europa Occidentale.",
+    "url": "https://www.linificio.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Garanzia di tracciabilità della fibra di Lino premium naturalmente sostenibile, coltivata in Europa Occidentale.",
+    "url": "https://www.linificio.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Scopri tutte le certificazioni",
+    "url": "https://www.linificio.it/",
+    "pass": 1
+   },
+   {
+    "quote": "News, curiosità e approfondimenti sul mondo di Linificio e Canapificio Nazionale.",
+    "url": "https://www.linificio.it/",
+    "pass": 1
+   },
+   {
+    "quote": "rappresenta un punto di riferimento internazionale…",
+    "url": "https://www.linificio.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Progetti su arte ed educazione",
+    "url": "https://www.linificio.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Linen, precious as the future",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": "che lo rendono un prodotto di",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": "nella produzione ad alta sostenibilità di filati di lino e canapa unici e raffinati.",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": "creazione di stoffe di elevato pregio",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": ", ed è proprio nelle sfide che ogni giorno ci pongono i nostri Clienti che troviamo l’energia per continuare a creare soluzioni affidabili sempre nuove.",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Abbigliamento tecnico: filati hi-tech ad alta prestazione e con proprietà termoregolatrice per migliorare le performance durante l’attività sportiva.",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Home design: tecnologie di stampa speciali e trame elaborate per filati adatti a creare tessuti d’arredo vividi e preziosi.",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": "tra le più prestigiose, le tele in lino valorizzano il lavoro artistico grazie a un’ottima resa nell’assorbimento dei colori acrilici e a olio.",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Tonnellate di filati prodotti ogni anno",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Stabilimento produttivo in Italia",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Stabilimenti produttivi in area EuroMed",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Progetti su arte ed educazione",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Flax fibers processing – machinery close-up",
+    "url": "https://www.ssuchy.eu/succes-story-linificio/",
+    "pass": 3
+   },
+   {
+    "quote": "The company is constantly striving to add innovation to the tradition. Within the walls of Villa D’Almè’s Production Plant sits an internationally recognized excellence facility : the Linen Research and Development Center. Its expertise covers both traditional and modern hemp and flax-based yarns, from the design to the production using advanced and patented textile machinery.",
+    "url": "https://www.ssuchy.eu/succes-story-linificio/",
+    "pass": 3
+   },
+   {
+    "quote": "Flax fiber processing – workshop overview",
+    "url": "https://www.ssuchy.eu/succes-story-linificio/",
+    "pass": 3
+   },
+   {
+    "quote": "By being an active part of international research projects, the company wants to move forward than then current textile industry standards.",
+    "url": "https://www.ssuchy.eu/succes-story-linificio/",
+    "pass": 3
+   },
+   {
+    "quote": "project is a great opportunity for the company to propose sustainable and ethical products to the market”",
+    "url": "https://www.ssuchy.eu/succes-story-linificio/",
+    "pass": 3
+   },
+   {
+    "quote": "Linificio not only invests in cutting edge machinery but also aims at building more integrated processes. As an example, the company is moving towards the valorisation of by-products such as the flax and hemp fibres discarded during the current process of its premium yarns making.",
+    "url": "https://www.ssuchy.eu/succes-story-linificio/",
+    "pass": 3
+   },
+   {
+    "quote": "Linificio expects to greatly improve its yarn, fabric and composite productions as well as to increase and standardize all the specific strength parameters of sustainable",
+    "url": "https://www.ssuchy.eu/succes-story-linificio/",
+    "pass": 3
+   },
+   {
+    "quote": "is to increase the use of Hemp in Europe. Developing this 100% sustainable fibre would result in lowering the environmental footprint of the textile industry and to an even greater impact by bring back hemp crops in our territories”-",
+    "url": "https://www.ssuchy.eu/succes-story-linificio/",
+    "pass": 3
+   },
+   {
+    "quote": "Since the end of 2021 it has been a Benefit Company, a business enterprise that in addition to profit pursues aims of common, environmental and social benefit. It is at the forefront of promoting the use of natural fibres such as flax and hemp also in non-textile sectors such as automotive and sustainable food packaging.",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Since 2023 it is a Certified B Corp™: Linificio achieves this challenging and aspired certification because it is meeting high standards of verified performance, accountability, and transparency on factors from employee benefits and charitable giving to supply chain practices and input materials.",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "A story of unconditional love for linen as the fibre of the future, expressed through a deep respect for tradition, a powerful innovative and avant-garde drive, marked environmental sensitivity and… limitless creativity.",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Linificio e Canapificio Nazionale SB | B Corp® has approximately",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Italian Linen Manufacturers",
+    "url": "https://www.linificio.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Fibre di lino e canapa per materiali compositi realizzati per soddisfare le esigenze di svariati settori, dall’automotive al navale fino agli impianti audio.",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Italian Linen Manufacturers",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Linificio e Canapificio Nazionale – Original Factory",
+    "url": "https://www.ssuchy.eu/succes-story-linificio/",
+    "pass": 3
+   },
+   {
+    "quote": "The company is constantly striving to add innovation to the tradition. Within the walls of Villa D’Almè’s Production Plant sits an internationally recognized excellence facility : the Linen Research and Development Center. Its expertise covers both traditional and modern hemp and flax-based yarns, from the design to the production using advanced and patented textile machinery.",
+    "url": "https://www.ssuchy.eu/succes-story-linificio/",
+    "pass": 3
+   },
+   {
+    "quote": "Textile Manufacturing",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Since the end of 2021 it has been a Benefit Company, a business enterprise that in addition to profit pursues aims of common, environmental and social benefit. It is at the forefront of promoting the use of natural fibres such as flax and hemp also in non-textile sectors such as automotive and sustainable food packaging.",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "per l’abbigliamento, l’arredamento, l’arredo casa, ma anche",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Home design: tecnologie di stampa speciali e trame elaborate per filati adatti a creare tessuti d’arredo vividi e preziosi.",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Arredamento: filati versatili e durevoli nel tempo per tessuti che hanno il potere di donare agli arredi moderni e classici raffinatezza ed eleganza uniche.",
+    "url": "https://www.linificio.it/about/",
+    "pass": 1
+   },
+   {
+    "quote": "was the third Italian company to be listed in the Milan Stock Exchange three years later”",
+    "url": "https://www.ssuchy.eu/succes-story-linificio/",
+    "pass": 3
+   },
+   {
+    "quote": "is currently owned by the",
+    "url": "https://www.ssuchy.eu/succes-story-linificio/",
+    "pass": 3
+   },
+   {
+    "quote": "By being an active part of international research projects, the company wants to move forward than then current textile industry standards.",
+    "url": "https://www.ssuchy.eu/succes-story-linificio/",
+    "pass": 3
+   },
+   {
+    "quote": "Linificio e Canapificio Nazionale SB | B Corp® Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Linificio e Canapificio Nazionale SB | B Corp® Revenue",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Linificio e Canapificio Nazionale SB | B Corp®",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1873 and today part of the Marzotto Group, Linificio e Canapificio Nazionale is part of the chain of excellence MASTERS OF LINEN®.",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Linificio e Canapificio Nazionale SB | B Corp®?",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Linificio e Canapificio Nazionale SB | B Corp® generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Linificio e Canapificio Nazionale SB | B Corp® have?",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Linificio — The history of Linificio e Canapificio Nazionale is a narrative of unparalleled knowledge and boundless love for linen and hemp, and for the beauty they bring to our lives.",
+    "url": "https://www.linificio.it/en/homepage/",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年最新】LINIFICIO の人気アイテム - メルカリ — LINIFICIO の人気アイテム「メルカリ」でお得に通販、誰でも安心して簡単に売り買いが楽しめるフリマサービスです。新品 ...",
+    "url": "https://jp.mercari.com/search?keyword=LINIFICIO　",
+    "pass": 3
+   },
+   {
+    "quote": "【LINIFICIO/リニフィチオ】ボタンレス フレンチリネン カーディガン — LINIFICIO LINEN CD 毎シーズン大好評のSSカーデが今年も登場！ 最高級フレンチリネンを使用した清涼感あるシンプルな「ボタンレスカーディガン」 表面はざっくりした畦編みで風合いのある表情。 シンプルさの中にリネン特有の表情と清涼感のある雰囲気が良い仕上がりとなっています。 サラッ ...",
+    "url": "https://zozo.jp/shop/journalstandard/goods-sale/66194210/",
+    "pass": 3
+   },
+   {
+    "quote": "Linificio e Canapificio Nazionale SB | Gruppo Marzotto - LinkedIn — 概要 Linificio e Canapificio Nazionale S.r.l. Benefit Company. Founded in 1873 and today part of the Marzotto Group, Linificio e Canapificio Nazionale is part of the chain of excellence MASTERS OF LINEN®. It is one of Europe’s oldest companies, a symbol of Italian excellence and an international benchmark for the spinning of high qu",
+    "url": "https://jp.linkedin.com/company/linificioecanapificionazionale",
+    "pass": 3
+   },
+   {
+    "quote": "LINIFICIO E CANAPIFICIO NAZIONALE | 輸入毛糸・イタリー糸など欧州... — 大阪本社 〒542-0081 大阪市中央区南船場4-7-6 心斎橋中央ビル2階 TEL：06-6241-7156 東京事務所 〒102-0093 東京都千代田区平河町2-13-1 読売平河町ビル2階 TEL：03-3511-2840",
+    "url": "https://amaxcorp.co.jp/category/lcn/",
+    "pass": 3
+   },
+   {
+    "quote": "SUCCESS STORY #1 : Linificio e Canapificio Nazionale ... — Dec 13, 2019 · A centuries-old italian company “ Linificio e Canapificio Nazionale, created in 1873, was the third Italian company to be listed in the Milan Stock Exchange three years later” explained Debora Botturi, Chief Innovation Officer at Linificio.“Since the very beginning, creativity, vocation for beauty, love for tradition, attent",
+    "url": "https://www.ssuchy.eu/succes-story-linificio/",
+    "pass": 3
+   },
+   {
+    "quote": "Innovative Projects – Linificio — Following the information received, I consent to the processing of my personal data and request registration for the company newsletter",
+    "url": "https://www.linificio.it/en/innovative-projects/",
+    "pass": 3
+   },
+   {
+    "quote": "Linificio — We spin and ennoble linen with age-old experience, unique knowledge and overriding passion to create a product of exceptional quality and beauty.",
+    "url": "https://www.linificio.it/en/homepage/",
+    "pass": 3
+   },
+   {
+    "quote": "Our History – Linificio — The history of Linificio e Canapificio Nazionale is a story of Italian creativity, vocation for beauty and love for tradition and the land. A 150-year-old history of uninterrupted linen production, and therefore unique in the world.",
+    "url": "https://www.linificio.it/en/our-history/",
+    "pass": 3
+   },
+   {
+    "quote": "Linificio e Canapificio Nazionale SB | B Corp® Revenue — About Linificio e Canapificio Nazionale SB | B Corp® Linificio e Canapificio Nazionale S.r.l. Benefit Company and B Corp™. Founded in 1873 and today part of the Marzotto Group, Linificio e Canapificio Nazionale is part of the chain of excellence MASTERS OF LINEN®. It is one of Europe’s oldest companies, a symbol of Italian excellence and an ",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Linificio - Overview, News & Similar companies | ZoomInfo.com — View Linificio (www.linificio.it) location in Lombardy, Italy , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/linificio/431584105",
+    "pass": 3
+   },
+   {
+    "quote": "Linificio e Canapificio Nazionale Società Benefit | B Corp ... — Linificio e Canapificio Nazionale Società Benefit | B Corp® is a Textile Manufacturing, Consumer Services General, and Consumer Services company located in Villa D'almè, Lombardia with $5.1 million in revenue and 27 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/linificio-e-canapificio-nazionale-societa-benefit-b-corpr-profile_b47ed9bbfc56fa79",
+    "pass": 3
+   },
+   {
+    "quote": "LINIFICIO E CANAPIFICIO NAZIONALE S.R.L. SOCIETA BENEFIT ... — What is LINIFICIO E CANAPIFICIO NAZIONALE S.R.L. SOCIETA BENEFIT’s revenue amount? The financial statements for 2021, submitted on 2021-12-31, the company’s revenue was €71M.",
+    "url": "https://italy.globaldatabase.com/company/linificio-e-canapificio-nazionale-s-r-l-societa-benefit",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "AssociazioneClam (@linificio) / Posts / X AssociazioneClam (@linificio) - Posts - Organiziamo eventi, concerti, mostre e presentazioni di libri, il Creature Festival. Al centro trovi... | X (formerly Twitter)",
+    "url": "https://x.com/linificio",
+    "pass": 3
+   },
+   {
+    "quote": "AssociazioneClam (@linificio) / Posts / X Jun 8, 2010 · AssociazioneClam (@linificio) - Posts - Organiziamo eventi, concerti, mostre e presentazioni di libri, il Creature Festival. Al centro trovi... | X (formerly Twitter)",
+    "url": "https://x.com/linificio",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Linificio e Canapificio Nazionale SB | Gruppo Marzotto - LinkedIn Linificio e Canapificio Nazionale S.r.l. Benefit Company. Founded in 1873 and today part of the Marzotto Group, Linificio e Canapificio Nazionale is part of the chain of excellence MASTERS OF ...",
+    "url": "https://www.linkedin.com/company/linificioecanapificionazionale",
+    "pass": 3
+   },
+   {
+    "quote": "Linificio e Canapificio Nazionale SB | B Corp® su LinkedIn ... 🇮🇹 Linificio e Canapificio Nazionale SB | B Corp®: Discover the #Italian #Excellence of hemp & flax In our latest article we had the chance to discover the long and important history of Linificio e Canapificio Nazionale SB | B Corp® and discuss with the CEO Pierluigi Fusco Girard the most asked question when we speak about natural fibe",
+    "url": "https://it.linkedin.com/posts/linificioecanapificionazionale_italian-flax-and-hemp-excellence-with-national-activity-7200805338101563392-OjJi",
+    "pass": 3
+   },
+   {
+    "quote": "Clara Dughetti - Linificio e Canapificio Nazionale S.r.l ...Fabrice Watremet - Linificio & Canapificio Nazionale | LinkedInLinkedIn México: inicio de sesión o registro#linenpreciousasthefuture #linen #naturalyarn #fashiontrends ... I hold genuine expertise in agricultural and environmental sciences, with a particular… · Esperienza: Linificio e Canapificio Nazionale S.r.l Società Benefit · Formazio",
+    "url": "https://it.linkedin.com/in/cdughetti",
+    "pass": 3
+   },
+   {
+    "quote": "Fabrice Watremet - Linificio & Canapificio Nazionale | LinkedInLinkedIn México: inicio de sesión o registro#linenpreciousasthefuture #linen #naturalyarn #fashiontrends ... Expérience : Linificio & Canapificio Nazionale · Lieu : Reims et périphérie · 247 relations sur LinkedIn. Consultez le profil de Fabrice Watremet sur LinkedIn, une communauté professionnelle d’un milliard de membres. 1 mil millo",
+    "url": "https://fr.linkedin.com/in/fabrice-watremet-442858a9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Il Lanificio - FacebookLinificio e Canapificio Nazionale Srl Società BenefitFacebook - log in or sign uplinificio leslie - FacebookLanificio Leo | Soveria Mannelli - FacebookLinificio Canapificio Nazionale... - I luoghi dell'abbandono ...Linificio Canapificio Nazionale... - I luoghi dell'abbandono 6 days ago · Il Lanificio. 11,189 followers · 633 talking about this. Abbigliamento Uomo - Donna Jun ",
+    "url": "https://www.facebook.com/illanificio/",
+    "pass": 3
+   },
+   {
+    "quote": "Linificio e Canapificio Nazionale Srl Società BenefitFacebook - log in or sign uplinificio leslie - FacebookLanificio Leo | Soveria Mannelli - FacebookLinificio Canapificio Nazionale... - I luoghi dell'abbandono ...Linificio Canapificio Nazionale... - I luoghi dell'abbandono Jun 3, 2026 · Linificio e Canapificio Nazionale Srl Società Benefit, Villa d'Almè. 1,737 followers · 49 were here. L'eccelle",
+    "url": "https://www.facebook.com/linificioecanapificio/",
+    "pass": 3
+   },
+   {
+    "quote": "linificio leslie - Facebook linificio leslie",
+    "url": "https://www.facebook.com/linificio-leslie-627352093971581/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.linificio.it/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linificio.it/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.mercari.com/search?keyword=LINIFICIO%E3%80%80",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zozo.jp/shop/journalstandard/goods-sale/66194210/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/linificioecanapificionazionale",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mckinsey.com/about-us/case-studies",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ssuchy.eu/succes-story-linificio/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/linificio/431584105",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/linificio-e-canapificio-nazionale-societa-benefit-b-corpr-profile_b47ed9bbfc56fa79",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/linificio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/linificioecanapificionazionale",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/posts/linificioecanapificionazionale_italian-flax-and-hemp-excellence-with-national-activity-7200805338101563392-OjJi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/cdughetti",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/in/fabrice-watremet-442858a9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/illanificio/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/linificioecanapificio/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/linificio-leslie-627352093971581/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/linificio",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "LINIFICIO",
+   "results": [
+    "https://www.linificio.it/en/about/",
+    "https://en.wiktionary.org/wiki/linificio",
+    "https://www.seritexyarn.com/linificio",
+    "https://www.significadosdepalavras.com/linificio",
+    "https://www.linificio.it/en/homepage/",
+    "https://www.illanificio.com/collections",
+    "https://www.illanificio.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LINIFICIO 日本 導入",
+   "results": [
+    "https://www.linificio.it/en/homepage/",
+    "https://jp.mercari.com/search?keyword=LINIFICIO　",
+    "https://zozo.jp/shop/journalstandard/goods-sale/66194210/",
+    "https://jp.linkedin.com/company/linificioecanapificionazionale",
+    "https://amaxcorp.co.jp/category/lcn/",
+    "https://item.rakuten.co.jp/linenhouse/linen-dress-002/",
+    "https://amaxcorp.co.jp/category/olivo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LINIFICIO 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://linough.com/",
+    "https://job.mynavi.jp/28/pc/search/corp77451/outline.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LINIFICIO Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "LINIFICIO manufacturing customer case study",
+   "results": [
+    "https://www.mckinsey.com/about-us/case-studies",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.ssuchy.eu/succes-story-linificio/",
+    "https://www.linificio.it/en/innovative-projects/",
+    "https://www.linificio.it/en/homepage/",
+    "https://aws.amazon.com/solutions/case-studies/",
+    "https://www.acumatica.com/success-stories/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LINIFICIO white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LINIFICIO founded funding employees revenue",
+   "results": [
+    "https://www.linificio.it/en/our-history/",
+    "https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue",
+    "https://www.zoominfo.com/c/linificio/431584105",
+    "https://rocketreach.co/linificio-e-canapificio-nazionale-societa-benefit-b-corpr-profile_b47ed9bbfc56fa79",
+    "https://italy.globaldatabase.com/company/linificio-e-canapificio-nazionale-s-r-l-societa-benefit",
+    "https://pitchbook.com/profiles/company/233822-44",
+    "https://www.linificio.it/en/about/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com LINIFICIO",
+   "results": [
+    "https://note.com/",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com LINIFICIO",
+   "results": [
+    "https://x.com/linificio",
+    "https://x.com/herandrews/status/2123386577745481793",
+    "https://help.x.com/zh-cn/using-x",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/jessesingal/status/2126001388484268365",
+    "https://x.com/bigmonkeong/status/2125283574727282817",
+    "https://x.com/UtdFaithfuls/status/2127098195654144390"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com LINIFICIO",
+   "results": [
+    "https://www.linkedin.com/company/linificioecanapificionazionale",
+    "https://it.linkedin.com/posts/linificioecanapificionazionale_italian-flax-and-hemp-excellence-with-national-activity-7200805338101563392-OjJi",
+    "https://it.linkedin.com/in/cdughetti",
+    "https://fr.linkedin.com/in/fabrice-watremet-442858a9",
+    "https://www.linkedin.com/?|/",
+    "https://mx.linkedin.com/",
+    "https://es.linkedin.com/posts/linificioecanapificionazionale_23-trends-to-know-for-2023-activity-7021406929600032769-EIKb"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com LINIFICIO",
+   "results": [
+    "https://www.facebook.com/illanificio/",
+    "https://www.facebook.com/linificioecanapificio/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/linificio-leslie-627352093971581/",
+    "https://www.facebook.com/lanificioleo/",
+    "https://www.facebook.com/iluoghidellabbandono/posts/1274984814670936/",
+    "https://www.facebook.com/iluoghidellabbandono/photos/1274984048004346/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LINIFICIO note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/sadaaki",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LINIFICIO X 投稿",
+   "results": [
+    "https://x.com/linificio",
+    "https://www.linificio.it/en/homepage/",
+    "https://x.com/i/trending/2123016034932465962",
+    "https://labomipost.com/",
+    "https://www.youtube.com/post/Ugkxty6vw5Yswda7v5ZO8DtLfCS-00EWs00-",
+    "https://xfolio.jp/portfolio/official/fan_community/49770",
+    "https://www.yomiuri.co.jp/national/incident/20261110-GYT1T00360/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）"
+ }
+}

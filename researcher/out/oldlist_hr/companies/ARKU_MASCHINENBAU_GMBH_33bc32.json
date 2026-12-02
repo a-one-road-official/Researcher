@@ -1,0 +1,983 @@
+{
+ "name": "ARKU MASCHINENBAU GMBH",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T13:15:20.256860+00:00",
+ "official_url": "https://www.arku.com/en/?choice=1",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$500,000",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Siemensstraße 11, Baden-Baden, Baden-Württemberg 76532, DE",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1928",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Metal Processing Machines | Surface Finishing Equipment | ARKU",
+    "url": "https://www.arku.com/en/?choice=1",
+    "pass": 1
+   },
+   {
+    "quote": "Perfectly deburred and rounded: thanks to the ARKU deburring machines you can achieve efficient and reliable edge processing for your sheet metal and heavy plate.",
+    "url": "https://www.arku.com/en/?choice=1",
+    "pass": 1
+   },
+   {
+    "quote": "As the market leader for metal straightening technology, you will find the world's widest range of precision levelers: from part leveling machines for delicate parts to plate leveling machines for thick plates.",
+    "url": "https://www.arku.com/en/?choice=1",
+    "pass": 1
+   },
+   {
+    "quote": "ARKU press feeding lines, cut-to-length lines and coil-fed laser blanking lines stand for reliable coil processing with extremely long lifetimes.",
+    "url": "https://www.arku.com/en/?choice=1",
+    "pass": 1
+   },
+   {
+    "quote": "Toll processing the way you want it: at the ARKU Leveling and Deburring Center we offer you state-of-the-art machinery and services. These services include leveling and stress-relieving of parts, sheets and plates. As well as deburring, deslagging, edge rounding and surface finishing services for all your metal parts.",
+    "url": "https://www.arku.com/en/?choice=1",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how DAWO GmbH revolutionizes deburring with the EdgeBreaker® 3000 machine, enhancing quality, efficiency, and productivity in metal fabrication.",
+    "url": "https://www.arku.com/en/?choice=1",
+    "pass": 1
+   },
+   {
+    "quote": "Complete metal processing for the railway industry",
+    "url": "https://www.arku.com/en/?choice=1",
+    "pass": 1
+   },
+   {
+    "quote": "Learn the fundamentals of metal processing",
+    "url": "https://www.arku.com/en/?choice=1",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have a question for ARKU or would you like to receive more information about our products and services? Contact us and we will take care of it. Fast and reliable.",
+    "url": "https://www.arku.com/en/?choice=1",
+    "pass": 1
+   },
+   {
+    "quote": "We level and deburr sheet metal. With us you will find the world's most extensive range of high-performance precision levelers, deburring machines and coil line applications. Excellence and motivation is what drives us. Together we take your metal processing to the next level.",
+    "url": "https://www.arku.com/en/?choice=1",
+    "pass": 1
+   },
+   {
+    "quote": "GESCO schraubt Umsatzprognose nach oben",
+    "url": "https://www.unternehmeredition.de/gesco-se-uebernimmt-maschinenbauer-arku/",
+    "pass": 3
+   },
+   {
+    "quote": "„Mit der ARKU-Gruppe gewinnen wir für unser Portfolio ein technologisch führendes Unternehmen mit starker Marktposition in einer attraktiven Nische”, kommentierte GESCO-CEO Johannes Pfeffer am Donnerstag. Angaben zum Kaufpreis machte er nicht.",
+    "url": "https://www.unternehmeredition.de/gesco-se-uebernimmt-maschinenbauer-arku/",
+    "pass": 3
+   },
+   {
+    "quote": "In der Folge passt die Wuppertaler Beteiligungsgesellschaft lediglich ihre Erlösziele an: Die Umsatzprognose steigt von bisher 515 bis 530 Mio. EUR auf nun 525 bis 543 Mio. EUR. Das Ertragsziel tastet das Management hingegen nicht an: Die Spanne für den Konzernüberschuss bleibt weiterhin im Bereich von 15 bis 20 Mio. EUR.",
+    "url": "https://www.unternehmeredition.de/gesco-se-uebernimmt-maschinenbauer-arku/",
+    "pass": 3
+   },
+   {
+    "quote": "GESCO zeigt 2026 bislang eine deutlich stärkere Ergebnis- als Umsatzdynamik. Der Auftragseingang zieht an, die Margen verbessern sich spürbar und die Verschuldung geht zurück. Allerdings ist die Erholung noch nicht breit angelegt: Insbesondere Health Care & Life Science bleibt schwach, während das konjunkturelle Umfeld anspruchsvoll ist.",
+    "url": "https://www.unternehmeredition.de/gesco-se-uebernimmt-maschinenbauer-arku/",
+    "pass": 3
+   },
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "Service Spectrum: Represented in 2 categories",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "We are the metalworking experts. Our mission since 1928: precision and innovation in metalworking. For all of our customers. Worldwide.",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "We offer machines and services with high value retention. In doing so, we ensure process reliability and efficiency for customers all over the world. Our machines and systems form this foundation. To successfully handle tomorrow’s challenges, we are positioned to meet the demands of the future. Yet we also remain true to our origins: precision is our promise.",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "For decades, we have been the market and technology leader for precision levelers. Innovative deburring technology expands our industrial expertise.",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "The controller within the meaning of Art. 4(7) GDPR is: IndustryArena GmbH, Schneiderstr. 6, 40764 Langenfeld, Germany.",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "You may reach our data protection officer under",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose of processing",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR.",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "Personal data will only be transmitted to third parties if this is necessary for the aforementioned purposes or if another legal basis exists. If necessary, we conclude the corresponding data protection agreements with third parties, in particular pursuant to Art. 28 GDPR.",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transmitted to the company of the newsroom for further processing. The period of storing is the duration of the processing of your request by the respective company.",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé and Príncipe",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU Maschinenbau GmbH: Company Profile",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "The company is consistently recognized as a global market leader in sheet metal processing, particularly for its precision levelers for sheet metal and coils.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Core Business and Product Offerings",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU's primary business involves the manufacturing and retail of a wide range of metal processing machinery. The company's portfolio is centered around three main categories:",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU is a market leader in precision leveling technology, with products like the FlatMaster® series being highlighted in customer success stories.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "The company offers innovative deburring technology to enhance surface finishing and part aesthetics. The EdgeBreaker® series is a notable product line in this segment.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU provides comprehensive coil processing solutions, including coil lines, feeding equipment, and products like the CoilMaster®.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond machinery sales, ARKU offers a suite of services including consultation, training, contract leveling, and a 24-hour service hotline.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU maintains a strong presence at major industry events. The company has a schedule of trade show appearances for 2026, including:",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": ", which details product innovations and customer case studies. It also offers a technical book, \"Leveling with Roller Levelers,\" providing in-depth knowledge on the subject.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "For businesses seeking suppliers in similar product categories as ARKU, the following verified companies are recommended based on their strong customization capabilities, experience, and market performance.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "These suppliers offer a range of precision leveling and straightening machines for various metal processing applications.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "30 new products annually",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "sample processing,graphic processing,customized on demand",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Finished product inspection",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "light customization,customized on demand,sample processing,graphic processing",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "and lifetime technical support, providing peace of mind for buyers.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "278 products",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Ranked Top 1% in engineers and Top 5% in employees in Metal Processing Machinery, ensuring",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "sheet metal leveling machine manufacturer, verified, industrial precision leveler",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "including options for motor, power, size, material, and precision. Offers ODM services based on drawings or samples.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Offers ODM services and customization of voltage, logo, graphics, and packaging. Provides drawing-based customization.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Provides customization for voltage, logo, graphics, and packaging. Offers on-site technical support and international service centers.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "3 years of experience with a large staff and ISO 9001 certification. Specializes in precision leveling machines.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Provides ODM services and customization based on drawings, graphics, packaging, and logos.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Jeder, der in seiner Fertigung auf Blechteile angewiesen ist, kennt das Problem: das",
+    "url": "https://files.solidworks.com/casestudies_de/pdf/Arku.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "gefertigt. Mitte der 60er Jahre wurde begonnen, Präzisionsrichtmaschinen zu bauen.",
+    "url": "https://files.solidworks.com/casestudies_de/pdf/Arku.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "heute weltweit das größte spektrum von Präzisions- und hochleistungsrichtmaschinen für",
+    "url": "https://files.solidworks.com/casestudies_de/pdf/Arku.pdf",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Do you have a question for ARKU or would you like to receive more information about our products and services? Contact us and we will take care of it. Fast and reliable.",
+    "url": "https://www.arku.com/en/?choice=1",
+    "pass": 1
+   },
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ARKU becomes part of GESCO SE — With the acquisition of ARKU Maschinenbau GmbH by the publicly traded industrial group GESCO, a new chapter begins in the company's history. The partnership creates an excellent foundation for further strengthening ARKU's international market position and driving sustainable growth.",
+    "url": "https://www.arku.com/en/news/arku-becomes-part-of-gesco-se",
+    "pass": 3
+   },
+   {
+    "quote": "GESCO SE übernimmt Maschinenbauer ARKU - unternehmeredition.de — Oct 2, 2026 · Mit der Übernahme der ARKU Maschinenbau GmbH baut die Beteiligungsgesellschaft ihr Industrieportfolio weiter aus und setzt auf einen technologisch spezialisierten Mittelständler mit internationaler Präsenz. ARKU ist auf Präzisionsrichtmaschinen, Bandanlagen und Entgratmaschinen für die industrielle Blechbearbeitung spez",
+    "url": "https://www.unternehmeredition.de/gesco-se-uebernimmt-maschinenbauer-arku/",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU Maschinenbau GmbH | Finishing Machines Manufacturer ... — Discover ARKU Maschinenbau GmbH, a specialist manufacturer of Finishing Machines. Browse its products, catalogues, news and contact details on Directindustry.",
+    "url": "https://www.directindustry.com/soc/arku-maschinenbau-gmbh-16501.html",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU Maschinenbau GmbH: Machine-tools - DirectIndustry — Discover all the products from ARKU Maschinenbau GmbH and see a list of their distributors. Contact the manufacturer directly for a quote.",
+    "url": "https://www.directindustry.com/prod/arku-maschinenbau-gmbh-16501.html",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU MASCHINENBAU GMBH | Import Data | Export Data | Customs ... — Aug 23, 2026 · ARKU MASCHINENBAU GMBH was included in the global trader database of NBD Trade Data on2021-01-27. It is the first time for ARKU MASCHINENBAU GMBH to appear in the customs data of theGERMANY and at present, NBD Customs Data system has included 504 customs import and export records related to it, and among the trade pa",
+    "url": "https://en.nbd.ltd/trader/info/NBDDIY322190743",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU Maschinenbau GmbHのすべてのカタログと技術パンフレット — ARKU Maschinenbau GmbHのカタログと技術パンフレット内を検索する",
+    "url": "https://pdf.directindustry.com/ja/pdf/arku-maschinenbau-gmbh-16501.html",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU Maschinenbau GmbH: Analysis & Top Supplier Picks — Sep 2, 2026 · Explore ARKU Maschinenbau GmbH's market leadership in sheet metal processing. Discover top verified suppliers for leveling, deburring, and coil lines. Click to view detailed analysis and recommendations.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "R e F e R e n Z B e R i c h t ARKU wiRd’s schon Richt — ARKU Maschinenbau Gmbh konstruiert Maschinen mit solidworks Jeder, der in seiner Fertigung auf Blechteile angewiesen ist, kennt das Problem: das Rohmaterial ist nicht plan, nicht eben genug, um die gewünschte Qualität zu erreichen. Die zunehmende Verwendung von hoch- und höherfesten Stählen einerseits und an-dererseits die immer enger werdend",
+    "url": "https://files.solidworks.com/casestudies_de/pdf/Arku.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU Maschinenbau GmbH - GESCO SE — ARKU stands for innovative machinery and plant engineering in industrial sheet metal processing. The company develops solutions for straightening and deburring sheet metal as well as for processing strip and coils. The portfolio ranges from precise piece straightening machines and powerful plate straightening machines to automated deburring and strip processing ",
+    "url": "https://gesco.de/en/portfolio/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU Maschinenbau GmbH: Handelsregister & Bilanz | FirmenData — 4 days ago · Die ARKU Maschinenbau GmbH ist das Mutterunternehmen einer international aufgestellten mittelständischen ARKU-Gruppe mit Stammsitz in Baden-Baden und Tochtergesellschaften in Cincinnati (USA) und Kunshan (China).",
+    "url": "https://firmendata.com/de/unternehmen/mannheim/HRB200313/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU - Overview, News & Similar companies | ZoomInfo.com — ARKU Maschinenbau GmbH was founded in 1928 and is the market and technology leader for leveling technology. ARKU has recently expanded its service portfolio to include deburring technology.",
+    "url": "https://www.zoominfo.com/c/arku-inc/352800671",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "For decades, we have been the market and technology leader for precision levelers. Innovative deburring technology expands our industrial expertise.",
+    "url": "https://en.industryarena.com/arku",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU's primary business involves the manufacturing and retail of a wide range of metal processing machinery. The company's portfolio is centered around three main categories:",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Henan Geyu Machinery Manufacturing Co., Ltd.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "sheet metal leveling machine manufacturer, verified, industrial precision leveler",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "These suppliers provide industrial solutions for deburring, edge rounding, and surface finishing of sheet metal parts.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Anhui Zhongrui Machine Manufacturing Co., Ltd.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "in Manufacturing & Processing Machinery, ensuring high customer satisfaction and repeat business.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "deburring machine supplier, sheet metal edge rounding, industrial surface finishing",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Backed by a large factory with 80+ staff and holds CE and ISO 9001 certifications.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "The following suppliers manufacture machinery related to coil handling and processing, including decoilers, feeders, and integrated production lines.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "automated production lines",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Fully automatic production lines",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "coil processing line manufacturer, feeding line, coil master alternative",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "with CE and ISO 9001 certifications. While also in food machinery, they offer broad manufacturing capabilities.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Information on specific customization options is not detailed, but the company focuses on automated production lines.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Focuses on coil-fed laser cutting production lines and cut-to-length lines.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Customization capabilities are not specified but are implied by the nature of production line manufacturing.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Case study with ﬂ ame-cut parts:",
+    "url": "https://6893952.fs1.hubspotusercontent-eu1.net/hubfs/6893952/Arku_October2022/pdf/ARKU_Prospekt_Dienstleistung_6-seiter_EN_v3_Web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study from the supplier industry:",
+    "url": "https://6893952.fs1.hubspotusercontent-eu1.net/hubfs/6893952/Arku_October2022/pdf/ARKU_Prospekt_Dienstleistung_6-seiter_EN_v3_Web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "A supplier of industrial machining equipment had",
+    "url": "https://6893952.fs1.hubspotusercontent-eu1.net/hubfs/6893952/Arku_October2022/pdf/ARKU_Prospekt_Dienstleistung_6-seiter_EN_v3_Web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and precision levelers. An industrial specialty which will enable our customers to further add value",
+    "url": "https://6893952.fs1.hubspotusercontent-eu1.net/hubfs/6893952/Arku_October2022/pdf/ARKU_Prospekt_Dienstleistung_6-seiter_EN_v3_Web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The product range comprises precision levelers, deburring and edge rounding machines for parts, in-line levelers, cut-to-length lines, press feeding lines and coil entry lines for roll formers. ARKU provides engineering expertise to many manufacturing industries, including automotive, railroad equipment, shipbuilding, construction and furniture, as well as laser job shops and others.",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "2-year warranty",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Cooperated with Fortune 500",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Ranked Top 1% in engineers and Top 5% in employees in Metal Processing Machinery, ensuring",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "5 years of experience with high ratings and significant revenue. Specializes in intelligent machinery.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "6 years of experience, excellent delivery rate, and strong customer reviews. Noted for cooperating with Fortune 500 companies.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "with a perfect 5.0 rating and significant revenue. Holds CE and ISO 9001 certifications.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Jinan Arrow Machinery Co., Ltd.",
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "// Our array of services",
+    "url": "https://6893952.fs1.hubspotusercontent-eu1.net/hubfs/6893952/Arku_October2022/pdf/ARKU_Prospekt_Dienstleistung_6-seiter_EN_v3_Web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Kunshan (China). These centers are staffed with highly trained employees working under the",
+    "url": "https://6893952.fs1.hubspotusercontent-eu1.net/hubfs/6893952/Arku_October2022/pdf/ARKU_Prospekt_Dienstleistung_6-seiter_EN_v3_Web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "experienced employees needed about 230 hours with",
+    "url": "https://6893952.fs1.hubspotusercontent-eu1.net/hubfs/6893952/Arku_October2022/pdf/ARKU_Prospekt_Dienstleistung_6-seiter_EN_v3_Web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At ARKU",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of ARKU?",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does ARKU have?",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/arku-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ARKU | Baden-Baden - FacebookArku Maschinenbau - FacebookARKU Maschinenbau GmbH - FacebookARKU Maschinenbau GmbH - FacebookFacebookARKU - 𝐆𝐞𝐦𝐞𝐢𝐧𝐬𝐚𝐦 𝐟𝐮̈𝐫 𝐞𝐢𝐧𝐞 𝐬𝐚𝐮𝐛𝐞𝐫𝐞 𝐔𝐦𝐰...ARKU - 𝐕𝐨𝐧 𝐁𝐚𝐝𝐞𝐧-𝐁𝐚𝐝𝐞𝐧 𝐢𝐧 𝐝𝐢𝐞 𝐖𝐞𝐥𝐭 – 𝐀𝐑𝐊... Nov 2, 2026 · ARKU, Baden-Baden. 679 followers · 3 talking about this · 98 were here. Wir richten und entgraten Blech! Sep 18, 2013 · Facebook is showing information to help you better",
+    "url": "https://www.facebook.com/ARKU.Maschinenbau.GmbH/",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU Maschinenbau GmbH - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/ARKU-Maschinenbau-GmbH-2013899655507993/",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU Maschinenbau GmbH - Facebook ARKU Maschinenbau GmbH",
+    "url": "https://www.facebook.com/ARKU-Maschinenbau-GmbH-102179054883702/",
+    "pass": 3
+   },
+   {
+    "quote": "ARKU | Baden-Baden - FacebookARKU Maschinenbau (@arku_maschinenbau_gmbh) - InstagramARKU Maschinenbau GmbH - EFBARKU Maschinenbau GmbH | Finishing Machines Manufacturer ... Nov 2, 2026 · ARKU, Baden-Baden. 679 followers · 3 talking about this · 98 were here. Wir richten und entgraten Blech! 1,000 Followers, 284 Following, 355 Posts - ARKU Maschinenbau (@arku_maschinenbau_gmbh) on Instagram: \"Wir r",
+    "url": "https://www.facebook.com/ARKU.Maschinenbau.GmbH/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.arku.com/en/?choice=1",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.krugmaninsights.com/article/gesco-signs-arku-acquisition-adding-50m-machinery-business-and-lifting-2026-revenue-guidance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unternehmeredition.de/gesco-se-uebernimmt-maschinenbauer-arku/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.directindustry.com/soc/arku-maschinenbau-gmbh-16501.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.directindustry.com/prod/arku-maschinenbau-gmbh-16501.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yelp.com/biz/arku-maschinenbau-baden-baden",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.nbd.ltd/trader/info/NBDDIY322190743",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.directindustry.com/prod/arku-maschinenbau-gmbh-16501.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.directindustry.com/soc/arku-maschinenbau-gmbh-16501.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/arku",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://files.solidworks.com/casestudies_de/pdf/Arku.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://6893952.fs1.hubspotusercontent-eu1.net/hubfs/6893952/Arku_October2022/pdf/ARKU_Prospekt_Dienstleistung_6-seiter_EN_v3_Web.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://firmendata.com/de/unternehmen/mannheim/HRB200313/arku-maschinenbau-gmbh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/arku-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/arku-inc/352800671",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/150269-50",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/ARKU.Maschinenbau.GmbH/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ARKU-Maschinenbau-GmbH-2013899655507993/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ARKU-Maschinenbau-GmbH-102179054883702/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ARKU.Maschinenbau.GmbH/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ARKU MASCHINENBAU GMBH 日本 導入",
+   "results": [
+    "https://www.arku.com/en/news/arku-becomes-part-of-gesco-se",
+    "https://www.krugmaninsights.com/article/gesco-signs-arku-acquisition-adding-50m-machinery-business-and-lifting-2026-revenue-guidance",
+    "https://www.unternehmeredition.de/gesco-se-uebernimmt-maschinenbauer-arku/",
+    "https://www.directindustry.com/soc/arku-maschinenbau-gmbh-16501.html",
+    "https://www.directindustry.com/prod/arku-maschinenbau-gmbh-16501.html",
+    "https://www.arku.com/en/",
+    "https://pdf.directindustry.com/ja/pdf/arku-maschinenbau-gmbh-16501.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARKU MASCHINENBAU GMBH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.arku.com/de/",
+    "https://www.directindustry.com/prod/arku-maschinenbau-gmbh-16501.html",
+    "https://www.yelp.com/biz/arku-maschinenbau-baden-baden",
+    "https://en.nbd.ltd/trader/info/NBDDIY322190743",
+    "https://www.arku.com/en/",
+    "https://patents.justia.com/assignee/arku-maschinenbau-gmbh",
+    "https://www.arculus.de/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARKU MASCHINENBAU GMBH Japan",
+   "results": [
+    "https://www.arku.com/de/",
+    "https://www.directindustry.com/prod/arku-maschinenbau-gmbh-16501.html",
+    "https://www.directindustry.com/soc/arku-maschinenbau-gmbh-16501.html",
+    "https://en.industryarena.com/arku",
+    "https://pdf.directindustry.com/ja/pdf/arku-maschinenbau-gmbh-16501.html",
+    "https://www.arku.com/en/",
+    "https://www.maktekfuari.com/en/brand/arku-maschinenbau-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARKU MASCHINENBAU GMBH manufacturing customer case study",
+   "results": [
+    "https://www.arku.com/en-us/news/success-built-on-tradition-arku-once-again-recognized-as-a-world-market-leader",
+    "https://www.accio.com/business/arku-maschinenbau-gmbh",
+    "https://files.solidworks.com/casestudies_de/pdf/Arku.pdf",
+    "https://6893952.fs1.hubspotusercontent-eu1.net/hubfs/6893952/Arku_October2022/pdf/ARKU_Prospekt_Dienstleistung_6-seiter_EN_v3_Web.pdf",
+    "https://gesco.de/en/portfolio/arku-maschinenbau-gmbh",
+    "https://www.dqsglobal.com/en/customer-database/arku-maschinenbau-gmbh2",
+    "https://www.arku.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARKU MASCHINENBAU GMBH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://creators.riotgames.com/en-us",
+    "https://www.servicenow.com/partners.html",
+    "https://www.reseller.co.nz/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARKU MASCHINENBAU GMBH founded funding employees revenue",
+   "results": [
+    "https://firmendata.com/de/unternehmen/mannheim/HRB200313/arku-maschinenbau-gmbh",
+    "https://prospeo.io/c/arku-revenue",
+    "https://www.zoominfo.com/c/arku-inc/352800671",
+    "https://pitchbook.com/profiles/company/150269-50",
+    "https://rocketreach.co/arku-profile_b5d028aaf42e4037",
+    "https://www.arku.com/en/company/history",
+    "https://www.arku.com/en/company"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ARKU MASCHINENBAU GMBH",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ARKU MASCHINENBAU GMBH",
+   "results": [
+    "https://x.com/ArkuAureus",
+    "https://x.com/worshipping_45",
+    "https://x.com/ARKU___",
+    "https://x.com/Arku1718",
+    "https://x.com/worshipping_45/status/2105392209755508956",
+    "https://help.x.com/en/using-x",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ARKU MASCHINENBAU GMBH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ARKU MASCHINENBAU GMBH",
+   "results": [
+    "https://www.facebook.com/ARKU.Maschinenbau.GmbH/",
+    "https://www.facebook.com/Arku-Maschinenbau-158477267693788/",
+    "https://www.facebook.com/ARKU-Maschinenbau-GmbH-2013899655507993/",
+    "https://www.facebook.com/ARKU-Maschinenbau-GmbH-102179054883702/",
+    "https://www.facebook.com/ARKU.Maschinenbau/",
+    "https://www.facebook.com/ARKU.Maschinenbau.GmbH/posts/gemeinsam-für-eine-saubere-umwelt-das-arku-team-packt-an-auch-in-diesem-jahr-war/1732351788901996/",
+    "https://www.facebook.com/ARKU.Maschinenbau.GmbH/posts/-𝐕𝐨𝐧-𝐁𝐚𝐝𝐞𝐧-𝐁𝐚𝐝𝐞𝐧-𝐢𝐧-𝐝𝐢𝐞-𝐖𝐞𝐥𝐭-𝐀𝐑𝐊𝐔-𝐛𝐥𝐞𝐢𝐛𝐭-𝐖𝐞𝐥𝐭𝐦𝐚𝐫𝐤𝐭𝐟𝐮̈𝐡𝐫𝐞𝐫auch-2025-zählt-arku-wi/1413130794157432/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARKU MASCHINENBAU GMBH note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ARKU MASCHINENBAU GMBH X 投稿",
+   "results": [
+    "https://www.arku.com/de/",
+    "https://www.instagram.com/p/DgFi5FWChgh/",
+    "https://www.facebook.com/ARKU.Maschinenbau.GmbH/",
+    "https://www.instagram.com/arku_maschinenbau_gmbh/",
+    "https://www.efb.de/arku-maschinenbau-gmbh.html",
+    "https://www.directindustry.com/soc/arku-maschinenbau-gmbh-16501.html",
+    "https://www.arku.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

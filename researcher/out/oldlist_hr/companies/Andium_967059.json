@@ -1,0 +1,157 @@
+{
+ "name": "Andium",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-02T13:12:08.332239+00:00",
+ "official_url": "https://andium.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "See production levels in real time",
+    "url": "https://www.andium.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From camera to dashboard. Everything processed and delivered on your infrastructure.",
+    "url": "https://www.andium.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Processing starts on the device. Locally. In real time. From edge to cloud, raw signal becomes a verified alert within your organization.",
+    "url": "https://www.andium.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Podcast Network",
+    "url": "https://www.andium.com/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial AI infrastructure.",
+    "url": "https://www.andium.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Andium is the data layer industrial operations have been missing.",
+    "url": "https://www.andium.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ISNetworld and Veriforce certified. The standards oil and gas operators require.",
+    "url": "https://www.andium.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Verified by ISNetworld for safety and regulatory compliance across industrial operations.",
+    "url": "https://www.andium.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Andium Raises $21.7M Series B to Scale AI-Powered Industrial Field Monitoring Platform – AlleyWatch",
+    "url": "https://www.andium.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.andium.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "Andium 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Andium 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Andium Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Andium manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Andium white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Andium founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Andium",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Andium",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Andium",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Andium",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Andium note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Andium X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）"
+ }
+}

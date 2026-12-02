@@ -1080,10 +1080,10 @@
 - 延べ・二重計上・重複に触れた引用のある品目：0件（延べの数を実数・頭数の欄に入れない。合計と内訳を同じ欄で足さない）
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：13件／数字のある品目 14件（93%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
   - marugotoinc.jp と allhero.co.jp：品目の重なり 2/3（67%）
-  - www.neo-career.co.jp と tenshoku.mynavi.jp：品目の重なり 1/4（25%）
+  - www.neo-career.co.jp と mizusaki-inc.com：品目の重なり 1/4（25%）
   - www.neo-career.co.jp と allhero.co.jp：品目の重なり 1/4（25%）
+  - hypex.jp と mizusaki-inc.com：品目の重なり 1/4（25%）
   - hypex.jp と allhero.co.jp：品目の重なり 1/4（25%）
-  - marugotoinc.jp と www.neo-career.co.jp：品目の重なり 1/5（20%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）
 - Indeed・求人ボックスの運用代行（製造業）｜成果報酬・採用課金［不明］

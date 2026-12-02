@@ -1,0 +1,643 @@
+{
+ "name": "ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T13:09:38.747313+00:00",
+ "official_url": "https://www.xhmachinetool.com/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "11 Floor,Disheng Square,Yinsan Road,Yindu District,Anyzng City,henan",
+    "url": "https://www.xhmachinetool.com/",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "11 Floor,Disheng Square,Yinsan Road,Yindu District,Anyzng City,henan",
+    "url": "https://www.xhmachinetool.com/projects/",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "11 Floor,Disheng Square,Yinsan Road,Yindu District,Anyzng City,henan",
+    "url": "https://www.xhmachinetool.com/company-certificate/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "info@xhmachinetool.com",
+    "url": "https://www.xhmachinetool.com/",
+    "pass": 1
+   },
+   {
+    "label": "Email",
+    "value": "info@xhmachinetool.com",
+    "url": "https://www.xhmachinetool.com/projects/",
+    "pass": 1
+   },
+   {
+    "label": "Email",
+    "value": "info@xhmachinetool.com",
+    "url": "https://www.xhmachinetool.com/company-certificate/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Strengthen the production efficiency of enterprises",
+    "url": "https://www.xhmachinetool.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Anyang Xinghe Industrial Equipment Co.,Ltd. is an elite enterprise integrating high-end smart equipment service and sales. It is exported to more than 20 countries including Pakistan, India, Türkiye, Bangladesh and Colombia.",
+    "url": "https://www.xhmachinetool.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ENTERPRISE CORE PHILOSOPHY",
+    "url": "https://www.xhmachinetool.com/",
+    "pass": 1
+   },
+   {
+    "quote": "XINGHELNDUSTRIAL EQUIPMENT CO.,LTD.IS AMODERN JOINT-STOCK ENTERRPRISE THAT MAINLY SELLS VARIOUS TYPES OF CNC LATHES/LASER PROCESSING EQUIPMENT/ROLLER LATHES/ORDINARY LATHES",
+    "url": "https://www.xhmachinetool.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Turkey Representative",
+    "url": "https://www.xhmachinetool.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Projects – Xing He Industrial Equipment Company",
+    "url": "https://www.xhmachinetool.com/projects/",
+    "pass": 1
+   },
+   {
+    "quote": "Together with many of the world’s top component brand manufacturers,we jointlypromote the innovation and development of industrial manufacturing, and arecommitted to improving the limit of production efficiency, while accurately ensuringthe extreme accuracy of every workpiece.",
+    "url": "https://www.xhmachinetool.com/projects/",
+    "pass": 1
+   },
+   {
+    "quote": "XINGHE INDUSTRY has become the designated cooperative brand for enterprises in various countries.",
+    "url": "https://www.xhmachinetool.com/projects/",
+    "pass": 1
+   },
+   {
+    "quote": "Together with many of the world’s top component brand manufacturers, wejointly promote the innovation and development of industrial manufacturing, and arecommitted to improving the limit of production efficiency, while accurately ensuringthe extreme accuracy of every workpiece.",
+    "url": "https://www.xhmachinetool.com/projects/",
+    "pass": 1
+   },
+   {
+    "quote": "XINGHELNDUSTRIAL EQUIPMENT CO.,LTD.IS AMODERN JOINT-STOCK ENTERRPRISE THAT MAINLY SELLS VARIOUS TYPES OF CNC LATHES/LASER PROCESSING EQUIPMENT/ROLLER LATHES/ORDINARY LATHES",
+    "url": "https://www.xhmachinetool.com/projects/",
+    "pass": 1
+   },
+   {
+    "quote": "Turkey Representative",
+    "url": "https://www.xhmachinetool.com/projects/",
+    "pass": 1
+   },
+   {
+    "quote": "XINGHELNDUSTRIAL EQUIPMENT CO.,LTD.IS AMODERN JOINT-STOCK ENTERRPRISE THAT MAINLY SELLS VARIOUS TYPES OF CNC LATHES/LASER PROCESSING EQUIPMENT/ROLLER LATHES/ORDINARY LATHES",
+    "url": "https://www.xhmachinetool.com/company-certificate/",
+    "pass": 1
+   },
+   {
+    "quote": "Turkey Representative",
+    "url": "https://www.xhmachinetool.com/company-certificate/",
+    "pass": 1
+   },
+   {
+    "quote": "ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. — Company Profile",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Demo dataset: company profiles are fictional and illustrate the product.",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "81th percentile in Metal Cutting & Precision Machining",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "99th percentile in Metal Cutting & Precision Machining",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Indices are computed from profile data and are not a quality rating.",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Each row is a process the company performs; columns show which materials are covered and the verification level of the evidence.",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Product families the company supplies, with Harmonized System codes for customs and sourcing.",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "No products registered yet.",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Profile updated within 12 months",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Rates the evidence published on this profile — not the quality of parts.",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Special-process approvals",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Process capability (SPC)",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "No quality processes registered yet.",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Metal Cutting & Precision Machining, Sheet Metal Fabrication",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Kim Üretir profile · retrieved 02/12/2026 · https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/anyang-xinghe-industrial-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "-Xinghe Industrial Equipment Co., Ltd. is a modern joint-stock enterprise, specializing in the sales of various CNC lathes, laser processing equipment, roller lathes and conventional lathes.",
+    "url": "https://www.maktekfuari.com/en/brand/anyang-xinghe-industrial-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Processing Equipment",
+    "url": "https://www.maktekfuari.com/en/brand/anyang-xinghe-industrial-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/anyang-xinghe-industrial-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/anyang-xinghe-industrial-equipment-coltd",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Xing He Industrial Equipment Company – Xinghe Industry",
+    "url": "https://www.xhmachinetool.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Xing He Industrial Equipment Company",
+    "url": "https://www.xhmachinetool.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Anyang Xinghe Industrial Equipment Co.,Ltd. is an elite enterprise integrating high-end smart equipment service and sales. It is exported to more than 20 countries including Pakistan, India, Türkiye, Bangladesh and Colombia.",
+    "url": "https://www.xhmachinetool.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Projects – Xing He Industrial Equipment Company",
+    "url": "https://www.xhmachinetool.com/projects/",
+    "pass": 1
+   },
+   {
+    "quote": "Xing He Industrial Equipment Company",
+    "url": "https://www.xhmachinetool.com/projects/",
+    "pass": 1
+   },
+   {
+    "quote": "Together with many of the world’s top component brand manufacturers,we jointlypromote the innovation and development of industrial manufacturing, and arecommitted to improving the limit of production efficiency, while accurately ensuringthe extreme accuracy of every workpiece.",
+    "url": "https://www.xhmachinetool.com/projects/",
+    "pass": 1
+   },
+   {
+    "quote": "Together with many of the world’s top component brand manufacturers, wejointly promote the innovation and development of industrial manufacturing, and arecommitted to improving the limit of production efficiency, while accurately ensuringthe extreme accuracy of every workpiece.",
+    "url": "https://www.xhmachinetool.com/projects/",
+    "pass": 1
+   },
+   {
+    "quote": "Company Certificate – Xing He Industrial Equipment Company",
+    "url": "https://www.xhmachinetool.com/company-certificate/",
+    "pass": 1
+   },
+   {
+    "quote": "Xing He Industrial Equipment Company",
+    "url": "https://www.xhmachinetool.com/company-certificate/",
+    "pass": 1
+   },
+   {
+    "quote": "ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. — Company Profile",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Request a factory visit",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Kim Üretir profile · retrieved 02/12/2026 · https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Similar manufacturers",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer · since 1956",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD.",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD.",
+    "url": "https://www.maktekfuari.com/en/brand/anyang-xinghe-industrial-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "-Xinghe Industrial Equipment Co., Ltd. is a modern joint-stock enterprise, specializing in the sales of various CNC lathes, laser processing equipment, roller lathes and conventional lathes.",
+    "url": "https://www.maktekfuari.com/en/brand/anyang-xinghe-industrial-equipment-coltd",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email:info@xhmachinetool.com",
+    "url": "https://www.xhmachinetool.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Email:info@xhmachinetool.com",
+    "url": "https://www.xhmachinetool.com/projects/",
+    "pass": 1
+   },
+   {
+    "quote": "Email:info@xhmachinetool.com",
+    "url": "https://www.xhmachinetool.com/company-certificate/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Xing He Industrial Equipment Company – Xinghe Industry — Anyang Xinghe Industrial Equipment Co.,Ltd. is an elite enterprise integrating high-end smart equipment service and sales. It is exported to more than 20 countries including Pakistan, India, Türkiye, Bangladesh and Colombia.",
+    "url": "https://www.xhmachinetool.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Projects – Xing He Industrial Equipment Company — Anyang Xinghe Industrial Equipment Co., Ltd. is an enterprise integrating high-end intelligent equipment sales and services. With nearly 20 years of industry experience, it can provide customers with high-quality equipment.",
+    "url": "https://www.xhmachinetool.com/projects/",
+    "pass": 3
+   },
+   {
+    "quote": "ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. — Company Profile — Oct 26, 2026 · ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. in İstanbul: verified machines, processes, materials and certificates.",
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Anyang Xinghe Industrial Equipment Co.,Ltd. - LinkedIn — Anyang Xinghe Industrial Equipment Co.,Ltd. Professional Services Anyang City, Henan 230 followers Foucs on supply the full solutions of machining services service for metal industry.",
+    "url": "https://www.linkedin.com/company/xinghe-industrial-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. — -Xinghe Industrial Equipment Co., Ltd. is a modern joint-stock enterprise, specializing in the sales of various CNC lathes, laser processing equipment, roller lathes and conventional lathes.",
+    "url": "https://www.maktekfuari.com/en/brand/anyang-xinghe-industrial-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "Anyang Xinghe Industrial Equipment Co.,Ltd. Management — Looking for a particular Anyang Xinghe Industrial Equipment Co.,Ltd. employee's phone or email?",
+    "url": "https://rocketreach.co/anyang-xinghe-industrial-equipment-coltd-management_b697c03dc973b11f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AnYang XinHeng MachineTool co.,Ltd - FacebookAnyang machinery Co., LTD. | Anyang - FacebookAnyang Ultrahigh Industrial Technical Co., Ltd. - FacebookXinghe Power Excavator Electric Forklift | Taian - FacebookAnyang Xinsheng Machine Tool Co., Ltd. is one of China's ...Xinghe Transformer Store | Luoyang - FacebookXinghe Bearing Co., Ltd - Facebook Nov 19, 2026 · At Anyang Xinheng Machine Tool, we of",
+    "url": "https://www.facebook.com/ayxhmt/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.xhmachinetool.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xhmachinetool.com/projects/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xhmachinetool.com/company-certificate/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ayxhmt.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/anyang-xinghe-industrial-equipment-coltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xinghe-electric.com/case/customer-visit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xhycequip.com/news_1/2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xinghe-electric.com/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exagrid.com/reseller-partner-program/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.microsoft.com/en-us/surface",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://opengear.com/partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/anyang-xinghe-industrial-equipment-coltd-management_b697c03dc973b11f",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/xinghe-industrial-equipment-co-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ayxhmt/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. 日本 導入",
+   "results": [
+    "https://www.xhmachinetool.com/",
+    "https://www.xhmachinetool.com/projects/",
+    "https://www.ayxhmt.com/",
+    "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "https://www.linkedin.com/company/xinghe-industrial-equipment-co-ltd",
+    "https://www.maktekfuari.com/en/brand/anyang-xinghe-industrial-equipment-coltd",
+    "https://www.da-cei.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. Japan",
+   "results": [
+    "https://www.xhmachinetool.com/",
+    "https://www.xhmachinetool.com/contact-us/",
+    "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "https://www.maktekfuari.com/en/brand/anyang-xinghe-industrial-equipment-coltd",
+    "https://www.linkedin.com/company/xinghe-industrial-equipment-co-ltd",
+    "https://www.ayxhmt.com/",
+    "https://www.xhycequip.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. manufacturing customer case study",
+   "results": [
+    "https://www.xhmachinetool.com/",
+    "https://www.xinghe-electric.com/case/customer-visit/",
+    "https://www.xhycequip.com/news_1/2.html",
+    "https://www.xinghe-electric.com/case/",
+    "https://www.xhmachinetool.com/projects/",
+    "https://www.ayxhmt.com/",
+    "https://www.xhycequip.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://www.exagrid.com/reseller-partner-program/",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://partner.microsoft.com/en-us/surface",
+    "https://opengear.com/partner/",
+    "https://www.ekahau.com/partners/",
+    "https://www.google.com/",
+    "https://www.usncc.edu/s/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. founded funding employees revenue",
+   "results": [
+    "https://www.xhmachinetool.com/",
+    "https://rocketreach.co/anyang-xinghe-industrial-equipment-coltd-management_b697c03dc973b11f",
+    "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "https://www.linkedin.com/company/xinghe-industrial-equipment-co-ltd",
+    "https://pitchbook.com/profiles/company/969845-68",
+    "https://pitchbook.com/profiles/company/1379442-43",
+    "https://www.cnverify.com/company/Anyang-Xinghe-Industrial-Equipment-Co-Ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD.",
+   "results": [
+    "https://note.com/tag/php2shell",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/luciferlove",
+    "https://note.com/303geos/n/nf81713d54c41",
+    "https://note.com/bulltalk/n/ndd2dbe183da9",
+    "https://note.com/kannsou_dustbox/n/n560c8384d4bf",
+    "https://note.com/humble_impala934/n/n3421b3e69c59"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD.",
+   "results": [
+    "https://x.com/AnyangRarlong",
+    "https://x.com/XingHeYan6hx7",
+    "https://jf.x.com/images/media-preview/2113178545891750144",
+    "https://jf.x.com/images/media-preview/2117905232298672285",
+    "https://x.com/IndecoTX",
+    "https://x.com/Xinghe212",
+    "https://x.com/CPAJim2021/status/1785782878569128219"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD.",
+   "results": [
+    "https://www.facebook.com/ayxhmt/",
+    "https://www.facebook.com/aymachinery/",
+    "https://www.facebook.com/AYCGCO/",
+    "https://www.facebook.com/profile.php/?id=61593889526460",
+    "https://www.facebook.com/xsmachinetool/videos/anyang-xinsheng-machine-tool-co-ltd-is-one-of-chinas-leading-machine-tool-manufa/3998139287112169/",
+    "https://www.facebook.com/p/Xinghe-Transformer-Store-100083772476068/",
+    "https://www.facebook.com/p/Xinghe-Bearing-Co-Ltd-100083529370135/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. note 社長",
+   "results": [
+    "https://www.xhmachinetool.com/",
+    "https://www.cnverify.com/company/Anyang-Xinghe-Industrial-Equipment-Co-Ltd",
+    "https://www.xhmachinetool.com/contact-us/",
+    "https://rocketreach.co/anyang-xinghe-industrial-equipment-coltd-management_b697c03dc973b11f",
+    "https://www.linkedin.com/company/xinghe-industrial-equipment-co-ltd",
+    "https://www.qcc.com/firm/d77ae9f0856d61992447777b3e69a9e3.html",
+    "https://aiqicha.baidu.com/company_detail_42276690331922"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. X 投稿",
+   "results": [
+    "https://www.xhmachinetool.com/",
+    "https://www.xhmachinetool.com/contact-us/",
+    "https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd",
+    "https://www.ayxhmt.com/",
+    "https://www.maktekfuari.com/en/brand/anyang-xinghe-industrial-equipment-coltd",
+    "https://www.made-in-china.com/showroom/amyzhangxc",
+    "https://www.qcc.com/firm/d77ae9f0856d61992447777b3e69a9e3.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部15頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部15頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部15頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部15頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部15頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部15頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部15頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部15頁・検索12回）"
+ }
+}

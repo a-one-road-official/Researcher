@@ -1,0 +1,391 @@
+{
+ "name": "ADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-02T12:55:35.060710+00:00",
+ "official_url": "https://adlermetal.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "規模・親会社": [
+   {
+    "quote": "STARRETT IND&COM LTDA",
+    "url": "https://www.maktekfuari.com/brand/adler-makina-metal-isleme-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "STARRETT M1 Pas Önleyici",
+    "url": "https://www.maktekfuari.com/brand/adler-makina-metal-isleme-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "STARRETT IND&COM LTDA",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/adler-makina-metal-isleme-san-ve-tic-as-145437-3162",
+    "pass": 3
+   },
+   {
+    "quote": "STARRETT M1 Anticorrosive Oil",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/adler-makina-metal-isleme-san-ve-tic-as-145437-3162",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/adler-makina-metal-isleme-san-ve-tic-as-145437-3162",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/adler-makina-metal-isleme-san-ve-tic-as-145437-3162",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/adler-makina-metal-isleme-san-ve-tic-as-145437-3162",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş. — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/adler-makina-metal-isleme-san-ve-tic-as-145437-3162",
+    "pass": 3
+   },
+   {
+    "quote": "Adler Metal İşleme San. ve Tic. A.Ş. - otomotivsanayi.comAdler Makina Manisa | makinaturkiye.comADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş. — Company Profile — Adler Metal İşleme San. ve Tic. A.Ş. +90 (236) 313 4545 Erbiller Sanayi Sitesi B Blok No: 3 info@adlermetal.com Add to Favorites Home Companies Manisa Adler Metal İşleme San. ve Tic. A.Ş. Show on Map 0 Employees Address Contact Information ",
+    "url": "https://www.otomotivsanayi.com/en/companies/adler-metal-isleme-san-ve-tic-a-s",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://adlermetal.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://adlerjapan.com/en/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://adler-his.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/adler-makina-metal-isleme-san-ve-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://adlerjapan.com/en/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parkurda.com/magaza/adler-makine-metal-isleme-san-tic-a-s?sayfa=2&srsltid=AY6E962wNkdZfTPEE2G19thadop3rLb2JtEWd2QWN-SUZ5BzBds0hMSE",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.adler-japan.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://adlerjapan.com/en/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.duerkopp-adler.com/index/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.adlermaschinenbau.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://adler-his.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Adler_Makine_Metal_Isleme_AS_en_3338423.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/adler-makina-metal-isleme-san-ve-tic-as-145437-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://adler-his.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/adler-thermal-break",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uye.tiad.org/members",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adler-group.com/en/investors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adler-coatings.com/company/key-figures",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://companiesmarketcap.com/adler-group/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/adler-pelzer-group/__Y_RcUZofsMWDfDdDzrCbrU9v0tneCAn37qXb9mM3XF0",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş. 日本 導入",
+   "results": [
+    "https://adlerjapan.com/en/company",
+    "https://adler-his.com/",
+    "https://adlermetal.com/",
+    "https://www.maktekfuari.com/brand/adler-makina-metal-isleme-san-ve-tic-as",
+    "https://www.adlerorthokk.co.jp/company_information/",
+    "http://www.adler-japan.jp/company/",
+    "https://www.bulurum.com/details/322b30c20e3600075_6_2_ci0d54414a",
+    "https://adlerperformance.com/ja/",
+    "https://adlersolarworks.co.jp/en/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://adlermetal.com/",
+    "https://adlerjapan.com/en/company",
+    "https://www.parkurda.com/magaza/adler-makine-metal-isleme-san-tic-a-s?sayfa=2&srsltid=AY6E962wNkdZfTPEE2G19thadop3rLb2JtEWd2QWN-SUZ5BzBds0hMSE",
+    "http://www.adler-japan.jp/company/",
+    "https://www.adlinktech.com/jp/wheretobuy",
+    "https://adlermetal.com/urunler/",
+    "https://www.adlerorthokk.co.jp/company/",
+    "http://1811020381.pool3-site.make.yun300.cn/product/9/",
+    "https://adlerperformance.com/ja/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş. Japan",
+   "results": [
+    "https://adlerjapan.com/en/company",
+    "https://www.duerkopp-adler.com/index/",
+    "https://www.adlermaschinenbau.com/",
+    "https://adler-his.com/",
+    "https://www.adlertooling.com/",
+    "https://tr.linkedin.com/company/adler-thermal-break",
+    "https://adlermetal.com/",
+    "https://www.maktekfuari.com/brand/adler-makina-metal-isleme-san-ve-tic-as",
+    "https://adler-arbeitsmaschinen.de/en/",
+    "https://www.emis.com/php/company-profile/TR/Adler_Makine_Metal_Isleme_AS_en_3338423.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş. manufacturing customer case study",
+   "results": [
+    "https://adlermetal.com/",
+    "https://www.emis.com/php/company-profile/TR/Adler_Makine_Metal_Isleme_AS_en_3338423.html",
+    "https://adlermetal.com/referanslarimiz/",
+    "https://www.maktekfuari.com/en/exhibitor-list/adler-makina-metal-isleme-san-ve-tic-as-145437-3162",
+    "https://www.otomotivsanayi.com/en/companies/adler-metal-isleme-san-ve-tic-a-s",
+    "https://www.makinaturkiye.com/en/adlermakina",
+    "https://kimuretir.com/en/company/adler-makina-metal-isleme-san-ve-tic-a-s"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://adler-his.com/",
+    "https://tr.linkedin.com/company/adler-thermal-break",
+    "https://uye.tiad.org/members",
+    "https://adlermetal.com/sertifikalarimiz/",
+    "https://admateceurope.com/become-a-reseller/",
+    "https://20618537.hs-sites.com/reseller-program?hsLang=en",
+    "https://www.adhq.com/",
+    "https://www.aslimited.com.tr/Home",
+    "https://www.albach-maschinenbau.de/en/contact-partners-worldwide/distribution-in-turkey-azerbaijan",
+    "https://www.autodesk.com/support/partners"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.adler-group.com/en/investor-relations",
+    "https://www.adler-coatings.com/company/key-figures",
+    "https://companiesmarketcap.com/adler-group/revenue/",
+    "https://tracxn.com/d/companies/adler-pelzer-group/__Y_RcUZofsMWDfDdDzrCbrU9v0tneCAn37qXb9mM3XF0",
+    "https://pitchbook.com/profiles/company/109318-96",
+    "https://prod5.assets-cdn.io/event/3452/assets/8454586264-262117646a.pdf",
+    "https://www.crunchbase.com/organization/adler-a0d9",
+    "https://www.adlerpelzer.com/news-media",
+    "https://www.encyclopedia.com/books/politics-and-business-magazines/durkopp-adler-ag",
+    "https://www.emis.com/php/company-profile/TR/Adler_Makine_Metal_Isleme_AS_en_3338423.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com ADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://note.com/yui_joly",
+    "https://note.com/tag/Claude+Mythos",
+    "https://note.com/hijiki06/n/na680ba6c0bca",
+    "https://note.com/madodannetsu/n/nfa434f3113e9",
+    "https://note.com/norahsandoleh/n/nae761994eb84",
+    "https://note.com/goku1up/n/n664f4cfd41e1",
+    "https://note.com/johnny_sapporo/n/n3151474543ee"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://x.com/adler_anke",
+    "https://x.com/bafermetal",
+    "https://jf.x.com/images/media-preview/2099089887081431455",
+    "https://x.com/MetalMakina",
+    "https://x.com/onder_metal",
+    "https://x.com/aydinlarmetal",
+    "https://x.com/TezmaksanMakina"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/in/abdullah-ordu-7392b2168",
+    "https://www.linkedin.com/pub/dir/Abdullah/Ordu",
+    "https://tr.linkedin.com/in/selinozsahin/en",
+    "https://www.linkedin.com/pub/dir/+/Koyak/tr-0-Turkey",
+    "https://tr.linkedin.com/directory/companies/a-4",
+    "https://tr.linkedin.com/in/emrah-ipek",
+    "https://tr.linkedin.com/in/bar%C4%B1%C5%9F-demir-59299090",
+    "https://tr.linkedin.com/in/ali-ihsan-k%C3%BC%C3%A7%C3%BCk-4358449b",
+    "https://tr.linkedin.com/in/melih-uyar-8b2b431a3",
+    "https://tr.linkedin.com/in/ferda-koyak-şanverdi-ba9255352"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com ADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://www.facebook.com/groups/818137724864653/",
+    "https://www.facebook.com/groups/dosemeimalatcilar/",
+    "https://www.facebook.com/groups/968490743638776/",
+    "https://www.facebook.com/groups/2030584160511130/",
+    "https://www.facebook.com/hasmakmakina/videos/hsm612s/1581749135188404/",
+    "https://www.facebook.com/groups/1530336783955355/",
+    "https://www.facebook.com/groups/1869766013300202/",
+    "https://www.facebook.com/groups/732664803759578/",
+    "https://www.facebook.com/groups/1131250934206003/",
+    "https://www.facebook.com/OnderMetalMakina/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş. X 投稿",
+   "results": [
+    "https://adler-his.com/",
+    "https://www.maktekfuari.com/brand/adler-makina-metal-isleme-san-ve-tic-as",
+    "https://adlermetal.com/",
+    "https://tr.linkedin.com/company/adler-thermal-break",
+    "https://www.adlermaschinenbau.com/",
+    "https://adler-arbeitsmaschinen.de/en/",
+    "https://www.adler-werkzeug.de/en/",
+    "https://www.adlersteel.com/",
+    "https://www.instagram.com/adlerarms/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

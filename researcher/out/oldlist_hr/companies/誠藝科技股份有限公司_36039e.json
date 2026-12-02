@@ -1,0 +1,413 @@
+{
+ "name": "誠藝科技股份有限公司",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon Composite/CFRP｜未接触",
+ "researched_at": "2026-12-02T13:51:36.570690+00:00",
+ "official_url": "https://fidertech.mystrikingly.com/",
+ "identified_by": "search:ddgs:google:誠藝科技股份有限公司",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Coating, Impregnating",
+    "url": "https://fidertech.mystrikingly.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Composite Molding Press",
+    "url": "https://fidertech.mystrikingly.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transfer Molding Press",
+    "url": "https://fidertech.mystrikingly.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Isobaric Double Belt Press",
+    "url": "https://fidertech.mystrikingly.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hot Pressing Furnaces",
+    "url": "https://fidertech.mystrikingly.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Compression forces up to 100 US Ton (890KN)",
+    "url": "https://fidertech.mystrikingly.com/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "USL Applications In Aerospace",
+    "url": "https://fidertech.mystrikingly.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "誠藝科技股份有限公司 - 1111商搜網 — 誠藝科技股份有限公司成立於2003年。本著以科技為本，提昇生活品質為目標，由高科技設備為市場導向，進而延伸至材料與光電領域。 公司願景： 本著取之於社會，用之於社會的信念，著力於讓彩色世界深植人心 技術服務： - 專業團隊提供設備、安裝與製程的設計。 - 公共工程安全品質評估 ...",
+    "url": "https://trade.1111.com.tw/Comp_Info?vNo=61335",
+    "pass": 3
+   },
+   {
+    "quote": "誠藝科技股份有限公司 on Strikingly — 無張力壓合、高壓成形、碳纖維、SiC製程",
+    "url": "https://fidertech.mystrikingly.com/",
+    "pass": 3
+   },
+   {
+    "quote": "誠藝科技股份有限公司 — 誠藝科技股份有限公司 FIDERTECH CORPORATION 統編:80367633,地址:高雄市鼓山區明華路338號13樓",
+    "url": "https://www.findcompany.com.tw/誠藝科技股份有限公司",
+    "pass": 3
+   },
+   {
+    "quote": "誠藝科技股份有限公司 - 企查查 — 企业名称 誠藝科技股份有限公司 FIDERTECH CORPORATION 企业状态 核准設立 成立日期 2003-12-02 注册资本 500万新台币 实缴资本 500万新台币 核准日期 2024-08-30 登记机关 高雄市政府經濟發展局 联系电话 07-5551646 电子邮箱 fider.tech@msa.hinet.net 企业地址 高雄市鼓山區明華路 ...",
+    "url": "https://www.qcc.com/firm/t214d5ca9b38b3949f27dd1cc353be46.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "誠藝科技股份有限公司 | Xinbei - Facebook 誠藝科技股份有限公司, Xinbei. 1 like. Local business",
+    "url": "https://www.facebook.com/p/誠藝科技股份有限公司-100066842917135/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://fidertech.mystrikingly.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%A9%E3%83%86%E3%83%83%E3%82%AF%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://trade.1111.com.tw/Comp_Info?vNo=61335",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chetay.com.tw/index.php?lang=jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%A9%E3%83%86%E3%83%83%E3%82%AF%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%A9%E3%83%86%E3%83%83%E3%82%AF%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.findcompany.com.tw/%E8%AA%A0%E8%97%9D%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://trade.1111.com.tw/Comp_Info?vNo=61335",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qcc.com/firm/t214d5ca9b38b3949f27dd1cc353be46.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pickandplacemachine.com/resource/customer-cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.wiz.io/Japanese/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/founded",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/590845-78",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/crewai/__5sItJve5QhflF2dH7U1TN7h20PJauFNCVGN8ZUg5wrM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/crewai.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/誠藝科技股份有限公司-100066842917135/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "誠藝科技股份有限公司",
+   "results": [
+    "https://www.findcompany.com.tw/誠藝科技股份有限公司",
+    "https://trade.1111.com.tw/Comp_Info?vNo=61335",
+    "https://www.qcc.com/firm/t214d5ca9b38b3949f27dd1cc353be46.html",
+    "https://mygov.tw/company/80367633",
+    "https://alltwcompany.com/nd-C-80367633-誠藝科技股份有限公司.html",
+    "https://fidertech.mystrikingly.com/",
+    "https://www.findcompany.com.tw/en/誠藝科技股份有限公司"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "誠藝科技股份有限公司 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/セラテックジャパン",
+    "https://trade.1111.com.tw/Comp_Info?vNo=61335",
+    "https://fidertech.mystrikingly.com/",
+    "https://www.chetay.com.tw/index.php?lang=jp",
+    "https://www.ctee.com.tw/news/20261116701819-431202",
+    "https://money.udn.com/money/story/5635/9219430",
+    "https://www.eztrust.com.tw/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "誠藝科技股份有限公司 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/セラテックジャパン",
+    "https://ja.wikipedia.org/wiki/ナイアンティック",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "誠藝科技股份有限公司 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/セラテックジャパン",
+    "https://www.findcompany.com.tw/誠藝科技股份有限公司",
+    "https://trade.1111.com.tw/Comp_Info?vNo=61335",
+    "https://www.qcc.com/firm/t214d5ca9b38b3949f27dd1cc353be46.html",
+    "https://fidertech.mystrikingly.com/",
+    "https://www.chetay.com.tw/index.php?lang=jp",
+    "https://www.findcompany.com.tw/誠瑞科技股份有限公司"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "誠藝科技股份有限公司 manufacturing customer case study",
+   "results": [
+    "https://pickandplacemachine.com/resource/customer-cases/",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.palantir.com/docs/foundry/use-case-examples/optimizing-production-with-erp-data-across-the-supply-chain",
+    "https://www.sciencedirect.com/science/article/pii/S0268401201000494",
+    "http://juste.com.tw/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "誠藝科技股份有限公司 white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.wiz.io/",
+    "https://www.st.com/content/st_com/en/partner/partner-program.html",
+    "https://partner.vw.com/partner",
+    "https://www.teachable.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "誠藝科技股份有限公司 founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/founded",
+    "https://pitchbook.com/profiles/company/590845-78",
+    "https://tracxn.com/d/companies/crewai/__5sItJve5QhflF2dH7U1TN7h20PJauFNCVGN8ZUg5wrM",
+    "https://getlatka.com/companies/crewai.com",
+    "https://getlatka.com/companies/krea.ai",
+    "https://markets-origin.ft.com/data/equities/tearsheet/profile?s=1191:HKG",
+    "https://www.emis.com/php/company-profile/TW/Cherng_Tay_Technology_Co_Ltd__诚泰工业科技股份有限公司___诚泰工业科技股份有限公司__Cherng_Tay_Technology_Co_Ltd___zh_4956491.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 誠藝科技股份有限公司",
+   "results": [
+    "https://note.com/ngei",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/makoto03",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/eager_tiger5557",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/waka/n/n83092daa3ad6"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 誠藝科技股份有限公司",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 誠藝科技股份有限公司",
+   "results": [
+    "https://www.linkedin.com/company/sintronictech/",
+    "https://tw.linkedin.com/in/shao-huan-weng-0234769b",
+    "https://www.linkedin.com/company/數辰創藝科技股份有限公司",
+    "https://tw.linkedin.com/company/ptctechnology",
+    "https://hk.linkedin.com/company/truststech",
+    "https://cn.linkedin.com/company/intelligent-cad-cam-technology-ltd",
+    "https://cn.linkedin.com/posts/數辰創藝科技股份有限公司_智慧製造-工業ai-知識管理-activity-7472643133386698752-TN10"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 誠藝科技股份有限公司",
+   "results": [
+    "https://www.facebook.com/p/誠藝科技股份有限公司-100066842917135/",
+    "https://www.facebook.com/HnA.Design/",
+    "https://www.facebook.com/cyitech.solarpower/",
+    "https://www.facebook.com/TreesMind2015/",
+    "https://www.facebook.com/p/誠藝專業車體工藝-100075593244951/",
+    "https://www.facebook.com/people/誠加科技股份有限公司/100080231783562/",
+    "https://www.facebook.com/groups/114267722280838/posts/2595394247501494/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "誠藝科技股份有限公司 note 社長",
+   "results": [
+    "https://www.findcompany.com.tw/誠藝科技股份有限公司",
+    "https://mygov.tw/company/80367633",
+    "https://www.comptw.com/item/80367633",
+    "https://opengovtw.com/ban/80367633",
+    "https://biz.now.to/誠藝科技",
+    "https://info.technews.tw/company/80367633-誠藝科技股份有限公司",
+    "https://www.twincn.com/item.aspx?no=80186268"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "誠藝科技股份有限公司 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）"
+ }
+}

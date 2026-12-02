@@ -8,9 +8,21 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-11-11T10:50:22.487404+00:00",
+ "researched_at": "2026-12-02T12:55:09.805414+00:00",
  "evidence": {
   "手順・やり方": [
+   {
+    "quote": "step-by-step instructions",
+    "url": "https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "of Reuters led the session, “How to Approach Stats In Your Story.”",
+    "url": "https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "WEBINAR: How to Edit Data Stories in the Age of AI?",
     "url": "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
@@ -84,7 +96,45 @@
     "first_seen": "2026-11-09"
    }
   ],
+  "失敗・落とし穴": [
+   {
+    "quote": "2. Be extra cautious when comparing percentages because this is where many people make mistakes.",
+    "url": "https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2. Be extra cautious when comparing percentages, because this is where many people make mistakes.",
+    "url": "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "<h3><strong>2. Be extra cautious when comparing percentages because this is where many people make mistakes.</strong></h3>",
+    "url": "https://journalistsresource.org/home/percent-change-math-for-journalists/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2. Be extra cautious when comparing percentages because this is where many people make mistakes.",
+    "url": "https://journalistsresource.org/home/percent-change-math-for-journalists/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "実例": [
+   {
+    "quote": "As an example, let’s say state legislators set aside $30 million to fund a new traffic safety program in 2021. This year, they budgeted $38 million.",
+    "url": "https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "When you add or subtract percentages — for example, when you subtract the percentage of children diagnosed with autism in 1981 from the percentage diagnosed in 2021 — describe the result using percentage points.",
+    "url": "https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "As an example, let’s say state legislators set aside $30 million to fund a new traffic safety program in 2021. This year, they budgeted $38 million.",
     "url": "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
@@ -121,149 +171,144 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "2. Be extra cautious when comparing percentages, because this is where many people make mistakes.",
-    "url": "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "<h3><strong>2. Be extra cautious when comparing percentages because this is where many people make mistakes.</strong></h3>",
-    "url": "https://journalistsresource.org/home/percent-change-math-for-journalists/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2. Be extra cautious when comparing percentages because this is where many people make mistakes.",
-    "url": "https://journalistsresource.org/home/percent-change-math-for-journalists/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/report_check_lab",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ai_kotsukotsu/n/nb0b985e4efc6",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/report_check_lab/n/n710cbd0ecc36",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/moral_yarrow7487/n/n33648d3ecf26",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ai_company30/n/n36c20b984d9e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tsuki_sidebiz/n/n51a41c0cd68e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/prime_clam604/n/n8cf0a23fd026",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://github.com/nooknest2025-tech/note-analytics-kit",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/hina_no_note/n/n383aa22aa4b0",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://notematic.hatenablog.com/entry/2026/06/14/192640_1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ideatech.jp/column/1o7bvptr/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://report.prism-ai.jp/report-numerical-notation-guide/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://japump.co.jp/sns-column/bunseki-yarikata/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kodachi.jp/column/claude-data-anomaly-check/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.chosakai.gr.jp/oshirase/%E3%80%8E%E8%A8%98%E8%80%85%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E6%B4%BB%E7%94%A8%E3%83%8F%E3%83%B3%E3%83%89%E3%83%96%E3%83%83%E3%82%AF-3/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://listen.style/p/ktptjzrf/exqngmlg",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jp.linkedin.com/pulse/trusting-story-numbers-how-journalists-reporting-mcdougall-mba-hvcte?tl=ja",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://kanautech.jp/blog/shachou-dashboard-5w1h-checklist",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jsda.or.jp/about/content/sannkou.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://taskhub.jp/useful/ocr-number/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://x.com/kanautechjp/status/2113472984295862644",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/8993b6ae-e3d2-4d34-afe1-5c722d8e516f/1e7bc70b/20250325_policies_manual-analog-regulation-review_outline_01.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
+    "url": "https://note.com/hirokimiyano/n/n3f23bf5f65a4",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://datainteractivej.com/data/numeracy-for-journalists/",
+    "url": "https://note.com/hasegawa_shohey/n/n032dbb0dda80",
     "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kagawatomo/n/n509e3f985875",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/deft_knot1002/n/nd622c5aac204",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yoshiyuki_hongoh/n/n329f5c838c3b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kagawatomo/n/n704995757996",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/natty_borage3466/n/nefbdc4102777",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E8%A8%98%E8%80%85",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/aimediaoperator/n/n156942f53c25",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/notelabsota/n/n32bb6e18e696",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.help-note.com/hc/ja/articles/40855099018777-%E3%82%A2%E3%83%8A%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9-%CE%B2-%E8%A8%98%E4%BA%8B%E3%82%92%E5%88%86%E6%9E%90%E3%81%99%E3%82%8B",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/pokemimi/n/nc4b6cfd25f67",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://atok.com/other/support/dic_kyodo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kkc.or.jp/plaza/basic/mediarelations.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://jcej.info/lib/?doc=handbook",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://desk.channel.io/paddy/document/spaces/14735/articles/468990/revisions/745012",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kyodonewsprwire.jp/corp/shioj/3112/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/manual/documents/r8_saigaijitaioumanual_senryakukouhou.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.saa.or.jp/pb/shikaku/magazine/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tojitsu-kenpo.or.jp/UploadedFiles/new%20topi/3entry.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.tfkenpo.or.jp/UploadedFiles/kaisaiyoko.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kentakukenpo.or.jp/UploadedFiles/scan.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kanagata-kenpo.or.jp/UploadedFiles/kenshin/ke-03-a.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://journalistsresource.org/home/percent-change-math-for-journalists/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
+    "status": "http_403",
     "method": "http"
    },
    {
@@ -272,17 +317,12 @@
     "method": "http"
    },
    {
-    "url": "https://files.eric.ed.gov/fulltext/EJ1474591.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://journalistsresource.org/home/percent-change-math-for-journalists/",
+    "url": "https://www.ukjournohub.com/data-journalism/statistics-for-journalists",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://smussenden.github.io/coursefiles/data_journalism_interactive_textbook/appendix-math.html",
+    "url": "https://www.skillsyouneed.com/num/percent-change.html",
     "status": "ok",
     "method": "http"
    }
@@ -292,109 +332,134 @@
   {
    "query": "記者・アナリストの数字の点検の手引き（ポイントと%・基準の効果・小さい母数の増減率・1人あたり・平均と中央値・実質と名目・合計が合わない表・Poynter Math for Journalists・Journalist's Resource・4-118） site:note.com",
    "results": [
-    "https://note.com/report_check_lab",
-    "https://note.com/ai_kotsukotsu/n/nb0b985e4efc6",
-    "https://note.com/report_check_lab/n/n710cbd0ecc36",
-    "https://note.com/moral_yarrow7487/n/n33648d3ecf26",
-    "https://note.com/ai_company30/n/n36c20b984d9e",
-    "https://note.com/tsuki_sidebiz/n/n51a41c0cd68e",
-    "https://note.com/zenai/n/nef29a49ad6c8"
+    "https://note.com/hirokimiyano/n/n3f23bf5f65a4",
+    "https://note.com/hasegawa_shohey/n/n032dbb0dda80",
+    "https://note.com/kagawatomo/n/n509e3f985875",
+    "https://note.com/deft_knot1002/n/nd622c5aac204",
+    "https://note.com/yoshiyuki_hongoh/n/n329f5c838c3b",
+    "https://note.com/kagawatomo/n/n704995757996",
+    "https://note.com/eminyurumazu/n/n65140475e91d",
+    "https://note.com/lukehide/n/n41e8aa61f7e6",
+    "https://note.com/bostonjuku/n/nfa13c2d3226f?hl=ko",
+    "https://note.com/marusho_1266/n/n7a0b255cf8f2"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "記者・アナリストの数字の点検の手引き（ポイントと%・基準の効果・小さい母数の増減率・1人あたり・平均と中央値・実質と名目・合計が合わない表・Poynter Math for Journalists・Journalist's Resource・4-118） note",
    "results": [
-    "https://note.com/prime_clam604/n/n8cf0a23fd026",
-    "https://github.com/nooknest2025-tech/note-analytics-kit",
-    "https://note.com/hina_no_note/n/n383aa22aa4b0",
-    "https://notematic.hatenablog.com/entry/2026/06/14/192640_1",
-    "https://ideatech.jp/column/1o7bvptr/",
-    "https://report.prism-ai.jp/report-numerical-notation-guide/",
-    "https://listen.style/p/ktptjzrf/exqngmlg"
+    "https://note.com/natty_borage3466/n/nefbdc4102777",
+    "https://note.com/tag/%E8%A8%98%E8%80%85",
+    "https://note.com/aimediaoperator/n/n156942f53c25",
+    "https://note.com/notelabsota/n/n32bb6e18e696",
+    "https://www.help-note.com/hc/ja/articles/40855099018777-%E3%82%A2%E3%83%8A%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9-%CE%B2-%E8%A8%98%E4%BA%8B%E3%82%92%E5%88%86%E6%9E%90%E3%81%99%E3%82%8B",
+    "https://note.com/pokemimi/n/nc4b6cfd25f67",
+    "https://www.youtube.com/watch?v=WkMSPWj5FBk",
+    "https://www.saa.or.jp/pb/shikaku/magazine/index.html",
+    "https://note.com/ku2t/n/n73300b122872",
+    "https://note.com/report_check_lab"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "記者・アナリストの数字の点検の手引き（ポイントと%・基準の効果・小さい母数の増減率・1人あたり・平均と中央値・実質と名目・合計が合わない表・Poynter Math for Journalists・Journalist's Resource・4-118） やり方",
    "results": [
-    "https://japump.co.jp/sns-column/bunseki-yarikata/",
-    "https://ideatech.jp/column/1o7bvptr/",
-    "https://kodachi.jp/column/claude-data-anomaly-check/",
-    "https://www.chosakai.gr.jp/oshirase/『記者のためのオープンデータ活用ハンドブック-3/",
-    "https://listen.style/p/ktptjzrf/exqngmlg",
-    "https://jp.linkedin.com/pulse/trusting-story-numbers-how-journalists-reporting-mcdougall-mba-hvcte?tl=ja",
-    "https://report.prism-ai.jp/report-numerical-notation-guide/"
+    "https://atok.com/other/support/dic_kyodo.html",
+    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
+    "https://www.kkc.or.jp/plaza/basic/mediarelations.html",
+    "http://jcej.info/lib/?doc=handbook",
+    "https://desk.channel.io/paddy/document/spaces/14735/articles/468990/revisions/745012",
+    "https://kyodonewsprwire.jp/corp/shioj/3112/",
+    "http://www.mhr-cci.or.jp/yeg/000/yeg_110523_001_2.pdf",
+    "https://note.com/marble_school/n/n20c2f33f83da",
+    "https://blog.cd-j.net/pr-skill/medialist/",
+    "https://loka.co.jp/blog/ugc-analysis-how-to"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "記者・アナリストの数字の点検の手引き（ポイントと%・基準の効果・小さい母数の増減率・1人あたり・平均と中央値・実質と名目・合計が合わない表・Poynter Math for Journalists・Journalist's Resource・4-118） 事例",
    "results": [
-    "https://ideatech.jp/column/1o7bvptr/",
-    "https://kanautech.jp/blog/shachou-dashboard-5w1h-checklist",
-    "https://www.chosakai.gr.jp/oshirase/『記者のためのオープンデータ活用ハンドブック-3/",
-    "https://www.jsda.or.jp/about/content/sannkou.pdf",
-    "https://taskhub.jp/useful/ocr-number/",
-    "https://x.com/kanautechjp/status/2113472984295862644",
-    "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/8993b6ae-e3d2-4d34-afe1-5c722d8e516f/1e7bc70b/20250325_policies_manual-analog-regulation-review_outline_01.pdf"
+    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
+    "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/manual/documents/r8_saigaijitaioumanual_senryakukouhou.pdf",
+    "https://www.saa.or.jp/pb/shikaku/magazine/index.html",
+    "https://www.tojitsu-kenpo.or.jp/UploadedFiles/new%20topi/3entry.pdf",
+    "https://www.tfkenpo.or.jp/UploadedFiles/kaisaiyoko.pdf",
+    "https://www.kentakukenpo.or.jp/UploadedFiles/scan.pdf",
+    "https://www.kanagata-kenpo.or.jp/UploadedFiles/kenshin/ke-03-a.pdf",
+    "http://jcej.info/lib/?doc=handbook",
+    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "https://ideatech.jp/column/1o7bvptr/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "journalism numeracy guide percent change base effect per capita inflation adjustment errors",
    "results": [
-    "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
-    "https://datainteractivej.com/data/numeracy-for-journalists/",
-    "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
-    "https://files.eric.ed.gov/fulltext/EJ1474591.pdf",
     "https://journalistsresource.org/home/percent-change-math-for-journalists/",
-    "https://smussenden.github.io/coursefiles/data_journalism_interactive_textbook/appendix-math.html",
-    "https://ajh.rodrigozamith.com/creating-journalistic-content/integrating-quantitative-information/"
+    "https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur",
+    "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
+    "https://www.youtube.com/watch?v=DVjf8Ib1fyY",
+    "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
+    "https://www.ukjournohub.com/data-journalism/statistics-for-journalists",
+    "https://www.skillsyouneed.com/num/percent-change.html",
+    "https://carolinadatadesk.github.io/pmeyer/book/Chapter2.htm",
+    "https://blogs.acu.edu/reporting/files/2012/11/Working_with_Numbers_and_Statistics.pdf",
+    "https://datainteractivej.com/data/numeracy-for-journalists/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 12
   },
   {
    "query": "site:note.com 記者・アナリストの数字の点検の手引き（ポイントと%・基準の効果・小さい母数の増減率・1人あたり・平均と中央値・実質と名目・合計が合わない表・Poynter Math for Journalists・Journalist's Resource・4-118）",
    "results": [
-    "https://note.com/report_check_lab",
-    "https://note.com/report_check_lab/n/n710cbd0ecc36",
-    "https://note.com/moral_yarrow7487/n/n33648d3ecf26",
-    "https://note.com/ai_company30/n/n36c20b984d9e",
-    "https://note.com/zenai/n/nef29a49ad6c8",
-    "https://note.com/tsuki_sidebiz/n/n51a41c0cd68e",
-    "https://note.com/noted_fox391/n/nb1cc0d31e51a"
+    "https://note.com/yoshiyuki_hongoh/n/n329f5c838c3b",
+    "https://note.com/ichi_twnovel/n/n882ed4255064",
+    "https://note.com/ichi_twnovel/n/n02363dc0f2b9",
+    "https://note.com/ichi_twnovel/n/n40d2bf551f0f",
+    "https://note.com/ichi_twnovel/n/ncbbb3b6bdd68",
+    "https://note.com/lotti_shohei/n/n0ff70e5da73e",
+    "https://note.com/ichi_twnovel/n/n53b5aa039a0c",
+    "https://note.com/ichi_twnovel/n/nc49098104ba2",
+    "https://note.com/kikuyosi/n/n6dff3e4a06d6",
+    "https://note.com/fictitiousness/n/naa61518182a4"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 18
   },
   {
    "query": "site:x.com 記者・アナリストの数字の点検の手引き（ポイントと%・基準の効果・小さい母数の増減率・1人あたり・平均と中央値・実質と名目・合計が合わない表・Poynter Math for Journalists・Journalist's Resource・4-118）",
    "results": [
+    "https://x.com/shigotoraku_ai7/status/2125482114212892787",
+    "https://x.com/h_engineer08/status/2120537009358020638",
+    "https://x.com/nuribaon/status/2119598562808091095",
     "https://x.com/kanautechjp/status/2113472984295862644",
-    "https://x.com/kawakenka/status/2118871053967458359",
-    "https://x.com/thjqs/status/2108781418558153105",
-    "https://x.com/Gunsou_Ai/status/2118186604242309124",
-    "https://x.com/kanda_daisuke/status/1162523808697208832",
-    "https://x.com/Mar_3simai/status/2099473803684594122",
-    "https://x.com/ogurapunk/status/2112474042783740221"
+    "https://x.com/Kumada_SlowNews/status/2097876321825366065",
+    "https://x.com/_AI_experiment_/article/2113102794181804117",
+    "https://x.com/tsumazuki_note/status/2121395535307534370"
    ],
    "engines": [
     "ddgs:google"
@@ -404,134 +469,138 @@
   {
    "query": "site:linkedin.com 記者・アナリストの数字の点検の手引き（ポイントと%・基準の効果・小さい母数の増減率・1人あたり・平均と中央値・実質と名目・合計が合わない表・Poynter Math for Journalists・Journalist's Resource・4-118）",
    "results": [
-    "https://www.linkedin.com/in/federico-stubbe-jr-68886013",
-    "https://www.linkedin.com/in/udaykumarraju",
-    "https://ie.linkedin.com/in/morten-andersen-1517152",
-    "https://ro.linkedin.com/in/silvia-maican-0989a117",
+    "https://www.linkedin.com/in/ramnath-venkataraman",
+    "https://uk.linkedin.com/in/becki-payne-carter-76237229",
+    "https://in.linkedin.com/in/atul-shekhar-9807316",
+    "https://id.linkedin.com/in/nanang-hendarno-6b7174173",
+    "https://www.linkedin.com/company/gocollette",
     "https://jp.linkedin.com/pulse/trusting-story-numbers-how-journalists-reporting-mcdougall-mba-hvcte?tl=ja",
-    "https://jp.linkedin.com/pulse/提案書の数字どれが最新か迷わないために食い違いを溜めないai活用4つのコツ-hiroaki-mori-vlj2c",
-    "https://hr.linkedin.com/posts/konnotomo_ibm-cloudはミッションクリティカルにフォーカス貢献していく-activity-7004374408752488448-gEeq"
+    "https://jp.linkedin.com/pulse/提案書の数字どれが最新か迷わないために食い違いを溜めないai活用4つのコツ-hiroaki-mori-vlj2c"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:facebook.com 記者・アナリストの数字の点検の手引き（ポイントと%・基準の効果・小さい母数の増減率・1人あたり・平均と中央値・実質と名目・合計が合わない表・Poynter Math for Journalists・Journalist's Resource・4-118）",
    "results": [
-    "https://www.facebook.com/freon.co.jp/posts/教えてフロン排出抑制法簡易点検の手引きに掲載されているチェックシートは具体的に何を記載すればいいの異常の有無を記載するのか/1988048388098557/",
+    "https://www.facebook.com/resortech.okinawa/videos/-dxの手引vol12第三部中小中堅企業の経営変革編経営変革ってまず何から始めればいい大きな改革をいきなり始めるのではなく日々の小さな行動から見直していくことも/1544844823633772/",
     "https://www.facebook.com/moltsinc/photos/教えて-the-moltsデータが抜け漏れなく正しく取れているかどうか不安だけどどこから手直しするかがわからない社内コンテンツマーケターの違和感があるデータどこ/1300977045367061/",
-    "https://www.facebook.com/freon.co.jp/posts/教えてフロン排出抑制法簡易点検の手引きに掲載されているチェックシートは具体的に何を記載すればいいの異常の有無を記載するのか-httpstcoe4pqffrsva/2041267729443289/",
     "https://www.facebook.com/CompTIAJP/videos/careers-データアナリストkeyポイントは3つ①数字の表面だけにとらわれず組織の業務の奥に潜む価値あるデータの傾向を見抜く②データに基づく洞察を活用して組/2131573574068780/",
-    "https://www.facebook.com/freon.co.jp/posts/1824335017803229/",
-    "https://www.facebook.com/freon.co.jp/posts/1952596051643791/",
-    "https://www.facebook.com/SAAJ1962/posts/企業分析ワークショップ開催レポート-数字の裏づけが伝えるをより強力に-ニュースを読み解く力効率的な情報収集力正しく分析し仮説を立てる力こうしたビジネススキルはど/2437912063164847/"
+    "https://www.facebook.com/resortech.okinawa/videos/-現場の事実と数字が次の一手を教えてくれる売上が伸びない残業は減らない人材が定着しない変えないといけないのは分かっているのに踏み出せないと感じる瞬間は経営者なら/1536430194232090/",
+    "https://www.facebook.com/reel/1326233106066368/",
+    "https://www.facebook.com/nikkyo.web/posts/新着動画ですn90-記者のイチオシ23-1人1台活用の手引-動画で記者自ら記事を解説するn90-記者のイチオシ2021年4月26日1人1台活用の手引の回ですht/809889759649138/",
+    "https://www.facebook.com/FukushimaUniversity/videos/第104回定例記者会見/2016061018669177/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo"
    ],
    "n_hits": 7
   },
   {
    "query": "記者・アナリストの数字の点検の手引き（ポイントと%・基準の効果・小さい母数の増減率・1人あたり・平均と中央値・実質と名目・合計が合わない表・Poynter Math for Journalists・Journalist's Resource・4-118） note 社長",
    "results": [
-    "https://note.com/shachonumbers",
-    "https://note.com/yutaro0212/n/nc2d97a9be793",
-    "https://partnersense.co.jp/media/funding/1035/",
-    "https://listen.style/p/ktptjzrf/exqngmlg",
-    "https://ideatech.jp/column/1o7bvptr/",
-    "https://kanautech.jp/blog/shachou-dashboard-5w1h-checklist",
-    "https://toyokeizai.net/articles/-/327737"
+    "https://note.com/tag/%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%B9%E3%83%88",
+    "https://note.com/pokemimi/n/nc4b6cfd25f67",
+    "https://note.com/lithe_weasel618/n/n0dd143395ad9",
+    "https://www.youtube.com/watch?v=WkMSPWj5FBk",
+    "https://note.com/hirotakai/n/n9ef7c781f9cc",
+    "https://www.nikkei.com/",
+    "https://www.saa.or.jp/pb/shikaku/magazine/index.html",
+    "https://www.help-note.com/hc/ja/articles/4402387600409-note%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%82%BF%E3%83%BC%E3%81%8C%E7%AC%AC%E4%B8%89%E8%80%85%E3%81%8B%E3%82%89%E3%81%AE%E4%BE%9D%E9%A0%BC%E3%81%A7%E8%A8%98%E4%BA%8B%E3%82%92%E6%9B%B8%E3%81%8F%E3%81%A8%E3%81%8D%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
+    "https://xc-nissen.jp/blog?p=602",
+    "https://note.com/dokugakulog/n/n6778e3bccf25"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "記者・アナリストの数字の点検の手引き（ポイントと%・基準の効果・小さい母数の増減率・1人あたり・平均と中央値・実質と名目・合計が合わない表・Poynter Math for Journalists・Journalist's Resource・4-118） X 投稿",
    "results": [
-    "https://x.com/kawakenka/status/2118871053967458359",
-    "https://www.comnico.jp/we-love-social/how-to-use-twitter-analytics",
-    "https://x.com/kanautechjp/status/2113472984295862644",
-    "https://x-force.thinkforce.co.jp/archives/243",
-    "https://note.com/x_unyou/n/n9797d63ad5ae",
-    "https://business.x.com/ja/analytics",
-    "https://www.sharecoto.co.jp/twitterlab/know-how/impression/"
+    "https://x.com/chugoku_carp/status/2122673910361846092",
+    "https://contents.xj-storage.jp/xcontents/60730/e9c8fd18/3be7/48ee/a024/80166a152009/20201022153210505s.pdf",
+    "https://news.google.com/home?hl=ja&gl=JP&ceid=JP%3Aja",
+    "https://www.softbank.jp/corp/news/conference/webcast/",
+    "https://www.saa.or.jp/pb/shikaku/magazine/index.html",
+    "https://note.com/barumskit/n/n1100704d8255",
+    "https://www.jpx.co.jp/",
+    "https://dprofessions.co.jp/%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99/%E5%86%85%E9%83%A8%E9%80%9A%E5%A0%B1%E4%B8%8D%E6%AD%A3%E8%AA%BF%E6%9F%BB%E7%AC%AC%E4%B8%89%E8%80%85%E5%A7%94%E5%93%A1%E4%BC%9A/%E4%B8%8D%E7%A5%A5%E4%BA%8B%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9/%E6%B5%B7%E5%A4%96%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E5%AF%BE%E5%BF%9C%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88/",
+    "https://www.fsa.go.jp/",
+    "https://note.com/ai_jissen_lab_jp/n/nd783ee27afb5"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "journalism numeracy guide percent change base effect per capita inflation adjustment errors site:linkedin.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.linkedin.com/top-content/finance/financial-analysis-techniques/revenue-forecasting-techniques/",
+    "https://ca.linkedin.com/in/jon-duan",
+    "https://www.linkedin.com/in/dennis-shea",
+    "https://www.linkedin.com/in/tjamesbu",
+    "https://www.linkedin.com/in/paul-bedu-osei-59b183236",
+    "https://www.linkedin.com/in/robertschuldt",
+    "https://sg.linkedin.com/in/eugenelxwong/en",
+    "https://www.linkedin.com/in/javiersolano78",
+    "https://www.linkedin.com/in/samir-nangia-043822",
+    "https://www.linkedin.com/in/francis-frank-conklin-982070139"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   }
  ],
  "missing": {
-  "突き合わせ・推定": "記載なし（読んだ28頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ28頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {
   "手順・やり方": [
    {
-    "quote": "WEBINAR: How to Edit Data Stories in the Age of AI?",
-    "url": "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
     "quote": "step-by-step instructions",
-    "url": "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
+    "url": "https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
     "quote": "of Reuters led the session, “How to Approach Stats In Your Story.”",
-    "url": "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
+    "url": "https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur",
     "pass": 3,
-    "first_seen": "2026-11-11"
-   },
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "失敗・落とし穴": [
    {
-    "quote": "Interpreting Data: Tips to Make Sure You Know How to Read the Numbers",
-    "url": "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
+    "quote": "2. Be extra cautious when comparing percentages because this is where many people make mistakes.",
+    "url": "https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur",
     "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "<li>Investigative Reporters and Editors (IRE) typically hosts workshops focusing on statistical literacy during its annual conferences. At IRE&rsquo;s annual data journalism conference in 2021, LaFleur and colleague <a href=\"https://twitter.com/JaimiDowdell\">Jaimi Dowdell</a>&nbsp;of Reuters led the session, &ldquo;How to Approach Stats In Your Story.&rdquo;</li>",
-    "url": "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    }
   ],
   "実例": [
    {
     "quote": "As an example, let’s say state legislators set aside $30 million to fund a new traffic safety program in 2021. This year, they budgeted $38 million.",
-    "url": "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
+    "url": "https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
     "quote": "When you add or subtract percentages — for example, when you subtract the percentage of children diagnosed with autism in 1981 from the percentage diagnosed in 2021 — describe the result using percentage points.",
-    "url": "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
+    "url": "https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur",
     "pass": 3,
-    "first_seen": "2026-11-11"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "2. Be extra cautious when comparing percentages, because this is where many people make mistakes.",
-    "url": "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    }
   ]
  },
- "runs": 3,
+ "runs": 4,
  "first_researched_at": "2026-11-09T01:57:37.439612+00:00"
 }

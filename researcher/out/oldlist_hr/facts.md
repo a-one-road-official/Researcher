@@ -1,4 +1,4 @@
-# 旧営業リスト全社 採用・広告・現場研修のサービス×製造業の実績×日本の担い手×再販条件（事実のみ・3128社）
+# 旧営業リスト全社 採用・広告・現場研修のサービス×製造業の実績×日本の担い手×再販条件（事実のみ・3187社）
 
 ## 1000Kelvin
 - 公式URL：https://www.1000kelvin.com（given）
@@ -677,6 +677,41 @@
 - 料金：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部25頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部25頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部25頁・検索12回）
+
+## 3D Lab Sp. z o.o.
+- 公式URL：https://metalatomizer.com/en/（given）
+- 採用・広告の製品：
+  - 「ATO ultrasonic metal atomizers and metal powder production equipment」（https://metalatomizer.com/en・1回目）
+  - 「Don't waste time getting powder! Our ultrasonic atomizers produce high-quality metal powders in just 1 day, with low oxygen content, high particle sphericity and excellent flowability.」（https://metalatomizer.com/en・1回目）
+  - 「ATO technology enables quick production of high-quality metal powders with narrow particle size distribution, excellent sphericity & homogeneity. The result: high flowability for smooth 3D metal printing.」（https://metalatomizer.com/en・1回目）
+  - 「ATO processes a range of reactive & non-reactive alloys (steel, aluminum, titanium, nickel-based and many more). Ideal for commercial & research needs. Give yourself the freedom to experiment with different materials.」（https://metalatomizer.com/en・1回目）
+  - 「Reduce costs and quickly optimize your processes with custom powders. We reduced the size of the metal powder atomizer while maintaining its functionality. ATO has lower media consumption and a cost-effective process.」（https://metalatomizer.com/en・1回目）
+  - 「ATO atomizers are the ideal choice for materials engineering, metal powder manufacturing and research facilities, providing tech-advanced and unique solutions at an affordable price.」（https://metalatomizer.com/en・1回目）
+  - 「During the development of ATO atomizers, we realized that the current market selection of metal powders is extremely limited, providing inadequate options for potential customers.」（https://metalatomizer.com/en・1回目）
+  - 「The large output powders produced by currently available technologies are also difficult to justify for small laboratories, R&D departments, or research units.」（https://metalatomizer.com/en・1回目）
+  - 「Our intensive development work focused on optimizing the laboratory-use atomization process, resulting in successful production of reactive and non-reactive powders on a smaller, self-sufficient scale.」（https://metalatomizer.com/en・1回目）
+  - 「(PSD) of metal powders plays a crucial role in determining the final properties of the end product.」（https://metalatomizer.com/en・1回目）
+  - 「Our metal powder atomizers offer the flexibility to produce powders with different particle size distributions to meet the specific needs of your industry.」（https://metalatomizer.com/en・1回目）
+  - 「Metal powders are a crucial part of numerous technologies, such as additive manufacturing (AM), thermal spray coatings, powder metallurgy and many others.」（https://metalatomizer.com/en・1回目）
+- 製造業の実績：
+  - 「ATO atomizers are the ideal choice for materials engineering, metal powder manufacturing and research facilities, providing tech-advanced and unique solutions at an affordable price.」（https://metalatomizer.com/en・1回目）
+  - 「additive manufacturing」（https://metalatomizer.com/en・1回目）
+  - 「Additive Manufacturing」（https://metalatomizer.com/en・1回目）
+  - 「Metal powders are a crucial part of numerous technologies, such as additive manufacturing (AM), thermal spray coatings, powder metallurgy and many others.」（https://metalatomizer.com/en・1回目）
+  - 「Through our partnership with 2OneLab, we offer a complete manufacturing solution that combines the ATO Lab Plus ultrasonic metal powder atomizer with the 2Create 3D metal printer. This powerful combo enables the production of high-quality metal parts with complex geometries and excellent mechanical properties.」（https://metalatomizer.com/en・1回目）
+  - 「The technology is ideal for precision applications in the aerospace, automotive, and medical industries.」（https://metalatomizer.com/en・1回目）
+- 規模・親会社：
+  - 「ATO technology enables quick production of high-quality metal powders with narrow particle size distribution, excellent sphericity & homogeneity. The result: high flowability for smooth 3D metal printing.」（https://metalatomizer.com/en・1回目）
+  - 「Metal powders are a crucial part of numerous technologies, such as additive manufacturing (AM), thermal spray coatings, powder metallurgy and many others.」（https://metalatomizer.com/en・1回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部0頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部0頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部0頁・検索12回）
 
 ## 3D Metal Ltd
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
@@ -2370,6 +2405,52 @@
 - 連絡先：記載なし（3回確認済み：公式3頁／PDF・画像6件／外部27頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像6件／外部27頁・検索12回）
 
+## ADDME ( Coskunoz Metal Form Makina Endustri Ve Ticaret Anonim Sirketi )
+- 公式URL：https://www.addme.com.tr（given）
+- 採用・広告の製品：
+  - 「End to End Solution for Additive Manufacturing: A holistic approach encompassing design, prototyping, production, and post-processing in additive manufacturing to streamline the entire workflow.」（https://www.addme.com.tr/・1回目）
+  - 「Automated Quotation System for Additive Manufacturing: A technology-driven platform tailored for additive manufacturing that instantly generates accurate cost estimates and quotes based on specific 3D printing parameters and materials.」（https://www.addme.com.tr/・1回目）
+  - 「Additive Manufacturing Trainings, Application, and Consultancy: Comprehensive services aimed at educating, facilitating practical utilization, and offering expert guidance for harnessing the full potential of additive manufacturing technologies.」（https://www.addme.com.tr/・1回目）
+  - 「Certified Supplier Network for Additive Manufacturing: A vetted network of additive manufacturing material suppliers, equipment providers, and service bureaus that meet stringent quality standards, ensuring reliable and consistent AM inputs and services.」（https://www.addme.com.tr/・1回目）
+  - 「Quality Control System and Process Monitoring in Additive Manufacturing: Advanced monitoring and control mechanisms implemented within additive manufacturing processes to ensure precise and repeatable outcomes, bolstering the overall quality of printed components.」（https://www.addme.com.tr/・1回目）
+  - 「Flexible Additive Manufacturing System Solutions: Adaptable production systems tailored for additive manufacturing setups, offering scalability and agility to swiftly respond to changing production requirements and technological advancements.」（https://www.addme.com.tr/・1回目）
+  - 「Trainings, Application and Consultancy」（https://www.addme.com.tr/・1回目）
+  - 「Quality Control System and Process Monitoring」（https://www.addme.com.tr/・1回目）
+  - 「flexible production solutions, provides services in the sector with fast and turnkey solutions.」（https://www.addme.com.tr/about-us・1回目）
+  - 「With its 75 years of engineering experience, it provides support to customers in all processes from design to qualification, especially for the additive manufacturing transformation of conventional parts in the aviation industry.」（https://www.addme.com.tr/about-us・1回目）
+  - 「The most important building blocks of our customer-oriented approach are to be able to respond as soon as possible, to offer package solutions that include all the needs of the customer, and to realize the transition from conventional production to additive manufacturing together with the customer.」（https://www.addme.com.tr/about-us・1回目）
+  - 「Addme ( Coskunoz Metal Form Makina Endustri Ve Ticaret Anonim Sirketi ) - Additive Manufacturing, 3D Printing | FOB Business Directory」（https://bbs.fobshanghai.com/company/17p89q6ev58f625.html・3回目）
+- 製造業の実績：
+  - 「AddMe | Additive Manufacturing Excellence」（https://www.addme.com.tr/・1回目）
+  - 「ADDME Additive Manufacturing Excellence」（https://www.addme.com.tr/・1回目）
+  - 「End to End Solution for Additive Manufacturing: A holistic approach encompassing design, prototyping, production, and post-processing in additive manufacturing to streamline the entire workflow.」（https://www.addme.com.tr/・1回目）
+  - 「Automated Quotation System for Additive Manufacturing: A technology-driven platform tailored for additive manufacturing that instantly generates accurate cost estimates and quotes based on specific 3D printing parameters and materials.」（https://www.addme.com.tr/・1回目）
+  - 「Additive Manufacturing Trainings, Application, and Consultancy: Comprehensive services aimed at educating, facilitating practical utilization, and offering expert guidance for harnessing the full potential of additive manufacturing technologies.」（https://www.addme.com.tr/・1回目）
+  - 「Certified Supplier Network for Additive Manufacturing: A vetted network of additive manufacturing material suppliers, equipment providers, and service bureaus that meet stringent quality standards, ensuring reliable and consistent AM inputs and services.」（https://www.addme.com.tr/・1回目）
+  - 「All-in-One Business Package for Additive Manufacturing Methods: A unified package catering to various additive manufacturing methodologies, consolidating tools, resources, and solutions for businesses seeking to leverage additive manufacturing techniques.」（https://www.addme.com.tr/・1回目）
+  - 「Quality Control System and Process Monitoring in Additive Manufacturing: Advanced monitoring and control mechanisms implemented within additive manufacturing processes to ensure precise and repeatable outcomes, bolstering the overall quality of printed components.」（https://www.addme.com.tr/・1回目）
+  - 「Flexible Additive Manufacturing System Solutions: Adaptable production systems tailored for additive manufacturing setups, offering scalability and agility to swiftly respond to changing production requirements and technological advancements.」（https://www.addme.com.tr/・1回目）
+  - 「Flexible Manufacturing Solutions」（https://www.addme.com.tr/・1回目）
+  - 「AddMe | Additive Manufacturing Excellence」（https://www.addme.com.tr/about-us・1回目）
+  - 「With a new perspective in the additive manufacturing sector, ADDME offers its customers support and service at every stage,」（https://www.addme.com.tr/about-us・1回目）
+- 規模・親会社：
+  - 「EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.」（https://www.emis.com/php/company-profile/TR/Coskunoz_Metal_Form_Makina_Endustri_TAS_en_3313750.html・3回目）
+  - 「Total Operating Revenue」（https://www.emis.com/php/company-profile/TR/Coskunoz_Metal_Form_Makina_Endustri_TAS_en_3313750.html・3回目）
+- 検索結果の抜粋：
+  - 「Addme ( Coskunoz Metal Form Makina Endustri Ve Ticaret Anonim ... — About Addme ( Coskunoz Metal Form Makina Endustri Ve Ticaret Anonim Sirketi ) with a new perspective in the additive manufacturing sector, addme offers its customers support and service at every stage, flexible production solutions, and provides services in the sector with fast and turnkey solutions.with its 70 years of engineerin」（https://bbs.fobshanghai.com/company/17p89q6ev58f625.html・3回目）
+  - 「Coskunoz Metal Form Makina Endustri Ve Ticaret ASCoskunoz Metal Form Makina Endustri T.A.S. (Turkiye)Coşkunöz Metal Form Makina Endüstri ve Ticaret A.Ş.COŞKUNÖZ METAL FORM MAKİNA END. VE TİC. A.Ş.COSKUNOZ METAL FORM MAKINA ENDUSTRI VE TICARET ANONIM ... — Company profile page for Coskunoz Metal Form Makina Endustri Ve Ticaret AS including stock price, company news, executives, board members, and c」（https://www.bloomberg.com/profile/company/6110799Z:TI・3回目）
+  - 「Coskunoz Metal Form Makina Endustri Ve Ticaret ASCoskunoz Metal Form Makina Endustri T.A.S. (Turkiye)COSKUNOZ METAL FORM MAKINA ENDUSTRI VE TICARET ANONIM SIRKETICoşkunöz Metal Form | Coşkunöz HoldingPartner Program — Company profile page for Coskunoz Metal Form Makina Endustri Ve Ticaret AS including stock price, company news, executives, board members, and contact information Oct 2, 2026 · Cosku」（https://www.bloomberg.com/profile/company/6110799Z:TI・3回目）
+  - 「COSKUNOZ METAL FORM MAKINA ENDUSTRI VE TICARET ANONIM SIRKETI — COSKUNOZ METAL FORM MAKINA ENDUSTRI VE TICARET ANONIM SIRKETI Turkey - Company Profile Turkish export company COSKUNOZ METAL FORM MAKINA ENDUSTRI VE TICARET ANONIM SIRKETI is a company that provides manufacturing and wholesale services in Turkey. The main export products of this Turkish manufacturer company are: automotive spare part,」（https://www.turkishexporter.com.tr/en/companies/coskunoz-metal-form-makina-endustri-ve-ticaret-anonim-sirketi-161/・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索12回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索12回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索12回）
+
 ## ADDere / MWES
 - 公式URL：https://www.mwes.com/capabilities/additive-manufacturing/（given）
 - 採用・広告の製品：
@@ -2507,6 +2588,31 @@
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）
+
+## ADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş.
+- 公式URL：https://adlermetal.com/（given）
+- 採用・広告の製品：
+  - 「Exhibitors & Products」（https://www.maktekfuari.com/en/exhibitor-list/adler-makina-metal-isleme-san-ve-tic-as-145437-3162・3回目）
+  - 「Protection of Personal Data」（https://www.maktekfuari.com/en/exhibitor-list/adler-makina-metal-isleme-san-ve-tic-as-145437-3162・3回目）
+  - 「The post show report is being prepared and will be available very soon.」（https://www.maktekfuari.com/en/exhibitor-list/adler-makina-metal-isleme-san-ve-tic-as-145437-3162・3回目）
+- 規模・親会社：
+  - 「STARRETT IND&COM LTDA」（https://www.maktekfuari.com/brand/adler-makina-metal-isleme-san-ve-tic-as・3回目）
+  - 「STARRETT M1 Pas Önleyici」（https://www.maktekfuari.com/brand/adler-makina-metal-isleme-san-ve-tic-as・3回目）
+  - 「STARRETT IND&COM LTDA」（https://www.maktekfuari.com/en/exhibitor-list/adler-makina-metal-isleme-san-ve-tic-as-145437-3162・3回目）
+  - 「STARRETT M1 Anticorrosive Oil」（https://www.maktekfuari.com/en/exhibitor-list/adler-makina-metal-isleme-san-ve-tic-as-145437-3162・3回目）
+- 検索結果の抜粋：
+  - 「ADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş. — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.」（https://www.maktekfuari.com/en/exhibitor-list/adler-makina-metal-isleme-san-ve-tic-as-145437-3162・3回目）
+  - 「Adler Metal İşleme San. ve Tic. A.Ş. - otomotivsanayi.comAdler Makina Manisa | makinaturkiye.comADLER MAKİNA METAL İŞLEME SAN. VE TİC. A.Ş. — Company Profile — Adler Metal İşleme San. ve Tic. A.Ş. +90 (236) 313 4545 Erbiller Sanayi Sitesi B Blok No: 3 info@adlermetal.com Add to Favorites Home Companies Manisa Adler Metal İşleme San. ve Tic. A.Ş. Show on Map 0 Employees Address Contact Information 」（https://www.otomotivsanayi.com/en/companies/adler-metal-isleme-san-ve-tic-a-s・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
 
 ## AEKYUNG CHEMICAL CO., LTD.
 - 公式URL：特定できず（not_found）
@@ -2990,6 +3096,37 @@
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
 
+## AJANS ORGANİZE KAMURAN TECİMEN
+- 公式URL：https://www.ajansorganize.com（given）
+- 採用・広告の製品：
+  - 「İster şahsınız ister firmanız olsun, sürekli akılda kalmanızın ve gerektiğinde ulaşılabilir olmanızın en uygun ve kolay yolu, promosyon dünyasının kaliteli ürünlerini uygun fiyatlarla sunmaktayız.」（https://www.ajansorganize.com/・1回目）
+  - 「Kartvizit, Katalog, Broşür, Cepli Dosya & Klasör, Antetli Kağıt, Antetli Zarf, Fatura-İrsaliye, Kurumsal Kimlik, Ajanda, Baskılı Çanta, Davetiye, Etiket, İnsert, Afiş, Menü, Magnet, Mezuniyet Yıllıkları, Promosyon Malzemeleri, Web Sitesi Tasarımı, Responsive Web Tasarımı, Kontrol Panelli Web Siteleri, E-Ticaret, B2B, Hosting.」（https://www.ajansorganize.com/・1回目）
+  - 「PR2 TURKEY」（https://www.ajansorganize.com/・1回目）
+  - 「www.prsquaredturkey.com」（https://www.ajansorganize.com/・1回目）
+  - 「Preservatives And Stabilizers (Antioxidants And Anti-Oxidants, Retarders, Etc.)」（https://www.kaucukistanbul.com/en/exhibitor-list・3回目）
+  - 「Reaction And Process Regulators (Accelerators, Process Aids, Vulcanization Chemicals, Etc.)」（https://www.kaucukistanbul.com/en/exhibitor-list・3回目）
+  - 「Rubber Production And Processing Machines」（https://www.kaucukistanbul.com/en/exhibitor-list・3回目）
+  - 「Molds, Presses And Calenders」（https://www.kaucukistanbul.com/en/exhibitor-list・3回目）
+  - 「Rubber Semi-Finished Materials And Other Products」（https://www.kaucukistanbul.com/en/exhibitor-list・3回目）
+  - 「HEGEWALD & PESCHKE MESS&PRÜFTECHNİCK GMBH,」（https://www.kaucukistanbul.com/en/exhibitor-list・3回目）
+  - 「Hildebrand Prüf- und Meßtechnik GmbH,」（https://www.kaucukistanbul.com/en/exhibitor-list・3回目）
+  - 「GÖTTFERT Werkstoff-Prüfmaschinen GmbH」（https://www.kaucukistanbul.com/en/exhibitor-list・3回目）
+- 製造業の実績：
+  - 「İster yabancı ister yerli firma olun, şirketinizin, markalarınızın, hizmetlerinizin ve ürünlerinizin, piyasa araştırmalarını yapıyor, tanıtım ve pazarlama stratejilerini belirliyor, hedef kitlenizle toplantı organize ediyor, kısaca sizin TÜRKİYE'DE gelişebilmeniz için gerekli tüm hizmetleri sunuyoruz.」（https://www.ajansorganize.com/・1回目）
+  - 「ANHUI JINHUA ZINC OXIDE CO.,LTD - JINHUA ZINC OXIDE FACTORY OF HANSHAN COUNTY」（https://www.kaucukistanbul.com/en/exhibitor-list・3回目）
+- 検索結果の抜粋：
+  - 「ajans organi̇ze kamuran teci̇men - SMTECH Eurasia — ajans organi̇ze kamuran teci̇men - SMTECH Eurasia SMTECH Eurasia https://smtech-eurasia.com > brand」（https://smtech-eurasia.com/en/brand/smtech-eurasia.com/en/brand/ajans-organize-kamuran-tecimen・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+
 ## AJIN INDUSTRIAL CO.,LTD.
 - 公式URL：特定できず（not_found）
 - 採用・広告の製品：
@@ -3222,6 +3359,39 @@
 - 売上高：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索13回）
 - 所在地：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索13回）
 - 料金：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索13回）
+
+## AKTİF KESİCİ TAKIM HIRDAVAT MAK. SAN. TİC. LTD. ŞTİ.
+- 公式URL：https://aktifkesicitakim.com.tr（given）
+- 採用・広告の製品：
+  - 「grade ve proses şartları birlikte değerlendirilerek seçilir. Aktif Kesici」（https://aktifkesicitakim.com.tr/・1回目）
+  - 「Dış çap, iç çap, profil ve farklı tornalama operasyonları için ürün aileleri.」（https://aktifkesicitakim.com.tr/・1回目）
+  - 「Yüzey, omuz, kanal, profil ve yüksek ilerleme uygulamaları için çözümler.」（https://aktifkesicitakim.com.tr/・1回目）
+  - 「BLASER SWISSLUBE • ANKARA SATIŞ & PROSES DESTEĞİ」（https://aktifkesicitakim.com.tr/・1回目）
+  - 「Metal işleme sıvısını prosesin aktif bir parçası olarak değerlendirin.」（https://aktifkesicitakim.com.tr/・1回目）
+  - 「Blaser Swisslube çözümlerini soğutma, yağlama, proses stabilitesi,」（https://aktifkesicitakim.com.tr/・1回目）
+  - 「Doğru sıvı, doğru proses şartlarıyla birlikte çalışır.」（https://aktifkesicitakim.com.tr/・1回目）
+  - 「Blaser Swisslube; yüksek performanslı metal işleme sıvıları, proses」（https://aktifkesicitakim.com.tr/・1回目）
+  - 「Ankara satış & proses desteği」（https://aktifkesicitakim.com.tr/・1回目）
+  - 「Operasyon ve proses şartlarına göre değerlendirilen saf yağ ürün grupları.」（https://aktifkesicitakim.com.tr/・1回目）
+  - 「tekrarlanabilir bağlama ve modern CNC üretiminde daha güçlü proses kontrolü için tasarlanır.」（https://aktifkesicitakim.com.tr/・1回目）
+  - 「Parça erişimini ve tabla kullanımını geliştiren düşük profilli mengene çözümleri.」（https://aktifkesicitakim.com.tr/・1回目）
+- 製造業の実績：
+  - 「Founded in 2004, our company aims to deliver the highest quality products to its customers by offering cutting tools, holding tools, and various engineering solutions for the industrial sector. Headquartered in Ankara, our company continues to grow each year, solidifying its leadership in the sector with its experience, strong technical infrastructure, and expert staff.」（https://www.maktekfuari.com/en/brand/aktif-kesici-takim-hirdavat-mak-san-tic-ltd-sti・3回目）
+- 連絡先：
+  - 「info@aktifkesicitakim.com.tr」（https://aktifkesicitakim.com.tr/・1回目）
+- 検索結果の抜粋：
+  - 「AKTİF KESİCİ TAKIM HIRDAVAT MAK. SAN. TİC. LTD. ŞTİ. — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.」（https://www.maktekfuari.com/en/brand/aktif-kesici-takim-hirdavat-mak-san-tic-ltd-sti・3回目）
+  - 「AKTİF KESİCİ TAKIM HIRDAVAT MAK. SAN. TİC. LTD. ŞTİ. — 2004 yılında kurulan firmamız, endüstriyel alanda kesici takımlar, tutucu takımlar ve çeşitli mühendislik çözümleri sunarak sektördeki en kaliteli ürünleri müşterilerine ulaştırmayı hedeflemektedir. Ankara’da merkezi bulunan firmamız, sektördeki deneyimi, güçlü teknik altyapısı ve uzman kadrosu ile her geçen yıl büyüyerek, sektördeki liderliği」（https://www.maktekfuari.com/exhibitor-list/aktif-kesici-takim-hirdavat-mak-san-tic-ltd-sti-147425-3162・3回目）
+  - 「AKTİF KESİCİ TAKIM HIRDAVAT MAK. SAN. TİC. LTD. ŞTİ. — 2004 yılında kurulan firmamız, endüstriyel alanda kesici takımlar, tutucu takımlar ve çeşitli mühendislik çözümleri sunarak sektördeki en kaliteli ürünleri müşterilerine ulaştırmayı hedeflemektedir. Ankara’da merkezi bulunan firmamız, sektördeki deneyimi, güçlü teknik altyapısı ve uzman kadrosu ile her geçen yıl büyüyerek, sektördeki liderliği」（https://www.maktekfuari.com/brand/aktif-kesici-takim-hirdavat-mak-san-tic-ltd-sti・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）
 
 ## ALIA MENTIS
 - 公式URL：https://alia-mentis.com/（search:ddgs:bing:ALIA MENTIS）
@@ -3769,6 +3939,28 @@
 - 従業員数：記載なし（3回確認済み：公式6頁／PDF・画像3件／外部28頁・検索13回）
 - 料金：記載なし（3回確認済み：公式6頁／PDF・画像3件／外部28頁・検索13回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式6頁／PDF・画像3件／外部28頁・検索13回）
+
+## ALTERNATİF RULMAN A.Ş.
+- 公式URL：https://www.alternatifrulman.com/（given）
+- 採用・広告の製品：
+  - 「Yaprak Yaylar: Endüstriyel Kullanım ve Özellikleri」（https://www.alternatifrulman.com/・1回目）
+  - 「The post show report is being prepared and will be available very soon.」（https://www.maktekfuari.com/en/exhibitor-list/alternatif-rulman-as-145416-3162・3回目）
+  - 「The post show report is being prepared and will be available very soon.」（https://www.maktekfuari.com/en/brand/alternatif-rulman-as・3回目）
+- 検索結果の抜粋：
+  - 「ALTERNATİF RULMAN A.Ş. - maktekfuari.com — Alternatif Rulman A.Ş., which began operations in 2009, supplies products from stock to customers across Turkey using its 700 m² warehouse facility. As the leading distributor in Turkey for the Japanese bearing manufacturer NSK, Alternatif Rulman is also the authorized Turkish distributor for the brands ABM, PMI, OPTIBELT, and NEUWEG. Additionally, the co」（https://www.maktekfuari.com/en/exhibitor-list/alternatif-rulman-as-145416-3162・3回目）
+  - 「Alternatif Rulman | Konya - FacebookALTERNATİF RULMAN A.Ş. - maktekfuari.comALTERNATİF RULMAN A.Ş. - maktekfuari.comAlternatif Rulman Component Supplier - Company Profile — Nov 23, 2026 · Alternatif Rulman olarak bizim yaklaşımımız da tam olarak burada başlıyor. En pahalı rulman, üretimi durduran rulmandır. Üretiminize NSK gücü, Alternatif Rulman güvencesiyle. Yüksek performans, hassasiyet ve güve」（https://www.facebook.com/alternatifrulmantr/・3回目）
+  - 「ALTERNATİF RULMAN A.Ş. — Alternatif Rulman A.Ş., which began operations in 2009, supplies products from stock to customers across Turkey using its 700 m² warehouse facility. As the leading distributor in Turkey for the Japanese bearing manufacturer NSK, Alternatif Rulman is also the authorized Turkish distributor for the brands ABM, PMI, OPTIBELT, and NEUWEG. Additionally, the company sells Ringfe」（https://www.maktekfuari.com/en/brand/alternatif-rulman-as・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）
 
 ## ALZMETALL GmbH & Co. KG
 - 公式URL：https://www.alzmetall.com（given）
@@ -4914,6 +5106,60 @@
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
 
+## ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD.
+- 公式URL：https://www.xhmachinetool.com/（given）
+- 所在地：11 Floor,Disheng Square,Yinsan Road,Yindu District,Anyzng City,henan（https://www.xhmachinetool.com/・1回目）
+- 所在地：11 Floor,Disheng Square,Yinsan Road,Yindu District,Anyzng City,henan（https://www.xhmachinetool.com/projects/・1回目）
+- 所在地：11 Floor,Disheng Square,Yinsan Road,Yindu District,Anyzng City,henan（https://www.xhmachinetool.com/company-certificate/・1回目）
+- 連絡先：info@xhmachinetool.com（https://www.xhmachinetool.com/・1回目）
+- 連絡先：info@xhmachinetool.com（https://www.xhmachinetool.com/projects/・1回目）
+- 連絡先：info@xhmachinetool.com（https://www.xhmachinetool.com/company-certificate/・1回目）
+- 採用・広告の製品：
+  - 「Strengthen the production efficiency of enterprises」（https://www.xhmachinetool.com/・1回目）
+  - 「Anyang Xinghe Industrial Equipment Co.,Ltd. is an elite enterprise integrating high-end smart equipment service and sales. It is exported to more than 20 countries including Pakistan, India, Türkiye, Bangladesh and Colombia.」（https://www.xhmachinetool.com/・1回目）
+  - 「ENTERPRISE CORE PHILOSOPHY」（https://www.xhmachinetool.com/・1回目）
+  - 「XINGHELNDUSTRIAL EQUIPMENT CO.,LTD.IS AMODERN JOINT-STOCK ENTERRPRISE THAT MAINLY SELLS VARIOUS TYPES OF CNC LATHES/LASER PROCESSING EQUIPMENT/ROLLER LATHES/ORDINARY LATHES」（https://www.xhmachinetool.com/・1回目）
+  - 「Turkey Representative」（https://www.xhmachinetool.com/・1回目）
+  - 「Projects – Xing He Industrial Equipment Company」（https://www.xhmachinetool.com/projects/・1回目）
+  - 「Together with many of the world’s top component brand manufacturers,we jointlypromote the innovation and development of industrial manufacturing, and arecommitted to improving the limit of production efficiency, while accurately ensuringthe extreme accuracy of every workpiece.」（https://www.xhmachinetool.com/projects/・1回目）
+  - 「XINGHE INDUSTRY has become the designated cooperative brand for enterprises in various countries.」（https://www.xhmachinetool.com/projects/・1回目）
+  - 「Together with many of the world’s top component brand manufacturers, wejointly promote the innovation and development of industrial manufacturing, and arecommitted to improving the limit of production efficiency, while accurately ensuringthe extreme accuracy of every workpiece.」（https://www.xhmachinetool.com/projects/・1回目）
+  - 「XINGHELNDUSTRIAL EQUIPMENT CO.,LTD.IS AMODERN JOINT-STOCK ENTERRPRISE THAT MAINLY SELLS VARIOUS TYPES OF CNC LATHES/LASER PROCESSING EQUIPMENT/ROLLER LATHES/ORDINARY LATHES」（https://www.xhmachinetool.com/projects/・1回目）
+  - 「Turkey Representative」（https://www.xhmachinetool.com/projects/・1回目）
+  - 「XINGHELNDUSTRIAL EQUIPMENT CO.,LTD.IS AMODERN JOINT-STOCK ENTERRPRISE THAT MAINLY SELLS VARIOUS TYPES OF CNC LATHES/LASER PROCESSING EQUIPMENT/ROLLER LATHES/ORDINARY LATHES」（https://www.xhmachinetool.com/company-certificate/・1回目）
+- 製造業の実績：
+  - 「Xing He Industrial Equipment Company – Xinghe Industry」（https://www.xhmachinetool.com/・1回目）
+  - 「Xing He Industrial Equipment Company」（https://www.xhmachinetool.com/・1回目）
+  - 「Anyang Xinghe Industrial Equipment Co.,Ltd. is an elite enterprise integrating high-end smart equipment service and sales. It is exported to more than 20 countries including Pakistan, India, Türkiye, Bangladesh and Colombia.」（https://www.xhmachinetool.com/・1回目）
+  - 「Projects – Xing He Industrial Equipment Company」（https://www.xhmachinetool.com/projects/・1回目）
+  - 「Xing He Industrial Equipment Company」（https://www.xhmachinetool.com/projects/・1回目）
+  - 「Together with many of the world’s top component brand manufacturers,we jointlypromote the innovation and development of industrial manufacturing, and arecommitted to improving the limit of production efficiency, while accurately ensuringthe extreme accuracy of every workpiece.」（https://www.xhmachinetool.com/projects/・1回目）
+  - 「Together with many of the world’s top component brand manufacturers, wejointly promote the innovation and development of industrial manufacturing, and arecommitted to improving the limit of production efficiency, while accurately ensuringthe extreme accuracy of every workpiece.」（https://www.xhmachinetool.com/projects/・1回目）
+  - 「Company Certificate – Xing He Industrial Equipment Company」（https://www.xhmachinetool.com/company-certificate/・1回目）
+  - 「Xing He Industrial Equipment Company」（https://www.xhmachinetool.com/company-certificate/・1回目）
+  - 「ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. — Company Profile」（https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd・3回目）
+  - 「Request a factory visit」（https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd・3回目）
+  - 「Kim Üretir profile · retrieved 02/12/2026 · https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd」（https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd・3回目）
+- 連絡先：
+  - 「Email:info@xhmachinetool.com」（https://www.xhmachinetool.com/・1回目）
+  - 「Email:info@xhmachinetool.com」（https://www.xhmachinetool.com/projects/・1回目）
+  - 「Email:info@xhmachinetool.com」（https://www.xhmachinetool.com/company-certificate/・1回目）
+- 検索結果の抜粋：
+  - 「Xing He Industrial Equipment Company – Xinghe Industry — Anyang Xinghe Industrial Equipment Co.,Ltd. is an elite enterprise integrating high-end smart equipment service and sales. It is exported to more than 20 countries including Pakistan, India, Türkiye, Bangladesh and Colombia.」（https://www.xhmachinetool.com/・3回目）
+  - 「Projects – Xing He Industrial Equipment Company — Anyang Xinghe Industrial Equipment Co., Ltd. is an enterprise integrating high-end intelligent equipment sales and services. With nearly 20 years of industry experience, it can provide customers with high-quality equipment.」（https://www.xhmachinetool.com/projects/・3回目）
+  - 「ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. — Company Profile — Oct 26, 2026 · ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. in İstanbul: verified machines, processes, materials and certificates.」（https://kimuretir.com/en/company/anyang-xinghe-industrial-equipment-co-ltd・3回目）
+  - 「Anyang Xinghe Industrial Equipment Co.,Ltd. - LinkedIn — Anyang Xinghe Industrial Equipment Co.,Ltd. Professional Services Anyang City, Henan 230 followers Foucs on supply the full solutions of machining services service for metal industry.」（https://www.linkedin.com/company/xinghe-industrial-equipment-co-ltd・3回目）
+  - 「ANYANG XINGHE INDUSTRIAL EQUIPMENT CO.,LTD. — -Xinghe Industrial Equipment Co., Ltd. is a modern joint-stock enterprise, specializing in the sales of various CNC lathes, laser processing equipment, roller lathes and conventional lathes.」（https://www.maktekfuari.com/en/brand/anyang-xinghe-industrial-equipment-coltd・3回目）
+  - 「Anyang Xinghe Industrial Equipment Co.,Ltd. Management — Looking for a particular Anyang Xinghe Industrial Equipment Co.,Ltd. employee's phone or email?」（https://rocketreach.co/anyang-xinghe-industrial-equipment-coltd-management_b697c03dc973b11f・3回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部15頁・検索12回）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部15頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部15頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部15頁・検索12回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部15頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部15頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部15頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部15頁・検索12回）
+
 ## AON3D - Made in Canada Inc.
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
 - 製造業の実績：
@@ -5092,6 +5338,72 @@
 - 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
+
+## ARKU MASCHINENBAU GMBH
+- 公式URL：https://www.arku.com/en/?choice=1（given）
+- 創業年度：Founded：1928（https://prospeo.io/c/arku-revenue・3回目）
+- 株主：No funding（https://prospeo.io/c/arku-revenue・3回目）
+- 売上高：$500,000（https://prospeo.io/c/arku-revenue・3回目）
+- 所在地：Siemensstraße 11, Baden-Baden, Baden-Württemberg 76532, DE（https://prospeo.io/c/arku-revenue・3回目）
+- 採用・広告の製品：
+  - 「Metal Processing Machines | Surface Finishing Equipment | ARKU」（https://www.arku.com/en/?choice=1・1回目）
+  - 「Perfectly deburred and rounded: thanks to the ARKU deburring machines you can achieve efficient and reliable edge processing for your sheet metal and heavy plate.」（https://www.arku.com/en/?choice=1・1回目）
+  - 「As the market leader for metal straightening technology, you will find the world's widest range of precision levelers: from part leveling machines for delicate parts to plate leveling machines for thick plates.」（https://www.arku.com/en/?choice=1・1回目）
+  - 「ARKU press feeding lines, cut-to-length lines and coil-fed laser blanking lines stand for reliable coil processing with extremely long lifetimes.」（https://www.arku.com/en/?choice=1・1回目）
+  - 「Toll processing the way you want it: at the ARKU Leveling and Deburring Center we offer you state-of-the-art machinery and services. These services include leveling and stress-relieving of parts, sheets and plates. As well as deburring, deslagging, edge rounding and surface finishing services for all your metal parts.」（https://www.arku.com/en/?choice=1・1回目）
+  - 「Discover how DAWO GmbH revolutionizes deburring with the EdgeBreaker® 3000 machine, enhancing quality, efficiency, and productivity in metal fabrication.」（https://www.arku.com/en/?choice=1・1回目）
+  - 「Complete metal processing for the railway industry」（https://www.arku.com/en/?choice=1・1回目）
+  - 「Learn the fundamentals of metal processing」（https://www.arku.com/en/?choice=1・1回目）
+  - 「Do you have a question for ARKU or would you like to receive more information about our products and services? Contact us and we will take care of it. Fast and reliable.」（https://www.arku.com/en/?choice=1・1回目）
+  - 「We level and deburr sheet metal. With us you will find the world's most extensive range of high-performance precision levelers, deburring machines and coil line applications. Excellence and motivation is what drives us. Together we take your metal processing to the next level.」（https://www.arku.com/en/?choice=1・1回目）
+  - 「GESCO schraubt Umsatzprognose nach oben」（https://www.unternehmeredition.de/gesco-se-uebernimmt-maschinenbauer-arku/・3回目）
+  - 「„Mit der ARKU-Gruppe gewinnen wir für unser Portfolio ein technologisch führendes Unternehmen mit starker Marktposition in einer attraktiven Nische”, kommentierte GESCO-CEO Johannes Pfeffer am Donnerstag. Angaben zum Kaufpreis machte er nicht.」（https://www.unternehmeredition.de/gesco-se-uebernimmt-maschinenbauer-arku/・3回目）
+- 製造業の実績：
+  - 「Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry」（https://en.industryarena.com/arku・3回目）
+  - 「For decades, we have been the market and technology leader for precision levelers. Innovative deburring technology expands our industrial expertise.」（https://en.industryarena.com/arku・3回目）
+  - 「ARKU's primary business involves the manufacturing and retail of a wide range of metal processing machinery. The company's portfolio is centered around three main categories:」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「Henan Geyu Machinery Manufacturing Co., Ltd.」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「sheet metal leveling machine manufacturer, verified, industrial precision leveler」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「These suppliers provide industrial solutions for deburring, edge rounding, and surface finishing of sheet metal parts.」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「Anhui Zhongrui Machine Manufacturing Co., Ltd.」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「in Manufacturing & Processing Machinery, ensuring high customer satisfaction and repeat business.」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「deburring machine supplier, sheet metal edge rounding, industrial surface finishing」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「Backed by a large factory with 80+ staff and holds CE and ISO 9001 certifications.」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「The following suppliers manufacture machinery related to coil handling and processing, including decoilers, feeders, and integrated production lines.」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「automated production lines」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+- 規模・親会社：
+  - 「2-year warranty」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「Cooperated with Fortune 500」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「Ranked Top 1% in engineers and Top 5% in employees in Metal Processing Machinery, ensuring」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「5 years of experience with high ratings and significant revenue. Specializes in intelligent machinery.」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「6 years of experience, excellent delivery rate, and strong customer reviews. Noted for cooperating with Fortune 500 companies.」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「with a perfect 5.0 rating and significant revenue. Holds CE and ISO 9001 certifications.」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「Jinan Arrow Machinery Co., Ltd.」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「// Our array of services」（https://6893952.fs1.hubspotusercontent-eu1.net/hubfs/6893952/Arku_October2022/pdf/ARKU_Prospekt_Dienstleistung_6-seiter_EN_v3_Web.pdf・3回目）
+  - 「Kunshan (China). These centers are staffed with highly trained employees working under the」（https://6893952.fs1.hubspotusercontent-eu1.net/hubfs/6893952/Arku_October2022/pdf/ARKU_Prospekt_Dienstleistung_6-seiter_EN_v3_Web.pdf・3回目）
+  - 「experienced employees needed about 230 hours with」（https://6893952.fs1.hubspotusercontent-eu1.net/hubfs/6893952/Arku_October2022/pdf/ARKU_Prospekt_Dienstleistung_6-seiter_EN_v3_Web.pdf・3回目）
+  - 「ARKU Revenue, Funding & Valuation」（https://prospeo.io/c/arku-revenue・3回目）
+  - 「View Financials And Employees At ARKU」（https://prospeo.io/c/arku-revenue・3回目）
+- 連絡先：
+  - 「Do you have a question for ARKU or would you like to receive more information about our products and services? Contact us and we will take care of it. Fast and reliable.」（https://www.arku.com/en/?choice=1・1回目）
+  - 「{{ errors.first('email') }}」（https://en.industryarena.com/arku・3回目）
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/arku-revenue・3回目）
+- 検索結果の抜粋：
+  - 「ARKU becomes part of GESCO SE — With the acquisition of ARKU Maschinenbau GmbH by the publicly traded industrial group GESCO, a new chapter begins in the company's history. The partnership creates an excellent foundation for further strengthening ARKU's international market position and driving sustainable growth.」（https://www.arku.com/en/news/arku-becomes-part-of-gesco-se・3回目）
+  - 「GESCO SE übernimmt Maschinenbauer ARKU - unternehmeredition.de — Oct 2, 2026 · Mit der Übernahme der ARKU Maschinenbau GmbH baut die Beteiligungsgesellschaft ihr Industrieportfolio weiter aus und setzt auf einen technologisch spezialisierten Mittelständler mit internationaler Präsenz. ARKU ist auf Präzisionsrichtmaschinen, Bandanlagen und Entgratmaschinen für die industrielle Blechbearbeitung spez」（https://www.unternehmeredition.de/gesco-se-uebernimmt-maschinenbauer-arku/・3回目）
+  - 「ARKU Maschinenbau GmbH | Finishing Machines Manufacturer ... — Discover ARKU Maschinenbau GmbH, a specialist manufacturer of Finishing Machines. Browse its products, catalogues, news and contact details on Directindustry.」（https://www.directindustry.com/soc/arku-maschinenbau-gmbh-16501.html・3回目）
+  - 「ARKU Maschinenbau GmbH: Machine-tools - DirectIndustry — Discover all the products from ARKU Maschinenbau GmbH and see a list of their distributors. Contact the manufacturer directly for a quote.」（https://www.directindustry.com/prod/arku-maschinenbau-gmbh-16501.html・3回目）
+  - 「ARKU MASCHINENBAU GMBH | Import Data | Export Data | Customs ... — Aug 23, 2026 · ARKU MASCHINENBAU GMBH was included in the global trader database of NBD Trade Data on2021-01-27. It is the first time for ARKU MASCHINENBAU GMBH to appear in the customs data of theGERMANY and at present, NBD Customs Data system has included 504 customs import and export records related to it, and among the trade pa」（https://en.nbd.ltd/trader/info/NBDDIY322190743・3回目）
+  - 「ARKU Maschinenbau GmbHのすべてのカタログと技術パンフレット — ARKU Maschinenbau GmbHのカタログと技術パンフレット内を検索する」（https://pdf.directindustry.com/ja/pdf/arku-maschinenbau-gmbh-16501.html・3回目）
+  - 「ARKU Maschinenbau GmbH: Analysis & Top Supplier Picks — Sep 2, 2026 · Explore ARKU Maschinenbau GmbH's market leadership in sheet metal processing. Discover top verified suppliers for leveling, deburring, and coil lines. Click to view detailed analysis and recommendations.」（https://www.accio.com/business/arku-maschinenbau-gmbh・3回目）
+  - 「R e F e R e n Z B e R i c h t ARKU wiRd’s schon Richt — ARKU Maschinenbau Gmbh konstruiert Maschinen mit solidworks Jeder, der in seiner Fertigung auf Blechteile angewiesen ist, kennt das Problem: das Rohmaterial ist nicht plan, nicht eben genug, um die gewünschte Qualität zu erreichen. Die zunehmende Verwendung von hoch- und höherfesten Stählen einerseits und an-dererseits die immer enger werdend」（https://files.solidworks.com/casestudies_de/pdf/Arku.pdf・3回目）
+  - 「ARKU Maschinenbau GmbH - GESCO SE — ARKU stands for innovative machinery and plant engineering in industrial sheet metal processing. The company develops solutions for straightening and deburring sheet metal as well as for processing strip and coils. The portfolio ranges from precise piece straightening machines and powerful plate straightening machines to automated deburring and strip processing 」（https://gesco.de/en/portfolio/arku-maschinenbau-gmbh・3回目）
+  - 「ARKU Maschinenbau GmbH: Handelsregister & Bilanz | FirmenData — 4 days ago · Die ARKU Maschinenbau GmbH ist das Mutterunternehmen einer international aufgestellten mittelständischen ARKU-Gruppe mit Stammsitz in Baden-Baden und Tochtergesellschaften in Cincinnati (USA) und Kunshan (China).」（https://firmendata.com/de/unternehmen/mannheim/HRB200313/arku-maschinenbau-gmbh・3回目）
+  - 「ARKU - Overview, News & Similar companies | ZoomInfo.com — ARKU Maschinenbau GmbH was founded in 1928 and is the market and technology leader for leveling technology. ARKU has recently expanded its service portfolio to include deburring technology.」（https://www.zoominfo.com/c/arku-inc/352800671・3回目）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 
 ## ARXADA AG
 - 公式URL：特定できず（not_found）
@@ -5541,6 +5853,21 @@
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 
+## ATLIER RULMANCILIK ENDÜSTRİYEL EKİPMAN TİCARET VE SANAYİ LİMİTED ŞİRKETİ
+- 公式URL：https://atlierrulmancilik.com/（given）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）
+- 採用・広告の製品：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）
+
 ## ATM Qness GmbH
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
 - 採用・広告の製品：
@@ -5943,6 +6270,159 @@
 - 連絡先：記載なし（3回確認済み：公式16頁／PDF・画像0件／外部25頁・検索13回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式16頁／PDF・画像0件／外部25頁・検索13回）
 - 日本の担い手：記載なし（3回確認済み：公式16頁／PDF・画像0件／外部25頁・検索13回）
+
+## AYPOLS
+- 公式URL：https://aypolspolymers.com/（search:yahoo_jp:AYPOLS）
+- 採用・広告の製品：
+  - 「Our distinction lies in delivering more than just products; we provide tailored solutions that blend innovation, precision, and a customer-centric approach.」（https://aypolspolymers.com/・1回目）
+  - 「Precision in Every Molecule」（https://aypolspolymers.com/・1回目）
+  - 「Our commitment to high-quality products is the cornerstone of Aypols Polymers.」（https://aypolspolymers.com/・1回目）
+  - 「Certified Excellence, Proven Quality」（https://aypolspolymers.com/・1回目）
+  - 「We takes pride in holding various certifications that testify to our unwavering commitment to quality and industry standards.」（https://aypolspolymers.com/・1回目）
+  - 「We integrate cutting-edge technologies into your projects, keeping you ahead in an ever-evolving landscape.」（https://aypolspolymers.com/・1回目）
+  - 「AYPOLS vision is to build a team of extremely energetic, entrepreneurial, competent and internationally oriented professionals to provide ‘value for money’ product」（https://aypolspolymers.com/・1回目）
+  - 「AYPOLS is one of the leading manufacturers, exporters & suppliers of high performance Unsaturated Polyester Resins, Gelcoats, Vinyl Ester Resins, Adhesives and Coatings in India with a strong International presence in South East Asia, Australia, MEA & Western Countries.」（https://aypolspolymers.com/company-profile/・1回目）
+  - 「AYPOLS has always of belief that there is always a high level scope for improvements for value addition for all the products and applications thru customization and continual research.」（https://aypolspolymers.com/company-profile/・1回目）
+  - 「The Company has well equipped R & D Operations at its Site in South India with its highly qualified and committed team of researchers, carries on extensive research for developing newer and better products.」（https://aypolspolymers.com/company-profile/・1回目）
+  - 「AYPOLS focus and realize Research, Development and Innovation to pursue an overall elevation of quality of the Products and also to provide exclusive customized products and solutions to meet user’s specific requirements.」（https://aypolspolymers.com/company-profile/・1回目）
+  - 「With continuous improvements, we guarantee the quality of our products and services along with our responsibility towards the environment and humanity.」（https://aypolspolymers.com/company-profile/・1回目）
+- 製造業の実績：
+  - 「High Performance Resins & Coatings Manufacturer | AYPOLS POLYMERS - Trusted Chemistry」（https://aypolspolymers.com/・1回目）
+  - 「AYPOLS mission is to be one of the leaders in the manufacturing of world Class Quality Resins, Gelcoats, Adhesives & Coatings with just in time service to the rapidly growing market needs」（https://aypolspolymers.com/・1回目）
+  - 「Resin Innovations by AYPOLS POLYMERS - Trusted Chemistry | Leading Manufacturer in India」（https://aypolspolymers.com/company-profile/・1回目）
+  - 「AYPOLS is one of the leading manufacturers, exporters & suppliers of high performance Unsaturated Polyester Resins, Gelcoats, Vinyl Ester Resins, Adhesives and Coatings in India with a strong International presence in South East Asia, Australia, MEA & Western Countries.」（https://aypolspolymers.com/company-profile/・1回目）
+  - 「AYPOL’S state of the art Technology Plant in India with a current Manufacturing Capacity of 24,000 MT/ year and expandable capacity of 36,000 MT/ year is dedicated to the research, development & manufacturing of High Performance Resin systems, including Gelcoats, Vinyl Ester Resins, Tooling Resin Systems and Bonding Pastes for the Composites Industry.」（https://aypolspolymers.com/company-profile/・1回目）
+  - 「Street, SIPCOT Industrial Area, Perundurai- 638052, District- Erode, Tamilnadu, India」（https://aypolspolymers.com/careers/・1回目）
+- 規模・親会社：
+  - 「The Company has well equipped R & D Operations at its Site in South India with its highly qualified and committed team of researchers, carries on extensive research for developing newer and better products.」（https://aypolspolymers.com/company-profile/・1回目）
+- 連絡先：
+  - 「Send us your resume at info@aypolspolymers.com」（https://aypolspolymers.com/careers/・1回目）
+- 検索結果の抜粋：
+  - 「High Performance Resins & Coatings Manufacturer | AYPOLS ... — High Performance Resins & Coatings Manufacturer | AYPOLS ... AYPOLS POLYMERS https://aypolspolymers.com」（https://aypolspolymers.com/・3回目）
+  - 「aypols polymers private limited — aypols polymers private limited aypolspolymers.net https://www.aypolspolymers.net」（https://www.aypolspolymers.net/・3回目）
+  - 「Contact AYPOLS POLYMERS | Premier Resins Manufacturer — Contact AYPOLS POLYMERS | Premier Resins Manufacturer AYPOLS POLYMERS https://aypolspolymers.com > contact-...」（https://aypolspolymers.com/contact-us/・3回目）
+  - 「AYPOLS POLYMERS - LinkedIn — AYPOLS POLYMERS - LinkedIn LinkedIn India https://in.linkedin.com > company > a...」（https://in.linkedin.com/company/aypolspolymers・3回目）
+  - 「Aypols Polymers Private Limited - Coimbatore - IndiaMART — Aypols Polymers Private Limited - Coimbatore - IndiaMART IndiaMART https://www.indiamart.com > about-us」（https://www.indiamart.com/ayiswaryapolymers/about-us.html?srsltid=AY6E960ZREkzgWFjLY_3Pk4KAJYT4_m1tvCkvV7sW8y5g9Ma8Z6UibzR・3回目）
+  - 「AYPOLS POLYMERS PRIVATE LIMITED - Chennai - Tradeindia — AYPOLS POLYMERS PRIVATE LIMITED - Chennai - Tradeindia Tradeindia https://www.tradeindia.com > aypols-...」（https://www.tradeindia.com/aypols-polymers-private-limited-30682486/・3回目）
+  - 「AYPOLS POLYMERS PRIVATE LIMITED - Company Profile — AYPOLS POLYMERS PRIVATE LIMITED - Company Profile Tracxn https://tracxn.com > ... > India」（https://tracxn.com/d/legal-entities/india/aypols-polymers-private-limited/__cszQe7i8L7NnoHCL4RW7svT3EU25KQA8D4gklVGK6Ps・3回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索13回）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索13回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索13回）
+- 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索13回）
+
+## AZO GmbH & Co. KG
+- 公式URL：https://www.azo.com（given）
+- 採用・広告の製品：
+  - 「Sichern auch Sie Ihren Vorsprung mit Anlagen und Maschinen, die einfach zu bedienen und zu warten sind, und durch umfassende Konnektivität sowie hohen Bediener-, Anlagen- und Produktschutz überzeugen.」（https://www.azo.com/de-de/・1回目）
+  - 「Wir sorgen für die zuverlässige Rohstoff-Automation und -Logistik in Produktionsprozessen der Branchen Nahrung, Pharma, Kosmetik, Chemie und Kunststoff.」（https://www.azo.com/de-de/・1回目）
+  - 「Ansprechpartner weltweit」（https://www.azo.com/de-de/・1回目）
+  - 「Rohstoffe verstehen. Prozesse beherrschen.」（https://www.azo.com/de-de/・1回目）
+  - 「Bei uns steht das automatisierte Rohstoff-Handling in Ihren Produktionsprozessen im Mittelpunkt.」（https://www.azo.com/de-de/・1回目）
+  - 「Entdecken Sie die Welt der Rohstoff-Automation und erfahren Sie, wie wir gemeinsam Ihre Prozesse effizienter gestalten können.」（https://www.azo.com/de-de/・1回目）
+  - 「Mit unserem umfassenden Wissen über Rohstoffe und unserer Erfahrung aus über 70 Jahren Anlagenbau sind wir der richtige Partner für die Produktion Ihrer Qualitätsprodukte.」（https://www.azo.com/de-de/・1回目）
+  - 「Prozesssicherheit durch Transparenz」（https://www.azo.com/de-de/・1回目）
+  - 「Flexibilität, Schnelligkeit und Präzision sind Schlüsselfaktoren bei der automatischen Abgabe von chemischen Substanzen.」（https://www.azo.com/de-de/・1回目）
+  - 「AZO transportiert vollautomatisch Rohstoffe wie Schüttgüter, Kreide, Silica und Additiven etc. in industriellen Produktionsprozessen.」（https://www.azo.com/de-de/・1回目）
+  - 「Innovative Technologien für innovative Produkte」（https://www.azo.com/de-de/・1回目）
+  - 「Durch die gewünschte Produktvielfalt und neue gesetzliche Regelungen steigen die Anforderungen an Anlagentechnik und Prozess-IT.」（https://www.azo.com/de-de/・1回目）
+- 製造業の実績：
+  - 「Additive Manufacturing」（https://www.azo.com/en-de/company/sales-partner/・1回目）
+  - 「Secure your edge with plants and machines that are easy to use and maintain and convince with comprehensive connectivity as well as high operator, plant and product protection.」（https://www.azo.com/en-de/company/sales-partner/・1回目）
+  - 「Additive Manufacturing - AZO」（https://www.azo.com/en-de/industries/additive-manufacturing/・1回目）
+  - 「Additive Manufacturing」（https://www.azo.com/en-de/industries/additive-manufacturing/・1回目）
+  - 「Secure your edge with plants and machines that are easy to use and maintain and convince with comprehensive connectivity as well as high operator, plant and product protection.」（https://www.azo.com/en-de/industries/additive-manufacturing/・1回目）
+  - 「Additive Manufacturing | Raw Material Automation Systems for 3D Printing」（https://www.azo.com/en-de/industries/additive-manufacturing/・1回目）
+  - 「AZO’s feeding, storage, screening, recovery and conditioning solutions improve product quality and resource efficiency for metal and plastic-based additive manufacturing.」（https://www.azo.com/en-de/industries/additive-manufacturing/・1回目）
+  - 「3D printing technology has enabled the rapid production of intricate, customised components for demanding applications in industry, medicine, aerospace and other fields. But printing high-performance, long-lasting components profitably takes more than just an excellent 3D printer.」（https://www.azo.com/en-de/industries/additive-manufacturing/・1回目）
+  - 「In the additive manufacturing process with metal or plastic powders, as well as plastic granulate, bulk material handling plays a crucial role in ensuring operational safety, product quality and resource efficiency .」（https://www.azo.com/en-de/industries/additive-manufacturing/・1回目）
+  - 「AZO is one of the leading specialists in automated raw material logistics for 3D printing applications and offers a comprehensive portfolio of solutions for the storage, conveying, feeding, conditioning and recovery of plastic and metal materials used in an additive manufacturing process.」（https://www.azo.com/en-de/industries/additive-manufacturing/・1回目）
+  - 「Solutions in of additive manufacturing」（https://www.azo.com/en-de/industries/additive-manufacturing/・1回目）
+  - 「Director Technique Additive Manufacturing」（https://www.azo.com/en-de/industries/additive-manufacturing/・1回目）
+- 規模・親会社：
+  - 「Karriere-Upgrades gibt es bei uns.」（https://www.azo.com/de-de/・1回目）
+  - 「Karriere-Upgrades gibt es bei uns.」（https://www.azo.com/de-de/unternehmen/ansprechpartner-weltweit/・1回目）
+  - 「Karriere-Upgrades gibt es bei uns.」（https://www.azo.com/de-de/unternehmen/partner-werden/・1回目）
+  - 「With our more than 1000 employees, we develop solutions that are efficient, sustainable and forward-thinking.」（https://www.azo.com/en-de/company/sales-partner/・1回目）
+  - 「and be part of a fair and responsible raw material automation worldwide.」（https://www.azo.com/en-de/company/sales-partner/・1回目）
+  - 「Karriere-Upgrades gibt es bei uns.」（https://www.azo.com/de-en/industries・1回目）
+  - 「Highest product quality due to narrow tolerance limits」（https://www.azo.com/en-de/industries/cosmetics/・1回目）
+  - 「中国でのプレゼンスは、完全子会社である」（https://plaswiki.com/company/article/1016730/JA・3回目）
+  - 「公開企業ディレクトリ情報によると、大規模上場コングロマリットではなく、中規模の産業企業として存続しています」（https://plaswiki.com/company/article/1016730/JA・3回目）
+  - 「同社の中国および展示会関連のビジネスディレクトリへの登場は、特に中国におけるアジア製造市場への積極的な関与を示しており、その天津子会社が現地生産およびサービスをサポートしています」（https://plaswiki.com/company/article/1016730/JA・3回目）
+- 連絡先：
+  - 「Business-Email-Adresse」（https://www.azo.com/de-de/・1回目）
+  - 「gelesen und bin damit einverstanden, dass die AZO GmbH & Co. KG meine Daten gemäß dieser Erklärung verarbeitet und mich per E-Mail kontaktiert, um mir Neuigkeiten, Einladungen zu Events und ähnliche Informationen zuzusenden. Ich bin mir bewusst, dass ich meine Einwilligung jederzeit widerrufen kann. Informationen zum Widerruf finden Sie hier *」（https://www.azo.com/de-de/・1回目）
+  - 「Business-Email-Adresse」（https://www.azo.com/de-de/unternehmen/ansprechpartner-weltweit/・1回目）
+  - 「gelesen und bin damit einverstanden, dass die AZO GmbH & Co. KG meine Daten gemäß dieser Erklärung verarbeitet und mich per E-Mail kontaktiert, um mir Neuigkeiten, Einladungen zu Events und ähnliche Informationen zuzusenden. Ich bin mir bewusst, dass ich meine Einwilligung jederzeit widerrufen kann. Informationen zum Widerruf finden Sie hier *」（https://www.azo.com/de-de/unternehmen/ansprechpartner-weltweit/・1回目）
+  - 「gelesen und bin damit einverstanden, dass die AZO GmbH & Co. KG meine Daten gemäß dieser Erklärung verarbeitet und mich per E-Mail kontaktiert, um mir Neuigkeiten, Einladungen zu Events und ähnliche Informationen zuzusenden. Ich bin mir bewusst, dass ich meine Einwilligung jederzeit widerrufen kann. Informationen zum Widerruf finden Sie hier *」（https://www.azo.com/de-de/unternehmen/partner-werden/・1回目）
+  - 「If you are interested, please contact us at any time using the form below.」（https://www.azo.com/en-de/company/sales-partner/・1回目）
+  - 「gelesen und bin damit einverstanden, dass die AZO GmbH & Co. KG meine Daten gemäß dieser Erklärung verarbeitet und mich per E-Mail kontaktiert, um mir Neuigkeiten, Einladungen zu Events und ähnliche Informationen zuzusenden. Ich bin mir bewusst, dass ich meine Einwilligung jederzeit widerrufen kann. Informationen zum Widerruf finden Sie hier *」（https://www.azo.com/en-de/company/sales-partner/・1回目）
+  - 「Business-Email-Adresse」（https://www.azo.com/en-de/industries/additive-manufacturing/・1回目）
+  - 「gelesen und bin damit einverstanden, dass die AZO GmbH & Co. KG meine Daten gemäß dieser Erklärung verarbeitet und mich per E-Mail kontaktiert, um mir Neuigkeiten, Einladungen zu Events und ähnliche Informationen zuzusenden. Ich bin mir bewusst, dass ich meine Einwilligung jederzeit widerrufen kann. Informationen zum Widerruf finden Sie hier *」（https://www.azo.com/en-de/industries/additive-manufacturing/・1回目）
+  - 「Business-Email-Adresse」（https://www.azo.com/en-de/industries/battery-new-energy/・1回目）
+  - 「gelesen und bin damit einverstanden, dass die AZO GmbH & Co. KG meine Daten gemäß dieser Erklärung verarbeitet und mich per E-Mail kontaktiert, um mir Neuigkeiten, Einladungen zu Events und ähnliche Informationen zuzusenden. Ich bin mir bewusst, dass ich meine Einwilligung jederzeit widerrufen kann. Informationen zum Widerruf finden Sie hier *」（https://www.azo.com/en-de/industries/battery-new-energy/・1回目）
+  - 「Business-Email-Adresse」（https://www.azo.com/en-de/industries/cosmetics/・1回目）
+- 検索結果の抜粋：
+  - 「AZO GMBH & CO. KG — PlasWiki — Nov 23, 2026 · AZOの事業は、産業生産向けの 材料処理オートメーション および関連プロセスシステムを中心に組織されています。 主な活動は、原材料を受け入れ、保管から準備、生産設備への供給まで移動させるシステムの計画、製造、設置、サービスです。」（https://plaswiki.com/company/article/1016730/JA・3回目）
+  - 「AZO GmbH & Co. KG - ENFリサイクルディレクトリ — AZO GmbH & Co. KG の会社概要 ー 会社の事業内容と連絡先の詳細を表示します。」（https://jp.enfplastic.com/azo・3回目）
+  - 「AZO GmbH + Co. KG InformationAZO GmbH & Co. KG - Osterburken, GermanyAZO GmbH Company Analysis & Supplier Recommendations — AZO GmbH + Co. KG is an Industrial Automation company located in DE with $653.7 million in revenue and 256 employees. Find top employees, contact details and business statistics at RocketReach. AZO is the specialist for automatic handling of bulk goods and liquids. From the f」（https://rocketreach.co/azo-gmbh-co-kg-profile_b5e281def42e6368・3回目）
+  - 「AZO GmbH & Co. KG - Osterburken, Germany — AZO is the specialist for automatic handling of bulk goods and liquids. From the first idea and innovative individual components through to the complete turnkey system, we offer plant construction ...」（https://www.bionity.com/en/companies/8283/azo-gmbh-co-kg.html・3回目）
+  - 「AZO GmbH + Co. KG Informationazo history | Technical trendsetters from traditionAZO – Growth Analysis & Alternative Companies – 2026AZO - Overview, News & Similar companies | ZoomInfo.comAZO GmbH - Overview, News & Similar companies | ZoomInfo.comAZO Revenue: Annual, Quarterly, and Historic - ZippiaAZO GmbH & Co. KG Analysis & Market Share Overview | Similarweb — AZO GmbH + Co. KG is an Industrial」（https://rocketreach.co/azo-gmbh-co-kg-profile_b5e281def42e6368・3回目）
+- 創業年度：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部28頁・検索12回）
+- 株主：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部28頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部28頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部28頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部28頁・検索12回）
+- 料金：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部28頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部28頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部28頁・検索12回）
+
+## AZ spa
+- 公式URL：https://www.azspa.it/en/（given）
+- 採用・広告の製品：
+  - 「AZ Spa – Precision Grinding Machines Manufacturer」（https://www.azspa.it/en/・1回目）
+  - 「We Solve Grinding Special Problems」（https://www.azspa.it/en/・1回目）
+  - 「We’re Italian Manufacturer of Grinding Machines designed on customer needs. We have many years of experience in providing Grinding Solutions for critical components in the aerospace, automotive, marine, energy, oil&gas sectors.」（https://www.azspa.it/en/・1回目）
+  - 「We cover everything from your initial purchase to after-sales, ensuring prompt responses and cutting-edge solutions to maximize your production. Get Started Today!」（https://www.azspa.it/en/・1回目）
+  - 「Preventive and smart maintenance service for high-performance grinding machines.」（https://www.azspa.it/en/・1回目）
+  - 「Grinding machines for internal diameters. Compact, precise, and ready for new challenges! Our GSB30…」（https://www.azspa.it/en/・1回目）
+  - 「If you want to be part of a company that values expertise, supports growth, and works with passion and professionalism, send your application.」（https://www.azspa.it/en/・1回目）
+  - 「This email address is being protected from spambots. You need JavaScript enabled to view it.」（https://www.azspa.it/en/・1回目）
+  - 「CRANKSHAFT STRAIGHTENING PRESS」（https://pdf.directindustry.com/ja/pdf/az-spa-51483.html・3回目）
+  - 「CP6000 HEAVY DUTY SHAFTS STRAIGHTENING PRESS」（https://pdf.directindustry.com/ja/pdf/az-spa-51483.html・3回目）
+  - 「PHT120-160 Cylinder Head Pressure Tester Machine」（https://pdf.directindustry.com/ja/pdf/az-spa-51483.html・3回目）
+  - 「DU-DU2W Crankshaft and camshaft grinding machine for high productivity」（https://pdf.directindustry.com/ja/pdf/az-spa-51483.html・3回目）
+- 製造業の実績：
+  - 「AZ Spa – Precision Grinding Machines Manufacturer」（https://www.azspa.it/en/・1回目）
+  - 「Grinding Machines for Aerospace」（https://www.azspa.it/en/・1回目）
+  - 「We’re Italian Manufacturer of Grinding Machines designed on customer needs. We have many years of experience in providing Grinding Solutions for critical components in the aerospace, automotive, marine, energy, oil&gas sectors.」（https://www.azspa.it/en/・1回目）
+- 規模・親会社：
+  - 「If you want to be part of a company that values expertise, supports growth, and works with passion and professionalism, send your application.」（https://www.azspa.it/en/・1回目）
+- 連絡先：
+  - 「If you cannot find what you are looking for or would like a personalized quote, please contact us at」（https://www.azspa.it/en/・1回目）
+  - 「This email address is being protected from spambots. You need JavaScript enabled to view it.」（https://www.azspa.it/en/・1回目）
+- 検索結果の抜粋：
+  - 「AZ SPAモデル、販売、オークション、募集、営業所、販売代理店、サー... — AZ spa is a company with quality system ISO9001 certified by DNV GL. The presence of a large number of qualified and loyal customers and the presence of AZ in more than 90 countries proves its success.」（https://www.machinetools.com/ja/brands/az-spa・3回目）
+  - 「AZ spaのすべてのカタログと技術パンフレット — AZ spaのカタログと技術パンフレット内を検索する」（https://pdf.directindustry.com/ja/pdf/az-spa-51483.html・3回目）
+  - 「AZ Spa – Company Profile & History — Discover the history, mission and global reach of AZ Spa — Italian manufacturer of custom grinding machines presence in 90+ countries.」（https://www.azspa.it/en/about-us/company・3回目）
+  - 「AZ Spa – Precision Grinding Machines Manufacturer — AZ Spa delivers custom grinding machines for aerospace, automotive, marine & energy sectors, with full after-sales service and sustainable solutions.」（https://www.azspa.it/en/・3回目）
+  - 「Arizona spa business is now a ‘Case’ study - NBC News(PDF) Customer Loyalty in Spa Tourism: A Case StudyAZ Spa – Company Profile & HistoryMarketing Strategy: A Case Study of Zeta Hair Salon & Day Spa ...Spa & Wellness Case Studies | Coyle Hospitality — Jan 13, 2006 · In just 10 years, Miraval has become one of the best known names in the multi-billion dollar spa and wellness business, and now it’s」（https://www.nbcnews.com/id/wbna10839561・3回目）
+  - 「AZ Spa – Company Profile & History — AZ is a global leader in the design and manufacture of customized grinding machines. AZ is passionately dedicated to the design and manufacturing of custom Cylindrical Grinding Machines, conceived to meet the unique and sophisticated needs of key sectors such as Automotive, Aerospace, Oil&gas, Marine, Railway and many other industrial realities.」（https://www.azspa.it/en/about-us/company・3回目）
+  - 「AZ Spas & Patio 2026 Company Profile: Valuation, Funding ... — Aug 15, 2019 · AZ Spas & Patio General Information Description Retailer of a swim spa. The company offers patio furniture, hot tubs, hot tub services, fire pits, tables and other furniture products to its customers.」（https://pitchbook.com/profiles/company/455437-99・3回目）
+  - 「SPA Revenue, Funding & ValuationFuchsia Spa Group Revenue, Funding & ValuationArizona Spa Technology 2026 Company Profile: Valuation ...AZ spa - Overview, News & Similar companies | ZoomInfo.comAZ Company Profile - Office Locations, Competitors, Revenue ...AZ SpA - Company Profile and News - Bloomberg Markets — SPA has revenue of $23,600,000, estimated valuation of $75,300,000. Find contacts and c」（https://prospeo.io/c/spa-revenue・3回目）
+  - 「AZ spa - Overview, News & Similar companies | ZoomInfo.com — View AZ spa (www.azspa.it) location in Veneto, Italy , revenue, industry and description. Find related and similar companies as well as employees by title and much more.」（https://www.zoominfo.com/c/az-spa/372633142・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
 
 ## A. Mannesmann Maschinenfabrik GmbH
 - 公式URL：特定できず（not_found）
@@ -6834,6 +7314,88 @@
 - 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部35頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部35頁・検索12回）
 
+## Accretech
+- 公式URL：https://www.accretech.com/en/（given）
+- 創業年度：設立年月日：昭和24年(1949年) 3月28日（https://www.accretech.com/jp/company/com_profile.html・1回目）
+- 創業年度：Founded：1949（https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech・3回目）
+- 創業年度：Founded：1989（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+- 従業員数：単体 1,428名　連結 2,890名（2026年3月31日現在）（https://www.accretech.com/jp/company/com_profile.html・1回目）
+- 所在地：〒300-0006　茨城県土浦市東中貫町4-6（https://www.accretech.com/jp/company/acctgroup/act_g064.html・1回目）
+- 所在地：〒192-0032　東京都八王子市石川町2968-2　㈱東京精密 八王子工場内（https://www.accretech.com/jp/company/acctgroup/act_g067.html・1回目）
+- 所在地：〒190-0012　東京都立川市曙町1-22-17 アーバンセンター立川２階（https://www.accretech.com/jp/company/acctgroup/act_g065.html・1回目）
+- 採用・広告の製品：
+  - 「Code of Conduct for the Protection of Personal Information」（https://www.accretech.com/en/・1回目）
+  - 「Code of Conduct for the Protection of Specific Personal Information」（https://www.accretech.com/en/・1回目）
+  - 「Precision ACCRETECH Blade」（https://www.accretech.com/en/・1回目）
+  - 「Auxiliary Equipment for Probing Machines」（https://www.accretech.com/en/・1回目）
+  - 「Precision Measuring Instrument」（https://www.accretech.com/en/・1回目）
+  - 「Roundness and Cylindrical Profile Measuring Instruments」（https://www.accretech.com/en/・1回目）
+  - 「Stock Price Information」（https://www.accretech.com/en/・1回目）
+  - 「GRI Standards Content Index」（https://www.accretech.com/en/・1回目）
+  - 「Illustrated Semiconductor Manufacturing Process」（https://www.accretech.com/en/・1回目）
+  - 「Providing for the best production system in Test & Assembly areas and CMP.」（https://www.accretech.com/en/・1回目）
+  - 「The company holds ISO 9001 and ISO 14001 certifications and offers non-contact measurement products such as the Opt-scope 3D microscope and the ZEISS O-INSPECT multi-sensor measuring machine.」（https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech・3回目）
+  - 「Tokyo Seimitsu Co., Ltd. (Accretech) is associated with the following certifications in public sources. Confirm the certified scope for the specific plant producing your part:」（https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech・3回目）
+- 製造業の実績：
+  - 「Semiconductor Manufacturing Equipment」（https://www.accretech.com/en/・1回目）
+  - 「Illustrated Semiconductor Manufacturing Process」（https://www.accretech.com/en/・1回目）
+  - 「"No measurement,no manufacturing" - ACCRETECH supplies the best from Multi-purpose measuring to In-line measuring.」（https://www.accretech.com/en/・1回目）
+  - 「Tokyo Seimitsu Co., Ltd. (Accretech) is associated with the following certifications in public sources. Confirm the certified scope for the specific plant producing your part:」（https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech・3回目）
+  - 「Completion of Nagoya Plant, a new plant aimed at strengthening production capacity in the semiconductor production equipment business | ACCRETECH - TOKYO SEIMITSU」（https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech・3回目）
+  - 「Tokyo Seimitsu Co., Ltd. (Accretech) lists ISO 14001 · ISO 9001 on its website. Confirm the certified scope for the specific plant producing your part.」（https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech・3回目）
+  - 「Product portfolio spans wafer probing, dicing, polishing, and CMP and aligns with broader semiconductor manufacturing demand. Target buyers include process and test engineers, maintenance leads, and procurement for mid-scale fabs seeking reliable, high-precision equipment and consumables.」（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+  - 「Presence in Richardson, TX with U.S. operations suggests a U.S. customer base and regional service needs. Upsell by offering localized training, rapid on-site support, and component/service contracts to minimize downtime in North American plants.」（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+  - 「Richardson, Texas-based semiconductor manufacturing equipment provider, Accretech America Inc., one of the group of companies owned by Tokyo Seimitsu Co., Ltd., confirmed the company suffered a ransomware attack affecting its operations in May.」（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+  - 「- Semiconductor and Other Electronic Component Manufacturing」（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+  - 「Semiconductor Manufacturing」（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+- 日本の担い手：
+  - 「Top | ACCRETECH - TOKYO SEIMITSU」（https://www.accretech.com/en/・1回目）
+  - 「Tokyo Seimitsu’s Aspiration」（https://www.accretech.com/en/・1回目）
+  - 「Sustainability of the Tokyo Seimitsu Group」（https://www.accretech.com/en/・1回目）
+  - 「©2007-TOKYO SEIMITSU CO., LTD」（https://www.accretech.com/en/・1回目）
+  - 「トップ | ACCRETECH - 東京精密」（https://www.accretech.com/jp/・1回目）
+  - 「©2007-TOKYO SEIMITSU CO., LTD」（https://www.accretech.com/jp/・1回目）
+  - 「(株)東精エンジニアリング 本社｜グループ拠点一覧 | ACCRETECH - 東京精密」（https://www.accretech.com/jp/company/acctgroup/act_g064.html・1回目）
+  - 「株式会社東精エンジニアリングは、東京精密の計測製品のサービス、測定の自動化・省人化機器および半導体製造装置の開発・製造を行う東京精密100%出資の連結子会社です」（https://www.accretech.com/jp/company/acctgroup/act_g064.html・1回目）
+  - 「©2007-TOKYO SEIMITSU CO., LTD」（https://www.accretech.com/jp/company/acctgroup/act_g064.html・1回目）
+  - 「(株)トーセーシステムズ 本社｜グループ拠点一覧 | ACCRETECH - 東京精密」（https://www.accretech.com/jp/company/acctgroup/act_g067.html・1回目）
+  - 「株式会社トーセーシステムズは、東京精密の製品開発をソフトウェアの分野から支える東京精密グループの会社です」（https://www.accretech.com/jp/company/acctgroup/act_g067.html・1回目）
+  - 「東京精密の半導体製造装置、計測装置を中心に、関連会社の製品に至るまで、装置を制御する「組込みソフトウェア」、装置に付随する「Windowsアプリケーション」開発をにない、高品質で安全なものづくりに貢献しています」（https://www.accretech.com/jp/company/acctgroup/act_g067.html・1回目）
+- 規模・親会社：
+  - 「株式会社東精エンジニアリングは、東京精密の計測製品のサービス、測定の自動化・省人化機器および半導体製造装置の開発・製造を行う東京精密100%出資の連結子会社です」（https://www.accretech.com/jp/company/acctgroup/act_g064.html・1回目）
+  - 「富士通テレコムネットワークス福島の株式を取得し、子会社アクレーテク・パワトロシステムとして始動しました」（https://www.accretech.com/jp/company/index.html・1回目）
+  - 「Publicly listed; no distress event on record.」（https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech・3回目）
+  - 「Tokyo Seimitsu Co., Ltd. (Accretech) has an estimated 1,000-5,000 employees, with revenue in the 1B range.」（https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech・3回目）
+  - 「This profile is part of a public-data sample of the full LightSource directory. Book a demo to see the full LightSource marketplace and supplier discovery platform — 1M+ credible suppliers, with AI-run sourcing events.」（https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech・3回目）
+  - 「Company size of 11-50 employees indicates lean operations with potential reliance on partnerships for capacity, service, and spare parts. Sales opportunities include bundled service agreements, remote monitoring, and flexible financing or leasing for equipment maintenance and upgrades to maximize uptime.」（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+  - 「As a subsidiary of a larger Tokyo Seimitsu group, ACCRETECH America can leverage global R&D and product synergies. Sales approach can highlight integrated solutions, cross-border parts availability, and access to a broad portfolio to compete against larger players in mid-market facilities.」（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+  - 「Richardson, Texas-based semiconductor manufacturing equipment provider, Accretech America Inc., one of the group of companies owned by Tokyo Seimitsu Co., Ltd., confirmed the company suffered a ransomware attack affecting its operations in May.」（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+  - 「How much revenue does」（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+  - 「's annual revenue is estimated to be」（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+  - 「How many employees does」（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+  - 「's revenue is estimated to be in the range of」（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+- 連絡先：
+  - 「's Email Address Formats」（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+  - 「uses at least 2 email formats:」（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+  - 「's email format typically follows the pattern of FLast@accretechamerica.com.」（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+- 検索結果の抜粋：
+  - 「沿革 | 東京精密 について | ACCRETECH — 沿革 | 東京精密 について | ACCRETECH ACCRETECH - 東京精密 https://www.accretech.com > company > history」（https://www.accretech.com/jp/company/history.html・3回目）
+  - 「東京精密 について | ACCRETECH — 東京精密 について | ACCRETECH ACCRETECH - 東京精密 https://www.accretech.com > company」（https://www.accretech.com/jp/company/・3回目）
+  - 「ACCRETECH CONTOURECORD 1600G 輪郭測定機 — ACCRETECH CONTOURECORD 1600G 輪郭測定機 O.N.Precision https://www.onprecision.com > News」（https://www.onprecision.com/news/5・3回目）
+  - 「Meets ACCRETECH User's Voice - 財団法人応用科学研究所 — Meets ACCRETECH User's Voice - 財団法人応用科学研究所 ACCRETECH KOREA https://www.accretechkorea.com > usersvoice > interview」（https://www.accretechkorea.com/metrology-meets/usersvoice/interview/000031/・3回目）
+  - 「東京精密 : トップ | ACCRETECH — 東京精密 : トップ | ACCRETECH ACCRETECH - 東京精密 https://www.accretech.com」（https://www.accretech.com/・3回目）
+  - 「会社概要｜ 東京精密 について | ACCRETECH — 会社概要｜ 東京精密 について | ACCRETECH ACCRETECH - 東京精密 https://www.accretech.com > company > com_profile」（https://www.accretech.com/jp/company/com_profile.html・3回目）
+  - 「Tokyo Seimitsu Co., Ltd. ( ACCRETECH ) - LinkedIn — Tokyo Seimitsu Co., Ltd. ( ACCRETECH ) - LinkedIn LinkedIn https://jp.linkedin.com > company > tokyoseimitsu」（https://jp.linkedin.com/company/tokyoseimitsu・3回目）
+  - 「Top | ACCRETECH - TOKYO SEIMITSU - 東京精密 — Top | ACCRETECH - TOKYO SEIMITSU - 東京精密 ACCRETECH - 東京精密 https://www.accretech.com > ...」（https://www.accretech.com/en/・3回目）
+  - 「Tokyo Seimitsu Co., Ltd. ( ACCRETECH ) - LinkedIn — Tokyo Seimitsu Co., Ltd. ( ACCRETECH ) - LinkedIn LinkedIn https://www.linkedin.com > company」（https://www.linkedin.com/company/tokyoseimitsu/・3回目）
+  - 「Tokyo Seimitsu Co., Ltd. ( Accretech ) - LightSource — Tokyo Seimitsu Co., Ltd. ( Accretech ) - LightSource LightSource https://lightsource.ai > suppliers > tok...」（https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech・3回目）
+  - 「Financial Statements | ACCRETECH - TOKYO SEIMITSU — Financial Statements | ACCRETECH - TOKYO SEIMITSU ACCRETECH - 東京精密 https://www.accretech.com > statements」（https://www.accretech.com/en/ir/finance/statements.html・3回目）
+  - 「ACCRETECH AMERICA, INC. Company Overview ... - LeadIQ — ACCRETECH AMERICA, INC. Company Overview ... - LeadIQ LeadIQ https://leadiq.com > accretech-americ...」（https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f・3回目）
+- 株主：記載なし（3回確認済み：公式11頁／PDF・画像3件／外部26頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式11頁／PDF・画像3件／外部26頁・検索12回）
+- 料金：記載なし（3回確認済み：公式11頁／PDF・画像3件／外部26頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式11頁／PDF・画像3件／外部26頁・検索12回）
+
 ## Acely
 - 公式URL：https://acely.com（given）
 - 採用・広告の製品：
@@ -7294,6 +7856,64 @@
 - 売上高：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部27頁・検索12回）
 - 製造業の実績：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部27頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部27頁・検索12回）
+
+## Adaptivesecurity
+- 公式URL：https://www.adaptivesecurity.com（given）
+- 連絡先：over 100 threats caught before he signed（https://www.adaptivesecurity.com/case-studies/oilfield-co・1回目）
+- 採用・広告の製品：
+  - 「Protect Against Deepfakes and AI-Powered Attacks | Adaptive Security」（https://www.adaptivesecurity.com/・1回目）
+  - 「Protect your workforce from AI threats.」（https://www.adaptivesecurity.com/・1回目）
+  - 「Secure the AI tools your workforce uses.」（https://www.adaptivesecurity.com/・1回目）
+  - 「Security Awareness Training」（https://www.adaptivesecurity.com/・1回目）
+  - 「Security Awareness Training. Interactive training modules covering AI threats, phishing, voice cloning, and compliance, drawn from a library of over 1,000 resources. Triggered and one-time campaigns run automatically, with completion tracked across the organization.」（https://www.adaptivesecurity.com/・1回目）
+  - 「+0% vs previous week」（https://www.adaptivesecurity.com/・1回目）
+  - 「Email Security. Re-analyzes every inbound message after native filtering to catch the attacks that reach the inbox anyway, then remediates them automatically. Threats are broken out by type: credential phishing, callback phishing, business email compromise, extortion, and malicious payloads.」（https://www.adaptivesecurity.com/・1回目）
+  - 「The prompt contains a specific invoice monetary amount associated with a contract.」（https://www.adaptivesecurity.com/・1回目）
+  - 「AI Governance. A live feed of risky prompts across every AI tool in use, showing which employee sent what, from which account, and why it was flagged. Surfaces credentials, secrets, and personal information leaving the organization through unmanaged and personal accounts.」（https://www.adaptivesecurity.com/・1回目）
+  - 「Adaptive's products work together」（https://www.adaptivesecurity.com/・1回目）
+  - 「or stand alone. Full protection, your way.」（https://www.adaptivesecurity.com/・1回目）
+  - 「Prepare your team against AI social engineering with interactive training」（https://www.adaptivesecurity.com/・1回目）
+- 製造業の実績：
+  - 「Trusted by 2000+ customers」（https://www.adaptivesecurity.com/・1回目）
+  - 「Trusted by over 2,000 customers」（https://www.adaptivesecurity.com/・1回目）
+  - 「Trusted by 2,000+ organizations.」（https://www.adaptivesecurity.com/solutions/enterprise・1回目）
+  - 「First State Bank case study」（https://www.adaptivesecurity.com/solutions/ai-threat-defense・1回目）
+  - 「Lake City Bank case study」（https://www.adaptivesecurity.com/solutions/human-risk・1回目）
+  - 「Bay Federal case study」（https://www.adaptivesecurity.com/solutions/human-risk・1回目）
+- 規模・親会社：
+  - 「Top Targeted Employees」（https://www.adaptivesecurity.com/・1回目）
+  - 「“We’ve actually got our employees reaching out to us about the training, and the information is sticking.”」（https://www.adaptivesecurity.com/・1回目）
+  - 「Attacks arrive via email, SMS, voice, and video. Often all at once.」（https://www.adaptivesecurity.com/・1回目）
+  - 「employees report suspicious email themselves」（https://www.adaptivesecurity.com/case-studies・1回目）
+  - 「How Checkr Got 98% of Employees to Complete Security Training with Adaptive Security」（https://www.adaptivesecurity.com/case-studies・1回目）
+  - 「Most security awareness training gets ignored. Ours doesn't. Adaptive delivers personalized, role-specific content employees find relevant – which means higher completion rates, better retention, and fewer support headaches for you.」（https://www.adaptivesecurity.com/partners・1回目）
+  - 「40 languages with dubbed narration」（https://www.adaptivesecurity.com/pricing・1回目）
+  - 「Accessible, mobile-friendly, narrated modules」（https://www.adaptivesecurity.com/pricing・1回目）
+  - 「Train employees to recognize real attacks with realistic phishing and deepfake simulations.」（https://www.adaptivesecurity.com/pricing・1回目）
+  - 「Discover shadow AI use and enforce policies across the AI tools employees use.」（https://www.adaptivesecurity.com/pricing・1回目）
+  - 「Auto-enroll employees across every product」（https://www.adaptivesecurity.com/pricing・1回目）
+  - 「See every AI and SaaS tool in use and coach employees in real time」（https://www.adaptivesecurity.com/solutions/enterprise・1回目）
+- 連絡先：
+  - 「Inbox Emails Analyzed」（https://www.adaptivesecurity.com/・1回目）
+  - 「Malicious Emails Blocked」（https://www.adaptivesecurity.com/・1回目）
+  - 「emails re-analyzed by Adaptive」（https://www.adaptivesecurity.com/・1回目）
+  - 「Agentic Email Security」（https://www.adaptivesecurity.com/・1回目）
+  - 「Email Security. Re-analyzes every inbound message after native filtering to catch the attacks that reach the inbox anyway, then remediates them automatically. Threats are broken out by type: credential phishing, callback phishing, business email compromise, extortion, and malicious payloads.」（https://www.adaptivesecurity.com/・1回目）
+  - 「Search by Employee or Email」（https://www.adaptivesecurity.com/・1回目）
+  - 「Stop sophisticated AI-powered email attacks」（https://www.adaptivesecurity.com/・1回目）
+  - 「Lennar went all in on Adaptive's Email defense」（https://www.adaptivesecurity.com/・1回目）
+  - 「Attacks arrive via email, SMS, voice, and video. Often all at once.」（https://www.adaptivesecurity.com/・1回目）
+  - 「of malicious emails caught that Microsoft missed」（https://www.adaptivesecurity.com/case-studies・1回目）
+  - 「unwanted emails caught after passing Mimecast」（https://www.adaptivesecurity.com/case-studies・1回目）
+  - 「to deploy Email Security across nearly 1,000 mailboxes」（https://www.adaptivesecurity.com/case-studies・1回目）
+- 創業年度：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部0頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部0頁・検索12回）
 
 ## Adcreative
 - 公式URL：https://adcreative.ai（given）
@@ -10352,6 +10972,61 @@
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部26頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部26頁・検索12回）
 
+## Alex
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Alex Kerr (born June 16, 1952) is an American Japanologist, author, and cultural preservationist focused on traditional」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「in 1977, where he managed programs at the」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「Foundation's traditional arts school, advised on corporate art collections, and dealt in antiques before dedicating himself to writing and rural revitalization projects.」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「(2001, English), diagnose systemic failures in postwar Japan's bureaucratic overreach, environmental despoliation, and erosion of classical beauty, drawing on decades of immersion to argue for a return to pre-modern cultural principles.」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「These critiques, grounded in direct observation of phenomena like concrete overdevelopment and institutional inertia, earned him the Shincho Gakugei Literature Prize in 1994—the first awarded to a non-Japanese for nonfiction.」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「Through initiatives like the Origin Program, he teaches classical arts such as」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「These initial encounters laid the groundwork for Kerr's appreciation of pre-modern Japanese culture, prompting repeated visits to」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「, laying the groundwork for his analytical approach to classical texts and cultural traditions. To deepen his linguistic proficiency, Kerr spent 1972 to 1973 at」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「equipped him with comparative tools to contextualize Japanese developments within broader East Asian intellectual currents, such as shared literary motifs and historical interactions. In 1977, during his final Oxford year, Kerr received the Chancellor’s English Essay Prize—the first American winner—for an essay on」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「, imparted lessons on discerning authentic traditional arts, influencing Kerr's emphasis on empirical appreciation of historical artifacts over abstract theory.」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「organization dedicated to fostering traditional Japanese arts through spiritual and practical engagement.」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「This move marked the start of a two-decade tenure at the foundation, during which Kerr immersed himself in the direct transmission of living cultural practices, emphasizing hands-on」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+- 製造業の実績：
+  - 「that supplants natural and traditional landscapes with utilitarian infrastructure. In works such as」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「tetrapods, alongside the cementing of mountains and the replacement of over half of native forests with commercial cedar plantations.」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「In rural satoyama landscapes—mosaic ecosystems of coppiced woods, paddies, and villages sustained by pre-industrial cycles—abandonment and replacement with uniform」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「Forestry practices exacerbated these trends, with more than half of Japan's native broadleaf forests clear-cut and replanted with cedar monocultures by the」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「, supplanted diverse satoyama」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+- 日本の担い手：
+  - 「Alex Kerr (Japanologist) — Grokipedia」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「Alex Kerr (born June 16, 1952) is an American Japanologist, author, and cultural preservationist focused on traditional」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「, he pursued studies in Japanese at」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「(1993, Japanese edition) and」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「Dogs and Demons: Tales from the Dark Side of Japan」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「(2001, English), diagnose systemic failures in postwar Japan's bureaucratic overreach, environmental despoliation, and erosion of classical beauty, drawing on decades of immersion to argue for a return to pre-modern cultural principles.」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「These critiques, grounded in direct observation of phenomena like concrete overdevelopment and institutional inertia, earned him the Shincho Gakugei Literature Prize in 1994—the first awarded to a non-Japanese for nonfiction.」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「Childhood and Initial Exposure to Japan」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「that later extended to Japanese script.」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「, undertaking daylong trips and developing an early fascination with Japanese houses and cultural elements.」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「These initial encounters laid the groundwork for Kerr's appreciation of pre-modern Japanese culture, prompting repeated visits to」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「Scholar, where he obtained a Japanese Certificate through intensive language and cultural immersion.」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+- 規模・親会社：
+  - 「Having first arrived in」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「(flower arrangement), which Oomoto taught as a meditative alignment of natural elements with seasonal impermanence.」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「in 2012 as part of their Shinsho series, extends Kerr's scrutiny to modern urban and rural vistas via analytical essays grounded in extended fieldwork. Similarly,」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「This model generated steady revenue from overnight stays and guided programs, attracting around 1,000 participants annually by the mid-2010s and enabling locals, such as former volunteers turned permanent residents, to derive income from maintenance and hospitality roles.」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「that institutionalized pork-barrel spending to stimulate growth, fostering a dependency on state-directed investment that masked underlying inefficiencies but contributed to fiscal deficits exceeding 200% of GDP by 2002.」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「These changes counter narratives of inevitable progress by highlighting empirical losses, such as dried-up streams from altered watersheds, which Kerr illustrates through before-and-after comparisons in Shikoku's」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「, which strained the city's infrastructure and cultural fabric as visitor numbers escalated from approximately 37 million total tourists in 2010 to over 50 million annually by the late decade, including a rise in international arrivals from 844,800 in 2012 to 4.5 million in 2018.」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「Kerr attributed part of this strain to unregulated home-sharing platforms, which inflated land prices and displaced residents, while speculative hotel developments demolished historic」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+  - 「He argued that media portrayals often glossed over these realities, emphasizing revenue gains—such as Kyoto's 2017」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+- 検索結果の抜粋：
+  - 「Alex Kerr (Japanologist) — Alex Kerr (born June 16, 1952) is an American Japanologist, author, and cultural preservationist focused on traditional Japanese aesthetics, architecture, and environmental...」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部2頁・検索19回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部2頁・検索19回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部2頁・検索19回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部2頁・検索19回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部2頁・検索19回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部2頁・検索19回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部2頁・検索19回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部2頁・検索19回）
+
 ## Alexanderwerk AG
 - 公式URL：https://www.alexanderwerk.com/de/（given）
 - 採用・広告の製品：
@@ -12697,6 +13372,30 @@
 - 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部35頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部35頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部35頁・検索12回）
+
+## Andium
+- 公式URL：https://andium.com/（given）
+- 採用・広告の製品：
+  - 「See production levels in real time」（https://www.andium.com/・1回目）
+  - 「From camera to dashboard. Everything processed and delivered on your infrastructure.」（https://www.andium.com/・1回目）
+  - 「Processing starts on the device. Locally. In real time. From edge to cloud, raw signal becomes a verified alert within your organization.」（https://www.andium.com/・1回目）
+  - 「Enterprise Podcast Network」（https://www.andium.com/・1回目）
+- 製造業の実績：
+  - 「Industrial AI infrastructure.」（https://www.andium.com/・1回目）
+  - 「Andium is the data layer industrial operations have been missing.」（https://www.andium.com/・1回目）
+  - 「ISNetworld and Veriforce certified. The standards oil and gas operators require.」（https://www.andium.com/・1回目）
+  - 「Verified by ISNetworld for safety and regulatory compliance across industrial operations.」（https://www.andium.com/・1回目）
+  - 「Andium Raises $21.7M Series B to Scale AI-Powered Industrial Field Monitoring Platform – AlleyWatch」（https://www.andium.com/・1回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
 
 ## Andonlabs
 - 公式URL：https://andonlabs.com/（given）
@@ -18187,6 +18886,41 @@
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索13回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索13回）
 
+## BAYSEL MAKİNA SANAYİ VE TİC. LTD. ŞTİ.
+- 公式URL：https://baysel.com.tr/（given）
+- 採用・広告の製品：
+  - 「BAYSEL MAKİNA SANAYİ VE TİC. LTD. ŞTİ. — Company Profile」（https://kimuretir.com/en/company/baysel-makina-sanayi-ve-tic-ltd-sti・3回目）
+  - 「Demo dataset: company profiles are fictional and illustrate the product.」（https://kimuretir.com/en/company/baysel-makina-sanayi-ve-tic-ltd-sti・3回目）
+  - 「81th percentile in Metal Cutting & Precision Machining」（https://kimuretir.com/en/company/baysel-makina-sanayi-ve-tic-ltd-sti・3回目）
+  - 「99th percentile in Metal Cutting & Precision Machining」（https://kimuretir.com/en/company/baysel-makina-sanayi-ve-tic-ltd-sti・3回目）
+  - 「Indices are computed from profile data and are not a quality rating.」（https://kimuretir.com/en/company/baysel-makina-sanayi-ve-tic-ltd-sti・3回目）
+  - 「Each row is a process the company performs; columns show which materials are covered and the verification level of the evidence.」（https://kimuretir.com/en/company/baysel-makina-sanayi-ve-tic-ltd-sti・3回目）
+  - 「Product families the company supplies, with Harmonized System codes for customs and sourcing.」（https://kimuretir.com/en/company/baysel-makina-sanayi-ve-tic-ltd-sti・3回目）
+  - 「No products registered yet.」（https://kimuretir.com/en/company/baysel-makina-sanayi-ve-tic-ltd-sti・3回目）
+  - 「Profile updated within 12 months」（https://kimuretir.com/en/company/baysel-makina-sanayi-ve-tic-ltd-sti・3回目）
+  - 「Rates the evidence published on this profile — not the quality of parts.」（https://kimuretir.com/en/company/baysel-makina-sanayi-ve-tic-ltd-sti・3回目）
+  - 「Special-process approvals」（https://kimuretir.com/en/company/baysel-makina-sanayi-ve-tic-ltd-sti・3回目）
+  - 「Process capability (SPC)」（https://kimuretir.com/en/company/baysel-makina-sanayi-ve-tic-ltd-sti・3回目）
+- 製造業の実績：
+  - 「Request a factory visit」（https://kimuretir.com/en/company/baysel-makina-sanayi-ve-tic-ltd-sti・3回目）
+  - 「Similar manufacturers」（https://kimuretir.com/en/company/baysel-makina-sanayi-ve-tic-ltd-sti・3回目）
+  - 「Manufacturer · since 1978」（https://kimuretir.com/en/company/baysel-makina-sanayi-ve-tic-ltd-sti・3回目）
+- 検索結果の抜粋：
+  - 「BAYSEL MAKİNA SANAYİ VE TİC. LTD. ŞTİ. — Company Profile — BAYSEL MAKİNA SANAYİ VE TİC. LTD. ŞTİ. in İstanbul: verified machines, processes, materials and certificates.」（https://kimuretir.com/en/company/baysel-makina-sanayi-ve-tic-ltd-sti・3回目）
+  - 「BAYSEL MAKINA SANAYI VE TICARET LIMITED SIRKETIBAYSEL MAKİNA HakkındaHakkımızda - bayselonline.comBAYSEL MAKİNA SANAYİ VE TİC. LTD. ŞTİ. — Company ProfileBAYSEL MAKİNA SANAYİ VE TİC. LTD. ŞTİ. - maktekfuari.com — Find company research, competitor information, contact details & financial data for BAYSEL MAKINA SANAYI VE TICARET LIMITED SIRKETI of Istanbul (Europe), Istanbul (Europe). Get the latest」（https://www.dnb.com/business-directory/company-profiles.baysel_makina_sanayi_ve_ticaret_limited_sirketi.384cc3e816c2c220a0c3643d629f98db.html・3回目）
+  - 「BAYSEL MAKİNA SANAYİ VE TİC. LTD. ŞTİ. - maktekfuari.com — Baysel Makina was established in 2006 in Bayrampaşa, Istanbul with the aim of being a solution partner for its customers in the CNC machine tools sector. Baysel Makina started its activities with CNC technical service and CNC spare parts sales with the expertise of its founding partners for more than 30 years.」（https://www.maktekfuari.com/en/katilimci-listesi/baysel-makina-sanayi-ve-tic-ltd-sti-146352-3162・3回目）
+  - 「BAYSEL MAKINA SANAYI VE TICARET LIMITED SIRKETI10 Manufacturing Case Studies [Detailed Review] [2026]BAYSEL MAKİNA SANAYİ VE TİC. LTD. ŞTİ. — Firma ProfiliHakkımızda - bayselonline.com — Find company research, competitor information, contact details & financial data for BAYSEL MAKINA SANAYI VE TICARET LIMITED SIRKETI of Istanbul (Europe), Istanbul (Europe). Get the latest business insights from Du」（https://www.dnb.com/business-directory/company-profiles.baysel_makina_sanayi_ve_ticaret_limited_sirketi.384cc3e816c2c220a0c3643d629f98db.html・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）
+
 ## BBGFecomaterials
 - 公式URL：特定できず（not_found）
 - 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
@@ -18930,6 +19664,67 @@
 - 売上高：記載なし（3回確認済み：公式9頁／PDF・画像2件／外部42頁・検索12回）
 - 所在地：記載なし（3回確認済み：公式9頁／PDF・画像2件／外部42頁・検索12回）
 - 料金：記載なし（3回確認済み：公式9頁／PDF・画像2件／外部42頁・検索12回）
+
+## BLOWTHERM
+- 公式URL：https://www.blowtherm-usa.com/（search:yahoo_jp:BLOWTHERM）
+- 採用・広告の製品：
+  - 「Paint Booth Distributor | Industrial Spray Booths」（https://www.blowtherm-usa.com/・1回目）
+  - 「EXTRA Spray Booths (Paint Booths)」（https://www.blowtherm-usa.com/・1回目）
+  - 「WORLD / WORLD-S Spray Booths」（https://www.blowtherm-usa.com/・1回目）
+  - 「Truck & Industrial Spray Booths」（https://www.blowtherm-usa.com/・1回目）
+  - 「GENIUS Prep Stations (Paint Prep Areas)」（https://www.blowtherm-usa.com/・1回目）
+  - 「Blowtherm USA is proud to bring back the international」（https://www.blowtherm-usa.com/・1回目）
+  - 「, providing the latest spray booth technology and features virtually at your fingertips. Take a」（https://www.blowtherm-usa.com/・1回目）
+  - 「360 tour inside and outside of a Blowtherm spray booth」（https://www.blowtherm-usa.com/・1回目）
+  - 「. In your 3D journey, we call out detailed product information and proprietary features, confirming Blowtherm equipment is the quality you deserve, a true step above the rest. Spray booths are not equal. Learn the difference. Then call is at」（https://www.blowtherm-usa.com/・1回目）
+  - 「to know before purchasing a new spray booth including a brief」（https://www.blowtherm-usa.com/・1回目）
+  - 「Blowtherm USA offers advanced technology, energy efficient, proven performance paint booth systems that will last for decades. We've recently expanded our "standard options" to make our World and Extra brand of spray booths some of the most comprehensive, quality-built spray booth systems available on the market today.」（https://www.blowtherm-usa.com/・1回目）
+  - 「All content within this website was composed and posted by a human.」（https://www.blowtherm-usa.com/・1回目）
+- 製造業の実績：
+  - 「Paint Booth Distributor | Industrial Spray Booths」（https://www.blowtherm-usa.com/・1回目）
+  - 「Truck & Industrial Spray Booths」（https://www.blowtherm-usa.com/・1回目）
+  - 「truck and industrial (including yacht, aerospace, rail and recreational vehicle spray booths」（https://www.blowtherm-usa.com/・1回目）
+  - 「and related products in North America. Blowtherm is known around the world's manufacturers to be among the top spray booth companies for their technologically advanced spray booth systems & paint station, utilizing the latest technologies for efficiency, productivity and waterborne curing. Hence our tag line ...」（https://www.blowtherm-usa.com/・1回目）
+  - 「Industrial Spray Booth」（https://www.blowtherm-usa.com/・1回目）
+  - 「Automotive paint systems」（https://www.blowtherm.it/en/・3回目）
+  - 「Prepare paint for automotive and industrial finishing」（https://www.blowtherm.it/en/・3回目）
+  - 「Fully equipped prep areas for automotive paint finishing」（https://www.blowtherm.it/en/・3回目）
+  - 「For the preparation of spray painting of industrial vehicles and XL components」（https://www.blowtherm.it/en/・3回目）
+  - 「3-Axis man lift for industrial painting」（https://www.blowtherm.it/en/・3回目）
+  - 「Heating, ventilation workshops, industrial manufacturing」（https://www.blowtherm.it/en/・3回目）
+  - 「Heating, ventilation warehouses and logistic hubs」（https://www.blowtherm.it/en/・3回目）
+- 日本の担い手：
+  - 「カーベンチはヨーロッパを始め日本、及び全世界で販売され、車体の修正作業におけるその迅速性、正確性で絶賛を得ています」（https://www.autobodym.com/service.html・3回目）
+  - 「日本においても、クラッシュしたレースカーをカーベンチで修正し、その車が実際のレースで上位入賞を果たした例は多々あります」（https://www.autobodym.com/service.html・3回目）
+  - 「スタンドックスは日本国内においては１９９５年１０月からダイムラー・クライスラー日本株式会社(※）(DCJ）の「メルセデス・ベンツ乗用車」、２０００年１２月から」（https://www.autobodym.com/service.html・3回目）
+  - 「※２００７年１１月からメルセデス・ベンツ日本株式会社(MBJ）に社名変更」（https://www.autobodym.com/service.html・3回目）
+  - 「全国技術アジャスター協会と日本アウダテックス株式会社が共同開発した、輸入車・トラック・二輪車の事故車修理費簡易見積りシステムです」（https://www.autobodym.com/service.html・3回目）
+  - 「修理施工例（価格） 修理施工例(価格）サービス／製品一覧 - 株式会社ビルダーストーリーサービス／製品一覧 - 株式会社ビルダーストーリー例（価格）」（https://www.autobodym.com/service.html・3回目）
+- 規模・親会社：
+  - 「The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.」（https://www.blowtherm.it/en/contatti/・3回目）
+  - 「A painting cycle consists of several operational phases, in which the legislation indicates whether or not if the air recirculation is possible. This allows a significant reduction in the amount of energy needed for the functioning operations, as a part of the heat produced can be reused.」（https://www.shopbodyshopdirect.com/LATEST%20NEWS/Energy%20savings%20in%20painting%20systems.html・3回目）
+  - 「in Falmouth recently acquired their second」（https://www.autobodynews.com/news/their-new-blowtherm-paint-booth-is-already-a-valued-team-member-at-morong-body-shop・3回目）
+  - 「The future at Morong Body Shop looks bright and Blowtherm is going to be a big part of it all.」（https://www.autobodynews.com/news/their-new-blowtherm-paint-booth-is-already-a-valued-team-member-at-morong-body-shop・3回目）
+- 連絡先：
+  - 「Interested in offers, promotions or application tips ? Complete the email-signup form to receive emails straight in your inbox (optional)」（https://www.blowtherm.it/en/contatti/・3回目）
+  - 「Make your system more efficient! Contact us!」（https://www.shopbodyshopdirect.com/LATEST%20NEWS/Energy%20savings%20in%20painting%20systems.html・3回目）
+  - 「sales@blowtherm-usa.com」（https://www.autobodynews.com/news/their-new-blowtherm-paint-booth-is-already-a-valued-team-member-at-morong-body-shop・3回目）
+- 検索結果の抜粋：
+  - 「Blowtherm USA — Blowtherm USA Blowtherm USA https://www.blowtherm-usa.com」（https://www.blowtherm-usa.com/・3回目）
+  - 「Blowtherm : Cabine di verniciatura, Air tech e Riscaldamento — Blowtherm : Cabine di verniciatura, Air tech e Riscaldamento Blowtherm https://www.blowtherm.it > ...」（https://www.blowtherm.it/en/・3回目）
+  - 「Contacts - Blowtherm SpA — Contacts - Blowtherm SpA Blowtherm https://www.blowtherm.it > contatti」（https://www.blowtherm.it/en/contatti/・3回目）
+  - 「Blowtherm - Techno Industrial Machinery Enterprises — Blowtherm - Techno Industrial Machinery Enterprises Techno Industrial Machinery Enterprises https://technoime.com > blowtherm」（https://technoime.com/blowtherm・3回目）
+  - 「BLOWTHERM - Flat Line SSI — BLOWTHERM - Flat Line SSI Flat Line SSI https://www.flatlinessi.com > blowthe...」（https://www.flatlinessi.com/blowtherm・3回目）
+  - 「Blowtherm USA - SEMA Show 2026 — Blowtherm USA - SEMA Show 2026 Map Your Show https://sema26.mapyourshow.com > e...」（https://sema26.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=2098・3回目）
+  - 「BLOWTHERM : Energy savings in painting systems — BLOWTHERM : Energy savings in painting systems Shop Bodyshop Direct https://www.shopbodyshopdirect.com > ...」（https://www.shopbodyshopdirect.com/LATEST%20NEWS/Energy%20savings%20in%20painting%20systems.html・3回目）
+  - 「Their New Blowtherm Paint Booth is Already a Valued Team ... — Their New Blowtherm Paint Booth is Already a Valued Team ... Autobody News https://www.autobodynews.com > news」（https://www.autobodynews.com/news/their-new-blowtherm-paint-booth-is-already-a-valued-team-member-at-morong-body-shop・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索13回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索13回）
 
 ## BLT Europe GmbH
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
@@ -20185,6 +20980,51 @@
   - 「Ballerine - Overview, News & Similar companies | ZoomInfo.com — View Ballerine (www.ballerine.com) location in Delaware, United States , revenue, industry and description. Find related and similar companies as well as employees by title and much more.」（https://www.zoominfo.com/c/ballerine/566152775・3回目）
 - 従業員数：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部21頁・検索12回）
 - 料金：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部21頁・検索12回）
+
+## Balyo
+- 公式URL：https://www.balyo.com/（given）
+- 採用・広告の製品：
+  - 「Our complete fleet of Autonomous AGV forklifts, built on trusted OEM chassis, provides the perfect solution for every warehouse and manufacturing application.」（https://www.balyo.com/・1回目）
+  - 「We’ve perfected a simple, transparent, three-step process to guide your journey from manual forklift operations to complete pallet movement and storage autonomy.」（https://www.balyo.com/・1回目）
+  - 「Proven Results in Action」（https://www.balyo.com/・1回目）
+  - 「50% faster production line feeding & replenishment」（https://www.balyo.com/・1回目）
+  - 「Learn how Balyo helped a prominent 3PL operator in Singapore use all their existing warehouse space with 30% higher storage density」（https://www.balyo.com/・1回目）
+  - 「How a paper manufacturer maximized warehouse capacity and improved safety with driverless pallet stackers.」（https://www.balyo.com/・1回目）
+  - 「BALYO is committed to not only improving warehouse, logistics, and manufacturing operations, but also making a deeper impact for the entire world.」（https://www.balyo.com/・1回目）
+  - 「2025 was a year of acceleration for BALYO. We refined our sustainability efforts, deepened our eco-design initiatives, and introduced the EcoFreight Score to measure and reduce our carbon footprint.」（https://www.balyo.com/・1回目）
+  - 「By partnering with the world's leading infrastructure, hardware, and software providers, we ensure our robots seamlessly integrate with your existing setup. From the racking on your floor to the brain of your facility, we work in concert to unlock true operational scale」（https://www.balyo.com/company/partners・1回目）
+  - 「Comprehensive Integration: From Physical Infrastructure to Software Success」（https://www.balyo.com/company/partners・1回目）
+  - 「A turnkey solution means addressing every variable on your warehouse floor. BALYO actively collaborates and integrates with industry-leading providers across three core pillars:」（https://www.balyo.com/company/partners・1回目）
+  - 「Racking Providers: Ensuring precise, repeatable alignment for high-bay operations up to 17m/56ft」（https://www.balyo.com/company/partners・1回目）
+- 製造業の実績：
+  - 「Driverless Warehouse Solutions」（https://www.balyo.com/・1回目）
+  - 「Advanced high bay storage solutions for warehouse and manufacturing - b」（https://www.balyo.com/・1回目）
+  - 「Next-gen AGV and AMR forklifts for Warehouse Automation」（https://www.balyo.com/・1回目）
+  - 「Our complete fleet of Autonomous AGV forklifts, built on trusted OEM chassis, provides the perfect solution for every warehouse and manufacturing application.」（https://www.balyo.com/・1回目）
+  - 「Discover how BALYO AGVs/AMRs have transformed warehouse and manufacturing operations」（https://www.balyo.com/・1回目）
+  - 「50% faster production line feeding & replenishment」（https://www.balyo.com/・1回目）
+  - 「How a high-volume Food Manufacturing Company saves over $1M annually with driverless forklifts」（https://www.balyo.com/・1回目）
+  - 「Learn how Balyo helped a prominent 3PL operator in Singapore use all their existing warehouse space with 30% higher storage density」（https://www.balyo.com/・1回目）
+  - 「Case Studies in Warehouse Automation」（https://www.balyo.com/・1回目）
+  - 「How a paper manufacturer maximized warehouse capacity and improved safety with driverless pallet stackers.」（https://www.balyo.com/・1回目）
+  - 「BALYO is committed to not only improving warehouse, logistics, and manufacturing operations, but also making a deeper impact for the entire world.」（https://www.balyo.com/・1回目）
+  - 「Let's Design Your Complete Warehouse and Manufacturing Automation Solution」（https://www.balyo.com/・1回目）
+- 再販・ホワイトラベル：
+  - 「Our complete fleet of Autonomous AGV forklifts, built on trusted OEM chassis, provides the perfect solution for every warehouse and manufacturing application.」（https://www.balyo.com/・1回目）
+  - 「With your plan perfected, autonomous AGV forklifts, built on OEM forklifts, are deployed and integrated seamlessly into your operations, delivering immediate impact.」（https://www.balyo.com/・1回目）
+  - 「信頼できるOEMシャーシ上に構築された当社の自律型AGVフォークリフト・フリートは、あらゆる倉庫および製造アプリケーションに完璧なソリューションを提供します」（https://www.balyo.com/ja-jp/・1回目）
+  - 「OEMフォークリフトをベースに構築された自律型AGVフォークリフトは、お客様の業務にシームレスに配備・統合され、即座に効果を発揮します」（https://www.balyo.com/ja-jp/・1回目）
+  - 「当社のロボットフォークリフトの全製品ラインは、最大限の柔軟性、操作性、およびサービスのために、標準OEMベースユニット上に構築されています」（https://www.balyo.com/ja-jp/industry・1回目）
+- 規模・親会社：
+  - 「Narrow-aisle precision up to 17m/56ft high-bay storage.」（https://www.balyo.com/industries/food-and-beverage・1回目）
+- 創業年度：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部0頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部0頁・検索12回）
 
 ## Bambulab
 - 公式URL：https://bambulab.com（given）
@@ -26695,6 +27535,86 @@ GINZA SIX 13F（https://prtimes.jp/main/html/rd/p/000000004.000118969.html・3�
 - 連絡先：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部34頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部34頁・検索12回）
 
+## CERO
+- 公式URL：https://www.cero.gr.jp/（search:ddgs:bing:CERO）
+- 採用・広告の製品：
+  - 「同じくホラー作品の『The Callisto Protocol』も、体験が大きく変わってしまうとして開発側が修正を拒み、国内発売は見送られました」（https://game.cbagames.jp/what-is-cero/・3回目）
+  - 「works with composites to produce the lightest,」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「design-to-manufacturing process and keep abreast」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「layering process, anticipate issues upfront to avoid」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「predefined layouts, the company is able to reuse」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「designs and knowledge from previous projects」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「and reduce the number of physical prototypes」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「material for producing lightweight structures with tremendous」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「production-ready composites parts at scale is a complex and」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「expensive process that requires special expertise.」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「most high-profile bike and automotive brands in the industry」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「sheets of premium carbon fiber with a pioneering “long and」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+- 製造業の実績：
+  - 「design-to-manufacturing process and keep abreast」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「assembly and manufacturing requirements early」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「trial and error on the shop floor and solve」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「complicated manufacturing scenarios. With」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「most high-profile bike and automotive brands in the industry」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「data for manufacturing, access advanced feasibility analysis」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「manufacturing requirements early in the design phase.」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「to manufacturing. The team benefits from the ability to check」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「manufacturing feasibility and consider constraints before」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「composite materials and manufacturing technologies to」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「Lead generation across BFSI, healthcare, manufacturing and telecom buyers on Google and LinkedIn.」（https://ceroglobal.com/works/・3回目）
+  - 「Graphic Design, Structural Analysis, Art Direction, Brand Strategy, Engineering, Industrial Design, Composites, Calculations, Cfd Simulation」（https://prospeo.io/c/cero-revenue・3回目）
+- 再販・ホワイトラベル：
+  - 「and is an official value-added reseller of Dassault Systèmes」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「One of Europe’s larger Agencies merging Design, Engineering, Simulation, Composite and Testing, all under one roof.」（https://prospeo.io/c/cero-revenue・3回目）
+- 日本の担い手：
+  - 「なぜ日本版ゲームは規制される？CEROの仕組みと「法律じゃないのに守られる」理由 | game memo」（https://game.cbagames.jp/what-is-cero/・3回目）
+  - 「なぜ日本版ゲームは規制される？CEROの仕組みと「法律じゃないのに守られる」理由」（https://game.cbagames.jp/what-is-cero/・3回目）
+  - 「海外のプレイ動画を見て「日本版と全然違う…」と驚いたこと、ありませんか？パッケージの隅にある「CERO D」や「CERO Z」のマークは見慣れていても、誰がどうやって決めているのかは意外と知られていません」（https://game.cbagames.jp/what-is-cero/・3回目）
+  - 「それなのに、なぜ日本で発売されるゲームはこのルールに沿って作られているのでしょうか」（https://game.cbagames.jp/what-is-cero/・3回目）
+  - 「この記事では、CEROの成り立ちや年齢区分の意味、審査のしくみ、日本版の表現が変わる背景、そして指摘されている課題まで、ゲーマーと保護者の両方の目線で整理していきます」（https://game.cbagames.jp/what-is-cero/・3回目）
+  - 「CEROは、日本で発売される家庭用ゲームの対象年齢を決めている審査団体です」（https://game.cbagames.jp/what-is-cero/・3回目）
+  - 「日本の家庭用ゲーム市場では、ゲーム機メーカーがこのオーナーの役割をしています」（https://game.cbagames.jp/what-is-cero/・3回目）
+  - 「つまり、日本の家庭用ゲーム機でソフトを売ることが事実上できなくなるわけです」（https://game.cbagames.jp/what-is-cero/・3回目）
+  - 「海外では成人向けとしてそのまま出せる表現でも、日本ではレーティングが付かない可能性があります」（https://game.cbagames.jp/what-is-cero/・3回目）
+  - 「禁止表現に引っかかると、メーカーの選択肢は「表現を変えて日本版を出す」か「日本での発売をあきらめる」かのどちらかになります」（https://game.cbagames.jp/what-is-cero/・3回目）
+  - 「日本ではCERO D相当の通常版と、より激しい表現のZ Versionの2種類が用意されました」（https://game.cbagames.jp/what-is-cero/・3回目）
+  - 「EAが2023年に発売したリメイク版『Dead Space』は、切断された身体の断面や内臓の描写が理由でCEROのレーティングが得られず、日本では正式に販売されていません」（https://game.cbagames.jp/what-is-cero/・3回目）
+- 規模・親会社：
+  - 「Employees: 60+」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「Dassault Systèmes’ 20,000 employees are bringing value to more than 270,000 customers of all sizes, in all industries, in more than 140 countries. For」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「or registered trademarks of Dassault Systèmes, a French “société européenne” (Versailles Commercial Register # B 322 306 440), or its subsidiaries in the United States and/or other countries. All other trademarks are owned by their respective owners. Use of any Dassault」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+  - 「Saree storefront with collections, new arrivals and heritage-sale storytelling.」（https://ceroglobal.com/works/・3回目）
+  - 「Cero Revenue, Funding & Valuation」（https://prospeo.io/c/cero-revenue・3回目）
+  - 「View Financials And Employees At Cero」（https://prospeo.io/c/cero-revenue・3回目）
+  - 「industry and current estimated revenues」（https://prospeo.io/c/cero-revenue・3回目）
+  - 「Employees by Management Level」（https://prospeo.io/c/cero-revenue・3回目）
+  - 「Employees by Department」（https://prospeo.io/c/cero-revenue・3回目）
+  - 「What are the revenues of Cero?」（https://prospeo.io/c/cero-revenue・3回目）
+  - 「Cero generates an estimated annual revenue of」（https://prospeo.io/c/cero-revenue・3回目）
+  - 「. This revenue figure reflects the company's market position and business performance in its industry.」（https://prospeo.io/c/cero-revenue・3回目）
+- 連絡先：
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/cero-revenue・3回目）
+  - 「Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.」（https://pitchbook.com/profiles/company/471802-24・3回目）
+- 検索結果の抜粋：
+  - 「コンピュータエンターテインメントレーティング機構 - Wikipedia — ただし、パーソナルコンピュータのうち 恋愛ゲーム 、特に アダルトゲーム に分類されるものについては、CEROの設立以前から存在する コンピュータソフトウェア倫理機構 または 日本コンテンツ審査センター によって審査されている。」（https://ja.wikipedia.org/wiki/コンピュータエンターテインメントレーティング機構・3回目）
+  - 「レーティング制度｜特定非営利活動法人コンピュータエンターテインメ...コンピュータエンターテインメントレーティング機構 - Wikipediaなぜ日本版ゲームは規制される？CEROの仕組みと「法律じゃないのに守...CEROComputer Entertainment Rating Organization - WikipediaGTA6の日本版はCERO Z（18才以上のみ対象）に決定 11月19日発売、表現... — 国内で販売される業務用ゲームソフトを除く家庭用ゲームソフト等が年齢区分マークの表示対象となります。 表示する年齢区分マークは、CERO倫理規定にもとづいて行われる審査により、それぞれの表示年齢以上向けの内容が含まれていることを示しています。 ただし、パーソナルコンピュータのうち 恋愛ゲーム 、特に アダルトゲーム に分類されるものについては、CEROの設立以前から存在する」（https://www.cero.gr.jp/publics/index/17/・3回目）
+  - 「なぜ日本版ゲームは規制される？CEROの仕組みと「法律じゃないのに守... — Oct 31, 2026 · ゲームのパッケージにあるCEROマーク。A〜Zの年齢区分の意味から、誰がどう審査しているのか、法律ではないのに守られる理由、日本版だけ表現が変わる背景、審査基準の曖昧さという課題まで、ゲーマーと保護者の両方にわかりやすく解説します。」（https://game.cbagames.jp/what-is-cero/・3回目）
+  - 「CERO — どなたにも安心してゲームソフトが購入でき、より楽しんでいただくために―CEROはゲームソフトの倫理審査機構です」（http://www.cero.biz/・3回目）
+  - 「Computer Entertainment Rating Organization - Wikipedia — The Computer Entertainment Rating Organization (Japanese: 特定非営利活動法人コンピュータエンターテインメントレーティング機構, Hepburn: Tokutei Hieiri Katsudō Hōjin Konpyūta Entāteinmento Rētingu Kikō) (CERO (セロ, Sero)) is a Japanese entertainment rating organization based in Tokyo that rates video game content in console games with levels of ratings ...」（https://en.wikipedia.org/wiki/Computer_Entertainment_Rating_Organization・3回目）
+  - 「CERO (official homepage) — Apr 7, 2020 · CEROのTop pageです I released financial statements material in 2023. Please refer from a tab about "CERO".」（https://www.cero.gr.jp/en/・3回目）
+  - 「Computer Entertainment Rating Organization - Wikipedia — The Computer Entertainment Rating Organization (Japanese: 特定非営利活動法人コンピュータエンターテインメントレーティング機構, Hepburn: Tokutei Hieiri Katsudō Hōjin Konpyūta Entāteinmento Rētingu Kikō) (CERO (セロ, Sero)) is a Japanese entertainment rating organization based in Tokyo that rates video game ...」（https://en.wikipedia.org/wiki/Computer_Entertainment_Rating_Organization・3回目）
+  - 「Cero (band) - Wikipedia — Cero (Japanese pronunciation: [seꜜɾo]) are a Japanese pop band from Tokyo. The band was formed by singer, guitarist, and flautist Shōhei Takagi, keyboardist Yū Arauchi, and drummer Tomoyuki Yanagi in 2004.」（https://en.wikipedia.org/wiki/Cero_(band)・3回目）
+  - 「Rating System｜CERO (official homepage) — The rating by CERO covers the computer and video games for household use (including cellular phone-type games) sold in Japan. It covers not only main stories but also all the recorded expressions such as hidden commands and tricks.」（https://www.cero.gr.jp/en/publics/index/17/・3回目）
+  - 「CERO (official homepage) — Apr 7, 2020 · I released financial statements material in 2022. Please refer from a tab about "CERO". 2022-05-27」（https://www.cero.gr.jp/en/・3回目）
+  - 「cero official web site — cero公式サイト。 2004年結成の高城晶平、荒内佑、橋本翼の3人からなる東京発ポップバンド。」（https://cero-web.jp/・3回目）
+  - 「CERO DESIGN - Dassault Systèmes — Rojo explained that UNNO was created from a desire to implement the latest technology without restrictions and put all of CERO Design’s expertise into making one of the lightest production frames.」（https://www.3ds.com/sites/default/files/2020-09/cero-design-case-study-web-2020.pdf・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索13回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索13回）
+
 ## CESURBEND MAKİNA YED. PAR. İTH. İHR. SAN. TİC. LTD. ŞTİ.
 - 公式URL：https://www.cesurbend.com/（given）
 - 採用・広告の製品：
@@ -27591,6 +28511,28 @@ GINZA SIX 13F（https://prtimes.jp/main/html/rd/p/000000004.000118969.html・3�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）
 
+## COMPO TECH PLUS
+- 公式URL：特定できず（not_found）
+- 検索結果の抜粋：
+  - 「Showcasing Carbon Composite Technology - Compotech — CompoTech PLUS, spol. s r.o ( Hall 3, Stand N 102) develops carbon composite automated process technologies and components. The company applies fresh thinking to finding innovative structural design solutions to improve performance and productivity.」（https://compotech.com/showcasing-carbon-composite-technology/・3回目）
+  - 「Compo Tech PLUS - LinkedIn — CompoTech is a composite manufacturing and technology company. We design and produce a variety of standard and bespoke lightweight, carbon fibre epoxy composite components. We also offer our...」（https://www.linkedin.com/company/compotech-composites・3回目）
+  - 「Home - Compo Tech PLUS — We offer a comprehensive solution concept for the design, development, testing and analysis of composite structures optimized for the respective materials and processes to meet the requirements of the end customer.」（https://en.industryarena.com/compo-tech・3回目）
+  - 「Compo Tech Plus, Spol. S R. O. Company Profile - Czech ... - EMIS — Oct 9, 2026 · Report with financial data, key executives contacts, ownership details & and more for Compo Tech Plus, Spol. S R. O. in Czech Republic. Report is available for immediate purchase & download from EMIS.」（https://www.emis.com/php/company-profile/CZ/Compo_Tech_Plus_Spol_S_R_O_en_2809436.html・3回目）
+  - 「COMPO 2026 Company Profile: Valuation, Funding & Investors ...COMPO Revenue, Funding & Valuation - prospeo.ioCompoTech PLUS — Company Profile, Funding & InvestorsCompoTech PLUS - Crunchbase Company Profile & FundingCompo Tech PLUS, spol. s r.o. Information - RocketReach — Information on valuation, funding, acquisitions, investors, and executives for COMPO. Use the PitchBook Platform to explore the」（https://pitchbook.com/profiles/company/52650-46・3回目）
+  - 「CompoTech PLUS — Company Profile, Funding & Investors — CompoTech PLUS company profile with HQ in Susice, Czech Republic. Explore its acquisitions, funding rounds, investors, key people and contacts on Acquirezy — updated 2026.」（https://acquirezy.com/organization/compotech-plus・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+
 ## CONCR3DE Printing B.V.
 - 公式URL：https://concr3de.com/（given）
 - 採用・広告の製品：
@@ -27812,6 +28754,84 @@ GINZA SIX 13F（https://prtimes.jp/main/html/rd/p/000000004.000118969.html・3�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部30頁・検索13回）
 - 日本の担い手：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部30頁・検索13回）
 
+## COREX
+- 公式URL：https://corexcorp.com/（search:ddgs:bing:COREX）
+- 創業年度：Founded：1958（https://prospeo.io/c/corex-revenue・3回目）
+- 株主：No funding（https://prospeo.io/c/corex-revenue・3回目）
+- 売上高：$86,000（https://prospeo.io/c/corex-revenue・3回目）
+- 所在地：1 Rue Philippe Noiret, SAINT ANDRE, NORD 59350, FR（https://prospeo.io/c/corex-revenue・3回目）
+- 採用・広告の製品：
+  - 「CoreX | Pure-Play ServiceNow Elite Partner for Enterprise Results」（https://corexcorp.com/home・1回目）
+  - 「Back Office Blueprint」（https://corexcorp.com/home・1回目）
+  - 「Healthcare Payer & Provider」（https://corexcorp.com/home・1回目）
+  - 「CoreX AI Horizon | AI Consulting Approach」（https://corexcorp.com/home・1回目）
+  - 「To view this video please enable JavaScript, and consider upgrading to a」（https://corexcorp.com/home・1回目）
+  - 「supports HTML5 video」（https://corexcorp.com/home・1回目）
+  - 「Turn AI into Enterprise Advantage」（https://corexcorp.com/home・1回目）
+  - 「Solve Problems Others Can't See」（https://corexcorp.com/home・1回目）
+  - 「Deliver consistent value across key enterprise workflows. We streamline operations, improve efficiency, and help businesses hit their ServiceNow goals faster.」（https://corexcorp.com/home・1回目）
+  - 「Proven in Practice. Pushing What's Possible.」（https://corexcorp.com/home・1回目）
+  - 「Proven Functional Leadership」（https://corexcorp.com/home・1回目）
+  - 「Our team has been in your shoes. We build approaches grounded in real experience, not theoretical playbooks.」（https://corexcorp.com/home・1回目）
+- 製造業の実績：
+  - 「The OT Renaissance: A Change Agent’s Guide to Mastering the Digital Factory」（https://corexcorp.com/home・1回目）
+  - 「The OT Renaissance: A Change Agent’s Guide to Mastering the Digital Factory」（https://corexcorp.com/about/partnership・1回目）
+  - 「Manufacturing | CoreX」（https://corexcorp.com/industries/manufacturing・1回目）
+  - 「The OT Renaissance: A Change Agent’s Guide to Mastering the Digital Factory」（https://corexcorp.com/industries/manufacturing・1回目）
+  - 「ServiceNow Manufacturing Solutions」（https://corexcorp.com/industries/manufacturing・1回目）
+  - 「Manufacturing Moves Quickly. Operations Should, Too.」（https://corexcorp.com/industries/manufacturing・1回目）
+  - 「As the manufacturing industry evolves, ServiceNow helps boost productivity by automating workflows, minimizing downtime, and optimizing SOPs. With CoreX, you’re ensured seamless integration that enables smarter operations and maximizes ROI.」（https://corexcorp.com/industries/manufacturing・1回目）
+  - 「Manufacturing Industry Challenges」（https://corexcorp.com/industries/manufacturing・1回目）
+  - 「Facing Friction on the Factory Floor?」（https://corexcorp.com/industries/manufacturing・1回目）
+  - 「Manufacturers are grappling with an increasingly complex landscape, marked by labor shortages, rising costs, and unpredictable supply chains. To stay competitive, leaders are turning to AI, hyperautomation, and digital connectivity to modernize processes and reduce risk.」（https://corexcorp.com/industries/manufacturing・1回目）
+  - 「Key Challenges for Manufacturers」（https://corexcorp.com/industries/manufacturing・1回目）
+  - 「To adapt, manufacturers are embracing key trends:」（https://corexcorp.com/industries/manufacturing・1回目）
+- 日本の担い手：
+  - 「SERVICES | COREX JAPAN」（https://corexjapan.com/?page_id=293・3回目）
+  - 「現在日本では、トレーニングや」（https://corexjapan.com/?page_id=293・3回目）
+  - 「COREX JAPANでは、」（https://corexjapan.com/?page_id=293・3回目）
+  - 「COREX JAPAN株式会社は株式会社ニューマスの正規代理店です」（https://corexjapan.com/?page_id=293・3回目）
+  - 「CoreX Inc. | 株式会社CoreX」（https://www.corex-inc.com/・3回目）
+  - 「株式会社 CoreX — Digital Innovation」（https://www.corex-inc.com/・3回目）
+  - 「COREX JAPAN株式会社（コレックスジャパン）」（https://corexjapan.com/?page_id=191・3回目）
+  - 「・トレーニングマシン「Qualiforce」の販売代理店」（https://corexjapan.com/?page_id=191・3回目）
+  - 「https://www.corexjapan.com」（https://corexjapan.com/?page_id=191・3回目）
+- 規模・親会社：
+  - 「How Does the Armis Acquisition Change What ServiceNow Can Do for OT Security?」（https://corexcorp.com/home・1回目）
+  - 「As a ServiceNow Elite Consulting & Implementation partner with global delivery teams and deep platform experience, CoreX goes beyond implementation to help you design, deploy, and optimize every part of your ServiceNow investment. Together, we turn complexity into clarity and ambition into action.」（https://corexcorp.com/about/partnership・1回目）
+  - 「Through cumulative decades of experience on the platform and several key acquisitions, we have expanded our expertise in building AI-powered workflows, custom applications, and IoT-connected systems.」（https://corexcorp.com/about/partnership・1回目）
+  - 「CoreX completed its acquisition of Volteo Digital」（https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company・1回目）
+  - 「experience that drives revenue.」（https://corexcorp.com/industries/retail・1回目）
+  - 「to craft omnichannel operations, empower employees, and improve service delivery」（https://corexcorp.com/industries/retail・1回目）
+  - 「A large North American energy and utilities organization with more than 10,000 employees was relying on a third-party chatbot to support its IT Servic...」（https://corexcorp.com/case-studies・1回目）
+  - 「A global commercial real estate services and investment organization operates at a massive scale, supporting tens of thousands of employees and a vast...」（https://corexcorp.com/case-studies・1回目）
+  - 「Wellstar Health System is an Atlanta-based nonprofit health system that operates 11 hospitals and 25,000 employees, including 600 in IT. They are a na...」（https://corexcorp.com/case-studies・1回目）
+  - 「Note: Since CoreX completed its acquisition of Volteo Digital, our team has been beyond excited to share the successes of our new friends and colleagu...」（https://corexcorp.com/case-studies・1回目）
+  - 「Every business transformation begins with a first step. Implementing technology that touches every part of a business, especially when combining OT wi...」（https://corexcorp.com/case-studies・1回目）
+  - 「Our mission is to build a company rooted in purpose, driven by growth, and characterized by a people-first culture. With the acquisitions of ITS Partners, Volteo Digital, and InSource, we’ve expanded across the U.S., Mexico, Central America, and Spain, strengthening our impact and broadening our opportunities.」（https://corexcorp.com/careers・1回目）
+- 連絡先：
+  - 「Stay in-the-know with our weekly email, packed with ServiceNow strategies, industry trends, and actionable tips to power your business transformation.」（https://corexcorp.com/case-studies・1回目）
+  - 「For years, industrial modernization efforts focused heavily on visibility. More sensors. More monitoring. More dashboards. More “this” and more “that.” But through it all, teams still rely on disconnected workflows, and critical decisions still happen through spreadsheets, email chains, and institutional knowledge that lives in someone’s head rather than inside operational systems.」（https://corexcorp.com/insights/5-operational-realities-organizations-need-to-know-about-industry-5.0・1回目）
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/corex-revenue・3回目）
+  - 「Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.」（https://pitchbook.com/profiles/company/894411-28・3回目）
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/corex-consulting-revenue・3回目）
+- 検索結果の抜粋：
+  - 「CoreX - グローバル エンタープライズ アーキテクチャとエコシステム — CoreX - 現代の企業が国境を越えて拡張する方法を再定義します。 明日に向けて構築された適応型フレームワーク、インテリジェントな統合レイヤー、ボーダーレスな成長ソリューションを探索してください。」（https://corexplatform.net/ja・3回目）
+  - 「CoreX - Cornix互換 ポインティングモジュール対応基板 - ゆshop - BO... — Oct 3, 2026 · CoreXは、Cornixにトラックボールなどを追加できる、右側交換用の互換基板です。 Cornixのケースやキースイッチなどをそのまま使い、最大2つのポインティングモジュールを搭載できます。 設定はブラウザーで使える「CoreX Studio」に対応。」（https://booth.pm/ja/items/8933715・3回目）
+  - 「SERVICES - COREX JAPAN — その需要に正面から応える、 これまでにないマシンです。 COREX JAPANでは、 Qualiforce®の導入を検討されている 企業・団体様へ 販売および導入支援を行っています。 まずはお気軽にご相談ください。 COREX JAPAN株式会社は株式会社ニューマスの正規代理店です。」（https://corexjapan.com/?page_id=293・3回目）
+  - 「CoreX Inc. | 株式会社CoreX — CoreXはITシステム構築からWebプロデュース、デジタルマーケティングまで、ワンストップで企業のデジタルトランスフォーメーションを支援します。 CoreXは「技術」と「創造性」と「誠実さ」を三つの柱として、お客様のビジネスに真摯に向き合います。」（https://www.corex-inc.com/・3回目）
+  - 「ホームページ: corex | AI取引プラットフォーム | 公式サイト — corexは、明確な設定、積極的な監視、および安定したワークフローの受け渡しを重視したトレーディングボットの実用的な自動化ツールを紹介します。 各モジュールは、CFDと為替のワークフローのためのAI支援取引スタック内に配置されています。」（https://corexsoftware.pro/ja/・3回目）
+  - 「Careers - CoreX — Join a ServiceNow consultancy where innovation, impact, and opportunity thrive. Explore careers at CoreX and grow with purpose.」（https://corexcorp.com/careers・3回目）
+  - 「Premier Corex - Global Leader In Rock & Fluid Data Solutions — Premier Corex delivers industry-leading rock and fluid data solutions worldwide, empowering energy companies with precise analysis and actionable insights.」（https://www.premiercorex.com/・3回目）
+  - 「ABOUT - COREX JAPAN — ABOUT 会社概要 会社名（商号） COREX JAPAN株式会社（コレックスジャパン） 代表者 代表取締役 宮崎 潤一 所在地（本社） 〒813-0044 福岡県福岡市東区千早5-4-25 ルネッサンス21千早1階 電話番号 092-4」（https://corexjapan.com/?page_id=191・3回目）
+  - 「corex inc. — corex inc. © 2019 COREX inc.」（https://www.corex-jp.com/・3回目）
+  - 「COREX — COREX is a smart-farm-based high-functional bio-material company developing core ingredients for pharmaceutical and cosmetic industries through AI precision cultivation and extraction.」（https://corexbiotech.com/en・3回目）
+  - 「COREX JAPAN — May 19, 2026 · 常識を塗り替え、次の『質』を高める」を掲げ、次世代フィットネス事業をはじめ、人々の暮らしや社会を豊かにする革新的な新事業やサービスを多角的に展開していきます。」（http://corexjapan.com/・3回目）
+  - 「Case Studies - CoreX (2) — 48 Days to 48 Hours: How One Company Optimized Customer Onboarding For more than 81 years, our client has been one of Mexico’s most trusted names in the logistics and distribution of pharmaceutical and personal care p...」（https://corexcorp.com/case-studies/page/2・3回目）
+- 従業員数：記載なし（3回確認済み：公式16頁／PDF・画像4件／外部34頁・検索13回）
+- 料金：記載なし（3回確認済み：公式16頁／PDF・画像4件／外部34頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式16頁／PDF・画像4件／外部34頁・検索13回）
+
 ## COSBERG
 - 公式URL：https://cosberg.com（given）
 - 採用・広告の製品：
@@ -27913,6 +28933,21 @@ GINZA SIX 13F（https://prtimes.jp/main/html/rd/p/000000004.000118969.html・3�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）
+
+## CO & COM .CO.LTD
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 
 ## CRESIGN
 - 公式URL：https://cresignventures.net/（search:ddgs:google:CRESIGN）
@@ -28299,6 +29334,64 @@ GINZA SIX 13F（https://prtimes.jp/main/html/rd/p/000000004.000118969.html・3�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+
+## C. CRAMER & CO. GMBH
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「The family-owned business C. Cramer, Weberei, GmbH & Co. KG (CCC) has been founded in the year 1947 by Carl Cramer. Today, the enterprise is run by the second generation, Mr. Johannes Cramer.」（https://www.azom.com/suppliers.aspx?SupplierID=12110・3回目）
+  - 「Particle shape can be just as important as particle size in understanding material behavior, improving quality control, and supporting process optimization.」（https://www.azom.com/suppliers.aspx?SupplierID=12110・3回目）
+  - 「Improved Viscosity Testing with erafill s and erafill s22」（https://www.azom.com/suppliers.aspx?SupplierID=12110・3回目）
+  - 「The Rapid Differential Viscometer automates polymer analysis and sample preparation, dissolution, and viscosity measurement.」（https://www.azom.com/suppliers.aspx?SupplierID=12110・3回目）
+  - 「Biocatalysis Without the Plastic - Naturbeads and ChiralVision Join Forces to Offer Biodegradable Cellulose Microspheres」（https://www.azom.com/suppliers.aspx?SupplierID=12110・3回目）
+  - 「Novel Approaches for Stabilizing Lithium Cobalt Oxide Cathodes in Modern Batteries」（https://www.azom.com/suppliers.aspx?SupplierID=12110・3回目）
+  - 「ZEISS Expands Software Portfolio for Automated Inspections and Connected Quality Processes」（https://www.azom.com/suppliers.aspx?SupplierID=12110・3回目）
+  - 「Flare system design, informed by API 521, is crucial for safety and emissions control in oil and gas, addressing pressure relief and operational efficiency.」（https://www.azom.com/suppliers.aspx?SupplierID=12110・3回目）
+  - 「Improving Experimental Design in Materials and Chemicals Development」（https://www.azom.com/suppliers.aspx?SupplierID=12110・3回目）
+  - 「To start a conversation, please log into your AZoProfile account first, or create a new account.」（https://www.azom.com/suppliers.aspx?SupplierID=12110・3回目）
+  - 「Content provided on any AZoNetwork sites are subject to the site」（https://www.azom.com/suppliers.aspx?SupplierID=12110・3回目）
+  - 「Please check the box above to proceed.」（https://www.azom.com/suppliers.aspx?SupplierID=12110・3回目）
+- 製造業の実績：
+  - 「Since the 1980s, C. Cramer supplies its cutting edge reinforcements into the premium automotive, aerospace, eVotl and space industry, mostly as a tier 1-, 2- or 3- supplier.」（https://www.cramer-group.com/company/・3回目）
+  - 「Textile Manufacturing」（https://prospeo.io/c/c-cramer-co-revenue・3回目）
+  - 「Since the 1980s, C. Cramer, also known as Engineered Cramer Composites (ECC), supplies its cutting edge reinforcements into the premium automotive, aerospace, eVotl and space industry, mostly as a tier 1-, 2- or 3- supplier.」（https://prospeo.io/c/c-cramer-co-revenue・3回目）
+  - 「Manufacture of technical and industrial textiles」（https://firmendata.com/en/company/coesfeld/HRB20599/c-cramer-co-gmbh・3回目）
+- 日本の担い手：
+  - 「Content language · Japanese」（https://filtech.de/exhibition/exhibitor-list/jp/c-cramer-co-gmbh-933・3回目）
+- 規模・親会社：
+  - 「C. Cramer & Co Revenue, Funding & Valuation」（https://prospeo.io/c/c-cramer-co-revenue・3回目）
+  - 「C. Cramer & Co Revenue」（https://prospeo.io/c/c-cramer-co-revenue・3回目）
+  - 「View Financials And Employees At C. Cramer & Co」（https://prospeo.io/c/c-cramer-co-revenue・3回目）
+  - 「industry and current estimated revenues」（https://prospeo.io/c/c-cramer-co-revenue・3回目）
+  - 「Employees by Management Level」（https://prospeo.io/c/c-cramer-co-revenue・3回目）
+  - 「Employees by Department」（https://prospeo.io/c/c-cramer-co-revenue・3回目）
+  - 「What are the revenues of C. Cramer & Co?」（https://prospeo.io/c/c-cramer-co-revenue・3回目）
+  - 「C. Cramer & Co generates an estimated annual revenue of」（https://prospeo.io/c/c-cramer-co-revenue・3回目）
+  - 「. This revenue figure reflects the company's market position and business performance in its industry.」（https://prospeo.io/c/c-cramer-co-revenue・3回目）
+  - 「. This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.」（https://prospeo.io/c/c-cramer-co-revenue・3回目）
+  - 「How many employees does C. Cramer & Co have?」（https://prospeo.io/c/c-cramer-co-revenue・3回目）
+  - 「employees. The company continues to grow its workforce to support its business operations and expansion.」（https://prospeo.io/c/c-cramer-co-revenue・3回目）
+- 連絡先：
+  - 「I understand, and agree to receive occasional emails about Azthena such as usage tips and new feature announcements.」（https://www.azom.com/suppliers.aspx?SupplierID=12110・3回目）
+  - 「Your questions, but not your email details will be shared with」（https://www.azom.com/suppliers.aspx?SupplierID=12110・3回目）
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/c-cramer-co-revenue・3回目）
+- 検索結果の抜粋：
+  - 「C . Cramer & Co . GmbH - LinkedIn — C . Cramer & Co . GmbH - LinkedIn LinkedIn https://www.linkedin.com > c-cramer」（https://www.linkedin.com/company/c-cramer・3回目）
+  - 「C . Cramer & Co . GmbH : Quotes, Address, Contact - AZoM — C . Cramer & Co . GmbH : Quotes, Address, Contact - AZoM AZoM https://www.azom.com > suppliers」（https://www.azom.com/suppliers.aspx?SupplierID=12110・3回目）
+  - 「Company | Cramer Group — Our Company C. Cramer & Co. GmbH founded in 1947, is a family-owned business run by the third generation of the Cramer family. Today, it is one of the leading independent manufacturers of industrial fabrics, reinforcements, thermoplastic prepregs and organosheets.」（https://www.cramer-group.com/company/・3回目）
+  - 「C. Cramer & Co. GmbH | LinkedIn — C. Cramer & Co. GmbH founded in 1947, is a family owned business run by the third generation of the Cramer family. Today, it is one of the leading independent manufacturers of high tech...」（https://www.linkedin.com/company/c-cramer・3回目）
+  - 「C. Cramer & Co. GmbH Company Profile | Heek, Nordrhein ... — Find company research, competitor information, contact details & financial data for C. Cramer & Co. GmbH of Heek, Nordrhein-Westfalen. Get the latest business insights from Dun & Bradstreet.」（https://www.dnb.com/business-directory/company-profiles.c_cramer__co_gmbh.9f2e4995e7d88f1ad2f8397fe3b8fec9.html・3回目）
+  - 「Company | Cramer Group — C. Cramer & Co. GmbH founded in 1947, is a family-owned business run by the third generation of the Cramer family. Today, it is one of the leading independent manufacturers of industrial fabrics, reinforcements, thermoplastic prepregs and organosheets.」（https://www.cramer-group.com/company/・3回目）
+  - 「Cramer Revenue, Funding & ValuationC. Cramer & Co. GmbH, Heek: Register & Financials | FirmenDataC. Cramer & Co. GmbH Information - RocketReachC. Cramer & Co. GmbH, Heek, Germany - North DataC. Cramer & Co. GmbH | ImplisenseCompany | Cramer Group — What are the revenues of Cramer? Cramer generates an estimated annual revenue of $27,500,000. This revenue figure reflects the company's market positio」（https://prospeo.io/c/cramer-revenue・3回目）
+  - 「C. Cramer & Co. GmbH, Heek: Register & Financials | FirmenData — Jul 13, 2022 · Production takes place at the company site in Heek-Nienborg; additionally there is the subsidiary C. Cramer & Co. Inc. in Dover (USA) founded in 1994. The company was founded in 1947 and is described in the management report as one of the oldest German manufacturers of technical textile fabrics.」（https://firmendata.com/en/company/coesfeld/HRB20599/c-cramer-co-gmbh・3回目）
+  - 「C. Cramer & Co. GmbH Information - RocketReachC. Cramer & Co. GmbH, Heek, Germany - North DataC. Cramer & Co. GmbH | ImplisenseCompany | Cramer Group — C. Cramer & Co. GmbH is a Textile Manufacturing, Manufacturing General, and Manufacturing company located in Heek, Nordrhein-Westfalen with $7.1 million in revenue and 26 employees. Find top employees, contact details and business statistics at Roc」（https://rocketreach.co/c-cramer-co-gmbh-profile_b4465299faeac296・3回目）
+  - 「C. Cramer & Co. GmbH, Heek, Germany - North Data — C. Cramer & Co. GmbH, Heek, Germany, District Court of Coesfeld HRB 20599: Earnings, Revenue, Public funding, Employees, Network, Financial information」（https://www.northdata.com/C.+Cramer+&+Co.+GmbH,+Heek/Amtsgericht+Coesfeld+HRB+20599・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
 
 ## CaPow
 - 公式URL：https://capow.energy/（given）
@@ -32393,6 +33486,21 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+
+## CheongjeongcClean
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
 
 ## Chilipiper
 - 公式URL：https://www.chilipiper.com（given）
@@ -41282,6 +42390,73 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 料金：記載なし（3回確認済み：公式4頁／PDF・画像2件／外部27頁・検索13回）
 - 日本の担い手：記載なし（3回確認済み：公式4頁／PDF・画像2件／外部27頁・検索13回）
 
+## DIATEX
+- 公式URL：https://www.diatex.eu/（search:ddgs:yahoo:DIATEX）
+- 採用・広告の製品：
+  - 「Azienda produttrice di dischi diamantati per la lavorazione della ceramica, pietra e vetro」（https://www.diatex.eu/・1回目）
+  - 「Produttori e terzisti del settore ceramico.」（https://www.diatex.eu/・1回目）
+  - 「Utensili diamantati prodotti in Italia dal 1996.」（https://www.diatex.eu/・1回目）
+  - 「Con una distribuzione in più di 40 paesi nel mondo, 3 filiali, 10 tecnici e l’appartenenza al Gruppo SITI b&t, Diatex supporta tutti i propri clienti con un servizio post-vendita efficiente e sempre vicino alle esigenze della propria clientela.」（https://www.diatex.eu/・1回目）
+  - 「attraverso il contributo dei suoi soci, già da anni presenti nel settore della produzione degli utensili diamantati. L’azienda nasce con lo scopo di produrre i migliori utensili per le esigenze del cliente, di fatto sviluppando, nel settore ceramico,」（https://www.diatex.eu/・1回目）
+  - 「prodotti ad alte prestazioni che permettano non solo di soddisfare appieno le richieste」（https://www.diatex.eu/・1回目）
+  - 「Diatex in poco tempo si espande, incrementa il proprio numero di collaboratori e si trasferisce, nel 2006, nell’attuale sede di via Firenze, a Villaverla, dove ad oggi produce i propri utensili diamantati e」（https://www.diatex.eu/・1回目）
+  - 「nella propria area di Ricerca e Sviluppo」（https://www.diatex.eu/・1回目）
+  - 「prodotti destinati alla lavorazione di nuovi materiali e applicazioni」（https://www.diatex.eu/・1回目）
+  - 「We develop, manufacture, and sell various products such as adhesive tapes, agricultural materials, etc. to meet our customers’ demand.」（https://www.diatex.co.jp/en/・3回目）
+  - 「Corporate Profile - DIATEX CO., LTD.」（https://www.diatex.co.jp/en/corporate-profile/・3回目）
+  - 「Representative Director, President Hironori Seki」（https://www.diatex.co.jp/en/corporate-profile/・3回目）
+- 製造業の実績：
+  - 「Poligono Industrial Supoi-8 M5-B1」（https://www.diatex.eu/・1回目）
+  - 「Development, manufacturing and sales of adhesive tapes, industrial materials,」（https://www.diatex.co.jp/en/corporate-profile/・3回目）
+  - 「Aeronautics and aerospace」（https://www.diatex.com/en/・3回目）
+  - 「Aeronautics and aerospace」（https://www.diatex.com/en/quality/・3回目）
+  - 「A commitment to excellence at the heart of our industrial DNA」（https://www.diatex.com/en/quality/・3回目）
+  - 「For more than 40 years, Diatex has been designing and manufacturing technical fabrics and composite solutions for the most demanding industries. The reason manufacturers place their trust in us is, above all, because the products that leave our factories bear the mark of an uncompromising commitment.」（https://www.diatex.com/en/quality/・3回目）
+  - 「. Our approach forms part of a comprehensive strategy of continuous improvement, which lies at the heart of our industrial culture and demonstrates our ongoing commitment to minimising the negative environmental impact of our operations.」（https://www.diatex.com/en/quality/・3回目）
+  - 「Manufacturer of technical textiles and composite process materials catering to aeronautics and space, wind energy, marine, aeraulics and air treatment, protection and defense, protection and defense, event business, luxury, sports and leisure, and pultrusion.」（https://pitchbook.com/profiles/company/543767-86・3回目）
+  - 「CMP Composites manufactures technical composites for the aerospace, space, and defense industries. The company provides composite solutions from design to series production. CMP Composites serves sectors that require precision in technical applications, such as aerospace and defense. It was founded in 2016 and is based in Eysines, France.」（https://www.cbinsights.com/company/diatex/financials・3回目）
+- 日本の担い手：
+  - 「Tokyo 101-0035, Japan」（https://www.diatex.co.jp/en/corporate-profile/・3回目）
+  - 「About 5-minutes walk from Exit 1 of Kanda Station on the Tokyo Metro Ginza Line」（https://www.diatex.co.jp/en/corporate-profile/・3回目）
+  - 「About 5-minutes walk from Exit 5 of Kodenmacho Station on the Tokyo Metro Hibiya Line」（https://www.diatex.co.jp/en/corporate-profile/・3回目）
+  - 「Osaka City, Osaka 541-0042, Japan」（https://www.diatex.co.jp/en/corporate-profile/・3回目）
+  - 「Toyama 938-0013, Japan」（https://www.diatex.co.jp/en/corporate-profile/・3回目）
+- 規模・親会社：
+  - 「Tissus d’arrachage/Peel ply」（https://www.diatex.com/・3回目）
+  - 「At DIATEX, our commitment is based on a dual materiality approach encompassing both financial and non-financial aspects which guides every decision we make. This integrated vision has been part of our DNA since the Group was founded, driven by a management team firmly convinced that a successful company is, above all, a responsible one.」（https://www.diatex.com/en/・3回目）
+  - 「The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.」（https://www.diatex.com/en/・3回目）
+  - 「The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.」（https://www.diatex.com/en/・3回目）
+  - 「. Our approach forms part of a comprehensive strategy of continuous improvement, which lies at the heart of our industrial culture and demonstrates our ongoing commitment to minimising the negative environmental impact of our operations.」（https://www.diatex.com/en/quality/・3回目）
+  - 「The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.」（https://www.diatex.com/en/quality/・3回目）
+  - 「The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.」（https://www.diatex.com/en/quality/・3回目）
+  - 「Diatex (Other Textiles) has 100 total employees.」（https://pitchbook.com/profiles/company/543767-86・3回目）
+  - 「What is Diatex (Other Textiles)’s current revenue?」（https://pitchbook.com/profiles/company/543767-86・3回目）
+  - 「The current revenue for Diatex (Other Textiles) is」（https://pitchbook.com/profiles/company/543767-86・3回目）
+  - 「Diatex Stock Price, Funding, Valuation, Revenue & Financial Statements」（https://www.cbinsights.com/company/diatex/financials・3回目）
+  - 「Funding, Valuation & Revenue」（https://www.cbinsights.com/company/diatex/financials・3回目）
+- 連絡先：
+  - 「Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.」（https://pitchbook.com/profiles/company/543767-86・3回目）
+- 検索結果の抜粋：
+  - 「ダイヤテックス - Wikipedia — ダイヤテックス ... ダイヤテックス株式会社 （だいやてっくす、 DIATEX Co., Ltd.）は、 東京都 千代田区 神田紺屋町 7番地に本社を置く、フラットヤーン（化学繊維）をコア技術とする関連製品を開発・製造・販売するメーカー。 三菱ケミカル の完全子会社。」（https://ja.wikipedia.org/wiki/ダイヤテックス・3回目）
+  - 「DIATEX CO., LTD. — Apr 3, 2023 · DIATEX CO., LTD. is a manufacturer that develops, manufactures, and sells various products such as adhesive tapes, agricultural materials, and SRP, based on the production of flat yarns (threads) from synthetic resins.」（https://www.diatex.co.jp/en/・3回目）
+  - 「Corporate Profile - DIATEX CO., LTD. — Apr 1, 2025 · DIATEX CO., LTD. is a manufacturer that develops, manufactures, and sells various functional products such as adhesive tapes, agricultural materials, and SRP, based on the production of flat yarns (threads) from synthetic resins.」（https://www.diatex.co.jp/en/corporate-profile/・3回目）
+  - 「会社概要｜株式会社ダイテックスダイヤテックス - WikipediaDiatex, technical textiles and composite solutionsレクサス新型「TZ」今年12月に日本導入か？『3列シートを備えたラグジ...Diatex, textiles techniques et solutions pour composites — CADのプロフェッショナル集団「株式会社ダイテックス」の会社概要です。 ダイヤテックス ... ダイヤテックス株式会社 （だいやてっくす、 DIATEX Co., Ltd.）は、 東京都 千代田区 神田紺屋町 7番地に本社を置く、フラットヤーン（化学繊維）をコア技術とする関連製品を開発・製造・販売するメーカー。 三菱ケミカル の完全子会社。 From design to manufacture, Diatex supports its」（http://www.daitex.co.jp/company/・3回目）
+  - 「Diatex, technical textiles and composite solutions — From design to manufacture, Diatex supports its customers by offering them a wide range of technical fabrics and solutions for composite processes.」（https://www.diatex.com/en/・3回目）
+  - 「Products - DIATEX CO., LTD. — DIATEX CO., LTD. is a manufacturer that develops, manufactures, and sells various functional products such as adhesive tapes, agricultural materials, and SRP, based on the production of flat yarns (threads) from synthetic resins.」（https://www.diatex.co.jp/en/product/・3回目）
+  - 「Diatex, textiles techniques et solutions pour composites — De la conception à la fabrication, Diatex accompagne ses clients en leur proposant une large gamme de tissus techniques et de solutions pour les procédés composites.」（https://www.diatex.com/・3回目）
+  - 「Quality, Safety and Environment (QSE) Commitment | Diatex. — We put our customers first by ensuring a high level of service based on three key commitments: on-time delivery, product excellence, and technical expertise. Our goal is to build lasting relationships based on trust and performance.」（https://www.diatex.com/en/quality/・3回目）
+  - 「Azienda produttrice di dischi diamantati per la ... - Diatex — With distribution in more than 40 countries around the world, 3 branches, 10 technicians and membership of the SITI b&t Group, Diatex supports all its customers with an efficient after-sales service that is always close to the needs of its customers.」（https://www.diatex.eu/en/・3回目）
+  - 「Diatex — Company Profile | The Company Check — Diatex, established in 1986, excels in producing manufactured goods, textiles, technical textiles, and materials processing. Develops innovative technologies for technical textiles and materials processing.」（https://www.thecompanycheck.com/company/b/diatex/4d260a933c584e4c9・3回目）
+  - 「Diatex (Other Textiles) 2026 Company Profile: Valuation ... — Information on valuation, funding, acquisitions, investors, and executives for Diatex (Other Textiles). Use the PitchBook Platform to explore the full profile.」（https://pitchbook.com/profiles/company/543767-86・3回目）
+  - 「Diatex - Crunchbase Company Profile & Funding — Frequently Asked Questions Where is Diatex's headquarters? Diatex is located in Villaverla, Veneto, Italy. Who are Diatex's competitors? Alternatives and possible competitors to Diatex may include RHODIUS Schleifwerkzeuge, Hartek, and Fredimar.」（https://www.crunchbase.com/organization/diatex-da59・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）
+
 ## DIMECC Oy
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
 - 採用・広告の製品：
@@ -47387,6 +48562,48 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）
 
+## ECOTECHNILIN
+- 公式URL：https://www.eco-technilin.com/（search:ddgs:google:ECOTECHNILIN）
+- 採用・広告の製品：
+  - 「at every stage of your project」（https://www.eco-technilin.com/en・1回目）
+  - 「Our technical and commercial teams adapt to your specific requirements : specifications, product development, production monitoring, to deliver the most effective and sustainable composite solution for your project.」（https://www.eco-technilin.com/en・1回目）
+  - 「Quality and traceability of each product」（https://www.eco-technilin.com/en・1回目）
+  - 「R&D and continuous innovation at the service of your projects」（https://www.eco-technilin.com/en・1回目）
+  - 「tons produced per year」（https://www.eco-technilin.com/en・1回目）
+  - 「Let's talk about your project」（https://www.eco-technilin.com/en・1回目）
+  - 「Our technical and commercial teams are available to answer your questions and support you through your composite projects.」（https://www.eco-technilin.com/en・1回目）
+  - 「Ecotechnilin Sp. z o.o. Company Profile - Poland | Financials & Key Executives | EMIS」（https://www.emis.com/php/company-profile/PL/Ecotechnilin_Sp_z_oo_en_6930329.html・3回目）
+  - 「Textile Product Mills」（https://www.emis.com/php/company-profile/PL/Ecotechnilin_Sp_z_oo_en_6930329.html・3回目）
+  - 「All Other Miscellaneous Textile Product Mills」（https://www.emis.com/php/company-profile/PL/Ecotechnilin_Sp_z_oo_en_6930329.html・3回目）
+  - 「Glass and Glass Product Manufacturing」（https://www.emis.com/php/company-profile/PL/Ecotechnilin_Sp_z_oo_en_6930329.html・3回目）
+  - 「April 26, 2017」（https://www.emis.com/php/company-profile/PL/Ecotechnilin_Sp_z_oo_en_6930329.html・3回目）
+- 製造業の実績：
+  - 「Glass and Glass Product Manufacturing」（https://www.emis.com/php/company-profile/PL/Ecotechnilin_Sp_z_oo_en_6930329.html・3回目）
+  - 「Motor Vehicle Parts Manufacturing」（https://www.emis.com/php/company-profile/PL/Ecotechnilin_Sp_z_oo_en_6930329.html・3回目）
+  - 「Sage Automotive Interiors Poland Sp. z o.o.」（https://www.emis.com/php/company-profile/PL/Ecotechnilin_Sp_z_oo_en_6930329.html・3回目）
+- 規模・親会社：
+  - 「EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.」（https://www.emis.com/php/company-profile/PL/Ecotechnilin_Sp_z_oo_en_6930329.html・3回目）
+  - 「Total Operating Revenue」（https://www.emis.com/php/company-profile/PL/Ecotechnilin_Sp_z_oo_en_6930329.html・3回目）
+- 検索結果の抜粋：
+  - 「Eco-Technilin: natural and recycled fiber composites — Founded in Normandy, Ecotechnilin designs and manufactures composite materials based on natural and recycled fibres for the most demanding industries. We control the entire value chain based on three fundamental commitments:」（https://www.eco-technilin.com/en/・3回目）
+  - 「Advanced Natural Fiber Composites | Eco-Technilin — Our wholesale distributors supply EcoTechnilin reinforcements along with all the components needed for composite manufacturing. Custom fiber products, reproducible performance, and technical support ensure seamless integration into your industrial production.」（https://www.eco-technilin.com/en/page/composites・3回目）
+  - 「EcoTechnilin - LinkedIn — For 20 years, EcoTechnilin has been working with passion on these biosourced fibres. Thanks to its R&D department, the company offers real expertise in the technical use of these fibres.」（https://www.linkedin.com/company/ecotechnilin・3回目）
+  - 「EcoTechnilin Expands Production Amid Rising Demand for ... — Demand for thermoplastic composites reinforced with natural and glass fibers is growing steadily in Europe, the company states, underscoring the strategic importance of this investment.」（https://www.composights.com/composites-industry-news/EcoTechnilin-Expands-Production-Amid-Rising-Demand-for-Natural-Fiber-Biocomposites・3回目）
+  - 「Ecotechnilin Sp. z o.o. Company Profile - Poland | Financials ... — Oct 15, 2026 · Ecotechnilin Sp. z o.o. is an enterprise in Poland, with the main office in Tychy. The enterprise currently operates in the All Other Miscellaneous Textile Product Mills sector. The company was established on April 26, 2017. It currently has a total number of 19 (2020) employees.」（https://www.emis.com/php/company-profile/PL/Ecotechnilin_Sp_z_oo_en_6930329.html・3回目）
+  - 「EcoTechnilin Information - RocketReachOur history - Eco-TechnilinEcotechnilin - Crunchbase Company Profile & FundingEcoTechnilin Overview & Revenue | ContactOutEcotechnilin company profile: firmographics, business model ...Eco-Technilin - Products, Competitors, Financials, Employees ... — EcoTechnilin is a Textile Manufacturing, Building Materials, and Manufacturing company located in Normandie, F」（https://rocketreach.co/ecotechnilin-profile_b5ea1f0ff42e78ae・3回目）
+  - 「Ecotechnilin - Crunchbase Company Profile & FundingEcoTechnilin Overview & Revenue | ContactOutEcotechnilin company profile: firmographics, business model ...Eco-Technilin - Products, Competitors, Financials, Employees ... — Ecotechnilin is a manufacturing company that provides natural fiber solutions, composites, and non-woven materials. The products are manufactured using natural fibers such as 」（https://www.crunchbase.com/organization/ecotechnilin・3回目）
+  - 「EcoTechnilin Overview & Revenue | ContactOutEcotechnilin company profile: firmographics, business model ...Eco-Technilin - Products, Competitors, Financials, Employees ... — EcoTechnilin is a Textile Manufacturing company founded in 2005, headquartered in Valliquerville, France. See $4.6M revenue and verified contacts. Ecotechnilin (ECO-TECHNILIN SAS) is a French manufacturer of natural and recycl」（https://contactout.com/company/EcoTechnilin-47001・3回目）
+  - 「Ecotechnilin company profile: firmographics, business model ... — Ecotechnilin (ECO-TECHNILIN SAS) is a French manufacturer of natural and recycled fiber composite semi-finished materials, headquartered in Valliquerville, Normandy, and owned since 2017 by the agricultural cooperative NatUp Group.」（https://akta.pro/company-profiles/000hnj5/ecotechnilin・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+
 ## EDM Network Inc
 - 公式URL：https://www.edmnetwork.com/（given）
 - 採用・広告の製品：
@@ -47550,6 +48767,76 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）
+
+## ELEMENT MATERIALS TECHNOLOGY GROUP LIMITED
+- 公式URL：https://www.element.com（given）
+- 採用・広告の製品：
+  - 「Lab Accreditations & Approvals」（https://www.element.com/・1回目）
+  - 「Aerospace Products & Systems Testing」（https://www.element.com/・1回目）
+  - 「Element As A Nadcap Approved Supplier」（https://www.element.com/・1回目）
+  - 「Aerospace Product Qualification Testing Services」（https://www.element.com/・1回目）
+  - 「Product Certification & Approvals」（https://www.element.com/・1回目）
+  - 「Printed Circuit Board PCB Testing Services」（https://www.element.com/・1回目）
+  - 「General Product Safety Directive Testing」（https://www.element.com/・1回目）
+  - 「Wireless Protocol Testing」（https://www.element.com/・1回目）
+  - 「Electronics Product Certification and Approvals」（https://www.element.com/・1回目）
+  - 「IECEE CB Scheme and Approvals」（https://www.element.com/・1回目）
+  - 「Building Products Testing」（https://www.element.com/・1回目）
+  - 「Building Product Testing Services」（https://www.element.com/・1回目）
+- 製造業の実績：
+  - 「Transportation (Automotive, Marine, Rail)」（https://www.element.com/・1回目）
+  - 「Aerospace Testing Services」（https://www.element.com/・1回目）
+  - 「Aerospace Products & Systems Testing」（https://www.element.com/・1回目）
+  - 「Aerospace Materials Testing」（https://www.element.com/・1回目）
+  - 「Aerospace Mechanical Testing」（https://www.element.com/・1回目）
+  - 「Aerospace Non-Destructive Testing」（https://www.element.com/・1回目）
+  - 「Aerospace EMC Testing」（https://www.element.com/・1回目）
+  - 「Aerospace Fire Testing」（https://www.element.com/・1回目）
+  - 「Aerospace Product Qualification Testing Services」（https://www.element.com/・1回目）
+  - 「Aerospace Materials Testing Services」（https://www.element.com/・1回目）
+  - 「Medium Combustion Plant Directive MCPD」（https://www.element.com/・1回目）
+  - 「Foot, Ankle, and Shoulder Replacement Implant Testing」（https://www.element.com/・1回目）
+- 再販・ホワイトラベル：
+  - 「You gain clear understanding of all requirements from the outset through our comprehensive guidance on Japanese Radio Law. We provide detailed consultations, educational resources, and regulatory insights, helping you navigate complexities with confidence while minimizing compliance risks and protecting your brand from non-compliance penalties.」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+- 日本の担い手：
+  - 「MIC Certification for Japan – Japan Radio Law | Element」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+  - 「MIC Certification for Japan Radio Law」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+  - 「What is MIC Certification for Japan Radio Law at Element?」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+  - 「MIC Certification, issued by Japan's Ministry of Internal Affairs and Communications, is mandatory for radio and telecommunication products entering the Japanese market. Known as the "GITEKI" or TELEC mark, this certification verifies compliance with Japanese Radio Law regulations. At Element, we provide comprehensive」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+  - 「as one of the few Registered Certification Bodies outside Japan authorized to certify radio equipment for this specialized market.」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+  - 「Japanese Radio Ordinance Law」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+  - 「Japanese technical specifications for radio equipment」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+  - 「What Can Element Offer You For MIC Certification for Japan Radio Law?」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+  - 「Element's MIC certification testing program delivers comprehensive evaluation of radio equipment functionality, performance, and compliance with Japanese regulations. We provide formal radio compliance testing and reporting,」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+  - 「Comprehensive advisory services on Japanese Radio Law」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+  - 「Our Japan MIC Certification Services」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+  - 「Japanese radio law formal radio compliance testing and reporting」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+- 規模・親会社：
+  - 「Road Load Data Acquisition」（https://www.element.com/・1回目）
+  - 「Road Load Data Acquisition」（https://www.element.com/about-element/news/2026/11/19/element-sheffield-creep-testing-expansion・1回目）
+  - 「Road Load Data Acquisition」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+  - 「We eliminate geographical barriers by offering RCB services outside Japan while guiding you through appointing reliable local representatives. You gain the benefits of local compliance without establishing your own presence, simplifying your market entry strategy.」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+  - 「With our expertise, secure MIC certification efficiently, unlocking new opportunities for growth and revenue in the Japanese market.」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+  - 「Road Load Data Acquisition」（https://www.element.com/digital-engineering/digital-technology-solutions・1回目）
+  - 「Road Load Data Acquisition」（https://www.element.com/digital-engineering/digital-twin-solutions・1回目）
+  - 「Road Load Data Acquisition」（https://www.element.com/materials-testing-services/additive-manufacturing-testing・1回目）
+  - 「to carry out the additive manufacturing of metals.」（https://www.element.com/materials-testing-services/additive-manufacturing-testing・1回目）
+  - 「The techniques used to carry out the additive manufacture of metals are slightly different from those used to print plastics. The two main techniques are direct metal laser sintering and selective laser melting.」（https://www.element.com/materials-testing-services/additive-manufacturing-testing・1回目）
+  - 「Road Load Data Acquisition」（https://www.element.com/resources/case-studies・1回目）
+  - 「EIA Scoping for Warringtonfire Construction Project」（https://www.element.com/resources/case-studies・1回目）
+- 連絡先：
+  - 「Don't see what you're looking for? Contact us!」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+  - 「These are our most prevalent requests. Don't see what you're looking for? Contact us!」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification・1回目）
+  - 「These are our most prevalent requests. Don't see what you're looking for? Contact us!」（https://www.element.com/materials-testing-services/additive-manufacturing-testing・1回目）
+- 検索結果の抜粋：
+  - 「Element Materials Technology Information - RocketReachELEMENT MATERIALS TECHNOLOGY GROUP LIMITEDElement Materials Technology Revenue: Annual, Quarterly, and ...Element Materials Technology Stock Price, Funding, Valuation ... — Element Materials Technology is a Manufacturing, Industrial Machinery & Equipment, and Customer Service company located in UK with $2.4 billion in revenue and 5,790 employee」（https://rocketreach.co/element-materials-technology-profile_b5e2c5e2f42e6c27・3回目）
+  - 「ELEMENT MATERIALS TECHNOLOGY GROUP LIMITED — ELEMENT MATERIALS TECHNOLOGY GROUP LIMITED - Free company information from Companies House including registered office address, filing history, accounts, annual return, officers, charges,...」（https://find-and-update.company-information.service.gov.uk/company/09915743・3回目）
+- 創業年度：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部18頁・検索12回）
+- 株主：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部18頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部18頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部18頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部18頁・検索12回）
+- 料金：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部18頁・検索12回）
 
 ## ELKEM SILICONES
 - 公式URL：https://www.elkem.cn/（search:ddgs:google:株式会社ELKEM SILICONES）
@@ -48309,6 +49596,40 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
 - 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+
+## ESKIM KIMYA
+- 公式URL：https://eskim.com.tr/（search:ddgs:google:ESKIM KIMYA）
+- 採用・広告の製品：
+  - 「Eskim Kimya A.S. Company Profile - Turkiye | Contacts & Key Executives | EMIS」（https://www.emis.com/php/company-profile/TR/Eskim_Kimya_AS_en_3326272.html・3回目）
+  - 「EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.」（https://www.emis.com/php/company-profile/TR/Eskim_Kimya_AS_en_3326272.html・3回目）
+- 製造業の実績：
+  - 「Chemical Manufacturing」（https://www.emis.com/php/company-profile/TR/Eskim_Kimya_AS_en_3326272.html・3回目）
+  - 「Plastics Material and Resin Manufacturing」（https://www.emis.com/php/company-profile/TR/Eskim_Kimya_AS_en_3326272.html・3回目）
+  - 「Paint and Coating Manufacturing」（https://www.emis.com/php/company-profile/TR/Eskim_Kimya_AS_en_3326272.html・3回目）
+  - 「Eskim Kimya A.S. is based in Turkiye, with the head office in Eskisehir. It operates in the Plastics Material and Resin Manufacturing industry. Eskim Kimya A.S. was incorporated on January 02, 1990.」（https://www.emis.com/php/company-profile/TR/Eskim_Kimya_AS_en_3326272.html・3回目）
+- 規模・親会社：
+  - 「EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.」（https://www.emis.com/php/company-profile/TR/Eskim_Kimya_AS_en_3326272.html・3回目）
+- 検索結果の抜粋：
+  - 「Eskim Kimya — Oct 20, 2026 · Eskim Kimya Since 1975, with confidence... Eskim Kimya Sanayi ve Ticaret A.Ş. established in 1975 by Mr. Yılmaz Tezgoren and was founded as a collective company and began in May 2004 their commercial activities and continues with his title in the chemical İndustry. Having more than 45 years of knowledge and experience in the industry and which takes a lot of attention 」（https://eskim.com.tr/en・3回目）
+  - 「Eskim Kimya A.S. Company Profile - Turkiye - EMIS — Nov 2, 2026 · Report with contact information, company activities and ownership details for Eskim Kimya A.S. in Turkiye. Report is available for immediate purchase & download from EMIS.」（https://www.emis.com/php/company-profile/TR/Eskim_Kimya_AS_en_3326272.html・3回目）
+  - 「Eskim Kimya — Oct 20, 2026 · Eskim Kimya Sanayi ve Ticaret A.Ş. established in 1975 by Mr. Yılmaz Tezgoren and was founded as a collective company and began in May 2004 their commercial activities and continues with his title in the chemical İndustry.」（https://eskim.com.tr/en・3回目）
+  - 「Eskim Kimya — Oct 20, 2026 · Eskişehir Organize Sanayi bölgesinde bulunan, 15.000 m2si kapalı, toplam 25.000 m2lik alanda, 100 personeli ile yıllık 50.000 ton üretim kapasitesine sahip tesislerinde, muhtelif boya, vernik, inceltici, polyester, alkid ve mevcut ürünlerine ait muhtelif yardımcı malzemeler üretimi yapan ve kimya sektöründe hizmet veren bir kuruluştur.」（http://eskim.com.tr/・3回目）
+  - 「Eskim Kimya A.S. Company Profile - Turkiye | Contacts & Key ... — Nov 2, 2026 · Report with contact information, company activities and ownership details for Eskim Kimya A.S. in Turkiye. Report is available for immediate purchase & download from EMIS.」（https://www.emis.com/php/company-profile/TR/Eskim_Kimya_AS_en_3326272.html・3回目）
+  - 「Eskim Kimya - LinkedIn — Having more than 50 years of knowledge and experience in the industry and which takes a lot of attention to develop of innovative products, customer expectation, service, exceptional quality and on...」（https://www.linkedin.com/company/eskim-kimya-sanayi-ve-ticaret-a-s・3回目）
+  - 「About Us - Polimax — Eskim Kimya Sanayi ve Ticaret A.Ş. established in 1975 by Mr. Yılmaz Tezgoren and was founded as a collective company and began in May 2004 their commercial activities and continues with his title in the chemical industry.」（https://polimaxeskim.com/en/about-us・3回目）
+  - 「Eskim Kimya — Oct 20, 2026 · 1975’ten günümüze, güvenle... malzemeler üretimi yapan ve kimya sektöründe hizmet veren bir kuruluştur. 2-4 Mart 2027 tarihlerinde Paris Nord_Villepinte düzenlenecek olan JEC WORLD 2027 'de bizde varız. 25 - 28 Eylül 2025.」（https://eskim.com.tr/tr・3回目）
+  - 「Kalite - Eskim Kimya — Our organization tends towards meeting our customer needs in accordance with developed technology in the market and evaluates our suppliers as a part of the system. We act in awareness of our responsibility to the environment, occupational health safety, and society.」（https://eskim.com.tr/en/quality・3回目）
+  - 「Eskim Kimya - LinkedIn — Having more than 50 years of knowledge and experience in the industry and which takes a lot of attention to develop of innovative products, customer expectation, service, exceptional quality and...」（https://www.linkedin.com/company/eskim-kimya-sanayi-ve-ticaret-a-s・3回目）
+  - 「Ürünler - Eskim Kimya — Latest Technology RELIABLE PRODUCTS TECHNOLOGICAL - MODERN - CUSTOMER FOCUSED © Eskim Kimya Sanayi ve Ticaret A.Ş. KVKK Cookie Policy Information Society Services」（https://eskim.com.tr/en/products・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）
 
 ## ETECH
 - 公式URL：https://www.etechgs.com/（search:ddgs:google:ETECH）
@@ -55403,6 +56724,79 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 
+## FK GROUP
+- 公式URL：https://fk-group.net/（search:ddgs:google:FK GROUP）
+- 創業年度：Founded：2007（https://prospeo.io/c/fk-group-revenue・3回目）
+- 株主：No funding（https://prospeo.io/c/fk-group-revenue・3回目）
+- 売上高：$86,000（https://prospeo.io/c/fk-group-revenue・3回目）
+- 所在地：Dubai, United Arab Emirates（https://prospeo.io/c/fk-group-revenue・3回目）
+- 採用・広告の製品：
+  - 「With a team of seasoned professionals and deep industry expertise, we specialize in the acquisition, leasing, and financing of private jets, commercial aircraft, and helicopters, ensuring every aviation transaction is efficient, secure, and aligned with our clients’ strategic goals.」（https://fk-group.net/・1回目）
+  - 「In real estate, we bring the same integrity and bespoke approach – offering exclusive access to premium,」（https://fk-group.net/・1回目）
+  - 「private and commercial properties across prime international markets. Whether it’s a luxury residence or」（https://fk-group.net/・1回目）
+  - 「FK Group brings close to 20 years of proven experience in delivering confidential, world-class solutions across private aviation, luxury hospitality and bespoke real estate.」（https://fk-group.net/・1回目）
+  - 「FK Group brings decades of expertise in business aviation, offering tailored solutions in aircraft sales, acquisitions, and trades. Our team of aviation specialists ensures a seamless, secure, and efficient process tailored to your aviation needs.」（https://fk-group.net/・1回目）
+  - 「FK Cars offers expert consultancy and advisory services for the purchase and sale of classic and sports cars. From Ferrari and Lamborghini to Aston Martin and Porsche, we help you find the perfect new or pre-owned vehicle with personalized support and industry insight.」（https://fk-group.net/・1回目）
+  - 「Discover a curated selection of rare and prestigious wines from France and Italy, stored in optimal conditions. At the heart of this collection lies Belvedere 1, a showcase of exclusivity and refinement. FK Group’s wine cellar offers exclusive vintages and iconic labels for true connoisseurs seeking exceptional taste and legacy value.」（https://fk-group.net/・1回目）
+  - 「Our helicopter division offers tailored solutions for helicopter sales, sourcing, remarketing, and fleet management. FK Group’s experts help clients select the right equipment, structure efficient transactions, and provide ongoing asset and parts support.」（https://fk-group.net/・1回目）
+  - 「Discover our luxury properties in Tuscany, including One Belvedere Tuscany, Locanda Le Piazze, QB Cucina, Belvedere 1 Winery, and Tavola di Guido, each offering luxury hospitality, fine dining, wellness experiences, and authentic Tuscan lifestyle, retreats, and wine tours.」（https://fk-group.net/・1回目）
+  - 「FK Group offers expert consultancy and advisory services for the purchase and sale of premium properties. From luxury residences and private estates to commercial assets and investments, we help you find the perfect new or pre-owned property with personalized support and market insight.」（https://fk-group.net/・1回目）
+  - 「At FK Group, we cultivate long-standing partnerships with a global network of industry leaders, influencers, and elite service providers across aviation, luxury hospitality, and luxury real estate.」（https://fk-group.net/・1回目）
+  - 「VICE-PRESIDENT ADMINISTRATION」（https://fk-group.net/・1回目）
+- 製造業の実績：
+  - 「Trusted by global clients, we ensure every transaction is seamless, strategic, and discreet – upholding our values of excellence, integrity, and legacy.」（https://fk-group.net/・1回目）
+  - 「Automotive and Transport」（https://fkgroup.com/・3回目）
+  - 「Aerospace, Aeronautics and Naval」（https://fkgroup.com/・3回目）
+  - 「Read the case study on the collaboration between Fkgroup and Tappezzeria Di Nunzio for [...]」（https://fkgroup.com/・3回目）
+  - 「Automation and the shortage of skilled operators: the cutting room’s new challenge」（https://fkgroup.com/・3回目）
+  - 「Finding experienced cutting room operators is getting harder. The deepest know-how on cutting technical [...]」（https://fkgroup.com/・3回目）
+  - 「automotive and technical fabrics」（https://fkgroup.com/cutting-systems/・3回目）
+  - 「For the automotive sector and for the cutting of technical fabrics, FKgroup is now the absolute leader, offering solutions with unparalleled performance and energy savings. The best cutting systems, always.」（https://fkgroup.com/cutting-systems/・3回目）
+  - 「FKgroup’s cutting systems are equipped with an automotive-derived two-filter, three-stage filtration system that allows operators to work in a healthy environment, even without the use of personal protection masks. The filters have an efficiency of 99.8%, as certified by ISO 5011.」（https://fkgroup.com/cutting-systems/・3回目）
+  - 「Aeronautical and Aerospace」（https://fkgroup.com/fk-group/・3回目）
+  - 「FKgroup is an up-to-date industrial company, constantly oriented to new technologies and able to provide the entire productive cycle for Companies in Apparel, Technical Fabrics and Composites.」（https://fkgroup.com/fk-group/・3回目）
+  - 「Read the case study on the collaboration between Fkgroup and Tappezzeria Di Nunzio for the [...]」（https://fkgroup.com/success-story/・3回目）
+- 日本の担い手：
+  - 「SALES DIRECTOR : HONG KONG, MACAU, JAPAN」（https://fk-group.net/・1回目）
+  - 「FANUC is a multinational Japanese mechatronics company which integrates mechanics electronics and information technology.」（https://fkgroup.com/cutting-systems/・3回目）
+- 規模・親会社：
+  - 「With a team of seasoned professionals and deep industry expertise, we specialize in the acquisition, leasing, and financing of private jets, commercial aircraft, and helicopters, ensuring every aviation transaction is efficient, secure, and aligned with our clients’ strategic goals.」（https://fk-group.net/・1回目）
+  - 「FK Group brings decades of expertise in business aviation, offering tailored solutions in aircraft sales, acquisitions, and trades. Our team of aviation specialists ensures a seamless, secure, and efficient process tailored to your aviation needs.」（https://fk-group.net/・1回目）
+  - 「Employees and collaborators」（https://fkgroup.com/・3回目）
+  - 「Learn how the acquisition of an FKgroup automatic cutting machine has helped Cargera establish itself [...]」（https://fkgroup.com/success-story/・3回目）
+  - 「FK Group Revenue, Funding & Valuation」（https://prospeo.io/c/fk-group-revenue・3回目）
+  - 「View Financials And Employees At FK Group」（https://prospeo.io/c/fk-group-revenue・3回目）
+  - 「industry and current estimated revenues」（https://prospeo.io/c/fk-group-revenue・3回目）
+  - 「Our business versatility coupled with our recognized expertise along with our excellent service has allowed us to create a strong personal business relationship with our customers since the year 2000. Our ability to recognize our customers’ needs is part of our successful formula. We are fully committed to providing our customers with unmatched service and support.」（https://prospeo.io/c/fk-group-revenue・3回目）
+  - 「Employees by Management Level」（https://prospeo.io/c/fk-group-revenue・3回目）
+  - 「Employees by Department」（https://prospeo.io/c/fk-group-revenue・3回目）
+  - 「What are the revenues of FK Group?」（https://prospeo.io/c/fk-group-revenue・3回目）
+  - 「FK Group generates an estimated annual revenue of」（https://prospeo.io/c/fk-group-revenue・3回目）
+- 連絡先：
+  - 「Enter your best email to stay up to date」（https://fkgroup.com/・3回目）
+  - 「of FK Group SPA so as to receive commercial or promotional communications, via email.」（https://fkgroup.com/fk-group/・3回目）
+  - 「Username or email address」（https://fkgroup.com/fk-group/・3回目）
+  - 「A link to set a new password will be sent to your email address.」（https://fkgroup.com/fk-group/・3回目）
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/fk-group-revenue・3回目）
+  - 「B2B email lists」（https://growjo.com/company/FK_Group・3回目）
+  - 「B2B Email Finder」（https://growjo.com/company/FK_Group・3回目）
+- 検索結果の抜粋：
+  - 「FKgroup | Fabric cutting and spreading systems — FK GROUP SPA FKgroup is an up-to-date industrial company, constantly oriented to new technologies and able to provide the entire productive cycle for Companies in Apparel, Technical Fabrics and Composites.」（https://fkgroup.com/・3回目）
+  - 「FK Group | Aviation, Luxury Hospitality, Cars & Real Estate — FK Group offers expert consultancy and advisory services for the purchase and sale of premium properties. From luxury residences and private estates to commercial assets and investments, we help you find the perfect new or pre-owned property with personalized support and market insight.」（https://fk-group.net/・3回目）
+  - 「Automatic fabric cutting systems | FKgroup — The extraordinary performance of the SIEMENS and FANUC electronics prompted the group to support the systems with a drastic improvement of the hardware components.」（https://fkgroup.com/cutting-systems/・3回目）
+  - 「FK Group — From Automated Vending and Vendor Managed Inventory to FK Online and custom product sourcing, our solutions are designed to simplify procurement, improve visibility, and support operations where downtime is not an option.」（https://fkgroup.co/・3回目）
+  - 「About us | FKgroup — FKgroup designs and manufactures fabric spreading and cutting machines for a wide range of applications. Discover our history, mission and values.」（https://fkgroup.com/fk-group/・3回目）
+  - 「日本と中国の信頼の豊生活の架け橋 F・K・JAPAN日本と中国の信頼の豊生活の架け橋 F・K・JAPANFK Group | LinkedIn — F・K・JAPAN株式会社は福岡発の商社として、農産物・加工食品、日用品の輸出入、農地・小売流通・観光地開発、研修生受入、中国ビジネス支援の領域で日中の架け橋たるべく顧客の可能性の利益化を通じ価値創造を目指します。 F・K・JAPAN株式会社は福岡発の商社として、農産物・加工食品、日用品の輸出入、農地・小売流通・観光地開発、研修生受入、中国ビジネス支援の領域で日中の架け橋たるべく顧客の可能性の利益化を通じ価値創造を目指します。 FK is a national, full building envelope contractor, specialising in roofing, cladding, glazing and maintenanc」（https://fkjapan.jp/company.html・3回目）
+  - 「Success stories | FKgroup customer cases — Real stories from companies that chose FKgroup: cutting and spreading solutions at work in the cutting room, with concrete production results.」（https://fkgroup.com/success-story/・3回目）
+  - 「Truth Creative Case Study: FK Group – FK Group - Customer ... — FK Group (Construction) partnered with Truth Creative to solve key challenges. "FK Group - Customer Case Study" is their real-world success story.」（https://www.casestudies.com/company/truth-creative/case-study/fk-group-customer-case-study・3回目）
+  - 「B2B Case Studies: How FK Group Uses Software & Services — Explore case studies featuring FK Group as the customer — learn how vendors and partners helped FK Group solve real business challenges.」（https://www.casestudies.com/customer/fk-group・3回目）
+  - 「FKgroup | Fabric cutting and spreading systems — Read the case study on the collaboration between Fkgroup and Tappezzeria Di Nunzio for [...]」（https://fkgroup.com/・3回目）
+  - 「FKgroup. Cargera | Case Study #textileindustry #FKgroup # ... — Jul 30, 2025 · FK Group's profile Everything You Wish Everywhere You Are Technological Solutions and Services for Industries For over 60 years, the group has been focusing on analysis, planning and...」（https://www.youtube.com/watch?v=wzTLCVOye44・3回目）
+  - 「FK Group – Revenue, Valuation & Top Competitors – 2026 — Revenue, valuation, and funding figures for FK Group are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods.」（https://compworth.com/company/fk-group・3回目）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）
+
 ## FORMIC Transportsysteme
 - 公式URL：https://formic-transportsystem.com/（given）
 - 採用・広告の製品：
@@ -61873,6 +63267,46 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像3件／外部18頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像3件／外部18頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式3頁／PDF・画像3件／外部18頁・検索12回）
+
+## Fraunhofer-Institut für Produktions- anlagen und Konstruktionstechnik IPK
+- 公式URL：https://www.ipk.fraunhofer.de（given）
+- 採用・広告の製品：
+  - 「Wir optimieren Produktion - Fraunhofer IPK」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「Fraunhofer-Institut für Produktionsanlagen und Konstruktionstechnik」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「Unternehmens- und Produktionsmanagement」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「Produktionsverfahren und -anlagen」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「Zertifikatsprogramm »PLM Professional«」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「Prozessoptimierung im Unternehmen」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「Inhouse-Training Digital Twins」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「Inhouse-Training digitale Produktpässe」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「Dr. Konrad Exner erhält Pahl-Beitz Preis 2019」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「Nachruf auf Prof. Dr. Wolfgang Adam」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「Mobilität der Zukunft – muss produziert werden」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「PlasmaPrint - 3D-Druck auf Basis eines mikrowelleninduzierten Plasmastrahls」（https://www.ipk.fraunhofer.de/・1回目）
+- 製造業の実績：
+  - 「Competitive Sustainable Manufacturing」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「Fraunhofer Direct Digital Manufacturing Conference 2020」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「FPC@ITA: Advanced Manufacturing in Brazil」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「Industrial Metaverse: Strategische Grundlagen und Lebenszykluswert für die industrielle Transformation」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「Fraunhofer IPK Project Office for Advanced Manufacturing at ITA」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「Was, wenn jedes Produkt von Beginn an ein zweites, drittes und viertes Leben fest eingeplant hätte? FUTUR zeigt, wie sich ökonomische und ökologische Ziele nicht widersprechen, sondern gegenseitig verstärken.」（https://www.ipk.fraunhofer.de/・1回目）
+  - 「Competitive Sustainable Manufacturing」（https://www.ipk.fraunhofer.de/de/zusammenarbeit/case-studies.html・1回目）
+  - 「Fraunhofer Direct Digital Manufacturing Conference 2020」（https://www.ipk.fraunhofer.de/de/zusammenarbeit/case-studies.html・1回目）
+  - 「FPC@ITA: Advanced Manufacturing in Brazil」（https://www.ipk.fraunhofer.de/de/zusammenarbeit/case-studies.html・1回目）
+  - 「Industrial Metaverse: Strategische Grundlagen und Lebenszykluswert für die industrielle Transformation」（https://www.ipk.fraunhofer.de/de/zusammenarbeit/case-studies.html・1回目）
+  - 「Fraunhofer IPK Project Office for Advanced Manufacturing at ITA」（https://www.ipk.fraunhofer.de/de/zusammenarbeit/case-studies.html・1回目）
+  - 「Case Study herunterladen [ PDF」（https://www.ipk.fraunhofer.de/de/zusammenarbeit/case-studies.html・1回目）
+- 連絡先：
+  - 「Die Inhalte unseres Inhouse-Seminars stimmen wir gemeinsam mit Ihnen auf Ihre spezifischen Ziele und Anforderungen ab. Bitte kontaktieren Sie uns dazu per E-Mail.」（https://www.ipk.fraunhofer.de/de/weiterbildungen/cosuma.html・1回目）
+- 創業年度：記載なし（3回確認済み：公式13頁／PDF・画像6件／外部16頁・検索12回）
+- 株主：記載なし（3回確認済み：公式13頁／PDF・画像6件／外部16頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式13頁／PDF・画像6件／外部16頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式13頁／PDF・画像6件／外部16頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式13頁／PDF・画像6件／外部16頁・検索12回）
+- 料金：記載なし（3回確認済み：公式13頁／PDF・画像6件／外部16頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式13頁／PDF・画像6件／外部16頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式13頁／PDF・画像6件／外部16頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式13頁／PDF・画像6件／外部16頁・検索12回）
 
 ## Fraunhofer-Institut für Werkstoff- und Strahltechnik IWS
 - 公式URL：https://www.iws.fraunhofer.de（given）
@@ -71899,6 +73333,65 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）
 
+## HIZE COMPOSITE INDUSTRIES
+- 公式URL：http://eng.hizecomposite.kr/（search:ddgs:google:HIZE COMPOSITE INDUSTRIES）
+- 採用・広告の製品：
+  - 「An enterprise developing with dreams and challenges」（http://eng.hizecomposite.kr/bbs/content.php?co_id=greeting・1回目）
+  - 「The progress of great human civilization begun with a little dream. We at」（http://eng.hizecomposite.kr/bbs/content.php?co_id=greeting・1回目）
+  - 「will build a reliable partnership as an enterprise with dreams and challenges.」（http://eng.hizecomposite.kr/bbs/content.php?co_id=greeting・1回目）
+  - 「Development of composite optimization and mass production technology / capacity」（http://eng.hizecomposite.kr/bbs/content.php?co_id=Design_analysis・1回目）
+  - 「HP-RTM Construction process」（http://eng.hizecomposite.kr/bbs/content.php?co_id=Design_analysis・1回目）
+  - 「VARTM Construction process」（http://eng.hizecomposite.kr/bbs/content.php?co_id=Design_analysis・1回目）
+  - 「http://daccaeroeng.cafe24.com/bbs/content.php?co_id=Design_analysis」（http://eng.hizecomposite.kr/bbs/board.php?bo_table=notice&wr_id=27・1回目）
+  - 「Hize Composite Industries, Ltd. Company Profile - South Korea | Financials & Key Executives | EMIS」（https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html・3回目）
+  - 「EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.」（https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html・3回目）
+  - 「HIZEAERO, The Republic of Korea - Komachine Supplier Profile and Product List」（https://www.komachine.com/en/companies/hizeaero・3回目）
+  - 「Key Products/Technologies」（https://www.komachine.com/en/companies/hizeaero・3回目）
+  - 「Hizeaero has established a one-stop service line for the entire aircraft component production process, including machining, sheet metal forming, surface treatment, assembly, and jig manufacturing. This integrated system forms the basis for securing excellent cost competitiveness and differentiated order-winning capabilities.」（https://www.komachine.com/en/companies/hizeaero・3回目）
+- 製造業の実績：
+  - 「Industrial composite material」（http://eng.hizecomposite.kr/・1回目）
+  - 「Manufacturing technology」（http://eng.hizecomposite.kr/・1回目）
+  - 「Leader in Aerospace business」（http://eng.hizecomposite.kr/・1回目）
+  - 「Introduction to the Composition of Aerospace Business」（http://eng.hizecomposite.kr/・1回目）
+  - 「Manufacturing & Technolog…」（http://eng.hizecomposite.kr/・1回目）
+  - 「Industrial composite material」（http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners・1回目）
+  - 「Manufacturing technology」（http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners・1回目）
+  - 「Manufacturing & Technology」（http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners・1回目）
+  - 「Industrial composite material」（http://eng.hizecomposite.kr/bbs/content.php?co_id=greeting・1回目）
+  - 「Manufacturing technology」（http://eng.hizecomposite.kr/bbs/content.php?co_id=greeting・1回目）
+  - 「Manufacturing & Technology」（http://eng.hizecomposite.kr/bbs/content.php?co_id=greeting・1回目）
+  - 「Industrial composite material」（http://eng.hizecomposite.kr/bbs/content.php?co_id=Design_analysis・1回目）
+- 規模・親会社：
+  - 「Hize Composite Industries, Ltd. is a company in South Korea, with a head office in Wanju County. The company operates in the Other Aircraft Parts and Auxiliary Equipment Manufacturing sector. It was incorporated on 2008. It currently has a total number of 111 (estimated) employees.」（https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html・3回目）
+  - 「EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.」（https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html・3回目）
+  - 「Total Operating Revenue」（https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html・3回目）
+  - 「listed as External audit,」（https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES・3回目）
+  - 「Revenue (2025)」（https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES・3回目）
+  - 「What is HIZE COMPOSITE INDUSTRIES’s revenue?」（https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES・3回目）
+  - 「Revenue for 2025 was 120억원 이상, 160억원 미만. Operating profit was 13억원 이상, 17억원 미만.」（https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES・3回目）
+  - 「How many employees does HIZE COMPOSITE INDUSTRIES have?」（https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES・3回目）
+  - 「It has 117 employees.」（https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES・3回目）
+  - 「Revenue and operating profit trend」（https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES・3回目）
+  - 「Revenue by sales type」（https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES・3回目）
+- 検索結果の抜粋：
+  - 「HIZE COMPOSITE INDUSTRIES, LTD. — Hize Composite Industries The First & The Best Aircraft composites Global leader in Aircraft For the future Leader in Aerospace business」（http://eng.hizecomposite.kr/・3回目）
+  - 「HIZEAERO CO., Ltd. — Hize Composite Industries (55321) 961, Gwahak-ro, Bongdong-eup, Wanju-gun, Jeollabuk-do Tel. +82-63-710-7801 Fax. +82-63-710-7809 HIZE USA 102 20815 67th Ave W, Lynnwood, WA 98036 USA」（https://hizeaero.com/eng/about/subsidiary.php・3回目）
+  - 「HIZE COMPOSITE INDUSTRIES, LTD. — DACC Aerospace 상호 : HIZE COMPOSITE INDUSTRIES address : [55321] 961, Gwahak-ro, Bongdong-eup, Wanju-gun, Jeollabuk-do, 55321, Rep. of KOREA phone : 063)710-7800 fax : +82 063)710-7809 admin : Kwang-Yeop Kim biz-num 402-81-80591 representative: Kwang-Yeop Kim Personal information manager : Kwang-Yeop Kim 통신판매업: E-MAIL : kyaero@hizecomposite.com」（http://eng.hizecomposite.kr/・3回目）
+  - 「Hize Composite Industries, Ltd. (South Korea) - EMIS — Oct 17, 2026 · Hize Composite Industries, Ltd. is a company in South Korea, with a head office in Wanju County. The company operates in the Other Aircraft Parts and Auxiliary Equipment Manufacturing sector. It was incorporated on September 29, 2026. It currently has a total number of 111 (estimated) employees. Headquarters 961 Gwahak-Ro, Bongd」（https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html・3回目）
+  - 「HIZEAERO CO., Ltd. — Jinju Plant (52845) 18, Saneop-ro 111beon-gil, Jeongchon-myeon, Jinju-si, Gyeongsangnam-do Tel. +82-55-850-8800 Fax. +82-55-756-7801 Sacheon Plant (52535) 24, Gongdan 5-ro, Sanam-myeon, Sacheon-si, Gyeongsangnam-do Tel. +82-55-850-8800 Fax. +82-55-853-8801 Busan Plant (46727) 44, Garisae 2-ro, Gangseo-gu, Busan Tel. +82-55-850-8800 Fax. +82-51-831-8702 Hize Composite Industrie」（https://hizeaero.com/eng/about/subsidiary.php・3回目）
+  - 「Hize Composite Industries, Ltd. (South Korea) - EMIS — Oct 17, 2026 · Hize Composite Industries, Ltd. is a company in South Korea, with a head office in Wanju County. The company operates in the Other Aircraft Parts and Auxiliary Equipment Manufacturing sector.」（https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html・3回目）
+  - 「HIZE COMPOSITE INDUSTRIES 2026 Company Profile ... — Oct 8, 2008 · View HIZE COMPOSITE INDUSTRIES's 2026 company profile, including representatives, employees, revenue, financial statements, corporate registry certificate, business registration number, and related companies on Cookiedeal.」（https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES・3回目）
+  - 「하이즈복합재산업주식회사 | HIZE COMPOSITE INDUSTRIES, LTD – [KOBD... — 하이즈복합재산업주식회사 (HIZE COMPOSITE INDUSTRIES, LTD) falls under the Manufacturing industry. It operates within the Aerospace Manufacturing sector, specifically focusing on Aircraft parts manufacturing business activities. It has 100–299 employees.」（https://kobdi.co.kr/bizpage/11767986/・3回目）
+- 創業年度：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）
+- 株主：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）
+- 料金：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）
+- 日本の担い手：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）
+
 ## HM Technologies
 - 公式URL：https://hmtechnologies.co/（search:ddgs:google:HM Technologies）
 - 採用・広告の製品：
@@ -72092,6 +73585,78 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 製造業の実績：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部19頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部19頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部19頁・検索12回）
+
+## HP International Sarl
+- 公式URL：http://www.hp.com/3dprint（given）
+- 採用・広告の製品：
+  - 「HP 3D Printing Solutions - MJF, Filament, and Metal | HP® Official Site」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「Large-Format Printers & Plotters」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「Video & Voice Accessories」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「https://www.hp.com/cma/ng/lib/exceptions/privacy-banner.js」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「HP 3D Print」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「Orthotics and Prosthetics」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「MJF 3D Printing」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「MJF 3D Printers comparison」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「3D Professional Services」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「Filament 3D Printing」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「Filament 3D Printer 600 HT」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「Metal 3D Printing」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+- 製造業の実績：
+  - 「Manufacturing Services」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「Transportation and Automotive」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「Accelerating access to transformative manufacturing with Multi Jet Fusion (MJF), Filament, and Metal Jet 3D printing. Built for designers, engineers, and industrial manufacturers and backed by HP’s Additive Manufacturing expertise.」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「Leading manufacturers are cutting costs, accelerating production, and unlocking new design possibilities. See how.」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「3D Printing industrial」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「View Industrial Use Cases」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「Experience high-temperature, industrial-grade filament 3D printing with the flexibility of an open materials platform─enabled by HP AM's trusted quality and expertise.」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「Discover how companies have tapped into the power of HP Metal Jet technology to drive manufacturing innovation.」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「Revolutionizing tractor manufacturing」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「Accelerating manufacturing processes」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「Discover the HP advantage in Additive Manufacturing (AM).」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「Transform your production with HP's industrial 3D printing technology.」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+- 再販・ホワイトラベル：
+  - 「HP Amplify Partner Program」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「HP Amplify Partner Program」（https://www.hp.com/us-en/partners/adobe-express-premium.html・1回目）
+  - 「Prevent digital disruptions and cut costs across any OEM, OS, and app using AI trained on device manufacturer expertise and 48M endpoints.」（https://www.hp.com/us-en/business-solutions.html・1回目）
+  - 「Industrial 3D printer companies are manufacturing firms that support OEMs in producing prototypes and final parts for various industries. Their expertise in areas such as application development, part design, printing, post-processing, and quality control makes them a competitive option for outsourcing the production of functional prototypes and high-mix, low-volume serial manufacturing.」（https://www.hp.com/us-en/printers/3d-printers/industries/industrial.html・1回目）
+  - 「HP Public Sector is a comprehensive portfolio of devices, security, management, and collaboration technologies that helps government agencies and educational institutions strengthen security, simplify IT, and prepare for AI.」（https://www.hp.com/us-en/solutions/us-public-sector.html・1回目）
+  - 「Explore solutions that help federal agencies strengthen mission readiness, protect sensitive data, modernize operations, and support secure AI adoption.」（https://www.hp.com/us-en/solutions/us-public-sector.html・1回目）
+  - 「Discover solutions that help state and local agencies strengthen security, streamline operations, enable AI initiatives, and deliver better citizen services.」（https://www.hp.com/us-en/solutions/us-public-sector.html・1回目）
+  - 「HP Amplify Partner Program」（https://www.hp.com/us-en/solutions/us-public-sector.html・1回目）
+- 日本の担い手：
+  - 「日本HP 公式ウェブサイト - ノートパソコン、デスクトップ、プリンター、インク、トナー | 日本HP」（https://www.hp.com/jp-ja/home.html・1回目）
+  - 「14インチで1kg未満、日本仕様」（https://www.hp.com/jp-ja/home.html・1回目）
+  - 「日本の働き方のために設計されたビジネスモバイルPC」（https://www.hp.com/jp-ja/home.html・1回目）
+  - 「2022 Japan Exports」（https://tradedata.pro/trade-database-demo/japan/export-data/company/hp-international-sarl/・3回目）
+- 規模・親会社：
+  - 「Limited warranty statement」（https://www.hp.com/us-en/printers/3d-printers.html?jumpid=va_ve6pq2awtk・1回目）
+  - 「Limited warranty statement」（https://www.hp.com/us-en/partners/adobe-express-premium.html・1回目）
+  - 「Growing Business (< 250 employees)」（https://www.hp.com/us-en/business-solutions.html・1回目）
+  - 「Enterprise (250+ employees)」（https://www.hp.com/us-en/business-solutions.html・1回目）
+  - 「Employees need to get more done with fewer interruptions and technology barriers.」（https://www.hp.com/us-en/business-solutions.html・1回目）
+  - 「WXP detects and resolves problems before they affect your employees — reducing downtime and IT workload at scale.」（https://www.hp.com/us-en/business-solutions.html・1回目）
+  - 「HP 3D Applications data courtesy for Bike & Idea: Alvaro Dal Farra, Concept & Design: Codoro Studio, and 3D Project Development: Skorpion Engineering」（https://www.hp.com/us-en/printers/3d-printers/industries/transportation.html・1回目）
+  - 「Idea: Alvaro Dal Farra, Concept and design: Codoro Studio, 3D Printing with HP MJF: Skorpion Engineering, Videos and photos: Cristopher Breda」（https://www.hp.com/us-en/printers/3d-printers/industries.html・1回目）
+  - 「"HP is known for fostering a very positive environment, allowing its employees to use their creativity when developing new business ideas. Its my honor to work for a company that values its employees while creating state of the art products.“」（https://www.hp.com/us-en/hp-information/about-hp/inclusion.html・1回目）
+  - 「“It is reassuring to know that within HP, unique perspectives are a valued part of our core structure. The inclusive environment along with the feeling of acceptance make a great impact on the wellbeing of our employees."」（https://www.hp.com/us-en/hp-information/about-hp/inclusion.html・1回目）
+  - 「“HP has a long history of culture of mutual respect. There are both facilities and systems that are easy to work with. But what I want you to know most is the caring spirit of HP employees. Various ideas and voices are valued.”」（https://www.hp.com/us-en/hp-information/about-hp/inclusion.html・1回目）
+  - 「Inclusion is part of who we are. Whether it’s designing for accessibility or fostering an environment where employees of all abilities feel valued and empowered, we are committed to reshaping how the world thinks, works, and lives. And we’re proud to be recognized for that commitment.」（https://www.hp.com/us-en/hp-information/about-hp/inclusion.html・1回目）
+- 連絡先：
+  - 「Please contact us or talk to your local HP 3D Printing representative for further information or for product configurations specific to your local country.」（https://www.hp.com/us-en/printers/3d-printers/industries/manufacturing.html・1回目）
+  - 「Please contact us or talk to your local HP 3D Printing representative for further information or for product configurations specific to your local country.」（https://www.hp.com/us-en/printers/3d-printers/industries/industrial.html・1回目）
+  - 「Please contact us or talk to your local HP 3D Printing representative for further information or for product configurations specific to your local country.」（https://www.hp.com/us-en/printers/3d-printers/industries/transportation.html・1回目）
+  - 「Please contact us or talk to your local HP 3D Printing representative for further information or for product configurations specific to your local country.」（https://www.hp.com/us-en/printers/3d-printers/industries.html・1回目）
+- 検索結果の抜粋：
+  - 「Hp International Sarl: 1,272,073 Import & Export ShipmentsHP offices worldwide | HP® Official Site日本HP 公式ウェブサイト - ノートパソコン、デスクトップ、プリンタ...Contact HP WorldwideJapan Hp International Sarl Company export History Records ...Hp International SARL | Supplier Report — Panjiva — Access verified contact details of Hp International Sarl, including direct phone numbers, emails, and LinkedIn profiles of key dec」（https://www.volza.com/company-profile/hp-international-sarl-853120/・3回目）
+  - 「Japan Hp International Sarl Company export History Records ... — The trade data provided by Trade Data Pro is sourced from various reliable databases, governmental agencies, and international trade institutions, ensuring authenticity and accuracy.」（https://tradedata.pro/trade-database-demo/japan/export-data/company/hp-international-sarl/・3回目）
+  - 「Hp International SARL | Supplier Report — Panjiva — See Hp International SARL 's products and customers Thousands of companies like you use Panjiva to research suppliers and competitors.」（https://panjiva.com/Hp-International-SARL/114330300・3回目）
+  - 「HP INTERNATIONAL SARL : Chiffre d'affaires, statuts, extrait ...HP International : Revenue, Funding, Valuation & AlternativesHP International Sàrl (CHE-218.391.037) : Turnover & managersHP - Financials - Quarterly ResultsSociété HP INTERNATIONAL SARL (812711281) à SUISSE ().HP Revenue, Funding & Valuation — Apr 1, 2015 · Les données liées aux bénéficiaires effectifs (identité des actionnaires, par」（https://www.pappers.fr/entreprise/hp-international-sarl-812711281・3回目）
+- 創業年度：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部27頁・検索12回）
+- 株主：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部27頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部27頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部27頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部27頁・検索12回）
+- 料金：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部27頁・検索12回）
 
 ## HRC
 - 公式URL：https://www.hrc.army.mil/（search:ddgs:bing:HRC）
@@ -79894,6 +81459,75 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 料金：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部34頁・検索12回）
 - 連絡先：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部34頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部34頁・検索12回）
+
+## ISOMATEX
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Procurement Intelligence」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「例えば、Anisoprint社は、複合材料を用いた3Dプリントによる最適化構造体の産業用製造技術を提供している」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「Single Report Pricing」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「Printing Restrictions」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「Excel Spreadsheet Delivered via Email」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「Five Prints Available」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「Unlimited Prints Available」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「*Please note that the prices mentioned below are starting prices for each bundle type. Kindly contact our team for further details.*」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「Complimentary One Month Subscription to Price Database (Chemicals only)」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「1 Month Subscription to Price Database (Chemicals only)」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「TENRON HPM and its downstream products over the last two decades」（https://www.isomatex.com/・3回目）
+  - 「footprint compared to existing New Materials like Carbon, S2 Glass or P-Aramid and by being recyclable, TENRON fibres enable manufacturers to meet their CO」（https://www.isomatex.com/・3回目）
+- 製造業の実績：
+  - 「TENRON HPM (TENRON) is an innovative, aerospace grade, 100% natural mineral (glass) material」（https://www.isomatex.com/・3回目）
+  - 「footprint compared to existing New Materials like Carbon, S2 Glass or P-Aramid and by being recyclable, TENRON fibres enable manufacturers to meet their CO」（https://www.isomatex.com/・3回目）
+  - 「In June 2023, Mafic SA strengthened its manufacturing capabilities in North America by merging with a key partner, expanding its production and distribution capacity for basalt fiber products.」（https://www.stratviewresearch.com/market-reports/basalt-fiber-market・3回目）
+  - 「In October 2023, Zhejiang GBF Basalt Fiber Co. launched a new lightweight basalt fiber product optimized for aerospace applications, focusing on enhanced durability while reducing overall structural weight.」（https://www.stratviewresearch.com/market-reports/basalt-fiber-market・3回目）
+  - 「In August 2023, JFE RockFiber Corp. released basalt fiber composites specifically tailored for the automotive industry, providing a more sustainable alternative to traditional glass fibers​.」（https://www.stratviewresearch.com/market-reports/basalt-fiber-market・3回目）
+  - 「Construction & Infrastructure, Automotive & Transportation, Electrical & Electronics, Wind Energy, Marine and Other.」（https://www.stratviewresearch.com/market-reports/basalt-fiber-market・3回目）
+  - 「The market is segmented into Construction & Infrastructure, Automotive & Transportation, Electrical & Electronics, Wind Energy, Marine and Other.」（https://www.stratviewresearch.com/market-reports/basalt-fiber-market・3回目）
+  - 「Automotive & Transportation」（https://www.stratviewresearch.com/market-reports/basalt-fiber-market・3回目）
+  - 「The market in the Asia-Pacific region is highest accounting for the basalt fiber market due to the increased rate of urbanization, new infrastructural plans, and industrial increase in countries like China and India. Cohesively, the strong manufacturing infrastructure in the region also helps in achieving affordable costs in basalt fiber for enhancement in many sectors.」（https://www.stratviewresearch.com/market-reports/basalt-fiber-market・3回目）
+  - 「North America has been recording the highest growth rate in the market for basalt fiber due to rising popularity in sustainable construction materials and processes, methodical production practices, and automotive and aerospace industries applications. This growth is also supplemented by government programs supporting the usage of environmentally friendly practices in buildings.」（https://www.stratviewresearch.com/market-reports/basalt-fiber-market・3回目）
+  - 「Continuous Basalt Fiber is the largest segment based on form type. Thus, high tensile strength, durability, and good structural characteristics make it ideal for reinforcement, especially when used in the construction industries, the automobile industry, and the aerospace industry.」（https://www.stratviewresearch.com/market-reports/basalt-fiber-market・3回目）
+  - 「TENRON enables bold manufacturers to soar into the future」（https://www.isomatex.com/success-stories/・3回目）
+- 再販・ホワイトラベル：
+  - 「日本のOEMメーカーやシステムインテグレーターは、カーボンファイバーの高価格が正当化されないエネルギー、輸送、構造用複合材料の分野において、バサルトの活用を模索している」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+- 日本の担い手：
+  - 「日本のバサルト繊維市場規模、レポート、見通し 2035 | Expert Market Research」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「日本のバサルト繊維市場規模は、」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「サプライヤーはバサルト繊維を鉄筋と炭素繊維の中間的な存在として位置づけており、プレミアム価格を伴わずに優れた耐久性を提供することで、日本のバサルト繊維市場全体の成長を後押ししています」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「これにより、バサルトはニッチな複合材料としてではなく、インフラ更新における実用的な選択肢として位置づけられ、日本のバサルト繊維市場価値全体を加速させています」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「ICOMATEXのエネルギー効率に優れた繊維機械は、バサルト繊維の織物およびメッシュの生産を柔軟に拡大可能にし、日本の加工業者が建設およびインフラ補強用途において、一貫性を向上させながら加工コストを削減できるよう支援します」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「このアルミニウム被覆バサルト繊維は、熱安定性と熱伝導性を向上させ、従来の建設用途にとどまらず、日本の産業、エネルギー、耐火複合材料分野におけるバサルトの適用範囲を拡大しています」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「2024年4月 – UBE株式会社による低排出複合材料の発売」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「UBE株式会社は、温室効果ガス（GHG）排出量の削減と環境への影響を最小限に抑えることを目的とした、新しい複合材料製品の導入を発表した」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「インフラや産業用補強プロジェクトにおいて、持続可能性に関する指標が材料選定にますます大きな影響を与える中、UBEの低GHG複合材料は、日本の玄武岩繊維市場における需要を後押ししている」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「公共事業体や建設業者は、塩化物による腐食にさらされる沿岸・海洋資産のライフサイクル維持管理コストを削減するため、玄武岩繊維強化ポリマー（BFRP）製鉄筋の試験導入を進めており、これにより日本の玄武岩繊維市場における需要が加速している」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「日本のプレキャストおよび現場施工のワークフローに適応するため、需要は生繊維から、ロービング、織物、チョップドストランド、BFRP鉄筋などの加工製品へと移行しつつある」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「日本のバサルト繊維市場におけるこうしたパッケージングの動向により、施工性の良さや認証実績が評価される自治体プロジェクトにおいて、仕様承認の迅速化や目に見える実証試験が可能になっている」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+- 規模・親会社：
+  - 「市場のその他の主要企業には、TESPE、ISOMATEX SA、Mafic USA、Galen Ltd.、Arrow Technical Textiles Pvt. Ltd.などが挙げられる」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「Zhejiang GBF Basalt Fiber Co., Ltd, Technobasalt Invest, ALLTE CLOTH CORPORATION, Kamenny Vek, TESPE, ISOMATEX SA, Mafic USA, Galen Ltd., and Arrow Technical Textiles Pvt. Ltd. その他にも.」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「Arrow Technical Textiles Pvt. Ltd.」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「Recent Market JVs and Acquisitions:」（https://www.stratviewresearch.com/market-reports/basalt-fiber-market・3回目）
+  - 「In July 2023, ISOMATEX SA expanded its portfolio through a strategic acquisition to enhance its presence in high-performance basalt fiber applications, primarily targeting the European market​.」（https://www.stratviewresearch.com/market-reports/basalt-fiber-market・3回目）
+  - 「How many employees does Isomatex have?」（https://www.companyweb.be/en/0429395145/isomatex・3回目）
+- 連絡先：
+  - 「Excel Spreadsheet Delivered via Email」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「PDF Delivered via Email」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「PDF & Excel Delivery via Email」（https://www.expertmarketresearch.com/ja/reports/japan-basalt-fiber-market・3回目）
+  - 「For the most accurate delivery timeline, please contact us to confirm the current status of the report.」（https://www.stratviewresearch.com/market-reports/basalt-fiber-market・3回目）
+  - 「Yes. Selected sections of the report can be purchased separately based on your requirements. Please contact us at」（https://www.stratviewresearch.com/market-reports/basalt-fiber-market・3回目）
+  - 「Just enter your name and email and we'll send you the free sample.Or, tell us about your requirements」（https://www.stratviewresearch.com/market-reports/basalt-fiber-market・3回目）
+- 検索結果の抜粋：
+  - 「Leading The Materials Revolution | Isomatex S.A. — Leading The Materials Revolution | Isomatex S.A. Isomatex S.A. https://www.isomatex.com」（https://www.isomatex.com/・3回目）
+  - 「ISOMATEX S.A. | LinkedIn — ISOMATEX S.A. | LinkedIn LinkedIn Belgium https://be.linkedin.com > isomatex-s-a」（https://be.linkedin.com/company/isomatex-s-a・3回目）
+  - 「Success stories | Isomatex S.A. — Success stories | Isomatex S.A. Isomatex S.A. https://www.isomatex.com > success-s...」（https://www.isomatex.com/success-stories/・3回目）
+  - 「Isomatex (SA) Gembloux (5032) - BE0429395145 — Isomatex (SA) Gembloux (5032) - BE0429395145 Companyweb https://www.companyweb.be > isomatex」（https://www.companyweb.be/en/0429395145/isomatex・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索19回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索19回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索19回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索19回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索19回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索19回）
 
 ## ISP Co., Ltd.
 - 公式URL：https://www.search.org/（search:ddgs:google:ISP）
@@ -91264,6 +92898,48 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
 
+## LANGZAUNER
+- 公式URL：https://langzauner.at/（search:ddgs:google:LANGZAUNER）
+- 採用・広告の製品：
+  - 「Automatisierung, Composite-Pressen, Holz/Metall | Langzauner」（https://langzauner.at/・1回目）
+  - 「Automatisierung Pressen」（https://langzauner.at/・1回目）
+  - 「Elektr. Spindelpressen」（https://langzauner.at/・1回目）
+  - 「PCM – Prepreg Compression Molding」（https://langzauner.at/・1回目）
+  - 「WCM – Wet Compression Molding」（https://langzauner.at/・1回目）
+  - 「Hydraulische Feuerfestpresse」（https://langzauner.at/・1回目）
+  - 「Langzauner ist der führende Experte in der Entwicklung und Produktion von Hydraulikpressen, Automatisierungslösungen, Sonderlösungen und schlüsselfertigen Konzeptlösungen in den Bereichen Automotive, Luft- und Raumfahrt und Sportindustrie sowie Metall- und Holzindustrie.」（https://langzauner.at/・1回目）
+  - 「Seit 1924 entwickelt und produziert Langzauner Präzisionsmaschinen und wird bereits in 4. Generation als Familienunternehmen geführt. Gerade weil wir ein familiengeführtes Unternehmen sind, ist uns Vereinbarkeit von Familie und Beruf ein wichtiges Anliegen und fördern ein familienfreundliches Umfeld.」（https://langzauner.at/・1回目）
+  - 「Langzauner erweitert Präzisions-Umformstation für thermoplastische Sandwichverbunde」（https://langzauner.at/・1回目）
+  - 「https://langzauner.at/wp-content/uploads/2026/11/langzauner-umformstation-thermoplastische-sandwichverbunde.webp」（https://langzauner.at/・1回目）
+  - 「https://www.langzauner.at/wp-content/uploads/2024/04/langzauner-logo-100-years-400x67.png」（https://langzauner.at/・1回目）
+  - 「https://langzauner.at/wp-content/uploads/2026/11/alc-verleihung-in-wien.webp」（https://langzauner.at/・1回目）
+- 製造業の実績：
+  - 「Langzauner ist der führende Experte in der Entwicklung und Produktion von Hydraulikpressen, Automatisierungslösungen, Sonderlösungen und schlüsselfertigen Konzeptlösungen in den Bereichen Automotive, Luft- und Raumfahrt und Sportindustrie sowie Metall- und Holzindustrie.」（https://langzauner.at/・1回目）
+- 日本の担い手：
+  - 「Langzauner 産業サービス | Machineryline 日本」（https://machineryline.jp/-/industrial-services/Langzauner--c3724tm12687・3回目）
+- 規模・親会社：
+  - 「Karriere bei Langzauner」（https://langzauner.at/・1回目）
+- 検索結果の抜粋：
+  - 「Langzauner – Automation, Composite Presses, Metal Working — Nov 12, 2026 · Langzauner is the leading expert in the development and production of hydraulic presses, automation solutions, special solutions and turnkey concept solutions in the automotive, aerospace and sports industries as well as the metal and wood industries.」（https://langzauner.at/en/・3回目）
+  - 「Langzaunerのすべてのカタログと技術パンフレット — Langzaunerのカタログと技術パンフレット内を検索する」（https://pdf.directindustry.com/ja/pdf/langzauner-21879.html・3回目）
+  - 「Langzauner 産業サービス | Machineryline 日本 — Langzauner 産業サービス Machineryline 日本で販売されている高品質建設機械」（https://machineryline.jp/-/industrial-services/Langzauner--c3724tm12687・3回目）
+  - 「Products - Langzauner — Yes, Langzauner offers automation solutions including material handling, robotic technology, shuttle tables, vacuum, and special processes.」（https://langzauner.at/en/Products/・3回目）
+  - 「Production Lines - Langzauner — Production lines for composite presses, including upstream and downstream automation processes, are one of Langzauner’s specialties. As press experts, we are constantly developing our know-how in the areas of design, feasibility studies, and automation, and offer high-performance production lines for the international composite sector.」（https://langzauner.at/en/production-lines/・3回目）
+  - 「Langzauner: Production Machines - DirectIndustry — Discover all the products from Langzauner and see a list of their distributors. Contact the manufacturer directly for a quote.」（https://www.directindustry.com/prod/langzauner-21879.html・3回目）
+  - 「Company Langzauner GmbH – Composite Presses — Langzauner is an international company in the automotive, aerospace, sports and energy industries. Wood working and metal working machines.」（https://langzauner.at/en/company/・3回目）
+  - 「LANGZAUNER Available Models - MachineTools.com — LANGZAUNER Available Models LANGZAUNER LZT-100-SFB 100T Heating plates with hard anodized coating All press surfaces are machined Two stage hydraulic pump with automatic change over from low to high pressure as standard Adjustable working pressure...」（https://www.machinetools.com/en/brands/langzauner/models・3回目）
+  - 「Langzauner Ges.m.b.H. Information - RocketReachLANGZAUNER - Overview, News & Similar companies | ZoomInfo.comLangzauner - Crunchbase Company Profile & FundingLangzauner – Automation, Composite Presses, Metal WorkingDify Funding, Revenue & Investors — $41.5M Raised (2026 ...Langzauner USA, Inc. Information - RocketReachLangzauner Gmbh Company Profile — SWOT, Financials & Market ... — Langzauner Ges」（https://rocketreach.co/langzauner-gesmbh-profile_b4505725fc792eaa・3回目）
+  - 「LANGZAUNER - Overview, News & Similar companies | ZoomInfo.com — View LANGZAUNER (www.langzauner.at) location in Upper Austria, Austria , revenue, industry and description. Find related and similar companies as well as employees by title and much more.」（https://www.zoominfo.com/c/langzauner-gmbh/449913429・3回目）
+  - 「Langzauner - Crunchbase Company Profile & FundingLangzauner – Automation, Composite Presses, Metal WorkingDify Funding, Revenue & Investors — $41.5M Raised (2026 ...Langzauner USA, Inc. Information - RocketReachLangzauner Gmbh Company Profile — SWOT, Financials & Market ... — Langzauner is an Austrian company specializing in the development and production of hydraulic presses, automation solutions」（https://www.crunchbase.com/organization/langzauner・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）
+
 ## LANG Technik
 - 公式URL：https://www.lang-technik.de/（given）
 - 創業年度：Founded：1982（https://prospeo.io/c/lang-technik-revenue・3回目）
@@ -91721,6 +93397,66 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+
+## LINIFICIO
+- 公式URL：https://www.linificio.it/（search:ddgs:google:LINIFICIO）
+- 株主：No funding（https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue・3回目）
+- 売上高：$250,000（https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue・3回目）
+- 所在地：via Ghiaie, 55 Villa d'Almè, Villa d'Almè, BG 24018, IT（https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue・3回目）
+- 採用・広告の製品：
+  - 「Linen, precious as the future」（https://www.linificio.it/・1回目）
+  - 「Filiamo e nobilitiamo il lino grazie a un’esperienza secolare, a una conoscenza e una passione uniche per renderlo un prodotto di estrema qualità e bellezza.」（https://www.linificio.it/・1回目）
+  - 「Siamo innovatori per tradizione: non solo progettiamo e creiamo filati sempre nuovi e dagli impieghi più sorprendenti, ma progettiamo anche i macchinari tessili all’avanguardia per realizzarli in modo perfetto.」（https://www.linificio.it/・1回目）
+  - 「Lavorare ogni giorno con la fibra naturale più sostenibile al mondo ci fa sentire tutt’uno con essa. Condividiamo l’innato e profondo rispetto per l’ambiente, il pianeta e contribuiamo a costruire un futuro migliore per le generazioni che verranno.」（https://www.linificio.it/・1回目）
+  - 「Grazie a queste troviamo soluzioni sempre nuove e attuali per anticipare e realizzare, insieme, anche le tue idee.」（https://www.linificio.it/・1回目）
+  - 「Scopri il nostro reparto di ricerca」（https://www.linificio.it/・1回目）
+  - 「Il forte senso di responsabilità nei confronti del pianeta e delle generazioni che verranno, sono nel DNA del Linificio e Canapificio Nazionale e ciò si riflette nelle scelte e nelle azioni pratiche di ogni giorno.」（https://www.linificio.it/・1回目）
+  - 「Scopri cosa facciamo per la sostenibilità」（https://www.linificio.it/・1回目）
+  - 「Tradizione, Ricerca, Innovazione e Sostenibilità sono alla base di tutti i nostri progetti.」（https://www.linificio.it/・1回目）
+  - 「Garanzia di un prodotto tessile naturale e responsabile, interamente coltivato e trasformato in Europa Occidentale.」（https://www.linificio.it/・1回目）
+  - 「Garanzia di tracciabilità della fibra di Lino premium naturalmente sostenibile, coltivata in Europa Occidentale.」（https://www.linificio.it/・1回目）
+  - 「Scopri tutte le certificazioni」（https://www.linificio.it/・1回目）
+- 製造業の実績：
+  - 「Italian Linen Manufacturers」（https://www.linificio.it/・1回目）
+  - 「Fibre di lino e canapa per materiali compositi realizzati per soddisfare le esigenze di svariati settori, dall’automotive al navale fino agli impianti audio.」（https://www.linificio.it/about/・1回目）
+  - 「Italian Linen Manufacturers」（https://www.linificio.it/about/・1回目）
+  - 「Linificio e Canapificio Nazionale – Original Factory」（https://www.ssuchy.eu/succes-story-linificio/・3回目）
+  - 「The company is constantly striving to add innovation to the tradition. Within the walls of Villa D’Almè’s Production Plant sits an internationally recognized excellence facility : the Linen Research and Development Center. Its expertise covers both traditional and modern hemp and flax-based yarns, from the design to the production using advanced and patented textile machinery.」（https://www.ssuchy.eu/succes-story-linificio/・3回目）
+  - 「Textile Manufacturing」（https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue・3回目）
+  - 「Since the end of 2021 it has been a Benefit Company, a business enterprise that in addition to profit pursues aims of common, environmental and social benefit. It is at the forefront of promoting the use of natural fibres such as flax and hemp also in non-textile sectors such as automotive and sustainable food packaging.」（https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue・3回目）
+- 規模・親会社：
+  - 「per l’abbigliamento, l’arredamento, l’arredo casa, ma anche」（https://www.linificio.it/about/・1回目）
+  - 「Home design: tecnologie di stampa speciali e trame elaborate per filati adatti a creare tessuti d’arredo vividi e preziosi.」（https://www.linificio.it/about/・1回目）
+  - 「Arredamento: filati versatili e durevoli nel tempo per tessuti che hanno il potere di donare agli arredi moderni e classici raffinatezza ed eleganza uniche.」（https://www.linificio.it/about/・1回目）
+  - 「was the third Italian company to be listed in the Milan Stock Exchange three years later”」（https://www.ssuchy.eu/succes-story-linificio/・3回目）
+  - 「is currently owned by the」（https://www.ssuchy.eu/succes-story-linificio/・3回目）
+  - 「By being an active part of international research projects, the company wants to move forward than then current textile industry standards.」（https://www.ssuchy.eu/succes-story-linificio/・3回目）
+  - 「Linificio e Canapificio Nazionale SB | B Corp® Revenue, Funding & Valuation」（https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue・3回目）
+  - 「Linificio e Canapificio Nazionale SB | B Corp® Revenue」（https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue・3回目）
+  - 「View Financials And Employees At Linificio e Canapificio Nazionale SB | B Corp®」（https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue・3回目）
+  - 「industry and current estimated revenues」（https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue・3回目）
+  - 「Founded in 1873 and today part of the Marzotto Group, Linificio e Canapificio Nazionale is part of the chain of excellence MASTERS OF LINEN®.」（https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue・3回目）
+  - 「Employees by Management Level」（https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue・3回目）
+- 連絡先：
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue・3回目）
+- 検索結果の抜粋：
+  - 「Linificio — The history of Linificio e Canapificio Nazionale is a narrative of unparalleled knowledge and boundless love for linen and hemp, and for the beauty they bring to our lives.」（https://www.linificio.it/en/homepage/・3回目）
+  - 「【2026年最新】LINIFICIO の人気アイテム - メルカリ — LINIFICIO の人気アイテム「メルカリ」でお得に通販、誰でも安心して簡単に売り買いが楽しめるフリマサービスです。新品 ...」（https://jp.mercari.com/search?keyword=LINIFICIO　・3回目）
+  - 「【LINIFICIO/リニフィチオ】ボタンレス フレンチリネン カーディガン — LINIFICIO LINEN CD 毎シーズン大好評のSSカーデが今年も登場！ 最高級フレンチリネンを使用した清涼感あるシンプルな「ボタンレスカーディガン」 表面はざっくりした畦編みで風合いのある表情。 シンプルさの中にリネン特有の表情と清涼感のある雰囲気が良い仕上がりとなっています。 サラッ ...」（https://zozo.jp/shop/journalstandard/goods-sale/66194210/・3回目）
+  - 「Linificio e Canapificio Nazionale SB | Gruppo Marzotto - LinkedIn — 概要 Linificio e Canapificio Nazionale S.r.l. Benefit Company. Founded in 1873 and today part of the Marzotto Group, Linificio e Canapificio Nazionale is part of the chain of excellence MASTERS OF LINEN®. It is one of Europe’s oldest companies, a symbol of Italian excellence and an international benchmark for the spinning of high qu」（https://jp.linkedin.com/company/linificioecanapificionazionale・3回目）
+  - 「LINIFICIO E CANAPIFICIO NAZIONALE | 輸入毛糸・イタリー糸など欧州... — 大阪本社 〒542-0081 大阪市中央区南船場4-7-6 心斎橋中央ビル2階 TEL：06-6241-7156 東京事務所 〒102-0093 東京都千代田区平河町2-13-1 読売平河町ビル2階 TEL：03-3511-2840」（https://amaxcorp.co.jp/category/lcn/・3回目）
+  - 「SUCCESS STORY #1 : Linificio e Canapificio Nazionale ... — Dec 13, 2019 · A centuries-old italian company “ Linificio e Canapificio Nazionale, created in 1873, was the third Italian company to be listed in the Milan Stock Exchange three years later” explained Debora Botturi, Chief Innovation Officer at Linificio.“Since the very beginning, creativity, vocation for beauty, love for tradition, attent」（https://www.ssuchy.eu/succes-story-linificio/・3回目）
+  - 「Innovative Projects – Linificio — Following the information received, I consent to the processing of my personal data and request registration for the company newsletter」（https://www.linificio.it/en/innovative-projects/・3回目）
+  - 「Linificio — We spin and ennoble linen with age-old experience, unique knowledge and overriding passion to create a product of exceptional quality and beauty.」（https://www.linificio.it/en/homepage/・3回目）
+  - 「Our History – Linificio — The history of Linificio e Canapificio Nazionale is a story of Italian creativity, vocation for beauty and love for tradition and the land. A 150-year-old history of uninterrupted linen production, and therefore unique in the world.」（https://www.linificio.it/en/our-history/・3回目）
+  - 「Linificio e Canapificio Nazionale SB | B Corp® Revenue — About Linificio e Canapificio Nazionale SB | B Corp® Linificio e Canapificio Nazionale S.r.l. Benefit Company and B Corp™. Founded in 1873 and today part of the Marzotto Group, Linificio e Canapificio Nazionale is part of the chain of excellence MASTERS OF LINEN®. It is one of Europe’s oldest companies, a symbol of Italian excellence and an 」（https://prospeo.io/c/linificio-e-canapificio-nazionale-sb-b-corp-revenue・3回目）
+  - 「Linificio - Overview, News & Similar companies | ZoomInfo.com — View Linificio (www.linificio.it) location in Lombardy, Italy , revenue, industry and description. Find related and similar companies as well as employees by title and much more.」（https://www.zoominfo.com/c/linificio/431584105・3回目）
+  - 「Linificio e Canapificio Nazionale Società Benefit | B Corp ... — Linificio e Canapificio Nazionale Società Benefit | B Corp® is a Textile Manufacturing, Consumer Services General, and Consumer Services company located in Villa D'almè, Lombardia with $5.1 million in revenue and 27 employees. Find top employees, contact details and business statistics at RocketReach.」（https://rocketreach.co/linificio-e-canapificio-nazionale-societa-benefit-b-corpr-profile_b47ed9bbfc56fa79・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）
+- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）
 
 ## LITECON
 - 公式URL：https://liteconusa.com/（search:ddgs:google:LITECON）
@@ -92480,6 +94216,63 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+
+## Laempe Mössner Sinto GmbH
+- 公式URL：https://www.laempe.com（given）
+- 採用・広告の製品：
+  - 「Automatische Sichtprüfung」（https://www.laempe.com/unternehmen/・1回目）
+  - 「Produkte des führenden Komplettanbieters rund um die Kernmacherei」（https://www.laempe.com/unternehmen/・1回目）
+  - 「The details of the partnership were presented to the press by Andreas Mössner and Atsushi Nagai during a press conference held at the world’s largest foundry trade fair in Dusseldorf, Germany in June 2015.」（https://castingssa.com/laempe-mossner-forms-strategic-alliance-with-sinto/・3回目）
+  - 「The Sinto Group is represented in 12 countries worldwide and with around 3,800 employees, generated sales of more than EUR 700 million in 2013. Founded in 1934, the company is mainly engaged in the business areas of foundry equipment and surface treatment.」（https://castingssa.com/laempe-mossner-forms-strategic-alliance-with-sinto/・3回目）
+  - 「BMW deploys 3D printing line developed by Laempe Mössner Sinto GmbH for production of sand cores」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+  - 「BMW is already using the 3D printing line - which consists of six 3D printers, as well as 3D measurement and core removal solutions, to produce printed moulds for components of its new six-cylinder generation.」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+  - 「has developed a fully automated high-volume 3D printing line for the production of sand cores to the」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+  - 「The 3D printing line was developed in close collaboration with the」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+  - 「a fellow solution provider to the foundry industry.」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+  - 「A mid-double-digit million euro sum was invested in the development project of Laempe's 3D printing line, most of which was financed from a project with BMW Group.」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+  - 「How a two-year project exploring 3D printing for hard-to-source parts is ensuring aerial disaster responders are always ready.」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+  - 「BMW Group to install ATLIX xBUILD 5000 metal 3D printers at Additive Manufacturing Campus」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+- 製造業の実績：
+  - 「German family owned company Laempe & Mössner, a world leader in the field of core moulding technology and Japanese Group Sintokogio Co., Ltd (Sinto), one of the world’s largest foundry machinery manufacturing groups have announced that they have formed a strategic alliance, according to a joint statement issued at GIFA 2015.」（https://castingssa.com/laempe-mossner-forms-strategic-alliance-with-sinto/・3回目）
+  - 「ManufacturingIQ Senior Editor, began writing for TCT Magazine in 2016 and has since become one of additive manufacturing’s go-to journalists. From breaking news to in-depth analysis, Sam’s insight and expertise are highly sought after.」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+  - 「BMW Group to install ATLIX xBUILD 5000 metal 3D printers at Additive Manufacturing Campus」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+  - 「The automotive company is expected to deploy the systems to support the production of aluminium components for prototyping and series use.」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+  - 「The company is already running four ROBOZE ARGO 500 HYPERSPEED systems, but sees the ARGO 1000 HYPERMELT as a way of expanding the range of applications it can address with additive manufacturing.」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+  - 「Rapid Fusion & LEAM collaborate on Prometheus large-format additive manufacturing cell」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+  - 「From Prototyping to Production: Making industrial 3D printing practical for modern manufacturing」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+  - 「The next challenge for 3D printing? Making industrial-quality accessible to more manufacturers, workspaces and budgets, without giving up the repeatability, reliability and part quality required for real-world applications.」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+  - 「From Invention to Industrialization: The Next Era of Additive Manufacturing」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+  - 「Metal additive manufacturing has grown quickly in the large-format segment. The SFM-AT850 responds with a clear increase in capacity.」（https://www.tctmagazine.com/bmw-3d-printing-line-developed-by-laempe-sand-cores/・3回目）
+  - 「“This partnership is more than just two manufacturers joining forces – it is a response to the complex challenges facing our industry. Together, we can react more quickly to market changes and continue to offer our customers excellent solutions,” explained Andreas Mössner, Managing Director of Laempe Mössner Sinto.」（https://castingssa.com/laempe-mossner-sinto-and-luber-sign-strategic-partnership-agreement/・3回目）
+  - 「The geographical proximity of the Schopfheim and Bazenheid locations (130kms) facilitates operational cooperation, and the different market orientations ensure that there is no cannibalisation, but rather a genuine synergy of cooperation and development and a step toward a long-term, future-proof strategy in industrial mechanical engineering for both companies.」（https://castingssa.com/laempe-mossner-sinto-and-luber-sign-strategic-partnership-agreement/・3回目）
+- 日本の担い手：
+  - 「German family owned company Laempe & Mössner, a world leader in the field of core moulding technology and Japanese Group Sintokogio Co., Ltd (Sinto), one of the world’s largest foundry machinery manufacturing groups have announced that they have formed a strategic alliance, according to a joint statement issued at GIFA 2015.」（https://castingssa.com/laempe-mossner-forms-strategic-alliance-with-sinto/・3回目）
+  - 「Sinto, based in Nagoya, Japan will also acquire 40 percent of shares of Laempe & Mössner, with the Mössner family remaining as the majority shareholder with 60 percent of shares. Laempe & Mössner GmbH will, in future, be operating under the name “Laempe Mössner Sinto GmbH”.」（https://castingssa.com/laempe-mossner-forms-strategic-alliance-with-sinto/・3回目）
+- 規模・親会社：
+  - 「Wir bieten Ihnen interessante und attraktive Karrierewege in einem modernen Unternehmen」（https://www.laempe.com/unternehmen/・1回目）
+  - 「The Sinto Group is represented in 12 countries worldwide and with around 3,800 employees, generated sales of more than EUR 700 million in 2013. Founded in 1934, the company is mainly engaged in the business areas of foundry equipment and surface treatment.」（https://castingssa.com/laempe-mossner-forms-strategic-alliance-with-sinto/・3回目）
+- 連絡先：
+  - 「For further information contact Rui Dias of Endeco Omega Sinto on TEL: 011 907 1785 or email」（https://castingssa.com/laempe-mossner-sinto-and-luber-sign-strategic-partnership-agreement/・3回目）
+- 検索結果の抜粋：
+  - 「Automated visual inspection | Laempe Mössner Sinto GmbH — Automated visual inspection | Laempe Mössner Sinto GmbH Laempe Mössner Sinto GmbH https://www.laempe.com > products」（https://www.laempe.com/en/products/automated-visual-inspection/・3回目）
+  - 「商品 | Laempe Mössner Sinto GmbH — 商品 | Laempe Mössner Sinto GmbH Laempe Mössner Sinto GmbH https://www.laempe.com > 商品」（https://www.laempe.com/jp/%E5%95%86%E5%93%81/・3回目）
+  - 「企業 | Laempe Mössner Sinto GmbH — 企業 | Laempe Mössner Sinto GmbH Laempe Mössner Sinto GmbH https://www.laempe.com > 企業」（https://www.laempe.com/jp/%E4%BC%81%E6%A5%AD/・3回目）
+  - 「Company | Laempe Mössner Sinto GmbH — Company | Laempe Mössner Sinto GmbH Laempe Mössner Sinto GmbH https://www.laempe.com > company」（https://www.laempe.com/en/company/・3回目）
+  - 「Contacts worldwide | Laempe Mössner Sinto GmbH — Contacts worldwide | Laempe Mössner Sinto GmbH Laempe Mössner Sinto GmbH https://www.laempe.com > contacts-w...」（https://www.laempe.com/en/contacts-worldwide/・3回目）
+  - 「Products | Laempe Mössner Sinto GmbH — Products | Laempe Mössner Sinto GmbH Laempe Mössner Sinto GmbH https://www.laempe.com > products」（https://www.laempe.com/en/products/・3回目）
+  - 「Corporate Profile | Laempe Mössner Sinto GmbH — Corporate Profile | Laempe Mössner Sinto GmbH Laempe Mössner Sinto GmbH https://www.laempe.com > company」（https://www.laempe.com/en/company/corporate-profile/・3回目）
+  - 「Laempe Mössner Sinto GmbH - LinkedIn — Laempe Mössner Sinto GmbH - LinkedIn LinkedIn https://de.linkedin.com > company > l...」（https://de.linkedin.com/company/laempe-&-m%C3%B6ssner-gmbh・3回目）
+  - 「Portrait | Laempe Mössner Sinto GmbH — Portrait | Laempe Mössner Sinto GmbH Laempe Mössner Sinto GmbH https://www.laempe.com > portrait」（https://www.laempe.com/unternehmen/portrait/・3回目）
+  - 「Laempe Mössner Sinto wins Formnext's (R)Evolution Award ... — Laempe Mössner Sinto wins Formnext's (R)Evolution Award ... Laempe Mössner Sinto GmbH https://www.laempe.com > company」（https://www.laempe.com/en/company/news-and-press/newsdetailseite-englisch/laempe-moessner-sinto-wins-formnexts-revolution-award-2025/・3回目）
+  - 「Industrial Automation: Laempe Mössner Sinto GmbH (en) — Industrial Automation: Laempe Mössner Sinto GmbH (en) YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=tphvZaqzTh4・3回目）
+  - 「Laempe Mössner Sinto GmbH upgrades Meitzendorf site — Laempe Mössner Sinto GmbH upgrades Meitzendorf site Laempe Mössner Sinto GmbH https://www.laempe.com > company」（https://www.laempe.com/en/company/news-and-press/newsdetailseite-englisch/laempe-moessner-sinto-ruestet-standort-meitzendorf-weiter-auf/・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
 
 ## Lagrowthmachine
 - 公式URL：https://www.lagrowthmachine.com（given）
@@ -98336,6 +100129,27 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 料金：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索13回）
 - 日本の担い手：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索13回）
 
+## MADER SA
+- 公式URL：https://madersa.com.ar/（search:ddgs:google:MADERSA）
+- 採用・広告の製品：
+  - 「Búsqueda de productos」（https://madersa.com.ar/・1回目）
+  - 「Todo lo que necesitas para iniciar tu proyecto」（https://madersa.com.ar/・1回目）
+  - 「Todo la linea de productos que usas para tu trabajo diario」（https://madersa.com.ar/・1回目）
+  - 「Avenida Presidente Perón 786 | Gualeguay (Entre Ríos)」（https://madersa.com.ar/・1回目）
+- 規模・親会社：
+  - 「Braseros, parrillas y fogoneros」（https://madersa.com.ar/・1回目）
+  - 「Botón de Arrepentimiento」（https://madersa.com.ar/・1回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）
+
 ## MAGESTIC TECHNOLOGIES
 - 公式URL：https://magestictech.com/（search:ddgs:yahoo:MAGESTIC TECHNOLOGIES）
 - 株主：No funding（https://prospeo.io/c/magestic-technologies-revenue・3回目）
@@ -98781,6 +100595,50 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部37頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部37頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部37頁・検索12回）
+
+## MECCATRONICA AUTOMAZIONI
+- 公式URL：https://www.automazionispeciali.it/（search:ddgs:google:MECCATRONICA AUTOMAZIONI）
+- 採用・広告の製品：
+  - 「I NOSTRI PRODOTTI DI PUNTA」（https://www.automazionispeciali.it/・1回目）
+  - 「Innovazione, costante investimento nella formazione, capacità di lavorare in team. Ecco i principi cardine che guidano」（https://www.automazionispeciali.it/・1回目）
+  - 「L’esperienza nel settore meccatronico permette di realizzare soluzioni complete sia standard che su misura seguendo tutti i processi produttivi.」（https://www.automazionispeciali.it/・1回目）
+  - 「Realizziamo internamente tutti i processi meccatronici.」（https://www.automazionispeciali.it/・1回目）
+  - 「I severi test sono effettuati con il cliente prima della consegna.」（https://www.automazionispeciali.it/・1回目）
+  - 「Il nostro service è disponibile presso il cliente o da remoto.」（https://www.automazionispeciali.it/・1回目）
+  - 「La gamma di automazioni Meccatronica per la modellazione dei materiali compositi offre soluzioni che garantiscono flessibilità, precisione e qualità con ridotte manutenzioni adatte ad ogni settore.」（https://www.automazionispeciali.it/・1回目）
+  - 「Meccatronica progetta e realizza la parte meccanica, impiantistica e software al proprio interno per seguirne efficacemente ogni fase nel rispetto dei rigidi processi industriali.」（https://www.automazionispeciali.it/・1回目）
+  - 「ALTE TEMPERATURE PER MATERIALI CON ALTE PRESTAZIONI」（https://www.automazionispeciali.it/・1回目）
+  - 「11 Aprile 2025」（https://www.automazionispeciali.it/・1回目）
+  - 「Vieni a provare la pressa elettrica!」（https://www.automazionispeciali.it/・1回目）
+  - 「29 Aprile 2024」（https://www.automazionispeciali.it/・1回目）
+- 製造業の実績：
+  - 「Meccatronica progetta e realizza la parte meccanica, impiantistica e software al proprio interno per seguirne efficacemente ogni fase nel rispetto dei rigidi processi industriali.」（https://www.automazionispeciali.it/・1回目）
+  - 「Meccatronica Automazioni studies and creates systems for the automatic movement of windows and doors. The experience acquired thanks to 40 years research and production in the industrial robotics sector had developed by integrating perfectly mechanics, electronics and IT, with advanced technologies, which find a preferential application in the architecture.」（https://mectro.com/?lang=en・3回目）
+- 規模・親会社：
+  - 「Meccatronica Automazioni studies and creates systems for the automatic movement of windows and doors. The experience acquired thanks to 40 years research and production in the industrial robotics sector had developed by integrating perfectly mechanics, electronics and IT, with advanced technologies, which find a preferential application in the architecture.」（https://mectro.com/?lang=en・3回目）
+  - 「Cliente tipo · 5,0 mln € · 25 dipendenti」（https://www.reportaziende.it/meccatronica_automazioni_srl_tv_03904000266・3回目）
+- 連絡先：
+  - 「Your email (required)」（https://mectro.com/?lang=en・3回目）
+- 検索結果の抜粋：
+  - 「MECCATRONICA AUTOMAZIONIのすべてのカタログと技術パンフレット — MECCATRONICA AUTOMAZIONIのカタログと技術パンフレット内を検索する」（https://pdf.directindustry.com/ja/pdf/meccatronica-automazioni-245473.html・3回目）
+  - 「Home - Meccatronica Architettura — Meccatronica Automazioni studies and creates systems for the automatic movement of windows and doors. The experience acquired thanks to 40 years research and production in the industrial robotics sector had developed by integrating perfectly mechanics, electronics and IT, with advanced technologies, which find a preferential application in the ...」（https://mectro.com/?lang=en・3回目）
+  - 「Home - Meccatronica Automazioni Speciali — Meccatronica Automazioni offre soluzioni complete sia standard che su misura seguendo tutti i processi produttivi.」（https://www.automazionispeciali.it/・3回目）
+  - 「Meccatronica Automazioni Srl - LinkedIn 日本 — Meccatronica Automazioni Srl | LinkedInのフォロワー数1,515人。Where mechanics, electronics and computer science become automation | Meccatronica Automazioni è un'azienda con oltre 40 anni di esperienza nella progettazione e realizzazione di automazioni e robotica industriali, proponendo una linea di presse servo-elettriche per lo stampaggio di materiali composit」（https://jp.linkedin.com/company/meccatronica-automazioni-srl・3回目）
+  - 「Services - Meccatronica Automazioni Speciali — The optimization of production processes necessarily involves their informatization. All Meccatronica systems are already prepared for interfacing, contributing to the digitization of your company.」（https://www.automazionispeciali.it/services/?lang=en・3回目）
+  - 「Meccatronica Automazioni Srl | LinkedIn — Meccatronica Automazioni Srl | LinkedInのフォロワー数1,515人。Where mechanics, electronics and computer science become automation | Meccatronica Automazioni è un'azienda con oltre 40 anni di esperienza nella progettazione e realizzazione di automazioni e robotica industriali, proponendo una linea di presse servo-elettriche per lo stampaggio di materiali compositi e」（https://jp.linkedin.com/company/meccatronica-automazioni-srl・3回目）
+  - 「Case history - Meccatronica Automazioni Speciali — Corebon AB Aerospace: Meccatronica Partners for Corebon Induction Systems Halcon Aerospace/Defence: Precision Systems for Defence」（https://www.automazionispeciali.it/case-history/?lang=en・3回目）
+  - 「Meccatronica Automazioni - Crunchbase Company Profile & Funding — Sub-Organizations Frequently Asked Questions Where is Meccatronica Automazioni's headquarters?Meccatronica Automazioni is located in Preganziol, Veneto, Italy.Who are Meccatronica Automazioni's competitors? Alternatives and possible competitors to Meccatronica Automazioni may include MECH-I-TRONIC, Comau, and IMA Group.」（https://www.crunchbase.com/organization/meccatronica-automazioni・3回目）
+  - 「MECCATRONICA AUTOMAZIONI S.R.L. company information Italy ... — MECCATRONICA AUTOMAZIONI S.R.L. is a Private limited company (Ltd.) company located at VIA ALBRIZZI ALLE POZZETTE, SNC, Italy. 1 are employed at this company. MECCATRONICA AUTOMAZIONI S.R.L. began trading on 21 July 2004 and has a company registration number of TV307515. The company is listed as Active and its main business activity i」（https://italy.globaldatabase.com/company/meccatronica-automazioni-s-r-l・3回目）
+  - 「MECCATRONICA AUTOMAZIONI S.R.L. - Report Aziende — MECCATRONICA AUTOMAZIONI S.R.L (Preganziol, TV) - Fatturato € 3,02 Mln nel 2025 (Utile € 464,72 K). Bilanci, rating di affidabilità, soci e protesti su Report Aziende.」（https://www.reportaziende.it/meccatronica_automazioni_srl_tv_03904000266・3回目）
+  - 「Meccatronica Automazioni S.r.l. - P. iva 03904000266 - Dati ...Meccatronica Automazioni | Bilancio e Dati AziendaliAutomata 2026 Company Profile: Valuation, Funding & Investors ... — Meccatronica Automazioni S.r.l. è una società che svolge l'attività di Fabbricazione di altre macchine di impiego generale. L'ultimo bilancio d'esercizio depositato nel Registro delle Imprese da Meccatronica Automazio」（https://www.aziende.it/meccatronica-automazioni-s-r-l・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）
 
 ## MEGA P&C
 - 公式URL：https://www.megacoatings.com/（search:ddgs:bing:MEGA P&C）
@@ -99340,6 +101198,80 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
+
+## MIKI (EUROPE)
+- 公式URL：https://www.mikipulley.de/（search:ddgs:google:MIKI (EUROPE)）
+- 採用・広告の製品：
+  - 「Präzise Kraftübertragung durch einteilige Bauweise」（https://www.mikipulley.de/・1回目）
+  - 「Spanend gefertigt statt gewickelt – maximal präzise」（https://www.mikipulley.de/・1回目）
+  - 「Seit 1939 entwickelt und produziert Miki Pulley innovative Antriebslösungen, die den höchsten Anforderungen an Präzision und Qualität gerecht werden. Von unseren Anfängen in Japan bis zu unserer globalen Präsenz stehen wir für fortschrittliche Technik und maßgeschneiderte Lösungen, die in Branchen wie Automatisierung, Robotik, Medizintechnik und Maschinenbau unverzichtbar sind.」（https://www.mikipulley.de/・1回目）
+  - 「Unsere Kunden suchen Sicherheit, Effizienz und Zuverlässigkeit – wir liefern genau das. Mit einem breiten Portfolio, das von Wellenkupplungen bis zu Sicherheitsbremsen reicht, haben wir es uns zur Aufgabe gemacht, komplexe Herausforderungen zu vereinfachen. Unsere Produkte verbessern die Leistung und Langlebigkeit Ihrer Anlagen und helfen Ihnen, Wettbewerbsvorteile zu sichern.」（https://www.mikipulley.de/・1回目）
+  - 「Weil Sie im Mittelpunkt stehen. Unser Antrieb ist es, nicht nur Produkte, sondern echten Mehrwert zu bieten – schnell, zuverlässig und individuell angepasst. Mit einem modernen Logistikzentrum in Deutschland sichern wir termingerechte Lieferungen und kurze Reaktionszeiten, sodass Sie Ihre Ziele schneller erreichen.」（https://www.mikipulley.de/・1回目）
+  - 「Neu: Wendelkupplungen und Präzisionsfedern」（https://www.mikipulley.de/・1回目）
+  - 「7. April 2026」（https://www.mikipulley.de/・1回目）
+  - 「Since its establishment in 1980 in Düsseldorf, Germany, Miki Europe has been providing high value-added products to customers in Japan and throughout Europe. In recent years, from the perspective of BCP, the demand for European chemical products has been increasing, and we have been well received by Japanese customers.」（https://mikisangyo.co.jp/en/corporate/europe/・3回目）
+  - 「We have a lineup of products centered on pharmaceutical and agrochemical intermediates, and accept custom synthesis orders.」（https://mikisangyo.co.jp/en/corporate/europe/・3回目）
+  - 「We can provide a wide range of REACH-registered European chemical products to Japanese customers.」（https://mikisangyo.co.jp/en/corporate/europe/・3回目）
+  - 「We have a lineup of unique products such as thermosetting resins, curing agents, flame retardant aids, hydrolysis inhibitors, release agents, and special fillers. In addition, we are also focusing on expanding materials for composites, and we have a booth at the JEC Paris Composite Show.」（https://mikisangyo.co.jp/en/corporate/europe/・3回目）
+  - 「We have a variety of coating agents, polishing agents, and pads, mainly for eyeglass applications.」（https://mikisangyo.co.jp/en/corporate/europe/・3回目）
+- 製造業の実績：
+  - 「We manage group travel operations end-to-end, supporting tour operators with structured itineraries, logistics control, and consistent on-ground execution worldwide.」（https://www.mikitraveldmc.com/・3回目）
+  - 「No.3 West 10 Avenue, Tianjin Airport Industrial Park, Tianjin CHINA, 300308」（https://www.mikipulley-us.com/worldwide-partner-network・3回目）
+  - 「Miki Travel Ltd. Case Study - MS Dynamics 365」（https://noblue2.com/customer-success-stories/miki-ebusiness/・3回目）
+  - 「As one of the largest and most experienced wholesale tour operators in Europe, Miki offers the travel industry an unrivalled service.」（https://prospeo.io/c/miki-travel-europe-revenue・3回目）
+  - 「Import, export, distribution and manufacture of industrial products of all kinds, especially dyes, chemical and plastic products and associated machinery; import and export of technology and know-how in these fields; and all related activities.」（https://www.northdata.com/Miki+(Europe)+GmbH・3回目）
+- 再販・ホワイトラベル：
+  - 「We deliver full-service MICE solutions for corporate clients and agencies, managing meetings, incentives, conferences, and events with complete operational responsibility.」（https://www.mikitraveldmc.com/・3回目）
+- 日本の担い手：
+  - 「Seit 1939 entwickelt und produziert Miki Pulley innovative Antriebslösungen, die den höchsten Anforderungen an Präzision und Qualität gerecht werden. Von unseren Anfängen in Japan bis zu unserer globalen Präsenz stehen wir für fortschrittliche Technik und maßgeschneiderte Lösungen, die in Branchen wie Automatisierung, Robotik, Medizintechnik und Maschinenbau unverzichtbar sind.」（https://www.mikipulley.de/・1回目）
+  - 「Since its establishment in 1980 in Düsseldorf, Germany, Miki Europe has been providing high value-added products to customers in Japan and throughout Europe. In recent years, from the perspective of BCP, the demand for European chemical products has been increasing, and we have been well received by Japanese customers.」（https://mikisangyo.co.jp/en/corporate/europe/・3回目）
+  - 「We can provide a wide range of REACH-registered European chemical products to Japanese customers.」（https://mikisangyo.co.jp/en/corporate/europe/・3回目）
+  - 「Special Japanese products are used for a wide variety of purposes.」（https://mikisangyo.co.jp/en/corporate/europe/・3回目）
+  - 「三木ヨーロッパは、1980年にドイツ・デュッセルドルフ開設以来、日本及び欧州全域の顧客に対して高付加価値商品を提供しています」（https://mikisangyo.co.jp/corporate/europe/・3回目）
+  - 「近年BCPの観点から、欧州産ケミカル品の需要が増加しており、日本のお客様からご好評を頂いています」（https://mikisangyo.co.jp/corporate/europe/・3回目）
+  - 「REACH登録された欧州産ケミカル製品を、日本のお客様に幅広くご提供出来ます」（https://mikisangyo.co.jp/corporate/europe/・3回目）
+  - 「日本の特別な製品を多岐の用途に渡り、ご使用いただいています」（https://mikisangyo.co.jp/corporate/europe/・3回目）
+  - 「株式会社MIKI | 日本のものづくりを、世界へ」（https://miki-global.jp/・3回目）
+  - 「日本のものづくりを、」（https://miki-global.jp/・3回目）
+  - 「Bridging Japanese Industry with the Global Market」（https://miki-global.jp/・3回目）
+  - 「株式会社MIKIは、日本の中小製造業が持つ優れた技術・製品を世界市場へ届けるため、」（https://miki-global.jp/・3回目）
+- 規模・親会社：
+  - 「Flexible & starre Wellenverbindungen」（https://www.mikipulley.de/・1回目）
+  - 「Total number of employees within GROUP MIKI」（https://www.mikitraveldmc.com/・3回目）
+  - 「We handle attraction access, ticketing, dining arrangements, and local experiences, fully integrated into tour programs for smooth execution and partner reliability.」（https://www.mikitraveldmc.com/・3回目）
+  - 「Do you have a passion for travel? Would you like to be a part of the success story we create for our suppliers, staff and clients by becoming one of our specialists?」（https://miki.travel/・3回目）
+  - 「Scalability and remote access: The cloud-based solution enables employees to access the system from anywhere, improving collaboration and flexibility.」（https://noblue2.com/customer-success-stories/miki-ebusiness/・3回目）
+  - 「User-friendly interface: Employees now work with a more intuitive and efficient system, reducing training time and increasing productivity.」（https://noblue2.com/customer-success-stories/miki-ebusiness/・3回目）
+  - 「We’ll arrange software demos to show you what we can do.」（https://noblue2.com/customer-success-stories/miki-ebusiness/・3回目）
+  - 「Miki Travel Europe Revenue, Funding & Valuation」（https://prospeo.io/c/miki-travel-europe-revenue・3回目）
+  - 「Miki Travel Europe Revenue」（https://prospeo.io/c/miki-travel-europe-revenue・3回目）
+  - 「View Financials And Employees At Miki Travel Europe」（https://prospeo.io/c/miki-travel-europe-revenue・3回目）
+  - 「industry and current estimated revenues」（https://prospeo.io/c/miki-travel-europe-revenue・3回目）
+  - 「Employees by Management Level」（https://prospeo.io/c/miki-travel-europe-revenue・3回目）
+- 連絡先：
+  - 「Contact us to discover how Miki travel can enrich your offer.」（https://www.mikitraveldmc.com/・3回目）
+  - 「e-mail hkoffice@mikipulley.com」（https://www.mikipulley-us.com/worldwide-partner-network・3回目）
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/miki-travel-europe-revenue・3回目）
+  - 「If you put a company on your watch list, we'll notify you on your email」（https://www.northdata.com/Miki+(Europe)+GmbH・3回目）
+- 検索結果の抜粋：
+  - 「Miki Europe | MIKI &CO., LTD. — This page introduces Miki (Europe) GmbH, the European base of Miki & Co., Ltd., a chemical trading company. Since its establishment in Düsseldorf, Germany in 1980, we have been providing high value-added products to customers in Japan and throughout Europe.」（https://mikisangyo.co.jp/en/corporate/europe/・3回目）
+  - 「MIKI (EUROPE) GmbH — 化学品商社、三木産業のヨーロッパ拠点、Miki (Europe) GmbHの紹介ページです。1980年にドイツ・デュッセルドルフ開設以来、日本及び欧州全域の顧客に対して高付加価値商品を提供しています。」（https://mikisangyo.co.jp/corporate/europe/・3回目）
+  - 「株式会社MIKI | 日本のものづくりを、世界へ。 — 株式会社MIKIは2006年に日本法人として設立し、日中間の実務事業運営において継続的な実績を有しています。 中国においては、現地法人を通じて環境関連分野への投資および事業運営実績があり、法令遵守体制のもとで安定した運営を行っています。」（https://miki-global.jp/・3回目）
+  - 「ネットワーク・拠点一覧 ｜ 株式会社ミキ・ツーリスト — 国内外のMIKIグループネットワークを活用し、 世界中で変わらないMIKI品質を ミキ・ツーリストは、国内外に構築されたMIKIグループネットワークを活用し、各地域の最新情報の取得や高品質な旅素材の管理を徹底して行っています。独自システムを使った情報の一元管理によって、世界各地で ...」（https://www.mikitourist.co.jp/about-us/network/・3回目）
+  - 「Home | Miki Travel DMC — Miki Travel is a top Destination Management Company (DMC) with 50+ years of experience in Europe and Japan. Offering comprehensive services and direct purchasing, we provide customized travel solutions. Proudly part of the HIS Group.」（https://www.mikitraveldmc.com/・3回目）
+  - 「Sales Network - Sales partners of Miki Pulley Europe AG — The sales network of Miki Pulley Europe AG covers all European countries and is supported locally by agents and resellers.」（https://www.mikipulley.de/en/sales-network/・3回目）
+  - 「Our Worldwide Partner Network | Global PartnersEmpower your business with Miki TravelTOP | MIKI TOURISTMimaki GlobalAs One of The Largest Wholesale Tour Operators | Miki Travel Asia — MIKI PULLEY - U.S.A. - Sales Office Zero-Max, Inc. 13200 Sixth Avenue North, Plymouth, Minnesota 55441, U.S.A. TEL +1-763-546-4300 FAX +1-763-546-8260 See full list on mikipulley-us.com MIKI PULLEY (EUROPE) AG Rheinw」（https://www.mikipulley-us.com/worldwide-partner-network・3回目）
+  - 「Empower your business with Miki Travel — Empower your business with Miki Travel Connecting you to a global business adventure. Over 50 years experience, driven by innovation.」（https://miki.travel/・3回目）
+  - 「TOP | MIKI TOURIST — Enrich your experience Enrichyourexperience ~ Enrich every moment ~ SCROLL MISSION Creating new journeys for travelers.MIKI Tourist constantly embraces new challenges. Since its founding in 1967, MIKI Tourist has been committed to providing travelers with new experiences.We have actively worked to expand our network and explore new destinations and countries.We will continue t」（https://www.mikitourist.co.jp/en/・3回目）
+  - 「Miki Travel | Your DMC in Japan and Europe — EUROPE Our sales teams based in London, Rome, Madrid, Paris, Frankfurt, Budapest, Oslo and Geneva. Each office provide unique tours cover whole over the Europe.」（https://www.mikitraveldmc.com/europe・3回目）
+  - 「MIKI (EUROPE) GmbHTOP | MIKI TOURISTOUR HISTORY | MIKI TOURISTMiki Pulley Europe – Your partner for couplings and safety ... — 化学品商社、三木産業のヨーロッパ拠点、Miki (Europe) GmbHの紹介ページです。1980年にドイツ・デュッセルドルフ開設以来、日本及び欧州全域の顧客に対して高付加価値商品を提供しています。 A network that ensures the quality and safety of your travels. To provide travel quality and safety that satisfy both travel agencies and travelers, we leverage MIKI Group’」（https://mikisangyo.co.jp/corporate/europe/・3回目）
+  - 「TOP | MIKI TOURIST — A network that ensures the quality and safety of your travels. To provide travel quality and safety that satisfy both travel agencies and travelers, we leverage MIKI Group’s domestic and international network. This enables us to centrally manage information and ensure the quality of travel resources. We have a dedicated team of staff at our locations, both in Japan and abroad,」（https://www.mikitourist.co.jp/en/・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索13回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索13回）
 
 ## MIND
 - 公式URL：https://www.mimbi.io（given）
@@ -102247,6 +104179,35 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）
 - 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）
 
+## Maschinenfabrik Liezen und Gießerei Ges.m.b.H.
+- 公式URL：https://www.mfl.at/en/（given）
+- 採用・広告の製品：
+  - 「------ Professional manufacturing consulting」（https://www.mfl.at/en/・1回目）
+  - 「WE ARE A MANUFACTURING SERVICE PROVIDER FOR STEEL CASTINGS AND MECHANICAL ENGINEERING AND SUPPLY FROM A SINGLE SOURCE.」（https://www.mfl.at/en/・1回目）
+  - 「High-precision steel castings in」（https://www.mfl.at/en/・1回目）
+  - 「serial production (shell mould casting process)」（https://www.mfl.at/en/・1回目）
+  - 「production of components」（https://www.mfl.at/en/・1回目）
+  - 「Steel Production (HBI/DRI)」（https://www.mfl.at/en/・1回目）
+  - 「Safety and health protection, accident prevention and plant safety are basic objectives of MFL.」（https://www.mfl.at/en/・1回目）
+  - 「Here you´ll find everything on MFL news, press releases, trade fairs as well as the current newslett」（https://www.mfl.at/en/・1回目）
+- 製造業の実績：
+  - 「------ Professional manufacturing consulting」（https://www.mfl.at/en/・1回目）
+  - 「WE ARE A MANUFACTURING SERVICE PROVIDER FOR STEEL CASTINGS AND MECHANICAL ENGINEERING AND SUPPLY FROM A SINGLE SOURCE.」（https://www.mfl.at/en/・1回目）
+  - 「Manufacturing consulting /」（https://www.mfl.at/en/・1回目）
+  - 「Hot material conveying, dosing and shut-off units for industrial plants」（https://www.mfl.at/en/・1回目）
+  - 「High-Quality grate bars for your incineration plant」（https://www.mfl.at/en/・1回目）
+  - 「Safety and health protection, accident prevention and plant safety are basic objectives of MFL.」（https://www.mfl.at/en/・1回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+
 ## Mashgin
 - 公式URL：https://www.mashgin.com（given）
 - 株主：$62.5M（https://getlatka.com/companies/mashgin・3回目）
@@ -102355,6 +104316,78 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）
+
+## Massivit 3D Printing Technologies
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Industrial 3D Printers - Massivit」（https://www.massivit3d.com/・3回目）
+  - 「Industrial 3D Printers」（https://www.massivit3d.com/・3回目）
+  - 「Industrial 3D Printers for Next-Gen Manufacturing」（https://www.massivit3d.com/・3回目）
+  - 「Massivit’s advanced additive manufacturing systems allow you to automate production of large parts to take your business to the next level. Print industrial, custom components at unprecedented speed.」（https://www.massivit3d.com/・3回目）
+  - 「Industrial Large-Format 3D Printers」（https://www.massivit3d.com/・3回目）
+  - 「Automate your Mold Production for Composites」（https://www.massivit3d.com/・3回目）
+  - 「The Massivit 10000 additive manufacturing system dramatically speeds up mold production for composite materials manufacturing. Directly print industrial molds, plugs, tools, jigs, and fixtures within a matter of days instead of weeks. Minimize waste and cut down on labor costs.」（https://www.massivit3d.com/・3回目）
+  - 「Print Large Industrial Parts」（https://www.massivit3d.com/・3回目）
+  - 「The Massivit 5000 industrial-grade 3D printer enables full-scale, custom manufacturing and functional prototyping. As our flagship Gel Dispensing Printing (GDP) 3D printer, it posseses high-end features with the same massive print capacity. Print large, custom components for automotive, marine, and railway applications at unprecedented speed. Cut costs and reduce waste.」（https://www.massivit3d.com/・3回目）
+  - 「Affordable Large-Format 3D Printer for Business Growth」（https://www.massivit3d.com/・3回目）
+  - 「The Massivit 3000 brings to market an affordable, large-format 3D printer for forward-thinking businesses seeking to gain a competitive edge and increase their profit margins by offering a wide range of extraordinary creative applications at phenomenal speed.」（https://www.massivit3d.com/・3回目）
+  - 「The Massivit 6000WB delivers rapid digital tooling for production of large hollow composite structures. Double print heads allow for simultaneous production of two sacrificial cores, providing double the throughput!」（https://www.massivit3d.com/・3回目）
+- 製造業の実績：
+  - 「Industrial 3D Printers - Massivit」（https://www.massivit3d.com/・3回目）
+  - 「Industrial 3D Printers」（https://www.massivit3d.com/・3回目）
+  - 「Industrial 3D Printers for Next-Gen Manufacturing」（https://www.massivit3d.com/・3回目）
+  - 「Massivit’s advanced additive manufacturing systems allow you to automate production of large parts to take your business to the next level. Print industrial, custom components at unprecedented speed.」（https://www.massivit3d.com/・3回目）
+  - 「Industrial Large-Format 3D Printers」（https://www.massivit3d.com/・3回目）
+  - 「The Massivit 10000 additive manufacturing system dramatically speeds up mold production for composite materials manufacturing. Directly print industrial molds, plugs, tools, jigs, and fixtures within a matter of days instead of weeks. Minimize waste and cut down on labor costs.」（https://www.massivit3d.com/・3回目）
+  - 「Print Large Industrial Parts」（https://www.massivit3d.com/・3回目）
+  - 「The Massivit 5000 industrial-grade 3D printer enables full-scale, custom manufacturing and functional prototyping. As our flagship Gel Dispensing Printing (GDP) 3D printer, it posseses high-end features with the same massive print capacity. Print large, custom components for automotive, marine, and railway applications at unprecedented speed. Cut costs and reduce waste.」（https://www.massivit3d.com/・3回目）
+  - 「Massivit’s high-performance printing and casting materials enable high-speed custom manufacturing, tooling, and prototyping. Learn more about Massivit’s collaboration with Sika to co-market advanced digital tooling materials.」（https://www.massivit3d.com/・3回目）
+  - 「Massivit and Lohia Aerospace Systems (India) Sign Joint Manufacturing Alliance Agreement to Supercharge Aerospace & Defense Manufacturing」（https://www.massivit3d.com/・3回目）
+  - 「on-demand tooling and prototyping for Aerospace & Defense manufacturers」（https://www.massivit3d.com/・3回目）
+  - 「Based in Barcelona Spain, the Service Center will deliver on-demand tooling for Aerospace & Defense manufacturers.」（https://www.massivit3d.com/・3回目）
+- 再販・ホワイトラベル：
+  - 「CEO of ADAEQUO, Rafael Gonzalez Assis, tells about the snowball effect 3D printing has generated among brands, advertising agencies, and creatives. At a recent marketing event they hosted, the company expected 50-60 attendees… but 140 people turned up!」（https://www.massivit3d.com/case-studies/・3回目）
+- 日本の担い手：
+  - 「超高速・大型3DプリンターメーカーであるMassivit 3D Printing Technologies Ltd.（本社イスラエル、ロード市）は、同社のGDP（Gel Dispensing Printing）方式による最新・上位機種であるMassivit 5000MAXを、9月13～14日に開催される同社代理店セルカム株式会社主催の「Digital Printing Expo 2023」にて、造形デモと各種造形サンプルを取り揃え日本国内初披露を行う」（https://prtimes.jp/main/html/rd/p/000000001.000115580.html・3回目）
+  - 「〒144-0035 東京都大田区南蒲田1丁目20-20」（https://prtimes.jp/main/html/rd/p/000000001.000115580.html・3回目）
+  - 「イベントの詳細及び出展内容などに関しては、主催のセルカム株式会社による特設サイトをご参照ください」（https://prtimes.jp/main/html/rd/p/000000001.000115580.html・3回目）
+  - 「2021年にIPO（テルアビブ証券取引所）を実施し、現在、イスラエルのロード市本社（本社・開発・生産）を始め、ベルギーの欧州本部、米国アトランタの北米本部、日本などに拠点を、欧州・北南米・アジアパシフィック地域主要国に販売網を擁します」（https://prtimes.jp/main/html/rd/p/000000001.000115580.html・3回目）
+  - 「• お問い合わせ：sales.japan@massivit.com 坂本孝史（日本担当マネージャー）宛て」（https://prtimes.jp/main/html/rd/p/000000001.000115580.html・3回目）
+- 規模・親会社：
+  - 「Pink Sparrow Customer Story」（https://www.massivit3d.com/・3回目）
+  - 「Pink Sparrow Scales Large Format Scenic Production With Massivit 3D Printing」（https://www.massivit3d.com/・3回目）
+  - 「How Pink Sparrow accelerated fabrication, improved precision, and achieved fast ROI with two Massivit systems in the USA.」（https://www.massivit3d.com/・3回目）
+  - 「2021年にIPO（テルアビブ証券取引所）を実施し、現在、イスラエルのロード市本社（本社・開発・生産）を始め、ベルギーの欧州本部、米国アトランタの北米本部、日本などに拠点を、欧州・北南米・アジアパシフィック地域主要国に販売網を擁します」（https://prtimes.jp/main/html/rd/p/000000001.000115580.html・3回目）
+  - 「Pink Sparrow Scales Large Format Scenic Production With Massivit 3D Printing」（https://www.massivit3d.com/case-studies/・3回目）
+  - 「How Pink Sparrow accelerated fabrication, improved precision, and achieved fast ROI with two Massivit systems in the USA.」（https://www.massivit3d.com/case-studies/・3回目）
+  - 「3d printing with neil patrick harris and the 3d printing nerd」（https://www.massivit3d.com/case-studies/・3回目）
+  - 「What’s in the Box ??? Watch Neil Patrick Harris’ reaction as the 3D Printing Nerd reveals a special surprise for his home in the Hamptons…」（https://www.massivit3d.com/case-studies/・3回目）
+  - 「Massivit 3D Printing Technologies (TLV:MSVT) Revenue」（https://stockanalysis.com/quote/tlv/MSVT/revenue/・3回目）
+  - 「Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of」（https://stockanalysis.com/quote/tlv/MSVT/revenue/・3回目）
+  - 「Massivit 3D Printing Technologies Ltd.: Revenue, Competitors, Alternatives」（https://growjo.com/company/Massivit_3D_Printing_Technologies_Ltd.・3回目）
+  - 「Revenue and Competitors」（https://growjo.com/company/Massivit_3D_Printing_Technologies_Ltd.・3回目）
+- 連絡先：
+  - 「B2B email lists」（https://growjo.com/company/Massivit_3D_Printing_Technologies_Ltd.・3回目）
+  - 「B2B Email Finder」（https://growjo.com/company/Massivit_3D_Printing_Technologies_Ltd.・3回目）
+- 検索結果の抜粋：
+  - 「Industrial 3D Printers - Massivit — 6 days ago · Massivit 3D Printing Technologies Ltd. (Tel Aviv Stock Exchange: MSVT) is a leading provider of industrial 3D printing systems for the automotive, marine, railway, and additional markets. The company’s solutions enable cost-effective production of large parts, molds, and prototypes at unprecedented speed. Massivit’s vision is to transform manufactur」（https://www.massivit3d.com/・3回目）
+  - 「Massivit 5000｜3Dプリンタ製品情報｜セルカム株式会社Massivit 1800｜3Dプリンタ製品情報｜セルカム株式会社Massivitが、超高速・大型3Dプリンター最新機種を、9月デジタル印刷展...大型造形向け3DプリンタMassivit社製3Dプリンタの国内取り扱いを開始 ...大型3DプリンターメーカーMassivitの最新機種が国内初披露 | 業務用3D...サポートなしで大型造形可能な3Dプリンタ、最大造形サイズは1170×1500... — Massivit 5000の製品情報のご案内です。セルカムでは、大阪・東京を拠点に、日本・世界各国の高品質な3Dプリンタや大型インクジェットプリンタ、カッティングマシン、昇華転写機等の出力機器からインクジェットメディア・ラミネートフィルム等のオリジナル資材、RIPソフトウエアまで、幅広い ... Massivit 1800の製」（https://selcam.co.jp/products/?pid=173・3回目）
+  - 「Massivit 1800｜3Dプリンタ製品情報｜セルカム株式会社Massivitが、超高速・大型3Dプリンター最新機種を、9月デジタル印刷展...大型造形向け3DプリンタMassivit社製3Dプリンタの国内取り扱いを開始 ...大型3DプリンターメーカーMassivitの最新機種が国内初披露 | 業務用3D...サポートなしで大型造形可能な3Dプリンタ、最大造形サイズは1170×1500... — Massivit 1800の製品情報のご案内です。セルカムでは、大阪・東京を拠点に、日本・世界各国の高品質な3Dプリンタや大型インクジェットプリンタ、カッティングマシン、昇華転写機等の出力機器からインクジェットメディア・ラミネートフィルム等のオリジナル資材、RIPソフトウエアまで、幅広い ... Aug 28, 2023 · Massivit 3D Printing Technologies」（https://selcam.co.jp/products/?pid=174・3回目）
+  - 「Massivitが、超高速・大型3Dプリンター最新機種を、9月デジタル印刷展... — Aug 28, 2023 · Massivit 3D Printing Technologies Ltd.のプレスリリース（2023年8月28日 10時00分）Massivitが、超高速・大型3Dプリンター最新機種を、9月デジタル印刷展で国内 ...」（https://prtimes.jp/main/html/rd/p/000000001.000115580.html・3回目）
+  - 「大型造形向け3DプリンタMassivit社製3Dプリンタの国内取り扱いを開始 ...大型3DプリンターメーカーMassivitの最新機種が国内初披露 | 業務用3D...サポートなしで大型造形可能な3Dプリンタ、最大造形サイズは1170×1500... — Feb 8, 2017 · ニュースリリース 大型造形向け3DプリンタMassivit社製3Dプリンタの国内取り扱いを開始 2017/02/08 アルテック株式会社 （本社：東京都中央区、代表取締役：張能 徳博 （ちょうのう のりひろ）、東証一部上場： 証券番号9972、以下アルテック）はMassivit 3D Printing Technologies Ltd. （本社：イスラエル ... Sep 14, 2023 · イスラエルの大型3DプリンターメーカーMassivit 3D Printing Technologies Ltd.が」（https://www.altech.co.jp/item_news/news-massivit・3回目）
+  - 「Massivit - Wikipedia — Massivit 3D Printing Technologies Ltd. (Massivit3D) is an Israeli public company traded on the Tel Aviv Stock Exchange (TASE:MSVT) Its headquarters are in Lod. [1] The company develops, constructs and sells Additive Manufacturing printers for production of large parts and develops printing materials for use in their printers. [2]」（https://en.wikipedia.org/wiki/Massivit・3回目）
+  - 「Massivit 3D Printing Technologies – Massivit Lod Headquarters &… — Massivit 3D Printing Technologies in LOD, Israel: composite materials, products, brands, capabilities and verified supplier-site information. Massivit 3D Printing…」（https://matdatabase.com/suppliers/massivit-3d-printing-technologies/・3回目）
+  - 「Massivit 3D Printing Technologies Ltd. - LinkedIn — Achieve the Extraordinary. Massivit 3D Printing Technologies Ltd. (www.massivit3d.com) is the leader in large-scale 3D printing systems for a range of industries including automotive, marine, rail ...」（https://www.linkedin.com/company/massivit3d・3回目）
+  - 「About us - Massivit — Have any questions? Massivit 3D Printing Technologies Ltd. (Tel Aviv Stock Exchange: MSVT) is a leading provider of industrial 3D printing systems for the automotive, marine, railway, and additional markets. The company’s solutions enable cost-effective production of large parts, molds, and prototypes at unprecedented speed.」（https://www.massivit3d.com/about-us/・3回目）
+  - 「Massivit 5000｜3Dプリンタ製品情報｜セルカム株式会社Massivit 3D Printing Technologies Ltd. / マシビット3Dプリンティン...Massivit 3D | Lod - FacebookMassivit 3000 & 5000 3D Printers Massivit 3D Printing ... — Massivit 5000の製品情報のご案内です。セルカムでは、大阪・東京を拠点に、日本・世界各国の高品質な3Dプリンタや大型インクジェットプリンタ、カッティングマシン、昇華転写機等の出力機器からインクジェットメディア・ラミネートフィルム等のオリジナル資材、RIPソフトウエアまで、幅広い ... Massivit 3D Printing Technologies Ltd. is a manufacturer of ultra-fast, l」（https://selcam.co.jp/products/?pid=173・3回目）
+  - 「Massivit 3D Printing Technologies Ltd. / マシビット3Dプリンティン... — Massivit 3D Printing Technologies Ltd. is a manufacturer of ultra-fast, large-scale industrial 3D printers. Its applications span various industrial fields such as automotive, marine, railway, and aerospace, including the production of large parts, direct manufacturing of molds for composite material shaping, prototype creation, and even 」（https://mono.ipros.com/en/company/detail/2110083/・3回目）
+  - 「Case studies Archives - Massivit — Jul 12, 2025 · Massivit 3D Printing Technologies Ltd. (Tel Aviv Stock Exchange: MSVT) is a leading provider of industrial 3D printing systems for the automotive, marine, railway, and additional markets. The company’s solutions enable cost-effective production of large parts, molds, and prototypes at unprecedented speed. Massivit’s vision is to transform manufactu」（https://www.massivit3d.com/case-studies/・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）
 
 ## Mastra
 - 公式URL：https://mastra.ai（given）
@@ -105462,6 +107495,87 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 売上高：記載なし（3回確認済み：公式3頁／PDF・画像4件／外部36頁・検索12回）
 - 所在地：記載なし（3回確認済み：公式3頁／PDF・画像4件／外部36頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像4件／外部36頁・検索12回）
+
+## Metron
+- 公式URL：https://www.metron.energy/（given）
+- 株主：30-Sep-2016 $1.68M $7.17M  Completed Generating Revenue（https://pitchbook.com/profiles/company/182324-44・3回目）
+- 採用・広告の製品：
+  - 「. Reduce your energy consumption without compromising your production levels and services in the manufacturing, tertiary and public sectors.」（https://www.metron.energy/・1回目）
+  - 「Within 3 months, your team takes control of the METRON EMOS and starts to take action. Detect optimization opportunities in real-time. Rapidly see the positive impact of your decisions and monitor your progress.」（https://www.metron.energy/・1回目）
+  - 「WATCH THE IMPLEMENTATION PROCESS」（https://www.metron.energy/・1回目）
+  - 「Reduce your energy costs without compromising your production.」（https://www.metron.energy/・1回目）
+  - 「Convinced by its alliance in France with Dalkia in 2017, METRON is expanding its scope with three new major regional alliances in 2020: Edison in Italy, and SK Gas in South Korea. To ensure security, scalability and cost effectiveness, we have been working with AWS all around the word since 2019. We are now proud to be an active member within the AWS partner Network.」（https://www.metron.energy/・1回目）
+  - 「METRON Shares Marketing Expertise to Support Entrepreneurs at Grand Nancy Innovation Bootcamp」（https://www.metron.energy/・1回目）
+  - 「METRON is a French cleantech company specialized in improving energy efficiency, operating performance, and reducing energy costs and carbon footprint.」（https://www.metron.energy/・1回目）
+  - 「The deployment of our energy intelligence platform and the collaboration between METRON experts and ArcelorMittal's operational teams have made it possible for this plant to reduce its energy budget and the working time of its operators, for the same production volume.」（https://www.metron.energy/case-studies/・1回目）
+  - 「Committed to the results of its various products and services, a Colombian paper manufacturer chose METRON to」（https://www.metron.energy/case-studies/・1回目）
+  - 「and while maintaining quality, by optimizing the chemical retention dosage in the drying process.」（https://www.metron.energy/case-studies/・1回目）
+  - 「, while maintaining the same quality and production.」（https://www.metron.energy/case-studies/・1回目）
+  - 「In this highly digitalized Brazilian cement plant, three mills are used to produce three types of cement, with a」（https://www.metron.energy/case-studies/・1回目）
+- 製造業の実績：
+  - 「. Reduce your energy consumption without compromising your production levels and services in the manufacturing, tertiary and public sectors.」（https://www.metron.energy/・1回目）
+  - 「From corporate management to operators of your industrial sites, the METRON Energy Management & Optimization System, each actor participates at their own level to the carbon neutrality objective of your group.」（https://www.metron.energy/・1回目）
+  - 「PTT and METRON Transform Thailand’s Industrial Sector with the Intelligent Energy Management Platform (EMOS)」（https://www.metron.energy/・1回目）
+  - 「of one of its Industeel plants in France.」（https://www.metron.energy/case-studies/・1回目）
+  - 「The deployment of our energy intelligence platform and the collaboration between METRON experts and ArcelorMittal's operational teams have made it possible for this plant to reduce its energy budget and the working time of its operators, for the same production volume.」（https://www.metron.energy/case-studies/・1回目）
+  - 「Committed to the results of its various products and services, a Colombian paper manufacturer chose METRON to」（https://www.metron.energy/case-studies/・1回目）
+  - 「In this highly digitalized Brazilian cement plant, three mills are used to produce three types of cement, with a」（https://www.metron.energy/case-studies/・1回目）
+  - 「The cement plant wanted to meet a double objective:」（https://www.metron.energy/case-studies/・1回目）
+  - 「This has been achieved thanks to the deployment of our digitalized Energy Management system, which has provided: a holistic view of the plant, personalized dashboards by taking into account all the influencing factors to save time, reduce costs and improve collaboration.」（https://www.metron.energy/case-studies/・1回目）
+  - 「One of the main French producers of hollow glass bottles wanted to optimize the energy performance of its industrial process without any investment.」（https://www.metron.energy/case-studies/・1回目）
+  - 「The manufacturer now benefits from real-time monitoring, enhanced control of its flexible parameters and alerts in case of deviations. It also receives suggestions for optimizing the setting of its furnaces according to production objectives.」（https://www.metron.energy/case-studies/・1回目）
+  - 「of one of its Industeel plants in France.」（https://www.metron.energy/case-studies/?utm_source=HP&utm_medium=UCB&utm_content=en&utm_campaign=HP_UCB_en_website・1回目）
+- 再販・ホワイトラベル：
+  - 「Become a Partner | METRON」（https://www.metron.energy/become-partner/・1回目）
+  - 「Partner Program | METRON」（https://www.metron.energy/tertiary-partner-program/・1回目）
+  - 「Why become a partner?」（https://www.metron.energy/tertiary-partner-program/・1回目）
+  - 「A growing library of production-ready IP — available for licensing, white-label, or structured acquisition.」（https://www.metronventures.com/・3回目）
+  - 「Twenty-plus production-ready tools and intellectual property assets — conceived in-house, refined in production, and offered with flexible paths: license, white-label, or acquisition. If you’re building something serious, we’d rather talk ownership than applause.」（https://www.metronventures.com/・3回目）
+- 日本の担い手：
+  - 「Opening of Brazil & APAC offices (Japan, Singapore, South Korea)」（https://www.metron.energy/about-us/・1回目）
+  - 「本提携に基づき、富士通の最先端技術とMETRONのエネルギー管理の専門知識といった両社の強みを組み合わせ、従来難しかった環境改善と生産性向上の両立を可能にするエネルギーマネジメントサービス「Energy Consumption Optimization（エネルギー・コンサンプション・オプティマイゼーション）」を共同開発し、2024年4月22日より日本市場に提供を開始します」（https://info.archives.global.fujitsu/jp/news/2024/04/22.html・3回目）
+  - 「また、今回の提携締結に先立ち、富士通はMETRONに対し、子会社の富士通ベンチャーズ株式会社」（https://info.archives.global.fujitsu/jp/news/2024/04/22.html・3回目）
+  - 「私たちはドイツにサービス提供を開始することで欧州における新たなマイルストーンを達成するとともに、すでに脱炭素化の取り組みで大きな成果を上げている日本市場でもプレゼンスをさらに強化できることを誇りに思います」（https://info.archives.global.fujitsu/jp/news/2024/04/22.html・3回目）
+  - 「富士通株式会社 執行役員副社長 COO 高橋 美波のコメント」（https://info.archives.global.fujitsu/jp/news/2024/04/22.html・3回目）
+  - 「またこの度、METRONとの提携により、この技術を含んだ包括的なエネルギーマネジメントを日本とドイツなど製造業をはじめとした様々なお客様に提供できるようになり喜ばしく思います」（https://info.archives.global.fujitsu/jp/news/2024/04/22.html・3回目）
+  - 「本社 東京都港区、代表取締役社長 矢島 英明」（https://info.archives.global.fujitsu/jp/news/2024/04/22.html・3回目）
+  - 「METRON | 株式会社NTTドコモ・ベンチャーズ」（https://www.nttdocomo-v.com/portfolio/metron/・3回目）
+- 規模・親会社：
+  - 「Through its 9 subsidiaries in EMEA, APAC, NORAM and LATAM, METRON is supported by 150 employees. METRON accelerates the greening of 185 international groups and more than 22,000 worldwide sites throughout the evolution of their digital maturity.」（https://www.metron.energy/・1回目）
+  - 「Through its 9 international offices in EMEA, APAC, LATAM and NORAM, supported by 145 employees, METRON supports the greening of more than 180 international industrial groups in the decarbonization of their production activities.」（https://www.metron.energy/about-us/・1回目）
+  - 「Data Acquisition Management」（https://www.metron.energy/become-partner/・1回目）
+  - 「Fill in the form to arrange a meeting with an expert」（https://www.metron.energy/become-partner/・1回目）
+  - 「Carrera 16 #93-78, Bogotá」（https://www.metron.energy/become-partner/・1回目）
+  - 「Generate recurring revenue」（https://www.metron.energy/tertiary-partner-program/・1回目）
+  - 「Fill in the form to arrange an appointment with a member of the team.」（https://www.metron.energy/tertiary-partner-program/・1回目）
+  - 「また、今回の提携締結に先立ち、富士通はMETRONに対し、子会社の富士通ベンチャーズ株式会社」（https://info.archives.global.fujitsu/jp/news/2024/04/22.html・3回目）
+  - 「For Suncrest, Smart Meters Mean Fewer Leaks, Higher Revenues, and Happier Residents」（https://metron-us.com/case-studies/・3回目）
+  - 「While utilizing polymer-based 3D printing for prototyping, Katsanis said he couldn’t help but wonder why metal 3D printing wasn’t being used in a similar way. Fast forward to today, and metal additive manufacturing is an integral part of not only Katsanis’ engineering firm Metron Additive Engineering, but of many state-of-the-art」（https://www.voxelmatters.com/metron-additive-engineering-titanium-3d-printed-bike/・3回目）
+  - 「Tripo CMO Sienna Hwang on the…」（https://www.voxelmatters.com/metron-additive-engineering-titanium-3d-printed-bike/・3回目）
+  - 「The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.」（https://www.voxelmatters.com/metron-additive-engineering-titanium-3d-printed-bike/・3回目）
+- 連絡先：
+  - 「Your email address will not be published.」（https://www.voxelmatters.com/metron-additive-engineering-titanium-3d-printed-bike/・3回目）
+  - 「B2B email lists」（https://growjo.com/company/METRON・3回目）
+  - 「B2B Email Finder」（https://growjo.com/company/METRON・3回目）
+  - 「Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.」（https://pitchbook.com/profiles/company/182324-44・3回目）
+- 検索結果の抜粋：
+  - 「Manage Your Energy and Decarbonise With the METRON ... — Manage Your Energy and Decarbonise With the METRON ... metron.energy https://www.metron.energy > ...」（https://www.metron.energy/ja/・3回目）
+  - 「METRON JAPAN合同会社 — METRON JAPAN合同会社 Tailor Works for Community https://app.tailorworks.com > business」（https://app.tailorworks.com/business/5vfV6dEOkzoR・3回目）
+  - 「富士通と METRON 、エネルギーコスト削減と生産性向上の ... — 富士通と METRON 、エネルギーコスト削減と生産性向上の ... Fujitsu Global https://info.archives.global.fujitsu > news > 2024/04」（https://info.archives.global.fujitsu/jp/news/2024/04/22.html・3回目）
+  - 「製造業におけるエネルギー効率管理の新文化 | METRON — 製造業におけるエネルギー効率管理の新文化 | METRON LinkedIn https://jp.linkedin.com > posts > metron-sas_製造業にお...」（https://jp.linkedin.com/posts/metron-sas_%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E5%8A%B9%E7%8E%87%E7%AE%A1%E7%90%86%E3%81%AE%E6%96%B0%E6%96%87%E5%8C%96-metron-activity-7285094591148535808-hePi・3回目）
+  - 「METRON | 株式会社NTTドコモ・ベンチャーズ — METRON | 株式会社NTTドコモ・ベンチャーズ nttdocomo-v.com https://www.nttdocomo-v.com > Portfolio」（https://www.nttdocomo-v.com/portfolio/metron/・3回目）
+  - 「会社概要 - メトロン技研 — 会社概要 - メトロン技研 メトロン技研 https://www.metron.co.jp > company-overview」（https://www.metron.co.jp/company-overview・3回目）
+  - 「METRON JAPAN 合同会社 — METRON JAPAN 合同会社 Tailor Works for Community https://app.tailorworks.com > business」（https://app.tailorworks.com/business/5vfV6dEOkzoR・3回目）
+  - 「METRON JAPAN GK | 海外有望企業情報 - J-Bridge - ジェトロ — METRON JAPAN GK | 海外有望企業情報 - J-Bridge - ジェトロ ジェトロ（日本貿易振興機構） https://www.jetro.go.jp > companies > metron_japan」（https://www.jetro.go.jp/j-bridge/companies/2025/metron_japan.html・3回目）
+  - 「メトロン 技研 — メトロン 技研 メトロン技研 https://www.metron.co.jp」（https://www.metron.co.jp/・3回目）
+  - 「Our Case Studies : More than 200 Clients Worldwide - METRON — Our Case Studies : More than 200 Clients Worldwide - METRON metron.energy https://www.metron.energy > case-stu...」（https://www.metron.energy/case-studies/・3回目）
+  - 「Customer Case Studies | Metron — Customer Case Studies | Metron metron-us.com https://metron-us.com > case-studies」（https://metron-us.com/case-studies/・3回目）
+  - 「Metron Additive Engineering and the outlook for titanium 3D ... — Metron Additive Engineering and the outlook for titanium 3D ... VoxelMatters https://www.voxelmatters.com > metr...」（https://www.voxelmatters.com/metron-additive-engineering-titanium-3d-printed-bike/・3回目）
+- 創業年度：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）
+- 料金：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）
 
 ## Mews
 - 公式URL：https://www.mews.com（given）
@@ -120800,6 +122914,67 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 売上高：記載なし（3回確認済み：公式8頁／PDF・画像1件／外部19頁・検索12回）
 - 料金：記載なし（3回確認済み：公式8頁／PDF・画像1件／外部19頁・検索12回）
 
+## Orson Resins and Coatings
+- 公式URL：https://orcpl.com/（given）
+- 採用・広告の製品：
+  - 「Certifications and Approvals」（https://orcpl.com/・1回目）
+  - 「Orson Resins And Coatings Private Limited」（https://orcpl.com/・1回目）
+  - 「Orson Resins and Coatings Private Limited (ORCPL)」（https://orcpl.com/・1回目）
+  - 「industry since 1998. With over two decades of experience in manufacturing resins for various applications, Orson a leading player in the domestic industry and a government recognized star export house. Today, Orson is proud to announce that it stands among one of the largest」（https://orcpl.com/・1回目）
+  - 「Present capacity 66,000」（https://orcpl.com/・1回目）
+  - 「Widespread presence across the globe」（https://orcpl.com/・1回目）
+  - 「Product Showroom Portfolio」（https://orcpl.com/・1回目）
+  - 「We offer products which comply with various National and International Standards and partner our customers in projects globally. Ever since inception, we have been using the principles of Total Quality Management (TQM) and are an」（https://orcpl.com/・1回目）
+  - 「For Product Enquiries,」（https://orcpl.com/・1回目）
+  - 「Orson Resins and Coatings Private Limited is a reputed manufacturer of polyester resins for composites, paints and coating industry since 1998.」（https://orcpl.com/・1回目）
+  - 「B-413, Kanakia Western Edge II, Western Express Highway,」（https://orcpl.com/・1回目）
+  - 「Certifications and Approvals」（https://orcpl.com/resins-and-coatings-industries-jobs/・1回目）
+- 製造業の実績：
+  - 「Orson Resins & Coatings | Polyester Resin Manufacturer India」（https://orcpl.com/・1回目）
+  - 「polyester resin manufacturer in India」（https://orcpl.com/・1回目）
+  - 「industry since 1998. With over two decades of experience in manufacturing resins for various applications, Orson a leading player in the domestic industry and a government recognized star export house. Today, Orson is proud to announce that it stands among one of the largest」（https://orcpl.com/・1回目）
+  - 「unsaturated polyester resin manufacturers and Largest unsaturated polyester resin exporter in India.」（https://orcpl.com/・1回目）
+  - 「Strategic Manufacturing Locations」（https://orcpl.com/・1回目）
+  - 「Polyester Resin Manufacturer in India」（https://orcpl.com/・1回目）
+  - 「Orson Resins and Coatings Private Limited is a reputed manufacturer of polyester resins for composites, paints and coating industry since 1998.」（https://orcpl.com/・1回目）
+  - 「Manufacturing Locations:」（https://orcpl.com/・1回目）
+  - 「Orson Resins and Coatings Private Limited is a reputed manufacturer of polyester for composites, paints and coating industry since 1998.」（https://orcpl.com/resins-and-coatings-industries-jobs/・1回目）
+  - 「Manufacturing Locations:」（https://orcpl.com/resins-and-coatings-industries-jobs/・1回目）
+  - 「Unsaturated Polyester Manufacturers | FRP Resin India」（https://orcpl.com/unsaturated-polyester-resin-manufacturers/・1回目）
+  - 「manufacturer of polyester resins for composites」（https://orcpl.com/unsaturated-polyester-resin-manufacturers/・1回目）
+- 再販・ホワイトラベル：
+  - 「unmatched technical expertise to the industry. from recognized agencies/labor atories」（https://orcpl.com/wp-content/uploads/2022/06/Orson-Resins-and-Coatings-e-profile.pdf・2回目）
+- 規模・親会社：
+  - 「Our products are expanding every day and improvements on existing products are carried out with the same enthusiasm as the first day.」（https://orcpl.com/unsaturated-polyester-resin-manufacturers/・1回目）
+  - 「To be a value-added solution provider and innovator serving the global market whilst setting the standards for resin development for regional manufacturers. To maintain a challenging and harmonious environment where employees are encouraged to grow and develop to their fullest potential.」（https://orcpl.com/unsaturated-polyester-resin-manufacturers/・1回目）
+  - 「Orson is committed towards contributing to the greener planet. As a part of a sustainable goal, our next step is to calculate the carbon footprint and implement methods to reduce the carbon emissions.」（https://orcpl.com/unsaturated-polyester-resin-manufacturers/・1回目）
+  - 「environment where employees are encouraged to grow and develop to their fullest potential.」（https://orcpl.com/wp-content/uploads/2022/06/Orson-Resins-and-Coatings-e-profile.pdf・2回目）
+  - 「Our products are expanding every day and improvements on existing products are carried out with the」（https://orcpl.com/wp-content/uploads/2022/06/Orson-Resins-and-Coatings-e-profile.pdf・2回目）
+  - 「EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.」（https://www.emis.com/php/company-profile/IN/Orson_Resins_And_Coatings_Private_Limited_en_13095863.html・3回目）
+  - 「Total Operating Revenue」（https://www.emis.com/php/company-profile/IN/Orson_Resins_And_Coatings_Private_Limited_en_13095863.html・3回目）
+- 連絡先：
+  - 「info@orsonresins.com, sales@orsonresins.com」（https://www.cnchemshop.com/jp/comdetail/127903.html・3回目）
+- 検索結果の抜粋：
+  - 「Orson Resins & Coatings | Polyester Resin Manufacturer India — Orson Resins and Coatings Private Limited (ORCPL) is a reputed manufacturer of polyester resins for composites, paints, and coating industry in India since 1998.」（https://orcpl.com/・3回目）
+  - 「ORSON RESINS AND COATINGS PRIVATE LIMITED - U24100DN2020PTC005697 — Company Overview ORSON RESINS AND COATINGS PRIVATE LIMITED is a 4.0 Years old company, incorporated on 28 Nov 2020. It is classified as Private UnListed Indian Non-Government Company. Its authorized share capital is ₹30,00,000.00 ( ₹30.00 Lakhs ) and its paid up capital is ₹24,40,000.00 ( ₹24.40 Lakhs ). As per MCA the main line o」（https://www.instafinancials.com/company/orson-resins-and-coatings-private-limited/U24100MH2020PTC350940/index.html・3回目）
+  - 「ORSON RESINS AND COATINGS PRIVATE LIMITED-SKYSEVEN CHEMICAL — Company Introduction: ORSON RESINS AND COATINGS PRIVATE LIMITED is an Indian company dedicated to the manufacturing and supply of a comprehensive range of synthetic resins and coatings. The company specializes in producing Unsaturated Polyester Resins (UPR), Vinyl Ester Resins, Gelcoats, Pigment Pastes, and other specialty resins.」（https://www.cnchemshop.com/jp/comdetail/127903.html・3回目）
+  - 「Orson Resins and Coatings company profile: firmographics ... — Orson Resins and Coatings is an India-based manufacturer (founded 1998) of unsaturated polyester, vinyl ester, epoxy, and alkyd resins for composites, paints, and coatings customers, operating 66,000 MTPA of capacity and exporting to 500+ clients globally.」（https://akta.pro/company-profiles/000r3c3/orson-resins-and-coatings・3回目）
+  - 「ORSON RESINS AND COATINGS PVT. LTD. - LinkedIn — Orson Resins and Coatings Pvt Ltd is one of the largest manufacturers of premium unsaturated and saturated polyester resins in India. An ISO 9001:2015 certified and implemented company.」（https://www.linkedin.com/company/orsonresins・3回目）
+  - 「ORSON RESINS AND COATINGS - Vinyl Ester Resin in India - ORCPL — Oct 4, 2021 · ORSON RESINS AND COATINGS – SWANCOR HIGH POLYMERS CO. LTD TIE-UP FOR VINYL ESTER RESIN IN INDIA We are extremely pleased to announce our strategic partnership with Swancor Highpolymer Company Limited, Taiwan for Vinyl Ester Resins and Epoxies for the Composites, Paints and Coatings Industry.」（https://orcpl.com/orson-resins-and-coatings/・3回目）
+  - 「Orson Resins and Coatings company profile: firmographics ... — Orson Resins and Coatings Private Limited (ORCPL) is an India-based, privately held manufacturer of thermosetting resins founded in 1998. The company produces unsaturated polyester resins (UPR), vinyl ester resins, epoxy resins, alkyd resins, gelcoats, topcoats, and specialty additives, organized under sub-brands (Oradd, Orchem, Orcoat」（https://akta.pro/company-profiles/000r3c3/orson-resins-and-coatings・3回目）
+  - 「Orson Resins & Coatings | Polyester Resin Manufacturer India — Orson Resins and Coatings Private Limited (ORCPL) is a reputed polyester resin manufacturer in India for composites, paints and coating industry since 1998. With over two decades of experience in manufacturing resins for various applications, Orson a leading player in the domestic industry and a government recognized star export house.」（https://orcpl.com/・3回目）
+  - 「ORSON RESINS AND COATINGS PVT. LTD. - LinkedIn — Since 1998, Orson Resins and Coating has been at the forefront of the constantly evolving chemical industry and have been manufacturing resins using high-quality raw materials, latest techniques ...」（https://www.linkedin.com/company/orsonresins・3回目）
+  - 「Orson Resins And Coatings Financials | Company Details - Tofler — Oct 9, 2026 · Are you looking for Orson Resins And Coatings financials? Visit Tofler for its net worth, ratios, profit and loss, competition, products, industry, and financial analysis.」（https://www.tofler.in/orson-resins-and-coatings-private-limited/company/U24100DN2020PTC005697・3回目）
+  - 「Orson Resins and Coatings Private Limited - Company Profile — Aug 5, 2026 · Orson Resins and Coatings is an active private limited company based in Silvassa, Dadra And Nagar Haveli, India. The company works in plastic and resins, within the manufacturing industry.」（https://www.thecompanycheck.com/company/orson-resins-and-coatings-private-limited/U24100DN2020PTC005697・3回目）
+  - 「Orson Resins And Coatings Private Limited (India) - EMIS — Jun 30, 2026 · In 2025, the company reported a net sales revenue drop of 22.21%. During that time, Orson Resins And Coatings Private Limited’s total assets decreased by 28.04%.」（https://www.emis.com/php/company-profile/IN/Orson_Resins_And_Coatings_Private_Limited_en_13095863.html・3回目）
+- 創業年度：記載なし（3回確認済み：公式9頁／PDF・画像2件／外部32頁・検索12回）
+- 株主：記載なし（3回確認済み：公式9頁／PDF・画像2件／外部32頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式9頁／PDF・画像2件／外部32頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式9頁／PDF・画像2件／外部32頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式9頁／PDF・画像2件／外部32頁・検索12回）
+- 料金：記載なし（3回確認済み：公式9頁／PDF・画像2件／外部32頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式9頁／PDF・画像2件／外部32頁・検索12回）
+
 ## Ortho Native 3D GmbH
 - 公式URL：https://www.orthonative.de（given）
 - 採用・広告の製品：
@@ -127830,6 +130005,37 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）
+
+## Pitch Cable Co., Ltd.
+- 公式URL：https://www.pitchcable.com/（search:ddgs:google:Pitch Cable）
+- 採用・広告の製品：
+  - 「Where We Sell and Support Our Products」（https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch・3回目）
+  - 「Cables - 68 Pin to 68 Pin for Pickering Products」（https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch・3回目）
+  - 「Cables - 68 Pin to Alternative Connector for Pickering Products」（https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch・3回目）
+  - 「Cables - 68-Pin to Unterminated for Pickering Products」（https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch・3回目）
+  - 「Connector Blocks for Pickering Products」（https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch・3回目）
+  - 「Connectors for Pickering Products」（https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch・3回目）
+  - 「Additional Products: Cables - 68 Pin to Unterminated」（https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch・3回目）
+  - 「68-pin 1.27mm pitch cables not compatible with Pickering products」（https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch・3回目）
+  - 「Bring system configuration, schematic design, cable design and product selection into a single, cohesive workflow for test」（https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch・3回目）
+  - 「Searching for a product? Find the right product for your requirements with our Product Selector.」（https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch・3回目）
+  - 「Have you tried our Product Selector?」（https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch・3回目）
+  - 「Press Enter to submit」（https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch・3回目）
+- 製造業の実績：
+  - 「Warehouse of California」（https://www.pshinecable.com/products/Japan-Power-Cord.html・3回目）
+- 日本の担い手：
+  - 「Japan Power Cord | P-Shine Electronics Co., Ltd」（https://www.pshinecable.com/products/Japan-Power-Cord.html・3回目）
+- 規模・親会社：
+  - 「module connector and convert the connection to arrays of screw terminal blocks, or you can select to use a remote」（https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch・3回目）
+  - 「All of the accessories are listed below. You can also」（https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）
 
 ## Pivot AM Service
 - 公式URL：https://pivotam.com/（given）
@@ -145818,6 +148024,74 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 料金：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部33頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部33頁・検索12回）
 
+## SIR Industriale
+- 公式URL：https://www.sirindustriale.com/（given）
+- 創業年度：Founded：1956（https://prospeo.io/c/sir-industriale-revenue・3回目）
+- 株主：No funding（https://prospeo.io/c/sir-industriale-revenue・3回目）
+- 売上高：$559,000（https://prospeo.io/c/sir-industriale-revenue・3回目）
+- 所在地：VIA VINCENZO BELLINI 35, MACHERIO, Mb 20846, IT（https://prospeo.io/c/sir-industriale-revenue・3回目）
+- 採用・広告の製品：
+  - 「Vedi tutti i nostri prodotti」（https://www.sirindustriale.com/・1回目）
+  - 「Esplora il nostro sistema di ricerca avanzata e personalizzata! Vai alla sezione dedicata e utilizza i filtri per categorie per trovare esattamente ciò che cerchi, in modo semplice e veloce. Personalizza la tua ricerca e scopri i risultati più adatti alle tue esigenze!」（https://www.sirindustriale.com/・1回目）
+  - 「Siamo online! Scopri il nostro nuovo sito web」（https://www.sirindustriale.com/・1回目）
+  - 「SIR INDUSTRIALE completa l’installazione di un nuovo reattore pilota presso lo stabilimento di Castelseprio」（https://www.sirindustriale.com/・1回目）
+  - 「Francesco Pizzocaro è l’EY Imprenditore dell’Anno 2021 nella categoria Salute & Pharma」（https://www.sirindustriale.com/・1回目）
+  - 「SIR INDUSTRIALE S.p.A. è un’azienda italiana a conduzione familiare che ha lasciato un segno indelebile nell’industria chimica da oltre 90 anni. La nostra vasta gamma di prodotti, la flessibilità e la filosofia orientata al cliente ci rendono il partner ideale per ogni esigenza.」（https://www.sirindustriale.com/・1回目）
+  - 「Creiamo valore ottimale per clienti, azionisti, dipendenti e comunità, applicando pratiche sicure, etiche e rispettose dell’ambiente. Il nostro obiettivo è trovare le migliori soluzioni per i clienti attraverso la cooperazione e la passione per il miglioramento continuo.」（https://www.sirindustriale.com/・1回目）
+  - 「Questo indirizzo email è protetto dagli spambots. È necessario abilitare JavaScript per vederlo.」（https://www.sirindustriale.com/・1回目）
+  - 「21050 Castelseprio (VA)」（https://www.sirindustriale.com/・1回目）
+  - 「Sustainable resins formulated with a high content of renewable carbon.」（https://sirindustriale.com/en/・3回目）
+  - 「SIR INDUSTRIALE Completes Installation of New Pilot Reactor at Castelseprio Plant」（https://sirindustriale.com/en/・3回目）
+  - 「Francesco Pizzocaro is the EY Entrepreneur Of The Year 2021 in the Health & Pharma category」（https://sirindustriale.com/en/・3回目）
+- 製造業の実績：
+  - 「Home - SIR Industriale - Resins are our Business」（https://www.sirindustriale.com/・1回目）
+  - 「Annuncio dell’accordo di collaborazione tra SIR Industriale e BB Resins」（https://www.sirindustriale.com/・1回目）
+  - 「Nasce BIOSIRCLE®: la nuova generazione di resine sostenibili firmata SIR Industriale」（https://www.sirindustriale.com/・1回目）
+  - 「SIR INDUSTRIALE entra a far parte di tre gruppi di lavoro di CEFIC」（https://www.sirindustriale.com/・1回目）
+  - 「SIR INDUSTRIALE lancia una nuova resina vinilestere epossidica novolac」（https://www.sirindustriale.com/・1回目）
+  - 「SIR INDUSTRIALE completa l’installazione di un nuovo reattore pilota presso lo stabilimento di Castelseprio」（https://www.sirindustriale.com/・1回目）
+  - 「SIR INDUSTRIALE S.p.A. è un’azienda italiana a conduzione familiare che ha lasciato un segno indelebile nell’industria chimica da oltre 90 anni. La nostra vasta gamma di prodotti, la flessibilità e la filosofia orientata al cliente ci rendono il partner ideale per ogni esigenza.」（https://www.sirindustriale.com/・1回目）
+  - 「SIR Industriale e BB Resins annunciano una collaborazione strategica nel settore dei sistemi epossidici. Un passo significativo nel percorso di crescita e innovazione delle due aziende.」（https://www.sirindustriale.com/・1回目）
+  - 「Partners - SIR Industriale - Resins are our Business」（https://www.sirindustriale.com/chi-siamo/partners・1回目）
+  - 「SIR Industriale e BB Resins annunciano una collaborazione strategica nel settore dei sistemi epossidici. Un passo significativo nel percorso di crescita e innovazione delle due aziende.」（https://www.sirindustriale.com/chi-siamo/partners・1回目）
+  - 「Home - SIR Industriale - Resins are our Business」（https://sirindustriale.com/en/・3回目）
+  - 「Announcement of the cooperation deal between SIR Industriale and BB Resins」（https://sirindustriale.com/en/・3回目）
+- 規模・親会社：
+  - 「Additionally, we create optimal value for our customers, shareholders, employees, and the community by adhering to safe, ethical, and environmentally friendly practices. Our aim is to find the best solutions for our customers through cooperation and a passion for continuous improvement.」（https://sirindustriale.com/en/・3回目）
+  - 「Sir Industriale Revenue, Funding & Valuation」（https://prospeo.io/c/sir-industriale-revenue・3回目）
+  - 「Sir Industriale Revenue」（https://prospeo.io/c/sir-industriale-revenue・3回目）
+  - 「View Financials And Employees At Sir Industriale」（https://prospeo.io/c/sir-industriale-revenue・3回目）
+  - 「industry and current estimated revenues」（https://prospeo.io/c/sir-industriale-revenue・3回目）
+  - 「Employees by Management Level」（https://prospeo.io/c/sir-industriale-revenue・3回目）
+  - 「Employees by Department」（https://prospeo.io/c/sir-industriale-revenue・3回目）
+  - 「What are the revenues of Sir Industriale?」（https://prospeo.io/c/sir-industriale-revenue・3回目）
+  - 「Sir Industriale generates an estimated annual revenue of」（https://prospeo.io/c/sir-industriale-revenue・3回目）
+  - 「. This revenue figure reflects the company's market position and business performance in its industry.」（https://prospeo.io/c/sir-industriale-revenue・3回目）
+  - 「. This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.」（https://prospeo.io/c/sir-industriale-revenue・3回目）
+  - 「How many employees does Sir Industriale have?」（https://prospeo.io/c/sir-industriale-revenue・3回目）
+- 連絡先：
+  - 「Questo indirizzo email è protetto dagli spambots. È necessario abilitare JavaScript per vederlo.」（https://www.sirindustriale.com/・1回目）
+  - 「This email address is being protected from spambots. You need JavaScript enabled to view it.」（https://sirindustriale.com/en/・3回目）
+  - 「pim.indonesia.contact.email」（https://www.dkshdiscover.com/ja/supplier/sir-industriale・3回目）
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/sir-industriale-revenue・3回目）
+- 検索結果の抜粋：
+  - 「Home - SIR Industriale - Resins are our Business — SIR INDUSTRIALE creates value for customers, employees, shareholders, and local communities through safe, ethical, and sustainable practices, with a strong commitment to continuous improvement and collaboration.」（https://sirindustriale.com/en/・3回目）
+  - 「SIR INDUSTRIALE Products - dkshdiscover.com — DKSHは、SIR INDUSTRIALEの正規ディストリビューターとして、各種産業向けに高品質なスペシャルティケミカルおよび原材料を提供しています。BtoBのお客様に最適なソリューションをお届けします。」（https://www.dkshdiscover.com/ja/supplier/products/sir-industriale・3回目）
+  - 「SIR INDUSTRIALE | Partner Supplier of DKSH — DKSHは、SIR INDUSTRIALEの正規ディストリビューターとして、各種産業向けに高品質なスペシャルティケミカルおよび原材料を提供しています。BtoBのお客様に最適なソリューションをお届けします。」（https://www.dkshdiscover.com/ja/supplier/sir-industriale・3回目）
+  - 「Home - SIR Industriale - Resins are our Business — SIR INDUSTRIALE S.p.A. is an Italian family-owned chemical company with over 90 years of experience. Thanks to its broad product portfolio, operational flexibility, and strong customer focus, the company is a reliable partner capable of meeting a wide range of market needs. SIR INDUSTRIALE creates value for customers, employees, shareholders, and 」（https://sirindustriale.com/en/・3回目）
+  - 「Who we are - SIR Industriale - Resins are our Business — SIR INDUSTRIALE S.p.A. is an Italian family-owned company that has made a significant impact on the chemical industry for over 90 years. Our extensive range of products, flexibility, and customer-centric philosophy make us the perfect partner for any client. Additionally, we create optimal value for our customers, shareholders, employees, an」（https://www.sirindustriale.com/en/who-we-are・3回目）
+  - 「SIR Industriale S.p.A. – SIR Industriale – Macherio ... — SIR Industriale S.p.A. is included in the advanced-composites supplier database for its documented Italian operations in Epoxy, vinyl-ester, polyester and specialty resin systems and intermediates.」（https://matdatabase.com/suppliers/sir-industriale-spa/・3回目）
+  - 「Sir Industriale SpA - Company Profile and News - Bloomberg ... — Sir Industriale SpA produces and distributes chemical products. The Company manufactures and sells chemicals which include synthetic resins, plastics materials, and polymers.」（https://www.bloomberg.com/profile/company/4359269Z:IM・3回目）
+  - 「Sustainability - SIR Industriale - Resins are our Business — In 2022, SIR Industriale took an important step in its sustainability journey by publishing its first Sustainability Report. This report outlines our commitments, activities, and objectives related to sustainability, and is designed to provide our stakeholders with greater insight into our efforts.」（https://sirindustriale.com/en/who-we-are/sustainability・3回目）
+  - 「Home - SIR Industriale - Resins are our Business — SIR INDUSTRIALE S.p.A. is an Italian family-owned chemical company with over 90 years of experience. Thanks to its broad product portfolio, operational flexibility, and strong customer focus, the company is a reliable partner capable of meeting a wide range of market needs.」（https://sirindustriale.com/en/・3回目）
+  - 「SIR Industriale SpA Sustainability Reports (2024-2024) — SIR Industriale S.p.A. develops and manufactures high-quality chemical formulations, specializing in basic chemistry products such as thermosetting and thermoplastic resins.」（https://www.sustainabilityreports.com/sir-industriale・3回目）
+  - 「Sir Industriale Revenue, Funding & Valuation - prospeo.io — Sir Industriale has revenue of $62,500,000, estimated valuation of $200,000,000. Find contacts and company information on Prospeo.」（https://prospeo.io/c/sir-industriale-revenue・3回目）
+  - 「Sir Industriale - Crunchbase Company Profile & Funding — Sir Industriale is a manufacturing company that provides powder coating solutions, resins, laminates, sprays, and filament winding products.」（https://www.crunchbase.com/organization/sir-industriale・3回目）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索12回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索12回）
+
 ## SKA MAKİNA OTOM. İTH. İHR. SAN. VE TİC. LTD. ŞTİ.
 - 公式URL：特定できず（not_found）
 - 採用・広告の製品：
@@ -148190,6 +150464,44 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）
 - 売上高：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）
+
+## Sander Kunststofftechnik GmbH
+- 公式URL：https://www.sander-kunststofftechnik.de（given）
+- 採用・広告の製品：
+  - 「PRODuktion von Prototypen und kleinserien」（https://www.sander-kunststofftechnik.de/・1回目）
+  - 「Serienfertigungsprozesse müssen den Qualitätsanforderungen an das Bauteil entsprechen, kostengünstig und reproduzierbar sein. In der Vergangenheit konnten additive Fertigungsverfahren diesen Vorgaben nicht in vollem Umfang gerecht werden.」（https://www.sander-kunststofftechnik.de/additive-manufacturing・1回目）
+  - 「Deshalb war ihr Einsatz lange Zeit auf Rapid Prototyping (die Herstellung von Prototypen mittels additiver Fertigungsverfahren) begrenzt. Moderne professionelle Maschinengenerationen und verbesserte Materialeigenschaften tragen dem unterdessen Rechnung und ermöglichen Rapid Manufacturing, also die (Klein-)Serienfertigung mittels additiver Fertigungsverfahren.」（https://www.sander-kunststofftechnik.de/additive-manufacturing・1回目）
+  - 「ein Prototypen-Spritzgusswerkzeug aufgrund der geringen Stückzahlen nicht rechtfertigen,」（https://www.sander-kunststofftechnik.de/additive-manufacturing・1回目）
+  - 「Wir realisieren für Sie aber nicht nur Rapid Manufacturing, wir begleiten zuvor gern auch Ihren Entwicklungsprozess mit unserer additiven Fertigungskompetenz.」（https://www.sander-kunststofftechnik.de/additive-manufacturing・1回目）
+  - 「Exhibitor Press Releases」（https://www.messe-intec.de/exhibitors-products/exhibitor/zuliefermesse/michael-sander-kunststofftechnik-gmbh/9559・3回目）
+  - 「Materials and semi-finished products」（https://www.messe-intec.de/exhibitors-products/exhibitor/zuliefermesse/michael-sander-kunststofftechnik-gmbh/9559・3回目）
+  - 「The content of the exhibitor and product pages, including texts, images and other information, is provided independently by the respective exhibitors. This content is not reviewed by the operator for factual accuracy or content. The respective exhibitors are solely responsible for the accuracy, completeness and legality of the content provided.」（https://www.messe-intec.de/exhibitors-products/exhibitor/zuliefermesse/michael-sander-kunststofftechnik-gmbh/9559・3回目）
+  - 「Should you identify any problematic content, please let us know.」（https://www.messe-intec.de/exhibitors-products/exhibitor/zuliefermesse/michael-sander-kunststofftechnik-gmbh/9559・3回目）
+  - 「Wir sind seit 1988 als Dienstleister in der Fertigung von Prototypen und Kleinserien tätig. Über additive Fertigungsverfahren (STL, SLS) sowie den Vakuumguss stellen wir Kunststoffteile von Stückzahl 1 bis wenige Tausend her. Im CNC-Fräsen (3-achsig, 5-achsig) fertigen wir sowohl Kunststoff- als auch Metallteile ab Stückzahl 1. Komplettiert wird dies durch Drahterodieren in höchster Präzision.」（https://www.kuteno.de/exhibitors/michael-sander-kunststofftechnik-gmbh-249770/・3回目）
+  - 「Produkte & Dienstleistungen」（https://www.kuteno.de/exhibitors/michael-sander-kunststofftechnik-gmbh-249770/・3回目）
+  - 「Die Stückzahlen sind zu klein für ein Spritzgusswerkzeug? Die Lösung heißt Vakuumguss - von Shore 40A bis 87D, mit und ohne Glasfaser, mit und ohne Einlegeteile.」（https://www.kuteno.de/exhibitors/michael-sander-kunststofftechnik-gmbh-249770/・3回目）
+- 製造業の実績：
+  - 「ADDITIVE MANUFACTURING」（https://www.sander-kunststofftechnik.de/・1回目）
+  - 「Additive Manufacturing | Sander Kunststofftechnik」（https://www.sander-kunststofftechnik.de/additive-manufacturing・1回目）
+  - 「Additive Manufacturing」（https://www.sander-kunststofftechnik.de/additive-manufacturing・1回目）
+  - 「Deshalb war ihr Einsatz lange Zeit auf Rapid Prototyping (die Herstellung von Prototypen mittels additiver Fertigungsverfahren) begrenzt. Moderne professionelle Maschinengenerationen und verbesserte Materialeigenschaften tragen dem unterdessen Rechnung und ermöglichen Rapid Manufacturing, also die (Klein-)Serienfertigung mittels additiver Fertigungsverfahren.」（https://www.sander-kunststofftechnik.de/additive-manufacturing・1回目）
+  - 「für Rapid Manufacturing.」（https://www.sander-kunststofftechnik.de/additive-manufacturing・1回目）
+  - 「Wir realisieren für Sie aber nicht nur Rapid Manufacturing, wir begleiten zuvor gern auch Ihren Entwicklungsprozess mit unserer additiven Fertigungskompetenz.」（https://www.sander-kunststofftechnik.de/additive-manufacturing・1回目）
+  - 「Additive Manufacturing (Kleinserie 1 - ca. 2000 Stück)」（https://www.kuteno.de/exhibitors/michael-sander-kunststofftechnik-gmbh-249770/・3回目）
+- 検索結果の抜粋：
+  - 「Sander Kunststofftechnik GmbH | CNC machining — Sander Kunststofftechnik GmbH | CNC machining Formnext https://formnext.mesago.com > micha...」（https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/michael-sander-kunststofftechnik-gmbh/mf_6_0012051768_5498736_10000133202601.html・3回目）
+  - 「Michael Sander Kunststofftechnik GmbH - Intec — Michael Sander Kunststofftechnik GmbH - Intec messe-intec.de https://www.messe-intec.de > exhibitor」（https://www.messe-intec.de/exhibitors-products/exhibitor/zuliefermesse/michael-sander-kunststofftechnik-gmbh/9559・3回目）
+  - 「Michael Sander Kunststofftechnik GmbH - Kuteno — Michael Sander Kunststofftechnik GmbH - Kuteno Kuteno https://www.kuteno.de > exhibitors」（https://www.kuteno.de/exhibitors/michael-sander-kunststofftechnik-gmbh-249770/・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）
 
 ## Santec Europe Limited
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
@@ -161496,6 +163808,47 @@ Tsao Hibiya 8階（https://prtimes.jp/main/html/rd/p/000000073.000037639.html・
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
 
+## Steinbach AG
+- 公式URL：https://www.steinbach-ag.de（given）
+- 採用・広告の製品：
+  - 「Bildergalerie / Videos」（https://www.steinbach-ag.de/・1回目）
+  - 「Starten Sie Ihr Projekt mit uns!」（https://www.steinbach-ag.de/・1回目）
+  - 「Wir freuen uns auf Sie und darauf, Ihr Anliegen zu besprechen.」（https://www.steinbach-ag.de/・1回目）
+  - 「Videos - Steinbach AG」（https://www.steinbach-ag.de/forming-solutions/videos/・1回目）
+  - 「Bildergalerie / Videos」（https://www.steinbach-ag.de/forming-solutions/videos/・1回目）
+  - 「Bildergalerie / Videos」（https://www.steinbach-ag.de/forming-solutions/news/・1回目）
+  - 「Bildergalerie / Videos」（https://www.steinbach-ag.de/forming-solutions/haeufige-fragen/・1回目）
+  - 「PTFE - Unsere Produktauswahl - Steinbach AG」（https://www.steinbach-ag.de/conveying-solutions/produkte/・1回目）
+  - 「Bildergalerie / Videos」（https://www.steinbach-ag.de/conveying-solutions/produkte/・1回目）
+  - 「Bildergalerie / Videos」（https://www.steinbach-ag.de/conveying-solutions/news/・1回目）
+  - 「Vacuum bag for processing of composites and glass」（https://www.alt.steinbach-ag.de/en/home.html・3回目）
+  - 「Throughout our almost 100 years of history, the key drivers of success for Steinbach AG have been, and will continue to be, steady product development and the diversification into new markets.」（https://www.alt.steinbach-ag.de/en/home.html・3回目）
+- 連絡先：
+  - 「Schreiben Sie uns eine E-Mail, rufen Sie uns an oder nutzen Sie das Kontaktformular. Wir freuen uns schon auf Ihren Kontakt mit uns.」（https://www.steinbach-ag.de/forming-solutions/haeufige-fragen/・1回目）
+- 検索結果の抜粋：
+  - 「Home - Steinbach AG — Steinbach AG – Your Industry Partner With our technical solutions, high-performance materials and special packaging, we support you from the first samples through to series production.」（https://www.steinbach-ag.de/en/・3回目）
+  - 「About us - Steinbach AG — Its three original business segments were further expanded in 2002 after a change of legal form to Steinbach AG. Steinbach is based on a corporate culture focused on working closely with its business partners in a relationship of trust.」（https://www.steinbach-ag.de/en/about-us/・3回目）
+  - 「Steinbach AG – Partner of Industry — Throughout our almost 100 years of history, the key drivers of success for Steinbach AG have been, and will continue to be, steady product development and the diversification into new markets.」（https://www.alt.steinbach-ag.de/en/home.html・3回目）
+  - 「Home - Steinbach AG — Mar 24, 2018 · With our technical solutions, high-performance materials and special packaging, we support you from the first samples through to series production.」（https://www.steinbach-ag.de/en/・3回目）
+  - 「Locations - Steinbach AG — Steinbach (Taunus) KED-Seals AG Daimlerstraße 6a 61449 Steinbach a.T. +49 6171 9198580 +49 6171 9198590 E-Mail http://www.ked-seals.de Directions」（https://www.steinbach-ag.de/en/about-us/locations/・3回目）
+  - 「Company | Steinbach AG — Its three original business segments were further expanded in 2002 after a change of legal form to Steinbach AG. Steinbach is based on a corporate culture focused on working closely with its business partners in a relationship of trust.」（https://www.alt.steinbach-ag.de/en/company.html・3回目）
+  - 「Steinbach AGSteinbach＆Partner株式会社 - japan.ahk.deSteinbach | Pools, Pool Accessories & TechnologySteinbach AG - LinkedIn — Find company research, competitor information, contact details & financial data for Steinbach AG of Detmold, Nordrhein-Westfalen. Get the latest business insights from Dun & Bradstreet. 1. 人事採用、人事査定、組織査定、そしてリーダー層・組織のパフォーマンスや成長にフォーカスしたコンサルティングを中国全土、および日本、その他アジア領域にて提供. 2. 企業の自動車業」（https://www.dnb.com/business-directory/company-profiles.steinbach_ag.37b4e912b5f44c72441e1fa40a782ae1.html・3回目）
+  - 「Home - Steinbach AG — With our technical solutions, high-performance materials and special packaging, we support you from the first samples through to series production.」（https://www.steinbach-ag.de/en/・3回目）
+  - 「Ceramic AM at scale: How Steinbach AG scaled production to ... — Mar 11, 2023 · This case study describes the manufacturing of a new type of ceramic tube, with highly complex geometries, to be used for endoscopic surgery.」（https://www.pim-international.com/articles/ceramic-am-at-scale-the-story-of-how-steinbach-ag-scaled-production-to-12000-parts-a-year-for-da-vinci-surgical-systems/・3回目）
+  - 「Take a look behind the scenes at Steinbach AG – from a NEW ...Sticking with Innovation That Works — May 13, 2026 · This aerial view showcases our headquarters and production facilities, revealing the technological depth and manufacturing expertise that define Steinbach AG. Steinbach’s four reservoirs’ combined capacity is about two to three days of storage depending on demand. The treatment and st」（https://www.youtube.com/watch?v=i1hlUZnkJGs・3回目）
+  - 「Steinbach AG Information - RocketReach — Steinbach AG is a Manufacturing, and Chemicals, Petrochemicals, Glass & Gases company located in Detmold, Nordrhein-Westfalen with $5.3 million in revenue and 16 employees.」（https://rocketreach.co/steinbach-ag-profile_b5e0042ef42e6fb1・3回目）
+  - 「About us - Steinbach AG — Steinbach GmbH was founded by the Steinbach family in 1981. With a healthy dose of pioneering spirit and the necessary entrepreneurial vision, it developed into a successful mid-sized partner of industry.」（https://www.steinbach-ag.de/en/about-us/・3回目）
+- 創業年度：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
+- 株主：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
+- 料金：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
+
 ## Stenova Technologies
 - 公式URL：https://www.stenova-group.com/（given）
 - 採用・広告の製品：
@@ -164313,6 +166666,76 @@ Village高輪3F（https://prtimes.jp/main/html/rd/p/000000010.000060254.html・3
 - 料金：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部34頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部34頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部34頁・検索12回）
+
+## Syensqo
+- 公式URL：https://www.syensqo.com/（given）
+- 創業年度：Founded：1863（https://prospeo.io/c/syensqo-oil-gas-solutions-revenue・3回目）
+- 株主：No funding（https://prospeo.io/c/syensqo-oil-gas-solutions-revenue・3回目）
+- 売上高：$139,000（https://prospeo.io/c/syensqo-oil-gas-solutions-revenue・3回目）
+- 所在地：2645 Technology Forest Blvd, The Woodlands, Texas, TX 77381, US（https://prospeo.io/c/syensqo-oil-gas-solutions-revenue・3回目）
+- 採用・広告の製品：
+  - 「Toggle the table of contents」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「(pronounced “Science Co”) is a Belgian multinational chemicals and advanced materials company, headquartered in」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「The company is present globally with 54 industrial sites and 12 major R&D centers, and it employs 13,000 people in 30 countries.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「, Silica, and Coatis production, as well as the Specialty Chemicals division. The Materials, Composites, and Solutions divisions were split off into Syensqo.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「The name Syensqo is explained as follows: SY represents the first and last letters in Solvay. EN is a nod to Solvay’s founder,」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「shareholders approved the plan to split Solvay into two separate entities.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「Syensqo researches and produces advanced materials for use in both industrial and consumer applications. Its businesses include specialty polymers, composites, surfactants, aroma, technology solutions, as well as growth platforms in batteries, green hydrogen, thermoplastic composites, renewable materials, and biotechnology.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「Syensqo’s activities are organized into two primary business segments: Materials and Performance & Care.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「The specialty polymers sub-segment comprises」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「This segment produces」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「, natural and synthetic polymers, solvents, and additives. These products are used primarily in the consumer care, agriculture, mining, and coatings markets.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「Syensqo produces a range of materials and specialty chemicals used in industrial, consumer, and energy-related applications.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+- 製造業の実績：
+  - 「Locations and manufacturing facilities」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「The company is present globally with 54 industrial sites and 12 major R&D centers, and it employs 13,000 people in 30 countries.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「Syensqo researches and produces advanced materials for use in both industrial and consumer applications. Its businesses include specialty polymers, composites, surfactants, aroma, technology solutions, as well as growth platforms in batteries, green hydrogen, thermoplastic composites, renewable materials, and biotechnology.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「This segment develops high-performance materials for industries such as aerospace, automotive and transportation, electronics and healthcare. It is divided into two sub-segments: Composite materials and Specialty polymers.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「used in aerospace, automotive and energy applications.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「used in automotive, electronics and industrial applications.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「Syensqo produces a range of materials and specialty chemicals used in industrial, consumer, and energy-related applications.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「) used in packaging and industrial applications.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「), which are used in industries such as electronics, energy, chemical processing, and semiconductor manufacturing.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「used in aerospace, automotive, and industrial applications.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「The company also supplies materials for surface treatments and lightning strike protection in composite structures used in aircraft and other applications. These materials are used in the manufacture of lightweight structural components in sectors such as aerospace, automotive and transportation, and industry, including airframe structures, propulsion systems, and related components.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「or recycled content used in applications such as consumer care, electronics, automotive, transportation, and industrial applications.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+- 日本の担い手：
+  - 「Syensqo Japan Ltd. | ImportGenius Company Profile」（https://www.importgenius.com/suppliers/syensqo-japan-ltd・3回目）
+  - 「Atago Green Hills Mori Tower 7f 2-5-1, Atago, Minato-ku Tokyo 105-6207 Jp」（https://www.importgenius.com/suppliers/syensqo-japan-ltd・3回目）
+  - 「KOBE, JAPAN」（https://www.importgenius.com/suppliers/syensqo-japan-ltd・3回目）
+  - 「ATAGO GREEN HILLS MORI TOWER 7F 2-5-1, ATAGO, MINATO-KU TOKYO 105-6207 JP」（https://www.importgenius.com/suppliers/syensqo-japan-ltd・3回目）
+  - 「Related companies to Syensqo Japan Ltd.」（https://www.importgenius.com/suppliers/syensqo-japan-ltd・3回目）
+- 規模・親会社：
+  - 「Syensqo has been publicly listed since December 11, 2023 and joined the」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「announced the intention to separate into two independent stock listed companies: Solvay and Syensqo.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「The split became effective on December 11th, 2023, with shares listed on」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「polymers, ultra-high performance aromatic polymers, high-barrier polymers,」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「, as well as barrier polymers (」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「Syensqo produces a piece of the "Hermes 450" drone in its UK factory, for UAV Tactical Systems (a company co-owned by the Israeli Elbits Systems Ltd and the French Thales). The drone model was that used by Israel in the bombing of humanitarian workers from the NGO World Central Kitchen in Gaza, on April 1, 2024.」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「"Press Release: Solvay to unlock value by exploring a separation into two independent publicly listed companies"」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「"Solvay's AM materials and activities are now part of Syensqo"」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「"Solvay Board sets December 8, 2023 for shareholders to vote on the separation into two independent listed companies"」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「Companies listed on Euronext Brussels」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「Carrier Contact Number」（https://www.importgenius.com/suppliers/syensqo-japan-ltd・3回目）
+  - 「Help us understand how visitors use ImportGenius (pages viewed, features used, performance, and how you found us), including through third-party analytics partners, so we can improve the product. Named partners are listed in our Privacy Policy.」（https://www.importgenius.com/suppliers/syensqo-japan-ltd・3回目）
+- 連絡先：
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/syensqo-oil-gas-solutions-revenue・3回目）
+- 検索結果の抜粋：
+  - 「Our Locations in Japan | Syensqo — Explore Syensqo in Japan: Our dedicated team and comprehensive operations.」（https://www.syensqo.com/en/syensqo-around-the-world/japan・3回目）
+  - 「オートモーティブ | Syensqo — サイエンスコ (Syensqo) のスペシャルティポリマーズ事業は、よりクリーンで安全、そしてエネルギー効率の高いオートモティブソリューションを実現するために、高機能材料をお客様に提案してきました。弊社の高機能材料は、前身企業であるソルベイの時代から40年以上に渡る ...」（https://www.syensqo.com/ja/japan/automotive・3回目）
+  - 「アロマパフォーマンスジャパン株式会社 | Syensqo — アロマパフォーマンスジャパン株式会社 Syensqo 日本のサイエンスコ アロマパフォーマンスジャパン株式会社」（https://www.syensqo.com/ja/japan/syensqo-aroma-performance-japan-ltd・3回目）
+  - 「About Syensqo | Syensqo — About us Syensqo: Driving breakthroughs that advance humanity At Syensqo, we’re explorers: experts in science and passionate about all its possibilities. Our innovative products and solutions help enhance the way people around the world live life every day: how they work, travel, and spend leisure time.」（https://www.syensqo.com/en/about-us・3回目）
+  - 「News and Press Releases - syensqo — Syensqo is a multi-specialty chemical company, committed to developing chemistry that addresses key societal challenges. Syensqo innovates and partners with customers in diverse global end markets.」（https://www.syensqo.com/en/newsroom/news-and-press-releases・3回目）
+  - 「Syensqo - Wikipedia — Syensqo (pronounced “Science Co”) is a Belgian multinational chemicals and advanced materials company, headquartered in Brussels, Belgium. It was established in December 2023, through the spin-off from Solvay. [2][3][4] The current CEO is Mike Radossich, who succeeded Ilham Kadri in January 2026. [5][6]」（https://en.wikipedia.org/wiki/Syensqo・3回目）
+  - 「Syensqo Japan Ltd. | ImportGenius Company Profile — Sep 10, 2026 · Suppliers Syensqo Japan Ltd. Records Syensqo Japan Ltd. US Customs records for Syensqo Japan Ltd., a supplier based in Japan. Join ImportGenius to see the import/export activity of every company in United States. Track your competitors, get freight forwarding leads, enforce exclusivity agreements, learn more about your overseas fac」（https://www.importgenius.com/suppliers/syensqo-japan-ltd・3回目）
+  - 「Syensqo | LinkedIn — Syensqo is a leading science company whose ground-breaking technologies revolutionize the way we live. Our purpose is to advance human progress while cultivating a future for our planet that is not only safer and cleaner, but also inherently more sustainable, driven by the principles of circular economy. Our disruptive, market-leading solutions address fundamental megatrends. 」（https://jp.linkedin.com/company/syensqo・3回目）
+  - 「日本のサイエンスコ | Syensqo — 会社概要（日本） 日本での事業は下記4社を通じて展開しております。 サイエンスコジャパン株式会社 サイエンスコスペシ ...」（https://www.syensqo.com/ja/japan・3回目）
+  - 「Syensqo: Structuring manufacturing data at scale - AVEVA — So Syensqo developed a central-to-local digital approach that includes central data management and local site data managers. The centralized team creates templates and asset hierarchies that are standardized to use across plants, while local teams—familiar with sites’ specific issues and challenges—build solutions based on the corporate ..」（https://www.aveva.com/content/dam/aveva/documents/perspectives/success-stories/SuccessStory_Syensqo.pdf・3回目）
+  - 「Syensqo - AVEVA — Syensqo is a leading provider of high-performance polymers and thermoplastic composites, as well as battery materials, green hydrogen, renewable materials and biotechnology.」（https://www.aveva.com/en/perspectives/success-stories/syensqo/・3回目）
+  - 「Syensqo finds a new polymer in 18 months with AI screening — Nov 21, 2026 · Syensqo used AI to screen 4 million molecules and find a new polymer in 18 months, and now screens heat transfer fluids with Microsoft Discovery.」（https://case-studies.ai/use-cases/engineering-and-research/ER-035-ai-polymer-screening-syensqo/・3回目）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
 
 ## Symbio Robotics
 - 公式URL：https://www.symbiorobotics.com/（given）
@@ -184176,6 +186599,82 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 料金：記載なし（3回確認済み：公式5頁／PDF・画像4件／外部32頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式5頁／PDF・画像4件／外部32頁・検索12回）
 
+## Wanhua Chemical Group Co.,Ltd
+- 公式URL：https://whchem.com（given）
+- 連絡先：whdubai@whchem.com（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+- 連絡先：whbrazil@whchem.com（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+- 連絡先：whrussia@whchem.com（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+- 採用・広告の製品：
+  - 「Toggle the table of contents」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「; profit and equity excluding minority interest; in」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「(MDI) production line of the former Yantai」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「It was a common practice at that time to list part of the assets instead of the whole conglomerate. The size of the listed company expanded beyond that assets, however.」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「That MDI production line was replaced by a new one in 2014, also located in Yantai.」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「largest chemical producers」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「As of 2019, it is the world's largest producer of the polyurethane raw material」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「According to another source, the listed company is the second largest producer of the world for」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「(ADI) as well as the largest producer of China for」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「On top of the production facility in Yantai,」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「The proposal plant also faced opposition from the residents of」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「The parent company also hired the listed subsidiary to manage BorsodChem from 2011」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+- 製造業の実績：
+  - 「Wanhua Industrial Group」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「Wanhua Industrial Group §」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「(MDI) production line of the former Yantai」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「That MDI production line was replaced by a new one in 2014, also located in Yantai.」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「for its Yantai plant in 2018.」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「the company also has factories in」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「Since 2019, the company expanded into Hungary. The company also announced a plan to build a factory in」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「The proposal plant also faced opposition from the residents of」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「In February 2011, the parent company of the listed company, Wanhua Industrial Group Co., Ltd. (」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「In January 2018, the parent company was split into two companies: Wanhua Industrial Group and」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「Yantai's SASAC also indirectly owned the former parent company of the listed company, Wanhua Industrial Group, at the same time.」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「Yantai Guofeng owned 39.497% stake of Wanhua Industrial Group since 2017.」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+- 日本の担い手：
+  - 「Wanhua Chemical (Japan) Co., Ltd.」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+  - 「5F, CIRCLES Shiodome,2-9-1 Higashishimbashi,Minato-ku,Tokyo 105-0021 Japan」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+  - 「Email: whjapaninfo@whchem.com」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+- 規模・親会社：
+  - 「, is a Chinese listed company in chemical industry.」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「The listed company was incorporated in 1998 as Yantai Wanhua Polyurethane Co., Ltd. (」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「Initially, the listed company only owned the」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「It was a common practice at that time to list part of the assets instead of the whole conglomerate. The size of the listed company expanded beyond that assets, however.」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「In 2017, the shares of the listed company became a constituent of the blue-chip index」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「In February 2019, the listed company acquired Hungarian company」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「with the largest shareholder of the listed company in an all-share deal that worth」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「In July 2019, the listed company acquired Swedish company」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「In the same month, the listed company formed a shipping joint venture with」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「), the listed company is ranked the 37th in 2018 edition of the ranking, up from the 41st in 2017 edition.」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「According to another source, the listed company is the second largest producer of the world for」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+  - 「In February 2011, the parent company of the listed company, Wanhua Industrial Group Co., Ltd. (」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group・3回目）
+- 連絡先：
+  - 「Email: whdubai@whchem.com」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+  - 「Email: whbrazil@whchem.com」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+  - 「Email: whrussia@whchem.com」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+  - 「Email: whkorea@whchem.com」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+  - 「Email: info@us.whchem.com」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+  - 「Email: whjapaninfo@whchem.com」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+  - 「Email: whturkey@whchem.com」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+  - 「Email: whindia@whchem.com」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+  - 「Email:whmexico@whchem.com」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+  - 「Email: whthailand@whchem.com」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+  - 「Email: whbcitalia@borsodchem.eu」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+  - 「Email: whegypt@whchem.com」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=・3回目）
+- 検索結果の抜粋：
+  - 「Wanhua Chemical Group Co ., Ltd . - 百度百科 — Wanhua Chemical Group Co ., Ltd . - 百度百科 百度百科 https://baike.baidu.com > Wanhua Chemical Group Co.,Ltd.」（https://baike.baidu.com/ja/item/Wanhua%20Chemical%20Group%20Co.%2CLtd./302198・3回目）
+  - 「Wanhua Chemical Group Co ., Ltd | Plastics and Rubb... — Wanhua Chemical Group Co ., Ltd | Plastics and Rubb... CHINAPLAS 2027 https://www.chinaplasonline.com > eng」（https://www.chinaplasonline.com/eMarketplace/ExhibitorInfo/eng?compid=1035763・3回目）
+  - 「Wanhua Chemical Group Co ., Ltd . - Chemball — Wanhua Chemical Group Co ., Ltd . - Chemball Chemball https://m.chemball.com > factory」（https://m.chemball.com/factory/7rvne3/・3回目）
+  - 「Wanhua Chemical Group Co ., Ltd . - Chemball — Wanhua Chemical Group Co ., Ltd . - Chemball Chemball https://www.chemball.com > factory」（https://www.chemball.com/factory/7rvne3/・3回目）
+  - 「Wanhua Chemical Group Co ., Ltd . - 粉体工業技術協会 — Wanhua Chemical Group Co ., Ltd . - 粉体工業技術協会 appie.or.jp https://appie.or.jp > wanhua-chemical-group-co-ltd」（https://appie.or.jp/member_company/wanhua-chemical-group-co-ltd/・3回目）
+  - 「Wanhua Chemical Group Co ., Ltd . - UL Prospector — Wanhua Chemical Group Co ., Ltd . - UL Prospector UL Prospector https://www.ulprospector.com > Detail」（https://www.ulprospector.com/en/eu/PersonalCare/Detail/34176/985833/Wanhua-Chemical-Group-Co--Ltd・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+
 ## Wareiq
 - 公式URL：https://www.wareiq.com/（given）
 - 採用・広告の製品：
@@ -188143,6 +190642,64 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
 
+## Xiris Automation GmbH
+- 公式URL：https://www.xiris.com（given）
+- 連絡先：sales@xiris.com（https://blog.xiris.com/blog/topic/case-study・3回目）
+- 連絡先：sales@xiris.eu（https://blog.xiris.com/blog/topic/case-study・3回目）
+- 採用・広告の製品：
+  - 「Get complete visibility into your welding process with advanced machine vision technology. From real-time monitoring to in-depth analysis, our solutions empower your team to make better decisions and optimize quality.」（https://www.xiris.com/・1回目）
+  - 「Advanced imaging systems designed to capture crystal-clear views of the arc, melt pool, and surrounding areas, even in the darkest welding conditions. Xiris Welding cameras provide the foundation for intelligent weld monitoring.」（https://www.xiris.com/・1回目）
+  - 「Simplify mill setup and reduce downtime with real-time process feedback. Our inspection systems give operators the data they need to make immediate adjustments and maintain consistent quality across every tube.」（https://www.xiris.com/・1回目）
+  - 「Record every weld, analyze trends, predict issues, and optimize continuously. Our software ecosystem builds a digital record of every weld, turning insight into action, and action into performance.」（https://www.xiris.com/・1回目）
+  - 「Our modular enhancement approach means you can scale your monitoring system with your operation, adding capabilities as your requirements evolve without major reinvestment.」（https://www.xiris.com/・1回目）
+  - 「What is the real impact of weld monitoring systems on our production costs?」（https://www.xiris.com/・1回目）
+  - 「Use factual language such as “supports,” “helps improve,” “enables visibility,” “may assist with,” etc.」（https://www.xiris.com/・1回目）
+  - 「Do we need to retrain our operators or change our processes?」（https://www.xiris.com/・1回目）
+  - 「What makes you different from other weld monitoring providers?」（https://www.xiris.com/・1回目）
+  - 「How long does implementation of weld monitoring systems take without disrupting our production?」（https://www.xiris.com/・1回目）
+  - 「A privately-held company since 1989, located in Burlington, Ontario, Canada, Xiris Automation specializes in developing weld inspection and monitoring products for the global welding community.」（https://www.xiris.com/about-us/・1回目）
+  - 「We earn our customer’s business every day by making their satisfaction our priority with the best possible products, services and support.」（https://www.xiris.com/about-us/・1回目）
+- 製造業の実績：
+  - 「Upgrade your welding and additive manufacturing systems.」（https://www.xiris.com/・1回目）
+  - 「Simplify mill setup and reduce downtime with real-time process feedback. Our inspection systems give operators the data they need to make immediate adjustments and maintain consistent quality across every tube.」（https://www.xiris.com/・1回目）
+  - 「Do we need to retrain our operators or change our processes?」（https://www.xiris.com/・1回目）
+  - 「Director of Manufacturing」（https://www.xiris.com/about-us/・1回目）
+  - 「Additive Manufacturing」（https://www.xiris.com/industries/・1回目）
+  - 「In Additive Manufacturing, Xiris products have been used for:」（https://www.xiris.com/industries/・1回目）
+  - 「Weld Cameras with angled optics optimize additive manufacturing monitoring」（https://www.xiris.com/industries/・1回目）
+  - 「Ensuring Quality in Metal Additive Manufacturing」（https://www.xiris.com/industries/・1回目）
+  - 「Improving Metal Additive Manufacturing Using Cameras」（https://www.xiris.com/industries/・1回目）
+  - 「Metal Additive Manufacturing Like You Have Never Seen It Before」（https://www.xiris.com/industries/・1回目）
+  - 「Automotive / Transport」（https://www.xiris.com/industries/・1回目）
+  - 「In Automotive, Xiris products have been used for:」（https://www.xiris.com/industries/・1回目）
+- 規模・親会社：
+  - 「Monitoring deep narrow gap welding from root pass, multiple mid passes and cap passes for end to end pipe joining」（https://www.xiris.com/industries/・1回目）
+  - 「Narrow Groove Welding」（https://blog.xiris.com/blog/topic/case-study・3回目）
+  - 「In this company's full profile: revenue estimate, multi-year financial figures, representation rules, 7 more similar companies, and 2 more. A free account opens 20 full profiles to start with and 5 every month.」（https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732・3回目）
+  - 「Revenue, result, equity and the multi-year history are in the full profile.」（https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732・3回目）
+  - 「A revenue estimate is on file for this company, in the full profile.」（https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732・3回目）
+  - 「Revenue, result and equity across every available year」（https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732・3回目）
+- 連絡先：
+  - 「Subscribe to Email Updates」（https://blog.xiris.com/blog/topic/case-study・3回目）
+  - 「Email: sales@xiris.com」（https://blog.xiris.com/blog/topic/case-study・3回目）
+  - 「Email: sales@xiris.eu」（https://blog.xiris.com/blog/topic/case-study・3回目）
+  - 「AI-powered research for publicly available contacts: name, role, phone, email, LinkedIn.」（https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732・3回目）
+  - 「The tasks work without an account; the assistant then sees only the public information. With a free account you connect Implisense directly to Claude or ChatGPT, and it also gets e-mail, VAT ID and financials. 100 Implicents to start.」（https://app.implisense.com/en/companies/xiris-automation-gmbh-ratingen--DEZJWKJY8732・3回目）
+- 検索結果の抜粋：
+  - 「Xiris Automation GmbH - Germany company - 4464212 | B2BHint — Xiris Automation GmbH German company. Company number: 4464212, Officers: Cameron Garner Serles. See directors, owners, financials & registration status — free on B2BHint.」（https://b2bhint.com/en/company/de/xiris-automation-gmbh--4464212・3回目）
+  - 「Xiris Automation GmbH of Ratingen at Urban Steel Expo 2027 in ... — Visit Xiris Automation GmbH from Ratingen at Urban Steel Expo 2027 in Düsseldorf in Hall 6 / D33」（https://www.use-expo.com/vis/v1/en/exhprofiles/Ln0aqzxlSSSkk5cg0nZJAg・3回目）
+  - 「Xiris Automation GmbH of Ratingen at Tube 2026 in Düsseldorf — Visit Xiris Automation GmbH from Ratingen at Tube 2026 in Düsseldorf in Hall 6 / H22」（https://www.wire-tradefair.com/vis/v1/en/exhprofiles/Az8pok62QUa3YmKeD1gjFQ・3回目）
+  - 「Xiris Automation Inc. Information - RocketReachXiris Automation - Overview, News & Similar companies ...Xiris Automation GmbH - ImplisenseXiris Automation - Crunchbase Company Profile & FundingxIris Stock Price, Funding, Valuation, Revenue & Financial ...Iris Automation - 2026 Company Profile, Funding | The Company ... — Xiris Automation Inc. is an Appliances, Electrical, and Electronics Manufactu」（https://rocketreach.co/xiris-automation-inc-profile_b5cf08adf42e09f5・3回目）
+  - 「Xiris Automation GmbH - Implisense — The key figures on balance sheet total, revenue, profit and number of employees were generated by a fully automatic extraction from published annual financial statements.」（https://implisense.com/en/companies/xiris-automation-gmbh-ratingen-DEZJWKJY8732・3回目）
+- 創業年度：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索12回）
+- 株主：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索12回）
+- 料金：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索12回）
+
 ## Xometry
 - 公式URL：https://www.xometry.com（given）
 - 創業年度：Founded：2013 ; 13 years ago ( 2013 )（https://en.wikipedia.org/wiki/Xometry・3回目）
@@ -191768,6 +194325,61 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
 
+## askbenny partners
+- 公式URL：https://askbennypartners.com/（given）
+- 採用・広告の製品：
+  - 「Benny Partners gives agencies, VoIP providers and consultants the easiest way to launch a voice AI receptionist. Your name on the door, your pricing on the bill, recurring margin in your account — we handle the rest.」（https://askbennypartners.com/・1回目）
+  - 「Approval in 48 hours」（https://askbennypartners.com/・1回目）
+  - 「We've already built the product. Benny Partners hands you a complete white-label voice AI business: branded surfaces, your own domain, your pricing, your customer billing, and a partner team that's actually around when you need them.」（https://askbennypartners.com/・1回目）
+  - 「Your pricing, your margin」（https://askbennypartners.com/・1回目）
+  - 「A dedicated partner manager, quarterly business reviews, early feature access, co-marketing and a private partner Slack.」（https://askbennypartners.com/・1回目）
+  - 「Watch what your customers see. Same product underneath, completely different brand on top. No engineering needed — just upload a logo and pick a color.」（https://askbennypartners.com/・1回目）
+  - 「5 completely different products on top.」（https://askbennypartners.com/・1回目）
+  - 「Your name on the door, your pricing on the bill」（https://askbennypartners.com/・1回目）
+  - 「A complete white-label product.」（https://askbennypartners.com/・1回目）
+  - 「Benny isn't a co-branded sticker on someone else's product. From the moment your customer clicks the signup link, they're in your dashboard, on your domain, getting your invoice. Most customers never know Benny exists.」（https://askbennypartners.com/・1回目）
+  - 「Wholesale → retail → your spread」（https://askbennypartners.com/・1回目）
+  - 「. You bill your customers through Stripe Connect at whatever price you set. Numbers below are」（https://askbennypartners.com/・1回目）
+- 製造業の実績：
+  - 「Our partner team reviews every application — usually within 48 hours. We prioritize operators with an existing book of business.」（https://askbennypartners.com/・1回目）
+- 再販・ホワイトラベル：
+  - 「askbenny partners — Launch your own AI voice agency under your own brand」（https://askbennypartners.com/・1回目）
+  - 「Benny Partners gives agencies, VoIP providers and consultants the easiest way to launch a voice AI receptionist. Your name on the door, your pricing on the bill, recurring margin in your account — we handle the rest.」（https://askbennypartners.com/・1回目）
+  - 「on your domain, in your brand.」（https://askbennypartners.com/・1回目）
+  - 「We've already built the product. Benny Partners hands you a complete white-label voice AI business: branded surfaces, your own domain, your pricing, your customer billing, and a partner team that's actually around when you need them.」（https://askbennypartners.com/・1回目）
+  - 「Your brand, end to end」（https://askbennypartners.com/・1回目）
+  - 「Your dashboard, your brand」（https://askbennypartners.com/・1回目）
+  - 「A complete white-label product.」（https://askbennypartners.com/・1回目）
+  - 「Truly white-label means you are never boxed into someone else's screens. Every action a partner can take in the dashboard is also a documented REST endpoint, so you can provision customers, read call activity and drive agents from inside the product you already sell. Use our UI, your UI, or both.」（https://askbennypartners.com/・1回目）
+  - 「We look for an existing customer base or a clear go-to-market plan. Agencies, VoIP providers, telcos and consultants with active books of business are our sweet spot.」（https://askbennypartners.com/・1回目）
+  - 「You do — under your brand. We provide tier-2 escalation support, runbooks, and a dedicated partner manager. Most partners only need to escalate about 5% of tickets.」（https://askbennypartners.com/・1回目）
+  - 「White-label client application on your domain」（https://askbennypartners.com/pricing・1回目）
+  - 「A complete white-label product.」（https://askbennypartners.com/pricing・1回目）
+- 規模・親会社：
+  - 「No revenue share on your retail price」（https://askbennypartners.com/pricing・1回目）
+  - 「No engineering lift, no new vendor logos in front of your customers — just a new line of recurring revenue.」（https://askbennypartners.com/for/marketing-agencies・1回目）
+  - 「Most SaaS programs pay one-time bounties or single-digit rev share. You carry the relationship; they keep the ARR.」（https://askbennypartners.com/for/saas-resellers・1回目）
+  - 「No engineering lift, no new vendor logos in front of your customers — just a new line of recurring revenue.」（https://askbennypartners.com/for/saas-resellers・1回目）
+  - 「The portal, the emails, and the receptionist all carry your name. Clients renew with you, not a vendor.」（https://askbennypartners.com/for/saas-resellers・1回目）
+  - 「A reseller attaching 60 receptionist accounts at $189 retail books roughly $6,600/month of gross account margin — ARR that belongs to your brand.」（https://askbennypartners.com/for/saas-resellers・1回目）
+- 連絡先：
+  - 「Login screen, dashboard, agent UI, SMS, email, invoice PDF — every surface your customer sees is yours. Benny stays invisible.」（https://askbennypartners.com/・1回目）
+  - 「voice.youragency.com. We handle DNS, certificates and email deliverability so the whole thing just works on day one.」（https://askbennypartners.com/・1回目）
+  - 「Send emails, fetch call logs, book appointments, and manage your account — just by asking.」（https://askbennypartners.com/・1回目）
+  - 「from: hello@youragency.com」（https://askbennypartners.com/・1回目）
+  - 「-d '{"name":"Acme Plumbing","contactEmail":"owner@acme.com"}'」（https://askbennypartners.com/・1回目）
+  - 「"contactEmail": "owner@acme.com",」（https://askbennypartners.com/・1回目）
+  - 「Managed DNS, SSL, and email branding」（https://askbennypartners.com/pricing・1回目）
+  - 「from: hello@youragency.com」（https://askbennypartners.com/pricing・1回目）
+  - 「The portal, the emails, and the receptionist all carry your name. Clients renew with you, not a vendor.」（https://askbennypartners.com/for/saas-resellers・1回目）
+- 創業年度：記載なし（3回確認済み：公式4頁／PDF・画像4件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式4頁／PDF・画像4件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式4頁／PDF・画像4件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式4頁／PDF・画像4件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式4頁／PDF・画像4件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式4頁／PDF・画像4件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式4頁／PDF・画像4件／外部0頁・検索12回）
+
 ## assonic Dorstener Siebtechnik GmbH
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
 - 採用・広告の製品：
@@ -191927,6 +194539,32 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像3件／外部26頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像3件／外部26頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像3件／外部26頁・検索12回）
+
+## bsec.jp
+- 公式URL：https://bsec.jp（given）
+- 連絡先：03-5539-6703（https://es-jissho.go.jp/・3回目）
+- 採用・広告の製品：
+  - 「<Interview, Coverage>」（https://tej2026.jcdbizmatch.jp/en/Participation/Media・3回目）
+  - 「Tourism EXPO Japan Promotion Office」（https://tej2026.jcdbizmatch.jp/en/Participation/Media・3回目）
+- 日本の担い手：
+  - 「日本各地で人口減少や少子高齢化による人手不足が進展する中、小売や物流、介護等、生活を維持するために必要なサービス（エッセンシャルサービス）の供給不足が全国的な問題となっています」（https://es-jissho.go.jp/・3回目）
+  - 「補助事業者となった場合、エッセンシャルサービス供給事業者、地域の社会経済や産業を支える諸団体（商工団体、協同組合・地域金融機関、産業・職能団体等）及び自治体に向けて、モデルケースの横展開として、日本全国47都道府県にて実施されるセミナー登壇の依頼、事業の成果の連携等への協力をお願いします」（https://es-jissho.go.jp/・3回目）
+  - 「令和８年度生活維持役務等効率化促進事業費補助金は、株式会社ＪＴＢから補助対象者に交付されるものであり、直接的には国から補助対象者に補助金が交付されるものではありませんが、国からの補助金を原資としていること等から、所得税法第42条又は法人税法第42条に規定する国庫補助金等に該当し、他の要件も満たす場合には圧縮記帳等の適用が認められます」（https://es-jissho.go.jp/・3回目）
+  - 「株式会社JTBが事務局業務を運用しています」（https://es-jissho.go.jp/・3回目）
+  - 「株式会社オルタナ（代表取締役社長・森 摂）と一般社団法人サステナ経営協会（会長・徳江倫明）は」（https://www.setouchi-sics.com/ja/news/entry-117.html・3回目）
+  - 「Tourism EXPO Japan 2026」（https://tej2026.jcdbizmatch.jp/en/Participation/Media・3回目）
+  - 「Tourism EXPO Japan Business Meeting Secretariat」（https://tej2026.jcdbizmatch.jp/en/Participation/Media・3回目）
+  - 「Tourism EXPO Japan Promotion Office」（https://tej2026.jcdbizmatch.jp/en/Participation/Media・3回目）
+  - 「<Overall of Tourism EXPO Japan>」（https://tej2026.jcdbizmatch.jp/en/Participation/Media・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 
 ## camfer
 - 公式URL：https://www.camfer.dev/（given）
@@ -193604,6 +196242,56 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部27頁・検索13回）
 - 規模・親会社：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部27頁・検索13回）
 
+## techjapan.work
+- 公式URL：https://techjapan.work（given）
+- 採用・広告の製品：
+  - 「【インターン参加学生 Soniさん、Pranayさん】」（https://www.techjapan.work/case-studies/%E4%BA%8B%E6%A5%AD%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E3%81%A8%E3%81%97%E3%81%A6%E5%B9%85%E5%BA%83%E3%81%84・1回目）
+  - 「Pranay：プロジェクト内容は、工場に入る従業員がヘルメット、ゴーグル、マニファ、手袋などの適切なPPE（個人防護用具）キットを着用しているかどうかを検出できる物体検出／分類モデルを作成することでした」（https://www.techjapan.work/case-studies/%E4%BA%8B%E6%A5%AD%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E3%81%A8%E3%81%97%E3%81%A6%E5%B9%85%E5%BA%83%E3%81%84・1回目）
+  - 「Pranay：全体的に包摂的な文化で、コミュニケーションや文化にギャップを感じたことはありませんでした」（https://www.techjapan.work/case-studies/%E4%BA%8B%E6%A5%AD%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E3%81%A8%E3%81%97%E3%81%A6%E5%B9%85%E5%BA%83%E3%81%84・1回目）
+  - 「Pranay：人の情熱と献身は知識よりも重要です」（https://www.techjapan.work/case-studies/%E4%BA%8B%E6%A5%AD%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E3%81%A8%E3%81%97%E3%81%A6%E5%B9%85%E5%BA%83%E3%81%84・1回目）
+  - 「Pranay：Pythonの基礎知識は必要だと思います」（https://www.techjapan.work/case-studies/%E4%BA%8B%E6%A5%AD%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E3%81%A8%E3%81%97%E3%81%A6%E5%B9%85%E5%BA%83%E3%81%84・1回目）
+  - 「写真5：インターン期間中におけるSoniさん・Pranayさん交えたZOOM-MTG」（https://www.techjapan.work/case-studies/%E4%BA%8B%E6%A5%AD%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E3%81%A8%E3%81%97%E3%81%A6%E5%B9%85%E5%BA%83%E3%81%84・1回目）
+  - 「片岡：経験の幅広さをアピールするのではなく、1番挑戦した事、PRしたいことに絞って具体的に書いてほしいですね」（https://www.techjapan.work/case-studies/%E4%BA%8B%E6%A5%AD%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E3%81%A8%E3%81%97%E3%81%A6%E5%B9%85%E5%BA%83%E3%81%84・1回目）
+  - 「ここは日本企業側にももっとPRをがんばってほしいと思うところなのですが、学生の皆さんには「書いていない良さがたくさんある」ことをまず知っていただきたいです」（https://www.techjapan.work/case-studies/%E4%BA%8B%E6%A5%AD%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E3%81%A8%E3%81%97%E3%81%A6%E5%B9%85%E5%BA%83%E3%81%84・1回目）
+- 日本の担い手：
+  - 「インドトップ大学からの日本最大級のダイレクトリクルーティングサービス」（https://www.techjapan.work/・1回目）
+  - 「インドからリモートで働ける開発環境をTech Japanのインド法人でサポート」（https://www.techjapan.work/・1回目）
+  - 「インドのマーケット情報の提供はもちろん、日本企業におけるインド人材採用に関する豊富な経験 を持つエキスパートが、クライアントの持続的成長にしっかりと伴走いたします」（https://www.techjapan.work/・1回目）
+  - 「Talendyを通して日本企業で活躍するインド人エンジニアたちの事例を紹介します」（https://www.techjapan.work/・1回目）
+  - 「【Talendy Hub事例インタビュー / 株式会社日進FULFIL様／公益財団法人大阪産業局様】インド人採用は、国内では採用できない優秀層にアプローチできるチャンス」（https://www.techjapan.work/・1回目）
+  - 「【Talendy Hub事例インタビュー / AGC株式会社様】採用難易度の高いデータサイエンティストをインドのTopTier大学から採用」（https://www.techjapan.work/・1回目）
+  - 「【Talendy Hub事例インタビュー / 株式会社メンバーズ様】大手事業会社でなくても、優秀なエンジニアの採用に挑める」（https://www.techjapan.work/・1回目）
+  - 「【Talendy Hub事例インタビュー / 株式会社PITTAN様】学生のスキルを適切なコミュニケーションで把握することで、双方に意義のあるインターンシップに」（https://www.techjapan.work/・1回目）
+  - 「約6年間日本の自動車業界にてプロジェクトマネジャーとして従事しています」（https://www.techjapan.work/・1回目）
+  - 「日本は安全かつインフラが強固で、職場も合理的な給与体系で長期就業の機会を提供してくれるため、質の高い生活を送る事ができます」（https://www.techjapan.work/・1回目）
+  - 「親切な方々が多く、これも私が日本を愛する理由の1つとなってます」（https://www.techjapan.work/・1回目）
+  - 「Tech Japanではソニーインディアで責任者を務めたメンバー、インド工科大学で教鞭を取るメンバー、大手人材会社のインド法人立ち上げメンバー、JICA職員としてインドで勤務したメンバーなど多くのインドプロフェッショナルが集結して事業を運営してます」（https://www.techjapan.work/・1回目）
+- 規模・親会社：
+  - 「多くのIPO案件に携わり、うち34社のIPOに直接関与」（https://www.techjapan.work/about-us・1回目）
+  - 「2020年に合同会社 WIZMを設立しスタートアップのIPO、資金調達の支援に携わる」（https://www.techjapan.work/about-us・1回目）
+  - 「お客さま企業のなかにはインドに子会社があるなど、インドの人的リソースを活用している企業も結構いらっしゃったというのもきっかけでした」（https://www.techjapan.work/case-studies/journal_techjapanhub_members・1回目）
+- 検索結果の抜粋：
+  - 「Tech Japan — Tech Japan techjapan.work https://www.techjapan.work」（https://www.techjapan.work/・3回目）
+  - 「会社概要 | Talendy - Tech Japan — 会社概要 | Talendy - Tech Japan techjapan.work https://www.techjapan.work > about-us」（https://www.techjapan.work/about-us・3回目）
+  - 「導入 事例 | Talendy - Tech Japan — 導入 事例 | Talendy - Tech Japan techjapan.work https://www.techjapan.work > case-studies」（https://www.techjapan.work/case-studies・3回目）
+  - 「よくある質問 | Talendy - Tech Japan — よくある質問 | Talendy - Tech Japan techjapan.work https://www.techjapan.work > faq」（https://www.techjapan.work/faq・3回目）
+  - 「サービス | Talendy - Tech Japan — サービス | Talendy - Tech Japan techjapan.work https://www.techjapan.work > services」（https://www.techjapan.work/services・3回目）
+  - 「Privacy Policy - Tech Japan — Privacy Policy - Tech Japan techjapan.work https://www.techjapan.work > privacy」（https://www.techjapan.work/privacy・3回目）
+  - 「TechJapan Hub - Talendy — TechJapan Hub - Talendy hub.techjapan.work https://hub.techjapan.work > internships」（https://hub.techjapan.work/student/internships/bz1RXjEFUqeLGDpZUC8N1H・3回目）
+  - 「Login to your account - Talendy - Tech Japan — Login to your account - Talendy - Tech Japan hub.techjapan.work https://hub.techjapan.work > login」（https://hub.techjapan.work/login・3回目）
+  - 「TechJapan Hub — TechJapan Hub hub.techjapan.work https://hub.techjapan.work」（https://hub.techjapan.work/・3回目）
+  - 「TechJapan Hub - Talendy — TechJapan Hub - Talendy hub.techjapan.work https://hub.techjapan.work > register」（https://hub.techjapan.work/register・3回目）
+  - 「TechJapan Hub — TechJapan Hub hub.techjapan.work https://hub.techjapan.work > internships」（https://hub.techjapan.work/student/internships/5F3TQmdwJqgGVzhi2nEnSF・3回目）
+- 創業年度：記載なし（3回確認済み：公式7頁／PDF・画像4件／外部24頁・検索12回）
+- 株主：記載なし（3回確認済み：公式7頁／PDF・画像4件／外部24頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式7頁／PDF・画像4件／外部24頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式7頁／PDF・画像4件／外部24頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式7頁／PDF・画像4件／外部24頁・検索12回）
+- 料金：記載なし（3回確認済み：公式7頁／PDF・画像4件／外部24頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式7頁／PDF・画像4件／外部24頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式7頁／PDF・画像4件／外部24頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式7頁／PDF・画像4件／外部24頁・検索12回）
+
 ## toolcraft AG
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
 - 採用・広告の製品：
@@ -194467,6 +197155,77 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索14回）
 - 規模・親会社：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索14回）
 
+## 台灣電緣股份有限公司
+- 公式URL：特定できず（not_found）
+- 再販・ホワイトラベル：
+  - 「碳纖維、玻璃纖維與芳綸織物；自有品牌複合材料；複材成型零件；解決方案提供；供應鏈建立；技術與製程協同研發；OEM；ODM」（https://www.teicomposite.com/zh/about.html・3回目）
+- 日本の担い手：
+  - 「自日本與德國引進最新設備，擴充產能」（https://www.teicomposite.com/zh/about.html・3回目）
+- 検索結果の抜粋：
+  - 「台灣電緣股份有限公司｜徵才中－104人力銀行 — 套管機生產操作員、碳纖維編織生產操作員… 13個工作職缺。【深耕】台灣電緣股份有限公司創立於西元1...。位於彰化縣的人造纖維製造業。應徵台灣電緣股份有限公司工作，請上104。」（https://www.104.com.tw/company/1a2x6bj59t・3回目）
+  - 「台灣電緣股份有限公司-台灣公司網 - 台灣新聞網和泰車深耕日本商用車市場，電動化車款銷售升溫 - MoneyDJ理財網台灣電緣股份有限公司 - 公司登記查詢中心 — 台灣電緣股份有限公司(TEI COMPOSITES CORPORATION),統編:59214274,電話:04-7580966,公司所在地:彰化縣線西鄉塭仔村2鄰沿海路1段272號,代表人姓名:曾凱熙,董監事:曾凱熙,黃文昌,曾琬玲,陳素霞,設立日期:067年05月31日 2 days ago · MoneyDJ新聞 2026-11-30 10:27:00 數位內容中心 發佈和泰車（2207）在日本東京啟用新辦公室，並同步開出南關東日野自動車板橋新據點，將海外布局重心由 ... 1﹒電子、電氣、電機用玻璃纖維絕緣管、絕緣帶、絕緣布、絕緣線、絕緣棒、絕緣 板等製造及買賣業務。2﹒玻璃纖維電纜、電線等製造及買賣。3﹒絕緣及耐熱零」（https://www.twincn.com/item.aspx?no=59214274・3回目）
+  - 「台灣電緣股份有限公司 - 公司登記查詢中心 — 1﹒電子、電氣、電機用玻璃纖維絕緣管、絕緣帶、絕緣布、絕緣線、絕緣棒、絕緣 板等製造及買賣業務。2﹒玻璃纖維電纜、電線等製造及買賣。3﹒絕緣及耐熱零件製造及買賣。4﹒碳素纖維管、帶、布等製造及買賣。5﹒前項有關進出口貿易及有關同業間對外保證業務。6﹒有關前項業務之經營及投資。」（https://www.findcompany.com.tw/台灣電緣股份有限公司・3回目）
+  - 「台灣電緣股份有限公司 - 統編 59214274【2026 最新】｜商鏡 CompTW 台... — 1 day ago · 台灣電緣股份有限公司（統編 59214274）完整工商資訊，代表人 曾凱熙，地址 彰化縣線西鄉塭仔村2鄰沿海路1段272號，電話 04-7580966。含訴訟判決紀錄查詢。全站最後同步：2026 年 12 月。」（https://www.comptw.com/item/59214274・3回目）
+  - 「台灣電緣股份有限公司台灣電緣股份有限公司台灣電緣股份有限公司-台灣公司網 - 台灣新聞網台灣電緣股份有限公司 | 公司資訊 - 1111人力銀行 — 台灣電緣股份有限公司的財政部財稅資料 ... 台灣電緣股份有限公司的董監事資料 ... 台灣電緣股份有限公司投資了哪些公司 ... 台灣電緣股份有限公司的商標資料 共找到 16 筆商標資料，目前顯示第 1 - 10 筆資料。 (顯示全部商標資料) 1﹒電子、電氣、電機用玻璃纖維絕緣管、絕緣帶、絕緣布、絕緣線、絕緣棒、絕緣 板等製造及買賣業務。2﹒玻璃纖維電纜、電線等製造及買賣。3﹒絕緣及耐熱零件製造及買賣。4﹒碳素纖維管、帶、布等製造及買賣。5﹒前項有關進出口貿易及有關同業間對外保證業務。6﹒有關前項業務之經營及投資。 台灣電緣股份有限公司(TEI COMPOSITES CORPORATION),統編:59214274,電話:04-75809」（https://twypage.com/sd-669308-C-彰化-台灣電緣股份有限公司.html・3回目）
+  - 「台灣電緣股份有限公司台灣電緣股份有限公司-台灣公司網 - 台灣新聞網台灣電緣股份有限公司 | 公司資訊 - 1111人力銀行 — 1﹒電子、電氣、電機用玻璃纖維絕緣管、絕緣帶、絕緣布、絕緣線、絕緣棒、絕緣 板等製造及買賣業務。2﹒玻璃纖維電纜、電線等製造及買賣。3﹒絕緣及耐熱零件製造及買賣。4﹒碳素纖維管、帶、布等製造及買賣。5﹒前項有關進出口貿易及有關同業間對外保證業務。6﹒有關前項業務之經營及投資。 台灣電緣股份有限公司(TEI COMPOSITES CORPORATION),統編:59214274,電話:04-7580966,公司所在地:彰化縣線西鄉塭仔村2鄰沿海路1段272號,代表人姓名:曾凱熙,董監事:曾凱熙,黃文昌,曾琬玲,陳素霞,設立日期:067年05月31日 台灣電緣股份有限公司創立於1978年係一家專職生產複合材料的複合材料供應公司，並秉持對復材的專業領域，專研研發新製品」（https://www.findcompany.com.tw/台灣電緣股份有限公司・3回目）
+  - 「台灣電緣股份有限公司-台灣公司網 - 台灣新聞網 — 台灣電緣股份有限公司(TEI COMPOSITES CORPORATION),統編:59214274,電話:04-7580966,公司所在地:彰化縣線西鄉塭仔村2鄰沿海路1段272號,代表人姓名:曾凱熙,董監事:曾凱熙,黃文昌,曾琬玲,陳素霞,設立日期:067年05月31日」（https://www.twincn.com/item.aspx?no=59214274・3回目）
+  - 「台灣電緣股份有限公司 | 公司資訊 - 1111人力銀行 — 台灣電緣股份有限公司創立於1978年係一家專職生產複合材料的複合材料供應公司，並秉持對復材的專業領域，專研研發新製品來提供各種不同領域之需求。在不斷精進的世界觀裡，台灣電緣股份有限公司從單純生產絕緣產品至完全專業生產玻璃纖維布、玻璃纖維 ...」（https://www.1111.com.tw/corp/50540838/・3回目）
+  - 「台灣電緣股份有限公司: 1 Jobs, Salaries & Tech Stack (2026) | Alio... — Nov 13, 2026 · 台灣電緣股份有限公司 — Established in 1978, TEi Composites Corporation has over 40 years of experience… 1 open jobs, avg salary $18k, tech stack & team (2026) on Alion.」（https://alion.io/company/Taiwandianyuangufenyouxiangongsi・3回目）
+  - 「台灣電緣股份有限公司關於TEi - TEI Composite台灣電緣股份有限公司 - 統編 59214274【2026 最新】｜商鏡 CompTW 台...公司簡介 - TEI Composite台灣電緣股份有限公司台灣電緣股份有限公司｜徵才中－104人力銀行 — 1﹒電子、電氣、電機用玻璃纖維絕緣管、絕緣帶、絕緣布、絕緣線、絕緣棒、絕緣 板等製造及買賣業務。2﹒玻璃纖維電纜、電線等製造及買賣。3﹒絕緣及耐熱零件製造及買賣。4﹒碳素纖維管、帶、布等製造及買賣。5﹒前項有關進出口貿易及有關同業間對外保證業務。6﹒有關前項業務之經營及投資。 TEi 台灣電緣 1978 年創立於台灣彰化，織造碳纖維、玻璃纖維與芳綸布，經營自有材料品牌，並以熱壓與樹脂轉注成型製作板件 ... 1 day ago · 台灣電緣股份有限公司（統編 59214274）完整工商資訊，代表人 曾凱熙，地址 彰化縣線西鄉塭」（https://www.findcompany.com.tw/台灣電緣股份有限公司・3回目）
+  - 「台灣電緣股份有限公司 — 台灣電緣股份有限公司,統編:59214274,地址:彰化縣線西鄉塭仔村二鄰沿海路一段272號,負責人:曾凱熙,設立日期:1978-05-31,變更日期:2025-06-11,公司狀態:核准設立,營業項目:電力材料及器材,電線及電纜」（https://twypage.com/sd-669308-C-彰化-台灣電緣股份有限公司.html・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）
+
+## 大東樹脂化學股份有限公司
+- 公式URL：https://greco.tw.taiwantrade.com/（search:ddgs:google:大東樹脂化學股份有限公司）
+- 採用・広告の製品：
+  - 「advertising, and analytics.Usage data may be shared with our partners and combined」（https://greco.tw.taiwantrade.com/・1回目）
+  - 「Taiwantrade & iDealEZ’s Privacy Policy」（https://greco.tw.taiwantrade.com/・1回目）
+  - 「安全管理 PSM（Process Safety Management）以補強因無法消除或取代之部分」（https://www.osha.gov.tw/media/zzodf5ld/%E5%A4%A7%E6%9D%B1%E6%A8%B9%E8%84%82%E5%8C%96%E5%AD%B8%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8.pdf・3回目）
+  - 「大東樹脂化學股份有限公司 GREAT EASTERN RESINS INDUSTRAL CO.,LTD - Profile, contacts and insights | The Grid」（https://sgpgrid.com/company/great-eastern-resins-industral-coltd-ID0000・3回目）
+  - 「MNC / Large Enterprise」（https://sgpgrid.com/company/great-eastern-resins-industral-coltd-ID0000・3回目）
+  - 「Sales Marketing Manager」（https://sgpgrid.com/company/great-eastern-resins-industral-coltd-ID0000・3回目）
+  - 「* This information is provided to the best of our research ability and we make no warranties for any inaccuracies or omissions.」（https://sgpgrid.com/company/great-eastern-resins-industral-coltd-ID0000・3回目）
+  - 「MNCs / Large Enterprises in Singapore」（https://sgpgrid.com/company/great-eastern-resins-industral-coltd-ID0000・3回目）
+  - 「Does 大東樹脂化學股份有限公司 GREAT EASTERN RESINS INDUSTRAL CO.,LTD have a presence in the domain it operates in?」（https://sgpgrid.com/company/great-eastern-resins-industral-coltd-ID0000・3回目）
+- 日本の担い手：
+  - 「創辦人廖登茂出生於日治時期，早年在一間日本人開的鞋店「泉興記」當學徒；1945年日本戰敗之後，廖登茂自己開鞋店」（https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=643&index=4・3回目）
+  - 「韓戰時，駐在清泉崗基地的美軍軍人拿著一雙鞋請廖登茂修理，這是廖登茂首次發現美國人的鞋子鞋身跟鞋底並不像我們的鞋子是用線縫起來，而是用黏的，基於好奇心到二手市場買一雙雙舊鞋回來拆開研究，甚至寄到日本請日本朋友協助，終於辯識出那是杜邦的樹脂」（https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=643&index=4・3回目）
+- 規模・親会社：
+  - 「Employees by Department」（https://sgpgrid.com/company/great-eastern-resins-industral-coltd-ID0000・3回目）
+  - 「* This information is provided to the best of our research ability and we make no warranties for any inaccuracies or omissions.」（https://sgpgrid.com/company/great-eastern-resins-industral-coltd-ID0000・3回目）
+  - 「Employees by Seniority」（https://sgpgrid.com/company/great-eastern-resins-industral-coltd-ID0000・3回目）
+- 検索結果の抜粋：
+  - 「大東樹脂化學股份有限公司-臺灣化工史料館 - NCKU — 大東樹脂化學股份有限公司 1955年創辦人廖登茂於台中市復興路成立「大東化工廠」，為台灣第一家鞋用接著劑製造廠。 創辦人廖登茂出生於日治時期，早年在一間日本人開的鞋店「泉興記」當學徒；1945年日本戰敗之後，廖登茂自己開鞋店。」（https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=643&index=4・3回目）
+  - 「綠色環保樹脂領導品牌 - 大東樹脂化學股份有限公司 — 創新求變．全員參與．永續經營 Innovative Thinking • Teamwork and Inclusion • Sustainable Solution」（https://www.grecoresin.com/webls-zh-tw/index.html・3回目）
+  - 「大東樹脂化學股份有限公司 - grecoresin.com — 大東樹脂為了落實產品多元化的政策，研發中心不斷提昇人員素質，並投入大筆的研究經費，以積極研發各項新產品。 SINCE 1955 大東樹脂創立於1955年，為全國第一家鞋用接著劑製造廠，創立以來不斷追求研發創新，以產品關鍵技術，位居全球領導品牌。」（https://www.grecoresin.com/webls-zh-tw/msg/research-development.html・3回目）
+  - 「製程工程師(高雄)｜大東樹脂化學股份有限公司－104 人力銀行 — 高雄市大寮區 - 1.新製程導入、生產數據分析 2.製程方法研究與優化 3.客訴處理 4.製程異常調查。薪資：待遇面議（經常性薪資達4萬元或以上）。職務類別：化工化學工程師、生產技術／製程工程師。找工作請上104人力銀行。」（https://www.104.com.tw/job/96e8w・3回目）
+  - 「大東樹脂化學股份有限公司-台灣經貿網 — 大東樹脂長期供應知名品牌鞋廠，近日其台灣廠及廣東順德廠的清洗劑、處理劑、膠粘劑及配套固化劑產品通過 ZDHC MRSL Level 3 符合性評估，確認其產品不含有 ZDHC MRSL 2.0 所列的禁用化學物質。 對一個成立超過一甲子的老牌企」（https://greco.tw.taiwantrade.com/・3回目）
+  - 「大東樹脂化學股份有限公司 - taiwanpaint.org — 大東樹脂化學股份有限公司 首頁 / 本會會員 / 大東樹脂化學股份有限公司 ... 一級會員 會員編號 1012 大東樹脂化學股份有限公司 ... www.grecoresin.com ... greco@grecoresin.com ... 接著劑及相關助劑 TPU樹脂 乾膜光阻 特殊化學品」（https://www.taiwanpaint.org/zh-tw/members/1012・3回目）
+  - 「大東樹脂化學股份有限公司 — 大東樹脂化學股份有限公司 GREAT EASTERN RESINS INDUSTRIAL CO., LTD. 統編:51008069,地址:臺中市西屯區工業區三十四路35號」（https://www.findcompany.com.tw/大東樹脂化學股份有限公司・3回目）
+  - 「大東樹脂化學股份有限公司｜徵才中－104人力銀行 — 土木建築工程師(台中)、儀電設計工程師(台中或高雄)… 20個工作職缺。【關於大東】大東樹脂創立於1955年，為...。位於台中市的合成樹脂／塑膠及橡膠製造業。應徵大東樹脂化學股份有限公司工作，請上104。」（https://www.104.com.tw/company/nfkvxxk・3回目）
+  - 「大東樹脂化學股份有限公司 GREAT EASTERN RESINS INDUSTRAL CO.,LTD — 大東樹脂化學股份有限公司 GREAT EASTERN RESINS INDUSTRAL CO.,LTD | 11 followers on LinkedIn. 創新求變、全員參與、永續經營 Teamwork Inclusion Sustainable Solution」（https://www.linkedin.com/company/大東樹脂化學股份有限公司-great-eastern-resins-industral-co-ltd・3回目）
+  - 「綠色環保樹脂領導品牌 - 大東樹脂化學股份有限公司 — 作為世界尖端的工業接著劑及樹脂領導者之一，大東樹脂不斷精進製造技術、投入最新設備及提升人員的能力，就是為了提供客戶最優質、最環保的產品，以善盡保護地球的責任。我們的環保膠與樹脂的品質廣受業界肯定，且價格實惠，在市場占有率高。如果您再找值得信賴的合作夥伴，大東樹脂 ...」（https://www.grecoresin.com/webls-zh-tw/index.html・3回目）
+  - 「大東樹脂 大東樹脂化學股份有限公司 榮獲企業標竿獎 — 公司簡介 大東樹脂化學股份有限公司自民國 44 年創立以來,始終秉持『品質、技術、服務』的創業理念辛勤經營,不但開創國內製鞋接著劑之先河,並不斷自行研發出無數產品,開發水性 PU 環保膠、TPU 彈性體、乾膜產品以及特殊化學等產品,建立大東樹脂正派經營的企業聲譽。六十年來不斷追求研發創新 ...」（https://www.osha.gov.tw/media/zzodf5ld/大東樹脂化學股份有限公司.pdf・3回目）
+  - 「大東樹脂化學股份有限公司｜台灣公司登記網 — 大東樹脂化學股份有限公司（統一編號 51008069），登記地址位於臺中市西屯區，組織型態為股份有限公司，成立約 53 年，資本總額 NT$880,000,000，主要行業別為合成橡膠原料製造。代表人為廖光亮。所營事業涵蓋合成橡膠製造業、合成樹脂及塑膠製造業、石油化工原料製造業、工業助劑製造業、塗料 ...」（https://inc.com.tw/c/51008069・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+
 ## 威山複材科技工業股份有限公司
 - 公式URL：http://www.pulroc.com.tw/（search:ddgs:google:威山複材科技工業股份有限公司）
 - 連絡先：rockey@pulroc.com.tw ． Rockey.ho@msa.hinet.net（http://www.pulroc.com.tw/・1回目）
@@ -194549,6 +197308,36 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）
 
+## 恩德科技股份有限公司
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Mean Well Enterprises. Co. Ltd.」（https://www.emis.com/php/company-profile/TW/Anderson_Industrial_Corp__%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__Anderson_Industrial_Corp___zh_1710745.html・3回目）
+- 製造業の実績：
+  - 「恩德科技股份有限公司 (Anderson Industrial Corp.) 公司概况 - 中国台湾地区 | 财务及主要执行人员 | EMIS」（https://www.emis.com/php/company-profile/TW/Anderson_Industrial_Corp__%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__Anderson_Industrial_Corp___zh_1710745.html・3回目）
+  - 「Machinery Manufacturing」（https://www.emis.com/php/company-profile/TW/Anderson_Industrial_Corp__%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__Anderson_Industrial_Corp___zh_1710745.html・3回目）
+  - 「恩德科技股份有限公司 (Anderson Industrial Corp.)」（https://www.emis.com/php/company-profile/TW/Anderson_Industrial_Corp__%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__Anderson_Industrial_Corp___zh_1710745.html・3回目）
+  - 「恩德科技股份有限公司 (Anderson Industrial Corp.)是中国台湾地区中的企业， 与主办公室在台北市」（https://www.emis.com/php/company-profile/TW/Anderson_Industrial_Corp__%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__Anderson_Industrial_Corp___zh_1710745.html・3回目）
+  - 「它在Machinery Manufacturing行业运营」（https://www.emis.com/php/company-profile/TW/Anderson_Industrial_Corp__%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__Anderson_Industrial_Corp___zh_1710745.html・3回目）
+  - 「根据最新的财务摘要，恩德科技股份有限公司 (Anderson Industrial Corp.)在Q2C2026中报告了11.9%的净销售收入增加」（https://www.emis.com/php/company-profile/TW/Anderson_Industrial_Corp__%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__Anderson_Industrial_Corp___zh_1710745.html・3回目）
+  - 「在[年份]恩德科技股份有限公司 (Anderson Industrial Corp.) 的净利润率增加1.35%」（https://www.emis.com/php/company-profile/TW/Anderson_Industrial_Corp__%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__Anderson_Industrial_Corp___zh_1710745.html・3回目）
+  - 「购买恩德科技股份有限公司 (Anderson Industrial Corp.)报告以查看信息」（https://www.emis.com/php/company-profile/TW/Anderson_Industrial_Corp__%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__Anderson_Industrial_Corp___zh_1710745.html・3回目）
+  - 「图表中的财务价值可在之后获得恩德科技股份有限公司 (Anderson Industrial Corp.)报告购买」（https://www.emis.com/php/company-profile/TW/Anderson_Industrial_Corp__%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E6%81%A9%E5%BE%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__Anderson_Industrial_Corp___zh_1710745.html・3回目）
+- 検索結果の抜粋：
+  - 「恩德科技股份有限公司 - 公司登記查詢中心恩德集團 - 恩德集團 AndersonAnderson Group - 恩德集團 Anderson恩德科技 - 電子機械 Anderson Electronic｜PCB設備 / 客製化精密平台...グローバルネットワーク | グローバル展開 | Entrust恩德科技股份有限公司 - MoneyDJ理財網エヌデック株式会社 — 恩德科技股份有限公司 ANDERSON INDUSTRIAL CORP. 統編:11551634,地址:臺北市士林區中山北路5段478號6樓 了解恩德 自1972年開始，恩德集團在精密加工機械領域累積了豐富的經驗及專業的技術。 秉持快速服務及提供卓越CNC機械設計製造品質的經營理念。 面對未來，我們目標在全球廣設銷售服務據點，以就近提供全球各地區客戶一個迅速的機械銷售與售後服務。 Since 1972, Anderson 」（https://www.findcompany.com.tw/恩德科技股份有限公司・3回目）
+  - 「恩德科技股份有限公司 - MoneyDJ理財網 — 恩德科技股份有限公司成立於1972年，原名為恩德實業股份有限公司，初期以從事電腦數控機械、建築與裝潢材料等進出口貿易為主，公司為朝高精密 ...」（https://www.moneydj.com/KMDJ/Wiki/WikiViewer.aspx?keyid=83c38ee2-d871-4e23-b358-750df1e77c8d・3回目）
+  - 「1528 恩德科技股份有限公司 財報｜損益表・資產負債・月營收（2026 Q3... — Aug 13, 2026 · 恩德科技股份有限公司（1528）企業財報速覽：最新季損益表、資產負債摘要、月營收與三率/EPS，TWSE 公發申報官方資料、每季 ...」（https://fininfostation.com/report/1528・3回目）
+  - 「恩德科技股份有限公司 (Anderson Industrial Corp.) (中国台湾地区) — Mar 18, 2026 · 恩德科技股份有限公司 (Anderson Industrial Corp.)是中国台湾地区中的企业， 与主办公室在台北市。 它在Machinery Manufacturing行业运营。 该公司成立于1972.07.21。 它目前拥有606 (2023)名员工总数。 根据最新的财务摘要，恩德科技股份有限公司 (Anderson Industrial Corp.)在Q2C2026中报告了11.9%的净销售收入增加。 其总 ...」（https://www.emis.com/php/company-profile/TW/Anderson_Industrial_Corp__恩德科技股份有限公司___恩德科技股份有限公司__Anderson_Industrial_Corp___zh_1710745.html・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索15回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索15回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索15回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索15回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索15回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索15回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索15回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索15回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索15回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索15回）
+
 ## 新加坡商茲韋克睿爾私人有限公司台灣分公司
 - 公式URL：特定できず（not_found）
 - 検索結果の抜粋：
@@ -194609,6 +197398,58 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 製造業の実績：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索13回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索13回）
 - 規模・親会社：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索13回）
+
+## 明安國際企業股份有限公司
+- 公式URL：https://www.adgroup.com.tw/（search:ddgs:google:明安國際企業股份有限公司）
+- 創業年度：Founded：1987（https://craft.co/advanced-international-multitech・3回目）
+- 売上高：NT$3.2B（https://craft.co/advanced-international-multitech・3回目）
+- 所在地：Kaohsiung, TW | view all locations（https://craft.co/advanced-international-multitech・3回目）
+- 採用・広告の製品：
+  - 「COMPOSITE MOULDED PRODUCTS, PREPREGAND CARBON FIBER COMPOSITE REINFORCED」（https://www.adgroup.com.tw/upload/web/Certificates/2026/ISO9001(20260530-20290530)-1.jpg・1回目）
+  - 「Rossmore Business Park, Ellesmere Port, Cheshire, CH65 3EN, UK」（https://www.adgroup.com.tw/upload/web/Certificates/2026/ISO9001(20260530-20290530)-1.jpg・1回目）
+  - 「This document is an authentic electronic certficate for Client’ business purposes use only. Printed version ofthe electronic certficate are permitted and will be considered as」（https://www.adgroup.com.tw/upload/web/Certificates/2026/ISO9001(20260530-20290530)-1.jpg・1回目）
+  - 「falsitication of the content or appearance of this document is unlawful」（https://www.adgroup.com.tw/upload/web/Certificates/2026/ISO9001(20260530-20290530)-1.jpg・1回目）
+  - 「No third-party verification or assurance provider is listed yet. Use this page to check the report’s verification, assurance, and disclosure standards.」（https://www.sustaihub.com/en/reports/%E6%98%8E%E5%AE%89%E5%9C%8B%E9%9A%9B%E4%BC%81%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1031c308-cbf7-4ed9-8a08-d3e056bb40bd/・3回目）
+  - 「Compare public disclosure approaches across prior-year and peer reports. Your company’s actual disclosures must still be based on its own data and supporting evidence.」（https://www.sustaihub.com/en/reports/%E6%98%8E%E5%AE%89%E5%9C%8B%E9%9A%9B%E4%BC%81%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1031c308-cbf7-4ed9-8a08-d3e056bb40bd/・3回目）
+  - 「No third-party verification or assurance provider information is currently listed.」（https://www.sustaihub.com/en/reports/%E6%98%8E%E5%AE%89%E5%9C%8B%E9%9A%9B%E4%BC%81%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1031c308-cbf7-4ed9-8a08-d3e056bb40bd/・3回目）
+  - 「Confirm the reporting period, listed third-party verification or assurance provider information, and the downloadable ESG report PDF source.」（https://www.sustaihub.com/en/reports/%E6%98%8E%E5%AE%89%E5%9C%8B%E9%9A%9B%E4%BC%81%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1031c308-cbf7-4ed9-8a08-d3e056bb40bd/・3回目）
+  - 「When you prepare your own disclosure, these pages are a useful next read.」（https://www.sustaihub.com/en/reports/%E6%98%8E%E5%AE%89%E5%9C%8B%E9%9A%9B%E4%BC%81%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1031c308-cbf7-4ed9-8a08-d3e056bb40bd/・3回目）
+  - 「Compare sections, indicators, and disclosure approaches, and go back to the original page numbers for context. Peer content does not reflect your own company's facts; actual disclosures should still be based on your company's data and supporting documents.」（https://www.sustaihub.com/en/reports/%E6%98%8E%E5%AE%89%E5%9C%8B%E9%9A%9B%E4%BC%81%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1031c308-cbf7-4ed9-8a08-d3e056bb40bd/・3回目）
+  - 「Plan your own reporting process with Syber」（https://www.sustaihub.com/en/reports/%E6%98%8E%E5%AE%89%E5%9C%8B%E9%9A%9B%E4%BC%81%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1031c308-cbf7-4ed9-8a08-d3e056bb40bd/・3回目）
+  - 「Preparing your own report? Talk to our team」（https://www.sustaihub.com/en/reports/%E6%98%8E%E5%AE%89%E5%9C%8B%E9%9A%9B%E4%BC%81%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1031c308-cbf7-4ed9-8a08-d3e056bb40bd/・3回目）
+- 製造業の実績：
+  - 「2. DESIGN AND MANUFACTURE OF CARBON FIBER WHEEL, CARBON FIBERAUTOMOTIVE」（https://www.adgroup.com.tw/upload/web/Certificates/2026/ISO9001(20260530-20290530)-1.jpg・1回目）
+  - 「This certificate is valid from 30 May 2026 until 30 May 2029 and remains valid subject to.satisfactory surveillance audits.」（https://www.adgroup.com.tw/upload/web/Certificates/2026/ISO9001(20260530-20290530)-1.jpg・1回目）
+  - 「Advanced International Multitech (明安國際企業股份有限公司, also known as AD Group) is a company that manufactures and distributes golf equipment and composite materials. It provides products such as golf clubs, club heads, sets, and balls, as well as thermoplastic and thermosetting systems, etc. The company caters to sports, aircraft, automotive, electronics, industrial, and other markets.」（https://craft.co/advanced-international-multitech・3回目）
+  - 「Manufacturing & Industrial」（https://craft.co/advanced-international-multitech・3回目）
+  - 「No. 46 Long Yean Industrial Road, Humen Town」（https://craft.co/advanced-international-multitech・3回目）
+  - 「No. 33, Ta Yeh South Road, Lin Hai Industrial District」（https://craft.co/advanced-international-multitech・3回目）
+  - 「Aerospace and Defense」（https://craft.co/advanced-international-multitech・3回目）
+- 規模・親会社：
+  - 「Certified activities performed by additional sites are listed on subsequent pages.」（https://www.adgroup.com.tw/upload/web/Certificates/2026/ISO9001(20260530-20290530)-1.jpg・1回目）
+  - 「No third-party verification or assurance provider is listed yet. Use this page to check the report’s verification, assurance, and disclosure standards.」（https://www.sustaihub.com/en/reports/%E6%98%8E%E5%AE%89%E5%9C%8B%E9%9A%9B%E4%BC%81%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1031c308-cbf7-4ed9-8a08-d3e056bb40bd/・3回目）
+  - 「No third-party verification or assurance provider information is currently listed.」（https://www.sustaihub.com/en/reports/%E6%98%8E%E5%AE%89%E5%9C%8B%E9%9A%9B%E4%BC%81%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1031c308-cbf7-4ed9-8a08-d3e056bb40bd/・3回目）
+  - 「Confirm the reporting period, listed third-party verification or assurance provider information, and the downloadable ESG report PDF source.」（https://www.sustaihub.com/en/reports/%E6%98%8E%E5%AE%89%E5%9C%8B%E9%9A%9B%E4%BC%81%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/1031c308-cbf7-4ed9-8a08-d3e056bb40bd/・3回目）
+  - 「Advanced International Multitech Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Subsidiaries | Craft.co」（https://craft.co/advanced-international-multitech・3回目）
+- 検索結果の抜粋：
+  - 「明安國際企業股份有限公司 ｜徵才中－104人力銀行 — 📢【高雄臨廣廠】 熱壓成型機台作業員、【越南廠】Golf 產品開發專案工程師… 43個工作職缺。明安國際成立於民國76年，為專業之高爾夫...。位於高雄市的育樂用品製造業。應徵明安國際企業股份有限公司工作，請上104。」（https://www.104.com.tw/company/acngntc・3回目）
+  - 「明安國際企業股份有限公司 — 明安集團，是專業生產運動休閒用品與提供複合材料解決方案的製造大廠。 成立於1987年，從高爾夫球具代工與複合材料生產製造，走向3C、工業、航空產業等多元化的應用發展，提供客戶從材料研發到設計製造的整合性服務，為世界級大廠重要的ODM夥伴。」（https://www.adgroup.com.tw/page/about/index.aspx?kind=107&lang=TW・3回目）
+  - 「明安國際企業股份有限公司 - adgroup.com.tw — 明安集團，是專業生產運動休閒用品與提供複合材料解決方案的製造大廠。成立於1987年，從高爾夫球具代工與複合材料生產製造，走向3C、工業、航空產業等多元化的應用發展，提供客戶從材料研發到設計製造的整合性服務，為世界級大廠重要的ODM夥伴。 明安30多年來，從在地企業邁向佈局全球的 ...」（https://www.adgroup.com.tw/page/about/index.aspx?kind=65&lang=TW・3回目）
+  - 「明揚國際 - launchtech.com.tw明安國際 (8938) 深度解析：高爾夫精密製造領航者，複合材料技術驅動...明安Q4旺季盼出貨回溫，新品報價牽動獲利 — 公司簡介 世界知名高爾夫球具代工廠明安國際集團的子公司－明揚國際科技股份有限公司，於2006年7月設立，主要生產專業 高爾夫球 (Golf Ball)，是高爾夫業界的知名廠商，與每個客戶建立起堅強的夥伴關係，穩定成長，並共同營造雙贏。 在迎向工業4.0、智能自動化生產時代，明揚擁有最佳的研發 ... 圖(1)個股筆記：8938 明安（圖片素材取自個股官網） 更新日期：2026 年 11 月 19 日 公司概要與發展歷程 企業基本資料 明安國際企業股份有限公司（Advanced International Multitech Co., Ltd.，股票代號：8938）成立於 1987 年 7 月，總部位於台灣高雄市。公司為全」（https://www.launchtech.com.tw/Page/Company_Profile.aspx・3回目）
+  - 「明安國際 (8938) 深度解析：高爾夫精密製造領航者，複合材料技術驅動... — 圖(1)個股筆記：8938 明安（圖片素材取自個股官網） 更新日期：2026 年 11 月 19 日 公司概要與發展歷程 企業基本資料 明安國際企業股份有限公司（Advanced International Multitech Co., Ltd.，股票代號：8938）成立於 1987 年 7 月，總部位於台灣高雄市。公司為全球高爾夫球具、高爾夫球以及複合材料產品的領導 ...」（https://uc913.com/stock-8938/・3回目）
+  - 「明安國際企業股份有限公司明安國際企業股份有限公司 ｜徵才中－104人力銀行明安國際 (8938) 深度解析：高爾夫精密製造領航者，複合材料技術驅動...明安國際企業股份有限公司ADVANCED INTERNATIONAL MULTITECH CO., LTD.明安國際企業股份有限公司 - 高雄市小港區其他製造業廠商（經營 38 年... — 1碳纖維預浸材料、碳纖維製品（包括棒球棒、撞球桿、箭矢、高爾夫球桿及球桿頭、釣魚具、腳踏車及其零配件）之製造加工及買賣業務。2供應航太工業產品所需複合材料：「碳纖維布」之製造加工及買賣業務。3前各項有關產品之進出口貿易業務。 📢【高雄臨廣廠】 熱壓成型機台作業員、【越南廠】Golf 產品開發專案工程師… 43個工作職缺。明安國際成立於民國76年，為專業之高爾夫...。位於高雄市的育樂用品製造業。應徵明安國際企業股份有限公司工作，請上104。 圖(1)個」（https://www.findcompany.com.tw/明安國際企業股份有限公司・3回目）
+  - 「明安國際企業股份有限公司 — The golf equipment market has undergone the recession from saturation and market consolidation in 2013-2014. There is a steady increase of the golf equipment’s average price in the past two or three years. Top four US brands occupy US and Japan markets, the big will get bigger. More than half of AD Group's turnover comes from the US top brands, and its future growth is expecting. Es」（https://emops.twse.com.tw/nas/STR/893820190410E001.pdf・3回目）
+  - 「明安國際企業股份有限公司 - 高雄市小港區其他製造業廠商（經營 38 年... — 明安國際企業股份有限公司（統編 22532826）位於高雄市小港區，其他製造業廠商，經營約 38 年，名下 4 座生產廠，已辦出口廠商登記；主要產品：育樂用品、其他金屬製品；小港區同區登記廠商共 279 家。整理自經濟部工廠登記與國際貿易署公開資料。」（https://factory.codecity.com.tw/f/22532826・3回目）
+  - 「明安國際企業股份有限公司 — 明安集團，是專業生產運動休閒用品與提供複合材料解決方案的製造大廠。成立於1987年，從高爾夫球具代工與複合材料生產製造，走向3C、工業、航空產業等多元化的應用發展，提供客戶從材料研發到設計製造的整合性服務，為世界級大廠重要的ODM夥伴。 明安30多年來，從在地企業邁向佈局全球的 ...」（https://www.adgroup.com.tw/page/about/index.aspx?kind=107&lang=TW・3回目）
+  - 「明安國際企業股份有限公司 2020 Sustainability Report Download | ES... — Compare how 明安國際企業股份有限公司 structured 運動休閒 sustainability report chapters and material topics in 2020. Confirm the reporting period, listed third-party verification or assurance provider information, and the downloadable ESG report PDF source.」（https://www.sustaihub.com/en/reports/明安國際企業股份有限公司/1031c308-cbf7-4ed9-8a08-d3e056bb40bd/・3回目）
+  - 「8938 明安 年報查詢 - 歷年年報PDF下載・營收分布・致股東報告書｜Tre... — 明安國際企業股份有限公司 (8938) 年報查詢：歷年年報 PDF 下載、營收分布與致股東報告書。法說會資料另有專頁。」（https://treelazy.com/stock/8938・3回目）
+  - 「8938) - adgroup.com.tw — 8938) 明安國際企業股份有限公司及子公司 合併財務報告暨會計師核閱報告 民國114 年及113年第三季 ( 股票代碼8938)」（https://www.adgroup.com.tw/upload/web/FIReport/2025/1210/歷年財報/中文/明安-114Q3合併財報-公告上傳版.pdf・3回目）
+- 株主：記載なし（3回確認済み：公式20頁／PDF・画像0件／外部27頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像0件／外部27頁・検索13回）
+- 料金：記載なし（3回確認済み：公式20頁／PDF・画像0件／外部27頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式20頁／PDF・画像0件／外部27頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式20頁／PDF・画像0件／外部27頁・検索13回）
+- 日本の担い手：記載なし（3回確認済み：公式20頁／PDF・画像0件／外部27頁・検索13回）
 
 ## 昶瀚應用材料股份有限公司
 - 公式URL：特定できず（not_found）
@@ -194966,6 +197807,33 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）
+
+## 誠藝科技股份有限公司
+- 公式URL：https://fidertech.mystrikingly.com/（search:ddgs:google:誠藝科技股份有限公司）
+- 採用・広告の製品：
+  - 「Coating, Impregnating」（https://fidertech.mystrikingly.com/・1回目）
+  - 「Composite Molding Press」（https://fidertech.mystrikingly.com/・1回目）
+  - 「Transfer Molding Press」（https://fidertech.mystrikingly.com/・1回目）
+  - 「Isobaric Double Belt Press」（https://fidertech.mystrikingly.com/・1回目）
+  - 「Hot Pressing Furnaces」（https://fidertech.mystrikingly.com/・1回目）
+  - 「Compression forces up to 100 US Ton (890KN)」（https://fidertech.mystrikingly.com/・1回目）
+- 製造業の実績：
+  - 「USL Applications In Aerospace」（https://fidertech.mystrikingly.com/・1回目）
+- 検索結果の抜粋：
+  - 「誠藝科技股份有限公司 - 1111商搜網 — 誠藝科技股份有限公司成立於2003年。本著以科技為本，提昇生活品質為目標，由高科技設備為市場導向，進而延伸至材料與光電領域。 公司願景： 本著取之於社會，用之於社會的信念，著力於讓彩色世界深植人心 技術服務： - 專業團隊提供設備、安裝與製程的設計。 - 公共工程安全品質評估 ...」（https://trade.1111.com.tw/Comp_Info?vNo=61335・3回目）
+  - 「誠藝科技股份有限公司 on Strikingly — 無張力壓合、高壓成形、碳纖維、SiC製程」（https://fidertech.mystrikingly.com/・3回目）
+  - 「誠藝科技股份有限公司 — 誠藝科技股份有限公司 FIDERTECH CORPORATION 統編:80367633,地址:高雄市鼓山區明華路338號13樓」（https://www.findcompany.com.tw/誠藝科技股份有限公司・3回目）
+  - 「誠藝科技股份有限公司 - 企查查 — 企业名称 誠藝科技股份有限公司 FIDERTECH CORPORATION 企业状态 核准設立 成立日期 2003-12-02 注册资本 500万新台币 实缴资本 500万新台币 核准日期 2024-08-30 登记机关 高雄市政府經濟發展局 联系电话 07-5551646 电子邮箱 fider.tech@msa.hinet.net 企业地址 高雄市鼓山區明華路 ...」（https://www.qcc.com/firm/t214d5ca9b38b3949f27dd1cc353be46.html・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
 
 ## 野寶科技股份有限公司
 - 公式URL：特定できず（not_found）

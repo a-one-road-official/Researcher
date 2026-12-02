@@ -1,0 +1,1648 @@
+{
+ "name": "COREX",
+ "aliases": [],
+ "context": "旧営業リスト｜CFRP / Composite materials｜未接触",
+ "researched_at": "2026-12-02T13:21:09.979713+00:00",
+ "official_url": "https://corexcorp.com/",
+ "identified_by": "search:ddgs:bing:COREX",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "1 Rue Philippe Noiret, SAINT ANDRE, NORD 59350, FR",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1958",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "CoreX | Pure-Play ServiceNow Elite Partner for Enterprise Results",
+    "url": "https://corexcorp.com/home",
+    "pass": 1
+   },
+   {
+    "quote": "Back Office Blueprint",
+    "url": "https://corexcorp.com/home",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare Payer & Provider",
+    "url": "https://corexcorp.com/home",
+    "pass": 1
+   },
+   {
+    "quote": "CoreX AI Horizon | AI Consulting Approach",
+    "url": "https://corexcorp.com/home",
+    "pass": 1
+   },
+   {
+    "quote": "To view this video please enable JavaScript, and consider upgrading to a",
+    "url": "https://corexcorp.com/home",
+    "pass": 1
+   },
+   {
+    "quote": "supports HTML5 video",
+    "url": "https://corexcorp.com/home",
+    "pass": 1
+   },
+   {
+    "quote": "Turn AI into Enterprise Advantage",
+    "url": "https://corexcorp.com/home",
+    "pass": 1
+   },
+   {
+    "quote": "Solve Problems Others Can't See",
+    "url": "https://corexcorp.com/home",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver consistent value across key enterprise workflows. We streamline operations, improve efficiency, and help businesses hit their ServiceNow goals faster.",
+    "url": "https://corexcorp.com/home",
+    "pass": 1
+   },
+   {
+    "quote": "Proven in Practice. Pushing What's Possible.",
+    "url": "https://corexcorp.com/home",
+    "pass": 1
+   },
+   {
+    "quote": "Proven Functional Leadership",
+    "url": "https://corexcorp.com/home",
+    "pass": 1
+   },
+   {
+    "quote": "Our team has been in your shoes. We build approaches grounded in real experience, not theoretical playbooks.",
+    "url": "https://corexcorp.com/home",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver measurable impact, from end-user efficiency to enterprise KPIs. Let's build what's next.",
+    "url": "https://corexcorp.com/home",
+    "pass": 1
+   },
+   {
+    "quote": "Back Office Blueprint",
+    "url": "https://corexcorp.com/about/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare Payer & Provider",
+    "url": "https://corexcorp.com/about/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "CoreX AI Horizon | AI Consulting Approach",
+    "url": "https://corexcorp.com/about/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Our consulting approach embraces and complements ServiceNow’s vision, and is aligned to our customers’ unique business needs, from hyperautomation and GenAI to employee experience.",
+    "url": "https://corexcorp.com/about/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy predictive intelligence, virtual agents, and generative AI within everyday workflows",
+    "url": "https://corexcorp.com/about/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Connect ServiceNow with existing enterprise systems, third-party data, and custom apps",
+    "url": "https://corexcorp.com/about/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Back Office Blueprint",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare Payer & Provider",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "CoreX AI Horizon | AI Consulting Approach",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "As the manufacturing industry evolves, ServiceNow helps boost productivity by automating workflows, minimizing downtime, and optimizing SOPs. With CoreX, you’re ensured seamless integration that enables smarter operations and maximizes ROI.",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers are grappling with an increasingly complex landscape, marked by labor shortages, rising costs, and unpredictable supply chains. To stay competitive, leaders are turning to AI, hyperautomation, and digital connectivity to modernize processes and reduce risk.",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Workforce Shortages & Skills Gaps",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Generative AI accelerates product development cycles and improves precision.",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Digital Threads & Twin Integration",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Connecting data across the product lifecycle enables faster, better decisions.",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Merging AI, IoT, and RPA streamlines production and scales efficiency with modular solutions.",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "New approaches to cyber resilience are safeguarding critical systems and IP.",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline procurement, improve tracking, and reduce disruption using Supplier Lifecycle Management and Procurement Operations.",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive Intelligence anticipates failures and optimizes maintenance while Workflow Automation reduces downtime and error.",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Proven strategies to reduce friction and increase efficiency",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Improved supplier collaboration and procurement visibility",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "A process-first, people-centered approach to change",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Back Office Blueprint",
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare Payer & Provider",
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "pass": 1
+   },
+   {
+    "quote": "CoreX AI Horizon | AI Consulting Approach",
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "pass": 1
+   },
+   {
+    "quote": ", our team has been beyond excited to share the successes of our new friends and colleagues. The following case study was a highlight, detailing how Banco de Costa Rica leveraged ServiceNow to significantly improve service delivery through an innovative internal champion program.",
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "pass": 1
+   },
+   {
+    "quote": "Banco de Costa Rica (BCR) is a financial conglomerate that promotes Costa Rican socioeconomic development. Through its financing, it supports works that support economic growth, the attraction of foreign investment, sustainable tourism development, job creation, and the well-being of Costa Ricans.",
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "pass": 1
+   },
+   {
+    "quote": "In 2016, the IT department had a need to improve technical support for more than 250 branches and a number of ATMs. ServiceNow replaced the available help desk software to centralize case management, incident management, service requests, and service catalogs.",
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "pass": 1
+   },
+   {
+    "quote": "Banco de Costa Rica positions a Champion Program to lead workflows",
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "pass": 1
+   },
+   {
+    "quote": "BCR introduced the \"Programa de Campeones\" (Champions Program) to not only train IT agents but to invest time and effort in the management of other areas and the digital transformation of departments that needed automation.",
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "pass": 1
+   },
+   {
+    "quote": "The creation of workflows had an exponential growth, from 69 to 112, implementing new processes in areas such as assets, CMDB, portal, and mobile services. These solutions were later deployed in departments such as legal and invoices, and payments, automating these processes.",
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "pass": 1
+   },
+   {
+    "quote": "Currently, BCR has more than 57 people trained through Programa de Campeones, and 10 new workflows have been created, ranging from inception to process through the platform.",
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "pass": 1
+   },
+   {
+    "quote": "Service requests outside the organization that are entered through a ticketing system (one of the workflows that were implemented) have increased by 41%, and problems have been reduced by 24%.",
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "pass": 1
+   },
+   {
+    "quote": "A large U.S. county government operating across multiple departments recognized that its legacy ticketing system was no longer sufficient to support modern public service delivery. Processes were siloed. Digital workflows were limited. Reporting lacked the depth needed to guide strategic decisions.",
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "pass": 1
+   },
+   {
+    "quote": "Back Office Blueprint",
+    "url": "https://corexcorp.com/industries/industry-point-of-view",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare Payer & Provider",
+    "url": "https://corexcorp.com/industries/industry-point-of-view",
+    "pass": 1
+   },
+   {
+    "quote": "CoreX AI Horizon | AI Consulting Approach",
+    "url": "https://corexcorp.com/industries/industry-point-of-view",
+    "pass": 1
+   },
+   {
+    "quote": "Every industry is unique. Why should your ServiceNow strategy be any different? CoreX leads with business priorities, not just platform features, leveraging deep vertical expertise in how ServiceNow can help.",
+    "url": "https://corexcorp.com/industries/industry-point-of-view",
+    "pass": 1
+   },
+   {
+    "quote": "Operational technology has been running the world's critical infrastructure for decades. Power plants, manufacturing lines, water treatment facilities, and refineries, all humming along on systems that prioritize uptime over upgrades. Now everyone wants to throw AI at it.",
+    "url": "https://corexcorp.com/industries/industry-point-of-view",
+    "pass": 1
+   },
+   {
+    "quote": "There has been no shortage of conversation around Industry 5.0 lately, but the terminology is evolving faster than most organizations can operationalize it, which makes it easy to dismiss as another temporary wave of enterprise hype.",
+    "url": "https://corexcorp.com/industries/industry-point-of-view",
+    "pass": 1
+   },
+   {
+    "quote": "Back Office Blueprint",
+    "url": "https://corexcorp.com/industries/energy-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare Payer & Provider",
+    "url": "https://corexcorp.com/industries/energy-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "CoreX AI Horizon | AI Consulting Approach",
+    "url": "https://corexcorp.com/industries/energy-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "Energy and utility companies face growing pressure from shifting regulations, customer expectations, and aging infrastructure. With ServiceNow and CoreX, industry leaders can streamline operations and accelerate their transformation toward a more sustainable, digitally enabled future.",
+    "url": "https://corexcorp.com/industries/energy-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "The energy and utilities sector faces unprecedented change. Companies are investing in digital platforms to modernize assets, improve grid reliability, and meet sustainability goals. Demand for electricity continues to rise, driven by AI data centers, reshoring, and electrification, pushing utilities to plan billions in capital spending, much of it for grid modernization.",
+    "url": "https://corexcorp.com/industries/energy-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "Key Industry Pressures for Energy & Utilities",
+    "url": "https://corexcorp.com/industries/energy-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "Resource shortages and global shocks delay projects and raise costs.",
+    "url": "https://corexcorp.com/industries/energy-utilities",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The OT Renaissance: A Change Agent’s Guide to Mastering the Digital Factory",
+    "url": "https://corexcorp.com/home",
+    "pass": 1
+   },
+   {
+    "quote": "The OT Renaissance: A Change Agent’s Guide to Mastering the Digital Factory",
+    "url": "https://corexcorp.com/about/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing | CoreX",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The OT Renaissance: A Change Agent’s Guide to Mastering the Digital Factory",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "ServiceNow Manufacturing Solutions",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Moves Quickly. Operations Should, Too.",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "As the manufacturing industry evolves, ServiceNow helps boost productivity by automating workflows, minimizing downtime, and optimizing SOPs. With CoreX, you’re ensured seamless integration that enables smarter operations and maximizes ROI.",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Industry Challenges",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Facing Friction on the Factory Floor?",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers are grappling with an increasingly complex landscape, marked by labor shortages, rising costs, and unpredictable supply chains. To stay competitive, leaders are turning to AI, hyperautomation, and digital connectivity to modernize processes and reduce risk.",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Key Challenges for Manufacturers",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "To adapt, manufacturers are embracing key trends:",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Key ServiceNow Capabilities for Manufacturers",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Built for Manufacturing. Powered by AI.",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "From factory floor to back office, ServiceNow transforms manufacturing operations through automation, visibility, and resilience, all on a unified platform.",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "With ServiceNow, manufacturers can:",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "With Security Operations and GRC, manufacturers can secure IoT systems and comply with zero-trust frameworks.",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "CoreX brings unmatched expertise in aligning ServiceNow to your manufacturing operations. As an Elite Partner with deep knowledge of manufacturing workflows, we help you go beyond implementation to achieve transformation.",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Schedule a Manufacturing Consultation",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Is Your Manufacturing Firing on All Cylinders?",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "It’s time to modernize your manufacturing workflows. CoreX helps you leverage ServiceNow to drive results across supply chains, shop floors, and systems.",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Let’s Modernize Manufacturing Together",
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The OT Renaissance: A Change Agent’s Guide to Mastering the Digital Factory",
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "pass": 1
+   },
+   {
+    "quote": ", our team has been beyond excited to share the successes of our new friends and colleagues. The following case study was a highlight, detailing how Banco de Costa Rica leveraged ServiceNow to significantly improve service delivery through an innovative internal champion program.",
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "pass": 1
+   },
+   {
+    "quote": "We are happy to repost this case study in full:",
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "pass": 1
+   },
+   {
+    "quote": "The OT Renaissance: A Change Agent’s Guide to Mastering the Digital Factory",
+    "url": "https://corexcorp.com/industries/industry-point-of-view",
+    "pass": 1
+   },
+   {
+    "quote": "Operational technology has been running the world's critical infrastructure for decades. Power plants, manufacturing lines, water treatment facilities, and refineries, all humming along on systems that prioritize uptime over upgrades. Now everyone wants to throw AI at it.",
+    "url": "https://corexcorp.com/industries/industry-point-of-view",
+    "pass": 1
+   },
+   {
+    "quote": "Schedule a Manufacturing Consultation",
+    "url": "https://corexcorp.com/industries/industry-point-of-view",
+    "pass": 1
+   },
+   {
+    "quote": "The OT Renaissance: A Change Agent’s Guide to Mastering the Digital Factory",
+    "url": "https://corexcorp.com/industries/energy-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "Our consultants have real-world experience in utilities and industrial operations, backed by hundreds of ServiceNow certifications and a record of guiding enterprise-scale transformations.",
+    "url": "https://corexcorp.com/industries/energy-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "from plant floors to field operations.",
+    "url": "https://corexcorp.com/industries/energy-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "The OT Renaissance: A Change Agent’s Guide to Mastering the Digital Factory",
+    "url": "https://corexcorp.com/industries/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Financial institutions can’t afford delays caused by antiquated processes, systems, or tools. CoreX expert implementation accelerates transformation and boosts ROI in highly regulated environments.",
+    "url": "https://corexcorp.com/industries/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "The OT Renaissance: A Change Agent’s Guide to Mastering the Digital Factory",
+    "url": "https://corexcorp.com/industries/healthcare-payer-provider",
+    "pass": 1
+   },
+   {
+    "quote": "The OT Renaissance: A Change Agent’s Guide to Mastering the Digital Factory",
+    "url": "https://corexcorp.com/industries/higher-education",
+    "pass": 1
+   },
+   {
+    "quote": "The OT Renaissance: A Change Agent’s Guide to Mastering the Digital Factory",
+    "url": "https://corexcorp.com/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "The OT Renaissance: A Change Agent’s Guide to Mastering the Digital Factory",
+    "url": "https://corexcorp.com/industries/technology-media-telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "The OT Renaissance: A Change Agent’s Guide to Mastering the Digital Factory",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Strengthening IT Operations Visibility for a Global Automotive Manufacturer",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "One of the world's largest automotive manufacturers, with a global portfolio of vehicle brands and a complex technology footprint supporting manufactu...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Industry: Manufacturing",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "AGCO is a global leader in the manufacturing and distribution of agricultural equipment, supporting farmers and producers worldwide with innovative ma...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A leading vertically integrated cannabis operator with cultivation, manufacturing, and retail operations across multiple U.S. states engaged CoreX to ...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Building a Single Source of Truth for the Connected Factory at a Global Appliance Manufacturer",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A global home appliance manufacturer operating production sites across Europe, North America, and Latin America engaged CoreX to transition from a sca...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A global building materials manufacturer operating across more than 50 countries set out to modernize supplier engagement across its complex supply ch...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Modernizing HR Grievance and Disciplinary Workflows at a Global Manufacturer",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A global manufacturer of commercial-duty automatic transmissions and propulsion systems, manages labor relations across union and non-union facilities...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A Global Automotive Manufacturer Reinvents Employee Support for a Mobile Workforce",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A globally recognized automotive manufacturer supports a large, distributed workforce operating across multiple regions. As the organization embraced ...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A global medical device manufacturer operates in one of the most precision-driven environments in the world. In highly regulated facilities where upti...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A Global Manufacturer Reframes Operational Knowledge as a Strategic Asset",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A global industrial manufacturer operating dozens of production facilities across multiple regions had long been recognized for innovation, scale, and...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Establishing an OT Command Center for a Global Beverage Manufacturer",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A global consumer goods manufacturer operates one of the largest and most complex production networks in the world, delivering billions of units annua...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Unified OT Visibility and Governance for a Global Defense Manufacturer",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "In high-stakes manufacturing environments, operational technology is inseparable from mission success. Production systems must remain secure, availabl...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Preserving Manufacturing Integrity Through OT Visibility and Governance",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A global consumer health manufacturer operates a complex network of production facilities responsible for some of the most recognized over-the-counter...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A Global Manufacturing and Technology Company Modernizes Software Asset Management at Scale",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "How Does the Armis Acquisition Change What ServiceNow Can Do for OT Security?",
+    "url": "https://corexcorp.com/home",
+    "pass": 1
+   },
+   {
+    "quote": "As a ServiceNow Elite Consulting & Implementation partner with global delivery teams and deep platform experience, CoreX goes beyond implementation to help you design, deploy, and optimize every part of your ServiceNow investment. Together, we turn complexity into clarity and ambition into action.",
+    "url": "https://corexcorp.com/about/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Through cumulative decades of experience on the platform and several key acquisitions, we have expanded our expertise in building AI-powered workflows, custom applications, and IoT-connected systems.",
+    "url": "https://corexcorp.com/about/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "CoreX completed its acquisition of Volteo Digital",
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "pass": 1
+   },
+   {
+    "quote": "experience that drives revenue.",
+    "url": "https://corexcorp.com/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "to craft omnichannel operations, empower employees, and improve service delivery",
+    "url": "https://corexcorp.com/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "A large North American energy and utilities organization with more than 10,000 employees was relying on a third-party chatbot to support its IT Servic...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A global commercial real estate services and investment organization operates at a massive scale, supporting tens of thousands of employees and a vast...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Wellstar Health System is an Atlanta-based nonprofit health system that operates 11 hospitals and 25,000 employees, including 600 in IT. They are a na...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Note: Since CoreX completed its acquisition of Volteo Digital, our team has been beyond excited to share the successes of our new friends and colleagu...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Every business transformation begins with a first step. Implementing technology that touches every part of a business, especially when combining OT wi...",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is to build a company rooted in purpose, driven by growth, and characterized by a people-first culture. With the acquisitions of ITS Partners, Volteo Digital, and InSource, we’ve expanded across the U.S., Mexico, Central America, and Spain, strengthening our impact and broadening our opportunities.",
+    "url": "https://corexcorp.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "strategic acquisitions",
+    "url": "https://corexcorp.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We are all part of building a company we love. Embody that sense of ownership and always do just that little bit more than is expected. Give both teammates and clients the respect of open, honest communication, on the true impact of their asks, and whenever environments change.",
+    "url": "https://corexcorp.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The technology world is changing so quickly, it can seem overwhelming. We believe that a team of thoughtful, effective business and technology strategists can become the solution to the “big brother” feeling of big tech, for our partners, employees, and communities.",
+    "url": "https://corexcorp.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "How Does the Armis Acquisition Change What ServiceNow Can Do for OT Security?",
+    "url": "https://corexcorp.com/insights/5-operational-realities-organizations-need-to-know-about-industry-5.0",
+    "pass": 1
+   },
+   {
+    "quote": "Houston, TX (HQ), Midland, TX, Aberdeen (UK), Cairo (Egypt), Abu Dhabi (UAE), Ahmadi (Kuwait), Basrah (Iraq), and Tripoli (Libya)",
+    "url": "https://www.premiercorex.com/",
+    "pass": 3
+   },
+   {
+    "quote": "COREX Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At COREX",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of COREX?",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "COREX generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does COREX have?",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CoreX Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/corex-3/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/corex-3/financials",
+    "pass": 3
+   },
+   {
+    "quote": "3 Acquisitions",
+    "url": "https://www.cbinsights.com/company/corex-3/financials",
+    "pass": 3
+   },
+   {
+    "quote": ". Their latest acquisition was",
+    "url": "https://www.cbinsights.com/company/corex-3/financials",
+    "pass": 3
+   },
+   {
+    "quote": "1. Debt - Acquisition",
+    "url": "https://pitchbook.com/profiles/company/894411-28",
+    "pass": 3
+   },
+   {
+    "quote": "Investments & Acquisitions (4)",
+    "url": "https://pitchbook.com/profiles/company/894411-28",
+    "pass": 3
+   },
+   {
+    "quote": "CoreX Holding’s most recent deal was a Merger/Acquisition with",
+    "url": "https://pitchbook.com/profiles/company/894411-28",
+    "pass": 3
+   },
+   {
+    "quote": "To view CoreX Holding’s complete investments and acquisitions history, request access »",
+    "url": "https://pitchbook.com/profiles/company/894411-28",
+    "pass": 3
+   },
+   {
+    "quote": "CoreX Holding has 25,000 total employees.",
+    "url": "https://pitchbook.com/profiles/company/894411-28",
+    "pass": 3
+   },
+   {
+    "quote": "What is CoreX Holding’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/894411-28",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for CoreX Holding is",
+    "url": "https://pitchbook.com/profiles/company/894411-28",
+    "pass": 3
+   },
+   {
+    "quote": "Corex Consulting Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/corex-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Corex Consulting Revenue",
+    "url": "https://prospeo.io/c/corex-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Corex Consulting",
+    "url": "https://prospeo.io/c/corex-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/corex-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/corex-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/corex-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Corex Consulting?",
+    "url": "https://prospeo.io/c/corex-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Corex Consulting generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/corex-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/corex-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/corex-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Corex Consulting have?",
+    "url": "https://prospeo.io/c/corex-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/corex-consulting-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Stay in-the-know with our weekly email, packed with ServiceNow strategies, industry trends, and actionable tips to power your business transformation.",
+    "url": "https://corexcorp.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "For years, industrial modernization efforts focused heavily on visibility. More sensors. More monitoring. More dashboards. More “this” and more “that.” But through it all, teams still rely on disconnected workflows, and critical decisions still happen through spreadsheets, email chains, and institutional knowledge that lives in someone’s head rather than inside operational systems.",
+    "url": "https://corexcorp.com/insights/5-operational-realities-organizations-need-to-know-about-industry-5.0",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/894411-28",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/corex-consulting-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "SERVICES | COREX JAPAN",
+    "url": "https://corexjapan.com/?page_id=293",
+    "pass": 3
+   },
+   {
+    "quote": "現在日本では、トレーニングや",
+    "url": "https://corexjapan.com/?page_id=293",
+    "pass": 3
+   },
+   {
+    "quote": "COREX JAPANでは、",
+    "url": "https://corexjapan.com/?page_id=293",
+    "pass": 3
+   },
+   {
+    "quote": "COREX JAPAN株式会社は株式会社ニューマスの正規代理店です",
+    "url": "https://corexjapan.com/?page_id=293",
+    "pass": 3
+   },
+   {
+    "quote": "CoreX Inc. | 株式会社CoreX",
+    "url": "https://www.corex-inc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 CoreX — Digital Innovation",
+    "url": "https://www.corex-inc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "COREX JAPAN株式会社（コレックスジャパン）",
+    "url": "https://corexjapan.com/?page_id=191",
+    "pass": 3
+   },
+   {
+    "quote": "・トレーニングマシン「Qualiforce」の販売代理店",
+    "url": "https://corexjapan.com/?page_id=191",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.corexjapan.com",
+    "url": "https://corexjapan.com/?page_id=191",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CoreX - グローバル エンタープライズ アーキテクチャとエコシステム — CoreX - 現代の企業が国境を越えて拡張する方法を再定義します。 明日に向けて構築された適応型フレームワーク、インテリジェントな統合レイヤー、ボーダーレスな成長ソリューションを探索してください。",
+    "url": "https://corexplatform.net/ja",
+    "pass": 3
+   },
+   {
+    "quote": "CoreX - Cornix互換 ポインティングモジュール対応基板 - ゆshop - BO... — Oct 3, 2026 · CoreXは、Cornixにトラックボールなどを追加できる、右側交換用の互換基板です。 Cornixのケースやキースイッチなどをそのまま使い、最大2つのポインティングモジュールを搭載できます。 設定はブラウザーで使える「CoreX Studio」に対応。",
+    "url": "https://booth.pm/ja/items/8933715",
+    "pass": 3
+   },
+   {
+    "quote": "SERVICES - COREX JAPAN — その需要に正面から応える、 これまでにないマシンです。 COREX JAPANでは、 Qualiforce®の導入を検討されている 企業・団体様へ 販売および導入支援を行っています。 まずはお気軽にご相談ください。 COREX JAPAN株式会社は株式会社ニューマスの正規代理店です。",
+    "url": "https://corexjapan.com/?page_id=293",
+    "pass": 3
+   },
+   {
+    "quote": "CoreX Inc. | 株式会社CoreX — CoreXはITシステム構築からWebプロデュース、デジタルマーケティングまで、ワンストップで企業のデジタルトランスフォーメーションを支援します。 CoreXは「技術」と「創造性」と「誠実さ」を三つの柱として、お客様のビジネスに真摯に向き合います。",
+    "url": "https://www.corex-inc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ホームページ: corex | AI取引プラットフォーム | 公式サイト — corexは、明確な設定、積極的な監視、および安定したワークフローの受け渡しを重視したトレーディングボットの実用的な自動化ツールを紹介します。 各モジュールは、CFDと為替のワークフローのためのAI支援取引スタック内に配置されています。",
+    "url": "https://corexsoftware.pro/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Careers - CoreX — Join a ServiceNow consultancy where innovation, impact, and opportunity thrive. Explore careers at CoreX and grow with purpose.",
+    "url": "https://corexcorp.com/careers",
+    "pass": 3
+   },
+   {
+    "quote": "Premier Corex - Global Leader In Rock & Fluid Data Solutions — Premier Corex delivers industry-leading rock and fluid data solutions worldwide, empowering energy companies with precise analysis and actionable insights.",
+    "url": "https://www.premiercorex.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ABOUT - COREX JAPAN — ABOUT 会社概要 会社名（商号） COREX JAPAN株式会社（コレックスジャパン） 代表者 代表取締役 宮崎 潤一 所在地（本社） 〒813-0044 福岡県福岡市東区千早5-4-25 ルネッサンス21千早1階 電話番号 092-4",
+    "url": "https://corexjapan.com/?page_id=191",
+    "pass": 3
+   },
+   {
+    "quote": "corex inc. — corex inc. © 2019 COREX inc.",
+    "url": "https://www.corex-jp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "COREX — COREX is a smart-farm-based high-functional bio-material company developing core ingredients for pharmaceutical and cosmetic industries through AI precision cultivation and extraction.",
+    "url": "https://corexbiotech.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "COREX JAPAN — May 19, 2026 · 常識を塗り替え、次の『質』を高める」を掲げ、次世代フィットネス事業をはじめ、人々の暮らしや社会を豊かにする革新的な新事業やサービスを多角的に展開していきます。",
+    "url": "http://corexjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - CoreX (2) — 48 Days to 48 Hours: How One Company Optimized Customer Onboarding For more than 81 years, our client has been one of Mexico’s most trusted names in the logistics and distribution of pharmaceutical and personal care p...",
+    "url": "https://corexcorp.com/case-studies/page/2",
+    "pass": 3
+   },
+   {
+    "quote": "Austin Visuals Case Study: Corex – Corex - Customer Case ... — Corex partnered with Austin Visuals (Animation) to solve key challenges. \"Corex - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/austin-visuals/case-study/corex-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Corex Uses Software & Services — Explore case studies featuring Corex as the customer — learn how vendors and partners helped Corex solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/corex",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study CoreX | PDF — Case Study CoreX - Free download as PDF File (.pdf) or read online for free.",
+    "url": "https://www.scribd.com/document/879569270/Case-Study-CoreX",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - CoreX — Explore how we partner with leading organizations to realize the full potential of ServiceNow, advancing business strategy, modernizing operations, and driving enterprise-grade transformation for what’s next. Get the Latest Insights, Straight to Your Inbox.",
+    "url": "https://corexcorp.com/case-studies/page/1",
+    "pass": 3
+   },
+   {
+    "quote": "COREX Revenue, Funding & Valuation - prospeo.io — La compétence et l'autonomie de nos collaborateurs ainsi que leur disponibilité assurée par le contact direct avec la clientèle font de COREX une entité adaptée aux besoins de ses clients.",
+    "url": "https://prospeo.io/c/corex-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CoreX Stock Price, Funding, Valuation, Revenue & Financial ... — May 3, 2024 · The company offers guidance and technology architecture enhancement, with an emphasis on data analytics and workplace technology solutions for enterprises. It serves sectors that require consulting and technology enablement. It was founded in 2014 and is based in Atlanta, Georgia.",
+    "url": "https://www.cbinsights.com/company/corex-3/financials",
+    "pass": 3
+   },
+   {
+    "quote": "CoreX Holding 2026 Company Profile: Valuation, Funding ... — Information on valuation, funding, cap tables, investors, and executives for CoreX Holding. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/894411-28",
+    "pass": 3
+   },
+   {
+    "quote": "Corex Consulting Revenue, Funding & Valuation - prospeo.io — We don’t just apply for funding — we build systems for transformation. View contact profiles from Corex Consulting",
+    "url": "https://prospeo.io/c/corex-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CoreX (IT Consulting and Outsourcing) 2026 Company Profile ...Corex Resources Stock Price, Funding, Valuation, Revenue ...CoreX - 2026 Company Profile, Funding & Competitors - Tracxn — Jan 6, 2026 · Information on valuation, funding, acquisitions, investors, and executives for CoreX (IT Consulting and Outsourcing). Use the PitchBook Platform to explore the full profile. Jun 8, 2022 · See Corex Res",
+    "url": "https://pitchbook.com/profiles/company/675374-95",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "CorexCenter | CRX Official (@CorexCenter) / X COREX Wallet connects digital assets with real-world QR payment experiences — bringing your digital journey closer to everyday life. Keep your digital world close.",
+    "url": "https://x.com/CorexCenter",
+    "pass": 3
+   },
+   {
+    "quote": "COREX (@corexofficial_) / X The most hypnotic core on Solana ($COREX) 💎 10,000x Story-driven Meme Ecosystem. Early explorers join here 👇",
+    "url": "https://x.com/corexofficial_",
+    "pass": 3
+   },
+   {
+    "quote": "CoreX (@CoreXLabs) / Posts / X Aug 12, 2025 · CoreX is designed to help remove the biggest trading mistakes: - hesitation - panic - overtrading - rule-breaking - emotional second-guessing This is not about replacing your idea. It’s about helping you execute it the way it was meant to be executed. Your strategy isn’t the problem. Your discipline is. 💬 0",
+    "url": "https://x.com/CoreXLabs",
+    "pass": 3
+   },
+   {
+    "quote": "CoreX.Tools (@CoreXonPulse) / X Oct 23, 2026 · Ethereum’s OG classics are getting a second life 🧬 Thanks to PulseChain’s full system-state fork and ultra-low gas fees, Team CoreX is reviving iconic Ethereum projects that were priced out of their own chain.",
+    "url": "https://x.com/CoreXonPulse",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "CoreX - LinkedIn CoreX is the UAE’s sovereign biotech platform — building the world’s first end-to-end AI-powered drug development engine.",
+    "url": "https://www.linkedin.com/company/corexabudhabi",
+    "pass": 3
+   },
+   {
+    "quote": "COREX - LinkedIn From multinational pharma companies to individual patients, COREX delivers reliability, compliance, and care at every step.",
+    "url": "https://www.linkedin.com/company/corex-pharmaceutical_warehouse",
+    "pass": 3
+   },
+   {
+    "quote": "CoreX | LinkedIn CoreX builds and runs digital products for teams that need speed without chaos. We design, develop, and ship web/mobile software, automate workflows with AI where it actually helps, and keep...",
+    "url": "https://in.linkedin.com/company/corexsoftware",
+    "pass": 3
+   },
+   {
+    "quote": "COREX (PTY) LTD - LinkedIn In 2003, COREX was a distributor of Gaming Products – from Components to Peripherals and everything in-between. Through the years, COREX built a strong following within the Channel which...",
+    "url": "https://za.linkedin.com/company/corex-it-distribution-dynamics",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "COREX - Facebook Nov 10, 2021 · COREX® is an essential software solution built for contractors, consultants, startups and the self- employed – providing a simple JobTracker system to take the hassle out of Job Organisation.",
+    "url": "https://www.facebook.com/corexsoftware/",
+    "pass": 3
+   },
+   {
+    "quote": "CORE X - Facebook Oct 18, 2026 · Watch the full episode on YouTube #COREX #VRF #HVACBrands #CORExOnYouTube Same capacity doesn’t necessarily mean the same system. The number of compressors and how the modules are configured can directly affect system reliability and how the system responds to a compressor failure.",
+    "url": "https://www.facebook.com/corex.mep/",
+    "pass": 3
+   },
+   {
+    "quote": "COREX Việt Nam | Hanoi - Facebook COREX Việt Nam, Hanoi. 10 followers · 14 talking about this. COREX Việt Nam là doanh nghiệp trong lĩnh vực thi công và lắp đặt hệ thống kỹ thuật cho các công trình công nghiệp, dân dụng và hạ tầng kỹ...",
+    "url": "https://www.facebook.com/corexvietnam/",
+    "pass": 3
+   },
+   {
+    "quote": "CoreX - Facebook May 9, 2023 · The #Russiantwist with the CoreX works the #abdominal #muscles and #backmuscles. These muscles include the transversus #abdominis, #externalobliques, the internal obliques and the latissimus dorsi.",
+    "url": "https://www.facebook.com/corexfitlife/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://corexcorp.com/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexcorp.com/about/partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexcorp.com/industries/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexcorp.com/case-studies/banco-de-costa-rica-empowers-digital-transformation-across-its-company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexcorp.com/industries/industry-point-of-view",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexcorp.com/industries/energy-utilities",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexcorp.com/industries/financial-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexcorp.com/industries/healthcare-payer-provider",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexcorp.com/industries/higher-education",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexcorp.com/industries/retail",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexcorp.com/industries/technology-media-telecommunications",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexcorp.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexcorp.com/about/corex-difference",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexcorp.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexcorp.com/insights/5-operational-realities-organizations-need-to-know-about-industry-5.0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexcorp.com/case-studies/a-global-manufacturing-and-technology-company-modernizes-software-asset-management-at-scale",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://corexcorp.com/hs-fs/hubfs/ServiceNow%20Badges/ITS-Partners-Elite-Partner-Reseller.png?width=300&height=300&name=ITS-Partners-Elite-Partner-Reseller.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corexcorp.com/hs-fs/hubfs/ServiceNow%20Badges/ITS-Partners-Elite-Partner-Build.png?width=300&height=300&name=ITS-Partners-Elite-Partner-Build.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corexcorp.com/hs-fs/hubfs/ServiceNow%20Badges/ITS-Partners-Elite-Partner-Offering.png?width=300&height=293&name=ITS-Partners-Elite-Partner-Offering.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corexcorp.com/hubfs/77125f94c070aa745cac19af4e2f940668438779.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://corexplatform.net/ja",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://booth.pm/ja/items/8933715",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexjapan.com/?page_id=293",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.corex-inc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.premiercorex.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.core.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexjapan.com/?page_id=191",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.corex-jp.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://corexbiotech.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.corex-inc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/austin-visuals/case-study/corex-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/corex",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.scribd.com/document/879569270/Case-Study-CoreX",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/corex-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/corex-3/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/894411-28",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/corex-consulting-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/CorexCenter",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/corexofficial_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CoreXLabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CoreXonPulse",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/corexabudhabi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/corex-pharmaceutical_warehouse",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/corexsoftware",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://za.linkedin.com/company/corex-it-distribution-dynamics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/corexsoftware/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/corex.mep/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/corexvietnam/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/corexfitlife/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "COREX",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Corel_Paint_Shop_Pro",
+    "https://grokipedia.com/page/corex",
+    "https://corexcorp.com/home",
+    "https://corex.us/",
+    "https://corexbiotech.com/en",
+    "https://corex-ai.biz/",
+    "https://corex.cx/",
+    "https://corexholding.com/",
+    "https://corexbooks.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "COREX 日本 導入",
+   "results": [
+    "https://corexplatform.net/ja",
+    "https://booth.pm/ja/items/8933715",
+    "https://corexjapan.com/?page_id=293",
+    "https://www.corex-inc.com/",
+    "https://corexsoftware.pro/ja/",
+    "http://corexjapan.com/",
+    "https://corelex.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COREX 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://corexcorp.com/careers",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.premiercorex.com/",
+    "https://www.core.co.jp/",
+    "https://www.tcx.co.jp/",
+    "https://www.coredux.com/",
+    "https://www.correns.co.jp/ja/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COREX Japan",
+   "results": [
+    "https://corexjapan.com/?page_id=191",
+    "https://www.corex-jp.com/",
+    "https://corexbiotech.com/en",
+    "https://www.corex-inc.com/",
+    "http://corexjapan.com/",
+    "https://www.corex.jp/",
+    "https://corelex.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COREX manufacturing customer case study",
+   "results": [
+    "https://corexcorp.com/case-studies/page/2",
+    "https://www.casestudies.com/company/austin-visuals/case-study/corex-customer-case-study",
+    "https://www.casestudies.com/customer/corex",
+    "https://www.scribd.com/document/879569270/Case-Study-CoreX",
+    "https://corexcorp.com/case-studies/page/1",
+    "https://www.corex-solutions.com/case-studies",
+    "https://www.softwareone.com/en/case-studies/global/manufacturing/corex-cloud-migration-services"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COREX white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COREX founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/corex-revenue",
+    "https://www.cbinsights.com/company/corex-3/financials",
+    "https://pitchbook.com/profiles/company/894411-28",
+    "https://prospeo.io/c/corex-consulting-revenue",
+    "https://pitchbook.com/profiles/company/675374-95",
+    "https://www.cbinsights.com/company/corex-resources/financials",
+    "https://tracxn.com/d/companies/corex/__LqBqdS2_SOGspajR8alvSlMH8cCm5BZ8ItbsrZeKly0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com COREX",
+   "results": [
+    "https://note.com/hirokimiyano",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/reika0830/n/neca6a580dab4"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com COREX",
+   "results": [
+    "https://x.com/CorexCenter",
+    "https://x.com/corexofficial_",
+    "https://x.com/CoreXLabs",
+    "https://x.com/CoreXonPulse",
+    "https://x.com/corexindex",
+    "https://x.com/CorePadx",
+    "https://x.com/thecorextech"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com COREX",
+   "results": [
+    "https://www.linkedin.com/company/corexabudhabi",
+    "https://www.linkedin.com/company/corex-pharmaceutical_warehouse",
+    "https://in.linkedin.com/company/corexsoftware",
+    "https://za.linkedin.com/company/corex-it-distribution-dynamics",
+    "https://in.linkedin.com/company/corex-technology-agency",
+    "https://sn.linkedin.com/company/groupe-corex",
+    "https://fi.linkedin.com/company/corexholding"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com COREX",
+   "results": [
+    "https://www.facebook.com/corexsoftware/",
+    "https://www.facebook.com/corex.mep/",
+    "https://www.facebook.com/corexvietnam/",
+    "https://www.facebook.com/corexfitlife/",
+    "https://www.facebook.com/egcorex/",
+    "https://www.facebook.com/corex.drilling.supplies/",
+    "https://www.facebook.com/p/COREX-61590818529198/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COREX note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/koala_president",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/koala_president/all",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COREX X 投稿",
+   "results": [
+    "https://corex.gg/zh-cn/",
+    "https://www.instagram.com/core.x_official/",
+    "https://corex.gg/",
+    "https://www.bilibili.com/video/BV14kBeBKEKM/",
+    "https://x.com/Viral_Corex/status/2124032776781574215",
+    "https://aiuomisns.moo.jp/2026/08/08/codex-x-post-workflow/",
+    "https://x.com/Viral_Corex/status/2124758082811273403"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部34頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部34頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部34頁・検索13回）"
+ }
+}

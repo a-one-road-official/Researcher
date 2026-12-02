@@ -1,0 +1,840 @@
+{
+ "name": "Balyo",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜返信あり",
+ "researched_at": "2026-12-02T13:03:09.473936+00:00",
+ "official_url": "https://www.balyo.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Our complete fleet of Autonomous AGV forklifts, built on trusted OEM chassis, provides the perfect solution for every warehouse and manufacturing application.",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve perfected a simple, transparent, three-step process to guide your journey from manual forklift operations to complete pallet movement and storage autonomy.",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven Results in Action",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "50% faster production line feeding & replenishment",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how Balyo helped a prominent 3PL operator in Singapore use all their existing warehouse space with 30% higher storage density",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How a paper manufacturer maximized warehouse capacity and improved safety with driverless pallet stackers.",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BALYO is committed to not only improving warehouse, logistics, and manufacturing operations, but also making a deeper impact for the entire world.",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "2025 was a year of acceleration for BALYO. We refined our sustainability efforts, deepened our eco-design initiatives, and introduced the EcoFreight Score to measure and reduce our carbon footprint.",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By partnering with the world's leading infrastructure, hardware, and software providers, we ensure our robots seamlessly integrate with your existing setup. From the racking on your floor to the brain of your facility, we work in concert to unlock true operational scale",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive Integration: From Physical Infrastructure to Software Success",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "A turnkey solution means addressing every variable on your warehouse floor. BALYO actively collaborates and integrates with industry-leading providers across three core pillars:",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Racking Providers: Ensuring precise, repeatable alignment for high-bay operations up to 17m/56ft",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Safety is non-negotiable in mixed environments where humans and robots share the floor. We build our vehicles using premium, production-grade technology from trusted pioneers to guarantee uncompromised operational safety:",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Ouster Lidar: Utilizing high-resolution 3D digital lidar to give our vehicles superior spatial awareness, allowing for precise navigation and environmental mapping in dynamic environments.",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Integrating industry-standard, certified fail-safe safety sensors. These components ensure our vehicles meet rigorous global safety standards, automatically adapting their speed and path to protect your personnel and assets, with safety rating of pl-D levels.",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Reduced Deployment Risk: By leveraging established integrations with brands like SICK, Ouster, Gebhardth, and Idealworks, we eliminate the guesswork and custom engineering typical of first-generation automation projects.",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Future-Proof Scalability:",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "100% availability with zero recruitment lead time.",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "360-degree situational awareness and certified fail-safe personnel protection.",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Proven Results in 3PLTrenches",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "50% faster production line feeding & replenishment",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "By securing 24/7 consistency and near-perfect synchronization with your MES, manufacturers can confidently scale production while maintaining the agility to pivot as supply chain demands shift.",
+    "url": "https://www.balyo.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Synchronized replenishment for zero-wait production.",
+    "url": "https://www.balyo.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Proven Results in Manufacturing Trenches",
+    "url": "https://www.balyo.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "50% faster production line feeding & replenishment",
+    "url": "https://www.balyo.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "BALYO’s driverless warehouse solutions give FMCG leaders the flexibility to handle seasonal peaks and change to fully autonomous solutions without adding infrastructure, achieving ROI within their production cycles.",
+    "url": "https://www.balyo.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Our easy-to-deploy robotic solutions cover a wide area of applications within the warehouse, allowing companies to leave pallet movements, horizontal or vertical to robots in a safe and efficient way. By building our robots on standard industrialized forklifts, our robots are well known by the operators in the warehouse, leading to rapid deployment & training.",
+    "url": "https://www.balyo.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Today’s 3PL industries are required to quickly adapt to change to stay ahead of the curve. Space is limited, while consumer demand peaks at an all-time high. Going vertical to maximize their existing space provides numerous opportunities for 3PL industries..",
+    "url": "https://www.balyo.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "BALYO has developed tailor-made robotic solutions for 3PL companies that are easy to deploy and scale and require no infrastructural revamp to automate inbound to outbound processes while gaining tighter control over inventory management.",
+    "url": "https://www.balyo.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "By accomplishing end-to-end autonomy in various warehouse projects, BALYO has developed robotic solutions that are able to thrive in high-pressure environments and crucially be flexible to grow as per the industry trends.",
+    "url": "https://www.balyo.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Food manufacturers face increasing pressure to maintain high production volumes while meeting strict food safety, hygiene, and traceability requirements. Any disruption in material flow can impact production schedules, product quality, and profitability.",
+    "url": "https://www.balyo.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "BALYO's driverless warehouse solutions help food manufacturers secure a seamless flow of raw materials, packaging, and finished goods throughout the facility. Designed for easy deployment without infrastructure changes, BALYO robots improve line uptime, strengthen traceability, and support consistent operations in demanding food-grade environments.",
+    "url": "https://www.balyo.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Modern manufacturers must constantly balance productivity, flexibility, and cost control. As production requirements evolve, facilities need material handling solutions that can adapt quickly without disrupting operations.",
+    "url": "https://www.balyo.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "BALYO's driverless warehouse solutions enable manufacturers to automate the movement of materials, components, and work-in-progress across the factory. By supporting Just-In-Time production strategies and adapting through software rather than infrastructure changes, BALYO helps manufacturers increase agility, optimize workflows, and scale operations efficiently.",
+    "url": "https://www.balyo.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "High turnover and constant retraining costs.",
+    "url": "https://www.balyo.com/industries/3-pl-agv",
+    "pass": 1
+   },
+   {
+    "quote": "100% availability with zero recruitment lead time.",
+    "url": "https://www.balyo.com/industries/3-pl-agv",
+    "pass": 1
+   },
+   {
+    "quote": "Volatile wages and expensive overtime shifts during peak loads",
+    "url": "https://www.balyo.com/industries/3-pl-agv",
+    "pass": 1
+   },
+   {
+    "quote": "Fixed, predictable costs with a clear path to ROI.",
+    "url": "https://www.balyo.com/industries/3-pl-agv",
+    "pass": 1
+   },
+   {
+    "quote": "plD rated precision with 360° obstacle detection.",
+    "url": "https://www.balyo.com/industries/3-pl-agv",
+    "pass": 1
+   },
+   {
+    "quote": "The higher you go, the more error prone manual operations become",
+    "url": "https://www.balyo.com/industries/3-pl-agv",
+    "pass": 1
+   },
+   {
+    "quote": "Proven Results in 3PLTrenches",
+    "url": "https://www.balyo.com/industries/3-pl-agv",
+    "pass": 1
+   },
+   {
+    "quote": "50% faster production line feeding & replenishment",
+    "url": "https://www.balyo.com/industries/3-pl-agv",
+    "pass": 1
+   },
+   {
+    "quote": "Hiring surges and temp labor lead to delays",
+    "url": "https://www.balyo.com/industries/fmcg-agv",
+    "pass": 1
+   },
+   {
+    "quote": "Immediate 24/7 scaling for handling peak loads",
+    "url": "https://www.balyo.com/industries/fmcg-agv",
+    "pass": 1
+   },
+   {
+    "quote": "3D camera precision for multi-SKU identification.",
+    "url": "https://www.balyo.com/industries/fmcg-agv",
+    "pass": 1
+   },
+   {
+    "quote": "Fixed, predictable costs with rapid ROI.",
+    "url": "https://www.balyo.com/industries/fmcg-agv",
+    "pass": 1
+   },
+   {
+    "quote": "The higher you go, the more error prone manual operations become",
+    "url": "https://www.balyo.com/industries/fmcg-agv",
+    "pass": 1
+   },
+   {
+    "quote": "BALYO’s driverless warehouse solutions give FMCG leaders the flexibility to handle seasonal peaks and change to fully autonomous solutions without adding infrastructure, achieving ROI within their production cycles.",
+    "url": "https://www.balyo.com/industries/fmcg-agv",
+    "pass": 1
+   },
+   {
+    "quote": "Production stops when manual drivers are delayed.",
+    "url": "https://www.balyo.com/industries/food-and-beverage",
+    "pass": 1
+   },
+   {
+    "quote": "Manual workforce involved in moving pallets",
+    "url": "https://www.balyo.com/industries/food-and-beverage",
+    "pass": 1
+   },
+   {
+    "quote": "Full Autonomy allows workforce reallocation to production and picking",
+    "url": "https://www.balyo.com/industries/food-and-beverage",
+    "pass": 1
+   },
+   {
+    "quote": "Valuable production space lost to wide aisles.",
+    "url": "https://www.balyo.com/industries/food-and-beverage",
+    "pass": 1
+   },
+   {
+    "quote": "Narrow-aisle precision up to 17m/56ft high-bay storage.",
+    "url": "https://www.balyo.com/industries/food-and-beverage",
+    "pass": 1
+   },
+   {
+    "quote": "Proven Success in F&B trenches",
+    "url": "https://www.balyo.com/industries/food-and-beverage",
+    "pass": 1
+   },
+   {
+    "quote": "50% faster production line feeding & replenishment",
+    "url": "https://www.balyo.com/industries/food-and-beverage",
+    "pass": 1
+   },
+   {
+    "quote": "BALYO’s driverless warehouse solutions give food manufacturers the flexibility to handle 24/7 production and change to fully autonomous solutions without adding infrastructure, achieving ROI within their production cycles.",
+    "url": "https://www.balyo.com/industries/food-and-beverage",
+    "pass": 1
+   },
+   {
+    "quote": "Turn complex problems into simple solutions",
+    "url": "https://www.balyo.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Coûts fixes et prévisibles avec un retour sur investissement clair.",
+    "url": "https://www.balyo.com/fr-fr/industries/3-pl-agv",
+    "pass": 1
+   },
+   {
+    "quote": "Précision évaluée par plD avec détection des obstacles à 360°.",
+    "url": "https://www.balyo.com/fr-fr/industries/3-pl-agv",
+    "pass": 1
+   },
+   {
+    "quote": "Prise et dépose en toute sécurité jusqu'à 17 m",
+    "url": "https://www.balyo.com/fr-fr/industries/3-pl-agv",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Driverless Warehouse Solutions",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced high bay storage solutions for warehouse and manufacturing - b",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Next-gen AGV and AMR forklifts for Warehouse Automation",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our complete fleet of Autonomous AGV forklifts, built on trusted OEM chassis, provides the perfect solution for every warehouse and manufacturing application.",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how BALYO AGVs/AMRs have transformed warehouse and manufacturing operations",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "50% faster production line feeding & replenishment",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How a high-volume Food Manufacturing Company saves over $1M annually with driverless forklifts",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how Balyo helped a prominent 3PL operator in Singapore use all their existing warehouse space with 30% higher storage density",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Studies in Warehouse Automation",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How a paper manufacturer maximized warehouse capacity and improved safety with driverless pallet stackers.",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BALYO is committed to not only improving warehouse, logistics, and manufacturing operations, but also making a deeper impact for the entire world.",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Let's Design Your Complete Warehouse and Manufacturing Automation Solution",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Turning Individual Innovations into Full Warehouse Turnkey Solutions",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "BALYO delivers complete end-to-end warehouse automation solutions to supplement our range of autonomous forklifts. We partner with industry-leading innovators to build an integrated ecosystem.",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "A turnkey solution means addressing every variable on your warehouse floor. BALYO actively collaborates and integrates with industry-leading providers across three core pillars:",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous vehicles must interact flawlessly with physical storage systems. We design our deployments in direct alignment with major infrastructure manufacturers to optimize pallet handoffs and maximize space utilization:",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Conveyor & Shuttle Manufacturers",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Our open architecture means that as your warehouse grows, adding new racking, conveyors, or additional vehicle types won't require rewriting your automation playbook.",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Cross-brand fleet compatibility and unified warehouse workflows.",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how BALYO AGVs/AMRs have transformed warehouse and manufacturing operations",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "50% faster production line feeding & replenishment",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "How a high-volume Food Manufacturing Company saves over $1M annually with driverless forklifts",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "BALYO’s driverless warehouse solutions gives 3PLs the flexibility to handle seasonal peaks and change to fully autonomous solutions without adding infrastructures, achieving ROI within their contract cycle.",
+    "url": "https://www.balyo.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Scale your Manufacturing operations with high-velocity driverless warehouse solutions",
+    "url": "https://www.balyo.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "By securing 24/7 consistency and near-perfect synchronization with your MES, manufacturers can confidently scale production while maintaining the agility to pivot as supply chain demands shift.",
+    "url": "https://www.balyo.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Pain Point",
+    "url": "https://www.balyo.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "High risk of collisions in busy factory aisles.",
+    "url": "https://www.balyo.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Proven Results in Manufacturing Trenches",
+    "url": "https://www.balyo.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how BALYO AGVs/AMRs have transformed warehouse and manufacturing operations",
+    "url": "https://www.balyo.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "50% faster production line feeding & replenishment",
+    "url": "https://www.balyo.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "How a high-volume Food Manufacturing Company saves over $1M annually with driverless forklifts",
+    "url": "https://www.balyo.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "BALYO’s driverless warehouse solutions give FMCG leaders the flexibility to handle seasonal peaks and change to fully autonomous solutions without adding infrastructure, achieving ROI within their production cycles.",
+    "url": "https://www.balyo.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "DRIVERLESS WAREHOUSE SOLUTIONS",
+    "url": "https://www.balyo.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Our easy-to-deploy robotic solutions cover a wide area of applications within the warehouse, allowing companies to leave pallet movements, horizontal or vertical to robots in a safe and efficient way. By building our robots on standard industrialized forklifts, our robots are well known by the operators in the warehouse, leading to rapid deployment & training.",
+    "url": "https://www.balyo.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Be it long continuous horizontal pallet movements, or extra high bay rack storages, BALYO’s range of robotic solutions can handle a wide range of warehouse and distribution center.",
+    "url": "https://www.balyo.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Be it just-in-time reaction of the automotive industry, picking and placing pallets in FMCG, or handling high bay storage racking in 3PL, BALYO autonomous guided vehicle (AGV) solutions can serve virtually any industry that needs to move and store pallets",
+    "url": "https://www.balyo.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "With over 2000 robots deployed globally, BALYO robots can handle the complexity and the rigorous demands of industries and deliver value for warehouses",
+    "url": "https://www.balyo.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "By accomplishing end-to-end autonomy in various warehouse projects, BALYO has developed robotic solutions that are able to thrive in high-pressure environments and crucially be flexible to grow as per the industry trends.",
+    "url": "https://www.balyo.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Food manufacturers face increasing pressure to maintain high production volumes while meeting strict food safety, hygiene, and traceability requirements. Any disruption in material flow can impact production schedules, product quality, and profitability.",
+    "url": "https://www.balyo.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "BALYO's driverless warehouse solutions help food manufacturers secure a seamless flow of raw materials, packaging, and finished goods throughout the facility. Designed for easy deployment without infrastructure changes, BALYO robots improve line uptime, strengthen traceability, and support consistent operations in demanding food-grade environments.",
+    "url": "https://www.balyo.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Modern manufacturers must constantly balance productivity, flexibility, and cost control. As production requirements evolve, facilities need material handling solutions that can adapt quickly without disrupting operations.",
+    "url": "https://www.balyo.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "BALYO's driverless warehouse solutions enable manufacturers to automate the movement of materials, components, and work-in-progress across the factory. By supporting Just-In-Time production strategies and adapting through software rather than infrastructure changes, BALYO helps manufacturers increase agility, optimize workflows, and scale operations efficiently.",
+    "url": "https://www.balyo.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Scale Your 3PL Operations with Intelligent High-Bay Driverless Warehouse Solutions",
+    "url": "https://www.balyo.com/industries/3-pl-agv",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how BALYO AGVs/AMRs have transformed warehouse and manufacturing operations",
+    "url": "https://www.balyo.com/industries/3-pl-agv",
+    "pass": 1
+   },
+   {
+    "quote": "50% faster production line feeding & replenishment",
+    "url": "https://www.balyo.com/industries/3-pl-agv",
+    "pass": 1
+   },
+   {
+    "quote": "How a high-volume Food Manufacturing Company saves over $1M annually with driverless forklifts",
+    "url": "https://www.balyo.com/industries/3-pl-agv",
+    "pass": 1
+   },
+   {
+    "quote": "BALYO’s driverless warehouse solutions gives 3PLs the flexibility to handle seasonal peaks and change to fully autonomous solutions without adding infrastructures, achieving ROI within their contract cycle.",
+    "url": "https://www.balyo.com/industries/3-pl-agv",
+    "pass": 1
+   },
+   {
+    "quote": "Driverless Warehouse Solutions for FMCG Warehouses by BALYO",
+    "url": "https://www.balyo.com/industries/fmcg-agv",
+    "pass": 1
+   },
+   {
+    "quote": "Scale your FMCG operations with high-velocity driverless warehouse solutions",
+    "url": "https://www.balyo.com/industries/fmcg-agv",
+    "pass": 1
+   },
+   {
+    "quote": "BALYO’s driverless warehouse solutions give FMCG leaders the flexibility to handle seasonal peaks and change to fully autonomous solutions without adding infrastructure, achieving ROI within their production cycles.",
+    "url": "https://www.balyo.com/industries/fmcg-agv",
+    "pass": 1
+   },
+   {
+    "quote": "Scale your Food Manufacturing operations with intelligent line-feeding driverless warehouse solutions",
+    "url": "https://www.balyo.com/industries/food-and-beverage",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how BALYO AGVs/AMRs have transformed warehouse and manufacturing operations",
+    "url": "https://www.balyo.com/industries/food-and-beverage",
+    "pass": 1
+   },
+   {
+    "quote": "50% faster production line feeding & replenishment",
+    "url": "https://www.balyo.com/industries/food-and-beverage",
+    "pass": 1
+   },
+   {
+    "quote": "How a high-volume Food Manufacturing Company saves over $1M annually with driverless forklifts",
+    "url": "https://www.balyo.com/industries/food-and-beverage",
+    "pass": 1
+   },
+   {
+    "quote": "BALYO’s driverless warehouse solutions give food manufacturers the flexibility to handle 24/7 production and change to fully autonomous solutions without adding infrastructure, achieving ROI within their production cycles.",
+    "url": "https://www.balyo.com/industries/food-and-beverage",
+    "pass": 1
+   },
+   {
+    "quote": "2004: two young engineers, robotic enthusiasts, team up to automate a custom Automated Guided Vehicle (AGV) for a large industrial glass company: it’s the beginning of BALYO’s adventure. Aware of the technology potential and market opportunity, they decided to find their own robotic company and create BALYO in 2006.",
+    "url": "https://www.balyo.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Then, they quickly focus on developing a navigation module concept, bringing a unique intelligence technology that turns standard electric trucks into standalone intelligent robots: the BALYO revolution can start. In 20 years, BALYO has opened offices in three continents, deployed more than 2000 robots worldwide, delivering warehouse solutions for manufacturing and warehousing DCs",
+    "url": "https://www.balyo.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "We design, install and operate simple and affordable robotic technologies, systems and services to transport goods at our customers warehouses and distribution centers.",
+    "url": "https://www.balyo.com/company",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Our complete fleet of Autonomous AGV forklifts, built on trusted OEM chassis, provides the perfect solution for every warehouse and manufacturing application.",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With your plan perfected, autonomous AGV forklifts, built on OEM forklifts, are deployed and integrated seamlessly into your operations, delivering immediate impact.",
+    "url": "https://www.balyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "信頼できるOEMシャーシ上に構築された当社の自律型AGVフォークリフト・フリートは、あらゆる倉庫および製造アプリケーションに完璧なソリューションを提供します",
+    "url": "https://www.balyo.com/ja-jp/",
+    "pass": 1
+   },
+   {
+    "quote": "OEMフォークリフトをベースに構築された自律型AGVフォークリフトは、お客様の業務にシームレスに配備・統合され、即座に効果を発揮します",
+    "url": "https://www.balyo.com/ja-jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社のロボットフォークリフトの全製品ラインは、最大限の柔軟性、操作性、およびサービスのために、標準OEMベースユニット上に構築されています",
+    "url": "https://www.balyo.com/ja-jp/industry",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Narrow-aisle precision up to 17m/56ft high-bay storage.",
+    "url": "https://www.balyo.com/industries/food-and-beverage",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.balyo.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/company/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/industries/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/ja-jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/industries/3-pl-agv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/industries/fmcg-agv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/industries/food-and-beverage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/ja-jp/company/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/ja-jp/industries/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/ja-jp/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/ja-jp/industries/food-and-beverage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/ja-jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/ja-jp/industry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/ja-jp/industry/3-pl-agv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/ja-jp/industry/fmcg-agv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/fr-fr/industries/3-pl-agv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.balyo.com/fr-fr/industries/biens-de-grande-consommation-agv",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.balyo.com/hs-fs/hubfs/balyo-2025/use-cases/thumbnails/08_food-manufacturing_thumbnail_01.jpg?width=700&height=450&name=08_food-manufacturing_thumbnail_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.balyo.com/hs-fs/hubfs/balyo-2025/use-cases/results/08_food-manufacturing_results_01.jpg?width=640&height=600&name=08_food-manufacturing_results_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "Balyo 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Balyo 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Balyo Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Balyo manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Balyo white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Balyo founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Balyo",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Balyo",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Balyo",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Balyo",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Balyo note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Balyo X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部0頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部0頁・検索12回）"
+ }
+}

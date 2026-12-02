@@ -1,0 +1,440 @@
+{
+ "name": "bsec.jp",
+ "aliases": [],
+ "context": "旧営業リスト｜1-CUj1EhiT9WGWBZ1yQscOD6jsR6QbzfO｜NG",
+ "researched_at": "2026-12-02T12:57:46.308384+00:00",
+ "official_url": "https://bsec.jp",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "電話でのお問い合わせ",
+    "value": "03-5539-6703",
+    "url": "https://es-jissho.go.jp/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "日本各地で人口減少や少子高齢化による人手不足が進展する中、小売や物流、介護等、生活を維持するために必要なサービス（エッセンシャルサービス）の供給不足が全国的な問題となっています",
+    "url": "https://es-jissho.go.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "補助事業者となった場合、エッセンシャルサービス供給事業者、地域の社会経済や産業を支える諸団体（商工団体、協同組合・地域金融機関、産業・職能団体等）及び自治体に向けて、モデルケースの横展開として、日本全国47都道府県にて実施されるセミナー登壇の依頼、事業の成果の連携等への協力をお願いします",
+    "url": "https://es-jissho.go.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "令和８年度生活維持役務等効率化促進事業費補助金は、株式会社ＪＴＢから補助対象者に交付されるものであり、直接的には国から補助対象者に補助金が交付されるものではありませんが、国からの補助金を原資としていること等から、所得税法第42条又は法人税法第42条に規定する国庫補助金等に該当し、他の要件も満たす場合には圧縮記帳等の適用が認められます",
+    "url": "https://es-jissho.go.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社JTBが事務局業務を運用しています",
+    "url": "https://es-jissho.go.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社オルタナ（代表取締役社長・森 摂）と一般社団法人サステナ経営協会（会長・徳江倫明）は",
+    "url": "https://www.setouchi-sics.com/ja/news/entry-117.html",
+    "pass": 3
+   },
+   {
+    "quote": "Tourism EXPO Japan 2026",
+    "url": "https://tej2026.jcdbizmatch.jp/en/Participation/Media",
+    "pass": 3
+   },
+   {
+    "quote": "Tourism EXPO Japan Business Meeting Secretariat",
+    "url": "https://tej2026.jcdbizmatch.jp/en/Participation/Media",
+    "pass": 3
+   },
+   {
+    "quote": "Tourism EXPO Japan Promotion Office",
+    "url": "https://tej2026.jcdbizmatch.jp/en/Participation/Media",
+    "pass": 3
+   },
+   {
+    "quote": "<Overall of Tourism EXPO Japan>",
+    "url": "https://tej2026.jcdbizmatch.jp/en/Participation/Media",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "<Interview, Coverage>",
+    "url": "https://tej2026.jcdbizmatch.jp/en/Participation/Media",
+    "pass": 3
+   },
+   {
+    "quote": "Tourism EXPO Japan Promotion Office",
+    "url": "https://tej2026.jcdbizmatch.jp/en/Participation/Media",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://bsec.jp",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.meti.go.jp/information/publicoffer/saitaku/2026/s260205001.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.hiroshima.lg.jp/site/eco/shoenehojokin-r8.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jbcc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://es-jissho.go.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tabinakanet-yamanashi.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.setouchi-sics.com/ja/news/entry-117.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tabinakanet-yamanashi.com/contents/72",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ehime-shakyo.or.jp/web/wp-content/uploads/2026/06/%E6%8F%90%E5%87%BA%E6%9B%B8%E9%A1%9E%E2%91%A3%EF%BC%88%E8%A8%98%E5%85%A5%E4%BE%8B%EF%BC%89%E5%9B%BD%E5%86%85%E6%97%85%E8%A1%8C%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%99%BA%E3%80%80%E5%8A%A0%E5%85%A5%E6%84%8F%E6%80%9D%E7%A2%BA%E8%AA%8D%E6%9B%B82.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.bsec-organization.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Organization_of_the_Black_Sea_Economic_Cooperation",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://tej2026.jcdbizmatch.jp/en/Participation/Media",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boj.or.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.42-q.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://business.bt.com/insights/case-studies/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bakerhughes.com/industrial-technology/additive-manufacturing/case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://v2cloud.com/blog/white-label-saas-software-to-resell",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.investopedia.com/articles/personal-finance/102015/series-b-c-funding-what-it-all-means-and-how-it-works.asp",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sec.gov/files/2025-oasb-staff-report.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.oecd.org/en/publications/financing-smes-and-entrepreneurs-2026_bb7fc5c4-en/japan_18c68966-en.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://carnegieendowment.org/research/2023/02/the-people-powering-japans-startup-ecosystem",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "bsec.jp 日本 導入",
+   "results": [
+    "https://www.meti.go.jp/information/publicoffer/saitaku/2026/s260205001.html",
+    "https://www.pref.hiroshima.lg.jp/site/eco/shoenehojokin-r8.html",
+    "https://www.jbcc.co.jp/",
+    "https://es-jissho.go.jp/",
+    "https://www.teitanso.or.jp/clean/energy_car_introduction_projecth03/",
+    "https://www.bbsec.co.jp/index.html",
+    "https://car-repo.jp/blog-entry-the-2026-japan-market-a-complete-guide-to-all-available-bev-models.html",
+    "https://www.city.kyoto.lg.jp/kankyo/page/0000352081.html",
+    "https://www.jbce.org/ja/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "bsec.jp 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://tabinakanet-yamanashi.com/",
+    "https://www.setouchi-sics.com/ja/news/entry-117.html",
+    "https://tabinakanet-yamanashi.com/contents/72",
+    "https://ehime-shakyo.or.jp/web/wp-content/uploads/2026/06/%E6%8F%90%E5%87%BA%E6%9B%B8%E9%A1%9E%E2%91%A3%EF%BC%88%E8%A8%98%E5%85%A5%E4%BE%8B%EF%BC%89%E5%9B%BD%E5%86%85%E6%97%85%E8%A1%8C%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%99%BA%E3%80%80%E5%8A%A0%E5%85%A5%E6%84%8F%E6%80%9D%E7%A2%BA%E8%AA%8D%E6%9B%B82.pdf",
+    "https://tariffull.com/notocp/",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://zerocarbonkyoto.city.kyoto.lg.jp/project/sustainable-tourism-pj/",
+    "https://amarys-jtb.jp/kobe-luminarie2027/",
+    "https://dairitenboshu.com/syo/9741"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "bsec.jp Japan",
+   "results": [
+    "https://www.bsec-organization.org/",
+    "https://en.wikipedia.org/wiki/Organization_of_the_Black_Sea_Economic_Cooperation",
+    "https://tej2026.jcdbizmatch.jp/en/Participation/Media",
+    "https://www.boj.or.jp/en/",
+    "https://www.facebook.com/BSECPERMIS/",
+    "https://www.pref.kyoto.jp/sanroso/news/co2sensor-market.html",
+    "https://chiiki-platform.jp/",
+    "https://www.jbic.go.jp/en/",
+    "https://www.bsec.net/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "bsec.jp manufacturing customer case study",
+   "results": [
+    "https://www.42-q.com/resources/case-studies/",
+    "https://business.bt.com/insights/case-studies/manufacturing/",
+    "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "https://www.bakerhughes.com/industrial-technology/additive-manufacturing/case-study",
+    "https://www.pekoprecision.com/resources/casestudies/",
+    "https://www.eu-japan.eu/eubusinessinjapan/procedures/import-export/case-studies-and-success-stories",
+    "https://www.epectec.com/case-studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.blueprism.com/resources/case-studies/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "bsec.jp white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://v2cloud.com/blog/white-label-saas-software-to-resell",
+    "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://webinone.com/reseller-program",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://payproglobal.com/how-to/start-white-label-saas/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "bsec.jp founded funding employees revenue",
+   "results": [
+    "https://www.investopedia.com/articles/personal-finance/102015/series-b-c-funding-what-it-all-means-and-how-it-works.asp",
+    "https://www.sec.gov/files/2025-oasb-staff-report.pdf",
+    "https://www.oecd.org/en/publications/financing-smes-and-entrepreneurs-2026_bb7fc5c4-en/japan_18c68966-en.html",
+    "https://carnegieendowment.org/research/2023/02/the-people-powering-japans-startup-ecosystem",
+    "https://en.wikipedia.org/wiki/JPMorgan_Chase",
+    "https://www.jbic.go.jp/en/information/press/press-2026/press_00032.html",
+    "https://impactinvestment.jp/data/media/resources-pdf/The_Social_Impact_Investment_Landscape_in_Japan-English.pdf",
+    "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2025/4th-quarter/corp-10k-2025.pdf",
+    "https://business.bofa.com/jp/en/japan-insights/corporate-reforms-drive-results.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com bsec.jp",
+   "results": [
+    "https://note.com/dyresti/n/n5951a0b76d51",
+    "https://note.com/dyresti/n/n6651afb8724a",
+    "https://note.com/adhd_bakusoku/n/n786f676c2ef0",
+    "https://note.com/terminal/n/nf56864938b77",
+    "https://note.com/u1_mot_ai/n/n489001ba12ed?hl=en",
+    "https://note.com/ny_bird/n/n600e89eb18ab",
+    "https://note.com/everettstartup/n/n6936340b17dc",
+    "https://note.com/140software/n/n08ce8bce144c?hl=en",
+    "https://note.com/tech0/n/n495cb4fec432"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com bsec.jp",
+   "results": [
+    "https://x.com/BSECorg",
+    "https://x.com/BSECorg/status/1805494056555835876",
+    "https://x.com/BSECorg/status/2019398742496133503",
+    "https://x.com/BSECorg/status/2021936042324951477",
+    "https://x.com/kiethflack/status/2121156141426368795",
+    "https://x.com/unbnewsroom/status/2127788147392266511",
+    "https://x.com/ICBSS_org",
+    "https://x.com/michal_lanik/status/1717270537238384640/photo/1",
+    "https://x.com/MFATurkiye/status/2110987704397934954"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com bsec.jp",
+   "results": [
+    "https://www.linkedin.com/company/organization-of-the-black-sea-economic-cooperation-bsec",
+    "https://www.linkedin.com/company/organization-of-bsec",
+    "https://tt.linkedin.com/company/bemo-securitisation",
+    "https://www.linkedin.com/posts/md-masud-khan-fcca-cfe_how-are-audit-firms-and-their-partners-enlisted-activity-7465693375447371776-TuXp",
+    "https://www.linkedin.com/in/peter-leed-a5009913",
+    "https://www.linkedin.com/posts/wangda-zuo_american-cities-in-a-time-of-global-environmental-activity-7460325246634459137-h5eK",
+    "https://www.linkedin.com/company/bsec-bd?trk=ppro_cprof",
+    "https://www.linkedin.com/posts/bsec-wisconsin_bsec-wisconsin-professional-network-interest-activity-7474819909764665344-MqVH",
+    "https://www.linkedin.com/company/business-school-engagement-collaborative"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com bsec.jp",
+   "results": [
+    "https://www.facebook.com/BSECPERMIS/",
+    "https://www.facebook.com/BSECPERMIS/posts/happy-bsec-day-today-we-celebrate-the-34th-anniversary-of-the-organization-of-th/1431498618999310/",
+    "https://www.facebook.com/p/Bsec-Urta-100066621774070/",
+    "https://www.facebook.com/photo.php?fbid=1522302098925412&set=a.387283175760649&type=3",
+    "https://www.facebook.com/icbss.org/posts/on-30-november-2026-the-international-centre-for-black-sea-studies-icbss-partici/1585894096915210/",
+    "https://www.facebook.com/icbss.org/posts/its-time-to-recap-the-fourth-week-of-the-10th-bsec-month-of-culture-we-took-a-tr/1582462133925073/",
+    "https://www.facebook.com/tbsnews.net/posts/bsec-exempts-legitimate-delays-in-foreign-dividend-payouts-from-non-compliance/1598688948972500/",
+    "https://www.facebook.com/bsecsolutions/",
+    "https://www.facebook.com/icbss.org/posts/14th-ibss-update-mr-borys-kolisnychenko-deputy-secretary-general-of-the-pabsec-i/1253483280156295/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "bsec.jp note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://diamond.jp/articles/-/388572",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/boxjapan/n/n438d037f7980",
+    "https://lp.startup-db.com/media/articles/piece-of-cake"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "bsec.jp X 投稿",
+   "results": [
+    "https://x.com/Bank_of_Japan_e",
+    "https://github.com/boschsensortec/BSEC-Arduino-library",
+    "https://www.bosch-sensortec.com/media/boschsensortec/downloads/bsec/bsec1_binary_size_information.pdf",
+    "https://core.bsec-organization.org/",
+    "https://community.platformio.org/t/bsec-2-0-and-bme688/21813",
+    "https://community.home-assistant.io/t/bme680-using-the-official-bosch-sensortec-bsec-library/54103",
+    "https://www.arduinolibraries.info/libraries/bsec-software-library",
+    "https://docs.arduino.cc/libraries/bsec-software-library/",
+    "https://www8.cao.go.jp/okinawa/rireki/20261113okinawa41.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

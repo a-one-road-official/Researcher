@@ -1,0 +1,1169 @@
+{
+ "name": "Adaptivesecurity",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜状態なし",
+ "researched_at": "2026-12-02T13:23:14.435904+00:00",
+ "official_url": "https://www.adaptivesecurity.com",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "over 100 threats caught before he signed",
+    "url": "https://www.adaptivesecurity.com/case-studies/oilfield-co",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Protect Against Deepfakes and AI-Powered Attacks | Adaptive Security",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect your workforce from AI threats.",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Secure the AI tools your workforce uses.",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Security Awareness Training",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Security Awareness Training. Interactive training modules covering AI threats, phishing, voice cloning, and compliance, drawn from a library of over 1,000 resources. Triggered and one-time campaigns run automatically, with completion tracked across the organization.",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "+0% vs previous week",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Email Security. Re-analyzes every inbound message after native filtering to catch the attacks that reach the inbox anyway, then remediates them automatically. Threats are broken out by type: credential phishing, callback phishing, business email compromise, extortion, and malicious payloads.",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The prompt contains a specific invoice monetary amount associated with a contract.",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI Governance. A live feed of risky prompts across every AI tool in use, showing which employee sent what, from which account, and why it was flagged. Surfaces credentials, secrets, and personal information leaving the organization through unmanaged and personal accounts.",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive's products work together",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "or stand alone. Full protection, your way.",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prepare your team against AI social engineering with interactive training",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We’ve actually got our employees reaching out to us about the training, and the information is sticking.”",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How Attentive protected themselves with training",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“When a new type of attack pops up, Adaptive allows us to deploy relevant content immediately.”",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Attackers scrape LinkedIn, press releases, and social media. Public data becomes ammunition.",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Voice clones, deepfake videos, and personalized phishing are generated in minutes.",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Attacks arrive via email, SMS, voice, and video. Often all at once.",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "workforce enrolled in AI voice phishing simulations",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "risky AI prompts surfaced and turned into coaching moments",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "for security awareness training and AI governance",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "completion across compliance trainings",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "security training completion",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Security Awareness Training",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Rayburn Electric Trained Its Entire Workforce Against AI Voice Phishing",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Vytalogy Guided Its Workforce to Approved AI Tools with Adaptive Security",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Checkr Got 98% of Employees to Complete Security Training with Adaptive Security",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Fireworks Automated Security Awareness and Hit 96% Training Completion with Adaptive Security",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How First Liberty Replaced Tune-Out Compliance Training with Personalized Security Awareness from Adaptive Security",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Powerhouse provider of commercial gym equipment partners with Adaptive to strengthen its security awareness",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated Power Company bolsters its security awareness training for the age of AI and deepfakes.",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Lucchese uses Adaptive to stay protected against deepfakes and AI threats.",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Mt. San Rafael Hospital Transformed Cybersecurity Training to Combat AI-Powered Threats",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Nectar delivers customized security training with Adaptive",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Plaid Evolves Security Training with Adaptive Security",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Shasta Community Health Center Protects Patient Data with Adaptive Security",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "AI threats have outpaced legacy security training. Partner with Adaptive to bring your clients something that actually keeps up – and grow your business doing it.",
+    "url": "https://www.adaptivesecurity.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Deal registration and protected margins",
+    "url": "https://www.adaptivesecurity.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Training and enablement",
+    "url": "https://www.adaptivesecurity.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-sales and post-sales support",
+    "url": "https://www.adaptivesecurity.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Dedicated MDF and marketing support",
+    "url": "https://www.adaptivesecurity.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "A product your clients will actually use",
+    "url": "https://www.adaptivesecurity.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Most security awareness training gets ignored. Ours doesn't. Adaptive delivers personalized, role-specific content employees find relevant – which means higher completion rates, better retention, and fewer support headaches for you.",
+    "url": "https://www.adaptivesecurity.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "We work closely with our partners, not around them. From deal registration and pre-sales support to co-marketing and enablement, we built the program to help you win – and keep winning.",
+    "url": "https://www.adaptivesecurity.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive Security Pricing: Per-Seat Plans for SMB and Enterprise",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing built for businesses of all sizes.",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Protect your team against modern threats with a plan that fits your needs and budget.",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing information last reviewed",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Every feature your security program needs.",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Security Awareness Training",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Prepare your team for AI threats with automated, customized training.",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "See how Security Awareness Training works",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "1,000+ training resources & modules",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Video, interactive & gamified formats",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Refreshed content updated weekly",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Specialized & AI Training",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "50+ compliance modules (HIPAA, GDPR, PCI)",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "State & country harassment prevention",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Generate modules from prompts or policies",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Turn documents & URLs into training",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by 2000+ customers",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by over 2,000 customers",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 2,000+ organizations.",
+    "url": "https://www.adaptivesecurity.com/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "First State Bank case study",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "pass": 1
+   },
+   {
+    "quote": "Lake City Bank case study",
+    "url": "https://www.adaptivesecurity.com/solutions/human-risk",
+    "pass": 1
+   },
+   {
+    "quote": "Bay Federal case study",
+    "url": "https://www.adaptivesecurity.com/solutions/human-risk",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Top Targeted Employees",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We’ve actually got our employees reaching out to us about the training, and the information is sticking.”",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Attacks arrive via email, SMS, voice, and video. Often all at once.",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "employees report suspicious email themselves",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Checkr Got 98% of Employees to Complete Security Training with Adaptive Security",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Most security awareness training gets ignored. Ours doesn't. Adaptive delivers personalized, role-specific content employees find relevant – which means higher completion rates, better retention, and fewer support headaches for you.",
+    "url": "https://www.adaptivesecurity.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "40 languages with dubbed narration",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Accessible, mobile-friendly, narrated modules",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Train employees to recognize real attacks with realistic phishing and deepfake simulations.",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Discover shadow AI use and enforce policies across the AI tools employees use.",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Auto-enroll employees across every product",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "See every AI and SaaS tool in use and coach employees in real time",
+    "url": "https://www.adaptivesecurity.com/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "We've actually got our employees reaching out to us about the training, and the information is sticking.",
+    "url": "https://www.adaptivesecurity.com/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "\"We've actually got our employees reaching out to us about the training, and the information is sticking.\"",
+    "url": "https://www.adaptivesecurity.com/solutions/mid-market",
+    "pass": 1
+   },
+   {
+    "quote": "\"The deepfake simulations were a huge wake-up call. They fundamentally changed how our employees think about social engineering.\"",
+    "url": "https://www.adaptivesecurity.com/solutions/mid-market",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Adaptive automatically adjusts as your headcount changes. New employees are enrolled in training when they join, dynamic groups update as roles change, and risk scores recalculate continuously as new behavioral data comes in. The program scales without requiring additional admin effort each time the organization grows.",
+    "url": "https://www.adaptivesecurity.com/solutions/mid-market",
+    "pass": 1
+   },
+   {
+    "quote": "Every employee gets a continuously updated risk score based on phishing simulation results, training completion, job role, and application access. Security teams can view and compare risk by department, identify which teams need attention, and automatically enroll high-risk employees in targeted training. Reports are generated automatically without manual compilation.",
+    "url": "https://www.adaptivesecurity.com/solutions/mid-market",
+    "pass": 1
+   },
+   {
+    "quote": "\"We've actually got our employees reaching out to us about the training, and the information is sticking.\"",
+    "url": "https://www.adaptivesecurity.com/solutions/small-business",
+    "pass": 1
+   },
+   {
+    "quote": "\"The deepfake simulations were a huge wake-up call. They fundamentally changed how our employees think about social engineering.\"",
+    "url": "https://www.adaptivesecurity.com/solutions/small-business",
+    "pass": 1
+   },
+   {
+    "quote": "Stop deepfakes with proactive AI-native email security, and enable employees to spot them through multi-channel phishing simulations and training.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "pass": 1
+   },
+   {
+    "quote": "From Scott Harrison <scott@login.internal.com>",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive Training delivers concise, interactive learning moments about deepfakes and AI attacks that employees will actually remember.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "pass": 1
+   },
+   {
+    "quote": "Podium needed an integrated, scalable way to prepare employees for emerging threats, including deepfake voice and SMS phishing, without adding administrative burden.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "pass": 1
+   },
+   {
+    "quote": "Deepfake simulations fundamentally changed how employees think about social engineering, strengthening vigilance across communication channels while helping Podium achieve its highest-ever training engagement.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "pass": 1
+   },
+   {
+    "quote": "Deepfake simulations give employees controlled exposure to realistic attack scenarios by simulating how a real attack might look. Their responses can be measured and followed up with through targeted education.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "pass": 1
+   },
+   {
+    "quote": "Prepare your employees for the next generation of impersonation attacks.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "pass": 1
+   },
+   {
+    "quote": "See how employees use AI, prevent sensitive data exposure, and apply context-aware policies across browsers, desktop apps, and developer workflows.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-governance",
+    "pass": 1
+   },
+   {
+    "quote": "Daily active employees",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-governance",
+    "pass": 1
+   },
+   {
+    "quote": "Weekly active employees",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-governance",
+    "pass": 1
+   },
+   {
+    "quote": "Uncover the AI tools, accounts, prompts, files, and code employees use.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-governance",
+    "pass": 1
+   },
+   {
+    "quote": "Of security incidents now involve employees using shadow AI.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-governance",
+    "pass": 1
+   },
+   {
+    "quote": "Employees adopt new AI tools faster than most organizations can evaluate them. Adaptive AI Governance gives security teams the visibility and context to support productive AI use while protecting company and customer data.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-governance",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive applies controls based on actual risk, helping employees use AI safely without blocking productive adoption by default.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-governance",
+    "pass": 1
+   },
+   {
+    "quote": "Send employees to the approved AI tool when they visit an unapproved one.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-governance",
+    "pass": 1
+   },
+   {
+    "quote": "No, a risk-based approach allows productive AI use while applying stronger guardrails when employees share sensitive data, use unapproved accounts, or take other high-risk actions.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-governance",
+    "pass": 1
+   },
+   {
+    "quote": "Employees receive relevant guidance tied to their behavior or any policy risk they encounter when using AI, making the training more immediate, actionable, and relevant to their specific use case.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-governance",
+    "pass": 1
+   },
+   {
+    "quote": "See how Adaptive helps your organization discover AI use, prevent data exposure, enforce policies, and guide employees toward safer behavior.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-governance",
+    "pass": 1
+   },
+   {
+    "quote": "Identify suspicious payment, vendor, and executive requests before employees act.",
+    "url": "https://www.adaptivesecurity.com/solutions/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "Automatically investigate and remove threats Adaptive detects or employees report.",
+    "url": "https://www.adaptivesecurity.com/solutions/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive investigates and remediates both automatically detected threats and suspicious emails employees report from every inbox.",
+    "url": "https://www.adaptivesecurity.com/solutions/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "See how Adaptive analyzes identity, behavior, and business context to catch convincing attacks before employees act.",
+    "url": "https://www.adaptivesecurity.com/solutions/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "Training data alone cannot show who attackers target, how employees respond, or which intervention will help. Adaptive brings those signals together in one continuous view of human risk.",
+    "url": "https://www.adaptivesecurity.com/solutions/human-risk",
+    "pass": 1
+   },
+   {
+    "quote": "Comparisons across employees, roles, and departments",
+    "url": "https://www.adaptivesecurity.com/solutions/human-risk",
+    "pass": 1
+   },
+   {
+    "quote": "Focused remediation for employees who repeatedly take risks",
+    "url": "https://www.adaptivesecurity.com/solutions/human-risk",
+    "pass": 1
+   },
+   {
+    "quote": "Checkr achieved over 98% on-time training completion and reduced its phishing failure rate by 74% across two quarters. More employees also began proactively reporting suspicious messages to the security team.",
+    "url": "https://www.adaptivesecurity.com/solutions/human-risk",
+    "pass": 1
+   },
+   {
+    "quote": "Human risk management is the continuous process of measuring your employees' exposures and behaviors, applying relevant interventions, and tracking whether their level of risk improves over time.",
+    "url": "https://www.adaptivesecurity.com/solutions/human-risk",
+    "pass": 1
+   },
+   {
+    "quote": "Let employees report suspicious messages in one click, then use AI to classify and remediate them.",
+    "url": "https://www.adaptivesecurity.com/solutions/automated-phishing-response",
+    "pass": 1
+   },
+   {
+    "quote": "Catch what employees don’t report",
+    "url": "https://www.adaptivesecurity.com/solutions/automated-phishing-response",
+    "pass": 1
+   },
+   {
+    "quote": "Remediate confirmed threats and notify affected employees",
+    "url": "https://www.adaptivesecurity.com/solutions/automated-phishing-response",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive Email Security detects and removes phishing attacks, including threats employees never report.",
+    "url": "https://www.adaptivesecurity.com/solutions/automated-phishing-response",
+    "pass": 1
+   },
+   {
+    "quote": "Bay Federal needed to prepare employees for rapidly evolving phishing attacks while making suspicious messages easier to report without creating more manual work for its security team.",
+    "url": "https://www.adaptivesecurity.com/solutions/automated-phishing-response",
+    "pass": 1
+   },
+   {
+    "quote": "Employees use Adaptive’s Phish Alert Button to report suspicious emails in one click. Adaptive Phish Triage automatically classifies and resolves high-confidence reports, allowing the security team to focus on messages that require attention.",
+    "url": "https://www.adaptivesecurity.com/solutions/automated-phishing-response",
+    "pass": 1
+   },
+   {
+    "quote": "Nearly 8 in 10 employees now use the Phish Alert Button, while automated triage resolves the vast majority of reported emails and saves the security team more than an hour each week.",
+    "url": "https://www.adaptivesecurity.com/solutions/automated-phishing-response",
+    "pass": 1
+   },
+   {
+    "quote": "See how Adaptive helps employees report suspicious messages while automating noise reduction, remediation, and campaign response.",
+    "url": "https://www.adaptivesecurity.com/solutions/automated-phishing-response",
+    "pass": 1
+   },
+   {
+    "quote": "Of employees fail to identify an AI voice clone of their own CEO.",
+    "url": "https://www.adaptivesecurity.com/solutions/executive-risk",
+    "pass": 1
+   },
+   {
+    "quote": "Mt. San Rafael Hospital prepares employees for executive impersonation.",
+    "url": "https://www.adaptivesecurity.com/solutions/executive-risk",
+    "pass": 1
+   },
+   {
+    "quote": "The hospital uses Adaptive to create personalized simulations featuring synthetic videos and cloned voices of real executives. Employees encounter scenarios such as fraudulent finance requests and urgent board-meeting scams, with training tailored to each department’s risk.",
+    "url": "https://www.adaptivesecurity.com/solutions/executive-risk",
+    "pass": 1
+   },
+   {
+    "quote": "Seeing and hearing their CIO in a deepfake made impersonation feel immediate and personal, capturing employees’ attention and strengthening their readiness for AI-powered social engineering.",
+    "url": "https://www.adaptivesecurity.com/solutions/executive-risk",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, Adaptive can prepare leaders and employees for deepfake voice and video, as well as other multi-channel impersonation scenarios like email or SMS.",
+    "url": "https://www.adaptivesecurity.com/solutions/executive-risk",
+    "pass": 1
+   },
+   {
+    "quote": "Employees use the Phish Alert Button",
+    "url": "https://www.adaptivesecurity.com/solutions/finance",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Inbox Emails Analyzed",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Malicious Emails Blocked",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "emails re-analyzed by Adaptive",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Email Security",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Email Security. Re-analyzes every inbound message after native filtering to catch the attacks that reach the inbox anyway, then remediates them automatically. Threats are broken out by type: credential phishing, callback phishing, business email compromise, extortion, and malicious payloads.",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Search by Employee or Email",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stop sophisticated AI-powered email attacks",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lennar went all in on Adaptive's Email defense",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Attacks arrive via email, SMS, voice, and video. Often all at once.",
+    "url": "https://www.adaptivesecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "of malicious emails caught that Microsoft missed",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "unwanted emails caught after passing Mimecast",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "to deploy Email Security across nearly 1,000 mailboxes",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "malicious emails surfaced per year",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "less time investigating each reported email",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "employees report suspicious email themselves",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Omni Quality Living Catches Hundreds of Malicious Emails with Adaptive Security",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How St. Francis Winery Cut Email Investigation Time by 90% Across Three Wineries with Adaptive Security",
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Email Security",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Catch sophisticated AI-powered attacks that traditional email filters miss.",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "See how Agentic Email Security works",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic scanning of every inbound email",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Explainable verdicts on every email",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Branded notifications via email, Slack & Teams",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Scheduled report emails to managers",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Signals from phishing, training, email & AI",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Start blocking malicious email and launching training immediately.",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Choose the products your team needs, including Security Awareness Training, Phishing Simulations, Agentic Email Security, AI Governance, and the reporting and risk platform. Our team can confirm the products and optional add-ons included in your quote.",
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Email-only phishing simulations",
+    "url": "https://www.adaptivesecurity.com/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "AI-native email security detecting and remediating threats",
+    "url": "https://www.adaptivesecurity.com/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "One hub for training, phishing, email security, and AI governance",
+    "url": "https://www.adaptivesecurity.com/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Email Security",
+    "url": "https://www.adaptivesecurity.com/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "AI-powered email attacks",
+    "url": "https://www.adaptivesecurity.com/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Stop sophisticated AI-powered email attacks",
+    "url": "https://www.adaptivesecurity.com/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Lennar went all in on Adaptive's Email defense",
+    "url": "https://www.adaptivesecurity.com/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Adaptive consolidates security awareness training, phishing simulations, email security, AI governance, and human risk monitoring into a single platform. Enterprise security teams using separate tools for each of these functions can replace fragmented vendor relationships with one hub that shares data across every product.",
+    "url": "https://www.adaptivesecurity.com/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Sarah, it’s Michael – did you get my email? this is time-sensitive, I’m still waiting...",
+    "url": "https://www.adaptivesecurity.com/solutions/mid-market",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Email Security",
+    "url": "https://www.adaptivesecurity.com/solutions/mid-market",
+    "pass": 1
+   },
+   {
+    "quote": "AI-powered email attacks",
+    "url": "https://www.adaptivesecurity.com/solutions/mid-market",
+    "pass": 1
+   },
+   {
+    "quote": "Stop sophisticated AI-powered email attacks",
+    "url": "https://www.adaptivesecurity.com/solutions/mid-market",
+    "pass": 1
+   },
+   {
+    "quote": "Mid-sized organizations face the same AI-powered attacks as large enterprises, including deepfake voice phishing, executive impersonation, OSINT-based spear phishing, and business email compromise attacks designed to trigger fraudulent wire transfers. Growing companies are a particular target because they often have expanding attack surfaces without a fully built-out security program to match.",
+    "url": "https://www.adaptivesecurity.com/solutions/mid-market",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Email Security",
+    "url": "https://www.adaptivesecurity.com/solutions/small-business",
+    "pass": 1
+   },
+   {
+    "quote": "AI-powered email attacks",
+    "url": "https://www.adaptivesecurity.com/solutions/small-business",
+    "pass": 1
+   },
+   {
+    "quote": "Stop sophisticated AI-powered email attacks",
+    "url": "https://www.adaptivesecurity.com/solutions/small-business",
+    "pass": 1
+   },
+   {
+    "quote": "Stop deepfakes with proactive AI-native email security, and enable employees to spot them through multi-channel phishing simulations and training.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive Email Security stops abnormal behavior, blocking sophisticated impersonation attacks.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "pass": 1
+   },
+   {
+    "quote": "Recreating a person's voice, likeness, and style takes less time, money, and skill than ever. Adaptive’s email protection, realistic simulations, and targeted training reduce organizational risk against AI and deepfake attacks.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive Email Security detects attacks that misuse a trusted person's identity, authority, or style, and stops them before they reach the inbox.",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "pass": 1
+   },
+   {
+    "quote": "Block executive impersonation and business email compromise",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Adaptive Email Security",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "pass": 1
+   },
+   {
+    "quote": "Deepfake scenarios across email, phone call, and SMS",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Email Security",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "pass": 1
+   },
+   {
+    "quote": "maria.martinez@email.com",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-governance",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Email Security",
+    "url": "https://www.adaptivesecurity.com/solutions/ai-governance",
+    "pass": 1
+   },
+   {
+    "quote": "Email Threat & Fraud Protection | Adaptive Security",
+    "url": "https://www.adaptivesecurity.com/solutions/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "Email Threat & Fraud Protection",
+    "url": "https://www.adaptivesecurity.com/solutions/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "Protect email inboxes against fraud and threats.",
+    "url": "https://www.adaptivesecurity.com/solutions/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "Stop phishing, impersonation, and business fraud with AI-native email security that detects and removes sophisticated attacks.",
+    "url": "https://www.adaptivesecurity.com/solutions/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "Built-in email security",
+    "url": "https://www.adaptivesecurity.com/solutions/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive Email Security detects socially engineered attacks that bypass legacy SEG and API defenses.",
+    "url": "https://www.adaptivesecurity.com/solutions/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "Discover agentic email security",
+    "url": "https://www.adaptivesecurity.com/solutions/email-protection",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.adaptivesecurity.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/solutions/enterprise",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/solutions/mid-market",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/solutions/small-business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/solutions/ai-threat-defense",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/solutions/ai-governance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/solutions/email-protection",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/solutions/human-risk",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/solutions/automated-phishing-response",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/solutions/executive-risk",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/solutions/finance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/solutions/technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/solutions/services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/case-studies/oilfield-co",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/case-studies/core-health-fitness",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/case-studies/mohonk-mountain-house",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/case-studies/rayburn",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.adaptivesecurity.com/images/customers/hero-glow.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/logos/customers/perplexity-color.svg?dpl=dpl_2KCquC7uUxBPPXZm35zykBdP5W1u",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/logos/customers/bose-color.svg?dpl=dpl_2KCquC7uUxBPPXZm35zykBdP5W1u",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.adaptivesecurity.com/logos/customers/paypal-dark.svg?dpl=dpl_2KCquC7uUxBPPXZm35zykBdP5W1u",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "Adaptivesecurity 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Adaptivesecurity 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Adaptivesecurity Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Adaptivesecurity manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Adaptivesecurity white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Adaptivesecurity founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Adaptivesecurity",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Adaptivesecurity",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Adaptivesecurity",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Adaptivesecurity",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Adaptivesecurity note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Adaptivesecurity X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部0頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部0頁・検索12回）"
+ }
+}

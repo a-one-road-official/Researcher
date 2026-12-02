@@ -1,0 +1,942 @@
+{
+ "name": "HIZE COMPOSITE INDUSTRIES",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-02T13:08:18.269019+00:00",
+ "official_url": "http://eng.hizecomposite.kr/",
+ "identified_by": "search:ddgs:google:HIZE COMPOSITE INDUSTRIES",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "Industrial composite material",
+    "url": "http://eng.hizecomposite.kr/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing technology",
+    "url": "http://eng.hizecomposite.kr/",
+    "pass": 1
+   },
+   {
+    "quote": "Leader in Aerospace business",
+    "url": "http://eng.hizecomposite.kr/",
+    "pass": 1
+   },
+   {
+    "quote": "Introduction to the Composition of Aerospace Business",
+    "url": "http://eng.hizecomposite.kr/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Technolog…",
+    "url": "http://eng.hizecomposite.kr/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial composite material",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial composite material",
+    "url": "http://eng.hizecomposite.kr/bbs/content.php?co_id=greeting",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing technology",
+    "url": "http://eng.hizecomposite.kr/bbs/content.php?co_id=greeting",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Technology",
+    "url": "http://eng.hizecomposite.kr/bbs/content.php?co_id=greeting",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial composite material",
+    "url": "http://eng.hizecomposite.kr/bbs/content.php?co_id=Design_analysis",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing technology",
+    "url": "http://eng.hizecomposite.kr/bbs/content.php?co_id=Design_analysis",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Technology",
+    "url": "http://eng.hizecomposite.kr/bbs/content.php?co_id=Design_analysis",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial composite material",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=notice&wr_id=27",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=notice&wr_id=27",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=notice&wr_id=27",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial composite material",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=42",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=42",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=42",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial composite material",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=41",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=41",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=41",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial composite material",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=40",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=40",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=40",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial composite material",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=39",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=39",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=39",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial composite material",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=38",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=38",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=38",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial composite material",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=37",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=37",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=37",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial composite material",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=36",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=36",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=36",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial composite material",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=35",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=35",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Technology",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=35",
+    "pass": 1
+   },
+   {
+    "quote": "Introduction to the Composition of Aerospace Business",
+    "url": "http://hizecomposite.kr/",
+    "pass": 3
+   },
+   {
+    "quote": "Transportation Equipment Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "pass": 3
+   },
+   {
+    "quote": "Other Aircraft Parts and Auxiliary Equipment Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hize Composite Industries, Ltd. is a company in South Korea, with a head office in Wanju County. The company operates in the Other Aircraft Parts and Auxiliary Equipment Manufacturing sector. It was incorporated on 2008. It currently has a total number of 111 (estimated) employees.",
+    "url": "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "pass": 3
+   },
+   {
+    "quote": "Korea Aerospace Industries Co.,Ltd.",
+    "url": "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "pass": 3
+   },
+   {
+    "quote": "AeroSpace Technology of Korea, Inc.",
+    "url": "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "pass": 3
+   },
+   {
+    "quote": "Kencoa Aerospace Corporation",
+    "url": "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hizeaero has established a one-stop service line for the entire aircraft component production process, including machining, sheet metal forming, surface treatment, assembly, and jig manufacturing. This integrated system forms the basis for securing excellent cost competitiveness and differentiated order-winning capabilities.",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "Hizeaero operates factories in Sacheon, Jinju, and Busan, distributing production to maximize specialization and efficiency. The Jinju factory, in particular, is the first among Korean SMEs to establish a turnkey production system that integrates parts assembly, sheet metal, and surface treatment.",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond aircraft component assembly, through its subsidiary Hize Composite Industries, the company is expanding its business into high-value composite product sectors such as space projects (satellites, launch vehicles), and civilian applications (drones, automotive, hydrogen storage tanks), diversifying its portfolio.",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "Aircraft Manufacturing Industry: Assembly and production of aircraft structural components and parts for commercial aircraft such as Boeing (B787, B737, B767) and Airbus (A350).",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace Industry: Manufacturing of multi-purpose satellite payload electronic components, assembly of scientific rocket propulsion systems, and entry into the satellite and aerospace component markets.",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Industry: Development of automotive components utilizing composite material technology.",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "The company has completed the renewal audit for KS Q 9100 (Quality Management Systems for Aerospace and Defense Organizations), demonstrating its capability to meet high quality standards in the aerospace industry. This is a core competitive advantage ensuring the precision and reliability of aircraft components.",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "Its subsidiary, Hize Composite Industries, possesses capabilities in certification and new product development for space launch vehicles, satellite structures, future mobility, and drones. Composite-based technology is a critical element for the advanced aerospace industry.",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "An enterprise developing with dreams and challenges",
+    "url": "http://eng.hizecomposite.kr/bbs/content.php?co_id=greeting",
+    "pass": 1
+   },
+   {
+    "quote": "The progress of great human civilization begun with a little dream. We at",
+    "url": "http://eng.hizecomposite.kr/bbs/content.php?co_id=greeting",
+    "pass": 1
+   },
+   {
+    "quote": "will build a reliable partnership as an enterprise with dreams and challenges.",
+    "url": "http://eng.hizecomposite.kr/bbs/content.php?co_id=greeting",
+    "pass": 1
+   },
+   {
+    "quote": "Development of composite optimization and mass production technology / capacity",
+    "url": "http://eng.hizecomposite.kr/bbs/content.php?co_id=Design_analysis",
+    "pass": 1
+   },
+   {
+    "quote": "HP-RTM Construction process",
+    "url": "http://eng.hizecomposite.kr/bbs/content.php?co_id=Design_analysis",
+    "pass": 1
+   },
+   {
+    "quote": "VARTM Construction process",
+    "url": "http://eng.hizecomposite.kr/bbs/content.php?co_id=Design_analysis",
+    "pass": 1
+   },
+   {
+    "quote": "http://daccaeroeng.cafe24.com/bbs/content.php?co_id=Design_analysis",
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=notice&wr_id=27",
+    "pass": 1
+   },
+   {
+    "quote": "Hize Composite Industries, Ltd. Company Profile - South Korea | Financials & Key Executives | EMIS",
+    "url": "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "pass": 3
+   },
+   {
+    "quote": "HIZEAERO, The Republic of Korea - Komachine Supplier Profile and Product List",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "Key Products/Technologies",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "Hizeaero has established a one-stop service line for the entire aircraft component production process, including machining, sheet metal forming, surface treatment, assembly, and jig manufacturing. This integrated system forms the basis for securing excellent cost competitiveness and differentiated order-winning capabilities.",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "The company was selected as a Tier 1 supplier for Boeing, a first for a Korean small and medium-sized enterprise, and holds an exclusive market position as the sole supplier for B787 SEC.11 and SEC.15 components. Hizeaero is recognized as a trusted partner by Boeing, maintaining high rankings in on-time delivery and quality certification evaluations.",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "Hizeaero operates factories in Sacheon, Jinju, and Busan, distributing production to maximize specialization and efficiency. The Jinju factory, in particular, is the first among Korean SMEs to establish a turnkey production system that integrates parts assembly, sheet metal, and surface treatment.",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "The adoption of the Lean system has enhanced production process efficiency, leading to a 30% increase in productivity and a 25% reduction in inventory and a 29% reduction in lead time. This technological strength enables flexible response to customer demands and increased production capacity.",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond aircraft component assembly, through its subsidiary Hize Composite Industries, the company is expanding its business into high-value composite product sectors such as space projects (satellites, launch vehicles), and civilian applications (drones, automotive, hydrogen storage tanks), diversifying its portfolio.",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "Aircraft Manufacturing Industry: Assembly and production of aircraft structural components and parts for commercial aircraft such as Boeing (B787, B737, B767) and Airbus (A350).",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "Defense Industry: Participation in military aircraft component and maintenance projects, including P-3C maritime patrol aircraft main wing modification and F-16 maintenance. Plans to expand into new areas such as key components for Boeing military aircraft and helicopters.",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace Industry: Manufacturing of multi-purpose satellite payload electronic components, assembly of scientific rocket propulsion systems, and entry into the satellite and aerospace component markets.",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "Hizeaero has obtained essential quality and environmental management system certifications for aircraft component production. Approvals include ISO45001 (Occupational Health and Safety Management System) and ISO14001 (Environmental Management System).",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "The company has completed the renewal audit for KS Q 9100 (Quality Management Systems for Aerospace and Defense Organizations), demonstrating its capability to meet high quality standards in the aerospace industry. This is a core competitive advantage ensuring the precision and reliability of aircraft components.",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "Its subsidiary, Hize Composite Industries, possesses capabilities in certification and new product development for space launch vehicles, satellite structures, future mobility, and drones. Composite-based technology is a critical element for the advanced aerospace industry.",
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "pass": 3
+   },
+   {
+    "quote": "HIZE COMPOSITE INDUSTRIES (402-81-80591) Company Profile | 쿠키딜",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "It is classified as Medium-sized enterprise Corporation.",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "The representative is 김광엽.",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "Its main products include 복합재를 활용한 항공기 부품.",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "Operating profit (2025)",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue for 2025 was 120억원 이상, 160억원 미만. Operating profit was 13억원 이상, 17억원 미만.",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "Who is the representative of HIZE COMPOSITE INDUSTRIES?",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "Products and services",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "1 product",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "Medium-sized enterprise",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and operating profit trend",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "Representative information",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "HIZE COMPOSITE INDUSTRIES, LTD. — Hize Composite Industries The First & The Best Aircraft composites Global leader in Aircraft For the future Leader in Aerospace business",
+    "url": "http://eng.hizecomposite.kr/",
+    "pass": 3
+   },
+   {
+    "quote": "HIZEAERO CO., Ltd. — Hize Composite Industries (55321) 961, Gwahak-ro, Bongdong-eup, Wanju-gun, Jeollabuk-do Tel. +82-63-710-7801 Fax. +82-63-710-7809 HIZE USA 102 20815 67th Ave W, Lynnwood, WA 98036 USA",
+    "url": "https://hizeaero.com/eng/about/subsidiary.php",
+    "pass": 3
+   },
+   {
+    "quote": "HIZE COMPOSITE INDUSTRIES, LTD. — DACC Aerospace 상호 : HIZE COMPOSITE INDUSTRIES address : [55321] 961, Gwahak-ro, Bongdong-eup, Wanju-gun, Jeollabuk-do, 55321, Rep. of KOREA phone : 063)710-7800 fax : +82 063)710-7809 admin : Kwang-Yeop Kim biz-num 402-81-80591 representative: Kwang-Yeop Kim Personal information manager : Kwang-Yeop Kim 통신판매업: E-MAIL : kyaero@hizecomposite.com",
+    "url": "http://eng.hizecomposite.kr/",
+    "pass": 3
+   },
+   {
+    "quote": "Hize Composite Industries, Ltd. (South Korea) - EMIS — Oct 17, 2026 · Hize Composite Industries, Ltd. is a company in South Korea, with a head office in Wanju County. The company operates in the Other Aircraft Parts and Auxiliary Equipment Manufacturing sector. It was incorporated on September 29, 2026. It currently has a total number of 111 (estimated) employees. Headquarters 961 Gwahak-Ro, Bongd",
+    "url": "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "pass": 3
+   },
+   {
+    "quote": "HIZEAERO CO., Ltd. — Jinju Plant (52845) 18, Saneop-ro 111beon-gil, Jeongchon-myeon, Jinju-si, Gyeongsangnam-do Tel. +82-55-850-8800 Fax. +82-55-756-7801 Sacheon Plant (52535) 24, Gongdan 5-ro, Sanam-myeon, Sacheon-si, Gyeongsangnam-do Tel. +82-55-850-8800 Fax. +82-55-853-8801 Busan Plant (46727) 44, Garisae 2-ro, Gangseo-gu, Busan Tel. +82-55-850-8800 Fax. +82-51-831-8702 Hize Composite Industrie",
+    "url": "https://hizeaero.com/eng/about/subsidiary.php",
+    "pass": 3
+   },
+   {
+    "quote": "Hize Composite Industries, Ltd. (South Korea) - EMIS — Oct 17, 2026 · Hize Composite Industries, Ltd. is a company in South Korea, with a head office in Wanju County. The company operates in the Other Aircraft Parts and Auxiliary Equipment Manufacturing sector.",
+    "url": "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "pass": 3
+   },
+   {
+    "quote": "HIZE COMPOSITE INDUSTRIES 2026 Company Profile ... — Oct 8, 2008 · View HIZE COMPOSITE INDUSTRIES's 2026 company profile, including representatives, employees, revenue, financial statements, corporate registry certificate, business registration number, and related companies on Cookiedeal.",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "하이즈복합재산업주식회사 | HIZE COMPOSITE INDUSTRIES, LTD – [KOBD... — 하이즈복합재산업주식회사 (HIZE COMPOSITE INDUSTRIES, LTD) falls under the Manufacturing industry. It operates within the Aerospace Manufacturing sector, specifically focusing on Aircraft parts manufacturing business activities. It has 100–299 employees.",
+    "url": "https://kobdi.co.kr/bizpage/11767986/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Hize Composite Industries, Ltd. is a company in South Korea, with a head office in Wanju County. The company operates in the Other Aircraft Parts and Auxiliary Equipment Manufacturing sector. It was incorporated on 2008. It currently has a total number of 111 (estimated) employees.",
+    "url": "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "pass": 3
+   },
+   {
+    "quote": "Total Operating Revenue",
+    "url": "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "pass": 3
+   },
+   {
+    "quote": "listed as External audit,",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue (2025)",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "What is HIZE COMPOSITE INDUSTRIES’s revenue?",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue for 2025 was 120억원 이상, 160억원 미만. Operating profit was 13억원 이상, 17억원 미만.",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does HIZE COMPOSITE INDUSTRIES have?",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "It has 117 employees.",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and operating profit trend",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue by sales type",
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://eng.hizecomposite.kr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://eng.hizecomposite.kr/bbs/content.php?co_id=greeting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://eng.hizecomposite.kr/bbs/content.php?co_id=Design_analysis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=notice&wr_id=27",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=42",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=41",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=40",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=39",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=38",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=37",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=36",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://eng.hizecomposite.kr/bbs/board.php?bo_table=partners&wr_id=35",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://hizeaero.com/eng/about/subsidiary.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hizeaero.com/eng/main/main.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://hizecomposite.kr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hizeaero.com/eng/about/subsidiary.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.komachine.com/en/companies/hizeaero",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hizeaero.com/eng/about/subsidiary.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hizeindustries.com/about-us/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hizeindustries.com/about-us/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hizeindustries.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kobdi.co.kr/bizpage/11767986/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HIZE COMPOSITE INDUSTRIES",
+   "results": [
+    "http://eng.hizecomposite.kr/",
+    "https://hizeaero.com/eng/about/subsidiary.php",
+    "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "https://hizeindustries.com/",
+    "https://hizeindustries.com/about-us/",
+    "https://kobdi.co.kr/bizpage/11767986/",
+    "http://hizecomposite.kr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HIZE COMPOSITE INDUSTRIES 日本 導入",
+   "results": [
+    "http://eng.hizecomposite.kr/",
+    "https://hizeaero.com/eng/about/subsidiary.php",
+    "https://www.hizeaero.com/eng/main/main.php",
+    "http://hizecomposite.kr/",
+    "https://www.j-comp.co.jp/",
+    "https://www.high-stage.co.jp/",
+    "https://www.gunze.co.jp/english/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HIZE COMPOSITE INDUSTRIES 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://eng.hizecomposite.kr/",
+    "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "https://hizeaero.com/eng/about/subsidiary.php",
+    "https://www.komachine.com/en/companies/hizeaero",
+    "https://www.hexcel.com/",
+    "https://www.hizeaero.com/eng/main/main.php",
+    "http://hizecomposite.kr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HIZE COMPOSITE INDUSTRIES Japan",
+   "results": [
+    "http://eng.hizecomposite.kr/",
+    "https://hizeaero.com/eng/about/subsidiary.php",
+    "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "https://hizeindustries.com/about-us/",
+    "https://hizeindustries.com/",
+    "https://www.hizeaero.com/eng/main/main.php",
+    "http://hizecomposite.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HIZE COMPOSITE INDUSTRIES manufacturing customer case study",
+   "results": [
+    "http://eng.hizecomposite.kr/",
+    "https://hizeindustries.com/about-us/",
+    "https://hizeindustries.com/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "http://hizecomposite.kr/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HIZE COMPOSITE INDUSTRIES white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.seoreseller.com/",
+    "https://aws.amazon.com/partners/programs/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HIZE COMPOSITE INDUSTRIES founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Hize_Composite_Industries_Ltd_en_13806089.html",
+    "https://cookiedeal.io/en/company-search/4028180591/HIZE-COMPOSITE-INDUSTRIES",
+    "http://eng.hizecomposite.kr/",
+    "https://kobdi.co.kr/bizpage/11767986/",
+    "https://www.emis.com/php/company-profile/KR/Hize_Aero_CoLtd_en_4083704.html",
+    "https://www.cbinsights.com/company/hize",
+    "http://hizecomposite.kr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HIZE COMPOSITE INDUSTRIES",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/info/n/nd031a92f4965",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/fond_clam2634/n/nc5d92c344f1d",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/unmetempathy0111/n/nc00e8abad42a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HIZE COMPOSITE INDUSTRIES",
+   "results": [
+    "https://x.com/hizeb22",
+    "https://x.com/Hizedamdang",
+    "https://x.com/HiZeGames",
+    "https://x.com/12hize",
+    "https://x.com/HiZE_",
+    "https://x.com/Hizekiyah",
+    "https://x.com/codyvibesonly"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HIZE COMPOSITE INDUSTRIES",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com HIZE COMPOSITE INDUSTRIES",
+   "results": [
+    "https://www.facebook.com/Hize-Industries-103497685527381/",
+    "https://www.facebook.com/p/Hize-61573439844020/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/gethizefpe/",
+    "https://www.facebook.com/GetHiZe/",
+    "https://www.facebook.com/HiZEOfficial/photos/",
+    "https://www.facebook.com/hizeindustries/posts/bumper-jacketwe-are-manufecturer-exporter-deals-with-high-quality-products-leath/120275640516252/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HIZE COMPOSITE INDUSTRIES note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://eng.hizecomposite.kr/",
+    "https://hizeaero.com/eng/about/subsidiary.php",
+    "https://www.cbinsights.com/company/hize/people",
+    "https://www.bloomberg.com/profile/person/25429200",
+    "https://www.hizeaero.com/eng/main/main.php",
+    "http://hizecomposite.kr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HIZE COMPOSITE INDUSTRIES X 投稿",
+   "results": [
+    "http://eng.hizecomposite.kr/",
+    "https://x.com/hize_ezih",
+    "https://hizeaero.com/eng/about/subsidiary.php",
+    "https://x.com/HiZeGames",
+    "https://www.hizeaero.com/eng/main/main.php",
+    "http://hizecomposite.kr/",
+    "https://x.com/hize__10/status/2126666103875404261"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索13回）"
+ }
+}

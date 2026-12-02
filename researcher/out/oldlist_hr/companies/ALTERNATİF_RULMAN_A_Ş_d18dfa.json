@@ -1,0 +1,279 @@
+{
+ "name": "ALTERNATİF RULMAN A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T13:04:48.704315+00:00",
+ "official_url": "https://www.alternatifrulman.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Yaprak Yaylar: Endüstriyel Kullanım ve Özellikleri",
+    "url": "https://www.alternatifrulman.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/alternatif-rulman-as-145416-3162",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/alternatif-rulman-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ALTERNATİF RULMAN A.Ş. - maktekfuari.com — Alternatif Rulman A.Ş., which began operations in 2009, supplies products from stock to customers across Turkey using its 700 m² warehouse facility. As the leading distributor in Turkey for the Japanese bearing manufacturer NSK, Alternatif Rulman is also the authorized Turkish distributor for the brands ABM, PMI, OPTIBELT, and NEUWEG. Additionally, the co",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/alternatif-rulman-as-145416-3162",
+    "pass": 3
+   },
+   {
+    "quote": "Alternatif Rulman | Konya - FacebookALTERNATİF RULMAN A.Ş. - maktekfuari.comALTERNATİF RULMAN A.Ş. - maktekfuari.comAlternatif Rulman Component Supplier - Company Profile — Nov 23, 2026 · Alternatif Rulman olarak bizim yaklaşımımız da tam olarak burada başlıyor. En pahalı rulman, üretimi durduran rulmandır. Üretiminize NSK gücü, Alternatif Rulman güvencesiyle. Yüksek performans, hassasiyet ve güve",
+    "url": "https://www.facebook.com/alternatifrulmantr/",
+    "pass": 3
+   },
+   {
+    "quote": "ALTERNATİF RULMAN A.Ş. — Alternatif Rulman A.Ş., which began operations in 2009, supplies products from stock to customers across Turkey using its 700 m² warehouse facility. As the leading distributor in Turkey for the Japanese bearing manufacturer NSK, Alternatif Rulman is also the authorized Turkish distributor for the brands ABM, PMI, OPTIBELT, and NEUWEG. Additionally, the company sells Ringfe",
+    "url": "https://www.maktekfuari.com/en/brand/alternatif-rulman-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.alternatifrulman.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AA%E3%83%8A%E3%83%9F%E3%83%B3%E8%A3%BD%E8%96%AC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/alternatif-rulman-as-145416-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jafjapan.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/alternatifrulmantr/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ors.com.tr/en/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/alternatif-rulman-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/alternatif-rulman-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.konaequity.com/company/ortadou-rulman-sanayi-4395662883/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Alternatif_Finansal_Kiralama_AS_en_3311357.html",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ALTERNATİF RULMAN A.Ş. 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アリナミン製薬",
+    "https://www.alternatifrulman.com/",
+    "https://www.alternatifrulman.com/?dil=EN",
+    "https://www.maktekfuari.com/en/exhibitor-list/alternatif-rulman-as-145416-3162",
+    "https://automa.net/company/alternatif-rulman",
+    "https://www.trademo.com/companies/alternatif-rulman-as/44448259",
+    "https://www.jetro.go.jp/biz/areareports/2026/14148004a9f54cfd.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALTERNATİF RULMAN A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ALTERNATİF RULMAN A.Ş. Japan",
+   "results": [
+    "https://www.alternatifrulman.com/",
+    "https://www.alternatifrulman.com/index.php?dil=en",
+    "https://www.jafjapan.com.tr/",
+    "https://www.facebook.com/alternatifrulmantr/",
+    "https://www.maktekfuari.com/en/exhibitor-list/alternatif-rulman-as-145416-3162",
+    "https://www.maktekfuari.com/brand/alternatif-rulman-as",
+    "https://automa.net/company/alternatif-rulman"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALTERNATİF RULMAN A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.alternatifrulman.com/",
+    "https://www.alternatifrulman.com/?dil=EN",
+    "https://www.ors.com.tr/en/home",
+    "https://www.maktekfuari.com/en/brand/alternatif-rulman-as",
+    "https://www.anadolurulman.com.tr/",
+    "https://www.facebook.com/alternatifrulmantr/",
+    "https://www.marketinsidedata.com/en/company/alternatif-rulman-anonim/08bf0e44b34290a824fe743156a71e85"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALTERNATİF RULMAN A.Ş. white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ALTERNATİF RULMAN A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.cbinsights.com/company/alternatif-rulman-as",
+    "https://www.alternatifrulman.com/",
+    "https://www.konaequity.com/company/ortadou-rulman-sanayi-4395662883/",
+    "https://www.emis.com/php/company-profile/TR/Alternatif_Finansal_Kiralama_AS_en_3311357.html",
+    "https://www.marketinsidedata.com/en/company/alternatif-rulman-anonim/08bf0e44b34290a824fe743156a71e85",
+    "https://pitchbook.com/profiles/company/495874-81",
+    "https://www.crunchbase.com/organization/ortadou-rulman-sanayi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ALTERNATİF RULMAN A.Ş.",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/diparururun",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ALTERNATİF RULMAN A.Ş.",
+   "results": [
+    "https://x.com/AlternatifBank",
+    "https://x.com/akbilya_a_s_",
+    "https://x.com/saygilirulman",
+    "https://x.com/",
+    "https://x.com/endas_rulman",
+    "https://x.com/FishOnFirstPod/status/2126018146314424478",
+    "https://help.x.com/tr/using-x/create-x-account"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ALTERNATİF RULMAN A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ALTERNATİF RULMAN A.Ş.",
+   "results": [
+    "https://www.facebook.com/alternatifrulmantr/",
+    "https://www.facebook.com/alternatifrulmantr/photos/alternatif-rulman-aş-olarak-her-zaman-fark-yaratan-gücümüzle-yanınızdayız-geniş-/1439645364830758/",
+    "https://www.facebook.com/alternatifrulmantr/photos/alternatif-rulman-aş-ekipman-bakım-süreçlerinde-rulman-performansını-en-doğru-şe/1449146807213947/",
+    "https://www.facebook.com/alternatifrulmantr/photos/alternatif-rulman-aş-olarak-yeni-iş-yerimizde-sizlere-daha-geniş-ürün-yelpazesi-/1222471503214813/",
+    "https://www.facebook.com/alternatifrulmantr/posts/endüstriyel-çözümler-için-alternatif-rulman0332-345-02-02-bilgialternatifrulmanc/714139210714714/",
+    "https://www.facebook.com/alternatifrulmantr/photos/dünya-çapında-tanınmış-birçok-markanın-türkiye-distribütörlüğünü-yapmaktayızdaha/1387360800059215/",
+    "https://www.facebook.com/alternatifrulmantr/videos/1106257362221864/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALTERNATİF RULMAN A.Ş. note 社長",
+   "results": [
+    "https://www.alternatifrulman.com/",
+    "https://www.cbinsights.com/company/alternatif-rulman-as/people",
+    "https://www.alternatifrulman.com/s-hakkimizda-2",
+    "https://tr.linkedin.com/in/asım-çelik-398656274",
+    "https://www.instagram.com/alternatifrulman/",
+    "https://www.anadolurulman.com.tr/",
+    "https://www.alternatifbank.com.tr/hakkimizda/yatirimci-iliskileri/kurumsal-bilgiler/ust-yonetim"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALTERNATİF RULMAN A.Ş. X 投稿",
+   "results": [
+    "https://www.alternatifrulman.com/",
+    "https://www.instagram.com/alternatifrulman/",
+    "https://www.alternatifrulman.com/?dil=EN",
+    "https://x.com/saygilirulman",
+    "https://www.facebook.com/alternatifrulmantr/",
+    "https://x.com/akbilya_a_s_",
+    "https://www.facebook.com/alternatifrulmantr/videos/1106257362221864/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索12回）"
+ }
+}

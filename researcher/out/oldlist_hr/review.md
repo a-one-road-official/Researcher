@@ -2995,6 +2995,9 @@
 - 「GitHubでの会話を見ていたら、いわゆる1バイト系のフォントだけでなく、ユニバーサルな CJK (Chinese, Japanese, Korean) の開発を進めている事も知り、日本語フォントがリリースされるのを心待ちにしていました」（https://qiita.com/nikosun/items/50d73e4439f6492b5f5c）
 - 「そしてついに2021年、日本語版のリリースがされました」（https://qiita.com/nikosun/items/50d73e4439f6492b5f5c）
 
+## Pitch Cable Co., Ltd.（https://www.pitchcable.com/）
+- 「Japan Power Cord | P-Shine Electronics Co., Ltd」（https://www.pshinecable.com/products/Japan-Power-Cord.html）
+
 ## HAEDO（）
 - 「, a Temperate island in the Japan Sea, part of the majestic Pacific Ocean. This guide offers a comprehensive overview of what makes Haedo unique – from its geography and climate to its population, infrastructure, and beyond. Dive into the details:」（https://world-islands.net/details/haedo/）
 
@@ -3008,6 +3011,9 @@
 - 「"Taiwan's AIDC, Japanese firms partner on China-free drone supply chain"」（https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation）
 - 「"Taiwanese supplier for Japan's new regional passenger jet plans to deliver essential parts in second quarter"」（https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation）
 - 「of Spain, a subsidiary of」（https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation）
+
+## 台灣電緣股份有限公司（）
+- 「自日本與德國引進最新設備，擴充產能」（https://www.teicomposite.com/zh/about.html）
 
 ## 先進複材科技股份有限公司（）
 - 「產品外銷歐美、日本等市場，廣泛應用於交通運輸、能源及高端製造產業」（https://www.518.com.tw/company-Q1w5Y6.html）
@@ -3023,6 +3029,10 @@
 ## 南寳樹脂化學工廠股份有限公司（https://www.nanpao.com.tw/）
 - 「黃堂慶雲15歲中學畢業就被送到日本留學，進入大阪藥學專門學校(大阪大學藥學部前身)學習西藥」（https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=642&index=3）
 - 「當時樹脂還是新的物質，為了解更多其運用與技術，黃堂慶雲先後將擔任生產管理工作的三弟黃慶芳以及負責推廣銷路的四弟黃慶源前往日本研究樹脂，返台之後開始製造醋酸乙烯與尿素膠、印染樹脂與鞋用強力膠，成功地推出815防水漆壓克力樹脂、鞋用膠和接枝型氯平橡膠接著劑等產品」（https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=642&index=3）
+
+## 大東樹脂化學股份有限公司（https://greco.tw.taiwantrade.com/）
+- 「創辦人廖登茂出生於日治時期，早年在一間日本人開的鞋店「泉興記」當學徒；1945年日本戰敗之後，廖登茂自己開鞋店」（https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=643&index=4）
+- 「韓戰時，駐在清泉崗基地的美軍軍人拿著一雙鞋請廖登茂修理，這是廖登茂首次發現美國人的鞋子鞋身跟鞋底並不像我們的鞋子是用線縫起來，而是用黏的，基於好奇心到二手市場買一雙雙舊鞋回來拆開研究，甚至寄到日本請日本朋友協助，終於辯識出那是杜邦的樹脂」（https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=643&index=4）
 
 ## 昶瀚應用材料股份有限公司（）
 - 「區域涵蓋美國，歐洲，日本跟其他區域」（https://www.518.com.tw/company-aZ72bj.html）
@@ -3157,6 +3167,9 @@
 ## BOYTEK（https://boytek.com.tr/）
 - 「Boyrazoğlu Group is a worldwide exporter and offers all its products worldwide (Europe, America, Africa, Australia, Japan, Russia, Middle East, Central Asia)」（https://www.bcct.org.tr/bcct-member/boytek-tekstil-ve-dis-tic-ltd-sti）
 
+## C. CRAMER & CO. GMBH（）
+- 「Content language · Japanese」（https://filtech.de/exhibition/exhibitor-list/jp/c-cramer-co-gmbh-933）
+
 ## CARBOSCREEN（https://www.carboscreen.com/）
 - 「Zeon starts building bio-butadiene demo plant in Japan」（https://www.yushengmax.com/carboscreen-sensor-monitoring-for-complex-carbon-fibre-production.html）
 - 「Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.」（https://www.compositesworld.com/news/carboscreen-project-to-develop-multimodal-sensor-based-monitoring-of-carbon-fiber-production-process）
@@ -3200,6 +3213,9 @@
 ## ILIUM COMPOSITES（https://iliumcomposites.com/）
 - 「Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.」（https://www.compositesworld.com/products/ilium-composites-launches-industrial-grade-amplify-surface-veil）
 - 「as a wholly owned subsidiary of BFG International」（https://www.bfginternational.com/about-us/ilium-composites）
+
+## LANGZAUNER（https://langzauner.at/）
+- 「Langzauner 産業サービス | Machineryline 日本」（https://machineryline.jp/-/industrial-services/Langzauner--c3724tm12687）
 
 ## LITECON（https://liteconusa.com/）
 - 「From the Showa era to the mid-Heisei era, the entire Japanese society operated on the theory of lifetime employment and family-style management.」（https://note.com/harumaki0819/n/n8823688c0127?hl=en）
@@ -3298,6 +3314,11 @@
 - 「The company imported the SOUP600Gs laser rapid prototype machines made by CMET Japan, Vacuum plastic spraying machines and its nearly produced TSR821 photo curable ...」（https://www.made-in-china.com/showroom/seal-rp/）
 - 「The company imported the SOUP600Gs laser rapid prototype machines made by CMET Japan, Vacuum plastic spraying machines and its nearly produced TSR821 photo curable resin which has successfully overcomed the problem of fragility of laser models and therefore can provide clients with models of high ac」（https://www.made-in-china.com/showroom/seal-rp/）
 
+## Laempe Mössner Sinto GmbH（https://www.laempe.com）
+- 「German family owned company Laempe & Mössner, a world leader in the field of core moulding technology and Japanese Group Sintokogio Co., Ltd (Sinto), one of the world’s largest foundry machinery manufacturing groups have announced that they have formed a strategic alliance, according to a joint sta」（https://castingssa.com/laempe-mossner-forms-strategic-alliance-with-sinto/）
+- 「Sinto, based in Nagoya, Japan will also acquire 40 percent of shares of Laempe & Mössner, with the Mössner family remaining as the majority shareholder with 60 percent of shares. Laempe & Mössner GmbH will, in future, be operating under the name “Laempe Mössner Sinto GmbH”.」（https://castingssa.com/laempe-mossner-forms-strategic-alliance-with-sinto/）
+- 「The Sinto Group is represented in 12 countries worldwide and with around 3,800 employees, generated sales of more than EUR 700 million in 2013. Founded in 1934, the company is mainly engaged in the business areas of foundry equipment and surface treatment.」（https://castingssa.com/laempe-mossner-forms-strategic-alliance-with-sinto/）
+
 ## LÖMI GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Neue Handels­vertretung für Japan, Korea und Taiwan | LÖMI」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
 - 「Neue Handels­vertretung für Japan, Korea und Taiwan」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
@@ -3306,6 +3327,11 @@
 
 ## Northbridge New Material Technology (Suzhou) Co., Ltd.（https://www.kexcelled3d.com/）
 - 「Due to our outstanding products and services, we have established long and closed business relations with customers from European, North America, Japan and other Asia countries. We are also one of the suppliers for the top sales resellers from most popular B2B/B2C and C2C websites like Alibaba, Amaz」（https://www.made-in-china.com/showroom/northbridgesuzhou/）
+
+## Wanhua Chemical Group Co.,Ltd（https://whchem.com）
+- 「Wanhua Chemical (Japan) Co., Ltd.」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=）
+- 「5F, CIRCLES Shiodome,2-9-1 Higashishimbashi,Minato-ku,Tokyo 105-0021 Japan」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=）
+- 「Companies listed on the Shanghai Stock Exchange」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group）
 
 ## Polymaker B.V.（https://www.polymaker.com）
 - 「2026/06/25 (印刷日) | JA (日本語)」（https://polymaker.com/wp-content/uploads/Polymaker-HT-PLA-Pro-SDS-Japan-JA-2026-06-25-PL-XC-2026-JP-001.pdf）
@@ -3317,9 +3343,19 @@
 - 「Nikon Imaging Japan Inc.」（https://www.nikon.com/network/japan.html）
 - 「June 2027 (Europe and the US) *In Japan, release will follow sequentially after Europe and the US.」（https://www.nikon.com/company/news/2026/1118_01/）
 
+## HP International Sarl（http://www.hp.com/3dprint）
+- 「日本HP 公式ウェブサイト - ノートパソコン、デスクトップ、プリンター、インク、トナー | 日本HP」（https://www.hp.com/jp-ja/home.html）
+- 「14インチで1kg未満、日本仕様」（https://www.hp.com/jp-ja/home.html）
+- 「日本の働き方のために設計されたビジネスモバイルPC」（https://www.hp.com/jp-ja/home.html）
+
 ## Heimann Sensor GmbH（https://www.heimannsensor.com）
 - 「Mie Pref 511-0911, Japan」（https://www.heimannsensor.com/sales）
 - 「Kuwana-Shi, Japan」（https://www.heimannsensor.com/sales）
+
+## ELEMENT MATERIALS TECHNOLOGY GROUP LIMITED（https://www.element.com）
+- 「MIC Certification for Japan – Japan Radio Law | Element」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification）
+- 「MIC Certification for Japan Radio Law」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification）
+- 「What is MIC Certification for Japan Radio Law at Element?」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification）
 
 ## BINC Industries France SAS（https://www.mmptechnology.com）
 - 「With over 19 years of real experience in finishing AM parts, the MMP TECHNOLOGY® is one of the most used finishing technologies by the biggest users of AM in the USA, Europe, India, and Japan.」（https://mmptechnology.com/industries/additive/）
@@ -3337,3 +3373,8 @@
 - 「: 主に欧米企業のデータが中心で、日本市場向けのリード発掘には限界がある」（https://ai-biz-tools.com/blog/amplemarket-guide/）
 - 「A. UIは英語のみですが、メール本文や企業名の検索では日本語入力に対応しています」（https://ai-biz-tools.com/blog/amplemarket-guide/）
 - 「501–1000 employees」（https://www.amplemarket.com/customers/ideals）
+
+## Alex（https://www.alex.com/）
+- 「Alex Kerr (Japanologist) — Grokipedia」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)）
+- 「Alex Kerr (born June 16, 1952) is an American Japanologist, author, and cultural preservationist focused on traditional」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)）
+- 「, he pursued studies in Japanese at」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)）

@@ -1,0 +1,513 @@
+{
+ "name": "Pitch Cable Co., Ltd.",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-02T12:56:51.106538+00:00",
+ "official_url": "https://www.pitchcable.com/",
+ "identified_by": "search:ddgs:google:Pitch Cable",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Where We Sell and Support Our Products",
+    "url": "https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch",
+    "pass": 3
+   },
+   {
+    "quote": "Cables - 68 Pin to 68 Pin for Pickering Products",
+    "url": "https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch",
+    "pass": 3
+   },
+   {
+    "quote": "Cables - 68 Pin to Alternative Connector for Pickering Products",
+    "url": "https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch",
+    "pass": 3
+   },
+   {
+    "quote": "Cables - 68-Pin to Unterminated for Pickering Products",
+    "url": "https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch",
+    "pass": 3
+   },
+   {
+    "quote": "Connector Blocks for Pickering Products",
+    "url": "https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch",
+    "pass": 3
+   },
+   {
+    "quote": "Connectors for Pickering Products",
+    "url": "https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch",
+    "pass": 3
+   },
+   {
+    "quote": "Additional Products: Cables - 68 Pin to Unterminated",
+    "url": "https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch",
+    "pass": 3
+   },
+   {
+    "quote": "68-pin 1.27mm pitch cables not compatible with Pickering products",
+    "url": "https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch",
+    "pass": 3
+   },
+   {
+    "quote": "Bring system configuration, schematic design, cable design and product selection into a single, cohesive workflow for test",
+    "url": "https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch",
+    "pass": 3
+   },
+   {
+    "quote": "Searching for a product? Find the right product for your requirements with our Product Selector.",
+    "url": "https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch",
+    "pass": 3
+   },
+   {
+    "quote": "Have you tried our Product Selector?",
+    "url": "https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch",
+    "pass": 3
+   },
+   {
+    "quote": "Press Enter to submit",
+    "url": "https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch",
+    "pass": 3
+   },
+   {
+    "quote": "Online Retail Products",
+    "url": "https://www.pshinecable.com/products/Japan-Power-Cord.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "module connector and convert the connection to arrays of screw terminal blocks, or you can select to use a remote",
+    "url": "https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch",
+    "pass": 3
+   },
+   {
+    "quote": "All of the accessories are listed below. You can also",
+    "url": "https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Warehouse of California",
+    "url": "https://www.pshinecable.com/products/Japan-Power-Cord.html",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Japan Power Cord | P-Shine Electronics Co., Ltd",
+    "url": "https://www.pshinecable.com/products/Japan-Power-Cord.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.pitchcable.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pitchcable.com/company",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.submarinenetworks.com/en/nv/insights/japan-mic-approves-draft-framework-to-strengthen-international-submarine-cable-infrastructure",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lightreading.com/cable-technology/japan-goes-all-in-to-fortify-subsea-cable-infrastructure",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.cic.com/news/pitch-2-tokyo-kyushu-winners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://subtelforum.com/japan-selects-four-cable-landing-subsidy-recipients/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takagi-c.com/maker/te-connectivity.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wirecable-sales.com/makers/view/26",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nscable.co.jp/company/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/AskElectronics/comments/5ppoqi/how_to_measure_flat_flex_cable_pitch/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.pshinecable.com/products/Japan-Power-Cord.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quadrangleproducts.com/what-is-the-pitch-on-a-ffc-cable/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.junkosha.com/en/products/EHF-21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pacellico.com/case-studies/industrial-cable-manufacturing-transformation-cutting-lead-times-by-40/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gorilla76.com/case-study-building-a-marketing-program-for-a-cable-assembly-manufacturer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.impactelectronics.com/case-studies/from-concept-to-75000-cables-per-year",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epectec.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/partner-program/white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intermedia.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/484740-73",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexventures.com/perspectives/pitch-raises-19m-series-a-funding-to-build-a-new-platform-for-presentations-and/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/cable-tech",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=G6-J6ipeO4g",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Pitch Cable",
+   "results": [
+    "https://www.quadrangleproducts.com/what-is-the-pitch-on-a-ffc-cable/",
+    "https://www.adafruit.com/product/5386?srsltid=AY6E9626aVeKohEmm-jGzIQHCby34zPXHTda3G7gXKucejFjp2j0D2LV",
+    "https://www.amazon.com/uxcell-Flexible-Cable-Ribbon-Player/dp/B07RVD2MZV",
+    "https://www.reddit.com/r/AskElectronics/comments/5ppoqi/how_to_measure_flat_flex_cable_pitch/",
+    "https://www.youtube.com/watch?v=ioDilm96IA8",
+    "https://bladesdirect.net/products/pitch-control-cable?srsltid=AY6E961WVKyenpR5EXSTkCjiwOF3VqEfcEWTf6O1I6hh-txIcONwmvIQ",
+    "https://www.walmart.com/c/kp/ffc-cable-pitch",
+    "https://electropeak.com/ffc-flat-cable-0-5mm-pitch?srsltid=AY6E960jVErxda0E62JICRObgjK5CXbIdxqxtI96IhZDc4MczLS2cdgx",
+    "https://sino-conn.com/what-is-the-pitch-of-a-connector/",
+    "https://robu.in/how-to-know-the-pitch-of-fpc-ffc-ribbon-cable/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Pitch Cable 日本 導入",
+   "results": [
+    "https://www.submarinenetworks.com/en/nv/insights/japan-mic-approves-draft-framework-to-strengthen-international-submarine-cable-infrastructure",
+    "https://www.lightreading.com/cable-technology/japan-goes-all-in-to-fortify-subsea-cable-infrastructure",
+    "https://jp.cic.com/news/pitch-2-tokyo-kyushu-winners/",
+    "https://subtelforum.com/japan-selects-four-cable-landing-subsidy-recipients/",
+    "https://note.com/fgn/n/n350c401f0f00",
+    "https://tib.metro.tokyo.lg.jp/posts/tibpitch029_2",
+    "https://www.telecomreviewasia.com/news/industry-news/29359-japan-approves-draft-framework-to-strengthen-international-submarine-cable-infrastructure/",
+    "https://www.takanawagateway-lish.com/gateway-tech/pitch/",
+    "https://www.piezo-sonic.co.jp/post/nikkei-the-pitch-growth",
+    "https://www.diamondv.jp/article/rPZ7bgP48gzJJXN8oAJwaQ"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Pitch Cable 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.pickeringtest.com/ja-jp/products/connectivity-cables/cables-connectors/68-pin-1-27mm-pitch-micro-d",
+    "https://www.takagi-c.com/maker/te-connectivity.html",
+    "https://www.wirecable-sales.com/makers/view/26",
+    "https://nscable.co.jp/company/partners/",
+    "https://ztoa.jp/agency/",
+    "https://www.to-conne.co.jp/client.html",
+    "https://www.panduit.co.jp/distributor/",
+    "https://www.indexpro.co.jp/Category/827",
+    "https://www.ip68.jp/company/agency.html",
+    "https://www.endy-toko.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Pitch Cable Japan",
+   "results": [
+    "https://www.reddit.com/r/AskElectronics/comments/5ppoqi/how_to_measure_flat_flex_cable_pitch/",
+    "https://www.pshinecable.com/products/Japan-Power-Cord.html",
+    "https://www.quadrangleproducts.com/what-is-the-pitch-on-a-ffc-cable/",
+    "https://www.junkosha.com/en/products/EHF-21",
+    "https://www.submarinenetworks.com/en/nv/insights/japan-mic-approves-draft-framework-to-strengthen-international-submarine-cable-infrastructure",
+    "https://forum.digikey.com/t/measuring-pitch-on-flat-flex-ribbon-jumper-cables/5299",
+    "https://www.youtube.com/watch?v=fDe8tUeAeEE",
+    "https://www.amazon.com/uxcell-Flexible-Extend-Adapter-Player/dp/B08LTY6FNX",
+    "https://en.wikipedia.org/wiki/JST_connector",
+    "https://www.naccorporation.com/search/Pitch+Cable+Japan"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Pitch Cable manufacturing customer case study",
+   "results": [
+    "https://www.pacellico.com/case-studies/industrial-cable-manufacturing-transformation-cutting-lead-times-by-40/",
+    "https://www.gorilla76.com/case-study-building-a-marketing-program-for-a-cable-assembly-manufacturer/",
+    "https://www.impactelectronics.com/case-studies/from-concept-to-75000-cables-per-year",
+    "https://www.epectec.com/case-studies/",
+    "https://www.technicalcable.com/case-studies/",
+    "https://ifactoryapp.com/greenfield-consulting/greenfield-wire-cable-plant-design-ai-defect-detection",
+    "https://vezewire.us/resources/case-studies",
+    "http://genedge.org/impact/genedge-success-stories/",
+    "https://www.ul.com/insights/can-cable-manufacturers-achieve-world-class-manufacturing",
+    "https://www.casestudies.com/company/r-design/case-study/pitch-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Pitch Cable white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/partner-program/white-label/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.intermedia.com/resellers",
+    "https://webinone.com/reseller-program",
+    "https://www.suffdigital.com/partners",
+    "https://kannect.co/partner/",
+    "https://www.wirediq.com/partners/white-label-program/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://www.whitelabelcomm.com/white-label-partner-program/",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Pitch Cable founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/484740-73",
+    "https://www.indexventures.com/perspectives/pitch-raises-19m-series-a-funding-to-build-a-new-platform-for-presentations-and/",
+    "https://www.crunchbase.com/organization/cable-tech",
+    "https://www.youtube.com/watch?v=G6-J6ipeO4g",
+    "https://pitch.com/blog/pitch-series-b-funding",
+    "https://techcrunch.com/2024/01/08/pitch-christian-reber-venture-funding/",
+    "https://www.firstround.com/",
+    "https://via.tt.se/pressmeddelande/3299668/pitch-raises-85-million-to-build-the-first-complete-platform-for-presentations?publisherId=259167",
+    "https://dealroom.co/companies/pitch/",
+    "https://pitchbook.com/profiles/company/471929-59"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Pitch Cable",
+   "results": [
+    "https://note.com/nuarl_official/n/n60062d8679b8?hl=en",
+    "https://note.com/wagnus/n/nba26e83b06e9?hl=en",
+    "https://note.com/pc_article/n/n11f533c55d8c?hl=en",
+    "https://note.com/m4n/n/n13864dce12ed?hl=en",
+    "https://note.com/spongebob02837/n/n953567218c0c?hl=en",
+    "https://note.com/kiyo_ai_note/n/nb9dd6a7dc46a?hl=en",
+    "https://note.com/postrepair/n/n871da79e41cf?hl=en",
+    "https://note.com/smallmedx_1/n/n6516596ea653?hl=en",
+    "https://note.com/hiyen/n/ndf65b48d69c5?hl=en",
+    "https://note.com/ready_guppy3801"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com Pitch Cable",
+   "results": [
+    "https://x.com/JLCPCB/status/2102292681842188719/photo/1",
+    "https://x.com/Arsenalnewschan/status/2076324082564427881",
+    "https://x.com/1080motion/status/2125645618202701921",
+    "https://x.com/FootballHQ/status/2103079501563392482",
+    "https://x.com/pitchprofiler/status/1975675486664609985",
+    "https://x.com/zca13le",
+    "https://x.com/IObrizio/status/1751446475765166316",
+    "https://x.com/SawyerMerritt/status/2044794231303123033",
+    "https://x.com/FutbolShIrTALIA/status/1938558455323021813",
+    "https://x.com/FootyHumour/status/2104276384096915591"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Pitch Cable",
+   "results": [
+    "https://www.linkedin.com/pulse/ribbon-cable-ultimate-guide-you-need-know-ron-zhang-rcm1c",
+    "https://www.linkedin.com/pulse/what-flat-flexible-cable-phil-heft",
+    "https://www.linkedin.com/pulse/what-flat-flexible-cable-phil-heft-1c",
+    "https://uk.linkedin.com/in/chrisjcableuk",
+    "https://www.linkedin.com/pulse/ribbon-cable-ultimate-guide-you-need-know-michael-niu-8njme",
+    "https://za.linkedin.com/company/micro-coaxial-technoloy",
+    "https://www.linkedin.com/pulse/understanding-different-cable-gland-thread-types-npt-o7yje",
+    "https://ch.linkedin.com/company/junkosha-inc-",
+    "https://jp.linkedin.com/company/proterialcableamerica?trk=ppro_cprof",
+    "https://www.linkedin.com/company/pitchcable-carbonheatingboard"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Pitch Cable",
+   "results": [
+    "https://www.facebook.com/circuitryshopbd/posts/15cm-24-pin-05mm-pitch-flat-flexible-cableprice-bdt-35-only/838809039261804/",
+    "https://www.facebook.com/groups/voroncorexy/posts/2421356944959524/",
+    "https://www.facebook.com/groups/TheMercedes190Group/posts/10175149687145441/",
+    "https://www.facebook.com/groups/181286563248980/posts/1681336629910625/",
+    "https://www.facebook.com/groups/tentboxcommunity/posts/2195731687541788/",
+    "https://www.facebook.com/GLCableFactory/videos/why-do-cable-manufacturers-control-conductor-stranding-pitch-stranding-pitch-aff/4357333497852106/",
+    "https://www.facebook.com/groups/Technicsmodsandtutorials/posts/4167533806874376/",
+    "https://www.facebook.com/groups/765087543918439/posts/2365385810555263/",
+    "https://www.facebook.com/groups/735824034641967/posts/1100034118220955/",
+    "https://www.facebook.com/nicholas.pitch/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Pitch Cable note 社長",
+   "results": [
+    "https://www.connectortips.com/why-is-connector-pitch-important/",
+    "https://community.vcvrack.com/t/pitch-gate-velocity-over-a-polyphonic-cable-to-vcv-host/19104",
+    "https://www.quadrangleproducts.com/what-is-the-pitch-of-a-connector-and-why-is-it-important/",
+    "https://www.youtube.com/watch?v=W62d39Snah8",
+    "https://support.casio.com/global/en/emi/manual/ct-fs1_en/chap01-sec003.html",
+    "https://cabletwo.net/pitch/",
+    "https://note.com/offpitch_capital",
+    "https://www.youtube.com/watch?v=0wvNCbcPUIw",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://shachojp.com/p/note/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Pitch Cable X 投稿",
+   "results": [
+    "https://x.com/Pitch",
+    "https://www.instagram.com/p/DcO2rEPmB6n/",
+    "https://library.fangraphs.com/misc/pitch-fx/",
+    "https://physics.csuchico.edu/baseball/Pubs/PitchFX.pdf",
+    "https://en.wikipedia.org/wiki/PITCHf/x",
+    "https://baseball.physics.illinois.edu/MCAnalysis.pdf",
+    "https://www.reddit.com/r/DurstonGearheads/comments/1scyrtl/storm_pitch_guyline_setup_xmid_pro_2/",
+    "http://twitter.com/search?q=%23pitch&src=hash",
+    "https://www.facebook.com/USASoftball/videos/seamless-secure-instant-pitchcom-delivers-signals-to-every-player-without-relyin/773094495415758/",
+    "https://x.com/pitch"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）"
+ }
+}

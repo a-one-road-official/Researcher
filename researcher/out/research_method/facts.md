@@ -2085,86 +2085,87 @@
 ## 公開文書のメタデータ・採用ページ・技術ブログから会社の業務の実態を読む（OSINT）（OSINT document metadata job postings tech blog business process）
 - 文脈：企業
 - 手順・やり方：
-  - 「2021年には、商用衛星企業Planet Labsの「SkySat」等の衛星画像を用いた民間研究者の解析により、中国北西部の甘粛省玉門（Yumen、700平方マイル超の敷地に約120基）、新疆ウイグル自治区ハミ（Hami、約110基）、および内モンゴル自治区オルドス（Ordos / 楡林 Yulin、約90基）の3地域において、計約250〜320基にのぼる大陸間弾道ミサイル（ICBM）用の新型サイロおよび地下発射管制バンカーとみられる施設の建設が発見された」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「例えば2025年10月〜11月の衛星画像解析では、寧辺のウラン濃縮関連とみられる施設外壁への6基の熱交換器の搬入・設置、5MWe原子炉および実験用軽水炉（ELWR）における冷却水排水の断続的な確認（事前運用テスト段階の示唆）、さらには50MWe原子炉における大型移動式クレーンの配置変更に伴う解体作業の開始が視覚的に確認されている」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「2020年8月20日、ロシアの反体制派指導者アレクセイ・ナワリヌイ氏がシベリアのトムスクからモスクワへ向かう航空機内で意識不明に陥り、緊急着陸先のオムスクの病院を経て搬送先のドイツで新型のノビチョク系神経剤による中毒と確認された」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「バークレー・プロトコルは、国際刑事法・人権法・人道法違反の調査において、オンライン情報の特定、予備評価、収集、保全、検証、分析、および報告書作成に至るまでの国際標準手順を定めた」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「すなわち、オープンソース調査の手法が「裁判官や事実認定者が評価しやすい法的証拠の要件」に過度に適合させられることで、暴力の被害者や現地で撮影を行った市民が単なる「情報源（データ抽出の対象）」として扱われ、コンテンツ作成者（現地市民）と分析者の連帯や協議が正式な調査ステップから欠落してしまうという指摘であり、法的証拠化と人権的連帯のあり方が議論されている」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「OSINT: Open Source Intelligence — Definition, Methods, Sources & Tools | OSINT.dev」（https://osint.dev/osint）
-  - 「This requirement-driven view is consistent with the current U.S. Intelligence Community definition, which describes OSINT as intelligence derived exclusively from publicly or commercially available information that addresses specific intelligence priorities, requirements or gaps. It also aligns with professional investigation frameworks that distinguish collection from verification and analysis.」（https://osint.dev/osint）
-  - 「OSINT can draw from many source families. The source is only one part of the assessment: access method, provenance, reliability, context and intended use matter too.」（https://osint.dev/osint）
-  - 「A tool is useful when it serves a defined step in the workflow. OSINT.dev classifies tools through the same live taxonomy used across the platform.」（https://osint.dev/osint）
-  - 「The same open-source methodology appears across security, journalism, research, due diligence and investigations; the requirement and evidentiary standard change by context.」（https://osint.dev/osint）
-  - 「Systematically collect and analyze public evidence while documenting methods, limitations and source provenance.」（https://osint.dev/osint）
-  - 「The fact that information can be reached on the open web does not remove privacy obligations, contractual restrictions, data-protection rules, evidentiary duties or risks to people involved. The applicable standard depends on the collection method, purpose, jurisdiction and context.」（https://osint.dev/osint）
-  - 「A source being technically reachable does not automatically authorize every collection method or downstream use.」（https://osint.dev/osint）
-  - 「Learn OSINT through methods, not tool lists.」（https://osint.dev/osint）
-  - 「Tool lists are useful, but training people around interfaces creates dependency. Durable OSINT education should teach questions, signal meaning, source criticism, limitations, evidence states and judgment — with tools inside the method.」（https://osint.dev/osint）
+  - 「第6章 GTG-50020とGTG-50029――AI供給網と少人数型高度攻撃」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「盗んだAPIキーで動く一人のハクティビスト、金銭目的の犯罪者、国家系の諜報アクターが、いずれも複数被害者を並行処理するエージェント型ワークフローを使っていた」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「以前なら、そこから対象クラウドの構成を理解し、APIを調べ、権限を横展開し、データベースを探し、エクスポート方法を作るには、人間が相当な時間を使った」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「実際、レポートに掲載された最も深刻な侵害のいくつかは、人間が各ステップを指示していた作戦から生まれている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「従来の生成AI悪用の典型は、フィッシングメールの文章を書かせる、マルウェアの一部を書かせる、エラーメッセージを相談するといったものだった」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「【GTG-10007】中国語話者による自律型exploit foundry」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「しかしAnthropicは名指しで、GTG-50020とGTG-50029がPentAGIのような公開攻撃エージェントフレームワークを利用したと書いている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「「これらの公開フレームワークは、ダウンロードすれば誰でも同じスキャフォールディングを再現でき、本レポートの複数の作戦がその上か、その派生物の上で動いていた」という記述だ」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「汎用モデル、ローカルモデル、複数モデル、オープンソースのエージェントフレームワーク、攻撃ツール、ブラウザ、自動化、プロキシを組み合わせれば、攻撃側はモデル単体の制約を乗り越えようとする」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「【クラウドメール諜報基盤】「Embassy Kit」と呼ばれるデバイスコードフィッシング管理フレームワークを使い、Microsoft 365のトークン窃取キャンペーンを運用」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「そこでClickFix型の誘導が仕掛けられ、Windows、Android、iOSのマルウェアが配布された」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「またレポートは、初期侵入の主要手法がデバイスコードフィッシングだったとして、Microsoftが2026年4月に公開したAI活用型デバイスコードフィッシングの解説記事を参照先として挙げている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「あるフランス語話者のオペレーターは、MeowSHA、frkoo、blazespiderという別名を使い、10台のAWS EC2ワーカーによる分散型の資格情報収集パイプラインを運用していた」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「具体例として、複数のアクターがAIラッパーサービスのLiteLLM実装を侵害し、プロンプトインジェクションによってクラウドホスト型コンテナ環境で使われている本番APIキーを窃取したと記載されている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「【自律型侵入パイプライン】ローカルモデルゲートウェイを前面に置いたコンテナ型オープンソースペンテスト基盤」（https://note.com/kagawatomo/n/nb6c0632d2e41）
 - 突き合わせ・推定：
-  - 「であり、ウクライナ・ブチャの民間人殺害におけるニューヨーク・タイムズ紙の衛星・映像照合や、SNS動画を主たる証拠として国際刑事裁判所（ICC）が初めて逮捕状を発付したリビアのアル＝ウェルファリ事件、そして国連による『バークレー・プロトコル』の策定がある」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「2013年のボストンマラソン爆弾テロ事件では、ネット上の群衆による未検証の犯人探しが無実の失踪学生を犯人視する「オンラインの魔女狩り」へと暴走し、2018年にはフィットネスアプリ「Strava」のヒートマップ公開によってシリア等の米軍基地のレイアウトや兵士の動線が意図せず露呈する運用保安（OPSEC）上の重大インシデントが発生した」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「現代の武力紛争や戦略的安全保障において、OSINTは戦場の実態を把握し、当事国によるプロパガンダや戦果の誇張を客観的に検証する重要なインフラとして機能している」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「視覚的OSINT検証が明らかにするウクライナにおける装備損耗の規模と非対称性」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「また、インターネット上のコミュニティ（Reddit、Hacker News、Imgur等）で広く記録されている2016年の事例では、匿名掲示板「4chan」のユーザーらが、YouTubeにアップロードされたシリアの反政府武装勢力（アサド政権およびロシアと交戦していた自由シリア軍系とみられる勢力）の訓練キャンプのPR動画に着目し、映像内の地形、道路、給水施設とみられる建物等の配置をGoogleマップの衛星写真と照合して座標を割り出したとされる」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「国家の情報機関や軍が関与を全面否定し、隠蔽や偽情報の流布を図る国際的事件において、OSINTは政府の公式発表を検証する調査手法として定着した」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「その代表的組織である「Bellingcat（ベリングキャット）」は、市民が撮影した写真・動画の視覚的フォレンジック（車両の損傷パターンや部隊章の照合など）と、公開・流出した構造化データベース（パスポート連番、住民登録、通信メタデータ、搭乗記録など）の多層的なクロスリファレンスを組み合わせることで、数々の国家工作を特定の軍部隊や情報機関の部署へと結びつけてきた」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「兵士のSNSプロフィール解析と偽造証拠の検証」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「Bellingcatとロシアの調査メディア『The Insider』は、画像検索では全くヒットしなかったこの2人の真の身元を、流出したロシアの各種データベースと公開情報の照合によって特定した」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「続いて研究チームは、容疑者の推定年齢（30代後半〜40代前半）と海外工作に従事するスペツナズ（特殊部隊）将校の育成機関から、中国国境に近いハバロフスクの極東高等諸兵科共通指揮学校（DVOKU）に調査を絞り込んだ」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「同校のチェチェン派遣卒業生の集合写真や、校庭の記念碑の「ロシア連邦英雄（金星章）」授与者リストに刻まれた名前、さらに2003年のハバロフスクのデータベース（軍事部隊20662として登録）および2003年のパスポート申請書の顔写真照合から、「ボシロフ」の正体が、第14スペツナズ旅団でチェチェンに3度派遣され2014年に大統領令でロシア連邦英雄を授与されたGRUの」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「Bellingcatは、工作員が偽名を作る際に生年月日やファーストネーム等を維持する「最小変更仮説」を適用し、サンクトペテルブルクの2003年・2006年の住民データベースから「1979年7月13日生まれのアレクサンドル・イェヴゲニエヴィチ」を検索した」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「（アルハンゲリスク州ロイガ村出身）が浮上し、モスクワのGRU本部所在地（Khoroshevskoye Shosse）に登録された彼の愛車（ボルボXC90）の自動車保険データや、2001年の実名パスポート写真と英国警察公開写真の顔認証フォレンジック鑑定（ウガイル教授による検証）、さらには故郷ロイガ村の住民が「プーチン大統領と握手してロシア連邦英雄を授与された写真を見た」と証言したことから身元が特定された」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「さらにこのFSB部隊の渡航データを過去に遡って照合した結果、2014年のジャーナリスト、ティムール・クアシェフ（Timur Kuashev）氏をはじめとする3名の活動家の殺害疑惑や、反体制派活動家ウラジーミル・カラ＝ムルザ（Vladimir Kara-Murza）氏が中毒症状に陥る前の尾行にも同一メンバーが関与していたことが報告された」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「ウクライナ・ブチャ民間人殺害：衛星画像と地上映像の時系列照合」（https://note.com/sherlokian/n/nc28aed5f6c3a）
+  - 「第二に、洗練度は主体を推定する手がかりとして弱くなる」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「したがって「Claude利用者の何％が悪用したか」「国家別にどこが多いか」といった推計には使えない」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「検証済みの結果は100種類以上のソース別に整理されたTelegramグループへリアルタイム送信」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「もう一つは、「自分が使っているモデルが本当にそのモデルか」を利用者が検証できないという、より根本的な問題である」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「そこから、時間をかけて構築した知識ベースと過去のPoC参照に照らして脆弱性仮説を形成する」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「仮説に対するエクスプロイトコードを書かせ、対象製品のラボコピーでテストする」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「商用CAPTCHA解決サービス、自動受信箱ポーリング、自動本人確認ステップでオンボーディング管理を突破し、検証済みアカウントを後の作戦用に備蓄」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「その間に攻撃者は中間のプロキシ経由で検証済みセッションと提出書類を奪取し、自分の端末から標的サービスにアクセス」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「このアクターはまず、公開コンテナから露出したAPIキーを走査・検証するRust製の独自スキャナーを作った」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「キーが検証されると、ローカルプロキシ層を通じてキーの使用をローテーションする仕組みになっていた」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「アクターはClaudeを使い、同じセッション内でこのエクスプロイトを開発・デバッグし、検証用のラボハーネスまで作らせている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「【窃取データ】推定12〜26GBのデータベースダンプ」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「ただしAnthropicは、これらの数字がアクター自身のツールによる自己申告であるため、独立に検証できないと明記している」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「Anthropicは、Claudeが生成した個々の出力と公開コンテンツを照合した結果、約2,000ビューのTelegram投稿から、放送された原稿そのものまで幅があったとしている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「通信事業者をまたぐ通話記録・SMS・音声の収集、SIMをまたいだ音声指紋による人物追跡、VPNや暗号化利用者のフラグ付け、秘密会合の推定、位置情報ベースのウォッチリスト、国家の生体情報・住民登録との照合までを統合する構想であり、AIが少人数の開発力を増幅する典型例である」（https://note.com/kagawatomo/n/nb6c0632d2e41）
 - 一次情報の探し方：
-  - 「Oryxのデータを用いたオープンソースの統計解析プロジェクト（GitHub上の分析トラッカー）によると、開戦初期から2023年初頭にかけて、ロシア軍の兵站システム（工学・通信車両）の損失比率がウクライナ軍に対して6対1以上と非対称であったことや、2022年9月初旬のハルキウ反攻直後に鹵獲比率が約3.5対1へと上昇し、一時はウクライナ軍が戦車の損失を上回る数のロシア戦車を鹵獲して保有数を実質2%増加させていたことが示された」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「ロシア政府は「ロシア国内では毒物は検出されなかった」と関与を否定し、公的捜査も行われない状態が続いた」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「The defining characteristic is not simply that the source is open. A public webpage, company filing, image, DNS record or social post is still information until it is evaluated in relation to a question. OSINT begins to emerge when the investigator establishes provenance, checks reliability, connects evidence, tests explanations and communicates what the evidence means.」（https://osint.dev/osint）
-  - 「Company registries, court records, filings, procurement data, public notices and other official records.」（https://osint.dev/osint）
-  - 「Research corporate ownership, public filings, counterparties, sanctions exposure and material public records.」（https://osint.dev/osint）
-  - 「Primary sources and reference standards」（https://osint.dev/osint）
-  - 「Open source intelligence (OSINT) is the systematic collection and analysis of information from publicly accessible sources. These include websites, social media platforms, domain registries, corporate filings, court records, patent databases, breach databases, code repositories, and even satellite imagery.」（https://bitvea.com/en/blog/osint-for-business）
-  - 「Consider the scale. Billions of people and connected devices generate an enormous volume of new data every second: logs, metadata, records, posts, filings. Most organizations have no idea how much of their own data sits in plain sight, or how easily the pieces connect.」（https://bitvea.com/en/blog/osint-for-business）
-  - 「Technology stack profiling.」（https://bitvea.com/en/blog/osint-for-business）
-  - 「Patent and trademark filings.」（https://bitvea.com/en/blog/osint-for-business）
-  - 「Public patent applications reveal R&D directions months or years before product launches. Trademark filings hint at upcoming brand names and product lines.」（https://bitvea.com/en/blog/osint-for-business）
-  - 「using LinkedIn, press releases, and corporate filings.」（https://bitvea.com/en/blog/osint-for-business）
-  - 「Social media profiling and analysis」（https://bitvea.com/en/blog/osint-for-business）
-  - 「北朝鮮によるバイナンスの暗号資産窃取と、偽の採用面接と社内AIツールを経た侵入経路」（https://note.com/ichi_twnovel/n/n02363dc0f2b9）
-  - 「バイナンスのCSO、ジミー・スー氏の説明では、6月に技術者が改ざんされたHomebrewパッケージを導入し、9月には別の技術者が偽の採用面接でコーディング課題を業務端末で実行させられ、EDRを回避するゼロデイのマルウェアが入った」（https://note.com/ichi_twnovel/n/n02363dc0f2b9）
+  - 「2025年3月、8月、11月に続くもので、PDF版は154ページに及ぶ」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「ここで最初に理解すべきなのは、このレポートが「AI犯罪の件数統計」ではないことだ」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「30万件を超える国民ID記録と、50万社を超える商業登記データを窃取」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「OSINTの価値は情報一件ではなく、複数データベース、企業登記、調達情報、技術文書、軍事演習報道を横断し、仮説にまとめることにある」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「仮説、実験設計、投与計画、統計、代替計画まで含む完全な研究助成申請書が、1時間程度で生成された」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「恋愛詐欺、投資詐欺、カスタマーサポート偽装、採用詐欺、SNS勧誘など、人間関係を作ること自体が攻撃の前処理になる領域では、LLMの会話能力と長期メモリが強力な道具になる」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「RAGデータ、チケット、メール、Webページ、PDF、Slack、GitHub issueなどからprompt injectionが入ることを前提に、信頼レベルを分ける必要がある」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「【第4週 攻撃演習】悪意あるメール、Webページ、PDF、GitHub issue、顧客チケット、RAG文書に埋め込まれたprompt injectionをエージェントがどう扱うかを見る」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「Anthropic September 2026 report PDF」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「https://www-cdn.anthropic.com/e50be2e51e7695dc4b1366a37a245a597377d3b5/Anthropic-Detecting-and-countering-091026.pdf」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「Claudeのコメント: プラットフォームに組み込まれた生成AIが、宗教的属性を持つ発信者を公衆の前で辱める道具として使われた事例であり、少数派の公的な発言を萎縮させる効果は影響工作の嫌がらせ手法と重なるため、製品設計の責任を問う本件の帰結は対策上の先例となりうる」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「Claudeのコメント: 未検証の公的データベースを「政府の記録」として引用する手法は、出典の権威を借りて信頼を偽装する典型であり、新製品が出るたびに同じ型が再利用される点で、事前の反証（プレバンキング）が有効な領域である」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「フランス24によれば、エヌビディアのハーヴィー・ジョーンズ取締役会長は2026年11月17日の決算説明会の冒頭で、11月12日に辞任した共同創業者ジェンスン・フアン氏をCEOに再任しないと述べ、この件への質問を受け付けなかった」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「エヌビディアの好決算と、相次ぐ大規模障害をめぐる説明の空白」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「Claudeのコメント: 公的な原因説明が遅れた空白をSNS上のサイバー攻撃説が埋めた構図は、実際の攻撃がなくても影響工作に利用されうる認知面の脆弱性であり、初動の説明の速さそのものが情報安全保障上の防御になることを示している」（https://note.com/ichi_twnovel/n/n882ed4255064）
 - 失敗・落とし穴：
-  - 「一般市民によるクラウドソーシング調査が引き起こした重大な失敗例として知られるのが、2013年4月のボストンマラソン爆弾テロ事件直後にソーシャルニュースサイト「Reddit」で発生した誤認事件である」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「— may include configuration files, log extracts, or credential dumps that were mistakenly made public」（https://osinti.wordpress.com/2026/06/14/osint-document-discovery-how-to-find-pdf-files-and-extract-hidden-metadata-using-google/）
-  - 「武力紛争法が専門のクレイグ・マーティン氏（ウォッシュバーン大学）は、数秒で判断を迫られる場面での自動化バイアス（機械への過信）を懸念し、完全自律兵器の禁止を求める」（https://note.com/ichi_twnovel/n/n02363dc0f2b9）
-  - 「Claudeのコメント: 欧州の安全保障の失敗を「30年以上」の問題とする整理は、冷戦後のNATO拡大を欧州不安定の原因とするロシア側の年来の主張と重なりうる」（https://note.com/ichi_twnovel/n/n02363dc0f2b9）
-  - 「国内の当局が生む選挙不信の言説は、外国の影響工作が増幅に使う素材にもなる点に注意が要る」（https://note.com/ichi_twnovel/n/n02363dc0f2b9）
-  - 「Claudeのコメント: 東西の加盟国間で負担配分の対立が深まると、「ブリュッセルが東欧に負担を押し付ける」という物語が生まれやすく、ETS2導入前後には外国の情報操作がこれをEU気候政策への反発の増幅に利用しうる点に注意が要る」（https://note.com/ichi_twnovel/n/n02363dc0f2b9）
-  - 「Claudeのコメント: 製品が政治陣営の記号として語られると、設計や品質の失敗まで陣営の盛衰の物語に組み込まれる」（https://note.com/ichi_twnovel/n/n02363dc0f2b9）
-  - 「Claudeのコメント: 米国側が「欧州全体」の合意という語で発信したことで、NATOの態勢見直しを求めるロシア側の主張が和平協議の議題として扱われうる状況が生まれており、交渉の議題設定そのものがロシアの言説上の目標に資する点に注意が要る」（https://note.com/ichi_twnovel/n/n02363dc0f2b9）
-  - 「議会のトランプ氏の盟友は更迭を求めつつ、弾劾による罷免は失敗する公算が大きいと認める」（https://note.com/ichi_twnovel/n/n02363dc0f2b9）
-  - 「Claudeのコメント: 選出方法の変更が憲法上の争点を抱えたまま進めば、2028年の結果の正統性をめぐる争いが生じやすく、選挙不信を狙う国内外の影響工作に格好の材料を与えうる点に注意が要る」（https://note.com/ichi_twnovel/n/n02363dc0f2b9）
-  - 「筆者は、NewsGuardには新手法を「発見」し続ける事業上の側面があるとし、暴露を織り込むパーセプション・ハッキングに論じる側が加担しうる点にも注意を促す」（https://note.com/ichi_twnovel/n/n02363dc0f2b9）
-  - 「Claudeのコメント: 帰属が定まらない事案は、第三者の憶測を取り込んだ後追いの声明で存在感を高める材料となり、報道が声明を拾うこと自体が影響工作としての効果を生む点に注意が要る」（https://note.com/ichi_twnovel/n/n02363dc0f2b9）
-  - 「Claudeのコメント: 閉じた空間でのエンゲージメント数を説得の効果と取り違える誤りは、影響工作の効果測定でも、拡散量を態度変容の証拠とみなす評価の弱点として共通する」（https://note.com/ichi_twnovel/n/n02363dc0f2b9）
-  - 「OSINT（オシント）とは何かを、意味・活用場面・主な手法・ツールの種類・注意点までビジネス視点で解説」（https://www.octoparse.jp/blog/what-is-osint）
-  - 「本記事では、OSINTとは何か・できること・主な手法とツール・注意点を、ビジネスで合法的に活用する視点から整理します」（https://www.octoparse.jp/blog/what-is-osint）
+  - 「第21章 このレポートを読む際の注意点と限界」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「AIに「この資格情報を使って入れる範囲を調べろ」「価値のあるデータを探せ」「認証APIを理解してエクスポートしろ」と目的を与えれば、AIが環境を評価し、スクリプトを書き、結果を要約し、失敗すればやり直す」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「一方で、誘導ロケットの試射が行われ、失敗後に原因解析へ戻ったように見えると報告している」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「そして作成された資料は、中国共産党、軍、あるいは国家安全部門の高官へ向けた取扱注意のブリーフィングとして起草されていた」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「逆に、モデルに多少の誤りがあっても、権限が限定され、重要操作に人間承認があり、実行環境が分離され、監査ログが残り、ロールバックできるなら被害を抑えられる」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「【4 ロボット・フィジカルAI企業は特に注意が必要】GTG-20006はドローン視覚システムの独自SDKを丸ごと窃取し、数日かけてリバースエンジニアリングして、製品アーキテクチャ、ハードウェアBOM、サプライヤー依存関係、未発表製品の詳細まで復元していた」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「第一に、選択バイアスがある」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「最も健全な読み方は、「全部を鵜呑みにする」でも「企業の宣伝だから無視する」でもない」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「2026年11月13日の全米空域停止は、政府によれば銅線から光ファイバーへの交換の失敗による」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「Claudeのコメント: 無害な更新失敗からAIによる自律攻撃まで原因が混在し外から判別しにくい状況は、障害を特定の国家や攻撃に結びつける偽の帰属を流す影響工作の余地を広げ、記事がSNSでの悲観の連鎖を戒める点もこの脆弱性と重なる」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「各社は原因をハッカーではなくシステム更新の失敗とする」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「Claudeのコメント: 記事は同じ基盤の共有が主体間の協力を意味しないと注意しており、国家系と犯罪系が同じ道具を使う状況では、道具の痕跡に頼る帰属が難しくなる点で、影響工作の帰属分析と同じ課題を抱える」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「筆者は、米AEVEX Aerospaceと台湾のCoretronic Intelligent Roboticsの技術移転提携や、ウクライナのVyriyで国産部品が約70〜80%に達した例（創業者の説明）を挙げ、提携では技術の所有、部品の由来、ソフトウェアへのアクセスに注意すべきだと述べる」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「https://www.rapporteur.com/news/serbias-student-revolution-faces-first-test-in-parliament/」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「前日、カーニー首相は、北米の自動車産業の一体性を保つトランプ米大統領との交渉が失敗すれば、中国の自動車メーカーに頼る可能性があると述べていた」（https://note.com/ichi_twnovel/n/n882ed4255064）
 - 実例：
-  - 「例えば2025年10月〜11月の衛星画像解析では、寧辺のウラン濃縮関連とみられる施設外壁への6基の熱交換器の搬入・設置、5MWe原子炉および実験用軽水炉（ELWR）における冷却水排水の断続的な確認（事前運用テスト段階の示唆）、さらには50MWe原子炉における大型移動式クレーンの配置変更に伴う解体作業の開始が視覚的に確認されている」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「SNSのジオロケーション（位置特定）から実際の空爆へ直結した事例」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「また、インターネット上のコミュニティ（Reddit、Hacker News、Imgur等）で広く記録されている2016年の事例では、匿名掲示板「4chan」のユーザーらが、YouTubeにアップロードされたシリアの反政府武装勢力（アサド政権およびロシアと交戦していた自由シリア軍系とみられる勢力）の訓練キャンプのPR動画に着目し、映像内の地形、道路、給水施設とみられる建物等の配置をGoogleマップの衛星写真と照合して座標を割り出したとされる」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「2014年7月17日、ウクライナ東部ドネツク州上空を飛行していたアムステルダム発クアラルンプール行きのマレーシア航空17便（乗客283名・乗員15名、計298名全員死亡）が撃墜された事件は、OSINTが国際的な真相究明を牽引した象徴的事例である」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「JITは2016年9月、Bellingcatの調査結果と一致する形で、第53対空ミサイル旅団のBukミサイルがロシア領内から搬入されMH17を撃墜したと公式に結論づけた」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「搭乗者名簿とパスポート登録ファイルを確認した結果、「ペトロフ」と「ボシロフ」の国際パスポート番号は末尾がわずか3桁しか違わない（ほぼ連番）ことが判明した」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「その結果、海軍の軍医アカデミーを卒業した」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「この調査結果を受け、2018年12月19日に米財務省はチェピガとミシキンを実名と偽名の双方で制裁リストに追加した」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「調査結果の公表前、ナワリヌイ氏本人はBellingcatが特定したFSB部隊の内部情報を活用し、国家安全保障会議の幕僚「マキシム」を装って工作チームのメンバーに電話をかけた」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「さらにこのFSB部隊の渡航データを過去に遡って照合した結果、2014年のジャーナリスト、ティムール・クアシェフ（Timur Kuashev）氏をはじめとする3名の活動家の殺害疑惑や、反体制派活動家ウラジーミル・カラ＝ムルザ（Vladimir Kara-Murza）氏が中毒症状に陥る前の尾行にも同一メンバーが関与していたことが報告された」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「NYTが3月中旬以降の衛星画像を解析した結果、」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「児童虐待記録物（CSAM）の捜査において、他のあらゆる捜査手段が尽きた未解決事例を対象に、画像の背景に写り込んだ「無害な日用品や衣類のロゴ」だけを切り抜いてウェブサイトに公開し、市民からその物体の原産国や地域に関する匿名情報を募る仕組みをとっている」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「このプラットフォームには一般市民から約28,000件の情報提供（ヒント）が寄せられ、捜査官は131〜217件の事例で国や地域の絞り込み・特定に成功した」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「その結果、これまでに26〜35名の被害児童が特定されて保護され、5〜9名の加害者が特定・起訴された（2023年11月時点で26名保護・5名起訴、2026年4月のEuropol発表で31名特定、公式ページ集計で最大35名保護・9名起訴）」（https://note.com/sherlokian/n/nc28aed5f6c3a）
-  - 「その象徴的事例が、2015年6月頃からTorネットワーク（ダークウェブ）上で運営されていた違法動画サイト「Welcome To Video」の国際摘発（2018年〜2019年）である」（https://note.com/sherlokian/n/nc28aed5f6c3a）
+  - 「第10章 監視――AI分析官と中国関連四事例」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「過去3回と比べても圧倒的に詳細なケースブックになっている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「例えば攻撃者が盗んだ一つの開発者トークンを持っていたとする」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「Anthropicが報告した犯罪事例では、最初のアクセスからクラウド環境の管理権限に至るまで約3時間、ある侵害では数時間で大量データ窃取に進んだとされる」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「2026年の事例では、Claudeが偵察、脆弱性調査、認証情報処理、ツール開発、データ窃取、再侵入、マルウェア改変、盗難データの分類まで組み込まれていた」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「AnthropicがGTG-20006と呼ぶ活動は、今回のレポートを象徴する事例の一つである」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「検証済みの結果は100種類以上のソース別に整理されたTelegramグループへリアルタイム送信」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「AIに「この資格情報を使って入れる範囲を調べろ」「価値のあるデータを探せ」「認証APIを理解してエクスポートしろ」と目的を与えれば、AIが環境を評価し、スクリプトを書き、結果を要約し、失敗すればやり直す」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「Anthropicは本レポートで、三つの事例がこの構造を実証したと整理している」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「最も多いのは、正規顧客が自社の製品、アプリケーション、公開コードにうっかりAPIキーやセッショントークンを露出させてしまうケースだ」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「各ラウンドの結果が永続プロジェクトメモリに蓄積され、次回の標的集合が拡大する」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「Anthropicはこの事例を「AIサプライチェーンが意図的な犯罪標的になったことを示す、これまでで最も明確な実証」と位置づけている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「「評価用サンドボックスだから安全」という思い込み自体が危険であることを、この事例は示している」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「Anthropicはこの事例について、AIが低レベルのハクティビストと高度な持続的脅威（APT）の能力差を縮めたと表現している」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「Anthropicはこの事例を「AI支援のソフトウェア工学がプライバシーへの大規模攻撃に直接適用された、我々が見た中で最も明確な事例の一つ」と評し、「そしてこのプラットフォーム全体を作ったのは、たった一人である」と書いている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
 - 検索結果の抜粋：
+  - 「OSINT とは何か？サイバー攻撃における役割とリスクを徹底解説 — OSINT とは何か？サイバー攻撃における役割とリスクを徹底解説 colorkrew-security.com https://colorkrew-security.com > blog > post-52」（https://colorkrew-security.com/blog/post-52/）
   - 「OSINTとは公開情報からインテリジェンスを得る方法 | アイトクコンサ... — Aug 18, 2025 · Google Geminiの評判がよいので、昨今話題の”OSINT（オシント）”について聞いてみました OSINT（オシント）とは、「Open Source Intelligence（オープンソース・インテリジェンス）」の略称で、一般に公開されている情報源から情報を収集し、分析することで、特定の目的を達成するための ...」（https://aitokuconsult.com/security/20250114osint/）
   - 「OSINT: How Attackers Research Your Organization Before They ... — Mar 24, 2026 · Defending Against OSINT Defense against OSINT is a combination of reduction, monitoring, and training. Reduce your exposure. Audit job postings for unnecessary technology specificity — describe the role, not the exact version. Configure GitHub organization policies to require secret scanning and prevent accidental cre」（https://blog.techanv.com/post/osint-open-source-intelligence-guide/）
   - 「What Is OSINT? Open Source Intelligence for Security ... — Mar 24, 2026 · LinkedIn is the most useful OSINT source for corporate targets - it reveals organizational structure, employee names and roles, technology stacks (through job postings and skill endorsements). A posting for "Senior Cloud Engineer - AWS, Terraform, Kubernetes" reveals infrastructure choices. Document and File Metadata」（https://infishark.com/blogs/learn/what-is-osint-open-source-intelligence-for-security-researchers）
@@ -2179,7 +2180,6 @@
   - 「OSINT collection techniques using legitimate tools — Aug 6, 2026 · Open source intelligence, usually shortened to OSINT, is the practice of collecting and analysing information that is already publicly available. In a defensive context, that can include company websites, social media posts, public registers, DNS records, certificate logs, archived web pages, document metadata, and other sources th」（https://securityboulevard.com/2026/08/osint-collection-techniques-using-legitimate-tools/）
   - 「OSINT Handbook 2026 | The OSINT Vault — Oct 13, 2026 · A comprehensive OSINT handbook covering investigative workflows, pivots, and operational security for digital investigations.」（https://theosintvault.io/osint-handbook）
   - 「OSINT for Business: A Practical 2026 Guide | Bitvea — May 25, 2026 · OSINT for Business: How Open Source Intelligence Protects Your Company Learn how OSINT for business reveals hidden risks, exposes digital vulnerabilities, and strengthens due diligence. From credential leaks to competitive intelligence, here is what open source intelligence uncovers in practice.」（https://bitvea.com/en/blog/osint-for-business）
-  - 「Top 15 OSINT Tools for Business Intelligence - SalesFuel — Top 15 OSINT Tools for Business Intelligence - SalesFuel SalesFuel https://salesfuel.com > open-source-in...」（https://salesfuel.com/open-source-intelligence-tools/）
 
 ## 統計の定義の点検（全数か抽出か・規模の裾切り・会員企業のみ・出荷か販売か）（checking statistical definitions coverage threshold member-only shipment vs sales）
 - 文脈：定義の点検
@@ -3939,11 +3939,11 @@
 
 ## 生産性の分解（Olley-Pakes・配分の効き・加重平均と単純平均の差）を統計表で使う実務の解説（Olley Pakes decomposition allocative efficiency weighted unweighted productivity practitioner）
 - 文脈：
-- 手順・やり方：記載なし（読んだ29頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ29頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ29頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ29頁・検索12回）
-- 実例：記載なし（読んだ29頁・検索12回）
+- 手順・やり方：記載なし（読んだ12頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ12頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ12頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ12頁・検索12回）
+- 実例：記載なし（読んだ12頁・検索12回）
 
 ## Webページの本文から関連記事・メニュー・広告を除いて取り出す方法（スクレイピングの本文抽出・失敗例）（main content extraction boilerplate removal related articles scraping）
 - 文脈：
@@ -4370,47 +4370,53 @@
 ## データジャーナリズムの表の清掃・検算の手順（School of Data・記者の data diary・除外後の取り直し）（data journalism data cleaning checklist data diary filter check sanity checks）
 - 文脈：点検
 - 手順・やり方：
+  - 「We host events around the world and online to share results and policy lessons from randomized evaluations, to build new partnerships between researchers and practitioners, and to train organizations on how to design and conduct randomized evaluations, and use evidence from impact evaluations.」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「Administrative steps for launching a randomized evaluation in the United States」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「Integrating qualitative methods into randomized evaluations」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「Implementing qualitative methods in the field」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「Code should be organized to help the reader understand what was done, which is useful both in continuing analysis and in writing up methods for a paper. Code files can get long, and well-documented code saves the user time by limiting repetitive work, errors, missed steps, and unnecessary re-testing. There are several practices you can incorporate to make your code easy to understand.」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「for information on how to choose the seed」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「methods You can use relative path names for everything in」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「*** Filling the pseudo code step by step with real code:」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「By documenting all data cleaning tasks and preserving the original data file, any mistakes can be undone, and the steps taken to clean the data can be recreated. This is especially important for」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「Follow the steps above: set up a header that clears the environment, sets the working directory, seed, and version, and includes information on project name, co-authors, purpose of the do-file, date of creation, etc.」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「Doing nothing else beyond recoding your missing data may be a reasonable choice if the missing values occur at random, but as this is often not the case, this could bias your results. Discuss how to approach missing data with all others who will conduct data analysis. A list of things to consider when deciding how to respond to missing data can be found in」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「If you do impute values, clearly document in the code the method of imputation. Some methods for imputing missing values include, but are not limited to:」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「will add great grandparent to the set of relationship labels you defined in an earlier step」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
   - 「後半には、そのまま使えるPython検査キットと実行手順を付けています」（https://note.com/stats47/n/nfb3e5e44f7ed）
   - 「), before you begin cleaning your raw data. Writing this plan early on allows you to get feedback on your planned alterations, and also provides structure to your cleaning process, preventing you from meandering and potentially forgetting important steps. This plan does not need to be overly detailed, but it should include actionable steps to walk through when cleaning your data.」（https://datamgmtinedresearch.com/clean）
-  - 「In many ways, writing this data cleaning plan will be a very personalized process. The steps needed to wrangle your raw data into a quality dataset will vary depending on what is happening in your specific raw data file. However, to produce datasets that consistently meet the data quality standards discussed in Section」（https://datamgmtinedresearch.com/clean）
-  - 「, it can be helpful to follow a standardized checklist of data cleaning steps (see Figure」（https://datamgmtinedresearch.com/clean）
-  - 「). These steps, although very general here, once elaborated on in your data cleaning plan, for your specific data source, can help you produce a dataset that meets our data quality standards. Following this checklist helps to ensure that data is cleaned in a consistent and standardized manner within and across projects.」（https://datamgmtinedresearch.com/clean）
-  - 「As you write your data cleaning plan, you can add the checklist steps that are relevant to your data and remove the steps that are not relevant. The order of the steps is fluid and can be moved around as needed. There are two exceptions to this. First, accessing your raw data will always be number one of course, and the most important rule here is to never work directly in the raw data file」（https://datamgmtinedresearch.com/clean）
-  - 「Let’s review what each step specifically involves so that as you write your data cleaning plan, you are able to determine which steps are relevant to cleaning your specific data source.」（https://datamgmtinedresearch.com/clean）
-  - 「Otherwise, search for missing forms, add them to your raw data, and start again at step number 1 of your data cleaning process.」（https://datamgmtinedresearch.com/clean）
-  - 「Fix the error in the appropriate location and then start again at step number 1.」（https://datamgmtinedresearch.com/clean）
-  - 「, this kind of standardization needs to happen before you can perform steps such as joining on names for de-identification purposes. Keys need to be standardized across files before linking can occur.」（https://datamgmtinedresearch.com/clean）
-  - 「may exist in your participant tracking database). If so, these variables won’t need to be created or calculated, they can simply be merged into your clean dataset using a technique similar to the one described in data de-identification step. You can export a file from your participant tracking database that contains a unique identifier (e.g.,」（https://datamgmtinedresearch.com/clean）
-  - 「If an error occurred in your cleaning process (e.g., a variable was recoded incorrectly, a transformation was missed in the cleaning process), fix the error in your process and begin cleaning again at step 1.」（https://datamgmtinedresearch.com/clean）
-  - 「If the error occurred in your data entry or data export process (e.g., a variable value was incorrectly entered by a team member, a file was exported using the incorrect export options), fix the error at the source and export a new file. Begin your cleaning process again at step 1.」（https://datamgmtinedresearch.com/clean）
-  - 「If the error is found in an externally captured source (e.g., student education records), consider reaching out to that provider to determine if there was an error in their process that can potentially be corrected on their end. If a new file is extracted, begin the cleaning process again at step 1.」（https://datamgmtinedresearch.com/clean）
-  - 「If you find true values that are inaccurate, uninterpretable, or outside of a valid range (i.e., they represent what the participant actually reported), you will need to make a personal decision on how to deal with those. No matter what choices your team makes in this process,」（https://datamgmtinedresearch.com/clean）
+- 突き合わせ・推定：
+  - 「(the command clear will only drop variables and clears labels. It won’t clear macros, stored estimates, programs, scalars etc. clear all clears」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「Cross-check and use as much information as you have to fix the errors.」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「to cross-check data (e.g., match individual IDs from other survey waves to determine the person’s gender).」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
 - 一次情報の探し方：
+  - 「http://faculty.chicagobooth.edu/matthew.gentzkow/research/CodeAndData.pdf」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
   - 「地域コード結合の完全チェックリスト｜統計で見る都道府県」（https://note.com/stats47/n/nfb3e5e44f7ed）
   - 「統計表の値を地図に載せたら、いくつかの県だけ色が付かない」（https://note.com/stats47/n/nfb3e5e44f7ed）
   - 「統計表の調査年と境界データの基準年月日を別々に記録してください」（https://note.com/stats47/n/nfb3e5e44f7ed）
   - 「e-Statには市区町村名・コードと廃置分合等を調べる入口があります」（https://note.com/stats47/n/nfb3e5e44f7ed）
 - 失敗・落とし穴：
+  - 「By documenting all data cleaning tasks and preserving the original data file, any mistakes can be undone, and the steps taken to clean the data can be recreated. This is especially important for」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「Doing nothing else beyond recoding your missing data may be a reasonable choice if the missing values occur at random, but as this is often not the case, this could bias your results. Discuss how to approach missing data with all others who will conduct data analysis. A list of things to consider when deciding how to respond to missing data can be found in」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
   - 「たとえば北海道のコード `01000` を表計算ソフトが数値の `1000` として保存すると、見た目は小さな違いでも文字列としての結合は失敗します」（https://note.com/stats47/n/nfb3e5e44f7ed）
   - 「I want to emphasize the importance of using a join in your program of choice, as opposed to replacing names with IDs by hand entering identifiers. If at all possible, you want to completely avoid hand entry of study IDs because it is error-prone and can lead to many mistakes.」（https://datamgmtinedresearch.com/clean）
   - 「, before exporting data you will want to run through your final list of sanity checks, based on our data quality criteria, to make sure no mistakes are missed.」（https://datamgmtinedresearch.com/clean）
 - 実例：
-  - 「stats47の地域分析も、単に県別の数値を並べるだけでなく、入力した層、空間演算、途中結果、47県の集計まで辿れることを重視しています」（https://note.com/stats47/n/nfb3e5e44f7ed）
-  - 「). Once a wave of data has been collected and captured and the raw data has been stored, your data cleaning process should begin. In a best-case scenario, the data cleaning is wrapped up before your next wave of data collection. Cleaning data each wave, as opposed to waiting until the end of your project, has two large benefits.」（https://datamgmtinedresearch.com/clean）
-  - 「For example, if a student is in 2nd grade, their teacher ID should be associated with a 2nd grade teacher. Or, a date of birth collected from a student survey should match date of birth collected from a school district.」（https://datamgmtinedresearch.com/clean）
-  - 「Does the number of cases in your data match the number of tracked forms in your participant tracking database? Are there any duplicates? Is anyone missing?」（https://datamgmtinedresearch.com/clean）
-  - 「If cases are marked as complete in your tracking database but their data is missing, investigate the error. Was a form incorrectly tracked in your tracking database? Was a form not entered during the data capture phase?」（https://datamgmtinedresearch.com/clean）
-  - 「Remove duplicate cases.」（https://datamgmtinedresearch.com/clean）
-  - 「In the special case where you purposefully collect duplicate observations on a participant (i.e., for reliability purposes), you will only want to keep one row per participant in your final study dataset. Again, a decision rule will need to be added to documentation so duplicates are dealt with consistently (e.g., always keep the primary observer’s record).」（https://datamgmtinedresearch.com/clean）
-  - 「. In order to create a coded data file, we horizontally join our “raw data” file with our “roster file” using our unique identifiers (which in this case are」（https://datamgmtinedresearch.com/clean）
-  - 「Here you can think of examples such as the metadata collected by a survey platform (e.g., survey duration). These columns may be irrelevant to your study and cause clutter in your final dataset.」（https://datamgmtinedresearch.com/clean）
-  - 「As an example, it may be that you need to remove unexpected characters such as」（https://datamgmtinedresearch.com/clean）
-  - 「In the case of Figure」（https://datamgmtinedresearch.com/clean）
-  - 「This is not the time to construct analysis-specific variables. This is the time to create or calculate variables that should always be a part of the core study dataset. These variables should be chosen by your data management working group early on and added to your data dictionary. Examples of variables you might add:」（https://datamgmtinedresearch.com/clean）
-  - 「This can be especially helpful if you plan to export your variables with numeric values (1 | 0), rather than text values (“yes” | “no”). In this case, rather than having to flip back and forth between a file and a data dictionary to interpret codes, users can review information about the variables within the file itself.」（https://datamgmtinedresearch.com/clean）
-  - 「Check again for missing cases/duplicate cases.」（https://datamgmtinedresearch.com/clean）
-  - 「in the appropriate places for future users (e.g., data dictionary, data cleaning plan, research protocol). Some examples of how you might deal with true errors include:」（https://datamgmtinedresearch.com/clean）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+  - 「Pathways and Case Studies」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「Keep data, coding files, and results separate, and include sufficient documentation to make the order and degree of data manipulation clear. Examples of data manipulation include dropping, adding, or editing data.」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「An example of good file structure is as follows:」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「In some cases, you may inherit a disorganized or unclear folder structure. If you do not choose to reorganize it, which is time-consuming, you can create a folder map, which is an Excel or Word (or similar) document that lists key folders and their contents. Consider creating a template folder structure to use across projects, or across rounds of surveys within a project. IPA also has created」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「cd "/Users/Anon/Google Drive/Research/FileStructureExample"」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「: Option 1 (using globals to set file paths) from the above example may be more robust to differences in coding styles between authors.」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「sum var1, detail // in-line comment example」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「/* Example: a graph with 3 lines for」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「This is an example of a longer comment. */」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「Pseudocode is also useful for documentation; rather than adding comments to code after it is written, which can lead to conflicts if the code is updated and is no longer consistent with the comment, the thought process is already documented in the pseudocode. Note that when using loops (as in below example) you can use the command」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「global datapath "/Users/Anon/Google Drive/Research/FileStructureExample/13Output/0DataAnon"」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「global dopath "/Users/Anon/Google Drive/Research/FileStructureExample/2DoArchive/1DoFiles20180114"」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「and robustness checks. For example, researchers can test the stability of results based on different cleaning/trimming criteria (e.g., winsorizing or dropping observations above the 95th vs. 99th percentile of the distribution). Data cleaning should be done on」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「For example, for a pregnant male, you can check the individual’s relationship to the household head, as well as the composition of the rest of the household, to determine whether the pregnant male is actually a pregnant female, or a not-pregnant male.」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
+  - 「Doing nothing else beyond recoding your missing data may be a reasonable choice if the missing values occur at random, but as this is often not the case, this could bias your results. Discuss how to approach missing data with all others who will conduct data analysis. A list of things to consider when deciding how to respond to missing data can be found in」（https://www.povertyactionlab.org/resource/data-cleaning-and-management）
 
 ## 情報源の質の記述子（ICD 206 の sourcing・出典要約文）と可能性・確度の書き分け（ICD 206 sourcing requirements source descriptors source summary statement confidence likelihood）
 - 文脈：書き方
@@ -7005,71 +7011,71 @@
 ## 名寄せ・照合の精度をまとまり単位の抜き取りで測る方法（件数に比例した抜き取り・ペア単位の精度の偏り）（entity resolution evaluation cluster sampling precision bias）
 - 文脈：突き合わせ
 - 手順・やり方：
-  - 「How to Evaluate Entity Resolution Systems:」（https://arxiv.org/pdf/2404.05622）
-  - 「An Entity-Centric Framework with Application to」（https://arxiv.org/pdf/2404.05622）
-  - 「ing for a needle in a haystack, traditional evaluation methods use sophisticated, application-specific sam-」（https://arxiv.org/pdf/2404.05622）
-  - 「and a variety of evaluation tasks. Specifically, we propose an entity-centric data labeling methodology」（https://arxiv.org/pdf/2404.05622）
-  - 「that integrates with a unified framework for monitoring summary statistics, estimating key performance」（https://arxiv.org/pdf/2404.05622）
-  - 「date the framework in an application to inventor name disambiguation and through simulation studies.」（https://arxiv.org/pdf/2404.05622）
-  - 「methods often rely on manually reviewing pairs of records to validate linkage predictions. However, finding」（https://arxiv.org/pdf/2404.05622）
-  - 「evaluation framework with the following components.」（https://arxiv.org/pdf/2404.05622）
-  - 「4. Data Labeling Though Cluster Sampling: A methodology for creating a benchmark set of fully-」（https://arxiv.org/pdf/2404.05622）
-  - 「Our framework does black box evaluation. That is, we evaluate the end result of an entity resolution system,」（https://arxiv.org/pdf/2404.05622）
-  - 「without considering its specific architecture. This allows our framework to apply to any entity resolution」（https://arxiv.org/pdf/2404.05622）
-  - 「Figure 1 represents the elements of the evaluation framework as well as their interdependencies.」（https://arxiv.org/pdf/2404.05622）
-  - 「Methodology (§3.2)」（https://arxiv.org/pdf/2404.05622）
-  - 「Figure 1: Diagram representation of the main elements of the framework and their dependencies. The entity」（https://arxiv.org/pdf/2404.05622）
-  - 「or from our data labeling methodology. Error analysis and performance estimates rely on cluster-wise error」（https://arxiv.org/pdf/2404.05622）
+  - 「How to Evaluate Entity Resolution Systems:An Entity-Centric Framework with Application toInventor Name Disambiguation」（https://arxiv.org/html/2404.05622v1）
+  - 「How to Evaluate Entity Resolution Systems:」（https://arxiv.org/html/2404.05622v1）
+  - 「An Entity-Centric Framework with Application to」（https://arxiv.org/html/2404.05622v1）
+  - 「In this article, we address evaluating the accuracy of entity resolution systems. Traditional evaluation methods often rely on manually reviewing pairs of records to validate linkage predictions. However, finding matching pairs, especially those missed by the entity resolution system, is much like looking for a needle in a haystack: in a database of」（https://arxiv.org/html/2404.05622v1）
+  - 「evaluation framework with the following components.」（https://arxiv.org/html/2404.05622v1）
+  - 「A methodology for creating a benchmark set of fully-resolved entities through manual data labeling (section」（https://arxiv.org/html/2404.05622v1）
+  - 「evaluation. That is, we evaluate the end result of an entity resolution system, without considering its specific architecture. This allows our framework to apply to any entity resolution system, as long as it produces a clustering as an output.」（https://arxiv.org/html/2404.05622v1）
+  - 「represents the elements of the evaluation framework as well as their interdependencies.」（https://arxiv.org/html/2404.05622v1）
+  - 「. This can lead to inaccurate representation of model performance and erroneous ranking of competing methods. In particular, the naive computation of pairwise precision on benchmark data sets has been shown to provide over-optimistic results」（https://arxiv.org/html/2404.05622v1）
+  - 「, we introduce the proposed methodology. In section」（https://arxiv.org/html/2404.05622v1）
+  - 「We then discuss our motivating data and application in more detail. Finally, we provide additional information on current industry standards for the evaluation of entity resolution systems, using the methodology used by Statistics Canada as an example.」（https://arxiv.org/html/2404.05622v1）
+  - 「. Most of these data sets provide “ground truth” disambiguation (of various quality) of a specific subset of inventors for a given time period. They are all cluster samples that fit our evaluation framework. However, except for the new inventor benchmark data developed in」（https://arxiv.org/html/2404.05622v1）
+  - 「. All other linkages are classified as operational, such as linkages that support specific steps in a sample survey, e.g., frame maintenance operations, like removing duplicates or linking different sampling frames in a multi-frame survey. For all the linkages, regardless of their purpose, the accuracy of the linkage decisions is measured with clerical reviews or a statistical model.」（https://arxiv.org/html/2404.05622v1）
+  - 「We now describe our evaluation framework in detail.」（https://arxiv.org/html/2404.05622v1）
+  - 「. To evaluate the entity resolution system, we introduce a methodology that samples clusters」（https://arxiv.org/html/2404.05622v1）
 - 突き合わせ・推定：
-  - 「2. Global Performance Metric Estimates: To obtain estimates of global performance metrics such」（https://arxiv.org/pdf/2404.05622）
-  - 「tain estimates that are representative of the system’s performance on the entire data set, not just the」（https://arxiv.org/pdf/2404.05622）
-  - 「Estimates (§3.4)」（https://arxiv.org/pdf/2404.05622）
-  - 「computed for predictions, while their true value for a ground truth clustering can be estimated using labeled」（https://arxiv.org/pdf/2404.05622）
-  - 「or from our data labeling methodology. Error analysis and performance estimates rely on cluster-wise error」（https://arxiv.org/pdf/2404.05622）
-  - 「the true precision for the entire data set may be much lower. When combining biased precision estimates」（https://arxiv.org/pdf/2404.05622）
-  - 「with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be」（https://arxiv.org/pdf/2404.05622）
-  - 「Figure 2: Left: Estimated number of citations to PatentsView in academic literature by year. Right:」（https://arxiv.org/pdf/2404.05622）
-  - 「Number of citations by estimated Dewey Decimal Broad Classification. The estimated citation numbers were」（https://arxiv.org/pdf/2404.05622）
-  - 「results, with the 2023 year estimate containing extrapolated counts for November and December. The Dewey」（https://arxiv.org/pdf/2404.05622）
-  - 「querying openAI’s GPT-3.5 model for a classification estimate. Note that GPT-3.5 could not ascertain the」（https://arxiv.org/pdf/2404.05622）
-  - 「files and an average of one million API requests per month. In Figure 2, we show the estimated numbers of」（https://arxiv.org/pdf/2404.05622）
-  - 「variance of estimated linkage propensities.」（https://arxiv.org/pdf/2404.05622）
-  - 「At Statistics Canada, accuracy measures are estimated primarily through clerical reviews (Dasylva et al.,」（https://arxiv.org/pdf/2404.05622）
-  - 「considering model-based estimates (Dasylva and Goussanou, 2022). For example, this approach was used to」（https://arxiv.org/pdf/2404.05622）
+  - 「2. Global Performance Metric Estimates:」（https://arxiv.org/html/2404.05622v1）
+  - 「To obtain estimates of global performance metrics such as pairwise and b-cubed precision and recall」（https://arxiv.org/html/2404.05622v1）
+  - 「, we express them as weighted aggregates of cluster-wise error metrics. This helps obtain estimates that are representative of the system’s performance on the entire data set, not just the benchmark (section」（https://arxiv.org/html/2404.05622v1）
+  - 「, even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice」（https://arxiv.org/html/2404.05622v1）
+  - 「, we show the estimated numbers of citations to PatentsView in the academic literature over time and by Dewey Decimal subject classification.」（https://arxiv.org/html/2404.05622v1）
+  - 「Estimated number of citations to PatentsView in academic literature by year.」（https://arxiv.org/html/2404.05622v1）
+  - 「to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.」（https://arxiv.org/html/2404.05622v1）
+  - 「At Statistics Canada, accuracy measures are estimated primarily through clerical reviews」（https://arxiv.org/html/2404.05622v1）
+  - 「. These groups are essentially connected components in the graph where the vertices are the records and the edges are the links. To cut costs, Statistics Canada is also considering model-based estimates」（https://arxiv.org/html/2404.05622v1）
+  - 「), or estimated for the unknown ground truth clustering」（https://arxiv.org/html/2404.05622v1）
+  - 「clusters to estimate the expectations in the numerators and denominators separately—for example, we can estimate each expectation with its corresponding weighted sample average—and take the ratio of the relevant estimated expectations.」（https://arxiv.org/html/2404.05622v1）
+  - 「), which then can be estimated in the same way.」（https://arxiv.org/html/2404.05622v1）
+  - 「can result in increased accuracy relative to simple random sampling of clusters. In particular, when a cluster-level outcome of interest is correlated with the size of the cluster, the probability proportional to size design offers smaller standard errors in estimates of population quantities」（https://arxiv.org/html/2404.05622v1）
+  - 「, and will artificially inflate performance metrics estimates. The correct approach is to first identify entities」（https://arxiv.org/html/2404.05622v1）
+  - 「, and performance estimates can be obtained by restricting the sample to this subset. For example, with pairwise precision, this corresponds to estimating the ratio of the number of pairwise links within clusters in」（https://arxiv.org/html/2404.05622v1）
 - 一次情報の探し方：
   - 「View a PDF of the paper titled How to Evaluate Entity Resolution Systems: An Entity-Centric Framework with Application to Inventor Name Disambiguation, by Olivier Binette and 4 other authors」（https://arxiv.org/abs/2404.05622）
 - 失敗・落とし穴：
+  - 「Typical evaluation procedures used in entity resolution can result in misleading conclusions, as some commonly-used performance estimators are biased」（https://arxiv.org/html/2404.05622v1）
+  - 「, even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice」（https://arxiv.org/html/2404.05622v1）
+  - 「to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.」（https://arxiv.org/html/2404.05622v1）
+  - 「, we also can use the bias-adjusted estimator and variance estimator described in」（https://arxiv.org/html/2404.05622v1）
+  - 「) within subgroups. We visualize the results by adapting the performance bias module of the Deepchecks Python package」（https://arxiv.org/html/2404.05622v1）
+  - 「. We make further adjustments to reduce bias in the ratio estimator and its variance estimator using the approach described in」（https://arxiv.org/html/2404.05622v1）
+  - 「pairwise recall. Note that bias is below」（https://arxiv.org/html/2404.05622v1）
+  - 「The empirical bias is always smaller than」（https://arxiv.org/html/2404.05622v1）
+  - 「when going up to samples of size at least 400. This validates the near unbiasedness of the estimators.」（https://arxiv.org/html/2404.05622v1）
+  - 「pairwise recall. Note that bias is essentially zero when sampling with probability proportional to cluster size (the default approach), and only substantial for pairwise precision estimates when sampling clusters with uniform probabilities.」（https://arxiv.org/html/2404.05622v1）
+  - 「Seeing the non-stars: (Some) sources of bias in past disambiguation」（https://arxiv.org/html/2404.05622v1）
   - 「commonly-used performance estimators are biased (Wang et al., 2022; Binette et al., 2022). This can lead to」（https://arxiv.org/pdf/2404.05622）
   - 「the true precision for the entire data set may be much lower. When combining biased precision estimates」（https://arxiv.org/pdf/2404.05622）
   - 「The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the」（https://arxiv.org/pdf/2404.05622）
   - 「bias-adjusted estimator and variance estimator described in Binette et al. (2022). Similarly, the homonymy」（https://arxiv.org/pdf/2404.05622）
-  - 「adapting the performance bias module of the Deepchecks Python package (Chorev et al., 2023) to include」（https://arxiv.org/pdf/2404.05622）
-  - 「reduce bias in the ratio estimator and its variance estimator using the approach described in Binette et al.」（https://arxiv.org/pdf/2404.05622）
-  - 「ground truth for the RLData10000 data set, we can compute the bias and root mean square error (RMSE)」（https://arxiv.org/pdf/2404.05622）
-  - 「Figure 9 summarizes the results of 1,000 runs. The empirical bias is always smaller than 0 .4% and always」（https://arxiv.org/pdf/2404.05622）
-  - 「less than 0 .2% when going up to samples of size at least 400. This validates the near unbiasedness of the」（https://arxiv.org/pdf/2404.05622）
-  - 「In terms of bias, uniform sampling weights are unreliable for estimating pairwise precision in this simu-」（https://arxiv.org/pdf/2404.05622）
-  - 「cluster sizes with many errors may not be observed frequently in the sample. On the other hand, the bias」（https://arxiv.org/pdf/2404.05622）
-  - 「Ventura, S. L., R. Nugent, and E. R. Fuchs (2015). Seeing the non-stars: (Some) sources of bias in past」（https://arxiv.org/pdf/2404.05622）
-  - 「precision and 97% pairwise recall. Note that bias is below 0.4% in all cases.」（https://arxiv.org/pdf/2404.05622）
-  - 「of the algorithm, specifically, 91% pairwise precision and 94% pairwise recall. Note that bias is essentially」（https://arxiv.org/pdf/2404.05622）
-  - 「accounting for sampling biases and managing class imbalances. Otherwise, using naive」（https://joss.theoj.org/papers/10.21105/joss.05619.pdf）
 - 実例：
-  - 「numerous yet small. For example, entity resolution is used for the identification of unique inventors listed」（https://arxiv.org/pdf/2404.05622）
-  - 「same entity. For example, we can approximately resolve unique inventors by using patent topic, co-authors,」（https://arxiv.org/pdf/2404.05622）
-  - 「For example, a resolved cluster of 10 records in a database of 1 , 000, 010 records includes」（https://arxiv.org/pdf/2404.05622）
-  - 「In section 4, we showcase its application to inventor name disambiguation and its validation in simulation」（https://arxiv.org/pdf/2404.05622）
-  - 「resolution systems, using the methodology used by Statistics Canada as an example.」（https://arxiv.org/pdf/2404.05622）
-  - 「patent grant date, patent assignee, and patent classification codes; see Table 1 for examples.」（https://arxiv.org/pdf/2404.05622）
-  - 「T able 1: Example of attributes available for individual inventor mentions. Additional attributes, such as」（https://arxiv.org/pdf/2404.05622）
-  - 「or operational. In the former case, the main goal is to produce a linked file including all the required」（https://arxiv.org/pdf/2404.05622）
-  - 「responses and explanatory variables, to fit some regression model. A good example is the linkage of the」（https://arxiv.org/pdf/2404.05622）
-  - 「considering model-based estimates (Dasylva and Goussanou, 2022). For example, this approach was used to」（https://arxiv.org/pdf/2404.05622）
-  - 「example, with probability proportional to size sampling, we have pc = |c|/N. Sampling processes and designs」（https://arxiv.org/pdf/2404.05622）
-  - 「For example, when sampling clusters with probability proportional to size, we havepc = |c|/N. Consequently,」（https://arxiv.org/pdf/2404.05622）
-  - 「example, we can estimate each expectation with its corresponding weighted sample average—and take the」（https://arxiv.org/pdf/2404.05622）
-  - 「In this case, the probability that a given cluster c is sampled in any single draw is |c|/N, i.e., this is sampling」（https://arxiv.org/pdf/2404.05622）
-  - 「of population quantities (Lohr, 2021). This is the case for PatentsView data, as large clusters tend to be」（https://arxiv.org/pdf/2404.05622）
+  - 「Entity resolution systems typically employ machine learning and artificial intelligence models to tackle this challenge. The models use contextual information to predict whether or not two records refer to the same entity. For example, we can approximately resolve unique inventors by using patent topic, co-authors, employer, and location, in addition to first and last names」（https://arxiv.org/html/2404.05622v1）
+  - 「Instead of reviewing pairs of records, our evaluation approach utilizes a sample of fully-resolved entities, i.e., ground truth, or known clusters. In this approach, all pairs within a resolved cluster are known to match, and any pair that intersects a resolved cluster but is not contained within it is known to be a non-match. For example, a resolved cluster of」（https://arxiv.org/html/2404.05622v1）
+  - 「, we showcase its application to inventor name disambiguation and its validation in simulation studies. Finally, we conclude in section」（https://arxiv.org/html/2404.05622v1）
+  - 「We then discuss our motivating data and application in more detail. Finally, we provide additional information on current industry standards for the evaluation of entity resolution systems, using the methodology used by Statistics Canada as an example.」（https://arxiv.org/html/2404.05622v1）
+  - 「Example of attributes available for individual inventor mentions. Additional attributes, such as co-inventor information and patent text, are available as well.」（https://arxiv.org/html/2404.05622v1）
+  - 「. For example, this approach was used to set the record similarity threshold (i.e., how similar two records have to be before they are linked) in the probabilistic linkage between the 2021 census of agriculture and the census of population for the same year」（https://arxiv.org/html/2404.05622v1）
+  - 「is sampled in any one draw. For example, with probability proportional to size sampling, we have」（https://arxiv.org/html/2404.05622v1）
+  - 「For example, when sampling clusters with probability proportional to size, we have」（https://arxiv.org/html/2404.05622v1）
+  - 「clusters to estimate the expectations in the numerators and denominators separately—for example, we can estimate each expectation with its corresponding weighted sample average—and take the ratio of the relevant estimated expectations.」（https://arxiv.org/html/2404.05622v1）
+  - 「In this case, the probability that a given cluster」（https://arxiv.org/html/2404.05622v1）
+  - 「. This is the case for PatentsView data, as large clusters tend to be associated with increased chances for errors.」（https://arxiv.org/html/2404.05622v1）
+  - 「Other sampling designs can be leveraged, in which case the probabilities」（https://arxiv.org/html/2404.05622v1）
+  - 「should change to match the design. For example, uniform sampling probabilities」（https://arxiv.org/html/2404.05622v1）
+  - 「can be appropriate when entities, rather than records, are sampled at random. As another example, suppose the disambiguation algorithm provides match probabilities between all pairs of records; that is, we have probabilities」（https://arxiv.org/html/2404.05622v1）
+  - 「. For example, systematic failure to disambiguate inventor names from a given culture, for instance due to differences in naming conventions, could be considered an unacceptable flaw even if the relative prevalence of such inventors is low. It is therefore necessary to test systems and to investigate errors to help identify such issues」（https://arxiv.org/html/2404.05622v1）
 
 ## 調査の計画と報告の食い違い（指標の差し替え・事前登録との照合）を自分の調査で防ぐ方法（outcome switching pre-registration discrepancy detection research）
 - 文脈：失敗
@@ -7301,6 +7307,8 @@
 ## 統計の版の三角形（real-time dataset）で改訂の雑音とニュースを見分ける方法（Eurostat の改訂分析・平均改訂のt検定）（revision triangle real-time dataset noise versus news test mean revision t-test Eurostat）
 - 文脈：手順・やり方
 - 手順・やり方：
+  - 「iii) The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「Feature Stores for the 'diseasy' Framework」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Functional Machine Learning Framework」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「'tidyverse' Methods and 'ggplot2' Helpers for 'terra' Objects」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
@@ -7314,25 +7322,26 @@
   - 「Minimalist Async Evaluation Framework for R」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Graph Community Detection Methods into Systematic Conservation」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Steve's Toy Data for Teaching About a Variety of Methodological,」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Comprehensive ARDL: Panel, Bootstrap and Fourier Methods」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Bayesian Quantitative Decision-Making Framework for Binary,」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
 - 突き合わせ・推定：
-  - 「Estimate Potential Impact and Population Attributable Fractions」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Estimate Heterogeneous Effects in Factorial Experiments Using」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Estimate Pollinator Body Size and Co-Varying Ecological Traits」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Estimate Genetic Sex from Expression Counts」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Mapping Smoothed Effect Estimates from Individual-Level Data」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Constrained Delaunay Triangulation Meshes for Spatial 'SPDE'」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Conconi Estimate of Anaerobic Threshold from a TCX File」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Estimate Inverse Probability Weights」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Simulate and Estimate Close-Kin Dispersal Kernels」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Estimate 3D Orientations from 2D Landmarks」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Estimating the Distribution of True Effects from Noisy Estimates」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Estimate Sleep from 'Accelerometry' Data」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Constrained Delaunay Triangulation with Refinement」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Estimate Survival from Common Data Model Cohorts」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Estimates and Plots Single-Level and Multilevel Latent Class」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
+  - 「Given a particular indicator (that is, a time series) and two subsequent estimates of it, which both refer to the same period」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is a a preliminary (or earlier) estimate and」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「a later (more recent) estimate of the indicator. This definition of revision is used when dealing with indicators measured in growth rates (period-on-period or year-on-year growth rates). Instead, when dealing with revisions to values in level, we define revisions in relative terms:」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「represents the point in time when the vintage that contained that particular estimate of the indicator was released, that is, when the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「was estimated. The real-time dataset is constructed as follows.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「, from the preliminary estimates to the latest (such information is useful to assess the reliability of the earlier estimates). Finally, when triangles are read along the main diagonal (or the first sub-diagonal, or the second sub-diagonal, …), they give the time series of the first (or second, or third, …) releases. To be more specific, assuming that」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is the preliminary estimate of the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「It is easy to understand why it is called triangle, since the grey part of the table represents forecasts and not data that is actually available at the moment of its release. The first column collects the subsequent revisions that have been made to update the estimate of the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Correlation between revision and earlier estimate (test if revisions are "noise").」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is statistically significant, this implies that there was information available at the time of the first estimate which was not efficiently exploited and therefore the revisions can be interpreted as "noise".」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Correlation between revision and earlier estimate (test if revisions are "news").」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「are the standard deviations of the latest and preliminary estimates, respectively, and」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is the proportion of MSR which is not caused by systematic differences between earlier and later estimates.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
 - 一次情報の探し方：
+  - 「https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「The 'pic' Graphics Language Rendered to SVG, PNG and PDF」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Simply Beautiful PDF Letters from Markdown」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Document Conversion to 'PDF', Thumbnails and Visual Testing」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
@@ -7345,10 +7354,12 @@
   - 「Fast Multi-Page PDF Report Layout on the Graphics Device」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Text Extraction, Rendering and Converting of PDF Documents」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Edit 'XMP' Metadata and 'PDF' Bookmarks and Documentation Info」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Tools for Easy Use of the 'e-Stat' API」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Transcription Elongation Profiling」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Automated Exploratory Data Analysis and Dataset Profiling」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
 - 失敗・落とし穴：
+  - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「Regression Sensitivity Analysis for Omitted Variable Bias」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Eclipse Plot: A Graphical Visualization for Risk of Bias」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Bias Diagnostic for Linear Mixed Models」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
@@ -7359,12 +7370,10 @@
   - 「Benchmark for Publication Bias Correction Methods」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Bootstrap Inference with Debiased Nonparametric Estimators」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Visualize ROBUST-RCT Risk of Bias Assessments」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Sensitivity Analysis of Omitted Variable Bias」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Debiased Score Tests for Goodness of Fit and Model Comparison」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Bootstrap Bias Correction of Predictive Performance」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Liu Regression with Liu Biasing Parameters and Statistics」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Multistate Model Bias-Corrected Robust Variance」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
 - 実例：
+  - 「(for example, a given month or quarter) a revision can be defined as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「. However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「The Self-Controlled Case Series Method」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Example Datasets for a Learning Guide to R」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Inference with Available Complete-Case Missing Values」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
@@ -7377,9 +7386,6 @@
   - 「Examples using 'Rcpp' to Interface R and C++」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Examples using 'RcppClassic' to Interface R and C++」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Wrapper for 'run_example()'」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Data Sets Useful for Modeling Examples」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Design, Monitor, and Analyze Single-Case (N-of-1) Intensive」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Generate Tests from Examples Using 'roxygen' and 'testthat'」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
 
 ## 指数の基準年の改定と遡及の作り直し系列を当時の公表値とつながない実務（基準改定・rebasing・backcast）（index rebasing backcast series contemporaneous publication statistical break）
 - 文脈：手順・やり方
@@ -10141,9 +10147,9 @@
   - 「4) In cell N275, type “Standard Error” and in P275, “=(P274)/(SQRT(P272))”. Here we’re dividing the standard deviation in cell P274 by the square root of the number of data points. The more data points we have, the lower our standard error, the fewer data points, the greater the standard error. In this case, it’s 0.111.」（https://journalistsresource.org/home/basic-data-analysis-making-the-call-on-statistics-and-story-focus/）
   - 「5) In cell N276, type “Confidence Int.” and in P276, “=CONFIDENCE(0.05,P274,P272)”. Another built-in function, with the level of significance we’re choosing (0.05, or 5 percent, in this case), the standard deviation we calculated in cell P274, and the number of data points shown in cell P272. The result is 0.217.」（https://journalistsresource.org/home/basic-data-analysis-making-the-call-on-statistics-and-story-focus/）
   - 「What the confidence interval means is that for any one value in the list of violence rates, from Oakland to Irvine, those that are 0.217 greater or lower have a 95 percent probability of being statistically different. This being the case, let’s find out how far around the average of 2.686 the 95 percent confidence interval extends — what’s the range of “average” in our sample.」（https://journalistsresource.org/home/basic-data-analysis-making-the-call-on-statistics-and-story-focus/）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ27頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ27頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ27頁・検索12回）
 
 ## 管轄を先に決めてから登記・開示を引く会社の同一性の確かめ方と、登記が示さないもの（実質的支配者・支払能力）（osint4all・OpenCorporates・法人番号公表サイト）（company due diligence choose jurisdiction first registry evidence limits beneficial ownership solvency）
 - 文脈：一次情報
@@ -15890,6 +15896,8 @@
 ## 記者・アナリストの数字の点検の手引き（ポイントと%・基準の効果・小さい母数の増減率・1人あたり・平均と中央値・実質と名目・合計が合わない表・Poynter Math for Journalists・Journalist's Resource・4-118）（journalism numeracy guide percent change base effect per capita inflation adjustment errors）
 - 文脈：推定
 - 手順・やり方：
+  - 「step-by-step instructions」（https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur）
+  - 「of Reuters led the session, “How to Approach Stats In Your Story.”」（https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur）
   - 「WEBINAR: How to Edit Data Stories in the Age of AI?」（https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/）
   - 「step-by-step instructions」（https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/）
   - 「of Reuters led the session, “How to Approach Stats In Your Story.”」（https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/）
@@ -15903,18 +15911,21 @@
   - 「How to interrogate AI regulations」（https://journalistsresource.org/home/percent-change-math-for-journalists/）
   - 「How to make a donation to The Journalist’s Resource」（https://journalistsresource.org/home/percent-change-math-for-journalists/）
 - 失敗・落とし穴：
+  - 「2. Be extra cautious when comparing percentages because this is where many people make mistakes.」（https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur）
   - 「2. Be extra cautious when comparing percentages, because this is where many people make mistakes.」（https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/）
   - 「<h3><strong>2. Be extra cautious when comparing percentages because this is where many people make mistakes.</strong></h3>」（https://journalistsresource.org/home/percent-change-math-for-journalists/）
   - 「2. Be extra cautious when comparing percentages because this is where many people make mistakes.」（https://journalistsresource.org/home/percent-change-math-for-journalists/）
 - 実例：
+  - 「As an example, let’s say state legislators set aside $30 million to fund a new traffic safety program in 2021. This year, they budgeted $38 million.」（https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur）
+  - 「When you add or subtract percentages — for example, when you subtract the percentage of children diagnosed with autism in 1981 from the percentage diagnosed in 2021 — describe the result using percentage points.」（https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur）
   - 「As an example, let’s say state legislators set aside $30 million to fund a new traffic safety program in 2021. This year, they budgeted $38 million.」（https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/）
   - 「When you add or subtract percentages — for example, when you subtract the percentage of children diagnosed with autism in 1981 from the percentage diagnosed in 2021 — describe the result using percentage points.」（https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/）
   - 「<p>As an example, let’s say state legislators set aside $30 million to fund a new traffic safety program in 2021. This year, they budgeted $38 million.</p>」（https://journalistsresource.org/home/percent-change-math-for-journalists/）
   - 「<p>When you add or subtract percentages -- for example, when you subtract the percentage of children diagnosed with autism in 1981 from the percentage diagnosed in 2021 -- describe the result using percentage points.</p>」（https://journalistsresource.org/home/percent-change-math-for-journalists/）
   - 「As an example, let’s say state legislators set aside $30 million to fund a new traffic safety program in 2021. This year, they budgeted $38 million.」（https://journalistsresource.org/home/percent-change-math-for-journalists/）
   - 「When you add or subtract percentages — for example, when you subtract the percentage of children diagnosed with autism in 1981 from the percentage diagnosed in 2021 — describe the result using percentage points.」（https://journalistsresource.org/home/percent-change-math-for-journalists/）
-- 突き合わせ・推定：記載なし（読んだ28頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ28頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
 
 ## 数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118）（Craig Silverman Regret the Error numerical errors causes newspaper corrections study）
 - 文脈：推定

@@ -1,0 +1,1267 @@
+{
+ "name": "Accretech",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AUMS不適合",
+ "researched_at": "2026-12-02T12:52:42.880941+00:00",
+ "official_url": "https://www.accretech.com/en/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒300-0006　茨城県土浦市東中貫町4-6",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g064.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒192-0032　東京都八王子市石川町2968-2　㈱東京精密 八王子工場内",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g067.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒190-0012　東京都立川市曙町1-22-17 アーバンセンター立川２階",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g065.html",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒192-8515　東京都八王子市石川町2968-2 MAP",
+    "url": "https://www.accretech.com/jp/company/com_profile.html",
+    "pass": 1
+   },
+   {
+    "label": "工場所在地",
+    "value": "八王子工場 〒192-0032 東京都八王子市石川町2968-2 MAP",
+    "url": "https://www.accretech.com/jp/company/com_profile.html",
+    "pass": 1
+   },
+   {
+    "label": "Headquarters",
+    "value": "Tokyo, Tokyo",
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立年月日",
+    "value": "設立年月日：昭和24年(1949年) 3月28日",
+    "url": "https://www.accretech.com/jp/company/com_profile.html",
+    "pass": 1
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：1949",
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "pass": 3
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：1989",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "単体 1,428名　連結 2,890名（2026年3月31日現在）",
+    "url": "https://www.accretech.com/jp/company/com_profile.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Code of Conduct for the Protection of Personal Information",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Code of Conduct for the Protection of Specific Personal Information",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision ACCRETECH Blade",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Auxiliary Equipment for Probing Machines",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Measuring Instrument",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Roundness and Cylindrical Profile Measuring Instruments",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Stock Price Information",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "GRI Standards Content Index",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Illustrated Semiconductor Manufacturing Process",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Providing for the best production system in Test & Assembly areas and CMP.",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The company holds ISO 9001 and ISO 14001 certifications and offers non-contact measurement products such as the Opt-scope 3D microscope and the ZEISS O-INSPECT multi-sensor measuring machine.",
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Seimitsu Co., Ltd. (Accretech) is associated with the following certifications in public sources. Confirm the certified scope for the specific plant producing your part:",
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Seimitsu and Advantest Announce Joint Development of Die-Level Prober | News | ACCRETECH - TOKYO SEIMITSU",
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "pass": 3
+   },
+   {
+    "quote": "Suzuki and Tokyo Seimitsu Establish Battery Evaluation Testing Facility in Fukushima Prefecture | ACCRETECH - TOKYO SEIMITSU",
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "pass": 3
+   },
+   {
+    "quote": "Completion of Nagoya Plant, a new plant aimed at strengthening production capacity in the semiconductor production equipment business | ACCRETECH - TOKYO SEIMITSU",
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Seimitsu Co., Ltd. (Accretech) lists ISO 14001 · ISO 9001 on its website. Confirm the certified scope for the specific plant producing your part.",
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "pass": 3
+   },
+   {
+    "quote": "This profile is part of a public-data sample of the full LightSource directory. Book a demo to see the full LightSource marketplace and supplier discovery platform — 1M+ credible suppliers, with AI-run sourcing events.",
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "pass": 3
+   },
+   {
+    "quote": "Recent cybersecurity incident in May 2026 impacting Accretech America’s U.S. operations suggests a heightened focus on secure network architecture, disaster recovery, and business continuity services. Opportunity for sales conversations around hardened IT-infrastructure, ransomware protection, and incident response solutions to prevent similar disruptions.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "Product portfolio spans wafer probing, dicing, polishing, and CMP and aligns with broader semiconductor manufacturing demand. Target buyers include process and test engineers, maintenance leads, and procurement for mid-scale fabs seeking reliable, high-precision equipment and consumables.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "Presence in Richardson, TX with U.S. operations suggests a U.S. customer base and regional service needs. Upsell by offering localized training, rapid on-site support, and component/service contracts to minimize downtime in North American plants.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "As a subsidiary of a larger Tokyo Seimitsu group, ACCRETECH America can leverage global R&D and product synergies. Sales approach can highlight integrated solutions, cross-border parts availability, and access to a broad portfolio to compete against larger players in mid-market facilities.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "uses 8 technology products and services including iCIMS, Amazon Web Services, cdnjs, and more. Explore",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "Applicant Tracking Systems",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "Content Delivery Network",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "Accretech Powertro System Co. confirms it suffers a ransomware attack in Texas in May '26 that temporarily disrupts its U.S. operations, prompting it to shut down its network and suspend the use of various systems.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "Richardson, Texas-based semiconductor manufacturing equipment provider, Accretech America Inc., one of the group of companies owned by Tokyo Seimitsu Co., Ltd., confirmed the company suffered a ransomware attack affecting its operations in May.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "Accretech Powertro System Co. holds ACCRETECH Tokyo Seimitsu Private Show 2026 at its Osaka showroom in Japan, exhibiting the Surfcom NEX surface roughness and contour measuring instrument and Carl Zeiss's O-INSPECT multi-sensor measuring machine.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Seimitsu (operating under the brand ACCRETECH) held the \"ACCRETECH Tokyo Seimitsu Private Show 2026\" at its Osaka showroom, exhibiting the surface roughness and contour measuring instrument \"Surfcom NEX\" and the multi-sensor measuring machine \"O-INSPECT\" from Germany's Carl Zeiss, among other products.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Seimitsu has published a Integrated Report (Japanese edition) to provide shareholders, investors, and other stakeholders with an overall picture of the Group's value creation efforts.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "'s official website and social media links?",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "and has social profiles on",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "and Prober Product Engineer: T. R.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "In 2026, a private ACCRETECH Tokyo Seimitsu event held in Osaka highlighted the group’s measurement and inspection offerings, reflecting ongoing engagement with its global customers. This development illustrates how the broader ACCRETECH portfolio is presented to stakeholders and the industry, complementing the activities of its American affiliate.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "Identify prospect data",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Semiconductor Manufacturing Equipment",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Illustrated Semiconductor Manufacturing Process",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "\"No measurement,no manufacturing\" - ACCRETECH supplies the best from Multi-purpose measuring to In-line measuring.",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo Seimitsu Co., Ltd. (Accretech) is associated with the following certifications in public sources. Confirm the certified scope for the specific plant producing your part:",
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "pass": 3
+   },
+   {
+    "quote": "Completion of Nagoya Plant, a new plant aimed at strengthening production capacity in the semiconductor production equipment business | ACCRETECH - TOKYO SEIMITSU",
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Seimitsu Co., Ltd. (Accretech) lists ISO 14001 · ISO 9001 on its website. Confirm the certified scope for the specific plant producing your part.",
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "pass": 3
+   },
+   {
+    "quote": "Product portfolio spans wafer probing, dicing, polishing, and CMP and aligns with broader semiconductor manufacturing demand. Target buyers include process and test engineers, maintenance leads, and procurement for mid-scale fabs seeking reliable, high-precision equipment and consumables.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "Presence in Richardson, TX with U.S. operations suggests a U.S. customer base and regional service needs. Upsell by offering localized training, rapid on-site support, and component/service contracts to minimize downtime in North American plants.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "Richardson, Texas-based semiconductor manufacturing equipment provider, Accretech America Inc., one of the group of companies owned by Tokyo Seimitsu Co., Ltd., confirmed the company suffered a ransomware attack affecting its operations in May.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "- Semiconductor and Other Electronic Component Manufacturing",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "Semiconductor Manufacturing",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Top | ACCRETECH - TOKYO SEIMITSU",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo Seimitsu’s Aspiration",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Sustainability of the Tokyo Seimitsu Group",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "©2007-TOKYO SEIMITSU CO., LTD",
+    "url": "https://www.accretech.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "トップ | ACCRETECH - 東京精密",
+    "url": "https://www.accretech.com/jp/",
+    "pass": 1
+   },
+   {
+    "quote": "©2007-TOKYO SEIMITSU CO., LTD",
+    "url": "https://www.accretech.com/jp/",
+    "pass": 1
+   },
+   {
+    "quote": "(株)東精エンジニアリング 本社｜グループ拠点一覧 | ACCRETECH - 東京精密",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g064.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社東精エンジニアリングは、東京精密の計測製品のサービス、測定の自動化・省人化機器および半導体製造装置の開発・製造を行う東京精密100%出資の連結子会社です",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g064.html",
+    "pass": 1
+   },
+   {
+    "quote": "©2007-TOKYO SEIMITSU CO., LTD",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g064.html",
+    "pass": 1
+   },
+   {
+    "quote": "(株)トーセーシステムズ 本社｜グループ拠点一覧 | ACCRETECH - 東京精密",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g067.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社トーセーシステムズは、東京精密の製品開発をソフトウェアの分野から支える東京精密グループの会社です",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g067.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京精密の半導体製造装置、計測装置を中心に、関連会社の製品に至るまで、装置を制御する「組込みソフトウェア」、装置に付随する「Windowsアプリケーション」開発をにない、高品質で安全なものづくりに貢献しています",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g067.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、基幹システム（ERP）の開発・運用サポートなどにも携わっており、東京精密グループのソフトウェア業務全般を担い、セキュリティを担保するための維持・管理に貢献しています",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g067.html",
+    "pass": 1
+   },
+   {
+    "quote": "〒192-0032 東京都八王子市石川町2968-2 ㈱東京精密 八王子工場内",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g067.html",
+    "pass": 1
+   },
+   {
+    "quote": "©2007-TOKYO SEIMITSU CO., LTD",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g067.html",
+    "pass": 1
+   },
+   {
+    "quote": "(株)東精ボックス 本社｜グループ拠点一覧 | ACCRETECH - 東京精密",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g065.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社東精ボックスは\"Safety, Comfort and Relief\"をモットーに、安心してご利用いただける宅配ボックスの提供を通じて、より豊かな住環境の整備に貢献しています",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g065.html",
+    "pass": 1
+   },
+   {
+    "quote": "〒190-0012 東京都立川市曙町1-22-17 アーバンセンター立川２階",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g065.html",
+    "pass": 1
+   },
+   {
+    "quote": "©2007-TOKYO SEIMITSU CO., LTD",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g065.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京精密について | ACCRETECH - 東京精密",
+    "url": "https://www.accretech.com/jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ACCRETECH（東京精密）は半導体製造装置と精密測定機器の二つの事業を",
+    "url": "https://www.accretech.com/jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京精密は日本を中心に、",
+    "url": "https://www.accretech.com/jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本初の「空気マイクロメータ」開発・工業化に成功",
+    "url": "https://www.accretech.com/jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動定寸装置は、電気マイクロメーター利用による最初の製品であり、東京精密工具の製品多様化の第一号でした",
+    "url": "https://www.accretech.com/jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本初の「内周刃式スライシングマシン」を開発",
+    "url": "https://www.accretech.com/jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本初の三次元座標測定機「DCM-600A」を開発",
+    "url": "https://www.accretech.com/jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本初 フルオートマチックウェーハプロービングマシン",
+    "url": "https://www.accretech.com/jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "※2023年10月 ㈱東京精密に事業譲渡",
+    "url": "https://www.accretech.com/jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "※株式会社東精エンジニアリングは、東京精密のグループ会社です",
+    "url": "https://www.accretech.com/jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客さま、株主の皆さま、ビジネスパートナー等のお取引先等、全てのステークホルダーの方々との間でWIN-WIN の関係を創りあげ、共に長期的に持続的発展を遂げていくためには、ACCRETECH（東京精密）グループが事業活動を行う社会に受け入れられる行動を取らねばなりません",
+    "url": "https://www.accretech.com/jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内では、東京精密のビジョン、注力製品と環境への取り組みをご紹介しています",
+    "url": "https://www.accretech.com/jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ひと目でわかる東京精密 | ACCRETECH - 東京精密",
+    "url": "https://www.accretech.com/jp/company/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京精密は、精密測定機器事業からスタートし、",
+    "url": "https://www.accretech.com/jp/company/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京精密は、精密測定機器事業の計測技術を",
+    "url": "https://www.accretech.com/jp/company/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京精密は日本を中心に、",
+    "url": "https://www.accretech.com/jp/company/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京精密は先端の技術で人々の暮らしに貢献していきます",
+    "url": "https://www.accretech.com/jp/company/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京精密の74年の歴史",
+    "url": "https://www.accretech.com/jp/company/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京精密は、1949年3月「東京精密工具株式会社」を設立、汎用切削工具などの精密工具メーカーとして発足後、精密加工技術と測定技術の研究を重ね、精密測定機器分野へと進出ました",
+    "url": "https://www.accretech.com/jp/company/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本初の「空気マイクロメータ」開発・工業化に成功",
+    "url": "https://www.accretech.com/jp/company/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社東精エンジニアリング 名古屋工場竣工",
+    "url": "https://www.accretech.com/jp/company/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "※株式会社東精エンジニアリングは、東京精密のグループ会社です",
+    "url": "https://www.accretech.com/jp/company/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本が誇るモノづくりに欠かせないこだわりの技能と",
+    "url": "https://www.accretech.com/jp/company/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "トップメッセージ｜東京精密について | ACCRETECH - 東京精密",
+    "url": "https://www.accretech.com/jp/company/topmessage.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たち東京精密グループは、1949年の創業以来、「お客さまの満足」を追求し、製品開発とカスタマー・サポートに注力してまいりました",
+    "url": "https://www.accretech.com/jp/company/topmessage.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京精密グループのパーパス（存在意義）は「計測で未来を測り、半導体で未来を創る」です",
+    "url": "https://www.accretech.com/jp/company/topmessage.html",
+    "pass": 1
+   },
+   {
+    "quote": "このパーパスに基づき、東京精密グループは“夢のある未来”を築くため、世界中の優れた技術・知恵・情報を融合して世界No.1の商品を創り出し、皆さまと共に大きく成長していくことを目指しています",
+    "url": "https://www.accretech.com/jp/company/topmessage.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京精密グループは、これらの変化に迅速に対応し、創業以来培ってきた技術を突き詰め、技術革新を成し遂げる力と計測技術を持つ半導体製造装置メーカーとしての強みを活かし、お客さまのモノづくりのイノベーションを支援し続けます",
+    "url": "https://www.accretech.com/jp/company/topmessage.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京精密グループは、「健康・安全」、「品質」、「環境・省エネルギー」、「全員力」という行動指針を基に、優れた半導体製造装置と精密測定機器を開発・供給し、お客さまにご満足いただくと共に、社会に貢献してまいります",
+    "url": "https://www.accretech.com/jp/company/topmessage.html",
+    "pass": 1
+   },
+   {
+    "quote": "©2007-TOKYO SEIMITSU CO., LTD",
+    "url": "https://www.accretech.com/jp/company/topmessage.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京精密のめざす姿 | ACCRETECH - 東京精密",
+    "url": "https://www.accretech.com/jp/company/purpose.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京精密グループは“夢のある未来”を築く一員であり続けます",
+    "url": "https://www.accretech.com/jp/company/purpose.html",
+    "pass": 1
+   },
+   {
+    "quote": "©2007-TOKYO SEIMITSU CO., LTD",
+    "url": "https://www.accretech.com/jp/company/purpose.html",
+    "pass": 1
+   },
+   {
+    "quote": "経営方針｜東京精密について | ACCRETECH - 東京精密",
+    "url": "https://www.accretech.com/jp/company/management.html",
+    "pass": 1
+   },
+   {
+    "quote": "ACCRETECH（東京精密）の経営を支えています",
+    "url": "https://www.accretech.com/jp/company/management.html",
+    "pass": 1
+   },
+   {
+    "quote": "©2007-TOKYO SEIMITSU CO., LTD",
+    "url": "https://www.accretech.com/jp/company/management.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜東京精密について | ACCRETECH - 東京精密",
+    "url": "https://www.accretech.com/jp/company/com_profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "TOKYO SEIMITSU CO., LTD.",
+    "url": "https://www.accretech.com/jp/company/com_profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "〒192-8515 東京都八王子市石川町2968-2",
+    "url": "https://www.accretech.com/jp/company/com_profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京都八王子市石川町2968-2",
+    "url": "https://www.accretech.com/jp/company/com_profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "Meets ACCRETECH User’s Voice - 財団法人応用科学研究所 - 東京精密",
+    "url": "https://www.accretechkorea.com/metrology-meets/usersvoice/interview/000031/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "株式会社東精エンジニアリングは、東京精密の計測製品のサービス、測定の自動化・省人化機器および半導体製造装置の開発・製造を行う東京精密100%出資の連結子会社です",
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g064.html",
+    "pass": 1
+   },
+   {
+    "quote": "富士通テレコムネットワークス福島の株式を取得し、子会社アクレーテク・パワトロシステムとして始動しました",
+    "url": "https://www.accretech.com/jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Publicly listed; no distress event on record.",
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Seimitsu Co., Ltd. (Accretech) has an estimated 1,000-5,000 employees, with revenue in the 1B range.",
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "pass": 3
+   },
+   {
+    "quote": "This profile is part of a public-data sample of the full LightSource directory. Book a demo to see the full LightSource marketplace and supplier discovery platform — 1M+ credible suppliers, with AI-run sourcing events.",
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "pass": 3
+   },
+   {
+    "quote": "Company size of 11-50 employees indicates lean operations with potential reliance on partnerships for capacity, service, and spare parts. Sales opportunities include bundled service agreements, remote monitoring, and flexible financing or leasing for equipment maintenance and upgrades to maximize uptime.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "As a subsidiary of a larger Tokyo Seimitsu group, ACCRETECH America can leverage global R&D and product synergies. Sales approach can highlight integrated solutions, cross-border parts availability, and access to a broad portfolio to compete against larger players in mid-market facilities.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "Richardson, Texas-based semiconductor manufacturing equipment provider, Accretech America Inc., one of the group of companies owned by Tokyo Seimitsu Co., Ltd., confirmed the company suffered a ransomware attack affecting its operations in May.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "How much revenue does",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "'s annual revenue is estimated to be",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "'s revenue is estimated to be in the range of",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "沿革 | 東京精密 について | ACCRETECH — 沿革 | 東京精密 について | ACCRETECH ACCRETECH - 東京精密 https://www.accretech.com > company > history",
+    "url": "https://www.accretech.com/jp/company/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京精密 について | ACCRETECH — 東京精密 について | ACCRETECH ACCRETECH - 東京精密 https://www.accretech.com > company",
+    "url": "https://www.accretech.com/jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ACCRETECH CONTOURECORD 1600G 輪郭測定機 — ACCRETECH CONTOURECORD 1600G 輪郭測定機 O.N.Precision https://www.onprecision.com > News",
+    "url": "https://www.onprecision.com/news/5",
+    "pass": 3
+   },
+   {
+    "quote": "Meets ACCRETECH User's Voice - 財団法人応用科学研究所 — Meets ACCRETECH User's Voice - 財団法人応用科学研究所 ACCRETECH KOREA https://www.accretechkorea.com > usersvoice > interview",
+    "url": "https://www.accretechkorea.com/metrology-meets/usersvoice/interview/000031/",
+    "pass": 3
+   },
+   {
+    "quote": "東京精密 : トップ | ACCRETECH — 東京精密 : トップ | ACCRETECH ACCRETECH - 東京精密 https://www.accretech.com",
+    "url": "https://www.accretech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜ 東京精密 について | ACCRETECH — 会社概要｜ 東京精密 について | ACCRETECH ACCRETECH - 東京精密 https://www.accretech.com > company > com_profile",
+    "url": "https://www.accretech.com/jp/company/com_profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Seimitsu Co., Ltd. ( ACCRETECH ) - LinkedIn — Tokyo Seimitsu Co., Ltd. ( ACCRETECH ) - LinkedIn LinkedIn https://jp.linkedin.com > company > tokyoseimitsu",
+    "url": "https://jp.linkedin.com/company/tokyoseimitsu",
+    "pass": 3
+   },
+   {
+    "quote": "Top | ACCRETECH - TOKYO SEIMITSU - 東京精密 — Top | ACCRETECH - TOKYO SEIMITSU - 東京精密 ACCRETECH - 東京精密 https://www.accretech.com > ...",
+    "url": "https://www.accretech.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Seimitsu Co., Ltd. ( ACCRETECH ) - LinkedIn — Tokyo Seimitsu Co., Ltd. ( ACCRETECH ) - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/tokyoseimitsu/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Seimitsu Co., Ltd. ( Accretech ) - LightSource — Tokyo Seimitsu Co., Ltd. ( Accretech ) - LightSource LightSource https://lightsource.ai > suppliers > tok...",
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "pass": 3
+   },
+   {
+    "quote": "Financial Statements | ACCRETECH - TOKYO SEIMITSU — Financial Statements | ACCRETECH - TOKYO SEIMITSU ACCRETECH - 東京精密 https://www.accretech.com > statements",
+    "url": "https://www.accretech.com/en/ir/finance/statements.html",
+    "pass": 3
+   },
+   {
+    "quote": "ACCRETECH AMERICA, INC. Company Overview ... - LeadIQ — ACCRETECH AMERICA, INC. Company Overview ... - LeadIQ LeadIQ https://leadiq.com > accretech-americ...",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "integrated report 2024 | accretech — integrated report 2024 | accretech ACCRETECH (Europe) PDF https://www.accretech.eu > IntegratedReport2024_E",
+    "url": "https://www.accretech.eu/wp-content/uploads/2025/01/IntegratedReport2024_E.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "About ACCRETECH | ACCRETECH - TOKYO SEIMITSU — About ACCRETECH | ACCRETECH - TOKYO SEIMITSU ACCRETECH - 東京精密 https://www.accretech.com > company",
+    "url": "https://www.accretech.com/en/company/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "'s Email Address Formats",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "uses at least 2 email formats:",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   },
+   {
+    "quote": "'s email format typically follows the pattern of FLast@accretechamerica.com.",
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ACCRETECH 東京精密 (@accretechTV) / X ACCRETECH 東京精密 (@accretechTV) / X X https://x.com > accretechTV",
+    "url": "https://x.com/accretechTV",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ACCRETECH AMERICA, INC. - LinkedIn ACCRETECH AMERICA, INC. - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/accretech-america",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Seimitsu Co., Ltd. ( ACCRETECH ) - LinkedIn Tokyo Seimitsu Co., Ltd. ( ACCRETECH ) - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/tokyoseimitsu/",
+    "pass": 3
+   },
+   {
+    "quote": "ACCRETECH (Europe) GmbH - LinkedIn ACCRETECH (Europe) GmbH - LinkedIn LinkedIn https://www.linkedin.com > accretech",
+    "url": "https://www.linkedin.com/company/accretech",
+    "pass": 3
+   },
+   {
+    "quote": "ACCRETECH SBS, Inc. - LinkedIn ACCRETECH SBS, Inc. - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/accretech-sbs-inc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ACCRETECH -Tokyo Seimitsu - Facebook ACCRETECH -Tokyo Seimitsu - Facebook Facebook https://www.facebook.com > ... > Brand > Product/service",
+    "url": "https://www.facebook.com/p/ACCRETECH-Tokyo-Seimitsu-100063748315496/",
+    "pass": 3
+   },
+   {
+    "quote": "Accretech SBS, Inc. (@AccretechSBS) - About | Facebook Accretech SBS, Inc. (@AccretechSBS) - About | Facebook Facebook https://www.facebook.com > ... > Accretech SBS, Inc.",
+    "url": "https://www.facebook.com/AccretechSBS/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Accretech Indonesia | Cikarang - Facebook Accretech Indonesia | Cikarang - Facebook Facebook https://www.facebook.com > accretech",
+    "url": "https://www.facebook.com/accretech.id/",
+    "pass": 3
+   },
+   {
+    "quote": "Accretech Southeast Asia | Petaling Jaya - Facebook Accretech Southeast Asia | Petaling Jaya - Facebook Facebook https://www.facebook.com > accretechsea",
+    "url": "https://www.facebook.com/accretechsea/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.accretech.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accretech.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g064.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g067.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accretech.com/jp/company/acctgroup/act_g065.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accretech.com/jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accretech.com/jp/company/info.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accretech.com/jp/company/topmessage.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accretech.com/jp/company/purpose.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accretech.com/jp/company/management.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accretech.com/jp/company/com_profile.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.accretech.com/en/assets/mps_1920x720_E_2605.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.accretech.com/en/assets/mps_1080x720_E_2605.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.accretech.com/en/assets/solution_semicon_1200_360_2401.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.onprecision.com/news/5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accretechkorea.com/metrology-meets/usersvoice/interview/000031/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=55",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/76453/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/tokyoseimitsu/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantech.com/en-us/resources/case-study/explore-success-stories-for-smart-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961Cah9O5EAoop2qmMxEXgYEwiDpF58nRc-8QtjG22SgCVR48a5o",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lattice3d.com/knowledge-center/customer-case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accretech.eu/wp-content/uploads/2025/01/IntegratedReport2024_E.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://x.com/accretechTV",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/accretech-america",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/tokyoseimitsu/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/accretech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/accretech-sbs-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/ACCRETECH-Tokyo-Seimitsu-100063748315496/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AccretechSBS/about/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/accretech.id/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/accretechsea/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/accretech-america",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Accretech 日本 導入",
+   "results": [
+    "https://www.accretech.com/jp/company/history.html",
+    "https://www.accretech.com/jp/company/",
+    "https://www.onprecision.com/news/5",
+    "https://www.accretechkorea.com/metrology-meets/usersvoice/interview/000031/",
+    "https://www.seaj.or.jp/file/no145.pdf",
+    "https://semicon-campus.com/tokyo-seimitsu-prober-dicing-history/",
+    "https://www.smri.asia/jp/accretech/news/1168",
+    "https://car.watch.impress.co.jp/docs/news/2064758.html",
+    "https://www.b-plus-kk.jp/blog/2020/09/15/409",
+    "https://ja.wikipedia.org/wiki/東京精密"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Accretech 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=55",
+    "https://www.accretech.com/",
+    "https://metoree.com/companies/76453/distributors/",
+    "https://www.accretech.com/jp/company/com_profile.html",
+    "https://jp.linkedin.com/company/tokyoseimitsu",
+    "https://nihonsanki-shimbun.com/220320object-accretech/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=55&prefcd=13&rgcd=3",
+    "https://www.youtube.com/watch?v=NMJ3lOuesyA",
+    "https://www.smri.asia/jp/accretech/news/1490",
+    "https://accretechsbs.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Accretech Japan",
+   "results": [
+    "https://www.accretech.com/en/",
+    "https://www.accretech.com/",
+    "https://www.linkedin.com/company/tokyoseimitsu/",
+    "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "https://www.accretech.com/jp/company/com_profile.html",
+    "https://ja.wikipedia.org/wiki/東京精密",
+    "https://toseiengineering.accretech.com/",
+    "https://toseibox.accretech.com/",
+    "https://toseiengineering.accretech.com/en/company/info.html",
+    "https://www.acritech.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Accretech manufacturing customer case study",
+   "results": [
+    "https://www.advantech.com/en-us/resources/case-study/explore-success-stories-for-smart-manufacturing",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961Cah9O5EAoop2qmMxEXgYEwiDpF58nRc-8QtjG22SgCVR48a5o",
+    "https://www.accretech.com/en/",
+    "https://www.lattice3d.com/knowledge-center/customer-case-studies",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://gmggroup.org/wp-content/uploads/2024/07/Case-Study-Fabricating-Change-Through-Additive-Manufacturing-1.pdf",
+    "https://www.epicor.com/en/blog/technology-and-data/manufacturing-case-study/",
+    "https://www.casestudies.com/company/cresa/case-study/accretech-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Accretech white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.agentz.ai/partners",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.megameeting.com/news/use-cases-white-label-reseller-programs",
+    "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://easysignage.com/digital-signage-software-partner-white-label/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Accretech founded funding employees revenue",
+   "results": [
+    "https://www.accretech.com/en/ir/finance/statements.html",
+    "https://lightsource.ai/m/suppliers/tokyo-seimitsu-co-ltd-accretech",
+    "https://leadiq.com/c/accretech-america-inc/5f98ea4f39598c85f401375f",
+    "https://www.accretech.eu/wp-content/uploads/2025/01/IntegratedReport2024_E.pdf",
+    "https://www.accretech.com/en/company/",
+    "https://www.zoominfo.com/c/accretech-sbs-inc/480398748",
+    "https://www.linkedin.com/company/tokyoseimitsu/",
+    "https://pitchbook.com/profiles/company/159836-68",
+    "https://tracxn.com/d/companies/accrete-ai/__S139xcUBcM0w1eLAP2SIlxdG9kcFmHt9wifF73_SU6w",
+    "https://incfact.com/company/accretechamerica-richardson-tx/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Accretech",
+   "results": [
+    "https://note.com/careercompass_c/n/n06fc2e1ccadc?hl=en",
+    "https://note.com/lucid_quokka6797/n/n0ec8ea9ab217?hl=en",
+    "https://note.com/tokyoishin/n/na592eee37b3d?hl=en",
+    "https://note.com/jtcut/n/n94974b36f44e",
+    "https://note.com/loyal_myrtle1528/n/ndf5c777e1ed2",
+    "https://note.com/hsho488/n/n8f37c3823a7e",
+    "https://note.com/irshukatsu/n/n8b51193959f5",
+    "https://note.com/cyoppiri_owner1/n/neb6ba851f41e",
+    "https://note.com/kabu_times/n/n002f0a8b0192?hl=en",
+    "https://note.com/minam_oto/n/n8876bd50f256"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Accretech",
+   "results": [
+    "https://x.com/accretechTV",
+    "https://x.com/meti_NIPPON/status/1537696446966681601",
+    "https://x.com/ChipsandWafers",
+    "https://x.com/semicon_jpn/status/2127304123749896343",
+    "https://x.com/tokyoseimitsu",
+    "https://x.com/EsemiTechnology/status/1292735083216945154",
+    "https://x.com/extreme877/status/2123422474889203998",
+    "https://x.com/hanzou_seaj/status/2125745088513106397",
+    "https://x.com/kgbukabu/status/2127945382374396178",
+    "https://x.com/kessan_db/status/2117958580704083980"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Accretech",
+   "results": [
+    "https://www.linkedin.com/company/accretech-america",
+    "https://www.linkedin.com/company/tokyoseimitsu/",
+    "https://www.linkedin.com/company/accretech",
+    "https://www.linkedin.com/company/accretech-sbs-inc",
+    "https://www.linkedin.com/jobs/view/cse-at-accretech-america-inc-3901940974",
+    "https://www.linkedin.com/in/gavinthornton",
+    "https://in.linkedin.com/company/tosei-engineering-private-limited-accretech-sbs",
+    "https://www.linkedin.com/in/yohei-yamamoto-1b459b11a",
+    "https://www.linkedin.com/in/daniel-takeshi-ioshimura-84a95528",
+    "https://www.linkedin.com/company/accretech-ltda"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Accretech",
+   "results": [
+    "https://www.facebook.com/p/ACCRETECH-Tokyo-Seimitsu-100063748315496/",
+    "https://www.facebook.com/AccretechSBS/about/",
+    "https://www.facebook.com/accretech.id/",
+    "https://www.facebook.com/accretechsea/",
+    "https://www.facebook.com/AccretechSBS/",
+    "https://www.facebook.com/accretechvietnam/",
+    "https://www.facebook.com/ACCRETECHxTOSEI/posts/discover-many-dimensional-measurement-solutions-from-us-at-metalex-2026-surface-/1707295711188890/",
+    "https://www.facebook.com/100065325106454/about/",
+    "https://www.facebook.com/ACCRETECHxTOSEI/",
+    "https://www.facebook.com/people/ACCRETECH-Tokyo-Seimitsu/100063748315496/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Accretech note 社長",
+   "results": [
+    "https://note.com/tokyoishin/n/na592eee37b3d",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://www.accretech.com/jp/company/history.html",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/biz_awano",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.com/akamai_jp/n/n8f3bf36b1883",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Accretech X 投稿",
+   "results": [
+    "https://www.accretech.com/en/company/acctgroup/act_g001.html",
+    "https://www.youtube.com/watch?v=OY9fdx7fdD4",
+    "https://www.accretech.com/en/company/securitypolicy.html",
+    "https://www.linkedin.com/company/accretech-america",
+    "https://x.com/accretechTV",
+    "https://www.facebook.com/p/ACCRETECH-Tokyo-Seimitsu-100063748315496/",
+    "https://www.accretech.eu/en/home-3/",
+    "https://www.cairnhill.com/OurPrincipalsDetail/Accretech",
+    "https://www.accretech.com/",
+    "https://x.com/AccretechSEA"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部26頁・検索12回）"
+ }
+}

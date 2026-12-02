@@ -1,0 +1,490 @@
+{
+ "name": "MADER SA",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-02T13:18:46.961328+00:00",
+ "official_url": "https://madersa.com.ar/",
+ "identified_by": "search:ddgs:google:MADERSA",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Búsqueda de productos",
+    "url": "https://madersa.com.ar/",
+    "pass": 1
+   },
+   {
+    "quote": "Todo lo que necesitas para iniciar tu proyecto",
+    "url": "https://madersa.com.ar/",
+    "pass": 1
+   },
+   {
+    "quote": "Todo la linea de productos que usas para tu trabajo diario",
+    "url": "https://madersa.com.ar/",
+    "pass": 1
+   },
+   {
+    "quote": "Avenida Presidente Perón 786 | Gualeguay (Entre Ríos)",
+    "url": "https://madersa.com.ar/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Braseros, parrillas y fogoneros",
+    "url": "https://madersa.com.ar/",
+    "pass": 1
+   },
+   {
+    "quote": "Botón de Arrepentimiento",
+    "url": "https://madersa.com.ar/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "MADER SA - LinkedIn MADER SA | 1,366 followers on LinkedIn. MADER SA, acteur majeur de la construction alsacienne. | MADER SA est constitué de plusieurs filiales à même de réaliser un grand nombre de travaux ...",
+    "url": "https://www.linkedin.com/company/mader-sa",
+    "pass": 3
+   },
+   {
+    "quote": "Mader Group | LinkedIn Mader Group | 59,482 (na) tagasubaybay sa LinkedIn. We provide the tooling, people, expertise, and team-based solutions to make light work of heavy equipment maintenance. | Mader Group is a leading global provider of specialist technical services across the mining, energy and industrial sectors.",
+    "url": "https://ph.linkedin.com/company/mader-group",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Mader sa - Facebook Mader sa - Facebook ... Mader sa",
+    "url": "https://www.facebook.com/Mader-sa-110586681855078/",
+    "pass": 3
+   },
+   {
+    "quote": "Mader Center - FacebookMader - FacebookMaderHaus Cabañas de Quebracho | Santa Rosa de CalamuchitaMader Vent - Facebook 21 hours ago · Mader Center. 8,751 followers · 110 talking about this. Soluciones para el especialista de la construcción y acabados para el hogar Mader. 291 followers. Mader is a film composer and music producer born and raised in France who's enjoyed an exciting care Oct 25, 202",
+    "url": "https://www.facebook.com/madercenter/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "♱ まりあ ♱ (@__mader) / Posts / X Oct 10, 2013 · The series finale of Stranger Things debuts December 31 on Netflix and in theaters, with tickets set to go on sale tomorrow. Check out our review of Season 5, Vol. 1: bit.ly/4pBTQFv",
+    "url": "https://x.com/__mader",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://madersa.com.ar/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.findic.com/manufacturer/mader-rnBPNNN6Y.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mader-group.com/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/mader-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.coatingsworld.com/top-company-profile/mader-group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.e-suptec.com/en/mader/7953/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mader-group.com/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.findic.com/manufacturer/mader-rnBPNNN6Y.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/mader-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/mader-group/5s43ybe85mp5ag99t",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/asx/MAD/financials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seedtable.com/companies/mader-group-limited",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/mader-group",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/mader-sa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ph.linkedin.com/company/mader-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Mader-sa-110586681855078/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/madercenter/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/__mader",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MADER SA",
+   "results": [
+    "https://www.mader-sa.fr/",
+    "https://www.mader-group.com/en/about-us/",
+    "https://www.madergroup.com/",
+    "https://www.coatingsworld.com/top-company-profile/mader-group/",
+    "https://www.madergroup.com/20-years-strong/",
+    "https://www.linkedin.com/company/mader-sa",
+    "https://www.mader-group.com/EN"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社MADER SA",
+   "results": [
+    "https://www.mader-group.com/en/about-us/",
+    "https://www.mader-group.com/EN",
+    "https://www.dnb.com/business-directory/company-profiles.mader_sa.2e0d02ce657a2308c0005c5ea8c0efb7.html",
+    "https://www.bloomberg.com/profile/company/964212Z:FP",
+    "https://www.bloomberg.com/profile/company/7464756Z:FP",
+    "https://madares.sa/index-en.html",
+    "https://www.linkedin.com/company/mader-sa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MADER SA 株式会社",
+   "results": [
+    "https://www.mader-group.com/en/about-us/",
+    "https://www.madergroup.com.au/",
+    "https://www.madergroup.com/",
+    "https://www.madergroup.com/20-years-strong/",
+    "https://www.dnb.com/business-directory/company-profiles.mader_sa.2e0d02ce657a2308c0005c5ea8c0efb7.html",
+    "https://mader.pt/en/company",
+    "https://www.mader-group.com/EN"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＭＡＤＥＲ　ＳＡ",
+   "results": [
+    "https://www.mader-group.com/EN",
+    "https://www.mader-sa.fr/",
+    "https://www.mader-group.com/",
+    "https://www.linkedin.com/company/mader-sa",
+    "https://mader.pt/en/company",
+    "https://www.bloomberg.com/profile/company/964212Z:FP",
+    "https://mader.pt/produtos",
+    "https://ja.wikipedia.org/wiki/MADE_SERIES"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "MADERSA",
+   "results": [
+    "https://madersa.com.ar/",
+    "https://www.madersa.com/",
+    "https://madersa.com.ar/tienda/",
+    "https://madares.sa/log-in.html",
+    "https://madesa.us/collections/all-products",
+    "https://madesa.us/",
+    "https://www.medersabenyoussef.ma/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MADER SA 日本 導入",
+   "results": [
+    "https://jp.findic.com/manufacturer/mader-rnBPNNN6Y.html",
+    "https://www.mader-group.com/en/about-us/",
+    "https://jp.linkedin.com/company/mader-group",
+    "https://www.coatingsworld.com/top-company-profile/mader-group/",
+    "https://pdf.directindustry.com/ja/pdf/mader-4569519.html",
+    "https://www.mader-group.com/EN",
+    "https://www.serta-japan.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MADER SA 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.sidebizz.net/blog/agent/general-agency/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://partner-prop.com/lab/partner-business/agency/256/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MADER SA Japan",
+   "results": [
+    "https://jp.e-suptec.com/en/mader/7953/",
+    "https://www.mader-group.com/en/about-us/",
+    "https://jp.findic.com/manufacturer/mader-rnBPNNN6Y.html",
+    "https://jp.linkedin.com/company/mader-group",
+    "https://www.coatingsworld.com/top-company-profile/mader-group/",
+    "https://www.mdrstore.com/",
+    "https://www.mader-group.com/EN"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MADER SA manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MADER SA white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.sap.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.seoreseller.com/",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MADER SA founded funding employees revenue",
+   "results": [
+    "https://www.thecompanycheck.com/company/b/mader-group/5s43ybe85mp5ag99t",
+    "https://stockanalysis.com/quote/asx/MAD/financials/",
+    "https://seedtable.com/companies/mader-group-limited",
+    "https://compworth.com/company/mader-group",
+    "https://www.owler.com/company/madergroup",
+    "https://pitchbook.com/profiles/company/431218-99",
+    "https://www.afr.com/company/asx/MAD/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MADER SA",
+   "results": [
+    "https://note.com/tag/みいちゃんと山田さん",
+    "https://note.com/dashboard",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7",
+    "https://note.com/unmetempathy0111/n/nc00e8abad42a",
+    "https://note.com/tbola/n/nfb0cb0948651"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MADER SA",
+   "results": [
+    "https://x.com/Mader_Group",
+    "https://x.com/MaderGroup",
+    "https://x.com/maderswi",
+    "https://x.com/MaderElectric",
+    "https://x.com/escamadera",
+    "https://help.x.com/en",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MADER SA",
+   "results": [
+    "https://www.linkedin.com/company/mader-sa",
+    "https://www.linkedin.com/company/mäder-group",
+    "https://in.linkedin.com/company/mäder-group",
+    "https://ph.linkedin.com/company/mader-group",
+    "https://ca.linkedin.com/company/mader-group",
+    "https://pt.linkedin.com/company/mader-work-as-a-pro",
+    "https://es.linkedin.com/company/mäder-group"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MADER SA",
+   "results": [
+    "https://www.facebook.com/mader.sa/",
+    "https://www.facebook.com/madera.uncensored/",
+    "https://www.facebook.com/Mader-sa-110586681855078/",
+    "https://www.facebook.com/madercenter/",
+    "https://www.facebook.com/madermusic/",
+    "https://www.facebook.com/maderhauscom/",
+    "https://www.facebook.com/Madervent/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MADER SA note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ir.note.jp/en/aboutus",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.dnb.com/business-directory/company-profiles.mader.e67e1bb6dece8a6ec830f0f0db751650.html",
+    "https://www.dnb.com/business-directory/company-profiles.mader_sa.2e0d02ce657a2308c0005c5ea8c0efb7.html",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sa_otomad"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MADER SA X 投稿",
+   "results": [
+    "https://space.bilibili.com/29121886/video",
+    "https://x.com/__mader",
+    "https://x.com/madevonlak/status/2127708809741394073",
+    "https://www.xvideos.com/?k=素人投稿++無修正",
+    "https://madou.club/tag/日本",
+    "https://www.youtube.com/watch?v=wyz1uyeRvBg"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索17回）"
+ }
+}

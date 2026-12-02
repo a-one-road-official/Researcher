@@ -8,9 +8,107 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-11-11T13:08:12.843256+00:00",
+ "researched_at": "2026-12-02T12:59:03.640298+00:00",
  "evidence": {
+  "一次情報の探し方": [
+   {
+    "quote": "View a PDF of the paper titled How to Evaluate Entity Resolution Systems: An Entity-Centric Framework with Application to Inventor Name Disambiguation, by Olivier Binette and 4 other authors",
+    "url": "https://arxiv.org/abs/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": "How to Evaluate Entity Resolution Systems:An Entity-Centric Framework with Application toInventor Name Disambiguation",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "How to Evaluate Entity Resolution Systems:",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "An Entity-Centric Framework with Application to",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In this article, we address evaluating the accuracy of entity resolution systems. Traditional evaluation methods often rely on manually reviewing pairs of records to validate linkage predictions. However, finding matching pairs, especially those missed by the entity resolution system, is much like looking for a needle in a haystack: in a database of",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "evaluation framework with the following components.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A methodology for creating a benchmark set of fully-resolved entities through manual data labeling (section",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "evaluation. That is, we evaluate the end result of an entity resolution system, without considering its specific architecture. This allows our framework to apply to any entity resolution system, as long as it produces a clustering as an output.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "represents the elements of the evaluation framework as well as their interdependencies.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". This can lead to inaccurate representation of model performance and erroneous ranking of competing methods. In particular, the naive computation of pairwise precision on benchmark data sets has been shown to provide over-optimistic results",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", we introduce the proposed methodology. In section",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "We then discuss our motivating data and application in more detail. Finally, we provide additional information on current industry standards for the evaluation of entity resolution systems, using the methodology used by Statistics Canada as an example.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". Most of these data sets provide “ground truth” disambiguation (of various quality) of a specific subset of inventors for a given time period. They are all cluster samples that fit our evaluation framework. However, except for the new inventor benchmark data developed in",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". All other linkages are classified as operational, such as linkages that support specific steps in a sample survey, e.g., frame maintenance operations, like removing duplicates or linking different sampling frames in a multi-frame survey. For all the linkages, regardless of their purpose, the accuracy of the linkage decisions is measured with clerical reviews or a statistical model.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "We now describe our evaluation framework in detail.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". To evaluate the entity resolution system, we introduce a methodology that samples clusters",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "How to Evaluate Entity Resolution Systems:",
     "url": "https://arxiv.org/pdf/2404.05622",
@@ -512,6 +610,96 @@
   ],
   "実例": [
    {
+    "quote": "Entity resolution systems typically employ machine learning and artificial intelligence models to tackle this challenge. The models use contextual information to predict whether or not two records refer to the same entity. For example, we can approximately resolve unique inventors by using patent topic, co-authors, employer, and location, in addition to first and last names",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Instead of reviewing pairs of records, our evaluation approach utilizes a sample of fully-resolved entities, i.e., ground truth, or known clusters. In this approach, all pairs within a resolved cluster are known to match, and any pair that intersects a resolved cluster but is not contained within it is known to be a non-match. For example, a resolved cluster of",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", we showcase its application to inventor name disambiguation and its validation in simulation studies. Finally, we conclude in section",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "We then discuss our motivating data and application in more detail. Finally, we provide additional information on current industry standards for the evaluation of entity resolution systems, using the methodology used by Statistics Canada as an example.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Example of attributes available for individual inventor mentions. Additional attributes, such as co-inventor information and patent text, are available as well.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". For example, this approach was used to set the record similarity threshold (i.e., how similar two records have to be before they are linked) in the probabilistic linkage between the 2021 census of agriculture and the census of population for the same year",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "is sampled in any one draw. For example, with probability proportional to size sampling, we have",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For example, when sampling clusters with probability proportional to size, we have",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "clusters to estimate the expectations in the numerators and denominators separately—for example, we can estimate each expectation with its corresponding weighted sample average—and take the ratio of the relevant estimated expectations.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In this case, the probability that a given cluster",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". This is the case for PatentsView data, as large clusters tend to be associated with increased chances for errors.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Other sampling designs can be leveraged, in which case the probabilities",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "should change to match the design. For example, uniform sampling probabilities",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "can be appropriate when entities, rather than records, are sampled at random. As another example, suppose the disambiguation algorithm provides match probabilities between all pairs of records; that is, we have probabilities",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". For example, systematic failure to disambiguate inventor names from a given culture, for instance due to differences in naming conventions, could be considered an unacceptable flaw even if the relative prevalence of such inventors is low. It is therefore necessary to test systems and to investigate errors to help identify such issues",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
     "quote": "numerous yet small. For example, entity resolution is used for the identification of unique inventors listed",
     "url": "https://arxiv.org/pdf/2404.05622",
     "pass": 3,
@@ -874,6 +1062,72 @@
   ],
   "失敗・落とし穴": [
    {
+    "quote": "Typical evaluation procedures used in entity resolution can result in misleading conclusions, as some commonly-used performance estimators are biased",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", we also can use the bias-adjusted estimator and variance estimator described in",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ") within subgroups. We visualize the results by adapting the performance bias module of the Deepchecks Python package",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". We make further adjustments to reduce bias in the ratio estimator and its variance estimator using the approach described in",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "pairwise recall. Note that bias is below",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The empirical bias is always smaller than",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "when going up to samples of size at least 400. This validates the near unbiasedness of the estimators.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "pairwise recall. Note that bias is essentially zero when sampling with probability proportional to cluster size (the default approach), and only substantial for pairwise precision estimates when sampling clusters with uniform probabilities.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Seeing the non-stars: (Some) sources of bias in past disambiguation",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
     "quote": "commonly-used performance estimators are biased (Wang et al., 2022; Binette et al., 2022). This can lead to",
     "url": "https://arxiv.org/pdf/2404.05622",
     "pass": 3,
@@ -1210,15 +1464,97 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "一次情報の探し方": [
-   {
-    "quote": "View a PDF of the paper titled How to Evaluate Entity Resolution Systems: An Entity-Centric Framework with Application to Inventor Name Disambiguation, by Olivier Binette and 4 other authors",
-    "url": "https://arxiv.org/abs/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "突き合わせ・推定": [
+   {
+    "quote": "2. Global Performance Metric Estimates:",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "To obtain estimates of global performance metrics such as pairwise and b-cubed precision and recall",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", we express them as weighted aggregates of cluster-wise error metrics. This helps obtain estimates that are representative of the system’s performance on the entire data set, not just the benchmark (section",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", we show the estimated numbers of citations to PatentsView in the academic literature over time and by Dewey Decimal subject classification.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Estimated number of citations to PatentsView in academic literature by year.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "At Statistics Canada, accuracy measures are estimated primarily through clerical reviews",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". These groups are essentially connected components in the graph where the vertices are the records and the edges are the links. To cut costs, Statistics Canada is also considering model-based estimates",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "), or estimated for the unknown ground truth clustering",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "clusters to estimate the expectations in the numerators and denominators separately—for example, we can estimate each expectation with its corresponding weighted sample average—and take the ratio of the relevant estimated expectations.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "), which then can be estimated in the same way.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "can result in increased accuracy relative to simple random sampling of clusters. In particular, when a cluster-level outcome of interest is correlated with the size of the cluster, the probability proportional to size design offers smaller standard errors in estimates of population quantities",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", and will artificially inflate performance metrics estimates. The correct approach is to first identify entities",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", and performance estimates can be obtained by restricting the sample to this subset. For example, with pairwise precision, this corresponds to estimating the ratio of the number of pairwise links within clusters in",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "2. Global Performance Metric Estimates: To obtain estimates of global performance metrics such",
     "url": "https://arxiv.org/pdf/2404.05622",
@@ -1591,87 +1927,32 @@
  "checked": {
   "pass3": [
    {
+    "url": "https://lab.ndl.go.jp/dataset/r3ocrproject/ocrtext/ocrtext_web.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://usonar.co.jp/blog/6251.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/atstream/n/n4b6dd8a1e381",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/anomaly_inc/n/n15611efccadc",
+    "url": "https://info.archives.global.fujitsu/jp/news/2011/03/8.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/hearty_acacia322/n/n6b62d63f88ca",
+    "url": "https://www.creativehope.co.jp/crh_media/media/name-collection.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/atstream/n/n15ddcade7e85",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tender_clam9623/n/n1b395ae1dbd3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tender_hawk4482/n/ne99993b74788",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://iotec-biz.com/column/nukitori-kensa/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://usonar.co.jp/blog/b_1935.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tbts.co.jp/useful/column/iot-ai/sampling-inspection/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://geniee.co.jp/media/cdp/best-data-matching-tools-comparison/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://sales-marker.jp/report/entity-resolution-lead-data/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.keyence.co.jp/ss/products/measure-sys/measurement-selection/process/sampling-inspection.jsp",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.t-denshi-k.co.jp/media/column/aql-sampling",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kaminashi.jp/media/sampling-inspection",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://support.minitab.com/ja-jp/minitab/help-and-how-to/quality-and-process-improvement/acceptance-sampling/how-to/attributes-acceptance-sampling/interpret-the-results/all-statistics-and-graphs/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.qtec.or.jp/knowledge/inspection/aql/",
+    "url": "https://note.com/akaneabbasi/n/n2f79524e4e20",
     "status": "ok",
     "method": "http"
    },
@@ -1681,39 +1962,64 @@
     "method": "http"
    },
    {
-    "url": "https://www.t-denshi-k.co.jp/media/column/attributes-sampling-inspection",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.altmetric.com/details/doi/10.1029/2018ja026223",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://academy.anaplan.com/learn/signin?id=160",
+    "status": "ok",
+    "method": "browser"
    },
    {
-    "url": "https://www.shanon.co.jp/blog/entry/ma_data_cleansing/",
+    "url": "https://usonar.co.jp/blog/b_1935.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://t-tosei.jp/knowledge/2078?srsltid=AYCX9vKQtKzhoYd5UDxhMyQ7OlioG7TvGX2AjXqhejMDZNnSzuinib8k",
+    "url": "https://code41.com/ja/projects/unify/steps/chap72",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nttdata-value.co.jp/method/addresses",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.vectrix.co.jp/download/pdf/paper_qcpro3.pdf",
+    "url": "https://www.cps-jp.org/~lisa/LISA_database_files/No%20Image_1.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://machiruka.com/sampling-inspection-criteria/",
+    "url": "https://geniee.co.jp/media/cdp/datacleansing-datamatching/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "url": "https://www.gixo.jp/blog/12377/",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
+   },
+   {
+    "url": "https://nan.ac/solutions/23743",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://onlinejudge.u-aizu.ac.jp/solutions/problem/3301",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dl.acm.org/doi/10.1145/3721985",
+    "status": "http_403",
+    "method": "http"
    },
    {
     "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
@@ -1726,111 +2032,92 @@
     "method": "browser"
    },
    {
-    "url": "https://dl.acm.org/doi/10.1145/3721985",
+    "url": "https://www.science.org/doi/10.1126/sciadv.abi8021",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.reddit.com/r/semanticweb/comments/1i2yaie/question_entity_resolution_how_would_i_design_a/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://vldb.org/pvldb/vol3/R18.pdf",
+    "url": "https://dsr.cise.ufl.edu/query-driven-sampling-for-collective-entity-resolution/index.html",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    }
   ]
  },
  "search_log": [
   {
    "query": "名寄せ・照合の精度をまとまり単位の抜き取りで測る方法（件数に比例した抜き取り・ペア単位の精度の偏り） site:note.com",
-   "results": [
-    "https://note.com/atstream/n/n4b6dd8a1e381",
-    "https://note.com/anomaly_inc/n/n15611efccadc",
-    "https://note.com/hearty_acacia322/n/n6b62d63f88ca",
-    "https://note.com/atstream/n/n15ddcade7e85",
-    "https://note.com/tender_clam9623/n/n1b395ae1dbd3",
-    "https://note.com/tender_hawk4482/n/ne99993b74788",
-    "https://note.com/famous_auklet634/n/n2dc0db47a808"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "名寄せ・照合の精度をまとまり単位の抜き取りで測る方法（件数に比例した抜き取り・ペア単位の精度の偏り） note",
    "results": [
-    "https://iotec-biz.com/column/nukitori-kensa/",
+    "https://lab.ndl.go.jp/dataset/r3ocrproject/ocrtext/ocrtext_web.pdf",
+    "https://usonar.co.jp/blog/6251.html",
     "https://note.com/atstream/n/n4b6dd8a1e381",
-    "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "https://usonar.co.jp/blog/b_1935.html",
-    "https://www.tbts.co.jp/useful/column/iot-ai/sampling-inspection/",
-    "https://geniee.co.jp/media/cdp/best-data-matching-tools-comparison/",
-    "https://sales-marker.jp/report/entity-resolution-lead-data/",
-    "https://cir.nii.ac.jp/crid/1390001205645074944",
-    "https://www.t-denshi-k.co.jp/media/column/attributes-sampling-inspection",
-    "https://www.keyence.co.jp/ss/products/measure-sys/measurement-selection/process/sampling-inspection.jsp"
+    "https://info.archives.global.fujitsu/jp/news/2011/03/8.html",
+    "https://www.creativehope.co.jp/crh_media/media/name-collection.html",
+    "https://note.com/akaneabbasi/n/n2f79524e4e20",
+    "https://www.cps-jp.org/~lisa/LISA_database_files/No%20Image_1.pdf",
+    "https://huggingface.co/datasets/mteb/NLPJournalTitleAbsRetrieval.V2",
+    "https://column.tis.jp/post-1473/"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "名寄せ・照合の精度をまとまり単位の抜き取りで測る方法（件数に比例した抜き取り・ペア単位の精度の偏り） やり方",
+   "results": [
+    "https://jp.sansan.com/media/aggregation-of-names/",
+    "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "https://anaplan.com/learning/totara/dashboard/index.php?id=160",
+    "https://usonar.co.jp/blog/b_1935.html",
+    "https://code41.com/ja/projects/unify/steps/chap72",
+    "https://www.nttdata-value.co.jp/method/addresses",
+    "https://udai.c-learning.jp/s/class/index/cn35752734",
+    "https://info.archives.global.fujitsu/jp/news/2011/03/8.html",
+    "https://www.creativehope.co.jp/crh_media/media/name-collection.html",
+    "https://www.iskc.co.jp/column/example/107/"
+   ],
+   "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
   },
   {
-   "query": "名寄せ・照合の精度をまとまり単位の抜き取りで測る方法（件数に比例した抜き取り・ペア単位の精度の偏り） やり方",
-   "results": [
-    "https://www.keyence.co.jp/ss/products/measure-sys/measurement-selection/process/sampling-inspection.jsp",
-    "https://www.tbts.co.jp/useful/column/iot-ai/sampling-inspection/",
-    "https://www.t-denshi-k.co.jp/media/column/aql-sampling",
-    "https://iotec-biz.com/column/nukitori-kensa/",
-    "https://kaminashi.jp/media/sampling-inspection",
-    "https://support.minitab.com/ja-jp/minitab/help-and-how-to/quality-and-process-improvement/acceptance-sampling/how-to/attributes-acceptance-sampling/interpret-the-results/all-statistics-and-graphs/",
-    "https://www.qtec.or.jp/knowledge/inspection/aql/",
-    "https://jp.sansan.com/media/aggregation-of-names/",
-    "https://www.mhlw.go.jp/topics/idenshi/codex/06/dl/cac_gl50.pdf",
-    "https://data-viz-lab.com/data-matching-and-data-cleansing"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
    "query": "名寄せ・照合の精度をまとまり単位の抜き取りで測る方法（件数に比例した抜き取り・ペア単位の精度の偏り） 事例",
    "results": [
-    "https://www.keyence.co.jp/ss/products/measure-sys/measurement-selection/process/sampling-inspection.jsp",
-    "https://www.tbts.co.jp/useful/column/iot-ai/sampling-inspection/",
-    "https://iotec-biz.com/column/nukitori-kensa/",
-    "https://www.t-denshi-k.co.jp/media/column/attributes-sampling-inspection",
-    "https://kaminashi.jp/media/sampling-inspection",
-    "https://usonar.co.jp/blog/b_1935.html",
-    "https://www.altmetric.com/details/doi/10.1029/2018ja026223",
-    "https://www.shanon.co.jp/blog/entry/ma_data_cleansing/",
-    "https://t-tosei.jp/knowledge/2078?srsltid=AYCX9vKQtKzhoYd5UDxhMyQ7OlioG7TvGX2AjXqhejMDZNnSzuinib8k",
-    "https://www.vectrix.co.jp/download/pdf/paper_qcpro3.pdf"
+    "https://jp.sansan.com/media/aggregation-of-names/",
+    "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "https://info.archives.global.fujitsu/jp/news/2011/03/8.html",
+    "https://www.creativehope.co.jp/crh_media/media/name-collection.html",
+    "https://www.cps-jp.org/~lisa/LISA_database_files/No%20Image_1.pdf",
+    "https://geniee.co.jp/media/cdp/datacleansing-datamatching/",
+    "https://www.gixo.jp/blog/12377/",
+    "https://nan.ac/solutions/23743",
+    "https://onlinejudge.u-aizu.ac.jp/solutions/problem/3301"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 9
   },
   {
    "query": "entity resolution evaluation cluster sampling precision bias",
    "results": [
-    "https://arxiv.org/pdf/2404.05622",
+    "https://arxiv.org/html/2404.05622v1",
+    "https://dl.acm.org/doi/10.1145/3721985",
     "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
     "https://medium.com/data-science/entity-resolution-identifying-real-world-entities-in-noisy-data-3e8c59f4f41c",
-    "https://dl.acm.org/doi/10.1145/3721985",
-    "https://www.reddit.com/r/semanticweb/comments/1i2yaie/question_entity_resolution_how_would_i_design_a/",
-    "https://vldb.org/pvldb/vol3/R18.pdf",
-    "http://home.cse.ust.hk/~leichen/courses/mscit6000d/notes/entityresolution.pdf",
     "https://www.science.org/doi/10.1126/sciadv.abi8021",
-    "https://www.placekey.io/blog/entity-resolution-key-concepts",
+    "https://dsr.cise.ufl.edu/query-driven-sampling-for-collective-entity-resolution/index.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "https://vldb.org/pvldb/vol3/R18.pdf",
+    "https://www.researchgate.net/publication/369275063_Estimating_the_Performance_of_Entity_Resolution_Algorithms_Lessons_Learned_Through_PatentsVieworg",
     "https://arxiv.org/html/2404.05622"
    ],
    "engines": [
@@ -1844,27 +2131,27 @@
    "results": [
     "https://note.com/atstream/n/n4b6dd8a1e381",
     "https://note.com/anomaly_inc/n/n15611efccadc",
-    "https://note.com/tender_clam9623/n/n1b395ae1dbd3",
-    "https://note.com/anomaly_inc/n/n97a5977ecc26",
-    "https://note.com/famous_auklet634/n/n2dc0db47a808",
     "https://note.com/atstream/n/n15ddcade7e85",
-    "https://note.com/tender_hawk4482/n/ne99993b74788"
+    "https://note.com/xxiv_/n/nffa74649861a",
+    "https://note.com/manaworks_axdx/n/n5f4f961cffb2",
+    "https://note.com/manaworks_axdx/n/n9c927c912f23",
+    "https://note.com/kawaguchi_ai/n/n846f9333ca17"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:x.com 名寄せ・照合の精度をまとまり単位の抜き取りで測る方法（件数に比例した抜き取り・ペア単位の精度の偏り）",
    "results": [
+    "https://x.com/triangle_chain/status/2123870600045433208",
     "https://x.com/hhayashiss/status/2068967239894843745",
+    "https://x.com/datayokocho/status/2121160154733592897",
     "https://x.com/kigyoka_mezase/status/2108860090866626961",
-    "https://x.com/high_tech_stock/status/2088111498271097196",
-    "https://x.com/nayuta_office/status/2118523887646363883",
     "https://x.com/Jeanscpa/status/2087479422882550226",
-    "https://x.com/ichiro_Advisor/status/2117572498849988968",
-    "https://x.com/applied_HPC_AI/status/2072541385727869112"
+    "https://x.com/AI_KatsuyoNote/status/2108721896439312522",
+    "https://x.com/KenTya_na/status/2112069675190550968"
    ],
    "engines": [
     "ddgs:google"
@@ -1891,12 +2178,12 @@
    "query": "site:facebook.com 名寄せ・照合の精度をまとまり単位の抜き取りで測る方法（件数に比例した抜き取り・ペア単位の精度の偏り）",
    "results": [
     "https://www.facebook.com/usonar.jp/posts/982804950532316/",
-    "https://www.facebook.com/story.php/?story_fbid=928799332617794&id=100064632072166",
     "https://www.facebook.com/saaskecloud/photos/おすすめコンテンツのご紹介マーケティングブログデータクレンジングと名寄せデータの質を高める実践方法を公開しましたデータクレンジングの重要性とビジネスへの影響とは/996842299114322/",
-    "https://www.facebook.com/akira.yoshioka/videos/指示はa社でも箱はb社20ケース数はぴったりそれでもこのまま積むことはできません出発まであと30分隣の便も同じ時刻焦る気持ちを抑えて出荷指示書と箱の品番届け先を/1122187700526006/",
-    "https://www.facebook.com/MitsubishiElectricFA.JP/posts/課題解決ガイドブック照合機能でラクラク解決変更したプログラムやパラメータの箇所が分からないそんなお悩みはございませんかシーケンサ用のエンジニアリングツール-gx/711581991127674/",
-    "https://www.facebook.com/onosokki/posts/faqより指示精度と分解能って何が違うのリニアゲージセンサに関して指示精度と分解能って何が違うのとよく聞かれますこれはリニアゲージセンサに限ったことではなく計測/3805920176152142/",
-    "https://www.facebook.com/pfu.jp/videos/まずは自社の業務でどこにムダがありどう見直せるのかチェックしませんか/3250310865357818/"
+    "https://www.facebook.com/sratohokuinc/posts/研究者の名前がデータベースに異なる形式で登録されることは学術研究や資金調達の際に混乱を招く可能性があります名寄せの課題を解決することで研究者の業績の正確な評価や/857495186385362/",
+    "https://www.facebook.com/story.php/?story_fbid=928799332617794&id=100064632072166",
+    "https://www.facebook.com/reel/886363023669521/",
+    "https://www.facebook.com/pfu.jp/videos/まずは自社の業務でどこにムダがありどう見直せるのかチェックしませんか/3250310865357818/",
+    "https://www.facebook.com/onosokki/posts/faqより指示精度と分解能って何が違うのリニアゲージセンサに関して指示精度と分解能って何が違うのとよく聞かれますこれはリニアゲージセンサに限ったことではなく計測/3805920176152142/"
    ],
    "engines": [
     "ddgs:google"
@@ -1908,54 +2195,53 @@
    "results": [
     "https://note.com/atstream/n/n4b6dd8a1e381",
     "https://jp.sansan.com/media/aggregation-of-names/",
-    "https://data-viz-lab.com/data-matching-and-data-cleansing",
     "https://usonar.co.jp/blog/b_1935.html",
-    "https://geniee.co.jp/media/cdp/best-data-matching-tools-comparison/",
-    "https://www.hammock.jp/hpr/media/name-collection-methods.html",
-    "https://sales-marker.jp/report/entity-resolution-lead-data/",
-    "https://www.salesforce.com/jp/blog/jp-duplicate-data-integration/",
-    "https://www.tbts.co.jp/useful/column/iot-ai/sampling-inspection/",
-    "https://www.vectrix.co.jp/download/pdf/paper_qcpro3.pdf"
+    "https://data-viz-lab.com/name-collection",
+    "https://doi.org/10.15017/7183617",
+    "https://info.archives.global.fujitsu/jp/news/2011/03/8.html",
+    "https://note.com/atstream/n/n15ddcade7e85",
+    "https://www.creativehope.co.jp/crh_media/media/name-collection.html",
+    "https://blog.hubspot.jp/marketing/deduplication",
+    "https://www.keyence.co.jp/ss/products/measure-sys/measurement-selection/process/sampling-inspection.jsp"
    ],
    "engines": [
     "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 17
   },
   {
    "query": "名寄せ・照合の精度をまとまり単位の抜き取りで測る方法（件数に比例した抜き取り・ペア単位の精度の偏り） X 投稿",
    "results": [
-    "https://www.keyence.co.jp/ss/products/measure-sys/measurement-selection/process/sampling-inspection.jsp",
-    "https://www.tbts.co.jp/useful/column/iot-ai/sampling-inspection/",
-    "https://www.t-denshi-k.co.jp/media/column/attributes-sampling-inspection",
-    "https://kaminashi.jp/media/sampling-inspection",
-    "https://www.mhlw.go.jp/topics/idenshi/codex/06/dl/cac_gl50.pdf",
-    "https://app.testgorilla.com/preview/825639?language=ja-jp",
-    "https://usonar.co.jp/blog/b_1935.html",
+    "https://usonar.co.jp/blog/6258.html",
     "https://support.minitab.com/ja-jp/minitab/help-and-how-to/quality-and-process-improvement/acceptance-sampling/how-to/variables-acceptance-sampling-create-compare/methods-and-formulas/methods-and-formulas/",
     "https://jp.sansan.com/media/aggregation-of-names/",
-    "https://www.vectrix.co.jp/download/pdf/paper_qcpro3.pdf"
+    "https://lab.ludashi.com/evaluation/article/59",
+    "https://www.altmetric.com/details/doi/10.1038/ja.2016.140",
+    "https://data-viz-lab.com/name-collection",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://cir.nii.ac.jp/crid/1390001205645074944",
+    "https://column.tis.jp/post-1473/"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 9
   },
   {
    "query": "entity resolution evaluation cluster sampling precision bias site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/delenn",
-    "https://www.linkedin.com/pulse/emergent-clustering-embedding-spaces-foundations-prompt-lively-qhvae",
+    "https://www.linkedin.com/posts/maya-bechler-speicher-815103103_our-cayley-encoder-for-improving-llms-final-activity-7515089570997182464-KlBi",
     "https://www.linkedin.com/in/anitanesbitt",
+    "https://www.linkedin.com/in/samuel-kang-270884222",
     "https://il.linkedin.com/in/gurevichvladimir",
+    "https://www.linkedin.com/in/yvette-gonzalez-7a1593117",
     "https://lu.linkedin.com/in/yramirezc",
-    "https://www.linkedin.com/in/cmuliliu",
-    "https://www.linkedin.com/in/johnsonsini",
-    "https://www.linkedin.com/in/avinasharutla",
-    "https://www.linkedin.com/pulse/leveraging-advanced-ai-technologies-enhanced-data-anand-ramachandran-j9o0c",
-    "https://www.linkedin.com/in/darsei"
+    "https://www.linkedin.com/pulse/emergent-clustering-embedding-spaces-foundations-prompt-lively-qhvae",
+    "https://www.linkedin.com/in/upendradevisetty",
+    "https://www.linkedin.com/in/nasreenbuhn",
+    "https://www.linkedin.com/in/nafisneehal"
    ],
    "engines": [
     "ddgs:google",
@@ -1968,367 +2254,349 @@
  "new_this_run": {
   "手順・やり方": [
    {
-    "quote": "How to Evaluate Entity Resolution Systems:",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "How to Evaluate Entity Resolution Systems:An Entity-Centric Framework with Application toInventor Name Disambiguation",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "How to Evaluate Entity Resolution Systems:",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    },
    {
     "quote": "An Entity-Centric Framework with Application to",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "ing for a needle in a haystack, traditional evaluation methods use sophisticated, application-specific sam-",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "In this article, we address evaluating the accuracy of entity resolution systems. Traditional evaluation methods often rely on manually reviewing pairs of records to validate linkage predictions. However, finding matching pairs, especially those missed by the entity resolution system, is much like looking for a needle in a haystack: in a database of",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "and a variety of evaluation tasks. Specifically, we propose an entity-centric data labeling methodology",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "that integrates with a unified framework for monitoring summary statistics, estimating key performance",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "date the framework in an application to inventor name disambiguation and through simulation studies.",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "methods often rely on manually reviewing pairs of records to validate linkage predictions. However, finding",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
     "quote": "evaluation framework with the following components.",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "4. Data Labeling Though Cluster Sampling: A methodology for creating a benchmark set of fully-",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "A methodology for creating a benchmark set of fully-resolved entities through manual data labeling (section",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "Our framework does black box evaluation. That is, we evaluate the end result of an entity resolution system,",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "evaluation. That is, we evaluate the end result of an entity resolution system, without considering its specific architecture. This allows our framework to apply to any entity resolution system, as long as it produces a clustering as an output.",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "without considering its specific architecture. This allows our framework to apply to any entity resolution",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "represents the elements of the evaluation framework as well as their interdependencies.",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "Figure 1 represents the elements of the evaluation framework as well as their interdependencies.",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ". This can lead to inaccurate representation of model performance and erroneous ranking of competing methods. In particular, the naive computation of pairwise precision on benchmark data sets has been shown to provide over-optimistic results",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "Methodology (§3.2)",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ", we introduce the proposed methodology. In section",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "Figure 1: Diagram representation of the main elements of the framework and their dependencies. The entity",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "We then discuss our motivating data and application in more detail. Finally, we provide additional information on current industry standards for the evaluation of entity resolution systems, using the methodology used by Statistics Canada as an example.",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "or from our data labeling methodology. Error analysis and performance estimates rely on cluster-wise error",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ". Most of these data sets provide “ground truth” disambiguation (of various quality) of a specific subset of inventors for a given time period. They are all cluster samples that fit our evaluation framework. However, except for the new inventor benchmark data developed in",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". All other linkages are classified as operational, such as linkages that support specific steps in a sample survey, e.g., frame maintenance operations, like removing duplicates or linking different sampling frames in a multi-frame survey. For all the linkages, regardless of their purpose, the accuracy of the linkage decisions is measured with clerical reviews or a statistical model.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "We now describe our evaluation framework in detail.",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". To evaluate the entity resolution system, we introduce a methodology that samples clusters",
+    "url": "https://arxiv.org/html/2404.05622v1",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    }
   ],
   "実例": [
    {
-    "quote": "numerous yet small. For example, entity resolution is used for the identification of unique inventors listed",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "Entity resolution systems typically employ machine learning and artificial intelligence models to tackle this challenge. The models use contextual information to predict whether or not two records refer to the same entity. For example, we can approximately resolve unique inventors by using patent topic, co-authors, employer, and location, in addition to first and last names",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "same entity. For example, we can approximately resolve unique inventors by using patent topic, co-authors,",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "Instead of reviewing pairs of records, our evaluation approach utilizes a sample of fully-resolved entities, i.e., ground truth, or known clusters. In this approach, all pairs within a resolved cluster are known to match, and any pair that intersects a resolved cluster but is not contained within it is known to be a non-match. For example, a resolved cluster of",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "For example, a resolved cluster of 10 records in a database of 1 , 000, 010 records includes",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ", we showcase its application to inventor name disambiguation and its validation in simulation studies. Finally, we conclude in section",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "In section 4, we showcase its application to inventor name disambiguation and its validation in simulation",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "We then discuss our motivating data and application in more detail. Finally, we provide additional information on current industry standards for the evaluation of entity resolution systems, using the methodology used by Statistics Canada as an example.",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "resolution systems, using the methodology used by Statistics Canada as an example.",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "Example of attributes available for individual inventor mentions. Additional attributes, such as co-inventor information and patent text, are available as well.",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "patent grant date, patent assignee, and patent classification codes; see Table 1 for examples.",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ". For example, this approach was used to set the record similarity threshold (i.e., how similar two records have to be before they are linked) in the probabilistic linkage between the 2021 census of agriculture and the census of population for the same year",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "T able 1: Example of attributes available for individual inventor mentions. Additional attributes, such as",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "is sampled in any one draw. For example, with probability proportional to size sampling, we have",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "or operational. In the former case, the main goal is to produce a linked file including all the required",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "For example, when sampling clusters with probability proportional to size, we have",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "responses and explanatory variables, to fit some regression model. A good example is the linkage of the",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "clusters to estimate the expectations in the numerators and denominators separately—for example, we can estimate each expectation with its corresponding weighted sample average—and take the ratio of the relevant estimated expectations.",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "considering model-based estimates (Dasylva and Goussanou, 2022). For example, this approach was used to",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "In this case, the probability that a given cluster",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "example, with probability proportional to size sampling, we have pc = |c|/N. Sampling processes and designs",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ". This is the case for PatentsView data, as large clusters tend to be associated with increased chances for errors.",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "For example, when sampling clusters with probability proportional to size, we havepc = |c|/N. Consequently,",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "Other sampling designs can be leveraged, in which case the probabilities",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "example, we can estimate each expectation with its corresponding weighted sample average—and take the",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "should change to match the design. For example, uniform sampling probabilities",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "In this case, the probability that a given cluster c is sampled in any single draw is |c|/N, i.e., this is sampling",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "can be appropriate when entities, rather than records, are sampled at random. As another example, suppose the disambiguation algorithm provides match probabilities between all pairs of records; that is, we have probabilities",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "of population quantities (Lohr, 2021). This is the case for PatentsView data, as large clusters tend to be",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ". For example, systematic failure to disambiguate inventor names from a given culture, for instance due to differences in naming conventions, could be considered an unacceptable flaw even if the relative prevalence of such inventors is low. It is therefore necessary to test systems and to investigate errors to help identify such issues",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    }
   ],
   "失敗・落とし穴": [
    {
-    "quote": "commonly-used performance estimators are biased (Wang et al., 2022; Binette et al., 2022). This can lead to",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "Typical evaluation procedures used in entity resolution can result in misleading conclusions, as some commonly-used performance estimators are biased",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "the true precision for the entire data set may be much lower. When combining biased precision estimates",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ", even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "bias-adjusted estimator and variance estimator described in Binette et al. (2022). Similarly, the homonymy",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ", we also can use the bias-adjusted estimator and variance estimator described in",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "adapting the performance bias module of the Deepchecks Python package (Chorev et al., 2023) to include",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ") within subgroups. We visualize the results by adapting the performance bias module of the Deepchecks Python package",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "reduce bias in the ratio estimator and its variance estimator using the approach described in Binette et al.",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ". We make further adjustments to reduce bias in the ratio estimator and its variance estimator using the approach described in",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "ground truth for the RLData10000 data set, we can compute the bias and root mean square error (RMSE)",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "pairwise recall. Note that bias is below",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "Figure 9 summarizes the results of 1,000 runs. The empirical bias is always smaller than 0 .4% and always",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "The empirical bias is always smaller than",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "less than 0 .2% when going up to samples of size at least 400. This validates the near unbiasedness of the",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "when going up to samples of size at least 400. This validates the near unbiasedness of the estimators.",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "In terms of bias, uniform sampling weights are unreliable for estimating pairwise precision in this simu-",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "pairwise recall. Note that bias is essentially zero when sampling with probability proportional to cluster size (the default approach), and only substantial for pairwise precision estimates when sampling clusters with uniform probabilities.",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "cluster sizes with many errors may not be observed frequently in the sample. On the other hand, the bias",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "Seeing the non-stars: (Some) sources of bias in past disambiguation",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Ventura, S. L., R. Nugent, and E. R. Fuchs (2015). Seeing the non-stars: (Some) sources of bias in past",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "precision and 97% pairwise recall. Note that bias is below 0.4% in all cases.",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "of the algorithm, specifically, 91% pairwise precision and 94% pairwise recall. Note that bias is essentially",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    }
   ],
   "突き合わせ・推定": [
    {
-    "quote": "2. Global Performance Metric Estimates: To obtain estimates of global performance metrics such",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "2. Global Performance Metric Estimates:",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "tain estimates that are representative of the system’s performance on the entire data set, not just the",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "To obtain estimates of global performance metrics such as pairwise and b-cubed precision and recall",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "Estimates (§3.4)",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ", we express them as weighted aggregates of cluster-wise error metrics. This helps obtain estimates that are representative of the system’s performance on the entire data set, not just the benchmark (section",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "computed for predictions, while their true value for a ground truth clustering can be estimated using labeled",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ", even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "or from our data labeling methodology. Error analysis and performance estimates rely on cluster-wise error",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ", we show the estimated numbers of citations to PatentsView in the academic literature over time and by Dewey Decimal subject classification.",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "the true precision for the entire data set may be much lower. When combining biased precision estimates",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "Estimated number of citations to PatentsView in academic literature by year.",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "Figure 2: Left: Estimated number of citations to PatentsView in academic literature by year. Right:",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "At Statistics Canada, accuracy measures are estimated primarily through clerical reviews",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "Number of citations by estimated Dewey Decimal Broad Classification. The estimated citation numbers were",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ". These groups are essentially connected components in the graph where the vertices are the records and the edges are the links. To cut costs, Statistics Canada is also considering model-based estimates",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "results, with the 2023 year estimate containing extrapolated counts for November and December. The Dewey",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "), or estimated for the unknown ground truth clustering",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "querying openAI’s GPT-3.5 model for a classification estimate. Note that GPT-3.5 could not ascertain the",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "clusters to estimate the expectations in the numerators and denominators separately—for example, we can estimate each expectation with its corresponding weighted sample average—and take the ratio of the relevant estimated expectations.",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "files and an average of one million API requests per month. In Figure 2, we show the estimated numbers of",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "), which then can be estimated in the same way.",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "variance of estimated linkage propensities.",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": "can result in increased accuracy relative to simple random sampling of clusters. In particular, when a cluster-level outcome of interest is correlated with the size of the cluster, the probability proportional to size design offers smaller standard errors in estimates of population quantities",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "At Statistics Canada, accuracy measures are estimated primarily through clerical reviews (Dasylva et al.,",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ", and will artificially inflate performance metrics estimates. The correct approach is to first identify entities",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "considering model-based estimates (Dasylva and Goussanou, 2022). For example, this approach was used to",
-    "url": "https://arxiv.org/pdf/2404.05622",
+    "quote": ", and performance estimates can be obtained by restricting the sample to this subset. For example, with pairwise precision, this corresponds to estimating the ratio of the number of pairwise links within clusters in",
+    "url": "https://arxiv.org/html/2404.05622v1",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    }
   ]
  },
- "runs": 15,
+ "runs": 16,
  "first_researched_at": "2026-11-06T05:53:03.281036+00:00"
 }
