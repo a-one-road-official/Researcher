@@ -1,0 +1,1106 @@
+{
+ "name": "ピーエス工業",
+ "aliases": [],
+ "context": "東京都・資本金20850万円・東京都 ものづくり企業データベース",
+ "researched_at": "2026-12-02T18:55:01.243714+00:00",
+ "official_url": "https://ps-group.co.jp/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "創立",
+    "value": "創立：1960年10月",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "資本金": [
+   {
+    "label": "資本金",
+    "value": "2億0850万円（グループ計）",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "平山　武久 / 平山　禎久",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "139名（2026年3月現在、グループ計）",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "〇常時使用する従業員",
+    "value": "48名",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "暖房、冷房、加湿、除湿などの機器及びシステム開発・製造・販売・輸入業務",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "〇事業概要",
+    "value": "除湿型放射冷暖房システム、",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒151-0063　東京都渋谷区富ヶ谷1-1-3 詳しくはこちら",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "〇本社所在地",
+    "value": "東京都渋谷区",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "東京都渋谷区富ヶ谷1-1-3",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "〇現在の売上高",
+    "value": "12億円（2024年9月期）",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "客の産業（導入事例・取引先）": [
+   {
+    "quote": "地域によって異なる気候風土とお客様のライフスタイルや個別のニーズにお応えできるシステムをご提案し、省エネルギーと快適を実現します",
+    "url": "https://ps-group.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "医療や福祉に従事する方の「健康」を、温度と湿度でサポートいたします",
+    "url": "https://ps-group.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Condairは、商業用・産業用加湿器の世界トップメーカーです",
+    "url": "https://ps-group.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ピーエスは産業用加湿器、加湿システム、除湿機、除湿型放射冷暖房システム、放射型ラジエータなどの専門メーカーです",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "札幌工場（北海道）〒061-1112 北海道北広島市共栄41-3",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "鬼清水工場（岩手）〒028-7301岩手県八幡平市野駄第3地割345",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "PS IDIC(岩手)完成、岩手鬼清水工場稼動",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "札幌工場 品質マネジメントシステムの認定を取得（2017年に更新）",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "全国みどりの工場大賞 一般財団法人日本緑化センター会長賞 受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "全国みどりの工場大賞 北海道通商産業局長表彰 受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "PS HRヒータ 「軽井沢万平ホテル」（長野）",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "優良省エネルギー設備顕彰優秀賞（新設設備部門）受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "学校法人早稲田大阪学園早稲田大学系付属 早稲田摂菱中学校・高等学校",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "全国みどりの工場大賞 経済産業大臣表彰 受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2024 年度省エネ大賞 資源エネルギー庁長官賞 受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ピーエスは加湿器と放射冷暖房システムの開発・製造・販売を行うメーカーです",
+    "url": "https://ps-group.co.jp/company/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレシャス小松は、小松駅周辺の新たなランドマークとして、“訪れた人に喜びを感じてもらえる施設”をイメージして建設された大規模複合ビルです",
+    "url": "https://ps-group.co.jp/topics/urecious-komatsu",
+    "pass": 1
+   },
+   {
+    "quote": "ピーエスの除湿型放射冷暖房は、再生可能エネルギーとの親和性があるシステムです",
+    "url": "https://ps-group.co.jp/topics/urecious-komatsu",
+    "pass": 1
+   },
+   {
+    "quote": "岩手県奥州市にあるデサントアパレル株式会社 水沢工場は、1970年の創業以来半世紀に渡り、野球のユニフォームやスキーウェアをはじめとする機能性のある商品を生産、現在は『デサント』の代表的なアイテムであるスキーウェアの高い技術力を集結した「水沢ダウン」の生産工場として操業しています",
+    "url": "https://ps-group.co.jp/topics/mizusawadown",
+    "pass": 1
+   },
+   {
+    "quote": "55年経った建物の老朽化に伴い新しい工場への建替えが検討されました",
+    "url": "https://ps-group.co.jp/topics/mizusawadown",
+    "pass": 1
+   },
+   {
+    "quote": "ただの新工場ではない、デサントのトップアイテムを製造する工場として国内に確固たる工場、マザーファクトリーつくろう",
+    "url": "https://ps-group.co.jp/topics/mizusawadown",
+    "pass": 1
+   },
+   {
+    "quote": "従業員が快適であること、そして最大限のパフォーマンスが発揮できる工場",
+    "url": "https://ps-group.co.jp/topics/mizusawadown",
+    "pass": 1
+   },
+   {
+    "quote": "新工場に採用された除湿型放射冷暖房PS HR-Cは風のない冷暖房",
+    "url": "https://ps-group.co.jp/topics/mizusawadown",
+    "pass": 1
+   },
+   {
+    "quote": "デサントアパレル株式会社 水沢工場は一貫生産体制を行っており、高度な縫製技術や熟練の技を持った従業員に支えられています",
+    "url": "https://ps-group.co.jp/topics/mizusawadown",
+    "pass": 1
+   },
+   {
+    "quote": "1日の多くを過ごす工場が快適になったことで、作業後の時間も滞在したくなるくらいだそうです",
+    "url": "https://ps-group.co.jp/topics/mizusawadown",
+    "pass": 1
+   },
+   {
+    "quote": "3年越しで様々なディスカッションを経て完成した工場は、地域に根差した会社のものづくりの重要な拠点となっています",
+    "url": "https://ps-group.co.jp/topics/mizusawadown",
+    "pass": 1
+   },
+   {
+    "quote": "そして室内気候のご提案を通して、より高い快適と省エネルギー性能をお届けいたします",
+    "url": "https://ps-group.co.jp/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "ピーエスは、温度と湿度にまつわる製品を製造するメーカーです",
+    "url": "https://ps-group.co.jp/company/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "キリンの園舎、クリニックの待合室、ワインの醸造所、電子部品の製造ライン",
+    "url": "https://ps-group.co.jp/company/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "また、北海道と岩手県には製品を製造する工場があります",
+    "url": "https://ps-group.co.jp/company/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "1960年に、日本で初めての産業用加湿器のメーカーとして創業し、1990年代には、世界で初めて放射冷暖房システム開発を行いました",
+    "url": "https://ps-group.co.jp/company/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "工業高校電気科を卒業してものづくりに携わりたかった私は、緑豊かな環境にひかれ、北海道のピーエス札幌工場に入社しました",
+    "url": "https://ps-group.co.jp/recruit_message/message07",
+    "pass": 1
+   },
+   {
+    "quote": "工場では製造ライン、塗装・梱包ラインを経験しました",
+    "url": "https://ps-group.co.jp/recruit_message/message07",
+    "pass": 1
+   },
+   {
+    "quote": "設計・開発は大型施設や大規模工場など、大きな案件に関わることができるところも魅力の一つです",
+    "url": "https://ps-group.co.jp/company/recruit/work/",
+    "pass": 1
+   },
+   {
+    "quote": "放射冷暖房システムとヒータの工場は北海道北広島市、加湿器と除湿機の工場は岩手県八幡平市に位置します",
+    "url": "https://ps-group.co.jp/company/recruit/work/",
+    "pass": 1
+   },
+   {
+    "quote": "ピーエスのモットーである「自然＋PS」を体現した、豊かな緑の中の工場です",
+    "url": "https://ps-group.co.jp/company/recruit/work/",
+    "pass": 1
+   },
+   {
+    "quote": "製品管理は、製品の納期や品質を管理し、自社工場や仕入れ先と連携しながら、在庫や物流をコントロールします",
+    "url": "https://ps-group.co.jp/company/recruit/work/",
+    "pass": 1
+   },
+   {
+    "quote": "ピーエスの価値提供を物流から完遂させる、やりがいに満ちたポジションです",
+    "url": "https://ps-group.co.jp/company/recruit/work/",
+    "pass": 1
+   },
+   {
+    "quote": "全国の体感型ショールームや導入事例の「快適」「最適」のストーリーを通じて、新たなお客様との出会いを創出する",
+    "url": "https://ps-group.co.jp/company/recruit/work/",
+    "pass": 1
+   },
+   {
+    "quote": "エネルギーを使うからこそ、いかに上手に使うかを模索し、脱炭素社会実現に貢献していくことも重要であると考えています",
+    "url": "https://ps-group.co.jp/company/recruit/message",
+    "pass": 1
+   },
+   {
+    "quote": "Misson 温度と湿度の専門メーカーとして",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "これからも北広島工場を基点に、提案型モノづくりの強化と浸透で「100億円企業」へ挑",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "新工場が稼働する2027年を起点に、短期（1-3年）、中期",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "本補助事業による北広島新工場の建設に伴う生産効率と安定",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・北広島工場プロジェクトは取締役が統括し、技術・製造部",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達と計画的な投資実行、営業力強化と顧客基盤拡大、人",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ピーエス工業の工場用加湿器｜高精度制御で湿度安定",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "自社工場に適した工場用加湿器が見つかるメディア｜Humid for Factories",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "工場用・業務用加湿器を取り扱っているメーカー",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "ここではSUをはじめとする、ピーエス工業の工場用加湿器についてまとめました",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "電熱式蒸気加湿器SUは、水を沸騰させて蒸気のみを供給する蒸気式の工場用加湿器です",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "異物混入リスクや微生物管理が特に厳しい食品工場、製薬工場、クリーンルームなど、高い衛生要件が求められる現場の環境維持に適します",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "曜日・時間タイマー機能を標準搭載しており、工場の操業スケジュールに合わせた運転の最適化も容易です",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "電熱式蒸気加湿器は、湿度ムラや衛生リスクを解決したい工場に導入されています",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "衛生リスク管理が必須な工場に適した加湿装置",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "食品工場、製薬工場、精密機器工場では、低湿による静電気や粉の飛散、高湿による結露や菌繁殖など、相反する課題を抱えやすい現場が多くあります",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "【工場用加湿器3選】",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "工場用加湿器は気化式、蒸気式、噴霧式に大別され、工場によって適した加湿方式や性能が異なります",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "当メディアでは、製造現場特有の課題解決に特化した工場用加湿装置を徹底調査",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "工場が求める加湿性能を満たす加湿器を業種別に厳選",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   }
+  ],
+  "売上の柱（何で稼ぐか）": [
+   {
+    "quote": "暖房、冷房、加湿、除湿などの機器及びシステム開発・製造・販売・輸入業務",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "スイスRuntal社と契約、温水暖房用ラジエータの製造販売を開始",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ピーエスは加湿器と放射冷暖房システムの開発・製造・販売を行うメーカーです",
+    "url": "https://ps-group.co.jp/company/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "日本初の業務用の加湿器販売、世界初の放射冷暖房システムの開発を手がけてきた、温度と湿度のパイオニアであるピーエスは、これからも全国の空間に開発的で革新的な室内気候をつくります",
+    "url": "https://ps-group.co.jp/company/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "全国各地で働くピーエス社員の声を紹介します",
+    "url": "https://ps-group.co.jp/company/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "2026.11.17 | 事例紹介",
+    "url": "https://ps-group.co.jp/topics/urecious-komatsu",
+    "pass": 1
+   },
+   {
+    "quote": "2026.09.15 | 事例紹介",
+    "url": "https://ps-group.co.jp/topics/mizusawadown",
+    "pass": 1
+   },
+   {
+    "quote": "ただの新工場ではない、デサントのトップアイテムを製造する工場として国内に確固たる工場、マザーファクトリーつくろう",
+    "url": "https://ps-group.co.jp/topics/mizusawadown",
+    "pass": 1
+   },
+   {
+    "quote": "羽毛という極めて軽い素材を扱うダウン製造において、少しの風も製造に非常に大きな影響があります",
+    "url": "https://ps-group.co.jp/topics/mizusawadown",
+    "pass": 1
+   },
+   {
+    "quote": "羽毛が舞う、わずかな風でも計器が振れ正確に計測ができない、ミシン糸が振れるため風を避けての製造レイアウトを余儀なくされる",
+    "url": "https://ps-group.co.jp/topics/mizusawadown",
+    "pass": 1
+   },
+   {
+    "quote": "最高品質のものをつくるため、それらの影響が最小限になるよう環境にストレスを感じる場面はありながらも長年製造を続けてきました",
+    "url": "https://ps-group.co.jp/topics/mizusawadown",
+    "pass": 1
+   },
+   {
+    "quote": "加湿器＆放射冷暖房システムの開発・製造・販売",
+    "url": "https://ps-group.co.jp/company/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "ピーエスは、温度と湿度にまつわる製品を製造するメーカーです",
+    "url": "https://ps-group.co.jp/company/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "また海外製の加湿器や暖炉、暖房器具の輸入・販売も行っています",
+    "url": "https://ps-group.co.jp/company/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "キリンの園舎、クリニックの待合室、ワインの醸造所、電子部品の製造ライン",
+    "url": "https://ps-group.co.jp/company/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "また、北海道と岩手県には製品を製造する工場があります",
+    "url": "https://ps-group.co.jp/company/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "工場では製造ライン、塗装・梱包ラインを経験しました",
+    "url": "https://ps-group.co.jp/recruit_message/message07",
+    "pass": 1
+   },
+   {
+    "quote": "「価値あるものづくり」を継続するためには、健全な経営・運営体質が欠かせません",
+    "url": "https://ps-group.co.jp/company/recruit/work/",
+    "pass": 1
+   },
+   {
+    "quote": "ピーエスの全国各地の社員の仕事＆働き方を紹介します！",
+    "url": "https://ps-group.co.jp/company/recruit/message",
+    "pass": 1
+   },
+   {
+    "quote": "「履歴書」と「自己紹介シート」をPDFにて提出頂きます",
+    "url": "https://ps-group.co.jp/company/recruit/requirement",
+    "pass": 1
+   },
+   {
+    "quote": "〇現在の売上高：12億円（2024年9月期）",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "売上高100億円実現の目標と課題",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "年度の売上高100億円達成を目指します",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "成長エンジンを同時駆動させ、2037年度の売上高達成を実現",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "売上高100億円実現に向けた具体的措置",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・北広島工場プロジェクトは取締役が統括し、技術・製造部",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "※本宣言は企業自身がその責任において売上高１００億円を目指して、自社の取組を進める旨を宣言するものです",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "衛生性と精度に優れたSUの主な特徴を紹介します",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "低湿による静電気の発生や、高湿による腐食・結露を避けたい電子・精密機器の製造工程、温湿度変化を極小化したい検査室などの品質管理に貢献します",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "アルコール検知器を製造する東海電子では、目標環境「25℃・55%RH」の維持が課題でした",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "しながら、製造エリアの",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "当メディアでは、製造現場特有の課題解決に特化した工場用加湿装置を徹底調査",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品不良や製造ラインへの影響を防ぎ、",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   },
+   {
+    "quote": "主に暖房・冷房・加湿・除湿装置を製造・販売しており、",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   }
+  ],
+  "客は誰か": [
+   {
+    "quote": "平成5年度グッド・デザイン中小企業庁長官特別賞受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "表彰・認定の記録": [
+   {
+    "quote": "札幌工場 品質マネジメントシステムの認定を取得（2017年に更新）",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "全国みどりの工場大賞 一般財団法人日本緑化センター会長賞 受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "平成5年度通商産業省選定・グッドデザイン賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "平成5年度グッド・デザイン中小企業庁長官特別賞受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "第6回北の生活産業デザインコンペティション大賞受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "全国みどりの工場大賞 北海道通商産業局長表彰 受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "第12回空気調和・衛生工学会振興賞（技術振興賞）受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2004年度グッド・デザイン賞受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "第18回空気調和・衛生工学会賞（振興賞技術振興賞）受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "優良省エネルギー設備顕彰優秀賞（新設設備部門）受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "PS IDIC 第９回JIA環境建築賞最優秀賞受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "第４回キッズデザイン賞（フューチャープロダクツ部門）受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "第10回日本環境経営大賞（環境価値創造パール大賞）受賞 ※６組織による連携",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "第15回空気調和・衛生工学会賞（技術賞建築設備部門）受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "第５回HEADベストセレクション賞受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "PS IDIC 2018年度 第18回「JIA25年賞」受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "全国みどりの工場大賞 経済産業大臣表彰 受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "PS HR-C 2023年度グッドデザイン賞 受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2024 年度省エネ大賞 資源エネルギー庁長官賞 受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "第13回 カーボンニュートラル賞 中部支部 受賞",
+    "url": "https://ps-group.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ピーエス工業 株式会社（東京都）の 会社概要 ・役員 - Compalyze — ピーエス工業 株式会社（東京都）の 会社概要 ・役員 - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/5011001019206",
+    "pass": 3
+   },
+   {
+    "quote": "ピーエス工業 株式会社(製造業) — ピーエス工業 株式会社(製造業) １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ピーエス工業 株式会社（東京都）の会社 概要 ・役員 - Compalyze — ピーエス工業 株式会社（東京都）の会社 概要 ・役員 - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/5011001019206",
+    "pass": 3
+   },
+   {
+    "quote": "ピーエス工業 の工場用加湿器｜高精度制御で湿度安定 — ピーエス工業 の工場用加湿器｜高精度制御で湿度安定 humid-for-factories.com https://www.humid-for-factories.com > list",
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "pass": 3
+   }
+  ],
+  "資本金・株主": [
+   {
+    "quote": "資金調達と計画的な投資実行、営業力強化と顧客基盤拡大、人",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Tagaya Satoshi - ピーエス工業 株式会社 - 営業グループリーダー Tagaya Satoshi - ピーエス工業 株式会社 - 営業グループリーダー LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/tagaya-satoshi-b4848216b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ピーエス工業 株式会社 - Home | Facebook ピーエス工業 株式会社 - Home | Facebook Facebook https://www.facebook.com > ピーエス工業株式会社",
+    "url": "https://www.facebook.com/pages/%E3%83%94%E3%83%BC%E3%82%A8%E3%82%B9%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/642228802497977",
+    "pass": 3
+   },
+   {
+    "quote": "ピーエス工業 北広島 ショールーム見学① 🌡️ 温度と湿度の ... ピーエス工業 北広島 ショールーム見学① 🌡️ 温度と湿度の ... Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/61556761770434/videos/%E3%83%94%E3%83%BC%E3%82%A8%E3%82%B9%E5%B7%A5%E6%A5%AD-%E5%8C%97%E5%BA%83%E5%B3%B6-%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%AB%E3%83%BC%E3%83%A0%E8%A6%8B%E5%AD%A6%E2%91%A0-%EF%B8%8F%E6%B8%A9%E5%BA%A6%E3%81%A8%E6%B9%BF%E5%BA%A6%E3%81%AE%E5%B0%82%E9%96%80%E4%BC%81%E6%A5%AD-%E3%83%94%E3%83%BC%E3%82%A8%E3%82%B9%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E5%8C%97%E6%B5%B7%E9%81%93%E3%81%AE%E3%82%B3%E3%83%B3%E3%82%BB%E3%83%97%E3%83%88%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%AB%E3%83%BC%E3%83%A0%E5%85%BC%E6%B9%BF%E5%BA%A6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BCps-%E3%83%9E%E3%83%80%E3%82%AC%E3%82%B9%E3%82%AB%E3%83%AB-%E3%81%AB%E8%A8%AA%E5%95%8F%E3%81%97%E3%81%A6%E3%81%8D/1041551071303815/",
+    "pass": 3
+   },
+   {
+    "quote": "ピーエス工業 札幌工場 - Home | Facebook ピーエス工業 札幌工場 - Home | Facebook Facebook https://www.facebook.com > ピーエス工業札幌工場",
+    "url": "https://www.facebook.com/pages/%E3%83%94%E3%83%BC%E3%82%A8%E3%82%B9%E5%B7%A5%E6%A5%AD%E6%9C%AD%E5%B9%8C%E5%B7%A5%E5%A0%B4/166455837210906",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ps-group.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ps-group.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ps-group.co.jp/support/lineup-h/maintenance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ps-group.co.jp/company/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ps-group.co.jp/topics/urecious-komatsu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ps-group.co.jp/topics/mizusawadown",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ps-group.co.jp/solution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ps-group.co.jp/company/recruit/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ps-group.co.jp/recruit_message/message07",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ps-group.co.jp/company/recruit/work/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ps-group.co.jp/company/recruit/message",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ps-group.co.jp/company/recruit/requirement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ps-group.co.jp/company/recruit/work/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ps-group.co.jp/company/recruit/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://compalyze.co.jp/company/5011001019206",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://health-ps.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.psc.co.jp/about/ir/business_results.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabutan.jp/stock/holder?code=1871",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fujips.co.jp/ir/stock/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.psc.co.jp/about/ir/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://health-ps.jp/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.humid-for-factories.com/list/ps.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yuasa.co.jp/link/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.showa-sc.co.jp/company/supplier.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/tagaya-satoshi-b4848216b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E3%83%94%E3%83%BC%E3%82%A8%E3%82%B9%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/642228802497977",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61556761770434/videos/%E3%83%94%E3%83%BC%E3%82%A8%E3%82%B9%E5%B7%A5%E6%A5%AD-%E5%8C%97%E5%BA%83%E5%B3%B6-%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%AB%E3%83%BC%E3%83%A0%E8%A6%8B%E5%AD%A6%E2%91%A0-%EF%B8%8F%E6%B8%A9%E5%BA%A6%E3%81%A8%E6%B9%BF%E5%BA%A6%E3%81%AE%E5%B0%82%E9%96%80%E4%BC%81%E6%A5%AD-%E3%83%94%E3%83%BC%E3%82%A8%E3%82%B9%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E5%8C%97%E6%B5%B7%E9%81%93%E3%81%AE%E3%82%B3%E3%83%B3%E3%82%BB%E3%83%97%E3%83%88%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%AB%E3%83%BC%E3%83%A0%E5%85%BC%E6%B9%BF%E5%BA%A6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BCps-%E3%83%9E%E3%83%80%E3%82%AC%E3%82%B9%E3%82%AB%E3%83%AB-%E3%81%AB%E8%A8%AA%E5%95%8F%E3%81%97%E3%81%A6%E3%81%8D/1041551071303815/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E3%83%94%E3%83%BC%E3%82%A8%E3%82%B9%E5%B7%A5%E6%A5%AD%E6%9C%AD%E5%B9%8C%E5%B7%A5%E5%A0%B4/166455837210906",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ピーエス工業 会社概要 資本金 設立",
+   "results": [
+    "https://ps-group.co.jp/company/",
+    "https://compalyze.co.jp/company/5011001019206",
+    "https://health-ps.jp/company/",
+    "https://nipponps.co.jp/company/profile/",
+    "https://www.psc.co.jp/about/company/profile.html",
+    "https://food-town.jp/customer/corporation/detail/m255/",
+    "https://pr.mono.ipros.com/ps-group/information/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "https://www.psjp.com/company/about/",
+    "https://ps-cantina.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ピーエス工業 事業内容 売上",
+   "results": [
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "https://ps-group.co.jp/company/",
+    "https://www.psc.co.jp/about/ir/business_results.html",
+    "https://job.mynavi.jp/27/pc/search/corp285318/outline.html",
+    "https://compalyze.co.jp/company/5011001019206",
+    "https://www.buffett-code.com/company/0habfk5mfc/",
+    "https://www.nikkei.com/nkd/company/kessan/?scode=1871",
+    "https://health-ps.jp/company/",
+    "https://the-shashi.com/tse/1871/financials/segment/",
+    "https://zukaikeizai.com/kaisha/1871/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ピーエス工業 資金調達 株主",
+   "results": [
+    "https://kabutan.jp/stock/holder?code=1871",
+    "https://www.fujips.co.jp/ir/stock/",
+    "https://www.psc.co.jp/about/ir/",
+    "https://the-shashi.com/tse/1871/shareholders/",
+    "https://www.rapidus.inc/news_topics/news-info/rapidus-secures-267-6-billion-yen-in-funding-from-japan-government-and-private-sector-companies/",
+    "https://pale-blue.co.jp/jpn_news/734/",
+    "https://funds.jp/blog/detail/230",
+    "https://www.buffett-code.com/company/1871/mainshareholder",
+    "https://irbank.net/ピーエス工業株式会社",
+    "https://kabutan.jp/stock/holder?code=7246"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ピーエス工業 導入事例",
+   "results": [
+    "https://ps-group.co.jp/",
+    "https://health-ps.jp/case/",
+    "https://www.humid-for-factories.com/list/ps.html",
+    "https://www.tocofuku.com/list/ps_group.html",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "https://www.jabmee.or.jp/jabmee-tec/detail_ps-group.html",
+    "https://ps-group.co.jp/topics/hvac2026",
+    "https://thebathroomproject.jp/ps-group",
+    "https://eightdesign.jp/works/ps",
+    "https://pca.jp/gyosyu_jirei/seizo/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "ピーエス工業 主要取引先",
+   "results": [
+    "https://ps-group.co.jp/company/",
+    "https://www.yuasa.co.jp/link/",
+    "https://www.showa-sc.co.jp/company/supplier.html",
+    "https://psp-corp.co.jp/company/nouhinsaki/",
+    "https://www.torisumi.co.jp/torishikisaki/",
+    "https://todorokisangyo.co.jp/sales/manufacturers/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "https://compalyze.co.jp/company/5011001019206",
+    "https://www.e-ryoto.co.jp/works/list/",
+    "https://sites.google.com/jpsc.info/jpsc/主要取引先"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com ピーエス工業",
+   "results": [
+    "https://note.com/yoichiro392/n/na310b90e0ec3",
+    "https://note.com/kabutabi2000/n/ndc8258d51117",
+    "https://note.com/human_finch7992/n/nfcb29222f4bd",
+    "https://note.com/amzak/n/ncbb9d6ac4b66",
+    "https://note.com/henohenomohejii/n/n3af1bafdac30",
+    "https://note.com/decn_note/n/n5932d47d2a2b",
+    "https://note.com/kate_and_sister/n/n4aeb29922565",
+    "https://note.com/tag/PS",
+    "https://note.com/hearty_stilt6040/n/n4e2a79cc696b",
+    "https://note.com/akiphoto_film/n/ne75db163c2a7"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com ピーエス工業",
+   "results": [
+    "https://x.com/nippon_ps",
+    "https://x.com/nippon_ps/status/2127356989353115672",
+    "https://x.com/nikkenko/status/2020606237902008424",
+    "https://x.com/mps_ph2024",
+    "https://x.com/newswitch_/status/2119963334413816185",
+    "https://x.com/JSCE_note/status/2056216203786334445",
+    "https://x.com/MOJ_KYOUSEI/status/1820754185727709596",
+    "https://x.com/raiou_tree/status/2100361779654377874",
+    "https://x.com/imascg_stage/status/2070753022137758190",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com ピーエス工業",
+   "results": [
+    "https://jp.linkedin.com/in/masayuki-sugawara-a8a65a18a",
+    "https://www.linkedin.com/company/psindustriesinc",
+    "https://jp.linkedin.com/in/tagaya-satoshi-b4848216b",
+    "https://jp.linkedin.com/in/shigenori-tanaka-a9837767",
+    "https://www.linkedin.com/company/pseng",
+    "https://jp.linkedin.com/in/keizo-watanabe-b7b93a1aa",
+    "https://www.linkedin.com/in/lucy-bauer-64534043",
+    "https://jp.linkedin.com/jobs/view/%E3%80%9026%E5%B9%B4-%E6%AD%A3%E7%A4%BE%E5%93%A1%E7%99%BB%E7%94%A8%E3%80%91-%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97-%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC%EF%BC%88ps%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E3%83%81%E3%83%BC%E3%83%A0%E3%83%BB%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E3%83%81%E3%83%BC%E3%83%A0%EF%BC%89-at-medline-4480002323",
+    "https://jp.linkedin.com/in/yuma-sato-b55443252",
+    "https://www.linkedin.com/company/プレス工業（株）"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ピーエス工業",
+   "results": [
+    "https://www.facebook.com/pages/%E3%83%94%E3%83%BC%E3%82%A8%E3%82%B9%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/642228802497977",
+    "https://www.facebook.com/PSCompany.since1960/",
+    "https://www.facebook.com/61556761770434/videos/%E3%83%94%E3%83%BC%E3%82%A8%E3%82%B9%E5%B7%A5%E6%A5%AD-%E5%8C%97%E5%BA%83%E5%B3%B6-%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%AB%E3%83%BC%E3%83%A0%E8%A6%8B%E5%AD%A6%E2%91%A0-%EF%B8%8F%E6%B8%A9%E5%BA%A6%E3%81%A8%E6%B9%BF%E5%BA%A6%E3%81%AE%E5%B0%82%E9%96%80%E4%BC%81%E6%A5%AD-%E3%83%94%E3%83%BC%E3%82%A8%E3%82%B9%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E5%8C%97%E6%B5%B7%E9%81%93%E3%81%AE%E3%82%B3%E3%83%B3%E3%82%BB%E3%83%97%E3%83%88%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%AB%E3%83%BC%E3%83%A0%E5%85%BC%E6%B9%BF%E5%BA%A6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BCps-%E3%83%9E%E3%83%80%E3%82%AC%E3%82%B9%E3%82%AB%E3%83%AB-%E3%81%AB%E8%A8%AA%E5%95%8F%E3%81%97%E3%81%A6%E3%81%8D/1041551071303815/",
+    "https://www.facebook.com/pages/%E3%83%94%E3%83%BC%E3%82%A8%E3%82%B9%E5%B7%A5%E6%A5%AD%E6%9C%AD%E5%B9%8C%E5%B7%A5%E5%A0%B4/166455837210906",
+    "https://www.facebook.com/tokiwak.co.jp/posts/%E3%83%96%E3%83%AD%E3%82%B0%E5%B8%B8%E7%9B%A4%E5%B7%A5%E6%A5%AD%E7%A4%BE%E5%B1%8B%E3%81%A8%E3%81%8D%E3%83%9D%E3%83%BC%E3%83%88%E8%A8%AD%E8%A8%88%E8%80%85%E3%81%AE%E5%87%BA%E5%BC%B5%E6%97%A5%E8%A8%982026%E5%B9%B46%E6%9C%8812%E6%97%A5%E8%87%AA%E7%A4%BE%E6%9C%AC%E7%A4%BE%E3%81%A7%E6%8E%A1%E7%94%A8%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E6%94%BE%E5%B0%84%E7%86%B1%E5%86%B7%E6%9A%96%E6%88%BF%E5%99%A8%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%AE%E3%83%94%E3%83%BC%E3%82%A8%E3%82%B9%E5%B7%A5%E6%A5%AD%E3%81%95%E3%82%93%E4%B8%BB%E5%82%AC%E3%81%AE%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%81%A7%E3%82%B2%E3%82%B9%E3%83%88%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%A8/1586420476826183/",
+    "https://www.facebook.com/ps.orangerie/posts/%E7%94%A8%E3%81%AE%E7%BE%8E%E3%81%A8%E6%A9%9F%E8%83%BD%E7%BE%8E%E7%94%A8%E3%81%AE%E7%BE%8E%E3%81%A8%E6%A9%9F%E8%83%BD%E7%BE%8E%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%A8%80%E3%81%88%E3%81%B0%E6%A9%9F%E8%83%BD%E7%BE%8E%E3%81%AF%E7%89%A9%E3%81%9D%E3%81%AE%E3%82%82%E3%81%AE%E3%81%AB%E5%AE%BF%E3%82%8B%E7%BE%8E%E3%81%97%E3%81%95%E3%82%92%E6%84%8F%E5%91%B3%E3%81%99%E3%82%8B%E3%81%AE%E3%81%AB%E5%AF%BE%E3%81%97%E7%94%A8%E3%81%AE%E7%BE%8E%E3%81%A8%E3%81%AF%E7%89%A9%E3%81%AE%E5%9C%A8%E3%82%8A%E6%96%B9%E3%81%AE%E3%81%BF%E3%82%92%E6%8C%87%E3%81%99%E3%81%AE%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E4%BA%BA%E3%81%8C%E7%89%A9%E3%82%92%E7%94%A8%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AE%E7%BE%8E%E3%81%97%E3%81%95%E3%82%92%E3%82%82/1143352584397701/",
+    "https://www.facebook.com/masato.takegami/posts/%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%80%E7%B5%82%E6%97%A5%E3%81%AF%E3%81%8C%E3%81%84%E3%81%AA%E3%82%82%E3%82%93%E6%9D%BE%E6%B5%A6%E6%AD%A6%E5%9B%9B%E9%83%8E%E4%B8%80%E4%BB%A3%E3%81%AE%E4%BD%9C%E8%80%85%E6%B2%B3%E6%B2%BB%E3%81%95%E3%82%93%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%A7%E5%8C%97%E5%BA%83%E5%B3%B6%E5%B8%82%E3%82%92%E8%A8%AA%E5%95%8F-%E3%81%AA%E3%82%93%E3%81%A8%E5%B7%9D%E6%9D%91%E5%89%AF%E5%B8%82%E9%95%B7%E3%81%95%E3%82%93%E3%81%AE%E6%A1%88%E5%86%85%E3%81%A7%E3%82%A8%E3%82%B9%E3%82%B3%E3%83%B3%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%82%92%E8%A6%8B%E5%AD%A6%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%93%E3%81%AE%E3%83%91%E3%83%BC/27250899891249018/",
+    "https://www.facebook.com/tokiwak.co.jp/photos/1546951920773039/",
+    "https://www.facebook.com/ShinMaywaIndustries.official2024/posts/us-2%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%BE%E3%81%A7%E3%83%97%E3%83%AD%E3%81%AE%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC%E3%81%8C%E5%AF%86%E7%9D%80%E5%8F%96%E6%9D%90%E7%95%AA%E5%A4%96%E7%B7%A8ps-1-%E9%AB%98%E6%80%A7%E8%83%BD%E9%A3%9B%E8%A1%8C%E8%89%87%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8A-us2%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%BE%E3%81%A7-%E4%BB%8A%E5%9B%9E%E3%81%AF%E7%95%AA%E5%A4%96%E7%B7%A8%E3%81%A8%E3%81%97%E3%81%A6%E5%B7%9D%E8%A5%BF%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%81%8B%E3%82%89%E6%8A%80%E8%A1%93%E3%82%92%E5%8F%97%E3%81%91%E7%B6%99%E3%81%8E%E6%96%B0/122152187264186943/",
+    "https://www.facebook.com/shogo.brucke/posts/%E5%BE%A9%E8%88%88%E3%81%AE%E6%A7%8C%E9%9F%B3-%E7%9F%B3%E5%B7%9D%E7%9C%8C%E5%A5%A5%E8%83%BD%E7%99%BB%E6%99%B4%E3%82%8C-%E4%BB%A4%E5%92%8C6%E5%B9%B4%E8%83%BD%E7%99%BB%E5%8D%8A%E5%B3%B6%E5%9C%B0%E9%9C%87%E3%81%8B%E3%82%892%E5%B9%B4%E8%A2%AB%E7%81%BD%E5%9C%B0%E3%81%AE%E5%BE%A9%E6%97%A7%E5%BE%A9%E8%88%88%E3%81%AE%E7%8A%B6%E6%B3%81%E3%82%92%E8%A6%96%E5%AF%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E8%A6%96%E5%AF%9F%E5%9B%A3-%E6%97%A5%E6%9C%AC%E3%83%94%E3%83%BC%E3%82%A8%E3%82%B9-6%E5%90%8D-%E9%AB%98%E5%B2%A1%E5%B8%82-5%E5%90%8D-%E6%A8%AA%E6%B5%9C%E5%9B%BD%E7%AB%8B%E5%A4%A7%E5%AD%A6-2%E5%90%8D-%E3%81%94/26447385008285057/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ピーエス工業 note 社長",
+   "results": [
+    "https://www.projectdesign.jp/202008/mpd-new-business/008178.php",
+    "https://note.com/kabutabi2000/n/ndc8258d51117",
+    "https://note.com/sadaaki",
+    "https://www.nikkei.com/article/DGXZQODZ00003_W6A200C2000000/",
+    "https://news.mynavi.jp/article/panasonicnote-1/",
+    "https://www.youtube.com/watch?v=AgcliQ4auoU",
+    "https://smepprd-kansai-meti-gov.note.jp/n/n7a92bef9c92e",
+    "https://toyokeizai.net/articles/-/911972?page=4",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ps-group.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ピーエス工業 X 投稿",
+   "results": [
+    "https://x.com/nippon_ps",
+    "https://ps-group.co.jp/",
+    "https://www.psc.co.jp/sns.html",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf",
+    "https://www.instagram.com/ps_company1960/",
+    "https://thebathroomproject.jp/ps-group",
+    "https://food-town.jp/customer/corporation/detail/m255/",
+    "http://www.hauzex.jp/brand/ps_industry.html",
+    "https://twitter.com/PlayStation_jp?s=20",
+    "https://www.youtube.com/playlist?list=PLVydBbBD1W_pKczvyDag3pgZsYwsavjXq"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部15頁・検索11回）",
+  "主要取引先": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部15頁・検索11回）"
+ }
+}

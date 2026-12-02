@@ -1,0 +1,433 @@
+{
+ "name": "Tritone Technologies Ltd",
+ "aliases": [],
+ "context": "旧営業リスト｜Metal/ceramic AM｜未接触",
+ "researched_at": "2026-12-02T19:05:21.924061+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   },
+   {
+    "quote": "Service Spectrum: Represented in 2 categories",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   },
+   {
+    "quote": "The controller within the meaning of Art. 4(7) GDPR is: IndustryArena GmbH, Schneiderstr. 6, 40764 Langenfeld, Germany.",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   },
+   {
+    "quote": "You may reach our data protection officer under",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose of processing",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   },
+   {
+    "quote": "We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR.",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   },
+   {
+    "quote": "Personal data will only be transmitted to third parties if this is necessary for the aforementioned purposes or if another legal basis exists. If necessary, we conclude the corresponding data protection agreements with third parties, in particular pursuant to Art. 28 GDPR.",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transmitted to the company of the newsroom for further processing. The period of storing is the duration of the processing of your request by the respective company.",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé and Príncipe",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/tritoneam",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Tritone Technologies Ltd - Company Profile and News — Company profile page for Tritone Technologies Ltd including stock price, company news, executives, board members, and contact information",
+    "url": "https://www.bloomberg.com/profile/company/1779799D:IT",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://tritoneam.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tritoneam.com/about-tritone/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/tritone-technologies-4602230.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trion.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tritoneam.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1779799D:IT",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tritoneam.com/main/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/tritoneam",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://galimark.com/case-study-tritone/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dees.cz/en/case-studies-tritone",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tritoneam.com/wp-content/uploads/AMT-Metal-case-study_final.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://tritoneam.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/399489-22",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/tritone-technologies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/tritone/__hk9B3BApxy1p4qSEosUwHvBr_MfIe79Zkhz8o3PC-tc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/tritone-technologies",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Tritone Technologies Ltd 日本 導入",
+   "results": [
+    "https://tritoneam.com/",
+    "https://tritoneam.com/about-tritone/",
+    "https://pdf.directindustry.com/ja/pdf/tritone-technologies-4602230.html",
+    "https://www.trion.co.jp/",
+    "https://www.aichi-sangyo.co.jp/pdf/additive_manufact/202009_TRITONE_Catalog.pdf",
+    "https://tritonjp.net/triton-japan/",
+    "https://www.aichi-sangyo.co.jp/inquiry/news/news_210720_TRITONE.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tritone Technologies Ltd 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Tritone Technologies Ltd Japan",
+   "results": [
+    "https://tritoneam.com/",
+    "https://www.bloomberg.com/profile/company/1779799D:IT",
+    "https://tritoneam.com/main/",
+    "https://en.industryarena.com/tritoneam",
+    "https://tritonjp.net/triton-japan/",
+    "https://www.toriton.biz/corporate/en_index.html",
+    "https://www.trion.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tritone Technologies Ltd manufacturing customer case study",
+   "results": [
+    "https://galimark.com/case-study-tritone/",
+    "https://www.3dees.cz/en/case-studies-tritone",
+    "https://tritoneam.com/wp-content/uploads/AMT-Metal-case-study_final.pdf",
+    "https://tritoneam.com/",
+    "https://tritoncontrols.com/case_studies/manufacturing-facility-case-study/",
+    "https://www.casestudies.com/customer/triton-technologies",
+    "https://galimark.com/wp-content/uploads/case-study-web-TritoneV2.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tritone Technologies Ltd white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tritone Technologies Ltd founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/399489-22",
+    "https://compworth.com/company/tritone-technologies",
+    "https://tracxn.com/d/companies/tritone/__hk9B3BApxy1p4qSEosUwHvBr_MfIe79Zkhz8o3PC-tc",
+    "https://www.crunchbase.com/organization/tritone-technologies",
+    "https://growjo.com/company/Tritone_Technologies",
+    "https://www.caplight.com/company/tritoneam",
+    "https://www.crunchbase.com/organization/tritonetech"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Tritone Technologies Ltd",
+   "results": [
+    "https://note.com/madayumiko_0516",
+    "https://note.com/dashboard",
+    "https://note.com/",
+    "https://note.com/tag/vm/investment_money/us_company-TRTN",
+    "https://note.com/tosai_1031/n/n5f7f383d534f?hl=en",
+    "https://note.com/3peta/n/nce74bc6fa81c?hl=en",
+    "https://note.com/ats2931/n/n101cbc25a069"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Tritone Technologies Ltd",
+   "results": [
+    "https://x.com/tritonetechnol1/",
+    "https://x.com/tritonegadgets",
+    "https://x.com/TritoneAv",
+    "https://x.com/tritontechtwit",
+    "https://x.com/TRITONE_inc",
+    "https://x.com/tritonteknoloji",
+    "https://x.com/triton_limited"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Tritone Technologies Ltd",
+   "results": [
+    "https://www.linkedin.com/company/tritone-technologies",
+    "https://www.linkedin.com/company/tritonetech-com",
+    "https://in.linkedin.com/company/triton-technologies-the-technical-advantage",
+    "https://ie.linkedin.com/company/triton-technologies",
+    "https://in.linkedin.com/company/triton-technology-ltd.",
+    "https://sg.linkedin.com/company/tritone-av",
+    "https://il.linkedin.com/in/oferb2"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Tritone Technologies Ltd",
+   "results": [
+    "https://www.facebook.com/tritonetechs/about/",
+    "https://www.facebook.com/p/Tritone-Technologies-100065618404465/",
+    "https://www.facebook.com/Tritone-Technologies-111886932271273/",
+    "https://www.facebook.com/Tritone-Technologies-408731455898621/",
+    "https://www.facebook.com/tritonetechapps/",
+    "https://www.facebook.com/TritonTechnologies/",
+    "https://www.facebook.com/people/Trinon-Technology/61578196973116/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tritone Technologies Ltd note 社長",
+   "results": [
+    "https://tritoneam.com/",
+    "https://www.bloomberg.com/profile/company/1779799D:IT",
+    "https://tritoneam.com/leadership-team/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.kycisrael.com/companies/515607059/tritone-technologies-ltd/",
+    "https://www.dnb.com/business-directory/company-profiles.tritone_corp.7a584a4c7b6d22baba0a17931e8f8a1e.html",
+    "https://tracxn.com/d/companies/tritone/__hk9B3BApxy1p4qSEosUwHvBr_MfIe79Zkhz8o3PC-tc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tritone Technologies Ltd X 投稿",
+   "results": [
+    "https://x.com/tritonetechnol1/",
+    "https://x.com/tritoneofficial",
+    "https://tritoneam.com/",
+    "https://tritoneam.com/about-tritone/",
+    "https://www.bloomberg.com/profile/company/1779799D:IT",
+    "https://il.linkedin.com/company/tritone-technologies",
+    "https://tritoneam.com/contact-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）"
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "name": "BİMAKSAN CNC TAKIM TEZGAHLARI .SAN VE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T19:17:21.348488+00:00",
+ "official_url": "https://www.bimaksan.com.tr",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Köprü Tipi İşleme Merkezleri ve Borverkler",
+    "url": "https://www.bimaksan.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "İhtiyaca en uygun CNC tezgahı belirlenir, üretim hattınıza nasıl entegre edileceği planlanır. Teknik ekibimizle birlikte satış öncesi keşif, danışmanlık ve konfigürasyon hizmetleri sunarak süreci başından itibaren profesyonelce yönetiriz.",
+    "url": "https://www.bimaksan.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Kapsamlı Proje Yönetimi",
+    "url": "https://www.bimaksan.com.tr/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Bimaksan CNC Takım Tezgahları - makinaturkiye.comBİMAKSAN CNC BAYRAMPAŞA İSTANBUL +902125444... / firmasec.comBimaksan Cnc Takim Tezgahlari San. Ve Tic. Ltd. Sti. (Turkiye)BİMAKSAN CNC TAKIM TEZGAHLARI .SAN VE TİC. LTD. ŞTİ. — Bimaksan CNC Machine Tools continues to maintain its leadership in the sector with innovative solutions and superior service quality, expanding day by day. Whether you have ",
+    "url": "https://www.makinaturkiye.com/en/bimaksancnc/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bimaksan.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.bimaksan.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Bimaksan_Cnc_Takim_Tezgahlari_San_Ve_Tic_Ltd_Sti_en_4134534.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gb.kompass.com/c/bimaksan-cnc-takim-tezgahlari-sanayi-ve-ticaret-ltd-sti/tr031273/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/en/bimaksancnc/hakkimizda",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.bimaksan.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/en/bimaksancnc/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Bimaksan_Cnc_Takim_Tezgahlari_San_Ve_Tic_Ltd_Sti_en_4134534.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Bimaksan_Cnc_Takim_Tezgahlari_San_Ve_Tic_Ltd_Sti_en_4134534.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gb.kompass.com/c/bimaksan-cnc-takim-tezgahlari-sanayi-ve-ticaret-ltd-sti/tr031273/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/en/bimaksancnc/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BİMAKSAN CNC TAKIM TEZGAHLARI .SAN VE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BİMAKSAN CNC TAKIM TEZGAHLARI .SAN VE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.bimaksan.com.tr/",
+    "https://www.bimaksan.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Bimaksan_Cnc_Takim_Tezgahlari_San_Ve_Tic_Ltd_Sti_en_4134534.html",
+    "https://gb.kompass.com/c/bimaksan-cnc-takim-tezgahlari-sanayi-ve-ticaret-ltd-sti/tr031273/",
+    "https://www.makinaturkiye.com/bimaksancnc/iletisim",
+    "https://maktekkonya.com/en/exhibitor-list/bimaksan-cnc-takim-tezgahlari-san-ve-tic-ltd-sti-163181-3264",
+    "https://www.maktekfuari.com/en/brand/bimaksan-cnc-takim-tezgahlari-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BİMAKSAN CNC TAKIM TEZGAHLARI .SAN VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.bimaksan.com.tr/",
+    "https://www.makinaturkiye.com/en/bimaksancnc/hakkimizda",
+    "https://en.bimaksan.com.tr/",
+    "https://www.makinaturkiye.com/en/bimaksancnc/",
+    "https://www.firmasec.com/firma/ccdyr-bimaksan-cnc",
+    "https://www.emis.com/php/company-profile/TR/Bimaksan_Cnc_Takim_Tezgahlari_San_Ve_Tic_Ltd_Sti_en_4134534.html",
+    "https://machineer.com.tr/tr/firmalar/bimaksan-cnc-takim-tezgahlari"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BİMAKSAN CNC TAKIM TEZGAHLARI .SAN VE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BİMAKSAN CNC TAKIM TEZGAHLARI .SAN VE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.bimaksan.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Bimaksan_Cnc_Takim_Tezgahlari_San_Ve_Tic_Ltd_Sti_en_4134534.html",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.maktekfuari.com/en/brand/bimaksan-cnc-takim-tezgahlari-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BİMAKSAN CNC TAKIM TEZGAHLARI .SAN VE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Bimaksan_Cnc_Takim_Tezgahlari_San_Ve_Tic_Ltd_Sti_en_4134534.html",
+    "https://www.bimaksan.com.tr/",
+    "https://gb.kompass.com/c/bimaksan-cnc-takim-tezgahlari-sanayi-ve-ticaret-ltd-sti/tr031273/",
+    "https://www.makinaturkiye.com/en/bimaksancnc/",
+    "https://tr.kompass.com/c/bimaksan-cnc-takim-tezgahlari-sanayi-ve-ticaret-ltd-sti/tr031273/",
+    "https://ie.kompass.com/en/c/bimaksan-cnc-takim-tezgahlari-sanayi-ve-ticaret-ltd-sti/tr031273/",
+    "https://translate.google.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BİMAKSAN CNC TAKIM TEZGAHLARI .SAN VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/ugaku/n/n5f8f613c0cd0",
+    "https://note.com/rich_zinnia7311/n/n9eecb784ff75",
+    "https://note.com/maxmatsuura/n/nb8798f1dadbf",
+    "https://note.com/joho_no_todai/n/n5afce42629e5",
+    "https://note.com/mirea_journal/n/n64d1981372f5",
+    "https://note.com/katoras/n/nd96dc380b11e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BİMAKSAN CNC TAKIM TEZGAHLARI .SAN VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://jf.x.com/images/media-preview/2110204053007569140",
+    "https://x.com/MGMAKNA",
+    "https://x.com/tezpa78",
+    "https://x.com/MGMAKNA/with_replies",
+    "https://x.com/HenkKrol/status/2117605061371310308"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "site:linkedin.com BİMAKSAN CNC TAKIM TEZGAHLARI .SAN VE TİC. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com BİMAKSAN CNC TAKIM TEZGAHLARI .SAN VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/100087082766045/",
+    "https://www.facebook.com/people/Bimaksan-CNC-takım-tezgahları/100087082766045/",
+    "https://www.facebook.com/pages/BİMAKSAN-CNC-TAKIM-TEZGAHLARI/108219929240062/",
+    "https://www.facebook.com/Bimaksan+CNC+Takım+Tezgahları/videos/1676584289846096/",
+    "https://business.facebook.com/groups/cncmerkezi/",
+    "https://www.facebook.com/groups/1491143787831487/",
+    "https://www.facebook.com/hayalette/videos/-yüksek-hassasiyet-maksimum-verimlilikmetal-işleme-sektöründe-hız-kalite-ve-güve/757239707302881/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BİMAKSAN CNC TAKIM TEZGAHLARI .SAN VE TİC. LTD. ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BİMAKSAN CNC TAKIM TEZGAHLARI .SAN VE TİC. LTD. ŞTİ. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）"
+ }
+}

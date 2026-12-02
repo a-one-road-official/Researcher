@@ -1,0 +1,420 @@
+{
+ "name": "Alumentry LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜AM/Composite AM/DfAM｜未接触",
+ "researched_at": "2026-12-02T19:16:46.748680+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "ALUMENTRY LTD, Metal workshops in KFAR SABA - dun'sguide — All the information you need regarding ALUMENTRY LTD, Metal workshops in KFAR SABA - Log in to dun'sguide - Israel's leading business guide from Dun & Bradstreet",
+    "url": "https://www.dunsguide.co.il/en/Cdf40f79a55008aa8ebe53f2f5f94a587_alumentry/",
+    "pass": 3
+   },
+   {
+    "quote": "ALUMENTRY LTD - Israel Company Information — Sep 12, 2017 · Israel business registry report on ALUMENTRY LTD, including information on company directors and shareholders.",
+    "url": "https://www.kycisrael.com/companies/515720233/alumentry-ltd/",
+    "pass": 3
+   },
+   {
+    "quote": "Alumentry - Crunchbase Company Profile & FundingAlumentry - LinkedInAlumentry 2026 Company Profile: Valuation, Funding ...Alumentry — Industrial Technologies | FinderAlumentry - 2026 Company Profile, Funding & Competitors - Tracxnアルテンジャパン - ALTEN JapanAlumentry Ltd. - IVC Data & Insights — Alumentry offers a technology (ASAM) that rapidly produces industrial aluminium alloy parts at a high speed, ",
+    "url": "https://www.crunchbase.com/organization/alumentry",
+    "pass": 3
+   },
+   {
+    "quote": "Alumentry 2026 Company Profile: Valuation, Funding ...Alumentry — Industrial Technologies | FinderAlumentry - 2026 Company Profile, Funding & Competitors - Tracxnアルテンジャパン - ALTEN JapanAlumentry Ltd. - IVC Data & Insights — Information on valuation, funding, cap tables, investors, and executives for Alumentry. Use the PitchBook Platform to explore the full profile. Alumentry operates within the ind",
+    "url": "https://pitchbook.com/profiles/company/665151-85",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.crunchbase.com/organization/alumentry",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://planetech.themarketsquare.org/startup/alumentry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/alumentry/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/665151-85",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Altium",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/alumentry/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/alumentry",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dunsguide.co.il/en/Cdf40f79a55008aa8ebe53f2f5f94a587_alumentry/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/alumentry",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/alumentry/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/665151-85",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://finder.startupnationcentral.org/company_page/alumentry",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/alumentry/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/alumentry",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/browse-customer-success-stories/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Alumentry LTD",
+   "results": [
+    "https://www.linkedin.com/company/alumentry/",
+    "https://www.crunchbase.com/organization/alumentry",
+    "https://find-and-update.company-information.service.gov.uk/company/16958989",
+    "https://pitchbook.com/profiles/company/665151-85",
+    "https://finder.startupnationcentral.org/company_page/alumentry",
+    "https://www.kycisrael.com/companies/515720233/alumentry-ltd/",
+    "https://find-and-update.company-information.service.gov.uk/company/07129631",
+    "https://www.infobel.com/en/israel/alumentry_ltd/kfar_saba/IL100668456/businessdetails.aspx"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社Alumentry LTD",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Alumentry LTD 株式会社",
+   "results": [
+    "https://www.crunchbase.com/organization/alumentry",
+    "https://www.linkedin.com/company/alumentry/",
+    "https://pitchbook.com/profiles/company/665151-85",
+    "https://finder.startupnationcentral.org/company_page/alumentry",
+    "https://www.kycisrael.com/companies/515720233/alumentry-ltd/",
+    "https://tracxn.com/d/companies/alumentry/__DyJAoqy0mrSnT6DmlO2FqzEIE8H48W_NVrCIrS7zJGU",
+    "https://www.ivc-online.com/Google-Card?id=362e4723-cf1c-ef11-b813-00505695cd29"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ａｌｕｍｅｎｔｒｙ　ＬＴＤ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AlumentryLTD",
+   "results": [
+    "https://www.linkedin.com/company/alumentry/",
+    "https://www.crunchbase.com/organization/alumentry",
+    "https://pitchbook.com/profiles/company/665151-85",
+    "https://finder.startupnationcentral.org/company_page/alumentry",
+    "https://www.kycisrael.com/companies/515720233/alumentry-ltd/",
+    "https://nortech-platform.com/listing/alumentry-2/",
+    "https://www.infobel.com/en/israel/alumentry_ltd/kfar_saba/IL100668456/businessdetails.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alumentry LTD Japan",
+   "results": [
+    "https://www.crunchbase.com/organization/alumentry",
+    "https://www.linkedin.com/company/alumentry/",
+    "https://pitchbook.com/profiles/company/665151-85",
+    "https://finder.startupnationcentral.org/company_page/alumentry",
+    "https://tracxn.com/d/companies/alumentry/__DyJAoqy0mrSnT6DmlO2FqzEIE8H48W_NVrCIrS7zJGU",
+    "https://www.ivc-online.com/Google-Card?id=362e4723-cf1c-ef11-b813-00505695cd29",
+    "https://www.alten-japan.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alumentry LTD 日本",
+   "results": [
+    "https://www.crunchbase.com/organization/alumentry",
+    "https://www.linkedin.com/company/alumentry/",
+    "https://finder.startupnationcentral.org/company_page/alumentry",
+    "https://pitchbook.com/profiles/company/665151-85",
+    "https://tracxn.com/d/companies/alumentry/__DyJAoqy0mrSnT6DmlO2FqzEIE8H48W_NVrCIrS7zJGU",
+    "https://www.almit.co.jp/",
+    "https://www.alumite.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alumentry LTD K.K.",
+   "results": [
+    "https://www.crunchbase.com/organization/alumentry",
+    "https://www.linkedin.com/company/alumentry/",
+    "https://pitchbook.com/profiles/company/665151-85",
+    "https://www.kycisrael.com/companies/515720233/alumentry-ltd/",
+    "https://finder.startupnationcentral.org/company_page/alumentry",
+    "https://nortech-platform.com/listing/alumentry-2/",
+    "https://www.infobel.com/en/israel/alumentry_ltd/kfar_saba/IL100668456/businessdetails.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alumentry LTD 日本 導入",
+   "results": [
+    "https://www.crunchbase.com/organization/alumentry",
+    "https://planetech.themarketsquare.org/startup/alumentry/",
+    "https://www.linkedin.com/company/alumentry/",
+    "https://pitchbook.com/profiles/company/665151-85",
+    "https://www.almit.co.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000009.000071586.html",
+    "https://www.alten-japan.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alumentry LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Altium",
+    "https://www.linkedin.com/company/alumentry/",
+    "https://www.crunchbase.com/organization/alumentry",
+    "https://www.dunsguide.co.il/en/Cdf40f79a55008aa8ebe53f2f5f94a587_alumentry/",
+    "https://www.kycisrael.com/companies/515720233/alumentry-ltd/",
+    "https://finder.startupnationcentral.org/company_page/alumentry",
+    "https://www.infobel.com/en/israel/alumentry_ltd/kfar_saba/IL100668456/businessdetails.aspx"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alumentry LTD Japan",
+   "results": [
+    "https://www.crunchbase.com/organization/alumentry",
+    "https://www.linkedin.com/company/alumentry/",
+    "https://pitchbook.com/profiles/company/665151-85",
+    "https://finder.startupnationcentral.org/company_page/alumentry",
+    "https://tracxn.com/d/companies/alumentry/__DyJAoqy0mrSnT6DmlO2FqzEIE8H48W_NVrCIrS7zJGU",
+    "https://www.ivc-online.com/Google-Card?id=362e4723-cf1c-ef11-b813-00505695cd29",
+    "https://www.alten-japan.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alumentry LTD manufacturing customer case study",
+   "results": [
+    "https://www.linkedin.com/company/alumentry/",
+    "https://www.crunchbase.com/organization/alumentry",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://aws.amazon.com/solutions/case-studies/browse-customer-success-stories/",
+    "https://www.altium.com/company/customer-success",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://planetech.themarketsquare.org/startup/alumentry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alumentry LTD white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Alumentry LTD founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Alumentry LTD",
+   "results": [
+    "https://note.com/madayumiko_0516",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/dorahuttofan/n/n85000d5eda91",
+    "https://note.com/aki_aoba/n/n9479f4d663fb",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/para7mii/n/n036af9e505b2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Alumentry LTD",
+   "results": [
+    "https://x.com/Shindoaresp2",
+    "https://x.com/LLysowski/status/2123841132476182858",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/NateAtkins_/status/2121320362768298030",
+    "https://x.com/JesseRogersESPN/status/2126779497932579082",
+    "https://x.com/MikeTriplett/status/2123855565332087015",
+    "https://x.com/hiscoraline/status/2117883148188909857"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Alumentry LTD",
+   "results": [
+    "https://www.linkedin.com/company/alumentry/",
+    "https://nz.linkedin.com/company/alimentary-systems",
+    "https://www.linkedin.com/company/alimentary-solutions-ltd/?originalSubdomain=uk",
+    "https://il.linkedin.com/in/uri-pomerantz-b18ab4107",
+    "https://www.linkedin.com/posts/alumentry_alumentry-linkedin-activity-7078729675472089088-6sIr",
+    "https://www.linkedin.com/posts/alumentry_alumentry-innovation-3dprinting-activity-7260547029502726145-sBRs",
+    "https://www.linkedin.com/posts/alumentry_manufacturing-aluminum-3d-activity-7343891750433742848-II0D"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Alumentry LTD",
+   "results": [
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/nourishingfastfood/",
+    "https://www.facebook.com/alimentary.eatery/",
+    "https://www.facebook.com/government-alumentry-scandry-school-110131585708587/",
+    "https://www.facebook.com/nourishingfastfood/menu/",
+    "https://www.facebook.com/alimentary.au/",
+    "https://www.facebook.com/p/Alimentary-School-61569560940706/",
+    "https://www.facebook.com/marcoalimentari/",
+    "https://www.facebook.com/AlimentaryHealth/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Alumentry LTD note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.kycisrael.com/companies/515720233/alumentry-ltd/",
+    "https://www.linkedin.com/company/alumentry/",
+    "https://www.crunchbase.com/organization/alumentry",
+    "https://pitchbook.com/profiles/company/665151-85",
+    "https://finder.startupnationcentral.org/company_page/alumentry",
+    "https://innovationisrael.org.il/en/importWinner/515720233/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alumentry LTD X 投稿",
+   "results": [
+    "https://www.crunchbase.com/organization/alumentry",
+    "https://www.linkedin.com/company/alumentry/",
+    "https://find-and-update.company-information.service.gov.uk/company/16958989",
+    "https://finder.startupnationcentral.org/company_page/alumentry",
+    "https://x.com/Alumiluminium/status/2127599790464909549",
+    "https://www.merriam-webster.com/dictionary/elementary",
+    "https://www.linkedin.com/posts/alumentry_today-we-reached-a-major-milestone-our-activity-7320061344836153344-7uzF"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

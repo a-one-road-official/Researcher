@@ -8,8 +8,391 @@
  ],
  "context": "一次情報の探し方",
  "kind": "market",
- "researched_at": "2026-12-01T06:04:35.937421+00:00",
- "evidence": {},
+ "researched_at": "2026-12-02T18:59:45.512183+00:00",
+ "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "取引先マスタを整備する際は、「法人なら法人番号」「個人事業主ならマイナンバー（ただし取り扱いには特に注意が必要な個人情報）」という区別を最初にルール化しておくと、後の確認作業で混乱が起きません",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "手計算する機会は多くありませんが、仕組みを知っておくと、桁数や数字の誤りにすぐ気づけるようになります",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "入力された番号が正しい計算結果と一致しない場合、桁の打ち間違いなどのミスがあると判定できる",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1件だけ確認するなら手計算でも問題ありませんが、複数の取引先を確認する場合は、計算ミスのリスクと時間の両方が積み重なる点に注意してください",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "逆に言えば、この検証さえ自動化すれば、桁の打ち間違いは機械的に弾けます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「何百件もの番号を、正確に、期限内に、繰り返しチェックし続ける」という作業そのものが、人間の注意力の限界を超える",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "逆に、判断基準が曖昧な業務からAI化を始めると失敗しやすい",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "人間の注意力に依存した仕組みは、取引先数の拡大とともに必ず限界が来ます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この仕組みにより、番号の入力ミスや桁の打ち間違いを機械的に検出できます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A. 可能ですが、業務で確実に成果を出すまでには「確認ルールの言語化」「出力の検証」「組織への定着」という3つの壁があり、確認漏れや誤った実在確認は与信管理・取引の安全性に直結するため注意が必要です",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "【2026年12月最新】社会保険のマイナンバーはどの届出に必要？記載の範囲・本人確認・管理の注意点と、届出の下準備を任せる方法【社労士事務所向け】",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "【警報】Claude Codeで絶対にやってはいけない失敗事例4選",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "壁2：検証のやり方を知らないまま「AIを信じてしまう」",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "逆に言えば、この検証さえ自動化すれば、桁の打ち間違いは機械的に弾けます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「取引先マスタの法人番号を一括で照合し、インボイス登録状況が変わった取引先だけを報告して」という一連の流れを最初に一度だけ設計しておけば、あとは",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "PDFやデータから読み取って自動転記＋チェックデジット検証",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「取引先マスタの法人番号を一括で照合して、インボイス登録状況が変わった先だけ教えて」と依頼すると、Claude Codeが確認から報告までの手順を組み立てます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この会社では、取引先マスタの登録と同時に法人番号を自動照合し、インボイス登録状況の変化を週次で報告するワークフローを構築し、",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "既存の取引先マスタと自動照合結果を突き合わせる、わざと存在しない法人番号を混ぜて挙動を確かめる——こうした",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "逆に、検証の型さえ身につければ、公表サイトの仕様が変わってもAIへの指示を直して再検証するだけで追従できます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "：処理の大部分をAIが担い、人はチェックと例外対応を行うので、壁2の出力検証も当社側で行う",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Claude CodeやCodexは日本語の指示だけで動くAIエージェントで、既存の取引先マスタと確認手順を見せて自社ルールを説明すれば、法人番号の照合、インボイス登録状況のチェック、商号変更の検知といったワークフローをAI側が組み立てます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A. 可能ですが、業務で確実に成果を出すまでには「確認ルールの言語化」「出力の検証」「組織への定着」という3つの壁があり、確認漏れや誤った実在確認は与信管理・取引の安全性に直結するため注意が必要です",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "独学で進める場合は、必ず既存の取引先マスタとの突合検証を挟んでください",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "【2026年12月最新】法人番号の13桁は何を表す？会社法人等番号（12桁）との関係とチェック数字の求め方から、Claude Code／Codexで取引先確認を自動化する方法まで解説",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この記事では、法人番号と会社法人等番号の違い、13桁のチェックデジットの計算手順、国税庁公表サイトでの調べ方を実務目線で整理したうえで、後半では",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "取引先マスタの法人番号確認・インボイス登録状況チェックをClaude Code／Codex（AIエージェント）に任せて無人で回す方法",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "まずは13桁と12桁の違い、チェックデジットの計算手順から順番に整理していきます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "12桁から13桁を導く：チェックデジットの計算手順",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "5-2. 導入は3ステップ（プログラミング不要）",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ただし独学には「3つの壁」がある——最短で越える方法",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "壁2：検証のやり方を知らないまま「AIを信じてしまう」",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号（13桁）と会社法人等番号（12桁）の違い、チェックデジットの計算手順、国税庁公表サイトでの調べ方を実務目線で整理",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "士業・経理担当者向けに、取引先の実在確認とインボイス発行事業者チェックをClaude Code／Codexで自動化する方法までAI社員AIKATA（株式会社GENAI）が解説します",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "自社の番号を確認する方法と、取引先の番号を調べる方法を分けて理解する",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "デスクトップアプリのClaude Codeに、いま使っている取引先マスタと確認の手順を見せて、「どのタイミングで・何を確認しているか」を日本語で説明します",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「取引先マスタの法人番号を一括で照合して、インボイス登録状況が変わった先だけ教えて」と依頼すると、Claude Codeが確認から報告までの手順を組み立てます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AI社員AIKATAでは、この「確認業務をClaude Codeのワークフローに落とす」やり方で、",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "逆に、検証の型さえ身につければ、公表サイトの仕様が変わってもAIへの指示を直して再検証するだけで追従できます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "法人番号は13桁、登記手続きで使う会社法人等番号は12桁",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1-1. 12桁の会社法人等番号は「登記」の番号",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "登記のある会社・法人だけでなく、国の機関、地方公共団体、法人格のない社団・財団のうち一定の要件を満たすものにも指定される",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "登記手続きで使う12桁の「会社法人等番号」",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "会社法人等番号は、法務局の商業登記簿に記載されている12桁の番号です",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "設立登記の際に法務局から付与され、登記事項証明書や印鑑証明書など、",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "登記事項証明書・印鑑証明書などの登記手続き",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「うちの会社の番号、13桁だっけ12桁だっけ」と混乱したら、登記の話なら12桁、税務や取引先確認の話なら13桁、と思い出してください",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号というと株式会社など登記のある法人だけを思い浮かべがちですが、指定対象はそれだけではありません",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "：設立登記と同時に会社法人等番号（12桁）が付与され、その後法人番号（13桁）が指定される",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "：登記を伴わない組織でも、行政手続きの効率化のために法人番号が指定される",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "PDFやデータから読み取って自動転記＋チェックデジット検証",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "会社法人等番号は法務局が付与する12桁の番号で、登記事項証明書などの登記手続きに使います",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日報生成・採用選考・問い合わせ対応など、実際の企業で動いている自動化の中身を紹介",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "社会保険料・採用費・教育コストもかかりません",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "取引先確認の実務では、相手が株式会社でなくても法人番号を持っているケースがある、という前提で確認する必要があります",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "入力された番号が正しい計算結果と一致しない場合、桁の打ち間違いなどのミスがあると判定できる",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "確認結果を人別・取引先別に自動集計して出力",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "既存の取引先マスタと自動照合結果を突き合わせる、わざと存在しない法人番号を混ぜて挙動を確かめる——こうした",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1業務で力尽きるケースが多い",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "実業務——例えば今お使いの取引先マスタの確認そのもの——を、当社が分解・整理してAIと人の二重チェックで実行し、御社は成果物を承認するだけ",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "【警報】Claude Codeで絶対にやってはいけない失敗事例4選",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "月1,500件の問い合わせ対応をClaude Codeで「8割」自動化した事例がヤバイ",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
+ },
  "figures": {},
  "checked": {
   "pass3": [
@@ -34,7 +417,22 @@
     "method": "http"
    },
    {
+    "url": "https://www.houjin-bangou.nta.go.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://micin.my.site.com/FAQforDoctors/s/article/1346",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
     "url": "https://www.machida-legal.com/qa011/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiodome.co.jp/js/blog/8947",
     "status": "ok",
     "method": "http"
    },
@@ -44,17 +442,32 @@
     "method": "pdf"
    },
    {
-    "url": "https://shiodome.co.jp/js/blog/8947",
+    "url": "https://usonar.co.jp/blog/b_1969.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://media.sherpaz.jp/corporate-number/",
+    "url": "https://office-lso.com/venture-support/governance/kaisha-hojinto-bango-hojin-bango-chigai/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://tokyo-smile-seturitu.jp/%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%A8%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B/",
+    "url": "https://blog.ishimoto-legal.com/tips/corporate-number-12-vs-13/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamanaka-bengoshi.jp/2026/09/02/houjinbangou-kaishahoujintoubangou-chigai/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://touki-maker.com/column/houjin-bango-kaisha-houjin-to-bango",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
     "status": "ok",
     "method": "http"
    },
@@ -98,15 +511,15 @@
     "https://vs-group.jp/startup/accounting/15356.html",
     "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
     "https://www.ssl-store.jp/houjin-bangou/",
+    "https://www.houjin-bangou.nta.go.jp/",
+    "https://micin.my.site.com/FAQforDoctors/s/article/1346",
     "https://www.machida-legal.com/qa011/",
-    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
     "https://shiodome.co.jp/js/blog/8947",
-    "https://media.sherpaz.jp/corporate-number/",
-    "https://tokyo-smile-seturitu.jp/%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%A8%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B/",
+    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
     "https://note.com/geeky_banker/n/n0e619bab49c5"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -118,11 +531,11 @@
     "https://vs-group.jp/startup/accounting/15356.html",
     "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
     "https://www.ssl-store.jp/houjin-bangou/",
-    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
+    "https://www.houjin-bangou.nta.go.jp/",
+    "https://micin.my.site.com/FAQforDoctors/s/article/1346",
     "https://www.machida-legal.com/qa011/",
     "https://shiodome.co.jp/js/blog/8947",
-    "https://media.sherpaz.jp/corporate-number/",
-    "https://tokyo-smile-seturitu.jp/%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%A8%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B/"
+    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -132,15 +545,15 @@
   {
    "query": "法人番号（国税庁13桁）と会社法人番号（法務局12桁）の違いと、同名の別法人・グループ会社を本店所在地と法人種別で見分ける手順（登記・与信・名寄せの実務の書き手） やり方",
    "results": [
-    "https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf",
+    "https://usonar.co.jp/blog/b_1969.html",
+    "https://office-lso.com/venture-support/governance/kaisha-hojinto-bango-hojin-bango-chigai/",
+    "https://blog.ishimoto-legal.com/tips/corporate-number-12-vs-13/",
+    "https://yamanaka-bengoshi.jp/2026/09/02/houjinbangou-kaishahoujintoubangou-chigai/",
     "https://vs-group.jp/startup/accounting/15356.html",
-    "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
-    "https://www.ssl-store.jp/houjin-bangou/",
-    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
-    "https://www.machida-legal.com/qa011/",
-    "https://shiodome.co.jp/js/blog/8947",
-    "https://media.sherpaz.jp/corporate-number/",
-    "https://tokyo-smile-seturitu.jp/%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%A8%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B/"
+    "https://touki-maker.com/column/houjin-bango-kaisha-houjin-to-bango",
+    "https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf",
+    "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/"
    ],
    "engines": [
     "yahoo_jp"
@@ -154,11 +567,11 @@
     "https://vs-group.jp/startup/accounting/15356.html",
     "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
     "https://www.ssl-store.jp/houjin-bangou/",
+    "https://www.houjin-bangou.nta.go.jp/",
+    "https://micin.my.site.com/FAQforDoctors/s/article/1346",
     "https://www.machida-legal.com/qa011/",
-    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
     "https://shiodome.co.jp/js/blog/8947",
-    "https://media.sherpaz.jp/corporate-number/",
-    "https://tokyo-smile-seturitu.jp/%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%A8%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B/"
+    "https://www.youtube.com/watch?v=CLP8UVWNVfA"
    ],
    "engines": [
     "yahoo_jp"
@@ -180,7 +593,7 @@
     "https://www.houjin-bangou.nta.go.jp/en/setsumei/"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 13
@@ -191,12 +604,12 @@
     "https://note.com/geeky_banker/n/n0e619bab49c5",
     "https://note.com/shigezoo/n/n1981a14e8de5",
     "https://note.com/data_hojosen/n/ndd94114269ca",
-    "https://note.com/alarmbox/n/n6ad3ae076ade",
     "https://note.com/onamae_business/n/n868187a675c9",
+    "https://note.com/alarmbox/n/n6ad3ae076ade",
     "https://note.com/joshima_s/n/nf7b375482338"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 6
   },
@@ -205,8 +618,8 @@
    "results": [
     "https://x.com/okaguchik/status/2057235124182548599",
     "https://x.com/AandS_KSB1983/status/2057446158847676645",
-    "https://jf.x.com/images/media-preview/2103467409294135360",
-    "https://jf.x.com/images/media-preview/2118725811528425853",
+    "https://jf.x.com/images/media-preview/2097051538849976483",
+    "https://jf.x.com/images/media-preview/2088122663000838540",
     "https://x.com/keiarima/status/2058844788280176888",
     "https://x.com/IZUJIN2/status/2064100539483488737",
     "https://x.com/2amnhrrr/status/2074722675881390579"
@@ -220,15 +633,15 @@
    "query": "site:linkedin.com 法人番号（国税庁13桁）と会社法人番号（法務局12桁）の違いと、同名の別法人・グループ会社を本店所在地と法人種別で見分ける手順（登記・与信・名寄せの実務の書き手）",
    "results": [
     "https://jp.linkedin.com/pulse/日本における企業コード-shinichiro-yamashita",
-    "https://jp.linkedin.com/in/hironobu-yoshida",
     "https://jp.linkedin.com/pulse/法人番号検索ツール作ってみたら便利だった件-shinichiro-yamashita-ijknc",
-    "https://jp.linkedin.com/pulse/branch-vs-subsidiary-companies-understanding-uzzkf?tl=ja",
+    "https://jp.linkedin.com/in/hironobu-yoshida",
     "https://www.linkedin.com/posts/hiroaki-ogawa-5a51003a_apk-android-malware-activity-7503381487405154317-UX6J",
     "https://jp.linkedin.com/posts/陽生-山口-77253a3b9_9月下旬から変わります領収済通知書の様式変更もう確認しましたか-経理業務-activity-7505815529291456512-W32k",
+    "https://jp.linkedin.com/in/hisakatsu-cho-3489954a",
     "https://jp.linkedin.com/pulse/総務から見た公益社団法人と一般企業の違い-hayato-tanaka-sefvc"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -238,28 +651,28 @@
     "https://www.facebook.com/aozoracafe123/posts/法人番号と会社法人番号等について-株式会社や合同会社や各種法人の設立登記をすると法務局で12桁の会社法人等番号が付されます-そして登記が完了してから一週間程度で/1166911173435178/",
     "https://www.facebook.com/akitasouzokuogiwara/posts/1972285649700717/",
     "https://www.facebook.com/groups/358586826319960/posts/1350273663817933/",
-    "https://www.facebook.com/ZurichJapan/photos/ナンバープレート300と500の違いとはナンバープレートの上部分地域名の横に記載されている数字である分類番号乗用車は3から始まる3ナンバーと5から始まる5ナンバ/1709225702483256/",
     "https://www.facebook.com/KojiroWA2/posts/續魔法科高中的劣等生-魔法人聯社最終12集完結-情報統整-達也與深雪於-2102-年-3-月-25-日正式舉行婚禮並搭乘白雪丸展開蜜月旅行婚後一年兩人迎來了第一/1653023089728817/",
-    "https://www.facebook.com/fukusyokudo/posts/福食堂はインボイス登録事業者ですレジ印刷のレシート領収書手書きの領収書にそれぞれtから始まる13桁の登録番号が記載されています/819663676521182/",
-    "https://www.facebook.com/aijewelries.staff/videos/-ai-jewelries-商品比較-この2本何が違う今回はk18喜平ネックレス2種類を比較①k18-12面カットトリプル品番k12t-15063②-k18-m/1488288126734439/"
+    "https://www.facebook.com/kozo.kanto.3/posts/日弁連委員会ニュース2026年10月号13ページ法務研究財団の名誉毀損侮辱の慰謝料の時期対比むしろ判決認容額の平均値が時間経過して被害者救済から遠ざかってたとは/28805673759094916/",
+    "https://www.facebook.com/signsystemsoart/posts/会社の電話に0426から始まる-12桁-の怪しい電話番号から着信ntt西日本と告げたので応答頭の悪そうな口調の輩が当方の個人情報を聞き出そうとあの手この手のらり/1444900264303275/",
+    "https://www.facebook.com/4430.info/posts/事務連絡-令和2年3月13日-法務局民事行政部首席登記官不動産登記担当-殿-地方法務局首席登記官法人登記担当を除く-殿-法務省民事局民事第二課-塚野補佐官-新型/2891652417580742/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "法人番号（国税庁13桁）と会社法人番号（法務局12桁）の違いと、同名の別法人・グループ会社を本店所在地と法人種別で見分ける手順（登記・与信・名寄せの実務の書き手） note 社長",
    "results": [
-    "https://vs-group.jp/startup/accounting/15356.html",
     "https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf",
+    "https://vs-group.jp/startup/accounting/15356.html",
     "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
+    "https://www.ssl-store.jp/houjin-bangou/",
+    "https://www.houjin-bangou.nta.go.jp/",
+    "https://micin.my.site.com/FAQforDoctors/s/article/1346",
     "https://www.machida-legal.com/qa011/",
-    "https://hupro-job.com/articles/3507",
-    "https://tokyo-smile-seturitu.jp/%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%A8%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B/",
-    "https://www.mhlw.go.jp/new-info/kobetu/roudou/gyousei/hoken/kakikata/dl/ikkatu-15.pdf",
-    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
-    "https://kirilog.com/archives/17490"
+    "https://shiodome.co.jp/js/blog/8947",
+    "https://www.youtube.com/watch?v=CLP8UVWNVfA"
    ],
    "engines": [
     "yahoo_jp"
@@ -273,11 +686,11 @@
     "https://vs-group.jp/startup/accounting/15356.html",
     "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
     "https://www.ssl-store.jp/houjin-bangou/",
-    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
+    "https://www.houjin-bangou.nta.go.jp/",
+    "https://micin.my.site.com/FAQforDoctors/s/article/1346",
     "https://www.machida-legal.com/qa011/",
     "https://shiodome.co.jp/js/blog/8947",
-    "https://media.sherpaz.jp/corporate-number/",
-    "https://tokyo-smile-seturitu.jp/%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%A8%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B/"
+    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -287,16 +700,16 @@
   {
    "query": "corporate number 13-digit vs company registration number 12-digit Japan entity matching same name different company site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/why-tin-verification-matters-businesses-how-do-efficiently-l0eyc",
     "https://www.linkedin.com/pulse/5-best-tools-verify-ein-number-free-paid-2026-teamsignzy-h7rrc",
-    "https://gh.linkedin.com/in/hacki-lamptey-28551ba0",
-    "https://www.linkedin.com/in/timrains",
-    "https://www.linkedin.com/in/storminwalker",
+    "https://www.linkedin.com/pulse/why-tin-verification-matters-businesses-how-do-efficiently-l0eyc",
+    "https://www.linkedin.com/in/woodysherman",
+    "https://www.linkedin.com/in/deepak-anchala-0043707",
+    "https://www.linkedin.com/in/kusrinivasan",
+    "https://www.linkedin.com/pulse/sms-messaging-regulations-us-jose-e-puente-klkqf",
     "https://www.linkedin.com/in/cameronackbury",
-    "https://in.linkedin.com/in/ghazal-alagh-9755a0128",
+    "https://www.linkedin.com/in/jperk1",
     "https://www.linkedin.com/in/juliocasal",
-    "https://de.linkedin.com/in/bouchernicolas",
-    "https://www.linkedin.com/in/william-starace-mba-cgma-27963212"
+    "https://www.linkedin.com/in/scottcissna"
    ],
    "engines": [
     "ddgs:google",
@@ -305,14 +718,391 @@
    "n_hits": 17
   }
  ],
- "missing": {
-  "手順・やり方": "記載なし（読んだ15頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ15頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ15頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ15頁・検索12回）",
-  "実例": "記載なし（読んだ15頁・検索12回）"
+ "missing": {},
+ "new_this_run": {
+  "失敗・落とし穴": [
+   {
+    "quote": "取引先マスタを整備する際は、「法人なら法人番号」「個人事業主ならマイナンバー（ただし取り扱いには特に注意が必要な個人情報）」という区別を最初にルール化しておくと、後の確認作業で混乱が起きません",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "手計算する機会は多くありませんが、仕組みを知っておくと、桁数や数字の誤りにすぐ気づけるようになります",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "入力された番号が正しい計算結果と一致しない場合、桁の打ち間違いなどのミスがあると判定できる",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1件だけ確認するなら手計算でも問題ありませんが、複数の取引先を確認する場合は、計算ミスのリスクと時間の両方が積み重なる点に注意してください",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "逆に言えば、この検証さえ自動化すれば、桁の打ち間違いは機械的に弾けます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「何百件もの番号を、正確に、期限内に、繰り返しチェックし続ける」という作業そのものが、人間の注意力の限界を超える",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "逆に、判断基準が曖昧な業務からAI化を始めると失敗しやすい",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "人間の注意力に依存した仕組みは、取引先数の拡大とともに必ず限界が来ます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この仕組みにより、番号の入力ミスや桁の打ち間違いを機械的に検出できます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A. 可能ですが、業務で確実に成果を出すまでには「確認ルールの言語化」「出力の検証」「組織への定着」という3つの壁があり、確認漏れや誤った実在確認は与信管理・取引の安全性に直結するため注意が必要です",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "【2026年12月最新】社会保険のマイナンバーはどの届出に必要？記載の範囲・本人確認・管理の注意点と、届出の下準備を任せる方法【社労士事務所向け】",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "【警報】Claude Codeで絶対にやってはいけない失敗事例4選",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "壁2：検証のやり方を知らないまま「AIを信じてしまう」",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "逆に言えば、この検証さえ自動化すれば、桁の打ち間違いは機械的に弾けます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「取引先マスタの法人番号を一括で照合し、インボイス登録状況が変わった取引先だけを報告して」という一連の流れを最初に一度だけ設計しておけば、あとは",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "PDFやデータから読み取って自動転記＋チェックデジット検証",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「取引先マスタの法人番号を一括で照合して、インボイス登録状況が変わった先だけ教えて」と依頼すると、Claude Codeが確認から報告までの手順を組み立てます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この会社では、取引先マスタの登録と同時に法人番号を自動照合し、インボイス登録状況の変化を週次で報告するワークフローを構築し、",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "既存の取引先マスタと自動照合結果を突き合わせる、わざと存在しない法人番号を混ぜて挙動を確かめる——こうした",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "逆に、検証の型さえ身につければ、公表サイトの仕様が変わってもAIへの指示を直して再検証するだけで追従できます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "：処理の大部分をAIが担い、人はチェックと例外対応を行うので、壁2の出力検証も当社側で行う",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Claude CodeやCodexは日本語の指示だけで動くAIエージェントで、既存の取引先マスタと確認手順を見せて自社ルールを説明すれば、法人番号の照合、インボイス登録状況のチェック、商号変更の検知といったワークフローをAI側が組み立てます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A. 可能ですが、業務で確実に成果を出すまでには「確認ルールの言語化」「出力の検証」「組織への定着」という3つの壁があり、確認漏れや誤った実在確認は与信管理・取引の安全性に直結するため注意が必要です",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "独学で進める場合は、必ず既存の取引先マスタとの突合検証を挟んでください",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "【2026年12月最新】法人番号の13桁は何を表す？会社法人等番号（12桁）との関係とチェック数字の求め方から、Claude Code／Codexで取引先確認を自動化する方法まで解説",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この記事では、法人番号と会社法人等番号の違い、13桁のチェックデジットの計算手順、国税庁公表サイトでの調べ方を実務目線で整理したうえで、後半では",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "取引先マスタの法人番号確認・インボイス登録状況チェックをClaude Code／Codex（AIエージェント）に任せて無人で回す方法",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "まずは13桁と12桁の違い、チェックデジットの計算手順から順番に整理していきます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "12桁から13桁を導く：チェックデジットの計算手順",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "5-2. 導入は3ステップ（プログラミング不要）",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ただし独学には「3つの壁」がある——最短で越える方法",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "壁2：検証のやり方を知らないまま「AIを信じてしまう」",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号（13桁）と会社法人等番号（12桁）の違い、チェックデジットの計算手順、国税庁公表サイトでの調べ方を実務目線で整理",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "士業・経理担当者向けに、取引先の実在確認とインボイス発行事業者チェックをClaude Code／Codexで自動化する方法までAI社員AIKATA（株式会社GENAI）が解説します",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "自社の番号を確認する方法と、取引先の番号を調べる方法を分けて理解する",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "デスクトップアプリのClaude Codeに、いま使っている取引先マスタと確認の手順を見せて、「どのタイミングで・何を確認しているか」を日本語で説明します",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「取引先マスタの法人番号を一括で照合して、インボイス登録状況が変わった先だけ教えて」と依頼すると、Claude Codeが確認から報告までの手順を組み立てます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AI社員AIKATAでは、この「確認業務をClaude Codeのワークフローに落とす」やり方で、",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "逆に、検証の型さえ身につければ、公表サイトの仕様が変わってもAIへの指示を直して再検証するだけで追従できます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "法人番号は13桁、登記手続きで使う会社法人等番号は12桁",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1-1. 12桁の会社法人等番号は「登記」の番号",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "登記のある会社・法人だけでなく、国の機関、地方公共団体、法人格のない社団・財団のうち一定の要件を満たすものにも指定される",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "登記手続きで使う12桁の「会社法人等番号」",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "会社法人等番号は、法務局の商業登記簿に記載されている12桁の番号です",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "設立登記の際に法務局から付与され、登記事項証明書や印鑑証明書など、",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "登記事項証明書・印鑑証明書などの登記手続き",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「うちの会社の番号、13桁だっけ12桁だっけ」と混乱したら、登記の話なら12桁、税務や取引先確認の話なら13桁、と思い出してください",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号というと株式会社など登記のある法人だけを思い浮かべがちですが、指定対象はそれだけではありません",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "：設立登記と同時に会社法人等番号（12桁）が付与され、その後法人番号（13桁）が指定される",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "：登記を伴わない組織でも、行政手続きの効率化のために法人番号が指定される",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "PDFやデータから読み取って自動転記＋チェックデジット検証",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "会社法人等番号は法務局が付与する12桁の番号で、登記事項証明書などの登記手続きに使います",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日報生成・採用選考・問い合わせ対応など、実際の企業で動いている自動化の中身を紹介",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "社会保険料・採用費・教育コストもかかりません",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "取引先確認の実務では、相手が株式会社でなくても法人番号を持っているケースがある、という前提で確認する必要があります",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "入力された番号が正しい計算結果と一致しない場合、桁の打ち間違いなどのミスがあると判定できる",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "確認結果を人別・取引先別に自動集計して出力",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "既存の取引先マスタと自動照合結果を突き合わせる、わざと存在しない法人番号を混ぜて挙動を確かめる——こうした",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1業務で力尽きるケースが多い",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "実業務——例えば今お使いの取引先マスタの確認そのもの——を、当社が分解・整理してAIと人の二重チェックで実行し、御社は成果物を承認するだけ",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "【警報】Claude Codeで絶対にやってはいけない失敗事例4選",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "月1,500件の問い合わせ対応をClaude Codeで「8割」自動化した事例がヤバイ",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
  },
- "new_this_run": {},
- "runs": 6,
+ "runs": 7,
  "first_researched_at": "2026-11-08T05:00:46.298815+00:00"
 }

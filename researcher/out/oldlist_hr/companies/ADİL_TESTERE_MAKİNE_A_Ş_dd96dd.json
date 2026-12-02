@@ -1,0 +1,478 @@
+{
+ "name": "ADİL TESTERE MAKİNE A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T18:54:52.412257+00:00",
+ "official_url": "https://www.adiltestere.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "ADİL TESTERE MAKİNE A.Ş. — Company Profile · Kim Üretir",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Demo dataset: company profiles are fictional and illustrate the product.",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Indices are computed from profile data and are not a quality rating.",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Each row is a process the company performs; columns show which materials are covered and the verification level of the evidence.",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Product families the company supplies, with Harmonized System codes for customs and sourcing.",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "No products registered yet.",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Profile updated within 12 months",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Rates the evidence published on this profile — not the quality of parts.",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Special-process approvals",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Approvals per special-process family",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Process capability (SPC)",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "No quality processes registered yet.",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Kim Üretir profile · retrieved 02/12/2026 · https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "GMA MACHINERY ENTERPRISE CO. LTD.",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Since the beginning, we’ve focused on innovation—updating our machinery and embracing advanced technologies to produce high-performance band saw blades.",
+    "url": "https://www.maktekfuari.com/en/brand/adil-testere-makine-as",
+    "pass": 3
+   },
+   {
+    "quote": "In 2016, we launched our own brand Powercut, produced in Germany with cutting-edge technology. In 2020, we became the exclusive distributor of Eberle in Turkey.",
+    "url": "https://www.maktekfuari.com/en/brand/adil-testere-makine-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/adil-testere-makine-as",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Request a factory visit",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Similar manufacturers",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer · since 1998",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Adil Testere was founded in 1991 in Ankara’s Ostim Industrial Zone. In 1997, we expanded with a retail store and sharpening workshop in İvedik to better serve our customers.",
+    "url": "https://www.maktekfuari.com/en/brand/adil-testere-makine-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ADİL TESTERE MAKİNE A.Ş. — Company Profile · Kim Üretir — ADİL TESTERE MAKİNE A.Ş. in Ankara: verified machines, processes, materials and certificates.",
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "ADİL TESTERE MAKİNE A.Ş. - maktekfuari.com — Adil Testere was founded in 1991 in Ankara’s Ostim Industrial Zone. In 1997, we expanded with a retail store and sharpening workshop in İvedik to better serve our customers.",
+    "url": "https://www.maktekfuari.com/en/brand/adil-testere-makine-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.adiltestere.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/adil-testere-makine-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://adilmakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asyril.com/ja/%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B%E5%85%88-%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://adiltestere.com/en/about",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://adiltestere.com/en/about",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/adil-testere",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/adil.testere/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/adil-testere-makine-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E9611lS8UlEonlg-wvXb-MNwNWizkvbta4PTv6xwp3u1o5-kHxSmC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amtec1.com/mini-case-study-exceeding-customer-expectations-through-superior-engineering/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://adiltestere.com/en/about",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/adil-testere",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tr.linkedin.com/company/adil-testere",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/adil-testere-makine-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/adil.testere/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tr.linkedin.com/company/adil-testere",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.bidnetdirect.com/private/solicitations/10013530065/abstract",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sec.gov/cgi-bin/viewer?action=view&cik=769397&accession_number=0000769397-26-000069&xbrl_type=v",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ADİL TESTERE MAKİNE A.Ş. 日本 導入",
+   "results": [
+    "https://www.adiltestere.com/",
+    "https://kimuretir.com/en/company/adil-testere-makine-a-s",
+    "https://www.adiltestere.com/en/",
+    "https://www.maktekfuari.com/en/brand/adil-testere-makine-as",
+    "https://www.adilmakina.com.tr/",
+    "https://www.turkiyemfg.com/fabrikalar-rev/adi̇l-testere",
+    "https://adilmakina.com.tr/testere/ut_10"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADİL TESTERE MAKİNE A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.adiltestere.com/",
+    "https://adilmakina.com.tr/",
+    "https://asyril.com/ja/%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B%E5%85%88-%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "https://adiltestere.com/en/about",
+    "https://adlerjapan.com/en/company",
+    "https://info.hitachi-ics.co.jp/product/adstefan/agent/",
+    "https://dumbbell.info/agents/",
+    "https://www.dsp-tdi.co.jp/",
+    "https://www.aandd.co.jp/support/agency/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ADİL TESTERE MAKİNE A.Ş. Japan",
+   "results": [
+    "https://adiltestere.com/en/about",
+    "https://tr.linkedin.com/company/adil-testere",
+    "https://www.instagram.com/adil.testere/",
+    "https://www.maktekfuari.com/brand/adil-testere-makine-as",
+    "https://www.ostimsavunma.org/firmalar/adil-testere-makine-as",
+    "https://www.facebook.com/adiltesterecom/",
+    "https://adiltestere.com/en/product/ct-flex-3000/37",
+    "https://yandex.com.tr/maps/org/adil_testere/71040922940/",
+    "https://aydintestere.com/EN",
+    "https://www.adiltestere.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ADİL TESTERE MAKİNE A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E9611lS8UlEonlg-wvXb-MNwNWizkvbta4PTv6xwp3u1o5-kHxSmC",
+    "https://amtec1.com/mini-case-study-exceeding-customer-expectations-through-superior-engineering/",
+    "https://adiltestere.com/en/about",
+    "https://tr.linkedin.com/company/adil-testere",
+    "https://caddi.com/en-us/case-studies/amerequip/",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://www.apecusa.com/information-center/case-studies/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://www.adiltestere.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ADİL TESTERE MAKİNE A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.adiltestere.com/",
+    "https://tr.linkedin.com/company/adil-testere",
+    "https://www.maktekfuari.com/brand/adil-testere-makine-as",
+    "https://www.instagram.com/adil.testere/",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://www.ostimsavunma.org/firmalar/adil-testere-makine-as",
+    "https://www.eldmandate.biz/partner-programs",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://wappblaster.com/partner/whitelabel-reseller-program/",
+    "https://www.mycompanyworks.com/reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ADİL TESTERE MAKİNE A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.adiltestere.com/",
+    "https://tr.linkedin.com/company/adil-testere",
+    "https://www.bidnetdirect.com/private/solicitations/10013530065/abstract",
+    "https://www.sec.gov/cgi-bin/viewer?action=view&cik=769397&accession_number=0000769397-26-000069&xbrl_type=v",
+    "https://www.owler.com/company/modineer",
+    "https://adiltestere.com/en/about",
+    "http://www.adilfoam.com/en/corporate/about-us/",
+    "https://www.bizjournals.com/prnewswire/press_releases/2018/10/03/CG26431?ana=prnews",
+    "https://www.milleral.com/haberler",
+    "https://en.wikipedia.org/wiki/Stripe,_LLC"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "site:note.com ADİL TESTERE MAKİNE A.Ş.",
+   "results": [
+    "https://note.com/ncoo",
+    "https://note.com/seigo77",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/goku1up/n/n664f4cfd41e1",
+    "https://note.com/azumakazuki/n/n054282dde99c",
+    "https://note.com/watarutida/n/nf3bf53aeee9f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ADİL TESTERE MAKİNE A.Ş.",
+   "results": [
+    "https://x.com/atesemakine",
+    "https://x.com/tesamakine",
+    "https://x.com/ARTEK_Makine",
+    "https://x.com/PoetCemal/status/2107497173852000645",
+    "https://x.com/Turkbilirkisi/status/2106070866295497169",
+    "https://x.com/ADegerleme",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ADİL TESTERE MAKİNE A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/adil-testere",
+    "https://tr.linkedin.com/in/muammer-yanasavur-1a5215223",
+    "https://tr.linkedin.com/in/cansu-meri%C3%A7-i%C5%9F%C4%B1k-96ba7513b",
+    "https://tr.linkedin.com/in/veysel-ata%C3%A7-b39318168",
+    "https://tr.linkedin.com/company/perko-sanayi-urunleri",
+    "https://www.linkedin.com/pub/dir/+/Ulusen",
+    "https://tr.linkedin.com/in/selahattin-sakin-571047209",
+    "https://de.linkedin.com/in/andreas-hintermayr-5311ba205",
+    "https://tr.linkedin.com/directory/companies/a-4",
+    "https://www.linkedin.com/company/adil-testere"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ADİL TESTERE MAKİNE A.Ş.",
+   "results": [
+    "https://www.facebook.com/p/JN-Eberle-Cie-GmbH-100063981432189/",
+    "https://www.facebook.com/adil.ozkaya.12/",
+    "https://www.facebook.com/egemobilyamakinalari/videos/%C3%B6z-y%C3%B6nmak-u300-170lik-220v-ev-elektrikli-yatar-daire-testere-makinasi-0554844550/740891118951521/",
+    "https://www.facebook.com/egemobilyamakinalari/videos/ahmet-aykirca-40lik-3-bi%C3%A7akli-oynar-siperli-planya-makinasi-05548445500-05385644/1300592411940553/",
+    "https://www.facebook.com/1001Alet/videos/rox-wood-0333-dozuki-mini-ah%C5%9Fap-testere-195-mm-harika-ince-b%C4%B1%C3%A7a%C4%9F%C4%B1-ve-k%C4%B1rlang%C4%B1%C3%A7-k/1230497972302302/",
+    "https://www.facebook.com/egemobilyamakinalari/videos/%C3%B6zh%C3%BCr-40lik-5-bi%C3%A7akli-s%C3%BCper-tip-komple-planya-makinasi-05548445500-05385644540-t/1254189506475534/",
+    "https://www.facebook.com/100056588632358/videos/ital-a%C5%9F-%C3%BCr%C3%BCn%C3%BC-olan-ital-2611-walbro-karburatorlu-oregon-pala-oregon-zincirdal-bu/1150319257323791/",
+    "https://www.facebook.com/groups/2904808373121822/",
+    "https://www.facebook.com/groups/1364494560973054/",
+    "https://www.facebook.com/sgmmakine/videos/ba%C5%9F-son-kesmeli-alt-%C3%BCst-frezeli-polisajl%C4%B1-makine-erdogu%C5%9F-makine-ankara-siteler-1/245452806992713/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "ADİL TESTERE MAKİNE A.Ş. note 社長",
+   "results": [
+    "https://www.ostimsavunma.org/companies/adil-testere-makine-as-1",
+    "https://adiltestere.com/en/about",
+    "https://tr.linkedin.com/company/adil-testere",
+    "https://www.instagram.com/adil.testere/",
+    "https://www.maktekfuari.com/brand/adil-testere-makine-as",
+    "https://www.ostimsavunma.org/companies/adil-testere-makine-as-1/products/industrial-knife-sharpening-and-manufacturing",
+    "https://www.facebook.com/adiltesterecom/",
+    "https://www.nidec.com/en/nidec-instruments/corporate/about/message/",
+    "https://yandex.com.tr/maps/org/adil_testere/71040922940/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ADİL TESTERE MAKİNE A.Ş. X 投稿",
+   "results": [
+    "https://www.adiltestere.com/MainEN.html",
+    "https://www.instagram.com/adil.testere/",
+    "https://www.maktekfuari.com/brand/adil-testere-makine-as",
+    "https://www.facebook.com/adiltesterecom/",
+    "https://yandex.com.tr/maps/org/adil_testere/71040922940/",
+    "http://twitter.com/adilmania/status/2126438667514474576",
+    "https://adilmakina.com.tr/testere/ut_10",
+    "https://www.linkedin.com/in/adilsasmaz",
+    "https://www.adiltestere.com/",
+    "https://x.com/ALTIJUD5/media"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

@@ -1,0 +1,515 @@
+{
+ "name": "Metal-Base",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-02T19:00:37.874314+00:00",
+ "official_url": "https://metal-base.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Priority Reservation – The Metal 1.0",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Metal 1.0 Kickstarter has finished, follow the progress!",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal‑Base, Affordable LPBF metal 3D printing for the shop floor",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Affordable LPBF metal 3D printing on your shop floor.",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Print dense 316L stainless steel with a compact, floor‑standing LPBF system built for labs, startups, enthusiast makers, and R&D teams. Standard power, straightforward install.",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Now printing at customer sites across NL and EU",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prototype shown. Final industrial finish pending.",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Re‑engineered optics and motion cut cost, without compromising density.",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Compact, floor‑standing footprint with standard power and simple setup.",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   },
+   {
+    "quote": "LPBF involves laser and fine metal powder. Metal‑Base is designed with interlocks and an inert nitrogen atmosphere, and ships with clear handling procedures. Operators must follow local standards and wear appropriate PPE.",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   },
+   {
+    "quote": "316L stainless — production‑grade results",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Inconel 718 — production-grade results",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Priority Reservation – The Metal 1.0",
+    "url": "https://www.metal-base.com/gallery",
+    "pass": 3
+   },
+   {
+    "quote": "Inconel 718 pressure vessel and burner",
+    "url": "https://www.metal-base.com/gallery",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Metal‑Base, Affordable LPBF metal 3D printing for the shop floor",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Affordable LPBF metal 3D printing on your shop floor.",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prototype shown. Final industrial finish pending.",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   },
+   {
+    "quote": "LPBF involves laser and fine metal powder. Metal‑Base is designed with interlocks and an inert nitrogen atmosphere, and ships with clear handling procedures. Operators must follow local standards and wear appropriate PPE.",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to bring metal AM to your shop floor?",
+    "url": "https://www.metal-base.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Gallery | Metal Base — Gallery | Metal Base Metal-Base https://www.metal-base.com > gallery",
+    "url": "https://www.metal-base.com/gallery",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Metal - Base - LinkedIn Metal - Base - LinkedIn LinkedIn https://nl.linkedin.com > metal-base",
+    "url": "https://nl.linkedin.com/company/metal-base",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.metal-base.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://tamashiiweb.com/item_brand/metal_build/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ricoh.co.jp/3dp/metal/column_desktopmetal01",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.material-expo.jp/hub/ja-jp/exhibit/metal.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sigmabot.com.tw/cases/japan/metal-engineer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toukibo.ai-con.lawyer/search-service/result/4010601062244",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archisite.co.jp/2016/06/09/metalbase-cliff-new/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metalpit.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4010601062244",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://policycommons.net/artifacts/42740980/base-metal-flows-and-securing-mineral-resources-in-japan/43640037/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://store.diarge.com/blogs/journal/%E3%83%99%E3%83%BC%E3%82%B9%E3%83%A1%E3%82%BF%E3%83%ABbase-metal%E3%81%A8%E3%81%AF?srsltid=AY6E961DVwE8lYUvzGaYQmtme0z1Sj65fV7BwmujUkiTGo4NrP8U0iIZ",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metal-base.com/gallery",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/61556073476860/posts/gundam-hunters-where-we-can-find-this-amazing-metal-build-gundam-base-display-in/122316399026202449/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.paperlessparts.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mcmachinery.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://e-ims.com/fabrication-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metrosteelusa.com/blog/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metalera.com/private-labels",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metal.so/metal-news/press-release",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/base.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/518338-99",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/y-combinator_metal-has-raised-5m-in-funding-to-build-activity-7371988408144990208-kO34",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/company/metal-base",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Metal-Base 日本 導入",
+   "results": [
+    "https://tamashiiweb.com/item_brand/metal_build/",
+    "https://www.ricoh.co.jp/3dp/metal/column_desktopmetal01",
+    "https://www.material-expo.jp/hub/ja-jp/exhibit/metal.html",
+    "https://www.sigmabot.com.tw/cases/japan/metal-engineer/",
+    "https://store.diarge.com/blogs/journal/%E3%83%99%E3%83%BC%E3%82%B9%E3%83%A1%E3%82%BF%E3%83%ABbase-metal%E3%81%A8%E3%81%AF?srsltid=AY6E962L8i7u08wruVrO1nHe7xR0GYqrHC9477dXhve2ufxN4oDUGbMJ",
+    "https://support.apple.com/ja-jp/102894",
+    "https://valebasemetals.com/our-operations/matsusaka/",
+    "https://www.japanmetaldaily.com/",
+    "https://www.enecho.meti.go.jp/about/special/johoteikyo/kokusaisigensenryaku_03.html",
+    "https://www.metal-base.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Metal-Base 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://toukibo.ai-con.lawyer/search-service/result/4010601062244",
+    "https://archisite.co.jp/2016/06/09/metalbase-cliff-new/",
+    "https://metalpit.jp/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4010601062244",
+    "https://metoree.com/companies/15080/",
+    "https://cnavi.g-search.or.jp/detail/4010601062244.html",
+    "https://www.advance-ktec.com/business",
+    "https://www.jsracing.co.jp/view/page/agency",
+    "https://www.imaco.jp/ja",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Metal-Base Japan",
+   "results": [
+    "https://policycommons.net/artifacts/42740980/base-metal-flows-and-securing-mineral-resources-in-japan/43640037/",
+    "https://store.diarge.com/blogs/journal/%E3%83%99%E3%83%BC%E3%82%B9%E3%83%A1%E3%82%BF%E3%83%ABbase-metal%E3%81%A8%E3%81%AF?srsltid=AY6E961DVwE8lYUvzGaYQmtme0z1Sj65fV7BwmujUkiTGo4NrP8U0iIZ",
+    "https://www.metal-base.com/gallery",
+    "https://www.facebook.com/61556073476860/posts/gundam-hunters-where-we-can-find-this-amazing-metal-build-gundam-base-display-in/122316399026202449/",
+    "https://tamashiiweb.com/item_brand/metal_build/?wovn=en",
+    "https://essential-japan.com/news/bandai-officially-launches-gundam-bases-first-ever-exclusive-metal-build-figure/",
+    "https://gaitcenter.com/?g=pid-52879231",
+    "https://www.metal-base.com/",
+    "https://www.statista.com/outlook/io/mining/base-metals/japan/",
+    "https://www.metal-base.com/printer"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Metal-Base manufacturing customer case study",
+   "results": [
+    "https://www.paperlessparts.com/case-studies/",
+    "https://www.mcmachinery.com/case-studies/",
+    "https://e-ims.com/fabrication-case-studies/",
+    "https://metrosteelusa.com/blog/case-studies/",
+    "https://www.ytt-ai.com/post/metal-fabrication-case-study-content-strategy",
+    "https://www.metalfabgroup.com/workedwith/customer-success-case-studies",
+    "https://www.canadianmetalworking.com/canadianmetalworking/article/metalworking/case-study-metal-additive-manufacturing-install",
+    "https://www.youtube.com/watch?v=3NVWgerF96A",
+    "https://evsmetal.com/work/case-studies/",
+    "https://www.tmcoinc.com/blog/case-study-successful-projects-by-leading-custom-metal-fabricators/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Metal-Base white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://www.metalera.com/private-labels",
+    "https://webinone.com/reseller-program",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.agentz.ai/partners",
+    "https://hostkey.com/about-us/reseller-program/white-label-reseller-hosting/",
+    "https://getzendo.io/blog/best-white-label-software-to-resell/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Metal-Base founded funding employees revenue",
+   "results": [
+    "https://www.metal.so/metal-news/press-release",
+    "https://getlatka.com/companies/base.com",
+    "https://pitchbook.com/profiles/company/518338-99",
+    "https://www.linkedin.com/posts/y-combinator_metal-has-raised-5m-in-funding-to-build-activity-7371988408144990208-kO34",
+    "https://codemetal.ai/news/code-metal-secures-16-5m-in-seed-funding",
+    "https://tracxn.com/d/companies/revenue-base/__WFce5RBTkZU5JcSCeeZTqJRRvZbWs2xuoqrgH9MBhlI",
+    "https://www.crunchbase.com/organization/metal-6dfc",
+    "https://growjo.com/company/Metal",
+    "https://www.facebook.com/powerradio99/posts/usman-gul-has-raised-45-million-in-seed-funding-for-metal-his-ai-company-the-rou/1654436800025274/",
+    "https://prospeo.io/c/base-metal-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Metal-Base",
+   "results": [
+    "https://note.com/shinbashishika/n/nc5ab82523e81?hl=en",
+    "https://note.com/aoka_tech/n/n66600a8d3fd6?hl=en",
+    "https://note.com/shikaku_tokyo/n/n1b6b4f466eba?hl=en",
+    "https://note.com/shikaku_tokyo/n/nffe9085f4676?hl=en",
+    "https://note.com/mr_stone/n/n887bb1dd3b16?hl=en",
+    "https://note.com/shikaku_tokyo/n/ne53ec8014b06?hl=en",
+    "https://note.com/3n7no_tech_pr/n/n439a6994405f?hl=en",
+    "https://note.com/noted_m5o/n/na5ef234d64aa?hl=en",
+    "https://note.com/himitsunova/n/n06dabd06f66c?hl=en",
+    "https://note.com/tommy333/n/n614070e7c5b6?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com Metal-Base",
+   "results": [
+    "https://x.com/MalibucaFN/status/1977473095209545861",
+    "https://x.com/Metalgear/status/2050198640912650389",
+    "https://x.com/TheCartoonBase/status/2121787050684809363",
+    "https://x.com/bobbyberk/status/2126526503718404386",
+    "https://x.com/genshinmains_/status/2114569591808786819",
+    "https://x.com/METALforAmerica",
+    "https://x.com/PopBase/status/2122313823252251080",
+    "https://x.com/TheCartoonBase/status/2073560663251653083",
+    "https://x.com/BoCoClerk/status/2119889619118596391",
+    "https://x.com/trueblue064/status/2121706787997168107"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Metal-Base",
+   "results": [
+    "https://nl.linkedin.com/company/metal-base",
+    "https://www.linkedin.com/company/base-metal",
+    "https://www.linkedin.com/pulse/straight-from-source-inside-us-metal-fabricating-supply-4dacc",
+    "https://www.linkedin.com/pulse/navigating-competitive-landscape-metal-base-copper-clad-laminate-lfgde",
+    "https://www.linkedin.com/posts/ajinkyadwork_structuralengineering-steelstructure-structuraldetailing-activity-7409093587998507009-ZSBB",
+    "https://www.linkedin.com/pulse/how-design-biaxial-base-plates-using-asdip-steel-javier-encinas-pe",
+    "https://nl.linkedin.com/in/tom-bakker-6a9167120",
+    "https://ng.linkedin.com/in/soji-adeyemo-b881a915",
+    "https://www.linkedin.com/posts/dakhardwick_got-nickel-my-grandfather-alloyed-nickel-activity-7493391192076943361-VeBB",
+    "https://tr.linkedin.com/company/base-metal"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Metal-Base",
+   "results": [
+    "https://www.facebook.com/ibexmetal/videos/whats-base-trim-for-metal-siding-if-you-need-base-trim-siding-or-metal-roof-pane/1629563211735735/",
+    "https://www.facebook.com/groups/888538707197896/posts/954789527239480/",
+    "https://www.facebook.com/leema.creations/posts/known-for-strength-and-structure-metal-bases-give-furniture-an-unmistakable-mode/1136118975645439/",
+    "https://www.facebook.com/groups/Shellknobonlineyardsale/posts/27943371028647335/",
+    "https://www.facebook.com/groups/263087968016742/posts/1529706251354901/",
+    "https://www.facebook.com/FurnitureFlowylineDesign/videos/standard-metal-table-legs-might-hold-a-table-up-but-your-build-deserves-a-founda/1267212082019764/",
+    "https://www.facebook.com/groups/arksurvivalascended/posts/424678573443862/",
+    "https://www.facebook.com/groups/567200010913836/posts/1933175390982951/",
+    "https://www.facebook.com/groups/lastdayonearthcommunity/posts/774893759709752/",
+    "https://www.facebook.com/groups/242922141626200/posts/930094922908915/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Metal-Base note 社長",
+   "results": [
+    "https://binc.jp/ja/press-room/news/press-release/pr_20210112",
+    "https://grovemade.com/notepad-collection/?srsltid=AY6E962HqInP2nHKobBAJ5e6UrYKijEJllrrtw2EtVSuBPykiocRoh1d",
+    "https://note.jp/n/n747f4d3a5c2e",
+    "https://www.zimmerbiomet.com/content/dam/zb-corporate/en/education-resources/surgical-techniques/specialties/knee/nexgen-legacy-contrained-condylar-knee/97-7255-004-00_Rev.%205.pdf",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/04/Metals-ANNEXES-I-A-I-B-II-III-IV.pdf",
+    "https://www.nature.com/articles/s41467-026-68952-w",
+    "https://taxation-customs.ec.europa.eu/document/download/d58ed061-dda3-4637-84ef-95aca9d61051_en?filename=Section%20XV-ch72-83_HS2022.pdf",
+    "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs_nomenclature_older_edition/~/media/986FFBDF70ED4B61BA7FFF4D712687D0.ashx",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Metal-Base X 投稿",
+   "results": [
+    "https://www.youtube.com/@Metal-Base-sp4hb",
+    "https://www.metal-base.com/gallery",
+    "https://www.astrosheetmetal.com/portfolio_page/metal-base/",
+    "https://www.youtube.com/watch?v=95s6Dj4Dw4g",
+    "https://www.reddit.com/r/Home/comments/1rwl4k0/do_these_columns_need_a_metal_base/",
+    "https://www.mtlo.co.jp/en/newsrelease/2143/",
+    "https://elitexpressions.com/products/metal-wall-base/",
+    "https://markforged.com/it/resources/videos/metal-3d-printer-process",
+    "https://x.com/metalmaster0401/status/2119800201636679743",
+    "https://www.metal-base.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

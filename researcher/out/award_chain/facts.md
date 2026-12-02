@@ -1,4 +1,4 @@
-# 一都三県 表彰・認定リスト起点の芋づる式リスト（資本金1億円以上・自動車除く）— 事業内容・資本金・設立・株主・取引先（事実のみ・81社）
+# 一都三県 表彰・認定リスト起点の芋づる式リスト（資本金1億円以上・自動車除く）— 事業内容・資本金・設立・株主・取引先（事実のみ・83社）
 
 ## Ashirase
 - 公式URL：https://www.ashirase.com/（given）
@@ -4125,6 +4125,128 @@ NTTエレクトロニクステクノ株式会社
   - 「(株) ビッツ の新卒採用・会社概要 | マイナビ2027 — (株) ビッツ の新卒採用・会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp70974 > outline」（https://job.mynavi.jp/27/pc/search/corp70974/outline.html・3回目）
 - 株主：記載なし（3回確認済み：公式11頁／PDF・画像0件／外部20頁・検索11回）
 - 代表者：記載なし（3回確認済み：公式11頁／PDF・画像0件／外部20頁・検索11回）
+
+## ピーエス工業
+- 公式URL：https://ps-group.co.jp/（given）
+- 事業内容：暖房、冷房、加湿、除湿などの機器及びシステム開発・製造・販売・輸入業務（https://ps-group.co.jp/company/・1回目）
+- 事業内容：除湿型放射冷暖房システム、（https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf・3回目）
+- 資本金：2億0850万円（グループ計）（https://ps-group.co.jp/company/・1回目）
+- 創業年度：創立：1960年10月（https://ps-group.co.jp/company/・1回目）
+- 従業員数：139名（2026年3月現在、グループ計）（https://ps-group.co.jp/company/・1回目）
+- 従業員数：48名（https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf・3回目）
+- 売上高：12億円（2024年9月期）（https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf・3回目）
+- 所在地：〒151-0063　東京都渋谷区富ヶ谷1-1-3 詳しくはこちら（https://ps-group.co.jp/company/・1回目）
+- 所在地：東京都渋谷区（https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf・3回目）
+- 所在地：東京都渋谷区富ヶ谷1-1-3（https://www.humid-for-factories.com/list/ps.html・3回目）
+- 代表者：平山　武久 / 平山　禎久（https://ps-group.co.jp/company/・1回目）
+- 売上の柱（何で稼ぐか）：
+  - 「暖房、冷房、加湿、除湿などの機器及びシステム開発・製造・販売・輸入業務」（https://ps-group.co.jp/company/・1回目）
+  - 「スイスRuntal社と契約、温水暖房用ラジエータの製造販売を開始」（https://ps-group.co.jp/company/・1回目）
+  - 「ピーエスは加湿器と放射冷暖房システムの開発・製造・販売を行うメーカーです」（https://ps-group.co.jp/company/recruit/・1回目）
+  - 「日本初の業務用の加湿器販売、世界初の放射冷暖房システムの開発を手がけてきた、温度と湿度のパイオニアであるピーエスは、これからも全国の空間に開発的で革新的な室内気候をつくります」（https://ps-group.co.jp/company/recruit/・1回目）
+  - 「全国各地で働くピーエス社員の声を紹介します」（https://ps-group.co.jp/company/recruit/・1回目）
+  - 「2026.11.17 | 事例紹介」（https://ps-group.co.jp/topics/urecious-komatsu・1回目）
+  - 「2026.09.15 | 事例紹介」（https://ps-group.co.jp/topics/mizusawadown・1回目）
+  - 「ただの新工場ではない、デサントのトップアイテムを製造する工場として国内に確固たる工場、マザーファクトリーつくろう」（https://ps-group.co.jp/topics/mizusawadown・1回目）
+  - 「羽毛という極めて軽い素材を扱うダウン製造において、少しの風も製造に非常に大きな影響があります」（https://ps-group.co.jp/topics/mizusawadown・1回目）
+  - 「羽毛が舞う、わずかな風でも計器が振れ正確に計測ができない、ミシン糸が振れるため風を避けての製造レイアウトを余儀なくされる」（https://ps-group.co.jp/topics/mizusawadown・1回目）
+  - 「最高品質のものをつくるため、それらの影響が最小限になるよう環境にストレスを感じる場面はありながらも長年製造を続けてきました」（https://ps-group.co.jp/topics/mizusawadown・1回目）
+  - 「加湿器＆放射冷暖房システムの開発・製造・販売」（https://ps-group.co.jp/company/recruit/about・1回目）
+- 客は誰か：
+  - 「平成5年度グッド・デザイン中小企業庁長官特別賞受賞」（https://ps-group.co.jp/company/・1回目）
+- 客の産業（導入事例・取引先）：
+  - 「地域によって異なる気候風土とお客様のライフスタイルや個別のニーズにお応えできるシステムをご提案し、省エネルギーと快適を実現します」（https://ps-group.co.jp/・1回目）
+  - 「医療や福祉に従事する方の「健康」を、温度と湿度でサポートいたします」（https://ps-group.co.jp/・1回目）
+  - 「Condairは、商業用・産業用加湿器の世界トップメーカーです」（https://ps-group.co.jp/・1回目）
+  - 「ピーエスは産業用加湿器、加湿システム、除湿機、除湿型放射冷暖房システム、放射型ラジエータなどの専門メーカーです」（https://ps-group.co.jp/company/・1回目）
+  - 「札幌工場（北海道）〒061-1112 北海道北広島市共栄41-3」（https://ps-group.co.jp/company/・1回目）
+  - 「鬼清水工場（岩手）〒028-7301岩手県八幡平市野駄第3地割345」（https://ps-group.co.jp/company/・1回目）
+  - 「PS IDIC(岩手)完成、岩手鬼清水工場稼動」（https://ps-group.co.jp/company/・1回目）
+  - 「札幌工場 品質マネジメントシステムの認定を取得（2017年に更新）」（https://ps-group.co.jp/company/・1回目）
+  - 「全国みどりの工場大賞 一般財団法人日本緑化センター会長賞 受賞」（https://ps-group.co.jp/company/・1回目）
+  - 「全国みどりの工場大賞 北海道通商産業局長表彰 受賞」（https://ps-group.co.jp/company/・1回目）
+  - 「PS HRヒータ 「軽井沢万平ホテル」（長野）」（https://ps-group.co.jp/company/・1回目）
+  - 「優良省エネルギー設備顕彰優秀賞（新設設備部門）受賞」（https://ps-group.co.jp/company/・1回目）
+- 資本金・株主：
+  - 「資金調達と計画的な投資実行、営業力強化と顧客基盤拡大、人」（https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf・3回目）
+- 表彰・認定の記録：
+  - 「札幌工場 品質マネジメントシステムの認定を取得（2017年に更新）」（https://ps-group.co.jp/company/・1回目）
+  - 「全国みどりの工場大賞 一般財団法人日本緑化センター会長賞 受賞」（https://ps-group.co.jp/company/・1回目）
+  - 「平成5年度通商産業省選定・グッドデザイン賞」（https://ps-group.co.jp/company/・1回目）
+  - 「平成5年度グッド・デザイン中小企業庁長官特別賞受賞」（https://ps-group.co.jp/company/・1回目）
+  - 「第6回北の生活産業デザインコンペティション大賞受賞」（https://ps-group.co.jp/company/・1回目）
+  - 「全国みどりの工場大賞 北海道通商産業局長表彰 受賞」（https://ps-group.co.jp/company/・1回目）
+  - 「第12回空気調和・衛生工学会振興賞（技術振興賞）受賞」（https://ps-group.co.jp/company/・1回目）
+  - 「2004年度グッド・デザイン賞受賞」（https://ps-group.co.jp/company/・1回目）
+  - 「第18回空気調和・衛生工学会賞（振興賞技術振興賞）受賞」（https://ps-group.co.jp/company/・1回目）
+  - 「優良省エネルギー設備顕彰優秀賞（新設設備部門）受賞」（https://ps-group.co.jp/company/・1回目）
+  - 「PS IDIC 第９回JIA環境建築賞最優秀賞受賞」（https://ps-group.co.jp/company/・1回目）
+  - 「第４回キッズデザイン賞（フューチャープロダクツ部門）受賞」（https://ps-group.co.jp/company/・1回目）
+- 検索結果の抜粋：
+  - 「ピーエス工業 株式会社（東京都）の 会社概要 ・役員 - Compalyze — ピーエス工業 株式会社（東京都）の 会社概要 ・役員 - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備」（https://compalyze.co.jp/company/5011001019206・3回目）
+  - 「ピーエス工業 株式会社(製造業) — ピーエス工業 株式会社(製造業) １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf」（https://growth-100-oku.smrj.go.jp/companies/pdf/00193-00.pdf・3回目）
+  - 「ピーエス工業 株式会社（東京都）の会社 概要 ・役員 - Compalyze — ピーエス工業 株式会社（東京都）の会社 概要 ・役員 - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備」（https://compalyze.co.jp/company/5011001019206・3回目）
+  - 「ピーエス工業 の工場用加湿器｜高精度制御で湿度安定 — ピーエス工業 の工場用加湿器｜高精度制御で湿度安定 humid-for-factories.com https://www.humid-for-factories.com > list」（https://www.humid-for-factories.com/list/ps.html・3回目）
+- 株主：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部15頁・検索11回）
+- 主要取引先：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部15頁・検索11回）
+
+## ファインケム
+- 公式URL：http://www.asahikasei-fc.jp/（given）
+- 資本金：3億2,500万円（https://www.asahikasei-fc.jp/company/company.html・1回目）
+- 創業年度：会社設立：1960年12月（https://www.asahikasei-fc.jp/company/company.html・1回目）
+- 従業員数：250名（2026年4月1日現在）（https://www.asahikasei-fc.jp/company/company.html・1回目）
+- 売上高：2023年度　 75億円 2024年度　 73億円 2025年度　 67億円（https://www.asahikasei-fc.jp/company/company.html・1回目）
+- 株主：旭化成株式会社（100%）（https://www.asahikasei-fc.jp/company/company.html・1回目）
+- 所在地：〒530-0001 大阪市北区梅田三丁目2番2号 ＪＰタワー大阪（https://www.asahikasei-fc.jp/company/company.html・1回目）
+- 代表者：島津　啓（https://www.asahikasei-fc.jp/company/company.html・1回目）
+- 代表者：島津　啓（https://www.asahikasei-fc.jp/company/table.html・1回目）
+- 売上の柱（何で稼ぐか）：
+  - 「ジェミニ型保湿乳化剤・ペリセア®とは？さくっと動画でご紹介します」（https://www.asahikasei-fc.jp/・1回目）
+  - 「事業所案内地図（延岡製造所、延岡医薬工場）」（https://www.asahikasei-fc.jp/・1回目）
+  - 「事業構造を高付加価値型へシフトすることにより、安定した収益を確保します」（https://www.asahikasei-fc.jp/company/company.html・1回目）
+  - 「事業所案内地図（延岡製造所、延岡医薬工場）」（https://www.asahikasei-fc.jp/company/company.html・1回目）
+  - 「ビニルスルホン酸モノマー（VSA）製造開始」（https://www.asahikasei-fc.jp/company/history.html・1回目）
+  - 「ISO14001 認証取得（延岡製造所）」（https://www.asahikasei-fc.jp/company/history.html・1回目）
+  - 「高薬理活性原薬（HPAPI）製造受託設備の増強」（https://www.asahikasei-fc.jp/company/history.html・1回目）
+  - 「事業所案内地図（延岡製造所、延岡医薬工場）」（https://www.asahikasei-fc.jp/company/history.html・1回目）
+  - 「当社は、1960年にアクリル繊維の染色助剤であるメタリルスルホン酸ナトリウムの製造を開始し、日精化学工業としてスタートしました」（https://www.asahikasei-fc.jp/company/greeting.html・1回目）
+  - 「その後、スルホン酸モノマーを始めとする各種製品の製造販売と受託製造、ファインケミカル分野での多種多彩な商品開発、医薬原体などのヘルスケア分野への業容拡大により成長し、2000年に旭化成ファインケムと改称致しました」（https://www.asahikasei-fc.jp/company/greeting.html・1回目）
+  - 「事業所案内地図（延岡製造所、延岡医薬工場）」（https://www.asahikasei-fc.jp/company/greeting.html・1回目）
+  - 「事業所案内地図（延岡製造所、延岡医薬工場）」（https://www.asahikasei-fc.jp/company/table.html・1回目）
+- 客は誰か：
+  - 「大手企業で役職経験者の為、全体的に包括した対応が可能」（https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf・3回目）
+- 客の産業（導入事例・取引先）：
+  - 「事業所案内地図（延岡製造所、延岡医薬工場）」（https://www.asahikasei-fc.jp/・1回目）
+  - 「事業所案内地図（延岡製造所、延岡医薬工場）」（https://www.asahikasei-fc.jp/company/company.html・1回目）
+  - 「旭化成ファーマ （株）延岡医薬工場を旭化成ファインケムに統合」（https://www.asahikasei-fc.jp/company/history.html・1回目）
+  - 「事業所案内地図（延岡製造所、延岡医薬工場）」（https://www.asahikasei-fc.jp/company/history.html・1回目）
+  - 「当社は、ファインケミカル分野に加え、医薬原体・医療材料、香粧品原料を重点成長分野として事業活動を行っております」（https://www.asahikasei-fc.jp/company/greeting.html・1回目）
+  - 「事業所案内地図（延岡製造所、延岡医薬工場）」（https://www.asahikasei-fc.jp/company/greeting.html・1回目）
+  - 「事業所案内地図（延岡製造所、延岡医薬工場）」（https://www.asahikasei-fc.jp/company/table.html・1回目）
+  - 「医療材料分野の製造、販売」（https://www.asahikasei-fc.jp/company/office.html・1回目）
+  - 「合成樹脂用添加剤等の機能化学品から医薬品原体、医療材料、電子材料用原料、香粧品原料まで幅広い分野の製品を製造している事業所です」（https://www.asahikasei-fc.jp/company/office.html・1回目）
+  - 「豊富な合成実績と最新技術を駆使し、機能化学品、医療材料分野に関する技術開発を行っています」（https://www.asahikasei-fc.jp/company/office.html・1回目）
+  - 「事業所案内地図（延岡製造所、延岡医薬工場）」（https://www.asahikasei-fc.jp/company/office.html・1回目）
+  - 「事業所案内地図（延岡製造所、延岡医薬工場）」（https://www.asahikasei-fc.jp/company/office/map03.html・1回目）
+- 資本金・株主：
+  - 「医薬中間体・電子材料・機能性高分子・触媒・特殊化学品を手がけ、主要取引先は上場企業の大手化学メーカーや製薬会社がメイン」（https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc・3回目）
+  - 「自動車整備工場長候補／工場の要／マネジメント・育成メイン・東証プライム上場企業」（https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc・3回目）
+- 検索結果の抜粋：
+  - 「会社 情報 - 旭化成ファインケム株式会社 — 会社 情報 - 旭化成ファインケム株式会社 旭化成ファインケム株式会社 https://www.asahikasei-fc.jp > company > company」（https://www.asahikasei-fc.jp/company/company.html・3回目）
+  - 「株式会社 ファインケム の 会社概要 ・求人情報【2026年時点】 — 株式会社 ファインケム の 会社概要 ・求人情報【2026年時点】 SalesNow https://salesnow.jp > トップ > 都道府県 > 静岡県」（https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx・3回目）
+  - 「株式会社 ファインケム の 会社概要 - マイナビ転職 — 株式会社 ファインケム の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company」（https://tenshoku.mynavi.jp/company/360820/・3回目）
+  - 「旭化成 ファインケム 株式会社の 会社概要 ・製品情報 | Metoree — 旭化成 ファインケム 株式会社の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧」（https://metoree.com/companies/44955/・3回目）
+  - 「株式会社 ファインケム （製造業） - 100億企業成長ポータル — 株式会社 ファインケム （製造業） - 100億企業成長ポータル １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf」（https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf・3回目）
+  - 「株式会社 ファインケム の中途採用・転職・求人情報 — 株式会社 ファインケム の中途採用・転職・求人情報 パソナキャリア https://www.pasonacareer.jp > ... > 化学・繊維」（https://www.pasonacareer.jp/company/80426376/・3回目）
+  - 「ファインケム の業績・ 売上 ・ 事業 の将来性と成長性の口コミ — ファインケム の業績・ 売上 ・ 事業 の将来性と成長性の口コミ 転職会議 https://jobtalk.jp > companies > answers」（https://jobtalk.jp/companies/3825216/answers/4259084・3回目）
+  - 「会社情報 - 旭化成ファインケム株式会社 — 会社情報 - 旭化成ファインケム株式会社 旭化成ファインケム株式会社 https://www.asahikasei-fc.jp > company > company」（https://www.asahikasei-fc.jp/company/company.html・3回目）
+  - 「株式会社 ファインケム の中途採用・転職・求人情報 — 株式会社 ファインケム の中途採用・転職・求人情報 リクルートエージェント https://www.r-agent.com > company」（https://www.r-agent.com/company/b8140/・3回目）
+  - 「株式会社 ファインケム 北陸工場 - 求人ボックス — 株式会社 ファインケム 北陸工場 - 求人ボックス 求人ボックス https://求人ボックス.com > jbi」（https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc・3回目）
+  - 「株式会社 ファインケム ：品質保証/大手化学メーカーのOEM ... — 株式会社 ファインケム ：品質保証/大手化学メーカーのOEM ... JACリクルートメント https://www.jac-recruitment.jp > search > NJB2324193」（https://www.jac-recruitment.jp/search/NJB2324193/・3回目）
+  - 「【白山市×製造員】株式会社 ファインケム ／交替勤務手当支給 — 【白山市×製造員】株式会社 ファインケム ／交替勤務手当支給 mechanicworkassist.com https://mechanicworkassist.com > ... > マシンオペレーター」（https://mechanicworkassist.com/job/23597・3回目）
+- 事業内容：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部19頁・検索11回）
+- 主要取引先：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部19頁・検索11回）
+- 表彰・認定の記録：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部19頁・検索11回）
 
 ## マテリアルエコリファイン
 - 公式URL：https://www.mmtc.co.jp/（given）

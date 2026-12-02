@@ -1,0 +1,454 @@
+{
+ "name": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T19:23:56.982107+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ ... — Apr 15, 2023 · GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ SANCAKTEPE ŞUBESİ, METALLERİN İŞLENMESİ VE KAPLANMASI sektöründe İSTANBUL SANCAKTEPE bölgesinde hizmet veren firma. Adres, e-posta ve yorum bilgilerine ulaşın.",
+    "url": "https://www.firmabulucu.com/isletme/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi-sancaktepe-subesi/",
+    "pass": 3
+   },
+   {
+    "quote": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ — Guney Makina is providing gear hobbing tools, workholding systems,hydraluic steady rests",
+    "url": "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ — Güney Makina, dişli imalat takımları, bağlama sistemleri, taşlama taşları, hidrolik ara yatakların satışı ve servisini yapmaktadır.",
+    "url": "https://www.maktekfuari.com/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "Guney Makina is providing gear hobbing tools, workholding systems,hydraluic steady rests",
+    "url": "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.guneymakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guneymakina.com/hakkimizda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.firmabulucu.com/isletme/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi-sancaktepe-subesi/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gndgroupmakina.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guneymakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clarifiedby.diligenciagroup.com/company/summary/13185096-guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.selfshop.reseller&hl=en-US",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://guneytaslama.com.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guneymakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guneymakina.com/hakkimizda",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.guneymakina.com/",
+    "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.firmabulucu.com/isletme/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi-sancaktepe-subesi/",
+    "https://www.gndgroupmakina.com/en",
+    "https://guneytaslama.com.tr/",
+    "https://sayfa.istanbul/detay/guney-talasli-imalat-makina-sanayi-ve-ticaret-limitedsirketi-sancaktepe-subesi/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.guneymakina.com/",
+    "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.endustri.io/firma/guney-talasli-imalat-makina-sanayi-ve-ticaret/",
+    "https://guneytaslama.com.tr/",
+    "https://www.guneymakina.com/hakkimizda",
+    "https://guneytaslama.com.tr/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ 株式会社",
+   "results": [
+    "https://www.guneymakina.com/",
+    "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.firmabulucu.com/isletme/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi-sancaktepe-subesi/",
+    "https://guneytaslama.com.tr/",
+    "https://www.guneymakina.com/hakkimizda",
+    "https://guneytaslama.com.tr/tr/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＧÜＮＥＹ　ＴＡＬＡŞＬＩ　İＭＡＬＡＴ　ＭＡＫİＮＡ　ＳＡＮＡＹİ　ＶＥ　ＴİＣＡＲＥＴ　ＬİＭİＴＥＤ　ŞİＲＫＥＴİ",
+   "results": [
+    "https://www.guneymakina.com/",
+    "https://www.maktekfuari.com/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.endustri.io/firma/guney-talasli-imalat-makina-sanayi-ve-ticaret/",
+    "https://www.guneymakina.com/hakkimizda",
+    "https://guneytaslama.com.tr/",
+    "https://www.gndgroupmakina.com/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GÜNEYTALAŞLIİMALATMAKİNASANAYİVETİCARETLİMİTEDŞİRKETİ",
+   "results": [
+    "https://yts.saglik.gov.tr/",
+    "https://sygm.saglik.gov.tr/",
+    "https://online.guven.com.tr/",
+    "https://tr.gsk.com/tr-tr/",
+    "https://www.youtube.com/watch?v=dk7ZJot_lFw",
+    "https://www.valheim.tools/fr/building/blue-jute-drapes",
+    "https://catalog.profilters.com/fr/cross/pall/hc2257fkn6h"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ Japan",
+   "results": [
+    "https://www.guneymakina.com/",
+    "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://clarifiedby.diligenciagroup.com/company/summary/13185096-guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi/",
+    "https://guneytaslama.com.tr/en/",
+    "https://guneytaslama.com.tr/",
+    "https://www.guneymakina.com/hakkimizda"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ 日本",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.guneymakina.com/",
+    "https://www.maktekfuari.com/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.firmabulucu.com/isletme/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi-sancaktepe-subesi/",
+    "https://clarifiedby.diligenciagroup.com/company/summary/13185096-guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi/",
+    "https://guneytaslama.com.tr/",
+    "https://www.guneymakina.com/hakkimizda"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ K.K.",
+   "results": [
+    "https://www.guneymakina.com/",
+    "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.firmabulucu.com/isletme/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi-sancaktepe-subesi/",
+    "https://guneytaslama.com.tr/",
+    "https://www.guneymakina.com/hakkimizda",
+    "https://guneytaslama.com.tr/tr/iletisim/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.guneymakina.com/",
+    "https://www.guneymakina.com/hakkimizda",
+    "https://www.firmabulucu.com/isletme/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi-sancaktepe-subesi/",
+    "https://www.gndgroupmakina.com/en",
+    "https://www.maktekfuari.com/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.guney.us/",
+    "https://www.nikkei.com/article/DGXZRSP711833_Y6A820C2000000/",
+    "https://www.instagram.com/t2_international_corp/",
+    "https://jp.micron.com/sales-support/sales-network/authorized-distributors"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ Japan",
+   "results": [
+    "https://www.guneymakina.com/",
+    "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://clarifiedby.diligenciagroup.com/company/summary/13185096-guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi/",
+    "https://guneytaslama.com.tr/en/",
+    "https://guneytaslama.com.tr/",
+    "https://www.guneymakina.com/hakkimizda"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://play.google.com/store/apps/details?id=com.selfshop.reseller&hl=en-US",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ founded funding employees revenue",
+   "results": [
+    "https://guneytaslama.com.tr/en/",
+    "https://www.guneymakina.com/",
+    "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.guneymakina.com/hakkimizda",
+    "https://guneytaslama.com.tr/",
+    "https://maps.google.com/",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/kryuutai/n/n6846c5c8fa3a",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/taida_reizi/n/ncf7255a9db72"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://x.com/denizotomat",
+    "https://x.com/",
+    "https://jf.x.com/images/media-preview/2120673509731111297",
+    "https://x.com/drkaanyl/status/2057021493121359994",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/acnoctem"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:linkedin.com GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://tr.linkedin.com/company/guney-taslama",
+    "https://tr.linkedin.com/in/bfm-talaşli-imalat-makina-limited-şirketi-83400a347",
+    "https://www.linkedin.com/company/torr-talasli-imalat",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://ca.linkedin.com/in/jeff-lindquist-0497b625",
+    "https://www.linkedin.com/home?originalSubdomain=co",
+    "https://gb.linkedin.com/company/linkedin"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.facebook.com/gmguneymakina/",
+    "https://www.facebook.com/guneyteknoloji/",
+    "https://www.facebook.com/Twistedtap/",
+    "https://www.facebook.com/groups/1095055030550165/",
+    "https://www.facebook.com/GÜVEN-Makina-Sanayi-ve-Ticaret-LTD-ŞTİ-179772472197376/",
+    "https://www.facebook.com/guneygroupsantent/videos/güney-grupsan-çadir-branda-tekstil-tarim-imalat-sanayi-ticaret-limited-şirketiun/648736990256132/",
+    "https://www.facebook.com/guneygrupsancadir/videos/güney-grupsan-çadir-branda-tekstil-tarim-imalat-sanayi-ticaret-limited-şirketiun/2987747311523913/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ note 社長",
+   "results": [
+    "https://www.guneymakina.com/",
+    "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.endustri.io/firma/guney-talasli-imalat-makina-sanayi-ve-ticaret/",
+    "https://guneytaslama.com.tr/",
+    "https://www.guneymakina.com/hakkimizda",
+    "https://guneytaslama.com.tr/en/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ X 投稿",
+   "results": [
+    "https://www.guneymakina.com/",
+    "https://www.maktekfuari.com/en/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/guney-talasli-imalat-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.guneyplastik.net/talaşlı-i-malat-hizmetleri",
+    "https://guneytaslama.com.tr/",
+    "https://www.guneymakina.com/hakkimizda",
+    "https://guneytaslama.com.tr/tr/iletisim/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

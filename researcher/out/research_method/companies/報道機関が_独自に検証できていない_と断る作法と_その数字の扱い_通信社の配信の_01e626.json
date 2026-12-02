@@ -8,33 +8,285 @@
  ],
  "context": "手順・やり方",
  "kind": "market",
- "researched_at": "2026-12-01T04:28:14.638385+00:00",
- "evidence": {},
+ "researched_at": "2026-12-02T19:00:58.369562+00:00",
+ "evidence": {
+  "一次情報の探し方": [
+   {
+    "quote": "K. Ahern and D. Sosyura, “Rumor Has It: Sensationalism in Financial Me-dia,” University of Michigan, Ross School of Business, 2005, https://webuser.bus.umich.edu/dsosyura/Research%20Papers/Rumor%20Has%20It%20–%20Sensationalism%20in%20Financial%20Media.pdf.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "News organizations reporting rumors and unverified claims often do so in ways that bias the reader toward thinking the claim is true. The data collected using the Emergent database revealed that many news organizations pair an article about a rumor or unverified claim with a headline that declares it to be true. This is a fundamentally dishonest practice.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "At its best, rumor is the canary in the coal mine, the antecedent to something big. But it can also be the early indicator of a hoax, a misunderstanding, or a manifestation of the fears, hopes, and biases of a person or group of people.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In today’s networked world, misinformation is created and spreads farther and faster than ever before. Research finds that attempts to correct mistaken facts, viral hoaxes, and other forms of online misinformation often fall short. Thus, our media environment is characterized by persistent misinformation.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Misinformation often emerges and spreads due to the actions and mistakes of well-meaning people (including journalists). But there are also those engaged in the conscious creation and spread of falsehoods.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Media outlets made mistakes. In some cases, they incorrectly reported that a suspect was in custody.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Confirmation bias is the process by which we cherry-pick data to support what we believe. If we are convinced of an outcome, we will pay more attention to the data points and information that support it. Our minds, in effect, are made up and everything we see and hear conforms to this idea. It’s tunnel vision.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Confirmation bias makes us blind to contradictory evidence and facts. For journalists, it often manifests itself as an unwillingness to pay attention to facts and information that go against our predetermined angle for a story.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Motivated reasoning and confirmation bias are similar in many ways.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", psychologist Gary Marcus expressed the difference this way: “Whereas confirmation bias is an automatic tendency to notice data that fit with our beliefs, motivated reasoning is the complementary tendency to scrutinize ideas more carefully if we don’t like them than if we do.”",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Fitting well with motivated reasoning is the process of biased assimilation. In",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "(He cited research by psychologists Charles Lord, Lee Ross, and Mark Lepper from their paper, “Biased Assimilation and Attitude Polarization: The Effect of Prior Theories on Subsequently Considered Evidence.”) Simply put, we interpret and understand new information in a way that fits with what we already know or believe.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "All were asked to rate the level of bias at CNNI and Al Jazeera.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Watching the AJE clip—branded as AJE—did not seem to have an impact on perceptions of bias; bias ratings were equal between those in the AJE-clip-watching group and the control group,” the researchers wrote.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "But the results were not the same for the people who watched the CNNI-branded clip. They “rated CNNI as less biased than those in the control group.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "People who watched the exact same report came away with different perceptions of bias, based on the news organization they thought it had came from.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "The importance and difficulty of addressing the spread of misinformation is arguably matched by a dearth of actionable data and advice for how to manage that task. This report presents quantitative and qualitative data to begin to fill that gap.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "If “out there” is the new normal, then journalists and newsrooms need to be better equipped to meet the challenge of wrangling already-circulating stories. This work is a first step in that direction.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "You Are Now Less Dumb: How to Conquer Mob Mentality, How to Buy Happiness, and All the Other Ways to Outsmart Yourself",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The thread soon evolved into a public discussion between members of the Gawker editorial team about how to balance the site’s mission to aggregate popular online content with a need to determine whether it was actually true. (As of today, no proof has emerged to suggest the letter is real or, alternatively, to definitively debunk it.)",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Below are five key trends we identified from the data. As detailed in the methodology section of this paper, these conclusions are based on analysis of the content and social share patterns of rumor articles collected in the database.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", “You are seeing news organizations say, ‘If it is happening on the Internet that’s our beat.’ The next step of figuring out whether it happened in real life is up to someone else.”",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Using the metric of social shares, it was clear that it’s incredibly difficult to create debunkings for fake news articles that attain a similar or greater number of shares. This trend, and the one detailed above, both suggest that the press has much to learn about how to create truly viral debunkings.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "“Tell the story in a transparent and extensive fashion, always explaining how you found the story, why you suspect it’s not true, and what methods you used to find the facts. Try to make it as reader-friendly as possible and capture the reader’s interest.” —Jack Werner",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Headlines remain the primary communication method for news articles—and they have a significant effect on memory and retention. A 2014 study by a group of psychologists exposed subjects to a series of misleading headlines and then tested their retention of the information. The researchers found that “misleading headlines affect readers’ memory for news articles or their inferential reasoning.”",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "As a step in that direction, we extracted all articles in the database with headlines that were coded as repeating claims. This means the articles contained at least one hedging or attribution element. Our initial data set included 1,673 “observing” headlines, out of the total 4,307 articles in the database. However, both numbers include multiple versions of a single article.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "As detailed in the methodology section of this paper, we did not perform a semantic analysis of tweets and Facebook posts that share fake news links. This would have enabled us to quantify how many, if any, people shared the link with a comment that questioned its veracity. (Our anecdotal sense is that this was relatively rare.)",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The first step is to be more active at flagging unconfirmed information when it begins to spread. Communicate what isn’t known and help people understand they need to apply a level of skepticism. When something is verified as false, be fast and aggressive in getting it out.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "The recent outbreak of Ebola in West Africa, for example, unleashed a torrent of online rumors—some true and many false. In early October, a woman in the United Kingdom contacted me to note that she had just received this message via the messaging app WhatsApp:",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Virginia had recently tested two patients exhibiting Ebola-like symptoms. The tests were negative, and again, as of this writing, there are no confirmed Ebola cases in the state.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Later that same month, media outlets in New York began reporting claims that a doctor who had recently returned from West Africa was being treated as a possible Ebola case. On October 23,",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Our privileged, influential role in networks means we have a responsibility to, for example, tell people in Virginia that there are no confirmed cases of Ebola and to ensure we strongly consider when and how we propagate rumors and unverified information.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Of course, journalists can also have altruistic goals. They want to bring important, relevant, or otherwise noteworthy information to the attention of the public. Finally, there’s also an argument to be made that journalists engage in narrowly self-interested and malicious propagation, though these more extreme cases are less common.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In the end, however, it’s often the case that heedfulness gives way to the press’ desire to be seen as valuable, singular authorities. Perhaps no recent news story highlighted the tendency to seek shared sensemaking and threat management better than the disappearance of Malaysia Airlines Flight Mh570.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Giovanni Bisigani, former Director General, IATA: It is difficult to imagine a problem in a structure failure of the plane. The Boeing 777 is a modern plane, so it’s not the case. It’s not a problem of a technical problem to an engine because in that case, the pilot has perfectly (sic) time to address this and to inform the air traffic control.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "’s story, for example, included a denial:",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", a detailed look at related scholarly research and examples of misinformation in our increasingly connected world. “People who skillfully manipulate today’s fragmented media landscape can dissemble, distort, exaggerate, fake—essentially, they can lie—to more people, more effectively, than ever before,” Manjoo wrote.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Stanford professor, urban-legend researcher, and bestselling business book author Chip Heath argued in “Emotional Selection in Memes: The Case of Urban Legends” that “rumors are selected and retained in the social environment in part based on their ability to tap emotions that are common across individuals.”",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Sites like Upworthy depend on this in order to make the content they curate spread. (Upworthy employs researchers to fact-check content before it’s promoted.) They work to inspire an emotional reaction. For example, Heath found that rumors evoking feelings of disgust are more likely to spread.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "“Faced with evidence that its proxies in Ukraine had committed a terrible crime, Russian officials tried to turn the tables with a social media case of their own,” wrote journalist Adam Rawnsley in a post for Medium.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Media outlets made mistakes. In some cases, they incorrectly reported that a suspect was in custody.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The researchers studied two other examples of misinformation that spread in the wake of the bombing. One example, which claimed the U.S. government had a role in the blasts, resulted in 3,793 misinformation tweets and 212 corrections.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The final false rumor study related to claims that Brown student Sunil Tripathi was one of the bombers. Regarding this, they identified 22,819 misinformation tweets and 4,485 correction tweets. This example was somewhat encouraging in that correction tweets eventually overtook the misinformation in terms of longevity, though certainly not in overall numbers.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
+ },
  "figures": {},
  "checked": {
   "pass3": [
    {
+    "url": "https://slownews.com/?gs=3ed56eaada84f8960312d116927d4162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/lingfieldwork/n/n4f76fa8f52be",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/team_mirai_jp/n/n39d055474660",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/nhk_pr/n/nab821feff921",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/hirokimiyano/n/n66396d110ce2",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://slownews.com/?gs=0cd8fd2df174a74bb3a1f228379cd28b",
     "status": "ok",
     "method": "http"
    },
@@ -44,17 +296,37 @@
     "method": "http"
    },
    {
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%BC%E3%83%88:%E5%A0%B1%E9%81%93%E3%81%97%E3%81%AA%E3%81%84%E8%87%AA%E7%94%B1",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/nobuaki1976/n/n24dad13c0f68",
+    "url": "https://note.com/hirokimiyano/n/n66396d110ce2",
     "status": "ok",
     "method": "http"
    },
    {
+    "url": "https://note.com/infosta/n/nb717c9c3c3d0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kyodonews_osaka/n/n958f92b62364",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ja:%E3%83%8E%E3%83%BC%E3%83%88:%E5%A0%B1%E9%81%93%E3%81%97%E3%81%AA%E3%81%84%E8%87%AA%E7%94%B1",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/clever_murre8720/n/n94e553ef0864",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ichi_twnovel/n/na700447ab043",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nobuaki1976/n/n24dad13c0f68",
     "status": "ok",
     "method": "http"
    },
@@ -64,14 +336,9 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/stellar_guide/n/nd7e03b4b9e42",
+    "url": "https://note.com/azabu_food/n/n134dd1d620d6",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/use_the_internet_wisely/special/nisegojouhou/data/keihatukyouiku_small.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
@@ -79,27 +346,27 @@
     "method": "http"
    },
    {
-    "url": "https://www.nichibenren.or.jp/document/civil_liberties/year/1999/1999_3.html",
+    "url": "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://unesdoc.unesco.org/ark:/48223/pf0000391647",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://j-forum.org/a-journalists-guide-to-avoiding-lawsuits-and-other-legal-dangers/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.cas.go.jp/jp/seisaku/nisejouhou_portal/keihatsu.html",
+    "url": "https://www.bbc.com/japanese/articles/cm62ex2gvkd1o",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.yobi-one.com/subjects/freedom-of-expression-freedom-of-the-press-freedom-of-reporting-confidentiality-of-sources/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://gyosyo.info/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E3%83%BB2025%EF%BD%9C%E5%95%8F4%EF%BD%9C/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.gov-online.go.jp/article/202403/entry-5920.html",
+    "url": "https://minpo.online/article/post-635.html",
     "status": "ok",
     "method": "http"
    },
@@ -111,11 +378,6 @@
    {
     "url": "https://www.jams.media/wp/wp-content/uploads/2022/04/2022spr_yoshisyu.pdf",
     "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "status": "http_403",
     "method": "pdf"
    },
    {
@@ -134,6 +396,11 @@
     "method": "http"
    },
    {
+    "url": "https://www.unic.or.jp/news_press/info/18693/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://christinamhartman.com/independent-fan-sites-living-public-figures-editorial-standards/",
     "status": "ok",
     "method": "http"
@@ -144,22 +411,22 @@
     "method": "http"
    },
    {
-    "url": "https://www.cogitatiopress.com/mediaandcommunication/article/view/9867",
+    "url": "https://mediahelpingmedia.org/ethics/accuracy-in-journalism/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://trustingnews.org/in-ai-age-explain-how-you-verify-visuals/",
-    "status": "http_403",
+    "url": "https://americanpressinstitute.org/ethical-curation-attribution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "status": "ok",
     "method": "http"
    },
    {
     "url": "https://laist.com/editorial-ethics-guidelines-standards-of-practice",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://doubleverify.com/company/newsroom/dv-launches-attribution-measurement-and-advances-brand-suitability-for-chatgpt-ads",
     "status": "ok",
     "method": "http"
    }
@@ -169,15 +436,15 @@
   {
    "query": "報道機関が「独自に検証できていない」と断る作法と、その数字の扱い（通信社の配信の断り書き・他社報道の引用・未確認の印） site:note.com",
    "results": [
-    "https://note.com/lingfieldwork/n/n4f76fa8f52be",
-    "https://note.com/team_mirai_jp/n/n39d055474660",
-    "https://note.com/nhk_pr/n/nab821feff921",
-    "https://note.com/hirokimiyano/n/n66396d110ce2",
     "https://note.com/slownews",
+    "https://note.com/lingfieldwork/n/n4f76fa8f52be",
     "https://note.com/shioshio38/n/n9dcfccd7dcdd",
-    "https://note.com/slownews/n/na13bdcf4cfbf",
-    "https://note.com/take/n/nd015bc69aba4",
+    "https://note.com/hirokimiyano/n/n66396d110ce2",
+    "https://note.com/infosta/n/nb717c9c3c3d0",
     "https://note.com/kyodonews_osaka/n/n958f92b62364",
+    "https://note.com/slownews/n/na13bdcf4cfbf",
+    "https://note.com/yamato_ouken/n/n5bde2825a849",
+    "https://note.com/hirokimiyano/n/n4779d494617b",
     "https://note.com/oszerosakai/n/nba62fb84033e"
    ],
    "engines": [
@@ -190,18 +457,18 @@
    "query": "報道機関が「独自に検証できていない」と断る作法と、その数字の扱い（通信社の配信の断り書き・他社報道の引用・未確認の印） note",
    "results": [
     "https://en.wikipedia.org/wiki/ja:%E3%83%8E%E3%83%BC%E3%83%88:%E5%A0%B1%E9%81%93%E3%81%97%E3%81%AA%E3%81%84%E8%87%AA%E7%94%B1",
-    "https://note.com/nobuaki1976/n/n24dad13c0f68",
     "https://note.com/clever_murre8720/n/n94e553ef0864",
+    "https://note.com/ichi_twnovel/n/na700447ab043",
+    "https://note.com/nobuaki1976/n/n24dad13c0f68",
     "https://note.com/yohei30hobby/n/naa65f4db80d1",
-    "https://note.com/stellar_guide/n/nd7e03b4b9e42",
-    "https://www.soumu.go.jp/use_the_internet_wisely/special/nisegojouhou/data/keihatukyouiku_small.pdf",
+    "https://note.com/azabu_food/n/n134dd1d620d6",
     "https://substack.com/@snakajima1/p-214431027",
-    "https://support.microsoft.com/ja-jp/windows/deployment/install-upgrade/create-installation-media-for-windows",
-    "https://minpo.online/article/post-530.html",
+    "https://www.soumu.go.jp/use_the_internet_wisely/special/nisegojouhou/data/keihatukyouiku_small.pdf",
+    "https://support.apple.com/ja-jp/118212",
     "https://note.com/pure_shrew4975/n/ne2c1a13a8ba6"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -210,14 +477,14 @@
    "query": "報道機関が「独自に検証できていない」と断る作法と、その数字の扱い（通信社の配信の断り書き・他社報道の引用・未確認の印） やり方",
    "results": [
     "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
-    "https://www.nichibenren.or.jp/document/civil_liberties/year/1999/1999_3.html",
-    "https://www.cas.go.jp/jp/seisaku/nisejouhou_portal/keihatsu.html",
-    "https://www.yobi-one.com/subjects/freedom-of-expression-freedom-of-the-press-freedom-of-reporting-confidentiality-of-sources/",
-    "https://gyosyo.info/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E3%83%BB2025%EF%BD%9C%E5%95%8F4%EF%BD%9C/",
-    "https://www.gov-online.go.jp/article/202403/entry-5920.html",
-    "https://www.shugiin.go.jp/internet/itdb_kenpou.nsf/html/kenpou/2170410_2kokkaitosyokan-siryou.pdf/$File/2170410_2kokkaitosyokan-siryou.pdf",
-    "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/217/syuh/s217071.htm",
-    "https://www.soumu.go.jp/use_the_internet_wisely/special/nisegojouhou/data/keihatukyouiku_small.pdf",
+    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
+    "https://unesdoc.unesco.org/ark:/48223/pf0000391647",
+    "https://j-forum.org/a-journalists-guide-to-avoiding-lawsuits-and-other-legal-dangers/",
+    "https://www.bbc.com/japanese/articles/cm62ex2gvkd1o",
+    "https://minpo.online/article/post-635.html",
+    "https://www.asahi.com/articles/DA3S16555029.html",
+    "https://isvd.or.jp/labs/agnotology/case-media-agenda-invisible-issues",
+    "https://note.com/hirokimiyano/n/n03c1a038da25",
     "https://que.dailyshincho.jp/node/19881/"
    ],
    "engines": [
@@ -231,37 +498,37 @@
    "results": [
     "https://isvd.or.jp/labs/agnotology/case-media-agenda-invisible-issues",
     "https://www.jams.media/wp/wp-content/uploads/2022/04/2022spr_yoshisyu.pdf",
-    "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
     "https://www.dri.ne.jp/wp/wp-content/uploads/press1_2.pdf",
+    "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
     "https://www.mofa.go.jp/mofaj/files/000318480.pdf",
     "https://www.pressnet.or.jp/statement/",
-    "https://www.nichibenren.or.jp/document/civil_liberties/year/1966/1966_1.html",
-    "https://que.dailyshincho.jp/node/19881/",
-    "https://www.bpo.gr.jp/?p=10686"
+    "https://www.unic.or.jp/news_press/info/18693/",
+    "https://www.spf.org/global-data/user172/disinformationwebsitearticle.pdf",
+    "https://www.youtube.com/watch?v=GxOKbtOPsjk&vl=ja",
+    "https://que.dailyshincho.jp/node/19881/"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "news agency could not independently verify attribution practice handling unverified figures",
    "results": [
     "https://christinamhartman.com/independent-fan-sites-living-public-figures-editorial-standards/",
     "https://www.apmreports.org/news-ethics-guidelines",
-    "https://www.cogitatiopress.com/mediaandcommunication/article/view/9867",
-    "https://trustingnews.org/in-ai-age-explain-how-you-verify-visuals/",
-    "https://laist.com/editorial-ethics-guidelines-standards-of-practice",
-    "https://doubleverify.com/company/newsroom/dv-launches-attribution-measurement-and-advances-brand-suitability-for-chatgpt-ads",
+    "https://mediahelpingmedia.org/ethics/accuracy-in-journalism/",
+    "https://americanpressinstitute.org/ethical-curation-attribution/",
     "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php/",
+    "https://laist.com/editorial-ethics-guidelines-standards-of-practice",
+    "https://www.npr.org/sections/npr-training/2025/05/28/g-s1-64301/if-you-want-people-to-trust-your-reporting-attribute-your-sources",
+    "https://news.gallup.com/podcast/506249/public-figures-news-sources-widespread-phenomenon.aspx",
     "https://medium.com/@adnanmasood/agentic-ai-washing-attribution-scaffolding-and-strategy-in-autonomous-product-claims-14b5dca869df",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10606871/",
-    "https://ethics.journalists.org/topics/accuracy/"
+    "https://www.jns.org/opinion/nira-b-worcman/how-unverified-claims-acquire-the-authority-of-news"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -270,15 +537,15 @@
    "query": "site:note.com 報道機関が「独自に検証できていない」と断る作法と、その数字の扱い（通信社の配信の断り書き・他社報道の引用・未確認の印）",
    "results": [
     "https://note.com/slownews",
-    "https://note.com/hirokimiyano/n/n70d876cd40aa",
     "https://note.com/lingfieldwork/n/n4f76fa8f52be",
     "https://note.com/team_mirai_jp/n/n39d055474660",
-    "https://note.com/nhk_pr/n/nab821feff921",
-    "https://note.com/hirokimiyano/n/n66396d110ce2",
     "https://note.com/slownews/n/na13bdcf4cfbf",
+    "https://note.com/hirokimiyano/n/n66396d110ce2",
+    "https://note.com/infosta/n/nb717c9c3c3d0",
     "https://note.com/shioshio38/n/n9dcfccd7dcdd",
-    "https://note.com/take/n/nd015bc69aba4",
-    "https://note.com/kyodonews_osaka/n/n958f92b62364"
+    "https://note.com/tyousa_mri559/n/n969f9a4d4c5e",
+    "https://note.com/oszerosakai/n/nba62fb84033e",
+    "https://note.com/miuraandpartners/n/na234fceee430"
    ],
    "engines": [
     "ddgs:google",
@@ -289,27 +556,26 @@
   {
    "query": "site:x.com 報道機関が「独自に検証できていない」と断る作法と、その数字の扱い（通信社の配信の断り書き・他社報道の引用・未確認の印）",
    "results": [
-    "https://x.com/nobi",
-    "https://x.com/inomata_diamond",
     "https://x.com/KS_1013",
-    "https://x.com/brighthelmer",
+    "https://x.com/nhk_kokusainews",
+    "https://x.com/nobi",
+    "https://help.x.com/ja/rules-and-policies/personal-information",
+    "https://x.com/satoruishido",
     "https://x.com/asahi_koho",
     "https://x.com/masurakusuo",
-    "https://x.com/makiko_nakamuro/status/2108374958007329201",
-    "https://x.com/nhk_kokusainews",
-    "https://x.com/sakaiosamu",
-    "https://x.com/YOGIYukihiro/status/2064021627445317803"
+    "https://x.com/UNIC_Tokyo",
+    "https://x.com/fujisiro",
+    "https://x.com/MINAMIAKIRA55"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 17
   },
   {
    "query": "site:linkedin.com 報道機関が「独自に検証できていない」と断る作法と、その数字の扱い（通信社の配信の断り書き・他社報道の引用・未確認の印）",
    "results": [
-    "https://jp.linkedin.com/company/incyte/life/36c765b3-e2db-489f-be5b-b414acc95621",
     "https://jp.linkedin.com/legal/l/service-terms",
     "https://www.linkedin.com/help/linkedin/answer/a1339473?lang=ja-JP",
     "https://www.linkedin.com/help/linkedin/answer/a544945?lang=ja-JP",
@@ -317,11 +583,12 @@
     "https://www.linkedin.com/help/recruiter/answer/a1421501/recruiter-talent-insights-?lang=ja",
     "https://www.linkedin.com/help/linkedin/answer/a6282984?lang=ja-JP",
     "https://www.linkedin.com/help/linkedin/answer/a1500118?lang=ja-JP",
+    "https://jp.linkedin.com/in/takahiro-izawa",
     "https://www.linkedin.com/help/linkedin/answer/a519856?lang=ja",
     "https://www.linkedin.com/help/linkedin/answer/a1378278?lang=ja"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -330,18 +597,18 @@
    "query": "site:facebook.com 報道機関が「独自に検証できていない」と断る作法と、その数字の扱い（通信社の配信の断り書き・他社報道の引用・未確認の印）",
    "results": [
     "https://www.facebook.com/help/instagram/2589432474704452?locale=ja_JP",
+    "https://www.facebook.com/cnninternational/videos/japanese-prime-minister-sanae-takaichis-holiday-post-about-ironing-and-laundry-d/1526626599210263/",
     "https://www.facebook.com/takaichisanae/posts/%E4%BB%8A%E8%88%AC%E7%B1%B3%E5%9B%BD%E3%81%8C%E5%9B%BD%E9%9A%9B%E5%88%91%E4%BA%8B%E8%A3%81%E5%88%A4%E6%89%80icc%E3%81%9D%E3%82%8C%E8%87%AA%E4%BD%93%E3%81%B8%E3%81%AE%E5%88%B6%E8%A3%81%E3%82%92%E6%B1%BA%E5%AE%9A%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E6%88%91%E3%81%8C%E5%9B%BD%E3%81%AF%E5%9B%BD%E9%9A%9B%E7%A4%BE%E4%BC%9A%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E6%B3%95%E3%81%AE%E6%94%AF%E9%85%8D%E3%82%92%E4%B8%80%E8%B2%AB%E3%81%97%E3%81%A6%E9%87%8D%E8%A6%96%E3%81%97%E3%81%9D%E3%81%AE%E5%BD%B9%E5%89%B2%E3%82%92%E6%8B%85%E3%81%86icc%E3%82%92%E6%94%AF%E6%8C%81%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E4%BB%8A%E5%9B%9E%E3%81%AE%E6%8E%AA%E7%BD%AE%E3%81%AF/1466787375546911/",
-    "https://www.facebook.com/sourikantei/posts/%E9%AA%A8%E5%A4%AA%E3%81%AE%E6%95%99%E5%AE%A4%E6%97%A5%E6%9C%AC%E3%81%AE%E6%88%90%E9%95%B7%E7%B7%A8%E2%91%A0%E6%97%A5%E6%9C%AC%E3%82%92%E3%81%84%E3%81%8B%E3%81%AB%E6%88%90%E9%95%B7%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%8F%E3%81%8B%E6%9D%89%E6%9D%91%E5%A4%AA%E8%94%B5%E3%81%95%E3%82%93%E3%81%8C%E7%99%BB%E5%A0%B4%E7%86%B1%E3%81%84%E8%A7%A3%E8%AA%AC%E3%81%A8%E7%8B%AC%E8%87%AA%E3%81%AE%E8%A6%96%E7%82%B9%E3%81%A7%E9%AA%A8%E5%A4%AA%E6%96%B9%E9%87%9D2026%E3%81%AB%E8%BE%BC%E3%82%81%E3%82%89%E3%82%8C%E3%81%9F%E6%97%A5%E6%9C%AC%E6%88%90%E9%95%B7%E3%81%AE%E9%8D%B5%E3%82%92%E3%81%B2%E3%82%82%E8%A7%A3%E3%81%8F/1621117506036938/",
-    "https://www.facebook.com/takaichisanae/posts/%E6%98%8E%E6%97%A59%E6%9C%8819%E6%97%A5-%E3%81%AE%E7%95%AA%E7%B5%84%E5%87%BA%E6%BC%94%E4%BA%88%E5%AE%9A%E3%81%A7%E3%81%99-730-%E3%83%95%E3%82%B8-%E6%97%A5%E6%9B%9C%E5%A0%B1%E9%81%93-the-prime-900-nhk-%E6%97%A5%E6%9B%9C%E8%A8%8E%E8%AB%96-1815-%E8%87%AA%E6%B0%91%E5%85%9A-%E3%82%AB%E3%83%95%E3%82%A7%E3%82%B9%E3%82%BF-%E6%9C%AC%E6%97%A5%E3%82%82%E6%94%BF%E7%AD%96%E3%82%84%E5%80%99%E8%A3%9C%E8%80%85%E9%96%93%E3%81%AE%E8%AD%B0/2481340725330317/",
     "https://www.facebook.com/help/533727544131571?locale=ja_JP",
+    "https://www.facebook.com/sourikantei/posts/%E9%AA%A8%E5%A4%AA%E3%81%AE%E6%95%99%E5%AE%A4%E6%97%A5%E6%9C%AC%E3%81%AE%E6%88%90%E9%95%B7%E7%B7%A81-%E6%97%A5%E6%9C%AC%E3%82%92%E3%81%84%E3%81%8B%E3%81%AB%E6%88%90%E9%95%B7%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%8F%E3%81%8B%E6%9D%89%E6%9D%91%E5%A4%AA%E8%94%B5%E3%81%95%E3%82%93%E3%81%8C%E7%99%BB%E5%A0%B4%E7%86%B1%E3%81%84%E8%A7%A3%E8%AA%AC%E3%81%A8%E7%8B%AC%E8%87%AA%E3%81%AE%E8%A6%96%E7%82%B9%E3%81%A7%E9%AA%A8%E5%A4%AA%E6%96%B9%E9%87%9D2026%E3%81%AB%E8%BE%BC%E3%82%81%E3%82%89%E3%82%8C%E3%81%9F%E6%97%A5%E6%9C%AC%E6%88%90%E9%95%B7%E3%81%AE%E9%8D%B5%E3%82%92%E3%81%B2%E3%82%82%E8%A7%A3%E3%81%8F/1621117506036938/",
+    "https://www.facebook.com/takaichisanae/posts/%E6%98%8E%E6%97%A59%E6%9C%8819%E6%97%A5-%E3%81%AE%E7%95%AA%E7%B5%84%E5%87%BA%E6%BC%94%E4%BA%88%E5%AE%9A%E3%81%A7%E3%81%99-730-%E3%83%95%E3%82%B8-%E6%97%A5%E6%9B%9C%E5%A0%B1%E9%81%93-the-prime-900-nhk-%E6%97%A5%E6%9B%9C%E8%A8%8E%E8%AB%96-1815-%E8%87%AA%E6%B0%91%E5%85%9A-%E3%82%AB%E3%83%95%E3%82%A7%E3%82%B9%E3%82%BF-%E6%9C%AC%E6%97%A5%E3%82%82%E6%94%BF%E7%AD%96%E3%82%84%E5%80%99%E8%A3%9C%E8%80%85%E9%96%93%E3%81%AE%E8%AD%B0/2481340725330317/",
     "https://about.facebook.com/ja/",
-    "https://www.facebook.com/takaichisanae/posts/%E4%B8%AD%E6%9D%B1%E6%83%85%E5%8B%A2%E3%81%8C%E4%B8%8D%E5%AE%89%E5%AE%9A%E5%8C%96%E3%81%99%E3%82%8B%E4%B8%AD%E6%94%BF%E5%BA%9C%E3%81%AE%E7%9B%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E8%A7%A3%E6%B6%88%E3%81%B8%E3%81%AE%E5%8F%96%E7%B5%84%E3%81%AE%E6%9C%80%E6%96%B0%E7%8A%B6%E6%B3%81%E3%82%92%E3%81%8A%E4%BC%9D%E3%81%88%E3%81%97%E3%81%BE%E3%81%99-%E5%8E%9F%E6%B2%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AF%E8%AA%BF%E9%81%94%E5%85%88%E3%81%AE%E5%A4%9A%E8%A7%92%E5%8C%96%E3%81%8C%E9%80%B2%E5%B1%95%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-10%E6%9C%88%E3%81%AF%E3%82%B9%E3%82%A8%E3%82%BA%E9%81%8B%E6%B2%B3%E7%B5%8C%E7%94%B1%E3%81%AE%E3%82%BF%E3%83%B3%E3%82%AB%E3%83%BC%E3%81%8C%E5%88%B0%E7%9D%80/1461522026073446/",
-    "https://developers.facebook.com/documentation/instagram-platform/reference/instagram-media/insights",
-    "https://www.facebook.com/sourikantei/videos/%E9%AA%A8%E5%A4%AA%E3%81%AE%E6%95%99%E5%AE%A4%E6%97%A5%E6%9C%AC%E3%81%AE%E6%88%90%E9%95%B7%E7%B7%A81-%E6%97%A5%E6%9C%AC%E3%82%92%E3%81%84%E3%81%8B%E3%81%AB%E6%88%90%E9%95%B7%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%8F%E3%81%8B%E6%9D%89%E6%9D%91%E5%A4%AA%E8%94%B5%E3%81%95%E3%82%93%E3%81%8C%E7%99%BB%E5%A0%B4%E7%86%B1%E3%81%84%E8%A7%A3%E8%AA%AC%E3%81%A8%E7%8B%AC%E8%87%AA%E3%81%AE%E8%A6%96%E7%82%B9%E3%81%A7%E9%AA%A8%E5%A4%AA%E6%96%B9%E9%87%9D2026%E3%81%AB%E8%BE%BC%E3%82%81%E3%82%89%E3%82%8C%E3%81%9F%E6%97%A5%E6%9C%AC%E6%88%90%E9%95%B7%E3%81%AE%E9%8D%B5%E3%82%92%E3%81%B2%E3%82%82%E8%A7%A3%E3%81%8F/1844827590297206/",
-    "https://www.facebook.com/privacy/center/l/?logging_data[0]=%7B%22falco_event_name%22%3A%22privacy_center%22%2C%22extra_data%22%3A%7B%22content_type%22%3A%22guide%22%2C%22logging_element_name%22%3A%22meta_ai_delete_history%22%2C%22logging_element_type%22%3A%22outbound_link%22%2C%22entrypoint%22%3Anull%2C%22logging_element%22%3Anull%2C%22guide_id%22%3A%22generative-ai%22%2C%22parent_screen_element%22%3A%22generative_ai_guide%22%2C%22parent_unit_element%22%3Anull%2C%22render_surface%22%3A%22comet%22%2C%22event%22%3A%22server_click%22%2C%22falco_event_name%22%3A%22privacy_center%22%7D%7D&redirect_url=https%3A%2F%2Fwww.meta.com%2Fhelp%2Fartificial-intelligence%2Fdelete-metaai-website-history%2F"
+    "https://www.facebook.com/jimin.official/posts/%E8%87%AA%E7%94%B1%E6%B0%91%E4%B8%BB%E5%85%88%E5%87%BA%E3%81%97-%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E7%9F%AD%E8%A9%95-%E5%B7%9D%E4%B8%8A%E5%92%8C%E4%B9%85%E9%BA%97%E6%BE%A4%E5%A4%A7%E5%AD%A6%E6%95%99%E6%8E%88-%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-%E8%B3%BC%E8%AA%AD%E8%80%85%E5%8B%9F%E9%9B%86%E4%B8%AD/1619462342870685/",
+    "https://www.facebook.com/hokkaidoUniv.lmd/",
+    "https://developers.facebook.com/documentation/instagram-platform/reference/instagram-media/insights"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -350,18 +617,18 @@
    "query": "報道機関が「独自に検証できていない」と断る作法と、その数字の扱い（通信社の配信の断り書き・他社報道の引用・未確認の印） note 社長",
    "results": [
     "https://note.com/azabu_food/n/nfe1f508fba1f",
-    "https://note.com/famous_hosta125/n/nf1daccaa6317",
     "https://note.com/rifj_2012/n/n16ac5b170be5",
+    "https://note.com/katosatoshi/n/n5313a5621d79",
     "https://en.wikipedia.org/wiki/ja:%E3%83%8E%E3%83%BC%E3%83%88:%E5%A0%B1%E9%81%93%E3%81%97%E3%81%AA%E3%81%84%E8%87%AA%E7%94%B1",
-    "https://www.tokyo-np.co.jp/",
-    "https://note.com/nobuaki1976/n/n24dad13c0f68",
-    "https://www.asahi.com/",
-    "https://substack.com/@snakajima1/p-214431027",
+    "https://www.cas.go.jp/jp/seisaku/nisejouhou_portal/keihatsu.html",
+    "https://note.com/clever_murre8720/n/n94e553ef0864",
+    "https://news.web.nhk/newsweb",
+    "https://note.com/ocaml/n/nf8a34932b7e7",
     "https://www.youtube.com/watch?v=83OJrZMun0E",
     "https://note.com/pure_shrew4975/n/ne2c1a13a8ba6"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -369,52 +636,315 @@
   {
    "query": "報道機関が「独自に検証できていない」と断る作法と、その数字の扱い（通信社の配信の断り書き・他社報道の引用・未確認の印） X 投稿",
    "results": [
-    "https://help.x.com/ja/rules-and-policies/twitter-rules",
-    "https://www.kottolaw.com/column/000509.html",
-    "https://www.bbc.com/japanese/66956681",
-    "https://www.gojo-partners.com/column-ps/2198/",
     "https://www.jiji.com/jc/v8?id=20261120seikaiweb",
-    "https://www.cas.go.jp/jp/seisaku/nisejouhou_portal/keihatsu.html",
-    "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
-    "https://www.asahi.com/corporate/info/16630257",
+    "https://news.google.com/read/CBMiZkFVX3lxTE4xY3V3YXZIcmVCbGZiSktodVpmYkdDZDlleG04b1VUd1BYRnFxY3RTOHFiZm9jWHZueWt4eHkyOUctdmZzVl9ab25STHY2Y3pvQmY5V29mT0VvSTJlVnZzUlpnelc3QQ?hl=ja&gl=JP&ceid=JP%3Aja",
+    "https://help.x.com/ja/resources/addressing-misleading-info",
+    "https://www.bengo4.com/c_18/n_20558/",
+    "https://news.tv-asahi.co.jp/news_politics/articles/000521515.html",
+    "https://www.bbc.com/japanese/66956681",
+    "https://x.com/i/trending/2066529272710217842",
     "https://www.asahi.com/articles/ASV763TG9V76UTIL02PM.html",
+    "https://www.factcheckcenter.jp/",
     "https://que.dailyshincho.jp/node/19881/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 14
   },
   {
    "query": "news agency could not independently verify attribution practice handling unverified figures site:linkedin.com",
    "results": [
     "https://www.linkedin.com/posts/shariberg_theres-no-such-thing-as-an-unbiased-journalist-activity-7416518678843895808-frQE",
     "https://www.linkedin.com/posts/rondazeleznygreen_mathematics-ai-aigovernance-activity-7503479392371851264-xuhA",
-    "https://www.linkedin.com/pulse/paid-media-news-week-46-yoann-ferrand-te9ce",
     "https://www.linkedin.com/pulse/dnj-global-cyber-watch-issue-5-vendor-access-basic-dr-nolyn-lfv2c",
+    "https://www.linkedin.com/posts/the-ai-journal_openai-just-released-722-ai-generated-math-activity-7513994248753659905-WpsM",
     "https://www.linkedin.com/posts/gregmutch_i-dont-know-if-this-is-going-to-turn-out-activity-7518302926076026881-C8Pc",
     "https://www.linkedin.com/posts/patrick-jacolenne_banking-agenticai-aigovernance-activity-7519788305153187840-vfOH",
-    "https://www.linkedin.com/posts/the-ai-journal_openai-just-released-722-ai-generated-math-activity-7513994248753659905-WpsM",
     "https://uk.linkedin.com/in/nadia-gyane-80ba4479",
     "https://www.linkedin.com/posts/the-ai-journal_artificialintelligence-mathematics-airesearch-activity-7503820900086128640-XddD",
-    "https://www.linkedin.com/in/stantudor"
+    "https://www.linkedin.com/in/stantudor",
+    "https://www.linkedin.com/pulse/paid-media-news-week-47-yoann-ferrand-yroze"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 17
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ30頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）",
-  "実例": "記載なし（読んだ30頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）"
  },
- "new_this_run": {},
- "runs": 2,
+ "new_this_run": {
+  "一次情報の探し方": [
+   {
+    "quote": "K. Ahern and D. Sosyura, “Rumor Has It: Sensationalism in Financial Me-dia,” University of Michigan, Ross School of Business, 2005, https://webuser.bus.umich.edu/dsosyura/Research%20Papers/Rumor%20Has%20It%20–%20Sensationalism%20in%20Financial%20Media.pdf.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "News organizations reporting rumors and unverified claims often do so in ways that bias the reader toward thinking the claim is true. The data collected using the Emergent database revealed that many news organizations pair an article about a rumor or unverified claim with a headline that declares it to be true. This is a fundamentally dishonest practice.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "At its best, rumor is the canary in the coal mine, the antecedent to something big. But it can also be the early indicator of a hoax, a misunderstanding, or a manifestation of the fears, hopes, and biases of a person or group of people.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In today’s networked world, misinformation is created and spreads farther and faster than ever before. Research finds that attempts to correct mistaken facts, viral hoaxes, and other forms of online misinformation often fall short. Thus, our media environment is characterized by persistent misinformation.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Misinformation often emerges and spreads due to the actions and mistakes of well-meaning people (including journalists). But there are also those engaged in the conscious creation and spread of falsehoods.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Media outlets made mistakes. In some cases, they incorrectly reported that a suspect was in custody.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Confirmation bias is the process by which we cherry-pick data to support what we believe. If we are convinced of an outcome, we will pay more attention to the data points and information that support it. Our minds, in effect, are made up and everything we see and hear conforms to this idea. It’s tunnel vision.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Confirmation bias makes us blind to contradictory evidence and facts. For journalists, it often manifests itself as an unwillingness to pay attention to facts and information that go against our predetermined angle for a story.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Motivated reasoning and confirmation bias are similar in many ways.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", psychologist Gary Marcus expressed the difference this way: “Whereas confirmation bias is an automatic tendency to notice data that fit with our beliefs, motivated reasoning is the complementary tendency to scrutinize ideas more carefully if we don’t like them than if we do.”",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Fitting well with motivated reasoning is the process of biased assimilation. In",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "(He cited research by psychologists Charles Lord, Lee Ross, and Mark Lepper from their paper, “Biased Assimilation and Attitude Polarization: The Effect of Prior Theories on Subsequently Considered Evidence.”) Simply put, we interpret and understand new information in a way that fits with what we already know or believe.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "All were asked to rate the level of bias at CNNI and Al Jazeera.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Watching the AJE clip—branded as AJE—did not seem to have an impact on perceptions of bias; bias ratings were equal between those in the AJE-clip-watching group and the control group,” the researchers wrote.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "But the results were not the same for the people who watched the CNNI-branded clip. They “rated CNNI as less biased than those in the control group.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "People who watched the exact same report came away with different perceptions of bias, based on the news organization they thought it had came from.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "The importance and difficulty of addressing the spread of misinformation is arguably matched by a dearth of actionable data and advice for how to manage that task. This report presents quantitative and qualitative data to begin to fill that gap.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "If “out there” is the new normal, then journalists and newsrooms need to be better equipped to meet the challenge of wrangling already-circulating stories. This work is a first step in that direction.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "You Are Now Less Dumb: How to Conquer Mob Mentality, How to Buy Happiness, and All the Other Ways to Outsmart Yourself",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The thread soon evolved into a public discussion between members of the Gawker editorial team about how to balance the site’s mission to aggregate popular online content with a need to determine whether it was actually true. (As of today, no proof has emerged to suggest the letter is real or, alternatively, to definitively debunk it.)",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Below are five key trends we identified from the data. As detailed in the methodology section of this paper, these conclusions are based on analysis of the content and social share patterns of rumor articles collected in the database.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", “You are seeing news organizations say, ‘If it is happening on the Internet that’s our beat.’ The next step of figuring out whether it happened in real life is up to someone else.”",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Using the metric of social shares, it was clear that it’s incredibly difficult to create debunkings for fake news articles that attain a similar or greater number of shares. This trend, and the one detailed above, both suggest that the press has much to learn about how to create truly viral debunkings.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "“Tell the story in a transparent and extensive fashion, always explaining how you found the story, why you suspect it’s not true, and what methods you used to find the facts. Try to make it as reader-friendly as possible and capture the reader’s interest.” —Jack Werner",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Headlines remain the primary communication method for news articles—and they have a significant effect on memory and retention. A 2014 study by a group of psychologists exposed subjects to a series of misleading headlines and then tested their retention of the information. The researchers found that “misleading headlines affect readers’ memory for news articles or their inferential reasoning.”",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "As a step in that direction, we extracted all articles in the database with headlines that were coded as repeating claims. This means the articles contained at least one hedging or attribution element. Our initial data set included 1,673 “observing” headlines, out of the total 4,307 articles in the database. However, both numbers include multiple versions of a single article.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "As detailed in the methodology section of this paper, we did not perform a semantic analysis of tweets and Facebook posts that share fake news links. This would have enabled us to quantify how many, if any, people shared the link with a comment that questioned its veracity. (Our anecdotal sense is that this was relatively rare.)",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The first step is to be more active at flagging unconfirmed information when it begins to spread. Communicate what isn’t known and help people understand they need to apply a level of skepticism. When something is verified as false, be fast and aggressive in getting it out.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "The recent outbreak of Ebola in West Africa, for example, unleashed a torrent of online rumors—some true and many false. In early October, a woman in the United Kingdom contacted me to note that she had just received this message via the messaging app WhatsApp:",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Virginia had recently tested two patients exhibiting Ebola-like symptoms. The tests were negative, and again, as of this writing, there are no confirmed Ebola cases in the state.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Later that same month, media outlets in New York began reporting claims that a doctor who had recently returned from West Africa was being treated as a possible Ebola case. On October 23,",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Our privileged, influential role in networks means we have a responsibility to, for example, tell people in Virginia that there are no confirmed cases of Ebola and to ensure we strongly consider when and how we propagate rumors and unverified information.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Of course, journalists can also have altruistic goals. They want to bring important, relevant, or otherwise noteworthy information to the attention of the public. Finally, there’s also an argument to be made that journalists engage in narrowly self-interested and malicious propagation, though these more extreme cases are less common.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In the end, however, it’s often the case that heedfulness gives way to the press’ desire to be seen as valuable, singular authorities. Perhaps no recent news story highlighted the tendency to seek shared sensemaking and threat management better than the disappearance of Malaysia Airlines Flight Mh570.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Giovanni Bisigani, former Director General, IATA: It is difficult to imagine a problem in a structure failure of the plane. The Boeing 777 is a modern plane, so it’s not the case. It’s not a problem of a technical problem to an engine because in that case, the pilot has perfectly (sic) time to address this and to inform the air traffic control.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "’s story, for example, included a denial:",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", a detailed look at related scholarly research and examples of misinformation in our increasingly connected world. “People who skillfully manipulate today’s fragmented media landscape can dissemble, distort, exaggerate, fake—essentially, they can lie—to more people, more effectively, than ever before,” Manjoo wrote.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Stanford professor, urban-legend researcher, and bestselling business book author Chip Heath argued in “Emotional Selection in Memes: The Case of Urban Legends” that “rumors are selected and retained in the social environment in part based on their ability to tap emotions that are common across individuals.”",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Sites like Upworthy depend on this in order to make the content they curate spread. (Upworthy employs researchers to fact-check content before it’s promoted.) They work to inspire an emotional reaction. For example, Heath found that rumors evoking feelings of disgust are more likely to spread.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "“Faced with evidence that its proxies in Ukraine had committed a terrible crime, Russian officials tried to turn the tables with a social media case of their own,” wrote journalist Adam Rawnsley in a post for Medium.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Media outlets made mistakes. In some cases, they incorrectly reported that a suspect was in custody.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The researchers studied two other examples of misinformation that spread in the wake of the bombing. One example, which claimed the U.S. government had a role in the blasts, resulted in 3,793 misinformation tweets and 212 corrections.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The final false rumor study related to claims that Brown student Sunil Tripathi was one of the bombers. Regarding this, they identified 22,819 misinformation tweets and 4,485 correction tweets. This example was somewhat encouraging in that correction tweets eventually overtook the misinformation in terms of longevity, though certainly not in overall numbers.",
+    "url": "https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
+ },
+ "runs": 3,
  "first_researched_at": "2026-11-09T17:47:19.313040+00:00"
 }

@@ -1448,43 +1448,46 @@
 ## 検索演算子で一次情報・原典に寄せる方法（filetype・site・除外語）（search operators primary sources filetype site research）
 - 文脈：探し方
 - 手順・やり方：
-  - 「Before going, here is a quick tutorial on how to use Google Search parameters simply in the search box. Go to google.com and in the URL box enter your query. Ensure you follow the correct parameter structure for best results.」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「It also has Google Real-time Preview to see how the query is going to look on Google. When you are done, you can simply tap on Search, and you will be redirected to the Google Search results, similar to how you would do on a regular search. Here is how to use the tool in a detailed step-by-step process:」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「How to Use Our Google Query Builder」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「Step 1:」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「Step 2:」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「Step 3:」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「Step 4:」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「How to Stop Google From Using Your Gmail, Drive, and Photos Data for Personal...」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「この記事では、Google検索コマンドの基本的な使い方から、仕事・SEO担当者向けの実践的な活用法、さらに」（https://func.jp/google-search-command/）
-  - 「iPhone OR Android 写真 共有 方法」（https://func.jp/google-search-command/）
-  - 「→ iPhoneまたはAndroidの写真共有方法に関する記事をまとめて表示」（https://func.jp/google-search-command/）
-  - 「機種が決まっていないときや両方の方法を比較したいときに便利」（https://func.jp/google-search-command/）
-  - 「→ 設定名を忘れていても、該当する機能の手順記事を見つけられる」（https://func.jp/google-search-command/）
-  - 「ChatGPT 使い方 after:2025-01-01」（https://func.jp/google-search-command/）
-  - 「「サイトの全体規模を把握するための目安」として使うのがコツで、正確なインデックス状況はGoogle Search Consoleで確認してください」（https://func.jp/google-search-command/）
+  - 「Step 1: Begin with the Information Need」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Step 2: Run a Broad Search」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Step 3: Add the File Type」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Step 4: Preserve an Important Phrase」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Step 5: Identify the Likely Organization」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Step 6: Add a Title Clue」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Step 7: Test the Restriction」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Step 8: Broaden When Necessary」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Step 9: Search Outside the Site」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Step 10: Confirm Through the Library」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Hargittai (2002) found considerable differences in people’s ability to locate information online, even among internet users. Knowing how to access the web did not mean that everyone could search it with the same effectiveness.」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「An operator tells Google how to narrow or structure a search. It does not tell Google whether a page is accurate, ethical, scholarly, current, or appropriate for your assignment.」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Does the document identify its methods and sources?」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Finding the original source allows you to check its date, sample, methods, definitions, and limitations rather than relying on someone else’s summary.」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Commercial search systems change. Good research instruction should teach students how to test a feature rather than depend on an unchanging list of commands.」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
 - 突き合わせ・推定：
+  - 「). Relevance is an estimate. Google may also adjust your words, for example by correcting spelling or matching synonyms (」（https://aofirs.org/articles/advanced-google-search-operators-2026/）
   - 「after:/before:で表示されるページは、Googleが推定した公開日時が基準になります」（https://func.jp/google-search-command/）
   - 「site:で表示される件数はあくまでGoogleの推定値であり、実際のインデックス数と大きく乖離することがあります」（https://func.jp/google-search-command/）
   - 「queries is an estimate, not an exact count. It's often wrong. Use it to get a rough sense of scale, not a precise figure.」（https://www.denis-iakimenko.com/blog/google-search-operators）
   - 「Date approximations. before: and after: use Google’s indexed-date estimate, which is not the same as the page’s published date. For research that requires exact publication dates, verify against the page itself or use the publisher’s archive.」（https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/）
 - 一次情報の探し方：
-  - 「Most people think Google only shows results for web pages. However, it can also directly show links for media files, including PDFs, images, documents, and much more.」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「Find all PDF files from a specific topic.」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「“product management filetype:pdf”」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「. Google shows all results of product management PDF files.」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「Not just PDF files, you can also find PPT files related to any topic.」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「Site:example.com topic filetype:pdf:」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「site:techpp.com windows keyboard shortcuts filetype:pdf」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「shows Techpp PDF files related to Windows shortcuts.」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「Site:brand.com product name filetype: pdf manual OR guide」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「site:sony.com PlayStation filetype: pdf」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「. This search operator shows all PDF files related to PlayStation 5 from the Sony.com site.」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「これを使うことで「特定のサイト内だけ検索」「PDFファイルだけ表示」「キーワードを完全一致で探す」など、通常の検索では難しい絞り込みが簡単にできます」（https://func.jp/google-search-command/）
-  - 「: PDFや資料だけを絞り込んで検索できる」（https://func.jp/google-search-command/）
-  - 「論文・公的機関の資料・業界レポートなど、PDFやExcelで公開されている一次情報を効率よく探したいときに便利です」（https://func.jp/google-search-command/）
-  - 「pdf / doc / docx / xls / xlsx / ppt / pptx / txt / csv」（https://func.jp/google-search-command/）
+  - 「Download Full Book (PDF)」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Why filetype:pdf Is So Useful」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「“A PDF Is More Credible Than a Webpage”」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「A student is researching food and housing insecurity among California community college students. During an earlier search, the student saw a government or college-system report that looked highly relevant. The report was a PDF, and its title included the phrase」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「The document was a PDF.」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「site:cccco.edu filetype:pdf intitle:“basic needs”」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Why did these short commands make such a difference? Does a PDF from an education website automatically count as a strong source? What happens when Google’s operator does not work exactly as expected?」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「site:.gov “college food insecurity” filetype:pdf」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「asks Google to look for the exact phrase on government websites and prioritize PDF documents.」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「site:.edu filetype:pdf “social media”」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「The search instructions worked correctly. They found PDFs hosted on educational domains.」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Use this carefully. A website you exclude may contain a useful primary source, quotation, or link even if many of its pages are irrelevant.」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「college basic needs filetype:pdf」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「This search may locate reports, policy documents, scholarly articles, handbooks, presentations converted to PDF, and other downloadable materials.」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Government agencies, colleges, research organizations, professional associations, and businesses frequently distribute reports as PDFs.」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
 - 失敗・落とし穴：
+  - 「File type is being mistaken for source quality」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Common Operator Mistakes」（https://aofirs.org/articles/advanced-google-search-operators-2026/）
   - 「site:note.com 副業 フリーランス 失敗」（https://func.jp/google-search-command/）
   - 「→ noteの副業・フリーランス失敗体験談を表示」（https://func.jp/google-search-command/）
   - 「Common mistake: Adding a space.」（https://cited.so/blog/search-operators）
@@ -1494,21 +1497,21 @@
   - 「The most common mistakes—spacing errors and Boolean precedence confusion—are easily avoided with incremental testing. Build queries one operator at a time, verify results, then add complexity.」（https://cited.so/blog/search-operators）
   - 「Common Mistakes and Limits」（https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/）
 - 実例：
-  - 「For example,」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「Some sites use different titles to grab attention. But they mostly use exact words in their URL. And also, most sites (including Techpp) have categories in our URLs. So if you are looking for a specific category, then using is the best option for you. example: inurl: guides.」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「Find pages that have exact text usage in their main content. for example: intext:iPhone 18 Pro colors. Best option if you are researching a specific topic and want deep search results.」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「Find all search results that use the exact text you have searched for. You can insert the text in between the quotes. Example: “iPhone 18 Pro colors”」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「Find results for either of them. Sometimes you need to search for results that contain either of the words you are searching for. In this case, it is very useful.」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「event tells Google to search Apple and events side by side. Here, X represents the word gap between them. Example: apple AROUND(3) event shows a page with Apple and Event words with proximity of three words.」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「Example: For example,」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「Site:example.com topic filetype:pdf:」（https://techpp.com/2026/04/24/google-search-operators-commands/）
-  - 「検索ボックスに特定の記号や英単語を組み合わせるだけで、検索結果を劇的に絞り込めます」（https://func.jp/google-search-command/）
-  - 「たとえば「site:」の場合、「site: example.com」（スペースあり）では機能しません」（https://func.jp/google-search-command/）
-  - 「「site:example.com」（スペースなし）と入力します」（https://func.jp/google-search-command/）
-  - 「と、そのキーワードを含むページを検索結果から除外できます」（https://func.jp/google-search-command/）
-  - 「ため、スペース区切りと結果は変わりません」（https://func.jp/google-search-command/）
-  - 「日本語は単語間にスペースがないため、英語ほど正確に機能しないケースがあります」（https://func.jp/google-search-command/）
-  - 「ただし現在のGoogleでは、範囲指定よりも検索意図が優先されるため、必ずしも結果が厳密に絞り込まれるわけではありません」（https://func.jp/google-search-command/）
+  - 「site:example.gov/reports wildfire」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「For example, a page revised in 2025 may still summarize data collected in 2018.」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「college rankings -site:example.com」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「For example, a PDF search might retrieve a report and a presentation.」（https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)）
+  - 「Google Search Operators: 2026 Reference and Examples」（https://aofirs.org/articles/advanced-google-search-operators-2026/）
+  - 「A current reference to Google search operators, with documented syntax, exploratory commands, retired operators and practical examples. Learn how to narrow queries, use Google Images operators, understand indexing limits and verify the sources you find.」（https://aofirs.org/articles/advanced-google-search-operators-2026/）
+  - 「Documentation reviewed on November 21, 2026: Google Search Help, the Advanced Search form, Search Central’s operator guidance and its documentation-change log. Examples illustrate query syntax. This revision does not claim a new hands-on Google results test or a measured accuracy score.」（https://aofirs.org/articles/advanced-google-search-operators-2026/）
+  - 「src:https://example.com/image.jpg」（https://aofirs.org/articles/advanced-google-search-operators-2026/）
+  - 「site:gov.example “report title”」（https://aofirs.org/articles/advanced-google-search-operators-2026/）
+  - 「site:example.com topic」（https://aofirs.org/articles/advanced-google-search-operators-2026/）
+  - 「src:https://example.com/image.jpg (Google Images)」（https://aofirs.org/articles/advanced-google-search-operators-2026/）
+  - 「Researchers can target sources by type and owner, for example “systematic review” filetype:pdf site:.edu.」（https://aofirs.org/articles/advanced-google-search-operators-2026/）
+  - 「Putting It Together: A Worked Example」（https://aofirs.org/articles/advanced-google-search-operators-2026/）
+  - 「). Relevance is an estimate. Google may also adjust your words, for example by correcting spelling or matching synonyms (」（https://aofirs.org/articles/advanced-google-search-operators-2026/）
+  - 「, for example」（https://aofirs.org/articles/advanced-google-search-operators-2026/）
 
 ## AIリサーチの出典・反証・不確実性の管理（重要主張からの検証）（verify AI research claims sources counterevidence uncertainty）
 - 文脈：裏取り
@@ -3128,38 +3131,42 @@
 ## 競合仮説分析と確率の言葉（ACH・推定の言い方）（analysis of competing hypotheses diagnosticity matrix estimative language）
 - 文脈：分析の型
 - 手順・やり方：
-  - 「The following is an example of the final matrix from a post by Scott J. Roberts, where he applies ACH to understand whether or not the Republican National Committee and Donald J. Trump for President, Inc were victims of similar attacks as the Democratic National Committee [2]. In his post he goes step-by-step on how he created and refined his ACH matrix.」（https://isc.sans.edu/diary/22460/）
-  - 「Interesting idea for analysis methodology. I'll be looking forward to the second part. The image is missing.」（https://isc.sans.edu/diary/22460/）
-  - 「加えて、情報分析そのものの進め方の改革の必要性が指摘されており、様々な」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「Stephen Marrin, ImproingIntelligence Analysis: Bridging the Gap between」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「Intelligence Centers: An Experiment in Applying Structured Methods, Joint Military」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「要性に余り理解を示さなかったのは、軍の教育機関において情報の分析方法が」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「した「合理的敵情判断ノ方法」及び「敵情補充ノ原則」である14」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「このほか、情報分析方法について論じたものとしては以下を参照のこ」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「「合理的敵情判断ノ方法」及び「敵情補充ノ法則」に示されている井上の情」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「報分析の方法論（以下「井上の情報論」という）について、これまで情報分析」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「なお、教案とは、「教師が授業の目的、方法、時間配当、参考資料などにつ」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「拠の追加を行った場合、新要素について、第3段階の手順を実施する」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「上記の手順を経て得られた結果を報告するのが、第7 段階である」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「(1) 合理的敵情判断ノ方法」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「「合理的敵情判断ノ方法」では、敵情判断の方法について、三つの方面25に」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
+  - 「競合仮説分析（ACH）とは：8つの手順と限界」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「Forecasting: methodology and our track record」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「競合仮説分析（ACH）：使い方と、うまくいかないとき」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「問題を分析する自然なやり方は、早い段階で見解を固め、それを支える証拠を集めることだ」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「ACHの8つの手順」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「ホイヤーはACHを8段階の手順として示した（」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「and four major steps in the intelligence analysis process. It then examines how each of these」（https://pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf）
+  - 「three approaches to ACH affects performance of each of the four steps in the analytical process.」（https://pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf）
+  - 「A simple model of how most intelligence analysts actually work involves four steps. When given」（https://pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf）
+  - 「rather than frequencies. Hence it is an appropriate method for aggregating a series of subjective」（https://pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf）
+  - 「Each of these three approaches provides some analytical benefit at all four steps in the analytical」（https://pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf）
+  - 「process, but the amount of benefit differs for each step with each type of ACH and involves」（https://pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf）
+  - 「Step 1- Search for Information」（https://pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf）
+  - 「This first step in the analytical process is probably where any form of ACH does the most to help」（https://pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf）
+  - 「outcomes that had not previously occurred to them. This benefit during the first step of the」（https://pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf）
 - 突き合わせ・推定：
-  - 「― 競合仮説分析(Analysis of Competing Hypotheses)との比較から ―」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「そうした情報分析手法の一つが、競合仮説分析（Analysis of Competing」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「これは、解答となりうる仮説を複数設定した上」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「競合仮説分析を含め、様々な分析手法について詳細に検討している8」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「本経済新聞社、2006年；拙稿「競合仮説分析（Analysis of Competing Hypotheses）は」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「べき行動、特にわが方策に重大な影響を及ぼすべき行動を攻究し推定すること」」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「そこで本稿では、競合仮説分析との」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「情報分析のプロセスについて概観するとともに、競合仮説分析の概要について」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「第 3 節では、競合仮説分析と井上の情報論と競合仮説分析とを比較し、」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「1 情報分析のプロセスと競合仮説分析」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「さらに自分がもっている仮説を確かめるときに、」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「インフォメーションであっても、既に持っている期待や仮説に同化しがちであ」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「①仮説設定段階、②仮説検証・選択段階、③フォローアップ段階の3段階から」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「まず、情報分析に制約要因があるため、最初から正しい仮説を打ち立てるこ」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「このため、第1の仮説設定段階において、複数立てる必要があ」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
+  - 「競合仮説分析（ACH）とは：8つの手順と限界」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「競合仮説分析（ACH）：使い方と、うまくいかないとき」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「お気に入りの答えを選んでその裏付けを集めるのではなく、ACHは考えうる仮説をすべて並べ、一つひとつの証拠をすべての仮説と同時に照らし合わせる」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「ACHは証拠をすべての仮説と同時に照らし合わせる」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「確かな矛盾が一つあれば仮説を排除できるが、整合する証拠をいくら積み上げても仮説を証明することはできない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「すべての仮説に合う証拠からは、ほとんど何もわからない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「仮説を横軸に、証拠を縦軸に置く」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「各マスについて、その証拠がその仮説と整合するか、矛盾するか、無関係かを問う」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「仮説を言い換えたり統合したりし、仮説を見分けるのに役立たない証拠は外す」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「仮説ごとに列を下へ見ていき、矛盾を探す」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「最も可能性の高い仮説は、たいてい裏付ける証拠が最も多い仮説ではなく、」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「勝った仮説だけでなく、すべての仮説の相対的な可能性を含める」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「最も目を引く証拠である求人は、すべての仮説に合致し、何も決めない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「証拠に診断性があるとは、それが仮説を見分けるのに役立つということだ」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「すべての仮説と整合する証拠は、お気に入りの仮説を強く支えているように感じられても、選ぶ助けにはならない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
 - 一次情報の探し方：
+  - 「最も目を引く証拠である求人は、すべての仮説に合致し、何も決めない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「ある競合企業が過去2か月で、バッテリー技術者の求人を十数件出したとする」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「通常の人員入れ替わりであり、求人にはあまり意味がない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「最も目を引く証拠である求人の急増は、診断性が最も低いことがわかる」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
   - 「http://www.mofa.go.jp/mofaj/press/release/17/pdfs/rls_0913a.pdf、2013年 2月 11日ア」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「の方針』内閣官房、2008年、http://www.kantei.go.jp/jp/singi/zyouhou/080214kettei.pdf、」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「04B0000017, Bedford, MA: MITRE, October 2004. URL: https://pdfs.semanticscholar.」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
@@ -3171,11 +3178,15 @@
   - 「pp. 205-231. URL: https://link.springer.com/content/pdf/10.1007%2Fs40070-013-0001-x.pdf.」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
   - 「The-Five-Habits-Article.pdf. Accessed June 6, 2018」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
   - 「www.dtic.mil/get-tr-doc/pdf?AD=ADA463907. Accessed May 20, 2018.」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
-  - 「TR2005-01.pdf. Accessed June 6, 2018.」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
-  - 「tradecraftprimer-apr09-1.pdf. Accessed May 7, 2018.」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
-  - 「such as ACH. URL: http://c4i.gmu.edu/wp-content/uploads/AFCEA-gmkuk-2016-Rieber.pdf.」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
-  - 「Competitor Analysis and Profiling」（https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/analysis-of-competing-hypotheses/）
 - 失敗・落とし穴：
+  - 「Cognitive bias field guide」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「実験によれば、ACHは思考の整理には役立つが、バイアスを自動的に取り除くわけではない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「厳密に感じられるが、実際には弁護であり、賢い人々が自信満々の誤りに自分を言いくるめてしまうのはこうしてである」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「バイアスを知っていても、それから身を守れるわけではない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「かにも、何があるかと同じように注意を払う」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「：計画がすでに失敗したと仮定し、その理由を問う」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「認知バイアス：不確実性の中で決断しなければならないリーダーのためのガイド」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「analysis to more recent evidence. Inclusion of older evidence would bias the result in favor of」（https://pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf）
   - 「インテリジェンスの歴史は、失敗の歴史ともいわれている」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「戦争開戦前の大量破壊兵器に関する見積もりの失敗など、多くの「情報の失敗」」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「そして、こうした「情報の失敗」の原因と」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
@@ -3183,15 +3194,13 @@
   - 「合致する証拠を重視する傾向（確証バイアス）21を持っている」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「こうした傾向を持つことから、人間は、あいまい、あるいは誤りと思われる」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「この特徴により、確証バイアスを避けることができる」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「までも仮説にとどまり、一度反証されれば、誤りとされるという反証主義を唱えた」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「また、確証バイアス」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「また、敵の欺瞞が行われること49や、味方の報告に誤りが」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「これに注意することにより、情況の思わぬ変化や敵の欺瞞に対応できる60」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「合、認知能力の限界から彼は確証バイアスの影響を受け、Ａを裏付けるインフ」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「similar clinical symptoms in a patient. ACH enables the user to reduce cognitive bias,」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
-  - 「notably confirmation bias which compels people to seek evidence confirming their」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
-  - 「biases when dealing with complex issues. The」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
 - 実例：
+  - 「Cases, courts, and investigations」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「インテリジェンス分析官を対象とした実験の結果はまちまちである」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「In most cases, however, using ACH during this first step does involve a substantial cost in」（https://pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf）
+  - 「eliminate the need for analysts to use their own good judgment. There are times, for example,」（https://pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf）
+  - 「the appropriate adaptation of the methodology to the circumstances of the individual case. If the」（https://pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf）
+  - 「Bayesian analysis assumes that all items of evidence have equal weight, for example, this can be」（https://pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf）
   - 「The following is an example of the final matrix from a post by Scott J. Roberts, where he applies ACH to understand whether or not the Republican National Committee and Donald J. Trump for President, Inc were victims of similar attacks as the Democratic National Committee [2]. In his post he goes step-by-step on how he created and refined his ACH matrix.」（https://isc.sans.edu/diary/22460/）
   - 「This was a very brief introduction of ACH, and in my next diary I will apply ACH to a practical recent case. But I definitely encourage those interested to go through Heuer’s book for a deeper explanation of such model.」（https://isc.sans.edu/diary/22460/）
   - 「鮮戦争時の対中情報を事例として」『戦略研究』第5号、2007年 11月、145-159頁」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
@@ -3201,12 +3210,6 @@
   - 「整合するかどうかを確認、マトリックスに結果を記入する」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「討の結果、全ての仮説に整合・不整合であった証拠については、仮説ごとの確」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「以上の結果を踏まえ、第5段階では、各仮説の相対的な確からしさについて」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「上記の手順を経て得られた結果を報告するのが、第7 段階である」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「に基づき、思惟考案してこれに技巧をめぐらし、質の良き結果を導かんとする」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「一案を立て、これについてその結果を検討する」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「結果が得られない場合には、他の案について同様の手順を繰り返す」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「は、判断の完結前に心理に描かれる結果の予想である」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「例えば、選言的推理や複」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
 
 ## 統計を読むときの偏りの型（選択・確証・生存・測定）と相関・因果（statistical literacy bias types survivorship selection measurement correlation causation）
 - 文脈：失敗・落とし穴
@@ -13917,19 +13920,81 @@
 
 ## 仮説の形（主効果・調整・媒介）を事業・市場の調べ物の仮説に当てはめる書き方（規模で向きが変わる仮説を規模別の表で確かめる）（hypothesis forms moderation mediation business research segment analysis）
 - 文脈：手順
-- 手順・やり方：記載なし（読んだ29頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ29頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ29頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ29頁・検索12回）
-- 実例：記載なし（読んだ29頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 法人番号（国税庁13桁）と会社法人番号（法務局12桁）の違いと、同名の別法人・グループ会社を本店所在地と法人種別で見分ける手順（登記・与信・名寄せの実務の書き手）（corporate number 13-digit vs company registration number 12-digit Japan entity matching same name different company）
 - 文脈：一次情報の探し方
-- 手順・やり方：記載なし（読んだ15頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ15頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ15頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ15頁・検索12回）
-- 実例：記載なし（読んだ15頁・検索12回）
+- 手順・やり方：
+  - 「【2026年12月最新】法人番号の13桁は何を表す？会社法人等番号（12桁）との関係とチェック数字の求め方から、Claude Code／Codexで取引先確認を自動化する方法まで解説」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「この記事では、法人番号と会社法人等番号の違い、13桁のチェックデジットの計算手順、国税庁公表サイトでの調べ方を実務目線で整理したうえで、後半では」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「取引先マスタの法人番号確認・インボイス登録状況チェックをClaude Code／Codex（AIエージェント）に任せて無人で回す方法」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「まずは13桁と12桁の違い、チェックデジットの計算手順から順番に整理していきます」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「12桁から13桁を導く：チェックデジットの計算手順」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「5-2. 導入は3ステップ（プログラミング不要）」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「ただし独学には「3つの壁」がある——最短で越える方法」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「壁2：検証のやり方を知らないまま「AIを信じてしまう」」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「法人番号（13桁）と会社法人等番号（12桁）の違い、チェックデジットの計算手順、国税庁公表サイトでの調べ方を実務目線で整理」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「士業・経理担当者向けに、取引先の実在確認とインボイス発行事業者チェックをClaude Code／Codexで自動化する方法までAI社員AIKATA（株式会社GENAI）が解説します」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「自社の番号を確認する方法と、取引先の番号を調べる方法を分けて理解する」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「デスクトップアプリのClaude Codeに、いま使っている取引先マスタと確認の手順を見せて、「どのタイミングで・何を確認しているか」を日本語で説明します」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「「取引先マスタの法人番号を一括で照合して、インボイス登録状況が変わった先だけ教えて」と依頼すると、Claude Codeが確認から報告までの手順を組み立てます」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「AI社員AIKATAでは、この「確認業務をClaude Codeのワークフローに落とす」やり方で、」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「逆に、検証の型さえ身につければ、公表サイトの仕様が変わってもAIへの指示を直して再検証するだけで追従できます」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+- 突き合わせ・推定：
+  - 「壁2：検証のやり方を知らないまま「AIを信じてしまう」」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「逆に言えば、この検証さえ自動化すれば、桁の打ち間違いは機械的に弾けます」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「「取引先マスタの法人番号を一括で照合し、インボイス登録状況が変わった取引先だけを報告して」という一連の流れを最初に一度だけ設計しておけば、あとは」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「PDFやデータから読み取って自動転記＋チェックデジット検証」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「「取引先マスタの法人番号を一括で照合して、インボイス登録状況が変わった先だけ教えて」と依頼すると、Claude Codeが確認から報告までの手順を組み立てます」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「この会社では、取引先マスタの登録と同時に法人番号を自動照合し、インボイス登録状況の変化を週次で報告するワークフローを構築し、」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「既存の取引先マスタと自動照合結果を突き合わせる、わざと存在しない法人番号を混ぜて挙動を確かめる——こうした」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「逆に、検証の型さえ身につければ、公表サイトの仕様が変わってもAIへの指示を直して再検証するだけで追従できます」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「：処理の大部分をAIが担い、人はチェックと例外対応を行うので、壁2の出力検証も当社側で行う」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「Claude CodeやCodexは日本語の指示だけで動くAIエージェントで、既存の取引先マスタと確認手順を見せて自社ルールを説明すれば、法人番号の照合、インボイス登録状況のチェック、商号変更の検知といったワークフローをAI側が組み立てます」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「A. 可能ですが、業務で確実に成果を出すまでには「確認ルールの言語化」「出力の検証」「組織への定着」という3つの壁があり、確認漏れや誤った実在確認は与信管理・取引の安全性に直結するため注意が必要です」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「独学で進める場合は、必ず既存の取引先マスタとの突合検証を挟んでください」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+- 一次情報の探し方：
+  - 「法人番号は13桁、登記手続きで使う会社法人等番号は12桁」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「1-1. 12桁の会社法人等番号は「登記」の番号」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「登記のある会社・法人だけでなく、国の機関、地方公共団体、法人格のない社団・財団のうち一定の要件を満たすものにも指定される」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「登記手続きで使う12桁の「会社法人等番号」」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「会社法人等番号は、法務局の商業登記簿に記載されている12桁の番号です」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「設立登記の際に法務局から付与され、登記事項証明書や印鑑証明書など、」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「登記事項証明書・印鑑証明書などの登記手続き」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「「うちの会社の番号、13桁だっけ12桁だっけ」と混乱したら、登記の話なら12桁、税務や取引先確認の話なら13桁、と思い出してください」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「法人番号というと株式会社など登記のある法人だけを思い浮かべがちですが、指定対象はそれだけではありません」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「：設立登記と同時に会社法人等番号（12桁）が付与され、その後法人番号（13桁）が指定される」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「：登記を伴わない組織でも、行政手続きの効率化のために法人番号が指定される」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「PDFやデータから読み取って自動転記＋チェックデジット検証」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「会社法人等番号は法務局が付与する12桁の番号で、登記事項証明書などの登記手続きに使います」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「日報生成・採用選考・問い合わせ対応など、実際の企業で動いている自動化の中身を紹介」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「社会保険料・採用費・教育コストもかかりません」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+- 失敗・落とし穴：
+  - 「取引先マスタを整備する際は、「法人なら法人番号」「個人事業主ならマイナンバー（ただし取り扱いには特に注意が必要な個人情報）」という区別を最初にルール化しておくと、後の確認作業で混乱が起きません」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「手計算する機会は多くありませんが、仕組みを知っておくと、桁数や数字の誤りにすぐ気づけるようになります」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「入力された番号が正しい計算結果と一致しない場合、桁の打ち間違いなどのミスがあると判定できる」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「1件だけ確認するなら手計算でも問題ありませんが、複数の取引先を確認する場合は、計算ミスのリスクと時間の両方が積み重なる点に注意してください」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「逆に言えば、この検証さえ自動化すれば、桁の打ち間違いは機械的に弾けます」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「「何百件もの番号を、正確に、期限内に、繰り返しチェックし続ける」という作業そのものが、人間の注意力の限界を超える」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「逆に、判断基準が曖昧な業務からAI化を始めると失敗しやすい」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「人間の注意力に依存した仕組みは、取引先数の拡大とともに必ず限界が来ます」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「この仕組みにより、番号の入力ミスや桁の打ち間違いを機械的に検出できます」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「A. 可能ですが、業務で確実に成果を出すまでには「確認ルールの言語化」「出力の検証」「組織への定着」という3つの壁があり、確認漏れや誤った実在確認は与信管理・取引の安全性に直結するため注意が必要です」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「【2026年12月最新】社会保険のマイナンバーはどの届出に必要？記載の範囲・本人確認・管理の注意点と、届出の下準備を任せる方法【社労士事務所向け】」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「【警報】Claude Codeで絶対にやってはいけない失敗事例4選」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+- 実例：
+  - 「取引先確認の実務では、相手が株式会社でなくても法人番号を持っているケースがある、という前提で確認する必要があります」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「入力された番号が正しい計算結果と一致しない場合、桁の打ち間違いなどのミスがあると判定できる」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「確認結果を人別・取引先別に自動集計して出力」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「既存の取引先マスタと自動照合結果を突き合わせる、わざと存在しない法人番号を混ぜて挙動を確かめる——こうした」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「1業務で力尽きるケースが多い」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「実業務——例えば今お使いの取引先マスタの確認そのもの——を、当社が分解・整理してAIと人の二重チェックで実行し、御社は成果物を承認するだけ」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「【警報】Claude Codeで絶対にやってはいけない失敗事例4選」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
+  - 「月1,500件の問い合わせ対応をClaude Codeで「8割」自動化した事例がヤバイ」（https://genai-ai.co.jp/ai-kanri/blog/cc-hojin-bangou/）
 
 ## 1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手）（selection of results multiple results per study risk of bias vs quality PRISMA 2020 explanation）
 - 文脈：突き合わせ
@@ -14005,6 +14070,12 @@
 ## 消された・撤回された会社の記載を保存版（ウェブアーカイブ）で確かめ、取得の日時と一緒に証拠に残す手順（OSINT・調査報道の書き手）（wayback machine verify deleted company statements OSINT evidence capture）
 - 文脈：手順・やり方
 - 手順・やり方：
+  - 「調査報道のための公開記録収集：方法、倫理、検証 | Shifter」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「本ガイドでは、報道と調査のための公的記録収集の方法を示す」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「は、資料が法的手続きに発展しうる場合の追加手順を扱っている」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「設立代行業者の住所、名義取締役、定型的な提出書類」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「すべての主張が、誰もが確認できる記録にまで遡れ、編集部が説明できる方法で収集されている」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「How to Use Archives in an OSINT Investigation」（https://theosintgroup.blog/deleted-doesnt-always-mean-gone-the-role-of-archives-in-osint）
   - 「まずは消されてしまったウェブ上の情報を探し出す方法をご紹介します」（https://d-jedi.jp/n/n90e111c11d23?gs=c707c3f5ef67798194ae2b2fe43863bf）
   - 「Wayback Machineの使い方完全ガイド｜過去ページ閲覧・保存（Save Page Now）・復元の手順【2026】 - SEO日報」（https://seo-nippou.com/entry/20250906）
   - 「基本の使い方：過去のページを閲覧する（URL検索）」（https://seo-nippou.com/entry/20250906）
@@ -14014,13 +14085,12 @@
   - 「Webアーカイブを使ったSEO競合分析のやり方」（https://seo-nippou.com/entry/20250906）
   - 「削除されたホームページを復元する方法（SEO担当者向け）」（https://seo-nippou.com/entry/20250906）
   - 「Webアーカイブを使ったSEO競合分析のやり方｜上位ページの過去版から改善ヒントを見つける手順」（https://seo-nippou.com/entry/20250906）
-  - 「削除されたウェブページを見る方法【2026】｜URLから保存履歴を確認 | Kiroku」（https://kiroku.today/guides/view-deleted-pages）
-  - 「削除されたウェブページを見る方法【2026】｜URLから保存履歴を確認」（https://kiroku.today/guides/view-deleted-pages）
-  - 「削除・404になったページのURLから、Kiroku、Wayback Machine、archive.todayの保存履歴を確認する手順を解説」（https://kiroku.today/guides/view-deleted-pages）
-  - 「Googleキャッシュ廃止後に、消えた記事・サイトを探す現実的な方法を整理します」（https://kiroku.today/guides/view-deleted-pages）
-  - 「URLが分からない場合の探し方と、今後消えるかもしれないページを事前保存する際の検品方法も説明します」（https://kiroku.today/guides/view-deleted-pages）
-  - 「方法1: Wayback Machine（最も広範）」（https://kiroku.today/guides/view-deleted-pages）
 - 突き合わせ・推定：
+  - 「調査報道のための公開記録収集：方法、倫理、検証 | Shifter」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「五十の企業の背後に同じ取締役がいることを示す企業登記簿、契約が閾値を下回るように分割されたことを明らかにする調達告知、公的な発言と矛盾する裁判資料」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「仕事は、それを体系的に収集し、損なわれない形で保持し、誰かがそれに依拠する前に検証することだった」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「どこから始めるか、どう収集するか、証拠をどう保存するか、どう検証するか、そしてそれに伴う倫理的な問題である」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「まずは公式の一括データとAPIから始め、文書化された計画に基づいて収集し、すべての記録を提供されたとおりにハッシュとタイムスタンプとともに保存し、各発見を第二のソースと対象者に照らして検証し、個人データは記事に必要な範囲にとどめる」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
   - 「Kiroku編集部は、公開ウェブページの保存、変更監視、証拠保全ワークフローを継続的に検証しながら、実務で使える保存ガイドを制作しています」（https://kiroku.today/guides/view-deleted-pages）
   - 「Kiroku編集部は、公開ウェブページの保存、変更監視、証拠保全ワークフローを継続的に検証しながら、実務で使える保存ガイドを制作しています」（https://kiroku.today/guides/save-webpage-before-deleted-chrome-extension）
   - 「それが後で振り返って検証しようというときに役立つはずだ」（https://note.com/shirabeshi/n/nee92b41d8cc1）
@@ -14031,28 +14101,25 @@
   - 「でニュースを検証する方法―画像・動画・地図・公文書から事実を確かめる」（https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification）
   - 「本記事は、連載「オールドメディアとネット時代の情報検証――認知戦・データサイエンス・OSINTから読み解く誤報と偏向報道【全10回】」の第7回である」（https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification）
   - 「第7回では、インターネット上の公開情報から事実を検証するOSINTの基本を解説する」（https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification）
-  - 「このように、公開されている情報を収集し、照合し、分析する手法をOSINTと呼ぶ」（https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification）
-  - 「検索、地図、画像、動画、公文書など、一般に公開されている情報を、再検証できる手順によって組み合わせる方法である」（https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification）
-  - 「こうした情報を収集し、整理し、別の情報と照合して、調査上の問いへ答える」（https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification）
-  - 「第4章 事実、主張、仮説を分ける」（https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification）
-  - 「OSINTでは、確認された事実と、投稿者の主張と、調査者の仮説を分けなければならない」（https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification）
 - 一次情報の探し方：
-  - 「ウェブアーカイブは、世界各国の国立図書館や公的機関が中心となって行っており、日本では国立国会図書館が2002年よりインターネット資料収集保存事業（WARP）を実施しています」（https://d-jedi.jp/n/n90e111c11d23?gs=c707c3f5ef67798194ae2b2fe43863bf）
-  - 「保存したいURL（ウェブページ・PDF）を入力」（https://kiroku.today/guides/view-deleted-pages）
-  - 「一次情報を優先し、公式ドキュメント、政府・公的機関、プラットフォームのヘルプ、プロダクト実測をもとに記述します」（https://kiroku.today/guides/view-deleted-pages）
-  - 「ニュース記事、ブログ、求人情報、不動産物件ページなど、消えやすいコンテンツは見つけた時点で保存するのがおすすめです」（https://kiroku.today/guides/view-deleted-pages）
-  - 「炎上ポスト、求人詐欺、規約改定、物件の急な価格変更」（https://kiroku.today/guides/save-webpage-before-deleted-chrome-extension）
-  - 「削除されたページの扱いや証拠としての採用可否は、案件ごとに弁護士や専門家へ確認してください」（https://kiroku.today/guides/save-webpage-before-deleted-chrome-extension）
-  - 「繰り返し変わりうるページ（規約・価格・求人）はURL監視に登録し、次回の変更を自動で残す」（https://kiroku.today/guides/save-webpage-before-deleted-chrome-extension）
-  - 「④ 不自然に高待遇な求人・副業広告 ― 応募者対応が始まると掲載が下げられる」（https://kiroku.today/guides/save-webpage-before-deleted-chrome-extension）
-  - 「規約ページ・価格ページ・求人ページなど、1回保存しただけでは足りないものは、Kirokuダッシュボードで同じURLをURL監視に登録します」（https://kiroku.today/guides/save-webpage-before-deleted-chrome-extension）
-  - 「一次情報を優先し、公式ドキュメント、政府・公的機関、プラットフォームのヘルプ、プロダクト実測をもとに記述します」（https://kiroku.today/guides/save-webpage-before-deleted-chrome-extension）
-  - 「実際の証拠採用可否は個別案件ごとに異なるため、提出前に弁護士の確認を受けてください」（https://kiroku.today/guides/save-webpage-before-deleted-chrome-extension）
-  - 「A digital library of academic journals, books, and primary sources. JSTOR is essential for accessing historical and contemporary academic research.」（https://www.neotas.com/using-archives-for-osint-investigations/）
-  - 「多くは国などの公的機関が保存・公開に取り組んでいているが、民間で最も有名なのが、アメリカの非営利団体」（https://note.com/shirabeshi/n/nee92b41d8cc1）
-  - 「国の機関、地方自治体、独立行政法人、国公立大学などの公的機関のサイトが中心だが、一部民間サイトも収集している」（https://note.com/shirabeshi/n/nee92b41d8cc1）
-  - 「リンクをクリックすれば、その先にあったページやPDFも見られるようになっていることが多いので、目的のものがWARPにあるなら」（https://note.com/shirabeshi/n/nee92b41d8cc1）
+  - 「五十の企業の背後に同じ取締役がいることを示す企業登記簿、契約が閾値を下回るように分割されたことを明らかにする調達告知、公的な発言と矛盾する裁判資料」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「本ガイドでは、報道と調査のための公的記録収集の方法を示す」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「多くの登記機関は、そのウェブサイトをスクレイピングするよりも完全で正当性のある無料のダウンロードやAPIを公開している」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「公的記録内の個人データには、最小化、配慮、そして明確な公共の利益に基づく理由が依然として求められる」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「ある時点での登記簿全体を捉えられるため、ページごとの閲覧では決して見えないパターン、例えば一つの住所に集まる企業群などを発見できる」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「どの登記簿、ポータル、アーカイブを使うか、そしてそれぞれがなぜその分野で権威あるものなのか」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「公式API、一括ダウンロード、あるいは公的サービスに実質的な負荷をかけない速度でのウェブページからの慎重な収集」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「英国の登記簿にある公開企業ページで使用した例:」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「公的記録はしばしば誤っていたり、古かったり、曖昧だったりする」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「登記簿は提出された内容を記録するのであって、真実を記録するのではない」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「名前は使い回され、住所は同じ設立代行業者を通じて登記された多数の企業によって共有される」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「公的記録の収集は、あらゆる報道と同じ倫理的問いを提起する」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「登記簿には自宅住所、生年月日、家族の詳細が含まれる」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「公的記録は調査が持ちうる最も強力な情報源の一つであり、同時に最も悪用しやすいものの一つでもある」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「By comparing dated snapshots with news reports, public filings, and other records, investigators can build a more detailed timeline of events.」（https://theosintgroup.blog/deleted-doesnt-always-mean-gone-the-role-of-archives-in-osint）
 - 失敗・落とし穴：
+  - 「ウェブサイトしか存在しない場合は、以下のように注意深く収集する」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「撮る道具と読む道具の違い、最初に使う6つのプラグイン、2つの名簿（pslistとpsscan）の見比べ方、Python 3.14での落とし穴、旧版Volatility 2との違い、メモリダンプを扱うときの注意まで図解します」（https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/）
   - 「取得には時間がかかる場合があり、取得元のアクセス制限などで失敗することもあります」（https://kiroku.today/guides/view-deleted-pages）
   - 「削除理由が法的要請（名誉毀損、プライバシー侵害等）の場合は、閲覧した内容の取り扱いに注意してください」（https://kiroku.today/guides/view-deleted-pages）
   - 「入力間違いを防ぐため、コピー＆ペーストでの入力をおすすめします」（https://konohaya.com/24283）
@@ -14066,9 +14133,12 @@
   - 「ただし、影を使った分析には注意が必要である」（https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification）
   - 「第45章 検索結果のない情報にも注意する」（https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification）
   - 「一つの仮説だけで進めると、確証バイアスによって、それを支持する証拠だけを集めやすくなる」（https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification）
-  - 「「ほぼ間違いない」という表現を使うなら、何が未確認なのかを示す」（https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification）
-  - 「誤りが判明したら、元の投稿を黙って削除するだけでは不十分である」（https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification）
 - 実例：
+  - 「これを大規模に行うことはデータ収集の問題であり、企業にとって収集を信頼できるものにする習慣は、結果が署名記事として公表される場合にはさらに重要になる」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「ある時点での登記簿全体を捉えられるため、ページごとの閲覧では決して見えないパターン、例えば一つの住所に集まる企業群などを発見できる」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「"ExampleNewsroom/1.0 (+https://example.org/research)"」（https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu）
+  - 「For example, suppose an organisation states that its website has always included a particular disclaimer. An archived version from an earlier date may show whether that disclaimer was present at the time.」（https://theosintgroup.blog/deleted-doesnt-always-mean-gone-the-role-of-archives-in-osint）
+  - 「An old social media post, for example, may have been published in a different context and may not reflect someone’s current views or circumstances. Sharing it without considering the surrounding events could create a misleading impression.」（https://theosintgroup.blog/deleted-doesnt-always-mean-gone-the-role-of-archives-in-osint）
   - 「第1章で述べたように、入札のことを告知する「入札公告」や、結果を示した「入札（経過）調書」は、官庁や自治体のホームページに掲載されますが、これが削除されてしまった、というケースがありました」（https://d-jedi.jp/n/n90e111c11d23?gs=c707c3f5ef67798194ae2b2fe43863bf）
   - 「保存したスクリーンショット・HTMLの実例を見る」（https://kiroku.today/guides/view-deleted-pages）
   - 「サンプルには説明用ドメインのexample.comを使います」（https://kiroku.today/guides/view-deleted-pages）
@@ -14079,11 +14149,6 @@
   - 「右クリック方式 ― リンクを開かずに、リンク先をそのまま保存できる（SNSや検索結果で有効）」（https://kiroku.today/guides/save-webpage-before-deleted-chrome-extension）
   - 「特にX投稿は専用レンダラの有無で結果が変わる」（https://kiroku.today/guides/save-webpage-before-deleted-chrome-extension）
   - 「SNSのタイムラインや検索結果など、「ページを開いて表示」させるとそれが削除を誘発する場面があります」（https://kiroku.today/guides/save-webpage-before-deleted-chrome-extension）
-  - 「ツールバーアイコンは現在開いているタブ1枚だけを対象にしますが、検索結果やSNSのタイムラインに並んでいる複数リンクは、右クリックの「このリンクをKirokuに保存」を連続実行すれば、それぞれ開かずに保存できます」（https://kiroku.today/guides/save-webpage-before-deleted-chrome-extension）
-  - 「Archives offer a historical perspective that helps investigators understand how events, behaviours, and trends have evolved. This context is crucial for making informed predictions and drawing connections between past and present situations. For example, analysing archived financial reports can reveal long-term economic trends and help predict future market behaviours.」（https://www.neotas.com/using-archives-for-osint-investigations/）
-  - 「Archival records are essential for verifying current data and corroborating information from other sources. For instance, when investigating a corporate fraud case, historical press releases and financial statements can confirm the accuracy of recent reports and highlight inconsistencies.」（https://www.neotas.com/using-archives-for-osint-investigations/）
-  - 「Archives enable investigators to identify patterns and trends over time. For example, examining historical crime data can help law enforcement agencies detect recurring patterns, such as the seasonal rise in certain types of crimes, thereby aiding in preventive measures.」（https://www.neotas.com/using-archives-for-osint-investigations/）
-  - 「: In cases of legal takedowns or other reasons for content removal, archives serve as a repository of information that has been taken offline. This allows analysts to access data that may have been censored or removed from websites.」（https://www.neotas.com/using-archives-for-osint-investigations/）
 - 検索結果の抜粋：
   - 「Wayback Machineの使い方完全ガイド｜過去ページ閲覧・保存（Save Pag... — Sep 6, 2025 · インターネットは日々変化し、ウェブページが削除・更新されて「過去の情報」が失われることは珍しくありません。そんなときに役立つのが、 Wayback Machine（ウェイバック・マシン） です。 Wayback Machineは、非営利団体 Internet Archive が提供するウェブアーカイブ（ウェブの保存）サービスで、URL ...」（https://seo-nippou.com/entry/20250906）
   - 「消えたウェブサイトが見たい ――さまざまなウェブアーカイブ《国立国会... — Jul 25, 2025 · ウェブアーカイブ――日々現れては消えてゆく数々のウェブサイトをアーカイブ（保存）する取り組み。図書館が本を保存しているのと同じように、ウェブ上の情報も貴重な知的資源であるから保存しようということだ。 多くは国などの公的機関が保存・公開に取り組んでいているが、民間で ...」（https://note.com/shirabeshi/n/nee92b41d8cc1）
@@ -17698,11 +17763,54 @@
 
 ## 報道機関が「独自に検証できていない」と断る作法と、その数字の扱い（通信社の配信の断り書き・他社報道の引用・未確認の印）（news agency could not independently verify attribution practice handling unverified figures）
 - 文脈：手順・やり方
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：
+  - 「The importance and difficulty of addressing the spread of misinformation is arguably matched by a dearth of actionable data and advice for how to manage that task. This report presents quantitative and qualitative data to begin to fill that gap.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「If “out there” is the new normal, then journalists and newsrooms need to be better equipped to meet the challenge of wrangling already-circulating stories. This work is a first step in that direction.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「You Are Now Less Dumb: How to Conquer Mob Mentality, How to Buy Happiness, and All the Other Ways to Outsmart Yourself」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「The thread soon evolved into a public discussion between members of the Gawker editorial team about how to balance the site’s mission to aggregate popular online content with a need to determine whether it was actually true. (As of today, no proof has emerged to suggest the letter is real or, alternatively, to definitively debunk it.)」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Below are five key trends we identified from the data. As detailed in the methodology section of this paper, these conclusions are based on analysis of the content and social share patterns of rumor articles collected in the database.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「, “You are seeing news organizations say, ‘If it is happening on the Internet that’s our beat.’ The next step of figuring out whether it happened in real life is up to someone else.”」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Using the metric of social shares, it was clear that it’s incredibly difficult to create debunkings for fake news articles that attain a similar or greater number of shares. This trend, and the one detailed above, both suggest that the press has much to learn about how to create truly viral debunkings.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「“Tell the story in a transparent and extensive fashion, always explaining how you found the story, why you suspect it’s not true, and what methods you used to find the facts. Try to make it as reader-friendly as possible and capture the reader’s interest.” —Jack Werner」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Headlines remain the primary communication method for news articles—and they have a significant effect on memory and retention. A 2014 study by a group of psychologists exposed subjects to a series of misleading headlines and then tested their retention of the information. The researchers found that “misleading headlines affect readers’ memory for news articles or their inferential reasoning.”」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「As a step in that direction, we extracted all articles in the database with headlines that were coded as repeating claims. This means the articles contained at least one hedging or attribution element. Our initial data set included 1,673 “observing” headlines, out of the total 4,307 articles in the database. However, both numbers include multiple versions of a single article.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「As detailed in the methodology section of this paper, we did not perform a semantic analysis of tweets and Facebook posts that share fake news links. This would have enabled us to quantify how many, if any, people shared the link with a comment that questioned its veracity. (Our anecdotal sense is that this was relatively rare.)」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「The first step is to be more active at flagging unconfirmed information when it begins to spread. Communicate what isn’t known and help people understand they need to apply a level of skepticism. When something is verified as false, be fast and aggressive in getting it out.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+- 一次情報の探し方：
+  - 「K. Ahern and D. Sosyura, “Rumor Has It: Sensationalism in Financial Me-dia,” University of Michigan, Ross School of Business, 2005, https://webuser.bus.umich.edu/dsosyura/Research%20Papers/Rumor%20Has%20It%20–%20Sensationalism%20in%20Financial%20Media.pdf.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+- 失敗・落とし穴：
+  - 「News organizations reporting rumors and unverified claims often do so in ways that bias the reader toward thinking the claim is true. The data collected using the Emergent database revealed that many news organizations pair an article about a rumor or unverified claim with a headline that declares it to be true. This is a fundamentally dishonest practice.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「At its best, rumor is the canary in the coal mine, the antecedent to something big. But it can also be the early indicator of a hoax, a misunderstanding, or a manifestation of the fears, hopes, and biases of a person or group of people.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「In today’s networked world, misinformation is created and spreads farther and faster than ever before. Research finds that attempts to correct mistaken facts, viral hoaxes, and other forms of online misinformation often fall short. Thus, our media environment is characterized by persistent misinformation.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Misinformation often emerges and spreads due to the actions and mistakes of well-meaning people (including journalists). But there are also those engaged in the conscious creation and spread of falsehoods.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Media outlets made mistakes. In some cases, they incorrectly reported that a suspect was in custody.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Confirmation bias is the process by which we cherry-pick data to support what we believe. If we are convinced of an outcome, we will pay more attention to the data points and information that support it. Our minds, in effect, are made up and everything we see and hear conforms to this idea. It’s tunnel vision.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Confirmation bias makes us blind to contradictory evidence and facts. For journalists, it often manifests itself as an unwillingness to pay attention to facts and information that go against our predetermined angle for a story.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Motivated reasoning and confirmation bias are similar in many ways.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「, psychologist Gary Marcus expressed the difference this way: “Whereas confirmation bias is an automatic tendency to notice data that fit with our beliefs, motivated reasoning is the complementary tendency to scrutinize ideas more carefully if we don’t like them than if we do.”」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Fitting well with motivated reasoning is the process of biased assimilation. In」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「(He cited research by psychologists Charles Lord, Lee Ross, and Mark Lepper from their paper, “Biased Assimilation and Attitude Polarization: The Effect of Prior Theories on Subsequently Considered Evidence.”) Simply put, we interpret and understand new information in a way that fits with what we already know or believe.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「All were asked to rate the level of bias at CNNI and Al Jazeera.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Watching the AJE clip—branded as AJE—did not seem to have an impact on perceptions of bias; bias ratings were equal between those in the AJE-clip-watching group and the control group,” the researchers wrote.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「But the results were not the same for the people who watched the CNNI-branded clip. They “rated CNNI as less biased than those in the control group.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「People who watched the exact same report came away with different perceptions of bias, based on the news organization they thought it had came from.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+- 実例：
+  - 「The recent outbreak of Ebola in West Africa, for example, unleashed a torrent of online rumors—some true and many false. In early October, a woman in the United Kingdom contacted me to note that she had just received this message via the messaging app WhatsApp:」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Virginia had recently tested two patients exhibiting Ebola-like symptoms. The tests were negative, and again, as of this writing, there are no confirmed Ebola cases in the state.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Later that same month, media outlets in New York began reporting claims that a doctor who had recently returned from West Africa was being treated as a possible Ebola case. On October 23,」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Our privileged, influential role in networks means we have a responsibility to, for example, tell people in Virginia that there are no confirmed cases of Ebola and to ensure we strongly consider when and how we propagate rumors and unverified information.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Of course, journalists can also have altruistic goals. They want to bring important, relevant, or otherwise noteworthy information to the attention of the public. Finally, there’s also an argument to be made that journalists engage in narrowly self-interested and malicious propagation, though these more extreme cases are less common.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「In the end, however, it’s often the case that heedfulness gives way to the press’ desire to be seen as valuable, singular authorities. Perhaps no recent news story highlighted the tendency to seek shared sensemaking and threat management better than the disappearance of Malaysia Airlines Flight Mh570.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Giovanni Bisigani, former Director General, IATA: It is difficult to imagine a problem in a structure failure of the plane. The Boeing 777 is a modern plane, so it’s not the case. It’s not a problem of a technical problem to an engine because in that case, the pilot has perfectly (sic) time to address this and to inform the air traffic control.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「’s story, for example, included a denial:」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「, a detailed look at related scholarly research and examples of misinformation in our increasingly connected world. “People who skillfully manipulate today’s fragmented media landscape can dissemble, distort, exaggerate, fake—essentially, they can lie—to more people, more effectively, than ever before,” Manjoo wrote.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Stanford professor, urban-legend researcher, and bestselling business book author Chip Heath argued in “Emotional Selection in Memes: The Case of Urban Legends” that “rumors are selected and retained in the social environment in part based on their ability to tap emotions that are common across individuals.”」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Sites like Upworthy depend on this in order to make the content they curate spread. (Upworthy employs researchers to fact-check content before it’s promoted.) They work to inspire an emotional reaction. For example, Heath found that rumors evoking feelings of disgust are more likely to spread.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「“Faced with evidence that its proxies in Ukraine had committed a terrible crime, Russian officials tried to turn the tables with a social media case of their own,” wrote journalist Adam Rawnsley in a post for Medium.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「Media outlets made mistakes. In some cases, they incorrectly reported that a suspect was in custody.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「The researchers studied two other examples of misinformation that spread in the wake of the bombing. One example, which claimed the U.S. government had a role in the blasts, resulted in 3,793 misinformation tweets and 212 corrections.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
+  - 「The final false rumor study related to claims that Brown student Sunil Tripathi was one of the bombers. Regarding this, they identified 22,819 misinformation tweets and 4,485 correction tweets. This example was somewhat encouraging in that correction tweets eventually overtook the misinformation in terms of longevity, though certainly not in overall numbers.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
 - 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 非上場の売上で届出と推定が割れたときの確かめ方（グループの人数・観測の年・別業種の基準・ランキングの方法の注記）（private company revenue reported vs estimated discrepancy group-wide headcount observation date benchmark industry）
 - 文脈：推定
@@ -17870,40 +17978,63 @@
 ## 業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131）（industry research define scope classification codes NAICS SIC methodology）
 - 文脈：手法・業種
 - 手順・やり方：
+  - 「NAICS vs. SIC Codes: Differences and How to Convert」（https://bizminer.com/naics-vs-sic/）
+  - 「This guide explains what separates the two systems, why SIC still appears in legacy records, and how to move from a SIC code to a NAICS code without corrupting your benchmark or your market sizing.」（https://bizminer.com/naics-vs-sic/）
+  - 「How to convert a SIC code to a NAICS code」（https://bizminer.com/naics-vs-sic/）
+  - 「The economy changed faster than the manual did. Software, information services, health care delivery and e-commerce barely existed in the framework. The Office of Management and Budget adopted NAICS in 1997 to replace the SIC. The 2022 NAICS manual says it was」（https://bizminer.com/naics-vs-sic/）
+  - 「If you are building anything new, such as a market sizing model, a loan portfolio view or a prospect list, use NAICS as the primary key and treat SIC as a lookup attribute. If you are inheriting old data, convert it once, document the method and keep the original SIC code in a separate column for audit purposes.」（https://bizminer.com/naics-vs-sic/）
+  - 「A line in the work paper about method and date saves hours in a review.」（https://bizminer.com/naics-vs-sic/）
+  - 「Prospect List Filters: How to Build a List That Fits」（https://bizminer.com/naics-vs-sic/）
+  - 「Local Industry Opportunity Assessment: How to Run One」（https://bizminer.com/naics-vs-sic/）
   - 「Every U.S. business can be classified using NAICS and SIC based on its primary business activity. These standardized industry frameworks support research, analysis, segmentation, reporting, and business applications.」（https://siccode.com/）
   - 「Business intelligence services built on the same governed classification framework support segmentation, outreach, and analytics while remaining anchored to standardized taxonomies.」（https://siccode.com/）
   - 「NAICS and SIC define primary business activity for analytics, compliance, and institutional research. SICCODE.com documents methodology, named reviewers, and citation-backed guidance.」（https://siccode.com/）
   - 「Classification frameworks and reference data support industry classification, research, and reporting across government, academic, and enterprise environments.」（https://siccode.com/）
 - 突き合わせ・推定：
   - 「Describe your ideal prospects. Our team will identify the right NAICS/SIC scope, estimate available counts, and help keep your business or email list precisely targeted.」（https://siccode.com/）
+- 一次情報の探し方：
+  - 「Older contracts, filings, internal databases and CRM exports often carry a four-digit SIC field that nobody ever migrated.」（https://bizminer.com/naics-vs-sic/）
+- 失敗・落とし穴：
+  - 「The one-to-many pattern is where mistakes creep in. If you convert 1,000 records by taking the first listed match, you will misclassify some of them, and any benchmark built on that list will be a blend of the wrong peers.」（https://bizminer.com/naics-vs-sic/）
+  - 「Most of the classification mistakes we see are not about choosing NAICS over SIC. Everyone agrees NAICS is the standard. The mistakes happen after that: a SIC code converted by taking the first match, a four-digit code used where six digits were available, or a benchmark pulled without saying which edition it uses.」（https://bizminer.com/naics-vs-sic/）
 - 実例：
+  - 「A practical example: two companies that make similar goods but sell to different customers could sit apart in SIC and sit together in NAICS, because NAICS looks at how they produce rather than whom they serve. For benchmarking, that is usually what you want. You are comparing cost structures and margins, and those follow the production process.」（https://bizminer.com/naics-vs-sic/）
+  - 「(for example 2022) and the date you converted.」（https://bizminer.com/naics-vs-sic/）
+  - 「A quick worked example」（https://bizminer.com/naics-vs-sic/）
+  - 「You can start automatically with the Census concordance, but you should not stop there. Because a SIC code can map to several NAICS codes, the final choice should rest on what the business actually does. Review the multi-match cases by hand, and record the NAICS edition you used.」（https://bizminer.com/naics-vs-sic/）
   - 「Example classification」（https://siccode.com/）
   - 「Example for classification reference. No affiliation or endorsement implied.」（https://siccode.com/）
   - 「Describe the companies, products, services, or use case. You do not need a NAICS or SIC code to start.」（https://siccode.com/）
   - 「Example: Commercial Plumbers」（https://siccode.com/）
   - 「when your target is more specific than an industry code, for example commercial plumbers, not every plumbing company, or suppliers to restaurants, not restaurants themselves. For a」（https://siccode.com/）
-- 一次情報の探し方：記載なし（読んだ10頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ10頁・検索12回）
 
 ## 情報源の利害を問う読み方（利害当事者の予測・監視団体や調査会社の事業上の動機・4-131）（source interest bias stakeholder forecast verification analyst）
 - 文脈：手法・出どころ
 - 手順・やり方：
-  - 「そして相手方が、情報源または作成の方法・状況が信頼性の欠如を示すことを明らかにしないことである[8]」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「議論学者のウォルトンらは、日常的な推論の型を「議論のスキーム」として整理し、各スキームに、その推論を受け入れる前に確かめるべき「批判的問い」を付している」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「また、この判決は、記事がどの文書類型に当たるかという分類によってではなく、記事が作られた条件の評価によって採否を決めた」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「同じ方法による独立な反復は、偶然の誤りを減らすが、その方法に共通する系統的な誤りを減らさない」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「系統的な誤りを検査するのは、誤りの原因が異なる方法による一致である」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「紹介文が主因として挙げた検証体制の不在は、報告を受けた側が独立の方法で照合する段階がなかったことを意味する」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「2016年には、ギルバートらが、追試の条件の違いや再現率の推定方法に統計上の誤りがあり、データはむしろ高い再現性と整合すると論じるコメントを発表し、元の研究グループは、そのコメントの推定にも問題があり、楽観的な結論も悲観的な結論もまだ正当化されないと応答した[33][34]」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「2025年の研究は、参照文献の数しか報告していない研究について引用の数を補完する方法を採っており、2015年の28件をその方法で計算し直すと全体の誤りの割合は17.0%になる」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「出典を気にしていなかった読み手が、原典を確認する習慣を身につけ、誤引用をいくつか発見すると、情報の正しさを見分ける方法を得たと感じる」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「能力の低い者ほど自己評価を過大にするという元の知見について、ギニャックとザイェンコフスキは、従来の分析方法の多くが統計的な人工物を含みうることを指摘し、個人差のデータで仮説を検定する適切な方法を示している[44]」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「9.7 ある分野の経歴は、別の課題での検証手順を保証しない」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「示されているのは、ある分野で身につけた知識や経歴が、別の課題で適切な検証手順を用いることを保証しないことである」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「経歴が手順の使用を保証しないことは、経験の程度が判断の質を予測しないことを意味しない」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「経験は、手順の習得を通じて判断に影響しうる」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「その場合、「にわか」という分類は、検証手順を使っているかどうかの粗い代理指標になる」（https://note.com/reading_monkey/n/nc163a82be160）
+  - 「「データとブランドの権利」では、許可される利用、保護された資料、許可の申請方法を説明しています」（https://trustdepin.com/ja/metodik）
+  - 「TrustDePINBot/1.0 (+https://trustdepin.com/methodology#collector)」（https://trustdepin.com/ja/metodik）
+  - 「TrustDePINは、分散型物理インフラネットワークについて、根拠に基づく情報を提供することを目指しています」（https://trustdepin.com/ja/metodik）
+  - 「この連絡方法は、数値の評価に対する正式な異議申し立ての手続きがすでに運用されていることを示すものではありません」（https://trustdepin.com/ja/metodik）
+  - 「E-E-A-Tとは？SEO担当者が知るべき4要素と具体的な対策方法を解説 | リンクシェア・ジャパン」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「E-E-A-Tとは？SEO担当者が知るべき4要素と具体的な対策方法を解説」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「4.自社のE-E-A-T対策状況をチェックする方法」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「E-E-A-Tという言葉は各所で語られるようになりましたが、その本質と実践方法を正確に理解している人はまだ多くないのが実情です」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「本記事では、E-E-A-Tの意味・語源・SEOやマーケティングへの影響から、低下が起きる原因・チェック方法・具体的な解消策・予防策まで、実務で役立つ情報を体系的に解説します」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「E-E-A-Tは、検索品質評価者がコンテンツを判断するための『概念（フレームワーク）』であり、これらを満たすコンテンツが結果として検索上位に表示されやすい傾向がある、と捉えるのが正解です」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「SEO業界の分析では、単なる既存情報の要約やキーワード詰め込み型のAI記事は順位が下落しやすく、一方で専門家の知見や一次情報が盛り込まれたAI活用コンテンツは順位を維持・向上させるケースが確認されています」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「「E-E-A-Tが大事と聞くけど、具体的に何をすればいいのか分からない」「一生懸命コンテンツを作っているのに、なかなか検索順位が上がらない」といった声は典型的なものです」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「「どのように（How）」は、どのような方法・プロセスでコンテンツが作られたか、事実確認はされているかを確認します」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「Experience（経験）を強化する方法」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「Expertise（専門性）を強化する方法」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
 - 突き合わせ・推定：
+  - 「計画中の検証では審査作業に対して料金をいただきますが、支払い自体が承認をもたらすことは決してありません」（https://trustdepin.com/ja/metodik）
+  - 「実際に参加していることは、プロジェクトの主張を独立して検証したことにはなりません」（https://trustdepin.com/ja/metodik）
+  - 「支払いによって、有利な掲載、検証の承認、Trust Scoreの結果を得ることはできません」（https://trustdepin.com/ja/metodik）
+  - 「TrustDePINは、数値のTrust Scoreや検証の判断を導入する前に、利益相反の評価、関与の回避、独立した確認のための正式な手続きを整備しています」（https://trustdepin.com/ja/metodik）
+  - 「数値のTrust Scoreや検証バッジは発行されていません」（https://trustdepin.com/ja/metodik）
+  - 「開発中のDePIN検証（ベータ）で、対象範囲と根拠資料をどのように記録する予定かをご覧ください」（https://trustdepin.com/ja/metodik）
+  - 「現在の整備状況は、Trust Scoreと検証のページをご覧ください」（https://trustdepin.com/ja/metodik）
+  - 「同一テーマでの量産よりも、1テーマを深く検証したコンテンツを優先する方針が中長期的な評価につながります」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
   - 「原典との照合で引用の誤りを見つけた経験から、原文に書かれたことは正しいという規則を導くこと」（https://note.com/reading_monkey/n/nc163a82be160）
   - 「これらは関連研究から立てた仮説であり、仮説ごとに、検証に必要な観察を特定できる」（https://note.com/reading_monkey/n/nc163a82be160）
   - 「第二と第三の問いについては、関連する研究から検証可能な仮説を立てるところまでが根拠の届く範囲であり、特定の集団でこの言い方がどれだけ用いられるか、ある個人がなぜそれを用いたかは、対象となる判断と発話を直接調べなければ確定しない」（https://note.com/reading_monkey/n/nc163a82be160）
@@ -17911,31 +18042,27 @@
   - 「日本の民事訴訟法228条1項は、文書の成立が真正であることを証明しなければならないと定め、同条4項は、私文書に本人または代理人の署名または押印があるときは、真正に成立したものと推定すると定めている」（https://note.com/reading_monkey/n/nc163a82be160）
   - 「しかし228条4項は、文書の真正な成立を推定するにとどまり、文書に示された内容が信用できるかどうか、すなわち実質的証拠力については何も規定していない[4]」（https://note.com/reading_monkey/n/nc163a82be160）
   - 「誤りの頻度を推定するには、別の標本と調査設計が必要である」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「2.4 一次資料同士が矛盾するとき」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「規則が矛盾を生むため、二つの資料を選別するには、観察条件、作成の事情、他の証拠との関係など、一次性以外の基準を導入しなければならない」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「この矛盾を避けるために、「誤った記述を含む資料は本当の一次資料ではない」と規則を修正すると、ある資料が一次資料かどうかを判定するために、先に記述の真偽を判定しなければならなくなる」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「ヒュームは『人間知性研究』第10節「奇跡について」で、証言一般について、証言への信頼は、報告と事実が一致してきたという経験に由来し、証人同士の矛盾、証人の少なさや人柄への疑い、証人の利害、ためらいや過度の断言によって弱められると論じた[16]」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「シュームとケリーは1973年、複数の信頼性の不完全な情報源からの一致する報告や矛盾する報告の推論上の効果を表す式を、独立性と条件付き独立性についての明示的な仮定のもとで導いた[19]」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「二人はさらに、引用者が既存の引用から書誌情報を写すか原論文を確認するかの確率モデルを立て、原論文を確認した引用者は約20%と推定した」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「ただし、このモデルでいう原論文の確認には、信頼できる書誌データベースを確認することも含まれており、推定値は本文を読んだ人の割合を直接観察したものではない[21]」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「7.2 公式の戦果報告が、検証されないまま伝達された事例」（https://note.com/reading_monkey/n/nc163a82be160）
 - 一次情報の探し方：
+  - 「SEO業界の分析では、単なる既存情報の要約やキーワード詰め込み型のAI記事は順位が下落しやすく、一方で専門家の知見や一次情報が盛り込まれたAI活用コンテンツは順位を維持・向上させるケースが確認されています」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「GoogleがE-E-A-Tを重視するのは、情報の海の中で、専門性や実体験に基づいた「一次情報」や、信頼できる発信者によるコンテンツを優先的にユーザーへ届けたいという意図があるためです」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「キュレーション・まとめサイトはネット上の情報の寄せ集めで一次情報がなく、Experienceの欠如とみなされやすいです」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「Experience（経験）については、独自の体験談・写真・動画など一次情報が入っているか、「〜ようです」「〜と言われています」といった伝聞表現ではなく実体験ベースの記述になっているか、顧客の声や導入事例が盛り込まれているかを確認します」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「Authoritativeness（権威性）については、業界団体・学会・公的機関・大手メディアからの言及や引用があるか、著者・運営者がGoogleにエンティティとして認識されているか（個人名検索でナレッジパネルが表示されるかなど）、指名検索数が一定数あるかを確認します」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「また、お客様の声・導入事例・レビューなど、第三者の経験も積極的に取り入れると、多角的な一次情報としての価値が高まります」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「資格者がいない場合は、公的機関のデータを引用し出典を明記することで情報の正確性を担保できます」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「業界団体・学会・官公庁・大学など権威ある外部サイトへの引用リンクを設置し、プレスリリース配信・メディア掲載・受賞歴・講演・出版実績など外部からの言及を増やすことも有効です」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「Googleビジネスプロフィールの整備、業界団体・商工会議所への掲載なども実在性を示すシグナルになります」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「2.一次情報の付加: AIが生成した文章に、自社の独自見解や事例を必ず加筆する」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「記事制作を始める前に「著者・監修者は誰か」「どんな一次情報を入れるか」を決めてからライティングに入るルールを設けましょう」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「E-E-A-Tの低下は情報量の爆発的増加や生成AIの普及を背景に起こりやすく、著者情報の欠如や一次情報の不足が典型的な原因です」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
   - 「第三は、採用された証拠がどれだけの重みをもつかの問題であり、104条(e)は、証拠の採否を裁判官が判断する手続が、他の証拠の重みや信用性に関する証拠を陪審の前に提出する当事者の権利を制限しないと定めている[7]」（https://note.com/reading_monkey/n/nc163a82be160）
   - 「真正性が認証されても、陳述内容の真実を証明するための採用が認められるとは限らず、採用されても、その重みは事実認定者が判断する」（https://note.com/reading_monkey/n/nc163a82be160）
   - 「1961年のDallas County v. Commercial Union Assurance Co.事件で、第5巡回区控訴裁判所は、郡庁舎の塔の崩壊原因をめぐる争いにおいて、58年前の地方紙に掲載された、建設中の庁舎で火災があったという記事を証拠として採用した原審の判断を支持した」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「判決は、この記事が業務記録にも古文書にも、その他の既存の伝聞例外にも当たらないことを明示したうえで、二つの事情を合わせて採用を認めた」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「また、この推論規則を無条件に採用する受け手に対しては、真正な文書を発行できる立場にある者が、現実を変えずに、文書に書く内容を選ぶだけで、受け手に命題を真と判定させることができる」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「業務記録や公的記録に事項が記載されていないことを、その事項が起きなかったことの証拠として用いるには、その種の事項について記録が定常的に作成・保管されていたことが要件とされる[8]」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「元の研究の97%が統計的に有意な結果を報告していたのに対し、追試で有意な結果が得られたのは36%であり、追試の効果量の平均は元の研究のおよそ半分だった[32]」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「2016年には、ギルバートらが、追試の条件の違いや再現率の推定方法に統計上の誤りがあり、データはむしろ高い再現性と整合すると論じるコメントを発表し、元の研究グループは、そのコメントの推定にも問題があり、楽観的な結論も悲観的な結論もまだ正当化されないと応答した[33][34]」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「能力の低い者ほど自己評価を過大にするという元の知見について、ギニャックとザイェンコフスキは、従来の分析方法の多くが統計的な人工物を含みうることを指摘し、個人差のデータで仮説を検定する適切な方法を示している[44]」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「後者の規則を採用した読み手は、調査を終える操作と、命題を真と判定する操作を、一度に行える」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「この言い方を用いると、話し手は、結論を通す場面では自分の読み方を相手に採用させ、読み方を問われた場面では「自分の意見ではない」と答えることができる」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「話し手がなぜこの言い方を用いるのかを実証的に調べるには、話し手の私的な確信と、話し手の公的な発言とを別々に測る必要がある」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「[1] Yale University Library, "Find & Discover," Primary Sources at Yale.」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「https://www.interpares.org/display_file/ip3_intellectual_framework.pdf」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「[3] Binghamton University Libraries, "Evaluating Primary Sources," Subject Guides: History.」（https://note.com/reading_monkey/n/nc163a82be160）
 - 失敗・落とし穴：
+  - 「開示されていない可能性のある利益相反や事実の誤りを報告するには、該当するページと裏付けとなる情報を添えてTrustDePINにご連絡ください」（https://trustdepin.com/ja/metodik）
+  - 「読者、プロジェクト、権利者は、事実の誤り、誤解を招く文脈、利益相反の可能性、資料の利用に関する懸念を報告できます」（https://trustdepin.com/ja/metodik）
+  - 「E-E-A-T対策で陥りやすい失敗パターンがあります」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「これらの『テクニック偏重』で、本質を伴わない対策は信頼性を損なう最大の失敗といえます」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
   - 「台湾沖航空戦の戦果報告、STAP細胞の原著論文、公表されなかった抗うつ薬の臨床試験、心理学研究の追試は、一次性という条件を満たしても排除されない誤りの経路が現実に存在することを示している」（https://note.com/reading_monkey/n/nc163a82be160）
   - 「原典との照合で引用の誤りを見つけた経験から、原文に書かれたことは正しいという規則を導くこと」（https://note.com/reading_monkey/n/nc163a82be160）
   - 「一次性という条件を満たしても排除されない誤りの経路が現実に存在するかどうかは、事例と実証研究によって確かめられる」（https://note.com/reading_monkey/n/nc163a82be160）
@@ -17947,26 +18074,22 @@
   - 「独立に作成された資料であっても、同じ測定装置の欠陥、同じ分類基準の誤り、同じ噂を情報源として共有していれば、資料同士の一致は共通の誤りから生じうる」（https://note.com/reading_monkey/n/nc163a82be160）
   - 「同じ方法による独立な反復は、偶然の誤りを減らすが、その方法に共通する系統的な誤りを減らさない」（https://note.com/reading_monkey/n/nc163a82be160）
   - 「系統的な誤りを検査するのは、誤りの原因が異なる方法による一致である」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「7 一次性では排除できない誤りの経路」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「次の五つの事例は、一次性という条件を満たしても排除されない誤りの経路が、現実に存在することを示す」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「事例が示すのは誤りの経路が存在することであり、一次資料一般がどの程度誤っているかではない」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「誤りが記憶の段階で生じたのか、報告の段階で生じたのかという区別に対しても、「一次資料である」という判定は何の情報も加えない」（https://note.com/reading_monkey/n/nc163a82be160）
 - 実例：
+  - 「個人的な利害や支払いが、掲載、カタログでの優先度、調査の結論、評価の結果を左右してはなりません」（https://trustdepin.com/ja/metodik）
+  - 「支払いによって、有利な掲載、検証の承認、Trust Scoreの結果を得ることはできません」（https://trustdepin.com/ja/metodik）
+  - 「E-E-A-Tは、検索品質評価者がコンテンツを判断するための『概念（フレームワーク）』であり、これらを満たすコンテンツが結果として検索上位に表示されやすい傾向がある、と捉えるのが正解です」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「SEO業界の分析では、単なる既存情報の要約やキーワード詰め込み型のAI記事は順位が下落しやすく、一方で専門家の知見や一次情報が盛り込まれたAI活用コンテンツは順位を維持・向上させるケースが確認されています」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「著者名・会社情報が薄い、更新日が古いといった理由で、検索順位が良くても問い合わせ率・コンバージョン率が落ちるケースがあり、特にBtoB商材では顕著です」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「AI記事を大量生成するサイトは「Scaled content abuse（規模化されたコンテンツの不正利用）」としてスパムポリシー違反になり得るほか、手動ペナルティがなくても順位が上がりきらないケースが多く報告されています」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「AI生成記事をノーチェックで公開し、ハルシネーション（誤情報）を含んだまま配信するケースは代表的です」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「Experience（経験）については、独自の体験談・写真・動画など一次情報が入っているか、「〜ようです」「〜と言われています」といった伝聞表現ではなく実体験ベースの記述になっているか、顧客の声や導入事例が盛り込まれているかを確認します」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「また、お客様の声・導入事例・レビューなど、第三者の経験も積極的に取り入れると、多角的な一次情報としての価値が高まります」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「2.一次情報の付加: AIが生成した文章に、自社の独自見解や事例を必ず加筆する」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「例えば、「NISAを始めた初心者の体験談」と「ファイナンシャルプランナーによる資産運用の最適化アドバイス」は、同じ投資テーマでも必要な専門性レベルが全く異なります」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
+  - 「リンクシェア・ジャパンのサービスを実際に導入いただいているお客様の事例をご紹介します」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
   - 「一次性という条件を満たしても排除されない誤りの経路が現実に存在するかどうかは、事例と実証研究によって確かめられる」（https://note.com/reading_monkey/n/nc163a82be160）
   - 「実質的証拠力は、同法247条により、裁判所が口頭弁論の全趣旨と証拠調べの結果を考慮して、自由な心証によって判断する[5]」（https://note.com/reading_monkey/n/nc163a82be160）
   - 「結論の強さは、記録の生成・保存・発見の条件を評価した結果に応じて決まる」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「検査の結果を左右するのは前提と推論規則であり、著者が誰かではない」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「次の五つの事例は、一次性という条件を満たしても排除されない誤りの経路が、現実に存在することを示す」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「事例が示すのは誤りの経路が存在することであり、一次資料一般がどの程度誤っているかではない」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「この結果から、すべての目撃証言が不正確だと結論することはできない」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「また、この結果だけからは、参加者の記憶そのものが変わったのか、回答の基準が変わったのかを区別できず、参加者の誠実さも測定されていない」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「7.2 公式の戦果報告が、検証されないまま伝達された事例」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「この事例は、それ自体が、命題ごとに必要な証拠が異なることを示している」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「7.3 原著論文に、元の実験と対応しない提示が含まれていた事例」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「この事例で誤りを特定した作業は、論文の記述を読み返すことではなかった」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「論文は実験結果の一次報告であり、その著者がその雑誌に投稿した論文であるという意味での真正性は争われていない」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「この事例が示すのは、公刊された原著論文に、報告内容と実験的根拠との対応を欠く箇所が存在しうることであり、その箇所を特定する作業は論文の外にある資料を必要としたということである」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「7.4 公表された一次研究だけを集めると、全体の推定が偏る事例」（https://note.com/reading_monkey/n/nc163a82be160）
 
 ## 人数の定義の違い（統計の従業者・税の従業員数の時間換算1（800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方）
 - 文脈：従業員数 定義 違い 統計 社会保険;従業者 従業員 違い 経済センサス;FTE 換算 1人当たり売上 比較 注意

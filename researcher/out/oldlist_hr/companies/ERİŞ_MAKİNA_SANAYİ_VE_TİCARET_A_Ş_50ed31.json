@@ -1,0 +1,375 @@
+{
+ "name": "ERİŞ MAKİNA SANAYİ VE TİCARET A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T19:22:47.475823+00:00",
+ "official_url": "https://erisrs.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "√ More than 100 installed systems are a guarantee that a working system is preferred.",
+    "url": "https://erisrs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Special processes require special solutions;",
+    "url": "https://erisrs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CNC automation solutions suitable for high-volume production are offered for industries such as automotive, agriculture and aviation.",
+    "url": "https://erisrs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "is a family company founded by Hakan Eriş, who has 25 years of experience in sales, project and technical service of CNC Machine Tools bussiness.",
+    "url": "https://erisrs.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "It is an engineering company that develops robotic automation systems for all industrial sectors and has taken its place among the leading institutions in this field. Supporting your current and future company strategy with the innovative and flexible solutions it offers is among its primary objectives.",
+    "url": "https://erisrs.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering solutions that customers need; It offers you on a turnkey basis with its expert staff. The difference in the field of robot applications is that it can solve the entire project within the company with its own personnel. Thanks to this feature, it offers quality, minimum cost and effective solutions in line with the needs and expectations of the customer.",
+    "url": "https://erisrs.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "One of the areas where ERIS is strongest and attaches importance is the service department. It is at the service of our customers to provide good and reliable service with its professionally qualified personnel and strong spare parts stock.",
+    "url": "https://erisrs.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "As ERIS, we are committed to walking with all our employees in the light of the following principles in order to be the preferred supplier in our sector and in our field and to ensure the satisfaction and loyalty of our customers.",
+    "url": "https://erisrs.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "To make timely, accurate and high quality production in line with customer requests.",
+    "url": "https://erisrs.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "To minimize costs by providing continuous improvement in processes.",
+    "url": "https://erisrs.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "To ensure continuous improvement by raising awareness and training of our employees.",
+    "url": "https://erisrs.com/about/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "CNC automation solutions suitable for high-volume production are offered for industries such as automotive, agriculture and aviation.",
+    "url": "https://erisrs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "It is an engineering company that develops robotic automation systems for all industrial sectors and has taken its place among the leading institutions in this field. Supporting your current and future company strategy with the innovative and flexible solutions it offers is among its primary objectives.",
+    "url": "https://erisrs.com/about/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "As ERIS, we are committed to walking with all our employees in the light of the following principles in order to be the preferred supplier in our sector and in our field and to ensure the satisfaction and loyalty of our customers.",
+    "url": "https://erisrs.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "To ensure continuous improvement by raising awareness and training of our employees.",
+    "url": "https://erisrs.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "To increase the determination of the management and the participation of the employees in meeting the demands and ensuring customer satisfaction.",
+    "url": "https://erisrs.com/about/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ERİŞ MAKİNA SANAYİ VE TİCARET A.Ş. - maktekfuari.com — Engineering solutions that customers need; It offers you on a turnkey basis with its expert staff. The difference in the field of robot applications is that it can solve the entire project within the company with its own personnel. Thanks to this feature, it offers quality, minimum cost and eff...",
+    "url": "https://www.maktekfuari.com/en/brand/eris-makina-sanayi-ve-ticaret-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://erisrs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://erisrs.com/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.erseymakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erismakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erseymakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erismakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/eris-makina",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://automa.net/company/eris-makina-sanayi-ve-ticaret-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.zoominfo.com/c/eris-makina-ltd/397693493",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datanyze.com/companies/eris-makina/397693493",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/eris-makina",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ERİŞ MAKİNA SANAYİ VE TİCARET A.Ş. 日本 導入",
+   "results": [
+    "https://www.erseymakina.com/",
+    "https://erisrs.com/hakkinda/",
+    "https://www.erismakina.com.tr/",
+    "https://erisrs.com/",
+    "https://www.ersel.com/",
+    "https://ermakine.com/",
+    "https://erelmakine.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERİŞ MAKİNA SANAYİ VE TİCARET A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ERİŞ MAKİNA SANAYİ VE TİCARET A.Ş. Japan",
+   "results": [
+    "https://www.erseymakina.com/",
+    "https://erisrs.com/hakkinda/",
+    "https://erisrs.com/",
+    "https://www.erismakina.com.tr/",
+    "https://www.erismakina.com.tr/index.php/home/",
+    "https://www.ersel.com/",
+    "https://automa.net/company/eris-makina-sanayi-ve-ticaret-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERİŞ MAKİNA SANAYİ VE TİCARET A.Ş. manufacturing customer case study",
+   "results": [
+    "https://erisrs.com/",
+    "https://erisrs.com/hakkinda/",
+    "https://tr.linkedin.com/company/eris-makina",
+    "https://automa.net/company/eris-makina-sanayi-ve-ticaret-as",
+    "https://www.maktekfuari.com/en/brand/eris-makina-sanayi-ve-ticaret-as",
+    "https://www.erismakina.com.tr/",
+    "https://www.maktekfuari.com/katilimci-listesi/eris-makina-sanayi-ve-ticaret-as-145202-3162"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERİŞ MAKİNA SANAYİ VE TİCARET A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.google.com/",
+    "https://maps.google.com/",
+    "https://translate.google.com/",
+    "https://www.usncc.edu/s/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.salesforce.com/s/education/general/Partner_Program?language=en",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ERİŞ MAKİNA SANAYİ VE TİCARET A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/eris-makina-ltd/397693493",
+    "https://www.datanyze.com/companies/eris-makina/397693493",
+    "https://erisrs.com/hakkinda/",
+    "https://www.linkedin.com/company/eris-makina",
+    "https://companydata.com/company-revenue-lookup/",
+    "https://erisrs.com/about/",
+    "https://w.tracxn.com/offerings/funding-database"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ERİŞ MAKİNA SANAYİ VE TİCARET A.Ş.",
+   "results": [
+    "https://note.com/tag/ファーザー+マザー+シスター+ブラザー",
+    "https://note.com/tag/Gemini+4+Argon",
+    "https://note.com/brave_raven4464",
+    "https://note.com/tag/オーストラリア旅行",
+    "https://note.com/arafune/n/n6d730f4b90f7",
+    "https://note.com/nyapuca/n/ne35919f9df1c",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ERİŞ MAKİNA SANAYİ VE TİCARET A.Ş.",
+   "results": [
+    "https://x.com/erislergida",
+    "https://x.com/eralmakine",
+    "https://jf.x.com/images/media-preview/2119859800867811564",
+    "https://x.com/ErTicaret/with_replies",
+    "https://x.com/Er_Makina",
+    "https://x.com/ilker_eris",
+    "https://x.com/ErinaMakina"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ERİŞ MAKİNA SANAYİ VE TİCARET A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/eris-makina",
+    "https://tr.linkedin.com/company/erna-maş-maki̇na-ti̇caret-ve-sanayi̇-a-ş",
+    "https://www.linkedin.com/company/er-makina",
+    "https://www.linkedin.com/company/erasel-makina-sanayi-ve-ticaret-limited-şirketi",
+    "https://tr.linkedin.com/company/erisim-makina-ltd",
+    "https://tr.linkedin.com/company/er-döküm-makina-sanayi-ve-ticaret-a-ş",
+    "https://tr.linkedin.com/company/erseymakina"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ERİŞ MAKİNA SANAYİ VE TİCARET A.Ş.",
+   "results": [
+    "https://www.facebook.com/erismakina1/",
+    "https://www.facebook.com/erkurmakine1/",
+    "https://www.facebook.com/erticaretas/",
+    "https://www.facebook.com/hipermaksosyal/",
+    "https://www.facebook.com/TezmaksanAS/",
+    "https://www.facebook.com/p/3-EKSEN-MAKİNA-SANAYİ-VE-TİCARET-AŞ-100054215001327/",
+    "https://www.facebook.com/asyaymakinasanayi/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERİŞ MAKİNA SANAYİ VE TİCARET A.Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ERİŞ MAKİNA SANAYİ VE TİCARET A.Ş. X 投稿",
+   "results": [
+    "https://www.erseymakina.com/",
+    "https://erisrs.com/anasayfa/",
+    "https://erisrs.com/",
+    "https://www.erismakina.com.tr/",
+    "https://www.ersel.com/",
+    "https://www.erismakina.com.tr/index.php/home/",
+    "https://ermakine.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部13頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部13頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部13頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部13頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部13頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部13頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部13頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部13頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部13頁・検索12回）"
+ }
+}

@@ -1,0 +1,507 @@
+{
+ "name": "永虹先進材料股份有限公司",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon Composite/CFRP｜未接触",
+ "researched_at": "2026-12-02T18:57:09.712812+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "永虹先進材料股份有限公司 - UHT Unitech — 永虹先進材料股份有限公司 - UHT Unitech UHT Unitech Company Ltd. https://www.uht.com.tw > zh-tw",
+    "url": "https://www.uht.com.tw/zh-tw",
+    "pass": 3
+   },
+   {
+    "quote": "台中AI應用暨智慧製造展-參展商資料- 永虹先進材料股份有限公司 — 台中AI應用暨智慧製造展-參展商資料- 永虹先進材料股份有限公司 台中AI應用暨智慧製造展 https://ctms-tc.ctee.com.tw > info",
+    "url": "https://ctms-tc.ctee.com.tw/zh-tw/exhibitor/9E9EE770BA4178A72699DBD577154646/info.html",
+    "pass": 3
+   },
+   {
+    "quote": "永虹先進材料股份有限公司 - MoneyDJ理財網 — 永虹先進材料股份有限公司 - MoneyDJ理財網 MoneyDJ https://www.moneydj.com > wikiviewer",
+    "url": "https://www.moneydj.com/kmdj/wiki/wikiviewer.aspx?keyid=45c7fb06-494b-4a34-8792-3cac7e33681b",
+    "pass": 3
+   },
+   {
+    "quote": "Company Reviews: 永虹先進材料股份有限公司 — Company Reviews: 永虹先進材料股份有限公司 Qollie 求職天眼通 https://www.qollie.com > companies",
+    "url": "https://www.qollie.com/companies/5860c63e9c3c0b7ce2f32aae",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "ABLECOM and SuperMicro Computers Have A Joint Venture To Expand The Factory",
+    "url": "https://www.ablecom.com/jp/news/category/News",
+    "pass": 3
+   },
+   {
+    "quote": "ABLECOM and Supermicro Computers (the third biggest server manufacturers in the world) decided to...",
+    "url": "https://www.ablecom.com/jp/news/category/News",
+    "pass": 3
+   },
+   {
+    "quote": "Asia Pacific Operations Manufacturing Center held a groundbreaking ceremony on February 26, 2000....",
+    "url": "https://www.ablecom.com/jp/news/category/News",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "株式会社Ablecomと北濱GRFが、日本市場向けのAIデータセンターを共同で構築し、ワンストップの供給サービスを提供",
+    "url": "https://www.ablecom.com/jp/news/category/News",
+    "pass": 3
+   },
+   {
+    "quote": "Supermicro社との正規販売代理店契約締結のお知らせ",
+    "url": "https://www.ablecom.com/jp/news/category/News",
+    "pass": 3
+   },
+   {
+    "quote": "Ablecom は台湾における Supermicro の代理店パートナーとなり、世界最大のサーバー ブランドと正式に協...",
+    "url": "https://www.ablecom.com/jp/news/category/News",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "吳家幸- 永虹先進材料股份有限公司 董事長 - LinkedIn 吳家幸- 永虹先進材料股份有限公司 董事長 - LinkedIn LinkedIn https://tw.linkedin.com > 家幸-吳-09...",
+    "url": "https://tw.linkedin.com/in/%E5%AE%B6%E5%B9%B8-%E5%90%B3-090909183",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "永虹先進材料股份有限公司 - Facebook 永虹先進材料股份有限公司 - Facebook Facebook https://www.facebook.com > ...",
+    "url": "https://www.facebook.com/1078769338840002",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.uht.com.tw/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uht.com.tw/zh-tw",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ctms-tc.ctee.com.tw/zh-tw/exhibitor/9E9EE770BA4178A72699DBD577154646/info.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sinotrade.com.tw/richclub/news/68c95f538ff59b56a6e6fe77",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uht.com.tw/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uht.com.tw/zh-tw",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ablecom.com/jp/news/category/News",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chinaplasonline.com/eMarketplace/ExhibitorInfo?CompId=1005563&ActionLink=true",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uht.com.tw/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uht.com.tw/zh-tw",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ablecom.com/jp/news/detail/AI_Liquild_cooling",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.biggo.jp/news/emerging_major_6618_1141203_163000_1",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963Jr5XMyBYGcaQA7eIxI0sWs4Ne8UcACbZ46zKJBsmGC9nMIjgo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://markforged.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://proshoperp.com/case-studies/rennscot-mfg-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upplate.com/investor/monthly-sales/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qollie.com/companies/5860c63e9c3c0b7ce2f32aae",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://docs.publicnow.com/viewDoc.aspx?filename=48119%5CEXT%5CF589101593329C9BD24E66DE8D1B5B436A43A285_0221D9BC4CA69B1103254F88227EB6E4B023B9CF.PDF",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/zhenye-new-materials",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tw.linkedin.com/in/%E5%AE%B6%E5%B9%B8-%E5%90%B3-090909183",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/1078769338840002",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "永虹先進材料股份有限公司",
+   "results": [
+    "https://www.uht.com.tw/",
+    "https://www.moneydj.com/kmdj/wiki/wikiviewer.aspx?keyid=45c7fb06-494b-4a34-8792-3cac7e33681b",
+    "https://money.udn.com/money/story/5635/9581328",
+    "https://ec.ltn.com.tw/article/breakingnews/5180029",
+    "http://www.dongnanal.com/",
+    "https://www.yonz.com/",
+    "https://atech.horizonyacht.com/",
+    "https://www.uaver.com/",
+    "https://www.yieh.com/",
+    "https://www.uht.com.tw/zh-tw"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "株式会社永虹先進材料股份有限公司",
+   "results": [
+    "https://www.uht.com.tw/",
+    "https://www.uht.com.tw/zh-tw",
+    "https://findbiz.nat.gov.tw/fts/company/53536761",
+    "https://ctms-tc.ctee.com.tw/zh-tw/exhibitor/9E9EE770BA4178A72699DBD577154646/info.html",
+    "https://www.emis.com/php/company-profile/TW/UHT_Unitech_Company_Ltd__%E6%B0%B8%E8%99%B9%E5%85%88%E8%BF%9B%E6%9D%90%E6%96%99%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E6%B0%B8%E8%99%B9%E5%85%88%E8%BF%9B%E6%9D%90%E6%96%99%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__UHT_Unitech_Company_Ltd___en_4260503.html",
+    "https://www.104.com.tw/company/1a2x6bi18x",
+    "http://www.taia.org.tw/member_d.asp?mitem=33&navno=4&secno=400",
+    "https://www.moneydj.com/kmdj/wiki/wikiviewer.aspx?keyid=45c7fb06-494b-4a34-8792-3cac7e33681b",
+    "https://www.ablecom.com/jp/news/category/News"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "永虹先進材料股份有限公司 株式会社",
+   "results": [
+    "https://www.uht.com.tw/",
+    "https://www.uht.com.tw/zh-tw",
+    "https://findbiz.nat.gov.tw/fts/company/53536761",
+    "https://ctms-tc.ctee.com.tw/zh-tw/exhibitor/9E9EE770BA4178A72699DBD577154646/info.html",
+    "https://www.emis.com/php/company-profile/TW/UHT_Unitech_Company_Ltd__%E6%B0%B8%E8%99%B9%E5%85%88%E8%BF%9B%E6%9D%90%E6%96%99%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E6%B0%B8%E8%99%B9%E5%85%88%E8%BF%9B%E6%9D%90%E6%96%99%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__UHT_Unitech_Company_Ltd___en_4260503.html",
+    "https://www.104.com.tw/company/1a2x6bi18x",
+    "http://www.taia.org.tw/member_d.asp?mitem=33&navno=4&secno=400",
+    "https://www.ablecom.com/jp/news/category/News",
+    "https://www.moneydj.com/kmdj/wiki/wikiviewer.aspx?keyid=45c7fb06-494b-4a34-8792-3cac7e33681b"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "永虹先進材料股份有限公司 日本 導入",
+   "results": [
+    "https://www.uht.com.tw/",
+    "https://www.uht.com.tw/zh-tw",
+    "https://ctms-tc.ctee.com.tw/zh-tw/exhibitor/9E9EE770BA4178A72699DBD577154646/info.html",
+    "https://www.sinotrade.com.tw/richclub/news/68c95f538ff59b56a6e6fe77",
+    "https://tw.stock.yahoo.com/news/%E5%9C%8B%E5%85%A7%E5%94%AF-%E7%86%B1%E5%A1%91%E6%80%A7%E6%9D%90%E6%96%99%E5%BB%A0%E5%95%9F%E7%94%A8-%E6%B0%B8%E8%99%B9%E5%85%88%E9%80%B2%E5%AE%A3%E7%A4%BA%E8%B7%A8%E8%B6%B3%E8%88%AA%E5%A4%AA%E9%A0%98%E5%9F%9F-124833789.html",
+    "https://money.udn.com/money/story/11799/9789340",
+    "https://finance.biggo.com.tw/news/353b2a50-1378-4a03-8e85-83a6c0127a7c",
+    "https://www.uht.com.tw/zh-tw/company",
+    "https://www.yolo-japan.com/zh/work/company/3912",
+    "https://ec.ltn.com.tw/article/breakingnews/5180029"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "永虹先進材料股份有限公司 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.uht.com.tw/",
+    "https://www.uht.com.tw/zh-tw",
+    "https://www.ablecom.com/jp/news/category/News",
+    "http://www.chinaplasonline.com/eMarketplace/ExhibitorInfo?CompId=1005563&ActionLink=true",
+    "https://www.u-best-inno.com/",
+    "https://engq.co.jp/default.aspx",
+    "https://www.uht.com.tw/zh-tw/contact/getInTouch",
+    "https://www.uacj.co.jp/index.html",
+    "https://www.yolo-japan.com/ja/work/company/5484",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "永虹先進材料股份有限公司 Japan",
+   "results": [
+    "https://www.uht.com.tw/",
+    "https://www.uht.com.tw/zh-tw",
+    "https://www.ablecom.com/jp/news/detail/AI_Liquild_cooling",
+    "https://finance.biggo.jp/news/emerging_major_6618_1141203_163000_1",
+    "https://www.moneydj.com/kmdj/wiki/wikiviewer.aspx?keyid=45c7fb06-494b-4a34-8792-3cac7e33681b",
+    "https://twincn.com/item.aspx?no=53536761",
+    "https://naipnews.naipo.com/66289/",
+    "https://info.technews.tw/company/53536761-%E6%B0%B8%E8%99%B9%E5%85%88%E9%80%B2%E6%9D%90%E6%96%99%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "https://www.yes123.com.tw/wk_index/comp_info.asp?p_id=20181210092044_53536761",
+    "https://www.findcompany.com.tw/永虹先進材料股份有限公司"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "永虹先進材料股份有限公司 manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963Jr5XMyBYGcaQA7eIxI0sWs4Ne8UcACbZ46zKJBsmGC9nMIjgo",
+    "https://markforged.com/resources/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://proshoperp.com/case-studies/rennscot-mfg-case-study/",
+    "https://www.mdpi.com/2076-3417/14/20/9417",
+    "https://www.anylogic.com/resources/case-studies/?industry=manufacturing",
+    "https://www.spatial.com/case-studies/renishaw",
+    "https://www.creat3d.solutions/case-studies",
+    "https://gmggroup.org/wp-content/uploads/2024/07/Case-Study-Fabricating-Change-Through-Additive-Manufacturing-1.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "永虹先進材料股份有限公司 white label OR reseller OR partner program",
+   "results": [
+    "https://webinone.com/reseller-program",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://wayfront.com/features/resellers",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://genie9.com/partners/reseller",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://www.novisign.com/partners/",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "永虹先進材料股份有限公司 founded funding employees revenue",
+   "results": [
+    "https://www.upplate.com/investor/monthly-sales/",
+    "https://www.qollie.com/companies/5860c63e9c3c0b7ce2f32aae",
+    "https://docs.publicnow.com/viewDoc.aspx?filename=48119\\EXT\\F589101593329C9BD24E66DE8D1B5B436A43A285_0221D9BC4CA69B1103254F88227EB6E4B023B9CF.PDF",
+    "https://www.crunchbase.com/organization/zhenye-new-materials",
+    "https://dealroom.co/news/133699-green-resource-issues-30b-mezzanine-to-fund-semiconductor-vertical-integ/",
+    "https://growjo.com/company/Shin-Etsu_MicroSi",
+    "https://www.accretech.com/en/ir/integrated_report/main/03/teaserItems2/04/link/IntegratedReport2025_E.pdf",
+    "https://www.sec.gov/cgi-bin/browse-edgar?CIK=0001976012&action=getcompany",
+    "https://www.zigsheng.com/en/investor-relations/financial-information/monthly-operating-revenues/",
+    "https://en.wikipedia.org/wiki/Forcepoint"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 永虹先進材料股份有限公司",
+   "results": [
+    "https://note.com/scra/n/na69605a062e5",
+    "https://note.com/fukamidorinowaki",
+    "https://note.com/uwa_aa_aa/n/n689a22faa6d3",
+    "https://note.com/tag/未確認飛行パンプキン",
+    "https://note.com/hanezu_trpg/n/n690a4c6a6970",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/yuuki_toe/n/ndb17d6ae551a",
+    "https://note.com/quiet_quail8990/n/n7a545427b11a"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com 永虹先進材料股份有限公司",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 永虹先進材料股份有限公司",
+   "results": [
+    "https://tw.linkedin.com/in/%E5%AE%B6%E5%B9%B8-%E5%90%B3-090909183",
+    "https://tw.linkedin.com/in/%E5%BB%BA%E5%AE%8F-%E6%9E%97-5aa2a3aa",
+    "https://de.linkedin.com/in/chiungwenhsu",
+    "https://tw.linkedin.com/directory/companies/h",
+    "https://tw.linkedin.com/in/kaichen94/zh-tw",
+    "https://tw.linkedin.com/directory/companies/t",
+    "https://tw.linkedin.com/in/panghsuanlin",
+    "https://tw.linkedin.com/in/pei-chih-yu-2b8b83148",
+    "https://www.linkedin.com/pub/dir/%E9%88%9E/%E9%BB%83"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 永虹先進材料股份有限公司",
+   "results": [
+    "https://www.facebook.com/1078769338840002",
+    "https://www.facebook.com/ctbctech.tw/posts/%E9%9B%99%E7%90%83%E9%9B%99%E8%AD%89%E5%9F%B9%E8%82%B2%E7%84%A1%E4%BA%BA%E6%A9%9F%E9%81%8B%E5%8B%95%E6%96%B0%E5%8A%9B%E9%87%8F-%E4%B8%AD%E4%BF%A1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8%E6%94%9C%E6%89%8B%E6%B0%B8%E8%99%B9%E5%85%88%E9%80%B2%E6%9D%90%E6%96%99%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E8%88%89%E8%BE%A6-2026%E6%B0%B8%E8%99%B9%E7%9B%83%E5%8D%97%E5%8D%80%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%B6%B3%E7%90%83%E6%9A%A8%E7%84%A1%E4%BA%BA%E6%A9%9F%E7%B1%83%E7%90%83%E8%A3%81%E5%88%A4%E6%95%99%E7%B7%B4%E9%9B%99%E7%90%83%E9%9B%99%E8%AD%89%E5%9F%B9%E8%A8%93%E7%8F%AD%E5%90%B8%E5%BC%95%E5%85%A8%E8%87%BA%E6%95%99%E5%B8%AB%E6%95%99%E7%B7%B4%E5%8F%8A%E7%84%A1%E4%BA%BA/1465925398889059/",
+    "https://www.facebook.com/p/%E6%B0%B8%E9%91%AB%E8%88%AA%E5%A4%AA%E7%A7%91%E6%8A%80-UX-Aerospace-Technology-61587176230967/",
+    "https://www.facebook.com/ida.moea/posts/%E7%A2%B3%E7%BA%96%E7%B6%AD%E8%A4%87%E6%9D%90%E9%A4%98%E5%BB%A2%E6%96%99%E8%8F%AF%E9%BA%97%E8%BD%89%E8%BA%AB%E8%AE%8A%E9%BB%91%E9%87%91-%E7%A2%B3%E7%BA%96%E7%B6%AD-%E5%85%B7%E6%9C%89-%E8%B3%AA%E8%BC%95%E5%BC%B7%E5%BA%A6%E9%AB%98-%E7%9A%84%E5%84%AA%E7%95%B0%E7%89%B9%E6%80%A7-%E5%90%8C%E6%99%82%E5%85%B7%E5%82%99%E6%A5%B5%E4%BD%B3%E7%9A%84-%E8%80%90%E7%96%B2%E5%8B%9E-%E5%8F%8A-%E8%80%90%E8%85%90%E8%9D%95%E6%80%A7-%E5%9B%A0%E6%AD%A4%E8%A2%AB%E5%A4%A7%E9%87%8F%E4%B8%94%E5%A4%9A%E5%85%83%E6%87%89%E7%94%A8%E6%96%BC%E5%90%84%E9%A0%98%E5%9F%9F-%E9%9A%A8%E8%91%97%E8%BF%91%E5%B9%BE%E5%B9%B4%E5%85%A8%E7%90%83%E5%B0%8D%E6%96%BC%E7%A2%B3%E7%BA%96/1444957802335021/",
+    "https://www.facebook.com/61587176230967/posts/%E6%B3%95%E5%9C%8B-jec2026-%E8%A4%87%E5%90%88%E6%9D%90%E6%96%99%E5%B1%95-%E6%AD%A1%E8%BF%8E%E6%BC%A2%E7%BF%94%E6%9B%B9%E9%80%B2%E5%B9%B3%E8%91%A3%E4%BA%8B%E9%95%B7%E5%A4%A7%E9%A7%95%E5%85%89%E8%87%A8%E5%A4%A7%E5%A4%A5%E8%88%87%E6%9B%B9%E8%91%A3%E7%9B%B8%E8%AB%87%E7%94%9A%E6%AD%A1%E5%8F%97%E7%9B%8A%E8%89%AF%E5%A4%9A-%E6%B0%B8%E9%91%AB%E8%88%AA%E5%A4%AA%E7%A7%91%E6%8A%80-%E6%B0%B8%E8%99%B9%E5%85%88%E9%80%B2%E6%9D%90%E6%96%99-%E9%8A%93%E7%91%9E%E8%A4%87%E6%9D%90%E7%A7%91%E6%8A%80-%E5%8F%B0%E7%BA%8C%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/122113805817239207/",
+    "https://www.facebook.com/LingTungUniversity/posts/hi%E5%B6%BA%E6%9D%B1%E4%BA%BA-ai-%E7%84%A1%E4%BA%BA%E8%BC%89%E5%85%B7-%E6%99%BA%E6%85%A7%E6%A9%9F%E5%99%A8%E4%BA%BA-%E6%95%99%E8%82%B2%E6%8E%A5%E8%BB%8C%E7%A7%91%E6%8A%80%E4%BA%BA%E6%89%8D%E9%8F%88%E7%B5%90%E7%94%A2%E6%A5%AD-%E5%B1%95%E7%8F%BE%E5%B6%BA%E6%9D%B1%E8%B7%A8%E5%9F%9F%E7%A7%91%E6%8A%80%E5%AF%A6%E5%8A%9B-%E6%9C%AC%E6%A0%A1%E5%8F%97%E9%82%80%E5%8F%83%E5%8A%A0-2026%E8%87%BA%E4%B8%AD%E7%84%A1%E4%BA%BA%E8%BC%89%E5%85%B7%E6%9A%A8%E6%A9%9F%E5%99%A8%E4%BA%BA%E6%87%89%E7%94%A8%E5%B1%95-%E7%94%B1-%E6%99%BA%E6%85%A7%E7%A7%91%E6%8A%80%E5%AD%B8%E9%99%A2-%E8%B7%9F/1556853919796279/",
+    "https://www.facebook.com/100085314858694/posts/%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%B6%B3%E7%90%83%E8%A3%81%E5%88%A4%E5%8B%9F%E9%9B%86%E4%B8%AD-%E4%B8%8D%E8%A6%81%E5%86%8D%E5%95%8F%E5%A6%82%E4%BD%95%E8%9E%8D%E5%85%A5%E7%9B%B4%E6%8E%A5%E4%B8%8A%E5%A0%B4%E6%8E%8C%E6%8E%A7%E5%85%A8%E5%B1%80-%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%B6%B3%E7%90%83drone-soccer%E6%AD%A3%E6%A9%AB%E6%8E%83%E5%85%A8%E7%90%83%E4%BD%A0%E9%82%84%E5%9C%A8%E5%A0%B4%E9%82%8A%E8%A7%80%E6%9C%9B%E5%97%8E-%E9%80%99%E4%B8%8D%E5%83%85%E5%83%85%E6%98%AF%E4%B8%80%E5%A0%B4%E6%AF%94%E8%B3%BD%E6%9B%B4%E6%98%AF%E7%A7%91%E6%8A%80%E8%88%87%E9%AB%94%E8%82%B2%E7%9A%84%E5%AE%8C%E7%BE%8E%E8%9E%8D%E5%90%88/925105457009941/",
+    "https://www.facebook.com/p/%E5%8F%B0%E7%81%A3%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A8%93%E7%B7%B4%E7%A0%94%E7%99%BC%E5%8D%94%E6%9C%83-61577429461828/",
+    "https://www.facebook.com/yang.qi.hua.943509/",
+    "https://www.facebook.com/永虹先進材料股份有限公司-1078769338840002/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "永虹先進材料股份有限公司 note 社長",
+   "results": [
+    "https://www.uht.com.tw/zh-tw",
+    "https://www.cmoney.tw/forum/readmo/6334a858-a114-40d4-b3b5-868b3a4339d1",
+    "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E6%B0%B8%E8%99%B9%E5%85%88%E9%80%B2%E8%91%A3%E4%BA%8B%E6%9C%83%E5%A7%94%E4%BB%BB%E7%B8%BD%E7%B6%93%E7%90%86-094537613.html",
+    "https://www.ctbctech.edu.tw/p/16-1000-19918.php?Lang=zh-tw",
+    "https://finance.biggo.jp/news/emerging_major_6618_1141203_163505_2",
+    "https://note.com/jtekt_kondou/n/nabc974c4d676",
+    "https://money.udn.com/money/story/5635/9581328",
+    "https://www.youtube.com/shorts/pGtUnF_U1Ts",
+    "https://news.cnyes.com/news/id/6584994",
+    "https://inc.com.tw/c/53536761"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "永虹先進材料股份有限公司 X 投稿",
+   "results": [
+    "https://www.uht.com.tw/zh-tw",
+    "https://www.qollie.com/companies/5860c63e9c3c0b7ce2f32aae",
+    "https://ctms-tc.ctee.com.tw/zh-tw/exhibitor/9E9EE770BA4178A72699DBD577154646/info.html",
+    "https://www.104.com.tw/company/1a2x6bi18x",
+    "https://findbiz.nat.gov.tw/fts/company/53536761",
+    "https://www.youtube.com/shorts/pGtUnF_U1Ts",
+    "http://www.taia.org.tw/member_d.asp?mitem=33&navno=4&secno=400",
+    "https://www.uht.com.tw/",
+    "https://www.ctbctech.edu.tw/p/16-1000-19918.php?Lang=zh-tw",
+    "https://www.instagram.com/p/Da2084kGDMH/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索15回）"
+ }
+}

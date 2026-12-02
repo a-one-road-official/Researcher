@@ -1,0 +1,342 @@
+{
+ "name": "Vertico B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Large-format concrete AM｜未接触",
+ "researched_at": "2026-12-02T19:11:43.014948+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Vertico B.V. Details - govtribe.com — Vertico specializes in the development and sale of technologies for 3D concrete printing, while also executing printing projects as a comprehensive service provider in the industry.",
+    "url": "https://govtribe.com/vendors/vertico-b-dot-v-dot-h2px2",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.vertico.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://financeinjapan.com/successful-case/4857b912-a785-498b-b832-cba9989bc0ae",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tateo.co.jp/2024/11/06/%E4%B8%96%E7%95%8C%E6%9C%80%E5%85%88%E7%AB%AF%E3%81%AE%E4%BD%8F%E5%AE%85%E7%94%A83d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E8%A3%85%E7%BD%AE%E5%B0%8E%E5%85%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/vertico3d_exciting-news-from-japan-our-latest-full-activity-7217477362391617539-YRyg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AD%E3%83%BC%E3%83%89%E3%82%B3%E3%83%A0",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/gedigital/information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vertico.com/news/exciting-news-from-japan-our-latest-full-factory-setup",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://govtribe.com/vendors/vertico-b-dot-v-dot-h2px2",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/vertico3d",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://vertico.com.br/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.vertiv.com/English/directory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://info.vertical.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.veracode.com/partners/find-a-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/vertico",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Vertico",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/vertico-inc/371683925",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/vertico-1/financials",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Vertico B.V. 日本 導入",
+   "results": [
+    "https://www.vertico.com/",
+    "https://financeinjapan.com/successful-case/4857b912-a785-498b-b832-cba9989bc0ae",
+    "https://tateo.co.jp/2024/11/06/世界最先端の住宅用3dプリンター装置導入/",
+    "https://www.linkedin.com/posts/vertico3d_exciting-news-from-japan-our-latest-full-activity-7217477362391617539-YRyg",
+    "https://www.vertico.com/news/exciting-news-from-japan-our-latest-full-factory-setup",
+    "https://tateo.co.jp/category/3dプリンタ/",
+    "https://www.itmedia.co.jp/business/articles/2610/16/news041.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vertico B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ブロードコム",
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://pr.mono.ipros.com/gedigital/information/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.supermicro.com/ja-jp/about",
+    "https://vialtopartners.com/ja/home-page",
+    "https://www.siemens.com/ja-jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vertico B.V. Japan",
+   "results": [
+    "https://www.vertico.com/news/exciting-news-from-japan-our-latest-full-factory-setup",
+    "https://govtribe.com/vendors/vertico-b-dot-v-dot-h2px2",
+    "https://jp.linkedin.com/company/vertico3d",
+    "https://vertico.com.br/en/",
+    "https://www.vertico.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/vertico-bv.html",
+    "https://www.bureauveritas.jp/",
+    "https://www.vertico.com/company",
+    "https://www.bvjc.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Vertico B.V. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Vertico B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://partners.vertiv.com/English/directory",
+    "https://info.vertical.com/reseller",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.veracode.com/partners/find-a-partner",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://www.verizon.com/business/resources/partner-network/join-now/",
+    "https://www.verkada.com/partners/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vertico B.V. founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/vertico",
+    "https://growjo.com/company/Vertico",
+    "https://www.zoominfo.com/c/vertico-inc/371683925",
+    "https://www.cbinsights.com/company/vertico-1/financials",
+    "https://www.zoominfo.com/c/vertico/546701544",
+    "https://www.cbinsights.com/company/vertico-1",
+    "https://www.crunchbase.com/organization/vertico-de8c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Vertico B.V.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/narumi/n/n5fa598e40140",
+    "https://note.com/cgbeginner/n/n5856d402f125",
+    "https://note.com/akiko_saito/n/n73d3b110538d",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/tag/ゴジラ‑0.0",
+    "https://note.com/closedalpha/n/n88be599390ae"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com Vertico B.V.",
+   "results": [
+    "https://x.com/Verticofficial",
+    "https://x.com/VerticoVee",
+    "https://x.com/vertico",
+    "https://x.com/verticomedia",
+    "https://x.com/parametricarch/status/2108922090036371592",
+    "https://x.com/vertigoazuaga1",
+    "https://x.com/thebluevertigo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Vertico B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Vertico B.V.",
+   "results": [
+    "https://www.facebook.com/kassasoftwareVertico/",
+    "https://www.facebook.com/vertico.xyz/",
+    "https://www.facebook.com/vertico.us/",
+    "https://www.facebook.com/Verticofashion/",
+    "https://www.facebook.com/Vertico-IT-Solutions-bv-100250325091231/",
+    "https://www.facebook.com/kassasoftwareVertico/posts/een-nieuwe-generatie-aan-het-roer-van-vertico-na-37-jaar-in-winkelautomatisering/1084924120340998/",
+    "https://www.facebook.com/VerticoOfficial/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vertico B.V. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.vertico.com/",
+    "https://www.vertico.com/company",
+    "https://www.cbinsights.com/company/vertico-1/people",
+    "https://www.dnb.com/business-directory/company-profiles.vertico.37aa65da65e4909a6abb08f5d14870d1.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/vertico-bv-nl05733655",
+    "https://www.northdata.com/Vertonghen,+Rudy,+Wezemaal/_p5778403851239424"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vertico B.V. X 投稿",
+   "results": [
+    "https://x.com/Verticofficial",
+    "https://x.com/VerticoVee",
+    "https://www.vertico.com/",
+    "https://www.instagram.com/vertico_3d/",
+    "https://vertico-x.com/",
+    "https://x.com/VertigoTrial",
+    "https://x.com/aki_bel/status/2118340947956404544"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）"
+ }
+}

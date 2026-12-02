@@ -1,0 +1,1214 @@
+{
+ "name": "ファインケム",
+ "aliases": [],
+ "context": "東京都・資本金32500万円・東京都 ものづくり企業データベース",
+ "researched_at": "2026-12-02T18:54:52.948758+00:00",
+ "official_url": "http://www.asahikasei-fc.jp/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒530-0001 大阪市北区梅田三丁目2番2号 ＪＰタワー大阪",
+    "url": "https://www.asahikasei-fc.jp/company/company.html",
+    "pass": 1
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "会社設立",
+    "value": "会社設立：1960年12月",
+    "url": "https://www.asahikasei-fc.jp/company/company.html",
+    "pass": 1
+   }
+  ],
+  "資本金": [
+   {
+    "label": "資本金",
+    "value": "3億2,500万円",
+    "url": "https://www.asahikasei-fc.jp/company/company.html",
+    "pass": 1
+   }
+  ],
+  "株主": [
+   {
+    "label": "株主",
+    "value": "旭化成株式会社（100%）",
+    "url": "https://www.asahikasei-fc.jp/company/company.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "島津　啓",
+    "url": "https://www.asahikasei-fc.jp/company/company.html",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "島津　啓",
+    "url": "https://www.asahikasei-fc.jp/company/table.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "250名（2026年4月1日現在）",
+    "url": "https://www.asahikasei-fc.jp/company/company.html",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "2023年度　 75億円 2024年度　 73億円 2025年度　 67億円",
+    "url": "https://www.asahikasei-fc.jp/company/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "売上の柱（何で稼ぐか）": [
+   {
+    "quote": "ジェミニ型保湿乳化剤・ペリセア®とは？さくっと動画でご紹介します",
+    "url": "https://www.asahikasei-fc.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "事業構造を高付加価値型へシフトすることにより、安定した収益を確保します",
+    "url": "https://www.asahikasei-fc.jp/company/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "ビニルスルホン酸モノマー（VSA）製造開始",
+    "url": "https://www.asahikasei-fc.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "ISO14001 認証取得（延岡製造所）",
+    "url": "https://www.asahikasei-fc.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "高薬理活性原薬（HPAPI）製造受託設備の増強",
+    "url": "https://www.asahikasei-fc.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、1960年にアクリル繊維の染色助剤であるメタリルスルホン酸ナトリウムの製造を開始し、日精化学工業としてスタートしました",
+    "url": "https://www.asahikasei-fc.jp/company/greeting.html",
+    "pass": 1
+   },
+   {
+    "quote": "その後、スルホン酸モノマーを始めとする各種製品の製造販売と受託製造、ファインケミカル分野での多種多彩な商品開発、医薬原体などのヘルスケア分野への業容拡大により成長し、2000年に旭化成ファインケムと改称致しました",
+    "url": "https://www.asahikasei-fc.jp/company/greeting.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/greeting.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/table.html",
+    "pass": 1
+   },
+   {
+    "quote": "の高薬理活性物質（HP･API）製造設備を有し、数々の製造受託の依頼を頂いております",
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "ファインケミカル事業では、ビニルスルホン酸（VSA）を始めとする自社製品の製造、販売や様々な化学品製造の受託事業を行っており、2016年10月には旭化成㈱から香粧品原料の事業移管を受け営業を開始致しました",
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "医薬品原体及び医薬品添加剤の製造、販売",
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療材料分野の製造、販売",
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "電子材料分野原料の製造、販売",
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "合成樹脂用添加剤・改質剤の製造、販売",
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "香粧品原料の製造、販売",
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社創業の地（大阪市西淀川区）に立地し、比較的少スケールの製造や開発試作の受託に特化した事業所です",
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "合成樹脂用添加剤等の機能化学品から医薬品原体、医療材料、電子材料用原料、香粧品原料まで幅広い分野の製品を製造している事業所です",
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "GMP体制の下、医薬品原体・医薬品添加剤を製造している事業所です",
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "封じ込め、洗浄バリデーションと言った当社の強みを生かした高薬理活性物質の製造受託も行っています",
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/office/map03.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/office/map04.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/office/map01.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図:延岡製造所、延岡医薬工場｜事業所概要｜会社情報｜旭化成ファインケム株式会社",
+    "url": "https://www.asahikasei-fc.jp/company/office/map02.html",
+    "pass": 1
+   },
+   {
+    "quote": "> 事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/office/map02.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/office/map02.html",
+    "pass": 1
+   },
+   {
+    "quote": "旭化成ファインケム株式会社（延岡製造所、延岡医薬工場）へのご案内",
+    "url": "https://www.asahikasei-fc.jp/company/office/map02.html",
+    "pass": 1
+   },
+   {
+    "quote": "高性能な化学製品の製造と供給を行っています",
+    "url": "https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx",
+    "pass": 3
+   },
+   {
+    "quote": "＊化学品の製造業務 ・原料を計算して設備に投入する作業 ・製造の準備・監視作業 ※未経験者歓迎 ※必要な資格については入社後取得可能です",
+    "url": "https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx",
+    "pass": 3
+   },
+   {
+    "quote": "電子材料向の化学薬品の製造 ＊作業服貸与 ※応募を希望される方は事前にハローワークの『紹介状』の交付を 受けて下さい",
+    "url": "https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx",
+    "pass": 3
+   },
+   {
+    "quote": "化学で売上10億円以上〜50億円未満の企業リスト",
+    "url": "https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ファインケムの菊川市・化学品製造・正社員規模（推定）134名に基づき、静岡県・化学で近い規模の企業母数と比較検討に使える手がかりを整理しています",
+    "url": "https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ファインケムの菊川市・化学品製造・正社員規模（推定）134名と求人情報・ニュースの公開状況から、静岡県・化学における採用活動・広報活動の動きを確認できます",
+    "url": "https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ファインケムは化学（細分類: 化学品製造）に関連する企業として掲載されています",
+    "url": "https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ファインケムには化学製品製造事業、化学品販売代理店事業などの事業タグが紐づいています",
+    "url": "https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx",
+    "pass": 3
+   },
+   {
+    "quote": "〇現在の売上高： 56億円（ 24年5月期）",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は、創業以来50年、大手化学メーカーからの「受託製造」という生業を貫き、有機化学の分野において、業界の",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "売上高100億円実現の目標と課題",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2031年の売上高100億達成に向け、CAGR年率4.3％程度",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "また売上重視ではなく、『社",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "既に受託は決まっており、お客様と市場シェアを獲得すべく、",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "売上高100億円実現に向けた具体的措置",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "※本宣言は企業自身がその責任において売上高１００億円を目指して、自社の取組を進める旨を宣言するものです",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "今後、量産に向け体制、設備を整えると共に、潜在需要が多く含む製品の為、今後よりScale upした時を含め、有機製品製造専用工場を2031年までに北陸に建",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "円滑なScale upをすると共に、その他多種多様な有機化学受託に対応可能な化学製品の受託製造企業としてのポジションを確立していく",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "同社は化学品全般に携わる受託製造専門会社です",
+    "url": "https://www.pasonacareer.jp/company/80426376/",
+    "pass": 3
+   },
+   {
+    "quote": "製造技術だけでなく、分析、最先端技術にも注力しています",
+    "url": "https://www.pasonacareer.jp/company/80426376/",
+    "pass": 3
+   },
+   {
+    "quote": "ファインケムの業績/売上/事業の将来性と成長性(全2件)「【良い点】自社商品がなく、全て下請けの為、委託元の業績によることが多い",
+    "url": "https://jobtalk.jp/companies/3825216/answers/4259084",
+    "pass": 3
+   },
+   {
+    "quote": "法人営業,個人営業,内勤営業,ルートセールス・代理店営業,MR・MS,海外営業,営業マネージャー・管理職,テレマーケティング,コールセンター運営・管理,その他営業関連職、キャリアカウンセラー,派遣コーディネーター,その他人材関連職",
+    "url": "https://jobtalk.jp/companies/3825216/answers/4259084",
+    "pass": 3
+   },
+   {
+    "quote": "販売・接客・ホールサービス,店長・店長候補,調理・料理長,スーパーバイザー・エリアマネージャ,店舗開発,その他飲食・フード系関連職、販売スタッフ,店長・店長候補,スーパーバイザー・エリアマネージャ,店舗開発,生産管理・品質管理,マーチャンダイザー・バイヤー,ファッションデザイナー,その他の小売・ファッション関連職、美容師・理容師,スタイリスト・ヘアメイク,エステティシャン,ネイリスト,マッサージ関連職,その他ビューティー系関連職、運輸関連,ドライバー・配送関連,倉庫関連,その他運輸・配送・倉庫関連職、警備・守衛,清掃スタッフ,ビル施設管理,その他警備・清掃・設備管理関連職、アミューズメント関連職,旅行サービス関連職,ホテル・宿泊施設サービス関連職,ブライダルサービス関連職,その他のサービス関連職",
+    "url": "https://jobtalk.jp/companies/3825216/answers/4259084",
+    "pass": 3
+   },
+   {
+    "quote": "ウォーターケム、ファインケムは化学品全般に携わる受託製造専門会社です",
+    "url": "http://www.japanchem.co.jp/group.html",
+    "pass": 3
+   },
+   {
+    "quote": "北陸工場（石川県白山市平加町チ20-1）にて、工場長候補として工場全体の管理・運営を担当していただきます",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "・製造管理業務全般（生産計画の策定、生産指示、実績管理、設備新設、改修計画の立案、実行等）",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ファインケムは1984年設立・静岡県菊川市に本社を置く化学品の受託製造専業会社（OEM）です",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "液晶ディスプレイ・食品・医薬品などの素材となる中間材料を製造し社会に不可欠な製品を提供しています",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "国内7拠点（グループ含む）でグループ全体として化学領域の受託製造を専門に行っており、本社工場・北陸工場にクリーンルームとICP発光分析装置を導入してppbオーダーの電子材料分野にも積極的に取り組んでいます",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   }
+  ],
+  "客の産業（導入事例・取引先）": [
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "旭化成ファーマ （株）延岡医薬工場を旭化成ファインケムに統合",
+    "url": "https://www.asahikasei-fc.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、ファインケミカル分野に加え、医薬原体・医療材料、香粧品原料を重点成長分野として事業活動を行っております",
+    "url": "https://www.asahikasei-fc.jp/company/greeting.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/greeting.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/table.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療材料分野の製造、販売",
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "合成樹脂用添加剤等の機能化学品から医薬品原体、医療材料、電子材料用原料、香粧品原料まで幅広い分野の製品を製造している事業所です",
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な合成実績と最新技術を駆使し、機能化学品、医療材料分野に関する技術開発を行っています",
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/office/map03.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/office/map04.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/office/map01.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図:延岡製造所、延岡医薬工場｜事業所概要｜会社情報｜旭化成ファインケム株式会社",
+    "url": "https://www.asahikasei-fc.jp/company/office/map02.html",
+    "pass": 1
+   },
+   {
+    "quote": "> 事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/office/map02.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内地図（延岡製造所、延岡医薬工場）",
+    "url": "https://www.asahikasei-fc.jp/company/office/map02.html",
+    "pass": 1
+   },
+   {
+    "quote": "旭化成ファインケム株式会社（延岡製造所、延岡医薬工場）へのご案内",
+    "url": "https://www.asahikasei-fc.jp/company/office/map02.html",
+    "pass": 1
+   },
+   {
+    "quote": "＊化学品の製造業務 ・原料を計算して設備に投入する作業 ・製造の準備・監視作業 ※未経験者歓迎 ※必要な資格については入社後取得可能です",
+    "url": "https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx",
+    "pass": 3
+   },
+   {
+    "quote": "大手化学メーカーのＯＥＭで、医薬中間体－電子材料－機能性高分 子－触媒－特殊化学品の素材を作っています",
+    "url": "https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx",
+    "pass": 3
+   },
+   {
+    "quote": "顧客のニーズに応えるべく、常に研究開発を重視し、信頼されるパートナーとしての役割を果たします",
+    "url": "https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx",
+    "pass": 3
+   },
+   {
+    "quote": "社会保険の被保険者数に基づく参考値で、役員・業務委託・短時間勤務者等は含まれません",
+    "url": "https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は、創業以来50年、大手化学メーカーからの「受託製造」という生業を貫き、有機化学の分野において、業界の",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "高効率、省人化を踏まえた設備準備や、顧客の要望に寄り添",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "本社工場（静岡）と北陸工場（石川）で常にBCPを考え、お",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "また、顧客の多種多様な要望に応える",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "この経営企画室メンバーと共に、各工場に窓口を置き、今まで",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "決に繋げ、ガバナンスやCSR等高め、顧客満足度の高い企業体",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・生産能力の増強(設備増設、工場新棟建設)",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "スムーズな生産フェーズへの移行する為、生産方法等改善を日々顧客と打合せを行っている",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "今後、量産に向け体制、設備を整えると共に、潜在需要が多く含む製品の為、今後よりScale upした時を含め、有機製品製造専用工場を2031年までに北陸に建",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "医療の原薬及び中間体、精密化学品、特殊化学品、機能性高分子、電子材料、先端材料等",
+    "url": "https://www.pasonacareer.jp/company/80426376/",
+    "pass": 3
+   },
+   {
+    "quote": "静岡工場、北陸工場では工場内にクリーンルームを設置",
+    "url": "https://www.pasonacareer.jp/company/80426376/",
+    "pass": 3
+   },
+   {
+    "quote": "静岡工場ではICP発光分析装置も導入し、ppbオーダーの電子材料分野にも積極的に取り組んでいます",
+    "url": "https://www.pasonacareer.jp/company/80426376/",
+    "pass": 3
+   },
+   {
+    "quote": "静岡工場内にはH28年に研究開発棟を新設",
+    "url": "https://www.pasonacareer.jp/company/80426376/",
+    "pass": 3
+   },
+   {
+    "quote": "一般事務,受付,秘書,営業アシスタント,カスタマーサポート,貿易、国際業務,物流、購買、資材調達,その他の事務関連職、経理,財務,人事,総務,法務,知的財産・特許,広報,IR,情報セキュリティ,内部統制,その他の経営管理系関連職",
+    "url": "https://jobtalk.jp/companies/3825216/answers/4259084",
+    "pass": 3
+   },
+   {
+    "quote": "販売・接客・ホールサービス,店長・店長候補,調理・料理長,スーパーバイザー・エリアマネージャ,店舗開発,その他飲食・フード系関連職、販売スタッフ,店長・店長候補,スーパーバイザー・エリアマネージャ,店舗開発,生産管理・品質管理,マーチャンダイザー・バイヤー,ファッションデザイナー,その他の小売・ファッション関連職、美容師・理容師,スタイリスト・ヘアメイク,エステティシャン,ネイリスト,マッサージ関連職,その他ビューティー系関連職、運輸関連,ドライバー・配送関連,倉庫関連,その他運輸・配送・倉庫関連職、警備・守衛,清掃スタッフ,ビル施設管理,その他警備・清掃・設備管理関連職、アミューズメント関連職,旅行サービス関連職,ホテル・宿泊施設サービス関連職,ブライダルサービス関連職,その他のサービス関連職",
+    "url": "https://jobtalk.jp/companies/3825216/answers/4259084",
+    "pass": 3
+   },
+   {
+    "quote": "研究・開発（医薬）,臨床開発(CRA・DM・PMS等),生産技術（医薬）,薬事申請,生産管理・品質管理(医薬),テクニカルサポート（医薬）,その他の医薬・医療機器関連職、基礎・応用研究(食品・化粧品),製品開発(食品・化粧品),生産技術・生産管理（食品・化粧品）,品質管理・品質保証（食品・化粧品）,研究開発（食品・化粧品）,セールスエンジニア・テクニカルサポート（食品・化粧品）,その他の食品・化粧品関連職、基礎・応用研究（素材・化成品）,製品開発（素材・化成品）,生産技術・生産管理（素材・化成品）,品質管理・品質保証（素材・化成品）,セールスエンジニア・テクニカルサポート（素材・化成品）,その他の素材・化成品関連職",
+    "url": "https://jobtalk.jp/companies/3825216/answers/4259084",
+    "pass": 3
+   },
+   {
+    "quote": "医師,看護師・准看護師・看護助手,医療事務,助産師,保健師,薬剤師,臨床検査技師,歯科助手・歯科衛生士,歯科技工士,カウンセラー・臨床心理士,作業療法士(OT),理学療法士(PT),その他の医療サービス関連職、ヘルパー,介護福祉士,社会福祉士,生活相談員,サービス提供責任者(福祉),ケアマネージャ,その他の福祉関連職、保育士,幼稚園教諭,ベビーシッター,その他の保育関連職",
+    "url": "https://jobtalk.jp/companies/3825216/answers/4259084",
+    "pass": 3
+   },
+   {
+    "quote": "専門職(コンサルタント・法律・金融・不動産)",
+    "url": "https://jobtalk.jp/companies/3825216/answers/4259084",
+    "pass": 3
+   },
+   {
+    "quote": "ビジネスコンサルタント,研究員、リサーチャー,その他のコンサルタント関連職、弁護士,弁理士,司法書士,行政書士,公認会計士,税理士,その他の法律・会計関連職、ファンドマネージャ,金融商品開発・クオンツ・アクチュアリー,投資銀行業務,金融アナリスト・リサーチャー,金融システム企画,その他の金融関連職、不動産企画・用地仕入れ,不動産鑑定,不動産管理・プロパティマネジャー,ファシリティマネジャー,アセットマネジャー,マンション管理・ビル管理,その他の不動産関連職",
+    "url": "https://jobtalk.jp/companies/3825216/answers/4259084",
+    "pass": 3
+   },
+   {
+    "quote": "その他（教育、公務員、技能工、農林水産など）",
+    "url": "https://jobtalk.jp/companies/3825216/answers/4259084",
+    "pass": 3
+   },
+   {
+    "quote": "教師,塾講師・家庭教師,スクールマネージャー,インストラクター,通訳・翻訳,その他の教育関連職、公務員,団体職員,その他の公務員・団体職員関連職、農林水産関連,その他農林水産関連職、その他職種",
+    "url": "https://jobtalk.jp/companies/3825216/answers/4259084",
+    "pass": 3
+   },
+   {
+    "quote": "(株)ウォーターケム 本社工場 及び Ｒ＆Ｄ",
+    "url": "http://www.japanchem.co.jp/group.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株)ファインケム 本社工場 及び Ｒ＆Ｄ",
+    "url": "http://www.japanchem.co.jp/group.html",
+    "pass": 3
+   },
+   {
+    "quote": "また本社工場内と北陸工場内にクリーンルームを設置し、ICP発光分析装置も導入し、ppbオーダーの電子材料分野にも積極的に取り組んでおります",
+    "url": "http://www.japanchem.co.jp/group.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ファインケム 北陸工場 白山市×工場長候補／株式会社ファインケム／完全週休2日制／再雇用制度あり／転勤なしの求人詳細情報 - 石川県 白山市 美川駅 車5分｜求人ボックス",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "白山市×工場長候補／株式会社ファインケム／完全週休2日制／再雇用制度あり／転勤なし",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "北陸工場（石川県白山市平加町チ20-1）にて、工場長候補として工場全体の管理・運営を担当していただきます",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "・消防法、労安法等に基づいた官公庁への届出",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "・化学や素材系の工場でのマネジメント経験 ・何かしらの技術職の経験",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "医薬中間体・電子材料・機能性高分子・触媒・特殊化学品を手がけ、主要取引先は上場企業の大手化学メーカーや製薬会社がメイン",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "国内7拠点（グループ含む）でグループ全体として化学領域の受託製造を専門に行っており、本社工場・北陸工場にクリーンルームとICP発光分析装置を導入してppbオーダーの電子材料分野にも積極的に取り組んでいます",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "②外国籍人材サービス事業（採用・教育・管理）",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備工場長候補／工場の要／マネジメント・育成メイン・東証プライム上場企業",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "「年収600万円以上」工場長候補",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "石川／白山／工場長候補 化学品の受託製造メーカー 完全週休二日制・土日休／再雇用制度あり",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "「年収700万円以上」海外工場の工程管理者「工場長候補」",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "石川／小松市／品質保証・UIターン歓迎／新工場での勤務／半導体需要関連／福利厚生充実の安定企業",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "工場作業員・製造オペレーター／住宅手当／残業手当",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社 情報 - 旭化成ファインケム株式会社 — 会社 情報 - 旭化成ファインケム株式会社 旭化成ファインケム株式会社 https://www.asahikasei-fc.jp > company > company",
+    "url": "https://www.asahikasei-fc.jp/company/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ファインケム の 会社概要 ・求人情報【2026年時点】 — 株式会社 ファインケム の 会社概要 ・求人情報【2026年時点】 SalesNow https://salesnow.jp > トップ > 都道府県 > 静岡県",
+    "url": "https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ファインケム の 会社概要 - マイナビ転職 — 株式会社 ファインケム の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/360820/",
+    "pass": 3
+   },
+   {
+    "quote": "旭化成 ファインケム 株式会社の 会社概要 ・製品情報 | Metoree — 旭化成 ファインケム 株式会社の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/44955/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ファインケム （製造業） - 100億企業成長ポータル — 株式会社 ファインケム （製造業） - 100億企業成長ポータル １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ファインケム の中途採用・転職・求人情報 — 株式会社 ファインケム の中途採用・転職・求人情報 パソナキャリア https://www.pasonacareer.jp > ... > 化学・繊維",
+    "url": "https://www.pasonacareer.jp/company/80426376/",
+    "pass": 3
+   },
+   {
+    "quote": "ファインケム の業績・ 売上 ・ 事業 の将来性と成長性の口コミ — ファインケム の業績・ 売上 ・ 事業 の将来性と成長性の口コミ 転職会議 https://jobtalk.jp > companies > answers",
+    "url": "https://jobtalk.jp/companies/3825216/answers/4259084",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - 旭化成ファインケム株式会社 — 会社情報 - 旭化成ファインケム株式会社 旭化成ファインケム株式会社 https://www.asahikasei-fc.jp > company > company",
+    "url": "https://www.asahikasei-fc.jp/company/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ファインケム の中途採用・転職・求人情報 — 株式会社 ファインケム の中途採用・転職・求人情報 リクルートエージェント https://www.r-agent.com > company",
+    "url": "https://www.r-agent.com/company/b8140/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ファインケム 北陸工場 - 求人ボックス — 株式会社 ファインケム 北陸工場 - 求人ボックス 求人ボックス https://求人ボックス.com > jbi",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ファインケム ：品質保証/大手化学メーカーのOEM ... — 株式会社 ファインケム ：品質保証/大手化学メーカーのOEM ... JACリクルートメント https://www.jac-recruitment.jp > search > NJB2324193",
+    "url": "https://www.jac-recruitment.jp/search/NJB2324193/",
+    "pass": 3
+   },
+   {
+    "quote": "【白山市×製造員】株式会社 ファインケム ／交替勤務手当支給 — 【白山市×製造員】株式会社 ファインケム ／交替勤務手当支給 mechanicworkassist.com https://mechanicworkassist.com > ... > マシンオペレーター",
+    "url": "https://mechanicworkassist.com/job/23597",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ファインケム の求人・中途採用情報 - doda — 株式会社 ファインケム の求人・中途採用情報 - doda doda https://doda.jp > CompanyJobs > j_id__10008943119",
+    "url": "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10008943119/",
+    "pass": 3
+   }
+  ],
+  "客は誰か": [
+   {
+    "quote": "大手企業で役職経験者の為、全体的に包括した対応が可能",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "pass": 3
+   }
+  ],
+  "資本金・株主": [
+   {
+    "quote": "医薬中間体・電子材料・機能性高分子・触媒・特殊化学品を手がけ、主要取引先は上場企業の大手化学メーカーや製薬会社がメイン",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備工場長候補／工場の要／マネジメント・育成メイン・東証プライム上場企業",
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ファインケム 北陸工場｜徹底節電、もったいないおじさん - note ファインケム 北陸工場｜徹底節電、もったいないおじさん - note note https://note.com > 科学・テクノロジー > 化学",
+    "url": "https://note.com/hideto_suzaki/n/n2b4f322d38f9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "ファインケム 北陸工場｜徹底節電、もったいないおじさん",
+    "url": "https://note.com/hideto_suzaki/n/n2b4f322d38f9",
+    "pass": 3
+   },
+   {
+    "quote": "ご提示いただいたURLは、**日本化学産業株式会社（NIHON KAGAKU SANGYO CO., LTD.）**の公式サイトです。",
+    "url": "https://note.com/hideto_suzaki/n/n2b4f322d38f9",
+    "pass": 3
+   },
+   {
+    "quote": "同社は1939年創業の、金属化合物をベースとした「化学薬品」と「住宅建材」の2つの事業を柱とするメーカーです。主な事業内容は以下の通りです。",
+    "url": "https://note.com/hideto_suzaki/n/n2b4f322d38f9",
+    "pass": 3
+   },
+   {
+    "quote": "金属（銅、ニッケル、コバルト、錫など）を原料とした無機・有機化合物の開発・製造を行っています。",
+    "url": "https://note.com/hideto_suzaki/n/n2b4f322d38f9",
+    "pass": 3
+   },
+   {
+    "quote": "光学・精密機器、エレクトロニクス、セラミックス、石油化学触媒、電池材料、ヘルスケアなど、幅広い産業で使用されています。",
+    "url": "https://note.com/hideto_suzaki/n/n2b4f322d38f9",
+    "pass": 3
+   },
+   {
+    "quote": "金属表面処理剤、電池用材料、合成樹脂用触媒など。",
+    "url": "https://note.com/hideto_suzaki/n/n2b4f322d38f9",
+    "pass": 3
+   },
+   {
+    "quote": "金属加工技術を活かし、「防火」「通気」「防水」をキーワードにした建築用部材を提供しています。",
+    "url": "https://note.com/hideto_suzaki/n/n2b4f322d38f9",
+    "pass": 3
+   },
+   {
+    "quote": "防火通気見切縁（外壁の隙間を埋める部材）、ステンレス手摺、郵便ポスト、換気製品など。",
+    "url": "https://note.com/hideto_suzaki/n/n2b4f322d38f9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Fumiko Inoue - 旭化成 ファインケム （株） - 営業担当者 Fumiko Inoue - 旭化成 ファインケム （株） - 営業担当者 LinkedIn https://jp.linkedin.com > fumiko-inoue-634200280",
+    "url": "https://jp.linkedin.com/in/fumiko-inoue-634200280",
+    "pass": 3
+   },
+   {
+    "quote": "吉成 豊 - 株式会社 ファインケム 東京開発センター 機能材 ... 吉成 豊 - 株式会社 ファインケム 東京開発センター 機能材 ... LinkedIn https://jp.linkedin.com > 豊-吉成-a985b81a7",
+    "url": "https://jp.linkedin.com/in/%E8%B1%8A-%E5%90%89%E6%88%90-a985b81a7",
+    "pass": 3
+   },
+   {
+    "quote": "森嶋 千唐 - 株式会社 日本 ファインケム - 化学品営業部長 森嶋 千唐 - 株式会社 日本 ファインケム - 化学品営業部長 LinkedIn https://jp.linkedin.com > 千唐-森嶋-ba0b24151",
+    "url": "https://jp.linkedin.com/in/%E5%8D%83%E5%94%90-%E6%A3%AE%E5%B6%8B-ba0b24151",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "東ソー・ ファインケム - Home | Facebook 東ソー・ ファインケム - Home | Facebook Facebook https://www.facebook.com > pages > 東ソーファインケム",
+    "url": "https://www.facebook.com/pages/%E6%9D%B1%E3%82%BD%E3%83%BC%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%82%B1%E3%83%A0/236752533059012",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.asahikasei-fc.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahikasei-fc.jp/company/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahikasei-fc.jp/company/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahikasei-fc.jp/company/greeting.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahikasei-fc.jp/company/table.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahikasei-fc.jp/company/office.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahikasei-fc.jp/company/office/map03.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahikasei-fc.jp/company/office/map04.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahikasei-fc.jp/company/office/map01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahikasei-fc.jp/company/office/map02.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawakenfc.co.jp/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.pasonacareer.jp/company/80426376/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jobtalk.jp/companies/3825216/answers/4259084",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.link-j.org/bulletinboard/article-48815.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fundinno.com/lp/foodrink",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fermelanta.com/posts-1/qdvV0Mjr",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jcdb.co.jp/examples/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujielectric.co.jp/products/chemical/solution_detail/jirei.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mcframe.com/case",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.japanchem.co.jp/group.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jac-recruitment.jp/search/NJB2324193/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hideto_suzaki/n/n2b4f322d38f9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/fumiko-inoue-634200280",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E8%B1%8A-%E5%90%89%E6%88%90-a985b81a7",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E5%8D%83%E5%94%90-%E6%A3%AE%E5%B6%8B-ba0b24151",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E6%9D%B1%E3%82%BD%E3%83%BC%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%82%B1%E3%83%A0/236752533059012",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ファインケム 会社概要 資本金 設立",
+   "results": [
+    "https://www.asahikasei-fc.jp/company/company.html",
+    "https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx",
+    "https://www.kawakenfc.co.jp/company/outline.html",
+    "https://tenshoku.mynavi.jp/company/360820/",
+    "https://metoree.com/companies/44955/",
+    "https://www.taisei-fc.co.jp/company/overview.html",
+    "https://www.jjc-tenshoku.net/company/12502",
+    "https://fumadata.com/search/detail/1387384",
+    "https://baseconnect.in/companies/eb9510d7-7194-42c3-a11f-7bababff54a1",
+    "https://ja.wikipedia.org/wiki/日本ファインケム"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ファインケム 事業内容 売上",
+   "results": [
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/01546-00.pdf",
+    "https://www.pasonacareer.jp/company/80426376/",
+    "https://jobtalk.jp/companies/3825216/answers/4259084",
+    "https://www.asahikasei-fc.jp/company/company.html",
+    "https://www.r-agent.com/company/b8140/",
+    "https://salesnow.jp/db/companies/jcbpuxnwdhk9mmgx",
+    "https://tenshoku.mynavi.jp/company/360820/",
+    "https://www.buffett-code.com/company/3ngm6tbtlc/",
+    "http://www.asahikasei-fc.jp/",
+    "https://jobcatalog.yahoo.co.jp/company/1110000307/information/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ファインケム 資金調達 株主",
+   "results": [
+    "https://www.link-j.org/bulletinboard/article-48815.html",
+    "https://fundinno.com/lp/foodrink",
+    "https://fermelanta.com/posts-1/qdvV0Mjr",
+    "https://www.fimecs.com/news/2022-01-24/",
+    "https://fermenstation.co.jp/news_jp/pressrelease_jp/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%8C2-3%E5%84%84%E5%86%86%E3%81%AE%E8%B3%87%E9%87%91%E8%AA%BF%E9%81%94%E3%82%92%E5%AE%8C/",
+    "https://www.nikkei.com/article/DGXZQOUC1395K0T10C25A6000000/",
+    "https://findy.co.jp/2903/",
+    "https://prtimes.jp/main/html/rd/p/000000222.000021941.html",
+    "https://efpolymer.jp/news/seriesb-round",
+    "http://www.asahikasei-fc.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ファインケム 導入事例",
+   "results": [
+    "https://www.jcdb.co.jp/examples/",
+    "https://www.fujielectric.co.jp/products/chemical/solution_detail/jirei.html",
+    "https://www.mcframe.com/case",
+    "https://smartsds.jp/case-studies",
+    "https://www.blendjin.art-sys.co.jp/case/",
+    "https://fun-order.jp/case-articles/732/",
+    "https://www.agc-finechemicals.com/case/chemical-case-study/",
+    "https://www.datachemical.com/casestudy",
+    "https://eigyo-mfg.com/service/navi/company/m191XJsVdYZ3",
+    "https://www.ajs-solutions.com/afitchems/case/taisei"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ファインケム 主要取引先",
+   "results": [
+    "http://www.japanchem.co.jp/group.html",
+    "https://xn--pckua2a7gp15o89zb.com/jbi/60e6bc5cdcd393e5f09679431566d8cc",
+    "https://www.jac-recruitment.jp/search/NJB2324193/",
+    "https://mechanicworkassist.com/job/23597",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10008943119/",
+    "https://www.shibahashi-chemifa.co.jp/client/",
+    "https://www.r-agent.com/company/b8140/",
+    "https://jp.indeed.com/q-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%82%B1%E3%83%A0-%E6%B1%82%E4%BA%BA.html",
+    "https://hakueicoltd.com/jp_partners.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com ファインケム",
+   "results": [
+    "https://note.com/hideto_suzaki/n/n2b4f322d38f9",
+    "https://note.com/goriochem/n/n1095a4e8f93c",
+    "https://note.com/wakulabo_/n/n2b50a463936e",
+    "https://note.com/delchemia_japan/n/nd3d147b73a01",
+    "https://note.com/loyal_myrtle1528/n/ne56ad68d85fe",
+    "https://note.com/asset_alive/n/nbd2d26f19592",
+    "https://note.com/delchemia_japan/n/nb156dd7c6f6a",
+    "https://note.com/digitech_ymg/n/n2b9fd38b9a84",
+    "https://note.com/loyal_myrtle1528/n/n1c68af625fc1",
+    "https://note.com/delchemia_japan"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:x.com ファインケム",
+   "results": [
+    "https://x.com/1p_semicon/status/2126975711064072452",
+    "https://x.com/1p_semicon/status/2072800057863401688",
+    "https://x.com/ai_analyst_ir/status/2126948688958521350",
+    "https://x.com/romanh__koomote/status/2126951816688808113",
+    "https://x.com/kessan_db/status/2071164104497401863",
+    "https://x.com/semi_journal_jp/status/2072633333645992216",
+    "https://x.com/miraclemasui/status/2126942353076138123",
+    "https://x.com/1p_semicon",
+    "https://x.com/fluorine18/status/1439603736951738370",
+    "https://about.x.com/en"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com ファインケム",
+   "results": [
+    "https://jp.linkedin.com/in/fumiko-inoue-634200280",
+    "https://jp.linkedin.com/in/%E8%B1%8A-%E5%90%89%E6%88%90-a985b81a7",
+    "https://jp.linkedin.com/in/%E5%8D%83%E5%94%90-%E6%A3%AE%E5%B6%8B-ba0b24151",
+    "https://kr.linkedin.com/in/yunsukyang-682953134/ja",
+    "https://www.linkedin.com/pub/dir/%E5%8D%83%E5%94%90/%E6%A3%AE%E5%B6%8B",
+    "https://jp.linkedin.com/in/%E9%96%80%E7%B4%80%E5%A4%AB-%E5%B8%82%E5%B7%9D-56ba15274",
+    "https://www.linkedin.com/posts/sumitomochemical_a-new-chapter-begins-for-our-youtube-journey-activity-7498595079507324928-28j0",
+    "https://www.linkedin.com/pub/dir/Fumiko/Inoue",
+    "https://www.linkedin.com/pub/dir/Fukazawa/+",
+    "https://jp.linkedin.com/company/旭化成ファインケム（株）"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com ファインケム",
+   "results": [
+    "https://www.facebook.com/pages/%E6%9D%B1%E3%82%BD%E3%83%BC%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%82%B1%E3%83%A0/236752533059012",
+    "https://www.facebook.com/public/%E9%AB%98%E6%A9%8B-%E5%85%89%E5%B8%8C/",
+    "https://www.facebook.com/public/%E9%AB%98%E6%A9%8B-%E6%AD%A3%E6%97%AD/?locale=ja_JP",
+    "https://www.facebook.com/public/%E9%AB%98%E5%85%89%E5%B8%8C/",
+    "https://www.facebook.com/c.crevasse/",
+    "https://www.facebook.com/yakuhinseizou/posts/%E7%94%B0%E6%B9%AF%E8%AC%9B%E5%B8%AB%E3%81%8C%E6%9C%89%E6%A9%9F%E5%90%88%E6%88%90%E5%8C%96%E5%AD%A6%E5%8D%94%E4%BC%9A%E7%A0%94%E7%A9%B6%E4%BC%81%E7%94%BB%E8%B3%9E%E3%82%92%E5%8F%97%E8%B3%9E%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/1111158211011734/",
+    "https://www.facebook.com/morig55sk8/photos/27883378394654682/",
+    "https://www.facebook.com/c.crevasse/posts/3154896571264999/",
+    "https://www.facebook.com/BuyChemJapan2034/",
+    "https://www.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ファインケム note 社長",
+   "results": [
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://x.com/sadaaki",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://www.youtube.com/watch?v=xPafg3yYObE",
+    "https://note.com/firstloop_tech/n/na2dcd07890f5",
+    "https://shachomeikan.jp/industry_article/5902",
+    "https://www.nikkei.com/article/DGXZQOUC096DN0Z01C22A2000000/",
+    "https://www.shinshunan.co.jp/news/economy/shunan/202507/042126.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ファインケム X 投稿",
+   "results": [
+    "https://www.asahikasei-fc.jp/",
+    "https://www.tosoh-finechem.co.jp/",
+    "https://syukatsu-kaigi.jp/companies/44150/word_mouths",
+    "https://x.com/FINE_Co",
+    "https://careerconnection.jp/review/32211/whiteblack/",
+    "https://jobwatcha-2023.info/company/company-269/",
+    "https://www.global.dnp/ja/group/dnp-finechemicals/",
+    "https://www.openwork.jp/company_answer.php?m_id=a0C1000000yzYDG&q_no=2",
+    "https://jobcatalog.yahoo.co.jp/company/1100032063/review/",
+    "http://www.asahikasei-fc.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部19頁・検索11回）",
+  "主要取引先": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部19頁・検索11回）",
+  "表彰・認定の記録": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部19頁・検索11回）"
+ }
+}

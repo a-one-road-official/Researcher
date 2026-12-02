@@ -1,0 +1,494 @@
+{
+ "name": "TCN - Techniques Chimiques Nouvelles",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials/chemistry｜未接触",
+ "researched_at": "2026-12-02T18:58:41.888364+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "High-index lenses coloration with TCN's carrier",
+    "url": "https://www.youtube.com/watch?v=C2SxgVhAoXs",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TCN - Techniques Chimiques Nouvelles | Malakoff - Facebook — TCN - Techniques Chimiques Nouvelles | Malakoff - Facebook Facebook https://www.facebook.com > ... > Commercial & Industrial",
+    "url": "https://www.facebook.com/p/TCN-Techniques-Chimiques-Nouvelles-100066754343641/",
+    "pass": 3
+   },
+   {
+    "quote": "Who are we ? - TCN - Techniques Chimiques Nouvelles — Who are we ? - TCN - Techniques Chimiques Nouvelles techniques-chimiques-nouvelles.com https://www.techniques-chimiques-nouvelles.com > ...",
+    "url": "https://www.techniques-chimiques-nouvelles.com/en/who-are-we/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "How Premium AR Coatings Are Made",
+    "url": "https://www.youtube.com/watch?v=C2SxgVhAoXs",
+    "pass": 3
+   },
+   {
+    "quote": "Immersive DUNE Ambience for Work and Deep Focus | 3 Hours | No Ads",
+    "url": "https://www.youtube.com/watch?v=C2SxgVhAoXs",
+    "pass": 3
+   },
+   {
+    "quote": "In this video, you will discover the process to use our CRX dyeing powders and their many advantages such as:",
+    "url": "https://www.youtube.com/watch?v=C2SxgVhAoXs",
+    "pass": 3
+   },
+   {
+    "quote": "Quick and easy process,",
+    "url": "https://www.youtube.com/watch?v=C2SxgVhAoXs",
+    "pass": 3
+   },
+   {
+    "quote": "Compatible with your coating processes,",
+    "url": "https://www.youtube.com/watch?v=C2SxgVhAoXs",
+    "pass": 3
+   },
+   {
+    "quote": "Music used in this video:",
+    "url": "https://www.youtube.com/watch?v=C2SxgVhAoXs",
+    "pass": 3
+   },
+   {
+    "quote": "Music promoted by Audio Library",
+    "url": "https://www.youtube.com/watch?v=C2SxgVhAoXs",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us: office@color-tcn.com",
+    "url": "https://www.youtube.com/watch?v=C2SxgVhAoXs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Valérie Weil - CEO at Techniques Chimiques Nouvelles ( TCN ) Valérie Weil - CEO at Techniques Chimiques Nouvelles ( TCN ) LinkedIn https://fr.linkedin.com > ...",
+    "url": "https://fr.linkedin.com/in/val%C3%A9rie-weil-20744aa3",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "TCN - Techniques Chimiques Nouvelles | Malakoff - Facebook TCN - Techniques Chimiques Nouvelles | Malakoff - Facebook Facebook https://www.facebook.com > ... > Commercial & Industrial",
+    "url": "https://www.facebook.com/p/TCN-Techniques-Chimiques-Nouvelles-100066754343641/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.techniques-chimiques-nouvelles.com/en/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/TCN-Techniques-Chimiques-Nouvelles-100066754343641/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/tcnfrance/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/channel/UCfxCJkgHD4E-bX7z05_HRHw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.lottechem.com/jp/index.do",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ktnewmaterial.com/ja/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www9.tmn-anshin.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tcn-ec.co.jp/?srsltid=AY6E961kAnjqHisJbiczELcSi4-isf9qyTOlMoioBprmeuO1ehlgaI2-",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techniques-chimiques-nouvelles.com/en/who-are-we/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=C2SxgVhAoXs",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.techniques-chimiques-nouvelles.com/en/tcn-achieves-the-excellence-level-of-the-chemical-industry-csr-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fr.linkedin.com/company/techniques-chimiques-nouvelles",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.techniques-chimiques-nouvelles.com/en/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://am-futures.com/brands/tcn-dyeing.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tth.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.savillex.com/en/content/customer-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techniques-chimiques-nouvelles.com/en/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/TCN-Techniques-Chimiques-Nouvelles-100066754343641/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/tcnfrance/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.techniques-chimiques-nouvelles.com/en/tcn-achieves-the-excellence-level-of-the-chemical-industry-csr-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techniques-chimiques-nouvelles.com/en/who-are-we/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/TCN-Techniques-Chimiques-Nouvelles-100066754343641/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.zoominfo.com/c/tcn-inc/65487036",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://cen.acs.org/business/start-ups/CENs-2022-10-Start-Ups-Watch/100/i39",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fr.linkedin.com/in/val%C3%A9rie-weil-20744aa3",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/TCN-Techniques-Chimiques-Nouvelles-100066754343641/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TCN - Techniques Chimiques Nouvelles 日本 導入",
+   "results": [
+    "https://www.techniques-chimiques-nouvelles.com/en/home/",
+    "https://www.facebook.com/p/TCN-Techniques-Chimiques-Nouvelles-100066754343641/",
+    "https://www.instagram.com/tcnfrance/",
+    "https://www.youtube.com/channel/UCfxCJkgHD4E-bX7z05_HRHw",
+    "https://www.youtube.com/watch?v=ioFA5wmpqV8",
+    "https://www.techniques-chimiques-nouvelles.com/en/legal-notices/",
+    "https://fr.linkedin.com/company/techniques-chimiques-nouvelles",
+    "https://chimie.work/fiche-entreprise/67112bf4cb538a71773facc0",
+    "https://www.pappers.fr/entreprise/tcn-techniques-chimiques-nouvelles-632015111",
+    "https://www.techniques-chimiques-nouvelles.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TCN - Techniques Chimiques Nouvelles 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.lottechem.com/jp/index.do",
+    "https://www.ktnewmaterial.com/ja/",
+    "https://www9.tmn-anshin.co.jp/",
+    "https://tcn-ec.co.jp/?srsltid=AY6E961kAnjqHisJbiczELcSi4-isf9qyTOlMoioBprmeuO1ehlgaI2-",
+    "https://www.kamitsu.co.jp/agency/",
+    "https://1cs.jp/hcs/csc/company/group/displayGroupSalon.do",
+    "https://www.cmsc.co.jp/index.php",
+    "https://compalyze.co.jp/api/company/8430001001954/export",
+    "http://www.nts-kk.co.jp/index.php",
+    "https://www.techniques-chimiques-nouvelles.com/en/contact-tcn-en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TCN - Techniques Chimiques Nouvelles Japan",
+   "results": [
+    "https://www.techniques-chimiques-nouvelles.com/en/who-are-we/",
+    "https://www.youtube.com/watch?v=C2SxgVhAoXs",
+    "https://www.techniques-chimiques-nouvelles.com/en/tcn-achieves-the-excellence-level-of-the-chemical-industry-csr-label/",
+    "https://fr.linkedin.com/company/techniques-chimiques-nouvelles",
+    "https://www.3dnatives.com/annuaire-impression-3d/tcn-techniques-chimiques-nouvelles/",
+    "https://www.techniques-chimiques-nouvelles.com/en/contact-tcn-en/",
+    "https://tantec.com/japan/",
+    "https://www.technic.com/",
+    "https://www.tcichemicals.com/OP/en/",
+    "https://www.techniques-chimiques-nouvelles.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TCN - Techniques Chimiques Nouvelles manufacturing customer case study",
+   "results": [
+    "https://www.techniques-chimiques-nouvelles.com/en/home/",
+    "http://am-futures.com/brands/tcn-dyeing.html",
+    "https://www.tth.com/resources/case-studies",
+    "https://www.savillex.com/en/content/customer-case-studies",
+    "https://www.tcn.com/resource-category/case-studies/",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.matconibc.com/case-studies",
+    "https://www.nordson.com/en/divisions/industrial-coating-solutions/support/case-studies",
+    "https://www.epicor.com/en/blog/technology-and-data/manufacturing-case-study/",
+    "https://www.techniques-chimiques-nouvelles.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TCN - Techniques Chimiques Nouvelles white label OR reseller OR partner program",
+   "results": [
+    "https://www.techniques-chimiques-nouvelles.com/en/home/",
+    "https://www.facebook.com/p/TCN-Techniques-Chimiques-Nouvelles-100066754343641/",
+    "https://www.instagram.com/tcnfrance/",
+    "https://www.techniques-chimiques-nouvelles.com/en/tcn-achieves-the-excellence-level-of-the-chemical-industry-csr-label/",
+    "https://chimie.work/fiche-entreprise/67112bf4cb538a71773facc0",
+    "https://fr.linkedin.com/company/techniques-chimiques-nouvelles",
+    "https://www.transchem.com/chemistry/private-label",
+    "https://www.technicalchemical.com/private-label/",
+    "https://vendy1.com/information-on/official-tcn-partner/",
+    "https://en.wikipedia.org/wiki/Value-added_reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TCN - Techniques Chimiques Nouvelles founded funding employees revenue",
+   "results": [
+    "https://www.techniques-chimiques-nouvelles.com/en/who-are-we/",
+    "https://www.facebook.com/p/TCN-Techniques-Chimiques-Nouvelles-100066754343641/",
+    "https://www.zoominfo.com/c/tcn-inc/65487036",
+    "https://cen.acs.org/business/start-ups/CENs-2022-10-Start-Ups-Watch/100/i39",
+    "https://bullfincher.io/",
+    "https://www.benchmarkintl.com/eu/buyers/financial-buyer/",
+    "https://stepan.gcs-web.com/static-files/21f00654-7970-45ea-84a3-816b4ada39e0",
+    "https://www.wtin.com/articles/clean-technology-company-closes-series-b-funding",
+    "https://www.zippia.com/technic-careers-63916/revenue/",
+    "https://www.techniques-chimiques-nouvelles.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com TCN - Techniques Chimiques Nouvelles",
+   "results": [
+    "https://note.com/topic/language_learning",
+    "https://note.com/royal_vole835",
+    "https://note.com/lifeisbeautiful",
+    "https://note.com/ragemax/n/n3988a9e6d6cb",
+    "https://note.com/osirius3150/n/n164c9a6f7cf8",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/matome4/n/n738eb0b9023a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TCN - Techniques Chimiques Nouvelles",
+   "results": [
+    "https://x.com/MihaelyGil",
+    "https://x.com/tcn",
+    "https://x.com/tvanouvelles/status/2125302151681355920",
+    "https://jf.x.com/images/media-preview/2096650887951474953",
+    "https://x.com/TCNetwork",
+    "https://x.com/TCNetwork/status/2079687873855647834",
+    "https://x.com/Gouvciofficiel/status/2120912851111961058",
+    "https://x.com/CGTNFrancais/status/2126954069948514746"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com TCN - Techniques Chimiques Nouvelles",
+   "results": [
+    "https://fr.linkedin.com/company/techniques-chimiques-nouvelles",
+    "https://fr.linkedin.com/in/val%C3%A9rie-weil-20744aa3",
+    "https://fr.linkedin.com/in/jean-yves-m-05810936a",
+    "https://fr.linkedin.com/in/virginie-weibel-1ba91b206",
+    "https://fr.linkedin.com/posts/les-cce-essonne_cce-international-industriechimique-activity-7285019011644289027-pNb8",
+    "https://uk.linkedin.com/company/am-futures",
+    "https://fr.linkedin.com/in/olivier-ruffin-738b1749",
+    "https://it.linkedin.com/company/ginger-additive",
+    "https://fr.linkedin.com/in/dijoux-isabelle",
+    "https://www.linkedin.com/company/techniques-chimiques-nouvelles/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com TCN - Techniques Chimiques Nouvelles",
+   "results": [
+    "https://www.facebook.com/p/TCN-Techniques-Chimiques-Nouvelles-100066754343641/",
+    "https://www.facebook.com/p/Autoverwertung-Lechmann-OHG-100089829832732/",
+    "https://www.facebook.com/ProcessCommunicationModelFrance/posts/aujourdhui-focus-sur-un-nouveau-jeu-de-pcm-lab-le-grand-jeu-pcm-comment-%C3%A7a-march/1507254191208916/",
+    "https://www.facebook.com/tco.reunion/posts/%EF%B8%8Fd%C3%A9ch%C3%A8teries-%C3%A9ph%C3%A9m%C3%A8res-aujourdhui-rdv-%C3%A0-la-rivi%C3%A8re-des-galets-et-%C3%A0-bellem%C3%A8ne-jus/1516327417200966/",
+    "https://www.facebook.com/emergence.mr/posts/-cheikh-yacoub-tomy-directeur-du-controle-de-la-r%C3%A9glementaire-arsn-intervient-au/1606441088164843/",
+    "https://www.facebook.com/france3corseviastella/posts/savez-vous-quon-peut-utiliser-la-musique-pour-stimuler-la-croissance-des-plantes/6576267549101982/",
+    "https://www.facebook.com/MeefGN/posts/r%C3%A9publique-de-guin%C3%A9e-contribution-pr%C3%A9vue-determinee-au-niveau-national-au-titre/1675700675975534/",
+    "https://www.facebook.com/CEERIPE/",
+    "https://www.facebook.com/groups/ofpptmoroccocommunity/posts/1567670320842495/",
+    "https://www.facebook.com/tcn-techniques-chimiques-nouvelles-108963817991700/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TCN - Techniques Chimiques Nouvelles note 社長",
+   "results": [
+    "https://www.techniques-chimiques-nouvelles.com/en/home/",
+    "https://www.youtube.com/watch?v=ioFA5wmpqV8",
+    "https://www.techniques-chimiques-nouvelles.com/en/who-are-we/",
+    "https://fr.linkedin.com/company/techniques-chimiques-nouvelles",
+    "https://www.pagesjaunes.fr/pros/61221079",
+    "https://www.techniques-chimiques-nouvelles.com/en/tcn-achieves-the-excellence-level-of-the-chemical-industry-csr-label/",
+    "https://www.youtube.com/watch?v=etmgPq-Hb6M",
+    "https://renkertoil.com/process-oil-supplier-renkert-oil-honors-dr-takeji-hashimoto-for-his-pioneering-tpe-contributions/",
+    "https://www.techniques-chimiques-nouvelles.com/",
+    "https://fr.linkedin.com/in/valérie-weil-20744aa3"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "TCN - Techniques Chimiques Nouvelles X 投稿",
+   "results": [
+    "https://www.techniques-chimiques-nouvelles.com/en/contact-tcn-en/",
+    "https://fr.linkedin.com/company/techniques-chimiques-nouvelles",
+    "https://www.techniques-chimiques-nouvelles.com/",
+    "https://www.3dnatives.com/annuaire-impression-3d/tcn-techniques-chimiques-nouvelles/",
+    "https://www.societe.com/societe/techniques-chimiques-nouvelles-632015111.html",
+    "https://x.com/TCIchemicals",
+    "https://www.mt.com/shop/fr/fr/product/51143091/substance-d-etalonnage-saccharin",
+    "https://www.techniques-chimiques-nouvelles.com/video-linterview-de-tcn-au-salon-addfab-du-11-au-12-avril-2018/",
+    "https://www.youtube.com/channel/UCfxCJkgHD4E-bX7z05_HRHw",
+    "https://www.instagram.com/tcnfrance/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）"
+ }
+}

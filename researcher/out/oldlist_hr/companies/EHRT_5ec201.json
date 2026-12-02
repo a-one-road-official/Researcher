@@ -1,0 +1,777 @@
+{
+ "name": "EHRT",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T19:08:25.367737+00:00",
+ "official_url": "https://www.ehrt.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "EB 40 Professional E",
+    "url": "https://www.ehrt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Holecut Professional HC 60",
+    "url": "https://www.ehrt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Holecut Professional HC 80",
+    "url": "https://www.ehrt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die EHRT Biegemaschinen der Standard- und Professional Line sind extrem leistungsfähige CNC Biegemaschinen. Der ideale Einsatz ist die Kupferbearbeitung von Klein- und Mittel-Serien.",
+    "url": "https://www.ehrt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die EHRT Stanzmaschinen der FlexPunch Serie und Professional Line, sowie das Punching Terminal, sind extrem leistungsfähige CNC Stanzmaschinen.",
+    "url": "https://www.ehrt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Unter dem Slogan „The System — Do it.“ bringt unser Mutterkonzern Rittal GmbH & Co. KG seinen Systemgedanken auf den Punkt: weniger Schnittstellenbrüche, konstante Qualität und kürzere Durchlaufzeiten über den gesamten Fertigungsprozess hinweg. ...",
+    "url": "https://www.ehrt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.ehrt.de/wp-content/uploads/2026/11/SPS2026_Ausstellerbanner_Social_Media_DE.png",
+    "url": "https://www.ehrt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.ehrt.de/wp-content/uploads/2024/04/ehrt_ras_logo-01-300x94.png",
+    "url": "https://www.ehrt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir freuen uns, Sie vom 21. bis 23. Oktober am Stand von Rittal LLC (C8344) im Las Vegas Convention Center begrüßen zu dürfen! Schauen Sie vorbei und sehen Sie sich die hochpräzisen Maschinen von EHRT / Rittal Automation Systems in Aktion an: ...",
+    "url": "https://www.ehrt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.ehrt.de/wp-content/uploads/2026/10/LVCC_Central_Hall_2026_4dd71b72-b315-48a6-9e45-973177e6a5af-2.jpg",
+    "url": "https://www.ehrt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.ehrt.de/wp-content/uploads/2026/10/Schaltschrankbau-Image.png",
+    "url": "https://www.ehrt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "SPS – Smart Production Solutions 2026",
+    "url": "https://www.ehrt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "VIDEO: Automated Bus Bar Production Cell",
+    "url": "https://ehrtnorthamerica.com/",
+    "pass": 3
+   },
+   {
+    "quote": "VIDEO: Automated Bus Bar Storage System",
+    "url": "https://ehrtnorthamerica.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Check out the following video to learn how one of our customers maximized production productivity",
+    "url": "https://ehrtnorthamerica.com/",
+    "pass": 3
+   },
+   {
+    "quote": "International manufacturer Siemens produces high-efficiency generators at the upper end of the scale, from 165",
+    "url": "https://ehrtnorthamerica.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Professional CNC Bending Machines",
+    "url": "https://ehrtnorthamerica.com/blog/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "HoleCut Professional Punching Machine",
+    "url": "https://ehrtnorthamerica.com/blog/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Articles, Case Studies & Videos",
+    "url": "https://ehrtnorthamerica.com/blog/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "International manufacturer Siemens produces high-efficiency generators at the upper end of the scale, from 165",
+    "url": "https://ehrtnorthamerica.com/blog/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Punch Processing Machines",
+    "url": "https://ehrtnorthamerica.com/blog/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Professional CNC Bending Machines",
+    "url": "https://ehrtnorthamerica.com/news-events-more/article-case-video/",
+    "pass": 3
+   },
+   {
+    "quote": "HoleCut Professional Punching Machine",
+    "url": "https://ehrtnorthamerica.com/news-events-more/article-case-video/",
+    "pass": 3
+   },
+   {
+    "quote": "Articles, Case Studies & Videos",
+    "url": "https://ehrtnorthamerica.com/news-events-more/article-case-video/",
+    "pass": 3
+   },
+   {
+    "quote": "Page Not Found, Content Unavailable",
+    "url": "https://ehrtnorthamerica.com/news-events-more/article-case-video/",
+    "pass": 3
+   },
+   {
+    "quote": "Punch Processing Machines",
+    "url": "https://ehrtnorthamerica.com/news-events-more/article-case-video/",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Salesforce Marketing Cloud Account Engagement",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Microsoft Advertising",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "EHRT North America has approximately",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Public-Private Partnership",
+    "url": "https://www.zoominfo.com/financial/ehrt-north-america/392454974",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Start | EHRT Maschinenbau GmbH & Co. KG — 6 days ago · The EHRT bending machines of the Standard and Professional Line are extremely powerful CNC bending machines. They are ideal for processing copper in small and medium series.",
+    "url": "https://www.ehrt.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC Busbar Bending & Punching Machine Manufacturer | EHRT — At EHRT, we provide businesses of all sizes with the latest in copper busbar, aluminum busbar and steel bar fabrication equipment. Our busbar punching machines and busbar bending machines feature precise tolerances while our proprietary software helps to reduce production time and minimize scrap.",
+    "url": "https://ehrtnorthamerica.com/",
+    "pass": 3
+   },
+   {
+    "quote": "EHRT_auf_der_JECA_FAIR_Japan - EHRT Maschinenbau GmbH & Co. KG — Jun 28, 2023 · EHRT Products Company References News & Dates Products Bending machines Punching machines Software Tools Service References Online force calculator Tools Rechtliches Imprint Privacy Policy",
+    "url": "https://www.ehrt.de/en/ehrt_auf_der_jeca_fair_japan-2/",
+    "pass": 3
+   },
+   {
+    "quote": "ehrtは母線の曲がる機械母線の打抜き機手動cnc母線の曲がる機械を銅張... — ehrtは母線の曲がる機械母線の打抜き機手動cnc母線の曲がる機械を銅張りにします、Alibaba.com のモバイル サイトから ehrtは母線の曲がる機械母線の打抜き機手動cnc母線の曲がる機械を銅張りにします の詳細を確認できます。",
+    "url": "https://japanese.alibaba.com/product-detail/ehrt-copper-busbar-bending-machine-busbar-1601018980265.html",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies Archives | EHRTCase study FEAG Bremen | EHRT Maschinenbau GmbH & Co. KGView Articles, Case Studies | EHRTStart | EHRT Maschinenbau GmbH & Co. KGSuccess stories: ANDRITZ GROUPPrecision in Power: EHRT Bus Bar Punching and BendingPrecise Metal Punching Technology with EHRT Machine Tech — EHRT offers case studies on \"A Custom Bending Solution for Siemens\" and \"Enertec: Punching & Bending ",
+    "url": "https://ehrtnorthamerica.com/blog/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Case study FEAG Bremen | EHRT Maschinenbau GmbH & Co. KG — Proven EHRT quality, ready for the future: Having been a satisfied EHRT customer for a long time, it did not take long for FEAG Bremen GmbH to decide on purchasing another EHRT machine when looking for a new punching machine.",
+    "url": "https://www.ehrt.de/en/references/casestudy-feag-bremen/",
+    "pass": 3
+   },
+   {
+    "quote": "View Articles, Case Studies | EHRT — Check out the following video to learn how one of our customers maximized production ...read article.",
+    "url": "https://ehrtnorthamerica.com/news-events-more/article-case-video/",
+    "pass": 3
+   },
+   {
+    "quote": "Start | EHRT Maschinenbau GmbH & Co. KG — 6 days ago · In the current October issue (6/2026) of the trade magazine SCHALTSCHRANKBAU, a detailed technical article highlights the potential of modern drive technology in manufacturing.",
+    "url": "https://www.ehrt.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision in Power: EHRT Bus Bar Punching and Bending — Aug 25, 2025 · At REV, precision is the foundation of everything we do. To further strengthen our manufacturing capabilities and deliver the highest-quality solutions to our customers, we have recently commissioned a new EHRT bus bar punching and bending system.",
+    "url": "https://revpowersolutions.com/precision-in-power-ehrt-bus-bar-punching-and-bending/",
+    "pass": 3
+   },
+   {
+    "quote": "EHRT North America Revenue, Funding & Valuation — EHRT North America has revenue of $342,220, estimated valuation of $1,100,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "EHRT North America - Financials, Funding, Investors, Acquisitions — Mar 13, 2021 · Get a detailed breakdown of EHRT North America's estimated departmental budgets, including marketing, finance, human resources, IT, and more, to gain insight into EHRT North America's resource allocation and financial priorities",
+    "url": "https://www.zoominfo.com/financial/ehrt-north-america/392454974",
+    "pass": 3
+   },
+   {
+    "quote": "EHRT North America - Company Overview, Contact Info ... — Get detailed information about EHRT North America located in Harrisburg, PA including company overview, top employees, revenue data, and contact information. Find competitors & related companies and explore business connections.",
+    "url": "https://connexy.com/us-company/ehrt-north-america/8698201",
+    "pass": 3
+   },
+   {
+    "quote": "Ehrt Maschinenbau 2026 Company Profile: Valuation, Investors ... — Information on acquisition, funding, investors, and executives for Ehrt Maschinenbau. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/560061-10",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "International manufacturer Siemens produces high-efficiency generators at the upper end of the scale, from 165",
+    "url": "https://ehrtnorthamerica.com/",
+    "pass": 3
+   },
+   {
+    "quote": "International manufacturer Siemens produces high-efficiency generators at the upper end of the scale, from 165",
+    "url": "https://ehrtnorthamerica.com/blog/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing, Aluminum Busbar, Bus Bar Manufacturing, Busbar Bending, Busbar Punching, Copper Bus Bar, Copper Busbar, Steel Bar Bending, Steel Bar Punching",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Machinery & Equipment",
+    "url": "https://www.zoominfo.com/financial/ehrt-north-america/392454974",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Harrisburg, PA 17112",
+    "url": "https://ehrtnorthamerica.com/blog/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Harrisburg, PA 17112",
+    "url": "https://ehrtnorthamerica.com/news-events-more/article-case-video/",
+    "pass": 3
+   },
+   {
+    "quote": "EHRT North America Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "EHRT North America Revenue",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At EHRT North America",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "6332 Flank Dr, Harrisburg, PA 17112, US",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of EHRT North America?",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "EHRT North America generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does EHRT North America have?",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "EHRT™ (@Ehrt_Official) / Posts / X EHRT™ (@Ehrt_Official) - Posts - ≫ 20 yo from Hamburg & sometimes in Munich ♡ ≫ German 🇩🇪 ≫ Creator & Gamer ≫ K-Pop, FC Bayern, Gam... | X (formerly Twitter)",
+    "url": "https://x.com/Ehrt_Official",
+    "pass": 3
+   },
+   {
+    "quote": "Julia Ehrt (@JuliaE_hrt) / Posts / X Julia Ehrt (@JuliaE_hrt) - Posts - Feminist, human rights advocate & LGBTI activist. Former ED of @TGEUorg . Member of @AWID Board o... | X (formerly Twitter)",
+    "url": "https://x.com/JuliaE_hrt",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "EHRT North America - LinkedIn About us At EHRT, we provide businesses of all sizes with the latest in copper busbar, aluminum busbar, and steel bar fabrication equipment.",
+    "url": "https://www.linkedin.com/company/ehrt-north-america",
+    "pass": 3
+   },
+   {
+    "quote": "EHRT Maschinenbau GmbH & Co. KG - LinkedIn EHRT sets industry standards in CNC-controlled bending and punching – especially in switchgear construction and the manufacture of busbars and wherever quality and efficiency are crucial.",
+    "url": "https://www.linkedin.com/company/ehrt-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Anushree Ehrt – X Carstens | LinkedInMaik Chudziak – EHRT - RITTAL AUTOMATION SYSTEMS | LinkedInDaniel Ehrt – Lead Network Engineer at syntexa | LinkedInRhodes Marilyn - Project Manager at EHRT Maschinenbau GmbH ...Yamina Ehrt-Schäfer – Oberpsychologin bei Psychiatrische ... Berufserfahrung: X Carstens · Ort: Region Stuttgart · 500+ Kontakte auf LinkedIn. Sehen Sie sich das Profil von Anushree Ehr",
+    "url": "https://de.linkedin.com/in/anushreeehrt",
+    "pass": 3
+   },
+   {
+    "quote": "Maik Chudziak – EHRT - RITTAL AUTOMATION SYSTEMS | LinkedInDaniel Ehrt – Lead Network Engineer at syntexa | LinkedInRhodes Marilyn - Project Manager at EHRT Maschinenbau GmbH ...Yamina Ehrt-Schäfer – Oberpsychologin bei Psychiatrische ... EHRT - RITTAL AUTOMATION SYSTEMS · Standort: Deutschland · 500+ Kontakte auf LinkedIn. Sehen Sie sich das Profil von Maik Chudziak auf LinkedIn, einer profession",
+    "url": "https://de.linkedin.com/in/maik-chudziak-253296114",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "EHRT North America - FacebookEHRT North America's intuitive... - EHRT North America | FacebookHtr Ehrt - FacebookEHRT North America updated their... - EHRT North AmericaJessi Ehrt - FacebookEHRT FlexPunch in action delivering fast, accurate, and ...At EHRT North America, we take copper... - EHRT ... - Facebook May 19, 2022 · The EHRT FlexPunch & FlexPunch Compact punching machine provides fast, hi",
+    "url": "https://www.facebook.com/ehrtnorthamerica/",
+    "pass": 3
+   },
+   {
+    "quote": "EHRT North America's intuitive... - EHRT North America | Facebook Oct 14, 2021 · EHRT North America's intuitive PowerBend and PowerCut software is user friendly and gives support to users in many different ways. The standard software...",
+    "url": "https://www.facebook.com/ehrtnorthamerica/posts/ehrt-north-americas-intuitive-powerbend-and-powercut-software-is-user-friendly-a/3177425039152175/",
+    "pass": 3
+   },
+   {
+    "quote": "Htr Ehrt - Facebook Htr Ehrt is on Facebook. Join Facebook to connect with Htr Ehrt and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/profile.php/?id=61596437742153",
+    "pass": 3
+   },
+   {
+    "quote": "EHRT North America updated their... - EHRT North America Jul 22, 2022 · May 10, 2022 · Public The CNC Busbar Punching Machines by EHRT North America are known for their accuracy and reliability. So no matter what type of copper bar, aluminum busbar, or steel bar material your business processes, and no matter what quantity, we have the machine that will help make your business more productive. Our",
+    "url": "https://www.facebook.com/ehrtnorthamerica/photos/544368944146565/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ehrt.de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://note.com/tomoya_okado/n/n822725ca513b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chigasaki-localtkt.com/erasesutorantonyogokaizenwokangaeru/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahi.com/articles/ASVCW2RBFVCWUTFK00BM.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/East_Japan_Railway_Company",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ehrtnorthamerica.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ehrtnorthamerica.com/blog/category/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ehrtnorthamerica.com/news-events-more/article-case-video/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/ehrt-north-america-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/financial/ehrt-north-america/392454974",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://connexy.com/us-company/ehrt-north-america/8698201",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/560061-10",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Ehrt_Official",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/JuliaE_hrt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ehrt-north-america",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ehrt-maschinenbau-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/anushreeehrt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/maik-chudziak-253296114",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ehrtnorthamerica/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ehrtnorthamerica/posts/ehrt-north-americas-intuitive-powerbend-and-powercut-software-is-user-friendly-a/3177425039152175/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=61596437742153",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ehrtnorthamerica/photos/544368944146565/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EHRT 日本 導入",
+   "results": [
+    "https://www.ehrt.de/en/",
+    "https://note.com/tomoya_okado/n/n822725ca513b",
+    "https://chigasaki-localtkt.com/erasesutorantonyogokaizenwokangaeru/",
+    "https://www.asahi.com/articles/ASVCW2RBFVCWUTFK00BM.html",
+    "https://www.takeda.com/jp/newsroom/local-newsreleases/2026/elahere-launch-japan-ovarian-cancer/",
+    "https://www.phchd.com/jp/medicom/park/tech/ehr-penetrationrate",
+    "https://note.com/eriko_oita/n/nf49ad29b3bed"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EHRT 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EHRT Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/East_Japan_Railway_Company",
+    "https://www.ehrt.de/en/",
+    "https://ehrtnorthamerica.com/",
+    "https://www.ehrt.de/en/ehrt_auf_der_jeca_fair_japan-2/",
+    "https://japanese.alibaba.com/product-detail/ehrt-copper-busbar-bending-machine-busbar-1601018980265.html",
+    "https://www.machinetools.com/ja/brands/ehrt",
+    "https://eishin.intl.co.jp/factory/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EHRT manufacturing customer case study",
+   "results": [
+    "https://ehrtnorthamerica.com/blog/category/case-study/",
+    "https://www.ehrt.de/en/references/casestudy-feag-bremen/",
+    "https://ehrtnorthamerica.com/news-events-more/article-case-video/",
+    "https://www.ehrt.de/en/",
+    "https://revpowersolutions.com/precision-in-power-ehrt-bus-bar-punching-and-bending/",
+    "https://ilfproducts.co.uk/ehrt-metal-punching-technology/",
+    "https://www.andritz.com/newsroom-en/success-stories"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EHRT white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://connect.redhat.com/en/partner-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EHRT founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/ehrt-north-america-revenue",
+    "https://www.zoominfo.com/financial/ehrt-north-america/392454974",
+    "https://connexy.com/us-company/ehrt-north-america/8698201",
+    "https://pitchbook.com/profiles/company/560061-10",
+    "https://ehrtnorthamerica.com/",
+    "https://www.crunchbase.com/organization/ehrt-north-america",
+    "https://www.zoominfo.com/c/ehrt-north-america/392454974"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com EHRT",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/login",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/suits_ceo/n/n429efb1a3965",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/umamusume_sui/n/nbaa80fbeea73"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com EHRT",
+   "results": [
+    "https://x.com/Ehrt_Official",
+    "https://x.com/JuliaE_hrt",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://x.com/ehrt0p/status/2123665788502790355"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com EHRT",
+   "results": [
+    "https://www.linkedin.com/company/ehrt-north-america",
+    "https://www.linkedin.com/company/ehrt-maschinenbau-gmbh",
+    "https://de.linkedin.com/in/anushreeehrt",
+    "https://de.linkedin.com/in/maik-chudziak-253296114",
+    "https://se.linkedin.com/in/daniel-ehrt-0b0105116",
+    "https://np.linkedin.com/in/rhodes-marilyn-4372a63b9",
+    "https://ch.linkedin.com/in/yamina-ehrt-schäfer-03958855"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com EHRT",
+   "results": [
+    "https://www.facebook.com/ehrtnorthamerica/",
+    "https://www.facebook.com/ehrtnorthamerica/posts/ehrt-north-americas-intuitive-powerbend-and-powercut-software-is-user-friendly-a/3177425039152175/",
+    "https://www.facebook.com/profile.php/?id=61596437742153",
+    "https://www.facebook.com/ehrtnorthamerica/photos/544368944146565/",
+    "https://www.facebook.com/jessica.ehrt/",
+    "https://www.facebook.com/valuetechnologies.net/videos/ehrt-flexpunch-in-action-delivering-fast-accurate-and-reliable-busbar-punching-f/1431882565451207/",
+    "https://www.facebook.com/ehrtnorthamerica/posts/at-ehrt-north-america-we-take-copper-bus-bar-fabrication-seriously-so-seriously-/3127749054119774/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EHRT note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://otakaraya-funnote.com/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EHRT X 投稿",
+   "results": [
+    "https://www.ehrt.de/en/",
+    "https://ehrtnorthamerica.com/",
+    "https://x.com/ehrt0p/status/2124048253675241861",
+    "https://x.com/e_a_r_th/status/2100024912090116191",
+    "https://xfolio.jp/portfolio/ehrt03/fan_community"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 5
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

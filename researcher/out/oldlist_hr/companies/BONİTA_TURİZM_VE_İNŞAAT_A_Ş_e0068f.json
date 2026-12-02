@@ -1,0 +1,354 @@
+{
+ "name": "BONİTA TURİZM VE İNŞAAT A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T19:23:05.814005+00:00",
+ "official_url": "https://www.bonita.com.tr",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Premium Domain Satılık",
+    "url": "https://www.bonita.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Premium dijital varlık",
+    "url": "https://www.bonita.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/bonita-turizm-ve-insaat-as",
+    "pass": 3
+   },
+   {
+    "quote": "WHENZHOU SPRING TRADING CO LTD",
+    "url": "https://www.maktekfuari.com/en/brand/bonita-turizm-ve-insaat-as",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/bonita-turizm-ve-insaat-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/bonita-turizm-ve-insaat-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BONİTA TURİZM VE İNŞAAT A.Ş. - maktekfuari.com — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/bonita-turizm-ve-insaat-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bonita.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.grain-strategy.co.jp/category/bonita/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/bonita-turizm-ve-insaat-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.firmabulucu.com/isletme/bonita-turizm-ve-insaat-anonim-sirketi/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bonitaco.com.tw/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E8%88%B6%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.firmabulucu.com/isletme/bonita-turizm-ve-insaat-anonim-sirketi/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/t2_international_corp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/bonita-turizm-ve-insaat-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/bonita-turizm-ve-insaat-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bonitatokyo.com/?mode=f2",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.firmabulucu.com/isletme/bonita-turizm-ve-insaat-anonim-sirketi/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://bonitatokyo.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/become-a-partner",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/bonita",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/bonita-steel-builders",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/bonita-foods/__PpZriZEO2GDx9nS4aplqPgOTCBuTGO_4CQKTdeKfbAU",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/bonitasoft",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BONİTA TURİZM VE İNŞAAT A.Ş. 日本 導入",
+   "results": [
+    "https://www.grain-strategy.co.jp/category/bonita/",
+    "https://www.maktekfuari.com/en/brand/bonita-turizm-ve-insaat-as",
+    "https://www.firmabulucu.com/isletme/bonita-turizm-ve-insaat-anonim-sirketi/",
+    "https://www.bonitaco.com.tw/jp/",
+    "https://www.grain-strategy.co.jp/bonitabpm/",
+    "https://www.maktekfuari.com/en/product-detail/cnc-isleme",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BONİTA TURİZM VE İNŞAAT A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/船舶代理店",
+    "https://www.firmabulucu.com/isletme/bonita-turizm-ve-insaat-anonim-sirketi/",
+    "https://www.instagram.com/t2_international_corp/",
+    "https://www.maktekfuari.com/en/brand/bonita-turizm-ve-insaat-as",
+    "https://www.maktekfuari.com/brand/bonita-turizm-ve-insaat-as",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.vector.com/ja/company/get-info/contact/vector-japan/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BONİTA TURİZM VE İNŞAAT A.Ş. Japan",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/bonita-turizm-ve-insaat-as",
+    "https://bonitatokyo.com/?mode=f2",
+    "https://www.firmabulucu.com/isletme/bonita-turizm-ve-insaat-anonim-sirketi/",
+    "https://bonitatokyo.com/company/",
+    "https://poidata.io/brand-report/bonita/japan",
+    "https://www.maktekfuari.com/brand/bonita-turizm-ve-insaat-as",
+    "https://summa.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BONİTA TURİZM VE İNŞAAT A.Ş. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BONİTA TURİZM VE İNŞAAT A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.godaddy.com/reseller-program",
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.google.com/",
+    "https://maps.google.com/",
+    "https://wa.me/",
+    "https://translate.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BONİTA TURİZM VE İNŞAAT A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/bonita",
+    "https://www.crunchbase.com/organization/bonita-steel-builders",
+    "https://tracxn.com/d/companies/bonita-foods/__PpZriZEO2GDx9nS4aplqPgOTCBuTGO_4CQKTdeKfbAU",
+    "https://compworth.com/company/bonitasoft",
+    "https://tracxn.com/d/companies/bilt-rewards/__T4DH5DHonnQMFJNjvX1nriT8yZOMQ0CobmdX4BrZ04U",
+    "https://incfact.com/company/bonitatrading-bonita-ca/",
+    "https://incfact.com/company/bonitamarieinternational-lakewood-nj/",
+    "https://www.sec.gov/edgar/search/",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com BONİTA TURİZM VE İNŞAAT A.Ş.",
+   "results": [
+    "https://note.com/info/n/nd031a92f4965",
+    "https://note.com/hirorohi03/n/n1aa02e7ce276",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/tsutushi0628/n/nfb6c53230dd0",
+    "https://note.com/rso_soeasy/n/n2fbcf40740b4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BONİTA TURİZM VE İNŞAAT A.Ş.",
+   "results": [
+    "https://x.com/ENKA_Cons",
+    "https://x.com/MatriksBilanco/status/2028513238678188495",
+    "https://x.com/MatriksBilanco/status/2031837480740180412",
+    "https://x.com/emekinsaatas",
+    "https://x.com/",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/Kat_Terrell/status/2121317983415062818"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BONİTA TURİZM VE İNŞAAT A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com BONİTA TURİZM VE İNŞAAT A.Ş.",
+   "results": [
+    "https://www.facebook.com/labonitacigli/",
+    "https://www.facebook.com/labonitacigli/videos/la-bonita-residenceson-daireler-son-fırsatüstelik-kiralamalar-başladı-bilemodern/648992505853422/",
+    "https://www.facebook.com/bintur.com.tr/",
+    "https://www.facebook.com/bonitaturfo/",
+    "https://www.facebook.com/MsbInsaatTurizmSanayiTicaret.A.S/",
+    "https://www.facebook.com/labonitacigli/photos/la-bonita-suite-bünyesinde-yer-alan-havuzu-ile-sizleri-mavinin-huzurunda-kaybolm/3001239590095556/",
+    "https://www.facebook.com/labonitacigli/videos/hayata-derin-bir-nefes-alarak-la-bonita-suitede-yeniden-yaşamaya-başlayın-benzer/849528212436343/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BONİTA TURİZM VE İNŞAAT A.Ş. note 社長",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/bonita-turizm-ve-insaat-as",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://bonzet.com.tr/",
+    "https://www.firmabulucu.com/isletme/bonita-turizm-ve-insaat-anonim-sirketi/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.theofficialboard.com/org-chart/bonatti",
+    "https://www.find.com.tr/Company/bonitaturizmveinsaatanonimsirketi",
+    "https://translate.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "BONİTA TURİZM VE İNŞAAT A.Ş. X 投稿",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/bonita-turizm-ve-insaat-as",
+    "https://bonzet.com.tr/",
+    "https://www.instagram.com/bonita.shopping/",
+    "https://www.firmabulucu.com/isletme/bonita-turizm-ve-insaat-anonim-sirketi/",
+    "https://www.maktekfuari.com/brand/bonita-turizm-ve-insaat-as",
+    "https://x.com/Yonetimdnsmn/status/2127487006682874106",
+    "https://www.instagram.com/p/DNYJRjkIuz6/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

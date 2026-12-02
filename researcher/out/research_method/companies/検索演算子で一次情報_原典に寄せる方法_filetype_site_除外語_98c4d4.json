@@ -8,9 +8,77 @@
  ],
  "context": "探し方",
  "kind": "market",
- "researched_at": "2026-12-01T06:19:42.088156+00:00",
+ "researched_at": "2026-12-02T19:03:42.306243+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "File type is being mistaken for source quality",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Common Operator Mistakes",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:note.com 副業 フリーランス 失敗",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "→ noteの副業・フリーランス失敗体験談を表示",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Common mistake: Adding a space.",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Common combination mistakes:",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Common Search Operator Mistakes",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The most common mistake: adding spaces where they don't belong.",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The most common mistakes—spacing errors and Boolean precedence confusion—are easily avoided with incremental testing. Build queries one operator at a time, verify results, then add complexity.",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Common Mistakes and Limits",
+    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "突き合わせ・推定": [
+   {
+    "quote": "). Relevance is an estimate. Google may also adjust your words, for example by correcting spelling or matching synonyms (",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "after:/before:で表示されるページは、Googleが推定した公開日時が基準になります",
     "url": "https://func.jp/google-search-command/",
@@ -36,7 +104,947 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "実例": [
+   {
+    "quote": "site:example.gov/reports wildfire",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For example, a page revised in 2025 may still summarize data collected in 2018.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "college rankings -site:example.com",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For example, a PDF search might retrieve a report and a presentation.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Google Search Operators: 2026 Reference and Examples",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A current reference to Google search operators, with documented syntax, exploratory commands, retired operators and practical examples. Learn how to narrow queries, use Google Images operators, understand indexing limits and verify the sources you find.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Documentation reviewed on November 21, 2026: Google Search Help, the Advanced Search form, Search Central’s operator guidance and its documentation-change log. Examples illustrate query syntax. This revision does not claim a new hands-on Google results test or a measured accuracy score.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "src:https://example.com/image.jpg",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:gov.example “report title”",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:example.com topic",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "src:https://example.com/image.jpg (Google Images)",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Researchers can target sources by type and owner, for example “systematic review” filetype:pdf site:.edu.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Putting It Together: A Worked Example",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "). Relevance is an estimate. Google may also adjust your words, for example by correcting spelling or matching synonyms (",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", for example",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", the vertical bar and parentheses. A Bing example is",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For example,",
+    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Some sites use different titles to grab attention. But they mostly use exact words in their URL. And also, most sites (including Techpp) have categories in our URLs. So if you are looking for a specific category, then using is the best option for you. example: inurl: guides.",
+    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Find pages that have exact text usage in their main content. for example: intext:iPhone 18 Pro colors. Best option if you are researching a specific topic and want deep search results.",
+    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Find all search results that use the exact text you have searched for. You can insert the text in between the quotes. Example: “iPhone 18 Pro colors”",
+    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Find results for either of them. Sometimes you need to search for results that contain either of the words you are searching for. In this case, it is very useful.",
+    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "event tells Google to search Apple and events side by side. Here, X represents the word gap between them. Example: apple AROUND(3) event shows a page with Apple and Event words with proximity of three words.",
+    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Example: For example,",
+    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Site:example.com topic filetype:pdf:",
+    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "検索ボックスに特定の記号や英単語を組み合わせるだけで、検索結果を劇的に絞り込めます",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "たとえば「site:」の場合、「site: example.com」（スペースあり）では機能しません",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「site:example.com」（スペースなし）と入力します",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "と、そのキーワードを含むページを検索結果から除外できます",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ため、スペース区切りと結果は変わりません",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "日本語は単語間にスペースがないため、英語ほど正確に機能しないケースがあります",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし現在のGoogleでは、範囲指定よりも検索意図が優先されるため、必ずしも結果が厳密に絞り込まれるわけではありません",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「円」「$」などの通貨単位を付けると正しく機能しないケースが増えています",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "data.go.jpはCSVがインデックスされていないケースが多いため、統計データ探しはe-stat.go.jpを指定するのが確実です",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、コマンドを増やしすぎると検索結果が極端に少なくなったり、0件になったりすることがあるため、必要最小限の組み合わせから試すことをおすすめします",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "検索コマンドを使っても結果が0件になります",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "コマンドの組み合わせや条件が厳しすぎると結果が0件になります",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "まずコマンドを1つに減らして試し、結果が出るか確認してください",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "また、after:/before:の日付が間違っていると意図した期間と異なる結果が出ることもあります",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "検索結果ページ右上のメニューや「ツール」ボタンから開けます",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "This guide covers the operators that work in 2026, with examples you can copy. No deprecated commands that old SEO articles still recommend. Just the queries that actually filter results.",
+    "url": "https://www.denis-iakimenko.com/blog/google-search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Searches for results matching one term or the other. Must be uppercase",
+    "url": "https://www.denis-iakimenko.com/blog/google-search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Search Operators: Complete Guide + 50 Examples (2026) | Cited",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Real use case: Finding competitor backlinks. Instead of manually browsing a competitor's site, use:",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "site:example.com keyword",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "site:competitor.com filetype:pdf case study",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "surfaces downloadable case studies competitors use for sales. This reveals their positioning, customer types, and results metrics.",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "site:example.com inurl:blog",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "that \"keywords can be entered as upper- or lowercase and are not case-sensitive,\" but quotation marks enforce exact matching regardless of Google's synonym expansion.",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "cache:example.com/page-url",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Returns results containing either term (must be uppercase).",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "that \"Google automatically puts an AND in between your search terms,\" so OR must be explicit and uppercase to function.",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "intext:\"case study\" site:competitor.com",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "— Case study mentions in content",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Example 1: Competitor content gap analysis",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Example 2: Guest post prospecting",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Example 3: Press mention monitoring",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Google Search Operators: Full List & Examples | GreenGeeks",
+    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Google Search Operators: Full List & Examples",
+    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Google search operators are short commands you add to a query to filter results by site, file type, title text, date, or other attributes. The three most useful for everyday work are site:, filetype:, and quoted exact-match phrases like “annual report 2024”. Together they cover most of the cases where a regular keyword search returns too much extraneous material.",
+    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Most operator names are case-insensitive. SITE: and site: behave identically. Two exceptions matter. OR and AROUND(N) only work in capital letters; lowercase versions are ignored. The parenthetical number in AROUND(N) must be a positive integer with no spaces inside the parentheses.",
+    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Working. OR must be uppercase.",
+    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Working. Strict on punctuation in some cases.",
+    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Working. AROUND must be uppercase.",
+    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "OR (capitalised) or the pipe | returns results matching either term. Wrap alternatives in parentheses for clarity: site:example.com (intitle:guide OR intitle:tutorial). The parentheses are not strictly required but they make the query readable when you stack three or more operators.",
+    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Case sensitivity for OR and AROUND. Lowercase or is treated as a normal word, so cats or dogs matches pages containing the word “or”. Lowercase around(5) is ignored. Both must be uppercase.",
+    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "Step 1: Begin with the Information Need",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 2: Run a Broad Search",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 3: Add the File Type",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 4: Preserve an Important Phrase",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 5: Identify the Likely Organization",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 6: Add a Title Clue",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 7: Test the Restriction",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 8: Broaden When Necessary",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 9: Search Outside the Site",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 10: Confirm Through the Library",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Hargittai (2002) found considerable differences in people’s ability to locate information online, even among internet users. Knowing how to access the web did not mean that everyone could search it with the same effectiveness.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "An operator tells Google how to narrow or structure a search. It does not tell Google whether a page is accurate, ethical, scholarly, current, or appropriate for your assignment.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Does the document identify its methods and sources?",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Finding the original source allows you to check its date, sample, methods, definitions, and limitations rather than relying on someone else’s summary.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Commercial search systems change. Good research instruction should teach students how to test a feature rather than depend on an unchanging list of commands.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A current reference to Google search operators, with documented syntax, exploratory commands, retired operators and practical examples. Learn how to narrow queries, use Google Images operators, understand indexing limits and verify the sources you find.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "“research methodology” filetype:pdf",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A professionally designed PDF can still contain inaccurate or outdated information. Evaluate who produced it, when it was published, what evidence it uses, whether it explains its methodology, and whether you can independently confirm the claims.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "This should not be used as a modern backlink-audit method. Use appropriate backlink indexes and webmaster tools instead.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Once the original source is located, evaluate the author, publisher, publication date, revision date, methodology, supporting sources, and relevant context.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "This distinction should remain central to any professional search methodology.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Check its author, publisher, date, methodology, evidence, and supporting sources.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Suppose you need recent official guidance on managing risks from artificial intelligence, in a form you can cite. Build the query one step at a time and look at the results after each step.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "At each step, note which useful results disappeared as well as which noise went away. If a step removes good material, loosen it: replace the domain restriction with an OR list of agencies, or drop the date filter. Record the final query and the date you ran it, so you or a colleague can repeat the search later.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Inspect authorship, revision history, methods and the passage supporting each material claim.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". On Yahoo, check whether the available interface offers a file-format control. A PDF remains a document format, not a credibility signal. Check authorship, methods, dates and evidence.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Use search operators to improve retrieval, then use research methodology to evaluate what you find.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Before going, here is a quick tutorial on how to use Google Search parameters simply in the search box. Go to google.com and in the URL box enter your query. Ensure you follow the correct parameter structure for best results.",
+    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "It also has Google Real-time Preview to see how the query is going to look on Google. When you are done, you can simply tap on Search, and you will be redirected to the Google Search results, similar to how you would do on a regular search. Here is how to use the tool in a detailed step-by-step process:",
+    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "How to Use Our Google Query Builder",
+    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Step 1:",
+    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Step 2:",
+    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Step 3:",
+    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Step 4:",
+    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "How to Stop Google From Using Your Gmail, Drive, and Photos Data for Personal...",
+    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この記事では、Google検索コマンドの基本的な使い方から、仕事・SEO担当者向けの実践的な活用法、さらに",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "iPhone OR Android 写真 共有 方法",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "→ iPhoneまたはAndroidの写真共有方法に関する記事をまとめて表示",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "機種が決まっていないときや両方の方法を比較したいときに便利",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "→ 設定名を忘れていても、該当する機能の手順記事を見つけられる",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ChatGPT 使い方 after:2025-01-01",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「サイトの全体規模を把握するための目安」として使うのがコツで、正確なインデックス状況はGoogle Search Consoleで確認してください",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "→ 「やり方」を主題にした解説記事の競合状況を把握できる",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "intitle:ChatGPT 使い方 after:2025-06-01",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2025年6月以降に公開された、タイトルに「ChatGPT 使い方」が含まれる記事だけを表示します",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "intitle:確定申告 やり方 after:2026-01-01 -site:nta.go.jp",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "allintitle:確定申告 やり方 2026 -site:nta.go.jp",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "allintitle:Google スプレッドシート 使い方 初心者 -site:func.jp",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "→ AI回答を避けて生の声を探す・オープンデータ取得・SNS投稿調査など、2026年型の使い方が特に有効",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Google AI検索の使い方｜通常検索との違いと活用シーン【2026年版】",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "How to Build Combined Queries",
+    "url": "https://www.denis-iakimenko.com/blog/google-search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Paste the exact error string in quotes. Add the framework name. Add",
+    "url": "https://www.denis-iakimenko.com/blog/google-search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Husky and Conventional Commits — How to use Git Hooks Without the Pain",
+    "url": "https://www.denis-iakimenko.com/blog/google-search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "— Methodology, not products",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For businesses looking to systematically track how search engines and AI systems discover and cite your brand, Cited helps you monitor and optimize your presence across traditional search and emerging AI-powered platforms. Understanding search operators provides the foundation—knowing how to become the authoritative source that gets cited takes your strategy to the next level.",
+    "url": "https://cited.so/blog/search-operators",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The query site:yourdomain.com (filetype:env OR filetype:log OR filetype:bak) checks your own infrastructure for accidentally indexed configuration and backup files. If the result count is anything other than zero, the next step is removing those files from the public web root and adding the path to",
+    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "How to Make a Website",
+    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "How to Transfer a Website",
+    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "How to Start a Web Hosting Business",
+    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "How to Start an Online Store",
+    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Google 速度測定(スピードテスト)の使い方と結果の見方",
+    "url": "https://func.jp/google-search-command/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "一次情報の探し方": [
+   {
+    "quote": "Download Full Book (PDF)",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Why filetype:pdf Is So Useful",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "“A PDF Is More Credible Than a Webpage”",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A student is researching food and housing insecurity among California community college students. During an earlier search, the student saw a government or college-system report that looked highly relevant. The report was a PDF, and its title included the phrase",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The document was a PDF.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:cccco.edu filetype:pdf intitle:“basic needs”",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Why did these short commands make such a difference? Does a PDF from an education website automatically count as a strong source? What happens when Google’s operator does not work exactly as expected?",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:.gov “college food insecurity” filetype:pdf",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "asks Google to look for the exact phrase on government websites and prioritize PDF documents.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:.edu filetype:pdf “social media”",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The search instructions worked correctly. They found PDFs hosted on educational domains.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Use this carefully. A website you exclude may contain a useful primary source, quotation, or link even if many of its pages are irrelevant.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "college basic needs filetype:pdf",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "This search may locate reports, policy documents, scholarly articles, handbooks, presentations converted to PDF, and other downloadable materials.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Government agencies, colleges, research organizations, professional associations, and businesses frequently distribute reports as PDFs.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "“research methodology” filetype:pdf",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "“annual report” filetype:pdf",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:.gov “artificial intelligence” filetype:pdf",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A PDF is a file format, not a credibility signal.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A professionally designed PDF can still contain inaccurate or outdated information. Evaluate who produced it, when it was published, what evidence it uses, whether it explains its methodology, and whether you can independently confirm the claims.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The goal is not to memorize every command. The goal is to translate a research question into a controlled search. Start by identifying the evidence you need. You may be looking for a government record, research paper, PDF report, exact quotation, company page, historical document, image, or a specific organization’s published material.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "“report title” filetype:pdf",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:.gov “AI policy” filetype:pdf",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:.gov “AI policy” filetype:pdf after:2026-01-01",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:.gov “AI policy” filetype:pdf before:2025-01-01",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A government PDF can contain an error. A company webpage can become outdated. A search result can contain an incorrect date. A webpage can repeat a claim without identifying its original evidence.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Assuming a PDF Is Credible",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A PDF is simply a file format.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Researchers can target sources by type and owner, for example “systematic review” filetype:pdf site:.edu.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Analysts can find a competitor’s published documents: site:competitor.com filetype:pdf.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "Most people think Google only shows results for web pages. However, it can also directly show links for media files, including PDFs, images, documents, and much more.",
     "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
@@ -379,558 +1387,6 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "実例": [
-   {
-    "quote": "For example,",
-    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Some sites use different titles to grab attention. But they mostly use exact words in their URL. And also, most sites (including Techpp) have categories in our URLs. So if you are looking for a specific category, then using is the best option for you. example: inurl: guides.",
-    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Find pages that have exact text usage in their main content. for example: intext:iPhone 18 Pro colors. Best option if you are researching a specific topic and want deep search results.",
-    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Find all search results that use the exact text you have searched for. You can insert the text in between the quotes. Example: “iPhone 18 Pro colors”",
-    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Find results for either of them. Sometimes you need to search for results that contain either of the words you are searching for. In this case, it is very useful.",
-    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "event tells Google to search Apple and events side by side. Here, X represents the word gap between them. Example: apple AROUND(3) event shows a page with Apple and Event words with proximity of three words.",
-    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example: For example,",
-    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Site:example.com topic filetype:pdf:",
-    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "検索ボックスに特定の記号や英単語を組み合わせるだけで、検索結果を劇的に絞り込めます",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "たとえば「site:」の場合、「site: example.com」（スペースあり）では機能しません",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「site:example.com」（スペースなし）と入力します",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "と、そのキーワードを含むページを検索結果から除外できます",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ため、スペース区切りと結果は変わりません",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "日本語は単語間にスペースがないため、英語ほど正確に機能しないケースがあります",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし現在のGoogleでは、範囲指定よりも検索意図が優先されるため、必ずしも結果が厳密に絞り込まれるわけではありません",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「円」「$」などの通貨単位を付けると正しく機能しないケースが増えています",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "data.go.jpはCSVがインデックスされていないケースが多いため、統計データ探しはe-stat.go.jpを指定するのが確実です",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、コマンドを増やしすぎると検索結果が極端に少なくなったり、0件になったりすることがあるため、必要最小限の組み合わせから試すことをおすすめします",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "検索コマンドを使っても結果が0件になります",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "コマンドの組み合わせや条件が厳しすぎると結果が0件になります",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "まずコマンドを1つに減らして試し、結果が出るか確認してください",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "また、after:/before:の日付が間違っていると意図した期間と異なる結果が出ることもあります",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "検索結果ページ右上のメニューや「ツール」ボタンから開けます",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "This guide covers the operators that work in 2026, with examples you can copy. No deprecated commands that old SEO articles still recommend. Just the queries that actually filter results.",
-    "url": "https://www.denis-iakimenko.com/blog/google-search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Searches for results matching one term or the other. Must be uppercase",
-    "url": "https://www.denis-iakimenko.com/blog/google-search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Search Operators: Complete Guide + 50 Examples (2026) | Cited",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Real use case: Finding competitor backlinks. Instead of manually browsing a competitor's site, use:",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "site:example.com keyword",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "site:competitor.com filetype:pdf case study",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "surfaces downloadable case studies competitors use for sales. This reveals their positioning, customer types, and results metrics.",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "site:example.com inurl:blog",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "that \"keywords can be entered as upper- or lowercase and are not case-sensitive,\" but quotation marks enforce exact matching regardless of Google's synonym expansion.",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "cache:example.com/page-url",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Returns results containing either term (must be uppercase).",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "that \"Google automatically puts an AND in between your search terms,\" so OR must be explicit and uppercase to function.",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "intext:\"case study\" site:competitor.com",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "— Case study mentions in content",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Example 1: Competitor content gap analysis",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Example 2: Guest post prospecting",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Example 3: Press mention monitoring",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Google Search Operators: Full List & Examples | GreenGeeks",
-    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Google Search Operators: Full List & Examples",
-    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Google search operators are short commands you add to a query to filter results by site, file type, title text, date, or other attributes. The three most useful for everyday work are site:, filetype:, and quoted exact-match phrases like “annual report 2024”. Together they cover most of the cases where a regular keyword search returns too much extraneous material.",
-    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Most operator names are case-insensitive. SITE: and site: behave identically. Two exceptions matter. OR and AROUND(N) only work in capital letters; lowercase versions are ignored. The parenthetical number in AROUND(N) must be a positive integer with no spaces inside the parentheses.",
-    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Working. OR must be uppercase.",
-    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Working. Strict on punctuation in some cases.",
-    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Working. AROUND must be uppercase.",
-    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "OR (capitalised) or the pipe | returns results matching either term. Wrap alternatives in parentheses for clarity: site:example.com (intitle:guide OR intitle:tutorial). The parentheses are not strictly required but they make the query readable when you stack three or more operators.",
-    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Case sensitivity for OR and AROUND. Lowercase or is treated as a normal word, so cats or dogs matches pages containing the word “or”. Lowercase around(5) is ignored. Both must be uppercase.",
-    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "site:note.com 副業 フリーランス 失敗",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "→ noteの副業・フリーランス失敗体験談を表示",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Common mistake: Adding a space.",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Common combination mistakes:",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Common Search Operator Mistakes",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The most common mistake: adding spaces where they don't belong.",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The most common mistakes—spacing errors and Boolean precedence confusion—are easily avoided with incremental testing. Build queries one operator at a time, verify results, then add complexity.",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Common Mistakes and Limits",
-    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "Before going, here is a quick tutorial on how to use Google Search parameters simply in the search box. Go to google.com and in the URL box enter your query. Ensure you follow the correct parameter structure for best results.",
-    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "It also has Google Real-time Preview to see how the query is going to look on Google. When you are done, you can simply tap on Search, and you will be redirected to the Google Search results, similar to how you would do on a regular search. Here is how to use the tool in a detailed step-by-step process:",
-    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "How to Use Our Google Query Builder",
-    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Step 1:",
-    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Step 2:",
-    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Step 3:",
-    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Step 4:",
-    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "How to Stop Google From Using Your Gmail, Drive, and Photos Data for Personal...",
-    "url": "https://techpp.com/2026/04/24/google-search-operators-commands/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "この記事では、Google検索コマンドの基本的な使い方から、仕事・SEO担当者向けの実践的な活用法、さらに",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "iPhone OR Android 写真 共有 方法",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "→ iPhoneまたはAndroidの写真共有方法に関する記事をまとめて表示",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "機種が決まっていないときや両方の方法を比較したいときに便利",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "→ 設定名を忘れていても、該当する機能の手順記事を見つけられる",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ChatGPT 使い方 after:2025-01-01",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「サイトの全体規模を把握するための目安」として使うのがコツで、正確なインデックス状況はGoogle Search Consoleで確認してください",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "→ 「やり方」を主題にした解説記事の競合状況を把握できる",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "intitle:ChatGPT 使い方 after:2025-06-01",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2025年6月以降に公開された、タイトルに「ChatGPT 使い方」が含まれる記事だけを表示します",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "intitle:確定申告 やり方 after:2026-01-01 -site:nta.go.jp",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "allintitle:確定申告 やり方 2026 -site:nta.go.jp",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "allintitle:Google スプレッドシート 使い方 初心者 -site:func.jp",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "→ AI回答を避けて生の声を探す・オープンデータ取得・SNS投稿調査など、2026年型の使い方が特に有効",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Google AI検索の使い方｜通常検索との違いと活用シーン【2026年版】",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "How to Build Combined Queries",
-    "url": "https://www.denis-iakimenko.com/blog/google-search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Paste the exact error string in quotes. Add the framework name. Add",
-    "url": "https://www.denis-iakimenko.com/blog/google-search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Husky and Conventional Commits — How to use Git Hooks Without the Pain",
-    "url": "https://www.denis-iakimenko.com/blog/google-search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "— Methodology, not products",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For businesses looking to systematically track how search engines and AI systems discover and cite your brand, Cited helps you monitor and optimize your presence across traditional search and emerging AI-powered platforms. Understanding search operators provides the foundation—knowing how to become the authoritative source that gets cited takes your strategy to the next level.",
-    "url": "https://cited.so/blog/search-operators",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The query site:yourdomain.com (filetype:env OR filetype:log OR filetype:bak) checks your own infrastructure for accidentally indexed configuration and backup files. If the result count is anything other than zero, the next step is removing those files from the public web root and adding the path to",
-    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "How to Make a Website",
-    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "How to Transfer a Website",
-    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "How to Start a Web Hosting Business",
-    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "How to Start an Online Store",
-    "url": "https://www.greengeeks.com/blog/google-search-operators-full-list-and-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Google 速度測定(スピードテスト)の使い方と結果の見方",
-    "url": "https://func.jp/google-search-command/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
   ]
  },
  "figures": {},
@@ -957,72 +1413,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/nana_882391/n/nfc50f20bd0b3",
+    "url": "https://note.com/kyotomori/n/nd498747a7c3e",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/fresh_impala9007/n/n62355267896c",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site?hl=ja",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://support.google.com/websearch/answer/2466433?hl=ja",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://help.hcl-software.com/notes/11.0.0/nl/ja/sch_refine_query_r.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/nana_882391/n/nb6d5327a7641",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://hack.nikkei.com/blog/search_operator/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jp.indeed.com/career-advice/work-efficiency/google-search-operators",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://sologaku.com/webbrowser/search-engine-search-operator/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ischool.co.jp/2018-11-09/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://michisugara.jp/special_syntax_search/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.rhcnet.com/article/google_operator_.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jp.strikingly.com/content/blog/google-search/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://miya-it.com/archives/google-search-operator/",
+    "url": "https://note.com/mdp/n/nc204d39d34bc",
     "status": "ok",
     "method": "http"
    },
@@ -1047,32 +1443,47 @@
     "method": "http"
    },
    {
-    "url": "https://libguides.ecu.edu/Gale/teaching",
+    "url": "https://techgym.jp/column/google-search-commands/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://support.jstor.org/hc/en-us/articles/360000063528-An-Introduction-to-Searching-on-JSTOR",
+    "url": "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site?hl=ja",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://guides.lib.uh.edu/c.php?g=873934&p=6275182",
+    "url": "https://func.jp/google-search-command/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9485859/",
+    "url": "https://www.denis-iakimenko.com/blog/google-search-operators",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://review.gale.com/2019/11/11/how-to-gather-and-analyse-primary-sources/",
+    "url": "https://lib.guides.umd.edu/c.php?g=1476196&p=10994134",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://scsu.libguides.com/socialworkresearch/primary",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cloro.dev/blog/google-search-operators/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ahrefs.com/blog/google-advanced-search-operators/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
     "status": "ok",
     "method": "http"
    }
@@ -1086,9 +1497,25 @@
     "https://note.com/hikaru_thinks/n/nebc54c341963",
     "https://note.com/super_phlox114/n/na80f971322ef",
     "https://note.com/nana_882391/n/n35ce95bb325e",
-    "https://note.com/nana_882391/n/nfc50f20bd0b3",
-    "https://note.com/fresh_impala9007/n/n62355267896c",
-    "https://note.com/kyotomori/n/nd498747a7c3e"
+    "https://note.com/kyotomori/n/nd498747a7c3e",
+    "https://note.com/mdp/n/nc204d39d34bc",
+    "https://note.com/nana_882391/n/nfc50f20bd0b3"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "検索演算子で一次情報・原典に寄せる方法（filetype・site・除外語） note",
+   "results": [
+    "https://www.sorank.com/ja/blog-geo-seo/google-search-operators",
+    "https://note.com/hikaru_thinks/n/nebc54c341963",
+    "https://developers.google.com/search/docs/monitor-debug/search-operators?hl=ja",
+    "https://note.com/super_phlox114/n/na80f971322ef",
+    "https://ahrefs.com/ja/blog/google-advanced-search-operators/",
+    "https://minto.tech/google-search-operators-advanced-guide/",
+    "https://techgym.jp/column/google-search-commands/"
    ],
    "engines": [
     "ddgs:google"
@@ -1096,82 +1523,52 @@
    "n_hits": 7
   },
   {
-   "query": "検索演算子で一次情報・原典に寄せる方法（filetype・site・除外語） note",
-   "results": [
-    "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site?hl=ja",
-    "https://support.google.com/websearch/answer/2466433?hl=ja",
-    "https://help.hcl-software.com/notes/11.0.0/nl/ja/sch_refine_query_r.html",
-    "https://note.com/nana_882391/n/nb6d5327a7641",
-    "https://hack.nikkei.com/blog/search_operator/",
-    "https://jp.indeed.com/career-advice/work-efficiency/google-search-operators",
-    "https://www.rhcnet.com/article/google_operator_.html",
-    "https://ischool.co.jp/2018-11-09/",
-    "https://note.com/buuchan2/n/n95bfba9e6369",
-    "https://www.sorank.com/ja/blog-geo-seo/google-search-operators"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
    "query": "検索演算子で一次情報・原典に寄せる方法（filetype・site・除外語） やり方",
    "results": [
     "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site?hl=ja",
-    "https://support.google.com/websearch/answer/2466433?hl=ja",
-    "https://sologaku.com/webbrowser/search-engine-search-operator/",
-    "https://jp.indeed.com/career-advice/work-efficiency/google-search-operators",
-    "https://ischool.co.jp/2018-11-09/",
-    "https://hack.nikkei.com/blog/search_operator/",
-    "https://michisugara.jp/special_syntax_search/",
-    "https://www.rhcnet.com/article/google_operator_.html",
-    "https://jp.strikingly.com/content/blog/google-search/"
+    "https://www.sorank.com/ja/blog-geo-seo/google-search-operators",
+    "https://developers.google.com/search/docs/monitor-debug/search-operators?hl=ja",
+    "https://note.com/hikaru_thinks/n/nebc54c341963",
+    "https://minto.tech/google-search-operators-advanced-guide/",
+    "https://ahrefs.com/ja/blog/google-advanced-search-operators/",
+    "https://func.jp/google-search-command/"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "検索演算子で一次情報・原典に寄せる方法（filetype・site・除外語） 事例",
    "results": [
-    "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site?hl=ja",
-    "https://hack.nikkei.com/blog/search_operator/",
-    "https://support.google.com/websearch/answer/2466433?hl=ja",
-    "https://sologaku.com/webbrowser/search-engine-search-operator/",
-    "https://jp.indeed.com/career-advice/work-efficiency/google-search-operators",
-    "https://ischool.co.jp/2018-11-09/",
-    "https://www.rhcnet.com/article/google_operator_.html",
-    "https://jp.strikingly.com/content/blog/google-search/",
-    "https://miya-it.com/archives/google-search-operator/",
-    "https://note.com/zero_impact_edu/n/n0e08081a3573"
+    "https://www.sorank.com/ja/blog-geo-seo/google-search-operators",
+    "https://note.com/hikaru_thinks/n/nebc54c341963",
+    "https://developers.google.com/search/docs/monitor-debug/search-operators?hl=ja",
+    "https://minto.tech/google-search-operators-advanced-guide/",
+    "https://ahrefs.com/ja/blog/google-advanced-search-operators/",
+    "https://func.jp/google-search-command/",
+    "https://techgym.jp/column/google-search-commands/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "search operators primary sources filetype site research",
    "results": [
-    "https://libguides.ecu.edu/Gale/teaching",
-    "https://support.jstor.org/hc/en-us/articles/360000063528-An-Introduction-to-Searching-on-JSTOR",
-    "https://guides.lib.uh.edu/c.php?g=873934&p=6275182",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9485859/",
-    "https://review.gale.com/2019/11/11/how-to-gather-and-analyse-primary-sources/",
-    "https://scsu.libguides.com/socialworkresearch/primary",
-    "https://libguides.colostate.edu/c.php?g=1484859&p=11073801",
-    "https://libguides.liberty.edu/c.php?g=1025550&p=7437793",
-    "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/finding/",
-    "https://www.denis-iakimenko.com/blog/google-search-operators"
+    "https://www.denis-iakimenko.com/blog/google-search-operators",
+    "https://lib.guides.umd.edu/c.php?g=1476196&p=10994134",
+    "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "https://cloro.dev/blog/google-search-operators/",
+    "https://ahrefs.com/blog/google-advanced-search-operators/",
+    "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "https://www.lebenmaster.com/blog/find-primary-sources-original-research"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "site:note.com 検索演算子で一次情報・原典に寄せる方法（filetype・site・除外語）",
@@ -1179,10 +1576,10 @@
     "https://note.com/zero_impact_edu/n/n0e08081a3573",
     "https://note.com/hikaru_thinks/n/nebc54c341963",
     "https://note.com/kyotomori/n/nd498747a7c3e",
-    "https://note.com/rich_dahlia5317/n/n7cd012a57661",
     "https://note.com/nana_882391/n/n35ce95bb325e",
-    "https://note.com/fresh_impala9007/n/n62355267896c",
-    "https://note.com/nana_882391/n/nfc50f20bd0b3"
+    "https://note.com/mdp/n/nc204d39d34bc",
+    "https://note.com/nana_882391/n/nfc50f20bd0b3",
+    "https://note.com/harenohi_design/n/n976ff51ae1a1"
    ],
    "engines": [
     "ddgs:google"
@@ -1192,13 +1589,13 @@
   {
    "query": "site:x.com 検索演算子で一次情報・原典に寄せる方法（filetype・site・除外語）",
    "results": [
+    "https://docs.x.com/x-api/posts/search/integrate/operators",
     "https://x.com/uchita_success/status/2093514295778877913",
-    "https://x.com/threenotes_jp/status/2125155461905227963",
+    "https://x.com/MakoEduca/status/2125317260667695591",
     "https://x.com/ChiseGomen/status/2110118589600837924",
-    "https://help.x.com/ja/using-x/x-advanced-search",
+    "https://help.x.com/ja",
     "https://help.x.com/ja/rules-and-policies/x-search-policies",
-    "https://x.com/xkaseki413/status/2051160097288839258",
-    "https://x.com/shibakatze/status/2068629304033075563"
+    "https://x.com/xkaseki413/status/2051160097288839258"
    ],
    "engines": [
     "ddgs:google"
@@ -1208,16 +1605,16 @@
   {
    "query": "site:linkedin.com 検索演算子で一次情報・原典に寄せる方法（filetype・site・除外語）",
    "results": [
-    "https://www.linkedin.com/posts/cyberedition_google-dorking-commands-part-2-taking-activity-7368832616797532162-IMq_",
     "https://jp.linkedin.com/pulse/linkedin検索を攻略人企業投稿の効率的な探し方とコツを整理-嘉一-中島-h75hc",
+    "https://www.linkedin.com/posts/cyberedition_google-dorking-commands-part-2-taking-activity-7368832616797532162-IMq_",
     "https://www.linkedin.com/help/linkedin/answer/a524411?lang=ja",
     "https://training.talent.linkedin.com/use-boolean-logic-ja",
+    "https://jp.linkedin.com/pulse/boolean-search-techniques-tony-imossi?tl=ja",
     "https://jp.linkedin.com/pulse/google-search-operators-master-your-searching-sree-datta-1f?tl=ja",
-    "https://jp.linkedin.com/pulse/google-x-ray-search-advanced-tool-sourcing-top-talent-amant-gupta?tl=ja",
-    "https://jp.linkedin.com/pulse/seoの本質は一次情報にあり記事の信頼性と順位を爆上げする方法-剛-柏崎-hwatc"
+    "https://jp.linkedin.com/pulse/seoで一次情報が重要な理由とは二次情報との違いと活用方法-剛-柏崎-p6mxc"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -1225,15 +1622,15 @@
    "query": "site:facebook.com 検索演算子で一次情報・原典に寄せる方法（filetype・site・除外語）",
    "results": [
     "https://www.facebook.com/public/VLOOKUP関数で複数の条件を設定・抽出する方法を解説-U-NOTE-filetype:doc/",
-    "https://www.facebook.com/public/Excelで文字列の置き換え、SUBSTITUTE関数で複数の置換を一発で-who-filetype:xlsx/",
-    "https://www.facebook.com/public/where-when-how-EdgeやChromeで「ChatGPT」を使うときに入れるべき拡張機能4選-ASCII.jp-filetype:ppt/",
+    "https://www.facebook.com/100070183516807/videos/2442001329657780/",
     "https://www.facebook.com/groups/880912055374027/posts/3852178711580665/",
     "https://www.facebook.com/yeswecan.jp/posts/claris-filemaker-2025-の新機能より直感的な検索を自然言語で検索実行-スクリプトステップ概要編少し複雑な検索を行う場合演算子や検索除外などを/1427295775672083/",
-    "https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-facebook-login/hashtag-search/",
-    "https://www.facebook.com/nikkeib2b/videos/ビジネスの生成aiにたしかな一次情報/1345123027226517/"
+    "https://www.facebook.com/nikkeib2b/videos/ビジネスの生成aiにたしかな一次情報/1345123027226517/",
+    "https://www.facebook.com/61592316966390/videos/1633466337670466/",
+    "https://www.facebook.com/gbunko/posts/目には目をの原典を克明に読み解くハンムラビ法典中田一郎バビロニアを統一し大王国を築き上げたバビロン第1王朝第6代の王ハンムラビ在位前1792-前1750年の命に/1391114749702178/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -1241,65 +1638,520 @@
    "query": "検索演算子で一次情報・原典に寄せる方法（filetype・site・除外語） note 社長",
    "results": [
     "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site?hl=ja",
-    "https://kinsta.com/jp/blog/google-search-operators/",
-    "https://support.google.com/websearch/answer/2466433?hl=ja",
-    "https://jp.indeed.com/career-advice/work-efficiency/google-search-operators",
+    "https://www.sorank.com/ja/blog-geo-seo/google-search-operators",
+    "https://note.com/hikaru_thinks/n/nebc54c341963",
+    "https://developers.google.com/search/docs/monitor-debug/search-operators?hl=ja",
     "https://ahrefs.com/ja/blog/google-advanced-search-operators/",
-    "https://hack.nikkei.com/blog/search_operator/",
-    "https://note.com/abaiba_gjim/n/n62355267896c",
-    "https://help.hcl-software.com/notes/11.0.0/nl/ja/sch_refine_query_r.html",
-    "https://technical-seo.jp/search-operators-site/",
-    "https://www.sorank.com/ja/blog-geo-seo/google-search-operators"
+    "https://note.com/fresh_impala9007/n/n62355267896c",
+    "https://minto.tech/google-search-operators-advanced-guide/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 14
+   "n_hits": 7
   },
   {
    "query": "検索演算子で一次情報・原典に寄せる方法（filetype・site・除外語） X 投稿",
    "results": [
-    "https://note.com/nya_ko_blog/n/ne6586cc317b7",
-    "https://support.google.com/websearch/answer/2466433?hl=ja",
-    "https://jp.indeed.com/career-advice/work-efficiency/google-search-operators",
-    "https://seoagent.jp/blog/search-operators/",
-    "https://www.rhcnet.com/article/google_operator_.html",
-    "https://logicalyze.com/for-ego-search/",
-    "https://qiita.com/akinko/items/908ef03b75c6884c6db6",
-    "https://note.com/yapam/n/n2936eb7680bd",
-    "https://www.reddit.com/r/PrivacySecurityOSINT/comments/10bkeze/correct_google_search_syntax_for_exact_match/?tl=ja",
-    "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site?hl=ja"
+    "https://www.sorank.com/ja/blog-geo-seo/google-search-operators",
+    "https://hashmeta.ai/ja/blog-google-search-operators",
+    "https://note.com/hikaru_thinks/n/nebc54c341963",
+    "https://developers.google.com/search/docs/monitor-debug/search-operators?hl=ja",
+    "https://ahrefs.com/ja/blog/google-advanced-search-operators/",
+    "https://minto.tech/google-search-operators-advanced-guide/",
+    "https://www.choge-blog.com/programming/bingcommand/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "search operators primary sources filetype site research site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/google-search-operators-elevate-your-searching-game-expert-david-gage-knioe",
-    "https://www.linkedin.com/posts/adamrbroda_linkedin-search-is-incredibly-powerful-but-activity-7437845280420466688-GqGK",
-    "https://www.linkedin.com/pulse/comprehensive-osint-resources-guide-james-henning-zjn1e",
-    "https://www.linkedin.com/posts/alozano-cibergy_most-osint-professionals-use-tools-the-activity-7513159945975132160-Jyau",
-    "https://www.linkedin.com/posts/precious-vincent-669279263_tuberecon-osint-cybersecurity-activity-7371355908230152192-NRyz",
-    "https://www.linkedin.com/top-content/technology/leveraging-legal-technology/how-to-use-practical-law-for-case-research/",
-    "https://www.linkedin.com/pulse/beginners-guide-command-control-c2-server-hunting-james-henning-82s1e",
-    "https://www.linkedin.com/posts/searchbistro_osint-journalism-geolocation-activity-7506476130179211264-YuDM",
-    "https://in.linkedin.com/company/jogosoft-information-technology",
-    "https://in.linkedin.com/company/offensoacademy"
+    "https://www.linkedin.com/pulse/list-google-search-operators-you-need-use-ashwani-tiwari-2hlfc",
+    "https://www.linkedin.com/advice/0/what-best-ways-use-filetype-operator-when-searching-jixwe",
+    "https://pe.linkedin.com/pulse/linkedin-boolean-search-operators-comprehensive-guide-huczynski-hedme",
+    "https://uk.linkedin.com/in/david-vile-88366733",
+    "https://jp.linkedin.com/pulse/lead-generation-prospect-research-systems-from-advanced-abdullah-butt-qb7xf?tl=ja",
+    "https://es.linkedin.com/advice/3/how-can-you-optimize-search-queries-problem-solving?lang=es",
+    "https://es.linkedin.com/advice/1/how-can-you-search-more-effectively-using-advanced?lang=es"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 25,
+ "new_this_run": {
+  "失敗・落とし穴": [
+   {
+    "quote": "File type is being mistaken for source quality",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Common Operator Mistakes",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "). Relevance is an estimate. Google may also adjust your words, for example by correcting spelling or matching synonyms (",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "site:example.gov/reports wildfire",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For example, a page revised in 2025 may still summarize data collected in 2018.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "college rankings -site:example.com",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For example, a PDF search might retrieve a report and a presentation.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Google Search Operators: 2026 Reference and Examples",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A current reference to Google search operators, with documented syntax, exploratory commands, retired operators and practical examples. Learn how to narrow queries, use Google Images operators, understand indexing limits and verify the sources you find.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Documentation reviewed on November 21, 2026: Google Search Help, the Advanced Search form, Search Central’s operator guidance and its documentation-change log. Examples illustrate query syntax. This revision does not claim a new hands-on Google results test or a measured accuracy score.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "src:https://example.com/image.jpg",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:gov.example “report title”",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:example.com topic",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "src:https://example.com/image.jpg (Google Images)",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Researchers can target sources by type and owner, for example “systematic review” filetype:pdf site:.edu.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Putting It Together: A Worked Example",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "). Relevance is an estimate. Google may also adjust your words, for example by correcting spelling or matching synonyms (",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", for example",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", the vertical bar and parentheses. A Bing example is",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "Step 1: Begin with the Information Need",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 2: Run a Broad Search",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 3: Add the File Type",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 4: Preserve an Important Phrase",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 5: Identify the Likely Organization",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 6: Add a Title Clue",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 7: Test the Restriction",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 8: Broaden When Necessary",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 9: Search Outside the Site",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Step 10: Confirm Through the Library",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Hargittai (2002) found considerable differences in people’s ability to locate information online, even among internet users. Knowing how to access the web did not mean that everyone could search it with the same effectiveness.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "An operator tells Google how to narrow or structure a search. It does not tell Google whether a page is accurate, ethical, scholarly, current, or appropriate for your assignment.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Does the document identify its methods and sources?",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Finding the original source allows you to check its date, sample, methods, definitions, and limitations rather than relying on someone else’s summary.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Commercial search systems change. Good research instruction should teach students how to test a feature rather than depend on an unchanging list of commands.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A current reference to Google search operators, with documented syntax, exploratory commands, retired operators and practical examples. Learn how to narrow queries, use Google Images operators, understand indexing limits and verify the sources you find.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "“research methodology” filetype:pdf",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A professionally designed PDF can still contain inaccurate or outdated information. Evaluate who produced it, when it was published, what evidence it uses, whether it explains its methodology, and whether you can independently confirm the claims.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "This should not be used as a modern backlink-audit method. Use appropriate backlink indexes and webmaster tools instead.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Once the original source is located, evaluate the author, publisher, publication date, revision date, methodology, supporting sources, and relevant context.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "This distinction should remain central to any professional search methodology.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Check its author, publisher, date, methodology, evidence, and supporting sources.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Suppose you need recent official guidance on managing risks from artificial intelligence, in a form you can cite. Build the query one step at a time and look at the results after each step.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "At each step, note which useful results disappeared as well as which noise went away. If a step removes good material, loosen it: replace the domain restriction with an OR list of agencies, or drop the date filter. Record the final query and the date you ran it, so you or a colleague can repeat the search later.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Inspect authorship, revision history, methods and the passage supporting each material claim.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". On Yahoo, check whether the available interface offers a file-format control. A PDF remains a document format, not a credibility signal. Check authorship, methods, dates and evidence.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Use search operators to improve retrieval, then use research methodology to evaluate what you find.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Download Full Book (PDF)",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Why filetype:pdf Is So Useful",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "“A PDF Is More Credible Than a Webpage”",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A student is researching food and housing insecurity among California community college students. During an earlier search, the student saw a government or college-system report that looked highly relevant. The report was a PDF, and its title included the phrase",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The document was a PDF.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:cccco.edu filetype:pdf intitle:“basic needs”",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Why did these short commands make such a difference? Does a PDF from an education website automatically count as a strong source? What happens when Google’s operator does not work exactly as expected?",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:.gov “college food insecurity” filetype:pdf",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "asks Google to look for the exact phrase on government websites and prioritize PDF documents.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:.edu filetype:pdf “social media”",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The search instructions worked correctly. They found PDFs hosted on educational domains.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Use this carefully. A website you exclude may contain a useful primary source, quotation, or link even if many of its pages are irrelevant.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "college basic needs filetype:pdf",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "This search may locate reports, policy documents, scholarly articles, handbooks, presentations converted to PDF, and other downloadable materials.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Government agencies, colleges, research organizations, professional associations, and businesses frequently distribute reports as PDFs.",
+    "url": "https://human.libretexts.org/Courses/Irvine_Valley_College/Information_Literacy_for_College_Work_and_Everyday_Life_(IVC_LIB_15)/05:_Searching_for_College_Research/5.09:__filetype_intitle_and_Related_Tools)",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "“research methodology” filetype:pdf",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "“annual report” filetype:pdf",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:.gov “artificial intelligence” filetype:pdf",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A PDF is a file format, not a credibility signal.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A professionally designed PDF can still contain inaccurate or outdated information. Evaluate who produced it, when it was published, what evidence it uses, whether it explains its methodology, and whether you can independently confirm the claims.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The goal is not to memorize every command. The goal is to translate a research question into a controlled search. Start by identifying the evidence you need. You may be looking for a government record, research paper, PDF report, exact quotation, company page, historical document, image, or a specific organization’s published material.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "“report title” filetype:pdf",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:.gov “AI policy” filetype:pdf",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:.gov “AI policy” filetype:pdf after:2026-01-01",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "site:.gov “AI policy” filetype:pdf before:2025-01-01",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A government PDF can contain an error. A company webpage can become outdated. A search result can contain an incorrect date. A webpage can repeat a claim without identifying its original evidence.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Assuming a PDF Is Credible",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A PDF is simply a file format.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Researchers can target sources by type and owner, for example “systematic review” filetype:pdf site:.edu.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Analysts can find a competitor’s published documents: site:competitor.com filetype:pdf.",
+    "url": "https://aofirs.org/articles/advanced-google-search-operators-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
+ },
+ "runs": 26,
  "first_researched_at": "2026-11-05T05:08:52.502564+00:00"
 }

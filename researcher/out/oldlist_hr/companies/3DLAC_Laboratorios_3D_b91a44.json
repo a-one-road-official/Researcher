@@ -1,0 +1,377 @@
+{
+ "name": "3DLAC - Laboratorios 3D",
+ "aliases": [],
+ "context": "旧営業リスト｜AM process consumables｜未接触",
+ "researched_at": "2026-12-02T19:48:30.243880+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "jako3D (@jakolete) / Posts / X Viviendo la Informática desde 1974 - Creador de 3DLAC -Organizador de la 3D Printer Party - CEO LABORATORIOS 3D",
+    "url": "https://x.com/jakolete",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Jose Angel Castaño - CEO Laboratorios 3D - Fundador 3DLAC ...3D Lab Solutions - LinkedInJosé Ángel Castaño, CEO de 3DLAC y de Laboratorios 3D: “Nos ...Laboratorios 3D en LinkedIn: Nuevo 3DLAC STICK CEO Laboratorios 3D - Fundador 3DLAC - 3DPrinterParty Director - MEET ADDIT Director · Emprendedor autodidacta con más de 25 años desarrollando tecnología y negocio en fabricación aditiva. En 2013 desar",
+    "url": "https://es.linkedin.com/in/castaño",
+    "pass": 3
+   },
+   {
+    "quote": "Jose Angel Castaño - CEO Laboratorios 3D - Fundador 3DLAC ...About 3DLAC: 3D Printing Adhesives ManufacturerJose Angel Castaño on LinkedIn: 3DLAC STICKJosé Ángel Castaño, CEO de 3DLAC y de Laboratorios 3D: “Nos ...3DLAC - LinkedIn3DLAC (@3dlac) • Instagram photos and videos CEO Laboratorios 3D - Fundador 3DLAC - 3DPrinterParty Director - MEET ADDIT Director · Emprendedor autodidacta con más de 25 ",
+    "url": "https://es.linkedin.com/in/castaño",
+    "pass": 3
+   },
+   {
+    "quote": "Jose Angel Castaño on LinkedIn: 3DLAC STICK Jose Angel Castaño CEO 3DLAC - Laboratorios 3D - Creator 3DLAC - 3DPrinterParty Director - MEET ADDIT Director 1y https://lnkd.in/d3HFz6Ak …see more",
+    "url": "https://www.linkedin.com/posts/activity-6981655373048918016-wsHR",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.3dlac.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manuals.plus/ja/3dlac/mini-adhesive-spray-manual",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://3dfs.idarts.co.jp/items/80321519",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.hwlibre.com/3dlac%E3%81%AF%E3%80%81%E6%96%B0%E3%81%97%E3%81%84%E6%B0%97%E5%8C%96%E5%99%A8%E5%9B%BA%E5%AE%9A3D%E5%8D%B0%E5%88%B7%E3%82%92%E7%A4%BA%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AB%E3%83%A1%E3%83%83%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9%E3%83%BB%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dlac.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dlac.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dlac.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dfs.idarts.co.jp/items/80321519",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amazon.com/3dlac/s?k=3dlac",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dlac.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ocnr1jbxJwM",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.amazon.com/3dlac/s?k=3dlac",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/3dlab-manufacturing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/jakolete",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/in/castaño",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/in/castaño",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/activity-6981655373048918016-wsHR",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "3DLAC - Laboratorios 3D 日本 導入",
+   "results": [
+    "https://www.3dlac.com/",
+    "https://manuals.plus/ja/3dlac/mini-adhesive-spray-manual",
+    "https://3dfs.idarts.co.jp/items/80321519",
+    "https://ja.hwlibre.com/3dlacは、新しい気化器固定3D印刷を示しています/",
+    "https://www.instagram.com/3dlac/",
+    "https://www.3dlac.com/products/",
+    "https://prtimes.jp/main/html/rd/p/000000013.000102537.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3DLAC - Laboratorios 3D 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/バルメット",
+    "https://ja.wikipedia.org/wiki/シーメンス・エナジー",
+    "https://www.3dlac.com/partners/",
+    "https://www.3dlac.com/",
+    "https://www.crunchbase.com/organization/3dlac",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3DLAC - Laboratorios 3D Japan",
+   "results": [
+    "https://www.3dlac.com/",
+    "https://www.3dlac.com/products/",
+    "https://3dfs.idarts.co.jp/items/80321519",
+    "https://www.amazon.com/3dlac/s?k=3dlac",
+    "https://laboratorios3d.es/3dlac/",
+    "https://filament2print.com/en/bed-adhesion/614-3dlac.html",
+    "https://all3dp.com/2/3dlac/",
+    "https://www.instagram.com/3dlac/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "3DLAC - Laboratorios 3D manufacturing customer case study",
+   "results": [
+    "https://www.3dlac.com/",
+    "https://www.youtube.com/watch?v=ocnr1jbxJwM",
+    "https://www.amazon.com/3dlac/s?k=3dlac",
+    "https://www.linkedin.com/company/3dlab-manufacturing",
+    "https://www.3dlac.com/contact/",
+    "https://www.crunchbase.com/organization/3dlac/tech_details",
+    "https://manuals.plus/category/3dlac"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3DLAC - Laboratorios 3D white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/enroll-as-indirect-reseller",
+    "https://www.se.com/ww/en/partners/alliance-partner-program/",
+    "https://www.broadcom.com/how-to-buy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3DLAC - Laboratorios 3D founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 3DLAC - Laboratorios 3D",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/draft_hakkutsu/n/n5ce6a91c26ec",
+    "https://note.com/math_translator/n/n5d2600a29405",
+    "https://note.com/dsm_niigata/n/n8640134d27c2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 3DLAC - Laboratorios 3D",
+   "results": [
+    "https://x.com/3dlac",
+    "https://x.com/laboratorios3d",
+    "https://x.com/leopizma/status/1519399548283666435",
+    "https://x.com/jakolete",
+    "https://x.com/Control_3D/status/1866825256289304753",
+    "https://x.com/3dlaboratorio",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 3DLAC - Laboratorios 3D",
+   "results": [
+    "https://www.linkedin.com/company/3dlac",
+    "https://me.linkedin.com/company/laboratorios-3d",
+    "https://www.linkedin.com/company/3dental-lab",
+    "https://es.linkedin.com/in/castaño",
+    "https://gt.linkedin.com/company/3d-lab-solutions",
+    "https://in.linkedin.com/posts/elisabeth-c-573632155_aditiva-productos-impresión3d-activity-7024656657859162112-vZeH",
+    "https://www.linkedin.com/posts/laboratorios-3d_3dlac-stick-un-nuevo-adhesivo-diseñado-para-activity-6982631073734119424-pzpj"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 3DLAC - Laboratorios 3D",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "3DLAC - Laboratorios 3D note 社長",
+   "results": [
+    "https://www.3dlac.com/",
+    "https://es.linkedin.com/in/castaño",
+    "https://www.3dlac.com/our-company/",
+    "https://www.linkedin.com/posts/activity-6981655373048918016-wsHR",
+    "https://in.linkedin.com/posts/elisabeth-c-573632155_aditiva-productos-impresión3d-activity-7024656657859162112-vZeH",
+    "https://www.linkedin.com/company/3dlac",
+    "https://www.instagram.com/3dlac/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3DLAC - Laboratorios 3D X 投稿",
+   "results": [
+    "https://www.3dlac.com/",
+    "https://www.instagram.com/3dlac/",
+    "https://www.3dlac.com/tienda/es/",
+    "https://laboratorios3d.es/3dlac/",
+    "https://www.linkedin.com/company/laboratorios-3d",
+    "https://www.3dnatives.com/en/3d-printing-directory/3dlac/",
+    "https://x.com/Control_3D/status/1866825256289304753",
+    "https://www.3dlac.com/products/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

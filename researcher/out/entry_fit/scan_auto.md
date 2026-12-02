@@ -1219,11 +1219,11 @@
   - 工場設備更新計画・修繕費の予実管理
   - 見積・受注の採算判断支援
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：19件／数字のある品目 19件（100%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
-  - www.chusho.meti.go.jp と inada-tax.com：品目の重なり 2/3（67%）
-  - yachiyo-sol.com と inada-tax.com：品目の重なり 0/5（0%）
+  - gxo.co.jp と catalog.monex.co.jp：品目の重なり 1/3（33%）
+  - www.chusho.meti.go.jp と catalog.monex.co.jp：品目の重なり 1/4（25%）
   - yachiyo-sol.com と hnavi.co.jp：品目の重なり 0/5（0%）
   - yachiyo-sol.com と gxo.co.jp：品目の重なり 0/5（0%）
-  - www.chusho.meti.go.jp と yachiyo-sol.com：品目の重なり 0/6（0%）
+  - yachiyo-sol.com と catalog.monex.co.jp：品目の重なり 0/5（0%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）
 - AI導入のROI算定・投資判断支援｜前例・提供企業［シェア・構成比］

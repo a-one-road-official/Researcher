@@ -1,0 +1,843 @@
+{
+ "name": "Erwin Junker Maschinenfabrik GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T19:27:34.283208+00:00",
+ "official_url": "https://www.junker-group.com/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1962",
+    "url": "https://en.wikipedia.org/wiki/Junker_Group",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Nordrach , Germany",
+    "url": "https://en.wikipedia.org/wiki/Junker_Group",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Apprenticeship and degree program",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Profile and cut-off grinding machines",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PREOWNED MACHINE PORTFOLIO",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The GRINDSTAR profile grinding machine expands its range of applications with the addition of a corundum grinding option, providing a particularly flexible solution for prototype and small-batch production. Read more…",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Grinding of| rollers and bearings| in Aerospace",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High‑precision grinding of roller bearings for the aerospace industry, optimizing load capacity, reliability, and long‑term operational safety. Read more…",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Which grinding process do you want to use?",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I hereby consent to Erwin Junker Maschinenfabrik GmbH and LTA Lufttechnik GmbH regularly sending me information on products and services in the field of grinding machines and filtration systems to the e-mail address given above. Your consent is voluntary and can be revoked at any time with effect for the future, e.g. by e-mail to info@junker.de.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The JUNKER Group develops, produces, and distributes high‑precision grinding machines and high performance filtration technology.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our vision: Evolving technology. Connecting solutions. Inspiring precision.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Through LTA Lufttechnik, we offer high‑performance filtration solutions that ensure efficient and sustainable air purification. As a technology leader in the field of electrostatic filtration, we take a holistic approach to air purification: for more than 45 years, we have been researching, developing, and producing innovative filtration systems.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The JUNKER Group stands for progress, responsibility, and innovative strength—today and in the future.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision for Humanoid Robots",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Since 1962, the impact made by JUNKER on the world of grinding technology is practically unrivaled. With over 80 ground-breaking patents, JUNKER is a complete supplier with an unbeaten track record of innovation.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From crankshafts to thread taps – JUNKER high-speed grinding machines are found wherever ultra-precise metalworking and customized grinding concepts are called for, particularly in the automotive and tool industry.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The in-depth dialog JUNKER enjoys with discerning customers is due to its unique problem-solving expertise, making the company the world market leader in CBN grinding and a pacemaker for the industry as a whole.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "When it comes to clean air solutions, LTA Lufttechnik GmbH sets global standards. This innovation leader, part of the JUNKER Group since 1995, develops and produces filtration systems for industrial air purification.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From craftsman‘s workshops and small-scale enterprises to globally active corporations – LTA offers the perfect solution, individually tailored to your needs, and has been doing so successfully since 1980.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Greater customer proximity for increased planning reliability: the JUNKER Premium Service provides quick, expert assistance worldwide, is available around the clock, and will find a solution for any problem.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "However, our service is about more than just providing rapid assistance should the worst happen. Individual advice on new purchases or modernizing existing systems ensures an optimally coordinated product package, while intensive training sessions guarantee efficient operation at all times.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are grinding the future. Precisely. Intelligently. Sustainably.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Evolving technology – join us the future of precision.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "KARGO - For cost-effective and high precision grinding of heavy shafts up to 5.000 mm and 5.000 kg.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "4 Products / 33 categories",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.category_title_singular }}",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.categories }}",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "{{ stripHTML(product.description) }}",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "We are grinding the future. Precisely. Intelligently. Sustainably.",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "As a full-service provider, the JUNKER Group supplies interlinked automation systems, application-oriented software developments and the latest digitalisation solutions. Experience and ingenuity help the JUNKER Group to make these areas viable with new and innovative solutions and to supply grinding technology for the future.",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "The controller within the meaning of Art. 4(7) GDPR is: IndustryArena GmbH, Schneiderstr. 6, 40764 Langenfeld, Germany.",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "You may reach our data protection officer under",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose of processing",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR.",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "Personal data will only be transmitted to third parties if this is necessary for the aforementioned purposes or if another legal basis exists. If necessary, we conclude the corresponding data protection agreements with third parties, in particular pursuant to Art. 28 GDPR.",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transmitted to the company of the newsroom for further processing. The period of storing is the duration of the processing of your request by the respective company.",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé and Príncipe",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "The award-winning JUMAT machine is a high-productivity, energy-efficient technique for mass production of worm gears.",
+    "url": "https://www.americanmachinist.com/machining-cutting/article/21246022/time-and-energy-saved-in-new-shaft-grinding-concept-erwin-junker-maschinenfabrik",
+    "pass": 3
+   },
+   {
+    "quote": "Sample worm gear shafts produced by the Jumat machine.",
+    "url": "https://www.americanmachinist.com/machining-cutting/article/21246022/time-and-energy-saved-in-new-shaft-grinding-concept-erwin-junker-maschinenfabrik",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Junker Maschinenfabrik – a developer of high-speed grinding technologies – last year earned recognition from Germany’s Baden-Württemberg Ministry of the Environment for its JUMAT grinding machine, which can be used for high-productivity, energy-efficient mass production of worm shafts with a highly productive and energy-efficient method.",
+    "url": "https://www.americanmachinist.com/machining-cutting/article/21246022/time-and-energy-saved-in-new-shaft-grinding-concept-erwin-junker-maschinenfabrik",
+    "pass": 3
+   },
+   {
+    "quote": "\"Erwin Junker Maschinenfabrik GmbH has developed not only a new grinding process, but also a comprehensively new approach, which achieves improvements and savings in many ways. That is what motivated the jury to award the special prize to the JUMAT,\" explained Baden-Württemberg Environment Minister Thekla Walker.",
+    "url": "https://www.americanmachinist.com/machining-cutting/article/21246022/time-and-energy-saved-in-new-shaft-grinding-concept-erwin-junker-maschinenfabrik",
+    "pass": 3
+   },
+   {
+    "quote": "&apos;Erwin Junker Maschinenfabrik GmbH has developed not only a new grinding process, but also a comprehensively new approach, which achieves improvements and savings in many ways,&apos; explained Baden-W&uuml;rttemberg Environment Minister Thekla Walker.",
+    "url": "https://www.americanmachinist.com/machining-cutting/article/21246022/time-and-energy-saved-in-new-shaft-grinding-concept-erwin-junker-maschinenfabrik",
+    "pass": 3
+   },
+   {
+    "quote": "\"Erwin Junker Maschinenfabrik GmbH has developed not only a new grinding process, but also a comprehensively new approach, which achieves improvements and savings in many ways,\" explained Baden-Württemberg Environment Minister Thekla Walker.",
+    "url": "https://www.americanmachinist.com/machining-cutting/article/21246022/time-and-energy-saved-in-new-shaft-grinding-concept-erwin-junker-maschinenfabrik",
+    "pass": 3
+   },
+   {
+    "quote": "is a single operation for producing worm shafts, in contrast to established processes that may involve several discrete stages: milling, rolling, smoothing, and deburring. Obviously, each step involves time and handling.",
+    "url": "https://www.americanmachinist.com/machining-cutting/article/21246022/time-and-energy-saved-in-new-shaft-grinding-concept-erwin-junker-maschinenfabrik",
+    "pass": 3
+   },
+   {
+    "quote": "In the new machine, a worm shaft is ground from a solid blank with the basic geometry of the finished part and two bearing seats. Next, the blank is fed into the fully automated process via a loading system and undergoes pre-grinding and finished-grinding. Then, the workpiece moves to an integrated deburring station, and a finished worm shaft comes out at the end.",
+    "url": "https://www.americanmachinist.com/machining-cutting/article/21246022/time-and-energy-saved-in-new-shaft-grinding-concept-erwin-junker-maschinenfabrik",
+    "pass": 3
+   },
+   {
+    "quote": "Among the innovations of the Erwin Junker process are a newly developed tool geometry and an optimized pre-grinding process, which replaces the principal cutting capacity and works at very high feed rates.",
+    "url": "https://www.americanmachinist.com/machining-cutting/article/21246022/time-and-energy-saved-in-new-shaft-grinding-concept-erwin-junker-maschinenfabrik",
+    "pass": 3
+   },
+   {
+    "quote": "According to the developer, around 40 percent of energy and material required to produce the worm gears can be saved via the JUMAT. Other advantages of the new production process include long tool life and reduced space requirements; at least 50-percent shorter cycle times; and about 25 percent lower energy consumption.",
+    "url": "https://www.americanmachinist.com/machining-cutting/article/21246022/time-and-energy-saved-in-new-shaft-grinding-concept-erwin-junker-maschinenfabrik",
+    "pass": 3
+   },
+   {
+    "quote": "\"We were rather conservative in our calculations. However, the values have proved to be realistic. The first customer applications that we were able to support in 2021 have in some cases significantly exceeded our forecasts,” reported Erwin Junker Maschinenfabrik managing director Joachim Himmelsbach.",
+    "url": "https://www.americanmachinist.com/machining-cutting/article/21246022/time-and-energy-saved-in-new-shaft-grinding-concept-erwin-junker-maschinenfabrik",
+    "pass": 3
+   },
+   {
+    "quote": "Precision-Shaped Grinding Wheels",
+    "url": "https://www.americanmachinist.com/machining-cutting/article/21246022/time-and-energy-saved-in-new-shaft-grinding-concept-erwin-junker-maschinenfabrik",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/Junker_Group",
+    "pass": 3
+   },
+   {
+    "quote": "In 2015, the JUNKER Group founded the Technical Academy in Holice, Czech Republic, as a response to the shortage of technically trained workers in the labour market there. In June 2017, the first year group completed their two-year training.",
+    "url": "https://en.wikipedia.org/wiki/Junker_Group",
+    "pass": 3
+   },
+   {
+    "quote": "\"Deutscher Unternehmer gründet private Technische Akademie in Tschechien",
+    "url": "https://en.wikipedia.org/wiki/Junker_Group",
+    "pass": 3
+   },
+   {
+    "quote": "German entrepreneur founds private technical academy in the Czech Republic",
+    "url": "https://en.wikipedia.org/wiki/Junker_Group",
+    "pass": 3
+   },
+   {
+    "quote": "\"Eindrucksvolles Vorzeige-Projekt",
+    "url": "https://en.wikipedia.org/wiki/Junker_Group",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Precision Grinding of| rollers and bearings| in Aerospace",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High‑precision grinding of roller bearings for the aerospace industry, optimizing load capacity, reliability, and long‑term operational safety. Read more…",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From crankshafts to thread taps – JUNKER high-speed grinding machines are found wherever ultra-precise metalworking and customized grinding concepts are called for, particularly in the automotive and tool industry.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "When it comes to clean air solutions, LTA Lufttechnik GmbH sets global standards. This innovation leader, part of the JUNKER Group since 1995, develops and produces filtration systems for industrial air purification.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial air filters from LTA are used as original equipment in machine tools, for retrofitting existing machines and also as central systems for hall air purification.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "Almost 1,200 employees worldwide secure the company's technological lead. All well-known automobile manufacturers and their suppliers as well as tool manufacturers and other industries rely on the innovative grinding concepts of the JUNKER Group.",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   },
+   {
+    "quote": "is a company group consisting of the brands JUNKER, LTA, and ZEMA. It manufactures machines for CBN and corundum grinding, and filtration systems for industrial air purification.",
+    "url": "https://en.wikipedia.org/wiki/Junker_Group",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturer foundation was set up. In the same year, the LTA Industrial Air Cleaning company was founded in the United States and the following year, 2017, LTA Industrial Air Cleaning Systems s.r.o. was opened in the Czech Republic.",
+    "url": "https://en.wikipedia.org/wiki/Junker_Group",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "When it comes to clean air solutions, LTA Lufttechnik GmbH sets global standards. This innovation leader, part of the JUNKER Group since 1995, develops and produces filtration systems for industrial air purification.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Almost 1,200 employees worldwide secure the company's technological lead. All well-known automobile manufacturers and their suppliers as well as tool manufacturers and other industries rely on the innovative grinding concepts of the JUNKER Group.",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "I hereby consent to Erwin Junker Maschinenfabrik GmbH and LTA Lufttechnik GmbH regularly sending me information on products and services in the field of grinding machines and filtration systems to the e-mail address given above. Your consent is voluntary and can be revoked at any time with effect for the future, e.g. by e-mail to info@junker.de.",
+    "url": "https://www.junker-usa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/junker",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Erwin Junker Maschinenfabrik GmbHのすべてのカタログと技術パンフレ... — NUMERIKA Brochure en 5 ページ LEAN SELECTION CAM Brochure en 5 ページ LEAN SELECTION SPEED Brochure en 5 ページ JUNKER Group Image Brochure 9 ページ JUCENTER Brochure en 5 ページ LEAN SELECTION ALLROUND Brochure en 5 ページ EJ Brochure en 3 ページ",
+    "url": "https://pdf.directindustry.com/ja/pdf/erwin-junker-maschinenfabrik-gmbh-9216.html",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Junker Maschinenfabrik GmbH | Finishing Machines ... — Discover Erwin Junker Maschinenfabrik GmbH, a specialist manufacturer of Finishing Machines. Browse its products, catalogues, news and contact details on Directindustry.",
+    "url": "https://www.directindustry.com/soc/erwin-junker-maschinenfabrik-gmbh-9216.html",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Junker Maschinenfabrik GmbH: Machine-tools - DirectIndustry — Discover all the products from Erwin Junker Maschinenfabrik GmbH and see a list of their distributors. Contact the manufacturer directly for a quote.",
+    "url": "https://www.directindustry.com/prod/erwin-junker-maschinenfabrik-gmbh-9216.html",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Junker Maschinenfabrik GmbH - Company Profile and News — Company profile page for Erwin Junker Maschinenfabrik GmbH including stock price, company news, executives, board members, and contact information",
+    "url": "https://www.bloomberg.com/profile/company/7575124Z:GR",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Junker Maschinenfabrik GmbH - LinkedIn — Partner for precision. | The JUNKER Group develops, produces, and distributes high‑precision grinding machines and high performance filtration technology.",
+    "url": "https://www.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Erwin Junker Machinery and Komet of America Inc.Our Company | Junker GroupTime and Energy Saved in New Shaft Grinding Concept | Erwin ...Erwin Junker Maschinenfabrik GmbH Erfahrungen & BewertungenPatents Assigned to Erwin Junker Maschinenfabrik GmbHErwin Junker Maschinenfabrik GmbH - Exhibitor FaMeta 25 — With a growing demand for complex tools, Komet of America was facing the challeng",
+    "url": "https://gearsolutions.com/features/case-study-erwin-junker-machinery-and-komet-of-america-inc/",
+    "pass": 3
+   },
+   {
+    "quote": "Our Company | Junker Group — Oct 9, 2026 · Nicht nur für Unternehmen der Automobil- und Werkzeugindustrie ist der Schleifmaschinenhersteller Erwin Junker Maschinenfabrik GmbH in Nordrach seit über 60 Jahren der Partner für Präzision.",
+    "url": "https://www.junker-group.com/look-see/corporation/",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Junker Maschinenfabrik GmbH Erfahrungen & Bewertungen — Oct 15, 2025 · Schleifmaschinen und Filtrationssysteme prägen das Angebot der Erwin Junker Maschinenfabrik GmbH. Das Unternehmen entwickelt und produziert hochpräzise Schleifmaschinen für verschiedene Anwendungen, darunter zylindrisches Schleifen und das...",
+    "url": "https://www.provenexpert.com/de-de/erwin-junker-maschinenfabrik-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Junker Maschinenfabrik GmbH, Nordrach | FirmenData — 4 days ago · Die Erwin Junker Maschinenfabrik GmbH ist Marktfuehrer im Bereich CBN-Hochgeschwindigkeitsschleifmaschinen und beliefert Grosskonzerne sowie kleine und mittlere Unternehmen, insbesondere aus der Automobil- und Robotikbranche, auf fast allen Kontinenten.",
+    "url": "https://firmendata.com/de/unternehmen/freiburg/HRB480091/erwin-junker-maschinenfabrik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Junker Maschinenfabrik Revenue, Funding & ValuationErwin Junker Maschinenfabrik GmbH Information - RocketReachErwin Junker - WikipediaErwin Junker Maschinenfabrik GmbH (Nordrach) im Ranking der ...Junker Group - WikipediaJUNKER Group - Overview, News & Similar companies | ZoomInfo.com — Erwin Junker Maschinenfabrik was founded in 1962, making it 64 years old. The company has established itse",
+    "url": "https://prospeo.io/c/erwin-junker-maschinenfabrik-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Junker Maschinenfabrik GmbH Information - RocketReach — Erwin Junker Maschinenfabrik GmbH is a Machinery Manufacturing, Industrial Machinery & Equipment, and Manufacturing company located in Nordrach, Baden-Württemberg with $270.3 million in revenue and 230 employees.",
+    "url": "https://rocketreach.co/erwin-junker-maschinenfabrik-gmbh-profile_b54e5d11f6550988",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Erwin Junker Maschinenfabrik GmbH | LinkedIn Erwin Junker Maschinenfabrik GmbH | 6.759 Follower:innen auf LinkedIn. Partner für Präzision. | JUNKER, LTA, ZEMA – die Unternehmen der JUNKER Gruppe entwickeln, produzieren und vertreiben...",
+    "url": "https://de.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Junker Maschinenfabrik GmbH - LinkedIn Partner for precision. | The JUNKER Group develops, produces, and distributes high‑precision grinding machines and high performance filtration technology.",
+    "url": "https://www.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Junker Maschinenfabrik GmbH | LinkedIn Erwin Junker Maschinenfabrik GmbH | 6,708 followers on LinkedIn. Partner for precision. | The JUNKER Group develops, produces, and distributes high‑precision grinding machines and high...",
+    "url": "https://in.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Junker Maschinenfabrik GmbH | LinkedIn Erwin Junker Maschinenfabrik GmbH | 6756 seguidores en LinkedIn. Partner for precision. | The JUNKER Group develops, produces, and distributes high‑precision grinding machines and high...",
+    "url": "https://mx.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Erwin Junker Maschinenfabrik GmbH - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/Erwin-Junker-Maschinenfabrik-GmbH-235121669973551/",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Junker Maschinenfabrik GmbH - Facebook Erwin Junker Maschinenfabrik GmbH",
+    "url": "https://www.facebook.com/Erwin-Junker-Maschinenfabrik-GmbH-122194364482393/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.junker-usa.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.junker-usa.com/typo3conf/ext/junker-typo3/Resources/Public/img/Logos/01-JG-SQUARE.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.junker-usa.com/typo3conf/ext/junker-typo3/Resources/Public/img/Logos/LTAStartLogo.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.junker-usa.com/typo3conf/ext/junker-typo3/Resources/Public/img/Logos/ZemaStartLogo.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.junker-usa.com/typo3conf/ext/junker-typo3/Resources/Public/img/Logos/01-JG-SQUARE.gif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://en.industryarena.com/junker",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/erwin-junker-maschinenfabrik-gmbh-9216.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Erwin_Junker",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.directindustry.com/soc/erwin-junker-maschinenfabrik-gmbh-9216.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/junker",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/7575124Z:GR",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://gearsolutions.com/features/case-study-erwin-junker-machinery-and-komet-of-america-inc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.americanmachinist.com/machining-cutting/article/21246022/time-and-energy-saved-in-new-shaft-grinding-concept-erwin-junker-maschinenfabrik",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Erwin_Junker",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Junker_Group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://firmendata.com/de/unternehmen/freiburg/HRB480091/erwin-junker-maschinenfabrik-gmbh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/erwin-junker-maschinenfabrik-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Erwin-Junker-Maschinenfabrik-GmbH-235121669973551/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Erwin-Junker-Maschinenfabrik-GmbH-122194364482393/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Erwin Junker Maschinenfabrik GmbH 日本 導入",
+   "results": [
+    "https://www.junker-group.com/junker-group/erwin-junker-maschinenfabrik-gmbh/",
+    "https://www.junker-group.com/",
+    "https://en.industryarena.com/junker",
+    "https://pdf.directindustry.com/ja/pdf/erwin-junker-maschinenfabrik-gmbh-9216.html",
+    "https://www.machinio.jp/junker/kensakuban",
+    "https://www.ckb.co.jp/manufacturer/junker/",
+    "https://www.ckb.co.jp/en/manufacturer/junker/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Erwin Junker Maschinenfabrik GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Erwin_Junker",
+    "https://www.junker-group.com/junker-group/erwin-junker-maschinenfabrik-gmbh/",
+    "https://www.junker-group.com/junker-group/",
+    "https://www.directindustry.com/soc/erwin-junker-maschinenfabrik-gmbh-9216.html",
+    "https://www.directindustry.com/prod/erwin-junker-maschinenfabrik-gmbh-9216.html",
+    "https://www.bloomberg.com/profile/company/7575124Z:GR",
+    "https://www.ckb.co.jp/en/manufacturer/junker/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Erwin Junker Maschinenfabrik GmbH Japan",
+   "results": [
+    "https://www.junker-group.com/",
+    "https://www.junker-group.com/junker-group/erwin-junker-maschinenfabrik-gmbh/",
+    "https://en.industryarena.com/junker",
+    "https://www.bloomberg.com/profile/company/7575124Z:GR",
+    "https://www.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "https://www.ckb.co.jp/manufacturer/junker/",
+    "https://www.ckb.co.jp/en/manufacturer/junker/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Erwin Junker Maschinenfabrik GmbH manufacturing customer case study",
+   "results": [
+    "https://www.junker-group.com/",
+    "https://gearsolutions.com/features/case-study-erwin-junker-machinery-and-komet-of-america-inc/",
+    "https://www.junker-group.com/look-see/corporation/",
+    "https://www.americanmachinist.com/machining-cutting/article/21246022/time-and-energy-saved-in-new-shaft-grinding-concept-erwin-junker-maschinenfabrik",
+    "https://www.provenexpert.com/de-de/erwin-junker-maschinenfabrik-gmbh/",
+    "https://www.fameta.de/en/junker",
+    "https://patents.justia.com/assignee/erwin-junker-maschinenfabrik-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Erwin Junker Maschinenfabrik GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.upcounsel.com/reseller-agreement"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Erwin Junker Maschinenfabrik GmbH founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Erwin_Junker",
+    "https://en.wikipedia.org/wiki/Junker_Group",
+    "https://firmendata.com/de/unternehmen/freiburg/HRB480091/erwin-junker-maschinenfabrik-gmbh",
+    "https://prospeo.io/c/erwin-junker-maschinenfabrik-revenue",
+    "https://rocketreach.co/erwin-junker-maschinenfabrik-gmbh-profile_b54e5d11f6550988",
+    "https://die-deutsche-wirtschaft.de/unternehmen/erwin-junker-maschinenfabrik-gmbh-nordrach/",
+    "https://www.zoominfo.com/c/junker-group/353818271"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Erwin Junker Maschinenfabrik GmbH",
+   "results": [
+    "https://note.com/nakamuraclinic/all",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/mura660527",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/tag/mentor",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/quruli/n/n35d2b6cdc37a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Erwin Junker Maschinenfabrik GmbH",
+   "results": [
+    "https://x.com/",
+    "https://jf.x.com/images/media-preview/2125368611669946519",
+    "https://x.com/WFLMillturn",
+    "https://x.com/Feinsand/status/2126782484931023183",
+    "https://x.com/NY1/status/2117830065245278636",
+    "https://x.com/UtdFaithfuls/status/2127098195654144390"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:linkedin.com Erwin Junker Maschinenfabrik GmbH",
+   "results": [
+    "https://de.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "https://www.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "https://in.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "https://mx.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "https://cp.linkedin.com/company/erwin-junker-de?trk=products_details_guest_organization_name",
+    "https://br.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "https://www.linkedin.com/company/erwin-junker-machinery"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Erwin Junker Maschinenfabrik GmbH",
+   "results": [
+    "https://www.facebook.com/Erwin-Junker-Maschinenfabrik-GmbH-235121669973551/",
+    "https://www.facebook.com/Erwin-Junker-Maschinenfabrik-GmbH-122194364482393/",
+    "https://www.facebook.com/pages/Erwin+Junker+Maschinenfabrik/205847472783906/",
+    "https://www.facebook.com/erwin.junker/",
+    "https://www.facebook.com/Erwin-Junker-Maschinenfabrik-GmbH-Shanghai-office-1610430459208811/",
+    "https://www.facebook.com/pages/Erwin-Junker-Machinery/112276808835383/",
+    "https://www.facebook.com/CNCmovedtheworld/posts/erwin-junker-maschinenfabrikgermany/188528117541084/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Erwin Junker Maschinenfabrik GmbH note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Erwin_Junker",
+    "https://en.wikipedia.org/wiki/Junker_Group",
+    "https://www.junker-group.com/de/erwin-junker/",
+    "https://www.junker-group.com/look-see/corporation/",
+    "https://die-deutsche-wirtschaft.de/familienunternehmen/schaumann-dr-karsten-erwin-junker-maschinenfabrik-gmbh-nordrach-gf/",
+    "https://www.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "https://de.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Erwin Junker Maschinenfabrik GmbH X 投稿",
+   "results": [
+    "https://www.junker-group.com/",
+    "https://www.junker-group.com/junker-group/erwin-junker-maschinenfabrik-gmbh/",
+    "https://en.industryarena.com/junker",
+    "https://www.linkedin.com/company/erwin-junker-maschinenfabrik-gmbh",
+    "https://www.directindustry.com/soc/erwin-junker-maschinenfabrik-gmbh-9216.html",
+    "https://www.linkedin.com/posts/erwin-junker-maschinenfabrik-gmbh_the-junker-group-mourns-the-loss-of-its-founder-activity-7218928709343326209-e0Tv",
+    "https://x.com/Prusa3D/status/2127795519711780966",
+    "https://www.xing.com/pages/erwinjunkermaschinenfabrikgmbh/about_us"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部23頁・検索12回）"
+ }
+}

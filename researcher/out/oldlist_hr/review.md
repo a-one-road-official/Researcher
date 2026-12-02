@@ -3030,6 +3030,10 @@
 - 「黃堂慶雲15歲中學畢業就被送到日本留學，進入大阪藥學專門學校(大阪大學藥學部前身)學習西藥」（https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=642&index=3）
 - 「當時樹脂還是新的物質，為了解更多其運用與技術，黃堂慶雲先後將擔任生產管理工作的三弟黃慶芳以及負責推廣銷路的四弟黃慶源前往日本研究樹脂，返台之後開始製造醋酸乙烯與尿素膠、印染樹脂與鞋用強力膠，成功地推出815防水漆壓克力樹脂、鞋用膠和接枝型氯平橡膠接著劑等產品」（https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=642&index=3）
 
+## 事欣科技股份有限公司（）
+- 「勸長輩別再開車，原本是為了交通安全，沒想到卻可能讓生活變得更加不方便！日本一名44歲男子，擔心75歲獨居父親開車容易發生事故，多次苦勸父親繳回駕照，認為省下養車費用，就足以支付平時搭計程車的開銷，沒想到，3個月後返家探望，隨手打開冰箱一看，裡面的食物少得讓他當場愣住，也意外揭開父親繳回駕照後的生活困境」（https://tw.stock.yahoo.com/news/%E4%BA%8B%E6%AC%A3%E7%A7%91%E8%8B%B1%E6%96%87%E5%90%8D%E7%A8%B1%E8%AE%8A%E6%9B%B4%E7%82%BA-parpro-corporation-%E7%B0%A1%E7%A8%B1-parpro-002510513.html）
+- 「日本一名78歲退休男子，過去為了減輕兒子一家的經濟負擔，陸續拿出1500萬日圓（約新台幣307萬元）協助繳房貸及子女教育費」（https://tw.stock.yahoo.com/news/%E4%BA%8B%E6%AC%A3%E7%A7%91%E8%8B%B1%E6%96%87%E5%90%8D%E7%A8%B1%E8%AE%8A%E6%9B%B4%E7%82%BA-parpro-corporation-%E7%B0%A1%E7%A8%B1-parpro-002510513.html）
+
 ## 大東樹脂化學股份有限公司（https://greco.tw.taiwantrade.com/）
 - 「創辦人廖登茂出生於日治時期，早年在一間日本人開的鞋店「泉興記」當學徒；1945年日本戰敗之後，廖登茂自己開鞋店」（https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=643&index=4）
 - 「韓戰時，駐在清泉崗基地的美軍軍人拿著一雙鞋請廖登茂修理，這是廖登茂首次發現美國人的鞋子鞋身跟鞋底並不像我們的鞋子是用線縫起來，而是用黏的，基於好奇心到二手市場買一雙雙舊鞋回來拆開研究，甚至寄到日本請日本朋友協助，終於辯識出那是杜邦的樹脂」（https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=643&index=4）
@@ -3136,6 +3140,9 @@
 ## Rovalma S.A.（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Japan - Rovalma S.A.Rovalma S.A.」（https://rovalma.com/map_maps/japan/）
 - 「Osaka, 590-0007, Japan」（https://rovalma.com/map_maps/japan/）
+
+## Schunk Ingenieurkeramik GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「Ceramics Japan, Tokyo/JP」（https://www.ceramic-applications.com/supplier/schunk-ingenieurkeramik-gmbh/）
 
 ## SPEE3D Pty Ltd（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「If the information provided is held by us, we generally store the personal information that we collect in electronic databases. These databases are generally hosted in our dedicated data centres in Australia, USA, and Japan.」（https://www.spee3d.com/privacy-policy/）
@@ -3461,6 +3468,10 @@
 - 「Used & New Axile Equipment for Sale | Japan Machine Tools, Corp.」（https://japanmachinetools.net/brands/axile）
 - 「Japan Machine Tools, Corp.」（https://japanmachinetools.net/brands/axile）
 
+## BEIJING DIAMOND NUMERICAL CONTROL TECHNOLOGY LTD.（https://www.dmncedm.com/）
+- 「BIEM is a part of the Beijing Academy of Science and Technology (BJAST). Due to continuous innovation and R&D in EDM machining technology in the past 40 years and cooperation with Japanese Sodick in 1994, now DMNC-EDM(BIEM) is the leading manufacturer of high-performance EDM machines in China, and t」（https://www.dmncedm.com/company-profile.html）
+- 「As one of the professional CNC EDM machine suppliers, Beijing Diamond Numerical Control Technology LTD(known as DMNC-EDM) is a subsidiary of Beijing Institute of Electro-machining (BIEM), which was founded in 1978 as the pioneer of the electrical discharge machine industry in China, and transformed 」（https://www.dmncedm.com/）
+
 ## BEIJING JINGDIAO GROUP CO., LTD.（https://en.jingdiao.com/）
 - 「“This is not just another cheap Chinese machine tool; it is phenomenal technology. Some Japanese machine tool companies might be game over.”」（https://note.com/tadah_fujimoto/n/n2dbc99e5f982?hl=en）
 - 「". The micro-machining centers developed by the company were exhibited for the first time at the 31st Japan International Machine Tool Fair (JIMTOF2022), held at Tokyo Big Sight from November 8th to 13th, and are attracting the attention of visitors.」（https://note.com/tadah_fujimoto/n/n2dbc99e5f982?hl=en）
@@ -3484,6 +3495,15 @@
 
 ## E-TECH Machinery Inc（https://www.etechtw.com/）
 - 「Our R&D products resonate with those of Europe, America, and Japan, with a focus on meeting customer and market demands. We closely monitor future industry trends and developments.」（https://www.etechtw.com/company-profile）
+
+## GREENLEAF CORPORATION（https://greenleafcorporation.com/）
+- 「6728033 — Japan」（https://www.greenleafcorporation.com/intellectual-property.php）
+
+## Guangzhou Haozhi Industrial Co., Ltd.（）
+- 「世界が注目する日本の工場｜小型インバータ製造の裏側」（https://www.youtube.com/watch?v=WLUNcxtblUc）
+- 「アジア太平洋地域では、中国、日本、韓国の製造業を中心に、多軸加工機や旋盤向けのCNC主軸が需要を牽引しており、Luoyang ZYS や Guangzhou Haozhi Industrial などの企業が市場を支えている」（https://note.com/yhresearch_news/n/nc7961fb5c59c）
+- 「TEL：050-5840-2692（日本）；0081-5058402692（グローバル）」（https://note.com/yhresearch_news/n/nc7961fb5c59c）
+- 「First spindle enterprise listed on the market」（https://haozhispindle.com/）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

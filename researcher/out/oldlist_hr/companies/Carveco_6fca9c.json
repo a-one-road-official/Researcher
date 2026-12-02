@@ -1,0 +1,964 @@
+{
+ "name": "Carveco",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T19:40:00.148867+00:00",
+ "official_url": "https://carveco.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "CNC Design & Carving Software for Makers & Pros | Carveco",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our powerful entry-level solution provides you with all the tools you need to create high-quality 2D and 3D products, quickly and easily.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Carveco Maker Plus is specifically aimed at production environments with an emphasis on speed, repeatability and material cost savings.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our premium solution featuring class-leading 3D design and manufacturing features, trusted by creative professionals the world over.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built around real-world making, Carveco gives you an approachable place to start and the power to scale. From one-off projects to repeat production, its design and CNC tools grow with your skills, your workload and your business",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "1. Design Your Project",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Alongside standard G-code – Carveco has direct support for over 300 CNC machines and controllers. Load your toolpaths, set up your CNC material and press go to start machining.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From idea to finished cut, Carveco Maker makes CNC design and machining approachable.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Test Maker on the projects you actually want to design and cut.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Carveco Maker Plus takes your CNC work further with powerful 3D design and production-focused machining tools.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Faster Repeat Production",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Carveco Pro gives demanding creative professionals the power to sculpt intricate designs and manufacture exceptional pieces.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Push ideas further with advanced 3D relief design, precision sculpting, distinctive security and optical effects, manufacturing analysis tools and sophisticated machining strategies — giving you the freedom and control to take complex projects from concept through to production.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Create, sculpt and refine complex 3D reliefs with high-resolution design tools built for intricate, demanding professional work.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Machining & Analysis Tools",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Handle demanding production with advanced machining, professional analysis and integrated laser support",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Carveco’s AI Design Tools turn a design, photo, sketch, or simply a text description into a machinable 3D relief model you can take straight to your CNC, export or incorporate into your existing projects.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Put Carveco through a proper real-world test with the projects you actually want to design and cut.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Not sure which Carveco product is right for you? Compare Maker, Maker Plus and Pro side by side to see how the design, 3D modelling and CNC machining tools grow across the range.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Choose the level that fits your needs today, with a clear path to scale as your projects become more ambitious or your business grows.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Created by Makers. Trusted by Pro’s",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Carveco’s software makes the process of going from CAD to CAM to machine very seamless. For my project, Carveco’s software made getting started quick with presets for different size end mills, and it was easy to set up relief carvings. My hope is that this project will inspire others to learn a new skill and take on bigger challenges.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I have been looking for CNC software because I’m new to the CNC industry. After tinkering with a few CNC apps, I finally found the perfect one for me, it’s Carveco Maker Plus. With easy-to-follow videos all over the web and the best support I’ve seen from a company in a long time. If you’re looking for a company that will be there when you need them the most, Carveco is the company I recommend.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are tickled pink because we have a great product with great support that allows us to build what we need. Carveco is at the heart of our production.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I don’t know any other software anywhere else that allows you to bring in so many 3D models and work with them. At the price point of Carveco Maker, being able to do that is really awesome.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our powerful entry-level solution provides you with all the tools you need to create high-quality 2D and 3D products, quickly and easily.",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Carveco Maker Plus is specifically aimed at production environments with an emphasis on speed, repeatability and material cost savings.",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Our premium solution featuring class-leading 3D design and manufacturing features, trusted by creative professionals the world over.",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how Carveco’s range of creative CNC software has helped businesses around the world expand the range of products and services they can offer their customers.",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Jim Duggan, owner and lead sculptor at ICE sculpture INC. in Atlanta, is revolutionising the art of ice sculpting. Using Carveco software, Jim has taken his craft to new heights, producing stunning ice sculptures for a variety of events.",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore the fascinating process as Paul Kelsall takes us through the extraordinary journey of designing and carving an Egyptian-style chess set on a 3018 CNC machine.",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "It wasn’t until demand grew for these hand-built playhouses, that Tyson invested in much needed CNC machines and software. This is when he discovered ArtCAM® Pro, the artistic Computer-Aided Design and Manufacturing Software (CADCAM) now known as Carveco. This was five years ago, and Tyson has never looked back.",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Chris from Full Steam Designs is a machinist by trade but has been doing woodworking side projects for the past four years. However, it wasn’t until he added a CNC machine to the array of tools in his workshop that things really started to “kick-off” for him. For the past three and a half years, Chris would finish a nightshift and go straight onto his Shapeoko CNC machine.",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Design is a UK manufacturer of custom flight cases and foam inserts used to protect high value equipment and accessories, such as cameras and lenses for the broadcast and filming industry. Their custom foam inserts and cases have also been used to protect medical and electrical components, defence equipment and even a boomerang. Just about anything you can think of!",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Warwickshire,",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Data Processing Agreement",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Our powerful entry-level solution provides you with all the tools you need to create high-quality 2D and 3D products, quickly and easily.",
+    "url": "https://carveco.com/about-carveco/",
+    "pass": 1
+   },
+   {
+    "quote": "Carveco Maker Plus is specifically aimed at production environments with an emphasis on speed, repeatability and material cost savings.",
+    "url": "https://carveco.com/about-carveco/",
+    "pass": 1
+   },
+   {
+    "quote": "Our premium solution featuring class-leading 3D design and manufacturing features, trusted by creative professionals the world over.",
+    "url": "https://carveco.com/about-carveco/",
+    "pass": 1
+   },
+   {
+    "quote": "As a company, we are committed to expanding freedom of artistic expression through software and CNC machining, all while minimizing waste and reducing our industry’s ecological footprint.",
+    "url": "https://carveco.com/about-carveco/",
+    "pass": 1
+   },
+   {
+    "quote": "Warwickshire,",
+    "url": "https://carveco.com/about-carveco/",
+    "pass": 1
+   },
+   {
+    "quote": "Data Processing Agreement",
+    "url": "https://carveco.com/about-carveco/",
+    "pass": 1
+   },
+   {
+    "quote": "Our powerful entry-level solution provides you with all the tools you need to create high-quality 2D and 3D products, quickly and easily.",
+    "url": "https://carveco.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Carveco Maker Plus is specifically aimed at production environments with an emphasis on speed, repeatability and material cost savings.",
+    "url": "https://carveco.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Our premium solution featuring class-leading 3D design and manufacturing features, trusted by creative professionals the world over.",
+    "url": "https://carveco.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Looking to play a pivotal role in a dynamic fledgling company with a well established suite of software? The Carveco team are a passionate, creative, and motivated groups of individuals, all working together to help create world-class design and manufacturing products.",
+    "url": "https://carveco.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Warwickshire,",
+    "url": "https://carveco.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Data Processing Agreement",
+    "url": "https://carveco.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Carveco Maker Plus is specifically aimed at production environments with an emphasis on speed, repeatability and material cost savings.",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "Our premium solution featuring class-leading 3D design and manufacturing features, trusted by creative professionals the world over.",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC software to power your shops productivity.",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "Featuring an expanded toolkit specifically aimed at production environments.",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "gives you additional production-oriented tools and introductory 3D design features, geared towards increasing the output, range and efficiency of your manufacturing business.",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "Our premium design and manufacturing package;",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "features class-leading 3D design tools combined with formidable production features with the same easy-to-use approach, for a huge variety of creative applications.",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "From weekend hobbyists through to precision manufacturers – Carveco offer a suite of creative software with the right tools to help you get the job done…",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "Stacked text (as the name suggests...) is the process of layering two bits of text on top of each other. In recent years, it's become a very popular design approach [...]",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "The easy-to-use, yet immensely powerful, tools included in Carveco software give sign-makers, woodworkers, engravers, jewellers (and countless other creatives) the freedom to design and manufacture high-quality 2D or 3D products from their artwork, faster than they’d ever thought possible.",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "Our focus has always been on providing a continuity of service for all ArtCAM",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "decision to discontinue the product line",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Our premium solution featuring class-leading 3D design and manufacturing features, trusted by creative professionals the world over.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore, compare and contrast every design and manufacturing feature across",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Push ideas further with advanced 3D relief design, precision sculpting, distinctive security and optical effects, manufacturing analysis tools and sophisticated machining strategies — giving you the freedom and control to take complex projects from concept through to production.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Created by Makers. Trusted by Pro’s",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our premium solution featuring class-leading 3D design and manufacturing features, trusted by creative professionals the world over.",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore, compare and contrast every design and manufacturing feature across",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "It wasn’t until demand grew for these hand-built playhouses, that Tyson invested in much needed CNC machines and software. This is when he discovered ArtCAM® Pro, the artistic Computer-Aided Design and Manufacturing Software (CADCAM) now known as Carveco. This was five years ago, and Tyson has never looked back.",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Design is a UK manufacturer of custom flight cases and foam inserts used to protect high value equipment and accessories, such as cameras and lenses for the broadcast and filming industry. Their custom foam inserts and cases have also been used to protect medical and electrical components, defence equipment and even a boomerang. Just about anything you can think of!",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Our premium solution featuring class-leading 3D design and manufacturing features, trusted by creative professionals the world over.",
+    "url": "https://carveco.com/about-carveco/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore, compare and contrast every design and manufacturing feature across",
+    "url": "https://carveco.com/about-carveco/",
+    "pass": 1
+   },
+   {
+    "quote": "Our premium solution featuring class-leading 3D design and manufacturing features, trusted by creative professionals the world over.",
+    "url": "https://carveco.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore, compare and contrast every design and manufacturing feature across",
+    "url": "https://carveco.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Looking to play a pivotal role in a dynamic fledgling company with a well established suite of software? The Carveco team are a passionate, creative, and motivated groups of individuals, all working together to help create world-class design and manufacturing products.",
+    "url": "https://carveco.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Our premium solution featuring class-leading 3D design and manufacturing features, trusted by creative professionals the world over.",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "Explore, compare and contrast every design and manufacturing feature across",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "Class-leading 3D design and manufacturing features.",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "Trusted by creative manufacturers the world over.",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "Powerful Design & Manufacturing Software For The CNC Artist In All Of Us",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "gives you additional production-oriented tools and introductory 3D design features, geared towards increasing the output, range and efficiency of your manufacturing business.",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "Our premium design and manufacturing package;",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "From weekend hobbyists through to precision manufacturers – Carveco offer a suite of creative software with the right tools to help you get the job done…",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "If your business relies on ArtCAM’s many powerful design and manufacturing tools, using Carveco",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "Keeping it local with CarveCo Case Study | Applause IT",
+    "url": "https://applauseit.co.uk/case-studies/carveco-local",
+    "pass": 3
+   },
+   {
+    "quote": "When Carveco, a leader in design and manufacturing software, approached Applause IT, they weren’t just looking to fill roles. They needed specialists—",
+    "url": "https://applauseit.co.uk/case-studies/carveco-local",
+    "pass": 3
+   },
+   {
+    "quote": "Carveco’s software empowers artisans and manufacturers across the globe to bring intricate designs to life. But developing such cutting-edge solutions requires a team with rare technical skills and a creative mindset.",
+    "url": "https://applauseit.co.uk/case-studies/carveco-local",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Automatically arrange parts across sheets to reduce waste and make material go further.",
+    "url": "https://carveco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Chris from Full Steam Designs is a machinist by trade but has been doing woodworking side projects for the past four years. However, it wasn’t until he added a CNC machine to the array of tools in his workshop that things really started to “kick-off” for him. For the past three and a half years, Chris would finish a nightshift and go straight onto his Shapeoko CNC machine.",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CNC Design & Carving Software for Makers & Pros | Carveco — Carveco™ software is the trusted CAD modelling and CNC machining solution to a wide vatiety of industries worldwide.The easy-to-use tools give you the freedom to design and manufacture high-quality 2D or 3D products from your artwork, faster than you'd ever thought possible.",
+    "url": "https://carveco.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Will Carveco work with my CNC machine? — Oct 8, 2026 · Carveco includes post-processor support for over 300 CNC machines, plus flexible G-code output. Check your machine before starting a trial.",
+    "url": "https://carveco.com/faq/will-carveco-work-with-my-cnc-machine/",
+    "pass": 3
+   },
+   {
+    "quote": "Carveco - Etsy 日本 — Etsy ショップから、世界にたったひとつの商品やオーダーメイド、ハンドメイドの厳選商品が見つかる Etsy の carveco セレクションをチェックしましょう。",
+    "url": "https://www.etsy.com/jp/market/carveco",
+    "pass": 3
+   },
+   {
+    "quote": "Carveco: Creative CNC Software — Carveco™ software is the trusted CAD modelling and CNC machining solution to a wide vatiety of industries worldwide.The easy-to-use tools give you the freedom to design and manufacture high-quality 2D or 3D products from your artwork, faster than you'd ever thought possible.",
+    "url": "https://www.carveco.in/",
+    "pass": 3
+   },
+   {
+    "quote": "Installation - knowledge.carveco.com — Installation - knowledge.carveco.com ... Installation",
+    "url": "https://knowledge.carveco.com/portal/en/kb/articles/installation",
+    "pass": 3
+   },
+   {
+    "quote": "The Carveco Software Range : Creative Design & CNC Software — Explore our suite of creative design and cnc manufacturing software for makers and small businesses, right through to design professionals.",
+    "url": "https://carveco.com/carveco-software-range/",
+    "pass": 3
+   },
+   {
+    "quote": "Is Carveco available in my language? — Apr 26, 2021 · Carveco software is translated into the following languages: Chinese (Simplified) - 简体中文 Chinese (Traditional) - 繁體中文 Czech - Čeština English (United States) French - Français German - Deutsch Italian - Italiano Japanese - 日本語 Korean - 한국어 Polish - Polski Portuguese - Português (Brasil) Russian - русский Spanish - Español Turkish - Türk",
+    "url": "https://carveco.com/faq/is-carveco-available-in-my-language/",
+    "pass": 3
+   },
+   {
+    "quote": "Carveco Ltd — The official website and shop of Carveco Ltd. Find the latest content, buy merch, and support your favorite creator.",
+    "url": "https://merch.carveco.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Carveco Case Studies — Case Design use Carveco for custom foam cutting & flight case manufacture Case Design is a UK manufacturer of custom flight cases and foam inserts used to protect high value equipment and accessories, such as cameras and lenses for the broadcast and filming industry.",
+    "url": "https://carveco.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Custom CNC Foam Cutting & Flight Case Manufacture : Carveco — Case Design use Carveco for custom foam cutting & flight case manufacture Case Design is a UK manufacturer of custom flight cases and foam inserts used to protect high value equipment and accessories, such as cameras and lenses for the broadcast and filming industry.",
+    "url": "https://carveco.com/case-studies/custom-foam-cutting/",
+    "pass": 3
+   },
+   {
+    "quote": "Keeping it local with CarveCo Case Study | Applause IT — A Collaborative Journey to Find Talent That Fits When Carveco, a leader in design and manufacturing software, approached Applause IT, they weren’t just looking to fill roles. They needed specialists— C++ engineers with the technical capability to innovate and the cultural alignment to thrive in their close-knit team.",
+    "url": "https://applauseit.co.uk/case-studies/carveco-local",
+    "pass": 3
+   },
+   {
+    "quote": "Carveco on LinkedIn: Case Study: Revolutionising Ice Sculpting — This case-study shows how Carveco's advanced features have allowed ICE Sculpture INC. to produce jobs faster and more efficiently.",
+    "url": "https://www.linkedin.com/posts/carveco_case-study-revolutionising-ice-sculpting-activity-7228786116416450561-bQ__",
+    "pass": 3
+   },
+   {
+    "quote": "Carveco - See the complete case study at www.carveco.com ... — Jun 7, 2023 · Recent Posts Carveco 1d From a simple sketch to a touchable piece of art, all with a little help from Carveco AI. 🎨 Using our Image to Relief tool, we brought The Beatles to life in 3D relief for last year’s Touch Beyond Vision exhibition. It was all about making iconic faces accessible to everyone.#CarvecoAI#3DArt# ...",
+    "url": "https://www.facebook.com/askcarveco/posts/see-the-complete-case-study-at-wwwcarvecocom-foamcutting-filmequiptment-filmmake/721493126651031/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "In general, what are the most important features you look for from your agency partners?",
+    "url": "https://applauseit.co.uk/case-studies/carveco-local",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Carveco (@askcarveco) / Posts / X Whether you’re a weekend hobbyist, setting up a new business, or entirely new to working with a CNC router or engraver, Carveco Maker provides you with the tools to create high-quality 2D and 3D products, quickly and easily.",
+    "url": "https://x.com/askcarveco",
+    "pass": 3
+   },
+   {
+    "quote": "#Carveco - Search / X 🔥TwoTrees x Carveco Partnership! 🔥 Exciting news! Customers who purchase the TwoTrees CNC series will receive a complimentary 3-month subscription to Carveco Maker worth $150.",
+    "url": "https://x.com/hashtag/Carveco",
+    "pass": 3
+   },
+   {
+    "quote": "Check out these giant butterfly cake stands created by My ... Carveco (@askcarveco). 134 views. Check out these giant butterfly cake stands created by My Best Font Forward using Carveco Maker Plus! 🦋🎂 The 'Panel toolpath' feature in Maker Plus is a game-changer for these large-scale projects!",
+    "url": "https://x.com/askcarveco/status/1805649884063612947",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Carveco - LinkedIn Carveco® Maker features easy-to-use design tools and the ability to create highly accurate, dependable toolpaths. Carveco Maker is a great, affordable option to pair with your new CNC router or ...",
+    "url": "https://www.linkedin.com/company/carveco/",
+    "pass": 3
+   },
+   {
+    "quote": "Carveco Maker - LinkedIn Carveco® Maker features easy-to-use design tools and the ability to create highly accurate, dependable toolpaths. Carveco Maker is a great, affordable option to pair with your new CNC router or ...",
+    "url": "https://www.linkedin.com/products/carveco-maker",
+    "pass": 3
+   },
+   {
+    "quote": "Robert Newman - Managing Director at Carveco | LinkedInCarveco India | LinkedInTim Green - Carveco | LinkedInRob Simunic - Sales Director at Carveco | LinkedInNEW TO CARVECO MAKER PLUS! | Carveco - LinkedIn India Feb 11, 2014 · Managing Director at Carveco · Managing Director | Global Software Company | Design Software | Artificial Intelligence (Ai)| Design Thinking Advocate | Coin Design | Public",
+    "url": "https://uk.linkedin.com/in/robertanewman",
+    "pass": 3
+   },
+   {
+    "quote": "Carveco India | LinkedIn Carveco India | 676 followers on LinkedIn. Software for Creative Makers, by Creative Makers. | Official Carveco India Page. Follow & Like us!!",
+    "url": "https://in.linkedin.com/company/carvecoindia",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Carveco - FacebookCarveco, Carveco Maker and Carveco Maker Plus Users GroupCarveco Academy User Group - FacebookCarveco/ArtCam Tips and Tricks - FacebookCarveco’s first-ever User Group is happening! Join us in ...Carveco Academy - FacebookYou don’t need a photo to make a relief. With Forge, a sketch ... Nov 21, 2026 · Carveco AI just got a major upgrade. 🔥 Say hello to Fidelity and Forge, two new ",
+    "url": "https://www.facebook.com/askcarveco/",
+    "pass": 3
+   },
+   {
+    "quote": "Carveco, Carveco Maker and Carveco Maker Plus Users Group About this group #SoftwareForCreativeMakersByCreativeMaker This group is for anyone interested in learning and using Carveco, Carveco Maker and Carveco Maker Plus software. The group was created to hopefully gather like minded individuals who are interested in this amazing software.",
+    "url": "https://www.facebook.com/groups/carveco/",
+    "pass": 3
+   },
+   {
+    "quote": "Carveco Academy User Group - Facebook Welcome to Carveco Academy - the official training partner for Carveco software. Regardless of whether you have Maker, Maker Plus or Carveco Pro, this is a place you can ask questions, get the help you need and hopefully help others. We welcome all levels of users.",
+    "url": "https://www.facebook.com/groups/carvecoacademy/",
+    "pass": 3
+   },
+   {
+    "quote": "Carveco/ArtCam Tips and Tricks - Facebook Nov 17, 2026 · Group for those who are willing to share Carveco/ArtCam tips and tricks. Please no sales posts and no file exchange. Only post pictures of things you...",
+    "url": "https://www.facebook.com/groups/carvecotips/",
+    "pass": 3
+   },
+   {
+    "quote": "Carveco - FacebookCarveco推出了两款AI工具，从文字图像到3D浮雕模型，现在仅需几秒钟完...Carveco | TikTok, Instagram, Facebook | LinktreeCarveco AI is INSANE! (First Look) - YouTube Nov 21, 2026 · Carveco. 9,325 followers · 48 talking about this. Carveco offers a range of design and CNC machining software for creative makers. Sep 18, 2025 · 从文字图像到3D浮雕模型，现在仅需几秒钟完成！Carveco推出了两款AI工具，上传文字或图片，就能生成多种方案，转化为精细可打印的3D浮雕模型, 视频播放量 537、弹幕量",
+    "url": "https://www.facebook.com/askcarveco/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://carveco.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://carveco.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://carveco.com/about-carveco/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://carveco.com/careers/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='auto' viewBox='0 0 640 auto'%3E%3Crect width='640' height='100%25' fill='%23ff0' fill-opacity='0'/%3E%3C/svg%3E",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='auto' viewBox='0 0 640 auto'%3E%3Crect width='640' height='100%25' fill='%23ff0' fill-opacity='0'/%3E%3C/svg%3E",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='auto' viewBox='0 0 640 auto'%3E%3Crect width='640' height='100%25' fill='%23ff0' fill-opacity='0'/%3E%3C/svg%3E",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.etsy.com/jp/market/carveco",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.carveco.in/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syensqo.com/ja/japan/syensqo-japan-ltd",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://silvaco.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carveco.in/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.etsy.com/jp/market/carveco",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://applauseit.co.uk/case-studies/carveco-local",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/carveco_case-study-revolutionising-ice-sculpting-activity-7228786116416450561-bQ__",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/askcarveco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Carveco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/askcarveco/status/1805649884063612947",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/carveco/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/carveco-maker",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/robertanewman",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/carvecoindia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/askcarveco/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/carveco/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/carvecoacademy/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/carvecotips/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/askcarveco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Carveco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/askcarveco/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Carveco 日本 導入",
+   "results": [
+    "https://carveco.com/",
+    "https://carveco.com/faq/will-carveco-work-with-my-cnc-machine/",
+    "https://www.etsy.com/jp/market/carveco",
+    "https://www.carveco.in/",
+    "https://knowledge.carveco.com/portal/en/kb/articles/installation",
+    "https://www.facebook.com/carvecoartcam/",
+    "https://note.com/thomasfa/n/n64fa929456f5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carveco 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://carveco.com/carveco-software-range/",
+    "https://www.syensqo.com/ja/japan/syensqo-japan-ltd",
+    "https://silvaco.com/ja/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "https://www.youtube.com/watch?v=S2MbVWyUt2g"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carveco Japan",
+   "results": [
+    "https://carveco.com/",
+    "https://www.carveco.in/",
+    "https://carveco.com/faq/is-carveco-available-in-my-language/",
+    "https://www.etsy.com/jp/market/carveco",
+    "https://merch.carveco.com/",
+    "https://jp.sainsmart.com/products/genmitsu-cnc-router-prover-xl-4030-v2",
+    "https://www.carvek.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carveco manufacturing customer case study",
+   "results": [
+    "https://carveco.com/case-studies/",
+    "https://carveco.com/case-studies/custom-foam-cutting/",
+    "https://applauseit.co.uk/case-studies/carveco-local",
+    "https://www.linkedin.com/posts/carveco_case-study-revolutionising-ice-sculpting-activity-7228786116416450561-bQ__",
+    "https://www.facebook.com/askcarveco/posts/see-the-complete-case-study-at-wwwcarvecocom-foamcutting-filmequiptment-filmmake/721493126651031/",
+    "https://learn.carveco.com/category/carveco-projects/page/3/",
+    "https://dogbeagletest.carveco.com/applications/case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carveco white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.autodesk.com/support/partners",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://partners.adobe.com/digitalexperience/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carveco founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Carveco",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Carveco",
+   "results": [
+    "https://x.com/askcarveco",
+    "https://x.com/hashtag/Carveco",
+    "https://x.com/",
+    "https://x.com/askcarveco/status/1805649884063612947",
+    "https://help.x.com/en",
+    "https://x.com/askcarveco/status/1621795822051508226",
+    "https://x.com/PincheOgro1/status/2116020589349535778"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Carveco",
+   "results": [
+    "https://www.linkedin.com/company/carveco/",
+    "https://www.linkedin.com/products/carveco-maker",
+    "https://uk.linkedin.com/in/robertanewman",
+    "https://in.linkedin.com/company/carvecoindia",
+    "https://uk.linkedin.com/in/timgreen",
+    "https://au.linkedin.com/in/rob-simunic-67bba13",
+    "https://in.linkedin.com/posts/carveco_new-to-maker-contour-blend-tool-is-a-real-activity-7028255970799570945-31-L"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Carveco",
+   "results": [
+    "https://www.facebook.com/askcarveco/",
+    "https://www.facebook.com/groups/carveco/",
+    "https://www.facebook.com/groups/carvecoacademy/",
+    "https://www.facebook.com/groups/carvecotips/",
+    "https://www.facebook.com/askcarveco/videos/carvecos-user-group-2026/781969524955771/",
+    "https://www.facebook.com/625248644012487/",
+    "https://www.facebook.com/askcarveco/videos/turn-a-sketch-into-a-relief-with-carveco-ai/2725992021149234/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carveco note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/koala_president",
+    "https://note.com/claudeceo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carveco X 投稿",
+   "results": [
+    "https://x.com/askcarveco",
+    "https://x.com/hashtag/Carveco",
+    "https://carveco.com/",
+    "https://www.facebook.com/askcarveco/",
+    "https://www.bilibili.com/video/BV1XNpez4Ei5/",
+    "https://linktr.ee/Carveco",
+    "https://www.youtube.com/watch?v=u8kda8BnSEs"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部27頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部27頁・検索12回）"
+ }
+}
