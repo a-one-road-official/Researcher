@@ -8,7 +8,7 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-11-11T06:13:25.620684+00:00",
+ "researched_at": "2026-12-02T06:30:20.341563+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
@@ -19,22 +19,17 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/jack4manastalk/n/n23f349d009fb",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/tyousannboshi/n/n612623cfdd18",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/aibouailab/n/ndc207c72453a",
+    "url": "https://note.com/kento_iida/n/nc143a51e8682",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tsukurugawa/n/n456538c94e06",
+    "url": "https://note.com/ict_english_cat/n/n455693cd4d84",
     "status": "ok",
     "method": "http"
    },
@@ -44,32 +39,57 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/ai_kyouiku/n/n815a61c781c9",
+    "url": "https://note.com/tsukurugawa/n/n456538c94e06",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ano_insight/n/na9f7f797af18",
+    "url": "https://note.com/kind_fowl6682/n/n16a7aadb52f2",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/aiarchaeologist/n/nca3a9342737f",
+    "url": "https://note.com/featured_stocks/n/n9229e0e057d5",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://lab.ludashi.com/evaluation/article/59",
+    "url": "https://note.com/northnotion/n/n4701983cfaef",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/dac/n/nf6703d1ccab5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://anagraft.com/column/articleID=2029/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitalarchiveproject.jp/wp-content/uploads/2024/10/10480625d4c55a4d641ef1fe6a35ad5b.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://lab.ludashi.com/evaluation/article/54",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://note.com/jrdoctor/n/n58cc583542d7",
+    "url": "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ai-souken.com/article/ai-content-detection-tool",
+    "url": "https://www.dlri.co.jp/report/ld/481314.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://service.shiftinc.jp/column/10275/",
     "status": "ok",
     "method": "http"
    },
@@ -79,87 +99,67 @@
     "method": "http"
    },
    {
-    "url": "https://www.brains-tech.co.jp/impulse/blog/anomaly-detection-basics/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/masayamori/n/na0e691da56b8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://techsword.co.jp/column/how-to-evaluate-ai",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.uis-inf.co.jp/products/dins/column/column_success.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://zero2one.jp/ai-word/how-to-deal-with-data/?srsltid=AYCX9vLT63UpByHCVClXpfvVL7wCK7ra6NJJJzbhLnMpvDEapM9_x3wb",
+    "url": "https://zero2one.jp/ai-word/how-to-deal-with-data/?srsltid=AY6E963bu74xWzxtRoHEWHsd65DooAqIx0wrp4hcxjwoomnHfyp_CmEw",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://www.hitachi-solutions-create.co.jp/column/technology/ai-anomaly-detection.html",
+    "url": "https://jp.weforum.org/stories/jobs-and-the-future-of-work/ai-hiring-tools-bias-recruiting-hiring-diversity-fairness-equality",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wantedly.com/hiringeek/ats/ai-report2/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.jp.ets.org/insights-and-perspectives/using-ai-detectors-grade-student-work.html",
+    "url": "https://ainow.ai/2021/07/27/256938/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://jpn.nec.com/rd/technologies/201907/index.html",
+    "url": "https://www.soumu.go.jp/main_content/000936770.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.pwc.com/jp/ja/knowledge/prmagazine/pwcs-view/assets/pdf/41-05.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://e-words.jp/p/e-dg-orig-l-02.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.qbook.jp/column/2287.html",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13737126/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://laboro.ai/activity/column/laboro/anomaly-detection-machine-learning/",
+    "url": "https://arxiv.org/pdf/2610.14029",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.eac.gov/sites/default/files/TestingCertification/Voluntary_Voting_System_Guidelines_Version_2_0.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nature.com/articles/s41746-026-02978-8",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://x3d.jp/knowledge/aix-lab/ai-bias-sabetsu-taiou",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nature.com/articles/s41746-026-03443-2",
+    "url": "https://www.congress.gov/118/chrg/CHRG-118hhrg58784/generated/CHRG-118hhrg58784.htm",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://arxiv.org/pdf/2608.04415",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.federalregister.gov/documents/2012/04/03/2012-5317/swap-dealer-and-major-swap-participant-recordkeeping-reporting-and-duties-rules-futures-commission",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://gssc.esa.int/navipedia/index.php/Majority_Signal_Voting",
-    "status": "network_error:ConnectionError",
-    "method": "http"
-   },
-   {
-    "url": "https://arxiv.org/html/2603.09002v2",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.brennancenter.org/media/325/download",
     "status": "ok",
     "method": "pdf"
    }
@@ -170,34 +170,33 @@
    "query": "複数の観測（出典・AI）を合わせても同じ偏りは消えない：役割の入れ替え検査と、検出はOR・採用は多数決の使い分け site:note.com",
    "results": [
     "https://note.com/sai_ai_master/n/n0046ea3da781",
-    "https://note.com/jack4manastalk/n/n23f349d009fb",
     "https://note.com/tyousannboshi/n/n612623cfdd18",
-    "https://note.com/aibouailab/n/ndc207c72453a",
-    "https://note.com/tsukurugawa/n/n456538c94e06",
-    "https://note.com/miiichii/n/nec5d67c0ed4c",
     "https://note.com/kento_iida/n/nc143a51e8682",
-    "https://note.com/nomuraya/n/nd2ddcea2f668",
-    "https://note.com/misaki_ai_work/n/nb9f874144146",
-    "https://note.com/kamo6798/n/n298dace691c4"
+    "https://note.com/ict_english_cat/n/n455693cd4d84",
+    "https://note.com/miiichii/n/nec5d67c0ed4c",
+    "https://note.com/tsukurugawa/n/n456538c94e06",
+    "https://note.com/royal_thyme8861/n/nd12f5c9bd0a3",
+    "https://note.com/airyder/n/naafb4b244e8d",
+    "https://note.com/paluck/n/nd0ca0059a5fb"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 9
   },
   {
    "query": "複数の観測（出典・AI）を合わせても同じ偏りは消えない：役割の入れ替え検査と、検出はOR・採用は多数決の使い分け note",
    "results": [
-    "https://note.com/ai_kyouiku/n/n815a61c781c9",
-    "https://note.com/ano_insight/n/na9f7f797af18",
-    "https://note.com/aiarchaeologist/n/nca3a9342737f",
-    "https://lab.ludashi.com/evaluation/article/59",
-    "https://note.com/jrdoctor/n/n58cc583542d7",
+    "https://note.com/kind_fowl6682/n/n16a7aadb52f2",
+    "https://note.com/featured_stocks/n/n9229e0e057d5",
+    "https://note.com/northnotion/n/n4701983cfaef",
+    "https://note.com/dac/n/nf6703d1ccab5",
     "https://note.com/sai_ai_master/n/n0046ea3da781",
-    "https://www.ai-souken.com/article/ai-content-detection-tool",
-    "https://www.jp.ets.org/insights-and-perspectives/using-ai-detectors-grade-student-work.html",
-    "https://ai-compass.weeybrid.co.jp/learning/ensemble-learning-boosting-prediction-accuracy-2/",
+    "https://anagraft.com/column/articleID=2029/",
+    "https://digitalarchiveproject.jp/wp-content/uploads/2024/10/10480625d4c55a4d641ef1fe6a35ad5b.pdf",
+    "https://hatohato.jp/ai/papers/",
+    "https://qiita.com/KEINOS/items/c92268386d265042ea16",
     "https://x3d.jp/knowledge/aix-lab/ai-bias-sabetsu-taiou"
    ],
    "engines": [
@@ -209,15 +208,15 @@
   {
    "query": "複数の観測（出典・AI）を合わせても同じ偏りは消えない：役割の入れ替え検査と、検出はOR・採用は多数決の使い分け やり方",
    "results": [
-    "https://www.nri-secure.co.jp/glossary/hallucination",
-    "https://lab.ludashi.com/evaluation/article/59",
-    "https://www.brains-tech.co.jp/impulse/blog/anomaly-detection-basics/",
+    "https://lab.ludashi.com/evaluation/article/54",
+    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
+    "https://www.dlri.co.jp/report/ld/481314.html",
     "https://www.youtube.com/watch?v=FywetXSZPG0",
-    "https://note.com/masayamori/n/na0e691da56b8",
-    "https://techsword.co.jp/column/how-to-evaluate-ai",
-    "https://www.uis-inf.co.jp/products/dins/column/column_success.html",
-    "https://zero2one.jp/ai-word/how-to-deal-with-data/?srsltid=AYCX9vLT63UpByHCVClXpfvVL7wCK7ra6NJJJzbhLnMpvDEapM9_x3wb",
-    "https://www.idnet.co.jp/column/page_190.html",
+    "https://service.shiftinc.jp/column/10275/",
+    "https://www.nri-secure.co.jp/glossary/hallucination",
+    "https://zero2one.jp/ai-word/how-to-deal-with-data/?srsltid=AY6E963bu74xWzxtRoHEWHsd65DooAqIx0wrp4hcxjwoomnHfyp_CmEw",
+    "https://www.aeha.or.jp/assessment/kz/htm/rei/rei03.htm",
+    "https://dev.classmethod.jp/articles/fact-check-for-ai/",
     "https://x3d.jp/knowledge/aix-lab/ai-bias-sabetsu-taiou"
    ],
    "engines": [
@@ -229,15 +228,15 @@
   {
    "query": "複数の観測（出典・AI）を合わせても同じ偏りは消えない：役割の入れ替え検査と、検出はOR・採用は多数決の使い分け 事例",
    "results": [
-    "https://lab.ludashi.com/evaluation/article/59",
-    "https://www.uis-inf.co.jp/products/dins/column/column_success.html",
-    "https://note.com/masayamori/n/na0e691da56b8",
-    "https://www.hitachi-solutions-create.co.jp/column/technology/ai-anomaly-detection.html",
-    "https://www.jp.ets.org/insights-and-perspectives/using-ai-detectors-grade-student-work.html",
-    "https://techsword.co.jp/column/how-to-evaluate-ai",
-    "https://jpn.nec.com/rd/technologies/201907/index.html",
-    "https://www.qbook.jp/column/2287.html",
-    "https://laboro.ai/activity/column/laboro/anomaly-detection-machine-learning/",
+    "https://jp.weforum.org/stories/jobs-and-the-future-of-work/ai-hiring-tools-bias-recruiting-hiring-diversity-fairness-equality",
+    "https://www.youtube.com/watch?v=aKgGLKwtOBI",
+    "https://www.wantedly.com/hiringeek/ats/%E3%80%90310%E5%90%8D%E8%AA%BF%E6%9F%BB%E3%80%91%E6%8E%A1%E7%94%A8%E9%81%B8%E8%80%83%E3%81%AEai%E6%B4%BB%E7%94%A8%E5%AE%9F%E6%85%8B%EF%BD%9C%E3%80%8C%E6%8E%A1%E7%94%A8%E3%81%AE%E8%B3%AA%E3%80%8D/",
+    "https://ainow.ai/2021/07/27/256938/",
+    "https://www.soumu.go.jp/main_content/000936770.pdf",
+    "https://www.pwc.com/jp/ja/knowledge/prmagazine/pwcs-view/assets/pdf/41-05.pdf",
+    "https://e-words.jp/p/e-dg-orig-l-02.html",
+    "https://www.global.toshiba/jp/technology/corporate/rdc/rd/topics/25/2511-01.html",
+    "https://www.youtube.com/watch?v=b07fwt24StY",
     "https://x3d.jp/knowledge/aix-lab/ai-bias-sabetsu-taiou"
    ],
    "engines": [
@@ -249,19 +248,19 @@
   {
    "query": "multi-source cross-check shared bias role swap majority voting vs any-alarm rule",
    "results": [
-    "https://www.nature.com/articles/s41746-026-03443-2",
-    "https://arxiv.org/pdf/2608.04415",
-    "https://www.federalregister.gov/documents/2012/04/03/2012-5317/swap-dealer-and-major-swap-participant-recordkeeping-reporting-and-duties-rules-futures-commission",
-    "https://gssc.esa.int/navipedia/index.php/Majority_Signal_Voting",
-    "https://arxiv.org/html/2603.09002v2",
-    "https://www.brennancenter.org/media/325/download",
-    "https://nairrpilot.org/pilotresources/q/awards",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13737126/",
+    "https://arxiv.org/pdf/2610.14029",
+    "https://www.eac.gov/sites/default/files/TestingCertification/Voluntary_Voting_System_Guidelines_Version_2_0.pdf",
+    "https://www.nature.com/articles/s41746-026-02978-8",
     "https://congress.gov/118/chrg/CHRG-118hhrg58784/generated/CHRG-118hhrg58784.htm",
-    "https://www.sec.gov/Archives/edgar/data/1718728/000119312526376166/ck0001718728-20260831.htm",
-    "https://www.sciencedirect.com/science/article/pii/S2542660526000533"
+    "https://arxiv.org/pdf/2608.04415",
+    "https://aclanthology.org/2026.emnlp-industry.150.pdf",
+    "https://www.federalregister.gov/documents/2024/05/22/2024-10674/safeguarding-and-securing-the-open-internet-restoring-internet-freedom",
+    "https://www.sciencedirect.com/science/article/pii/S2542660526000533",
+    "https://www.brennancenter.org/media/325/download"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -270,13 +269,13 @@
    "query": "site:note.com 複数の観測（出典・AI）を合わせても同じ偏りは消えない：役割の入れ替え検査と、検出はOR・採用は多数決の使い分け",
    "results": [
     "https://note.com/sai_ai_master/n/n0046ea3da781",
+    "https://note.com/deltaailog/n/nc1bf0862757b",
     "https://note.com/kento_iida/n/nc143a51e8682",
-    "https://note.com/tsukurugawa/n/n456538c94e06",
-    "https://note.com/aibouailab/n/ndc207c72453a",
     "https://note.com/ict_english_cat/n/n455693cd4d84",
+    "https://note.com/tsukurugawa/n/n456538c94e06",
     "https://note.com/miiichii/n/nec5d67c0ed4c",
-    "https://note.com/nomuraya/n/nd2ddcea2f668",
-    "https://note.com/kamo6798/n/n298dace691c4"
+    "https://note.com/kamo6798/n/n298dace691c4",
+    "https://note.com/sorakaze3/n/n5a381fcd2c91"
    ],
    "engines": [
     "ddgs:google",
@@ -287,13 +286,13 @@
   {
    "query": "site:x.com 複数の観測（出典・AI）を合わせても同じ偏りは消えない：役割の入れ替え検査と、検出はOR・採用は多数決の使い分け",
    "results": [
-    "https://x.com/itarutomy/status/2116032353642721685",
     "https://x.com/gembashift_jp/status/2117225255714644094",
+    "https://x.com/noa_reverseage/status/2114732115376119935",
     "https://x.com/fujitech_ai/status/2067908253070340459",
-    "https://x.com/ai_database/status/2105921480542544278",
-    "https://x.com/munou_ac/status/2100542988556603887",
-    "https://x.com/KosukeMasui/status/2089128823153381515",
-    "https://x.com/triangle_chain/status/2117478089303458274"
+    "https://x.com/fujitech_ai/status/2068372543527161962",
+    "https://x.com/ism_tech_jp/status/2127941122563407893",
+    "https://x.com/kensumi_ai/status/2126647686988451847",
+    "https://x.com/hanimaru_draix/article/2109029643449934100"
    ],
    "engines": [
     "ddgs:yahoo"
@@ -303,12 +302,12 @@
   {
    "query": "site:linkedin.com 複数の観測（出典・AI）を合わせても同じ偏りは消えない：役割の入れ替え検査と、検出はOR・採用は多数決の使い分け",
    "results": [
-    "https://www.linkedin.com/pulse/足りないのはプロンプトではなくオンボーディングでしたaiの文章が同じ顔になる理由-駿介-原-dtgmc/",
-    "https://jp.linkedin.com/pulse/hidden-bias-ai-what-recent-studies-reveal-why-matters-dinesh-racha-koigc?tl=ja",
-    "https://jp.linkedin.com/pulse/crucial-role-data-cleansing-balanced-training-building-pareek-6cvbc?tl=ja",
-    "https://jp.linkedin.com/posts/sakana-ai_sakana-aiは防衛装備庁-防衛イノベーション科学技術研究所より複数ai技術-activity-7438027514436022272-1fUy",
-    "https://jp.linkedin.com/pulse/pioneering-path-unbiased-ai-insights-from-ntt-research-chris-shaw-s9q5c?tl=ja",
+    "https://jp.linkedin.com/pulse/same-resume-different-fate-how-ai-quietly-biases-your-muhammed-shaphy-hhxmc?tl=ja",
+    "https://jp.linkedin.com/pulse/why-treating-everyone-same-ai-mistake-chandrakumar-r-pillai-8ejie?tl=ja",
+    "https://www.linkedin.com/pulse/aiとの壁打ちで疲れていませんか-ibm-bobで認識合わせ型のloop-engineering-skillを作ってみた-芳徳-西岡-ufrac/",
     "https://jp.linkedin.com/pulse/your-ai-feature-isnt-neutral-how-product-decisions-bias-okpala-phd-rbzae?tl=ja",
+    "https://jp.linkedin.com/posts/sakana-ai_sakana-aiは防衛装備庁-防衛イノベーション科学技術研究所より複数ai技術-activity-7438027514436022272-1fUy",
+    "https://jp.linkedin.com/pulse/how-can-ai-biased-interfuture-systems-limited-q4mle?tl=ja",
     "https://jp.linkedin.com/pulse/how-can-we-build-unbiased-ai-overcoming-illusion-objectivity-2tunf?tl=ja"
    ],
    "engines": [
@@ -320,12 +319,12 @@
    "query": "site:facebook.com 複数の観測（出典・AI）を合わせても同じ偏りは消えない：役割の入れ替え検査と、検出はOR・採用は多数決の使い分け",
    "results": [
     "https://www.facebook.com/PolyWorks-Japan株式会社-539727276375964/videos/ピース変更の反映/399754907594931/",
-    "https://www.facebook.com/hidezero/videos/ai選びで迷わない用途別の使い分けaiは一つに絞るよりやりたいことに合わせて選ぶ方が使いやすくなります全部を覚えようとせず普段よくある作業に合うものから試してみ/28442394195377293/",
-    "https://www.facebook.com/masumi.ishiitoyama/videos/aiすら間違えた臣の書き順正しく書ける周りから囲んで書いたリズムに合わせてみんなも指で画面をなぞってみてね最後の副大臣もお見逃しなく漢字-書き順-小学生ママ-家/2411375186345741/",
-    "https://www.facebook.com/hidezero/videos/手作業をaiに任せる7つのコツ毎日の作業を全部自分で抱えるよりaiに任せやすい部分だけ切り分けると進めやすくなります大切なのは用途に合わせて使うaiを変えること/1596240298646799/",
-    "https://www.facebook.com/KAKEAI/videos/人のことだけ見えない/1617116300074951/",
+    "https://www.facebook.com/kyugi.mlit.go.jp/posts/829871475850946/",
+    "https://www.facebook.com/100048889824064/posts/youtubeとか見ていてaiのナレーションが方を-ほうと読むのが大嫌いで気になってしょうがないのでchatgptきいてみたとても良いご指摘です方という漢字は文/1231068861866096/",
+    "https://www.facebook.com/seiichiro.matsuoka.3/videos/aiのリスクを整理した表を見せてもらうことがあります出力の偏り個人情報誤情報情報漏えい行が並び影響度と発生可能性の列も埋まっているよくできた資料です-ただそこに/1759473731869326/",
     "https://www.facebook.com/IBMJapan/videos/blogart_lunarfm_4x5_1920mp4/961755793633088/",
-    "https://www.facebook.com/100048889824064/posts/youtubeとか見ていてaiのナレーションが方を-ほうと読むのが大嫌いで気になってしょうがないのでchatgptきいてみたとても良いご指摘です方という漢字は文/1231068861866096/"
+    "https://www.facebook.com/adobeacrobat/videos/資料の分析からアイデア化までaiで/1369121331201339/",
+    "https://www.facebook.com/NewtonScience/posts/どちらがランダム-二つの図のうちランダムな点の分布はどちら-こう聞かれて左と答える人もいるでしょう実際は右がランダムな点の分布で左は点どうしがなるべく重ならない/1875848049170365/"
    ],
    "engines": [
     "ddgs:google"
@@ -335,36 +334,36 @@
   {
    "query": "複数の観測（出典・AI）を合わせても同じ偏りは消えない：役割の入れ替え検査と、検出はOR・採用は多数決の使い分け note 社長",
    "results": [
-    "https://note.com/takumi_hidari/n/nfe668481a0cd",
-    "https://note.com/aiarchaeologist/n/nca3a9342737f",
+    "https://jp.weforum.org/stories/jobs-and-the-future-of-work/ai-hiring-tools-bias-recruiting-hiring-diversity-fairness-equality",
+    "https://note.com/ano_insight/n/nde205b3148f1",
+    "https://note.com/dsystem/n/na560f45b8243",
+    "https://note.com/hirotsuchida/n/nc954dc224d5f",
+    "https://wired.jp/article/sz-he-couldnt-land-a-job-interview-was-ai-to-blame/",
+    "https://www.technologyreview.jp/s/386332/ai-is-more-likely-than-humans-to-form-biases-when-hiring/",
     "https://note.com/sai_ai_master/n/n0046ea3da781",
-    "https://note.com/ano_insight/n/na9f7f797af18",
-    "https://note.com/ai_kyouiku/n/n815a61c781c9",
-    "https://lab.ludashi.com/evaluation/article/59",
-    "https://aismiley.co.jp/ai_news/nomura-multi-view-analysis/",
-    "https://note.com/lush_snake7363/n/na26cebed6a19",
-    "https://atmarkit.itmedia.co.jp/ait/articles/2610/22/news006.html",
-    "https://x3d.jp/knowledge/aix-lab/ai-bias-sabetsu-taiou"
+    "https://note.com/careerai/n/n82a8d5043f48",
+    "https://x3d.jp/knowledge/aix-lab/ai-bias-sabetsu-taiou",
+    "https://lab.main.jp/ai/posts/ai-bias-mechanism/"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "複数の観測（出典・AI）を合わせても同じ偏りは消えない：役割の入れ替え検査と、検出はOR・採用は多数決の使い分け X 投稿",
    "results": [
-    "https://lab.ludashi.com/evaluation/article/59",
-    "https://japan.box.com/blog/metadata-in-ai-era-1",
-    "https://www.cc.u-tokyo.ac.jp/events/lectures/283/",
-    "https://qiita.com/engchina/items/e0049b71d34a6c53d3d5",
-    "https://note.com/satoshis_ss/n/n0de44e4c3568",
-    "https://www.aeyescan.jp/blog/hallucination/",
-    "https://www.hitachi-solutions-create.co.jp/column/technology/hallucination.html",
-    "https://www.jp.ets.org/insights-and-perspectives/using-ai-detectors-grade-student-work.html",
+    "https://izujun-tax.com/ai-majority-vote-tax-verification/",
+    "https://www.pangram.com/ja/blog/why-recruiters-need-ai-detection",
+    "https://jp.weforum.org/stories/jobs-and-the-future-of-work/ai-hiring-tools-bias-recruiting-hiring-diversity-fairness-equality",
+    "https://www.reddit.com/r/Professors/comments/1jvob3t/ai_checker_giving_false_positives_to/?tl=ja",
+    "https://www.youtube.com/watch?v=VFgDL7DOlhc",
+    "https://note.com/sai_ai_master/n/n0046ea3da781",
+    "https://www.technologyreview.jp/s/386332/ai-is-more-likely-than-humans-to-form-biases-when-hiring/",
+    "https://x.com/yugen_matuni",
     "https://x3d.jp/knowledge/aix-lab/ai-bias-sabetsu-taiou",
-    "https://qiita.com/ABC-KeisukeKashio/items/da529b2191b6504e6c42"
+    "https://www.snowflake.com/ja/artificial-intelligence/ai-governance/algorithmic-bias/"
    ],
    "engines": [
     "ddgs:google",
@@ -375,22 +374,22 @@
   {
    "query": "multi-source cross-check shared bias role swap majority voting vs any-alarm rule site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/isabelle-anzabi",
-    "https://pk.linkedin.com/in/naeem-khan95",
+    "https://www.linkedin.com/in/harram-mansoor",
+    "https://www.linkedin.com/in/eric-tetzlaff",
+    "https://fr.linkedin.com/in/georgiosmarkou",
     "https://www.linkedin.com/directory/articles/s",
-    "https://ch.linkedin.com/in/shubhamagarwal15/de",
-    "https://au.linkedin.com/in/imogensmithwaters",
-    "https://www.linkedin.com/top-content/workplace-trends/understanding-workplace-bias/problems-with-majority-voting-in-biased-groups/",
-    "https://www.linkedin.com/posts/navdeep-singh-sidana_llmevaluation-mlops-activity-7495119056363110400-kpgj",
-    "https://in.linkedin.com/company/linkedin",
-    "https://ie.linkedin.com/company/linkedin",
-    "https://www.linkedin.com/pulse/beyond-majority-rule-inclusive-decision-making-models-ip0hf/"
+    "https://www.linkedin.com/blog/engineering/ai/crosscheck-benchmarking-ai-models-in-the-real-world",
+    "https://www.linkedin.com/pulse/quorum-pattern-building-swarm-agents-vote-without-bias-mani-khanuja-hiqkc",
+    "https://co.linkedin.com/in/santiagoromeroherrera-sales-manager/en",
+    "https://au.linkedin.com/in/rheeley",
+    "https://gb.linkedin.com/",
+    "https://ca.linkedin.com/in/tayloralana"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 12
+   "n_hits": 11
   }
  ],
  "missing": {
@@ -401,6 +400,6 @@
   "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 9,
+ "runs": 10,
  "first_researched_at": "2026-11-07T09:59:34.994576+00:00"
 }

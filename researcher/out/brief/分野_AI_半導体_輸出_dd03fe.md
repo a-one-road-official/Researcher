@@ -1,26 +1,26 @@
 # 分野_AI・半導体_輸出（日本→海外（輸出）・顧客起点の3C＋PEST・事実のみ）
 
 ### 日本→海外（輸出）｜人型ロボット（humanoid robot）
-- 取得：2026-12-01T04:32・調査9回目・読んだ頁82
-- 痛み・損（深さの印）（10件）：
+- 取得：2026-12-02T06:16・調査10回目・読んだ頁78
+- 痛み・損（深さの印）（11件）：
   - ［記事］2026-12-01「shows employment condition indexes at their worst levels in three decades, confirming that the labor shortage has intensified rather than eased. Immigration, while increasing, cannot close a gap of this magnitude. The on」https://www.intelligentliving.co/japan-humanoid-robots-2026/
   - ［記事］2026-11-07「給与そのものに加えて、社会保険料、採用費、教育費、離職対応、派遣・請負費用なども含めると、人手に依存する工程の維持コストは大きくなります」https://www.icom-giken.com/blog/humanoid-robot-factory-employment/
   - ［記事］2026-11-07「ヒューマノイドロボットの導入は、人件費そのものを削減するだけでなく、採用難、教育負担、離職リスク、作業負荷といった複数の課題を減らす手段として検討される可能性があります」https://www.icom-giken.com/blog/humanoid-robot-factory-employment/
   - ［記事］2026-11-07「設備が止まったときの対応、部品のばらつきへの判断、品質異常の原因確認、段取り替え、安全確認などは、人の経験や知識が重要です」https://www.icom-giken.com/blog/humanoid-robot-factory-employment/
   - ［記事］2026-11-07「一方で、「重いものを持つ作業を減らす」「夜勤負担を減らす」「人が集まらない工程を補う」「欠員が出てもラインを止めない」といった目的で説明すれば、現場にとっても受け入れやすくなります」https://www.icom-giken.com/blog/humanoid-robot-factory-employment/
-- 顧客（金を払う側）（82件）：
+- 顧客（金を払う側）（74件）：
   - ［一次］2026-11-11「B 中国の人型Hボット本体企業数は110社を超え、 世界全体の半数を占める※」https://www.nri.com/jp/knowledge/report/files/000049393.pdf
   - ［一次］2026-11-11「人型ロボット本体企業の主要地域分布 (2024年12月時点)」https://www.nri.com/jp/knowledge/report/files/000049393.pdf
   - ［一次］2026-11-11「(他の国の人型ロボット本体企業の数は、 いずれも10社未満)」https://www.nri.com/jp/knowledge/report/files/000049393.pdf
   - ［一次］2026-11-11「※統計結果には既に関連製品やプロトタイプを発表した企業のみが含まれており、 実際に人型Hボットの開発に取り組んでいる企業の数はさらに多い可能性がある」https://www.nri.com/jp/knowledge/report/files/000049393.pdf
-  - ［一次］2026-11-04「「対象機器・サービス」リストに掲載されている品目の多くは、中国やロシアの特定企業の通信機器やサービスとなっており、中国は今回の措置に対して、報復措置を講じると表明している（米通商専門誌「インサイドUSトレード」7月30日）」https://www.jetro.go.jp/biznews/2026/08/fa8ebe6a3c903d67.html
-- 顧客の顧客（発注元が求めること）（57件）：
+  - ［記事］2026-12-02「米Figure AIは2025年11月、独BMWの米スパータンバーグ工場で約11カ月にわたって稼働した人型ロボット「Figure 02」の運用結果を公表した」https://biz-journal.jp/ai/pickup-news/post_337372.html
+- 顧客の顧客（発注元が求めること）（61件）：
   - ［一次］2026-11-04「ただし、消費者が購入済みの機器の使用や、これまでにFCC認証を取得している既存モデルの輸入・販売・販売促進には適用されない」https://www.jetro.go.jp/biznews/2026/08/fa8ebe6a3c903d67.html
   - ［一次］2026-11-04「ただし、ロボットについては戦争省（国防総省）が、インバーターについては国土安全保障省が、国家安全保障上のリスクがないとして「条件付き承認（Conditional Approval）」を付与した場合は、FCCの認証を受けられる（注）」https://www.jetro.go.jp/biznews/2026/08/fa8ebe6a3c903d67.html
-  - ［記事］2026-12-01「市場の定義がプラットフォーム単位の売上高を測定し、サブスクリプション収入も含むため、納入台数だけでなく、納入後もロボットを稼働させ、最新の状態に保つサプライヤーが評価される」https://www.gminsights.com/ja/industry-analysis/humanoid-robot-market
-  - ［記事］2026-12-01「こうした移行が確認されるまでは、買い手はヒューマノイドロボットを資本負担の小さい実験と捉えており、サプライヤーは実演の実施状況ではなく、契約済みの導入スケジュールに沿って売上が推移すると見込むべきである」https://www.gminsights.com/ja/industry-analysis/humanoid-robot-market
-  - ［記事］2026-12-01「この動向は、今後数年間のハードウェアおよび教育関連の売上を押し上げ、部品サプライヤーへの発注規模も拡大させる一方、初期の出荷台数は産業用途への対応力を実態以上に示す」https://www.gminsights.com/ja/industry-analysis/humanoid-robot-market
-- 顧客の競合（奪いに来る側）（92件）：
+  - ［記事］2026-12-02「センサーは自動車のサプライチェーンと重複する部分が多いものの、ロボットは点群密度や耐衝撃性に対する要求が全く異なり、既存の車載グレード製品では要求を満たすには程遠い」https://finance.biggo.jp/news/3ba87d5d809c1a76
+  - ［記事］2026-12-02「現在、ロボット市場の規模は依然としてスマートフォンや自動車よりも1桁から2桁小さく、サプライヤーは依然として様子見の状態にある」https://finance.biggo.jp/news/3ba87d5d809c1a76
+  - ［記事］2026-12-02「それは、ロボットの衝撃や振動に対する安定性への要求が、自動車の安全基準さえも上回るということだ」https://finance.biggo.jp/news/3ba87d5d809c1a76
+- 顧客の競合（奪いに来る側）（83件）：
   - ［一次］2026-11-10「写真出所 : 中国信通院「人型Hボット産業」https://www.nri.com/jp/knowledge/report/files/000049393.pdf
   - ［一次］2026-11-10「出所 : 中国信通院「人型Hボット産業発展研究報告 (2024年) 」などよりNRI作成」https://www.nri.com/jp/knowledge/report/files/000049393.pdf
   - ［一次］2026-11-10「B 中国の人型Hボット本体企業数は110社を超え、 世界全体の半数を占める※」https://www.nri.com/jp/knowledge/report/files/000049393.pdf
@@ -32,153 +32,159 @@
   - ［記事］2026-11-09「GMO AI＆ロボティクス商事、世界No.1の人型ロボット（ヒューマノイド）メーカーUnitree Roboticsの国内正規代理店に」https://prtimes.jp/main/html/rd/p/000005404.000000136.html
   - ［記事］2026-11-09「GMOインターネットグループにおいてAIとロボティクスの社会実装を推進するGMO AI＆ロボティクス商事株式会社（代表取締役社長：内田 朋宏、以下 GMO AIR）は、世界シェアNo.1（※1）の人型ロボット（ヒューマノイド）メーカーであるYushu Technology Co., Ltd.（創業者兼CEO：王興興、以下 Unitree Robotics）と2026年6月19日に、国内正規代理店契約を締結しました」https://prtimes.jp/main/html/rd/p/000005404.000000136.html
   - ［記事］2026-11-09「これによりGMO AIRは、同日よりUnitree Roboticsの国内正規代理店として、人型ロボット（ヒューマノイド）・四足歩行ロボットなどのUnitree Robotics製ロボットの販売を開始し、導入支援・ソフトウェア開発・保守運用までをワンストップで提供します」https://prtimes.jp/main/html/rd/p/000005404.000000136.html
-- 政治（法・予算・規制）（76件）：
+- 政治（法・予算・規制）（82件）：
   - ［一次］2026-11-04「今回のリスト追加は、これらの機器が米国の経済安全保障や国家安全保障を損なうサプライチェーン上の脆弱（ぜいじゃく）性を生じさせ、米国の重要インフラにサイバーセキュリティーリスクをもたらす恐れがあるとの省庁横断組織の判断に基づく」https://www.jetro.go.jp/biznews/2026/08/fa8ebe6a3c903d67.html
-  - ［記事］2026-12-01「ロボット議員連盟が提言に込めた狙い、政府が「AIロボティクス戦略」を策定した背景、米国・中国との競争をどう捉えているのか、日本の強みはどこにあるのかについて詳しく聞きます」https://robotstart.info/article/2026/08/10/382256.html
-  - ［記事］2026-12-01「匠新（ジャンシン）は、「日中イノベーションのエコシステム」をつくることを掲げ、日本企業と中国企業、政府機関、大学、投資家、メディアをつなぎ、日中間の事業連携を支援してきた企業」https://robotstart.info/article/2026/08/10/382256.html
-  - ［記事］2026-12-01「ICTやロボット、ドローン等に11.8億円を新たに予算化！働き方改革が進む2018年度の建設市場の動向、ヒューマンタッチ総研が分析」https://robotstart.info/article/2026/08/10/382256.html
-  - ［記事］2026-12-01「次の成長段階は、自動車、エレクトロニクス、物流の事業者がパイロットセルから予算を確保したフリートへ移行し、稼働台数の拡大に伴ってサービスとソフトウェアの売上が伸びるかどうかにかかっている」https://www.gminsights.com/ja/industry-analysis/humanoid-robot-market
+  - ［記事］2026-12-02「工場のフロアで人間と並んで動き回るロボットに関して、ルールや安全策を定めた法律を制定した国はまだない」https://forbesjapan.com/articles/detail/104327
+  - ［記事］2026-12-02「米国の職場安全規制当局である労働安全衛生局（OSHA）は、1960年代から自動車製造に使われてきたロボットアームのように工場の床に固定されるのではなく、自律的にバランスを保つ移動型ロボットを対象とするISO（国際標準化機構）規格の策定を、まだ完了させていない」https://forbesjapan.com/articles/detail/104327
+  - ［記事］2026-12-02「政府プログラム、地方政府のデータ収集センター、緊密なサプライチェーンを背景に数十社のサプライヤーが台頭しており、AGIBOT、Unitree、UBTECH、Leju、Boosterが主要企業となっている」https://www.gminsights.com/ja/industry-analysis/humanoid-robot-market
+  - ［記事］2026-12-02「ロボットのほぼすべてを輸入に頼っているため、為替変動や関税が価格に影響する」https://www.gminsights.com/ja/industry-analysis/humanoid-robot-market
 - 経済（規模・価格・為替）（34件）：
   - ［一次］2026-11-10「2025年中国人型Hロボットの各応用シーン別市場規模構成比の推計」https://www.nri.com/jp/knowledge/report/files/000063002.pdf
   - ［一次］2026-11-06「2026年、中国の人型ロボットは前年比94％増産の予測、政策主導で量産・商用化が加速」https://www.jetro.go.jp/biznews/2026/04/9005e98b1b8c5d05.html
   - ［一次］2026-11-06「市場調査会社トレンドフォース（集邦諮詢）は4月9日、2026年の中国における人型ロボットの生産台数が前年比94％増加するとの予測を発表した」https://www.jetro.go.jp/biznews/2026/04/9005e98b1b8c5d05.html
+  - ［記事］2026-12-02「中国UBTECH、日韓から人型ロボット受注 海外契約11億円超」https://36kr.jp/502670/
   - ［記事］2026-11-11「Tesla Optimus量産開始・NVIDIA Robotics売上YoY+73%・Apptronik $5.2億Series A+・Galbot $30億評価・SoftBank ABB買収クロージングなど主要イベントを時系列で整理した投資家向けレポート」https://humanoidpress.jp/humanoid-robot-japan-companies/
-  - ［記事］2026-11-10「人型ロボット市場、6兆円規模へ」https://jbpress.ismedia.jp/articles/-/82100
-- 社会（人・担い手）（63件）：
+- 社会（人・担い手）（58件）：
   - ［一次］2026-11-05「通知では、（1）実地訓練スペースの構築、（2）イノベーション応用コンソーシアムの設立、（3）実用的な作業技能の開発、（4）実環境での応用検証と継続的な配備の強化、（5）重要分野の基盤整備の強化（標準化の推進、人材育成、金融支援などを含む）、（6）蓄積された知見の整理・普及といった6つの側面の具体的な取り組みが盛り込まれた」https://www.jetro.go.jp/biznews/2026/07/d17df8127c38f0b9.html
+  - ［記事］2026-12-02「トロント、ウォータールー、モントリオールの大学におけるロボット工学プログラムが、人材を育成し、研究用の購入を生み出している」https://www.gminsights.com/ja/industry-analysis/humanoid-robot-market
   - ［記事］2026-11-09「配膳ロボットは、単なる人手不足対策以上の価値を生み出しています」https://kibo-robo.jp/robotics-labor-shortage-solutions/
   - ［記事］2026-11-09「従業員のロボット操作研修費用の2/3（上限64万円）が助成される制度もあり、導入後の人材育成も支援されます」https://kibo-robo.jp/robotics-labor-shortage-solutions/
   - ［記事］2026-11-08「さらに、ロボットメンテナンス技術者の多くがドローンや産業用ロボット分野から転身してきた人材だ」https://36kr.jp/488876/
-  - ［記事］2026-11-08「こうした人型ロボットは、まずは製造業や物流業などでの活用が進むと見られるが、担い手不足に悩む建設業もターゲットの1つだ」https://xtech.nikkei.com/atcl/nxt/column/18/03573/040300005/
-- 技術（新しい技術・実証）（126件）：
+- 技術（新しい技術・実証）（111件）：
   - ［一次］2026-11-11「m 人型品ボット (ヒューマノイドロボット) とは、目や口、手足なとの人間の身体的特徴を持ち、 自律的判断や歩行などが可能で高度な知能化」https://www.nri.com/jp/knowledge/report/files/000049393.pdf
   - ［一次］2026-11-11「B 従来の自動化とは異なり、 人型ロボットは自動化の可能性を「汎用性]タスクへ拡大していく」https://www.nri.com/jp/knowledge/report/files/000049393.pdf
   - ［一次］2026-11-11「Pe Al. 自動制御、 ロボットオペレーティングシステム (ROS) などの」https://www.nri.com/jp/knowledge/report/files/000049393.pdf
-  - ［一次］2026-11-04「米連邦通信委、外国製ヒューマノイドロボットなどの新規流通を実質禁止」https://www.jetro.go.jp/biznews/2026/08/fa8ebe6a3c903d67.html
-  - ［記事］2026-12-01「人型ロボットは「採用できない1人」の代わりになるか…BMW、GXOの実例と投資回収」https://biz-journal.jp/economy/post_396757.html
-- SNS・note（note・検索結果の抜粋）（7件）：
-  - ［SNS］2026-12-01「ヒューマノイドとは？ 人型ロボットと人工知能の融合 Jan 27, 2025 · Japan Humanoid｜人とロボットが共創する未来へ Japan Humanoidは、人手不足や国家安全保障といった課題を解決するため、日本独自のヒューマノイドロボットを開発し japanhumanoid.com ヒューマノイド（Humanoid）は、人間の形状や動作を模倣するロボットを指します。語源は「ヒューマン（human）」と ...」https://note.com/japan_humanoid/n/n65e6381525ab
-  - ［SNS］2026-12-01「【次の10年をつくる技術②】ヒューマノイドロボット入門──人型ロボット... Jun 23, 2026 · SF映画の中にいた「人型ロボット」が、2026年、ついに本物の工場のラインで働き始めました。 この記事では専門用語を噛み砕きながら、いまどこまで現実になっているのか、そして論文・特許が次の10年をどう描いているのかを整理します。」https://note.com/kadonashi/n/n7b86ebacc402
-  - ［SNS］2026-12-01「2025年、人型ロボットが職場と家庭にやってくる——最新AI搭載ロボット... Jun 9, 2025 · はじめに 2025年、AIを搭載した人型ロボットが工場や物流現場、小売店舗、さらには家庭の中にまで入り込みつつあります。 BMWやAmazon、Teslaなど世界のトップ企業が導入を始め、スタートアップも続々と資金調達に成功。」https://note.com/tama583/n/n4e27fc819ac5
-  - ［SNS］2026-12-01「人型ロボットの最前線──“人のように動き、考える”技術はどこまで来て... Nov 3, 2025 · 第1章：人型ロボットとは何か──「形」ではなく「目的」で進化する時代へ 人型ロボットとは、人間の体に似た構造を持つロボットのことです。 代表的なのはホンダの「ASIMO」やボストン・ダイナミクスの「Atlas」など。」https://note.com/grand_avocet8055/n/n0320070b746b
-  - ［SNS］2026-12-01「人型ロボットメーカー世界ランキング、20位から11位。25歳の社長から... 人型ロボットのメーカーを30社以上調べて、僕の独断と偏見で世界ランキングにしました。 会社の規模、経営者の理念、出資している会社、工場で働いた実績などを見て決めています。 今回は20位から11位です。」https://note.com/shin_tomomura/n/nb9ad32e43aca
-- SNS・note（note・本文）（100件）：
+  - ［記事］2026-12-02「人の実演や、シミュレーション上での膨大な試行からロボットが動きを学ぶ手法が、実用に近づいてきた」https://biz-journal.jp/ai/pickup-news/post_337372.html
+  - ［記事］2026-12-02「「人型ロボット導入に反対」現代自動車で労働者がストライキ」https://forbesjapan.com/articles/detail/104327
+- SNS・note（Facebook・検索結果の抜粋）（12件）：
+  - ［SNS］2026-12-02「世界初の実物大・超リアルな人型ロボットが登場！このほど中国浙江省... Nov 6, 2026 · 世界初の実物大・超リアルな人型ロボットが登場！ このほど中国浙江省烏鎮で開催された2026年世界インターネット大会烏鎮サミットで、超リアルな人型ロボットが展示された。 価格は16万8000元（1元は約23.7円）で、会話をすることができる。」https://www.facebook.com/jinminmou/videos/世界初の実物大超リアルな人型ロボットが登場このほど中国浙江省烏鎮で開催された2026年世界インターネット大会烏鎮サミットで超リアルな人型ロボットが展示された価格/1621309665556678/
+  - ［SNS］2026-12-02「【初の人型ロボット「100メートル走チャンピオン」誕生】17日に北京で...ウサイン・ボルトに迫るスピードの人型ロボットが誕生！浙江大学杭州...人型ロボットを待つか、今あるロボットから始めるか、決めていますか...【ロボットの「恥ずかしそうに顔を覆う」走り方が話題に！】8月23日に...人型ロボット研究開発チーム - Facebook Aug 19, 2025 · 【初の人型ロボット「100メートル走チャンピオン」誕生】17日に北京で」https://www.facebook.com/jinminmou/videos/初の人型ロボット100メートル走チャンピオン誕生17日に北京で行われた2025世界人型ロボット競技大会100メートル短距離走決勝で北京人型ロボットイノベーション/1283658783224435/
+  - ［SNS］2026-12-02「ウサイン・ボルトに迫るスピードの人型ロボットが誕生！浙江大学杭州...人型ロボットを待つか、今あるロボットから始めるか、決めていますか...【ロボットの「恥ずかしそうに顔を覆う」走り方が話題に！】8月23日に...人型ロボット研究開発チーム - Facebook Feb 7, 2026 · ウサイン・ボルトに迫るスピードの人型ロボットが誕生！ 浙江大学杭州国際科創センター人型ロボットイノベーション研究院は2月2日、最高速度10m/sに達」https://www.facebook.com/jinminmou/videos/ウサインボルトに迫るスピードの人型ロボットが誕生/3114577675404446/
+  - ［SNS］2026-12-01「【密着】ロボットにアスリートは宿るか 人型ロボットの挑戦『every.特... 【密着】ロボットにアスリートは宿るか 人型ロボットの挑戦『every.特集』 GMOインターネットグループは、中国で行われる人型ロボットの運動会への出場を表明。実業団最強の駅伝チームの選手の動きをロボットに学習させ、1500m走での優勝を目指しています。「ひとみん」にアスリートの動き ...」https://www.facebook.com/ntvnews24/videos/密着ロボットにアスリートは宿るか-人型ロボットの挑戦every特集gmoインターネットグループは中国で行われる人型ロボットの運動会への出場を表明実業団最強の駅伝/1297120719211017/
+  - ［SNS］2026-12-01「【初の人型ロボット「100メートル走チャンピオン」誕生】17日に北京で...人型ロボットを待つか、今あるロボットから始めるか、決めていますか...【世界人型ロボット運動会 日本から唯一参戦「ひとみん」400mと1500m...人型ロボット研究開発チーム - Facebook2026年の今、 人型ロボットはついにここまで来た。 もうSF映画の話で...世界初の実物大・超リアルな人型ロボットが登場！このほど中国浙江省... Aug 19, 」https://www.facebook.com/jinminmou/videos/初の人型ロボット100メートル走チャンピオン誕生17日に北京で行われた2025世界人型ロボット競技大会100メートル短距離走決勝で北京人型ロボットイノベーション/1283658783224435/
+- SNS・note（LinkedIn・検索結果の抜粋）（13件）：
+  - ［SNS］2026-12-02「William Griffith - Roboticist and Electrical Engineer ...Will Culligan - Robotics Engineer | LinkedInSuresh Chandrasekar - Founder & CEO, Doozy Robotics ...Hyun-kyu Lim 님 - Director, indusrial robot business at HD ... Ro」https://www.linkedin.com/in/william-griffith-267765164
+  - ［SNS］2026-12-02「Will Culligan - Robotics Engineer | LinkedInSuresh Chandrasekar - Founder & CEO, Doozy Robotics ...Hyun-kyu Lim 님 - Director, indusrial robot business at HD ... Robotics Engineer · I am a highly motivated mechatronics en」https://ca.linkedin.com/in/willcullen
+  - ［SNS］2026-12-01「スキルハンドとLiDAR、ロボット部品の視点で見る人型ロボットの発展 |... 中国「WRC2025」に見る最新人型ロボット（日経クロステック） 第3回 スキルハンドとLiDAR、ロボット部品の視点で見る人型ロボットの発展 齋藤 ...」https://www.linkedin.com/feed/update/urn:li:share:7398724060320292864/
+  - ［SNS］2026-12-01「William Griffith - Roboticist and Electrical Engineer ...Will Culligan - Robotics Engineer | LinkedInHyun-kyu Lim 님 - Director, indusrial robot business at HD ...Suresh Chandrasekar - Founder & CEO, Doozy Robotics ... Ro」https://www.linkedin.com/in/william-griffith-267765164
+  - ［SNS］2026-12-01「Will Culligan - Robotics Engineer | LinkedInHyun-kyu Lim 님 - Director, indusrial robot business at HD ...Suresh Chandrasekar - Founder & CEO, Doozy Robotics ... Robotics Engineer · I am a highly motivated mechatronics en」https://ca.linkedin.com/in/willcullen
+- SNS・note（X・検索結果の抜粋）（16件）：
+  - ［SNS］2026-12-02「人型ロボット兵器のマガジン交換をめぐるファン議論 人型ロボット兵器のマガジン交換をめぐるファン議論 Last updated Nov 28, 2026 X上で、人型ロボット兵器の武器デザイン、特にマガジン交換の合理性をめぐり活発な意見交換が起きている。 ロボットならマガジン不要では？」https://x.com/i/trending/2126216842100523420
+  - ［SNS］2026-12-02「中国の人型ロボットデモで相次ぐ失敗、上海科技館とモールで大惨事 中国の技術の脅威は馬鹿にしてはいけない。 しかしこれは…せ、先行者と口に出さずにいられない ↓ 昨日、上海科技館がロボットのデモ中に重大なミスを起こし、機械アームが回転中に人型ロボットをしっかりつかめず、その場で粉々に落下してしまった」https://x.com/i/trending/2031000048310329728
+  - ［SNS］2026-12-02「中国の人型ロボット産業で相次ぐ企業倒産と事業停止 中国の人型ロボット産業で、2025年2月から2026年9月までの19カ月で20社超が破産・清算・事業停止に追い込まれました。 地方政府の偽注文で売上を水増しした自転車操業が露呈し、達闥ロボットのようなユニコーン企業も破産手続き入り。」https://x.com/i/trending/2115636525199434177
+  - ［SNS］2026-12-02「三菱自動車、人型ロボット「N」の量産へ Highlandersと提携 三菱自動車と東大発の株式会社Highlandersが国産人型ロボットの量産化へ。 来年から月間1000台製造し、まずは三菱自動車工場で導入すると言う。 そしてこの映像こそ国産ヒューマノイドロボ「N」だ。 大いに期待したい。 これこそが生産性をあげる道。」https://x.com/i/trending/2075134407426691378
+  - ［SNS］2026-12-02「UHI・人型ロボット速報（非公式） on X: "2026年9月23日 ファンアカウ... Oct 5, 2026 · 2026年9月23日 ファンアカウント（@Optimus_RH）の投稿より 「やりたくない仕事は、オプティマスにまかせよう」――料理や洗たく、修理まで人型ロボットが手伝う暮らしを描いた動画です。 オプティマスは、テスラが開発中の人型ロボットの名前です。」https://x.com/NextLife_JP/status/2107002319204503614
+- SNS・note（note・本文）（101件）：
+  - ［SNS］2026-12-02「2026年、人型ロボット産業は研究開発から商用化フェーズへ本格移行する歴史的転換点を迎えています。本資料（全22ページ）は、世界の主要企業の最新動向と日本企業の戦略を徹底分析した、2026年最新版の包括的レポートです。」https://note.com/phr_qolms/n/nf93bdb793fc0
   - ［SNS］2026-12-01「ヒューマノイドとは？ 人型ロボットと人工知能の融合」https://note.com/japan_humanoid/n/n65e6381525ab
   - ［SNS］2026-12-01「ヒューマノイド（Humanoid）は、人間の形状や動作を模倣するロボットを指します。語源は「ヒューマン（human）」と「アンドロイド（android）」に由来し、外見や機能面で人間に似せて設計されています。ヒューマノイドは社会での人間の役割を補完または代替するために開発され、医療、介護、製造業、教育、さらには宇宙探査に至るまで幅広い分野で応用されています。」https://note.com/japan_humanoid/n/n65e6381525ab
   - ［SNS］2026-12-01「現代のヒューマノイドは、人工知能（AI）、ロボティクス、センサー技術、バッテリー技術など、さまざまな先端技術の集大成と言えます。その開発は、人間との協調作業や自然な対話を可能にし、人間と機械の新たなインターフェースを築くことを目指しています。」https://note.com/japan_humanoid/n/n65e6381525ab
   - ［SNS］2026-12-01「ヒューマノイドのアイデアは、古代文明の神話や伝承にその起源を見つけることができます。例えば、古代ギリシャの神話では、鍛冶の神ヘパイストスが自動で動く金属製の人形「タロス」を製作し、島の防衛を行わせました。また、中国の『列子』には、からくり人形を作る匠の話が記されています。」https://note.com/japan_humanoid/n/n65e6381525ab
-  - ［SNS］2026-12-01「中世ヨーロッパでは、オートマタ（Automaton）と呼ばれるからくり人形が発展しました。これらは時計仕掛けのメカニズムを利用して動作し、宮廷や教会で展示されました。レオナルド・ダ・ヴィンチもまた、ヒューマノイド型の機械兵士の設計図を残しています。」https://note.com/japan_humanoid/n/n65e6381525ab
-- SNS・note（X・検索結果の抜粋）（11件）：
-  - ［SNS］2026-12-01「人型ロボット兵器のマガジン交換をめぐるファン議論 X上で、人型ロボット兵器の武器デザイン、特にマガジン交換の合理性をめぐり活発な意見交換が起きている。ロボットならマガジン不要では？という疑問に対し、軽量化や被弾リスク回避、補給のしやすさを挙げる声や、腕を武器化すれば交換不要との指摘も。こうした議論は『勇気爆発 ...」https://x.com/i/trending/2126216842100523420
-  - ［SNS］2026-12-01「三菱自動車、人型ロボット「N」の量産へ Highlandersと提携 三菱自動車工業は7月9日、Highlanders社と人型ロボット「N」の共同開発・量産化で基本合意。身長175cmのプロトタイプを自社工場に導入し、2027年早々に生産開始、年後半に月1000台体制を目指す。高landersの増岡CEOは「日本で最初に量産化へ王手」と意気込み、三菱の加藤会長は「ものづくりの強み ...」https://x.com/i/trending/2075134407426691378
-  - ［SNS］2026-12-01「UBTECHの超リアル人型ロボットU1、1万3000台超の予約殺到 深センのUBTECHが発表したU1シリーズは、感情を90％以上識別し利用者の好みを学習する会話特化ロボット。男性版183cm、女性版168cmで価格は280万円から2400万円と幅広く、6月予約開始から1カ月で1万3000台超の注文が入った。CEOの周剣氏は単身者や高齢者の孤独解消を狙い、来年から日本販売も予定 ...」https://x.com/i/trending/2073011686832042380
-  - ［SNS］2026-12-01「人型ロボットが倉庫を走る前に、社長が言葉にしておくべき「いつもの... Oct 20, 2026 · 人型ロボットは見た目が華やかなぶん、期待が先走りやすい分野です。 2027年にすごい映像が流れれば、「うちも入れないと遅れる」と焦る社長も出てくるでしょう。 しかし、開発している本人が「数年かかる」と言っています。」https://x.com/akalink_soma/article/2112347531896406089
-  - ［SNS］2026-12-01「人型ロボット兵器のマガジン交換をめぐるファン議論 4 days ago · X上で、人型ロボット兵器の武器デザイン、特にマガジン交換の合理性をめぐり活発な意見交換が起きている。ロボットならマガジン不要では？という疑問に対し、軽量化や被弾リスク回避、補給のしやすさを挙げる声や、腕を武器化すれば交換不要との指摘も。こうした議論は『勇気爆発 ...」https://x.com/i/trending/2126216842100523420
-- SNS・note（LinkedIn・検索結果の抜粋）（11件）：
-  - ［SNS］2026-12-01「スキルハンドとLiDAR、ロボット部品の視点で見る人型ロボットの発展 |... 中国「WRC2025」に見る最新人型ロボット（日経クロステック） 第3回 スキルハンドとLiDAR、ロボット部品の視点で見る人型ロボットの発展 齋藤 ...」https://www.linkedin.com/feed/update/urn:li:share:7398724060320292864/
-  - ［SNS］2026-12-01「William Griffith - Roboticist and Electrical Engineer ...Will Culligan - Robotics Engineer | LinkedInHyun-kyu Lim 님 - Director, indusrial robot business at HD ...Suresh Chandrasekar - Founder & CEO, Doozy Robotics ... Ro」https://www.linkedin.com/in/william-griffith-267765164
-  - ［SNS］2026-12-01「Will Culligan - Robotics Engineer | LinkedInHyun-kyu Lim 님 - Director, indusrial robot business at HD ...Suresh Chandrasekar - Founder & CEO, Doozy Robotics ... Robotics Engineer · I am a highly motivated mechatronics en」https://ca.linkedin.com/in/willcullen
-  - ［SNS］2026-12-01「Humanoid - LinkedIn Humanoid Robotics Engineering First AI and robotics company in the UK, creating the world’s leading, commercially scalable, and safe humanoid robots.」https://www.linkedin.com/company/humanoidai/
-  - ［SNS］2026-12-01「HUMANOID ROBOTICS LIMITED | LinkedIn Humanoid Robotics Limited (HRL) is an Indian robotics and intelligent automation company focused on developing AI-powered robots, humanoid robots, autonomous service robots, and indus」https://in.linkedin.com/company/humanoidroboticsltd
-- 検索結果の抜粋（26件）：
-  - ［記事］2026-12-01「人型ロボットは職場に定着するのか──人手不足を補う技術の現実 - Nipp... — Oct 18, 2026 · 人型ロボットが働く映像を見ると、人手不足の職場をすぐに支えられるように思える。だが現時点で現実的なのは、人の仕事を丸ごと任せることではなく、作業を絞って負担を減らす使い方だ。人の形が役立つ理由と限界を、工場や物流倉庫の事例から確かめ、職場に定着する条件を考える ...」https://nippon.jp/humanoid-robots-workplace/
-  - ［記事］2026-12-01「人型ロボットは現場に根付くのか 東京ガスが狙う“実証止まり”脱却｜FN... — Nov 9, 2026 · 人手不足が深刻化する中、人型ロボットの開発競争が世界で激しくなっている。製造業やインフラ業界では、設備の点検や保守を担う技術者の高齢化が進む一方、若い担い手の確保は難しくなっていてこうした課題の解決策として期待されるのが、「ロボットの活用」だ。中でもAIが画像や情報 ...」https://www.fnn.jp/articles/-/1149143
-  - ［記事］2026-12-01「ヒューマノイドが建設現場にやってくる、フィジカルAIは人手不足を救... — Apr 13, 2026 · 人型ロボットが活躍する余地は十分にある。 国土交通省もフィジカルAIに注目する。 26年3月17日には建設分野でのフィジカルAI活用をテーマにピッチイベントを開催。 建設会社や建設コンサルタント会社など計104団体が参加する盛況ぶりだった。」https://xtech.nikkei.com/atcl/nxt/column/18/03573/040300005/
-  - ［記事］2026-12-01「人型ロボット最新動向2026・主要企業の取り組みと価格を解説 — Jun 9, 2026 · 人型ロボット最新動向を解説します。テスラや中国勢、日本企業の開発状況や価格、活用事例まで2026年の情報を整理し、導入判断の材料を提供します。」https://robot-with.com/humanoid/latest-humanoid-robot
-  - ［記事］2026-12-01「aiロボット 最新まとめ2026年・人型と家庭用の注目機種を解説 — May 19, 2026 · aiロボット 最新の動向を2026年の情報で解説します。フィジカルAI元年の市場規模、人型や家庭用の新製品、価格や最新の技術トレンドまで整理します。」https://robot-with.com/humanoid/latest-ai-robot
-- SNS・note（Facebook・検索結果の抜粋）（9件）：
-  - ［SNS］2026-12-01「【密着】ロボットにアスリートは宿るか 人型ロボットの挑戦『every.特... 【密着】ロボットにアスリートは宿るか 人型ロボットの挑戦『every.特集』 GMOインターネットグループは、中国で行われる人型ロボットの運動会への出場を表明。実業団最強の駅伝チームの選手の動きをロボットに学習させ、1500m走での優勝を目指しています。「ひとみん」にアスリートの動き ...」https://www.facebook.com/ntvnews24/videos/密着ロボットにアスリートは宿るか-人型ロボットの挑戦every特集gmoインターネットグループは中国で行われる人型ロボットの運動会への出場を表明実業団最強の駅伝/1297120719211017/
-  - ［SNS］2026-12-01「【初の人型ロボット「100メートル走チャンピオン」誕生】17日に北京で...人型ロボットを待つか、今あるロボットから始めるか、決めていますか...【世界人型ロボット運動会 日本から唯一参戦「ひとみん」400mと1500m...人型ロボット研究開発チーム - Facebook2026年の今、 人型ロボットはついにここまで来た。 もうSF映画の話で...世界初の実物大・超リアルな人型ロボットが登場！このほど中国浙江省... Aug 19, 」https://www.facebook.com/jinminmou/videos/初の人型ロボット100メートル走チャンピオン誕生17日に北京で行われた2025世界人型ロボット競技大会100メートル短距離走決勝で北京人型ロボットイノベーション/1283658783224435/
-  - ［SNS］2026-12-01「人型ロボットを待つか、今あるロボットから始めるか、決めていますか... 人型ロボットを待つか、今あるロボットから始めるか 、決めていますか。 横須賀の造船所づくりを進めた幕臣と、飛ぶ機械を描 き続けた画家が語ったら。 人型ロボットが自動車工場で部品を運ぶ映像を見て、 うちもいずれ導入すべきかと考える。けれど、自社の 現場で何から手を付ければ ...」https://www.facebook.com/growthintelligence2026/videos/人型ロボットを待つか今あるロボットから始めるか決めていますか横須賀の造船所づくりを進めた幕臣と飛ぶ機械を描き続けた画家が語ったら人型ロボットが自動車工場で部品を/951094967720868/
-  - ［SNS］2026-12-01「【世界人型ロボット運動会 日本から唯一参戦「ひとみん」400mと1500m... Aug 27, 2026 · 【世界人型ロボット運動会 日本から唯一参戦「ひとみん」400mと1500mを完走 北京】 中国で5日間にわたって行われている人型ロボットの運動会で、日本と中国の企業が世界最速をかけ火花を散らしました。 あわせて読みたいニュースはこちら...」https://www.facebook.com/tvasahinews/videos/世界人型ロボット運動会-日本から唯一参戦ひとみん400mと1500mを完走-北京中国で5日間にわたって行われている人型ロボットの運動会で日本と中国の企業が世界最/1605544117889612/
-  - ［SNS］2026-11-05「【世界人型ロボット運動会 日本から唯一参戦「ひとみん」400mと1500m... Aug 27, 2026 · 大会、二日目の昨日は、 四百メートル走が行われました。 中には、常識を覆す走りを見せる ロボットも。 アメリカの調査会社によりますと、 今年、上半期で出荷された、人型ロボットの内、 九十七パーセントが、中国メーカー制だったと言い ます。」https://www.facebook.com/tvasahinews/videos/世界人型ロボット運動会-日本から唯一参戦ひとみん400mと1500mを完走-北京中国で5日間にわたって行われている人型ロボットの運動会で日本と中国の企業が世界最/1605544117889612/
+- 検索結果の抜粋（42件）：
+  - ［記事］2026-12-02「人型ロボットは職場に定着するのか──人手不足を補う技術の現実 - Nipp... — Oct 18, 2026 · 職場に定着するかどうかを決めるのは、人間らしい動きの巧みさだけではない。 安全に働き続け、人の手間を含めても負担を減らせるかが重要だ。 人手不足を前に必要なのは、ロボットに任せたい仕事を具体的にし、その効果を現場で確かめることである。」https://nippon.jp/humanoid-robots-workplace/
+  - ［記事］2026-12-02「ヒューマノイドロボットは工場の雇用を奪うのか？製造業の人手不足と... — Jun 3, 2026 · 本記事では、ヒューマノイドロボットが工場の雇用にどのような影響を与えるのかを、製造業の人手不足、人口統計、人件費、ロボット導入の現実、そして日本における雇用面の考え方から整理します。」https://www.icom-giken.com/blog/humanoid-robot-factory-employment/
+  - ［記事］2026-12-02「2026年ロボット主要トレンド –3つの技術トレンドがロボットのAIネイテ... — Jun 29, 2026 · ロボット業界の主要トレンドとして、「フィジカルAI」、「マルチAIエージェント」、「次世代ロボットプラットフォーム」に関する3つの技術観点が相互に進化しながらロボットのAIネイティブ化を促進している。 (ア) トレンド1：デジタルと実世界が融合する「フィジカルAI」へシフト ...」https://www.deloitte.com/jp/ja/Industries/telecom-media-entertainment/perspectives/making-robots-ai-native.html
+  - ［記事］2026-12-02「2026年AIロボット最新動向｜注目技術と業界別事例 | ラブロボ — Jun 21, 2026 · 2026年、AIロボットの進化がかつてないスピードで加速しています。 ヒューマノイドロボットの量産計画が本格始動し、ロボット専用の基盤モデルが次々と発表され、製造業や物流だけでなく医療・農業・サービス業にも導入が広がっています。」https://engineer-study.com/2026-ai-robot-trends/
+  - ［記事］2026-12-02「ヒューマノイドロボット（人型ロボット）完全解説ガイド2026：「鉄の... — May 24, 2026 · 本稿では、2026年時点でのヒューマノイドロボット産業の全貌を、主要プレイヤーの技術仕様・ビジネスモデル・導入事例・市場予測・日本企業の立ち位置まで、徹底的に解説する。」https://labmemo.com/tesla-optimus-figure-bmw-deep-dive-robot-2026/
+- SNS・note（note・検索結果の抜粋）（10件）：
+  - ［SNS］2026-12-02「人型ロボットの最前線──“人のように動き、考える”技術はどこまで来て... Nov 3, 2025 · 歩き、会話し、重い荷物を運び、さらには人間の表情を読み取るレベルまで来ています。 本記事では、人型ロボットの最新技術とその裏側をわかりやすく解説し、 これからどんな未来が待っているのかを一緒に考えていきましょう。」https://note.com/grand_avocet8055/n/n0320070b746b
+  - ［SNS］2026-12-02「2025年、人型ロボットが職場と家庭にやってくる——最新AI搭載ロボット... Jun 9, 2025 · この記事では、人型ロボットの最新技術トレンド、活用事例、そして2030年代以降の未来像まで、最も網羅的に解説します。 「ロボットと共に働く時代」に備えるために、今知っておくべきこととは？」https://note.com/tama583/n/n4e27fc819ac5
+  - ［SNS］2026-12-02「世界の人型ロボット企業動向と日本の取り組み - 2026年最新版 Jan 8, 2026 · 2026年、人型ロボット産業は研究開発から商用化フェーズへ本格移行する歴史的転換点を迎えています。 本資料（全22ページ）は、世界の主要企業の最新動向と日本企業の戦略を徹底分析した、2026年最新版の包括的レポートです。」https://note.com/phr_qolms/n/nf93bdb793fc0
+  - ［SNS］2026-12-01「ヒューマノイドとは？ 人型ロボットと人工知能の融合 Jan 27, 2025 · Japan Humanoid｜人とロボットが共創する未来へ Japan Humanoidは、人手不足や国家安全保障といった課題を解決するため、日本独自のヒューマノイドロボットを開発し japanhumanoid.com ヒューマノイド（Humanoid）は、人間の形状や動作を模倣するロボットを指します。語源は「ヒューマン（human）」と ...」https://note.com/japan_humanoid/n/n65e6381525ab
+  - ［SNS］2026-12-01「【次の10年をつくる技術②】ヒューマノイドロボット入門──人型ロボット... Jun 23, 2026 · SF映画の中にいた「人型ロボット」が、2026年、ついに本物の工場のラインで働き始めました。 この記事では専門用語を噛み砕きながら、いまどこまで現実になっているのか、そして論文・特許が次の10年をどう描いているのかを整理します。」https://note.com/kadonashi/n/n7b86ebacc402
 ### 日本→海外（輸出）｜エッジAIチップ（edge AI chip）
-- 取得：2026-12-01T04:31・調査9回目・読んだ頁74
-- 痛み・損（深さの印）（5件）：
+- 取得：2026-12-02T06:16・調査10回目・読んだ頁76
+- 痛み・損（深さの印）（6件）：
+  - ［記事］2026-12-02「この需給逆転の背景には、AIサーバー向けチップの爆発的な受注増があり、サムスンのファウンドリ事業における中長期の受注残高は約50兆ウォン（約5兆2,700億円）にまで急増している」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
   - ［記事］2026-12-01「受注残増大や生産能力制約、サプライチェーン、セキュリティ、データ主権の課題に対し、AIでどう対応すべきかを示す調査レポート」https://www.ibm.com/thought-leadership/institute-business-value/jp-ja/report/semiconductors-ai-race
   - ［記事］2026-12-01「さらに、人材不足や高い離職率の下では、ロボット導入は単なる省人化策ではなく、事業継続性とレジリエンスを支える手段になりつつあるという」https://semicon.today/archives/9372
   - ［記事］2026-11-06「◇Chip Industry Sees Labor Shortages Threatening US Expansion Plan―US chip growth at risk from 67K too few skilled workers (7月25日付け BNN Bloomberg (Canada))」https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html
   - ［記事］2026-11-06「◇Chip Industry Sees Labor Shortages Threatening US Expansion Plan―Based on graduation rates, many jobs could be hard to fill―Biden administration is trying to foster domestic chipmaking (7月25日付け Bloomberg)」https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html
-  - ［SNS］2026-11-10「ブルーム・エナジー（BE）が大型受注で株価の景色が変わったように、SYMもウォルマートなどから「数年先まで埋まった超巨大な受注残」を抱えています」https://note.com/sohji_invest/n/n7574e9a04fa0
-- 顧客（金を払う側）（109件）：
+- 顧客（金を払う側）（100件）：
   - ［記事］2026-12-01「受注残増大や生産能力制約、サプライチェーン、セキュリティ、データ主権の課題に対し、AIでどう対応すべきかを示す調査レポート」https://www.ibm.com/thought-leadership/institute-business-value/jp-ja/report/semiconductors-ai-race
   - ［記事］2026-12-01「もう1つ、半導体新工場への取り組みが各国で行われる中、米国・Semiconductor Industry Association(SIA)が人材不足の問題の警鐘を鳴らす報告書を発表、2030年までに半導体業界で6万7000人不足するとして、関係方面に波紋を呼んでいる」https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html
   - ［記事］2026-12-01「→世界最大のメモリー・半導体・メーカーであるサムスン電子は、世界経済の低迷が長引く中、グローバル半導体事業の売上げでライバルの台湾セミコンダクター・マニュファクチャリング社(TSMC)に4四半期連続で遅れをとっているよう」https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html
   - ［記事］2026-12-01「＊サムスンは、スマートフォンやコンピューターなどの消費者向け機器に搭載されているダイナミック・ランダム・アクセス・メモリー(DRAM)・半導体の世界最大のメーカーである旨」https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html
   - ［記事］2026-12-01「→世界第3位の受託半導体メーカーであるユナイテッド・マイクロエレクトロニクス社(UMC、聯電)は昨日、在庫主導の業界不振により第二四半期の純利益が過去8四半期で最も低い水準に落ち込んだことを受け、今四半期の工場稼働率がさらに65%程度まで落ち込むとの見通しを示した旨」https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html
-- 顧客の顧客（発注元が求めること）（70件）：
-  - ［記事］2026-12-01「専用のニューラル処理ユニットによって、OEMは生成AIタスク、画像処理機能、パーソナルアシスタントのワークロードをローカルで実行できるようになり、対応する各スマートフォンに搭載されるアクセラレーターの比率が高まっている」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
-  - ［記事］2026-12-01「承認期間の長期化やサプライチェーンの精査は導入を遅らせる可能性がある一方、実証済みのセキュリティ能力やサービス提供能力を持たないサプライヤーに対する参入障壁を高める」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
-  - ［記事］2026-12-01「Axelera AI、Skydio、Prophesee、Boston Dynamicsなどの新興サプライヤーは、特化型アクセラレーター、自律性、ビジョンセンシング、フィジカルAIプラットフォームの分野におけるイノベーションに貢献している」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
-  - ［記事］2026-12-01「第10章 製造コスト構造分析では、原材料とサプライヤー、エッジ人工知能（AI）チップの製造コスト構造、製造プロセス、および産業チェーン構造に関する分析が提供されています」https://www.atpress.ne.jp/news/5853406
-  - ［記事］2026-12-01「第10章は、エッジAIプロセッサチップの製造コスト構造分析として、原材料とサプライヤー、製造コスト構造、製造プロセス、および産業チェーン構造について詳述しています」https://newscast.jp/news/6959006
-- 顧客の競合（奪いに来る側）（67件）：
+- 顧客の顧客（発注元が求めること）（86件）：
+  - ［記事］2026-12-02「さらに、企業導入ではレガシーアーキテクチャが使用されることが多いため、統合テスト、認証、そして長期的なデバイスサポートによって開発サイクルが長期化しています」https://www.researchnester.com/ja/reports/edge-ai-hardware-market/8291
+  - ［記事］2026-12-02「一方、Cambricon Technologiesなどの企業は、スマートフォン、サーバー、エッジアプリケーション向けのAIチップの開発をリードしており、これが国内需要の刺激と海外サプライヤーへの依存度の低減につながり、中国を世界のエッジAIハードウェア市場の主要プレーヤーとしての地位に押し上げています」https://www.researchnester.com/ja/reports/edge-ai-hardware-market/8291
+  - ［記事］2026-12-02「日本と欧州は産業オートメーション、自動車電子、マシンビジョン、高信頼性組み込みシステムで重要な市場であり、台湾および東南アジアは半導体・ODM/OEM供給網の重要拠点である」https://www.dreamnews.jp/press/0000362391
+  - ［記事］2026-12-02「主要な参入障壁はAI演算効率、ソフトウェアツールチェーン、モデル互換性、メモリアーキテクチャ、電力・熱設計、機能安全、サイバーセキュリティ、顧客認証、長期供給能力である」https://www.dreamnews.jp/press/0000362391
+  - ［記事］2026-12-02「政策面ではエッジAIの普及を後押しする動きが続く一方、安全性やガバナンスへの要求も高まっている」https://www.dreamnews.jp/press/0000362391
+- 顧客の競合（奪いに来る側）（70件）：
+  - ［記事］2026-12-02「韓国の業界関係者は、「昨年のテスラのAIチップ受注を皮切りに、サムスンファウンドリが受注するAIサーバー向け半導体の受注は急成長段階に入った」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
+  - ［記事］2026-12-02「一方、米国のAI大手Anthropicも、サムスンの2nmプロセスを用いたカスタムAIチップの開発を評価している」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
+  - ［記事］2026-12-02「6月24日には、競合のOpenAIがブロードコムと共同で、初のカスタムAI推論チップ「Jalapeño」を発表した」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
   - ［記事］2026-12-01「エッジAIハードウェア市場 サイズとシェア 2026-2035」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
   - ［記事］2026-12-01「EU AI法、インドのデジタル個人データ保護法、BFSIおよび医療分野の業種別規制など、データの保管場所に関する規制枠組みにより、規制対象環境の機密性の高い業務では、クラウド経由のAI推論がますます認められなくなっている」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
-  - ［記事］2026-12-01「インド、サウジアラビア、アラブ首長国連邦、シンガポールを含む約120カ国で、先進AIチップの輸入に年間の国別上限が設けられる」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
-  - ［記事］2026-12-01「国際ロボット連盟（IFR）の「World Robotics 2025」によると、金利上昇と需要の不確実性を背景に設備投資の先送りが広がり、2024年の産業用ロボット設置台数は欧州で8%、南北アメリカで10%減少した」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
-  - ［記事］2026-12-01「エッジAIハードウェア市場のスマートフォンセグメントは、2025年に117億米ドルを生み出し、2035年には39.5%のシェアを占めると予測される」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
-- 自社の競合（商社・代理店・仲介）（28件）：
+- 自社の競合（商社・代理店・仲介）（30件）：
+  - ［記事］2026-12-02「第11章では、販売チャネル（直接チャネル、間接チャネル）、エッジAIチップの販売代理店、および顧客に関する詳細が記載されています」https://www.atpress.ne.jp/news/1035453
+  - ［記事］2026-12-02「こうした産業・医療用途は、長寿命・高耐熱・ファームウェアの現場更新といった要件を伴うため、コンシューマー向けよりも高いマージンを確保でき、市場全体の収益性を底上げする構造となっています」https://blogs.itmedia.co.jp/business20/2026/03/ai2031_1.html
   - ［記事］2026-12-01「伯東、EdgeCortixとエッジAI半導体の国内代理店契約を締結」https://voix.jp/biz/news-analysis/177765/
   - ［記事］2026-12-01「伯東株式会社は2026年8月20日、日本発のファブレス（自社工場を持たない製造形態）AI半導体企業であるEdgeCortix株式会社と販売代理店契約を締結したと発表した」https://voix.jp/biz/news-analysis/177765/
   - ［記事］2026-12-01「The study is designed for manufacturers, distributors, importers, exporters, investors, procurement teams, advisors, and strategy teams that need a consistent, data-driven view of market dynamics and a transparent analyt」https://www.indexbox.io/store/japan-edge-ai-semiconductor-market-analysis-forecast-size-trends-and-insights/
-  - ［記事］2026-12-01「DeepHealth Unifies Radiology AI, Imaging and Agentic Reporting」https://techedgeai.com/deepx-unveils-mass-produced-dx-m1-edge-ai-chip-at-japan-it-week-2026/
-  - ［記事］2026-12-01「RADPAIR Brings Agentic AI Reporting Into Fujifilm Synapse PACS」https://techedgeai.com/deepx-unveils-mass-produced-dx-m1-edge-ai-chip-at-japan-it-week-2026/
 - 政治（法・予算・規制）（81件）：
   - ［一次］2026-11-07「」は、半導体サプライチェーンにおいてマレーシアが従来の後工程から、より付加価値の高い前工程のハブへと転換することを目指す政府主導の半導体設計人材育成・スタートアップ支援プログラムだ」https://www.jetro.go.jp/biznews/2026/06/32930a6521d0f9db.html
   - ［一次］2026-11-04「この年、米国政府の輸出規制により華為（Huawei）をはじめ、いくつかの企業が影響を受け、それまで監視カメラやスマートシティ分野で広く使われていたAI機能を持つSoCが一気に市場から減少した」https://spap.jst.go.jp/china/experiences/science/st_26032.html
   - ［記事］2026-12-01「AI専用シリコンは、高価格帯の消費者向けデバイスにとどまらず、産業オートメーション、監視、モビリティ、規制対象の企業環境へと広がっている」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
   - ［記事］2026-12-01「その結果、需要は大量出荷される携帯電話の更新サイクルと、ローカル推論向けのより専門的な調達の両方から成り立つ一方、供給規制、投資時期、電力制約が個々のハードウェアカテゴリーの拡大ペースに影響している」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
   - ［記事］2026-12-01「EU AI法、インドのデジタル個人データ保護法、BFSIおよび医療分野の業種別規制など、データの保管場所に関する規制枠組みにより、規制対象環境の機密性の高い業務では、クラウド経由のAI推論がますます認められなくなっている」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
-- 経済（規模・価格・為替）（82件）：
+- 経済（規模・価格・為替）（88件）：
+  - ［記事］2026-12-02「この需給逆転の背景には、AIサーバー向けチップの爆発的な受注増があり、サムスンのファウンドリ事業における中長期の受注残高は約50兆ウォン（約5兆2,700億円）にまで急増している」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
+  - ［記事］2026-12-02「評価額9,650億ドル（約155.7兆円）に達するこのスーパーユニコーンは、自社チップ開発によってエヌビディアのGPUやグーグルのTPUへの依存度を引き下げようとしている」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
+  - ［記事］2026-12-02「今年5月、サムスンはAnthropicが実施した650億ドル（約10.5兆円）規模のシリーズH資金調達ラウンドに戦略的投資家として参加しており、この資本関係がファウンドリ受注獲得に向けた重要な布石となっている」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
   - ［記事］2026-12-01「エッジAIハードウェア市場規模と統計（2035年）」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
   - ［記事］2026-12-01「デバイス上で大規模言語モデルを実行できるNPUを背景に、生成AI搭載スマートフォンの世界出荷台数は2024年に2億3,420万台に達し、前年比363.6%増となった」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
-  - ［記事］2026-12-01「AIチップ需要が集まると詰まるCoWoSの先端パッケージもTSMCが中心で、TSMC売上に占めるHPCの比率は2025年に58パーセントまで上がった」https://www.vlsi.kr/ja/ai-semiconductor-by-country-ja/
-  - ［記事］2026-12-01「本稿はTrendForceとCounterpointが公開した2025年第2四半期の売上と出荷に基づく集計を併記し、チップ仕様は各社が公式に発表したピーク値を使った」https://www.vlsi.kr/ja/ai-semiconductor-by-country-ja/
-  - ［記事］2026-12-01「HBMとパウンドリのシェアはTrendForceとCounterpointの2025年第2四半期集計、TSMCのHPC売上比率はTSMCの2025年業績発表、政府支援の規模はCHIPS法とEU Chips Actの公式発表を基準にした」https://www.vlsi.kr/ja/ai-semiconductor-by-country-ja/
-- 社会（人・担い手）（41件）：
+- 社会（人・担い手）（43件）：
   - ［一次］2026-11-06「」は、半導体サプライチェーンにおいてマレーシアが従来の後工程から、より付加価値の高い前工程のハブへと転換することを目指す政府主導の半導体設計人材育成・スタートアップ支援プログラムだ」https://www.jetro.go.jp/biznews/2026/06/32930a6521d0f9db.html
+  - ［記事］2026-12-02「Anthropicはこの動きに向けて人材採用を開始し、OpenAIのカスタムチップチームの初期メンバーであるクライブ・チェン氏を引き抜いた」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
+  - ［記事］2026-12-02「また、この買収により、Sidusの技術、人材、市場範囲が拡大し、商業、政府、防衛の顧客向けに衛星上で適応性の高いAI処理が可能になります」https://www.researchnester.com/ja/reports/edge-ai-hardware-market/8291
   - ［記事］2026-12-01「インド：設計人材の貯水池、チップはまだない」https://www.vlsi.kr/ja/ai-semiconductor-by-country-ja/
   - ［記事］2026-12-01「これからの建機・ロボティクス向け半導体市場とは――人手不足対応で需要拡大、エッジAI・低遅延通信・熱設計が競争軸」https://semicon.today/archives/9372
-  - ［記事］2026-12-01「その現状は人手不足への対応が、現場で使う機械の設計思想そのものを変え、その結果として求められる半導体の要件を押し上げる流れになっているのである」https://semicon.today/archives/9372
-  - ［記事］2026-12-01「さらに、人材不足や高い離職率の下では、ロボット導入は単なる省人化策ではなく、事業継続性とレジリエンスを支える手段になりつつあるという」https://semicon.today/archives/9372
-- 技術（新しい技術・実証）（134件）：
+- 技術（新しい技術・実証）（127件）：
   - ［記事］2026-12-01「受注残増大や生産能力制約、サプライチェーン、セキュリティ、データ主権の課題に対し、AIでどう対応すべきかを示す調査レポート」https://www.ibm.com/thought-leadership/institute-business-value/jp-ja/report/semiconductors-ai-race
   - ［記事］2026-12-01「◇Samsung likely to lose again to TSMC in chips revenue―Market watchers say S. Korean tech giant holds edge in foundry biz as TSMC's Arizona production is put on hold (7月23日付け The Korea Herald)」https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html
   - ［記事］2026-12-01「◇Samsung reports 95% drop in profit, but expects global demand to recover in second half of the year―Samsung sees Q2 profit fall 95%, but remains optimistic (7月26日付け CNBC)」https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html
   - ［記事］2026-12-01「◇SK Hynix posts narrower second-quarter loss amid robust AI demand, sees chip recovery―SK Hynix posts Q2 loss, sees AI demand lifting chips (7月26日付け CNBC)」https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html
   - ［記事］2026-12-01「◇SK Hynix says memory chip recovery has begun, flags robust AI demand (7月26日付け Reuters)」https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html
-- SNS・note（note・検索結果の抜粋）（4件）：
-  - ［SNS］2026-12-01「エッジAI史 【AIチップ年表付き】〜エッジAIは今ここまで進んでいる〜エッジAI技術とは？2025年最新トレンドを徹底解説日本のAI半導体はここまで来ていた――EdgeCortix「RAIDEN」3.36PFLOPS...低消費電力からエッジAIへ：汎用MCU・無線SoC・プラットフォーム企業 Dec 18, 2019 · ） さて本題に早速入っていきますが、職業柄、かれこれエッジAI業界を3年ほどウォッチしてきました。 特に、今年は」https://note.com/m__sb04/n/n364dcd8c74b8
-  - ［SNS］2026-12-01「低消費電力からエッジAIへ：汎用MCU・無線SoC・プラットフォーム企業 Aug 4, 2025 · AI時代を迎え、クラウドではなく、エッジ側でAI処理を行う半導体（いわゆるエッジAIチップ）も増えており、超低消費電力で簡易な機械学習推論が可能な半導体も本記事の範囲に含みます。」https://note.com/startup_now0708/n/n8f24d1042a68
-  - ［SNS］2026-12-01「日本のAI半導体はここまで来ていた――EdgeCortix「RAIDEN」3.36PFLOPS... Sep 29, 2026 · 最大3.36PFLOPSのFP4演算性能を掲げるEdgeCortixの「RAIDEN」、低消費電力のPhysical AIを狙うNAIST発スタートアップLENZO、独自リコンフィギャラブルAI半導体の量産へ踏み出したTokyo Artisan Intelligence、生成AIの「メモリの壁」を3D積層D」https://note.com/kagawatomo/n/n0e318c8eef77
-  - ［SNS］2026-12-01「エッジAI半導体世界市場レポート：主要企業、ランキング、成長予測202... Jul 7, 2026 · エッジAI半導体は、クラウドに依存することなく端末側でAI推論やリアルタイムデータ処理を実行するために設計された専用半導体であり、エッジコンピューティングの中核デバイスとして急速に市場規模を拡大している。」https://note.com/qy_research/n/n576e3026ce5e
-- 検索結果の抜粋（13件）：
-  - ［記事］2026-12-01「エッジAIチップ徹底比較2026──Jetson Thor・Hailo・Axelera・Qualcomm... — Jul 22, 2026 · バッテリー動作のロボット・車載カメラ・工場設置センサーは、電力制約の中で最大限のAI推論を行う必要があります。 本記事では、各チップの仕様・電力効率・アーキテクチャの違いを整理し、用途別の最適選択ガイドを提供します。」https://semi-connect.net/edge-ai-chip-comparison-jetson-hailo-axelera-qualcomm-2026/
-  - ［記事］2026-12-01「エッジアプリケーション向けAIチップ 2026-2036年：技術動向、市場動... — IDTechEx forecasts the AI chips for smartphones market to dominate the overall edge AI chip market, with AI chips becoming standard in flagship phones and more common in mid-ra」https://www.dri.co.jp/auto/report/idt/260218-ai-chips-for-edge.html
-  - ［記事］2026-12-01「「次世代エッジAI半導体」国家プロジェクト始動 ― 組み込み・IoTエン... — Nov 24, 2026 · 2026年度、経済産業省・文部科学省・科学技術振興機構（JST）が三位一体で動かす国家プロジェクト「次世代エッジAI半導体研究開発」が本格稼働し、大学と企業から約500人の研究者が結集した。」https://engineer-go.net/next-gen-edge-ai-semiconductor-national-project-2026/
-  - ［記事］2026-12-01「Japan Edge Artificial Intelligence Chips, 2026-2033Edge AI Semiconductor Market in Japan | Report - IndexBox ...Top StoriesDEEPX DX‑M1 Edge AI Chip Debuts at Japan IT Week 2026US Semiconductor Export Controls 2026: APAC 」https://www.grandviewresearch.com/horizon/outlook/edge-artificial-intelligence-chips/japan
-  - ［記事］2026-12-01「DEEPX DX‑M1 Edge AI Chip Debuts at Japan IT Week 2026 — Apr 13, 2026 · DEEPX, the Seoul‑based physical AI semiconductor pioneer, showcased its newly mass‑produced DX‑M1 edge AI chip at Japan IT Week 2026 in Tokyo, signal」https://techedgeai.com/deepx-unveils-mass-produced-dx-m1-edge-ai-chip-at-japan-it-week-2026/
-- SNS・note（X・検索結果の抜粋）（3件）：
-  - ［SNS］2026-12-01「Takaping｜DevDog-Lab on X: "AIチップのPositronが評価額50億ドルの... AIチップのPositronが評価額50億ドルの資金調達に。 日本発EdgeCortixは3.36PFLOPSのエッジAIチップ「RAIDEN」を発表。 DeepLのMCP対応、ローカルQwenで3Dプリント実践など今昼のまとめ #AIチップ #生成AI」https://x.com/devdoglab/status/2103291239701659781
-  - ［SNS］2026-12-01「「AIモデルとNPUとワイヤレス機能を集積したSoCをNordicがまもなく量... 「AIモデルとNPUとワイヤレス機能を集積したSoCをNordicがまもなく量産」 Nordic Semiconductorがワイヤレスジャパンで示したエッジAIチップは2種類のAI技術を搭載した低消費電力SoCであり、MCUとマルチプロトコルの無線機能も集積したAIoT（AI+IoT）チップといえる。」https://x.com/semicon_portal/status/2065333351259734484
-  - ［SNS］2026-12-01「Takaping｜DevDog-Lab on X: "AIチップのPositronが評価額50億ドルの... Sep 25, 2026 · AIチップのPositronが評価額50億ドルの資金調達に。 日本発EdgeCortixは3.36PFLOPSのエッジAIチップ「RAIDEN」を発表。 DeepLのMCP対応、ローカルQwenで3Dプリント実践など今昼のまとめ #AIチップ #生成AI」https://x.com/devdoglab/status/2103291239701659781
-- SNS・note（LinkedIn・検索結果の抜粋）（3件）：
-  - ［SNS］2026-12-01「Edge AI System-on-Chip (SoC) Solutions and Their ... - LinkedIn Nov 4, 2025 · Edge AI SoCs are transforming modern vehicles into intelligent, self-reliant systems capable of real-time decision-making, advanced safety, an」https://www.linkedin.com/pulse/edge-ai-system-on-chip-soc-solutions-3rurc/
-  - ［SNS］2026-12-01「Edge AI: Bringing Intelligence Directly into Chips - LinkedIn Mar 22, 2026 · What is Edge AI? Edge AI refers to the deployment of artificial intelligence algorithms directly on edge devices, powered by specialized semico」https://www.linkedin.com/pulse/edge-ai-bringing-intelligence-directly-chips-prov-logic-abtoc
-  - ［SNS］2026-12-01「Edge AI and Vision Alliance | LinkedIn While edge AI and computer vision research have generated numerous textbooks and research papers, there is very little information available to guide system designers in designing p」https://fi.linkedin.com/company/edgeaivision
+- 検索結果の抜粋（22件）：
+  - ［記事］2026-12-02「エッジAIチップ市場、2031年に115億ドル規模へ――半導体の「現場回帰」... — Mar 23, 2026 · Mordor Intelligenceが2026年1月16日に公開したレポートによると、エッジAIチップ市場は2025年の36億7000万ドルから、2031年には115億4000万ドルへと急成長することが想定されています。IoTセンサーの爆発的な増加やデータ ...」https://blogs.itmedia.co.jp/business20/2026/03/ai2031_1.html
+  - ［記事］2026-12-02「エッジAIチップ徹底比較2026──Jetson Thor・Hailo・Axelera・Qualcomm... — Jul 22, 2026 · フィジカルAIの普及とともに、ロボット・スマートカメラ・産業機器のエッジ側でAI推論を担うチップ市場が急拡大しています。 2026年現在、この「エッジAIチップ」市場は NVIDIA・Hailo・Axelera・Qualcommの四つ巴の競争 になっています。」https://semi-connect.net/edge-ai-chip-comparison-jetson-hailo-axelera-qualcomm-2026/
+  - ［記事］2026-12-02「Japan Edge Artificial Intelligence Chips, 2026-2033AI Chip Export Controls: 2026 Semiconductor Map ExplainedUS Semiconductor Export Controls 2026: APAC GC MapEdge AI Semiconductor Market in Japan | Report - IndexBox ...U」https://www.grandviewresearch.com/horizon/outlook/edge-artificial-intelligence-chips/japan
+  - ［記事］2026-12-02「U.S. chip project significant for Japan-U.S. AI edge: Akazawa — Oct 15, 2026 · Japanese Economy, Trade and Industry Minister Ryosei Akazawa on Thursday praised the U.S. semiconductor plant project selected for the third 」https://www.japantimes.co.jp/business/2026/10/15/tech/akazawa-japan-us-ai-edge/
+  - ［記事］2026-12-02「Global Edge AI Chips Market Size, Share, Trends, and Industry ... — Oct 27, 2026 · The global edge AI chips market was valued at USD 16.80 billion in 2025 and is estimated to reach USD 20.60 billion in 2026.」https://finance.yahoo.com/technology/ai/articles/global-edge-ai-chips-market-161200959.html?fr=sycsrp_catchall
 - SNS・note（note・本文）（17件）：
   - ［SNS］2026-12-01「低消費電力からエッジAIへ：汎用MCU・無線SoC・プラットフォーム企業」https://note.com/startup_now0708/n/n8f24d1042a68
   - ［SNS］2026-12-01「（特に、マイクロコントローラやIoTデバイス向けSoC）の現状と展望を包括的に整理し、個人投資家の皆様に投資判断の参考情報を提供することです。技術的な専門用語も出てきますが、できるだけ平易な説明を心がけ、」https://note.com/startup_now0708/n/n8f24d1042a68
   - ［SNS］2026-12-01「エッジ（末端）デバイスに組み込まれる小型半導体チップ」https://note.com/startup_now0708/n/n8f24d1042a68
   - ［SNS］2026-12-01「MCU（Microcontroller Unit、マイクロコントローラ）や、IoT機器に使われるワイヤレス通信対応SoC（System on Chip）です。」https://note.com/startup_now0708/n/n8f24d1042a68
   - ［SNS］2026-12-01「これらは、家電・自動車・産業機器・ウェアラブルデバイスなどの組み込みシステムに搭載され、センサー制御やデータ処理、通信などを担います。AI時代を迎え、クラウドではなく、エッジ側でAI処理を行う半導体（いわゆるエッジAIチップ）も増えており、超低消費電力で簡易な機械学習推論が可能な半導体も本記事の範囲に含みます。」https://note.com/startup_now0708/n/n8f24d1042a68
-- SNS・note（Facebook・検索結果の抜粋）（3件）：
+- SNS・note（Facebook・検索結果の抜粋）（6件）：
+  - ［SNS］2026-12-02「Edge AI Box and Edge AI Station - FacebookVVDN テクノロジー - Akida™ Edge AI Box で、BrainChipのAKD1000 ...【StartupGo!Go! The Pitch 2026 アーカイブ #06 】 セミファイナル A...COMPUTEX - エッジAIからフィジカルAIへ。AIは製造現場をどう変える？...エッジAIからフィジカルAIへ。AIは ... 」https://www.facebook.com/EDGEMATRIX.INC/
+  - ［SNS］2026-12-02「COMPUTEX - エッジAIからフィジカルAIへ。AIは製造現場をどう変える？... Nov 6, 2026 · ① エッジAIチップが拓く次世代スマートデバイス ELAN Microelectronics Corp.（義隆電子） 葉 宗穎（Joe Yeh）氏｜Executive Vice President ② フィジカルAIロボットが拓く次世代スマート製造 Techman Robot Inc.（達明機器人） 黃 識忠（Scott」https://www.facebook.com/ComputexTaipei/posts/-エッジaiからフィジカルaiへaiは製造現場をどう変える1119木横浜edgetech-2026台湾の技術リーダーがaiの次の一手を語る2026-taiwan/1553058680183950/
+  - ［SNS］2026-12-02「エッジAIからフィジカルAIへ。AIは ... - Facebook Nov 9, 2026 · し、AI半導体、ロボティクス、エッジコンピューティング、 企業のAI変革など、最新技術と産業応用の可能性を紹介しま す。 🎤 注目の講演プログラム ① エッジAIチップが拓く次世代スマートデバイス ELAN Microelectronics Corp.（義隆電子）」https://www.facebook.com/ComputexTaipei/photos/1556304699859348/
   - ［SNS］2026-12-01「Edge AI Box and Edge AI Station - FacebookVVDN テクノロジー - Akida™ Edge AI Box で、BrainChipのAKD1000 ...【StartupGo!Go! The Pitch 2026 アーカイブ #06 】 セミファイナル A...COMPUTEX - エッジAIからフィジカルAIへ。AIは製造現場をどう変える？...エッジAIからフィジカルAIへ。AIは ... 」https://www.facebook.com/EDGEMATRIX.INC/
   - ［SNS］2026-12-01「月刊事業構想 - 【事業構想ニュース】エッジAIチップ... Jun 20, 2022 · エッジAIチップ 「AiOnIc」を開発しているJ-StartupベンチャーのArchiTek（大阪市）は、シリーズCラウンドで約11.8億円の資金調達を実施したことを、2022年6月20日に発表した。」https://www.facebook.com/pdreview/posts/事業構想ニュースエッジaiチップ-aionicを開発しているj-startupベンチャーのarchitek大阪市はシリーズcラウンドで約118億円の資金調達を実/4586415848126199/
-  - ［SNS］2026-12-01「COMPUTEX - エッジAIからフィジカルAIへ。AIは製造現場をどう変える？... Nov 6, 2026 · ELAN Microelectronics、Techman Robot、アドバンテック、鴻海（Foxconn）の専門家 が登壇し、AI半導体、ロボティクス、エッジコンピュ ーティング、企業のAI変革など、最新技術と産業応用」https://www.facebook.com/ComputexTaipei/posts/-エッジaiからフィジカルaiへaiは製造現場をどう変える1119木横浜edgetech-2026台湾の技術リーダーがaiの次の一手を語る2026-taiwan/1553058680183950/
+- SNS・note（X・検索結果の抜粋）（4件）：
+  - ［SNS］2026-12-02「ボクが気になってるのは、AIがいまデータセンターから工場の現場に降... でもここで大事なのは、センターと現場では『必要なチップが全然違う』ってことなんだよ。 データセンターのNVIDIAみたいな高性能GPUじゃなくて、現場で動く低消費電力のエッジAIチップが急激に需要を増してる。 2026年の今、ここが分かれ道なんだ。」https://x.com/handoutainews/status/2041259905294962964
+  - ［SNS］2026-12-01「Takaping｜DevDog-Lab on X: "AIチップのPositronが評価額50億ドルの... AIチップのPositronが評価額50億ドルの資金調達に。 日本発EdgeCortixは3.36PFLOPSのエッジAIチップ「RAIDEN」を発表。 DeepLのMCP対応、ローカルQwenで3Dプリント実践など今昼のまとめ #AIチップ #生成AI」https://x.com/devdoglab/status/2103291239701659781
+  - ［SNS］2026-12-01「「AIモデルとNPUとワイヤレス機能を集積したSoCをNordicがまもなく量... 「AIモデルとNPUとワイヤレス機能を集積したSoCをNordicがまもなく量産」 Nordic Semiconductorがワイヤレスジャパンで示したエッジAIチップは2種類のAI技術を搭載した低消費電力SoCであり、MCUとマルチプロトコルの無線機能も集積したAIoT（AI+IoT）チップといえる。」https://x.com/semicon_portal/status/2065333351259734484
+  - ［SNS］2026-12-01「Takaping｜DevDog-Lab on X: "AIチップのPositronが評価額50億ドルの... Sep 25, 2026 · AIチップのPositronが評価額50億ドルの資金調達に。 日本発EdgeCortixは3.36PFLOPSのエッジAIチップ「RAIDEN」を発表。 DeepLのMCP対応、ローカルQwenで3Dプリント実践など今昼のまとめ #AIチップ #生成AI」https://x.com/devdoglab/status/2103291239701659781
+- SNS・note（LinkedIn・検索結果の抜粋）（6件）：
+  - ［SNS］2026-12-02「Accelerate Edge AI with Microchip’s SAMA7G54 & Edge ImpulseAnthony Chan - EDGE AI | LinkedInNational Edge Artificial Intelligence Hub - LinkedIn Nov 21, 2024 · Discover how Microchip’s SAMA7G54 MPU and Edge Impulse make 」https://www.linkedin.com/pulse/spotlight-sama7g54-edge-impulse-driving-ai-innovation-13gsc/
+  - ［SNS］2026-12-02「Edge AI: Bringing Intelligence Directly into Chips - LinkedIn Mar 22, 2026 · Edge AI brings intelligence directly into semiconductor chips, enabling devices to process data locally without relying on cloud infrastructure」https://www.linkedin.com/pulse/edge-ai-bringing-intelligence-directly-chips-prov-logic-abtoc
+  - ［SNS］2026-12-02「Edge AI System-on-Chip (SoC) Solutions and Their ... - LinkedIn Nov 4, 2025 · A sleek, futuristic vehicle showcasing integrated AI chip circuits that glow through its body, illustrating real-time data Edge AI System-on-C」https://www.linkedin.com/pulse/edge-ai-system-on-chip-soc-solutions-3rurc/
+  - ［SNS］2026-12-01「Edge AI System-on-Chip (SoC) Solutions and Their ... - LinkedIn Nov 4, 2025 · Edge AI SoCs are transforming modern vehicles into intelligent, self-reliant systems capable of real-time decision-making, advanced safety, an」https://www.linkedin.com/pulse/edge-ai-system-on-chip-soc-solutions-3rurc/
+  - ［SNS］2026-12-01「Edge AI: Bringing Intelligence Directly into Chips - LinkedIn Mar 22, 2026 · What is Edge AI? Edge AI refers to the deployment of artificial intelligence algorithms directly on edge devices, powered by specialized semico」https://www.linkedin.com/pulse/edge-ai-bringing-intelligence-directly-chips-prov-logic-abtoc
+- SNS・note（note・検索結果の抜粋）（6件）：
+  - ［SNS］2026-12-02「エッジAI史 【AIチップ年表付き】〜エッジAIは今ここまで進んでいる〜日本のAI半導体はここまで来ていた――EdgeCortix「RAIDEN」3.36PFLOPS...低消費電力からエッジAIへ：汎用MCU・無線SoC・プラットフォーム企業エッジAI技術とは？2025年最新トレンドを徹底解説 Dec 18, 2019 · ） さて本題に早速入っていきますが、職業柄、かれこれエッジAI業界を3年ほどウォッチしてきました。 特に、今年は」https://note.com/m__sb04/n/n364dcd8c74b8
+  - ［SNS］2026-12-02「エッジAI半導体世界市場レポート：主要企業、ランキング、成長予測202... Jul 7, 2026 · 直近6か月では、生成AIのエッジ実装を見据えた半導体開発が世界的に加速している。 AI PC、AIスマートフォン、エッジAIサーバー向けNPUの高性能化が進み、多くの半導体メーカーが大規模言語モデルに対応した次世代AIアクセラレータを発表している。」https://note.com/qy_research/n/n576e3026ce5e
+  - ［SNS］2026-12-01「エッジAI史 【AIチップ年表付き】〜エッジAIは今ここまで進んでいる〜エッジAI技術とは？2025年最新トレンドを徹底解説日本のAI半導体はここまで来ていた――EdgeCortix「RAIDEN」3.36PFLOPS...低消費電力からエッジAIへ：汎用MCU・無線SoC・プラットフォーム企業 Dec 18, 2019 · ） さて本題に早速入っていきますが、職業柄、かれこれエッジAI業界を3年ほどウォッチしてきました。 特に、今年は」https://note.com/m__sb04/n/n364dcd8c74b8
+  - ［SNS］2026-12-01「低消費電力からエッジAIへ：汎用MCU・無線SoC・プラットフォーム企業 Aug 4, 2025 · AI時代を迎え、クラウドではなく、エッジ側でAI処理を行う半導体（いわゆるエッジAIチップ）も増えており、超低消費電力で簡易な機械学習推論が可能な半導体も本記事の範囲に含みます。」https://note.com/startup_now0708/n/n8f24d1042a68
+  - ［SNS］2026-12-01「日本のAI半導体はここまで来ていた――EdgeCortix「RAIDEN」3.36PFLOPS... Sep 29, 2026 · 最大3.36PFLOPSのFP4演算性能を掲げるEdgeCortixの「RAIDEN」、低消費電力のPhysical AIを狙うNAIST発スタートアップLENZO、独自リコンフィギャラブルAI半導体の量産へ踏み出したTokyo Artisan Intelligence、生成AIの「メモリの壁」を3D積層D」https://note.com/kagawatomo/n/n0e318c8eef77
 ### 日本→海外（輸出）｜生成AI半導体（AI accelerator chip）
-- 取得：2026-12-01T04:31・調査9回目・読んだ頁61
+- 取得：2026-12-02T06:53・調査10回目・読んだ頁65
 - 痛み・損（深さの印）（5件）：
   - ［記事］2026-12-01「倒産最多のIT業界、AIが引き起こす多重下請け構造の崩壊／インド半導体、3倍速でまずは後工程シェア10％ 注目記事を音声化」https://xtech.nikkei.com/atcl/nxt/column/18/03043/
   - ［記事］2026-11-11「特に深刻なのは日本を支える基幹企業である自動車業界では、各社メーカーが自動車生産の減産をせざるを得ないような状況に […]」https://www.provej.jp/column/ar/semiconductor_industry/
@@ -189,165 +195,165 @@
   - ［一次］2026-11-04「企業が一定の競争力を有する分野にも需要が波及し、半導体輸出の増勢が加速している」https://www.itochu-research.com/ja/uploads/em20260610_2026-052_J_AIExport.pdf
   - ［一次］2026-11-04「1 WSTS の予測は、加盟している半導体メーカーの予測値などをもとに作成されている」https://www.itochu-research.com/ja/uploads/em20260610_2026-052_J_AIExport.pdf
   - ［一次］2026-11-04「中国政府は、国内の半導体メーカーに対し、新工場の建」https://www.itochu-research.com/ja/uploads/em20260610_2026-052_J_AIExport.pdf
-  - ［記事］2026-12-01「第5回：AI半導体で業界構造変化、日本企業に好機到来」https://xtech.nikkei.com/atcl/nxt/column/18/03043/
-  - ［記事］2026-12-01「AI半導体で業界構造変化、日本企業に好機到来」https://xtech.nikkei.com/atcl/nxt/column/18/03043/
-- 顧客の顧客（発注元が求めること）（60件）：
+  - ［記事］2026-12-02「次世代半導体CFET、imecのCEO「0.5ナノから」 量産想定36年に後退」https://xtech.nikkei.com/atcl/nxt/column/18/03043/
+  - ［記事］2026-12-02「日本株市場ではここ数年、「AI関連銘柄」といえば半導体製造装置メーカーが中心でした」https://media.moneyforward.com/articles/10711
+- 顧客の顧客（発注元が求めること）（67件）：
+  - ［一次］2026-12-02「中長期的には、データセンタ関連需要やAI関連需要が市場を牽引する他、エッジAIの普及による応用分野の拡大や自動車の電動化・高性能化、脱炭素化を背景とした産業・インフラ分野の堅調な需要も、機器1台当たりの半導体搭載金額の増加を通じて、市場の持続的な成長を下支えすると考えられます」https://www.reri.or.jp/report-and-news/sec-semiconductor-market/
   - ［一次］2026-11-07「IEC42001 AI利活用に際するマネジメントシステムの要求事項を整理 AIシステムを開発・提供・使用する組織 AIシステム普及に伴って、安心・安全な開発・提供・使用が求められる」https://www.jri.co.jp/MediaLibrary/file/advanced/advanced-technology/pdf/15918.pdf
   - ［一次］2026-11-04「• プライバシー、セーフティ、セキュリティの確保や、多用途ロボットと人との協働の観点から求められる技術要件等の基準整備と認証制度を検討」https://www.meti.go.jp/policy/mono_info_service/joho/conference/seichosenryakuwg/aisemicon01/shiryo04.pdf
   - ［一次］2026-11-04「 国・地方のAX/DX基盤（GSS、ネットワーク、クラウドやAIの基盤、データ連携基盤・認証基盤、外国人政策のDX基盤等）は行政運営や」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/rm2026.pdf
-  - ［記事］2026-12-01「今後もAIやデータセンター等の需要拡大を背景に、デジタル化と脱炭素化を両立する社会の実現に不可欠な企業として、その役割はますます重要になると期待されている」https://media.stockmark.co.jp/articles/semiconductor-company/
-  - ［記事］2026-12-01「中でも半導体分野では、シリコンウェーハの世界最大手サプライヤーとして知られ、グローバル市場に安定的に供給している」https://media.stockmark.co.jp/articles/semiconductor-company/
-- 顧客の競合（奪いに来る側）（68件）：
+  - ［記事］2026-12-02「founded in 2018 with a simple mission: make semiconductor procurement fast, transparent, and counterfeit-free. Headquartered in」https://servchip.com/
+- 顧客の競合（奪いに来る側）（71件）：
   - ［一次］2026-11-06「GPUの設計を手掛ける米国エヌビディアの急成長に加え、GPU・HBMの製造を手掛ける企業による大規模投資が相次ぎ、「AI時代の主役はGPUとHBM」とも見て取れる」https://www.jetro.go.jp/biz/areareports/special/2026/0801/1aee4b7856c0c87c.html
   - ［一次］2026-11-06「国際データセンター機関（IDCA）によると、データセンター向けAIアクセラレーターの台数シェアは、エヌビディアが90％を占め、続く米AMD（6％）を大きく引き離している」https://www.jetro.go.jp/biz/areareports/special/2026/0801/1aee4b7856c0c87c.html
   - ［一次］2026-11-06「現在、HBMの量産で十分な供給能力を有するのは、韓国のSKハイニックスおよびサムスン電子（以下、サムスン）、米国のマイクロン・テクノロジー（以下、マイクロン）の3社だ」https://www.jetro.go.jp/biz/areareports/special/2026/0801/1aee4b7856c0c87c.html
   - ［一次］2026-11-06「TSMCは台湾を最先端のロジック量産およびパッケージング拠点として維持・拡大しつつ、米国アリゾナ州にもその機能を振り向けつつある」https://www.jetro.go.jp/biz/areareports/special/2026/0801/1aee4b7856c0c87c.html
   - ［一次］2026-11-05「中国政府は、国内の半導体メーカーに対し、新工場の建」https://www.itochu-research.com/ja/uploads/em20260610_2026-052_J_AIExport.pdf
-- 自社の競合（商社・代理店・仲介）（46件）：
+- 自社の競合（商社・代理店・仲介）（50件）：
+  - ［一次］2026-12-02「WSTSが定義する「半導体市場」とは、半導体メーカーの国籍や生産工場の場所にかかわらず、「半導体製品が半導体メーカーから第三者（電子機器メーカー、EMS、商社など）に販売された地域」を指します」https://www.reri.or.jp/report-and-news/sec-semiconductor-market/
   - ［一次］2026-11-04「 エージェント型AI(Agentic AI)の社会実装やAIを軸とした経営改革（AX）の進展により、想定以上の付加価値の創出が期待されて」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/rm2026.pdf
-  - ［記事］2026-12-01「国内には、半導体製品の流通や技術支援を担う商社が存在し、産業の発展を陰で支えている」https://media.stockmark.co.jp/articles/semiconductor-company/
-  - ［記事］2026-12-01「マクニカホールディングス株式会社は、2015年に設立され、神奈川県横浜市に本社を置く半導体・電子部品の輸出入販売を主軸とした日本の大手技術商社である」https://media.stockmark.co.jp/articles/semiconductor-company/
-  - ［記事］2026-12-01「アジア最大級の半導体ディストリビューター、物流・在庫管理に強み」https://media.stockmark.co.jp/articles/semiconductor-company/
-  - ［記事］2026-12-01「世界の半導体流通を支える商社は多く存在する」https://media.stockmark.co.jp/articles/semiconductor-company/
+  - ［記事］2026-12-02「is a specialized enterprise supplier that sources, procures, and delivers semiconductor hardware - including AI accelerators, server processors, high-bandwidth memory, and data center GPUs - directly from manufacturers t」https://servchip.com/
+  - ［記事］2026-12-02「For enterprises deploying AI training clusters, high-performance computing (HPC) workloads, or large-scale data center operations, working with a certified semiconductor distributor eliminates counterfeit risk, reduces p」https://servchip.com/
+  - ［記事］2026-12-02「Whether you are a cloud provider scaling GPU capacity, an AI startup building your first training cluster, or an enterprise data center expanding compute infrastructure, choosing the right chip distributor directly impac」https://servchip.com/
 - 政治（法・予算・規制）（94件）：
   - ［一次］2026-11-05「⚫ 生成AIや自動運転等に不可欠であり経済安全保障上も重要な戦略物資であることから、我が国半導体産業復活に向け、」https://www.meti.go.jp/policy/mono_info_service/joho/conference/seichosenryakuwg/aisemicon01/shiryo04.pdf
   - ［一次］2026-11-05「(※)供給サイドに直接働きかける措置のみならず、戦略的投資促進に繋がる規制改革や国際標準化･海外市場開拓等の需要サイドからの政策も」https://www.meti.go.jp/policy/mono_info_service/joho/conference/seichosenryakuwg/aisemicon01/shiryo04.pdf
   - ［一次］2026-11-04「年以降は、米国政府による先端半導体を巡る輸出」https://www.itochu-research.com/ja/uploads/em20260610_2026-052_J_AIExport.pdf
   - ［一次］2026-11-04「中国政府が 成熟（非先端）領域を中心に 、半導体」https://www.itochu-research.com/ja/uploads/em20260610_2026-052_J_AIExport.pdf
   - ［一次］2026-11-04「中国政府は、国内の半導体メーカーに対し、新工場の建」https://www.itochu-research.com/ja/uploads/em20260610_2026-052_J_AIExport.pdf
-- 経済（規模・価格・為替）（71件）：
+- 経済（規模・価格・為替）（70件）：
   - ［一次］2026-11-10「これによると、2026年の世界の半導体市場は前年比89.9％増の1兆5,112億ドルに達する見込みだ（添付資料図参照）」https://www.jetro.go.jp/biznews/2026/06/d681cb7828ae6c7a.html
   - ［一次］2026-11-10「2025年は人工知能（AI）向けのデータセンターを下支えするロジックICおよびメモリーICが伸び、世界半導体市場は前年比26.2％増の7,956億ドルを記録した」https://www.jetro.go.jp/biznews/2026/06/d681cb7828ae6c7a.html
   - ［一次］2026-11-04「世界半導体出荷額は 約 8,000 億米ドルと前年比＋」https://www.itochu-research.com/ja/uploads/em20260610_2026-052_J_AIExport.pdf
   - ［記事］2026-12-01「世界の半導体企業売上ランキング（第3四半期）」https://media.stockmark.co.jp/articles/semiconductor-company/
   - ［記事］2026-12-01「2025年第3四半期の半導体企業売上ランキングでは、Nvidiaが1位（売上570億ドル）となりAI需要を背景にトップを維持しました」https://media.stockmark.co.jp/articles/semiconductor-company/
-- 社会（人・担い手）（67件）：
+- 社会（人・担い手）（71件）：
   - ［一次］2026-11-04「となる環境を構築することで、世界から優秀な人材が集まるAIロボティクスのCenter of Excellenceやテストベットを創設」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/rm2026.pdf
   - ［一次］2026-11-04「半導体分野におけるキャリアパスやロールモデルの提示により、女性も含めた半導体人材の活躍促進を図」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/rm2026.pdf
-  - ［記事］2026-12-01「世界の半導体企業の設計センターが集まり設計人材の貯水池の役割を果たし、成熟プロセスのファブ建設が進む」https://www.vlsi.kr/ja/ai-semiconductor-by-country-ja/
-  - ［記事］2026-12-01「・SBI証券銘柄検索ウインドウに「人材派遣」と入力し、出力され、半導体産業との関係が深いとみられる銘柄→（2）」https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230602.html
-  - ［記事］2026-12-01「また、工場建設に伴い人材の確保が急務になるとみられ、半導体関連に強い人材派遣銘柄も採り上げました」https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230602.html
+  - ［記事］2026-12-02「こうした動きを加速させ、メーカーで半導体設計者を“リバイバル（復活）”させる、もしくは、先端半導体設計の世界に飛び込んでもらうきっかけを作ることが、今回の人材育成プログラムの狙いだ」https://eetimes.itmedia.co.jp/ee/articles/2605/28/news004.html
+  - ［記事］2026-12-02「半導体業界の持続可能な成長を実現するためには、長期的な視点で人材の可能性を最大限に引き出す仕組みづくりが求められています」https://ai-kenkyujo.com/news/handotai-seiseiai/
+  - ［記事］2026-12-02「半導体業界の人材不足については、」https://ai-kenkyujo.com/news/handotai-seiseiai/
 - 技術（新しい技術・実証）（103件）：
   - ［一次］2026-11-04「世界では、半導体を筆頭に AI 関連需要が急拡大しているが、これまで日本の輸出への恩恵は限られていた」https://www.itochu-research.com/ja/uploads/em20260610_2026-052_J_AIExport.pdf
   - ［一次］2026-11-04「は、①AI 関連需要が高性能 GPU や HBM など一部の先端半導体に集中していたこと、②日本の AI 関連輸出に」https://www.itochu-research.com/ja/uploads/em20260610_2026-052_J_AIExport.pdf
   - ［一次］2026-11-04「半導体を筆頭に世界的な AI 関連需要が拡大」https://www.itochu-research.com/ja/uploads/em20260610_2026-052_J_AIExport.pdf
   - ［記事］2026-12-01「AI半導体、日本の勝ち筋」https://xtech.nikkei.com/atcl/nxt/column/18/03043/
   - ［記事］2026-12-01「生成AI（人工知能）市場の成長に伴い、AI半導体の市場が爆発的に拡大している」https://xtech.nikkei.com/atcl/nxt/column/18/03043/
-- 検索結果の抜粋（29件）：
-  - ［記事］2026-12-01「Top 12 AI Accelerator Chip Manufacturers in 2026 - FourWeekMBA — Nov 24, 2026 · Several companies are manufacturing AI chips to meet the growing demand in the AI market. Major players in this space include Intel, IBM, Ce」https://fourweekmba.com/chip-companies/
-  - ［記事］2026-12-01「AI Accelerator Chips Market Size, Forecasts Report 2026-2035 — Leading Players: Top 5 players in this market include NVIDIA, Broadcom, AMD, Qualcomm, Intel, which collectively held a market share of 91.33% in 2025. Reven」https://www.gminsights.com/industry-analysis/ai-accelerator-chips-market
-  - ［記事］2026-12-01「“Riding the AI Demand Boom” TSMC Dominates Global Foundry and ... — Sep 1, 2026 · Nvidia and AMD, which currently lead the AI accelerator market, are fabless companies that design chips and outsource their production to 」https://economy.ac/news/2026/09/202609295295
-  - ［記事］2026-12-01「AI Accelerator Chips Market Size & Share 2026-2035 — Market Leader: NVIDIA led with over 76.57% market share in 2025. Leading Players: Top 5 players in this market include NVIDIA, Broadcom, AMD, Qualcomm, Intel, which co」https://www.gminsights.com/industry-analysis/ai-accelerator-chips-market
-  - ［記事］2026-12-01「Global AI Accelerator Chips Market Size, Share, Trends, and ... — Oct 22, 2026 · Asia Pacific is expected to record rapid growth as China, South Korea, Japan, Taiwan, India, and other markets expand semiconductor manufac」https://finance.yahoo.com/technology/ai/articles/global-ai-accelerator-chips-market-192100972.html?fr=sycsrp_catchall
-- SNS・note（X・検索結果の抜粋）（2件）：
-  - ［SNS］2026-11-10「Semi-journal公式 on X: "【半導体の業界地図2026】 メモリメーカーも... 【半導体の業界地図2026】 メモリメーカーも良くまとめられているので、ぜひ。 生成AIサービスの普及で学習や推論に使うGPUやHBMが不足。 AI半導体では米エヌビディアが9割のシェアを占め、台湾の製造受託会社、TSMCに生産を委託する。」https://x.com/semi_journal_jp/status/2027879827777466612
-  - ［SNS］2026-11-06「Semi-journal公式 on X: "【半導体の業界地図2026】 メモリメーカーも... Mar 10, 2026 · 【半導体の業界地図2026】 メモリメーカーも良くまとめられているので、ぜひ。 生成AIサービスの普及で学習や推論に使うGPUやHBMが不足。 AI半導体では米エヌビディアが9割のシェアを占め、台湾の製造受託会社、TSMCに生産を委託する。」https://x.com/semi_journal_jp/status/2027879827777466612
-- SNS・note（Facebook・検索結果の抜粋）（4件）：
-  - ［SNS］2026-11-10「大分デバイステクノロジー株式会社 - FacebookTakashi Yunogami - Facebook国土強靭化で伸びる AI・半導体関連注目株 7選 2026年、生成AIの波は...日経クロステック 自動車・電機 - Facebookニコン - 【半導体製造に新たな光をもたらす、デジタル露光装置】 生... Mar 16, 2026 · 大分デバイステクノロジー（ODT）の最新情報を掲... 業界トレンド情報 第53弾『半導体市」https://www.facebook.com/odtcorp/
-  - ［SNS］2026-11-10「Takashi Yunogami - Facebook Oct 28, 2026 · 生成AIの爆発的な普及によって、NVIDIAのGPUや、そ れに搭載する広帯域メモリHBMの価格が高騰している のは理解できます。 ところが、これらとは全く関係が無い（と思われる） 液晶パネルや積層セラミックコンデンサ（MLCC）など の価格までも上昇しています。」https://www.facebook.com/yunogami/
-  - ［SNS］2026-11-06「大分デバイステクノロジー株式会社 - FacebookKeisuke Taki - Facebook国土強靭化で伸びる AI・半導体関連注目株 7選 2026年、生成AIの波は...フェローテック、中国光通信大手とAI分野で協業――半導体部材会社を約3...Takashi Yunogami - Facebook Mar 16, 2026 · 大分デバイステクノロジー（ODT）の最新情報を掲... 業界トレンド情報 第53弾『半導体市場・」https://www.facebook.com/odtcorp/
-  - ［SNS］2026-11-06「Takashi Yunogami - Facebook Oct 8, 2026 · 生成AIの爆発的な普及によって、NVIDIAのGPUや、そ れに搭載する広帯域メモリHBMの価格が高騰している のは理解できます。 ところが、これらとは全く関係が無い（と思われる） 液晶パネルや積層セラミックコンデンサ（MLCC）など の価格までも上昇しています。」https://www.facebook.com/yunogami/
 - SNS・note（note・検索結果の抜粋）（1件）：
   - ［SNS］2026-11-11「生成AIとデータ通信の進化を支える光半導体 デクセリアルズの戦略と未... Jun 5, 2025 · 半導体分野では、AIサーバーに搭載され高速演算処理を行うGPU（画像処理用半導体）やHBM（広帯域メモリー）などに注目が集まるが、通信を支える重要なキーデバイスが存在する。 それが、光半導体だ。」https://note.com/semiconnavi/n/n2a5b1c6b7b0d
-- SNS・note（LinkedIn・検索結果の抜粋）（9件）：
-  - ［SNS］2026-11-11「AI Accelerator Chip Industry Is Transforming Artificial ... Nov 2, 2026 · AI accelerator chips are specialized semiconductor processors designed to execute artificial intelligence and machine learning computations more e」https://www.linkedin.com/pulse/ai-accelerator-chip-industry-transforming-artificial-ich6f
-  - ［SNS］2026-11-11「AI Accelerator Chip Market Outlook from 2026 to ... - LinkedIn Jun 28, 2026 · The AI accelerator chip market is poised for significant growth, driven by the increasing demand for enhanced computational power to support d」https://www.linkedin.com/pulse/ai-accelerator-chip-market-outlook-from-2026-2033-fznzf
-  - ［SNS］2026-11-11「AI Accelerator Chip Architect at Capgemini Engineering ... Apply for AI Accelerator Chip Architect at Capgemini Engineering in Bengaluru, Karnataka, India. Full-time Mid-Senior level role. See responsibilities, qualifica」https://in.linkedin.com/jobs/view/ai-accelerator-chip-architect-at-capgemini-engineering-4468245151
-  - ［SNS］2026-11-10「AIが指し示す鉱脈の場所 | 青柳匡恭 - LinkedIn AIに命じたのは 「世界中からビジネス的な鉱脈を特定しろ」 「掘削者はヤマハ発動機を想定しろ」 【生成AI半導体の『真の鉱脈』はどこにあるか ...」https://www.linkedin.com/posts/匡恭-青柳-b2276b160_aiが指し示す鉱脈の場所-activity-7523329403347533824--Z_Q
-  - ［SNS］2026-11-10「AI Accelerator Chip Industry Is Transforming Artificial ... Nov 2, 2026 · Introduction: The AI accelerator chip industry is becoming a critical foundation of modern artificial intelligence infrastructure. As organization」https://www.linkedin.com/pulse/ai-accelerator-chip-industry-transforming-artificial-ich6f
 - SNS・note（note・本文）（7件）：
   - ［SNS］2026-12-01「生成AIとデータ通信の進化を支える光半導体 デクセリアルズの戦略と未来展望」https://note.com/semiconnavi/n/n2a5b1c6b7b0d
   - ［SNS］2026-12-01「生成AI（人工知能）の普及拡大を背景に、国内外でデータセンター需要が伸びている。半導体分野では、AIサーバーに搭載され高速演算処理を行うGPU（画像処理用半導体）やHBM（広帯域メモリー）などに注目が集まるが、通信を支える重要なキーデバイスが存在する。それが、光半導体だ。年々増加するデータ量と高速伝送に対応するため、データセンターと基地局をつなぐネットワーク網には光通信が用いられている。光通信を支える光半導体は、今後も大きな需要拡大が期」https://note.com/semiconnavi/n/n2a5b1c6b7b0d
   - ［SNS］2026-12-01「電子材料メーカーであるデクセリアルズは、光半導体を中心とするフォトニクス事業への取り組みを強化している。2028年を最終年度とし、2024年度（25年3月期）にスタートした中期経営計画では、自動車事業とともにフォトニクス事業を成長領域に認定。2023年度に70億円だったフォトニクス事業の売上高を150億円まで引き上げる目標を掲げている。」https://note.com/semiconnavi/n/n2a5b1c6b7b0d
   - ［SNS］2026-12-01「同社は2022年、光半導体デバイスおよびモジュールの開発・製造・販売を行う京都セミコンダクター（京セミ）を買収。それまで、偏光板や拡散板、波長板などのマイクロデバイスを製造していたデクセリアルズプレシジョンコンポーネンツ（DXPC）と京セミを統合し、2024年4月1日にデクセリアルズフォトニクスソリューションズ（DXPS）を発足した。光学設計と微細加工に強みを持つDXPCと化合物半導体やデバイス設計の高い技術力を有する京セミが統合するこ」https://note.com/semiconnavi/n/n2a5b1c6b7b0d
   - ［SNS］2026-12-01「DXPSの林部和弥代表取締役社長は「光半導体の大きな用途として光センシングと光通信があるが、直近はAI技術の進化に伴うデータセンター需要増により光通信用が伸びている。2024年度には、データセンター向け高速フォトダイオードが大手顧客に採用され、下期から出荷を開始した。今後、統合によるシナジーを生み出し、新たな技術・ソリューションの創出を目指す」と話す。」https://note.com/semiconnavi/n/n2a5b1c6b7b0d
+- SNS・note（X・検索結果の抜粋）（2件）：
+  - ［SNS］2026-11-10「Semi-journal公式 on X: "【半導体の業界地図2026】 メモリメーカーも... 【半導体の業界地図2026】 メモリメーカーも良くまとめられているので、ぜひ。 生成AIサービスの普及で学習や推論に使うGPUやHBMが不足。 AI半導体では米エヌビディアが9割のシェアを占め、台湾の製造受託会社、TSMCに生産を委託する。」https://x.com/semi_journal_jp/status/2027879827777466612
+  - ［SNS］2026-11-06「Semi-journal公式 on X: "【半導体の業界地図2026】 メモリメーカーも... Mar 10, 2026 · 【半導体の業界地図2026】 メモリメーカーも良くまとめられているので、ぜひ。 生成AIサービスの普及で学習や推論に使うGPUやHBMが不足。 AI半導体では米エヌビディアが9割のシェアを占め、台湾の製造受託会社、TSMCに生産を委託する。」https://x.com/semi_journal_jp/status/2027879827777466612
+- 検索結果の抜粋（33件）：
+  - ［一次］2026-12-02「半導体は足りてる？足りていない？製造工程や2026年最新状況、AI時代... — Jul 15, 2026 · 結論 半導体はシリコンから作られ、数百にも及ぶ精密な工程を経てチップになります。2026年現在、一般的な半導体不足は大きく改善しましたが、AI向けGPUや高帯域メモリ（HBM）など一部の先端半導体では需要が供給を上回る状況が続いています。 この記事でわかること ・半導体の製造工程 ...」https://www.seigaku.ac.jp/news/ai/9565/
+  - ［記事］2026-12-02「【2026】半導体業界の人材不足が止まらない！その原因と対策を徹底解...半導体製造装置メーカーの人手不足はAIで解決できないワケ｜はく@半導...AI時代の開発力を左右する先端半導体 設計人材の「圧倒的不足」解消の...半導体は足りてる？足りていない？製造工程や2026年最新状況、AI時代...半導体人材不足の未来を切り開く！企業が取るべき人材戦略強化対策と... — Feb 14, 2025 · 半導体人材とはスマートフォンやPC、」https://ai-kenkyujo.com/news/handoutai-jinzai/
+  - ［記事］2026-12-02「Global AI Accelerator Chip Supply, Demand and Key Producers ... — Oct 27, 2025 · The global AI Accelerator Chip market size is expected to reach $ 39510 million by 2031, rising at a market growth of 21.1% CAGR during the」https://www.globalinforesearch.com/reports/3142192/ai-accelerator-chip
+  - ［記事］2026-12-02「Top 12 AI Accelerator Chip Manufacturers in 2026 - FourWeekMBA — Nov 24, 2026 · The main AI accelerator chip companies are Nvidia, AMD and Broadcom, followed by Intel and Qualcomm, the cloud giants that design their own 」https://fourweekmba.com/chip-companies/
+  - ［記事］2026-12-01「Top 12 AI Accelerator Chip Manufacturers in 2026 - FourWeekMBA — Nov 24, 2026 · Several companies are manufacturing AI chips to meet the growing demand in the AI market. Major players in this space include Intel, IBM, Ce」https://fourweekmba.com/chip-companies/
+- SNS・note（LinkedIn・検索結果の抜粋）（10件）：
+  - ［SNS］2026-12-02「AI Accelerator Chip Market Growth Factors, Restraints and ... The AI accelerator chip market in consumer electronics encompasses specialized processors designed to accelerate machine learning workloads at the edge and wi」https://www.linkedin.com/pulse/ai-accelerator-chip-market-growth-factors-restraints-jhsjf
+  - ［SNS］2026-11-11「AI Accelerator Chip Industry Is Transforming Artificial ... Nov 2, 2026 · AI accelerator chips are specialized semiconductor processors designed to execute artificial intelligence and machine learning computations more e」https://www.linkedin.com/pulse/ai-accelerator-chip-industry-transforming-artificial-ich6f
+  - ［SNS］2026-11-11「AI Accelerator Chip Market Outlook from 2026 to ... - LinkedIn Jun 28, 2026 · The AI accelerator chip market is poised for significant growth, driven by the increasing demand for enhanced computational power to support d」https://www.linkedin.com/pulse/ai-accelerator-chip-market-outlook-from-2026-2033-fznzf
+  - ［SNS］2026-11-11「AI Accelerator Chip Architect at Capgemini Engineering ... Apply for AI Accelerator Chip Architect at Capgemini Engineering in Bengaluru, Karnataka, India. Full-time Mid-Senior level role. See responsibilities, qualifica」https://in.linkedin.com/jobs/view/ai-accelerator-chip-architect-at-capgemini-engineering-4468245151
+  - ［SNS］2026-11-10「AIが指し示す鉱脈の場所 | 青柳匡恭 - LinkedIn AIに命じたのは 「世界中からビジネス的な鉱脈を特定しろ」 「掘削者はヤマハ発動機を想定しろ」 【生成AI半導体の『真の鉱脈』はどこにあるか ...」https://www.linkedin.com/posts/匡恭-青柳-b2276b160_aiが指し示す鉱脈の場所-activity-7523329403347533824--Z_Q
+- SNS・note（Facebook・検索結果の抜粋）（4件）：
+  - ［SNS］2026-11-10「大分デバイステクノロジー株式会社 - FacebookTakashi Yunogami - Facebook国土強靭化で伸びる AI・半導体関連注目株 7選 2026年、生成AIの波は...日経クロステック 自動車・電機 - Facebookニコン - 【半導体製造に新たな光をもたらす、デジタル露光装置】 生... Mar 16, 2026 · 大分デバイステクノロジー（ODT）の最新情報を掲... 業界トレンド情報 第53弾『半導体市」https://www.facebook.com/odtcorp/
+  - ［SNS］2026-11-10「Takashi Yunogami - Facebook Oct 28, 2026 · 生成AIの爆発的な普及によって、NVIDIAのGPUや、そ れに搭載する広帯域メモリHBMの価格が高騰している のは理解できます。 ところが、これらとは全く関係が無い（と思われる） 液晶パネルや積層セラミックコンデンサ（MLCC）など の価格までも上昇しています。」https://www.facebook.com/yunogami/
+  - ［SNS］2026-11-06「大分デバイステクノロジー株式会社 - FacebookKeisuke Taki - Facebook国土強靭化で伸びる AI・半導体関連注目株 7選 2026年、生成AIの波は...フェローテック、中国光通信大手とAI分野で協業――半導体部材会社を約3...Takashi Yunogami - Facebook Mar 16, 2026 · 大分デバイステクノロジー（ODT）の最新情報を掲... 業界トレンド情報 第53弾『半導体市場・」https://www.facebook.com/odtcorp/
+  - ［SNS］2026-11-06「Takashi Yunogami - Facebook Oct 8, 2026 · 生成AIの爆発的な普及によって、NVIDIAのGPUや、そ れに搭載する広帯域メモリHBMの価格が高騰している のは理解できます。 ところが、これらとは全く関係が無い（と思われる） 液晶パネルや積層セラミックコンデンサ（MLCC）など の価格までも上昇しています。」https://www.facebook.com/yunogami/
 ### 日本→海外（輸出）｜バーティカルAI（vertical AI）
-- 取得：2026-12-01T04:26・調査8回目・読んだ頁79
+- 取得：2026-12-02T06:09・調査9回目・読んだ頁76
 - 痛み・損（深さの印）（3件）：
   - ［一次］2026-11-10「Japan, confronted with a mounting array of social challenges such as labor shortages in local regions, is precisely」https://www8.cao.go.jp/cstp//stmain/20260619ai/aiplan_2601_draft_en.pdf
   - ［一次］2026-11-10「Japan faces serious challenges such as labor shortages, it can be expected to achieve significant problem-solving」https://www8.cao.go.jp/cstp//stmain/20260619ai/aiplan_2601_draft_en.pdf
   - ［記事］2026-11-06「Key drivers include enterprise AI adoption, the Society 5.0 framework, healthcare digitization, labor shortages pushing automation, expanding domestic LLMs, and government investment in foundation-model research and infr」https://www.imarcgroup.com/japan-generative-ai-market
-- 顧客（金を払う側）（45件）：
-  - ［一次］2026-12-01「米国ではバーティカル AI への企業支出が増加しており、事例からは、日常」https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf
-  - ［一次］2026-12-01「バーティカル Al の導入が先行している領域には、①業務量が多く反復性が高い、②成」https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf
-  - ［一次］2026-12-01「する業務慣行などの面で、バーティカル AI の導入に適している」https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf
-  - ［一次］2026-12-01「バーティカル AI は、将来への期待にとどまらず、企業が実際に支出する市場として立ち上が」https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf
-  - ［一次］2026-11-08「これまでもバーティカルA 1 導入による課題解決、 導入と開発の好循環による市場拡大が期待されてき」https://www8.cao.go.jp/cstp/ai/ai_hq/5kai/shiryo2_2.pdf
-- 顧客の顧客（発注元が求めること）（22件）：
+- 顧客（金を払う側）（54件）：
+  - ［一次］2026-12-02「・バーティカルAI導入で、業務効率化にとどまらず、 AIを軸」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/senryaku/dai3/shiryou2.pdf
+  - ［一次］2026-12-02「・2030年までにバーティカルAIの企業での利用が汎用的AIを上回る見込み」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/senryaku/dai3/shiryou2.pdf
+  - ［一次］2026-12-02「・AIエージェントを含めた、政府によるバーティカルAIの率先導入、所」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/senryaku/dai3/shiryou2.pdf
+  - ［一次］2026-12-02「・バーティカルAIの導入・開発利用に必要なAI基盤の整備及び充実」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/senryaku/dai3/shiryou2.pdf
+  - ［一次］2026-12-02「・バーティカルAIの導入を中小企業も含めて支援」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/senryaku/dai3/shiryou2.pdf
+- 顧客の顧客（発注元が求めること）（24件）：
+  - ［一次］2026-12-02「要素技術開発やサプライヤー育成は、安全保障上も重要な航空機産業 | た投資、認証取得能力の向上等により、国内外において短距離路線へのニーズが高い市」https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf
+  - ［記事］2026-12-02「企業がAIモデルを設備、センサー、サプライヤー、生産データのより広範なネットワークに接続するにつれて、サプライチェーンや産業用IoTのユースケースも重要性を増している」https://www.gminsights.com/ja/industry-analysis/vertical-ai-market
   - ［記事］2026-12-01「計画（案）は、ロボットOEMの育成や、モーター、減速機、センサー、蓄電池といった重要部品の設計強化を掲げ、産業用ロボットや自動車で培った供給網の強みを多用途ロボットへ展開する方針を示しています」https://timewell.jp/columns/physical-ai-economic-security
   - ［記事］2026-12-01「令和9年度（2027年度）の概算要求では、AXを実現するためにバーティカルAIの導入と開発・利用を進める新しい事業に、内閣府が約1,009億円を求めた」https://harch.jp/ai/glossary/vertical-ai
   - ［記事］2026-12-01「「情報通信領域におけるバーティカルAI構築事業」（令和9年度要求額10.0億円・新規）は、通信インフラの人手不足や現場データの散在などの課題をAIで解決します」https://digital-supporter.net/mirai-ai/soumu-ax/ai-kaihatsu.html
-  - ［記事］2026-11-10「企業の資材調達や物流などのサプライチェーン管理は、見積依頼、請求書などの大量の書類照合、進捗確認、サプライヤーとのやり取り、そして決済など、バックオフィス業務のなかでも反復かつ大量の書類のやり取りが発生する分野です」https://blog.allstarsaas.com/posts/ai-lab-01
-  - ［記事］2026-11-09「・国産フィジカルＡＩモデル開発やデータ整備等を通じたロボット基盤モデルの開発能力強化や、ロボットOEMの育成、重要部品の設計・製造能力強化に取り組む」https://digital-supporter.net/mirai-ai/seichou17/ai-handoutai.html
-- 顧客の競合（奪いに来る側）（34件）：
+- 顧客の競合（奪いに来る側）（39件）：
+  - ［一次］2026-12-02「我が国では、規模の経済を背景にした海外事業者にサプライチェーンや | を進めることにより、一定の世界シェア確保を背景とした強共なサプライチェーン構築」https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf
   - ［一次］2026-11-10「米国ではバーティカル AI への企業支出が増加しており、事例からは、日常」https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf
   - ［一次］2026-11-10「によると、2025 年の米国企業におけるバーティカル AI への支出額 35 億ドルのうち、医療分野」https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf
   - ［一次］2026-11-10「図表 2 米国におけるバーティカル Al への企業支出 (カテゴリー別、2025 年推計)」https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf
-  - ［記事］2026-12-01「生成AIの基盤モデル開発で米国の巨大企業に周回遅れになった日本にとって、現実世界に手足を持つフィジカルAIは、ものづくりの蓄積を武器にできる数少ない土俵という判断でしょう」https://timewell.jp/columns/physical-ai-economic-security
-  - ［記事］2026-12-01「企業は該非判定、キャッチオール規制、エンドユーザースクリーニング、みなし輸出管理、米国EAR、経済安全保障推進法への対応を、CPを軸に全社横断で統合することが要になります」https://timewell.jp/columns/physical-ai-economic-security
+  - ［記事］2026-12-02「日本国内でも特定領域でのAI導入は着実に進んでいるものの、米国企業の8割近く（78%）が実業務でAIを稼働させているのに対し日本国内の導入率は約4割（42.7%）に留まるというデータも出ており、多くの日本企業は目まぐるしく進歩するAIというテクノロジーと、日本特有の意思決定・組織構造のギャップに頭を悩ませているのではないでしょうか」https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview
 - 自社の競合（商社・代理店・仲介）（70件）：
   - ［一次］2026-11-10「accelerating. By utilizing these technologies, “Agentic Al,” in which Al itself repeatedly formulates plans,」https://www8.cao.go.jp/cstp//stmain/20260619ai/aiplan_2601_draft_en.pdf
   - ［一次］2026-11-10「national security. How such agentic Al, which increases the speed of organizational decision-making and」https://www8.cao.go.jp/cstp//stmain/20260619ai/aiplan_2601_draft_en.pdf
   - ［一次］2026-11-10「Around the world, the deployment and development of advanced technologies, including agentic Al, are」https://www8.cao.go.jp/cstp//stmain/20260619ai/aiplan_2601_draft_en.pdf
   - ［一次］2026-11-10「In the age of agentic Al, the application of Al across a wide variety of social operations will deepen and expand.」https://www8.cao.go.jp/cstp//stmain/20260619ai/aiplan_2601_draft_en.pdf
   - ［一次］2026-11-10「way, Japan will deeply embed Al like agentic Al, into the front lines of its manufacturing, services, and」https://www8.cao.go.jp/cstp//stmain/20260619ai/aiplan_2601_draft_en.pdf
-- 政治（法・予算・規制）（39件）：
+- 政治（法・予算・規制）（41件）：
+  - ［一次］2026-12-02「・AIエージェントを含めた、政府によるバーティカルAIの率先導入、所」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/senryaku/dai3/shiryou2.pdf
+  - ［一次］2026-12-02「・ 各戦略分野において、①国内の経済安全保障等の様々なリスク低減の必要性、②海外市場の獲得可能性、③関係技術の革新性等の観点から、官民投資を優先的に支援すること」https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf
   - ［一次］2026-12-01「一方、日本政府は、バーティカル AI を「データ、モデル、アプリを垂直統合し、暗黙知を含」https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf
   - ［一次］2026-12-01「図表 1 バーティカル Al の主な提供形態と日本政府の定義における位置づけ」https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf
   - ［一次］2026-11-04「・エージェント型AIを含めた、政府によるバーティカルAIの率先導入、所要の制度改革」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/rm2026.pdf
-  - ［記事］2026-12-01「この課題を解決するため、政府の戦略では企業ごとの用語や判定基準を一貫して処理する共通層の設置や、データの秘匿性を確保した安全な連携技術の開発を支援する方針を示しています」https://newspicks.com/news/17139933/body/
-  - ［記事］2026-12-01「これに対処するため、政府は安全性の確保されたクローズドな利用環境の整備を進めつつ、独自のデータベースや共通の評価基盤を構築するアプローチをとっています」https://newspicks.com/news/17139933/body/
-- 経済（規模・価格・為替）（46件）：
-  - ［記事］2026-12-01「・2030年に世界のバーティカルAI市場33兆円として、内外で少なくとも5兆円の獲得を目指す」https://digital-supporter.net/mirai-ai/17invest/vertical-ai.html
-  - ［記事］2026-12-01「フィジカルAI官民10.5兆円投資と経済安全保障」https://timewell.jp/columns/physical-ai-economic-security
-  - ［記事］2026-12-01「政府は第Ⅱ期AI基本計画（案）で、フィジカルAI（AIロボット）に2040年度まで官民10.5兆円の投資を想定しました」https://timewell.jp/columns/physical-ai-economic-security
-  - ［記事］2026-12-01「「政府がフィジカルAIに10.5兆円」という見出しを、この夏いくつも目にした方が多いのではないでしょうか」https://timewell.jp/columns/physical-ai-economic-security
-  - ［記事］2026-12-01「報道では「フィジカルAI市場10.5兆円」と読める見出しも見かけましたが、一次情報にあたると意味が違います」https://timewell.jp/columns/physical-ai-economic-security
-- 社会（人・担い手）（34件）：
+- 経済（規模・価格・為替）（52件）：
+  - ［一次］2026-12-02「・2030年に世界のバーティカルAI市場33兆円として、内外で」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/senryaku/dai3/shiryou2.pdf
+  - ［一次］2026-12-02「・2024年の国内バーティカルAI市場は約1兆円で、2030年には約3兆円にな」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/senryaku/dai3/shiryou2.pdf
+  - ［一次］2026-12-02「注：2024年の国内バーティカルAI市場は約1兆円、2030年には約3兆円と見通し」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/senryaku/dai3/shiryou2.pdf
+  - ［一次］2026-12-02「2030年のバーティカルAIの国内市場は約3兆円」https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf
+  - ［一次］2026-12-02「通信・観測・測位・安全保障等で宇宙利用が進み、2030年代には約150兆円の市 | 基幹ロケット等の信頼性を向上させながら、打上げ実績を早期に蓄積し、高頻度打上げに」https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf
+- 社会（人・担い手）（35件）：
   - ［一次］2026-11-08「導入が進おバーティカルA 1 主導で、 人材、モデル、 アプリ、 データ、 クラウド、 データセンター、 計算資源、」https://www8.cao.go.jp/cstp/ai/ai_hq/5kai/shiryo2_2.pdf
   - ［一次］2026-11-08「バーティカルA 1 開発・実装の担い手となる事業者の育成を行う」https://www8.cao.go.jp/cstp/ai/ai_hq/5kai/shiryo2_2.pdf
   - ［一次］2026-11-05「⚫ AIロボティクス実装を通じた産業競争力の強化や構造的人手不足などの社会課題の解決の実現のため、経済安全保障上の観点から、ア」https://www.meti.go.jp/policy/mono_info_service/joho/conference/semicon_digital/0015/handeji15-4.pdf
   - ［一次］2026-11-04「⚫ 本来、地域での人手不足を始め、社会課題が山積する我が国こそ、世界に先立ちAIと向き合い、能動的に利活用を進めていかなければな」https://www.meti.go.jp/policy/mono_info_service/joho/conference/semicon_digital/0015/handeji15-4.pdf
   - ［一次］2026-11-04「チェーンの強化・最適化や必要な産業再編に向けた取組を進めるとともに、国内半導体産業の基盤となる人材育成や、工業用水・産業用地等の」https://www.meti.go.jp/policy/mono_info_service/joho/conference/semicon_digital/0015/handeji15-4.pdf
-- 技術（新しい技術・実証）（77件）：
-  - ［一次］2026-12-01「形態は、業界特化モデル、業務特化 AI アプリ、バーティカル AI エージェントなど多」https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf
-  - ［一次］2026-12-01「米国ではバーティカル AI への企業支出が増加しており、事例からは、日常」https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf
-  - ［一次］2026-12-01「する業務慣行などの面で、バーティカル AI の導入に適している」https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf
-  - ［一次］2026-12-01「専門知識を活用する「バーティカル AI」である」https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf
-  - ［一次］2026-12-01「法務や医療などの分野では、バーティカル AI」https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf
-- SNS・note（note・検索結果の抜粋）（9件）：
-  - ［SNS］2026-11-09「「バーティカルAI」って何？ ― 医療AIは国策になった（2分で読める生... Jul 29, 2026 · 骨太に並んだもう一つのキーワード「バーティカルAI（領域特化型AI）」を、放射線科医×AIエンジニアの視点で掘り下げます。 （※2026年7月時点の情報です。 ） 「骨太の方針」に、聞き慣れない言葉が載った。 バーティカルAI ―― 領域特化型AI。」https://note.com/41machida_ai/n/n3d6165ee94e7
-  - ［SNS］2026-11-09「バーティカルAIとは?汎用AIとの違いと選び方｜MIN Aug 26, 2026 · 大手の情報企業が、汎用AIを借りる側から自前で持つ側に回った。 この動きに名前を付けると「バーティカルAI (業界特化AI)」になります。 特定の業界・特定の業務だけを深く扱うAIのことです。 本記事の情報は2026年8月時点の調査に基づきます。」https://note.com/interesting_news/n/n13681b6ce5f6
-  - ［SNS］2026-11-09「バーティカルAI（業務特化型スモールモデル）——汎用AIの限界を超える... Mar 7, 2026 · まとめ バーティカルAI（業務特化型スモールモデル）は、汎用AIの時代の次のステップです。 軽量で業務領域に最適化されたこのアプローチは、企業の実務ニーズにより深く応えられる可能性を持っています。」https://note.com/foodock6/n/ne6e1fb20c9b9
-  - ［SNS］2026-11-09「バーティカルAIとは？業界特化AIが中小企業の業務改善に役立つ理由 バーティカルAIとは、特定の業界や業務に特化したAIのことです。 一般的なチャットAIのように幅広い質問に答えるのではなく、製造業、建設業、医療福祉、金融、自治体業務など、特定分野の知識や業務フローに合わせて活用する点に特徴があります。」https://note.com/chic_rail2301/n/n879ef2f137f4
-  - ［SNS］2026-11-08「【解説】政府、「バーティカルAI」推進｜Yoshi_it Jul 12, 2026 · 1. 政府による「バーティカルAI」推進の全容 第Ⅱ期人工知能基本計画の正式決定 日本政府は2026年7月10日、首相官邸で全閣僚が参加する人工知能戦略本部の会合を開催し、AIの利活用促進と安全性確保に向けた新たな基本計画の改定案を決定しました。この席で高市早苗首相は、領域別に戦略を ...」https://note.com/natty_toucan386/n/n71569e37eb2b
-- SNS・note（note・本文）（58件）：
-  - ［SNS］2026-12-01「特定の産業や分野に特化したAI技術が、新たな投資テーマとして注目を集めています。」https://note.com/tag/%E3%83%90%E3%83%BC%E3%83%86%E3%82%A3%E3%82%AB%E3%83%ABAI
-  - ［SNS］2026-12-01「株価上昇率の高い銘柄や、医療・介護などの活用事例に関する記事が集まっています。」https://note.com/tag/%E3%83%90%E3%83%BC%E3%83%86%E3%82%A3%E3%82%AB%E3%83%ABAI
-  - ［SNS］2026-12-01「「知ってる人だけが得をする」海外の最新AI副業トレンド10選。国内ブルーオーシャンで先行者利益を狙う方法」https://note.com/tag/%E3%83%90%E3%83%BC%E3%83%86%E3%82%A3%E3%82%AB%E3%83%ABAI
-  - ［SNS］2026-12-01「政府の「AI基本計画」が半年あまりで改定。AIを仕事や副業で使う人に関係するところだけ、やさしく読みます」https://note.com/tag/%E3%83%90%E3%83%BC%E3%83%86%E3%82%A3%E3%82%AB%E3%83%ABAI
-  - ［SNS］2026-11-09「「バーティカルAI」って何？ ― 医療AIは国策になった（2分で読める生成AIのいま Vol.72）」https://note.com/41machida_ai/n/n3d6165ee94e7
-- SNS・note（X・検索結果の抜粋）（7件）：
-  - ［SNS］2026-11-08「ザイ・オンライン on X: "｢#バーティカルAI｣関連銘柄を紹介！ ChatG... ｢バーティカルAI｣関連銘柄を紹介！ ChatGPTなどの｢汎用AI｣は出遅れたが｢業界特化型のバーティカルAI｣では日本独自の価値の創出と“AI主権”の確保が可能！ 「バーティカルAI」関連銘柄について、アナリストの村瀬智一さんが解説。」https://x.com/zaionline/status/2077963752826392911
-  - ［SNS］2026-11-08「日経クロステック IT on X: "バーティカルAI（Vertical AI） https://... Sep 14, 2026 · 日経BPの技術系デジタルメディア「日経クロステック（xTECH）」のうち、IT系の話題をお届けするアカウントです。日経クロステックに掲載したIT系の記事をつぶやきます ...」https://x.com/nikkeibpITpro/status/2099478398892687518
-  - ［SNS］2026-11-05「#バーティカルAI - Search / X See posts about #バーティカルAI on X. See what people are saying and join the conversation.」https://x.com/hashtag/バーティカルAI
-  - ［SNS］2026-11-05「ザイ・オンライン on X: "｢#バーティカルAI｣関連銘柄を紹介！ ChatG... 「バーティカルAI」関連銘柄について、アナリストの村瀬智一さんが解説。 政府は「AI基本計画」において、「バーティカルAI」を中核に、AIで社会全体を駆動する「AX（AIトランスフォーメーション）」を強力に推進するとしています。」https://x.com/zaionline/status/2077963752826392911
-  - ［SNS］2026-11-05「高市首相、バーティカルAIとフィジカルAIの開発推進を表明 日本政府は人工知能基本計画を改定し、米中主導の汎用AIではなく、製造業、医療、防災など17分野のバーティカルAIと物理世界で動くフィジカルAIを柱に据える。 「日本AX」をスローガンに官民投資を後押しし、人手不足解消や安全保障強化を目指す。」https://x.com/i/trending/2075427445662961989
-- SNS・note（LinkedIn・検索結果の抜粋）（12件）：
-  - ［SNS］2026-11-08「専門業務を支えるVertical AI（バーティカルAI）とは？汎用AIだけでは... 🆕【AI】ChatGPTを全社展開したのに成果が出ない？専門業務を支えるVertical AI（バーティカルAI）の必要性 「ChatGPTを全社展開したのに、現場の成果になかなかつながらない」 こうした悩みの背景には、汎用AIの構造的な限界があるのかもしれません。特定の業界や専門業務に深く踏み込む「Vertical ...」https://jp.linkedin.com/posts/members-co--ltd_専門業務を支えるvertical-aiバーティカルaiとは汎用aiだけでは超-activity-7446798891208830976-Mw1E
-  - ［SNS］2026-11-08「140 Vertical AI Startups Worth over $120B Are Reshaping the ... Dec 3, 2025 · A new dataset of category-defining companies reveals where AI value is actually accumulating — and why the next decade will belong to founders」https://www.linkedin.com/pulse/140-vertical-ai-startups-worth-over-120b-reshaping-industrial-cohen-grtle/
-  - ［SNS］2026-11-08「Clive Mayhew - Chief Executive Officer GOLF.AI Author ... Clive Mayhew, CLIVE.AI is the author of Vertical AI and CEO of GOLF.AI, helping build world leading Vertical AI platforms across industries: changing the game. A 」https://au.linkedin.com/in/clivemay
-  - ［SNS］2026-11-08「Understanding Horizontal and Vertical AI: What's the ... Jul 23, 2025 · Whether you’re building an AI-powered product or considering one for your organisation, understanding this horizontal-vertical distinction helps you」https://www.linkedin.com/pulse/understanding-horizontal-vertical-ai-whats-difference-thilakaratne-jf84e
-  - ［SNS］2026-11-08「Vertical AI: Why Industry-Specific AI Solutions Are Winning Jun 25, 2026 · Learn why Vertical AI is outperforming generic AI with industry-specific solutions that improve workflows, compliance, decision-making, and busin」https://www.linkedin.com/pulse/vertical-ai-why-industry-specific-solutions-winning-ypqmc/
-- 検索結果の抜粋（24件）：
-  - ［一次］2026-11-09「社会実装から見るバーティカルAIの可能性 — こうした中、日本政府は、2026 年 7 月に改定・閣議決定した「人工知能基本計画」において、日本の勝ち筋の追求に向けた重点分野の1つとしてバーティカルAIを挙げ、その開発や活用を重点的に推進する方針を示している1。」https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf
-  - ［記事］2026-11-09「AIが「実行できる」と「実行してよい」は違う――2026年のVertical AIを... — Aug 13, 2026 · NISTも2026年、AIエージェントの相互運用性とセキュリティを対象とした標準化イニシアティブを開始しました。 日本政府の第Ⅱ期人工知能基本計画でも、AIが「業務を支援するツール」から「意思決定・実行を担う主体」へ進化していることを前提に、Vertical ...」https://qiita.com/GhostDriftResearch/items/82cca2d3813d2a284743
-  - ［記事］2026-11-09「Sector-Specific Vertical AI Strategies — Jul 15, 2026 · This document is an interim compilation of 19 sector-specific strategies for Vertical AI, presented at the 5th Artificial Intelligence Strategy Headquarters meeting」https://digital2ai.substack.com/p/sector-specific-vertical-ai-strategies
-  - ［記事］2026-11-09「Vertical AI市場 | 市場規模 シェア 動向分析 予測 2026～2033年まで — Mar 26, 2026 · Vertical AI市場は、複雑な業務上の課題に対処し、企業環境全体での意思決定を改善できる業界特化型AIソリューションへの需要の高まりにより、力強い成長を遂げています。」https://www.gii.co.jp/report/grvi2017718-vertical-ai-market-size-share-trends-analysis.html
-  - ［記事］2026-11-09「Vertical AI Market Size, Share & Growth Report 2033 — Which industry vertical held the largest market share of the global vertical AI market? The banking, financial services, and insurance (BFSI) segment accounted for th」https://www.kingsresearch.com/report/global-vertical-ai-market-3174
+- 技術（新しい技術・実証）（85件）：
+  - ［一次］2026-12-02「１．バーティカルAI（領域特化型AI） p.2」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/senryaku/dai3/shiryou2.pdf
+  - ［一次］2026-12-02「1. バーティカルAI（領域特化型AI）」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/senryaku/dai3/shiryou2.pdf
+  - ［一次］2026-12-02「・2030年に世界のバーティカルAI市場33兆円として、内外で」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/senryaku/dai3/shiryou2.pdf
+  - ［一次］2026-12-02「・バーティカルAI導入で、業務効率化にとどまらず、 AIを軸」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/senryaku/dai3/shiryou2.pdf
+  - ［一次］2026-12-02「フィジカルAIの実装に伴い、Alに必要な先端・次世代半導体に加え、センサーやマイ」https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf
 - SNS・note（Facebook・検索結果の抜粋）（8件）：
   - ［SNS］2026-11-09「小野田紀美事務所 - 年4月3日（金）、AI・半導体ワーキンググループ（... Apr 10, 2026 · バーティカルAIを現場で徹底活用することがフィジカルAIの開発にもつながること、そしてこれら2つの技術に関する官民投資ロードマップを最大限活用することで、力強い経済構造への転換を進めていく旨を述べました。」https://www.facebook.com/OnodaKimi.Okayama/posts/年４月３日金ａｉ半導体ワーキンググループ第２回に出席しましたバーティカルａｉを現場で徹底活用することがフィジカルａｉの開発にもつながることそしてこれら２つの技術/1357754859493890/
   - ［SNS］2026-11-08「デジタル社会推進本部 AI・web3PTを開催。議題は「バーティカルAI領域... デジタル社会推進本部 AI・web3PTを開催。議題は「バーティカルAI領域別戦略」と「AI政策推進機能の抜本的強化に係る緊急提言」です。 日本の勝ち筋は、海外の汎用AIを追いかけるだけではありません。医療、教育、製造、防災、行政など、日本の現場に蓄積された質の高いデータ、専門知 ...」https://www.facebook.com/hiratakuchan/videos/vertical-ai/4454192671502881/
   - ［SNS］2026-11-08「カインズ - 2026年7月24日に、建設バーティカルAIサービスを提供する... Aug 19, 2026 · 2026年7月24日に、建設バーティカルAIサービスを提供する株式会社アンドパッドと資本業務提携契約を締結いたしました。 両社は、2016年よりリフォーム領域の施工管理アプリの活用を通じて現場のDXを推進し、施工品質の向上と業務効率化に取り組んできました。...」https://www.facebook.com/cainzfun/posts/2026年7月24日に建設バーティカルaiサービスを提供する株式会社アンドパッドと資本業務提携契約を締結いたしました両社は2016年よりリフォーム領域の施工管理/1532036815630136/
   - ［SNS］2026-11-08「小野田紀美事務所 - 年4月3日（金）、AI・半導体ワーキンググループ（... Apr 10, 2026 · 年4月3日（金）、AI・半導体ワーキンググループ（第2回）に出席しました。 バーティカルAIを現場で徹底活用することがフィジカルAIの開発にもつながること、そしてこれら2つの技術に関する官民投資ロードマップを最大限活用することで、力強い経済構造への転換を進めていく旨を述べました。」https://www.facebook.com/OnodaKimi.Okayama/posts/年４月３日金ａｉ半導体ワーキンググループ第２回に出席しましたバーティカルａｉを現場で徹底活用することがフィジカルａｉの開発にもつながることそしてこれら２つの技術/1357754859493890/
   - ［SNS］2026-11-05「バーティカルai領域別戦略 Profiles - Facebook View the profiles of people named バーティカルai領域別戦略. Join Facebook to connect with バーティカルai領域別戦略 and others you may know. Facebook gives people the power to...」https://www.facebook.com/public/バーティカルai領域別戦略/
+- SNS・note（LinkedIn・検索結果の抜粋）（12件）：
+  - ［SNS］2026-11-08「専門業務を支えるVertical AI（バーティカルAI）とは？汎用AIだけでは... 🆕【AI】ChatGPTを全社展開したのに成果が出ない？専門業務を支えるVertical AI（バーティカルAI）の必要性 「ChatGPTを全社展開したのに、現場の成果になかなかつながらない」 こうした悩みの背景には、汎用AIの構造的な限界があるのかもしれません。特定の業界や専門業務に深く踏み込む「Vertical ...」https://jp.linkedin.com/posts/members-co--ltd_専門業務を支えるvertical-aiバーティカルaiとは汎用aiだけでは超-activity-7446798891208830976-Mw1E
+  - ［SNS］2026-11-08「140 Vertical AI Startups Worth over $120B Are Reshaping the ... Dec 3, 2025 · A new dataset of category-defining companies reveals where AI value is actually accumulating — and why the next decade will belong to founders」https://www.linkedin.com/pulse/140-vertical-ai-startups-worth-over-120b-reshaping-industrial-cohen-grtle/
+  - ［SNS］2026-11-08「Clive Mayhew - Chief Executive Officer GOLF.AI Author ... Clive Mayhew, CLIVE.AI is the author of Vertical AI and CEO of GOLF.AI, helping build world leading Vertical AI platforms across industries: changing the game. A 」https://au.linkedin.com/in/clivemay
+  - ［SNS］2026-11-08「Understanding Horizontal and Vertical AI: What's the ... Jul 23, 2025 · Whether you’re building an AI-powered product or considering one for your organisation, understanding this horizontal-vertical distinction helps you」https://www.linkedin.com/pulse/understanding-horizontal-vertical-ai-whats-difference-thilakaratne-jf84e
+  - ［SNS］2026-11-08「Vertical AI: Why Industry-Specific AI Solutions Are Winning Jun 25, 2026 · Learn why Vertical AI is outperforming generic AI with industry-specific solutions that improve workflows, compliance, decision-making, and busin」https://www.linkedin.com/pulse/vertical-ai-why-industry-specific-solutions-winning-ypqmc/
+- SNS・note（X・検索結果の抜粋）（7件）：
+  - ［SNS］2026-11-08「ザイ・オンライン on X: "｢#バーティカルAI｣関連銘柄を紹介！ ChatG... ｢バーティカルAI｣関連銘柄を紹介！ ChatGPTなどの｢汎用AI｣は出遅れたが｢業界特化型のバーティカルAI｣では日本独自の価値の創出と“AI主権”の確保が可能！ 「バーティカルAI」関連銘柄について、アナリストの村瀬智一さんが解説。」https://x.com/zaionline/status/2077963752826392911
+  - ［SNS］2026-11-08「日経クロステック IT on X: "バーティカルAI（Vertical AI） https://... Sep 14, 2026 · 日経BPの技術系デジタルメディア「日経クロステック（xTECH）」のうち、IT系の話題をお届けするアカウントです。日経クロステックに掲載したIT系の記事をつぶやきます ...」https://x.com/nikkeibpITpro/status/2099478398892687518
+  - ［SNS］2026-11-05「#バーティカルAI - Search / X See posts about #バーティカルAI on X. See what people are saying and join the conversation.」https://x.com/hashtag/バーティカルAI
+  - ［SNS］2026-11-05「ザイ・オンライン on X: "｢#バーティカルAI｣関連銘柄を紹介！ ChatG... 「バーティカルAI」関連銘柄について、アナリストの村瀬智一さんが解説。 政府は「AI基本計画」において、「バーティカルAI」を中核に、AIで社会全体を駆動する「AX（AIトランスフォーメーション）」を強力に推進するとしています。」https://x.com/zaionline/status/2077963752826392911
+  - ［SNS］2026-11-05「高市首相、バーティカルAIとフィジカルAIの開発推進を表明 日本政府は人工知能基本計画を改定し、米中主導の汎用AIではなく、製造業、医療、防災など17分野のバーティカルAIと物理世界で動くフィジカルAIを柱に据える。 「日本AX」をスローガンに官民投資を後押しし、人手不足解消や安全保障強化を目指す。」https://x.com/i/trending/2075427445662961989
+- SNS・note（note・本文）（58件）：
+  - ［SNS］2026-12-01「特定の産業や分野に特化したAI技術が、新たな投資テーマとして注目を集めています。」https://note.com/tag/%E3%83%90%E3%83%BC%E3%83%86%E3%82%A3%E3%82%AB%E3%83%ABAI
+  - ［SNS］2026-12-01「株価上昇率の高い銘柄や、医療・介護などの活用事例に関する記事が集まっています。」https://note.com/tag/%E3%83%90%E3%83%BC%E3%83%86%E3%82%A3%E3%82%AB%E3%83%ABAI
+  - ［SNS］2026-12-01「「知ってる人だけが得をする」海外の最新AI副業トレンド10選。国内ブルーオーシャンで先行者利益を狙う方法」https://note.com/tag/%E3%83%90%E3%83%BC%E3%83%86%E3%82%A3%E3%82%AB%E3%83%ABAI
+  - ［SNS］2026-12-01「政府の「AI基本計画」が半年あまりで改定。AIを仕事や副業で使う人に関係するところだけ、やさしく読みます」https://note.com/tag/%E3%83%90%E3%83%BC%E3%83%86%E3%82%A3%E3%82%AB%E3%83%ABAI
+  - ［SNS］2026-11-09「「バーティカルAI」って何？ ― 医療AIは国策になった（2分で読める生成AIのいま Vol.72）」https://note.com/41machida_ai/n/n3d6165ee94e7
+- 検索結果の抜粋（24件）：
+  - ［一次］2026-11-09「社会実装から見るバーティカルAIの可能性 — こうした中、日本政府は、2026 年 7 月に改定・閣議決定した「人工知能基本計画」において、日本の勝ち筋の追求に向けた重点分野の1つとしてバーティカルAIを挙げ、その開発や活用を重点的に推進する方針を示している1。」https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf
+  - ［記事］2026-11-09「AIが「実行できる」と「実行してよい」は違う――2026年のVertical AIを... — Aug 13, 2026 · NISTも2026年、AIエージェントの相互運用性とセキュリティを対象とした標準化イニシアティブを開始しました。 日本政府の第Ⅱ期人工知能基本計画でも、AIが「業務を支援するツール」から「意思決定・実行を担う主体」へ進化していることを前提に、Vertical ...」https://qiita.com/GhostDriftResearch/items/82cca2d3813d2a284743
+  - ［記事］2026-11-09「Sector-Specific Vertical AI Strategies — Jul 15, 2026 · This document is an interim compilation of 19 sector-specific strategies for Vertical AI, presented at the 5th Artificial Intelligence Strategy Headquarters meeting」https://digital2ai.substack.com/p/sector-specific-vertical-ai-strategies
+  - ［記事］2026-11-09「Vertical AI市場 | 市場規模 シェア 動向分析 予測 2026～2033年まで — Mar 26, 2026 · Vertical AI市場は、複雑な業務上の課題に対処し、企業環境全体での意思決定を改善できる業界特化型AIソリューションへの需要の高まりにより、力強い成長を遂げています。」https://www.gii.co.jp/report/grvi2017718-vertical-ai-market-size-share-trends-analysis.html
+  - ［記事］2026-11-09「Vertical AI Market Size, Share & Growth Report 2033 — Which industry vertical held the largest market share of the global vertical AI market? The banking, financial services, and insurance (BFSI) segment accounted for th」https://www.kingsresearch.com/report/global-vertical-ai-market-3174
+- SNS・note（note・検索結果の抜粋）（9件）：
+  - ［SNS］2026-11-09「「バーティカルAI」って何？ ― 医療AIは国策になった（2分で読める生... Jul 29, 2026 · 骨太に並んだもう一つのキーワード「バーティカルAI（領域特化型AI）」を、放射線科医×AIエンジニアの視点で掘り下げます。 （※2026年7月時点の情報です。 ） 「骨太の方針」に、聞き慣れない言葉が載った。 バーティカルAI ―― 領域特化型AI。」https://note.com/41machida_ai/n/n3d6165ee94e7
+  - ［SNS］2026-11-09「バーティカルAIとは?汎用AIとの違いと選び方｜MIN Aug 26, 2026 · 大手の情報企業が、汎用AIを借りる側から自前で持つ側に回った。 この動きに名前を付けると「バーティカルAI (業界特化AI)」になります。 特定の業界・特定の業務だけを深く扱うAIのことです。 本記事の情報は2026年8月時点の調査に基づきます。」https://note.com/interesting_news/n/n13681b6ce5f6
+  - ［SNS］2026-11-09「バーティカルAI（業務特化型スモールモデル）——汎用AIの限界を超える... Mar 7, 2026 · まとめ バーティカルAI（業務特化型スモールモデル）は、汎用AIの時代の次のステップです。 軽量で業務領域に最適化されたこのアプローチは、企業の実務ニーズにより深く応えられる可能性を持っています。」https://note.com/foodock6/n/ne6e1fb20c9b9
+  - ［SNS］2026-11-09「バーティカルAIとは？業界特化AIが中小企業の業務改善に役立つ理由 バーティカルAIとは、特定の業界や業務に特化したAIのことです。 一般的なチャットAIのように幅広い質問に答えるのではなく、製造業、建設業、医療福祉、金融、自治体業務など、特定分野の知識や業務フローに合わせて活用する点に特徴があります。」https://note.com/chic_rail2301/n/n879ef2f137f4
+  - ［SNS］2026-11-08「【解説】政府、「バーティカルAI」推進｜Yoshi_it Jul 12, 2026 · 1. 政府による「バーティカルAI」推進の全容 第Ⅱ期人工知能基本計画の正式決定 日本政府は2026年7月10日、首相官邸で全閣僚が参加する人工知能戦略本部の会合を開催し、AIの利活用促進と安全性確保に向けた新たな基本計画の改定案を決定しました。この席で高市早苗首相は、領域別に戦略を ...」https://note.com/natty_toucan386/n/n71569e37eb2b

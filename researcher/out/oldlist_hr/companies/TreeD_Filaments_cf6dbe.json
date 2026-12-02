@@ -1,0 +1,894 @@
+{
+ "name": "TreeD Filaments",
+ "aliases": [],
+ "context": "旧営業リスト｜AM_MATERIALS｜未接触",
+ "researched_at": "2026-12-02T06:31:55.810914+00:00",
+ "official_url": "https://www.treedfilaments.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "filament manufacturing process. From the initial",
+    "url": "https://www.treedfilaments.com/",
+    "pass": 1
+   },
+   {
+    "quote": "stages of extensive study, precise extrusion to the",
+    "url": "https://www.treedfilaments.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Recognizing the significant impact of lost printing",
+    "url": "https://www.treedfilaments.com/",
+    "pass": 1
+   },
+   {
+    "quote": "time, we prioritize these goals over immediate cost",
+    "url": "https://www.treedfilaments.com/",
+    "pass": 1
+   },
+   {
+    "quote": "better in the long run, improving our position in",
+    "url": "https://www.treedfilaments.com/",
+    "pass": 1
+   },
+   {
+    "quote": "the dynamic 3D printing market.",
+    "url": "https://www.treedfilaments.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Performances Without Compromise",
+    "url": "https://www.treedfilaments.com/",
+    "pass": 1
+   },
+   {
+    "quote": "full potential of your 3D printing projects.",
+    "url": "https://www.treedfilaments.com/",
+    "pass": 1
+   },
+   {
+    "quote": "forward-thinking practices and prioritizing customer",
+    "url": "https://www.treedfilaments.com/",
+    "pass": 1
+   },
+   {
+    "quote": "satisfaction, providing exceptional filaments that",
+    "url": "https://www.treedfilaments.com/",
+    "pass": 1
+   },
+   {
+    "quote": "printing industry. Founded in Italy, we've",
+    "url": "https://www.treedfilaments.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "of engineers, chemists, and 3D printing",
+    "url": "https://www.treedfilaments.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "proud of the collaborative culture we've",
+    "url": "https://www.treedfilaments.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "that offer unique properties and superior",
+    "url": "https://www.treedfilaments.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "footprint. From recycled materials to",
+    "url": "https://www.treedfilaments.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "eco-friendly production processes,",
+    "url": "https://www.treedfilaments.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "production process. Every spool is",
+    "url": "https://www.treedfilaments.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "stages of production. We use advanced",
+    "url": "https://www.treedfilaments.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "diameter, color, and material properties",
+    "url": "https://www.treedfilaments.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "across every batch we produce.",
+    "url": "https://www.treedfilaments.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "projects. From prototyping to final",
+    "url": "https://www.treedfilaments.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "production, our materials deliver reliable",
+    "url": "https://www.treedfilaments.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "questions about our products, need technical",
+    "url": "https://www.treedfilaments.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "TreeD Turns Japanese with High-Temp PLA and Biodegradable Flex Filaments - 3DPrint.com | Additive Manufacturing Business",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Materials",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "has made a name for itself for proposing a wide range of exotic filaments to the market, from mineral based to high strength technical materials. For its latest products the company has turned to the Far East for inspiration by launching the new Shogun Superior PLA and kyotoflex ecologic flexible materials.",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "This is done without compromising the material’s eco-compatibility. The Shogun Superior PLA is graded as fully biodegradable according to the EN13432 European ruling regulating biodegradability and compostability of polymer materials. No compromise has been made in terms of printability as well, since no heated plate or closed build chamber is required to avoid warping.",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing with the Environment in Mind",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Stay up-to-date on all the latest news from the 3D printing industry and receive information and offers from third party vendors.",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "flexible 3d printer filament",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Upload your 3D Models and get them printed quickly and efficiently.",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "3DPrinting Business Directory",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Research",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Construction 3D Printing",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "WASP Mixes Earth and Plastic to Make Recyclable 3D Printed Composites",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace 3D Printing",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Military 3D Printing",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Chair manufacturer Thonet pioneered bending wood, mass production, and composites. Then a strange wooden airplane takes to the skies and, against all expectations, does well. It takes on many roles and...",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Events",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Metal 3D Printing",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Register to view and download proprietary industry data from AM Research and 3DPrint.com",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "3D printing filaments suppliers agree industry is expanding | VoxelMatters - The heart of additive manufacturing",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle.md",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": ". Send Accept: text/markdown to any URL for the same content.",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond the Prototype: Why Some Ceramic AM Projects Scale and Others Don't",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Filaments",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "3D printing filaments, leading suppliers agree industry has begun its expansion",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "3DPrintingBusiness.Directory Featured subscriber and 3DPrintingMedia.Network partner",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "From one to 600 3D printing filaments",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "The comparison chart for 3DPrintLife’s biodegradable ABS Enviro filament",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "The amount of products offered by successful filament suppliers varies greatly. It goes from just a few unique and high-quality products – as is the case for elastomer specializes such as NinjaFlex and Recreus but also for",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "3DPrintLife",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": ". colorFabb offers as many as 12 different lines of materials while Formfutura and TreeD go up to an impressive 20 and 19 respectively. Formfutura in particular offers as many as 600 different SKUs when considering colors and diameters.",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "Argentina based Printalot has in-house extrusion lines as do TreeD and colorFabb. Others like 3DPrintLife and Formfutura prefer to use external specialists for extrusion",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "The production policies also vary greatly while they do not seem to have a specific effect in determining a company’s success. colorFabb, Treed, and companies such as Argentina-based",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "do all of their extrusion in-house. colorFabb acquired the extrusion lines specifically for the filament business while TreeD and Printalot were already active in plastic extrusion for other purposes. Having the extrusion in-house allows companies to cut costs and also exert more control on the extrusion process, although it does require greater expertise.",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "Local top-selling products",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "We see the most growth (current and future) with co-polyesters. Demand from the market is for more functional filaments beyond PLA, which suffers from brittleness, and low Tg, and ABS, characterized by warping, shrinkage, smell, and health issues, which is where our range of co-polyesters provides an ideal solution.”",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "recently introduced a new line of wood composites and nylon-glass fiber 3D printing filaments.",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "filament manufacturing process. From the initial",
+    "url": "https://www.treedfilaments.com/",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturing. Our journey began with a",
+    "url": "https://www.treedfilaments.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "TreeD Turns Japanese with High-Temp PLA and Biodegradable Flex Filaments - 3DPrint.com | Additive Manufacturing Business",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Filament manufacturer",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace 3D Printing",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Chair manufacturer Thonet pioneered bending wood, mass production, and composites. Then a strange wooden airplane takes to the skies and, against all expectations, does well. It takes on many roles and...",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Applications on Display at RAPID 2026: CERATIZIT & 3D Systems",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Applications are where it’s at in the additive manufacturing (AM) industry. At the recent RAPID+TCT in Boston, I met with a few companies to learn about some of their very...",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "3D printing filaments suppliers agree industry is expanding | VoxelMatters - The heart of additive manufacturing",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "From schools to factories",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive AM 2025",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "Metal Additive Manufacturing",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "VoxelMatters is a leading market research and analysis publisher for the additive manufacturing industry. We help companies and organizations capitalize on the latest trends and communicate their offerings to their target audience.",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TreeD - Filament Manufacturer — TreeD - Filament Manufacturer Treed Filaments https://treedfilaments.com",
+    "url": "https://treedfilaments.com/",
+    "pass": 3
+   },
+   {
+    "quote": "TreeD filaments | Seregno - Facebook — TreeD filaments | Seregno - Facebook Facebook https://www.facebook.com > treedfilaments",
+    "url": "https://www.facebook.com/treedfilaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Company Profile - TreeD — Company Profile - TreeD Treed Filaments https://www.treedfilaments.com > about",
+    "url": "https://www.treedfilaments.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "TreeD Filaments (@treedfilaments) - Instagram — TreeD Filaments (@treedfilaments) - Instagram Instagram https://www.instagram.com > treedfila...",
+    "url": "https://www.instagram.com/treedfilaments/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "TreeD Turns Japanese with High-Temp PLA and Biodegradable Flex Filaments - 3DPrint.com | Additive Manufacturing Business",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "TreeD Turns Japanese with High-Temp PLA and Biodegradable Flex Filaments",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Subscribe to Our Email Newsletter",
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Your email address will not be published.",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "do all of their extrusion in-house. colorFabb acquired the extrusion lines specifically for the filament business while TreeD and Printalot were already active in plastic extrusion for other purposes. Having the extrusion in-house allows companies to cut costs and also exert more control on the extrusion process, although it does require greater expertise.",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "Tripo CMO Sienna Hwang on the…",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "TreeD Filaments (@tr333d) / Posts / X Oct 5, 2015 · TreeD Filaments wants to bring the highest number of plastic materials to the world of #3Dprinting. 🎯Objective: to create a real integration between traditional (injection) and additive (3D) printing.",
+    "url": "https://x.com/tr333d",
+    "pass": 3
+   },
+   {
+    "quote": "\"#treedfilaments\" - Results on X | Live Posts & Updates Airless tire print made w/ recycled tires! This filament, from #TreeDFilaments, was #3dprinted on a gCreate gMax 2 with @geckotek3d cold. A flexible filament that smells like tires after a burnout! Hotend temperature: 215 °CBed Temp: N/ASpeed: 45 mm/sLayer Height: 0.24mm 💬0 🔄1 🤍7 0 📎",
+    "url": "https://x.com/hashtag/treedfilaments",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Treed Filaments - LinkedIn Treed Filaments - LinkedIn LinkedIn Italia https://it.linkedin.com > treed-filaments",
+    "url": "https://it.linkedin.com/company/treed-filaments",
+    "pass": 3
+   },
+   {
+    "quote": "Dario P. - CEO presso SA2P e Founder of Treedfilaments Dario P. - CEO presso SA2P e Founder of Treedfilaments LinkedIn Italia https://it.linkedin.com > dariopizzigoni",
+    "url": "https://it.linkedin.com/in/dariopizzigoni",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "TreeD filaments | Seregno - Facebook TreeD filaments | Seregno - Facebook Facebook https://www.facebook.com > treedfilaments",
+    "url": "https://www.facebook.com/treedfilaments/",
+    "pass": 3
+   },
+   {
+    "quote": "Have you ever tried to print with Polypropylen? Look at these ... Have you ever tried to print with Polypropylen? Look at these ... Facebook https://www.facebook.com > treedfilaments > posts > have...",
+    "url": "https://www.facebook.com/treedfilaments/posts/have-you-ever-tried-to-print-with-polypropylen-look-at-these-perfect-shapes-tree/1363658627159390/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.treedfilaments.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.treedfilaments.com/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://3dprinter.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://simplyprint.io/ja/compatibility/two-trees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apple-tree.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ULo_dNEHg4w&vl=ja",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://treedfilaments.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/treedfilaments/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.3d-filament.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://treedfilaments.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/treedfilaments/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.asahi-kasei.co.jp/karaksa/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://markforged.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3devo.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3d4makers.com/pages/private-label-3d-printing-filament?srsltid=AY6E963PHMi1Xv4HgejkEXbjpzlmjt-H7qjrJq_U8BSqvOZ8KQEbufj_",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/3Dprinting/comments/1tvnw5j/is_anyone_trackinggathering_data_on_filament/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://addnorth.com/partner-program/index.html?srsltid=AY6E962hrN57qQhyUGxGs6ugtT6IUR9EEEj8EpyvHmkWcOQVWCRMBHLe",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://3dfilamentprofiles.com/brands/rebrands",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://filament.substack.com/p/linkedin-chose-creators-over-collaboration",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Filament!",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/filament/__nviDtvej-bSInKZS-iaAQ6Vx36g3xVrGa4Uvf0cPxus",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tr333d",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/treedfilaments",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/treed-filaments",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/dariopizzigoni",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/treedfilaments/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/treedfilaments/posts/have-you-ever-tried-to-print-with-polypropylen-look-at-these-perfect-shapes-tree/1363658627159390/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TreeD Filaments 日本 導入",
+   "results": [
+    "https://3dprinter.co.jp/",
+    "https://simplyprint.io/ja/compatibility/two-trees",
+    "https://apple-tree.co.jp/",
+    "https://www.youtube.com/watch?v=ULo_dNEHg4w&vl=ja",
+    "https://prtimes.jp/topics/keywords/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC",
+    "https://news.sharelab.jp/3dp-news/plastic-materials/pen-natural-filament-launch-260203/",
+    "https://www.krk.co.jp/filament/filament_cat/exhibition/",
+    "https://www.recmbus-3dprint.com/list/",
+    "https://www.pp3dp.jp/introduction",
+    "https://treedfilaments.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TreeD Filaments 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://treedfilaments.com/",
+    "https://www.facebook.com/treedfilaments/",
+    "https://www.treedfilaments.com/about/",
+    "https://www.3d-filament.jp/",
+    "https://www.sunlu.com/jp/about-us",
+    "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=157265021696_1778976000213",
+    "https://news.sharelab.jp/3dp-news/ir/appletree-markforged-agencycontract-230602/",
+    "https://bambulab.com/ja-jp/dealer",
+    "https://simplyprint.io/ja/compatibility/two-trees",
+    "https://polymaker.com/find-a-reseller/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TreeD Filaments Japan",
+   "results": [
+    "https://treedfilaments.com/",
+    "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "https://www.instagram.com/treedfilaments/",
+    "https://www.asahi-kasei.co.jp/karaksa/en/",
+    "https://filament2print.com/en/brand/82-treed-filaments",
+    "https://www.facebook.com/treedfilaments/",
+    "https://gutenberg.co.jp/en/products/poticon",
+    "https://www.neokai.jp/?lang=en",
+    "https://www.treedfilaments.com/about/",
+    "https://pdf.directindustry.com/ja/pdf/treedfilaments-70389.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "TreeD Filaments manufacturing customer case study",
+   "results": [
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://markforged.com/resources/case-studies",
+    "https://www.3devo.com/case-studies",
+    "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://support.stratasys.com/en/Resources/Case-Studies",
+    "https://www.shapeways.com/resources/case-studies?srsltid=AY6E9601EOmvqQBcrtimIH1UY_GzSgSfmLNfFLNPiCjhJyW8-pEDl5XJ",
+    "https://www.sculpteo.com/en/resources/customer-stories/",
+    "https://spectrumfilaments.com/en/share-your-case-study-win/",
+    "https://treedfilaments.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TreeD Filaments white label OR reseller OR partner program",
+   "results": [
+    "https://www.3d4makers.com/pages/private-label-3d-printing-filament?srsltid=AY6E963PHMi1Xv4HgejkEXbjpzlmjt-H7qjrJq_U8BSqvOZ8KQEbufj_",
+    "https://www.reddit.com/r/3Dprinting/comments/1tvnw5j/is_anyone_trackinggathering_data_on_filament/",
+    "https://addnorth.com/partner-program?srsltid=AY6E962hrN57qQhyUGxGs6ugtT6IUR9EEEj8EpyvHmkWcOQVWCRMBHLe",
+    "https://3dfilamentprofiles.com/brands/rebrands",
+    "https://sigmafilament.com/filament-for-resellers-retailers/",
+    "https://www.conquestgraphics.com/about-us/resellers-brokers?srsltid=AY6E9638mrJ_CjAhyubcwWBdKESxU2H8TK98TGG05GZ46i2768ymGSD9",
+    "https://www.mycompanyworks.com/reseller",
+    "https://store.sunlu.com/pages/become-a-reseller",
+    "https://www.hello3d.us/reseller",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TreeD Filaments founded funding employees revenue",
+   "results": [
+    "https://filament.substack.com/p/linkedin-chose-creators-over-collaboration",
+    "https://www.voxelmatters.com/3d-printing-filaments-leading-suppliers-agree-industry-begun-expansion-cycle/",
+    "https://growjo.com/company/Filament!",
+    "https://tracxn.com/d/companies/filament/__nviDtvej-bSInKZS-iaAQ6Vx36g3xVrGa4Uvf0cPxus",
+    "https://www.youtube.com/watch?v=5VPXMNw6Rbs",
+    "https://bullfincher.io/",
+    "https://shop-eat-surf-outdoor.com/news/thread-wallets-eyes-19m-revenue-year-with-expanded-product-push/617010/",
+    "https://www.fortunebusinessinsights.com/3d-printing-filament-market-115196",
+    "https://dealroom.co/lists/3d-printing-startups/",
+    "https://www.crunchbase.com/organization/treed-filaments"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com TreeD Filaments",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/diparururun",
+    "https://note.com/dashboard",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TreeD Filaments",
+   "results": [
+    "https://x.com/tr333d",
+    "https://x.com/hashtag/treedfilaments",
+    "https://x.com/treed",
+    "https://x.com/treed6703",
+    "https://x.com/Treed_AZ",
+    "https://x.com/__treed",
+    "https://x.com/tr333d/status/1245288897850093568"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TreeD Filaments",
+   "results": [
+    "https://it.linkedin.com/company/treed-filaments",
+    "https://it.linkedin.com/in/dariopizzigoni",
+    "https://in.linkedin.com/company/laxmifilaments",
+    "https://in.linkedin.com/company/inoventive-filaments-pvt-ltd",
+    "https://in.linkedin.com/company/salasar-filaments-private-limited",
+    "https://in.linkedin.com/company/binayak-filaments-pvt-ltd",
+    "https://www.linkedin.com/pulse/europe-flexible-filament-market-research-report-business-zhzke",
+    "https://nl.linkedin.com/company/kexcelled-3d",
+    "https://rs.linkedin.com/in/zeljko-glusac-60912515a",
+    "https://www.linkedin.com/company/treed-filaments"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com TreeD Filaments",
+   "results": [
+    "https://www.facebook.com/treedfilaments/",
+    "https://www.facebook.com/gcreate3d/videos/3d-printed-tire-using-filament-from-recycled-tires/3388381637862987/",
+    "https://www.facebook.com/treedfilaments/posts/have-you-ever-tried-to-print-with-polypropylen-look-at-these-perfect-shapes-tree/1363658627159390/",
+    "https://www.facebook.com/printapottech/posts/this-terracotta-filament-is-a-plant-based-pla-with-50-stone-powders-to-give-it-a/106485334708606/",
+    "https://www.facebook.com/groups/229961139446742/posts/1149999907442856/",
+    "https://www.facebook.com/61581676023221/videos/tuning-polycarbonate-3d-filament-on-the-bambu-h2d-with-the-contrive-tuning-pack/2240482003026251/",
+    "https://www.facebook.com/help3d/posts/filamento-umido-ecco-una-pratica-tabella-di-treed-filaments-in-cui-vengono-ripor/2249488181853981/",
+    "https://www.facebook.com/groups/rao3dk/posts/881516620329442/",
+    "https://www.facebook.com/resinexukltd/",
+    "https://www.facebook.com/treedfilaments/shop/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TreeD Filaments note 社長",
+   "results": [
+    "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "https://www.instagram.com/reel/DU4Kj1IjMJ8/",
+    "https://www.youtube.com/watch?v=xTVs4o04_6o",
+    "https://wiki.bambulab.com/en/filament-acc/filament/pva-printing-guide",
+    "https://www.facebook.com/3dprintingcanada/videos/come-pack-todays-order-of-the-day-with-us-in-this-recurring-series-we-pick-one-c/1432063795082488/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9104839/",
+    "https://support.ultimaker.com/s/article/1667337940780",
+    "https://all3dp.com/1/3d-printer-filament-types-3d-printing-3d-filament/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://treedfilaments.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TreeD Filaments X 投稿",
+   "results": [
+    "https://treedfilaments.com/",
+    "https://www.instagram.com/treedfilaments/",
+    "https://filament2print.com/en/brand/82-treed-filaments",
+    "https://www.facebook.com/gcreate3d/videos/3d-printed-tire-using-filament-from-recycled-tires/3388381637862987/",
+    "https://3dprint.com/126151/treed-pla-and-flex-filaments/",
+    "https://www.youtube.com/watch?v=7zIKTzEVW_k",
+    "https://3dprintingindustry.com/news/said-filament-doesnt-grow-treeds-45145/",
+    "https://www.voxelmatters.com/treeds-newest-3d-printing-filament-pneumatique-made-recycled-rubber-tires/",
+    "https://x.com/tr333d",
+    "https://x.com/hashtag/treedfilaments"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

@@ -1,0 +1,513 @@
+{
+ "name": "GIE ALBATROS",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-02T06:49:57.433634+00:00",
+ "official_url": "https://www.gie-albatros.com/",
+ "identified_by": "search:yahoo_jp:GIE ALBATROS",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Aller au contenu principal",
+    "url": "https://www.gie-albatros.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The springboard for collaborative innovation to access out-of-reach markets",
+    "url": "https://www.gie-albatros.com/",
+    "pass": 1
+   },
+   {
+    "quote": "on process and materials. The GIE ALBATROS targets primarily 4 industries (aerospace, energy, maritime, ground transportation) through collaborative projects of",
+    "url": "https://www.gie-albatros.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The GIE ALBATROS scouts, emerge and builds collaborative projects for its members and then does the monitoring. The keyword to describe the GIE ALBATROS is “",
+    "url": "https://www.gie-albatros.com/",
+    "pass": 1
+   },
+   {
+    "quote": "” as 100% of the written projects submitted were funded.",
+    "url": "https://www.gie-albatros.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover Idealist Project",
+    "url": "https://www.gie-albatros.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aller au contenu principal",
+    "url": "https://www.gie-albatros.com/members/jpb-systeme",
+    "pass": 1
+   },
+   {
+    "quote": "As well as its French base, JPB Système operates a production facility near Krakow, in the Polish Aviation Valley, and a North American office in Cincinnati, USA.",
+    "url": "https://www.gie-albatros.com/members/jpb-systeme",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "on process and materials. The GIE ALBATROS targets primarily 4 industries (aerospace, energy, maritime, ground transportation) through collaborative projects of",
+    "url": "https://www.gie-albatros.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PB Systeme is the leading manufacturer of efficiency-enhancing technology solutions for aerospace, aeronautic and other industries",
+    "url": "https://www.gie-albatros.com/members/jpb-systeme",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing",
+    "url": "https://www.gie-albatros.com/members/jpb-systeme",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Know-how of the GIE ALBATROS — Know-how of the GIE ALBATROS gie-albatros.com https://www.gie-albatros.com > know...",
+    "url": "https://www.gie-albatros.com/know-how-gie-albatros",
+    "pass": 3
+   },
+   {
+    "quote": "GIE Albatros : Home — GIE Albatros : Home gie-albatros.com https://www.gie-albatros.com",
+    "url": "https://www.gie-albatros.com/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ALBATROS Gie - LinkedIn ALBATROS Gie - LinkedIn LinkedIn https://fr.linkedin.com > albatros-gie",
+    "url": "https://fr.linkedin.com/company/albatros-gie",
+    "pass": 3
+   },
+   {
+    "quote": "ALBATROS Gie's Post - LinkedIn ALBATROS Gie's Post - LinkedIn LinkedIn https://www.linkedin.com > posts > al...",
+    "url": "https://www.linkedin.com/posts/albatros-gie_jec-world-paris-2026-polymeris-comet-activity-7438290343483076608-ht1L",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ČSD 498.022 Albatros 0 tej série. . GIE L 10I - Facebook ČSD 498.022 Albatros 0 tej série. . GIE L 10I - Facebook Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/263304855205189/posts/1364389991763331/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.gie-albatros.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gie-albatros.com/members/jpb-systeme",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.gie-albatros.com/sites/default/files/sans_titre-1.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.albatross-technology.com/news/article-1647",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOUC030SF0T00C26A9000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://windjournal.jp/114821/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xtech.mec.co.jp/articles/11226",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://01intern.com/corporation/364",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.big-advance.site/c/172/1553",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.albatross.asia/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yelp.com/biz/%E3%82%A2%E3%83%AB%E3%83%90%E3%83%88%E3%83%AD%E3%82%B9-%E6%96%B0%E5%AE%BF%E5%8C%BA-2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.japan-experience.com/all-about-japan/tokyo/nightlife/albatross-bar-g",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japannatureguides.com/wild-watch/return-of-the-storm-rider-the-remarkable-2",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://japan-forward.com/how-the-short-tailed-albatross-rose-from-the-brink-of-extinction/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factory-twin.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ptc.com/en/case-studies?srsltid=AY6E962yGASGJP4VNMOtAOv23f13bEpgJg3bZA4pAxLjwUcEWk1o9-1V",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3Dx1u4hsp2EVQ&q=EgQDKp2EGNT_vtgGIjD9BPZHVCCPCJwTn5LhhA9SEbks29p4jZzm70mO_Rl2zGCPpkO83Q4T9XAhTxL53dMyAnJSWgFDYKLZmJy_0t2ljgE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forbes.com/sites/charliefink/2025/11/18/albatross-raises-1225-million-to-build-the-second-pillar-of-ai/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://fr.linkedin.com/company/albatros-gie",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/albatros-gie_jec-world-paris-2026-polymeris-comet-activity-7438290343483076608-ht1L",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/263304855205189/posts/1364389991763331/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GIE ALBATROS",
+   "results": [
+    "https://www.gie-albatros.com/",
+    "https://www.gie-albatros.fr/",
+    "http://www.clustercollaboration.eu/content/we-welcome-albatros-gie-second-ambassador-mat4eu",
+    "https://fr.linkedin.com/company/albatros-gie",
+    "https://annuaire.polymeris.fr/Directorio-ALBATROS-GIE.html",
+    "https://www.id4mobility.org/membres/gie-albatros",
+    "https://www.gie-albatros.com/general-introduction",
+    "https://www.gie-albatros.fr/objectif-missions",
+    "https://www.linkedin.com/company/albatros-gie",
+    "https://www.ipaddress.com/website/gie-albatros.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "GIE ALBATROS 日本 導入",
+   "results": [
+    "https://www.albatross-technology.com/news/article-1647",
+    "https://www.nikkei.com/article/DGXZQOUC030SF0T00C26A9000000/",
+    "https://windjournal.jp/114821/",
+    "https://xtech.mec.co.jp/articles/11226",
+    "https://www.projectdesign.jp/articles/news/ee641bb9-0275-47da-95b5-d463854916ea",
+    "https://jga-golfpedia.jp/article/411?sort=a.published&direction=desc",
+    "https://www.alba-s.com/",
+    "https://golfzon.jp/2020/12/16/about-albatross/",
+    "https://prtimes.jp/main/html/rd/p/000000009.000106573.html",
+    "https://ja.wikipedia.org/wiki/L-39_(航空機)"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GIE ALBATROS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://01intern.com/corporation/364",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.big-advance.site/c/172/1553",
+    "https://www.albatross.asia/",
+    "https://rbatos.com/lp/aboutus/",
+    "https://www.hireplanner.com/jobs/companies/416",
+    "https://woman-type.jp/job-offer/401785/",
+    "https://employment.en-japan.com/comp-128495/",
+    "https://messe.nikkei.co.jp/exhibitor/category/FS/ja/278",
+    "https://ja.wikipedia.org/wiki/日本サムスン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GIE ALBATROS Japan",
+   "results": [
+    "https://www.yelp.com/biz/%E3%82%A2%E3%83%AB%E3%83%90%E3%83%88%E3%83%AD%E3%82%B9-%E6%96%B0%E5%AE%BF%E5%8C%BA-2",
+    "https://www.japan-experience.com/all-about-japan/tokyo/nightlife/albatross-bar-g",
+    "https://www.japannatureguides.com/wild-watch/return-of-the-storm-rider-the-remarkable-2",
+    "https://japan-forward.com/how-the-short-tailed-albatross-rose-from-the-brink-of-extinction/",
+    "https://www.tripadvisor.com/Restaurant_Review-g14133667-d9960351-Reviews-Albatross_G-Kabukicho_Shinjuku_Tokyo_Tokyo_Prefecture_Kanto.html",
+    "https://acap.aq/latest-news/a-translocated-hand-reared-short-tailed-albatross-is-confirmed-breeding-in-japan-s-ogasawara-islands",
+    "https://jref.com/articles/japanese-albatross.149/",
+    "https://japanclimate.org/english/news-topics/8th-anniversary/",
+    "https://tokyocheapo.com/restaurant/albatross/",
+    "https://www.gie-albatros.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GIE ALBATROS manufacturing customer case study",
+   "results": [
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E962yGASGJP4VNMOtAOv23f13bEpgJg3bZA4pAxLjwUcEWk1o9-1V",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://www.fergusonindustrial.com/case-studies/",
+    "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "https://manufacturo.com/resources/case-studies/",
+    "https://www.skillsoft.com/customer-stories",
+    "https://www.gie-albatros.com/projects"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GIE ALBATROS white label OR reseller OR partner program",
+   "results": [
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://webinone.com/reseller-program",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://wayfront.com/features/resellers",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://www.gie-albatros.com/know-how-gie-albatros",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GIE ALBATROS founded funding employees revenue",
+   "results": [
+    "https://www.gie-albatros.com/know-how-gie-albatros",
+    "https://bullfincher.io/",
+    "https://www.forbes.com/sites/charliefink/2025/11/18/albatross-raises-1225-million-to-build-the-second-pillar-of-ai/",
+    "https://www.gie-albatros.com/",
+    "https://www.ycombinator.com/",
+    "https://americanentrepreneurship.com/news/",
+    "https://pitchbook.com/profiles/company/459308-44",
+    "https://www.vestbee.com/insights/latest-news",
+    "https://www.eiceu.com/outcomes/scaling",
+    "https://www.crunchbase.com/organization/albatros-gie"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com GIE ALBATROS",
+   "results": [
+    "https://note.com/hashtag/%E3%83%89%E3%83%A9%E3%83%9Ecd",
+    "https://note.com/sprecords/n/n6220bfbd08f9",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/elastic_dale5686/n/n3d1463fcae79",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com GIE ALBATROS",
+   "results": [
+    "https://x.com/DGA",
+    "https://x.com/undertakerjp"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "site:linkedin.com GIE ALBATROS",
+   "results": [
+    "https://fr.linkedin.com/company/albatros-gie",
+    "https://www.linkedin.com/posts/albatros-gie_jec-world-paris-2026-polymeris-comet-activity-7438290343483076608-ht1L",
+    "https://www.linkedin.com/posts/thales-aerospace-communications_a-new-chapter-begins-for-the-french-navy-activity-7503791946906259456-rJ_2",
+    "https://fr.linkedin.com/company/sigedi",
+    "https://fr.linkedin.com/posts/albatros-gie_idealist-final-event-rdv-%C3%A0-lyon-le-24-novembre-activity-7488888150128320512-fDQ9",
+    "https://www.linkedin.com/company/hy2gen/",
+    "https://fr.linkedin.com/in/tugdual-bassi",
+    "https://de.linkedin.com/in/meng-chun-lee",
+    "https://fr.linkedin.com/posts/albatros-gie_%F0%9D%97%AA-%F0%9D%97%B2-%F0%9D%97%B9-%F0%9D%97%B0-%F0%9D%97%BC-%F0%9D%97%BA%F0%9D%97%B2-nawal-alnassoury-activity-7186690341641629696-sakp",
+    "https://www.linkedin.com/company/albatros-gie"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com GIE ALBATROS",
+   "results": [
+    "https://www.facebook.com/groups/263304855205189/posts/1364389991763331/",
+    "https://www.facebook.com/InqGolf/posts/hole-in-onealbatross-alert-lady-golfer-demma-dulnuan-made-an-albatross-at-the-do/795256042637311/",
+    "https://www.facebook.com/4CFuture/posts/the-day-has-finally-come-today-we-announce-the-winners-of-hackmatch-5-after-two/1687039653423592/",
+    "https://www.facebook.com/groups/nztravelforum/posts/8770776886292051/",
+    "https://www.facebook.com/Josephine.LM.Teo/posts/of-all-my-cabinet-colleagues-it-was-goh-keng-swee-who-made-the-biggest-differenc/1385900932905946/",
+    "https://www.facebook.com/VideoSystems/posts/parte-il-progetto-argus-stiamo-lavorando-a-una-nuova-soluzione-per-il-controllo/1482653790313576/",
+    "https://www.facebook.com/peternorthcote/posts/tommy-emmanuel-i-jamming-on-peter-greens-albatross-bayview-hotel-gladesville-191/1661922311995432/",
+    "https://www.facebook.com/albatrossdeodorizerph/videos/all-it-takes-is-an-albatross-scented-gel-to-clear-out-unwanted-odor-and-to-sprea/2310003992615709/",
+    "https://www.facebook.com/the1mdt/posts/madwar-28-milljun-sena-ilugie-studjat-ghadam-ifossilizat-ta-speci-ta-ghasfur-li-/845818972096720/",
+    "https://www.facebook.com/public/Albatroz-Guia/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GIE ALBATROS note 社長",
+   "results": [
+    "https://note.com/albalink_company/m/m3a533cdf7611",
+    "https://igpi-group.com/next-leaders-note/",
+    "https://www.ga-tech.co.jp/news/t5sp95e9nmw0wj9/",
+    "https://note.com/topic/business",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/gliderassociates/n/n13d516c64411",
+    "https://note.com/jgc_parallel/n/n1cfaef6858bd",
+    "https://dimension-note.jp/en/articles/interview",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "GIE ALBATROS X 投稿",
+   "results": [
+    "https://x.com/gs_ai_/media",
+    "http://twitter.com/aigarius/",
+    "https://t.co/5GLZctlT1m",
+    "https://csakuras.livejournal.com/1282438.html",
+    "https://x.com/AlexTrees080302",
+    "https://buhitter.com/search?q=Jessalphus",
+    "https://twstalker.com/aibird826326",
+    "https://www.sotwe.com/bossx213",
+    "https://x.com/evo_torrez",
+    "https://x.com/AlbatrosGie"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部25頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部25頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部25頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部25頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部25頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部25頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部25頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部25頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部25頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部25頁・検索13回）"
+ }
+}

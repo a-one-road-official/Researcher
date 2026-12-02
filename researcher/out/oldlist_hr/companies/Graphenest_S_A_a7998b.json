@@ -1,0 +1,538 @@
+{
+ "name": "Graphenest, S.A.",
+ "aliases": [],
+ "context": "旧営業リスト｜GRAPHENE_EMI_MATERIALS｜未接触",
+ "researched_at": "2026-12-02T06:25:49.147937+00:00",
+ "official_url": "https://graphenest.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Explore our graphene solutions and discover what’s possible with our sample products.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "products shaping tomorrow.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A technology platform and product family developed for real-world industrial integration.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Quality graphene produced through our robust, proprietary manufacturing technology platform—created to help partners unlock conductivity, strength and performance in advanced products.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We co-develop next-generation solutions for e-mobility and electronics—transforming graphene research into scalable, industrial products.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lightweight EMI protection that supports range, efficiency and design freedom.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Paintable protection for complex geometries and scalable production.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Repairable and 3D-printable solutions that rationalize resources.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The people behind the progress",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Scientists, engineers and builders working together to make advanced graphene solutions practical, scalable and ready for what comes next.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Leads Graphenest's vision and strategy, bringing breakthrough materials from the lab to global industry.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Leads Graphenest's technology vision, turning advanced graphene research into scalable industrial solutions.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Supports the executive board and helps keep strategic priorities, communication and operations aligned.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transforms scientific insights into practical material solutions for emerging industrial challenges.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Through a sustainable production process of graphene and derived materials, it offers conductive plastics and coatings that can replace traditional metals, reducing weight, costs and environmental impact. Graphenest combines innovation, research and scalable production, always committed to efficiency and sustainability.",
+    "url": "https://www.vougapark.pt/en/companies/graphenest",
+    "pass": 3
+   },
+   {
+    "quote": "We value your privacy",
+    "url": "https://www.vougapark.pt/en/companies/graphenest",
+    "pass": 3
+   },
+   {
+    "quote": "Customize your preferences",
+    "url": "https://www.vougapark.pt/en/companies/graphenest",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "A technology platform and product family developed for real-world industrial integration.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Quality graphene produced through our robust, proprietary manufacturing technology platform—created to help partners unlock conductivity, strength and performance in advanced products.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We co-develop next-generation solutions for e-mobility and electronics—transforming graphene research into scalable, industrial products.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Leads Graphenest's technology vision, turning advanced graphene research into scalable industrial solutions.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transforms scientific insights into practical material solutions for emerging industrial challenges.",
+    "url": "https://www.graphenest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Graphenest, S.A. is a Portuguese nanotechnology company developing graphene-based shielding solutions for industries such as e-mobility, electronics and aerospace.",
+    "url": "https://www.vougapark.pt/en/companies/graphenest",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "contact@graphenest.com",
+    "url": "https://www.graphenest.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "contact@graphenest.com",
+    "url": "https://www.vougapark.pt/en/companies/graphenest",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The company has been part of Vougapark since August 2015.",
+    "url": "https://www.vougapark.pt/en/companies/graphenest",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.graphenest.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.graphenest.com/careers",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.sanity.io/images/lsovd2f7/production/cb7284193102cea38cfdccd0a0bba2f752e79b1e-742x226.svg?w=500&fit=max&auto=format",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.graphenest.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.graphenest.com/news/graphenest-scaling-up-graphene-for-sustainable-materials",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.graphenea.com/blogs/graphene-news/48832705-graphenea-active-in-japan?srsltid=AY6E961JlD_5knDOTqXAPrRstqXOGmT1WjyirPfu7oRpom5yTgbtRBg0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.integra-biosciences.com/japan/ja/node/7678",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insights.visiblealpha.com/company/9107_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://suntreg.co.jp/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://and-pro.jp/company-info-38697/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.grandoma.jp/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.graphenest.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pt.linkedin.com/company/graphenest---advanced-nanotechnology",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.vougapark.pt/en/companies/graphenest",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.graphene-info.com/graphenest",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.graphenest.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961e_OI9JVV1TMA2thDZdGs761ZjOe16qDdrmrqzSwDX-_WkUG1K",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.graphenest.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://graphene-flagship.eu/materials/news/investing-big-in-graphenest-portuguese-nanotechnology-company-raises-18-million-for-graphene-based-innovations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vougapark.pt/en/companies/graphenest",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insightsalesglobal.com/white-label",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.dealroom.co/companies/graphenest_advanced_nanotechnology",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.graphenest.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/graphenest/__KcuQXJaQXBIAfGlWJU7tkn_gH5frn5D-s1kSKtipprQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://graphene-flagship.eu/materials/news/investing-big-in-graphenest-portuguese-nanotechnology-company-raises-18-million-for-graphene-based-innovations",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Graphenest, S.A. 日本 導入",
+   "results": [
+    "https://www.graphenest.com/",
+    "https://www.graphenest.com/news/graphenest-scaling-up-graphene-for-sustainable-materials",
+    "https://www.graphenea.com/blogs/graphene-news/48832705-graphenea-active-in-japan?srsltid=AY6E961JlD_5knDOTqXAPrRstqXOGmT1WjyirPfu7oRpom5yTgbtRBg0",
+    "https://www.integra-biosciences.com/japan/ja/node/7678",
+    "https://www.graphenstone.com/jp/",
+    "https://www.sumitomocorp.com/ja/jp/news/topics/2023/group/20230407",
+    "https://grapheneplatform.com/",
+    "https://www.youtube.com/watch?v=flg6Yu6V428",
+    "https://www.softbank.jp/business/service/industries/insurtech/gaphene-nano",
+    "https://www.facebook.com/filgen.jp/posts/1500777746634866/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Graphenest, S.A. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://insights.visiblealpha.com/company/9107_JP",
+    "https://suntreg.co.jp/agency/",
+    "https://and-pro.jp/company-info-38697/",
+    "https://www.grandoma.jp/agency/",
+    "https://www.smartround.com/3rdParty/initial/prospectManagement/addStartupToList?name=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A1%E3%83%BC&initialId=A-30003&corporateNumber=9010401132779",
+    "https://www.gpp-shop.com/shop/pages/aboutus.aspx?ismodesmartphone=off&srsltid=AY6E960Rbm_-7x-MlreCOksmipHFyd2JHj2Uqyb7gpHLKn32zHA575MY",
+    "https://grow-na.co.jp/company/",
+    "https://www.dare-saku.com/",
+    "https://gekkasei.co.jp/",
+    "https://starlink.com/jp/support/article/9b7746f8-e2ee-0fd4-7ffb-3bbe0ab35cbc"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Graphenest, S.A. Japan",
+   "results": [
+    "https://www.graphenest.com/",
+    "https://pt.linkedin.com/company/graphenest---advanced-nanotechnology",
+    "https://www.vougapark.pt/en/companies/graphenest",
+    "https://www.graphene-info.com/graphenest",
+    "https://app.dealroom.co/companies/graphenest_advanced_nanotechnology",
+    "https://www.graphenest.com/discover",
+    "https://graphene-flagship.eu/materials/news/investing-big-in-graphenest-portuguese-nanotechnology-company-raises-18-million-for-graphene-based-innovations/",
+    "https://gust.com/companies/graphenest",
+    "https://www.bloomberg.com/profile/company/2283933D:PL",
+    "https://www.thecompanycheck.com/company/b/graphenest/3ce6aeiicy1lbk5qh"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Graphenest, S.A. manufacturing customer case study",
+   "results": [
+    "https://www.graphenest.com/",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961e_OI9JVV1TMA2thDZdGs761ZjOe16qDdrmrqzSwDX-_WkUG1K",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://graphene-flagship.eu/materials/news/investing-big-in-graphenest-portuguese-nanotechnology-company-raises-18-million-for-graphene-based-innovations/",
+    "https://www.graphenest.com/discover"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Graphenest, S.A. white label OR reseller OR partner program",
+   "results": [
+    "https://www.graphenest.com/",
+    "https://graphene-flagship.eu/materials/news/investing-big-in-graphenest-portuguese-nanotechnology-company-raises-18-million-for-graphene-based-innovations/",
+    "https://www.vougapark.pt/en/companies/graphenest",
+    "https://insightsalesglobal.com/white-label",
+    "https://webinone.com/reseller-program",
+    "https://app.dealroom.co/companies/graphenest_advanced_nanotechnology",
+    "https://www.graphene-info.com/graphenest-and-lohmann-announce-joint-venture-develop-graphene-based-shielding",
+    "https://www.qubesense.com/partner/",
+    "https://www.graphenest.com/news/graphenest-scaling-up-graphene-for-sustainable-materials",
+    "https://www.printglobe.com/reseller"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Graphenest, S.A. founded funding employees revenue",
+   "results": [
+    "https://app.dealroom.co/companies/graphenest_advanced_nanotechnology",
+    "https://www.graphenest.com/",
+    "https://tracxn.com/d/companies/graphenest/__KcuQXJaQXBIAfGlWJU7tkn_gH5frn5D-s1kSKtipprQ",
+    "https://graphene-flagship.eu/materials/news/investing-big-in-graphenest-portuguese-nanotechnology-company-raises-18-million-for-graphene-based-innovations/",
+    "https://www.graphene-info.com/graphenest",
+    "https://www.caplight.com/company/graphenest",
+    "https://pt.linkedin.com/company/graphenest---advanced-nanotechnology",
+    "https://www.graphenest.com/news/graphenest-scaling-up-graphene-for-sustainable-materials",
+    "https://directory.startupluxembourg.com/companies/graphenest_advanced_nanotechnology",
+    "https://pitchbook.com/profiles/company/107954-47"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Graphenest, S.A.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/ogikubo/n/nf616c0b6685a",
+    "https://note.com/nobhori/n/na5470d891196",
+    "https://note.com/ipusiro/n/nc92ad555b463",
+    "https://note.com/daikidomon/n/nda4c7c33c74f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Graphenest, S.A.",
+   "results": [
+    "https://x.com/Graphenest",
+    "https://x.com/",
+    "https://x.com/GrapheneMeet",
+    "https://x.com/GrapheneEU/status/2034616273103949893",
+    "https://x.com/hashtag/CAE17",
+    "https://x.com/RapSheet/status/2123458601981210742",
+    "https://x.com/ByRobertMurray/status/2126423613406691718"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Graphenest, S.A.",
+   "results": [
+    "https://pt.linkedin.com/company/graphenest---advanced-nanotechnology",
+    "https://pt.linkedin.com/in/sara-barros-chemical-engineer",
+    "https://pt.linkedin.com/in/rpffds",
+    "https://pt.linkedin.com/in/luisqcosta/en",
+    "https://uk.linkedin.com/in/telmo-fontoura-996b70a6",
+    "https://se.linkedin.com/company/grapheneeu",
+    "https://pt.linkedin.com/company/omniflow-sa",
+    "https://www.linkedin.com/in/jesusdelafuente",
+    "https://www.linkedin.com/posts/safari-project_safariproject-grapheneweek2026-grapheneflagship-activity-7512774587898798080-9qfV",
+    "https://www.linkedin.com/company/graphenest---advanced-nanotechnology"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com Graphenest, S.A.",
+   "results": [
+    "https://www.facebook.com/graphenest/?locale=pt_PT",
+    "https://www.facebook.com/theweekendsailor/posts/m%C3%A9xico-campe%C3%B3n-mundial-el-capit%C3%A1n-ram%C3%B3n-carl%C3%ADn-gan%C3%B3-la-primer-carrera-de-vela-al/1362083363938971/",
+    "https://www.facebook.com/100063630580613/posts/parte-141983-a-partir-de-esta-fecha-todo-se-acelera-en-la-zona-de-ferrol-aparece/3131999293487411/",
+    "https://www.facebook.com/graphenest/",
+    "https://www.facebook.com/graphenest/posts/graphenest-is-a-provider-of-graphene-based-solutions-for-advanced-composites-fun/2743076965765885/",
+    "https://www.facebook.com/graphenest/posts/1525422364198024/",
+    "https://www.facebook.com/graphenest/posts/graphenest-online-store-is-now-open-check-in-wwwgraphenestcomgraphenest-nanotech/1200597646680499/",
+    "https://www.facebook.com/graphenest/posts/the-new-and-completely-redesigned-website-offers-visitors-a-richer-insight-into-/1842729622467295/",
+    "https://www.facebook.com/graphenest/posts/graphenest-sipre-kayaks-built-the-lightest-kayak-in-the-world-using-graphene-rei/1950206498386273/",
+    "https://www.facebook.com/nanodyf/posts/empresa-graphenest-fabricantes-y-comercializadores-de-grafeno-en-portugal/1029197430537139/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Graphenest, S.A. note 社長",
+   "results": [
+    "https://www.graphenest.com/",
+    "https://www.graphenest.com/legal",
+    "https://note.com/efalcon_ceo",
+    "https://pt.linkedin.com/in/breisfigueiredo",
+    "https://note.com/sadaaki",
+    "https://www.graphenea.com/pages/team-old?srsltid=AY6E961XKAIUhoHJ1Lw3W12PAqdMQbMzd8oB-pXjX1j_bm2FfgKX8GmP",
+    "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pGGFotsAAAAJ&citation_for_view=pGGFotsAAAAJ:IjCSPb-OGe4C",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8999982/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Graphenest, S.A. X 投稿",
+   "results": [
+    "https://www.graphenest.com/",
+    "https://www.youtube.com/watch?v=3QCG8cR9l_A",
+    "https://www.graphenest.com/discover",
+    "https://www.youtube.com/watch?v=xBZuuI87was",
+    "https://x.com/hashtag/graphene",
+    "https://www.youtube.com/@graphene-x",
+    "https://www.dvidshub.net/tags/video/graphene",
+    "https://www.graphene-x.com/articles?srsltid=AY6E96280MTf2YrvfbaqmOivUxR0HNk6PmXEFxrvVlhP1a2uoBhRktFB",
+    "https://x.com/Graphenest",
+    "https://shop.graphenest.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

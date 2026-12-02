@@ -1,0 +1,1176 @@
+{
+ "name": "ALOtec Dresden GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜ROBOTIC_LASER_CLADDING_WAAM｜送付済み",
+ "researched_at": "2026-12-02T06:58:21.663860+00:00",
+ "official_url": "https://www.alotec.de/en/startpage/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Zum Wiesengrund 2, Kesselsdorf, 01723, DE",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1998",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "also offers services in the areas of laser hardening and laser cladding with powder or wire. This laser material processing can also be carried out on site at the customer’s premises using the innovative",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "Research project: RobLAS",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser hardening a press tool: wear-resistant, minimal distortion",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "Press tools for car body parts have to hold their shape, part after part. Only…",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "In the ISEGRIM research project, we have reached an important milestone together with BCT Steuerungs-…",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "Our daily work with laser technology and robotics in contract manufacturing and research produces many new innovations that are incorporated into system engineering.",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "Every system and laser process are customised",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide customised advice on your laser system or the laser processing of your components. Our small teams are fast and effective and have a lot of experience in laser processing and system engineering.",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "The funded projects serve to create a comprehensive digitization strategy combined with the introduction of document management software (DMS) and the further development of the ERP system.",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "Surface processing with laser",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Sample production and verification",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Sample production & verification",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "We harden and repair your components or make design changes and correct production errors as well as additive manufacturing of 3D components.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser processing directly at your site",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "We offer laser processing directly on the component at your site. This eliminates transport and set-up times for the component as well as the associated costs and risks.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Different processes are used in laser cladding for repair, cladding and additive manufacturing, depending on the component and requirements. Cladding can be carried out with powder or with wire as a filler material.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "laser cladding is a manufacturing process in which the laser beam melts a base material on the surface and a powdered filler material is introduced into the molten pool via a nozzle.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Various processing optics with a fixed or variable laser track width and an optic for internal coating ensure optimum surface processing.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Process control with time-parallel documentation",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Process control independent of direction",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "We offer laser processing directly on site at the component. This eliminates transport and set-up times for the component as well as the associated costs and risks.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Hardness and precision",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser hardening is a surface hardening process that produces maximum hardness values on the component surface with a very low energy input. This achieves a specific improvement in the wear behaviour of components.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Low distortion process",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Process control with parallel documentation",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "laser hardening is used for finishing highly stressed, complex components. Maximum hardness values are generated on the component surface with low energy input. This specifically improves the wear behavior of highly stressed component surfaces.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing is a manufacturing process in which material is applied layer by layer to create a three-dimensional component.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing can be used to produce almost infinitely complex geometries.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Significantly lower material consumption and more efficient production times noticeably minimize costs compared to conventional processes.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "With the additive manufacturing process, only the material that is required for component production is used.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing is a process of the future and offers many new development opportunities. Additive manufacturing is used as a cost-effective repair solution for defective components or for the production of new components in individual or series production:",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Process and quality assurance",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "With our in-house metallography, we support the development of your process and thus ensure the best possible quality and the most efficient process.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "in the run-up to production to ensure optimum results on the components to be machined.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "laser cladding is a manufacturing process in which the laser beam melts a base material on the surface and a pulverised filler material is injected into the weld pool via a nozzle.",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Due to the lower energy input compared to conventional arc welding processes, the components experience less distortion and minimal changes in the microstructure.",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Deposition of wear protection coatings",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Depending on the function and application of the component, various processing optics ensure optimum surface processing.",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "is a processing optic for laser powder cladding with a fixed laser track width. Its compact design ensures very good accessibility during the cladding process.",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": ": cladding of 3D surfaces as corrosion and wear protection, repair of worn components, design modification or correction of production errors and additive manufacturing of 3D components.",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "processing optics guarantee maximum flexibility for welding applications thanks to the variable laser track width.",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": ": Corrosion and wear protection, repair, design modification and additive manufacturing, especially for large components such as shafts or bearing shells with higher productivity.",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Wear protection for cutting jaws",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "The internal coating optics for laser powder cladding guarantee you accessibility for processing internal surfaces.",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": ": Cladding of internal surfaces, blind bores, pipes and cylinders, repair of worn contours as well as corrosion and wear protection.",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser cladding is used to apply wear protection coatings to highly stressed component surfaces. It is also used to repair components or to quickly and easily change component geometries in machine, tool and mould making as well as for the additive manufacturing of 3D components.",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Repair of a blade holder by laser powder cladding with a filler material with a high carbide content for maximum mechanical resistance.",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Quality assurance during the processes",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Good sliding properties",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "We offer laser processing using",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "laser hardening directly on the component premises.",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Wear protection for agricultural equipment",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Wear protection in construction and mining",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser cladding – Prevention through hard alloy",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "technology for repair, wear protection and additive manufacturing impresses with 100% material utilisation, high productivity, processing of large components, cleanliness of the process and the ability to perform cladding in all welding positions.",
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Due to the lower energy input compared to conventional welding processes, the components experience less distortion and minimal changes in microstructure.",
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Depending on the function and application of the component, different processing optics ensure optimum surface processing.",
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "is a processing optic for laser wire cladding for large components and impresses with its high deposition rate. The coaxial wire feed enables direction-independent process control. A variety of filler materials enables a wide range of surface processing.",
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": ": Cladding of 3D surfaces as corrosion and wear protection, repair of worn components, design changes or correction of production errors and additive manufacturing of 3D components.",
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Two technologies – wire and powder cladding – with one direct diode laser without changing tools. The hybrid optics for wire and powder score points with very good shielding gas coverage, a high deposition rate thanks to the hot wire process and ensures near-net-shape production thanks to bright seams and fine structures.",
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "System engineering for hardening, cladding, additive manufacturing",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "Contract manufacturing",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "System engineering and contract manufacturing",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "is a high-performance technology partner for the metalworking industry that has specialised in the manufacture of customised and turnkey robot systems for laser hardening and laser cladding as well as additive manufacturing for over 25 years.",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "” are the result of many years of experience and daily work in contract manufacturing and research and are incorporated into the design and construction of our systems.",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "Our daily work with laser technology and robotics in contract manufacturing and research produces many new innovations that are incorporated into system engineering.",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "to Contract manufacturing",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether it’s contract manufacturing in the area of laser hardening and cladding, customised laser systems or simply exchanging experiences – our employees will help you find the right solution for your requirements.",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser hardening, repairing, cladding and additive manufacturing | ALOtec Dresden GmbH",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Contract manufacturing",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "We harden and repair your components or make design changes and correct production errors as well as additive manufacturing of 3D components.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Different processes are used in laser cladding for repair, cladding and additive manufacturing, depending on the component and requirements. Cladding can be carried out with powder or with wire as a filler material.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive, railway and shipbuilding",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing of 3D components",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "laser cladding is a manufacturing process in which the laser beam melts a base material on the surface and a powdered filler material is introduced into the molten pool via a nozzle.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Two technologies – wire and powder cladding – with a direct diode laser without tool change for additive manufacturing.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive, railroad and shipbuilding",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing is a manufacturing process in which material is applied layer by layer to create a three-dimensional component.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Advantages of additive manufacturing:",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing can be used to produce almost infinitely complex geometries.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "With the additive manufacturing process, only the material that is required for component production is used.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing is a process of the future and offers many new development opportunities. Additive manufacturing is used as a cost-effective repair solution for defective components or for the production of new components in individual or series production:",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing of a gear wheel",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "We offer contract manufacturing on 4 reliable laser systems.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser powder cladding for repair and additive manufacturing | ALOtec Dresden GmbH",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "laser cladding is a manufacturing process in which the laser beam melts a base material on the surface and a pulverised filler material is injected into the weld pool via a nozzle.",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": ": cladding of 3D surfaces as corrosion and wear protection, repair of worn components, design modification or correction of production errors and additive manufacturing of 3D components.",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": ": Corrosion and wear protection, repair, design modification and additive manufacturing, especially for large components such as shafts or bearing shells with higher productivity.",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser cladding is used to apply wear protection coatings to highly stressed component surfaces. It is also used to repair components or to quickly and easily change component geometries in machine, tool and mould making as well as for the additive manufacturing of 3D components.",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing on an internal surface",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing by laser cladding with powder on the internal surface of a cylinder",
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser wire cladding for repair and additive manufacturing | ALOtec Dresden GmbH",
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "technology for repair, wear protection and additive manufacturing impresses with 100% material utilisation, high productivity, processing of large components, cleanliness of the process and the ability to perform cladding in all welding positions.",
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": ": Cladding of 3D surfaces as corrosion and wear protection, repair of worn components, design changes or correction of production errors and additive manufacturing of 3D components.",
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": ": Additive manufacturing of 3D components and fast, customised production of spare parts.",
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing of a cam",
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser wire cladding is used for the application of wear protection layers on heavily stressed components. Furthermore, it is used for the repair of components or for the simple and fast modification of component geometries in machine, tool and mould industry as well as for the additive manufacturing of 3D components.",
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing of 3D components, using the example of a gear wheel.",
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing of 3D components, using the example of two cams and a gear wheel.",
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether it’s corrosion and wear protection, repairs, design changes or additive manufacturing of 3D components – our employees will help you find the right solution for your needs.",
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "ALOtec Dresden was spun off from the Fraunhofer IWS as an independent company in 1998 and is today a technology leader in the field of laser hardening and laser cladding. We design and manufacture complete laser systems according to customer specifications and take on the contract manufacturing of customer components on our own laser systems.",
+    "url": "https://www.xn--laserhrten-v5a.de/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Contract manufacturing",
+    "url": "https://www.xn--laserhrten-v5a.de/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "to contract manufacturing",
+    "url": "https://www.xn--laserhrten-v5a.de/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Hardening, repairs, cladding and additive manufacturing or individually designed laser systems – find out more on our ALOtec website.",
+    "url": "https://www.xn--laserhrten-v5a.de/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ALOtec Dresden GmbH is a system integrator and also a contract manufacturer for state of the art laser systems as hardening and additive manufacturing machines.",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Public funding (€205,468): Future-oriented Material Structures for the Hybrid Production of Radiation-Resistant Components in Continuous Operation (AM-SHIELD) - Subproject: Hybrid Plant, Assembly and …",
+    "url": "https://www.northdata.com/ALOtec+Dresden+GmbH,+Wilsdruff/Amtsgericht+Dresden+HRB+16973",
+    "pass": 3
+   },
+   {
+    "quote": "Public funding (€455,970): Identification of damage caused by erosion in the generator and regeneration of the material by means of LMD-w (ISEGRIM) - Subproject: Development of a plant concept for …",
+    "url": "https://www.northdata.com/ALOtec+Dresden+GmbH,+Wilsdruff/Amtsgericht+Dresden+HRB+16973",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "also offers services in the areas of laser hardening and laser cladding with powder or wire. This laser material processing can also be carried out on site at the customer’s premises using the innovative",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether it’s contract manufacturing in the area of laser hardening and cladding, customised laser systems or simply exchanging experiences – our employees will help you find the right solution for your requirements.",
+    "url": "https://www.alotec.de/en/startpage/",
+    "pass": 1
+   },
+   {
+    "quote": "Different processes are used in laser cladding for repair, cladding and additive manufacturing, depending on the component and requirements. Cladding can be carried out with powder or with wire as a filler material.",
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether it’s corrosion and wear protection, repairs, design changes or additive manufacturing of 3D components – our employees will help you find the right solution for your needs.",
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "pass": 1
+   },
+   {
+    "quote": "also offers services in the fields of laser hardening and laser cladding with powder or wire. This laser material processing can also be carried out on site at the customer’s premises using the innovative",
+    "url": "https://www.xn--laserhrten-v5a.de/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "We offer contract work in the areas of laser hardening and cladding with powder or wire. This laser material processing can also be carried out on site at the customer’s premises using our mobile system.",
+    "url": "https://www.xn--laserhrten-v5a.de/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ALOtec Dresden Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ALOtec Dresden Revenue",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At ALOtec Dresden",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of ALOtec Dresden?",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ALOtec Dresden generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does ALOtec Dresden have?",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "For this company, Revenue numbers are only available to",
+    "url": "https://www.northdata.com/ALOtec+Dresden+GmbH,+Wilsdruff/Amtsgericht+Dresden+HRB+16973",
+    "pass": 3
+   },
+   {
+    "quote": "For this company, Employees numbers are only available to",
+    "url": "https://www.northdata.com/ALOtec+Dresden+GmbH,+Wilsdruff/Amtsgericht+Dresden+HRB+16973",
+    "pass": 3
+   },
+   {
+    "quote": "Patent: Mobile laser crash barrier",
+    "url": "https://www.northdata.com/ALOtec+Dresden+GmbH,+Wilsdruff/Amtsgericht+Dresden+HRB+16973",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "About the company | ALOtec Dresden GmbH — Installation of the first industrial robot for contract manufacturing at ALOtec Dresden GmbH. First use of a diode laser from Laserline. Integration of E-MAqS laser power control. First trials with the laser powder cladding process.",
+    "url": "https://www.alotec.de/en/about-alotec/",
+    "pass": 3
+   },
+   {
+    "quote": "ALOtec Dresden GmbH - LinkedIn 日本 — ALOtec Dresden GmbH is a system integrator and also a contract manufacturer for state of the art laser systems as hardening and additive manufacturing machines.",
+    "url": "https://jp.linkedin.com/company/alotec-dresden",
+    "pass": 3
+   },
+   {
+    "quote": "ALOtec Dresden - Crunchbase Company Profile & FundingCompany for laser hardening | ALOtec Dresden GmbHALOtec Dresden GmbH - EFBALOtec GmbH - nsti — Who are ALOtec Dresden's competitors? Alternatives and possible competitors to ALOtec Dresden may include TRUMPF, Mitsubishi Electric Innovation Fund, and DMG MORI. ALOtec Dresden was spun off from the Fraunhofer IWS as an independent company in 1998 a",
+    "url": "https://www.crunchbase.com/organization/alotec-dresden",
+    "pass": 3
+   },
+   {
+    "quote": "Company for laser hardening | ALOtec Dresden GmbH — ALOtec Dresden was spun off from the Fraunhofer IWS as an independent company in 1998 and is today a technology leader in the field of laser hardening and laser cladding.",
+    "url": "https://www.xn--laserhrten-v5a.de/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ALOtec Dresden GmbH - EFB — ALOtec Dresden GmbH ALOtec Dresden GmbH Zum Wiesengrund 2 01723 Kesselsdorf Deutschland Tel.: +49 35204 79 44-0 Fax: +49 35204 79 44-1 Mail: info@alotec.de Web: https://alotec.de",
+    "url": "https://www.efb.de/alotec.html",
+    "pass": 3
+   },
+   {
+    "quote": "About the company | ALOtec Dresden GmbH — ALOtec Dresden About ALOtec Dresden Over 25 years of experience in the field of laser material processing guarantees you the highest quality. We design and manufacture your individual laser system for hardening or cladding and are at your side as a competent service provider in the fields of laser hardening and laser cladding. In cooperation with the Fraun",
+    "url": "https://www.alotec.de/en/about-alotec/",
+    "pass": 3
+   },
+   {
+    "quote": "Company for laser systems and contract manufacturing | ALOtec ... — Get to know us The company ALOtec Dresden is a strong technology partner for the metalworking industry that has specialized in the fabrication of customized and turnkey robot systems for laser hardening and laser cladding for over 25 years. ALOtec Dresden GmbH also offers services in the fields of laser hardening and laser claddin",
+    "url": "https://www.alotec.de/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ALOtec Dresden GmbH - LinkedIn — ALOtec Dresden GmbH | 5,422 followers on LinkedIn. Global leader in technology of laser systems for hardening and cladding. | ALOtec Dresden GmbH is a system integrator and also a contract ...",
+    "url": "https://www.linkedin.com/company/alotec-dresden",
+    "pass": 3
+   },
+   {
+    "quote": "ALOtec Dresden GmbH — GmbH (Limited Liability Company ... — ALOtec Dresden GmbH is a GmbH (Limited Liability Company) based in Wilsdruff StT Kesselsdorf. Company profile on Implisense.",
+    "url": "https://app.implisense.com/en/companies/alotec-dresden-gmbh-wilsdruff-stt-kesselsdorf--DEJLKJQDA720",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: ALOtec achieves faster, more accurate remote ... — ALOtec Dresden GmbH manufactures bespoke, robot-supported laser systems for complex parts—offering laser hardening, cladding and welding—to customers worldwide.",
+    "url": "https://www.casestudies.com/company/teamviewer/case-study/alotec-gains-a-competitive-advantage-with-after-sales-service-via-remote-support-with-augmented-reality",
+    "pass": 3
+   },
+   {
+    "quote": "About the company | ALOtec Dresden GmbH — ALOtec Dresden GmbH was spun off from the Fraunhofer IWS in 1998. Installation of the first industrial robot for contract manufacturing at ALOtec Dresden GmbH. First use of a diode laser from Laserline. Integration of E-MAqS laser power control. First trials with the laser powder cladding process.",
+    "url": "https://www.alotec.de/en/about-alotec/",
+    "pass": 3
+   },
+   {
+    "quote": "ALOtec - TeamViewer — ALOtec Dresden GmbH is a medium-sized company in Kesselsdorf, Germany, which has been manufacturing systems for robot-supported laser applications for 20 years in mould, tool and general engineering.",
+    "url": "https://www.teamviewer.com/en/success-stories/alotec/?context=660e4193-67d5-4131-8c87-3df7916f54b1",
+    "pass": 3
+   },
+   {
+    "quote": "ALOtec Dresden Revenue, Funding & Valuation - prospeo.io — ALOtec Dresden GmbH is a system integrator and also a contract manufacturer for state of the art laser systems as hardening and additive manufacturing machines.",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ALOtec Dresden GmbH, Wilsdruff, Germany - North Data — For this company, Employees numbers are only available to our premium service subscribers. Unlock the full potential of processed company data with our API or Quarterly Exports.",
+    "url": "https://www.northdata.com/ALOtec+Dresden+GmbH,+Wilsdruff/Amtsgericht+Dresden+HRB+16973",
+    "pass": 3
+   },
+   {
+    "quote": "ALOtec Dresden - Crunchbase Company Profile & FundingAbout the company | ALOtec Dresden GmbHALOtec Dresden GmbH — GmbH (Limited Liability Company ...ALOtec Dresden GmbH - RegistercheckALOtec Dresden GmbH, Wilsdruff - North Data — Frequently Asked Questions Where is ALOtec Dresden's headquarters? ALOtec Dresden is located in Kesselsdorf, Sachsen, Germany. Who are ALOtec Dresden's competitors? Alter",
+    "url": "https://www.crunchbase.com/organization/alotec-dresden",
+    "pass": 3
+   },
+   {
+    "quote": "ALOtec Dresden GmbH — GmbH (Limited Liability Company ... — Die ALOtec Dresden GmbH ist auf die marktliche Verbreitung von Forschungs- und Entwicklungsleistungen im Bereich der Werkstoff- und Strahltechnik spezialisiert.",
+    "url": "https://app.implisense.com/en/companies/alotec-dresden-gmbh-wilsdruff-stt-kesselsdorf--DEJLKJQDA720",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "If you put a company on your watch list, we'll notify you on your email",
+    "url": "https://www.northdata.com/ALOtec+Dresden+GmbH,+Wilsdruff/Amtsgericht+Dresden+HRB+16973",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ALOtec Dresden GmbH - LinkedIn ALOtec Dresden GmbH is a system integrator and also a contract manufacturer for state of the art laser systems as hardening and additive manufacturing machines.",
+    "url": "https://www.linkedin.com/company/alotec-dresden",
+    "pass": 3
+   },
+   {
+    "quote": "Dr.-Ing. Clemens Kuhn – CEO / MD bei ALOtec Dresden GmbH ...Danilo Wolf – ALOtec Dresden GmbH | LinkedInALOtec Dresden GmbH on LinkedIn: #alotec #robot #laser # ...Norbert W. – -- | LinkedInALOtec Dresden GmbH on LinkedIn: #alotec #laser #technology # ...ALOtec Dresden GmbH auf LinkedIn: #alotec #laser #technology ... CEO / MD bei ALOtec Dresden GmbH · Berufserfahrung: ALOtec Dresden GmbH · Ausbil",
+    "url": "https://de.linkedin.com/in/dr-ing-clemens-kuhn-391924102",
+    "pass": 3
+   },
+   {
+    "quote": "Danilo Wolf – ALOtec Dresden GmbH | LinkedInALOtec Dresden GmbH on LinkedIn: #alotec #robot #laser # ...Norbert W. – -- | LinkedInALOtec Dresden GmbH on LinkedIn: #alotec #laser #technology # ...ALOtec Dresden GmbH auf LinkedIn: #alotec #laser #technology ... Berufserfahrung: ALOtec Dresden GmbH · Ort: Deutschland · 181 Kontakte auf LinkedIn. Sehen Sie sich das Profil von Danilo Wolf Danilo Wolf a",
+    "url": "https://de.linkedin.com/in/danilo-wolf-6873131a6",
+    "pass": 3
+   },
+   {
+    "quote": "ALOtec Dresden GmbH on LinkedIn: #alotec #robot #laser # ... Mit innovativen Lasertechnologien, die die Umweltbelastung minimieren und die Langlebigkeit von Bauteilen erhöhen, setzt ALOtec Maßstäbe für nachhaltige Produktion.",
+    "url": "https://www.linkedin.com/posts/alotec-dresden_alotec-robot-laser-activity-7124654615106596864-XDKV",
+    "pass": 3
+   },
+   {
+    "quote": "Dr.-Ing. Clemens Kuhn – CEO / MD bei ALOtec Dresden GmbH ...Imprint - ALOtec DresdenContact | Laser hardening - ALOtec DresdenALOtec Dresden GmbH Management Team | Org Chart - RocketReach CEO / MD bei ALOtec Dresden GmbH · Berufserfahrung: ALOtec Dresden GmbH · Ausbildung: Technische Universität Darmstadt · Standort: Dresden und Umgebung · 500+ Kontakte auf LinkedIn. Please note: Banners and skysc",
+    "url": "https://de.linkedin.com/in/dr-ing-clemens-kuhn-391924102",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ALOtec Dresden GmbH - Facebook See all Zum Wiesengrund 2 01723 Wilsdruff, Germany 0 people follow this http://www.alotec.de/ +49 35204 79440 Price range · $ info@alotec.de",
+    "url": "https://www.facebook.com/ALOtec-Dresden-GmbH-2046541765559497/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.alotec.de/en/startpage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alotec.de/en/contract-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alotec.de/en/laser-powder-cladding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alotec.de/en/laser-wire-cladding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alotec.de/en/laser-hardening/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.alotec.de/wp-content/uploads/2024/01/Additive-Beschichtung_01a-1024x789.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.alotec.de/wp-content/uploads/2024/01/Auftragsfertigung_Reparatur_02-1024x682.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.alotec.de/wp-content/uploads/2024/02/Additive-Fertigung_01-1024x576.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.alotec.de/wp-content/uploads/2023/11/LDA_twin_01-1024x683.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/alotec-dresden",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/alotec-dresden",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xn--laserhrten-v5a.de/en/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/alotec-dresden",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.teamviewer.com/en-us/success-stories/?previous_page=197567&&utm_source=google",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/teamviewer/case-study/alotec-gains-a-competitive-advantage-with-after-sales-service-via-remote-support-with-augmented-reality",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.teamviewer.com/en/success-stories/?context=660e4193-67d5-4131-8c87-3df7916f54b1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/alotec-dresden-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/ALOtec+Dresden+GmbH,+Wilsdruff/Amtsgericht+Dresden+HRB+16973",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/alotec-dresden",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/alotec-dresden",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/dr-ing-clemens-kuhn-391924102",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/danilo-wolf-6873131a6",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/alotec-dresden_alotec-robot-laser-activity-7124654615106596864-XDKV",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ALOtec-Dresden-GmbH-2046541765559497/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/dr-ing-clemens-kuhn-391924102",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ALOtec Dresden GmbH 日本 導入",
+   "results": [
+    "https://www.alotec.de/en/about-alotec/",
+    "https://jp.linkedin.com/company/alotec-dresden",
+    "https://www.crunchbase.com/organization/alotec-dresden",
+    "https://www.xn--laserhrten-v5a.de/en/company/",
+    "https://www.efb.de/alotec.html",
+    "https://www.nsti.org/directory/org.html?i=136",
+    "https://www.alotec.de/en/startpage/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALOtec Dresden GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.alotec.de/en/about-alotec/",
+    "https://www.alotec.de/en/company/",
+    "https://www.linkedin.com/company/alotec-dresden",
+    "https://app.implisense.com/en/companies/alotec-dresden-gmbh-wilsdruff-stt-kesselsdorf--DEJLKJQDA720",
+    "https://en.industryarena.com/alotec-dresden",
+    "https://www.n-denkei.co.jp/search/results/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALOtec Dresden GmbH Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ALOtec Dresden GmbH manufacturing customer case study",
+   "results": [
+    "https://www.teamviewer.com/en-us/success-stories/alotec/?previous_page=197567&&utm_source=google",
+    "https://www.casestudies.com/company/teamviewer/case-study/alotec-gains-a-competitive-advantage-with-after-sales-service-via-remote-support-with-augmented-reality",
+    "https://www.alotec.de/en/about-alotec/",
+    "https://www.teamviewer.com/en/success-stories/alotec/?context=660e4193-67d5-4131-8c87-3df7916f54b1",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/teamviewer_alotec-1_911304.pdf",
+    "https://static.teamviewer.com/resources/2020/09/ALOtec-TeamViewer-Case-Study_EN_quality.pdf",
+    "https://www.alotec.de/en/research-and-development/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALOtec Dresden GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.reseller.co.nz/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALOtec Dresden GmbH founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/alotec-dresden-revenue",
+    "https://www.northdata.com/ALOtec+Dresden+GmbH,+Wilsdruff/Amtsgericht+Dresden+HRB+16973",
+    "https://www.crunchbase.com/organization/alotec-dresden",
+    "https://www.alotec.de/en/about-alotec/",
+    "https://app.implisense.com/en/companies/alotec-dresden-gmbh-wilsdruff-stt-kesselsdorf--DEJLKJQDA720",
+    "https://www.registercheck.de/companies/alotec-dresden-gmbh/dresden-hrb-16973",
+    "https://www.northdata.de/ALOtec+Dresden+GmbH,+Wilsdruff/Amtsgericht+Dresden+HRB+16973"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ALOtec Dresden GmbH",
+   "results": [
+    "https://note.com/tag/ゴジラ‑0.0",
+    "https://note.com/muratamika2021",
+    "https://note.com/topic/music",
+    "https://note.com/witty_clover608/n/na857017670b3",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/dsm_niigata/n/n8640134d27c2",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ALOtec Dresden GmbH",
+   "results": [
+    "https://x.com/alotec99/reposts",
+    "https://x.com/",
+    "https://x.com/UMFORMtechnik",
+    "https://x.com/BastionMediaFR/status/2111423458085315043",
+    "https://x.com/geocrises/status/2111435063967486411",
+    "https://x.com/mrrasmulan/status/2118587087179948337",
+    "https://x.com/7NewsBrisbane/status/2125869220307091754"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ALOtec Dresden GmbH",
+   "results": [
+    "https://www.linkedin.com/company/alotec-dresden",
+    "https://de.linkedin.com/in/dr-ing-clemens-kuhn-391924102",
+    "https://de.linkedin.com/in/danilo-wolf-6873131a6",
+    "https://www.linkedin.com/posts/alotec-dresden_alotec-robot-laser-activity-7124654615106596864-XDKV",
+    "https://de.linkedin.com/in/norbert-w-3b2207267",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7178624284158758912",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7156233940775632896/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ALOtec Dresden GmbH",
+   "results": [
+    "https://www.facebook.com/ALOtec-Dresden-GmbH-2046541765559497/",
+    "https://www.facebook.com/alotec.alotec/",
+    "https://www.facebook.com/profile.php/?id=100076954887607",
+    "https://www.facebook.com/AltecSTT/",
+    "https://www.facebook.com/Alotec/",
+    "https://www.facebook.com/ÀLOTEC-ALUMINUM-175172882541702/",
+    "https://www.facebook.com/p/Alotec-SOLAR-system-61593173304144/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALOtec Dresden GmbH note 社長",
+   "results": [
+    "https://www.alotec.de/en/about-alotec/",
+    "https://www.alotec.de/en/company/",
+    "https://www.registercheck.de/companies/alotec-dresden-gmbh/dresden-hrb-16973",
+    "https://de.linkedin.com/in/dr-ing-clemens-kuhn-391924102",
+    "https://en.industryarena.com/alotec-dresden/imprint",
+    "https://www.xn--laserhrten-v5a.de/en/contact-persons/",
+    "https://rocketreach.co/alotec-dresden-gmbh-management_b43ecd28c1e33978"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALOtec Dresden GmbH X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部21頁・検索12回）"
+ }
+}

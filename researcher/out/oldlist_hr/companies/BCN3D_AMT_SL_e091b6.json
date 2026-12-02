@@ -1,0 +1,1406 @@
+{
+ "name": "BCN3D  (AMT SL)",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-02T06:33:23.455093+00:00",
+ "official_url": "https://www.bcn3d.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "BCN3D Technologies: Professional desktop FFF 3D Printers models",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BCN3D Acquired by Quantum to Accelerate Light Industrial 3D Printing and Secure Long-Term Growth",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BCN3D Aurora: A High-Speed Industrial FFF 3D printing with AI parametric design",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "is an industrial FFF 3D printer that redefines additive manufacturing by integrating AI Parametric Design to generate 3D models without CAD expertise, alongside proven IDEX technology, a 70°C heated chamber, and high-speed 400 mm/s throughput.",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Combining a new generation of state-of-the-art 3D printers and a Smart Cabinet, this series provides industrial power for a seamless daily operation.",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A leader in 3D printing solutions worldwide that, above all, believes in enabling professionals and innovators to materialize their ideas.",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nissan is ahead of the curve with a dynamic implementation of 3D printed tooling.",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "+700 printed tools, jigs & fixtures",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In-house 3D printed tooling brings an efficiency overhaul to Saint-Gobain’s production line",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BCN3D Printers are equipped with Independent Dual Extrusion System, which makes all the difference in precise, multi-material 3D printing.",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What's new in the world of 3D printing?",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BCN3D Aurora: A New Era of Industrial 3D Printing Powered by Artificial Intelligence",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Spanish Snack Manufacturer RISI Cuts Critical Spare Parts Costs by 50% with Industrial 3D Printing",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock the Full Potential of 1.75 mm Printing: Introducing the BCN3D X Upgrade Kit",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FFF 3D Printing technology provides Prodrive with a huge range of possibilities to transform the manufacturing and production process for the actual racing cars they produce",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We launched Aurora: the first AI-driven 3D printer on the market, redefining professional additive manufacturing with intelligent automation, predictive calibration, and maximum production efficiency.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Ingroup integrated BCN3D into its industrial group, strengthening our capabilities to deliver end-to-end 3D printing solutions and drive the next generation of digital manufacturing.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We introduced the BCN3D Omega I60, a high-speed industrial 3D printer built for the factory floor as well as the new generation of the BCN3D Epsilon Series, featuring new aesthetics, upgraded electronics and XYZ autocalibration.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We announced Viscous Lithography Manufacturing (VLM)™: a never-before-seen resin-based 3D printing technology that unlocks manufacturing autonomy. Our VLM Technology Adoption Program allows companies across all industries to test the breakthrough technology out for themselves.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "In our commitment to providing the best ecosystem across both hardware and software, we acquired AstroPrint: a 3D printing software company known for its sophisticated cloud solutions. Next to that, we also released BCN3D Stratos, a new updated version of our slicer and the brand new BCN3D Cloud.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "In September 2020, we launched the BCN3D Epsilon and Sigma series, featuring brand new state-of-the-art 3D printers together with the Smart Cabinet for optimum filament storage.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We released the first version of our BCN3D Epsilon printer, designed for large-scale parts with industrial-grade materials for a powerful, professional 3D printing solution.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We spun off from technological centre CIM-UPC to become a standalone company specialising in designing, manufacturing and distributing 3D printers.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "In September 2017, we released the Sigmax: the most versatile desktop 3D printer on the market. The Sigmax was designed for all kinds of applications, from education and research, to functional prototypes.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We changed our name from RepRapBCN to BCN3D Technologies, for which we are known today. This coincided with the launch of the BCN3D Sigma, the first commercial printer with Independant Dual Extrusion technology (IDEX) that doubles your productivity with duplication and mirror modes and offers neat multi-colour and multi-material parts.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We began as a division of the CIM-UPC, a non-profit organization for the advancement of technology and a leader in additive manufacturing. Through the Open Source RepRap project under the name RepRapBCN, we specialised in FFF (Fused Filament Fabrication) technology and investigated and released RepRap printers from 2012-2014 to get us started in the 3D printing industry.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Design that enables design; at BCN3D, we are meticulous. Our desktop 3D printers are crafted after a long process of design and investigation to ensure that the end result is optimal. From the assembly stages to picking up the phone to assist with any user doubt, we are aiming for the highest quality",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We want to give the best tool possible to those who are going to change how things are made in the future. Co-creating and co-innovating with them is a must at BCN3D; this is why we want to be part of the processes and build relations to continue being enablers in many different industry fields. We work for combining our expertise with groundbreaking ideas to create change.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our printers are tools made to be used. We design them to be robust, efficient, versatile and adaptable, because, first of all, they need to meet the needs of those who are going to materialize ideas with them. We do not have a customer centre: customers are our centre.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "This project is funded by the Ministry of Science and Innovation, and is based on the development of technology using 3D printing technology to study breast cancer cells. This collaborative project is led by the University of Girona, together with BCN3D Technologies and CIM UPC.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "BCN3D is developing the HIBRI4D project \"Research and development of 4D Printing Technology for multi-material and multi-functional processing with embedded electronics and sensorics\", its main objective being the research and development of an automated flexible manufacturing system based on 4D Printing.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": ", an investment program of",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Proyecto PLEC2021-007523 financiado por:",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printers in the Manufacturing Industry, use cases - BCN3D",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Get to market faster tightening supply chains thanks to 3D printing flexibility for validating manufacturing processes.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce costs and time thanks to 3D printing by producing tools in-house instead of using outsourced or traditional manufacturing methods.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "BCN3D Printers in Manufacturing",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "IDEX technology: Same investment, double productivity",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Big volume with the biggest printing surface",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The BCN3D Epsilon offers a large print volume of 420x300x400mm. The main advantage of this feature is its proportions, offering the largest printing surface on the market with an incredible height of 400mm. This allows to print the vast majority of parts that are manufactured.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "A family of hotends which adapts to your production needs",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The hotend family offers a wide range of nozzle sizes that adapt to various needs; from printing small delicate details to big and robust parts. Just changing the toolhead, you will be able to manufacture the majority of the models.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Grinding and Erosion Leader Vollmer of America Innovates with Specialized, Cost-Effective 3D Printed Tooling",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "In-house 3D printed tooling brings an efficiency overhaul to Saint-Gobain’s production line",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "We visited industry-leading manufacturer Saint-Gobain in its facilities in L’Arboç, Barcelona. Since 2019, the incorporation of 3D printing across its shop floor has saved the company around 170.000€ and reduced lead times of its tooling by 93%. The 3D printed parts take the shape of tools, jigs, and fixtures and perform applications for anything from positioning to quality control.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Iterative design with 3D printing gives TwoNav’s GPS devices steadfast reliability",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Outdoor equipment manufacturer TwoNav is experiencing a more flexible, iterative design process, a quicker time to market, and a reduction in expenses since incorporating 3D printing. The company is not only using BCN3D’s technology for designing, prototyping, and end-use parts, but also for tooling in and around their production line.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Replique and BASF Forward AM’s food safe 3D printing process for Miele",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "German 3D printing platform Replique and BASF Forward AM’s material experts are working together to create parts for home appliances manufacturer Miele, using a food safe 3D printing process for parts in contact with consumable goods. IDEX technology ensured a fast-tracked, profitable process for this low volume batch production.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Nissan is ahead of the curve with a dynamic implementation of 3D printed tools, jigs and fixtures in its assembly lines",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The CIM UPC step up their game with an army of BCN3D printers and Smart Cabinets",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Tecalum Industrial: Remarkable time and cost savings in the industrial sector thanks to 3D printed tooling",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "For Tecalum Industrial, implementing 3D printing into their day-to-day activities resulted in a great return on investment. Not only they significantly reduced the cost of producing customized tooling, jigs, and fixtures but they also save a remarkable amount of time by fabricating these parts in-house.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Dlimit: achieving maximum efficiency thanks to 3D printed tooling",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Dlimit has revolutionized its workflow since incorporating 3D printing to fabricate 100% functional customized tooling, which enables them to maximize efficiency, reducing a significant amount of time and costs in their production process of queue management systems.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "BORN Motor: 3D printed motorcycle parts for time and cost savings",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "BORN Motor customizes high-quality deconstructed motorcycles and is using 3D printing for manufacturing final parts instead of traditional processes, saving €2,000 for each motorcycle modified.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "IDEX Technology for low volume batch production: Doubling productivity at the BCN3D Print Farm",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Historias de éxito, impresión 3D - BCN3D Technologies",
+    "url": "https://bcn3d.com/category/use-cases/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printers",
+    "url": "https://bcn3d.com/category/use-cases/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "BCN3D Acquired by Quantum to Accelerate Light Industrial 3D Printing and Secure Long-Term Growth",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BCN3D Aurora: A High-Speed Industrial FFF 3D printing with AI parametric design",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "is an industrial FFF 3D printer that redefines additive manufacturing by integrating AI Parametric Design to generate 3D models without CAD expertise, alongside proven IDEX technology, a 70°C heated chamber, and high-speed 400 mm/s throughput.",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Combining a new generation of state-of-the-art 3D printers and a Smart Cabinet, this series provides industrial power for a seamless daily operation.",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In-house 3D printed tooling brings an efficiency overhaul to Saint-Gobain’s production line",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BCN3D Aurora: A New Era of Industrial 3D Printing Powered by Artificial Intelligence",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Spanish Snack Manufacturer RISI Cuts Critical Spare Parts Costs by 50% with Industrial 3D Printing",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FFF 3D Printing technology provides Prodrive with a huge range of possibilities to transform the manufacturing and production process for the actual racing cars they produce",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We launched Aurora: the first AI-driven 3D printer on the market, redefining professional additive manufacturing with intelligent automation, predictive calibration, and maximum production efficiency.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Ingroup integrated BCN3D into its industrial group, strengthening our capabilities to deliver end-to-end 3D printing solutions and drive the next generation of digital manufacturing.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We introduced the BCN3D Omega I60, a high-speed industrial 3D printer built for the factory floor as well as the new generation of the BCN3D Epsilon Series, featuring new aesthetics, upgraded electronics and XYZ autocalibration.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We announced Viscous Lithography Manufacturing (VLM)™: a never-before-seen resin-based 3D printing technology that unlocks manufacturing autonomy. Our VLM Technology Adoption Program allows companies across all industries to test the breakthrough technology out for themselves.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We released the first version of our BCN3D Epsilon printer, designed for large-scale parts with industrial-grade materials for a powerful, professional 3D printing solution.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We spun off from technological centre CIM-UPC to become a standalone company specialising in designing, manufacturing and distributing 3D printers.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We began as a division of the CIM-UPC, a non-profit organization for the advancement of technology and a leader in additive manufacturing. Through the Open Source RepRap project under the name RepRapBCN, we specialised in FFF (Fused Filament Fabrication) technology and investigated and released RepRap printers from 2012-2014 to get us started in the 3D printing industry.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "BCN3D is developing the HIBRI4D project \"Research and development of 4D Printing Technology for multi-material and multi-functional processing with embedded electronics and sensorics\", its main objective being the research and development of an automated flexible manufacturing system based on 4D Printing.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printers in the Manufacturing Industry, use cases - BCN3D",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Get to market faster tightening supply chains thanks to 3D printing flexibility for validating manufacturing processes.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce costs and time thanks to 3D printing by producing tools in-house instead of using outsourced or traditional manufacturing methods.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Create low-volume batches of end-use parts with industrial-grade materials that closely match traditional expensive machined tooling, gijs and fixtures.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "BCN3D Printers in Manufacturing",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Use cases in Manufacturing Industry",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "In-house 3D printed tooling brings an efficiency overhaul to Saint-Gobain’s production line",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "We visited industry-leading manufacturer Saint-Gobain in its facilities in L’Arboç, Barcelona. Since 2019, the incorporation of 3D printing across its shop floor has saved the company around 170.000€ and reduced lead times of its tooling by 93%. The 3D printed parts take the shape of tools, jigs, and fixtures and perform applications for anything from positioning to quality control.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Outdoor equipment manufacturer TwoNav is experiencing a more flexible, iterative design process, a quicker time to market, and a reduction in expenses since incorporating 3D printing. The company is not only using BCN3D’s technology for designing, prototyping, and end-use parts, but also for tooling in and around their production line.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "German 3D printing platform Replique and BASF Forward AM’s material experts are working together to create parts for home appliances manufacturer Miele, using a food safe 3D printing process for parts in contact with consumable goods. IDEX technology ensured a fast-tracked, profitable process for this low volume batch production.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Tecalum Industrial: Remarkable time and cost savings in the industrial sector thanks to 3D printed tooling",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "For Tecalum Industrial, implementing 3D printing into their day-to-day activities resulted in a great return on investment. Not only they significantly reduced the cost of producing customized tooling, jigs, and fixtures but they also save a remarkable amount of time by fabricating these parts in-house.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "BORN Motor customizes high-quality deconstructed motorcycles and is using 3D printing for manufacturing final parts instead of traditional processes, saving €2,000 for each motorcycle modified.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "BCN3D has proven that additive manufacturing is the most cost-effective solution for producing low volume batches, including 47 3D printed plastic pieces in each manufactured 3D printer.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Find out how we help innovators change the world in different industries such as engineering, education, manufacturing and much more.",
+    "url": "https://bcn3d.com/category/use-cases/",
+    "pass": 1
+   },
+   {
+    "quote": "Spanish Snack Manufacturer RISI Cuts Critical Spare Parts Costs by 50% with Industrial 3D Printing",
+    "url": "https://bcn3d.com/category/use-cases/",
+    "pass": 1
+   },
+   {
+    "quote": "FFF 3D Printing technology provides Prodrive with a huge range of possibilities to transform the manufacturing and production process for the actual racing cars they produce",
+    "url": "https://bcn3d.com/category/use-cases/",
+    "pass": 1
+   },
+   {
+    "quote": "RMC Motorsport reduces 95% of production times and 40% manufacturing costs by 3D printing end-use parts for their rally cars.",
+    "url": "https://bcn3d.com/category/use-cases/",
+    "pass": 1
+   },
+   {
+    "quote": "Alstom collaborates with Replique to implement the first metal serial production part using additive manufacturing",
+    "url": "https://bcn3d.com/category/use-cases/",
+    "pass": 1
+   },
+   {
+    "quote": "In-house 3D printed tooling brings an efficiency overhaul to Saint-Gobain’s production line",
+    "url": "https://bcn3d.com/category/use-cases/",
+    "pass": 1
+   },
+   {
+    "quote": "Tre Zeta Group’s 3D printed footwear centering jigs make for swift and efficient manufacturing",
+    "url": "https://bcn3d.com/category/use-cases/",
+    "pass": 1
+   },
+   {
+    "quote": "Create low-volume batches of end-use parts with industrial-grade materials that closely match common injection-molded plastics.",
+    "url": "https://bcn3d.com/industries/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "FFF 3D Printing technology provides Prodrive with a huge range of possibilities to transform the manufacturing and production process for the actual racing cars they produce",
+    "url": "https://bcn3d.com/industries/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "World-leading motorsport and advanced technology company Prodrive has implemented additive manufacturing technology to print parts for production use for the actual racing vehicles they build and provide them with a huge range of possibilities that traditional manufacturing methods couldn’t.",
+    "url": "https://bcn3d.com/industries/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "Outdoor equipment manufacturer TwoNav is experiencing a more flexible, iterative design process, a quicker time to market, and a reduction in expenses since incorporating 3D printing. The company is not only using BCN3D’s technology for designing, prototyping, and end-use parts, but also for tooling in and around their production line.",
+    "url": "https://bcn3d.com/industries/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "German 3D printing platform Replique and BASF Forward AM’s material experts are working together to create parts for home appliances manufacturer Miele, using a food safe 3D printing process for parts in contact with consumable goods. IDEX technology ensured a fast-tracked, profitable process for this low volume batch production.",
+    "url": "https://bcn3d.com/industries/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "BCN3D has proven that additive manufacturing is the most cost-effective solution for producing low volume batches, including 47 3D printed plastic pieces in each manufactured 3D printer.",
+    "url": "https://bcn3d.com/industries/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "BORN Motor customizes high-quality deconstructed motorcycles and is using 3D printing for manufacturing final parts instead of traditional processes, saving €2,000 for each motorcycle modified.",
+    "url": "https://bcn3d.com/industries/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "Create low-volume batches of end-use parts with industrial-grade materials that closely match common injection-molded plastics.",
+    "url": "https://bcn3d.com/industries/product-design/",
+    "pass": 1
+   },
+   {
+    "quote": "Outdoor equipment manufacturer TwoNav is experiencing a more flexible, iterative design process, a quicker time to market, and a reduction in expenses since incorporating 3D printing. The company is not only using BCN3D’s technology for designing, prototyping, and end-use parts, but also for tooling in and around their production line.",
+    "url": "https://bcn3d.com/industries/product-design/",
+    "pass": 1
+   },
+   {
+    "quote": "German 3D printing platform Replique and BASF Forward AM’s material experts are working together to create parts for home appliances manufacturer Miele, using a food safe 3D printing process for parts in contact with consumable goods. IDEX technology ensured a fast-tracked, profitable process for this low volume batch production.",
+    "url": "https://bcn3d.com/industries/product-design/",
+    "pass": 1
+   },
+   {
+    "quote": "BORN Motor customizes high-quality deconstructed motorcycles and is using 3D printing for manufacturing final parts instead of traditional processes, saving €2,000 for each motorcycle modified.",
+    "url": "https://bcn3d.com/industries/product-design/",
+    "pass": 1
+   },
+   {
+    "quote": "Encourages creativity and exposes students to professional tools used by a wide range of industries, preparing them for the coming future.",
+    "url": "https://bcn3d.com/industries/universities/",
+    "pass": 1
+   },
+   {
+    "quote": "Two industrial designers from Barcelona have created a swimming fin to accelerate the rehabilitation of Pedro, a 16-year-old boy who suffered a stroke, which paralyzed half part of his body.",
+    "url": "https://bcn3d.com/industries/universities/",
+    "pass": 1
+   },
+   {
+    "quote": "Create low-volume batches of end-use parts for your clients with industrial-grade materials that closely match common injection-molded plastics.",
+    "url": "https://bcn3d.com/industries/service-bureau/",
+    "pass": 1
+   },
+   {
+    "quote": "German 3D printing platform Replique and BASF Forward AM’s material experts are working together to create parts for home appliances manufacturer Miele, using a food safe 3D printing process for parts in contact with consumable goods. IDEX technology ensured a fast-tracked, profitable process for this low volume batch production.",
+    "url": "https://bcn3d.com/industries/service-bureau/",
+    "pass": 1
+   },
+   {
+    "quote": "BCN3D Technologies keeps taking important steps in order to achieve his goal of bringing the digital manufacturing technology to everyone.",
+    "url": "https://bcn3d.com/industries/service-bureau/",
+    "pass": 1
+   },
+   {
+    "quote": "BCN3D has proven that additive manufacturing is the most cost-effective solution for producing low volume batches, including 47 3D printed plastic pieces in each manufactured 3D printer.",
+    "url": "https://bcn3d.com/industries/service-bureau/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing helps isolate cells from one of the most aggressive breast cancers",
+    "url": "https://bcn3d.com/industries/healthcare/",
+    "pass": 1
+   },
+   {
+    "quote": "Scientists from the University of Girona have successfully isolated breast cancer stem cells using additive manufacturing.",
+    "url": "https://bcn3d.com/industries/healthcare/",
+    "pass": 1
+   },
+   {
+    "quote": "Two industrial designers from Barcelona have created a swimming fin to accelerate the rehabilitation of Pedro, a 16-year-old boy who suffered a stroke, which paralyzed half part of his body.",
+    "url": "https://bcn3d.com/industries/healthcare/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing helps isolate cells from one of the most aggressive breast cancers",
+    "url": "https://bcn3d.com/industries/research/",
+    "pass": 1
+   },
+   {
+    "quote": "Scientists from the University of Girona have successfully isolated breast cancer stem cells using additive manufacturing.",
+    "url": "https://bcn3d.com/industries/research/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing a 3D printed unique marble machine",
+    "url": "https://bcn3d.com/industries/architecture/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "BCN3D Acquired by Quantum to Accelerate Light Industrial 3D Printing and Secure Long-Term Growth",
+    "url": "https://bcn3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In our commitment to providing the best ecosystem across both hardware and software, we acquired AstroPrint: a 3D printing software company known for its sophisticated cloud solutions. Next to that, we also released BCN3D Stratos, a new updated version of our slicer and the brand new BCN3D Cloud.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We want to give the best tool possible to those who are going to change how things are made in the future. Co-creating and co-innovating with them is a must at BCN3D; this is why we want to be part of the processes and build relations to continue being enablers in many different industry fields. We work for combining our expertise with groundbreaking ideas to create change.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Two industrial designers from Barcelona have created a swimming fin to accelerate the rehabilitation of Pedro, a 16-year-old boy who suffered a stroke, which paralyzed half part of his body.",
+    "url": "https://bcn3d.com/industries/universities/",
+    "pass": 1
+   },
+   {
+    "quote": "By purchasing a BCN3D printer you will have unlimited free access to BCN3D customer care program, with 3D printing specialists available and ready to answer all your queries. BCN3D experts will be ready to assist you and guide you through the onboarding when joining the BCN3D family. We want to be part of your 3D printing journey and offer you a flawless experience.",
+    "url": "https://bcn3d.com/industries/healthcare/",
+    "pass": 1
+   },
+   {
+    "quote": "Two industrial designers from Barcelona have created a swimming fin to accelerate the rehabilitation of Pedro, a 16-year-old boy who suffered a stroke, which paralyzed half part of his body.",
+    "url": "https://bcn3d.com/industries/healthcare/",
+    "pass": 1
+   },
+   {
+    "quote": "By purchasing a BCN3D printer you will have unlimited free access to BCN3D customer care program, with 3D printing specialists available and ready to answer all your queries. BCN3D experts will be ready to assist you and guide you through the onboarding when joining the BCN3D family. We want to be part of your 3D printing journey and offer you a flawless experience.",
+    "url": "https://bcn3d.com/industries/schools/",
+    "pass": 1
+   },
+   {
+    "quote": "Nessun prodotto nel carrello.",
+    "url": "https://bcn3d.com/it/category/success-stories-it/",
+    "pass": 1
+   },
+   {
+    "quote": "Il prototipo di treno di Hyperloop CHF con parti stampate in 3D vince l’oro all’ Hyperloop pod competition",
+    "url": "https://bcn3d.com/it/category/success-stories-it/",
+    "pass": 1
+   },
+   {
+    "quote": "基調講演にはCEOのGreg Mark、グローバルセールス・サービス・パートナーシップ担当VPのDarcey Harrison、グローバルチャネルセールス担当VPのBrian Houle、CMOのBryan Sempleが登壇",
+    "url": "https://ja.mfgrobots.com/mfg/3dprinting/1007047694.html",
+    "pass": 3
+   },
+   {
+    "quote": "BCN3D Acquired by Quantum to Accelerate Light Industrial 3D Printing and Secure Long-Term Growth - BCN3D Technologies",
+    "url": "https://bcn3d.com/bcn3d-acquired-by-quantum-to-accelerate-light-industrial-3d-printing-and-secure-long-term-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "(a company owned by shareholders of the",
+    "url": "https://bcn3d.com/bcn3d-acquired-by-quantum-to-accelerate-light-industrial-3d-printing-and-secure-long-term-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "This acquisition ensures that these technologies — and the roadmap behind them — will continue to evolve under a renewed, future-ready structure. Quantum will build on this foundation to drive innovation, strengthen BCN3D’s position in the light industrial market, and expand its offering to meet the changing needs of modern manufacturing.",
+    "url": "https://bcn3d.com/bcn3d-acquired-by-quantum-to-accelerate-light-industrial-3d-printing-and-secure-long-term-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Quantum is a newly established entity backed by private investors, supported by Sorigué, Banasegur (Sabseg Group), Terberfer, and Inversions Vall (a company owned by shareholders of the Vall Companys agri-food group). Its mission is to drive strategic industrial assets through long-term investment and operational expertise.",
+    "url": "https://bcn3d.com/bcn3d-acquired-by-quantum-to-accelerate-light-industrial-3d-printing-and-secure-long-term-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "POL. ACTIVA PARK, Carrer Tèrmens, 3, 25191 Lleida",
+    "url": "https://3d.bcn3d.com/aurora",
+    "pass": 3
+   },
+   {
+    "quote": "BCN3D Technologies Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/bcn3d/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/bcn3d/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Centro para el Desarrollo Tecnologico Industrial",
+    "url": "https://www.cbinsights.com/company/bcn3d/financials",
+    "pass": 3
+   },
+   {
+    "quote": "1 Acquisition",
+    "url": "https://www.cbinsights.com/company/bcn3d/financials",
+    "pass": 3
+   },
+   {
+    "quote": ". Their latest acquisition was",
+    "url": "https://www.cbinsights.com/company/bcn3d/financials",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Become a BCN3D reseller",
+    "url": "https://bcn3d.com/category/use-cases/",
+    "pass": 1
+   },
+   {
+    "quote": "Find a local BCN3D reseller - BCN3D Technologies",
+    "url": "https://bcn3d.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Find your local Reseller",
+    "url": "https://bcn3d.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect with a certified BCN3D local reseller specialized in our products and ready to provide technical support and advice. Browse our reseller locations below.",
+    "url": "https://bcn3d.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Become a BCN3D reseller",
+    "url": "https://bcn3d.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Become a BCN3D reseller - BCN3D Technologies",
+    "url": "https://bcn3d.com/become-a-reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Become a BCN3D reseller",
+    "url": "https://bcn3d.com/become-a-reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "ファブとそのOEMサプライヤー、EU顧客のサポートにご協力いただける",
+    "url": "https://ja.mfgrobots.com/mfg/3dprinting/1007047694.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Enter your e-mail address for updates",
+    "url": "https://bcn3d.com/category/use-cases/",
+    "pass": 1
+   },
+   {
+    "quote": "Enter your e-mail address for updates",
+    "url": "https://bcn3d.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@bcn3d.com",
+    "url": "https://bcn3d.com/become-a-reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Enter your e-mail address for updates",
+    "url": "https://bcn3d.com/become-a-reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Enter your e-mail address for updates",
+    "url": "https://bcn3d.com/fr/category/success-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Enter your e-mail address for updates",
+    "url": "https://bcn3d.com/it/category/success-stories-it/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BCN3D Technologies: Professional desktop FFF 3D Printers models — The BCN3D Aurora is an industrial FFF 3D printer that redefines additive manufacturing by integrating AI Parametric Design to generate 3D models without CAD expertise, alongside proven IDEX technology, a 70°C heated chamber, and high-speed 400 mm/s throughput.",
+    "url": "https://bcn3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "BCN3D Omega I60：先進材料とアプリケーションで産業用3Dプリントを解... — このブログ記事では、BCN3D Omega I60の能力を探り、Omega Proto、Omega Tooling CF、Omega Resistant Nylonの可能性を深く掘り下げ、これらの産業用マシン専用に開発された材料がいかにプロジェクトをブーストできるかを発見していただきます。",
+    "url": "https://ja.mfgrobots.com/mfg/3dprinting/1007047694.html",
+    "pass": 3
+   },
+   {
+    "quote": "BCN3D Acquired by Quantum to Accelerate Light Industrial 3D ... — Aug 19, 2025 · Following a strategic realignment in response to evolving market conditions and after navigating financial headwinds, BCN3D is pleased to announce that the company’s assets and operations have been acquired by Quantum.",
+    "url": "https://bcn3d.com/bcn3d-acquired-by-quantum-to-accelerate-light-industrial-3d-printing-and-secure-long-term-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "BCN3D：3Dプリンター「Epsilon」をアップデート - 大野インクジェット... — Jan 16, 2023 · 2023年1月16日 BCN3Dは、デスクトップ3Dプリンター「Epsilon」の新バージョンを発表し、基本仕様は変わらないものの、多くの改良が施されました。 2020年に発売された Epsilonは、デスクトップ型の産業用機器として設計されました。",
+    "url": "https://ohno-inkjet.com/?p=72876",
+    "pass": 3
+   },
+   {
+    "quote": "Bcn3d (amt Sl) - Additive Manufacturing, 3D Printing | FOB ... — Learn about Bcn3d (amt Sl), specializing in Additive Manufacturing, 3D Printing, participating in Formnext De 2026. Find contact details, website, and company background on FOB Business Directory.",
+    "url": "https://bbs.fobshanghai.com/company/i17u896j58y62b6.html",
+    "pass": 3
+   },
+   {
+    "quote": "About us - BCN3D Technologies — In September 2020, we launched the BCN3D Epsilon and Sigma series, featuring brand new state-of-the-art 3D printers together with the Smart Cabinet for optimum filament storage.",
+    "url": "https://bcn3d.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Bcn3d(amt Sl) - Additive Manufacturing, 3D Printing — Learn about Bcn3d (amt Sl), specializing in Additive Manufacturing, 3D Printing, participating in Formnext De 2026. Find contact details, website, and company background on FOB Business Directory.",
+    "url": "https://bbs.fobshanghai.com/company/i17u896j58y62b6.html",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora industrial 3D printer with AI design | BCN3D — Aurora is compatible with BCN3D Cloud 2.0 and uses the free BCN3D Stratos slicer. A built-in camera and a 7-inch capacitive touchscreen give you additional ways to work with the printer.",
+    "url": "https://3d.bcn3d.com/aurora",
+    "pass": 3
+   },
+   {
+    "quote": "BCN3D (Amt SL) | Spain | Metal Forming and Moulding Machines — Barcelona-based BCN3D designs and manufactures IDEX FFF 3D printers, industrial-grade filament and printing software. See named client references.",
+    "url": "https://www.matilogistics.com/supplier/bcn3d-amt-sl",
+    "pass": 3
+   },
+   {
+    "quote": "Contact BCN3D Technologies — Connect with a certified BCN3D local reseller specialized in our products and ready to provide technical support and advice.",
+    "url": "https://3d.bcn3d.com/contact-bcn3d-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Success Stories - BCN3D Technologies — Find out how we help innovators change the world in different industries such as engineering, education, manufacturing and much more.",
+    "url": "https://bcn3d.com/category/use-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printers in the Manufacturing Industry, use cases - BCN3D — Automotive giant Nissan is relying on a small farm of BCN3D printers in its Barcelona factory to fabricate 700 tools, jigs, and fixtures in its car assembly lines so far.",
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Nissan Utilizes BCN3D To Improve Manufacturing Efficiency ... — In this case study, we explore how Nissan has implemented BCN3D’s 3D printers to create customized tools, jigs, and fixtures for their assembly lines, resulting in significant cost and time savings.",
+    "url": "https://www.dynamism.com/learn/manufacturing/nissan-utilizes-bcn3d-to-improve-manufacturing-efficiency.html",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing in Breast Cancer Research: BCN3D Case Study ... — In this case study, we explore how BCN3D’s 3D printing technology has helped researchers isolate cells from aggressive breast cancers, paving the way for improved treatment options.",
+    "url": "https://www.dynamism.com/learn/3d-printing/bcn3d-medical-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "BCN3D Technologies: Professional desktop FFF 3D Printers models — BCN3D Technologies is one of the leading manufacturers of desktop 3D printers worldwide. BCN3D offers support and high-quality materials for your 3D printers projects.",
+    "url": "https://bcn3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "BCN3D - 2026 Company Profile, Team, Funding & Competitors ...BCN3D 2026 Company Profile: Valuation, Investors, Acquisition ...BCN3D Technologies Stock Price, Funding, Valuation, Revenue ...BCN3D Technologies – Growth Analysis & Alternative Companies –…BCN3D Technologies Information - RocketReachBCN3D — Company Profile | The Company CheckBCN3D Technologies: Revenue, Competitors, Alternatives — Jan ",
+    "url": "https://tracxn.com/d/companies/bcn3d/__Iw67FvsFOU1snF6TxblXQ2hXuYKLxAJJZujSgXqIw5E",
+    "pass": 3
+   },
+   {
+    "quote": "BCN3D 2026 Company Profile: Valuation, Investors, Acquisition ...BCN3D Technologies Stock Price, Funding, Valuation, Revenue ...BCN3D Technologies – Growth Analysis & Alternative Companies –…BCN3D Technologies Information - RocketReachBCN3D — Company Profile | The Company CheckBCN3D Technologies: Revenue, Competitors, Alternatives — Information on acquisition, funding, cap tables, investors, and e",
+    "url": "https://pitchbook.com/profiles/company/266395-60",
+    "pass": 3
+   },
+   {
+    "quote": "BCN3D Technologies Stock Price, Funding, Valuation, Revenue ... — Aug 19, 2025 · Its products are used in aerospace, automotive, and industrial equipment for applications such as parts production and maintenance operations. It was founded in 2013 and is based in Waltham, Massachusetts.",
+    "url": "https://www.cbinsights.com/company/bcn3d/financials",
+    "pass": 3
+   },
+   {
+    "quote": "BCN3D Technologies – Growth Analysis & Alternative Companies –… — Discover BCN3D Technologies's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/bcn3d-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "BCN3D Technologies Information - RocketReachBCN3D — Company Profile | The Company CheckBCN3D Technologies: Revenue, Competitors, Alternatives — BCN3D Technologies is an Industrial Machinery Manufacturing, Computer Networking Equipment, and Consumer Electronics company located in Castelldefels, Catalonia with $15.4 million in revenue and 26 employees. Find top employees, contact details and busines",
+    "url": "https://rocketreach.co/bcn3d-technologies-profile_b4b91deefb2b9676",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Gutenberg is a hardware startup focused on the development and production of industrial grade FFF 3D printers. The company offers additive manufacturing solutions that cater to high performance materials such as PEEK, PEI, and PPS, designed for use in demanding production environments. It was founded in 2021 and is based in Tokyo, Japan.",
+    "url": "https://www.cbinsights.com/company/bcn3d/financials",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "BCN3D Technologies (@bcn3dtech) / X Designed to perform, enabling innovation: discover the story of how @cim_upc's new BCN3D #3Dprinting farm has allowed them to achieve better results and lower costs on end-use applications.",
+    "url": "https://x.com/bcn3dtech",
+    "pass": 3
+   },
+   {
+    "quote": "Pol BCN3D (@Pol_BCN3D) / Posts / X Jan 26, 2012 · BCN3D printers take advantage of IDEX technology using two highly productive print modes: mirror and duplication. These modes allow to print the same model or its symmetrical with both toolheads simultaneously, doubling the production capacity. 📄 bit.ly/bcn3dr19",
+    "url": "https://x.com/Pol_BCN3D",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing BCN3D Omega I60: A high-speed, all-in-one ... Jun 14, 2023 · Introducing BCN3D Omega I60: A high-speed, all-in-one industrial 3D printer designed for the factory floor, featuring IDEX system, an actively heated chamber and a massive print volume.🚀Check all the details below!⏬ bit.ly/3X8VEIX",
+    "url": "https://x.com/bcn3dtech/status/1669003667247071234",
+    "pass": 3
+   },
+   {
+    "quote": "BCN3D+ farm!!! Here is where we print all the Blue plastic ... Oct 16, 2014 · BCN3D Technologies (@bcn3dtech). BCN3D+ farm!!! Here is where we print all the Blue plastic parts of our 3D printers!!",
+    "url": "https://x.com/bcn3dtech/status/522723023158538240",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "BCN3D Technologies - LinkedIn BCN3D aims to change the traditional manufacturing status quo by providing reliable, versatile and productive processes.",
+    "url": "https://www.linkedin.com/company/bcn3d-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Multi3dPrint SL on LinkedIn: Pre-order & reserve - BCN3D ... Pre-order & reserve - BCN3D Metal Pack With metal #3Dprinting, you can achieve the best results in strength, rigidity and #durability for your designs! By bringing this #technology to new ...",
+    "url": "https://www.linkedin.com/posts/multi3dprint_pre-order-reserve-bcn3d-metal-pack-activity-6874639123643146240-WiGC",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "BCN3D Technologies - FacebookBCN3D Cura & Stratos - FacebookWe have released the the BCN3D Moveo, a fully OpenSource 3D ...No CAD? No CAD! Meet Aurora, The first CADless 3D printer ...Today we are introducing a major firmware update for the ...Great news! Stratos 2.0, our slicer,... - BCN3D TechnologiesNew firmware version 1.4.0 for the... - BCN3D Technologies ... Introducing BCN3D Omega I60: A hi",
+    "url": "https://www.facebook.com/bcn3dtechnologies/",
+    "pass": 3
+   },
+   {
+    "quote": "BCN3D Cura & Stratos - Facebook In this group, people can discuss about the problems and solutions related to BCN3D Cura and BCN3D Stratos.",
+    "url": "https://www.facebook.com/groups/BCN3D.Cura/",
+    "pass": 3
+   },
+   {
+    "quote": "We have released the the BCN3D Moveo, a fully OpenSource 3D ...No CAD? No CAD! Meet Aurora, The first CADless 3D printer ...Today we are introducing a major firmware update for the ...Great news! Stratos 2.0, our slicer,... - BCN3D TechnologiesNew firmware version 1.4.0 for the... - BCN3D Technologies ... Jul 28, 2016 · In this occasion we are presenting the BCN3D Moveo, a robotic arm design from ",
+    "url": "https://www.facebook.com/bcn3dtechnologies/videos/bcn3d-moveo-a-fully-opensource-3d-printed-robot-arm/1407420759271985/",
+    "pass": 3
+   },
+   {
+    "quote": "Great news! Stratos 2.0, our slicer,... - BCN3D Technologies Dec 9, 2023 · The BCN3D Omega I60 is now part of our 3D printer lineup, accompanied by new print profiles for Omega Proto, Resistant Nylon, and Tooling CF. This version, built upon Cura 5.4, is not only powerful but also introduces additional profiles from the Open Filament Network (OFN).",
+    "url": "https://www.facebook.com/bcn3dtechnologies/posts/847239064075434/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://bcn3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/category/use-cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/industries/engineering/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/industries/product-design/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/industries/universities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/industries/service-bureau/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/industries/healthcare/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/industries/research/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/industries/architecture/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/industries/schools/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/industries/professional-individuals/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/fff-3d-printing-technology-provides-prodrive-with-a-huge-range-of-possibilities-to-transform-the-manufacturing-and-production-process-for-the-actual-racing-cars-they-produce/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/become-a-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/fr/category/success-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/it/category/success-stories-it/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJcAAABlAQAAAABovkzGAAAAAnRSTlMAAHaTzTgAAAAWSURBVBgZYxgFo2AUjIJRMApGwbAEAAfkAAGA1JpmAAAAAElFTkSuQmCC",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAB4AAAAUAAQAAAACO9nKaAAAAAnRSTlMAAHaTzTgAAAFCSURBVHja7cEBDQAAAMKg909tDjegAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAXA7U8AAGRQ3nKAAAAAElFTkSuQmCC",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://bcn3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.mfgrobots.com/mfg/3dprinting/1007047694.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/bcn3d-acquired-by-quantum-to-accelerate-light-industrial-3d-printing-and-secure-long-term-growth/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ohno-inkjet.com/?p=72876",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bbs.fobshanghai.com/company/i17u896j58y62b6.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3d.bcn3d.com/aurora",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matilogistics.com/supplier/bcn3d-amt-sl",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/category/use-cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/industries/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dynamism.com/learn/manufacturing/nissan-utilizes-bcn3d-to-improve-manufacturing-efficiency.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcn3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/bcn3d/__Iw67FvsFOU1snF6TxblXQ2hXuYKLxAJJZujSgXqIw5E",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/266395-60",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/bcn3d/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/bcn3d-technologies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/bcn3dtech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Pol_BCN3D",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/bcn3dtech/status/1669003667247071234",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/bcn3dtech/status/522723023158538240",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/bcn3d-technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/multi3dprint_pre-order-reserve-bcn3d-metal-pack-activity-6874639123643146240-WiGC",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/bcn3dtechnologies/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/BCN3D.Cura/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/bcn3dtechnologies/videos/bcn3d-moveo-a-fully-opensource-3d-printed-robot-arm/1407420759271985/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/bcn3dtechnologies/posts/847239064075434/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BCN3D (AMT SL) 日本 導入",
+   "results": [
+    "https://bcn3d.com/",
+    "https://ja.mfgrobots.com/mfg/3dprinting/1007047694.html",
+    "https://bcn3d.com/bcn3d-acquired-by-quantum-to-accelerate-light-industrial-3d-printing-and-secure-long-term-growth/",
+    "https://ohno-inkjet.com/?p=72876",
+    "https://bbs.fobshanghai.com/company/i17u896j58y62b6.html",
+    "http://globalprintmonitor.info/ja/3d/3d-printing-news/commercial/44113-bcn3d-3d",
+    "https://monoist.itmedia.co.jp/mn/articles/1906/04/news006.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BCN3D (AMT SL) 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BCN3D (AMT SL) Japan",
+   "results": [
+    "https://bcn3d.com/about-us/",
+    "https://bbs.fobshanghai.com/company/i17u896j58y62b6.html",
+    "https://3d.bcn3d.com/aurora",
+    "https://www.matilogistics.com/supplier/bcn3d-amt-sl",
+    "https://3d.bcn3d.com/contact-bcn3d-technologies",
+    "https://www.dynamism.com/bcn3d.html",
+    "https://bcn3d.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BCN3D (AMT SL) manufacturing customer case study",
+   "results": [
+    "https://bcn3d.com/category/use-cases/",
+    "https://bcn3d.com/industries/manufacturing/",
+    "https://www.dynamism.com/learn/manufacturing/nissan-utilizes-bcn3d-to-improve-manufacturing-efficiency.html",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.dynamism.com/learn/3d-printing/bcn3d-medical-case-study.html",
+    "https://manufactur3dmag.com/case-study-saint-gobain-3d-printed-tooling/",
+    "https://manufactur3dmag.com/3d-printed-tooling-on-bcn3d-3d-printers-help-tecalum-industrial-save-time-and-money/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BCN3D (AMT SL) white label OR reseller OR partner program",
+   "results": [
+    "https://bcn3d.com/",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BCN3D (AMT SL) founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/bcn3d/__Iw67FvsFOU1snF6TxblXQ2hXuYKLxAJJZujSgXqIw5E",
+    "https://pitchbook.com/profiles/company/266395-60",
+    "https://www.cbinsights.com/company/bcn3d/financials",
+    "https://compworth.com/company/bcn3d-technologies",
+    "https://rocketreach.co/bcn3d-technologies-profile_b4b91deefb2b9676",
+    "https://www.thecompanycheck.com/company/b/bcn3d/hymthebacav2hs0h3",
+    "https://growjo.com/company/BCN3D_Technologies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BCN3D (AMT SL)",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/eager_tiger5557",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/kino9988/n/n712dab997be3",
+    "https://note.com/minam_oto/n/n6e436359bf96",
+    "https://note.com/hokusyu/n/nebf1dc3b348c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BCN3D (AMT SL)",
+   "results": [
+    "https://x.com/bcn3dtech",
+    "https://x.com/Pol_BCN3D",
+    "https://x.com/bcn3dtech/status/1669003667247071234",
+    "https://x.com/bcn3dtech/status/522723023158538240",
+    "https://x.com/bcn3dtech/status/1383404638112600076",
+    "https://x.com/hashtag/bcn3dmoveo",
+    "https://x.com/WealthEnrich"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BCN3D (AMT SL)",
+   "results": [
+    "https://www.linkedin.com/company/bcn3d-technologies",
+    "https://www.linkedin.com/posts/multi3dprint_pre-order-reserve-bcn3d-metal-pack-activity-6874639123643146240-WiGC",
+    "https://es.linkedin.com/company/grupo-amt",
+    "https://es.linkedin.com/company/amt-comunicacion",
+    "https://in.linkedin.com/company/linkedin",
+    "https://sg.linkedin.com/posts/bcn3d-technologies_it-is-a-pleasure-to-have-our-partners-from-activity-7072265190104252416-MqQK",
+    "https://ca.linkedin.com/in/tayloralana"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com BCN3D (AMT SL)",
+   "results": [
+    "https://www.facebook.com/bcn3dtechnologies/",
+    "https://www.facebook.com/groups/BCN3D.Cura/",
+    "https://www.facebook.com/bcn3dtechnologies/videos/bcn3d-moveo-a-fully-opensource-3d-printed-robot-arm/1407420759271985/",
+    "https://www.facebook.com/bcn3dtechnologies/posts/847239064075434/",
+    "https://www.facebook.com/bcn3dtechnologies/posts/new-firmware-version-140-for-the-bcn3d-omega-i60-and-the-new-bcn3d-stratos-211-a/974388628027143/",
+    "https://www.facebook.com/bcn3dtechnologies/videos/no-cad-no-cad-meet-aurora-the-first-cadless-3d-printer-thanks-to-our-native-ai-p/1118485677777851/",
+    "https://www.facebook.com/bcn3dtechnologies/videos/129490430102958/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BCN3D (AMT SL) note 社長",
+   "results": [
+    "https://bcn3d.com/",
+    "https://bcn3d.com/about-us/",
+    "https://bbs.fobshanghai.com/company/i17u896j58y62b6.html",
+    "https://tracxn.com/d/companies/bcn3d/__Iw67FvsFOU1snF6TxblXQ2hXuYKLxAJJZujSgXqIw5E",
+    "https://www.linkedin.com/company/bcn3d-technologies",
+    "https://3dprint.com/318341/bcn3d-files-for-bankruptcy-despite-recent-milestones/",
+    "https://3dprintingindustry.com/news/new-details-emerge-as-bcn3d-files-for-voluntary-bankruptcy-supernova-addresses-rumors-239985/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BCN3D (AMT SL) X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部30頁・検索12回）"
+ }
+}

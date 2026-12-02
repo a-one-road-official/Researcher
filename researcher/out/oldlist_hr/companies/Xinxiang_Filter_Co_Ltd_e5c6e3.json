@@ -1,0 +1,402 @@
+{
+ "name": "Xinxiang Filter Co., Ltd",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜送付済み",
+ "researched_at": "2026-12-02T06:52:31.318177+00:00",
+ "official_url": "https://www.rkfilter.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Xinxiang Filter — Xinxiang Filter Co., Ltd. has been deeply engaged in the industrial filtration industry for more than 20 years. Taking technological innovation as the core driving force, we have built an independent technical system integrating material innovation, structural design, process optimization and system integration.",
+    "url": "http://www.rkfilter.com/index",
+    "pass": 3
+   },
+   {
+    "quote": "About Us-Xinxiang Filter — For nearly 30 years, Xinxiang Filter Co., Ltd. (Ruitek) has specialized in the design and manufacture of high-performance industrial filtration products for demanding applications worldwide.",
+    "url": "http://www.rkfilter.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "Xinxiang Filter — Xinxiang Filter Co., Ltd. has been deeply engaged in the industrial filtration industry for more than 20 years. Taking technological innovation as the core driving force, we have built an independent technical system integrating material innovation, structural design, process optimization and system integration. Many of our key technologies have reached advanced domestic standard",
+    "url": "http://www.rkfilter.com/index",
+    "pass": 3
+   },
+   {
+    "quote": "About Us-Xinxiang Filter — Industrial Filtration Solutions Engineered for Reliability For nearly 30 years, Xinxiang Filter Co., Ltd. (Ruitek) has specialized in the design and manufacture of high-performance industrial filtration products for demanding applications worldwide. We develop filtration solutions that help customers improve equipment reliability, reduce maintenance costs, extend service",
+    "url": "http://www.rkfilter.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "Xinxiang Technology 2026 Company Profile: Valuation, Funding ...Xinxiang PINGTE Filter - Overview, News & Competitors ...Xinxiang Filters Co., Ltd:Company Profile & Technical ...Xinxiang Lifeierte Filter Co. - Crunchbase Company Profile ...Xinxiang Huayuan Filter Co., Ltd. Company Profile | Xinxiang ... — Information on valuation, funding, cap tables, investors, and executives for Xinxiang Technol",
+    "url": "https://pitchbook.com/profiles/company/463146-13",
+    "pass": 3
+   },
+   {
+    "quote": "Xinxiang Filters Co., Ltd:Company Profile & Technical ... — What kind of company is Xinxiang Filters Co., Ltd? Xinxiang Filter Co., Ltd., established on 1999-04-19, Business scope includes general items:gas,Liquid separation and purification equipment manufacturing;gas,Liquid...",
+    "url": "https://discovery.patsnap.com/company/xinxiang-filters/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Xinxiang City Huahang Filter Co.,Ltd. - LinkedIn Xinxiang City Huahang Filter Co., Ltd which professional manufacture hydraulic filter, air filter and pipe filter .Product series includes oil filter series, air filter series, water filter...",
+    "url": "https://www.linkedin.com/company/xinxiang-city-huahang-filter-co--ltd-",
+    "pass": 3
+   },
+   {
+    "quote": "Xinxiang Xinzheng Filter Equipment Co., Ltd - LinkedIn Our main products: Hydraulic Oil Filters: ARGO, BOSCH REXROTH, BOLL, CJC, DONALDSON, EATON (INTERNORMEN), FILTREC, FLEETGUARD, GARDNER DENVER, HYDAC, HY-PRO, HIFI, HILCO, LEEMIN, MAHLE, MP...",
+    "url": "https://www.linkedin.com/company/xinxiang-xinzheng-filter-equipment-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Xinxiang Lifeierte Filter Corp.,Ltd - 领英 (中国) Xinxiang Lefilter Co.,Ltd mainly produce filter,filter element,filter machine,hydraulic accessories for fluid power industry. It's located in \"China Filtration city-Xinxiang\".Lefilter has...",
+    "url": "https://cn.linkedin.com/company/xinxiang-lifeierte-filter-co--ltd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Xinxiang Filtec Filtration Technology Co.，Ltd - Facebook Manufacture of the sintered fiber felts, sintered multi- layer wire mesh, air filters, water filters, oil filters & oil purifiers, oil & gas filters. we will offer high quality filtration products & best services for our customers both at home and abroad!",
+    "url": "https://www.facebook.com/61583608349549/",
+    "pass": 3
+   },
+   {
+    "quote": "Xinxiang Coolworks Filter Manufacturing Co.,Ltd. - Facebook Sep 21, 2026 · Coolworks Filter Co., Ltd. Specializes in manufacturing screw air compressor filters. If you need oil separators, air filters, oil filters, etc., please contact us.",
+    "url": "https://www.facebook.com/xinxiangcoolworksfilter/",
+    "pass": 3
+   },
+   {
+    "quote": "Xinxiang city Huahang Filter Co.,LTD. - FacebookXinxiang APS Filter Co.,Ltd. - FacebookXinLi Filters | Xinxiang - FacebookXinxiang Coolworks Filter Manufacturing Co.,Ltd - Facebook Aug 17, 2026 · In this video, you will see the complete production process of our best-selling industrial filters, including hydraulic oil filters and other customized filter products. Oct 7, 2017 · APS Filter Co., Ltd ",
+    "url": "https://www.facebook.com/www.huahangfilter.net/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.rkfilter.com",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://xsszkgl.en.alibaba.com/ja_JP/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.northfilter.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elitefilter.en.alibaba.com/ja_JP/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.northfilter.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.xzfilters.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.huahangfilter.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xinlifilters.com/case",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.airpull-filters.com/application",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.northfilter.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/xinxiang-wanhe-filtration-technology-co-ltd-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/xinxiang",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/463146-13",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/xinxiang-pingte-filter-co-ltd/465989322",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/xinxiang-city-huahang-filter-co--ltd-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/xinxiang-xinzheng-filter-equipment-co-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/xinxiang-lifeierte-filter-co--ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61583608349549/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/xinxiangcoolworksfilter/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/www.huahangfilter.net/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Xinxiang Filter Co., Ltd 日本 導入",
+   "results": [
+    "https://xsszkgl.en.alibaba.com/ja_JP/",
+    "http://www.northfilter.com/",
+    "https://elitefilter.en.alibaba.com/ja_JP/",
+    "http://www.rkfilter.com/index",
+    "http://www.rkfilter.com/company.html",
+    "https://www.lefilterxx.com/about-us/index.html",
+    "http://www.xzfilters.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xinxiang Filter Co., Ltd 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://www.northfilter.com/",
+    "http://www.xzfilters.com/",
+    "https://www.huahangfilter.net/",
+    "http://www.rkfilter.com/index",
+    "http://www.rkfilter.com/company.html",
+    "https://northfilter.en.alibaba.com/",
+    "https://www.ayaterfiltration.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xinxiang Filter Co., Ltd Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Xinxiang Filter Co., Ltd manufacturing customer case study",
+   "results": [
+    "https://www.xinlifilters.com/case",
+    "https://www.airpull-filters.com/application",
+    "http://www.northfilter.com/",
+    "http://www.rkfilter.com/company.html",
+    "https://www.huahangfilter.net/",
+    "https://www.coolworksfilter.com/xinxiang-coolworks-filter-co-ltd",
+    "https://www.facebook.com/XinxiangFilters/videos/custom-filter-order-completed-for-our-us-customer-looking-for-a-filter-manufactu/1624274066025738/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xinxiang Filter Co., Ltd white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner",
+    "https://partners.target.com/",
+    "https://www.shopify.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xinxiang Filter Co., Ltd founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/xinxiang-wanhe-filtration-technology-co-ltd-revenue",
+    "https://www.cbinsights.com/company/xinxiang",
+    "https://pitchbook.com/profiles/company/463146-13",
+    "https://www.zoominfo.com/c/xinxiang-pingte-filter-co-ltd/465989322",
+    "https://discovery.patsnap.com/company/xinxiang-filters/",
+    "https://www.crunchbase.com/organization/xinxiang-lifeierte-filter-co",
+    "https://www.dnb.com/business-directory/company-profiles.xinxiang_huayuan_filter_co_ltd.07d727d6c10bec2b106ca9cabf79583e.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Xinxiang Filter Co., Ltd",
+   "results": [
+    "https://note.com/takahiroanno",
+    "https://note.com/dorahuttofan/n/n85000d5eda91",
+    "https://note.com/hijiki06/n/na680ba6c0bca",
+    "https://note.com/kotairaha/n/n27b3fd3063b2",
+    "https://note.com/ai_tenryudo/n/nd97774a04926",
+    "https://note.com/chidaism/n/n1e3a1ee69802",
+    "https://note.com/reatex/n/n7edc60df02c3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Xinxiang Filter Co., Ltd",
+   "results": [
+    "https://x.com/XXLifeie",
+    "https://x.com/classicfilters",
+    "https://jf.x.com/images/media-preview/2120673509731111297",
+    "https://jf.x.com/images/media-preview/2106751854625333683",
+    "https://about.x.com/en",
+    "https://x.com/fbermingham/status/2066537766914019734",
+    "https://x.com/i/broadcasts/1lPKqMrEdQbKb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Xinxiang Filter Co., Ltd",
+   "results": [
+    "https://cn.linkedin.com/company/lefilter",
+    "https://www.linkedin.com/company/xinxiang-city-huahang-filter-co--ltd-",
+    "https://www.linkedin.com/company/xinxiang-xinzheng-filter-equipment-co-ltd",
+    "https://cn.linkedin.com/company/xinxiang-lifeierte-filter-co--ltd",
+    "https://hk.linkedin.com/company/新乡市利菲尔特滤器股份有限公司",
+    "https://hk.linkedin.com/in/好-李-a01264227",
+    "https://id.linkedin.com/company/xinxiang-chenwei-machinery-co-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Xinxiang Filter Co., Ltd",
+   "results": [
+    "https://www.facebook.com/XinxiangFilters/",
+    "https://www.facebook.com/61583608349549/",
+    "https://www.facebook.com/xinxiangcoolworksfilter/",
+    "https://www.facebook.com/www.huahangfilter.net/",
+    "https://www.facebook.com/apsfilter/",
+    "https://www.facebook.com/xinlifilters/",
+    "https://www.facebook.com/people/Xinxiang-Coolworks-Filter-Manufacturing-CoLtd/100063085937968/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xinxiang Filter Co., Ltd note 社長",
+   "results": [
+    "http://www.northfilter.com/",
+    "http://www.rkfilter.com/company.html",
+    "https://www.lefilterxx.com/about-us/index.html",
+    "https://www.xinlifilters.com/about",
+    "https://cn.linkedin.com/in/shanlin-filter-77a33043b",
+    "http://www.northfilter.com/col.jsp?id=101",
+    "https://northfilter.en.alibaba.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xinxiang Filter Co., Ltd X 投稿",
+   "results": [
+    "http://www.rkfilter.com/index",
+    "http://www.northfilter.com/",
+    "http://www.xzfilters.com/",
+    "http://www.rkfilter.com/company.html",
+    "https://www.xxfilter.com/",
+    "https://www.ayaterfiltration.com/",
+    "https://www.lefilterxx.com/about-us/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

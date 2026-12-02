@@ -1,0 +1,481 @@
+{
+ "name": "alphacam GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜CAM software｜未接触",
+ "researched_at": "2026-12-02T06:45:57.348826+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "alphacam GmbH — alphacam GmbH alphacam GmbH https://www.alphacam.de",
+    "url": "https://www.alphacam.de/",
+    "pass": 3
+   },
+   {
+    "quote": "alphacam GmbH - LinkedIn — alphacam GmbH - LinkedIn LinkedIn https://de.linkedin.com > company",
+    "url": "https://de.linkedin.com/company/alphacam-gmbh",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "alphacam & PostProcess Expand Automated 3D Post-Printing in Germany",
+    "url": "https://www.postprocess.com/alphacam/",
+    "pass": 3
+   },
+   {
+    "quote": "alphacam GmbH and PostProcess Team Up to Expand Access to",
+    "url": "https://www.postprocess.com/alphacam/",
+    "pass": 3
+   },
+   {
+    "quote": "Automated 3D Post-Printing in Germany",
+    "url": "https://www.postprocess.com/alphacam/",
+    "pass": 3
+   },
+   {
+    "quote": "About PostProcess Technologies:",
+    "url": "https://www.postprocess.com/alphacam/",
+    "pass": 3
+   },
+   {
+    "quote": "© 2026 PostProcess Technologies.",
+    "url": "https://www.postprocess.com/alphacam/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "alphacam GmbH - LinkedIn alphacam GmbH - LinkedIn LinkedIn https://de.linkedin.com > company",
+    "url": "https://de.linkedin.com/company/alphacam-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "alphacam GmbH | LinkedIn alphacam GmbH | LinkedIn LinkedIn Schweiz https://ch.linkedin.com > company",
+    "url": "https://ch.linkedin.com/company/alphacam-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "alphacam GmbH 免費線上研討會邀請函——工業金屬3D列印 ... alphacam GmbH 免費線上研討會邀請函——工業金屬3D列印 ... Facebook https://www.facebook.com > huang.randy > photos > alph...",
+    "url": "https://www.facebook.com/huang.randy/photos/alphacam-gmbh-%E5%85%8D%E8%B2%BB%E7%B7%9A%E4%B8%8A%E7%A0%94%E8%A8%8E%E6%9C%83%E9%82%80%E8%AB%8B%E5%87%BD%E5%B7%A5%E6%A5%AD%E9%87%91%E5%B1%AC3d%E5%88%97%E5%8D%B0%E5%B8%B6%E4%BE%86%E5%9B%9E%E5%A0%B1%E4%BD%A0%E6%98%AF%E5%9C%A8%E8%80%83%E6%85%AE%E5%B7%A5%E6%A5%AD%E7%94%9F%E7%94%A2%E7%9A%84%E9%87%91%E5%B1%AC3d%E5%88%97%E5%8D%B0%E9%82%84%E6%98%AF%E6%83%B3%E8%AE%93%E7%8F%BE%E6%9C%89%E6%B5%81%E7%A8%8B%E6%9B%B4%E7%B6%93%E6%BF%9F%E9%82%A3%E9%BA%BC%E9%80%99%E5%A0%B4%E7%B7%9A%E4%B8%8A%E7%A0%94%E8%A8%8E%E6%9C%83%E5%B0%B1%E6%98%AF%E7%82%BA%E4%BD%A0%E8%80%8C%E8%A8%AD%E6%88%91%E5%80%91/10241475772095353/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://hexagon.com/ja/products/product-groups/computer-aided-manufacturing-cad-cam-software/alphacam",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alphacam.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://licom.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfrdx.applied-g.com/news/alphacam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://licom.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alphacam.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://licom.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://licom.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.postprocess.com/alphacam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/ja/products/alphacam-core",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/alphacam-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.alphacam.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.postprocess.com/alphacam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/industries/customer-success-stories",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.acaustraliacadcam.com.au/customer-case-study-videos/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moduleworks.com/alphacam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amastone.com/news/alphacam-cad-cam-authorized-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.postprocess.com/alphacam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dyemansion.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.postprocess.com/alphacam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/hexagon-alphacam",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hexagon.com/products/product-groups/computer-aided-manufacturing-cad-cam-software/alphacam/release-history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/alphasense",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/alphacam-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/company/alphacam-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/huang.randy/photos/alphacam-gmbh-%E5%85%8D%E8%B2%BB%E7%B7%9A%E4%B8%8A%E7%A0%94%E8%A8%8E%E6%9C%83%E9%82%80%E8%AB%8B%E5%87%BD%E5%B7%A5%E6%A5%AD%E9%87%91%E5%B1%AC3d%E5%88%97%E5%8D%B0%E5%B8%B6%E4%BE%86%E5%9B%9E%E5%A0%B1%E4%BD%A0%E6%98%AF%E5%9C%A8%E8%80%83%E6%85%AE%E5%B7%A5%E6%A5%AD%E7%94%9F%E7%94%A2%E7%9A%84%E9%87%91%E5%B1%AC3d%E5%88%97%E5%8D%B0%E9%82%84%E6%98%AF%E6%83%B3%E8%AE%93%E7%8F%BE%E6%9C%89%E6%B5%81%E7%A8%8B%E6%9B%B4%E7%B6%93%E6%BF%9F%E9%82%A3%E9%BA%BC%E9%80%99%E5%A0%B4%E7%B7%9A%E4%B8%8A%E7%A0%94%E8%A8%8E%E6%9C%83%E5%B0%B1%E6%98%AF%E7%82%BA%E4%BD%A0%E8%80%8C%E8%A8%AD%E6%88%91%E5%80%91/10241475772095353/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "alphacam GmbH 日本 導入",
+   "results": [
+    "https://hexagon.com/ja/products/product-groups/computer-aided-manufacturing-cad-cam-software/alphacam",
+    "https://www.alphacam.de/",
+    "https://licom.co.jp/",
+    "https://mfrdx.applied-g.com/news/alphacam/",
+    "https://jess-sys.com/alpha-master/",
+    "https://www.abkss.jp/products/cam/alphacam01",
+    "https://www.youtube.com/playlist?list=PLGwmZyngd-54TiPkpVlcFho9DcE23at2z",
+    "https://www.blum.com/jp/ja/services/industrial-production/cad-cam-interface/software-partners/alphacam/",
+    "https://www.cadjapan.com/news/2020/d20200515_01.html",
+    "https://alphacam.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "alphacam GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://licom.co.jp/",
+    "https://alphacam.jp/company",
+    "https://licom.co.jp/company.html",
+    "https://licom.co.jp/contact.html",
+    "https://hexagon.com/ja/products/product-groups/computer-aided-manufacturing-cad-cam-software/alphacam",
+    "https://www.blum.com/jp/ja/services/industrial-production/cad-cam-interface/software-partners/alphacam/",
+    "https://jess-sys.com/alpha-master/",
+    "https://jp.workxplore.com/news/articles/hxgnab-news-licom",
+    "https://applied-bbt.com/alphacam/",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "alphacam GmbH Japan",
+   "results": [
+    "https://www.postprocess.com/alphacam/",
+    "https://hexagon.com/ja/products/alphacam-core",
+    "https://de.linkedin.com/company/alphacam-gmbh",
+    "https://www.alphacam.de/",
+    "https://genera3d.com/where-to-buy/",
+    "https://swiss-aerospace-cluster.ch/portfolio-item/alphacam-swiss-gmbh/",
+    "https://www.youtube.com/@alphacam_gmbh",
+    "https://www.youtube.com/watch?v=Wj6T_TY682c",
+    "https://planitcanada.ca/solutions/alphacam/",
+    "https://alphacam.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "alphacam GmbH manufacturing customer case study",
+   "results": [
+    "https://www.postprocess.com/alphacam/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.acaustraliacadcam.com.au/customer-case-study-videos/",
+    "https://markforged.com/resources/case-studies",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961czXjfXyjCazYxN9s7e_GJpx239thQFtKlPnTqJ6zIHhyrowRP",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://bynder.hexagon.com/m/46c05a50889a04e/original/Hexagon_MI_ALPHACAM_Allwood_Architectural_Joinery_Case_Study_en_A4_web_2020.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "alphacam GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://www.moduleworks.com/alphacam/",
+    "https://amastone.com/news/alphacam-cad-cam-authorized-reseller/",
+    "https://www.postprocess.com/alphacam/",
+    "https://dyemansion.com/partners/",
+    "https://formlabs.com/company/partners/",
+    "https://elioplus.com/search/channel-partners",
+    "https://www.postprocess.com/channel-partners/",
+    "https://www.ptc-partnernetworkrewards.com/register",
+    "https://en.wikipedia.org/wiki/Vero_Software",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "alphacam GmbH founded funding employees revenue",
+   "results": [
+    "https://www.postprocess.com/alphacam/",
+    "https://uk.linkedin.com/company/hexagon-alphacam",
+    "https://hexagon.com/products/product-groups/computer-aided-manufacturing-cad-cam-software/alphacam/release-history",
+    "https://multiples.vc/private-comps/alphasense",
+    "https://www.alphacam.de/",
+    "https://pitchbook.com/profiles/company/669707-56",
+    "https://getlatka.com/companies/alphastream.ai",
+    "https://swiss-aerospace-cluster.ch/portfolio-item/alphacam-swiss-gmbh/",
+    "https://www.owler.com/company/alphagroupinternationalplc",
+    "https://www.crunchbase.com/organization/alphacam-2079"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com alphacam GmbH",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/dashboard",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/fond_clam2634/n/nc5d92c344f1d",
+    "https://note.com/shinsuke510/n/n383a2d993990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com alphacam GmbH",
+   "results": [
+    "https://x.com/",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/SamMcDowell11/status/2121319694351110387",
+    "https://x.com/MaciejBerek/status/2116319402345869360",
+    "https://x.com/hashtag/apologies",
+    "https://x.com/a_jude/status/2123169099874533834"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com alphacam GmbH",
+   "results": [
+    "https://de.linkedin.com/company/alphacam-gmbh",
+    "https://uk.linkedin.com/company/hexagon-alphacam",
+    "https://ch.linkedin.com/company/alphacam-gmbh",
+    "https://de.linkedin.com/in/timo-galli-171575196",
+    "https://ch.linkedin.com/in/emanuel-pillwein-0bb7617",
+    "https://de.linkedin.com/in/michael-junghanss-17976045",
+    "https://ch.linkedin.com/in/roberto-liberato-619486342",
+    "https://www.linkedin.com/company/trinckle-3d/",
+    "https://at.linkedin.com/in/stephan-stadler-1a390712a",
+    "https://www.linkedin.com/company/alphacam-gmbh"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com alphacam GmbH",
+   "results": [
+    "https://www.facebook.com/homeof3dprinting/",
+    "https://www.facebook.com/WeAreDyeMansion/posts/partner-announcement-we-are-proud-to-count-alphacam-among-our-new-sales-partner/681151379977989/",
+    "https://www.facebook.com/huang.randy/photos/alphacam-gmbh-%E5%85%8D%E8%B2%BB%E7%B7%9A%E4%B8%8A%E7%A0%94%E8%A8%8E%E6%9C%83%E9%82%80%E8%AB%8B%E5%87%BD%E5%B7%A5%E6%A5%AD%E9%87%91%E5%B1%AC3d%E5%88%97%E5%8D%B0%E5%B8%B6%E4%BE%86%E5%9B%9E%E5%A0%B1%E4%BD%A0%E6%98%AF%E5%9C%A8%E8%80%83%E6%85%AE%E5%B7%A5%E6%A5%AD%E7%94%9F%E7%94%A2%E7%9A%84%E9%87%91%E5%B1%AC3d%E5%88%97%E5%8D%B0%E9%82%84%E6%98%AF%E6%83%B3%E8%AE%93%E7%8F%BE%E6%9C%89%E6%B5%81%E7%A8%8B%E6%9B%B4%E7%B6%93%E6%BF%9F%E9%82%A3%E9%BA%BC%E9%80%99%E5%A0%B4%E7%B7%9A%E4%B8%8A%E7%A0%94%E8%A8%8E%E6%9C%83%E5%B0%B1%E6%98%AF%E7%82%BA%E4%BD%A0%E8%80%8C%E8%A8%AD%E6%88%91%E5%80%91/10241475772095353/",
+    "https://www.facebook.com/gibbscam/videos/up2parts-autocam-for-gibbscam/24031835393113055/",
+    "https://www.facebook.com/Thinkablestudio/",
+    "https://www.facebook.com/viennaregion/posts/-in-our-interview-tanja-b%C3%A4chle-technology-ecosystems-at-ibm-austria-talks-about-/1211488211163420/",
+    "https://www.facebook.com/UNIDO.HQ/posts/today-we-embarked-on-a-journey-into-the-future-with-our-solution-talk-digitaltra/662711086033349/",
+    "https://www.facebook.com/NikaUtilaje/videos/frezarea-unui-model-complex-in-alphacam/1172284928107386/",
+    "https://www.facebook.com/BEterna/posts/great-conversations-strong-partnerships-moments-to-remember-the-be-terna-day-inf/1798059828994266/",
+    "https://www.facebook.com/ALPHACAM.Hexagon/about/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "alphacam GmbH note 社長",
+   "results": [
+    "https://hexagon.com/products/alphacam",
+    "https://note.com/alphakt_official",
+    "https://www.alphacam.de/fileadmin/data/Drucker/FDM/PDF/Datenblatt-F900-EN-2026-10-01.pdf",
+    "https://biz.note.com/n/nc87b1aa3e469",
+    "https://note.com/alphadrive_diary",
+    "https://dimension-note.jp/articles/interview/4950/",
+    "https://note.com/albalink_company/m/m3a533cdf7611",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://www.wantedly.com/companies/alpha-note/members",
+    "https://www.alphacam.de/impressum"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "alphacam GmbH X 投稿",
+   "results": [
+    "https://www.alphacam.de/",
+    "https://www.youtube.com/watch?v=Wj6T_TY682c",
+    "https://hexagon.com/ja/products/alphacam-core",
+    "https://www.facebook.com/homeof3dprinting/",
+    "https://www.youtube.com/watch?v=_cG5x8G3GLo",
+    "https://www.youtube.com/watch?v=BTc2_TmdaeU",
+    "https://www.instagram.com/alphacam_homeof3dprinting/",
+    "https://x.com/albomp/photo",
+    "https://jess-sys.com/alpha-master/",
+    "https://x.com/hashtag/alphacam"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）"
+ }
+}

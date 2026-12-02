@@ -1,0 +1,412 @@
+{
+ "name": "Micromeritics GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Powder characterization｜未接触",
+ "researched_at": "2026-12-02T06:42:59.418140+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Micromeritics GmbH - Unterschleißheim, Germany — Micromeritics GmbH - Unterschleißheim, Germany chemeurope.com https://www.chemeurope.com > micr...",
+    "url": "https://www.chemeurope.com/en/companies/2660/micromeritics-gmbh.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://micromeritics.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://micromeritics.com/ja/about-micromeritics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ssc.shimadzu.co.jp/products/mic/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newscast.jp/news/9526147",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://micromeritics.com/ja/terms-conditions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://micromeritics.com/ja/press-release/micromeritics-to-join-malvern-panalytical-to-become-world-leader-in-particle-characterization/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hosokawamicron.co.jp/jp/files/items/28634/File/69_2026022.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jstage.jst.go.jp/article/micromeritics/69/0/69_2026022/_pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.pharmaceutical-technology.com/contractors/lab_equip/micromeritics/pressreleases/press17-4/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://micromeritics.com/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/micromeritics-instrument-corporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://micromeritics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mceneryautomation.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://micromeritics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://micromeritics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.malvernpanalytical.com/en/support/takeback-recycle-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/micromeritics-instrument-corporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://learn.micromeritics.com/video/microactive-reporting-software-isotherm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spectris.com/our-group/newsroom/acquisition-of-micromeritics-instrument-corporation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/55617-58",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/micromeritics-instrument-corporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.zoominfo.com/c/micromeritics-instrument-corp/24904002",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Micromeritics GmbH 日本 導入",
+   "results": [
+    "https://micromeritics.com/ja/",
+    "https://micromeritics.com/ja/about-micromeritics/",
+    "https://www.ssc.shimadzu.co.jp/products/mic/index.html",
+    "https://newscast.jp/news/9526147",
+    "https://jp.linkedin.com/pulse/%E9%9D%99%E7%9A%84%E5%85%89%E6%95%A3%E4%B9%B1%E5%BC%8F%E7%B2%92%E5%AD%90%E3%82%B5%E3%82%A4%E3%82%BA%E5%88%86%E6%9E%90%E8%A3%85%E7%BD%AE%E6%A5%AD%E7%95%8C%E3%81%AE%E5%8F%8E%E7%9B%8A%E6%B4%9E%E5%AF%9F%E3%81%A8%E6%88%90%E9%95%B7%E4%BA%88%E6%B8%AC2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7-7527873646565081088-fxrce",
+    "https://www.hosokawamicron.co.jp/jp/files/items/28634/File/69_2026028.pdf",
+    "https://micromeritics.com/ja/products/",
+    "https://www.jstage.jst.go.jp/article/micromeritics/56/0/56_2013025/_pdf/-char/en",
+    "https://www.atpress.ne.jp/news/9526147",
+    "https://www.pharmaceutical-technology.com/contractors/lab_equip/micromeritics/pressreleases/press17-4/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Micromeritics GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://micromeritics.com/ja/terms-conditions/",
+    "https://micromeritics.com/ja/press-release/micromeritics-to-join-malvern-panalytical-to-become-world-leader-in-particle-characterization/",
+    "https://www.hosokawamicron.co.jp/jp/files/items/28634/File/69_2026022.pdf",
+    "https://www.jstage.jst.go.jp/article/micromeritics/69/0/69_2026022/_pdf",
+    "https://www.batop.de/japanese/sales-offices_jp.html",
+    "https://metoree.com/companies/3274/distributors/",
+    "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=1000488624640_1777939200243",
+    "https://www.lp-research.com/ja/distributors-lp-research",
+    "https://www.correns.co.jp/supplier/mlt/index.html",
+    "https://partner-prop.com/lab/partner-business/agency/256/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Micromeritics GmbH Japan",
+   "results": [
+    "https://www.pharmaceutical-technology.com/contractors/lab_equip/micromeritics/pressreleases/press17-4/",
+    "https://micromeritics.com/contact-us/",
+    "https://www.linkedin.com/company/micromeritics-instrument-corporation",
+    "https://micromeritics.com/",
+    "https://www.chemeurope.com/en/companies/2660/micromeritics-gmbh.html",
+    "https://www.youtube.com/micromeritics",
+    "https://www.jstage.jst.go.jp/browse/micromeritics/list/-char/en",
+    "https://www.hosokawamicron.co.jp/en/aboutus/micromeritics/",
+    "https://www.pharmamanufacturingdirectory.com/company/174848/micromeritics-instrument-corp",
+    "https://jp.e-suptec.com/en/micromeritics/48106/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Micromeritics GmbH manufacturing customer case study",
+   "results": [
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.mceneryautomation.com/case-studies",
+    "https://micromeritics.com/",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.savillex.com/en/content/customer-case-studies",
+    "https://www.linkedin.com/company/micromeritics-instrument-corporation",
+    "https://www.lumafield.com/case-studies",
+    "https://www.siemens.com/en-us/company/software-case-studies/",
+    "https://www.mnrubber.com/case-studies/",
+    "https://downloads.micromeritics.com/Appnotes/Optimizing-Li-Ion-Battery-Electrode-Manufacturing-Yield-Case-Study.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Micromeritics GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://micromeritics.com/",
+    "https://www.malvernpanalytical.com/en/support/takeback-recycle-program",
+    "https://www.linkedin.com/company/micromeritics-instrument-corporation",
+    "https://learn.micromeritics.com/video/microactive-reporting-software-isotherm/",
+    "https://www.pharmaceutical-technology.com/contractors/lab_equip/micromeritics/",
+    "https://www.qubesense.com/partner/",
+    "https://www.spectris.com/our-group/newsroom/acquisition-of-micromeritics-instrument-corporation/",
+    "https://licensesaas.com/white-label-saas-for-resellers",
+    "https://www.sfwcap.com/news-article/sfw-capital-partners-announces-sale-of-micromeritics-to-spectris",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Micromeritics GmbH founded funding employees revenue",
+   "results": [
+    "https://www.spectris.com/our-group/newsroom/acquisition-of-micromeritics-instrument-corporation/",
+    "https://pitchbook.com/profiles/company/55617-58",
+    "https://www.linkedin.com/company/micromeritics-instrument-corporation",
+    "https://www.zoominfo.com/c/micromeritics-instrument-corp/24904002",
+    "https://micromeritics.com/about-micromeritics/",
+    "https://www.privateequityinternational.com/sfw-capital-partners-sells-micromeritics-to-spectris-for-630m/",
+    "https://www.malvernpanalytical.com/en/about-us/press-releases/news/pr240716-micromeritics",
+    "https://www.freemantech.co.uk/news/micromeritics-instrument-corp-acquires-freeman-technology",
+    "https://tracxn.com/d/companies/malvern-panalytical/__HEi9Yj6vyomLMVVrgPk-DUQe9HH4GOjezn1DmlGKy_8",
+    "https://compworth.com/company/micromeritics-instrument-corporation"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Micromeritics GmbH",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/lithe_allium4803",
+    "https://note.com/kentabright",
+    "https://note.com/naru797574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Micromeritics GmbH",
+   "results": [
+    "https://x.com/micromeritics",
+    "https://x.com/micromeritics/status/1326211748853141505",
+    "https://x.com/micromeritics/with_replies",
+    "https://x.com/micromeritics/status/1432705233604464647",
+    "https://x.com/dmregister",
+    "https://x.com/humilliatedTina",
+    "https://x.com/nicksortor/status/2122491949416432079"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Micromeritics GmbH",
+   "results": [
+    "https://www.linkedin.com/company/micromeritics-instrument-corporation",
+    "https://www.linkedin.com/in/chriskleespies",
+    "https://www.linkedin.com/company/malvernpanalytical",
+    "https://de.linkedin.com/in/evelyn-fuhrmann-b845a1319",
+    "https://in.linkedin.com/in/manoj-kumar-807a75258",
+    "https://www.linkedin.com/company/pid-eng&tech",
+    "https://de.linkedin.com/in/lillian-arbenz-882b38181",
+    "https://www.linkedin.com/pulse/top-10-companies-soil-particle-size-analyzer-market-kwwye",
+    "https://in.linkedin.com/in/shravanhegde15"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Micromeritics GmbH",
+   "results": [
+    "https://www.facebook.com/oqtonai/posts/the-americas-3dxpert-user-group-meeting-2026-is-coming-to-eos-north-american-hq-/1502857291863443/",
+    "https://www.facebook.com/horibahin/posts/horiba-brings-forward-a-compact-and-powerful-particle-size-analyzer-to-convenien/938637918270329/",
+    "https://www.facebook.com/4thDTgr/posts/and-we-are-live-3-days-3d-technology-applications-endless-possibilities-free-ent/1593729525879348/",
+    "https://www.facebook.com/clearpackgroup/videos/see-whats-next-in-packaging-clearpack-group-at-propak-asia-2026-join-clearpack-g/1275382324501353/",
+    "https://www.facebook.com/picsaperu.laboratorio/",
+    "https://www.facebook.com/bangkokpost/videos/propak-asia-2026-returns-bigger-than-ever-at-its-new-home-impact-muang-thong-tha/1930924807559431/",
+    "https://www.facebook.com/p/AnP-Relocation-Services-Pvt-Ltd-100083118026690/",
+    "https://www.facebook.com/p/Micromeritics-GmbH-100065430341998/",
+    "https://www.facebook.com/Micromeritics-GmbH-200725680429589/",
+    "https://www.facebook.com/micromeritics/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Micromeritics GmbH note 社長",
+   "results": [
+    "https://micromeritics.com/",
+    "https://www.hosokawamicron.co.jp/jp/files/items/250/File/No61_00.pdf",
+    "https://note.com/monovate/m/ma3a154c406f5",
+    "https://micromeritics.com/particle-testing/sample-submission-requirements/",
+    "https://note.com/micronity",
+    "https://doi.org/10.24611%2Fmicromeritics.2007003",
+    "https://biz.note.com/n/n1f1e24306244",
+    "https://www.youtube.com/watch?v=Y4NcJSlaZ-I",
+    "https://note.com/veritasinsilico"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Micromeritics GmbH X 投稿",
+   "results": [
+    "https://micromeritics.com/ja/",
+    "https://www.youtube.com/micromeritics",
+    "https://www.facebook.com/micromeritics/",
+    "https://www.azom.com/materials-video-details.aspx?VidID=3893",
+    "https://www.youtube.com/watch?v=XnRfHVpOhVs",
+    "https://www.pharmaceutical-technology.com/contractors/lab_equip/micromeritics/",
+    "https://www.ssc.shimadzu.co.jp/products/mic/pdf/Micromeritics_ProductFamily_Brochure2013.pdf",
+    "https://en.wikipedia.org/wiki/Micromeritics",
+    "https://www.chemie.de/firmen/2660/micromeritics-gmbh.html",
+    "https://x.com/micromeritics"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

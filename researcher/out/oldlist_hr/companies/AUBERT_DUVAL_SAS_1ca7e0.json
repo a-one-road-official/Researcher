@@ -1,0 +1,370 @@
+{
+ "name": "AUBERT & DUVAL SAS",
+ "aliases": [],
+ "context": "旧営業リスト｜Specialty alloys｜未接触",
+ "researched_at": "2026-12-02T06:57:54.182594+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Aubert & Duval SAS - Company Profile and News - Bloomberg MarketsAubert & Duval | LinkedInSociété AUBERT & DUVAL (AD) à 92130 ISSY-LES-MOULINEAUX ...Takuma MITADERA - Aubert & Duval Japan K.K. - Representative ... — Dec 28, 1990 · Company profile page for Aubert & Duval SAS including stock price, company news, executives, board members, and contact information Aubert & Duval | LinkedInのフォロワー数39,78",
+    "url": "https://www.bloomberg.com/profile/company/0366814D:FP",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Aubert & Duval Engineering India - LinkedIn Subsidiary of Aubert & Duval in India providing engineering services to Aubert & Duval plants globally. Established in 2016, ADEI is a fast-growing subsidiary of Aubert & Duval SAS, located in the AEQUS SEZ, Belagavi, Karnataka, India. We provide critical engineering support to Aubert & Duval site in France as well as to SQUAD Forging India. We at ADEI c",
+    "url": "https://in.linkedin.com/company/aubert-duval-engineering-india",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "FacebookAubert Duval Profiles - FacebookAubert et Duval - FacebookAubert Et Duval - FacebookAubert et Duval - Facebooksas aubert - FacebookCSE Aubert et Duval - Facebook When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted. View the profiles of people named Aubert Duval. Join Facebook to connect with Aubert Duval",
+    "url": "https://www.facebook.com/AubertetDuval/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.aubertduval.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.sharelab.jp/3dp-news/metal-3dprinter/mitsubishipower-201216/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tokiox.com/wp/mitsubishi-power-additive-manufacturing-business-with-aubert/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aubertduval.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aubertduval.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aubertduval.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aubertduval.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/0366814D:FP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/aubert-&-duval",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/CaseStudy_AubertDuval_EN.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rfiddiscovery.com/en/system/files?file=2025-04/case-study-aubert-duval-en_0.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/aubert-duval",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/sciforma-corporation/case-study/aubert-duval-improving-the-management-of-product-development-cycles-starting-with-a-hands-on-pmo",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rocketreach.co/aubert-duval-profile_b5c704daf42e0d37",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/aubert--duval-sa/356620449",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/183311-29",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/aubert-et-duval-profile_b5c43fc6f42e0d9b",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://in.linkedin.com/company/aubert-duval-engineering-india",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AubertetDuval/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AUBERT & DUVAL SAS 日本 導入",
+   "results": [
+    "https://www.aubertduval.com/en/",
+    "https://news.sharelab.jp/3dp-news/metal-3dprinter/mitsubishipower-201216/",
+    "http://tokiox.com/wp/mitsubishi-power-additive-manufacturing-business-with-aubert/",
+    "https://www.aubertduval.com/",
+    "https://www.dri.co.jp/auto/report/marketline/240628-aubert-duval-company-profile-and-swot.html",
+    "https://power.mhi.com/jp/news/20201127.html",
+    "https://idarts.co.jp/3dp/mitsubishi-power-metal-powder-licensing-agreement-aubert-duval/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AUBERT & DUVAL SAS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.aubertduval.com/en/",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AUBERT & DUVAL SAS Japan",
+   "results": [
+    "https://www.aubertduval.com/en/",
+    "https://www.aubertduval.com/",
+    "https://www.bloomberg.com/profile/company/0366814D:FP",
+    "https://jp.linkedin.com/company/aubert-&-duval",
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/aubert-duval-ad-380342808",
+    "https://jp.linkedin.com/in/takuma-mitadera-9538655b",
+    "https://www.dri.co.jp/auto/report/marketline/240628-aubert-duval-company-profile-and-swot.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AUBERT & DUVAL SAS manufacturing customer case study",
+   "results": [
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/CaseStudy_AubertDuval_EN.pdf",
+    "https://www.rfiddiscovery.com/en/system/files?file=2025-04/case-study-aubert-duval-en_0.pdf",
+    "https://www.casestudies.com/customer/aubert-duval",
+    "https://www.casestudies.com/company/sciforma-corporation/case-study/aubert-duval-improving-the-management-of-product-development-cycles-starting-with-a-hands-on-pmo",
+    "https://www.aubertduval.com/en/",
+    "https://profit-implement.com/en/customer-case-aubert-duval/",
+    "https://insource.solutions/wp-content/uploads/2021/07/Aubert-Duval-Case-Study-Sheet.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AUBERT & DUVAL SAS white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AUBERT & DUVAL SAS founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/aubert-duval-profile_b5c704daf42e0d37",
+    "https://www.zoominfo.com/c/aubert--duval-sa/356620449",
+    "https://pitchbook.com/profiles/company/183311-29",
+    "https://rocketreach.co/aubert-et-duval-profile_b5c43fc6f42e0d9b",
+    "https://www.cbinsights.com/company/aubert-duval/financials",
+    "https://incfact.com/company/aubertduvalusa-cincinnati-oh/",
+    "https://www.crunchbase.com/organization/aubert-duval"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com AUBERT & DUVAL SAS",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kohya_ss/n/nb028d0974cdd",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/muscat202503koin/n/n2d8c5e5d96eb",
+    "https://note.com/recorded_normal/n/nabadd3b0656b",
+    "https://note.com/daikidomon/n/nda4c7c33c74f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AUBERT & DUVAL SAS",
+   "results": [
+    "https://x.com/aubertduval",
+    "https://jf.x.com/images/media-preview/2106005528241422751",
+    "https://x.com/lilduval/status/2125923708170907658",
+    "https://x.com/JasonDuv4l",
+    "https://x.com/defpostmedia/status/2070051704322851224",
+    "https://x.com/OneBadDude_/status/2124977881851789603",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AUBERT & DUVAL SAS",
+   "results": [
+    "https://fr.linkedin.com/company/aubert-&-duval",
+    "https://www.linkedin.com/company/aubert-&-duval/jobs/",
+    "https://fr.linkedin.com/company/aubert-&-duval/life",
+    "https://in.linkedin.com/company/aubert-duval-engineering-india",
+    "https://www.linkedin.com/jobs/aubert-&-duval-jobs-worldwide",
+    "https://www.linkedin.com/pulse/aubert-duval-le-métal-de-la-souveraineté-française-se-coureau-iirnf/",
+    "https://fr.linkedin.com/in/edouard-duval-65a637158"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com AUBERT & DUVAL SAS",
+   "results": [
+    "https://www.facebook.com/AubertetDuval/",
+    "https://www.facebook.com/public/Aubert-Duval/",
+    "https://www.facebook.com/Aubert-et-Duval-100444746176332/",
+    "https://www.facebook.com/aubert.et.duval.2023/",
+    "https://www.facebook.com/pages/Aubert-et-Duval/107960125899713/",
+    "https://www.facebook.com/sas-aubert-114285518583699/",
+    "https://www.facebook.com/CSE-Aubert-et-Duval-105282192162534/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AUBERT & DUVAL SAS note 社長",
+   "results": [
+    "https://www.aubertduval.com/en/",
+    "https://www.bloomberg.com/profile/company/0366814D:FP",
+    "https://www.aubertduval.com/en/group/presentation/",
+    "https://www.lucintel.com/company-profiles-list/aubert-duval-sas.aspx",
+    "https://www.bloomberg.com/profile/person/3510121",
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/aubert-duval-ad-380342808",
+    "https://rocketreach.co/aubert-duval-management_b5c704daf42e0d37"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AUBERT & DUVAL SAS X 投稿",
+   "results": [
+    "https://x.com/aubertduval",
+    "https://x.com/aubertduval/status/2109608963075362971",
+    "https://www.aubertduval.com/en/",
+    "https://www.aubertduval.com/",
+    "https://www.instagram.com/aubertetduval/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/aubert--duval-sas.html",
+    "https://www.bloomberg.com/profile/company/0366814D:FP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）"
+ }
+}

@@ -8,8 +8,506 @@
  ],
  "context": "凄腕・企業分析",
  "kind": "market",
- "researched_at": "2026-11-11T04:11:07.863811+00:00",
+ "researched_at": "2026-12-02T06:14:05.682306+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "アナリストランキングは捉え方が様々ありますが、いずれにせよ、セルサイドアナリストは個人の名前で戦う世界であり、常に激しい競争に晒されているということには間違いなさそうです",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一定程度活躍できていないと、アナリストから外されることも往々にしてある点は注意です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "選考締切日は11月末頃と断トツで早かったので要注意です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "いわゆるセクターアナリストからキャリアが始まるとは限らないという点には注意です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ただバイサイド同様、一定程度活躍できていないと異動となる可能性がある点は注意です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "エクイティ調査部としては、ファンダメンタルズ分析の大和として有名であり、数字に落とし込むことを重視しているそう",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "下の2つの部署でキャリアを築き上げると、アナリストランキング等に載ることはないという点は注意です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "そして、入社後はリサーチ部に配属するという方針なので、その点は要注意です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "特に、暗号資産への投資経験は、伝統的な資産である株式への投資経験と比較して、あまり良く見られない可能性があるので要注意です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「高市相場はアベノミクスの再来」は大間違い？ 投資スクール社長が指摘する“決定的な違い”",
+    "url": "https://mag.minkabu.jp/money/30593/?membership=1",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ちゃんぽん1000円超でもリンガーハット「41%増益」の衝撃…売上10%増のココイチが減益に沈んだ「コストの罠」",
+    "url": "https://mag.minkabu.jp/money/30593/?membership=1",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【ご注意】『みんかぶ』における「買い」「売り」の情報はあくまでも投稿者の個人的見解によるものであり、情報の真偽、株式の評価に関する正確性・信頼性等については一切保証されておりません",
+    "url": "https://mag.minkabu.jp/money/30593/?membership=1",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ". The analysis should be unbiased, providing a balanced view of both positive and negative aspects of the investment.",
+    "url": "https://dataroom-providers.org/blog/equity-research-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "会社側の公表を鵜呑みにした内容ばかりで深みがない",
+    "url": "https://note.com/yozoruhitorigoto/n/n081b07b79a1e",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「情報量と注意力はトレードオフの関係にある」とは誰かの言葉だ",
+    "url": "https://note.com/yozoruhitorigoto/n/n081b07b79a1e",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "さらに、特定の領域の専門家と定期的にディスカッションを行うなど、正確性やバイアスを勘案しながらも、なるべく多方面の情報をインプットすることを心がけています",
+    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "もしあなたが、あるフィットネスクラブ運営会社の株を買おうとしたとき、どうやって10年後の利益を予想しますか？「健康ブームだから、なんとなく毎年5%ずつ伸びる」ではダメです",
+    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「構造理解」こそが、ファンダメンタルズ分析を行うアクティブ投資家の、揺るぎない情報優位性",
+    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし営業CFにはクリエイターへの預り金の増加（359百万円）が含まれ、すべてが利益由来の資金ではない点には注意が必要です",
+    "url": "https://note.com/persistence_100/n/nfb79a8def8c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "会社予想EPS（64.6円）には繰延税金資産の計上による税効果が含まれ、経常利益（1,130百万円）より純利益（1,200百万円）が大きくなっている点にも注意が必要で、無理に修正EPSを作って理論株価を出すことは控えました",
+    "url": "https://note.com/persistence_100/n/nfb79a8def8c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "年初来高値3,405円（4月15日）を出来高を伴って上抜ければ需給は軽くなりますが、金利上昇局面ではPER約50倍の銘柄は下落幅も大きくなりやすい点に注意が必要です",
+    "url": "https://note.com/persistence_100/n/nfb79a8def8c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Behavioral finance is an emerging field that studies the psychological factors influencing investor decision-making. It recognizes that human behavior, emotions, and cognitive biases often lead to irrational investment choices. Understanding behavioral finance can help equity analysts better interpret market trends and identify potential deviations from rational investor behavior.",
+    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "a. Cognitive Biases: Cognitive biases are mental shortcuts or patterns of thinking that can lead to irrational decisions. Common biases include confirmation bias, overconfidence, loss aversion, and herd mentality.",
+    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "c. Anchoring Bias: Anchoring bias occurs when individuals rely too heavily on initial information or reference points when making decisions.",
+    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Understanding behavioral biases can help equity analysts account for the impact of human psychology on market behavior and make more informed investment decisions.",
+    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Common Analyst Mistakes Untemplated extrapolation of historical growth",
+    "url": "https://finxl.in/blogs/business-model-equity-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Common Analyst Mistake: Overestimating Scalability",
+    "url": "https://finxl.in/blogs/business-model-equity-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Equity research has been mistaken as a field that is dominated",
+    "url": "https://finxl.in/blogs/business-model-equity-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Common Analyst Mistakes Untemplated extrapolation of historical",
+    "url": "https://finxl.in/blogs/business-model-equity-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "• One of the most common mistakes made by analysts is blindly",
+    "url": "https://finxl.in/blogs/business-model-equity-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "This mistake often leads to overly optimistic revenue forecasts,",
+    "url": "https://finxl.in/blogs/business-model-equity-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Common Analyst Mistake: Ignoring Unit",
+    "url": "https://finxl.in/blogs/business-model-equity-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Common Analyst Mistake: Overestimating",
+    "url": "https://finxl.in/blogs/business-model-equity-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "最終的には企業の実力＝価値（ファンダメンタルズ）",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "目安：10%以上で優良、5%未満は注意",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "⚠️ 要注意：高配当性向 ＋ FCFマイナス",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "バリュー投資家やグロース投資家に向けて、煩雑になりがちな財務分析・ファンダメンタル分析の手助けをする「バフェット・コード」",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "長期保有には不向き ← 知っておくべき落とし穴",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ここでは「バイアス排除」「危機対応」「PDCAと投資日誌」の３つの観点で、心理面を鍛える具体的方法を解説します",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "確証バイアス：自分に都合のいい情報だけ集める",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "損失回避バイアス：損を極度に恐れ、意思決定が鈍る",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "含み損が出ても、企業のファンダメンタルズ（収益力・財務健全性）が変わっていなければ落ち着いてホールド",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "：成功要因・失敗要因を抽出し、次の投資ルールに反映",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗も成功も全て学びに変える強力なツールです",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "PDCAサイクルを回し、“成功／失敗パターン”を自分の血肉に",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗しない！株の勉強になるnoteの選び方",
+    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "さらに、成功体験だけでなく、失敗談や反省点を赤裸々に綴った記事も少なくありません",
+    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "リアルな成功と失敗のケーススタディを通じて、自分自身の投資戦略を磨き上げることができる",
+    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "過去の相場分析や投資の失敗談から得られる教訓",
+    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ここを注意深く読み解くことで、発信者の信頼性や専門性をある程度推し量ることができます",
+    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、実績の数字だけを鵜呑みにするのは危険です",
+    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "これらの情報を総合的に見て、「この人から学びたい」と思えるような、信頼できるバックグラウンドを持ったクリエイターを選ぶことが、失敗しないための第一歩です",
+    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ファンダメンタルズ分析、テクニカル分析、高配当株、グロース株、マクロ経済など、様々なジャンルからバランス良く選びましたので、あなたの興味や投資スタイルに合ったクリエイターがきっと見つかるはずです",
+    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "決算分析、ファンダメンタルズ",
+    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "中小型株、需給分析、ファンダメンタルズ",
+    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "テクニカル分析とファンダメンタルズ分析を融合させた「スイングトレード」で実績を上げているクリエイター",
+    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "企業の業績や将来性といったファンダメンタルズも考慮に入れるため、単なるチャート分析に留まらない、根拠のしっかりしたトレード手法を学ぶことができます",
+    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "有益な情報を最大限に活用し、リスクを避けるために、noteを読む際に心に留めておくべき3つの注意点を解説します",
+    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "発信されている情報を鵜呑みにせず、",
+    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "特に注意すべきなのが「ポジショントーク」です",
+    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Values a company relative to peers using multiples such as EV/EBITDA, P/E, or P/S. Fast and market-anchored, but only as good as the peer group selected. A common pitfall is using EV/EBITDA across companies with different depreciation policies or capital structures without adjusting for those differences.",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Most analytical errors do not happen in the model. They happen in the gap between finishing the model and executing the trade, when confirmation bias is highest and scrutiny is lowest. This checklist closes that gap.",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Download Equity Research Bundle (Including equity research template and my book, “9 Valuation MIstakes and how to fix them”) Here➡️",
+    "url": "https://valuationmasterclass.com/equity-research-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "【コラム】企業IR十階（じっかい）：「相対評価の罠」から抜け出し、適正な時価総額を獲得するためのIR進化論（",
+    "url": "https://www.ir1on1.com/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "アナリストが実際に考えている企業分析 ～株価に一喜一憂しないためには企業の価値に注目する～｜さわかみ投信",
+    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "アナリストが実際に考えている企業分析 ～株価に一喜一憂しないためには企業の価値に注目する～",
+    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "私たちアナリストは企業を調査・分析し、さわかみファンドの価値を高めるための提言を日々しています。",
+    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "（アナリストの仕事についてはこちらをご覧ください）",
+    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "今回はアナリストが調査・分析で実際に考えていることを少しお話したいと思います。",
+    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "手法として、当社はみなさまに以下のように示しております。",
+    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "「経済の大きなうねりをとらえて先取り投資することを基本とし、その時点で最も割安と考えられる投資対象に資産を集中配分します。その投資対象資産の中で、将来価値から考えて市場価値が割安と考えられる銘柄に選別投資し、割安が解消するまで持続保有する『バイ・アンド・ホールド型』の長期投資を基本とします。」",
+    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "「企業の価値を見積もって株価が割安な企業に積極投資する」",
+    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "5分でサクッと企業分析さん@元証券アナリストの記事一覧｜note",
+    "url": "https://note.com/investers_notes/all",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "5分でサクッと企業分析さん@元証券アナリスト",
+    "url": "https://note.com/investers_notes/all",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "大手証券会社にてアナリストとして7年間勤務。主に国内中小型株・テーマ株の調査レポートを担当し、累計300社以上の企業分析を執筆。",
+    "url": "https://note.com/investers_notes/all",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "現在は独立し、個人投資家・就活生・営業パーソン向けに「プロが使う企業分析の視点」をわかりやすく発信中。",
+    "url": "https://note.com/investers_notes/all",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "大手証券会社にてアナリストとして7年間勤務。主に国内中小型株・テーマ株の調査レポートを担…",
+    "url": "https://note.com/investers_notes/all",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "【5分でわかる企業分析】レーザーテック（6920）｜「世界に1社しかない」会社が、AI半導体の進化が加速するほど儲かる理由",
+    "url": "https://note.com/investers_notes/all",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "アナリストが実際に考えている企業分析 ～株価に一喜一憂しないために... — Jul 21, 2023 · さわかみ投信の公式noteです。ここでは、さわかみ投信の考えや日々の活動、社員のお金にまつわる体験談、「投資をはじめたいけどどうしたらいいかわからない、不安！」という方に向けた、お金にまつわる話題を発信しています。",
+    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "5分でサクッと企業分析さん@元証券アナリストの記事一覧｜note（ノー... — 大手証券会社にてアナリストとして7年間勤務。主に国内中小型株・テーマ株の調査レポートを担当し、累計300社以上の企業分析を執筆。 現在は独立し、個人投資家・就活生・営業パーソン向けに「プロが使う企業分析の視点」をわかりやすく発信中。",
+    "url": "https://note.com/investers_notes/all",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "5分でサクッと企業分析さん@元証券アナリストの記事一覧｜note（ノー... — 大手証券会社にてアナリストとして7年間勤務。 主に国内中小型株・テーマ株の調査レポートを担当し、累計300社以上の企業分析を執筆。 現在は独立し、個人投資家・就活生・営業パーソン向けに「プロが使う企業分析の視点」をわかりやすく発信中。",
+    "url": "https://note.com/investers_notes/all",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "5分でサクッと企業分析さん@元証券アナリストの記事一覧｜note（ノート） — 大手証券会社にてアナリストとして7年間勤務。主に国内中小型株・テーマ株の調査レポートを担当し、累計300社以上の企業分析を執筆。 現在は独立し、個人投資家・就活生・営業パーソン向けに「プロが使う企業分析の視点」をわかりやすく発信中。",
+    "url": "https://note.com/investers_notes/all",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "SNS・note（note・検索結果の抜粋）": [
    {
     "quote": "アナリスト が実際に考えている 企業分析 ～株価に一喜一憂 ... アナリスト が実際に考えている 企業分析 ～株価に一喜一憂 ... note https://note.com > 投資・マネー > 日本株",
@@ -36,7 +534,417 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Estimate future free cash flows",
+    "url": "https://medium.com/@hadisilver14/demystifying-the-equity-research-process-a-beginners-guide-6fb44f68c22b",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "DCF analysis is a method used to estimate the value of an investment based on its expected future cash flows. The DCF model is a key tool in valuation, helping analysts determine the present value of expected future earnings.",
+    "url": "https://needl.ai/blogs/mastering-investment-analysis-a-guide-for-analysts",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "This tool uses probability distributions and random sampling to estimate the future outcome of an investment.",
+    "url": "https://needl.ai/blogs/mastering-investment-analysis-a-guide-for-analysts",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "① 「自分なりの仮説」を持って情報に接する",
+    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "このことわざは、企業の「本質的価値」の推計に重要な教訓を与えてくれると思います",
+    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "を検証、精緻化、あるいは棄却するための重要な場です",
+    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この「仮説」は、投資判断の中核となる投資家目線の独自の「",
+    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「仮説をどうやってたてるのか？」ということに関しては、シニアポートフォリオマネージャーの菅が以前noteで詳しく解説していますので、ぜひご参照ください",
+    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "相手に集中するためにも、綿密な事前準備を行い、頭の中に情報と仮説をインストールしておくことが重要です",
+    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "重要な仮説に関する質問に関しては、一問一答のようにすぐに受け答えを終わらせずに、",
+    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ことで、コミュニケーションが豊かなものとなり、仮説に迫っていくことができます",
+    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "有価証券報告書や決算説明会資料をただ漫然と眺めるのではなく、「この会社の強みは〇〇で、この領域が伸びるはずだ」といった自分なりの仮説を立ててから情報に接することで、情報に対する感度が格段に変わります",
+    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "そして、結果が仮説通りだったか、あるいは違ったのかを検証する",
+    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "（開示がない場合は、業界団体の統計データや、競合他社のデータから逆算して推計します）",
+    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "分解して得られたパーツを組み立て直し、「この会社の収益構造はこうなっているはずだ」という自分なりの仮説（モデル）を作り上げます",
+    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "冒頭では少し警戒していたIRの方も、先ほどのような質問や仮説をぶつけると、",
+    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "経済環境や社会情勢の変化、あるいは企業の状況変化といった変数を入力するだけで、いくつもの「業績パターン」を瞬時に作成し、企業価値への影響を検証することができます",
+    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "構造を理解し、仮説を立て、取材で検証し、モデルに落とし込む",
+    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "このカオスに対し、独自の仮説をぶつけ、対話を通じて企業自身すら気づいていない視点を提示する",
+    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "上期実績から逆算した下期の営業利益は約562百万円（営業利益率約18.5%）と上期の538百万円をわずかに上回る程度で、採用による人件費増を織り込んだ控えめな計画とみられます",
+    "url": "https://note.com/persistence_100/n/nfb79a8def8c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The terminal value can be estimated using perpetual growth assumptions or exit multiples, providing a long-term view of value.",
+    "url": "https://daloopa.com/blog/analyst-best-practices/equity-research-valuation-methods",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Operating margin estimates",
+    "url": "https://daloopa.com/blog/analyst-best-practices/equity-research-valuation-methods",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "f. Value at Risk (VaR): VaR is a statistical measure used to estimate the maximum potential loss of a portfolio over a specific time frame at a certain confidence level.",
+    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "a. Quantitative Analysis: Quantitative analysis involves using numerical data and financial ratios to assess a company’s financial performance and value. This approach relies on historical and current financial data to make projections and estimates for the future.",
+    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Valuation methods are essential for determining the intrinsic value of a company’s stock. Equity analysts use various valuation techniques to estimate a company’s worth and compare it to its market price. Some common valuation methods include:",
+    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "a. Discounted Cash Flow (DCF) Analysis: DCF analysis estimates the present value of a company’s future cash flows. It involves forecasting free cash flows and discounting them back to their present value using the company’s cost of capital.",
+    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "d. Dividend Discount Model (DDM): DDM estimates a stock’s fair value based on the present value of its expected future dividends.",
+    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "SG&A Expense estimates provide insight to third party investors as well.",
+    "url": "https://finxl.in/blogs/business-model-equity-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "How to Estimate Working Capital Requirements",
+    "url": "https://finxl.in/blogs/business-model-equity-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "会社の言っている成長戦略に実現性、蓋然性があるかどうかを検証・確認していく",
+    "url": "https://note.com/sui_investor/n/n9ed67d6634ba",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例：政府統計や民間予測から市場成長率（例：年+5%）を見積もり、自社のシェア・戦略から将来の売上を推定",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "成長予測は「夢」ではなく、構造的根拠を持った“仮説の積み上げ”",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「ESGスコアのみで判断せず、自ら主要ESG課題と対応策を検証しよう」",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "…非財務面の課題と対応状況を複数機関のスコアで検証",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "：投資判断前に「本当に事実ベースか？」「異論はないか？」を項目で検証",
+    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "その後の株価の動きを見て、当初の仮説をどう修正したのか？",
+    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Valuation cross-checks",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "management guidance in the 10-K or earnings call; cross-check against industry reports.",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "lets you enter these assumptions directly and produces an intrinsic value estimate you can use as a sanity check against your own model.",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Uses acquisition multiples from comparable deals to estimate what a buyer would pay. Useful for M&A analysis but can overstate value in a hot deal market.",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "M&A valuation, control premium estimates",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Book value, liquidation estimates",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Provides daily intrinsic value estimates, multi-model valuation outputs (DCF, P/E, P/S), and a",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "for quick cross-checks during screening and monitoring. Useful for sanity-checking your own model outputs and for tracking valuation changes over time without rebuilding a model from scratch.",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "SEC filings → company guidance → consensus estimates → news. Document every source with the date accessed so your model is auditable when you revise it.",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Equity research produces a defensible buy, hold, or sell recommendation only when the analyst follows a consistent workflow from company selection through to a written thesis, a cross-checked valuation, and a pre-trade checklist.",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The Tickerplace intrinsic value calculator and stock valuation checker let you cross-check model outputs and monitor fair value estimates across thousands of US-listed equities.",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The platform's multi-model approach runs DCF, P/E, and P/S valuations simultaneously, producing a daily intrinsic value estimate and a fair value target for thousands of US-listed equities. That means you can cross-check your own DCF output against an independent model in seconds rather than rebuilding a parallel spreadsheet. The",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "lets you enter your own assumptions and see how they compare to the platform's estimates, which is particularly useful when your WACC or terminal growth rate differs from consensus.",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The sources below underpin the analysis in this guide. Check filings first when updating a model, then company guidance, then consensus estimates.",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ": Multi-model valuation platform with daily intrinsic value estimates, calculators, and financials coverage for 10,000+ US and ASX-listed equities.",
+    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Through this combined methodology, you derive a valuation range and identify a fair value estimate.",
+    "url": "https://thalasoft.com/p/equity-research-a-step-by-step-approach/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "This content is for educational purposes only and does not constitute financial, investment, or career advice. Compensation figures are industry estimates and vary by firm, geography, and individual performance.",
+    "url": "https://valuationmasterclass.com/equity-research-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Compare to prior quarter and consensus estimates (15 minutes)",
+    "url": "https://www.marvin-labs.com/blog/automated-equity-research-workflows-use-cases/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Extract guidance and compare to estimates (15 minutes)",
+    "url": "https://www.marvin-labs.com/blog/automated-equity-research-workflows-use-cases/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "5.仮説の設定",
+    "url": "https://note.com/nekostocks/n/n0e6ad5507cd7",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば場合によっては市場について調べる前に過去の業績を調べた方が速かったり、仮説の設定はプロセスのもっと前に持ってきた方が速かったりと、",
+    "url": "https://note.com/nekostocks/n/n0e6ad5507cd7",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この分析のゴールとする仮説の設定を行います",
+    "url": "https://note.com/nekostocks/n/n0e6ad5507cd7",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「SquareのCash Appのユーザーは5年で2倍になる」「SeaのShopeeのGMVは右肩上がりであり今後も同じペースでの増加が続く」「Rokuの売上成長の低迷は市場全体の広告費の削減が原因」などが仮説の例です",
+    "url": "https://note.com/nekostocks/n/n0e6ad5507cd7",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "会社全体の業績に大きな影響を与える根本的な事象に着目して仮説を立てられるか",
+    "url": "https://note.com/nekostocks/n/n0e6ad5507cd7",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "仮説は1つではなく、複数個の仮説の塊でも良いのですが、株式投資を最終目的とした調査の場合は、多くても3つまでに抑えることをお勧めします",
+    "url": "https://note.com/nekostocks/n/n0e6ad5507cd7",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "PLやKPIの推移と、その背景となっている市場動向を踏まえて、こういったシナリオで推移すれば達成できるんじゃないか、という一定の仮説の精度を高めていくという作業です",
+    "url": "https://note.com/nekostocks/n/n0e6ad5507cd7",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ここで出したシナリオをベースに投資を行い、その仮説が崩れなければ数年単位でホールド、崩れたら直ぐに売却、多少決算が悪くても売らないというのが個人的に好きな投資スタイルです",
+    "url": "https://note.com/nekostocks/n/n0e6ad5507cd7",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": "* 会社経費で購読する際は以下ページで領収書発行方法が案内されています",
+    "url": "https://note.com/_funeo/n/n69bb6ef2ab2f",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "SaaS投資特化型のベンチャーキャピタル UB Venturesにて外部パートナー チーフアナリスト 就任",
+    "url": "https://note.com/_funeo/n/n69bb6ef2ab2f",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "6月末までの1年間に大型株のアクティブ運用ファンドは、85%がS&P500の総収益率を下回った",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "同じような傾向が中型株、小型株のアクティブ運用ファンドでも明らかになった",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "そのアクティブ運用のなかでも、アプローチ方法は2つあります",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "日本株に関しては10年以上雑誌などで銘柄推奨をするなど、仕事でも見続けてきた面があるので得意な分野としては日本株の中小型株です",
     "url": "https://mag.minkabu.jp/money/30593/?membership=1",
@@ -1076,451 +1984,43 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "失敗・落とし穴": [
-   {
-    "quote": "「高市相場はアベノミクスの再来」は大間違い？ 投資スクール社長が指摘する“決定的な違い”",
-    "url": "https://mag.minkabu.jp/money/30593/?membership=1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ちゃんぽん1000円超でもリンガーハット「41%増益」の衝撃…売上10%増のココイチが減益に沈んだ「コストの罠」",
-    "url": "https://mag.minkabu.jp/money/30593/?membership=1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "【ご注意】『みんかぶ』における「買い」「売り」の情報はあくまでも投稿者の個人的見解によるものであり、情報の真偽、株式の評価に関する正確性・信頼性等については一切保証されておりません",
-    "url": "https://mag.minkabu.jp/money/30593/?membership=1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ". The analysis should be unbiased, providing a balanced view of both positive and negative aspects of the investment.",
-    "url": "https://dataroom-providers.org/blog/equity-research-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "会社側の公表を鵜呑みにした内容ばかりで深みがない",
-    "url": "https://note.com/yozoruhitorigoto/n/n081b07b79a1e",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「情報量と注意力はトレードオフの関係にある」とは誰かの言葉だ",
-    "url": "https://note.com/yozoruhitorigoto/n/n081b07b79a1e",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "さらに、特定の領域の専門家と定期的にディスカッションを行うなど、正確性やバイアスを勘案しながらも、なるべく多方面の情報をインプットすることを心がけています",
-    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "もしあなたが、あるフィットネスクラブ運営会社の株を買おうとしたとき、どうやって10年後の利益を予想しますか？「健康ブームだから、なんとなく毎年5%ずつ伸びる」ではダメです",
-    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「構造理解」こそが、ファンダメンタルズ分析を行うアクティブ投資家の、揺るぎない情報優位性",
-    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし営業CFにはクリエイターへの預り金の増加（359百万円）が含まれ、すべてが利益由来の資金ではない点には注意が必要です",
-    "url": "https://note.com/persistence_100/n/nfb79a8def8c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "会社予想EPS（64.6円）には繰延税金資産の計上による税効果が含まれ、経常利益（1,130百万円）より純利益（1,200百万円）が大きくなっている点にも注意が必要で、無理に修正EPSを作って理論株価を出すことは控えました",
-    "url": "https://note.com/persistence_100/n/nfb79a8def8c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "年初来高値3,405円（4月15日）を出来高を伴って上抜ければ需給は軽くなりますが、金利上昇局面ではPER約50倍の銘柄は下落幅も大きくなりやすい点に注意が必要です",
-    "url": "https://note.com/persistence_100/n/nfb79a8def8c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Behavioral finance is an emerging field that studies the psychological factors influencing investor decision-making. It recognizes that human behavior, emotions, and cognitive biases often lead to irrational investment choices. Understanding behavioral finance can help equity analysts better interpret market trends and identify potential deviations from rational investor behavior.",
-    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "a. Cognitive Biases: Cognitive biases are mental shortcuts or patterns of thinking that can lead to irrational decisions. Common biases include confirmation bias, overconfidence, loss aversion, and herd mentality.",
-    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "c. Anchoring Bias: Anchoring bias occurs when individuals rely too heavily on initial information or reference points when making decisions.",
-    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Understanding behavioral biases can help equity analysts account for the impact of human psychology on market behavior and make more informed investment decisions.",
-    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Common Analyst Mistakes Untemplated extrapolation of historical growth",
-    "url": "https://finxl.in/blogs/business-model-equity-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Common Analyst Mistake: Overestimating Scalability",
-    "url": "https://finxl.in/blogs/business-model-equity-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Equity research has been mistaken as a field that is dominated",
-    "url": "https://finxl.in/blogs/business-model-equity-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Common Analyst Mistakes Untemplated extrapolation of historical",
-    "url": "https://finxl.in/blogs/business-model-equity-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "• One of the most common mistakes made by analysts is blindly",
-    "url": "https://finxl.in/blogs/business-model-equity-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "This mistake often leads to overly optimistic revenue forecasts,",
-    "url": "https://finxl.in/blogs/business-model-equity-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Common Analyst Mistake: Ignoring Unit",
-    "url": "https://finxl.in/blogs/business-model-equity-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Common Analyst Mistake: Overestimating",
-    "url": "https://finxl.in/blogs/business-model-equity-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "最終的には企業の実力＝価値（ファンダメンタルズ）",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "目安：10%以上で優良、5%未満は注意",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "⚠️ 要注意：高配当性向 ＋ FCFマイナス",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "バリュー投資家やグロース投資家に向けて、煩雑になりがちな財務分析・ファンダメンタル分析の手助けをする「バフェット・コード」",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "長期保有には不向き ← 知っておくべき落とし穴",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ここでは「バイアス排除」「危機対応」「PDCAと投資日誌」の３つの観点で、心理面を鍛える具体的方法を解説します",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "確証バイアス：自分に都合のいい情報だけ集める",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "損失回避バイアス：損を極度に恐れ、意思決定が鈍る",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "含み損が出ても、企業のファンダメンタルズ（収益力・財務健全性）が変わっていなければ落ち着いてホールド",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "：成功要因・失敗要因を抽出し、次の投資ルールに反映",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗も成功も全て学びに変える強力なツールです",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "PDCAサイクルを回し、“成功／失敗パターン”を自分の血肉に",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗しない！株の勉強になるnoteの選び方",
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "さらに、成功体験だけでなく、失敗談や反省点を赤裸々に綴った記事も少なくありません",
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "リアルな成功と失敗のケーススタディを通じて、自分自身の投資戦略を磨き上げることができる",
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "過去の相場分析や投資の失敗談から得られる教訓",
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ここを注意深く読み解くことで、発信者の信頼性や専門性をある程度推し量ることができます",
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、実績の数字だけを鵜呑みにするのは危険です",
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "これらの情報を総合的に見て、「この人から学びたい」と思えるような、信頼できるバックグラウンドを持ったクリエイターを選ぶことが、失敗しないための第一歩です",
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ファンダメンタルズ分析、テクニカル分析、高配当株、グロース株、マクロ経済など、様々なジャンルからバランス良く選びましたので、あなたの興味や投資スタイルに合ったクリエイターがきっと見つかるはずです",
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "決算分析、ファンダメンタルズ",
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "中小型株、需給分析、ファンダメンタルズ",
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "テクニカル分析とファンダメンタルズ分析を融合させた「スイングトレード」で実績を上げているクリエイター",
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "企業の業績や将来性といったファンダメンタルズも考慮に入れるため、単なるチャート分析に留まらない、根拠のしっかりしたトレード手法を学ぶことができます",
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "有益な情報を最大限に活用し、リスクを避けるために、noteを読む際に心に留めておくべき3つの注意点を解説します",
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "発信されている情報を鵜呑みにせず、",
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "特に注意すべきなのが「ポジショントーク」です",
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Values a company relative to peers using multiples such as EV/EBITDA, P/E, or P/S. Fast and market-anchored, but only as good as the peer group selected. A common pitfall is using EV/EBITDA across companies with different depreciation policies or capital structures without adjusting for those differences.",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Most analytical errors do not happen in the model. They happen in the gap between finishing the model and executing the trade, when confirmation bias is highest and scrutiny is lowest. This checklist closes that gap.",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Download Equity Research Bundle (Including equity research template and my book, “9 Valuation MIstakes and how to fix them”) Here➡️",
-    "url": "https://valuationmasterclass.com/equity-research-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "【コラム】企業IR十階（じっかい）：「相対評価の罠」から抜け出し、適正な時価総額を獲得するためのIR進化論（",
-    "url": "https://www.ir1on1.com/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "SNS・note（note・本文）": [
-   {
-    "quote": "アナリストが実際に考えている企業分析 ～株価に一喜一憂しないためには企業の価値に注目する～｜さわかみ投信",
-    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "アナリストが実際に考えている企業分析 ～株価に一喜一憂しないためには企業の価値に注目する～",
-    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "私たちアナリストは企業を調査・分析し、さわかみファンドの価値を高めるための提言を日々しています。",
-    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "（アナリストの仕事についてはこちらをご覧ください）",
-    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "今回はアナリストが調査・分析で実際に考えていることを少しお話したいと思います。",
-    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "手法として、当社はみなさまに以下のように示しております。",
-    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「経済の大きなうねりをとらえて先取り投資することを基本とし、その時点で最も割安と考えられる投資対象に資産を集中配分します。その投資対象資産の中で、将来価値から考えて市場価値が割安と考えられる銘柄に選別投資し、割安が解消するまで持続保有する『バイ・アンド・ホールド型』の長期投資を基本とします。」",
-    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「企業の価値を見積もって株価が割安な企業に積極投資する」",
-    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "5分でサクッと企業分析さん@元証券アナリストの記事一覧｜note",
-    "url": "https://note.com/investers_notes/all",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "5分でサクッと企業分析さん@元証券アナリスト",
-    "url": "https://note.com/investers_notes/all",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "大手証券会社にてアナリストとして7年間勤務。主に国内中小型株・テーマ株の調査レポートを担当し、累計300社以上の企業分析を執筆。",
-    "url": "https://note.com/investers_notes/all",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "現在は独立し、個人投資家・就活生・営業パーソン向けに「プロが使う企業分析の視点」をわかりやすく発信中。",
-    "url": "https://note.com/investers_notes/all",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "大手証券会社にてアナリストとして7年間勤務。主に国内中小型株・テーマ株の調査レポートを担…",
-    "url": "https://note.com/investers_notes/all",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "【5分でわかる企業分析】レーザーテック（6920）｜「世界に1社しかない」会社が、AI半導体の進化が加速するほど儲かる理由",
-    "url": "https://note.com/investers_notes/all",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "アナリストが実際に考えている企業分析 ～株価に一喜一憂しないために... — Jul 21, 2023 · さわかみ投信の公式noteです。ここでは、さわかみ投信の考えや日々の活動、社員のお金にまつわる体験談、「投資をはじめたいけどどうしたらいいかわからない、不安！」という方に向けた、お金にまつわる話題を発信しています。",
-    "url": "https://note.com/sawakami_letter/n/ne8e25bd22655",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "5分でサクッと企業分析さん@元証券アナリストの記事一覧｜note（ノー... — 大手証券会社にてアナリストとして7年間勤務。主に国内中小型株・テーマ株の調査レポートを担当し、累計300社以上の企業分析を執筆。 現在は独立し、個人投資家・就活生・営業パーソン向けに「プロが使う企業分析の視点」をわかりやすく発信中。",
-    "url": "https://note.com/investers_notes/all",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "5分でサクッと企業分析さん@元証券アナリストの記事一覧｜note（ノー... — 大手証券会社にてアナリストとして7年間勤務。 主に国内中小型株・テーマ株の調査レポートを担当し、累計300社以上の企業分析を執筆。 現在は独立し、個人投資家・就活生・営業パーソン向けに「プロが使う企業分析の視点」をわかりやすく発信中。",
-    "url": "https://note.com/investers_notes/all",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "5分でサクッと企業分析さん@元証券アナリストの記事一覧｜note（ノート） — 大手証券会社にてアナリストとして7年間勤務。主に国内中小型株・テーマ株の調査レポートを担当し、累計300社以上の企業分析を執筆。 現在は独立し、個人投資家・就活生・営業パーソン向けに「プロが使う企業分析の視点」をわかりやすく発信中。",
-    "url": "https://note.com/investers_notes/all",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "実例": [
+   {
+    "quote": "企業分析において、それぞれのアナリストが分析対象とする業界（＝セクター）は、ある程度決まっており、例えば自動車業界を担当しているアナリストであれば、トヨタやマツダなどを中心に分析し、高島屋などは分析しません",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "上記は米国の事例ですが、日本でも同様であり、このような業界課題は他にも沢山あります",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "しかし、アナリストへの配属が2,3年以内に約束されるような採用ケースはほんの僅かであり、運用部門に行けたとしても、そのなかのどの部署に行くのかは配属ガチャ的な要素が強いです",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "というのも、他社運用部門やセルアナ内定者であってもNAMには落ちるというケースを多数観測しているからです",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例えば、セルサイドでは「笑顔が素敵で、お客様から好かれそう」といった視点から評価されることもあるので、しっかりと意識しましょう",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "私自身、マイナーな職種への就職活動に向けて、人脈や情報網がほとんどないなかでインターンシップやMatcher等を駆使した結果、業界全体で20人程度の枠を頂くことができました",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "What Is Return on Invested Capital (ROIC)? Formula + Examples",
     "url": "https://valuationmasterclass.com/equity-research-guide/",
@@ -2026,387 +2526,97 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "突き合わせ・推定": [
-   {
-    "quote": "Estimate future free cash flows",
-    "url": "https://medium.com/@hadisilver14/demystifying-the-equity-research-process-a-beginners-guide-6fb44f68c22b",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "DCF analysis is a method used to estimate the value of an investment based on its expected future cash flows. The DCF model is a key tool in valuation, helping analysts determine the present value of expected future earnings.",
-    "url": "https://needl.ai/blogs/mastering-investment-analysis-a-guide-for-analysts",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "This tool uses probability distributions and random sampling to estimate the future outcome of an investment.",
-    "url": "https://needl.ai/blogs/mastering-investment-analysis-a-guide-for-analysts",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "① 「自分なりの仮説」を持って情報に接する",
-    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "このことわざは、企業の「本質的価値」の推計に重要な教訓を与えてくれると思います",
-    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "を検証、精緻化、あるいは棄却するための重要な場です",
-    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この「仮説」は、投資判断の中核となる投資家目線の独自の「",
-    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「仮説をどうやってたてるのか？」ということに関しては、シニアポートフォリオマネージャーの菅が以前noteで詳しく解説していますので、ぜひご参照ください",
-    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "相手に集中するためにも、綿密な事前準備を行い、頭の中に情報と仮説をインストールしておくことが重要です",
-    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "重要な仮説に関する質問に関しては、一問一答のようにすぐに受け答えを終わらせずに、",
-    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ことで、コミュニケーションが豊かなものとなり、仮説に迫っていくことができます",
-    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "有価証券報告書や決算説明会資料をただ漫然と眺めるのではなく、「この会社の強みは〇〇で、この領域が伸びるはずだ」といった自分なりの仮説を立ててから情報に接することで、情報に対する感度が格段に変わります",
-    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "そして、結果が仮説通りだったか、あるいは違ったのかを検証する",
-    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "（開示がない場合は、業界団体の統計データや、競合他社のデータから逆算して推計します）",
-    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "分解して得られたパーツを組み立て直し、「この会社の収益構造はこうなっているはずだ」という自分なりの仮説（モデル）を作り上げます",
-    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "冒頭では少し警戒していたIRの方も、先ほどのような質問や仮説をぶつけると、",
-    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "経済環境や社会情勢の変化、あるいは企業の状況変化といった変数を入力するだけで、いくつもの「業績パターン」を瞬時に作成し、企業価値への影響を検証することができます",
-    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "構造を理解し、仮説を立て、取材で検証し、モデルに落とし込む",
-    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "このカオスに対し、独自の仮説をぶつけ、対話を通じて企業自身すら気づいていない視点を提示する",
-    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "上期実績から逆算した下期の営業利益は約562百万円（営業利益率約18.5%）と上期の538百万円をわずかに上回る程度で、採用による人件費増を織り込んだ控えめな計画とみられます",
-    "url": "https://note.com/persistence_100/n/nfb79a8def8c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The terminal value can be estimated using perpetual growth assumptions or exit multiples, providing a long-term view of value.",
-    "url": "https://daloopa.com/blog/analyst-best-practices/equity-research-valuation-methods",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Operating margin estimates",
-    "url": "https://daloopa.com/blog/analyst-best-practices/equity-research-valuation-methods",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "f. Value at Risk (VaR): VaR is a statistical measure used to estimate the maximum potential loss of a portfolio over a specific time frame at a certain confidence level.",
-    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "a. Quantitative Analysis: Quantitative analysis involves using numerical data and financial ratios to assess a company’s financial performance and value. This approach relies on historical and current financial data to make projections and estimates for the future.",
-    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Valuation methods are essential for determining the intrinsic value of a company’s stock. Equity analysts use various valuation techniques to estimate a company’s worth and compare it to its market price. Some common valuation methods include:",
-    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "a. Discounted Cash Flow (DCF) Analysis: DCF analysis estimates the present value of a company’s future cash flows. It involves forecasting free cash flows and discounting them back to their present value using the company’s cost of capital.",
-    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "d. Dividend Discount Model (DDM): DDM estimates a stock’s fair value based on the present value of its expected future dividends.",
-    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "SG&A Expense estimates provide insight to third party investors as well.",
-    "url": "https://finxl.in/blogs/business-model-equity-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "How to Estimate Working Capital Requirements",
-    "url": "https://finxl.in/blogs/business-model-equity-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "会社の言っている成長戦略に実現性、蓋然性があるかどうかを検証・確認していく",
-    "url": "https://note.com/sui_investor/n/n9ed67d6634ba",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例：政府統計や民間予測から市場成長率（例：年+5%）を見積もり、自社のシェア・戦略から将来の売上を推定",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "成長予測は「夢」ではなく、構造的根拠を持った“仮説の積み上げ”",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「ESGスコアのみで判断せず、自ら主要ESG課題と対応策を検証しよう」",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "…非財務面の課題と対応状況を複数機関のスコアで検証",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "：投資判断前に「本当に事実ベースか？」「異論はないか？」を項目で検証",
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "その後の株価の動きを見て、当初の仮説をどう修正したのか？",
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Valuation cross-checks",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "management guidance in the 10-K or earnings call; cross-check against industry reports.",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "lets you enter these assumptions directly and produces an intrinsic value estimate you can use as a sanity check against your own model.",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Uses acquisition multiples from comparable deals to estimate what a buyer would pay. Useful for M&A analysis but can overstate value in a hot deal market.",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "M&A valuation, control premium estimates",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Book value, liquidation estimates",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Provides daily intrinsic value estimates, multi-model valuation outputs (DCF, P/E, P/S), and a",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "for quick cross-checks during screening and monitoring. Useful for sanity-checking your own model outputs and for tracking valuation changes over time without rebuilding a model from scratch.",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "SEC filings → company guidance → consensus estimates → news. Document every source with the date accessed so your model is auditable when you revise it.",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Equity research produces a defensible buy, hold, or sell recommendation only when the analyst follows a consistent workflow from company selection through to a written thesis, a cross-checked valuation, and a pre-trade checklist.",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The Tickerplace intrinsic value calculator and stock valuation checker let you cross-check model outputs and monitor fair value estimates across thousands of US-listed equities.",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The platform's multi-model approach runs DCF, P/E, and P/S valuations simultaneously, producing a daily intrinsic value estimate and a fair value target for thousands of US-listed equities. That means you can cross-check your own DCF output against an independent model in seconds rather than rebuilding a parallel spreadsheet. The",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "lets you enter your own assumptions and see how they compare to the platform's estimates, which is particularly useful when your WACC or terminal growth rate differs from consensus.",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The sources below underpin the analysis in this guide. Check filings first when updating a model, then company guidance, then consensus estimates.",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ": Multi-model valuation platform with daily intrinsic value estimates, calculators, and financials coverage for 10,000+ US and ASX-listed equities.",
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Through this combined methodology, you derive a valuation range and identify a fair value estimate.",
-    "url": "https://thalasoft.com/p/equity-research-a-step-by-step-approach/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "This content is for educational purposes only and does not constitute financial, investment, or career advice. Compensation figures are industry estimates and vary by firm, geography, and individual performance.",
-    "url": "https://valuationmasterclass.com/equity-research-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Compare to prior quarter and consensus estimates (15 minutes)",
-    "url": "https://www.marvin-labs.com/blog/automated-equity-research-workflows-use-cases/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Extract guidance and compare to estimates (15 minutes)",
-    "url": "https://www.marvin-labs.com/blog/automated-equity-research-workflows-use-cases/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "5.仮説の設定",
-    "url": "https://note.com/nekostocks/n/n0e6ad5507cd7",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば場合によっては市場について調べる前に過去の業績を調べた方が速かったり、仮説の設定はプロセスのもっと前に持ってきた方が速かったりと、",
-    "url": "https://note.com/nekostocks/n/n0e6ad5507cd7",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この分析のゴールとする仮説の設定を行います",
-    "url": "https://note.com/nekostocks/n/n0e6ad5507cd7",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「SquareのCash Appのユーザーは5年で2倍になる」「SeaのShopeeのGMVは右肩上がりであり今後も同じペースでの増加が続く」「Rokuの売上成長の低迷は市場全体の広告費の削減が原因」などが仮説の例です",
-    "url": "https://note.com/nekostocks/n/n0e6ad5507cd7",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "会社全体の業績に大きな影響を与える根本的な事象に着目して仮説を立てられるか",
-    "url": "https://note.com/nekostocks/n/n0e6ad5507cd7",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "仮説は1つではなく、複数個の仮説の塊でも良いのですが、株式投資を最終目的とした調査の場合は、多くても3つまでに抑えることをお勧めします",
-    "url": "https://note.com/nekostocks/n/n0e6ad5507cd7",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "PLやKPIの推移と、その背景となっている市場動向を踏まえて、こういったシナリオで推移すれば達成できるんじゃないか、という一定の仮説の精度を高めていくという作業です",
-    "url": "https://note.com/nekostocks/n/n0e6ad5507cd7",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ここで出したシナリオをベースに投資を行い、その仮説が崩れなければ数年単位でホールド、崩れたら直ぐに売却、多少決算が悪くても売らないというのが個人的に好きな投資スタイルです",
-    "url": "https://note.com/nekostocks/n/n0e6ad5507cd7",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "一次情報の探し方": [
+   {
+    "quote": "また、セルサイドほどではないものの、年に4回ある決算シーズンは多忙を極めるそうです",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "しかし、アナリストへの配属が2,3年以内に約束されるような採用ケースはほんの僅かであり、運用部門に行けたとしても、そのなかのどの部署に行くのかは配属ガチャ的な要素が強いです",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "外資アセマネの場合、新卒採用を実施する企業が少ないため超狭き門である上に、入社後は営業部門かミドルバック部門でキャリアを歩み続けるイメージです",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日系アセマネは、新卒採用をする企業は多いものの、10年以上ジョブローテーションをした後にようやく運用部門への配属希望が通るような企業もあり、新卒段階で先が見通せないこともあります",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "そんななか、下記企業はコース別採用（またはそれに準ずるもの）を実施しています",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "（ニッセイは24卒からのコース別採用であり、自分の力では情報収集できませんでした）",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "配属について、運用調査部での採用となるため、希望職種に就けないことも往々にしてあるとか",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "TMAMは採用人数がとにかく少ないうえに、インターン生だけでほぼ採用枠が埋まるそうなので、興味がある人はインターン参加が必須です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "そして採用人数が少ない分、部署レベルで配属希望が通るため、株式アナリストに限らず希望部署が明確に決まっている人にはオススメです",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Oneは総合コース採用ではありますが、ESや面接を通じて希望は聞かれるため、実質コース別採用だと言われています",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "DSは5days運用インターンの採用枠が多い割に、インターン参加の優遇は強いため、日程が合えば可能な限り参加しておきたいところ",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "SMTAMのコース別採用は24卒からの実施なので十分な情報はありませんが、アナリスト希望の新入社員の初期配属は、リサーチ運用部のストラテジックリサーチチームだそうです",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "6時〜7時頃に出社し、帰宅は17時〜21時頃で、決算期は終電間際になることもあれば、人によっては深夜1時や朝5時まで働くこともあるとか",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ただその繁忙期は、決算期前後や、別部署との連携で仕事が降ってくるときだけであり、勤務時間は自分自身の裁量で決める側面が大きいそう",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "セルサイドアナリストは非常に枠が狭く、採用は各社1〜4名程度です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "長期は最近よく耳にするようになった“放ったらかし投資”で、決算や経済情勢などが大きく変わらない限りは触りません",
     "url": "https://mag.minkabu.jp/money/30593/?membership=1",
@@ -3139,107 +3349,127 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/investers_notes/all",
+    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://money.note.com/",
+    "url": "https://biz.note.com/n/n7d4cd73bdaf0",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/junwatanabe72",
+    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tag/%E4%BC%81%E6%A5%AD%E5%88%86%E6%9E%90",
+    "url": "https://note.com/oh_no/n/n6a04490d79bb",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/sui_investor/n/n9ed67d6634ba",
+    "url": "https://note.com/persistence_100/n/nfb79a8def8c6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/stock_analysis_/n/n6e8138f58c4f",
+    "url": "https://note.com/_funeo/n/n69bb6ef2ab2f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.jp/n/nb90cfcb0da63?gs=f0ead6977062b4d7f079238c75564053",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%8A%E3%83%AA%E3%82%B9%E3%83%88",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
+    "url": "https://www.nikkei.com/article/DGXZQOUB164H60W6A111C2000000/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://anni-memo.github.io/investment-library/analysis-template/",
+    "url": "https://shikiho.toyokeizai.net/news/0/941566",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://jo-katsu.com/campus/12516/",
+    "url": "https://mag.minkabu.jp/money/41176/?membership=1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://careerpark-agent.jp/column/67587",
+    "url": "https://note.com/investers_notes",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/irshukatsu/n/n208897213bd4",
+    "url": "https://note.jp/n/nb90cfcb0da63?cdr=1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.money-theory.com/kabushiki-toshi-kigyo-bunseki/",
+    "url": "https://www.nomura-am.co.jp/sodateru/stepup/interview-expert/how_to_find02.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://20dai-tousi.hatenablog.com/entry/2026/10/12/182936",
+    "url": "https://www.smd-am.co.jp/glossary/YST0030/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/regal_ixora2218/n/n99e95d517d08",
+    "url": "https://irshukatsu.com/guide/kigyo-bunseki",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.moneypost.jp/1001960",
+    "url": "https://www.am-one.co.jp/warashibe/article/chiehako-20190621-1.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.fsa.go.jp/news/r7/singi/20260327/10.pdf",
+    "url": "https://www.saa.or.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.ir1on1.com/",
+    "url": "https://www.meti.go.jp/policy/intellectual_assets/pdf/shitenn/ch3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.morganstanley.co.jp/ja/people/students-graduates/resources/business-areas/research",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://tryaltys.ai/blog/the-equity-research-process/",
+    "url": "https://www.nomura.co.jp/terms/japan/a/analyst.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://compsanalysis.substack.com/p/how-i-analyze-a-company-step-by-step",
-    "status": "http_403",
+    "url": "https://www.dlri.co.jp/report/ld/403835.html",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "url": "https://note.com/tatsuya_sabato/n/n6cb897a3b0f2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hebbia.com/resources/equity-research-report",
     "status": "ok",
     "method": "http"
    },
@@ -3249,24 +3479,24 @@
     "method": "http"
    },
    {
-    "url": "https://fundamentalradar.com/blog/what-is-fundamental-equity-analysis",
+    "url": "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://thalasoft.com/p/equity-research-a-step-by-step-approach/",
+    "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/support/research-challenge/challenge/rc-equity-research-report-essentials.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://libguides.nova.edu/equity_research",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/investers_notes/all",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/investers_notes/all",
-    "status": "ok",
-    "method": "http"
+    "url": "https://www.quora.com/How-do-equity-analysts-learn-about-an-industry-that-they-dont-know-anything-about-when-starting-to-research-an-industry",
+    "status": "robots_disallowed",
+    "method": ""
    }
   ]
  },
@@ -3274,207 +3504,465 @@
   {
    "query": "アナリスト・投資家のnoteにある企業分析の型 site:note.com",
    "results": [
-    "https://note.com/investers_notes/all",
-    "https://money.note.com/",
-    "https://note.com/junwatanabe72",
-    "https://note.com/tag/企業分析",
-    "https://note.com/sui_investor/n/n9ed67d6634ba",
-    "https://note.com/stock_analysis_/n/n6e8138f58c4f",
-    "https://note.com/regal_ixora2218/n/n99e95d517d08"
+    "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "https://biz.note.com/n/n7d4cd73bdaf0",
+    "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "https://note.com/oh_no/n/n6a04490d79bb",
+    "https://note.com/persistence_100/n/nfb79a8def8c6",
+    "https://note.com/_funeo/n/n69bb6ef2ab2f",
+    "https://note.com/septeni_group/n/nd76c68655d46",
+    "https://note.com/poco_c/m/m9305ed081d0f",
+    "https://note.com/sawakami_letter/n/ne8e25bd22655",
+    "https://note.com/oh_no/n/n70a8af09a587"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "アナリスト・投資家のnoteにある企業分析の型 note",
    "results": [
-    "https://note.com/investers_notes/all",
-    "https://note.jp/n/nb90cfcb0da63",
-    "https://crexgroup.com/ja/sec/asset-management/stock-learning-note-recommendations/",
-    "https://note.com/tag/企業分析",
-    "https://anni-memo.github.io/investment-library/analysis-template/",
-    "https://jo-katsu.com/campus/12516/",
-    "https://careerpark-agent.jp/column/67587"
+    "https://note.com/persistence_100/n/nfb79a8def8c6",
+    "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "https://biz.note.com/n/n7d4cd73bdaf0",
+    "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "https://note.com/tag/%E3%82%A2%E3%83%8A%E3%83%AA%E3%82%B9%E3%83%88",
+    "https://www.nikkei.com/article/DGXZQOUB164H60W6A111C2000000/",
+    "https://note.com/oh_no/n/n6a04490d79bb",
+    "https://shikiho.toyokeizai.net/news/0/941566",
+    "https://mag.minkabu.jp/money/41176/",
+    "https://note.com/investers_notes"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "アナリスト・投資家のnoteにある企業分析の型 やり方",
    "results": [
-    "https://note.com/irshukatsu/n/n208897213bd4",
-    "https://www.money-theory.com/kabushiki-toshi-kigyo-bunseki/",
-    "https://20dai-tousi.hatenablog.com/entry/2026/10/12/182936",
-    "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "https://anni-memo.github.io/investment-library/analysis-template/",
-    "https://jo-katsu.com/campus/12516/",
-    "https://www.moneypost.jp/1001960"
+    "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "https://www.nomura-am.co.jp/sodateru/stepup/interview-expert/how_to_find02.html",
+    "https://www.smd-am.co.jp/glossary/YST0030/",
+    "https://www.youtube.com/watch?v=6-ZeRqpI0CU",
+    "https://irshukatsu.com/guide/kigyo-bunseki",
+    "https://www.am-one.co.jp/warashibe/article/chiehako-20190621-1.html",
+    "https://www.saa.or.jp/",
+    "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
+    "https://note.com/satoshiuehara/n/n95d12322d789",
+    "https://www.onecareer.jp/articles/3345"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "アナリスト・投資家のnoteにある企業分析の型 事例",
    "results": [
-    "https://note.com/investers_notes/all",
-    "https://www.fsa.go.jp/news/r7/singi/20260327/10.pdf",
-    "https://www.ir1on1.com/",
-    "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "https://anni-memo.github.io/investment-library/analysis-template/",
-    "https://jo-katsu.com/campus/12516/",
-    "https://www.moneypost.jp/1001960"
+    "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "https://www.meti.go.jp/policy/intellectual_assets/pdf/shitenn/ch3.pdf",
+    "https://www.nikkei.com/article/DGXZQOUB164H60W6A111C2000000/",
+    "https://www.youtube.com/watch?v=6-ZeRqpI0CU",
+    "https://www.am-one.co.jp/warashibe/article/chiehako-20190621-1.html",
+    "https://www.morganstanley.co.jp/ja/people/students-graduates/resources/business-areas/research",
+    "https://biz.note.com/n/n7d4cd73bdaf0",
+    "https://www.nomura.co.jp/terms/japan/a/analyst.html",
+    "https://www.dlri.co.jp/report/ld/403835.html",
+    "https://note.com/tatsuya_sabato/n/n6cb897a3b0f2"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "equity analyst company analysis process blog",
    "results": [
-    "https://tryaltys.ai/blog/the-equity-research-process/",
-    "https://compsanalysis.substack.com/p/how-i-analyze-a-company-step-by-step",
-    "https://blog.tickerplace.com/blog/step-by-step-equity-research",
+    "https://www.hebbia.com/resources/equity-research-report",
     "https://valuationmasterclass.com/equity-research-guide/",
-    "https://fundamentalradar.com/blog/what-is-fundamental-equity-analysis",
-    "https://thalasoft.com/p/equity-research-a-step-by-step-approach/",
-    "https://www.linkedin.com/pulse/complete-guide-equity-research-md-razzaque-khan-ievef"
+    "https://www.vskills.in/certification/blog/understanding-equity-analysis-key-concepts-and-techniques/",
+    "https://www.cfainstitute.org/sites/default/files/-/media/documents/support/research-challenge/challenge/rc-equity-research-report-essentials.pdf",
+    "https://www.instagram.com/p/DPlqN6EEm66/",
+    "https://libguides.nova.edu/equity_research",
+    "https://www.quora.com/How-do-equity-analysts-learn-about-an-industry-that-they-dont-know-anything-about-when-starting-to-research-an-industry",
+    "https://www.lseg.com/en/data-analytics/asset-management-solutions/investment-research-analytics/equity-research",
+    "https://imarticus.org/blog/equity-research/",
+    "https://bankingcorner.com/equity-research-process-what-analysts-do/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "site:note.com アナリスト・投資家のnoteにある企業分析の型",
    "results": [
-    "https://note.com/investers_notes/all",
-    "https://note.com/tag/企業分析",
-    "https://note.com/satoshiuehara/n/n95d12322d789",
-    "https://note.com/regal_ixora2218/n/n99e95d517d08",
-    "https://note.com/yuki_inform/n/n1b4698eb7be7",
-    "https://note.com/irshukatsu/n/n208897213bd4",
-    "https://note.com/lovely_gerbil487/n/n7d094deed16d"
+    "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "https://biz.note.com/n/n7d4cd73bdaf0",
+    "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "https://note.com/oh_no/n/n6a04490d79bb",
+    "https://note.com/persistence_100/n/nfb79a8def8c6",
+    "https://note.com/_funeo/n/n69bb6ef2ab2f",
+    "https://note.com/septeni_group/n/nd76c68655d46",
+    "https://note.com/poco_c/m/m9305ed081d0f",
+    "https://note.com/sawakami_letter/n/ne8e25bd22655",
+    "https://note.com/oh_no/n/n70a8af09a587"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com アナリスト・投資家のnoteにある企業分析の型",
    "results": [
-    "https://x.com/fin_ana1016",
-    "https://x.com/company_hack",
-    "https://x.com/delta_0to1",
-    "https://x.com/fin_ana1016/status/2050899351690678516",
-    "https://x.com/Jstock_aruki",
-    "https://x.com/kibunkigyo",
-    "https://x.com/franJobhunter"
+    "https://x.com/massina",
+    "https://x.com/biz_arts1",
+    "https://x.com/wakanaheita",
+    "https://x.com/rSu8bySbnrSIDPX/status/2013417672248303805",
+    "https://x.com/Sui_investor",
+    "https://x.com/yanta2011",
+    "https://x.com/ai_jitan/article/2035921752203624796",
+    "https://x.com/SAAJ1962",
+    "https://x.com/hukugyootaku/status/2034836262776115494",
+    "https://x.com/ABC87791035"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:linkedin.com アナリスト・投資家のnoteにある企業分析の型",
    "results": [
-    "https://jp.linkedin.com/pulse/data-driven-approach-analyst-relations-going-beyond-magic-field-uh1jc?tl=ja",
-    "https://jp.linkedin.com/in/奈菜-岩下-104090271",
-    "https://jp.linkedin.com/learning/topics/business-analysis",
-    "https://jp.linkedin.com/pulse/understanding-buy-side-sell-side-independent-research-vishwam-rai-kxsbc?tl=ja",
-    "https://jp.linkedin.com/pulse/6-important-aspects-enterprise-analysis-sam-buxton?tl=ja",
-    "https://jp.linkedin.com/pulse/understanding-financial-analysis-top-down-bottom-up-v-shrinath-6qznc?tl=ja",
-    "https://jp.linkedin.com/in/sarah-usami"
+    "https://jp.linkedin.com/pulse/revolutionizing-analyst-workflow-ai-balakrishnan-ilango-cqf-qn70f?tl=ja",
+    "https://jp.linkedin.com/pulse/power-context-how-advanced-natural-language-investor-engagement-mark-2ehsf?tl=ja",
+    "https://jp.linkedin.com/pulse/thomas-davenport-profiles-knowledge-stan-garfield?tl=ja",
+    "https://jp.linkedin.com/pulse/12-common-evaluation-criteria-private-market-deal-teams-4je0c?tl=ja",
+    "https://jp.linkedin.com/pulse/symbiotic-relationship-between-technology-vendors-irwin-dudek-duwne?tl=ja",
+    "https://jp.linkedin.com/pulse/darwinbox-launches-cortex-first-look-ai-native-hcm-rebuild-garr-lcsdc?tl=ja",
+    "https://jp.linkedin.com/pulse/rise-full-stack-business-analyst-anmol-mishra-csm--aaexc?tl=ja",
+    "https://jp.linkedin.com/pulse/article-01-what-business-data-analyst-chamara-subasinghe-ykujc?tl=ja",
+    "https://ca.linkedin.com/in/kota-takahashi-0923b5278",
+    "https://jp.linkedin.com/in/yukio-egawa-1a59981b/ja"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com アナリスト・投資家のnoteにある企業分析の型",
    "results": [
-    "https://www.facebook.com/SAAJ1962/posts/企業と投資家アナリストの建設的な対話につなげようフェアディスクロージャールール-協会の提言活動の一環としてフェアディスクロージャールールの本年4月施行を控え2月/2046972625592128/",
-    "https://www.facebook.com/SAAJ1962/",
-    "https://www.facebook.com/SAAJ1962/posts/企業の価値を追求してきて60年の日本証券アナリスト協会が送る資本コスト経営指南書の決定版日経の本picxcombgptoxawe2-増刷のお知らせたちまち7刷-/939725228263243/",
-    "https://www.facebook.com/p/酒井-信行投資情報アナリスト-61593990792654/",
-    "https://www.facebook.com/SawakamiAM/posts/note更新しました今回はアナリストと考える記事はこちらhttpsnotecomsawakami_letternn807ee118e48f/4305719496198254/",
-    "https://www.facebook.com/SAAJ1962/posts/企業オーナーと対話の機会を得た時に事前に現状把握するべき項目が多くまた想定される課題も多岐に亘ることと思います本セミナーではシニアpb試験の過去問ケースを利用し/1249363303966099/",
-    "https://www.facebook.com/notecorp.official/photos/市場や企業理解をもっと簡単にもっと深く金融投資情報の新サイト-noteマネー-がスタートnoteにある専門家の分析や個人投資家の体験談を企業や指数ごとに集約各種/1087824396718116/"
+    "https://www.facebook.com/Hmcomm2014/posts/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E6%8E%B2%E8%BC%89%E5%BD%93%E7%A4%BE%E3%81%8C%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%A6%8F%E5%B1%B1%E5%B8%82%E3%81%A7%E9%80%B2%E3%82%81%E3%81%A6%E3%81%84%E3%82%8Bai%E3%81%AB%E3%82%88%E3%82%8B%E4%B8%8B%E6%B0%B4%E9%81%93%E8%85%90%E9%A3%9F%E3%83%AA%E3%82%B9%E3%82%AF%E4%BA%88%E6%B8%AC%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%B0%B4%E9%81%93%E7%94%A3%E6%A5%AD%E6%96%B0%E8%81%9E2026%E5%B9%B411%E6%9C%8812%E6%97%A5%E4%BB%98%E3%81%AB%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E4%BB%8A%E5%9B%9E%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%A7%E3%81%AF%E5%BA%83/1765482838913837/",
+    "https://www.facebook.com/Hmcomm2014/photos/1752764273519027/",
+    "https://www.facebook.com/f.takumi.ltd/",
+    "https://www.facebook.com/groups/mmmrobynjapan/",
+    "https://www.facebook.com/Shurin.Yokota/videos/google%E3%81%AE%E7%84%A1%E6%96%99gem%E3%81%A7%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A2%E3%83%87%E3%83%AB%E5%84%B2%E3%81%91%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF%E5%88%86%E6%9E%90%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95httpsyokotashurincometcgoogle-gemhtml%E8%BF%91%E8%97%A4%E7%A5%90%E5%A4%A7%E5%9D%82%E4%BA%95%E8%B2%B4%E4%B9%8B%E4%BA%95%E4%B8%8A%E9%81%94/854760110756267/",
+    "https://www.facebook.com/JSUGNET/posts/sap%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BCfioneer%E3%81%8C%E4%B8%BB%E5%82%AC%E3%81%97%E3%81%9F%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88financial-services-forum-2026%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%AD%E3%83%BC%E3%83%8E%E3%83%BC%E3%83%88%E3%81%AB%E7%99%BB%E5%A3%87%E3%81%97%E3%81%9F%E5%90%8C%E7%A4%BEceo%E3%81%A8sap%E3%81%AE/1592082112950196/",
+    "https://www.facebook.com/photo.php?fbid=29376335918665821&set=a.205878359471631&type=3",
+    "https://www.facebook.com/groups/548266103946448/posts/1341392064633844/",
+    "https://www.facebook.com/vscl8540/",
+    "https://www.facebook.com/EnFi.Fund/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "アナリスト・投資家のnoteにある企業分析の型 note 社長",
    "results": [
-    "https://note.com/investers_notes/all",
-    "https://note.jp/n/neb4da3c9a8b5",
-    "https://note.jp/n/nb90cfcb0da63",
-    "https://ir.note.jp/",
-    "https://pr-free.jp/2026/150511/",
-    "https://ir.note.jp/library",
-    "https://note.com/hashtag/企業分析"
+    "https://note.com/oh_no/n/n6a04490d79bb",
+    "https://note.com/shusuketerada/n/n348a235c7530",
+    "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "https://note.com/_funeo/n/n69bb6ef2ab2f",
+    "https://note.com/tag/%E4%BC%81%E6%A5%AD%E5%88%86%E6%9E%90",
+    "https://www.nikkei.com/article/DGXZQOUB177DQ0X11C24A2000000/",
+    "https://note.com/oh_no/n/nd1c2ff690b87",
+    "https://mag.minkabu.jp/money/43262/",
+    "https://note.com/_funeo/n/n2b9006a6bbc2",
+    "https://note.com/investers_notes"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "アナリスト・投資家のnoteにある企業分析の型 X 投稿",
    "results": [
-    "https://ps.nikkei.com/irforum/special/vol8_page01.html",
-    "https://toushi-labo.jp/sbi-securities-analyst-report-guide-2026/",
-    "https://note.com/nk_advisory/n/n7cb8ab9adffe",
-    "https://invest.stylemap.co.jp/economic-word/navigating-investments-the-role-of-an-analyst/",
-    "https://note.com/hashtag/企業分析",
-    "https://note.jp/n/nb90cfcb0da63",
-    "https://note.com/hajimete_toushi/n/n2cf0e9855a30"
+    "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "https://x.com/massina",
+    "https://biz.note.com/n/n7d4cd73bdaf0",
+    "https://www.nikkei.com/article/DGXZQOUB164H60W6A111C2000000/",
+    "https://note.com/tag/%E3%82%A2%E3%83%8A%E3%83%AA%E3%82%B9%E3%83%88",
+    "https://note.com/_funeo/n/n69bb6ef2ab2f",
+    "https://www.nsjournal.jp/%E3%80%90%E9%80%9F%E5%A0%B1%E7%89%88%E3%80%91%E5%B0%8F%E5%9E%8B%E6%A0%AA%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AA%E3%82%B9%E3%83%88-%E5%B9%B3%E9%87%8E%E6%B8%85%E4%B9%85%E3%81%8C%E8%A1%8C-28/",
+    "https://mag.minkabu.jp/money/30593/",
+    "https://note.com/oh_no/n/n70a8af09a587",
+    "https://note.com/nk_advisory/n/n7cb8ab9adffe"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "equity analyst company analysis process blog site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/complete-guide-equity-research-md-razzaque-khan-ievef",
-    "https://www.linkedin.com/pulse/beginners-guide-equity-analysis-unlocking-world-sumiyuru-rajaguru-rl3lc",
-    "https://business.linkedin.com/en-in/talent-solutions/resources/talent-acquisition/job-descriptions/equity-research-analyst",
-    "https://in.linkedin.com/in/amansoni002",
-    "https://ca.linkedin.com/in/kellyma21",
-    "https://ng.linkedin.com/in/feyisayo-awopetu",
-    "https://in.linkedin.com/in/mukesh-kothari-a739867"
+    "https://www.linkedin.com/posts/aditya-kumar-guha-3a3b4021b_equityresearch-investing-financialanalysis-activity-7480167497183416320-OHgo",
+    "https://www.linkedin.com/posts/khushpreet-finance_roadmap-to-become-an-equity-research-analyst-activity-7486773931564257280-l1BY",
+    "https://www.linkedin.com/posts/shivam-singh-analyst_finance-financenews-financialmarkets-activity-7438044064865828864-zkGI",
+    "https://www.linkedin.com/top-content/finance/investment-banking-strategies/equity-research-techniques/",
+    "https://www.linkedin.com/posts/yash-chandorkar-8ba7461b6_how-to-do-dcf-modeling-with-scenario-switches-activity-7436799693575266304-Ii7X",
+    "https://www.linkedin.com/pulse/how-does-typical-day-life-equity-research-analyst-feel-like-",
+    "https://www.linkedin.com/pulse/ai-equity-research-how-investment-teams-automating-i6pbc",
+    "https://www.linkedin.com/pulse/10-tips-ace-buy-side-equity-research-interviews-nimisha-pandit",
+    "https://www.linkedin.com/posts/vinaypaharia_buy-side-equity-research-nuts-and-bolts-activity-7511375648733442049-WpRb",
+    "https://www.linkedin.com/pulse/5-important-financial-ratios-stock-analysis-precizehq-nc53f"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {},
  "new_this_run": {
+  "失敗・落とし穴": [
+   {
+    "quote": "アナリストランキングは捉え方が様々ありますが、いずれにせよ、セルサイドアナリストは個人の名前で戦う世界であり、常に激しい競争に晒されているということには間違いなさそうです",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一定程度活躍できていないと、アナリストから外されることも往々にしてある点は注意です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "選考締切日は11月末頃と断トツで早かったので要注意です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "いわゆるセクターアナリストからキャリアが始まるとは限らないという点には注意です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ただバイサイド同様、一定程度活躍できていないと異動となる可能性がある点は注意です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "エクイティ調査部としては、ファンダメンタルズ分析の大和として有名であり、数字に落とし込むことを重視しているそう",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "下の2つの部署でキャリアを築き上げると、アナリストランキング等に載ることはないという点は注意です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "そして、入社後はリサーチ部に配属するという方針なので、その点は要注意です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "特に、暗号資産への投資経験は、伝統的な資産である株式への投資経験と比較して、あまり良く見られない可能性があるので要注意です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "* 会社経費で購読する際は以下ページで領収書発行方法が案内されています",
+    "url": "https://note.com/_funeo/n/n69bb6ef2ab2f",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "SaaS投資特化型のベンチャーキャピタル UB Venturesにて外部パートナー チーフアナリスト 就任",
+    "url": "https://note.com/_funeo/n/n69bb6ef2ab2f",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "6月末までの1年間に大型株のアクティブ運用ファンドは、85%がS&P500の総収益率を下回った",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "同じような傾向が中型株、小型株のアクティブ運用ファンドでも明らかになった",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "そのアクティブ運用のなかでも、アプローチ方法は2つあります",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
   "実例": [
    {
-    "quote": "What Is Return on Invested Capital (ROIC)? Formula + Examples",
-    "url": "https://valuationmasterclass.com/equity-research-guide/",
+    "quote": "企業分析において、それぞれのアナリストが分析対象とする業界（＝セクター）は、ある程度決まっており、例えば自動車業界を担当しているアナリストであれば、トヨタやマツダなどを中心に分析し、高島屋などは分析しません",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "上記は米国の事例ですが、日本でも同様であり、このような業界課題は他にも沢山あります",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "しかし、アナリストへの配属が2,3年以内に約束されるような採用ケースはほんの僅かであり、運用部門に行けたとしても、そのなかのどの部署に行くのかは配属ガチャ的な要素が強いです",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "というのも、他社運用部門やセルアナ内定者であってもNAMには落ちるというケースを多数観測しているからです",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例えば、セルサイドでは「笑顔が素敵で、お客様から好かれそう」といった視点から評価されることもあるので、しっかりと意識しましょう",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "私自身、マイナーな職種への就職活動に向けて、人脈や情報網がほとんどないなかでインターンシップやMatcher等を駆使した結果、業界全体で20人程度の枠を頂くことができました",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "また、セルサイドほどではないものの、年に4回ある決算シーズンは多忙を極めるそうです",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "しかし、アナリストへの配属が2,3年以内に約束されるような採用ケースはほんの僅かであり、運用部門に行けたとしても、そのなかのどの部署に行くのかは配属ガチャ的な要素が強いです",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "外資アセマネの場合、新卒採用を実施する企業が少ないため超狭き門である上に、入社後は営業部門かミドルバック部門でキャリアを歩み続けるイメージです",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日系アセマネは、新卒採用をする企業は多いものの、10年以上ジョブローテーションをした後にようやく運用部門への配属希望が通るような企業もあり、新卒段階で先が見通せないこともあります",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "そんななか、下記企業はコース別採用（またはそれに準ずるもの）を実施しています",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "（ニッセイは24卒からのコース別採用であり、自分の力では情報収集できませんでした）",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "配属について、運用調査部での採用となるため、希望職種に就けないことも往々にしてあるとか",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "TMAMは採用人数がとにかく少ないうえに、インターン生だけでほぼ採用枠が埋まるそうなので、興味がある人はインターン参加が必須です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "そして採用人数が少ない分、部署レベルで配属希望が通るため、株式アナリストに限らず希望部署が明確に決まっている人にはオススメです",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Oneは総合コース採用ではありますが、ESや面接を通じて希望は聞かれるため、実質コース別採用だと言われています",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "DSは5days運用インターンの採用枠が多い割に、インターン参加の優遇は強いため、日程が合えば可能な限り参加しておきたいところ",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "SMTAMのコース別採用は24卒からの実施なので十分な情報はありませんが、アナリスト希望の新入社員の初期配属は、リサーチ運用部のストラテジックリサーチチームだそうです",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "6時〜7時頃に出社し、帰宅は17時〜21時頃で、決算期は終電間際になることもあれば、人によっては深夜1時や朝5時まで働くこともあるとか",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ただその繁忙期は、決算期前後や、別部署との連携で仕事が降ってくるときだけであり、勤務時間は自分自身の裁量で決める側面が大きいそう",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "セルサイドアナリストは非常に枠が狭く、採用は各社1〜4名程度です",
+    "url": "https://note.com/alm_sta/n/n7164e2c700c0",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    }
   ]
  },
- "runs": 26,
+ "runs": 27,
  "first_researched_at": "2026-11-05T00:44:17.037704+00:00"
 }

@@ -1,0 +1,944 @@
+{
+ "name": "ULT AG",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-02T06:28:30.219072+00:00",
+ "official_url": "https://www.ult.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Produkte und Leistungen",
+    "url": "https://www.ult.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Warum sollten Sie sich für eine lufttechnische Lösung von ULT entscheiden? Dafür spricht eine Vielzahl an Gründen. Der wichtigste ist, dass wir ein verlässlicher Partner unserer Kunden sind.",
+    "url": "https://www.ult.de/",
+    "pass": 1
+   },
+   {
+    "quote": "ULT entwickelt und fertigt Anlagen zur effektiven Beseitigung luftgetragener Schadstoffe oder Reduzierung der Luftfeuchte. Für alle möglichen Anwendungen, unter allen Bedingungen.",
+    "url": "https://www.ult.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Anlagen zur Prozesslufttrocknung",
+    "url": "https://www.ult.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Lösungen zur Prozessluftentfeuchtung",
+    "url": "https://www.ult.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir bieten auch ständig Lehrstellen für die Ausbildung von Facharbeitern sowie Praktika und Themen f�ür Diplom-, Bachelor- und Masterarbeiten an.",
+    "url": "https://www.ult.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Saubere Elektronikfertigung: ULT präsentiert Absauglösungen für gesunde Mitarbeiter & stabile Prozesse auf EFX",
+    "url": "https://www.ult.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Auf der neuen Branchenplattform EFX 2026 in Stuttgart präsentiert ULT maßgeschneiderte Lösungen zur nachhaltigen industriellen Luftreinhaltung.",
+    "url": "https://www.ult.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Horrorstory oder Inspiration? Der neue Podcast unserer FrischluftkULTur-Reihe entführt in die Tiefen der Elektronikfertigung und deren unerwünschte Nebenprodukte ... hören Sie rein!",
+    "url": "https://www.ult.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Ansprechpartner bei ULT, Anbieter lufttechnischer Lösungen",
+    "url": "https://www.ult.de/u/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte und Leistungen",
+    "url": "https://www.ult.de/u/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Globale Präsenz der ULT",
+    "url": "https://www.ult.de/u/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte und Leistungen",
+    "url": "https://www.ult.de/u/werden-sie-ult-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Wir setzen auf eine langfristige Partnerschaft auf Augenhöhe. Davon profitieren Sie, Ihre Kunden und die Umwelt.",
+    "url": "https://www.ult.de/u/werden-sie-ult-partner",
+    "pass": 1
+   },
+   {
+    "quote": ": Wir entwickeln intelligente Lösungen für beste Luftqualität, die Menschen, Maschinen und Produkte schützen.",
+    "url": "https://www.ult.de/u/werden-sie-ult-partner",
+    "pass": 1
+   },
+   {
+    "quote": ": Wir unterstützen Sie mit technischem Training (online oder vor Ort) sowie dem Expertenwissen unserer „ULT Academy“.",
+    "url": "https://www.ult.de/u/werden-sie-ult-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Wir suchen engagierte Händler, die mit uns und unseren innovativen Produkten wachsen wollen. Dabei sind uns vor allem Partner wichtig, die unseren hohen Anspruch an Technologie, Service und Marktpräsenz teilen.",
+    "url": "https://www.ult.de/u/werden-sie-ult-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Prozessgasreinigung in der Additiven Fertigung",
+    "url": "https://www.ult.de/u/werden-sie-ult-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Anlagen zur Prozesslufttrocknung",
+    "url": "https://www.ult.de/u/werden-sie-ult-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Lösungen zur Prozessluftentfeuchtung",
+    "url": "https://www.ult.de/u/werden-sie-ult-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Anwenderbeiträge zu lufttechnischen Anlagen in der Praxis",
+    "url": "https://www.ult.de/ec/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte und Leistungen",
+    "url": "https://www.ult.de/ec/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Im Folgenden finden Sie praktische Einsatzbeispiele unserer lufttechnischen Anlagen in unterschiedlichen Industriesegmenten und für unterschiedliche Prozesse.",
+    "url": "https://www.ult.de/ec/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Absauganlagen für Laserprozesse, Filtertechnik in der Elektronikfertigung, Einsatz von Entstaubern – jede der folgenden Anwenderberichte hat eine eigene interessante Geschichte.",
+    "url": "https://www.ult.de/ec/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Wir wünschen Ihnen viel Spaß und jede Menge neuen Input beim Lesen der folgenden Case Studies. Und falls Sie selbst unsere lufttechnischen Anlagen einsetzen und gern darüber sprechen möchten, freuen wir uns auf Ihre Kontaktaufnahme.",
+    "url": "https://www.ult.de/ec/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Ölnebelabscheidung und Geruchsbeseitigung beim Prothesen-Reinigen",
+    "url": "https://www.ult.de/ec/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Staubabsaugung vom Mischen von Kräuterpräparaten",
+    "url": "https://www.ult.de/ec/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Nationales Denkmalschutzinstitut in Prag - Luftfiltration bei Restaurierungsarbeiten",
+    "url": "https://www.ult.de/ec/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "marketing@marketresearch.co.jp",
+    "url": "https://www.atpress.ne.jp/news/9202061",
+    "pass": 3
+   },
+   {
+    "quote": "Products and Services",
+    "url": "https://www.ult-airtec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Systems for process air drying",
+    "url": "https://www.ult-airtec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Battery cell production",
+    "url": "https://www.ult-airtec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Electronics and semiconductor production",
+    "url": "https://www.ult-airtec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "\"As a family business, values are very important to us. At ULT, we focus on reliability, proximity, needs-orientation and security for our customers and partners as well as for our employees.\"",
+    "url": "https://www.ult-airtec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We also regularly offer apprenticeships for the training of skilled workers as well as internships and topics for diploma, bachelor and master theses.",
+    "url": "https://www.ult-airtec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Clean electronics manufacturing: ULT presents extraction solutions for employee health and process stability at EFX",
+    "url": "https://www.ult-airtec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ULT has reduced the nominal power from 0.9 kW to 0.75 kW in its extraction and filtration systems equipped with the MD.20 blower. Consequently, users benefit from energy savings of approximately 17%.",
+    "url": "https://www.ult-airtec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our commitment to innovation and customer proximity ensures that we deliver reliable, efficient, and tailored air handling solutions that protect employees, equipment, and the environment.",
+    "url": "https://ult-na.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Extraction solutions for process gas cleaning and post-processing",
+    "url": "https://ult-na.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Fume extraction and air drying for several production steps",
+    "url": "https://ult-na.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Electronics production",
+    "url": "https://ult-na.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Removal of airborne pollutants in electronics production",
+    "url": "https://ult-na.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Removal of airborne pollutantes in metal processing and machinery",
+    "url": "https://ult-na.com/",
+    "pass": 3
+   },
+   {
+    "quote": "\"As family business, values are very important to us. At ULT, we focus on reliability, proximity, needs-orientation and security for our customers and partners as well as for our employees.\"",
+    "url": "https://ult-na.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ULT AG | Products from Flextraction Ltd",
+    "url": "https://www.flextraction.co.uk/brands/ult-ag",
+    "pass": 3
+   },
+   {
+    "quote": "ULT AG Extraction Products",
+    "url": "https://www.flextraction.co.uk/brands/ult-ag",
+    "pass": 3
+   },
+   {
+    "quote": "The ULT LAS 200 storage filtration unit is primarily designed for low to medium laser fume proces...",
+    "url": "https://www.flextraction.co.uk/brands/ult-ag",
+    "pass": 3
+   },
+   {
+    "quote": "The LAS 160 storage filtration unit is primarily designed for low to medium laser fume processes.",
+    "url": "https://www.flextraction.co.uk/brands/ult-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Every day restorers work with a multitude of solvents, paints and preservatives such as biocides ...",
+    "url": "https://www.flextraction.co.uk/brands/ult-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Such extremely small particles are much more aggressive than their larger counterparts. With this is mind, ULT aggressively research and develop their extraction and filtration technologies to ensure the maximum possible compliance with new production techniques and materials. You can be sure that ULT are ahead of the curve.",
+    "url": "https://www.flextraction.co.uk/brands/ult-ag",
+    "pass": 3
+   },
+   {
+    "quote": "ULT offers extraction and filtration technologies for all production processes. Their product portfolio covers extraction and filtration of laser fume/laser dust; dust and smoke; soldering fumes; odours, gases and vapours; nano dust, welding fume as well as oil and emulsion mists.",
+    "url": "https://www.ep-teq.com/extraction-filtration-ult/",
+    "pass": 3
+   },
+   {
+    "quote": "Products and Services",
+    "url": "https://www.ult-airtec.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "We have been developing and producing intelligent solutions for the best air quality for around 30 years.",
+    "url": "https://www.ult-airtec.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "High product quality and manufacturing efficiency, optimal occupational health and safety as well as sustainable production and environmental protection - this is why we at ULT develop intelligent solutions for excellent air quality. Occupational health and safety and economic efficiency go hand in hand.",
+    "url": "https://www.ult-airtec.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "We provide a comprehensive range of products and services to optimize your production processes - from pollutant control to ideal air humidity.",
+    "url": "https://www.ult-airtec.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Our products and services",
+    "url": "https://www.ult-airtec.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Our well-educated and expereinced employees have everything that counts in the development of needs-based solutions: proximity to the customer, innovative spirit and knowledge of industry-specific processes.",
+    "url": "https://www.ult-airtec.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "We invest heavily in research and development. Consequently, our systems can grow with you and your requirements. Products and solutions for your applications are further developed here and made fit for the requirements of tomorrow. Our young team also provides a breath of fresh air, quickly converting new technologies into marketable products.",
+    "url": "https://www.ult-airtec.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "An innovative enterprise such as ULT is constantly looking for skilled and committed employees. If you would like to experience what it is like in a future-oriented company where you can fully contribute your commitment, please see our job offerings.",
+    "url": "https://www.ult-airtec.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "In addition, we have been offering internships and positions for apprenticeship to become skilled workers. Moreover, we offer practical trainings, diploma, B.A. and M.A. theses.",
+    "url": "https://www.ult-airtec.com/company",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "株式会社マーケットリサーチセンター（本社：東京都港区、世界の市場調査資料販売）では、「産業用溶接ヒューム抽出機の世界市場（2026年～2032年）、英文タイトル：Global Industrial Welding Fume Extractor Market 2026-2032」調査資料を発表しました",
+    "url": "https://www.atpress.ne.jp/news/9202061",
+    "pass": 3
+   },
+   {
+    "quote": "・英語タイトル：Global Industrial Welding Fume Extractor Market 2026-2032",
+    "url": "https://www.atpress.ne.jp/news/9202061",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial fume extraction",
+    "url": "https://www.ult-airtec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.ult-airtec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Clean electronics manufacturing: ULT presents extraction solutions for employee health and process stability at EFX",
+    "url": "https://www.ult-airtec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "At the new EFX 2026 industry platform in Stuttgart/Germany, ULT AG is showcasing tailored solutions for sustainable industrial air filtration.",
+    "url": "https://www.ult-airtec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ULT industrial air filtration and fume extraction solutions",
+    "url": "https://ult-na.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Fume Extraction",
+    "url": "https://ult-na.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial fume extraction systems",
+    "url": "https://ult-na.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://ult-na.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Extraction solutions for car manufacturing and supply companies",
+    "url": "https://ult-na.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Research studies clearly show that laser smoke, caused by medical laser applications and electros...",
+    "url": "https://www.flextraction.co.uk/brands/ult-ag",
+    "pass": 3
+   },
+   {
+    "quote": "High product quality and manufacturing efficiency, optimal occupational health and safety as well as sustainable production and environmental protection - this is why we at ULT develop intelligent solutions for excellent air quality. Occupational health and safety and economic efficiency go hand in hand.",
+    "url": "https://www.ult-airtec.com/company",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "産業用溶接ヒューム抽出機の世界市場（2026年～2032年）、市場規模（据置型溶接ヒューム抽出装置、移動型溶接ヒューム抽出装置）・分析レポートを発表 | 株式会社マーケットリサーチセンター",
+    "url": "https://www.atpress.ne.jp/news/9202061",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社マーケットリサーチセンター（本社：東京都港区、世界の市場調査資料販売）では、「産業用溶接ヒューム抽出機の世界市場（2026年～2032年）、英文タイトル：Global Industrial Welding Fume Extractor Market 2026-2032」調査資料を発表しました",
+    "url": "https://www.atpress.ne.jp/news/9202061",
+    "pass": 3
+   },
+   {
+    "quote": "特に、中国、日本、韓国、東南アジア、インド、オーストラリア、中国台湾の各市場状況についても個別に詳述されています",
+    "url": "https://www.atpress.ne.jp/news/9202061",
+    "pass": 3
+   },
+   {
+    "quote": "・日本語タイトル：産業用溶接ヒューム抽出機の世界市場2026年～2032年",
+    "url": "https://www.atpress.ne.jp/news/9202061",
+    "pass": 3
+   },
+   {
+    "quote": "■株式会社マーケットリサーチセンターについて",
+    "url": "https://www.atpress.ne.jp/news/9202061",
+    "pass": 3
+   },
+   {
+    "quote": "本社住所：〒105－0004東京都港区新橋1-18-21",
+    "url": "https://www.atpress.ne.jp/news/9202061",
+    "pass": 3
+   },
+   {
+    "quote": "日本教育クリエイト、特定技能(介護分野)人材を",
+    "url": "https://www.atpress.ne.jp/news/9202061",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "\"As a family business, values are very important to us. At ULT, we focus on reliability, proximity, needs-orientation and security for our customers and partners as well as for our employees.\"",
+    "url": "https://www.ult-airtec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We are constantly looking for employees with knowledge and commitment. If you would like to work in a dynamic and future-oriented company and would like to perform up your own potential, you will find our job offers/vacancies here.",
+    "url": "https://www.ult-airtec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our commitment to innovation and customer proximity ensures that we deliver reliable, efficient, and tailored air handling solutions that protect employees, equipment, and the environment.",
+    "url": "https://ult-na.com/",
+    "pass": 3
+   },
+   {
+    "quote": "\"As family business, values are very important to us. At ULT, we focus on reliability, proximity, needs-orientation and security for our customers and partners as well as for our employees.\"",
+    "url": "https://ult-na.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our well-educated and expereinced employees have everything that counts in the development of needs-based solutions: proximity to the customer, innovative spirit and knowledge of industry-specific processes.",
+    "url": "https://www.ult-airtec.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "An innovative enterprise such as ULT is constantly looking for skilled and committed employees. If you would like to experience what it is like in a future-oriented company where you can fully contribute your commitment, please see our job offerings.",
+    "url": "https://www.ult-airtec.com/company",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "sales@flextraction.co.uk",
+    "url": "https://www.flextraction.co.uk/brands/ult-ag",
+    "pass": 3
+   },
+   {
+    "quote": "If you have any questions about ULT or if we have raised your interest in our air handling solutions, you are welcome to contact us. We are looking forward to your message.",
+    "url": "https://www.ult-airtec.com/company",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ULT AG - fume extraction, air filtration and air drying — ULT AG - fume extraction, air filtration and air drying ult-airtec.com https://www.ult-airtec.com",
+    "url": "https://www.ult-airtec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ULT AG | Products from Flextraction Ltd — ULT AG | Products from Flextraction Ltd Flextraction Ltd https://www.flextraction.co.uk > ult-ag",
+    "url": "https://www.flextraction.co.uk/brands/ult-ag",
+    "pass": 3
+   },
+   {
+    "quote": "ULT AG – All news | EPP Europe — ULT AG – All news | EPP Europe epp-europe-news.com https://epp-europe-news.com > ult-ag",
+    "url": "https://epp-europe-news.com/hersteller/ult-ag",
+    "pass": 3
+   },
+   {
+    "quote": "ULT AG - Company Profile and News - Bloomberg Markets — ULT AG - Company Profile and News - Bloomberg Markets Bloomberg https://www.bloomberg.com > profile",
+    "url": "https://www.bloomberg.com/profile/company/0978843D:GR",
+    "pass": 3
+   },
+   {
+    "quote": "an excellent and awarded company - ULT AG — an excellent and awarded company - ULT AG ult-airtec.com https://www.ult-airtec.com > company",
+    "url": "https://www.ult-airtec.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Development of ULT AG , vendor of air handling solutions — Development of ULT AG , vendor of air handling solutions ult-airtec.com https://www.ult-airtec.com > compan...",
+    "url": "https://www.ult-airtec.com/c/company-history",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ULT AG - air quality - LinkedIn ULT AG - air quality - LinkedIn LinkedIn https://de.linkedin.com > ult-ag",
+    "url": "https://de.linkedin.com/company/ult-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Stefan Jakschik – Clean air, critical processes. CEO ULT AG Stefan Jakschik – Clean air, critical processes. CEO ULT AG LinkedIn https://de.linkedin.com > stefan-jaksc...",
+    "url": "https://de.linkedin.com/in/stefan-jakschik",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ULT AG | Löbau - Facebook ULT AG | Löbau - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/absaugen.filtern.ult/",
+    "pass": 3
+   },
+   {
+    "quote": "Diana Wenke wechselt zur ULT AG Ab dem 15. Oktober 2019 ... Diana Wenke wechselt zur ULT AG Ab dem 15. Oktober 2019 ... Facebook https://www.facebook.com > posts > diana-wenke-wechsel...",
+    "url": "https://www.facebook.com/BaronGeislerManagementGmbH/posts/diana-wenke-wechselt-zur-ult-agab-dem-15-oktober-2019-ist-es-soweit-diana-wenke-/3153988164672919/",
+    "pass": 3
+   },
+   {
+    "quote": "Ag Vote 2026: Will Trump Pivot? Tuesday's results raise a ... Ag Vote 2026: Will Trump Pivot? Tuesday's results raise a ... Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/USFarmReport/videos/ag-vote-2026-will-trump-pivot-tuesdays-results-raise-a-critical-question-does-th/1599267278065328/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ult.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ult.de/u/ansprechpartner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ult.de/u/werden-sie-ult-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ult.de/ec/case-studies",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.fortunebusinessinsights.com/jp/%E8%B6%85%E4%BD%8E%E6%B8%A9%E5%86%B7%E5%87%8D%E5%BA%AB%E5%B8%82%E5%A0%B4-104479",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.senjoki-collection.com/company/ultjapan.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20251112815042/ja",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atpress.ne.jp/news/9202061",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosmobio.co.jp/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/6010401192082",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.excite.co.jp/news/article/Dreamnews_0000361459/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ult-thunder.jp/kyusyu-homeshow-2026/ja/navi/exhibitor/search?page=8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ult-airtec.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ult-na.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flextraction.co.uk/brands/ult-ag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ep-teq.com/extraction-filtration-ult/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ult-na.com/customer-testimonials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ult-airtec.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ultramc.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boomerangme.com/blog/white-label-saas-software-for-resellers-and-agencies-the-ultimate-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ult-airtec.com/u/become-a-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intermedia.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/0978843D:GR",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ult-airtec.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/160539-67",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://growjo.com/company/Ultra_Manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/ult-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/stefan-jakschik",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/absaugen.filtern.ult/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BaronGeislerManagementGmbH/posts/diana-wenke-wechselt-zur-ult-agab-dem-15-oktober-2019-ist-es-soweit-diana-wenke-/3153988164672919/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/USFarmReport/videos/ag-vote-2026-will-trump-pivot-tuesdays-results-raise-a-critical-question-does-th/1599267278065328/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ULT AG 日本 導入",
+   "results": [
+    "https://www.fortunebusinessinsights.com/jp/%E8%B6%85%E4%BD%8E%E6%B8%A9%E5%86%B7%E5%87%8D%E5%BA%AB%E5%B8%82%E5%A0%B4-104479",
+    "https://www.senjoki-collection.com/company/ultjapan.html",
+    "https://www.businesswire.com/news/home/20251112815042/ja",
+    "https://www.atpress.ne.jp/news/9202061",
+    "https://japan.ul.com/news/ul-solutions-opens-advanced-automotive-electromagnetic-compatibility-laboratory-japan/",
+    "https://www.mordorintelligence.com/ja/industry-reports/ultra-low-temperature-freezers-market",
+    "https://www.gminsights.com/ja/industry-analysis/ultra-low-temperature-freezers-market",
+    "https://www.questel.com/ja/questel-ult-pr/",
+    "https://www.databridgemarketresearch.com/jp/reports/global-gout-treatment-market",
+    "https://www.ult-airtec.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ULT AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.cosmobio.co.jp/agency/",
+    "https://compalyze.co.jp/company/6010401192082",
+    "http://www.excite.co.jp/news/article/Dreamnews_0000361459/",
+    "https://www.ult-thunder.jp/kyusyu-homeshow-2026/ja/navi/exhibitor/search?page=8",
+    "https://www.gminsights.com/ja/industry-analysis/ultra-low-temperature-freezers-market",
+    "https://www.questel.com/ja/about-questel/history/",
+    "https://www.bio-rad.com/ja-jp/category/infectious-disease-testing?ID=NA00OK15",
+    "https://www.wakenbtech.co.jp/faq",
+    "https://f.irbank.net/pdf/E01504/ir/S10080Y2.pdf",
+    "https://biz.moneyforward.com/contract/basic/8378/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ULT AG Japan",
+   "results": [
+    "https://www.ult-airtec.com/",
+    "https://ult-na.com/",
+    "https://www.flextraction.co.uk/brands/ult-ag",
+    "https://www.ep-teq.com/extraction-filtration-ult/",
+    "https://epp-europe-news.com/hersteller/ult-ag",
+    "https://www.ult-airtec.com/c/global-presence",
+    "https://www.polyformnext.de/company/ult-ag.htm",
+    "https://de.linkedin.com/company/ult-ag",
+    "https://www.bloomberg.com/profile/company/0978843D:GR",
+    "https://www.ult.de/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ULT AG manufacturing customer case study",
+   "results": [
+    "https://ult-na.com/customer-testimonials",
+    "https://www.ult-airtec.com/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.ultramc.com/case-studies/",
+    "https://www.bakerhughes.com/industrial-technology/additive-manufacturing/case-study",
+    "https://www.fergusonindustrial.com/case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.l2l.com/case-studies",
+    "https://inwisconsin.com/wp-content/uploads/2018/07/ULT-AG-case-study.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ULT AG white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://boomerangme.com/blog/white-label-saas-software-for-resellers-and-agencies-the-ultimate-guide",
+    "https://www.ult-airtec.com/u/become-a-partner",
+    "https://www.intermedia.com/resellers",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://www.agentz.ai/partners",
+    "https://suitedash.com/white-label-software-to-resell/",
+    "https://insightsalesglobal.com/white-label",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ULT AG founded funding employees revenue",
+   "results": [
+    "https://www.bloomberg.com/profile/company/0978843D:GR",
+    "https://www.ult-airtec.com/company",
+    "https://pitchbook.com/profiles/company/160539-67",
+    "https://growjo.com/company/Ultra_Manufacturing",
+    "https://www.ult-airtec.com/c/company-history",
+    "https://www.sec.gov/Archives/edgar/data/1840856/000121390021059758/ea150505ex99-2_archimedes.htm",
+    "https://dealroom.co/companies/stirling-ultracold-global-cooling/",
+    "https://filings.xbrl.org/549300BHF0UZWI77D694/2023-12-31/ESEF/DK/0/549300BHF0UZWI77D694-2023-12-31-en/reports/ixbrlviewer.html",
+    "https://www.zoominfo.com/c/ultra-clean-holdings-inc/210796717",
+    "https://prospeo.io/c/ult-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com ULT AG",
+   "results": [
+    "https://note.com/suzuki_poe123/n/n48865c23a8d1?hl=en",
+    "https://note.com/landiakj/n/n65b4be37890d?hl=en",
+    "https://note.com/nisemono_faker/n/ncb60ade0ebd2",
+    "https://note.com/sakimori76573/n/nfddca43b415a?hl=en",
+    "https://note.com/tag/%E3%82%B5%E3%83%94%E3%82%AA%E3%83%AD%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF",
+    "https://note.com/chan_san_jp/n/nf4c83ff8125d",
+    "https://note.com/ceralabostaff/n/n16cfb7d3dfe0?hl=en",
+    "https://note.com/hitomimaruo/n/nb96bf5c9823a",
+    "https://note.com/8nm/n/n31a8f3d8f93a?hl=en",
+    "https://note.com/fine_yarrow878/n/n98bed9246833"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com ULT AG",
+   "results": [
+    "https://x.com/sony_jpn/status/2100389356687311102",
+    "https://x.com/sony_jpn/status/1785855493925372200",
+    "https://x.com/sony_jpn/status/1910143251992228266",
+    "https://x.com/sony_jpn/status/1952278421637407131",
+    "https://x.com/sony_jpn/status/2094961065033633993",
+    "https://x.com/SonyStoreGinza/status/2125061850450608293",
+    "https://x.com/SonyStore_Osaka/status/2102668583046422778",
+    "https://x.com/sony_jpn/status/2095059281745985956",
+    "https://x.com/SonyStoreGinza/status/1910211144884568294"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com ULT AG",
+   "results": [
+    "https://de.linkedin.com/company/ult-ag",
+    "https://www.linkedin.com/company/ultlimitedliabilitycompany",
+    "https://de.linkedin.com/in/stefan-jakschik",
+    "https://sv.linkedin.com/company/ultlimitedliabilitycompany",
+    "https://de.linkedin.com/in/daniela-nitsche-927b4885",
+    "https://www.linkedin.com/products/ewald-innovationstechnik-gmbh-labork%C3%BChlger%C3%A4te/",
+    "https://www.linkedin.com/posts/simon-voss-a65382118_drytraec-activity-7464941549299286016-grWV",
+    "https://de.linkedin.com/in/angelika-schuhmacher",
+    "https://pl.linkedin.com/in/tomasz-graczyk-74bb1b156",
+    "https://www.linkedin.com/company/ult-ag"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com ULT AG",
+   "results": [
+    "https://www.facebook.com/absaugen.filtern.ult/",
+    "https://www.facebook.com/ULTUSA/",
+    "https://www.facebook.com/BaronGeislerManagementGmbH/posts/diana-wenke-wechselt-zur-ult-agab-dem-15-oktober-2019-ist-es-soweit-diana-wenke-/3153988164672919/",
+    "https://www.facebook.com/USFarmReport/videos/ag-vote-2026-will-trump-pivot-tuesdays-results-raise-a-critical-question-does-th/1599267278065328/",
+    "https://www.facebook.com/absaugen.filtern.ult/videos/das-kurze-leben-eines-schoko-nikolaus-bei-der-ult-ag-wie-lange-h%C3%A4lt-er-bei-euch/1496912754750901/",
+    "https://www.facebook.com/BascoPaintsKenya/videos/were-open-in-kiserianduracoat-home-solutions-shop-is-officially-open-along-magad/1308925097863828/",
+    "https://www.facebook.com/gameline.ph/posts/now-available-redragon-wireless-mouse-axion-dual-8k-precision-meets-performance/1628626015947886/",
+    "https://www.facebook.com/absaugen.filtern.ult/posts/dennis-macht-die-luft-ein-bisschen-trockener-und-die-zukunft-etwas-schneller-den/1819634246838052/",
+    "https://www.facebook.com/ScienceMagazine/posts/though-several-randomized-controlled-trials-have-investigated-the-effects-of-ult/1368187568506542/",
+    "https://www.facebook.com/profile.php/?id=61557490190246"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ULT AG note 社長",
+   "results": [
+    "https://www.ult-airtec.com/gtc",
+    "https://www.cmegroup.com/markets/interest-rates/us-treasury/ultra-10-year-us-treasury-note",
+    "https://www.solectro.se/Archive/Documents/Produktblad/TechDok_ULT_2001_Ver011_EN_VST.pdf",
+    "https://media.ult-na.com/vers1-6_ba_las260-1_en_vst.pdf?mp_enc=bXBfZGlyPTYxNzQwJm1wX2lkPTE3NDI4MTMyMjE=",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://www.ult-airtec.com/ife/discontinued-products",
+    "https://media.ult.de/techdoc-las260-h-ex-en.pdf?mp_enc=bXBfZGlyPTYxNzQwJm1wX2lkPTE3NDk2MjYxNzQ=",
+    "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpro16laptoppc16250",
+    "https://note.com/kazuyuki_tachi/n/n2915e4f702c6",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ULT AG X 投稿",
+   "results": [
+    "https://x.com/Ultimate",
+    "https://ultra-x.co/collective/",
+    "https://www.instagram.com/ultraxco/",
+    "https://www.ultragenyx.com/community-guidelines/",
+    "https://www.facebook.com/ultraxco/videos/",
+    "https://ultrax.eventrac.co.uk/register",
+    "https://ultra-x.photohawk.com/pages/events",
+    "https://www.an.shimadzu.co.jp/industries/engineering-materials/cellulose-nanofiber/ags-x/index.html",
+    "https://www.youtube.com/watch?v=jpg3OkohQoI",
+    "https://x.com/ult_ag"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "name": "ACP Technology B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜MANUFACTURING｜送付済み",
+ "researched_at": "2026-12-02T06:39:32.591797+00:00",
+ "official_url": "https://acp-nl.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "ACP Technology | Equipment & Technology provider",
+    "url": "https://acp-nl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Equipment & Technology provider",
+    "url": "https://acp-nl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "To supply outstanding equipment, services and technical know-how to create profitable solutions for the composite industry world wide through dedication, innovation and excellence.",
+    "url": "https://acp-nl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Various Line concepts and state of the art processing technologies",
+    "url": "https://acp-nl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Running own composite production facility",
+    "url": "https://acp-nl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In house research and development of composite products and process technologies",
+    "url": "https://acp-nl.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社ACPACP Technology B.V. Company Profile | Lelystad, Flevoland ...Home - ACP TechnologiesACP JAPAN CO., LTD. Company Profile | BUNKYO-KU, TOKYO ...ACP TechnologyJapan ACP / Non-Resident IOR & EOR Support for Foreign ... — May 10, 2024 · 豊富な経験と幅広いサービスポートフォリオを持つ当社は、お客様のニーズに柔軟かつ効果的に対応し、価値あるソリューションを提供します。 次世代SESプラットフォームの開発プロジェクトを開始しました。 事業拡大に伴う精鋭エンジニアの追加採用を実施します。 © 2026 株式会社ACP. All rights reserved.",
+    "url": "https://www.acpc.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ACP Technology B.V. Company Profile | Lelystad, Flevoland ...Home - ACP TechnologiesACP JAPAN CO., LTD. Company Profile | BUNKYO-KU, TOKYO ...ACP TechnologyJapan ACP / Non-Resident IOR & EOR Support for Foreign ... — Find company research, competitor information, contact details & financial data for ACP Technology B.V. of Lelystad, Flevoland. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.acp_technology_bv.9ea0f7c32978a788ff1c71770e40642e.html",
+    "pass": 3
+   },
+   {
+    "quote": "ACP Technology B.V. Company Profile | Lelystad, Flevoland ...Acp Technology Bv 39072086 - datocapital.nlACP Technologies - Overview, News & Similar companies ...ACP Technologies: Revenue, Competitors, Alternatives - Growjo — Find company research, competitor information, contact details & financial data for ACP Technology B.V. of Lelystad, Flevoland. Get the latest business insights from Dun & Bra",
+    "url": "https://www.dnb.com/business-directory/company-profiles.acp_technology_bv.9ea0f7c32978a788ff1c71770e40642e.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://acp-nl.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://pro.boehringer-ingelheim.com/jp/product/ofev/acp-introduction-ild-treatment-2-practical-implementation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sncw.co.jp/tips/acp-steps/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.acpc.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jp.ampace.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.castlestech.com/ja/%E5%BD%93%E7%A4%BE%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alpaca.markets/ja-jp/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.acpc.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.acp_technology_bv.9ea0f7c32978a788ff1c71770e40642e.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://acp-technologies.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.acp_japan_co_ltd.6ce58e05aa1394fa4399ca5731b768ed.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.acp.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/visla/case-study/acp-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.acpsolutions.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/corporate-planning/case-study/acp-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/emea/channelpartners/program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/apac/channelpartners/program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.apple.com/en-euro/118206",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crn.com/partner-program-guide/ppg2025",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/acp-technology-bv/415925390",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/acp-international-bv-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/acp-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.acp_technology_bv.9ea0f7c32978a788ff1c71770e40642e.html",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ACP Technology B.V. 日本 導入",
+   "results": [
+    "https://acp-nl.com/",
+    "https://pro.boehringer-ingelheim.com/jp/product/ofev/acp-introduction-ild-treatment-2-practical-implementation",
+    "https://sncw.co.jp/tips/acp-steps/",
+    "https://www.acpc.co.jp/",
+    "https://acp-technologies.net/",
+    "https://acpjapanhub.jp/",
+    "https://www.acpjapan.co.jp/operation.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ACP Technology B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://jp.ampace.com/about-us",
+    "https://www.castlestech.com/ja/当社について/",
+    "https://alpaca.markets/ja-jp/about",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.parker.com/jp/ja/home.html",
+    "https://www.apollo.com/jp/ja/homepage",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ACP Technology B.V. Japan",
+   "results": [
+    "https://www.acpc.co.jp/",
+    "https://www.dnb.com/business-directory/company-profiles.acp_technology_bv.9ea0f7c32978a788ff1c71770e40642e.html",
+    "https://acp-technologies.net/",
+    "https://www.dnb.com/business-directory/company-profiles.acp_japan_co_ltd.6ce58e05aa1394fa4399ca5731b768ed.html",
+    "https://acpjapan.jp/",
+    "https://acp-nl.com/",
+    "https://www.acpiot.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ACP Technology B.V. manufacturing customer case study",
+   "results": [
+    "https://www.acp.com/case-studies",
+    "https://www.casestudies.com/company/visla/case-study/acp-customer-case-study",
+    "https://www.acpsolutions.com/case-studies/",
+    "https://www.casestudies.com/company/corporate-planning/case-study/acp-customer-case-study",
+    "https://acphotonics.com/case-studies",
+    "https://acp-nl.com/",
+    "https://www.acp-systems.com/en/category/case-studies-en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ACP Technology B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://partners.adobe.com/emea/channelpartners/program/",
+    "https://partners.adobe.com/apac/channelpartners/program/",
+    "https://support.apple.com/en-euro/118206",
+    "https://www.crn.com/partner-program-guide/ppg2025",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://business.adobe.com/support/adobe-partners.html",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ACP Technology B.V. founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/acp-technology-bv/415925390",
+    "https://prospeo.io/c/acp-international-bv-revenue",
+    "https://prospeo.io/c/acp-revenue",
+    "https://www.dnb.com/business-directory/company-profiles.acp_technology_bv.9ea0f7c32978a788ff1c71770e40642e.html",
+    "https://www.datocapital.nl/companies/Acp-Technology-Bv.html",
+    "https://www.zoominfo.com/c/acp-technologies-inc/1526101",
+    "https://growjo.com/company/ACP_Technologies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ACP Technology B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/leverage_ken/n/nbaa16aa434d7",
+    "https://note.com/brave_raven4464",
+    "https://note.com/pei_umapro",
+    "https://note.com/osirius3150/n/nb6c4118c1bb2",
+    "https://note.com/minam_oto/n/n6e436359bf96",
+    "https://note.com/math_translator/n/n5d2600a29405"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ACP Technology B.V.",
+   "results": [
+    "https://x.com/wengzongbang",
+    "https://x.com/USCleanPower",
+    "https://jf.x.com/images/media-preview/2124746637675528652",
+    "https://jf.x.com/images/media-preview/2124449069321929067",
+    "https://x.com/ACPMain",
+    "https://x.com/USCleanPower/status/2054613670399815759",
+    "https://help.x.com/en/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ACP Technology B.V.",
+   "results": [
+    "https://www.linkedin.com/company/acp-technologies-inc.",
+    "https://www.linkedin.com/company/acp-technologies-llc",
+    "https://nl.linkedin.com/company/acp-identificatiesystemen",
+    "https://nl.linkedin.com/company/3acp-bv",
+    "https://sg.linkedin.com/company/acp-international-bv",
+    "https://ca.linkedin.com/company/applied-process-technology-b-v-",
+    "https://es.linkedin.com/company/acptechnologies"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ACP Technology B.V.",
+   "results": [
+    "https://www.facebook.com/pages/ACP-Technology-BV/625748797468058/",
+    "https://www.facebook.com/profile.php/?id=61556578361889",
+    "https://www.facebook.com/acptechnology/",
+    "https://www.facebook.com/61556578361889/posts/𝘼𝙙𝙫𝙖𝙣𝙘𝙚𝙙-𝘼𝙡𝙪𝙢𝙞𝙣𝙪𝙢-𝙋𝙡𝙖𝙨𝙩𝙞𝙘-𝘾𝙤𝙢𝙥𝙤𝙨𝙞𝙩𝙚-𝙋𝙖𝙣𝙚𝙡-𝙋𝙧𝙤𝙙𝙪𝙘𝙩𝙞𝙤𝙣-𝙇𝙞𝙣𝙚-explore-new-horizons-i/122140928996219278/",
+    "https://www.facebook.com/ACPtechnology2022/",
+    "https://www.facebook.com/ACPInc/",
+    "https://www.facebook.com/p/ACP-Technology-SAC-100063680341237/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ACP Technology B.V. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.dnb.com/business-directory/company-profiles.acp_technology_bv.9ea0f7c32978a788ff1c71770e40642e.html",
+    "https://www.datocapital.nl/companies/Acp-Technology-Bv.html",
+    "https://acp-technologies.net/",
+    "https://opencorporates.com/companies/nl/39072086",
+    "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-synthetische-vezels/acp-technology-b-v-lelystad-39072086-000019180063",
+    "https://acp-nl.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ACP Technology B.V. X 投稿",
+   "results": [
+    "https://www.atmospheric-chemistry-and-physics.net/submission.html",
+    "https://acp-nl.com/",
+    "https://acp-technologies.net/",
+    "https://www.acpconf.com/news/98",
+    "https://muchong.com/t-13520164-1",
+    "https://www.dnb.com/business-directory/company-profiles.acp_technology_bv.9ea0f7c32978a788ff1c71770e40642e.html",
+    "https://www.acp-tech.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

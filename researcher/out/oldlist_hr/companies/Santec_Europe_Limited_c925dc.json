@@ -1,0 +1,419 @@
+{
+ "name": "Santec Europe Limited",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial equipment｜未接触",
+ "researched_at": "2026-12-02T07:19:01.849319+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Santec Japan Co., Ltd. 5823 Okusa Nenjozaka, Komaki City, Aichi Prefecture; Tel: 0568-79-3536 (Main)",
+    "url": "https://aoc.santec.com/en/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Oxfordshire OX14 4RY UK",
+    "url": "https://aoc.santec.com/en/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "For non-product inquiries, please click here",
+    "url": "https://aoc.santec.com/en/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Hiring-related inquiries",
+    "url": "https://aoc.santec.com/en/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Inquiries regarding the Act on the Protection of Personal Information",
+    "url": "https://aoc.santec.com/en/contact-us/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Santec Japan Co., Ltd. 5823 Okusa Nenjozaka, Komaki City, Aichi Prefecture; Tel: 0568-79-3536 (Main)",
+    "url": "https://aoc.santec.com/en/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "APAC (exclude Japan and India)",
+    "url": "https://aoc.santec.com/en/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Santec Japan Corporation",
+    "url": "https://aoc.santec.com/en/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Aichi 485-0802 Japan",
+    "url": "https://aoc.santec.com/en/contact-us/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact Us | Santec AOC",
+    "url": "https://aoc.santec.com/en/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact Us/Request Additional Information",
+    "url": "https://aoc.santec.com/en/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Please feel free to contact us with any questions or comments.",
+    "url": "https://aoc.santec.com/en/contact-us/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Santec Europe Limited | Exhibitor Formnext 2026 — Santec AOC Corporation Innovating the Future of Optical Communications and Photonics Santec AOC Corporation, a subsidiary of Santec Holdings, is a global leader in high-performance optical components and systems. With decades of expertise in tunable lasers, optical filters, and spatial light modulators, Santec AOC delivers advanced solutions for te",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/santec-europe-limited.html",
+    "pass": 3
+   },
+   {
+    "quote": "Contact Us | Santec AOC — North America & South America Santec USA Corporation 400 Kelby Street Suite 1501, Fort Lee, NJ 07024, USA Toll Free: +1-800-726-8321 EMEA and India Santec Europe Limited 99 Park Drive, Milton Park, Abingdon Oxfordshire OX14 4RY UK Tel: +44-20-3176-1550 APAC (exclude Japan and India) Santec (Shanghai) Co., Ltd. 307B, Yuexiu Building, 388 Fushan Road, Pudong New Area, Shang",
+    "url": "https://aoc.santec.com/en/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Exhibitor details of: Santec Europe Limited — Santec Europe Limited 99 Park Drive, Milton Park OX14 4RY Oxfordshire United Kingdom +44 20 3176 1550 +44 1865 784961 santec-emea@santec.com https://www.santec.com",
+    "url": "https://www.optatec-messe.de/en/Exhibitor-Index/98876-santec-europe-limited/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact Us | Santec AOC — Santec USA Corporation 400 Kelby Street Suite 1501, Fort Lee, NJ 07024, USA Toll Free: +1-800-726-8321 EMEA and India Santec Europe Limited 99 Park Drive, Milton Park, Abingdon Oxfordshire OX14 4RY UK Tel: +44-20-3176-1550 APAC (exclude Japan and India) Santec (Shanghai) Co., Ltd. 307B, Yuexiu Building, 388 Fushan Road, Pudong New Area ...",
+    "url": "https://aoc.santec.com/en/contact-us/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.santec.com/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.santec.com/en/about/office/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aoc.santec.com/jp/support/customer-feedback/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inst.santec.com/jp/applications",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.santec.com/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.santec.com/en/about/office/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aoc.santec.com/en/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.santec.com/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aoc.santec.com/en/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.santec.com/en/about/office/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.santec-j.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aoc.santec.com/en/support/customer-feedback/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aoc.santec.com/en/support/case-study-submission-form/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/third-wave-business-systems/case-study/santec-chemical-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/santec-chemical",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.santec.com/en/ir/fs/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2905432Z:LN",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/santec-europe-limited/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/03497801",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Santec Europe Limited 日本 導入",
+   "results": [
+    "https://www.santec.com/en/index.html",
+    "https://www.santec.com/en/about/office/index.html",
+    "https://aoc.santec.com/jp/support/customer-feedback/",
+    "https://inst.santec.com/jp/applications",
+    "https://inst.santec.com/jp/news-events",
+    "https://www.santec-j.com/en/",
+    "https://aoc.santec.com/jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Santec Europe Limited 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.santec.com/en/index.html",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/santec-europe-limited.html",
+    "https://www.santec.com/en/about/office/index.html",
+    "https://aoc.santec.com/en/contact-us/",
+    "https://www.optatec-messe.de/en/Exhibitor-Index/98876-santec-europe-limited/",
+    "https://santecfaucet.com/store-locator/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Santec Europe Limited Japan",
+   "results": [
+    "https://www.santec.com/en/index.html",
+    "https://aoc.santec.com/en/contact-us/",
+    "https://www.santec.com/en/about/office/index.html",
+    "https://www.santec-j.com/en/",
+    "https://www.santec-j.com/en/profile.html",
+    "https://www.bloomberg.com/profile/company/2905432Z:LN",
+    "http://www.santec-jp.co.jp/contactus-e.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Santec Europe Limited manufacturing customer case study",
+   "results": [
+    "https://aoc.santec.com/en/support/customer-feedback/",
+    "https://aoc.santec.com/en/support/case-study-submission-form/",
+    "https://www.casestudies.com/company/third-wave-business-systems/case-study/santec-chemical-customer-case-study",
+    "https://www.casestudies.com/customer/santec-chemical",
+    "https://www.santec.com/en/index.html",
+    "https://www.santec.com/en/about/office/index.html",
+    "https://suntech.link/en/works/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Santec Europe Limited white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Santec Europe Limited founded funding employees revenue",
+   "results": [
+    "https://www.santec.com/en/ir/fs/index.html",
+    "https://www.bloomberg.com/profile/company/2905432Z:LN",
+    "https://www.cbinsights.com/company/santec-europe-limited/financials",
+    "https://find-and-update.company-information.service.gov.uk/company/03497801",
+    "https://companycheck.co.uk/company/03497801/SANTEC-EUROPE-LTD/companies-house-data",
+    "https://www.crunchbase.com/organization/santec-2386",
+    "https://www.stantec.com/content/dam/stantec/files/investor-relations/2025/stantec-2025-annual-report.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Santec Europe Limited",
+   "results": [
+    "https://note.com/firm_eider415/n/n40dfd007371d?hl=en",
+    "https://note.com/kakuka0904/n/n373780ebbc50?hl=en",
+    "https://money.note.com/companies/6777",
+    "https://note.com/imakabu/n/n52c4de287206",
+    "https://note.com/kakuka0904/n/n373780ebbc50",
+    "https://note.com/firm_eider415/n/n0cd6072e685a",
+    "https://note.com/netaros3/n/n3e34820f01d6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Santec Europe Limited",
+   "results": [
+    "https://x.com/santec_corp",
+    "https://x.com/santec_corp/status/2102164013748502968",
+    "https://x.com/santec_corp/status/2090931209354310107",
+    "https://x.com/santec_corp/status/2093276823199043870",
+    "https://x.com/sang_Fireman",
+    "https://x.com/santec_corp/status/2120331401782292576",
+    "https://x.com/humilliatedTina"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Santec Europe Limited",
+   "results": [
+    "https://uk.linkedin.com/company/santec-corporation",
+    "https://uk.linkedin.com/company/logisteed-uk-limited",
+    "https://in.linkedin.com/company/santecgroup",
+    "https://www.linkedin.com/company/santec-srl",
+    "https://in.linkedin.com/company/santane-ltd.",
+    "https://www.linkedin.com/company/santec-corporation",
+    "https://ca.linkedin.com/company/stantec"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Santec Europe Limited",
+   "results": [
+    "https://www.facebook.com/Santec-Europe-Ltd-1900649880205964/",
+    "https://www.facebook.com/santecchemical/",
+    "https://www.facebook.com/SantecFaucet/",
+    "https://www.facebook.com/SantecGroup/",
+    "https://www.facebook.com/SantecHydraulics/",
+    "https://www.facebook.com/santecmachines/",
+    "https://www.facebook.com/p/Santec-Enterprises-Ltd-100049409713485/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Santec Europe Limited note 社長",
+   "results": [
+    "https://find-and-update.company-information.service.gov.uk/company/03497801/officers",
+    "https://www.santec.com/en/about/management/index.html",
+    "https://www.santec.com/en/about/office/index.html",
+    "https://corpium.co.uk/company/03497801-santec-europe-ltd",
+    "https://the-shashi.com/tse/6777/executives/ceo/tei-mototaka/",
+    "https://www.cbinsights.com/company/santec-europe-limited/people",
+    "https://find-and-update.company-information.service.gov.uk/company/03497801/persons-with-significant-control"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Santec Europe Limited X 投稿",
+   "results": [
+    "https://x.com/santec_corp",
+    "https://www.santec.com/en/index.html",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/santec-europe-limited.html",
+    "https://www.santec.com/en/about/office/index.html",
+    "https://aoc.santec.com/en/contact-us/",
+    "https://inst.santec.com/privacy-eu",
+    "https://find-and-update.company-information.service.gov.uk/company/03497801"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部19頁・検索12回）"
+ }
+}

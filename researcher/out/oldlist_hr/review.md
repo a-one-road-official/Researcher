@@ -3038,6 +3038,11 @@
 ## Antonius Köster GmbH & Co. KG（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「597-0052 OSAKA – Japan」（https://www.wrapstyler.com/contact）
 
+## BigRep GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「Note on currency: Yen figures in the Japanese version use 1 EUR = 186 JPY. USD figures above use 1 EUR = 1.14 USD (as of July 22, 2026).」（https://aminsightasia.com/news/bigrep-se-liquidation/）
+- 「Yokohama, Japan」（https://aminsightasia.com/news/bigrep-se-liquidation/）
+- 「July 2024 we successfully listed our shares on the Frankfurt Stock Exchange, thereby securing the capital」（https://bigrep.com/wp-content/uploads/2026/01/BigRep-Annual-Report-2024-Sg-OBENT45108119.1.pdf）
+
 ## Cubicure GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Cubicure | 出展者詳細 | TCT Japan| 国内最大級3Dプリンティング&AM技術の総合展」（https://unifiedsearch.jcdbizmatch.jp/nanotech2024/jp/tct/details/t7OhHLBlKK4）
 - 「TCT Japan 2024」（https://unifiedsearch.jcdbizmatch.jp/nanotech2024/jp/tct/details/t7OhHLBlKK4）
@@ -3071,8 +3076,14 @@
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）
 
+## Mosaic Manufacturing Ltd.（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「技術的優位性・市場背景・TRL×調達ステージ・日本産業との接続は、Deep会員が読めます」（https://deeptech.nextblue.com/startups/mosaic-manufacturing）
+
 ## MR Chemie GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Bangladesh, Bhutan, Brunei Darussalam, Cambodia, Taiwan, Indonesia, Japan, Korea, Laos, Mongolia, Myanmar, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Vietnam, India, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan」（https://www.mr-chemie.de/en/mr-chemie-international/asia-mr/）
+
+## Qualified AM GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「Additive Japan Corporation」（https://mga-net.com/members/qualifiedam/）
 
 ## Rovalma S.A.（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Japan - Rovalma S.A.Rovalma S.A.」（https://rovalma.com/map_maps/japan/）
@@ -3127,6 +3138,10 @@
 ## FUTURE MATERIALS（https://futurematerials.co/）
 - 「Japan – Future Materials Bank」（https://www.futurematerialsbank.com/country/japan/）
 
+## HEATCON COMPOSITE SYSTEMS（https://www.heatcon.com/）
+- 「Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.」（https://www.compositesworld.com/news/heatcon-to-partner-with-solvay-expand-composite-material-offerings）
+- 「HEATCON Composite Systems becomes a subsidiary of Heatcon, Inc.」（https://www.heatcon.com/about/heatcon-composite-systems/）
+
 ## ICOMAT（https://www.icomat.co.uk/）
 - 「(内 日本 か らは3人))を 越 え,ま た 発 表 論 文 数 も130件 を 越」（https://www.jstage.jst.go.jp/article/materia1994/42/2/42_2_141/_pdf/-char/ja）
 - 「て財 政 的 に可 能 な らば 日本 開催 の方 向 で準 備 を進 め る こ とに」（https://www.jstage.jst.go.jp/article/materia1994/42/2/42_2_141/_pdf/-char/ja）
@@ -3135,6 +3150,9 @@
 ## ILIUM COMPOSITES（https://iliumcomposites.com/）
 - 「Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.」（https://www.compositesworld.com/products/ilium-composites-launches-industrial-grade-amplify-surface-veil）
 - 「as a wholly owned subsidiary of BFG International」（https://www.bfginternational.com/about-us/ilium-composites）
+
+## LITECON（https://liteconusa.com/）
+- 「From the Showa era to the mid-Heisei era, the entire Japanese society operated on the theory of lifetime employment and family-style management.」（https://note.com/harumaki0819/n/n8823688c0127?hl=en）
 
 ## Top Glass（https://www.topglass.com/）
 - 「が出来ない場合は、日本では誰もガラス修理出来ませんので諦めて下さい」（https://www.topglass.co.jp/）
@@ -3157,6 +3175,16 @@
 - 「FORTIFY in Japanese - Cambridge Dictionary」（https://dictionary.cambridge.org/dictionary/english-japanese/fortify）
 - 「– English–Japanese dictionary」（https://dictionary.cambridge.org/dictionary/english-japanese/fortify）
 
+## Graphene Square Inc.（https://www.graphenesq.com/）
+- 「中国、日本、韓国は、政府による強力な支援に加え、学術機関と産業界の参加企業から成る活発なネットワークを有していることから、グラフェンのイノベーションをリードする国となっている」（https://www.gminsights.com/ja/industry-analysis/graphene-based-material-market）
+
+## TreeD Filaments（https://www.treedfilaments.com/）
+- 「TreeD Turns Japanese with High-Temp PLA and Biodegradable Flex Filaments - 3DPrint.com | Additive Manufacturing Business」（https://3dprint.com/126151/treed-pla-and-flex-filaments/）
+- 「TreeD Turns Japanese with High-Temp PLA and Biodegradable Flex Filaments」（https://3dprint.com/126151/treed-pla-and-flex-filaments/）
+
+## DUKSAN PURE CHEMICALS Co., Ltd.（https://duksan.kr/en/）
+- 「China,Hong Kong(China),Indonesia,Japan,Taiwan」（https://duksanchem.tradekorea.com/company.do）
+
 ## Avanzare Innovacion Tecnologica S.L.（https://www.avanzarematerials.com/）
 - 「日本の市場規模は2035年までに1億4,900万米ドルに達すると予測され、2025年のアジア太平洋地域の売上高に占める割合は20.0%であった」（https://www.gminsights.com/ja/industry-analysis/self-sensing-nanocomposites-market）
 - 「日本の購入企業は、低コストよりも信頼性や統合品質を重視する用途で、自己センシング材料を活用できる立場にある」（https://www.gminsights.com/ja/industry-analysis/self-sensing-nanocomposites-market）
@@ -3171,6 +3199,18 @@
 - 「New distribution agreement for CAD/CAM software (Vietnam, Japan, New-Zealand, Malaysia, etc.).」（https://almacam.com/company/history/）
 - 「 日本にシステムを通じた図書館コミュニティを作りたい」（https://www.daitoken.com/kyoto/event/pdf/20210110-2.pdf）
 - 「Harry Ritter founded Alma in 2018 and led it as CEO. Alma had 1,282 employees (November 2025, LinkedIn).」（https://getlatka.com/companies/helloalma.com）
+
+## Polymet Corporation（https://polymet.us/）
+- 「図8: AI時代に求められるスキルの変化 図9: Polymet AI導入による開発サイクルの短縮効果（概念図） Polymetに関するよくある質問（FAQ） AI生成画像 Q1. Polymet AIは日本語に対応していますか？ A1. 2025年11月現在、UIやプロンプトは主に英語での利用が推奨されています」（https://skywork.ai/skypage/ja/polymet-ai-guide/1985188019544858624）
+- 「しかし、自然言語処理技術の進化に伴い、将来的にはより高度な日本語対応が期待されます」（https://skywork.ai/skypage/ja/polymet-ai-guide/1985188019544858624）
+- 「現時点でも、簡単な日本語プロンプトで基本的な生成は可能です」（https://skywork.ai/skypage/ja/polymet-ai-guide/1985188019544858624）
+
+## BCN3D  (AMT SL)（https://www.bcn3d.com）
+- 「Gutenberg is a hardware startup focused on the development and production of industrial grade FFF 3D printers. The company offers additive manufacturing solutions that cater to high performance materials such as PEEK, PEI, and PPS, designed for use in demanding production environments. It was founde」（https://www.cbinsights.com/company/bcn3d/financials）
+
+## Guangzhou Seal Laser Rapid Prototype Co., Ltd.（https://www.seal-rp.com）
+- 「The company imported the SOUP600Gs laser rapid prototype machines made by CMET Japan, Vacuum plastic spraying machines and its nearly produced TSR821 photo curable ...」（https://www.made-in-china.com/showroom/seal-rp/）
+- 「The company imported the SOUP600Gs laser rapid prototype machines made by CMET Japan, Vacuum plastic spraying machines and its nearly produced TSR821 photo curable resin which has successfully overcomed the problem of fragility of laser models and therefore can provide clients with models of high ac」（https://www.made-in-china.com/showroom/seal-rp/）
 
 ## LÖMI GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Neue Handels­vertretung für Japan, Korea und Taiwan | LÖMI」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）

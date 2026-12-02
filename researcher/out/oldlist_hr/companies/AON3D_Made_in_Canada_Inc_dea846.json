@@ -1,0 +1,329 @@
+{
+ "name": "AON3D - Made in Canada Inc.",
+ "aliases": [],
+ "context": "旧営業リスト｜High-temperature polymer AM｜返信あり",
+ "researched_at": "2026-12-02T06:53:13.317035+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ricoh.co.jp/3dp/lineup/fdm/aon_m2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon3d.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.mfgrobots.com/material/resin/1007017670.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.recmbus-3dprint.com/list/aon.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon3d.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manufacturedin.ca/quebec/made-in-3d-canada-inc-aon3d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://industry-atlas.com/companies/aon3d",
+    "status": "http_502",
+    "method": "http"
+   },
+   {
+    "url": "https://canadamakes.ca/places/aon3d/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon3d.com/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon3d.com/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aniwaa.com/case-study/3d-printers/case-study-pioneering-expandable-space-structures/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evo3d.co.uk/blogs/aon3d-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon3d.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.superantispyware.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/178822-09",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/aon3d-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/aon3d",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/aon-3d/__Vs1okcyQFpwCoNn4fBz3bmUOoxQ2GbZVf57cVyQvYJ4",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AON3D - Made in Canada 日本 導入",
+   "results": [
+    "https://www.ricoh.co.jp/3dp/lineup/fdm/aon_m2",
+    "https://www.aon3d.com/about/",
+    "https://ja.mfgrobots.com/material/resin/1007017670.html",
+    "https://www.recmbus-3dprint.com/list/aon.html",
+    "https://news.sharelab.jp/3dp-news/ir/aon3d-3d-printing-corporation/",
+    "https://www.solidsmack.com/ja/fabrication/aon3d-finds-success-with-large-format-high-temp-3d-printer/",
+    "https://www.aon3d.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AON3D - Made in Canada 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AON3D - Made in Canada Japan",
+   "results": [
+    "https://www.aon3d.com/about/",
+    "https://manufacturedin.ca/quebec/made-in-3d-canada-inc-aon3d",
+    "https://industry-atlas.com/companies/aon3d",
+    "https://canadamakes.ca/places/aon3d/",
+    "https://www.3dnatives.com/en/3d-printing-directory/aon3d/",
+    "https://govtribe.com/vendors/made-in-3d-canada-inc-dot-aon3d-l0hn5-1",
+    "https://www.aon3d.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AON3D - Made in Canada manufacturing customer case study",
+   "results": [
+    "https://www.aon3d.com/case-study/",
+    "https://www.aon3d.com/category/case-study/",
+    "https://www.aniwaa.com/case-study/3d-printers/case-study-pioneering-expandable-space-structures/",
+    "https://evo3d.co.uk/blogs/aon3d-case-studies",
+    "https://3dprint.com/334449/bendix-aon3d-all-gas-no-brakes/",
+    "https://www.linkedin.com/posts/canada-makes_montreal-based-aon3d-just-published-a-remarkable-activity-7519404778636996608-H2mT",
+    "https://www.solidsmack.com/fabrication/aon3d-finds-success-with-large-format-high-temp-3d-printer/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AON3D - Made in Canada white label OR reseller OR partner program",
+   "results": [
+    "https://www.aon3d.com/contact/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.servicenow.com/partners.html",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/enroll-as-indirect-reseller",
+    "https://www.aon3d.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AON3D - Made in Canada founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/178822-09",
+    "https://prospeo.io/c/aon3d-revenue",
+    "https://compworth.com/company/aon3d",
+    "https://tracxn.com/d/companies/aon-3d/__Vs1okcyQFpwCoNn4fBz3bmUOoxQ2GbZVf57cVyQvYJ4",
+    "https://getlatka.com/companies/aon3d.com",
+    "https://growjo.com/company/AON3D",
+    "https://www.zoominfo.com/c/aon3ds-ltd/442166641"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com AON3D - Made in Canada",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/worldpeace2024",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tag/ヤニねこ",
+    "https://note.com/seigo77",
+    "https://note.com/maxmatsuura",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AON3D - Made in Canada",
+   "results": [
+    "https://x.com/AON3D",
+    "https://x.com/AON3D/status/2046664801028395217",
+    "https://x.com/AON3D/status/2098437633374372219",
+    "https://x.com/MadelnCanada",
+    "https://x.com/AON3D/status/2108214669559185841",
+    "https://x.com/AonCanada",
+    "https://x.com/AON3D/status/2084670828218548411"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AON3D - Made in Canada",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com AON3D - Made in Canada",
+   "results": [
+    "https://www.facebook.com/aon3dinc/",
+    "https://www.facebook.com/aon3dinc/posts/we-have-been-invited-to-join-the-canadian-pavilion-at-computex-taipei-innovex-20/1600156202113541/",
+    "https://www.facebook.com/aon3dinc/posts/5100318610022727/",
+    "https://www.facebook.com/TradedVC/posts/aon3d-a-montreal-based-developer-of-high-temperature-industrial-3d-printers-has-/1554081320055658/",
+    "https://www.facebook.com/aon3dinc/videos/a-thermal-simulation-from-aon3ds-basis-software-shows-how-traditional-slicing-po/543808185029344/",
+    "https://www.facebook.com/aon3dinc/videos/aon3d-basis-thermal-simulation-reveals-shape-specific-variations-in-layer-heatin/1502172528381301/",
+    "https://www.facebook.com/aon3dinc/posts/the-aon-m2-is-as-an-affordable-solution-for-3d-printing-ultra-high-performance-t/2255723734482243/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AON3D - Made in Canada note 社長",
+   "results": [
+    "https://www.aon3d.com/about/",
+    "https://craft.co/aon3d/executives",
+    "https://www.crunchbase.com/person/randeep-singh-c5cc",
+    "https://www.canadacompanyregistry.com/companies/made-in-3d-canada-inc/",
+    "https://ca.linkedin.com/in/hankevin",
+    "https://www.aon3d.com/",
+    "https://ca.linkedin.com/in/chad-byers-45013a48"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AON3D - Made in Canada X 投稿",
+   "results": [
+    "https://x.com/AON3D",
+    "https://www.aon3d.com/about/",
+    "https://www.instagram.com/aon3d/",
+    "https://www.youtube.com/@AON3D",
+    "https://www.facebook.com/aon3dinc/mentions/",
+    "https://www.aon3d.com/",
+    "https://x.com/AON3D/status/2108214669559185841"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）"
+ }
+}
