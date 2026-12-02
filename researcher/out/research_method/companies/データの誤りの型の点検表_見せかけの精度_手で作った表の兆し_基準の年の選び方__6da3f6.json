@@ -8,103 +8,118 @@
  ],
  "context": "裏取り",
  "kind": "market",
- "researched_at": "2026-11-11T09:09:04.157941+00:00",
+ "researched_at": "2026-12-02T11:15:10.458271+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/shiodome_098/n/n47588a127abd",
+    "url": "https://note.com/calm_yak830/n/n4053da0ea9f2",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/trick_studio/n/n933472b22529",
+    "url": "https://note.com/dairynote/n/n6fa6471a01ef",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/knowledgecamp/n/nce363822bc97",
+    "url": "https://note.com/yohaku_memo_27/n/n11ef376dfa02",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/zenai/n/nef29a49ad6c8",
+    "url": "https://note.com/_digico/n/n1a2f49b699cf",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/mokichi031/n/nf05b717c8eed",
+    "url": "https://note.com/kind_clam9731/n/n5a32056486be",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/large_shark2393/n/na93858a8e95e",
+    "url": "https://note.com/sorabito_2014/n/n12d3608048de",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/note_hanbai_lab/n/nc535701695ac",
+    "url": "https://note.com/barumskit/n/n1100704d8255",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ai_kotsukotsu/n/nb0b985e4efc6",
+    "url": "https://note.com/work_memorandum/n/nb4748838f50a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://analytics-note.jp/blog/2026-11-06-ai-report-fix-diff-table-verification/",
+    "url": "https://note.com/yajirushi_works/n/na70c51a1c086",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://techblog.insightedge.jp/entry/eda-checklist",
+    "url": "https://biz.moneyforward.com/work-efficiency/basic/10070/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marubun.co.jp/technicalsquare/42559/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://data-viz-lab.com/data-check",
+    "url": "https://minaruki.com/dx/service_solution/programming/excel/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://moniplat.valqua.co.jp/safety-management/inspection/measuring-instrument-form-excel/",
+    "url": "https://dx.nsw.co.jp/column/11918/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://bijicon.co.jp/blog/inspection-checklist-excel/",
+    "url": "https://vscribe.koska.jp/posts/tenken-app-tenkenhyo-denshika/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://shirasusolo.net/statistics/quality-control-practice/post-9610/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.stock-app.info/media/inspection-table-templates/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mlit.go.jp/tec/constplan/content/001880737.pdf",
+    "url": "https://www.jbec.or.jp/c/wp-content/uploads/2025/01/%E9%81%93%E8%B7%AF%E6%A9%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9-%E6%93%8D%E4%BD%9C%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB77%E6%9D%A1%E8%AA%BF%E6%9F%BB_%E7%82%B9%E6%A4%9C%E7%B5%90%E6%9E%9C%E3%81%AE%E8%BF%BD%E5%8A%A0%E3%83%BB%E7%B7%A8%E9%9B%86.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://daigaku-toolbox.hatenablog.com/entry/2026/11/06/182232",
+    "url": "https://www.aspicjapan.org/asu/article/118784",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.manegy.com/news/detail/17794/",
+    "url": "https://yachiyo-sol.com/library/setsubi-tenken-checklist/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.electe.net/ja/%E8%A8%98%E4%BA%8B/data-validation-techniques",
+    "url": "https://www.city.hirakata.osaka.jp/0000002704.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metal-rfid.vertexgrp.co.jp/jirei/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marubo.biz/blog/photo-checklist-matching.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eques.co.jp/column/alcoa-plus-checklist/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autonomydynamics.com/uncategorized/423/",
     "status": "ok",
     "method": "http"
    },
@@ -114,27 +129,7 @@
     "method": "http"
    },
    {
-    "url": "https://research.nalalys.com/topics/quality-fraud",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ai-keiei.shift-ai.co.jp/human-error-prevention-checklist/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/False_precision",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://data.journalism.columbia.edu/content/quartz-guide-bad-data",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://github.com/Quartz/bad-data-guide",
+    "url": "https://bijicon.co.jp/bijiplanner/blog/inspection-checklist-excel/",
     "status": "ok",
     "method": "http"
    },
@@ -144,12 +139,27 @@
     "method": "http"
    },
    {
-    "url": "https://gijn.org/stories/10-common-mistakes-data-journalism/",
-    "status": "http_403",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "url": "https://onlinejournalismblog.com/2023/04/18/what-is-dirty-data-and-how-do-i-clean-it-a-great-big-guide-for-data-journalists/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cjr.org/analysis/first-draft-field-guide-fake-news.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://flowingdata.com/2015/12/11/guide-for-dealing-with-bad-data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://libguides.wpi.edu/FakeNews/CriticalAnalysis",
     "status": "ok",
     "method": "http"
    }
@@ -159,204 +169,250 @@
   {
    "query": "データの誤りの型の点検表（見せかけの精度・手で作った表の兆し・基準の年の選び方・先頭の0・Quartz の bad data guide の後継と日本語の記事・4-116） site:note.com",
    "results": [
+    "https://note.com/calm_yak830/n/n4053da0ea9f2",
+    "https://note.com/dairynote/n/n6fa6471a01ef",
+    "https://note.com/yohaku_memo_27/n/n11ef376dfa02",
+    "https://note.com/_digico/n/n1a2f49b699cf",
+    "https://note.com/kind_clam9731/n/n5a32056486be",
+    "https://note.com/sorabito_2014/n/n12d3608048de",
+    "https://note.com/ai_side_lab_jp/n/n74e6b86d680c",
     "https://note.com/shiodome_098/n/n47588a127abd",
-    "https://note.com/trick_studio/n/n933472b22529",
-    "https://note.com/knowledgecamp/n/nce363822bc97",
-    "https://note.com/zenai/n/nef29a49ad6c8",
-    "https://note.com/mokichi031/n/nf05b717c8eed",
-    "https://note.com/large_shark2393/n/na93858a8e95e",
-    "https://note.com/large_shark2393/n/n58c407340d2c"
+    "https://note.com/aoyamacpa/n/nb5ea60fb9af9",
+    "https://note.com/aimediaoperator/n/n4dcc8bc00c89"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "データの誤りの型の点検表（見せかけの精度・手で作った表の兆し・基準の年の選び方・先頭の0・Quartz の bad data guide の後継と日本語の記事・4-116） note",
    "results": [
-    "https://note.com/note_hanbai_lab/n/nc535701695ac",
-    "https://note.com/ai_kotsukotsu/n/nb0b985e4efc6",
-    "https://analytics-note.jp/blog/2026-11-06-ai-report-fix-diff-table-verification/",
-    "https://techblog.insightedge.jp/entry/eda-checklist",
-    "https://data-viz-lab.com/data-check",
-    "https://moniplat.valqua.co.jp/safety-management/inspection/measuring-instrument-form-excel/",
-    "https://www.electe.net/ja/記事/data-validation-techniques"
+    "https://note.com/calm_yak830/n/n4053da0ea9f2",
+    "https://note.com/barumskit/n/n1100704d8255",
+    "https://note.com/dairynote/n/n6fa6471a01ef",
+    "https://note.com/work_memorandum/n/nb4748838f50a",
+    "https://note.com/yajirushi_works/n/na70c51a1c086",
+    "https://biz.moneyforward.com/work-efficiency/basic/10070/",
+    "https://www.marubun.co.jp/technicalsquare/42559/",
+    "https://minaruki.com/dx/service_solution/programming/excel/",
+    "https://note.com/_s1/n/ne6920a49e148",
+    "https://booth.pm/ja/items/9265712"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "データの誤りの型の点検表（見せかけの精度・手で作った表の兆し・基準の年の選び方・先頭の0・Quartz の bad data guide の後継と日本語の記事・4-116） やり方",
    "results": [
-    "https://bijicon.co.jp/blog/inspection-checklist-excel/",
+    "https://dx.nsw.co.jp/column/11918/",
+    "https://vscribe.koska.jp/posts/tenken-app-tenkenhyo-denshika/",
+    "https://www.marubun.co.jp/technicalsquare/42559/",
+    "https://www.jbec.or.jp/c/wp-content/uploads/2025/01/%E9%81%93%E8%B7%AF%E6%A9%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9-%E6%93%8D%E4%BD%9C%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB77%E6%9D%A1%E8%AA%BF%E6%9F%BB_%E7%82%B9%E6%A4%9C%E7%B5%90%E6%9E%9C%E3%81%AE%E8%BF%BD%E5%8A%A0%E3%83%BB%E7%B7%A8%E9%9B%86.pdf",
+    "https://www.aspicjapan.org/asu/article/118784",
+    "https://yachiyo-sol.com/library/setsubi-tenken-checklist/",
+    "https://minaruki.com/dx/service_solution/programming/excel/",
+    "https://www.city.hirakata.osaka.jp/0000002704.html",
     "https://shirasusolo.net/statistics/quality-control-practice/post-9610/",
-    "https://techblog.insightedge.jp/entry/eda-checklist",
-    "https://data-viz-lab.com/data-check",
-    "https://www.stock-app.info/media/inspection-table-templates/",
-    "https://www.mlit.go.jp/tec/constplan/content/001880737.pdf",
-    "https://daigaku-toolbox.hatenablog.com/entry/2026/11/06/182232"
+    "https://bijicon.co.jp/bijiplanner/blog/inspection-checklist-excel/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "データの誤りの型の点検表（見せかけの精度・手で作った表の兆し・基準の年の選び方・先頭の0・Quartz の bad data guide の後継と日本語の記事・4-116） 事例",
    "results": [
-    "https://www.manegy.com/news/detail/17794/",
-    "https://www.electe.net/ja/記事/data-validation-techniques",
-    "https://bijicon.co.jp/blog/inspection-checklist-excel/",
+    "https://metal-rfid.vertexgrp.co.jp/jirei/",
+    "https://dx.nsw.co.jp/column/11918/",
+    "https://marubo.biz/blog/photo-checklist-matching.html",
+    "https://eques.co.jp/column/alcoa-plus-checklist/",
+    "https://vscribe.koska.jp/posts/tenken-app-tenkenhyo-denshika/",
+    "https://biz.moneyforward.com/work-efficiency/basic/10070/",
+    "https://autonomydynamics.com/uncategorized/423/",
+    "https://minaruki.com/dx/service_solution/programming/excel/",
     "https://www.trash-b.tech/tenken-hyo-tsukurikata-2026/",
-    "https://data-viz-lab.com/data-check",
-    "https://research.nalalys.com/topics/quality-fraud",
-    "https://ai-keiei.shift-ai.co.jp/human-error-prevention-checklist/"
+    "https://bijicon.co.jp/bijiplanner/blog/inspection-checklist-excel/"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "bad data guide false precision hand-edited data red flags journalism checklist",
    "results": [
-    "https://en.wikipedia.org/wiki/False_precision",
-    "https://data.journalism.columbia.edu/content/quartz-guide-bad-data",
-    "https://github.com/Quartz/bad-data-guide",
     "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "https://gijn.org/stories/10-common-mistakes-data-journalism/",
-    "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
-    "https://github.com/Quartz/bad-data-guide/blob/master/README.md"
+    "https://github.com/Quartz/bad-data-guide",
+    "https://onlinejournalismblog.com/2023/04/18/what-is-dirty-data-and-how-do-i-clean-it-a-great-big-guide-for-data-journalists/",
+    "https://www.cjr.org/analysis/first-draft-field-guide-fake-news.php",
+    "https://flowingdata.com/2015/12/11/guide-for-dealing-with-bad-data/",
+    "https://libguides.wpi.edu/FakeNews/CriticalAnalysis",
+    "https://researchguides.journalism.cuny.edu/factchecking-verification/fact-check-your-work",
+    "https://www.poynter.org/educators-students/2016/a-checklist-of-red-flags-for-fact-checkers-during-breaking-news/",
+    "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
+    "https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:note.com データの誤りの型の点検表（見せかけの精度・手で作った表の兆し・基準の年の選び方・先頭の0・Quartz の bad data guide の後継と日本語の記事・4-116）",
    "results": [
-    "https://note.com/trick_studio/n/n933472b22529",
-    "https://note.com/knowledgecamp/n/nce363822bc97",
-    "https://note.com/zenai/n/nef29a49ad6c8",
+    "https://note.com/calm_yak830/n/n4053da0ea9f2",
+    "https://note.com/mutex_inc/n/nc5eb406de661",
     "https://note.com/shiodome_098/n/n47588a127abd",
-    "https://note.com/tech_seed/n/na95a165f51d6",
-    "https://note.com/mokichi031/n/nf05b717c8eed",
-    "https://note.com/shannon_create/n/n2cc74cf6016c"
+    "https://note.com/real_ram9758/n/nd358076d2a95",
+    "https://note.com/aoyamacpa/n/nb5ea60fb9af9",
+    "https://note.com/good_deer4202/n/n1386febfaaa0",
+    "https://note.com/joyous_swift3677/n/n33a0de576341",
+    "https://note.com/real_ram9758/n/n748c91d2bfad",
+    "https://note.com/genial_robin6007/n/n62159335353d"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "site:x.com データの誤りの型の点検表（見せかけの精度・手で作った表の兆し・基準の年の選び方・先頭の0・Quartz の bad data guide の後継と日本語の記事・4-116）",
    "results": [
-    "https://x.com/jaikoman/status/246231034058915840",
-    "https://x.com/nayuta_office/status/2091707084697915657",
-    "https://x.com/KenTana2020/status/2110123123345633712",
-    "https://x.com/divergent_codex/status/2119513388326031864",
-    "https://x.com/papazo2245/status/2092386734759616730",
-    "https://x.com/tai_excel/status/2080069608565055555",
-    "https://x.com/Gsha_design/status/2110910489807208709"
+    "https://x.com/shacho_meshi/status/2127562804450230542",
+    "https://x.com/KagawaTomo/status/2125152677025997115",
+    "https://x.com/KagawaTomo/status/2124410327983132688",
+    "https://x.com/_mayumayu13/article/2064843061478539573",
+    "https://x.com/haruki_copilot/status/2123530280451604786",
+    "https://x.com/RyosanBIMania",
+    "https://x.com/it_trend/all",
+    "https://x.com/KagawaTomo/status/2124290986109284489",
+    "https://x.com/mlit_NILIM",
+    "https://x.com/fujikawa/status/2124659544953696489"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "site:linkedin.com データの誤りの型の点検表（見せかけの精度・手で作った表の兆し・基準の年の選び方・先頭の0・Quartz の bad data guide の後継と日本語の記事・4-116）",
    "results": [
-    "https://www.linkedin.com/in/cjanderson24",
-    "https://et.linkedin.com/company/ethiopian-civil-service-commistion",
-    "https://br.linkedin.com/jobs/nutricionista-vagas",
-    "https://jp.linkedin.com/pulse/ultimate-guide-spotting-data-errors-fixing-them-fast-cassamo-jwnpf?tl=ja",
-    "https://jp.linkedin.com/learning/cert-prep-network-for-fundamental-information-technology-engineer-examination/4222180",
-    "https://www.linkedin.com/posts/fixstars-corporation_ムーンショット型研究開発事業プロジェクト紹介目標6-誤り耐性型大規模汎用光量子-activity-7160076307458846721-iBPP",
-    "https://uk.linkedin.com/in/jelaniadams"
+    "https://jp.linkedin.com/pulse/456-billion-filing-proves-christensen-wrong-iliana-portugues-akmbe?tl=ja",
+    "https://jp.linkedin.com/pulse/most-dangerous-ai-failure-silence-fluent-wrongness-siddharth-pareek-txjvc?tl=ja",
+    "https://jp.linkedin.com/in/takashi-higuchi-561353360",
+    "https://jp.linkedin.com/pulse/why-ai-isnt-helping-your-research-much-should-francis-tsiboe-j5xqc?tl=ja",
+    "https://jp.linkedin.com/pulse/growth-opportunities-data-center-testing-commissioning-serverwala-8pj8c?tl=ja",
+    "https://www.linkedin.com/posts/genax-corp_%E7%94%9F%E6%88%90aiai%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%82%92%E4%BD%BF%E3%81%86%E6%AE%B5%E9%9A%8E%E3%81%8B%E3%82%89ai%E3%81%AB%E6%A5%AD%E5%8B%99%E3%82%92%E4%BB%BB%E3%81%9B%E3%82%8B%E6%AE%B5%E9%9A%8E%E3%81%B8gen-ax-activity-7510528657501626368-TQRh",
+    "https://jp.linkedin.com/in/matsu-datalyst",
+    "https://jp.linkedin.com/pulse/episode-9-hr-operational-excellence-index-because-even-satterfield-totqe?tl=ja",
+    "https://jp.linkedin.com/pulse/revolutionizing-food-safety-digital-haccp-vs-methods-marta-oliveira-tlyie?tl=ja",
+    "https://in.linkedin.com/in/siddharthkumar-global"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com データの誤りの型の点検表（見せかけの精度・手で作った表の兆し・基準の年の選び方・先頭の0・Quartz の bad data guide の後継と日本語の記事・4-116）",
    "results": [
-    "https://www.facebook.com/imakarasuugaku/videos/この動画ではデータの散らばりとは第3回-分布の形を読む統計学をやさしく解説の記事内容を-notebooklm-を使って分かりやすくダイジェストでご紹介します-a/1253590809970893/",
-    "https://www.facebook.com/chokokusyoun/posts/ブログを更新しましたお祭りができない今だからこそできることがあるっ山車の点検表無料ダウンロード版作りましたa４サイズ三枚ぜひ活用してくださいブログ内では点検時の/1533228376874120/",
-    "https://www.facebook.com/groups/548266103946448/posts/1433566265416423/",
-    "https://www.facebook.com/shiga.datasience/posts/エレベータ保全データを分析し異常検知時の点検内容通知アプリを構築httpswwwdsshiga-uacjpdscenter_infop4735滋賀大ds/3301865349838748/",
-    "https://www.facebook.com/61566400814756/posts/紙やfaxの点検表の集計作業も日報dxで効率化日報dxでエレベーター点検表をocrする動画を公開しました日報dxを使えば紙やfaxで受け取った点検表の集計作業が/122119578566546693/",
-    "https://www.facebook.com/MorisawaJapan/photos/今回のmorisawa-dtp-labは印刷データの間違い探しに挑戦です印刷データの中に隠れた誤りを探し出すクイズ形式でお届けします解きながら文書を校正するとき/4461555650591654/",
-    "https://www.facebook.com/mainichishimbun/posts/地上配備型迎撃システムイージスアショアの調査データに誤りが見つかった問題で防衛省はグーグルアースを地図のデータとして使用高さと距離の縮尺が異なっていることに気付/2675111129195463/"
+    "https://www.facebook.com/chiseishin.caspa/posts/%E8%87%AA%E5%8B%95%E8%BB%8A%E6%95%B4%E5%82%99%E6%96%99%E9%87%91%E7%AE%97%E5%87%BA%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB%E4%BB%A4%E5%92%8C7%E5%B9%B43%E6%9C%88%E6%94%B9%E8%A8%82%E3%81%AE%E4%B8%80%E9%83%A8%E8%A8%82%E6%AD%A3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E4%BB%A4%E5%92%8C7%E5%B9%B47%E6%9C%88%E3%81%AB%E4%BC%9A%E5%93%A1%E3%81%AE%E7%9A%86%E3%81%95%E3%81%BE%E3%81%B8%E9%80%81%E4%BB%98%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E8%87%AA%E5%8B%95%E8%BB%8A%E6%95%B4%E5%82%99%E6%96%99%E9%87%91%E7%AE%97%E5%87%BA%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB-%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%83%AC%E3%83%90%E3%83%BC/122211260210098761/",
+    "https://www.facebook.com/info.sci.tokai/",
+    "https://www.facebook.com/groups/880912055374027/posts/4210377585760774/",
+    "https://www.facebook.com/office4416/?locale=fy_NL",
+    "https://www.facebook.com/arsagapartners/?locale=ja_JP",
+    "https://www.facebook.com/hiroshi.shimamura.908/",
+    "https://www.facebook.com/groups/706700418738575/",
+    "https://www.facebook.com/DSPCBjp/",
+    "https://www.facebook.com/groups/548266103946448/posts/1460163386090044/",
+    "https://www.facebook.com/hidenori.utsugi/posts/php%E3%81%AE%E6%AC%A0%E9%99%A5%E3%81%AF%E3%81%AA%E3%81%9C%E6%B7%B1%E5%88%BB%E3%81%AA%E3%81%AE%E3%81%8B%E3%82%B5%E3%82%A4%E3%83%88%E5%81%9C%E6%AD%A2%E3%81%AE%E5%85%88%E3%81%AB%E3%81%82%E3%82%8B%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AE%E5%8D%B1%E9%99%BA%E5%85%88%E6%97%A5%E6%88%90%E7%94%B0%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%97%E3%83%AC%E3%82%B9%E3%81%AE%E5%85%AC%E5%BC%8F%E8%8B%B1%E8%AA%9E%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E9%96%8B%E3%81%93%E3%81%86%E3%81%A8%E3%81%97%E3%81%9F%E3%81%A8%E3%81%93%E3%82%8D%E3%82%A8%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%81%8C%E8%A1%A8%E7%A4%BA%E3%81%95%E3%82%8C%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%8B/10244995616053411/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "データの誤りの型の点検表（見せかけの精度・手で作った表の兆し・基準の年の選び方・先頭の0・Quartz の bad data guide の後継と日本語の記事・4-116） note 社長",
    "results": [
-    "https://note.com/note_hanbai_lab/n/nc535701695ac",
-    "https://note.com/ai_genba_log/n/ne98dcb434809",
-    "https://ai-keiei.shift-ai.co.jp/human-error-prevention-checklist/",
-    "https://www.stock-app.info/media/inspection-table-templates/",
-    "https://bijicon.co.jp/blog/inspection-checklist-excel/",
-    "https://syojin.com/blog/tools/tenkenban-inspection-templates",
-    "https://sonomamadx.com/2026/01/26/その手書き点検表、監査で説明できますか？「転/"
+    "https://note.com/calm_yak830/n/n4053da0ea9f2",
+    "https://note.com/barumskit/n/n1100704d8255",
+    "https://note.com/dairynote/n/n6fa6471a01ef",
+    "https://note.com/zizailab_aki/n/n2ccf46294ee2",
+    "https://sanrikutech.jp/tenken/notes/",
+    "https://kobesoft.co.jp/products/formia/genba/what-to-record/",
+    "https://biz.moneyforward.com/work-efficiency/basic/10070/",
+    "https://note.com/lucky_bison2395/n/n3a695652fa98",
+    "https://booth.pm/ja/items/9265712",
+    "https://note.com/note_hanbai_lab/n/nc535701695ac"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "データの誤りの型の点検表（見せかけの精度・手で作った表の兆し・基準の年の選び方・先頭の0・Quartz の bad data guide の後継と日本語の記事・4-116） X 投稿",
    "results": [
-    "https://bijicon.co.jp/blog/inspection-checklist-excel/",
+    "https://note.com/barumskit/n/n1100704d8255",
+    "https://claude-media.com/articles/claude-seizo-kiroku-data-integrity-alcoa-check",
+    "https://x.com/datachain_jp/media",
+    "https://aidaim.co.jp/customer-data-quality/",
+    "https://www.koukoku.jp/service/suketto/marketer/sns/x%E4%BA%88%E7%B4%84%E6%8A%95%E7%A8%BF%E3%81%AE%E6%AD%A3%E3%81%97%E3%81%84%E6%96%B9%E6%B3%95%EF%BD%9C%E5%8A%B9%E6%9E%9C%E3%81%8C%E5%87%BA%E3%81%AA%E3%81%84%E3%81%A8%E3%81%8D%E3%81%AE%E5%8E%9F%E5%9B%A0/",
+    "https://www.xc-times.com/use_case/9181/",
+    "https://que.dailyshincho.jp/node/9427/",
+    "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202402216576192415",
     "https://www.stock-app.info/media/inspection-table-templates/",
-    "https://www.bizocean.jp/doc/category/1205/",
-    "https://moniplat.valqua.co.jp/safety-management/inspection/measuring-instrument-form-excel/",
-    "https://www.adrec-jp.com/products/dpro/automated_inspection",
-    "https://sonomamadx.com/2026/01/26/その手書き点検表、監査で説明できますか？「転/",
-    "https://tebiki.jp/genba/useful/checklist-digitalization/"
+    "https://sebaschans.com/blog/correct-errors-in-published-x-posts"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "bad data guide false precision hand-edited data red flags journalism checklist site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/advice/3/what-most-common-data-journalism-pitfalls-avoid-skills-journalism-vmswc",
-    "https://www.linkedin.com/pulse/how-bad-data-sneaks-your-insights-common-mistakes-avoid-amol-pawar-s7pne",
-    "https://www.linkedin.com/advice/0/whats-your-strategy-handling-bad-data-skills-data-analytics",
-    "https://www.linkedin.com/pulse/avoiding-bad-practices-data-reporting-ravinder-singh",
-    "https://www.linkedin.com/advice/0/whats-your-strategy-dealing-bad-data-skills-data-analysis",
-    "https://www.linkedin.com/top-content/artificial-intelligence/improving-predictive-accuracy/breaking-the-false-precision-in-story-points/",
-    "https://www.linkedin.com/advice/3/what-do-you-bad-data-skills-research"
+    "https://www.linkedin.com/top-content/project-management/building-a-project-management-dashboard/dashboard-data-accuracy/",
+    "https://www.linkedin.com/posts/arslanaziz_as-a-published-researcher-i-have-a-confession-activity-7440158362643902465-SDU_",
+    "https://www.linkedin.com/posts/farizat-tabora_excel-data-validation-tips-to-ensure-clean-activity-7387495815373750272-S2MP",
+    "https://www.linkedin.com/posts/ruben-hassid_its-crazy-how-my-entire-linkedin-feed-is-activity-7525074631817334784-sqo1",
+    "https://www.linkedin.com/in/hussain32",
+    "https://www.linkedin.com/top-content/writing/editing-and-proofreading-skills/error-detection-mechanisms/",
+    "https://www.linkedin.com/top-content/technology/digital-identity-verification-solutions/latest-verification-practices-for-social-media-professionals/",
+    "https://www.linkedin.com/top-content/science/best-practices-for-data-management/maintaining-data-integrity-throughout-the-research-process/",
+    "https://www.linkedin.com/in/phaedrahise",
+    "https://www.linkedin.com/in/ericweynand"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ28頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ28頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ28頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ28頁・検索12回）",
-  "実例": "記載なし（読んだ28頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ30頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）",
+  "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 3,
+ "runs": 4,
  "first_researched_at": "2026-11-09T00:55:38.307607+00:00"
 }

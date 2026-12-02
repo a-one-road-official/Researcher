@@ -1,0 +1,440 @@
+{
+ "name": "Topcast S.r.l.",
+ "aliases": [],
+ "context": "旧営業リスト｜Powder atomization｜未接触",
+ "researched_at": "2026-12-02T11:15:23.198410+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "In the last year, Topcast has acquired new strategic customers in Additive Manufacturing (thanks to the TMA-g vacuum atomizers), in the sector of quality semi-finished products (thanks to the TCC vacuum continuous casting machines) as well as in the",
+    "url": "https://www.vo-plus.com/en/tgold/topcast-s-r-l",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "In the last year, Topcast has acquired new strategic customers in Additive Manufacturing (thanks to the TMA-g vacuum atomizers), in the sector of quality semi-finished products (thanks to the TCC vacuum continuous casting machines) as well as in the",
+    "url": "https://www.vo-plus.com/en/tgold/topcast-s-r-l",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "In the last year, Topcast has acquired new strategic customers in Additive Manufacturing (thanks to the TMA-g vacuum atomizers), in the sector of quality semi-finished products (thanks to the TCC vacuum continuous casting machines) as well as in the",
+    "url": "https://www.vo-plus.com/en/tgold/topcast-s-r-l",
+    "pass": 3
+   },
+   {
+    "quote": "granulation and homogenization of precious metals",
+    "url": "https://www.vo-plus.com/en/tgold/topcast-s-r-l",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Topcast S.r.l. - VO+ Jewels & Luxury Magazine — Topcast S.r.l. - VO+ Jewels & Luxury Magazine VO+ Jewels & Luxury Magazine https://www.vo-plus.com > topcast-s-r-l",
+    "url": "https://www.vo-plus.com/en/tgold/topcast-s-r-l",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.toyotasystems.com/product/cae/detail/topcast.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://topcast.com/wp-content/uploads/2022/08/TASL_JCAB-Approval.pdf",
+    "status": "network_error:ConnectionError",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.toyotasystems.com/product-service/case-studies/topcast/202312/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202502213408456814",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.topcast.it/en/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vo-plus.com/en/tgold/topcast-s-r-l",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://topcast.fm.alibaba.com/ja_JP/company_profile/r_d_capacity.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://topcast.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://topcast.com/office/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.topcast.it/en/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/topcast-engineering",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/topcastengineering/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.toyotasystems.com/en/product-service/case-studies/topcast/202312/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://highqa.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vo-plus.com/en/tgold/topcast-s-r-l",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ptc.com/en/case-studies?srsltid=AY6E963IwoZZeAHEDN9YdPWY2cwYw0MqT7hlOmXuSu91mLBCvKdJzPrS",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.topcast.it/en/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/279955-63",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/topcast",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://issuu.com/inovar-communications/docs/metal_powder_technology_autumn_2025",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metal-powder.tech/wp-content/uploads/2024/05/PM-Review-Summer-2024.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Topcast S.r.l. 日本 導入",
+   "results": [
+    "https://www.toyotasystems.com/product/cae/detail/topcast.html",
+    "https://topcast.com/wp-content/uploads/2022/08/TASL_JCAB-Approval.pdf",
+    "https://www.toyotasystems.com/product-service/case-studies/topcast/202312/",
+    "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202502213408456814",
+    "https://www.scsk.jp/sp/eng-dx/case/tsv/toyota_jp.html",
+    "https://www.holdings.toppan.com/ja/news/2025/10/newsrelease251029_1.html",
+    "https://airregi.jp/CLP//view/salesRegiInspect/",
+    "https://www.topcon.co.jp/",
+    "https://www.toshiba-carrier.co.jp/product_search/prdocuments/documents/cjc_ac_news_016.pdf",
+    "https://pdf.directindustry.com/ja/pdf/topcast-50296.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Topcast S.r.l. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.topcast.it/",
+    "https://www.vo-plus.com/en/tgold/topcast-s-r-l",
+    "https://topcast.fm.alibaba.com/ja_JP/company_profile/r_d_capacity.html",
+    "https://topcast.com/",
+    "https://lei.bloomberg.com/leis/view/9845002CCBFD03C80656",
+    "https://sourcing.hktdc.com/en/Supplier-Store-Directory/Topcast-Technical-Supplies-Co-Ltd-/1X03ALFU",
+    "https://www.toyotasystems.com/product-service/case-studies/topcast/202312/",
+    "https://www.gtweed.com/ja/global-distributors/",
+    "https://www.qualica.co.jp/ja/service/manufact/jscast/1192746_1415.html",
+    "https://ja.wikipedia.org/wiki/日本タタ・コンサルタンシー・サービシズ"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Topcast S.r.l. Japan",
+   "results": [
+    "https://topcast.com/office/japan/",
+    "https://www.topcast.it/",
+    "https://jp.linkedin.com/company/topcast-engineering",
+    "https://www.facebook.com/topcastengineering/",
+    "https://topcast.fm.alibaba.com/ja_JP/company_profile/r_d_capacity.html",
+    "https://www.toyotasystems.com/en/product-service/case-studies/topcast/202312/",
+    "https://www.vo-plus.com/en/tgold/topcast-s-r-l",
+    "https://www.directindustry.com/ja/prod/topcast-50296.html",
+    "https://www.youtube.com/@TopcastEng",
+    "https://www.topcast.it/en/index.php"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Topcast S.r.l. manufacturing customer case study",
+   "results": [
+    "https://www.toyotasystems.com/en/product-service/case-studies/topcast/202312/",
+    "https://highqa.com/case-studies/",
+    "https://www.vo-plus.com/en/tgold/topcast-s-r-l",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E963IwoZZeAHEDN9YdPWY2cwYw0MqT7hlOmXuSu91mLBCvKdJzPrS",
+    "https://www.topcast.it/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://otcindustrial.com/case-studies",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.topcast.it/en/index.php"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Topcast S.r.l. white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.topcast.it/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://www.whitelabelcomm.com/white-label-partner-program/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.mycompanyworks.com/reseller",
+    "https://wayfront.com/features/resellers",
+    "https://www.makeitapp.com/en/reseller",
+    "https://reply.io/blog/best-saas-reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Topcast S.r.l. founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/279955-63",
+    "https://www.owler.com/company/topcast",
+    "https://issuu.com/inovar-communications/docs/metal_powder_technology_autumn_2025",
+    "https://www.metal-powder.tech/wp-content/uploads/2024/05/PM-Review-Summer-2024.pdf",
+    "https://www.mintur.gob.es/es-es/gabineteprensa/notasprensa/2021/documents/who%20is%20who%20shooting%20in%20spain%202021.pdf",
+    "https://prospeo.io/c/topcast-revenue",
+    "https://compworth.com/company/topcast",
+    "https://www.cbinsights.com/company/topcast/financials",
+    "https://growjo.com/company/TOPCAST",
+    "https://aziende.money.it/aziende/topcast-srl-01751020510"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:note.com Topcast S.r.l.",
+   "results": [
+    "https://note.com/topcast",
+    "https://note.com/better_equation/n/nce57ee2ddf6d",
+    "https://note.com/topic/music",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/yuugure0_0/n/n4206f473e528",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Topcast S.r.l.",
+   "results": [
+    "https://x.com/SlappinGlass",
+    "https://x.com/topcast_group",
+    "https://x.com/TopCastsbhv",
+    "https://x.com/Topcastteam",
+    "https://x.com/topcastagency",
+    "https://x.com/TopCastTalento",
+    "https://x.com/topcast",
+    "https://x.com/Topcast_Group/status/1388027626619478025"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com Topcast S.r.l.",
+   "results": [
+    "https://it.linkedin.com/company/topcast-engineering",
+    "https://hk.linkedin.com/company/topcast-group",
+    "https://jp.linkedin.com/company/topcast-engineering",
+    "https://it.linkedin.com/in/orlandoe",
+    "https://in.linkedin.com/company/cast-tech-international",
+    "https://www.linkedin.com/pulse/metal-powder-technology-news-insights-metalpowdertechnology-9txlf",
+    "https://www.linkedin.com/company/riacetech-srl/",
+    "https://www.linkedin.com/company/caporali-&-bruni-s.r.l.",
+    "https://it.linkedin.com/in/giacomo-fontani",
+    "https://www.linkedin.com/company/topcast-group/?originalSubdomain=cn"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Topcast S.r.l.",
+   "results": [
+    "https://www.facebook.com/topcastengineering/",
+    "https://www.facebook.com/ASEGGalloniSrl/posts/this-year-at-tgold-we-will-present-g-nova-the-new-casting-machine-that-redefines/1718692826048026/",
+    "https://www.facebook.com/TopcastRoughcast/photos/stuck-for-ideas-weve-added-this-handy-drydash-aggregate-colour-chart-to-our-phot/1982755138622108/",
+    "https://www.facebook.com/schultheiss/videos/furnaces-melting-and-casting-machinesschultheiss-high-quality-and-long-lasting-s/6349217485117424/",
+    "https://www.facebook.com/induthermerwaermungsanlagen/videos/from-machine-installation-to-first-casting-in-just-a-few-simple-steps-%EF%B8%8F-connecti/1054605737505179/",
+    "https://www.facebook.com/topcastengineering/posts/come-visiting-us-at-the-bangkok-jewellery-show/2240548509352133/",
+    "https://www.facebook.com/induthermerwaermungsanlagen/posts/were-heading-to-t-gold-2026-in-vicenza-italy-from-48-september-2026-indutherm-wi/1532060272054777/",
+    "https://www.facebook.com/Eurotecniche/posts/1363576965780610/",
+    "https://www.facebook.com/badbasstech/posts/top-cast-rappresenta-lequilibrio-perfetto-tra-qualit%C3%A0-costruttiva-e-performance-/1614409650129837/",
+    "https://www.facebook.com/topcastbr/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Topcast S.r.l. note 社長",
+   "results": [
+    "https://topcast.com/",
+    "https://note.com/better_equation/n/nce57ee2ddf6d",
+    "https://marketplace.aviationweek.com/company/topcast-aviation-supplies-co-ltd/",
+    "https://www.facebook.com/p/Topcast-100069801783355/",
+    "https://topcast.com/topcast-group-and-vse-aviation-sign-a-memorandum-of-understanding-for-the-development-of-global-distribution-solutions/",
+    "https://lei.bloomberg.com/leis/view/9845002CCBFD03C80656",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://www.toyotasystems.com/product/cae/detail/topcast.html",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.topcast.it/en/index.php"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Topcast S.r.l. X 投稿",
+   "results": [
+    "https://www.topcast.it/",
+    "https://topcast.fm.alibaba.com/ja_JP/company_profile/r_d_capacity.html",
+    "https://x.com/RealSociedad_JP/following",
+    "http://www.twitter.com/crowdcastjp",
+    "https://www.reddit.com/r/nuvioaddons/comments/1x1uu3o/update_top_x_new_official_provider/",
+    "https://x.com/yokomiyaji/status/1790183488072872441",
+    "https://cosxive.net/ranking/24h",
+    "http://housoukiki.com/news/1223/",
+    "https://www.youtube.com/watch?v=BY461Uc-CDE",
+    "https://x.com/topcast_group"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

@@ -1,0 +1,1012 @@
+{
+ "name": "Averroes AI",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜商談化",
+ "researched_at": "2026-12-02T11:23:10.770208+00:00",
+ "official_url": "https://averroes.ai/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "To production deployment",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Our visual inspection system spans industries, from chip manufacturing to electronics, delivering automated inspection that works agnostically across different data sets and hardware. Through advanced image processing and machine learning, our solutions enable far more reliable comprehensive quality control than traditional manual inspection.",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Seamlessly integrates with your existing proprietary inspection systems—no extra hardware needed.",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Train and deploy custom AI models without any programming skills.",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "AI that improves accuracy over time with active learning capabilities.",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Automate inspections to save 300+ hours monthly per application and boost product quality by 30%.",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Choose between secure on-premise or scalable cloud-based solutions.",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Build visual inspection AI models that learn from data and integrate seamlessly into your inspection process.",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover cutting-edge technologies tailored to improve the accuracy and efficiency of your operations.",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Submicron defect detection with high accuracy, powered by advanced image processing techniques to identify even the smallest flaws.",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Improves dataset quality, enhances model accuracy, ensures reliable predictions.",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether on-premise for control or in the cloud for ease, our AI solutions integrate seamlessly into your existing detection system.",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "productivity by more than 30%",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Shorten the cycle, increase yield, and improve quality through our automated AI inspection software. Our AI inspection system ensures exceptional precision and reliability across all manufacturing processes.",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "What's your pricing model?",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve Client Outcomes",
+    "url": "https://averroes.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Help clients achieve higher efficiency and productivity through AI-driven automation and optimization.",
+    "url": "https://averroes.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive Support",
+    "url": "https://averroes.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Redefining High Precision Manufacturing with Deep Learning",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "On a mission to smarten high-precision manufacturing with Deep Learning - Averroes isn't just changing the game; it's redefining it. We are spearheading the evolution from Software 1.0 to Software 2.0 by embedding cutting-edge AI, powered by advanced AI compute units, into both existing and new visual inspection tools. This isn't just an upgrade; it's a revolution in visual inspection.",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "At Averroes AI, we are dedicated to transforming the manufacturing industry through the power of artificial intelligence. Our advanced AI-driven solutions are designed to enhance precision, efficiency, and accuracy in manufacturing processes. By leveraging the latest in AI technology, we are creating smarter, more effective visual inspection tools that set new standards in the industry.",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "We envision a future where manufacturing is seamlessly integrated with AI, enabling unparalleled levels of quality control and operational efficiency. Our goal is to lead this transformation, providing manufacturers with the tools they need to stay competitive in a rapidly evolving market.",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time monitoring and analysis of defects to provide actionable insights and improve quality control.",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "Automation of Quality Processes",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "Streamlining and automating quality assurance processes to enhance efficiency and reduce human error.",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "Virtual Metrology and Process Control",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "Applying AI to measure and control manufacturing processes, ensuring high precision and consistency.",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "Averroes AI stands out in the industry for its innovative approach and commitment to excellence. Our solutions are not just about enhancing existing systems but about fundamentally transforming them to meet the demands of modern manufacturing. With our cutting-edge technology, we help manufacturers achieve higher precision, reduce downtime, and improve overall productivity.",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "Averroes has built an AI engine that's agnostic to verticals for visual inspection and virtual metrology. Our aim is to smarten up existing visual inspection equipment, making it more efficient and accurate across various industries. This adaptability ensures that our solutions can be seamlessly integrated into diverse manufacturing environments, driving innovation and improving outcomes.",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "Join us as we lead the charge in redefining high precision manufacturing with deep learning. Together, we can create a future where AI-driven visual inspection is the norm, setting new benchmarks for quality and efficiency in the industry.",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "Upgrade from error-prone traditional Automated Vision Inspection systems in bio-pharmaceutical manufacturing. Our AI-powered visual inspection software delivers unmatched accuracy in defect detection and minimal false positives - boosting productivity.",
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "High Precision Visual Inspection",
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Unlike traditional Automated Visual Inspection (AVI) tool, Averroes specializes in customized AI solutions for pharmaceutical facilities, ensuring high accuracy with near-zero false rejects using client images or data. We design AI-powered applications tailored to your specific needs, seamlessly integrating them into your processes to optimize efficiency and minimize errors.",
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Maximize your production efficiency with Averroes AI's advanced visual inspection tools. Our automated real-time recalibration feature adapts dynamically to ongoing operations, eliminating costly halts during product transitions.",
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Precisely isolate and evaluate defects in real time, ensuring superior quality assurance.",
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Continuously track defect trends, enabling proactive quality control in your pharmaceutical manufacturing environment.",
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Our advanced AI algorithms guarantee the best accuracy for your use case, providing unparalleled confidence in the integrity of your infrastructure.",
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Experience proactive maintenance with our alert system. Our AI not only detects issues but also provides detailed analysis and root cause identification for swift, effective responses.",
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive Inspection Records",
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Access detailed records of all inspections, providing valuable data for analysis, compliance, and quality assurance purposes.",
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "AI visual inspection leverages advanced computer vision and machine learning to automate defect detection, enhancing quality control and reducing false reject rates in pharmaceutical processes.",
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Visual Inspection. Virtual Metrology. Advanced Process Control.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Train custom AI inspection models for semiconductor manufacturing in hours, using just 20-40 images per defect. Our deep learning engine delivers near-zero false positives, boosting yield without requiring data scientists or extensive training data.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Accelerate semiconductor manufacturing with automated inspection technology. Our advanced software delivers real-time defect detection, intelligent classification, and streamlined review processes, minimizing human intervention.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Our AI continuously learns from new data, enhancing defect detection and classification in real time. Unlike traditional inspection systems constrained by pre-programmed defects, our platform adapts to identify new and emerging issues, boosting inspection flexibility and efficiency.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve unmatched accuracy with our advanced AI, designed to significantly reduce false positives using precise judgment criteria. This ensures only genuine defects are flagged, addressing the inefficiencies of traditional inspection systems that often yield high false positive rates.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Our deep learning model enhances defect detection across varying lighting and environmental conditions, ensuring thorough inspections. Unlike traditional systems that often miss defects from seal or glue errors, our advanced imaging technology delivers precise results without requiring extra investments.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Drive manufacturing efficiency with instant data analysis and automated defect detection at production speeds. Our AI platform delivers comprehensive insights through an interactive dashboard, enabling real-time process control and quality management.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Seamlessly incorporate AI inspection capabilities into your existing semiconductor manufacturing workflow. Our scalable software platform adapts to both emerging companies and established semiconductor industry leaders, supporting growing production demands and compute requirements while maintaining consistent quality control across your business operations.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve accurate parameter predictions in just 5 seconds—compared to the 2.5 hours typical of traditional models. Our AI virtual metrology solutions measure critical parameters, such as surface roughness, with precision.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Yield Optimization & Process Control",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Our AI technology platform combines automated inspection with data-driven insights to optimize production yield and quality. By integrating virtual metrology with intelligent manufacturing controls, we deliver precise measurements and process improvements that scale with your business demands.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Flexible Deployment, Security, and Privacy",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy our solution based on your requirements—whether fully offline with our on-premise option, in the cloud, or on a private cloud. Our platform adheres to the highest standards of security and privacy, ensuring your sensitive data is protected while optimizing operational efficiency.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "At Averroes, we recognize that every business has unique requirements for integrating advanced AI solutions. To cater to these diverse needs, we provide flexible deployment options ensuring seamless integration into your operations.",
+    "url": "https://averroes.ai/deployment",
+    "pass": 1
+   },
+   {
+    "quote": "On-Premise Deployment",
+    "url": "https://averroes.ai/deployment",
+    "pass": 1
+   },
+   {
+    "quote": "Our on-premise deployment solution is ideal for businesses preferring to keep data and AI infrastructure within their own facilities.",
+    "url": "https://averroes.ai/deployment",
+    "pass": 1
+   },
+   {
+    "quote": "Cost-efficient with pay-as-you-go pricing.",
+    "url": "https://averroes.ai/deployment",
+    "pass": 1
+   },
+   {
+    "quote": "Private Cloud Deployment",
+    "url": "https://averroes.ai/deployment",
+    "pass": 1
+   },
+   {
+    "quote": "Our private cloud deployment offers scalability and flexibility while maintaining a high level of security.",
+    "url": "https://averroes.ai/deployment",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "AI Visual Inspection for Manufacturing",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Our visual inspection system spans industries, from chip manufacturing to electronics, delivering automated inspection that works agnostically across different data sets and hardware. Through advanced image processing and machine learning, our solutions enable far more reliable comprehensive quality control than traditional manual inspection.",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Shorten the cycle, increase yield, and improve quality through our automated AI inspection software. Our AI inspection system ensures exceptional precision and reliability across all manufacturing processes.",
+    "url": "https://averroes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "At Averroes AI, we are dedicated to transforming manufacturing through cutting-edge AI solutions. By partnering with us, you gain access to a wealth of benefits designed to enhance your service offerings, boost your revenue, and give you a competitive edge in the industry.",
+    "url": "https://averroes.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Expand your portfolio with advanced AI-driven solutions, making your offerings more attractive to manufacturers.",
+    "url": "https://averroes.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Offer customizable and scalable AI solutions, catering to a wide range of manufacturing clients.",
+    "url": "https://averroes.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Help Build Powerful AI Models for Manufacturing",
+    "url": "https://averroes.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Redefining High Precision Manufacturing with Deep Learning",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "On a mission to smarten high-precision manufacturing with Deep Learning - Averroes isn't just changing the game; it's redefining it. We are spearheading the evolution from Software 1.0 to Software 2.0 by embedding cutting-edge AI, powered by advanced AI compute units, into both existing and new visual inspection tools. This isn't just an upgrade; it's a revolution in visual inspection.",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "At Averroes AI, we are dedicated to transforming the manufacturing industry through the power of artificial intelligence. Our advanced AI-driven solutions are designed to enhance precision, efficiency, and accuracy in manufacturing processes. By leveraging the latest in AI technology, we are creating smarter, more effective visual inspection tools that set new standards in the industry.",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "We envision a future where manufacturing is seamlessly integrated with AI, enabling unparalleled levels of quality control and operational efficiency. Our goal is to lead this transformation, providing manufacturers with the tools they need to stay competitive in a rapidly evolving market.",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "Applying AI to measure and control manufacturing processes, ensuring high precision and consistency.",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "Averroes AI stands out in the industry for its innovative approach and commitment to excellence. Our solutions are not just about enhancing existing systems but about fundamentally transforming them to meet the demands of modern manufacturing. With our cutting-edge technology, we help manufacturers achieve higher precision, reduce downtime, and improve overall productivity.",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "Averroes has built an AI engine that's agnostic to verticals for visual inspection and virtual metrology. Our aim is to smarten up existing visual inspection equipment, making it more efficient and accurate across various industries. This adaptability ensures that our solutions can be seamlessly integrated into diverse manufacturing environments, driving innovation and improving outcomes.",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "Join us as we lead the charge in redefining high precision manufacturing with deep learning. Together, we can create a future where AI-driven visual inspection is the norm, setting new benchmarks for quality and efficiency in the industry.",
+    "url": "https://averroes.ai/vision",
+    "pass": 1
+   },
+   {
+    "quote": "Pharmaceutical Manufacturing",
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Upgrade from error-prone traditional Automated Vision Inspection systems in bio-pharmaceutical manufacturing. Our AI-powered visual inspection software delivers unmatched accuracy in defect detection and minimal false positives - boosting productivity.",
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Continuously track defect trends, enabling proactive quality control in your pharmaceutical manufacturing environment.",
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "What is AI visual inspection in pharmaceutical manufacturing?",
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "How does the continuous learning feature benefit manufacturing operations?",
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "AI Semiconductor Inspection Software | Manufacturing Quality Control",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Semiconductor Manufacturing",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Train custom AI inspection models for semiconductor manufacturing in hours, using just 20-40 images per defect. Our deep learning engine delivers near-zero false positives, boosting yield without requiring data scientists or extensive training data.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Powering Next-Generation Semiconductor Manufacturing",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Accelerate semiconductor manufacturing with automated inspection technology. Our advanced software delivers real-time defect detection, intelligent classification, and streamlined review processes, minimizing human intervention.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Drive manufacturing efficiency with instant data analysis and automated defect detection at production speeds. Our AI platform delivers comprehensive insights through an interactive dashboard, enabling real-time process control and quality management.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Seamlessly incorporate AI inspection capabilities into your existing semiconductor manufacturing workflow. Our scalable software platform adapts to both emerging companies and established semiconductor industry leaders, supporting growing production demands and compute requirements while maintaining consistent quality control across your business operations.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Our AI technology platform combines automated inspection with data-driven insights to optimize production yield and quality. By integrating virtual metrology with intelligent manufacturing controls, we deliver precise measurements and process improvements that scale with your business demands.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "What is AI-powered visual inspection in semiconductor manufacturing?",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "AI-powered visual inspection utilizes advanced algorithms to automate defect detection and classification, enhancing quality control and operational efficiency in semiconductor manufacturing.",
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "pass": 1
+   },
+   {
+    "quote": "Averroes AI Case Study",
+    "url": "https://github.com/Dave232232/ai-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Averroes AI competes in the defect classification space. They use self-learning AI models to detect known and unknown manufacturing defects. They are active in multiple industries including: Oil and Gas, Pharmaceutical, Electronics, Aerial Inspection, Food and Beverage, and Semiconductors.[8]",
+    "url": "https://github.com/Dave232232/ai-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Averroes AI APC Solution: Advanced Process Control (APC) in Semiconductor Manufacturing",
+    "url": "https://github.com/Dave232232/ai-case-study",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Partner with Averroes AI | Boost Revenue & Innovation",
+    "url": "https://averroes.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "At Averroes AI, we are dedicated to transforming manufacturing through cutting-edge AI solutions. By partnering with us, you gain access to a wealth of benefits designed to enhance your service offerings, boost your revenue, and give you a competitive edge in the industry.",
+    "url": "https://averroes.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Partnering with Averroes AI empowers you to enhance service offerings, boost revenue, and gain a competitive edge through cutting-edge AI solutions.",
+    "url": "https://averroes.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Boost Revenue Streams",
+    "url": "https://averroes.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Create additional revenue streams by upselling AI solutions as part of your service packages.",
+    "url": "https://averroes.ai/partners",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Suitable for enterprises balancing privacy with cloud scalability, such as large corporations and government agencies.",
+    "url": "https://averroes.ai/deployment",
+    "pass": 1
+   },
+   {
+    "quote": "Automation Manager @ Semiconductor OEM\"",
+    "url": "https://github.com/Dave232232/ai-case-study",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Averroes AI：自動化された視覚検査プラットフォーム | Creati.ai — 食品、電子機器、半導体製造などのさまざまな分野での欠陥検出機能を持つAverroes AIは、組織が正確性と効率を向上させ、人為的エラーを減少させ、生産性を向上させるのに役立ちます。",
+    "url": "https://creati.ai/ja/ai-tools/averroes-ai-automated-visual-inspection/",
+    "pass": 3
+   },
+   {
+    "quote": "Averroes.ai - LinkedIn 日本 — At Averroes AI, we’re not just improving visual inspection, we’re redefining it. By moving from Software 1.0 to 2.0, we embed powerful AI into existing and new inspection tools, enabling...",
+    "url": "https://jp.linkedin.com/company/averroes-ai-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Averroes Ai Automated Visual Inspection：AIによる外観検査の自動化... — Apr 12, 2026 · Averroes Ai Automated Visual Inspection，最先端のテクノロジーを活用して製造プロセスを効率化する方法について考えたことはありませんか？ そこで登場するのが「Averroes Ai Automated Visual Inspection」です。",
+    "url": "https://xix.ai/ja/tool/averroes-ai-automated-visual-inspection.html",
+    "pass": 3
+   },
+   {
+    "quote": "Averroes.ai | LinkedIn — Averroes.ai | LinkedInのフォロワー数5,204人。AI for Smart Manufacturing – Precision, efficiency, and better yield through smarter inspection | On a mission to smarten high-precision manufacturing with Deep Learning. At Averroes AI, we’re not just improving visual inspection, we’re redefining it. By moving from Software 1.0 to 2.0, we embed powerful AI into existing and new ...",
+    "url": "https://jp.linkedin.com/company/averroes-ai-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Averroes AI：自動化された視覚検査プラットフォーム | Creati.ai — Averroes AIは、AIを通じて製造品質管理を強化するために設計された高度な自動視覚検査プラットフォームです。 特定のニーズに合わせたAIモデルを作成、トレーニング、および展開するためのユーザーフレンドリーなノーコード環境を提供します。",
+    "url": "https://creati.ai/ja/ai-tools/averroes-ai-automated-visual-inspection/",
+    "pass": 3
+   },
+   {
+    "quote": "GitHub - Dave232232/ai-case-study — Averroes AI focuses on three main segments of the visual inspection market: semiconductor defectivity, assembly line quality control, and remote inspection.",
+    "url": "https://github.com/Dave232232/ai-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Defect Detection | 99%+ Accuracy | Averroes AI — “ We’ve experienced a remarkable 40–60% increase in submicron defect detection. Averroes has saved us over 300 hours per month per application of labor and increased our productivity by more than 30%.",
+    "url": "https://averroes.ai/manufacturing-defect-detection",
+    "pass": 3
+   },
+   {
+    "quote": "Averroes 2026 Company Profile: Valuation, Funding & Investors ...Averroes.ai - 2026 Company Profile, Team, Funding ... - TracxnAverroes Stock Price, Funding, Valuation, Revenue & Financial ...Averroes Ai - Crunchbase Company Profile & FundingAverroes — Company Profile & Funding | Indexed.vcAverroes Ai — Company Profile, Funding & InvestorsAverroes - Products, Competitors, Financials, Employees ...",
+    "url": "https://pitchbook.com/profiles/company/493915-06",
+    "pass": 3
+   },
+   {
+    "quote": "Averroes Ai - Crunchbase Company Profile & Funding — Averroes is an AI application that enables automated Ai visual inspection and custom AI models for manufacturing and industrial companies. The platform features solutions including predictive maintenance, quality testing, and yield prediction.",
+    "url": "https://www.crunchbase.com/organization/averroes",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Averroes (@AverroesAi) / Posts / X Averroes (@AverroesAi) - Posts - AI for Smart Manufacturing | X (formerly Twitter)",
+    "url": "https://x.com/AverroesAi",
+    "pass": 3
+   },
+   {
+    "quote": "Sultan Averroes ai (@SultAverroesAI) / Posts / X مع Sultan Averroes، نضع بين أيديكم أدوات القرار الذكي، لنحوّل البيانات إلى فرص، والتحديات إلى إنجازات. 🔗 لمعرفة المزيد: sultan-averroes.ai #الذكاء_الاصطناعي #رؤية_2030 #عام_الذكاء_الاصطناعي #صناعة_القرار #Sultan ...",
+    "url": "https://x.com/SultAverroesAI",
+    "pass": 3
+   },
+   {
+    "quote": "Averroes (@AverroesAi) / Posts / X May 9, 2022 · Averroes (@AverroesAi) - Posts - AI for Smart Manufacturing | X (formerly Twitter)",
+    "url": "https://x.com/AverroesAi",
+    "pass": 3
+   },
+   {
+    "quote": "Averroes on X: \"I hate AI websites. So ugly and annoying\" / X Averroes 🍁 on X: \"I hate AI websites. So ugly and annoying\" / X I hate AI websites. So ugly and annoying",
+    "url": "https://x.com/averroesreborn/status/2125238979033477138",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Tareq Aljaber - Founder & CEO @ Averroes.ai - Make ...Derrick Lim - Averroes.ai Inc | LinkedInSravan Kumar - AI/ML Operations engineer at Averroes.ai ...Waseem Kosaibaty - Lead Full Stack Engineer at Averroes AI ...I am pleased to share that Averroes.ai Inc has been featured ...Averroes.ai hiring Process Engineers, Metrology Engineers ... I work on data and AI for smart manufacturing, focusing on ",
+    "url": "https://www.linkedin.com/in/taljaber",
+    "pass": 3
+   },
+   {
+    "quote": "Derrick Lim - Averroes.ai Inc | LinkedInSravan Kumar - AI/ML Operations engineer at Averroes.ai ...Waseem Kosaibaty - Lead Full Stack Engineer at Averroes AI ...I am pleased to share that Averroes.ai Inc has been featured ...Averroes.ai hiring Process Engineers, Metrology Engineers ... Experience: Averroes.ai Inc · Location: Singapore. View Derrick Lim’s profile on LinkedIn, a professional communi",
+    "url": "https://sg.linkedin.com/in/derrick-lim-477944240",
+    "pass": 3
+   },
+   {
+    "quote": "Sravan Kumar - AI/ML Operations engineer at Averroes.ai ... AI/ML Operations engineer at Averroes.ai · Experience: Averroes.ai · Location: 560068 · 34 connections on LinkedIn. View Sravan Kumar’s profile on LinkedIn, a professional community of...",
+    "url": "https://in.linkedin.com/in/sravan-kumar-770579360",
+    "pass": 3
+   },
+   {
+    "quote": "Waseem Kosaibaty - Lead Full Stack Engineer at Averroes AI ...I am pleased to share that Averroes.ai Inc has been featured ...Averroes.ai hiring Process Engineers, Metrology Engineers ... Lead Full Stack Engineer at Averroes AI | 9+ Years of Experience | Software Engineer | Agile Project Leadership | Web Development | Mobile Development · With a solid foundation of nearly ten... Our cutting-edge n",
+    "url": "https://ae.linkedin.com/in/wkosaibaty",
+    "pass": 3
+   },
+   {
+    "quote": "Tareq Aljaber - Founder & CEO @ Averroes.ai - Make ...雇われAI社長｜noteTareq Aljaber - Founder & CEO of Averroes.aiAverroes.ai Inc Management Team | Org Chart - RocketReach加藤貞顕 - WikipediaAmir Moore - Founder & CEO, Averroes Business & Technology ... I work on data and AI for smart manufacturing, focusing on predictive maintenance, anomaly detection and visual inspection. My goal is to help humanity pr",
+    "url": "https://www.linkedin.com/in/taljaber",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://averroes.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://averroes.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://averroes.ai/vision",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://averroes.ai/industry/ai-pharmaceutical-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://averroes.ai/industry/ai-semiconductor-manufacturing-visual-inspection",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://averroes.ai/deployment",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://averroes.ai/_next/image?url=%2Fassets%2Fimgs%2Fpartners%2FFrame%201000000974.png&w=1080&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://averroes.ai/_next/image?url=%2Fassets%2Fimgs%2Fpartners%2FFrame%201000000975.png&w=750&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://averroes.ai/_next/image?url=%2Fassets%2Fimgs%2Fpartners%2FFrame%201000000976.png&w=750&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://averroes.ai/_next/image?url=%2Fassets%2Fimgs%2Fpartners%2FFrame%201000000977.png&w=828&q=75",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://blog.gettransport.com/ja/news/logistaas-ai-document-reading-module/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://creati.ai/ja/ai-tools/averroes-ai-automated-visual-inspection/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/averroes-ai-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/averroes-ai-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://toolnavs.com/ja/tool/1610-%E3%82%A2%E3%83%B4%E3%82%A7%E3%83%AD%E3%83%BC%E3%82%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://creati.ai/ja/ai-tools/averroes-ai-automated-visual-inspection/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toolnavs.com/ja/tool/1610-%E3%82%A2%E3%83%B4%E3%82%A7%E3%83%AD%E3%83%BC%E3%82%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uipathlearn.averroes.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/Dave232232/ai-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://assets.exxactcorp.com/pdf/exx/resource-center/case-studies/Case-study-averroes-advancements-in-semiconductor-manufacturing.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.exxactcorp.com/case-studies/averroes-enhances-performance-data-security-with-on-premises-ai-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elevenlabs.io/blog/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/493915-06",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/averroesai/__dP9rbu0MEi8-lF74psUAsUCguSkVQ219hFOtIfD4MKA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cbinsights.com/company/averroes/financials",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/averroes",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AverroesAi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SultAverroesAI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/taljaber",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/in/derrick-lim-477944240",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/sravan-kumar-770579360",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ae.linkedin.com/in/wkosaibaty",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/taljaber",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AverroesAi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/averroesreborn/status/2125238979033477138",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Averroes AI 日本 導入",
+   "results": [
+    "https://averroes.ai/",
+    "https://blog.gettransport.com/ja/news/logistaas-ai-document-reading-module/",
+    "https://creati.ai/ja/ai-tools/averroes-ai-automated-visual-inspection/",
+    "https://jp.linkedin.com/company/averroes-ai-inc",
+    "https://xix.ai/ja/tool/averroes-ai-automated-visual-inspection.html",
+    "https://toolnavs.com/ja/tool/1610-アヴェローズ",
+    "https://toolpotion.ai/ja/ai-apps/averroes-ai"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Averroes AI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://averroes.ai/contact-us",
+    "https://jp.linkedin.com/company/averroes-ai-inc",
+    "https://toolnavs.com/ja/tool/1610-アヴェローズ",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://taimen-eigyo.com/words/so-dairiten/",
+    "https://www.aviareps.jp/",
+    "https://averroes.ai/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Averroes AI Japan",
+   "results": [
+    "https://creati.ai/ja/ai-tools/averroes-ai-automated-visual-inspection/",
+    "https://averroes.ai/contact-us",
+    "https://toolnavs.com/ja/tool/1610-アヴェローズ",
+    "https://uipathlearn.averroes.ai/",
+    "https://www.navgood.com/ja/tool-details/Averroes-AI-a7d75",
+    "https://averroes.ai/",
+    "https://jp.linkedin.com/company/averroes-ai-inc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Averroes AI manufacturing customer case study",
+   "results": [
+    "https://github.com/Dave232232/ai-case-study",
+    "https://averroes.ai/",
+    "https://assets.exxactcorp.com/pdf/exx/resource-center/case-studies/Case-study-averroes-advancements-in-semiconductor-manufacturing.pdf",
+    "https://www.exxactcorp.com/case-studies/averroes-enhances-performance-data-security-with-on-premises-ai-solutions",
+    "https://averroes.ai/manufacturing-defect-detection",
+    "https://averroesmc.com/case-studies/",
+    "https://uipathlearn.averroes.ai/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Averroes AI white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://elevenlabs.io/blog/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.sap.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Averroes AI founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/493915-06",
+    "https://tracxn.com/d/companies/averroesai/__dP9rbu0MEi8-lF74psUAsUCguSkVQ219hFOtIfD4MKA",
+    "https://www.cbinsights.com/company/averroes/financials",
+    "https://www.crunchbase.com/organization/averroes",
+    "https://indexed.vc/companies/averroes",
+    "https://acquirezy.com/organization/averroes-ai",
+    "https://www.cbinsights.com/company/averroes"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Averroes AI",
+   "results": [
+    "https://note.com/royal_vole835",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/seigo77",
+    "https://note.com/google_gemini/n/ncd7557d98d07",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/open_azalea2045/n/n5bd9e0fd8458",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Averroes AI",
+   "results": [
+    "https://x.com/AverroesAi",
+    "https://x.com/averroes_org",
+    "https://x.com/SultAverroesAI",
+    "https://x.com/averroesreborn/status/2117805531096052140",
+    "https://x.com/averroesreborn/status/2123928493885132895",
+    "https://x.com/averroesreborn/status/2102524302730121264",
+    "https://x.com/averroesreborn/status/2118921804789981452"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Averroes AI",
+   "results": [
+    "https://www.linkedin.com/in/taljaber",
+    "https://sg.linkedin.com/in/derrick-lim-477944240",
+    "https://in.linkedin.com/in/sravan-kumar-770579360",
+    "https://ae.linkedin.com/in/wkosaibaty",
+    "https://in.linkedin.com/posts/semiconductor-activity-7058178424456040448-Y9wC",
+    "https://sg.linkedin.com/jobs/view/process-engineers-metrology-engineers-system-integrators-early-access-program-at-averroes-ai-4404461848?position=2&pageNum=0",
+    "https://www.linkedin.com/company/averroes-ai-inc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Averroes AI",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Averroes AI note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.linkedin.com/in/taljaber",
+    "https://yespress.io/tareq-aljaber",
+    "https://rocketreach.co/averroesai-inc-management_b7f804aec2537291",
+    "https://www.linkedin.com/in/amir-moore",
+    "https://averroes.ai/",
+    "https://note.com/yatoware_ai"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Averroes AI X 投稿",
+   "results": [
+    "https://x.com/AverroesAi",
+    "https://x.com/averroesreborn/status/2125238979033477138",
+    "https://averroes.ai/",
+    "https://stg.averroes.ai/",
+    "https://averroes.ai/visionrepo",
+    "https://www.youtube.com/@AverroesApp",
+    "https://apps.averroes.ai/signup"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部29頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部29頁・検索12回）"
+ }
+}

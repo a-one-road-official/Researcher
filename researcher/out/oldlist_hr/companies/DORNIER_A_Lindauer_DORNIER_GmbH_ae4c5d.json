@@ -1,0 +1,530 @@
+{
+ "name": "DORNIER A Lindauer DORNIER GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-02T11:24:38.580587+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Lindauer DORNIER GmbH - LinkedIn Founded in 1950 by Peter Dornier, son of aviation pioneer Claude Dornier, the medium-sized family business with its three product lines - weaving machines, film stretching lines and composite...",
+    "url": "https://www.linkedin.com/company/lindauer-dornier-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Peter Dornier – Unternehmensinhaber lindauer dornier gmbh ...Andreas Kückelmann – CEO/ MD bei Lindauer DORNIER GmbH | LinkedIn#lindauerdornier #familienunternehmen | Lindauer DORNIER GmbH ...#lindauerdornier #dornier #75yearsdornier #filmproduction # ...#familybusiness #familienunternehmen | Lindauer DORNIER GmbH ... Unternehmensinhaber lindauer dornier gmbh · Berufserfahrung: lindauer dornier gmb",
+    "url": "https://de.linkedin.com/in/peter-dornier-847b9915",
+    "pass": 3
+   },
+   {
+    "quote": "Andreas Kückelmann – CEO/ MD bei Lindauer DORNIER GmbH | LinkedIn#lindauerdornier #familienunternehmen | Lindauer DORNIER GmbH ...#lindauerdornier #dornier #75yearsdornier #filmproduction # ...#familybusiness #familienunternehmen | Lindauer DORNIER GmbH ... CEO/ MD bei Lindauer DORNIER GmbH · Berufserfahrung: Lindauer DORNIER GmbH · Ausbildung: IMD Business School · Standort: Lindau (Bodensee) · 5",
+    "url": "https://de.linkedin.com/in/andreas-kückelmann-22a72515",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Lindauer DORNIER GmbH - Facebook Oct 11, 2026 · In diesem Video zeigen wir dir, wie Airbag-Stoffe auf einer speziellen Webmaschine von Lindauer Dornier hergestellt werden. Wir erklären den gesamten Prozess: von der Qualitätskontrolle über den Zusammenbau bis hin zum Transport in Seecontainern.",
+    "url": "https://www.facebook.com/people/Lindauer-DORNIER-GmbH/100063792622362/",
+    "pass": 3
+   },
+   {
+    "quote": "Dornier Group | Berlin - FacebookLindauer DORNIER GmbH - FacebookFlexible. Reliable. Efficient. DORNIER Film stretching lines ...Send your employees to our DORNIER Training-Center and they ...As the holiday season is upon us,... - Lindauer DORNIER GmbH ...In our production automated and robot‑controlled ... - Facebook Jan 28, 2026 · As the saying goes, “New year, new me.”, Dornier will also presen",
+    "url": "https://www.facebook.com/DornierGroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Lindauer DORNIER GmbH - Facebook Lindauer DORNIER GmbH",
+    "url": "https://www.facebook.com/Lindauer-DORNIER-GmbH-107915242575016/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%AB%E3%83%8B%E3%82%A8",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lindauerdornier.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lindauerdornier.com/en/about-us/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/dornier-gmbh-lindauer-74168.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lindauerdornier.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lindauerdornier.com/en/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lindauer_Dornier",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%AB%E3%83%8B%E3%82%A8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dornier_Flugzeugwerke",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lindauerdornier.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/topsolid/case-study/lindauer-dornier-gmbh-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/lindauer-dornier-gmbh",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.lindauerdornier.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lindauerdornier.com/en/about-us/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lindauerdornier.com/en/about-us/downloads/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/lindauer-dornier-gmbh/22692371",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lindauerdornier.com/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/dornier-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lindauerdornier.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/lindauer-dornier-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/peter-dornier-847b9915",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/andreas-kückelmann-22a72515",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/Lindauer-DORNIER-GmbH/100063792622362/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DornierGroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Lindauer-DORNIER-GmbH-107915242575016/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DORNIER A Lindauer DORNIER GmbH",
+   "results": [
+    "https://en.wikipedia.org/wiki/Lindauer_Dornier",
+    "https://de.wikipedia.org/wiki/Lindauer_Dornier_Gesellschaft",
+    "https://www.lindauerdornier.com/",
+    "https://www.lindauerdornier.com/en/about-us/",
+    "https://www.linkedin.com/company/lindauer-dornier-gmbh",
+    "https://germantech.org/network/members/lindauerdornier/",
+    "https://www.azom.com/suppliers.aspx?SupplierID=1819"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社DORNIER A Lindauer DORNIER GmbH",
+   "results": [
+    "https://en.wikipedia.org/wiki/Lindauer_Dornier",
+    "https://www.lindauerdornier.com/",
+    "https://www.lindauerdornier.com/en/about-us/",
+    "https://www.linkedin.com/company/lindauer-dornier-gmbh",
+    "https://www.azom.com/suppliers.aspx?SupplierID=1819",
+    "https://www.dornier.com/americas/about-us/",
+    "https://www.dornier.com/americas/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DORNIER A Lindauer DORNIER GmbH 株式会社",
+   "results": [
+    "https://en.wikipedia.org/wiki/Lindauer_Dornier",
+    "https://www.lindauerdornier.com/",
+    "https://www.lindauerdornier.com/en/about-us/",
+    "https://www.dornier.com/americas/about-us/",
+    "https://www.bloomberg.com/profile/company/7685071Z:GR",
+    "https://www.linkedin.com/company/lindauer-dornier-gmbh",
+    "https://leadiq.com/c/lindauer-dornier-gmbh/6012fd57881cc9057f8ee551"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＤＯＲＮＩＥＲ　Ａ　Ｌｉｎｄａｕｅｒ　ＤＯＲＮＩＥＲ　ＧｍｂＨ",
+   "results": [
+    "https://en.wikipedia.org/wiki/Lindauer_Dornier",
+    "https://de.wikipedia.org/wiki/Lindauer_Dornier_Gesellschaft",
+    "https://www.lindauerdornier.com/",
+    "https://www.lindauerdornier.com/en/about-us/",
+    "https://www.linkedin.com/company/lindauer-dornier-gmbh",
+    "https://www.azom.com/suppliers.aspx?SupplierID=1819",
+    "https://www.schwaebische.de/regionale-unternehmen/lindauer-dornier-gmbh-28766"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DORNIERALindauerDORNIERGmbH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DORNIER A Lindauer DORNIER GmbH Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Lindauer_Dornier",
+    "https://ja.wikipedia.org/wiki/ドルニエ",
+    "https://en.wikipedia.org/wiki/Dornier_Flugzeugwerke",
+    "https://www.lindauerdornier.com/",
+    "https://www.lindauerdornier.com/en/about-us/",
+    "https://www.linkedin.com/company/lindauer-dornier-gmbh",
+    "https://www.dornier.com/americas/about-us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DORNIER A Lindauer DORNIER GmbH 日本",
+   "results": [
+    "https://en.wikipedia.org/wiki/Lindauer_Dornier",
+    "https://en.wikipedia.org/wiki/Dornier_Flugzeugwerke",
+    "https://www.lindauerdornier.com/",
+    "https://www.lindauerdornier.com/en/about-us/",
+    "https://www.dornier.com/japan/about-us/",
+    "https://pdf.directindustry.com/ja/pdf/dornier-gmbh-lindauer-74168.html",
+    "https://www.linkedin.com/company/lindauer-dornier-gmbh"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DORNIER A Lindauer DORNIER GmbH K.K.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Lindauer_Dornier",
+    "https://www.lindauerdornier.com/",
+    "https://www.linkedin.com/company/lindauer-dornier-gmbh",
+    "https://www.dornier.com/americas/about-us/",
+    "https://dorniertechnology.com/",
+    "https://germantech.org/network/members/lindauerdornier/",
+    "https://www.companyhouse.de/Lindauer-DORNIER-GmbH-Lindau-Bodensee"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DORNIER A Lindauer DORNIER GmbH 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ドルニエ",
+    "https://www.lindauerdornier.com/en/",
+    "https://www.lindauerdornier.com/en/about-us/news/",
+    "https://pdf.directindustry.com/ja/pdf/dornier-gmbh-lindauer-74168.html",
+    "https://www.itcmt.co.jp/products/2022/03/dornier-rapier.html",
+    "https://sky-budget.com/2026/10/15/lufthansa-hnd-a350-1000/",
+    "https://press.jal.co.jp/ja/release/202610/009760.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DORNIER A Lindauer DORNIER GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.lindauerdornier.com/en/",
+    "https://www.lindauerdornier.com/en/service/",
+    "https://www.dnb.com/business-directory/company-profiles.lindauer_dornier_gesellschaft_mit_beschränkter_haftung.ae8c271c93e0225001067a67b335c0a9.html",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DORNIER A Lindauer DORNIER GmbH Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Lindauer_Dornier",
+    "https://ja.wikipedia.org/wiki/ドルニエ",
+    "https://en.wikipedia.org/wiki/Dornier_Flugzeugwerke",
+    "https://www.lindauerdornier.com/",
+    "https://www.lindauerdornier.com/en/about-us/",
+    "https://www.linkedin.com/company/lindauer-dornier-gmbh",
+    "https://www.dornier.com/americas/about-us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DORNIER A Lindauer DORNIER GmbH manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/topsolid/case-study/lindauer-dornier-gmbh-customer-case-study",
+    "https://www.casestudies.com/customer/lindauer-dornier-gmbh",
+    "https://www.lindauerdornier.com/en/",
+    "https://www.lindauerdornier.com/en/about-us/news/",
+    "https://www.wuerth-industrie.com/web/en/wuerthindustrie/cteile_management/referenzen/lindauer_dornier_gmbh/lindauer_dornier.php",
+    "https://www.indiantextilemagazine.in/weaving-opens-up-new-textile-horizons-with-lindauer-dornier-machines/",
+    "https://f.machineryhost.com/dded5cf18b8f56d524a0159ec5909350/1947385_composite_systems_2sprachig_gb_cn.pdf",
+    "https://www.lindauerdornier.com/en/about-us/",
+    "https://lp.cx.all-for-one.com/en/case-study-lindauer-dornier/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "DORNIER A Lindauer DORNIER GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://www.lindauerdornier.com/en/about-us/downloads/",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://www.teachable.com/partners",
+    "https://www.reseller.co.nz/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DORNIER A Lindauer DORNIER GmbH founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/lindauer-dornier-gmbh/22692371",
+    "https://www.lindauerdornier.com/en/about-us/",
+    "https://prospeo.io/c/dornier-group-revenue",
+    "https://www.lindauerdornier.com/en/",
+    "https://www.thecompanycheck.com/company/b/dornier-group/2dc29a8bd12b426ea",
+    "https://www.northdata.com/Lindauer+DORNIER+GmbH,+Lindau+(Bodensee)/Amtsgericht+Kempten+HRB+1220",
+    "https://app.implisense.com/en/companies/lindauer-dornier-gmbh-lindau--DEXBXGDFM400"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DORNIER A Lindauer DORNIER GmbH",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/contest/創作大賞2026",
+    "https://note.com/scenario_video/all",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/onemore1152/n/nb31f4bd99c6b",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DORNIER A Lindauer DORNIER GmbH",
+   "results": [
+    "https://x.com/Dornier",
+    "https://x.com/DornierMedTech",
+    "https://x.com/Dornier_17Z",
+    "https://x.com/dornierseawings",
+    "https://x.com/DornierMedTech/status/2052373046799761544",
+    "https://x.com/ThreatAtlas/status/2112842966620360798",
+    "https://x.com/humilliatedTina"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DORNIER A Lindauer DORNIER GmbH",
+   "results": [
+    "https://www.linkedin.com/company/lindauer-dornier-gmbh",
+    "https://www.linkedin.com/posts/lindauer-dornier-gmbh_dornier-weavingmachines-compositesystems-activity-7533496243067744256-aiqK",
+    "https://de.linkedin.com/in/peter-dornier-847b9915",
+    "https://de.linkedin.com/in/andreas-kückelmann-22a72515",
+    "https://www.linkedin.com/posts/lindauer-dornier-gmbh_lindauerdornier-familienunternehmen-activity-7260640309259210752-oFW4",
+    "https://www.linkedin.com/posts/lindauer-dornier-gmbh_lindauerdornier-dornier-75yearsdornier-activity-7376131931941535744-U9Q2",
+    "https://www.linkedin.com/posts/lindauer-dornier-gmbh_personnel-changes-at-lindauer-dornier-gmbh-activity-7155822900950810624-Oe4J"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DORNIER A Lindauer DORNIER GmbH",
+   "results": [
+    "https://www.facebook.com/people/Lindauer-DORNIER-GmbH/100063792622362/",
+    "https://www.facebook.com/DornierGroup/",
+    "https://www.facebook.com/Lindauer-DORNIER-GmbH-107915242575016/",
+    "https://www.facebook.com/Lindauer+DORNIER+GmbH/videos/7394580300638215/",
+    "https://www.facebook.com/Lindauer+DORNIER+GmbH/videos/287131770681521/",
+    "https://www.facebook.com/100063792622362/posts/as-the-holiday-season-is-upon-us-we-at-wish-to-pause-and-extend-our-deepest-grat/834765988659814/",
+    "https://www.facebook.com/reel/928827983304669/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DORNIER A Lindauer DORNIER GmbH note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Lindauer_Dornier",
+    "https://www.lindauerdornier.com/en/about-us/",
+    "https://www.lindauerdornier.com/",
+    "https://www.finanznachrichten.de/nachrichten-2026-11/70229703-note-ab-note-announces-management-changes-399.htm",
+    "https://evertiq.com/news/2026-11-26-note-ceo-steps-down-with-immediate-effect-as-cfo-also-prepares-to-leave",
+    "https://www.marketscreener.com/news/note-ab-announces-management-changes-ce7851d9d080f721",
+    "https://www.innovationintextiles.com/interviews/interview-with-peter-d-dornier-ceo-of-lindauer-dornier-gmbh/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DORNIER A Lindauer DORNIER GmbH X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Dornier_Do_X",
+    "https://www.lindauerdornier.com/",
+    "https://www.lindauerdornier.com/zh-hans/",
+    "https://www.youtube.com/channel/UCDObyyHa34MKJjzx1woy4Nw",
+    "http://www.dornierseawings.com/",
+    "https://www.dornier.com/americas/about-us/",
+    "https://www.linkedin.com/company/lindauer-dornier-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）"
+ }
+}

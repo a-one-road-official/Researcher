@@ -1,0 +1,461 @@
+{
+ "name": "COGIT COMPOSITES SAS",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-02T11:23:22.736075+00:00",
+ "official_url": "https://www.cogit-composites.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Trappe en sur impression",
+    "url": "https://cogit-composites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "De l'innovation à la production",
+    "url": "https://cogit-composites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "depuis la conception, le calcul de structure jusqu'à la simulation de procédé (RTM, estampage,...).",
+    "url": "https://cogit-composites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "pour mieux servir les secteurs de l'aéronautique, de l'automobile, de l'industrie et des loisirs. A vos côtés, nous imaginons, étudions et optimisons vos produits et systèmes. Aussi, nous réalisons des pièces en composites hautes performances par thermocompression, estampe et sur-moulage.",
+    "url": "https://cogit-composites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "R&D et Ingénierie spécialisées en matériaux et procédés composites",
+    "url": "https://cogit-composites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabrication de prototype et de petites séries en composites ThermoPlastiques et polymères techniques",
+    "url": "https://cogit-composites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Gestion de projet EN 9100",
+    "url": "https://cogit-composites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Simulation process & Laboratoire",
+    "url": "https://cogit-composites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Estampage thermoplastique/sur-moulage - Injection Liquid Composite Molding - Optimisation de procédés - Simulation Multi-physique",
+    "url": "https://cogit-composites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prototype Pré-série",
+    "url": "https://cogit-composites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Suivi de fabrication et inspection de premier article",
+    "url": "https://cogit-composites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vous avez un projet ?",
+    "url": "https://cogit-composites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "COGIT COMPOSITES peut vous aider tout au long de votre projet, de l'innovation à la production. Les",
+    "url": "https://cogit-composites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ont des propriétés extrêmement intéressantes permettant de répondre à de nombreuses problématiques.",
+    "url": "https://cogit-composites.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Cogit Composites SAS | Exhibitor Formnext 2026 — COGIT Additive Manufacturing is the new division of COGIT Composites. After the Covid-19 crisis, aeronautics, the sector for which COGIT had the most customers, considerably decreased. The French government therefore launched the Recovery Plan to help innovative companies. COGIT Composites therefore appealed to the region for the COGIT FACTORY 2022 ",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/cogit-composites-sas.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Christophe ROUA - CEO COGIT Composites - Expert in ... - LinkedIn#composites #additivemanufacturing #innovation #peek ...COGIT COMPOSITES - LinkedInPHOENIX CONTACT SAS - LinkedIn In charge of R&D department, I'm coping with the development of new composites materials and the associated processes. The final interest is to enlight structure thanks to the right materials at... At COGIT Composites, we",
+    "url": "https://fr.linkedin.com/in/christophe-roua-513a3865",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "SAS Fabrics Phoenix | Phoenix AZ - FacebookCogit composites : une TPE... - François Cormier-BouligeonCanvas Bags for sale in Phoenix, Arizona - FacebookCOGIT Composites : une... - François Cormier-BouligeonSAS Fabrics Superstore | Phoenix AZ - FacebookCogit'Ateliers | Savenay - FacebookCOGIT SARL | Andrézieux - Facebook We've just set out FOUR bins of faux fur at SAS Fabrics! Whether you're creati",
+    "url": "https://www.facebook.com/SASFabricsPhoenix/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://cogit-composites.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cogit-composites.com/wp-content/uploads/2017/01/Logos-cogit-composites-small-1.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://en.cogit-composites.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.cogit.am/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogit.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogit-composites.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/cogit-composites-sas.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogit.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/cogit-composites-email-format_b45e7489fc750fc6",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.cogit-composites.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogit-composites.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogit.co.jp/en/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogit.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.cogit-composites.com/skills/engineering/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.cogit.am/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogit-composites.com/competences/ingenierie-composites/etude-de-cas/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogit-composites.com/competences/production_composite/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Safran",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pappers.fr/entreprise/cogit-composites-481426328",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/cogit-composites",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/cogitcom/financials",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://fr.linkedin.com/in/christophe-roua-513a3865",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SASFabricsPhoenix/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "COGIT COMPOSITES SAS 日本 導入",
+   "results": [
+    "https://en.cogit-composites.com/",
+    "https://en.cogit.am/",
+    "https://www.cogit.co.jp/en/",
+    "https://cogit-composites.com/",
+    "https://www.cogit.co.jp/en/company/history/",
+    "https://jp.linkedin.com/company/cogitcomposite",
+    "https://en.cogit.am/cogit-am-cogit-composites/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COGIT COMPOSITES SAS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/cogit-composites-sas.html",
+    "https://www.cogit.co.jp/en/",
+    "https://rocketreach.co/cogit-composites-email-format_b45e7489fc750fc6",
+    "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.comet-nht.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COGIT COMPOSITES SAS Japan",
+   "results": [
+    "https://en.cogit-composites.com/",
+    "https://cogit-composites.com/",
+    "https://www.cogit.co.jp/en/company/",
+    "https://www.cogit.co.jp/en/",
+    "https://en.cogit.am/cogit-am-cogit-composites/",
+    "https://www.dnb.com/business-directory/company-profiles.cogit_corporation.e300fa2c88e1ad1010d3df2b4ceed054.html",
+    "https://en.cogit.am/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COGIT COMPOSITES SAS manufacturing customer case study",
+   "results": [
+    "https://en.cogit-composites.com/skills/engineering/case-study/",
+    "https://en.cogit.am/",
+    "https://cogit-composites.com/competences/ingenierie-composites/etude-de-cas/",
+    "https://cogit-composites.com/competences/production_composite/",
+    "https://en.cogit.am/cogit-am-cogit-composites/",
+    "https://www.sas.com/en_us/customers.html",
+    "https://en.cogit-composites.com/skills/innovation-composites/case-study/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/cogit-composites-sas.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "COGIT COMPOSITES SAS white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://play.google.com/store/apps/details?id=com.selfshop.reseller&hl=en-US"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COGIT COMPOSITES SAS founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Safran",
+    "https://www.pappers.fr/entreprise/cogit-composites-481426328",
+    "https://www.crunchbase.com/organization/cogit-composites",
+    "https://www.cbinsights.com/company/cogitcom/financials",
+    "https://www.zoominfo.com/c/cogit-composites/358377809",
+    "https://en.cogit-composites.com/",
+    "https://www.crunchbase.com/organization/cogit"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com COGIT COMPOSITES SAS",
+   "results": [
+    "https://note.com/cogit_official",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/veedbingo",
+    "https://note.com/lucille_aion2/n/n3ad672c95c75",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com COGIT COMPOSITES SAS",
+   "results": [
+    "https://x.com/CogitH",
+    "https://x.com/CogitConsulting",
+    "https://x.com/official_cogit",
+    "https://help.x.com/en/using-x",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/humilliatedTina",
+    "https://x.com/JonHeyman/status/2127250762116010264"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com COGIT COMPOSITES SAS",
+   "results": [
+    "https://www.linkedin.com/company/cogitcomposite",
+    "https://fr.linkedin.com/in/cogitcomposites",
+    "https://www.linkedin.com/showcase/cogit-additive-manufacturing",
+    "https://fr.linkedin.com/in/christophe-roua-513a3865",
+    "https://www.linkedin.com/posts/cogitcomposite_composites-additivemanufacturing-innovation-activity-7160568135849246720-2fVv",
+    "https://www.linkedin.com/posts/cogitcomposite_cogit-composites-linkedin-activity-7214953502731550721-Tc_e",
+    "https://ca.linkedin.com/company/phoenix-contact-france"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com COGIT COMPOSITES SAS",
+   "results": [
+    "https://www.facebook.com/SASFabricsPhoenix/",
+    "https://www.facebook.com/francoiscormierbouligeonmajoritepresidentielle/posts/1507921789387864/",
+    "https://l.facebook.com/marketplace/phoenix/canvas-bags/",
+    "https://www.facebook.com/francoiscormierbouligeonmajoritepresidentielle/posts/-cogit-composites-une-pépite-parmi-les-entreprises-du-chermardi-jai-eu-le-plaisi/727519759185264/",
+    "https://www.facebook.com/SASFabricsSuperstore/",
+    "https://www.facebook.com/cogitateliers/",
+    "https://www.facebook.com/COGIT42/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COGIT COMPOSITES SAS note 社長",
+   "results": [
+    "https://cogit-composites.com/",
+    "https://en.cogit-composites.com/",
+    "https://entreprises.lefigaro.fr/dirigeant-roua-christophe-f0e9c885",
+    "https://cogit-composites.com/actualites-news-cogit-composites/",
+    "https://en.cogit.am/",
+    "https://fr.linkedin.com/in/christophe-roua-513a3865",
+    "https://en.cogit.am/cogit-am-cogit-composites/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COGIT COMPOSITES SAS X 投稿",
+   "results": [
+    "https://en.cogit-composites.com/",
+    "https://cogit-composites.com/",
+    "https://en.cogit.am/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/cogit-composites-sas.html",
+    "https://en.cogit.am/cogit-am-cogit-composites/",
+    "https://www.linkedin.com/posts/cogitcomposite_jecworld-composites-activity-7302694294304227330-jWBE",
+    "https://x.com/official_cogit"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）"
+ }
+}

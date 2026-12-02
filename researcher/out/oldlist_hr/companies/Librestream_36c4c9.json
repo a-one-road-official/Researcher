@@ -1,0 +1,1034 @@
+{
+ "name": "Librestream",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-02T11:17:58.813136+00:00",
+ "official_url": "https://librestream.com/",
+ "identified_by": "search:yahoo_jp:Librestream",
+ "profile": {
+  "所在地": [
+   {
+    "label": "会社の本社所在地",
+    "value": "カナダ",
+    "url": "https://learn.microsoft.com/ja-jp/microsoft-365-app-certification/teams/librestream-onsight-connect",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Give your team the tools to do more jobs, faster—and help new hires perform beyond their experience",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every call, image and video is captured, indexed and searchable, so expertise stays when people leave",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ask by chat or voice. Ida finds answers in your manuals, past jobs and videos, brings in the right expert and triggers next steps such as reports or emails.",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built on Microsoft, with private AI that never trains public models on your data, and FedRAMP and IL4/5 credentials.",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reach the right expert from MS Teams, let Ida find answers in your manuals, past jobs and videos, and turn every session into searchable know-how that flows straight into your service systems.",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unleashing Private AI for Industrial Enterprises",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The use of open LLMs poses significant security and privacy risks, leading many organizations to limit or prohibit employee access to generative AI tools.",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Capturing critical knowledge that remains hidden in the minds of experienced professionals and making it accessible is vital.",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Breaking Language Barriers: Empowering Global Teams with AI-Powered Multilingual Support for Frontline Workers",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The importance of an interconnected workforce cannot be overstated, as it plays a vital role in delivering seamless support services across the globe",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "INCREASE IN WORKFORCE PRODUCTIVITY",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Since 2003, Librestream’s purpose has been to give frontline workers real-time access to critical information. That purpose has not changed; the technology has. We have evolved from a hardware company to SaaS, and Onsight NOW, our second-generation platform built on Microsoft, adds agentic AI to the remote expert capabilities we pioneered.",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "In October 2025, Librestream was acquired by N. Harris Computer Corporation. Harris provides mission-critical software to more than 100,000 clients in utilities, the public sector, government and healthcare, with more than 15,000 employees in over 200 business units worldwide.",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Over 20 years focused on frontline knowledge: real-time knowledge access for industry is all we do.",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Executive Vice President",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President, Research & Development",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Brian began his career as a software developer and has spent the past several decades in product management leadership roles, guiding product strategy and innovation for a range of high-growth enterprise software companies. His work reflects a deep passion for building products that bridge technical vision and customer value.",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President, Commercial Strategy",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Dan has 20 years experience in sales and business development at companies ranging from early stage high growth to global corporations. At Librestream, Dan is responsible for North American Sales. His experience includes Networking, Security, Hosting, Video, Enterprise and SaaS software platforms, and Big Data.",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Prior to Librestream, Dan was Head of Channel Sales for Comcast Technology Solutions, the global market leader in SaaS Platform OTT Video. In this role, he established relationships with ecosystem, channel, and business development partnerships, working directly with end user clients and partners.",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Prior to Comcast, Dan created a new business vertical for Conviva, a real-time Big Data platform, resulting in new use cases and products that delivered substantial revenue. Dan has held revenue responsibility up to $300M annually.",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We test Onsight NOW with leading device makers so features like voice control, hands-free capture and live video work out of the box.",
+    "url": "https://librestream.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Librestream is a Samsung Enterprise Alliance Program partner and performs ongoing testing of the Onsight Connect software on Samsung tablets and smartphones.",
+    "url": "https://librestream.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "With the Onsight NOW app for Microsoft Teams, experts support field technicians without leaving Teams, with every Onsight NOW capability at hand: live video, annotation, capture and AI answers from Ida.",
+    "url": "https://librestream.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "From an Onsight NOW ticket, technicians open the ServiceNow export, pick the photos, videos and files they captured, review the case details and confirm. The evidence is attached to the ServiceNow case automatically, with no download and re-upload",
+    "url": "https://librestream.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Support & Training Docs",
+    "url": "https://librestream.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We are always seeking high energy and talented people to continue expanding our products and services in the global market.",
+    "url": "https://librestream.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "If you are interested in working at a fast-paced, high growth entrepreneurial company, Librestream",
+    "url": "https://librestream.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Victims of Advertising",
+    "url": "https://librestream.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://librestream.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://librestream.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://librestream.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "アプリは、Family Educational Rights and Privacy Act (FERPA) に準拠していますか?",
+    "url": "https://learn.microsoft.com/ja-jp/microsoft-365-app-certification/teams/librestream-onsight-connect",
+    "pass": 3
+   },
+   {
+    "quote": "アプリは、Children's Online Privacy Protection Act (COPPA) に準拠していますか?",
+    "url": "https://learn.microsoft.com/ja-jp/microsoft-365-app-certification/teams/librestream-onsight-connect",
+    "pass": 3
+   },
+   {
+    "quote": "GDPR などのプライバシーまたはデータ保護の要件または義務 (CCPA など)がありますか?",
+    "url": "https://learn.microsoft.com/ja-jp/microsoft-365-app-certification/teams/librestream-onsight-connect",
+    "pass": 3
+   },
+   {
+    "quote": "https://librestream.com/onsight-privacy-notice-mobile-2/",
+    "url": "https://learn.microsoft.com/ja-jp/microsoft-365-app-certification/teams/librestream-onsight-connect",
+    "pass": 3
+   },
+   {
+    "quote": "from your press release distribution?",
+    "url": "https://www.media-outreach.com/news/company/8015/librestream/",
+    "pass": 3
+   },
+   {
+    "quote": "SVP, Marketing",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "VP, Product Management",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream's Augmented Reality Service platform, Onsight, provides a proven augmented reality solution to service, manufacturing, energy, insurance, and public sector organizations.",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Designed to withstand difficult environments and provide high quality video with minimal bandwidth, the Onsight Augmented Reality Service Platform is safe, secure, and always reliable.",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Onsight Flow digital work instructions for consistent paperless procedures.",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Onsight Workspace specialized content management tool.",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Collaboration Hub to share live content from test instruments or wearable cameras.",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "To learn more about the company, its products and services please connect with us:",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream's research provides insight into digital transformation technologies, like AR-enabled remote expert solutions, and how they can help...",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream transforms workforces through advanced AR and AI solutions that scale knowledge across businesses to enhance safety, efficiency, and...",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "WINNIPEG, MB, June 17, 2021 /PRNewswire/ -- Librestream, the #1-rated provider of augmented reality (AR) and remote collaboration solutions, expands its investment in Japan with an in region office and staff, supporting its growing customer base in the APAC region.",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream Unveils Workforce Collaboration and Knowledge-Sharing Enhancements as Part of AI Connected Expert Vision",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "WINNIPEG, MB, May 27, 2021 /PRNewswire/ -- Librestream, the #1-rated provider of augmented reality (AR) and remote collaboration solutions, launched new foundational capabilities for its Artificial Intelligence (AI) Connected Expert vision giving industrial workers immediate access to the cont ...",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Honeywell and Evergy Ventures Invest in Librestream to Advance Industrial Workforce Transformation",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "WINNIPEG, MB, Feb. 9, 2021 /PRNewswire/ -- Librestream, the leading provider of augmented reality (AR) and remote collaboration solutions, secures strategic investments from Fortune 100 technology company, Honeywell (NYSE: HON), and Evergy Ventures, a nonregulated subsidiary of leading U.S. en ...",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Apollo.io API Pricing",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream Technologies Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/librestream-technologies/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/librestream-technologies/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Pentar offers a software-as-a-service augmented reality platform in combination with mobile solutions to manage and improve: maintenance processes, quality control, asset management, inspection, troubleshooting and training. Reducing time, cost, and dependency on key staff.",
+    "url": "https://www.cbinsights.com/company/librestream-technologies/financials",
+    "pass": 3
+   },
+   {
+    "quote": "LogistiVIEW provides a warehouse execution system (WES) in the logistics sector. The company offers a software platform that connects and orchestrates resources within warehouses to help operations. Its solutions integrate with WMS and ERP systems, supporting decision-making and task management for human workers and robots. It was founded in 2014 and is based in Raleigh, North Carolina.",
+    "url": "https://www.cbinsights.com/company/librestream-technologies/financials",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/librestream-technologies/financials",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Unleashing Private AI for Industrial Enterprises",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "National Oilwell Varco – Increase Effectiveness of Service Technicians",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "National Oilwell Varco – Increase Effectiveness of Service Technicians",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "With the Onsight NOW app for Microsoft Teams, experts support field technicians without leaving Teams, with every Onsight NOW capability at hand: live video, annotation, capture and AI answers from Ida.",
+    "url": "https://librestream.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Onsight NOW connects with SAP Field Service Management: technicians and dispatchers start an Onsight NOW session from the service activity, and the results return to SAP FSM.",
+    "url": "https://librestream.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "From an Onsight NOW ticket, technicians open the ServiceNow export, pick the photos, videos and files they captured, review the case details and confirm. The evidence is attached to the ServiceNow case automatically, with no download and re-upload",
+    "url": "https://librestream.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Librestream's Augmented Reality Service platform, Onsight, provides a proven augmented reality solution to service, manufacturing, energy, insurance, and public sector organizations.",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Onsight Cube an industrial wearable device with thermal and optical views.",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "WINNIPEG, MB, May 27, 2021 /PRNewswire/ -- Librestream, the #1-rated provider of augmented reality (AR) and remote collaboration solutions, launched new foundational capabilities for its Artificial Intelligence (AI) Connected Expert vision giving industrial workers immediate access to the cont ...",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Honeywell and Evergy Ventures Invest in Librestream to Advance Industrial Workforce Transformation",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "LogistiVIEW provides a warehouse execution system (WES) in the logistics sector. The company offers a software platform that connects and orchestrates resources within warehouses to help operations. Its solutions integrate with WMS and ERP systems, supporting decision-making and task management for human workers and robots. It was founded in 2014 and is based in Raleigh, North Carolina.",
+    "url": "https://www.cbinsights.com/company/librestream-technologies/financials",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Expand Revenue with Your Existing Team",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Free your best people for revenue-generating work while reducing costly repeat visits",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Employees spend up to 30% of their time waiting or looking for answers. For workers operating, maintaining, or repairing high-value assets, getting answers faster is a game-changer. See how.",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Breaking Language Barriers: Empowering Global Teams with AI-Powered Multilingual Support for Frontline Workers",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Since October 2025, Librestream has been part of Harris Computer, giving us the backing of one of the world’s largest software groups.",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Part of Harris Computer and Constellation Software",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "In October 2025, Librestream was acquired by N. Harris Computer Corporation. Harris provides mission-critical software to more than 100,000 clients in utilities, the public sector, government and healthcare, with more than 15,000 employees in over 200 business units worldwide.",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Harris is part of Constellation Software Inc. (TSX: CSU), one of the world’s largest",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Backed for the long term: part of Harris Computer and Constellation Software.",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Prior to Comcast, Dan created a new business vertical for Conviva, a real-time Big Data platform, resulting in new use cases and products that delivered substantial revenue. Dan has held revenue responsibility up to $300M annually.",
+    "url": "https://librestream.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://librestream.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://librestream.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Librestream Technologies: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream Unveils Workforce Collaboration and Knowledge-Sharing Enhancements as Part of AI Connected Expert Vision",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "WINNIPEG, MB, Feb. 9, 2021 /PRNewswire/ -- Librestream, the leading provider of augmented reality (AR) and remote collaboration solutions, secures strategic investments from Fortune 100 technology company, Honeywell (NYSE: HON), and Evergy Ventures, a nonregulated subsidiary of leading U.S. en ...",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream Technologies Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/librestream-technologies/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/librestream-technologies/financials",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Ask by chat or voice. Ida finds answers in your manuals, past jobs and videos, brings in the right expert and triggers next steps such as reports or emails.",
+    "url": "https://librestream.com/",
+    "pass": 1
+   },
+   {
+    "quote": "may be the place for you. Please forward your resume by email to",
+    "url": "https://librestream.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "オンサイトOnsight は Librestream が提供する拡張現実 ... — オンサイトOnsight は Librestream が提供する拡張現実 ... Librestream https://librestream.com > jp-press-release",
+    "url": "https://librestream.com/jp-press-release/",
+    "pass": 3
+   },
+   {
+    "quote": "Explore Librestream's Vision, Management Team and Careers — Explore Librestream's Vision, Management Team and Careers Librestream https://librestream.com > 当社について",
+    "url": "https://librestream.com/ja/%E5%BD%93%E7%A4%BE%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream Onsightとは？ | 機能や料金 - キャプテラ — Librestream Onsightとは？ | 機能や料金 - キャプテラ capterra.jp https://www.capterra.jp > ... > Librestream Onsight",
+    "url": "https://www.capterra.jp/software/200104/onsight",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream Onsight | Augmented Reality Platform — Librestream Onsight | Augmented Reality Platform Librestream https://librestream.com > プラットフォーム",
+    "url": "https://librestream.com/ja/%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "リモート産業生産性向上 | Librestream Onsight — リモート産業生産性向上 | Librestream Onsight Librestream https://librestream.com > リモート産業生産性向上",
+    "url": "https://librestream.com/ja/%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E7%94%A3%E6%A5%AD%E7%94%9F%E7%94%A3%E6%80%A7%E5%90%91%E4%B8%8A/",
+    "pass": 3
+   },
+   {
+    "quote": "パートナー企業 | Authorized Partners and Resellers — パートナー企業 | Authorized Partners and Resellers Librestream https://librestream.com > パートナー",
+    "url": "https://librestream.com/ja/%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC/",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream — Librestream Librestream https://librestream.com",
+    "url": "https://librestream.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream newsroom | Media OutReach Newswire — Librestream newsroom | Media OutReach Newswire Media OutReach Newswire https://www.media-outreach.com > li...",
+    "url": "https://www.media-outreach.com/news/company/8015/librestream/",
+    "pass": 3
+   },
+   {
+    "quote": "Industry Use Cases | Onsight NOW - Librestream — Industry Use Cases | Onsight NOW - Librestream Librestream https://librestream.com > industry-use...",
+    "url": "https://librestream.com/industry-use-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream | LinkedIn — Librestream | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/librestream-technologies-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Onsight NOW | Remote Expert, Agentic AI & Knowledge Capture — Onsight NOW | Remote Expert, Agentic AI & Knowledge Capture Librestream https://librestream.com > onsight-now",
+    "url": "https://librestream.com/onsight-now/",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream Technologies: Revenue , Competitors, Alternatives — Librestream Technologies: Revenue , Competitors, Alternatives Growjo https://growjo.com > company > Libr...",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "About Librestream | Remote Expert and AI Knowledge Since ... — About Librestream | Remote Expert and AI Knowledge Since ... Librestream https://librestream.com > about",
+    "url": "https://librestream.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream's Competitors, Revenue , Number of Employees ... — Librestream's Competitors, Revenue , Number of Employees ... Owler https://www.owler.com > librestream",
+    "url": "https://www.owler.com/company/librestream",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream Technologies - CB Insights — Librestream Technologies - CB Insights CB Insights https://www.cbinsights.com > financials",
+    "url": "https://www.cbinsights.com/company/librestream-technologies/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream Technologies Inc - Portfolio Company - BDC Capital — Librestream Technologies Inc - Portfolio Company - BDC Capital BDC.ca https://www.bdc.ca > ... > Our portfolio",
+    "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/portfolio/librestream-technologies-inc",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Librestream Brings its Onsight Augmented Reality Solution to Japan and Establishes Localized Sales and Support Operations",
+    "url": "https://www.media-outreach.com/news/company/8015/librestream/",
+    "pass": 3
+   },
+   {
+    "quote": "Augmented Reality Collaboration Solution Users Grow Over 300% in Japan",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "WINNIPEG, MB, June 17, 2021 /PRNewswire/ -- Librestream, the #1-rated provider of augmented reality (AR) and remote collaboration solutions, expands its investment in Japan with an in region office and staff, supporting its growing customer base in the APAC region.",
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Librestream Technologies Inc.｜yamaken910 - note（ノート） Jun 24, 2020 · Librestream Technologies社の特許取得済みであるOnsight拡張現実サービスプラットフォームは、グローバルに展開されており、最も困難な現場環境でも、従業員が資産を迅速に診断、検査、管理できるようにします。",
+    "url": "https://note.com/yamaken910/n/ned68de16adf6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Librestream Technologies Inc.｜yamaken910",
+    "url": "https://note.com/yamaken910/n/ned68de16adf6",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream Technologies Inc.",
+    "url": "https://note.com/yamaken910/n/ned68de16adf6",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream Technologies社は、産業部門内のサービス運用を改善するデジタル変革テクノロジーを開発している企業です。",
+    "url": "https://note.com/yamaken910/n/ned68de16adf6",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream Technologies社の特許取得済みであるOnsight拡張現実サービスプラットフォームは、グローバルに展開されており、最も困難な現場環境でも、従業員が資産を迅速に診断、検査、管理できるようにします。",
+    "url": "https://note.com/yamaken910/n/ned68de16adf6",
+    "pass": 3
+   },
+   {
+    "quote": "Librestream Technologies社のOnsightプラットフォームは、Onsight Cube、Onsight Connectリモートエキスパートガイダンス、モバイルデバイス、ウェアラブル、コンピューター上のOnsight Flowデジタル作業指示ソフトウェアから、産業チーム向けの特別なコンテンツソリューションであるOnsight Workspaceまで、あらゆるフィールド環境に適したツールを提供します。",
+    "url": "https://note.com/yamaken910/n/ned68de16adf6",
+    "pass": 3
+   },
+   {
+    "quote": "https://librestream.com/",
+    "url": "https://note.com/yamaken910/n/ned68de16adf6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Librestream | LinkedIn Librestream | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/librestream-technologies-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Dan Flynn - Librestream | LinkedIn Dan Flynn - Librestream | LinkedIn LinkedIn https://www.linkedin.com > danielpfl...",
+    "url": "https://www.linkedin.com/in/danielpflynn00",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Librestream | Winnipeg MB - Facebook Librestream | Winnipeg MB - Facebook Facebook https://www.facebook.com > ... > Computer Company",
+    "url": "https://www.facebook.com/Librestreaminc/",
+    "pass": 3
+   },
+   {
+    "quote": "Gusto Lang Kita Pasayahin ng Libre Stream Now | Locals Gusto Lang Kita Pasayahin ng Libre Stream Now | Locals Facebook https://www.facebook.com > ... > Locals > Videos",
+    "url": "https://www.facebook.com/FilipinoLocals/videos/gusto-lang-kita-pasayahin-ng-libre-walang-bayad-lalala-flow-g-skusta-clee-jikama/2657249524793531/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://librestream.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://librestream.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://librestream.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://librestream.com/careers/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.capterra.jp/software/200104/onsight",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/ja-jp/microsoft-365-app-certification/teams/librestream-onsight-connect",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.manageengine.jp/pace/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.media-outreach.com/news/company/8015/librestream/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962JagyIXceGse8gxNp1MKXeHWX_lZvRDKhU5FG6nuGupRH_vchO",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Librestream_Technologies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/librestream",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/librestream-technologies/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamaken910/n/ned68de16adf6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/librestream-technologies-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/danielpflynn00",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Librestreaminc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FilipinoLocals/videos/gusto-lang-kita-pasayahin-ng-libre-walang-bayad-lalala-flow-g-skusta-clee-jikama/2657249524793531/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Librestream",
+   "results": [
+    "https://librestream.com/",
+    "https://www.linkedin.com/company/librestream-technologies-inc",
+    "https://en.wikipedia.org/wiki/Librestream",
+    "https://apps.apple.com/us/app/librestream-onsight-connect/id549869784",
+    "https://www.bdc.ca/en/bdc-capital/venture-capital/portfolio/librestream-technologies-inc",
+    "https://play.google.com/store/apps/details?id=com.librestream.onsight.connect",
+    "https://ja.wikipedia.org/wiki/Livestream",
+    "https://grokipedia.com/page/librestream",
+    "https://librestream.com/platform/",
+    "https://onsight.librestream.com/Login.aspx"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Librestream 日本 導入",
+   "results": [
+    "https://librestream.com/jp-press-release/",
+    "https://librestream.com/ja/%E5%BD%93%E7%A4%BE%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "https://www.capterra.jp/software/200104/onsight",
+    "https://learn.microsoft.com/ja-jp/microsoft-365-app-certification/teams/librestream-onsight-connect",
+    "https://librestream.com/ja/%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/",
+    "https://portal.brexa-tech.jp/node/5838",
+    "https://www.moguravr.com/librestream-funding/",
+    "https://librestream.com/ja/%E3%83%A6%E3%83%BC%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%B9/",
+    "https://newcommunicator.jp/news"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Librestream 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://librestream.com/ja/%E5%BD%93%E7%A4%BE%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "https://librestream.com/ja/%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E7%94%A3%E6%A5%AD%E7%94%9F%E7%94%A3%E6%80%A7%E5%90%91%E4%B8%8A/",
+    "https://www.manageengine.jp/pace/",
+    "https://librestream.com/ja/%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC/",
+    "https://www.engeniustech.com/jp/where-to-buy/",
+    "https://onyxcentersource.com/ja/%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC/",
+    "https://www.netskope.com/jp/partners/partner-list",
+    "https://www.componentsource.co.jp/resellers",
+    "https://openstandia.jp/partner/",
+    "https://ja.wikipedia.org/wiki/Z-Library"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Librestream Japan",
+   "results": [
+    "https://librestream.com/jp-press-release/",
+    "https://librestream.com/",
+    "https://www.media-outreach.com/news/company/8015/librestream/",
+    "https://librestream.com/ja/%E5%BD%93%E7%A4%BE%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "https://www.capterra.jp/software/200104/onsight",
+    "https://www.blueprism.com/japan/resources/?selected-locale=%E2%9C%93/",
+    "https://librestream.com/ja/%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/",
+    "https://omnibpm.com/?l=ja-jp",
+    "https://shoottokyo.com/blog/cloudforce-japan",
+    "https://librestream.com/ja/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Librestream manufacturing customer case study",
+   "results": [
+    "https://librestream.com/industry-use-cases/",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962JagyIXceGse8gxNp1MKXeHWX_lZvRDKhU5FG6nuGupRH_vchO",
+    "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "https://c3.ai/customers",
+    "https://www.linkedin.com/company/librestream-technologies-inc",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.l2l.com/case-studies",
+    "https://tulip.co/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://librestream.com/use-cases/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Librestream white label OR reseller OR partner program",
+   "results": [
+    "https://www.agentz.ai/partners",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://librestream.com/onsight-now/",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://webinone.com/reseller-program",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.embedmyreviews.com/partners/",
+    "https://customgpt.ai/white-label-saas-reseller/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Librestream founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/Librestream_Technologies",
+    "https://librestream.com/about/",
+    "https://www.owler.com/company/librestream",
+    "https://www.cbinsights.com/company/librestream-technologies/financials",
+    "https://www.bdc.ca/en/bdc-capital/venture-capital/portfolio/librestream-technologies-inc",
+    "https://www.zoominfo.com/c/librestream-technologies-inc/73567134",
+    "https://www.linkedin.com/company/librestream-technologies-inc",
+    "https://dealroom.co/companies/librestream/",
+    "https://www.revenue.io/revenue-investors"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Librestream",
+   "results": [
+    "https://note.com/yamaken910/n/ned68de16adf6",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/kinakomeda/n/n4bfdaf97b369",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/quruli/n/n35d2b6cdc37a",
+    "https://note.com/math_translator/n/n5d2600a29405"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Librestream",
+   "results": [
+    "https://x.com/jpcheney",
+    "https://x.com/CMLL_OFICIAL/status/1956518384138441061",
+    "https://x.com/tate_mumi/status/2127146182136693046",
+    "https://x.com/alexdito18",
+    "https://x.com/drabinovich",
+    "https://x.com/patriciofrank"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:linkedin.com Librestream",
+   "results": [
+    "https://www.linkedin.com/company/librestream-technologies-inc",
+    "https://www.linkedin.com/in/danielpflynn00",
+    "https://www.linkedin.com/posts/johnbishop3_after-more-than-six-incredible-years-at-librestream-activity-7391227553929179137-e2af",
+    "https://www.linkedin.com/in/paulinerichardson",
+    "https://ca.linkedin.com/in/taylor-boss-18164a105",
+    "https://ca.linkedin.com/in/john-graumann-3b604a139",
+    "https://se.linkedin.com/in/dean-woods-373a747",
+    "https://ca.linkedin.com/in/harleen-kour-bb6029169",
+    "https://www.linkedin.com/posts/librestream-technologies-inc_fieldservice-aviation-maintenance-activity-7450207173684649991-z31V",
+    "https://ca.linkedin.com/company/librestream-technologies-inc"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com Librestream",
+   "results": [
+    "https://www.facebook.com/Librestreaminc/",
+    "https://www.facebook.com/liz.adair.52/",
+    "https://www.facebook.com/transtek/",
+    "https://www.facebook.com/FilipinoLocals/videos/gusto-lang-kita-pasayahin-ng-libre-walang-bayad-lalala-flow-g-skusta-clee-jikama/2657249524793531/",
+    "https://www.facebook.com/PrimeVideo/videos/the-new-yorker-presents-on-amazon-video/10154593416123362/",
+    "https://www.facebook.com/ondacerope/videos/el-pap%C3%A1-de-romina-gachoy-se-rob%C3%B3-el-show-con-tremendo-chiste-en-nuestro-bloque/1456833556424097/",
+    "https://www.facebook.com/globeathome/posts/from-kickoff-to-the-final-whistle-stay-connected-to-every-match-the-fifa-world-c/1070204695679983/",
+    "https://www.facebook.com/OsterhoutGroup/",
+    "https://www.facebook.com/FilipinoLocals/posts/gusto-lang-kita-pasayahin-ng-libre-walang-bayad-lalala-flow-g-skusta-clee-jikama/1620083870132606/",
+    "https://www.facebook.com/Librestreaminc/posts/librestreams-leading-remote-collaboration-solution-onsight-has-helped-customers-/1704296193290773/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Librestream note 社長",
+   "results": [
+    "https://note.com/geeorgey",
+    "https://x.com/geeorgey",
+    "https://note.com/geeorgey/n/nebc04f71c71d",
+    "https://note.com/geeorgey/n/n19cfd5b3a057",
+    "https://note.com/geeorgey/n/nc1f5f78c0ec2",
+    "https://librestream.com/ja/%E5%BD%93%E7%A4%BE%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "https://k-note.lne.st/n/ne3ac746ea627",
+    "https://xtech.nikkei.com/it/atcl/column/17/030300065/051800011/",
+    "https://note.com/geeorgey/n/nc70bf17ddbab",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Librestream X 投稿",
+   "results": [
+    "https://librestream.com/",
+    "https://librestream.com/ja/%E6%96%B0%E7%9D%80%E6%83%85%E5%A0%B1/",
+    "https://studio.x.com/library",
+    "https://k-tai.watch.impress.co.jp/docs/news/2078522.html",
+    "https://note.com/kuga_rage/n/nf1fef3ec9222",
+    "https://japan.cnet.com/article/35247987/",
+    "https://youmind.com/ja-JP/x",
+    "https://zenn.dev/loach/articles/x2b-x-to-bluesky-crosspost",
+    "https://open.spotify.com/episode/5jmIPxt1qQf76NtnIId0Y5",
+    "https://x.com/Librestream"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部18頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部18頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部18頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部18頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部18頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部18頁・検索13回）"
+ }
+}

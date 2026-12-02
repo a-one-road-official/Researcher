@@ -1,0 +1,1548 @@
+{
+ "name": "Alembic",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜リマイン1",
+ "researched_at": "2026-12-02T11:38:41.094475+00:00",
+ "official_url": "https://alembic.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$54,000",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$97,300,000",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "350 Townsend St, 210, San Francisco, California 94107, US",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "label": "HQ",
+    "value": "San Francisco, CA, USA",
+    "url": "https://startupintros.com/orgs/alembic",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2018",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：2018",
+    "url": "https://startupintros.com/orgs/alembic",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Enterprise Causal AI Platform | Alembic",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prove what actually works",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Defend every decision with proof. Cut what isn’t working. Scale what is.",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "which investments drive business outcomes. Instead of relying on correlation, attribution, or directional signals, our Causal AI isolates true incremental impact across marketing, sales, pricing, supply, and operations.",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligence for the Causal Enterprise",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Alembic gives leaders the causal infrastructure to run strategic decisions on proven cause and effect instead of correlation and gut instinct.",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how a major airline used Alembic's Causal AI to precisely measure the impact of a major sports sponsorship, connecting brand activity directly to ticket sales, and turning the hardest spend in the business to measure into a line the CFO can defend.",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Most enterprise AI systems optimize",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our frontier Causal AI model continuously recomputes large-scale causal graphs across billions of signals spanning pricing, supply, market conditions, customer behavior, media, and operational inputs.",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Change a price, a promotion, a supplier, or a budget and the graph recomputes instantly. See the downstream impact on revenue, margin, and brand before you commit.",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Test a scenario in one function and see where it lands in the others. Projected impact on revenue, margin, and growth arrives immediately, not in the next batch report.",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Simulate tradeoffs across pricing, supply, capital allocation, market conditions, and brand investment. Every strategic bet is modeled before capital is committed.",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous proof, and the ability to re-run it",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How Fortune 500s use Causal AI to reduce marketing waste and accelerate go-to-market",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proactively seek out knowledge and learn with excitement. Show genuine interest in how different departments work. Value diverse backgrounds and inquisitiveness.",
+    "url": "https://alembic.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Be concise yet rigorous, honest and direct in communication. Avoid unnecessary processes and meetings. Prioritize self-discipline over excessive rules.",
+    "url": "https://alembic.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Foster the ethos of proactive knowledge-sharing. By default, expect to find value in others’ knowledge and encourage cross-department training while respecting people’s time.",
+    "url": "https://alembic.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Prioritize getting things done over perfection. Make tough decisions without overanalyzing. Ensure security and testing before shipping anything. Show tenacity and dedication to Alembic’s success.",
+    "url": "https://alembic.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Focus on solutions rather than problems. Move fast and accept that mistakes will happen. Avoid blaming individuals or teams, as it slows progress.",
+    "url": "https://alembic.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Believe in teamwork over “superheroes” or “rockstars.” Avoid jumping to conclusions or taking ideas as personal attacks. Prioritize the long-term success of the company over individual interests.",
+    "url": "https://alembic.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Featured news and press",
+    "url": "https://alembic.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Accenture News Room: Accenture Invests in Alembic to Reinvent Marketing Measurement with Data and Causal AI",
+    "url": "https://alembic.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Techmeme: Alembic, which offers AI-powered data analytics for marketers, raised a $145M Series B led by Prysm and Accenture at a $645M valuation",
+    "url": "https://alembic.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "How industry leaders proved what actually drives growth with Alembic",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprises trust Alembic's causal AI to accurately predict what drives revenue.",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "B2B enterprise case study",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A Fortune 500 B2B technology leader expanded its sales pipeline by 37% using Alembic's advanced causality models, enabling precise attribution and strategic growth across multiple business units.",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "This major airline precisely measured a major sports sponsorship with Alembic's causality models, directly linking brand activations to ticket sales, and turning its hardest spend to measure into a line the CFO could defend.",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "North Sails transforms social media strategy, achieves record ROI with Alembic's analytics platform",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how this global sailing industry leader used Alembic to precisely measure social media impact on revenue, optimize content strategy, and reach a new generation of customers.",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "By analyzing precise attribution data, this university found what its fan base actually responds to, driving measurable increases in engagement and e-commerce revenue.",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Company News: Causal AI for the enterprise | Alembic",
+    "url": "https://alembic.com/company/news",
+    "pass": 1
+   },
+   {
+    "quote": "Alembic becomes first Causal AI company to secure NVIDIA DGX SuperPODs with DGX Vera Rubin NVL72 systems for enterprise decision making",
+    "url": "https://alembic.com/company/news",
+    "pass": 1
+   },
+   {
+    "quote": "Alembic Launches Real-Time Causal AI Platform for Enterprise",
+    "url": "https://alembic.com/company/news",
+    "pass": 1
+   },
+   {
+    "quote": "Accenture News Room: Accenture Invests in Alembic to Reinvent Marketing Measurement with Data and Causal AI",
+    "url": "https://alembic.com/company/news",
+    "pass": 1
+   },
+   {
+    "quote": "Techmeme: Alembic, which offers AI-powered data analytics for marketers, raised a $145M Series B led by Prysm and Accenture at a $645M valuation",
+    "url": "https://alembic.com/company/news",
+    "pass": 1
+   },
+   {
+    "quote": "AdWeek: AI Marketing Firm Alembic Secures $145 Million From Katzenberg's WndrCo and Others",
+    "url": "https://alembic.com/company/news",
+    "pass": 1
+   },
+   {
+    "quote": "PRforAlembic@bospar.com",
+    "url": "https://alembic.com/company/news",
+    "pass": 1
+   },
+   {
+    "quote": "Download press material",
+    "url": "https://alembic.com/company/news",
+    "pass": 1
+   },
+   {
+    "quote": "Alembic Expands Go-To-Market Team With Daniel McKnight as VP Sales to Grow Alembic’s Market Share in Marketing Intelligence",
+    "url": "https://alembic.com/company/news",
+    "pass": 1
+   },
+   {
+    "quote": "Alembic Continues Executive Leadership Development With Gregory Kennedy as VP Marketing to Drive Leadership in Marketing Analytics",
+    "url": "https://alembic.com/company/news",
+    "pass": 1
+   },
+   {
+    "quote": "Alembic Expands C-suite Leadership with Abby Kearns as CTO to Drive Alembic’s Technology Leadership in Marketing Analytics",
+    "url": "https://alembic.com/company/news",
+    "pass": 1
+   },
+   {
+    "quote": "New Alembic Product Release Revolutionizes Marketing Analytics by Proving Causality in Marketing",
+    "url": "https://alembic.com/company/news",
+    "pass": 1
+   },
+   {
+    "quote": "Alembic is pioneering a revolution in how enterprises understand cause and effect. Our causal AI applies novel science to a problem businesses have never solved: knowing what actually works, and why.",
+    "url": "https://alembic.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "When you join the Alembic team, you'll help build the systems behind that science for a growing list of Fortune 500 companies. That means private supercomputing and causal models running across billions of signals.",
+    "url": "https://alembic.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We are looking for innovative thinkers who thrive on solving complex problems and want to be part of a unique culture that values building and shipping.",
+    "url": "https://alembic.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Featured news and press",
+    "url": "https://alembic.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Accenture News Room: Accenture Invests in Alembic to Reinvent Marketing Measurement with Data and Causal AI",
+    "url": "https://alembic.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Techmeme: Alembic, which offers AI-powered data analytics for marketers, raised a $145M Series B led by Prysm and Accenture at a $645M valuation",
+    "url": "https://alembic.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Alembic Raises $145 Million to Accelerate Enterprise Adoption of Causal AI - find out more in the press release",
+    "url": "https://alembic.com/resources/case-studies/b2b",
+    "pass": 1
+   },
+   {
+    "quote": "Causal AI for Enterprise",
+    "url": "https://alembic.com/resources/case-studies/b2b",
+    "pass": 1
+   },
+   {
+    "quote": "B2B enterprise case study",
+    "url": "https://alembic.com/resources/case-studies/b2b",
+    "pass": 1
+   },
+   {
+    "quote": "Alembic reconstructed fragmented Salesforce data into a time series, mapping how sales and marketing actions drove pipeline progression. Their teams now have predictive win-rate insight and CFO-ready evidence of what moves pipeline in days, not quarters.",
+    "url": "https://alembic.com/resources/case-studies/b2b",
+    "pass": 1
+   },
+   {
+    "quote": "Social Media (LinkedIn, X, etc.)",
+    "url": "https://alembic.com/resources/case-studies/b2b",
+    "pass": 1
+   },
+   {
+    "quote": "Alembic Raises $145 Million to Accelerate Enterprise Adoption of Causal AI - find out more in the press release",
+    "url": "https://alembic.com/resources/case-studies/b2c",
+    "pass": 1
+   },
+   {
+    "quote": "Causal AI for Enterprise",
+    "url": "https://alembic.com/resources/case-studies/b2c",
+    "pass": 1
+   },
+   {
+    "quote": "How a Fortune 500 airline proved what its largest sponsorship was actually worth",
+    "url": "https://alembic.com/resources/case-studies/b2c",
+    "pass": 1
+   },
+   {
+    "quote": "Sponsorship ROI normally takes two to three months of post-mortem reporting. Alembic connected the airline's marketing and sales data in real time, so they could see how every dollar of sponsorship spend converted into cash sales, and reallocate while the campaign was still running.",
+    "url": "https://alembic.com/resources/case-studies/b2c",
+    "pass": 1
+   },
+   {
+    "quote": "Social Media (LinkedIn, X, etc.)",
+    "url": "https://alembic.com/resources/case-studies/b2c",
+    "pass": 1
+   },
+   {
+    "quote": "Causal AI platform for enterprise decisions | Alembic",
+    "url": "https://alembic.com/platform",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "See how a Fortune 500 technology company used Alembic's causal models to uncover the true drivers of pipeline growth, resulting in a 37% increase in sales pipeline and a clearer understanding of what fuels revenue.",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Why brand investment deserves a seat at the revenue table",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Change a price, a promotion, a supplier, or a budget and the graph recomputes instantly. See the downstream impact on revenue, margin, and brand before you commit.",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Test a scenario in one function and see where it lands in the others. Projected impact on revenue, margin, and growth arrives immediately, not in the next batch report.",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How Fortune 500s use Causal AI to reduce marketing waste and accelerate go-to-market",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How AI intelligence layers drive cost savings for Fortune 500s",
+    "url": "https://alembic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Values get kind of a bad reputation because they often ring hollow. They become a system of which to judge behavior and culture of employees, tone police, and gate-keep.",
+    "url": "https://alembic.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprises trust Alembic's causal AI to accurately predict what drives revenue.",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A Fortune 500 B2B technology leader expanded its sales pipeline by 37% using Alembic's advanced causality models, enabling precise attribution and strategic growth across multiple business units.",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Major airline quantifies sports sponsorship impact, connects brand activations to revenue growth",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how this global sailing industry leader used Alembic to precisely measure social media impact on revenue, optimize content strategy, and reach a new generation of customers.",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "By analyzing precise attribution data, this university found what its fan base actually responds to, driving measurable increases in engagement and e-commerce revenue.",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Work for Alembic and be part of the team shaping the future of Causal AI",
+    "url": "https://alembic.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "When you join the Alembic team, you'll help build the systems behind that science for a growing list of Fortune 500 companies. That means private supercomputing and causal models running across billions of signals.",
+    "url": "https://alembic.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We are looking for innovative thinkers who thrive on solving complex problems and want to be part of a unique culture that values building and shipping.",
+    "url": "https://alembic.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Alembic gives a Fortune 500 technology firm CFO-ready evidence of what drives pipeline",
+    "url": "https://alembic.com/resources/case-studies/b2b",
+    "pass": 1
+   },
+   {
+    "quote": "Major airline quantifies sports sponsorship impact, connects brand activations to revenue growth | Alembic",
+    "url": "https://alembic.com/resources/case-studies/b2c",
+    "pass": 1
+   },
+   {
+    "quote": "How a Fortune 500 airline proved what its largest sponsorship was actually worth",
+    "url": "https://alembic.com/resources/case-studies/b2c",
+    "pass": 1
+   },
+   {
+    "quote": "conducts a historical analysis, revealing which initiatives best provide growth across your chosen revenue or other metrics, letting you optimize and iterate. Thousands of causal chains are analyzed to pinpoint the actions and investments that offer the most promise.",
+    "url": "https://alembic.com/platform",
+    "pass": 1
+   },
+   {
+    "quote": "modeling offers 30-60-90 days forecasts, using observed conversion metrics like revenue to accurately predict future returns. You can forecast conversion rates of booked revenue. You can project revenue from incoming leads/opportunities. You can make informed investment decisions that will convert to your chosen metrics.",
+    "url": "https://alembic.com/platform",
+    "pass": 1
+   },
+   {
+    "quote": "How Fortune 500s use Causal AI to reduce marketing waste and accelerate go-to-market",
+    "url": "https://alembic.com/platform",
+    "pass": 1
+   },
+   {
+    "quote": "How AI intelligence layers drive cost savings for Fortune 500s",
+    "url": "https://alembic.com/platform",
+    "pass": 1
+   },
+   {
+    "quote": "Result focused concise summaries are at your fingertips. Large language models (LLMs) convert insights and predictions into simple plain language, allowing anyone from the CMO to the CFO to know exactly which investments and strategies generate and increase revenue.",
+    "url": "https://alembic.com/methodology",
+    "pass": 1
+   },
+   {
+    "quote": "Alembic's Causal AI instantly quantifies and interprets your information, delivering the insights you need to evolve your strategy and drive more revenue.",
+    "url": "https://alembic.com/methodology",
+    "pass": 1
+   },
+   {
+    "quote": "How Fortune 500s use Causal AI to reduce marketing waste and accelerate go-to-market",
+    "url": "https://alembic.com/methodology",
+    "pass": 1
+   },
+   {
+    "quote": "How AI intelligence layers drive cost savings for Fortune 500s",
+    "url": "https://alembic.com/methodology",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/alembic/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "With over 16,000 employees and a pipeline spanning hundreds of products across multiple",
+    "url": "https://govalidation.com/downloads/alembic-paperless-validation-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Employees 16,000+",
+    "url": "https://govalidation.com/downloads/alembic-paperless-validation-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The measurable metrics—cycle time, FTE hours, VSR speed—are the visible part of the",
+    "url": "https://govalidation.com/downloads/alembic-paperless-validation-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Every executed test result carries a tamper-evident audit trail. Every deviation links to its",
+    "url": "https://govalidation.com/downloads/alembic-paperless-validation-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CAPA resolution. Every approval carries a 21 CFR Part 11-compliant e-signature with",
+    "url": "https://govalidation.com/downloads/alembic-paperless-validation-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic Technologies Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic Technologies Revenue",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Alembic Technologies",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Our near-real-time platform leverages cutting-edge mathematics, proprietary algorithms, and composite AI, forming an innovative solution unmatched in the marketplace. Organizations use it to model revenue outcomes, addressing the long-standing challenge of quantifying the impact of marketing on sales. Alembic is proud to work with enterprise companies, including NVIDIA, Texas A&M, and North Sails.",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Alembic Technologies?",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic Technologies generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Alembic Technologies have?",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ": Uses proprietary spiking neural networks and graph neural-network architecture for deterministic attribution—unlike probabilistic models—providing real-time causal insights on how actions drive revenue, even for complex, unmeasurable channels like sponsorships.[3][4]",
+    "url": "https://startupintros.com/orgs/alembic",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "B2B enterprise case study",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "B2C case study",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Sporting goods manufacturer case study",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Higher education case study",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "B2B enterprise case study",
+    "url": "https://alembic.com/resources/case-studies/b2b",
+    "pass": 1
+   },
+   {
+    "quote": "B2C case study",
+    "url": "https://alembic.com/resources/case-studies/b2c",
+    "pass": 1
+   },
+   {
+    "quote": "Svenska Alarm - Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/alembic/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/alembic/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "pharmaceutical manufacturers eliminated paper-based",
+    "url": "https://govalidation.com/downloads/alembic-paperless-validation-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic Pharmaceuticals is one of India's most established pharmaceutical manufacturers,",
+    "url": "https://govalidation.com/downloads/alembic-paperless-validation-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "with more than a century of heritage and a manufacturing footprint spanning nine regulated",
+    "url": "https://govalidation.com/downloads/alembic-paperless-validation-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Sites 9 regulated facilities",
+    "url": "https://govalidation.com/downloads/alembic-paperless-validation-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Industry Pharmaceutical manufacturing",
+    "url": "https://govalidation.com/downloads/alembic-paperless-validation-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "headquartered in Bengaluru, India, GoVal is trusted by over 2,000 users across 30+ deployed",
+    "url": "https://govalidation.com/downloads/alembic-paperless-validation-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "This case study presents performance data based on documented outcomes and estimates from Alembic Pharmaceuticals'",
+    "url": "https://govalidation.com/downloads/alembic-paperless-validation-case-study.pdf",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "20250103_add_email_column.py",
+    "url": "https://qiita.com/nozomi2025/items/560d25f0dff1b63ab215",
+    "pass": 3
+   },
+   {
+    "quote": "alembic revision --autogenerate -m \"add email\"",
+    "url": "https://qiita.com/nozomi2025/items/560d25f0dff1b63ab215",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/alembic/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/alembic/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "signatures collected by email or physical routing. At a single site, this is manageable. Across",
+    "url": "https://govalidation.com/downloads/alembic-paperless-validation-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "【初心者向け】Alembic入門：SQLAlchemyとデータベースマイグレーショ... — Mar 19, 2025 · Alembicとは？ Alembicは、SQLAlchemyのオブジェクトリレーショナルマッパー（ORM）と併用して、データベースのスキーマ変更（マイグレーション）を管理するためのツールです。",
+    "url": "https://qiita.com/banksline_tus/items/44bea159cfa8189b138e",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic 入門: SQLAlchemy と使う DB マイグレーション管理 — Jun 7, 2026 · そこで Phase 2 では、データベース変更をコードとして管理するために Alembic を導入する予定である。 ただ、「Alembic は何者なのか」「SQLAlchemy と何が違うのか」「DDL の正本にするとはどういう意味か」がまだ曖昧だったため、この記事で基礎から整理する。",
+    "url": "https://waka-ds.com/開発/2026/06/07/alembic-database-migration-guide.html",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic（アレンビック）とは？SQLAlchemyのマイグレーション手順とau... — Aug 29, 2024 · AlembicはSQLAlchemy用のDBマイグレーションツールです。 最新の1.20.1で、init・revision・upgrade・downgradeの流れ、既存DBへの導入（stamp）を実行結果つきで解説。",
+    "url": "https://www.issoh.co.jp/tech/details/3417/",
+    "pass": 3
+   },
+   {
+    "quote": "【Python】Alembic とは - Qiita — Dec 3, 2025 · そこで登場するのが Alembic。 Alembic は： DBスキーマを「コードとして」バージョン管理する 変更を upgrade/downgrade で自由に行き来できる ステージング・本番・ローカルを常に同じ状態に保つ という、実務で必須のツール。",
+    "url": "https://qiita.com/nozomi2025/items/560d25f0dff1b63ab215",
+    "pass": 3
+   },
+   {
+    "quote": "DBマイグレーションツールのAlembicの使い方 - Zenn — Mar 21, 2022 · Djangoようなフルスタックフレームワークにあるようなマイグレーション機能だけを切り出したツールとして、Pythonには Alembic というマイグレーションツールがあります。 ここでは Alembic の基本的な使い方について解説します。",
+    "url": "https://zenn.dev/shimakaze_soft/articles/4c0784d9a87751",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic Distillery | 金沢大野のクラフトジン蒸留所 — 石川県金沢市大野にあるAlembic Distillery。 2022年秋に販売開始したクラフトジン「HACHIBAN」が、立て続けに世界的な評価いただきました。",
+    "url": "https://www.alembic.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "About Us | Alembic Distillery — 石川県金沢市大野にあるAlembic Distillery。 2022年秋に販売開始したクラフトジン「HACHIBAN」が、立て続けに世界的な評価いただきました。",
+    "url": "https://www.alembic.jp/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic Japan 1980s AJ-II-JB FL - Reverb — Alembic is a brand known as the \"pioneer of high-end basses,\" famously favored by Stanley Clarke. Alembic Japan, on the other hand, was a unique Japanese-made brand established by the then-domestic importer under license, offering original models distinct from the original.",
+    "url": "https://reverb.com/item/99187271-alembic-japan-1980s-aj-ii-jb-fl",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic Japan?!?! — Jun 4, 2026 · Shinseido is our current importer in Japan. They have specified the Retro models with many features of our early instruments (channel bridge, thicker body, 70's template).",
+    "url": "https://club.alembicguitars.com/alembic-basses-guitars/alembic-japan!!/",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic Japan 1980s AJ-II-JB FL - デジマート — Jul 7, 2026 · Alembic（アレンビック）といえば、スタンリー・クラークの愛用でも知られる「ハイエンド・ベースの元祖」とも呼ばれるブランドです。 一方、Alembic Japanは、当時の国内輸入元がライセンスを取得して立ち上げた日本製の独自ブランドで、本家とは異なるオリジナルのモデルを展開していました。 1980年代後半のわずかな期間しか製造されておらず、生産本数自体が非常に少ないため、現在の中古市場に出回ることは極めて稀です。 本機はJJタイプのピックアップを搭載した、AJ-?-JBのフレットレスタイプ。 ボディトップは杢目のはっきりとしたタイガーストライプ・メイプル、ボディバックはマホガニーを採用。 指板はエボニーという構成になっています。",
+    "url": "https://www.digimart.net/cat3/shop64/DS10606039/",
+    "pass": 3
+   },
+   {
+    "quote": "Causal AI use cases & case studies | Alembic — Discover how this global sailing industry leader used Alembic to precisely measure social media impact on revenue, optimize content strategy, and reach a new generation of customers.",
+    "url": "https://alembic.com/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Tech giant grows sales pipeline 37% with Alembic's causality ... — Alembic reconstructed fragmented Salesforce data into a time series, mapping how sales and marketing actions drove pipeline progression. Their teams now have predictive win-rate insight and CFO-ready evidence of what moves pipeline in days, not quarters.",
+    "url": "https://alembic.com/case-studies/b2b",
+    "pass": 3
+   },
+   {
+    "quote": "18 Alembic Case Studies, Success Stories, & Customer StoriesGoVal Alembic Case Study - govalidation.comAlembic B2B Case Studies & Customer SuccessesCase Study: Our Client accelerates automotive service ... — Learn what their customers think, get 18 free case studies and more. This case study presents performance data based on documented outcomes and estimates from Alembic Pharmaceuticals' validati",
+    "url": "https://www.featuredcustomers.com/vendor/alembic/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "GoVal Alembic Case Study - govalidation.com — This case study presents performance data based on documented outcomes and estimates from Alembic Pharmaceuticals' validation and quality teams. Results will vary based on organisation size, validation volume, and existing processes.",
+    "url": "https://govalidation.com/downloads/alembic-paperless-validation-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic B2B Case Studies & Customer Successes — See how Alembic solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/alembic",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic Technologies Revenue, Funding & Valuation — Alembic Technologies has revenue of $3,000,000, estimated valuation of $9,600,000, $97,300,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic – Business Snapshot & Rival Analysis – 2026 — To date, Alembic has raised $39M in funding. The current employee count at Alembic is approximately 40+. In the last year, Alembic added 48% more employees to its staff. The company competes with 5 similar businesses in its market segment. Team size increased 48% as Alembic scaled operations.",
+    "url": "https://compworth.com/company/alembic",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic: Funding, Team & Investors | Startup Intros — Jul 13, 2026 · Operating with an estimated 11 to 50 employees, the business generates approximately $123 million in annual revenue through its business-to-business software-as-a-service subscription model.",
+    "url": "https://startupintros.com/orgs/alembic",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic - 2026 Company Profile, Team, Funding & Competitors ...Alembic 2026 Company Profile: Valuation, Funding & Investors ...Alembic International Revenue, Funding & ValuationAlembic — Company Profile & Funding | Indexed.vc — Mar 6, 2026 · Alembic is a series B company based in San Francisco (United States), founded in 2018 by Tomas Puig, John Adams and Seth Little. It operates as a Provider of ",
+    "url": "https://tracxn.com/d/companies/alembic/__1xo-W7M6Bn4Im1znxdj5SKtaHG0w4hIA41Nfbudx6TI",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic 2026 Company Profile: Valuation, Funding & Investors ...Alembic International Revenue, Funding & ValuationAlembic — Company Profile & Funding | Indexed.vc — Information on valuation, funding, cap tables, investors, and executives for Alembic. Use the PitchBook Platform to explore the full profile. Alembic International generates an estimated annual revenue of $256,665. This revenue figure ",
+    "url": "https://pitchbook.com/profiles/company/267672-70",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "400年以上の発酵文化があり、豊かな自然と伝統的な文化が融合する日本の金沢・大野に蒸留所を構えています",
+    "url": "https://www.alembic.jp/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "上質なミネラル分を含んだ白山の伏流水、日本固有種の香木や日本産の減農薬オレンジ、レモンなど、こだわりの素材を使用しています",
+    "url": "https://www.alembic.jp/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "金沢で会社を立ち上げた旧知の友人の縁で、一流の料理人や農家、日本酒の杜氏や蔵元、アロマ蒸留家など様々な作り手との出会いによってイメージを膨らませていった私は、素材選びや製法の自由度が高いジンを蒸留したいと思うに至りました",
+    "url": "https://www.alembic.jp/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "I've seen these before. Alembic does export to Japan. Did anyone do the conversion of the Series I? 1,750,000 Yen = $14,792.00 at today's rates.",
+    "url": "https://club.alembicguitars.com/alembic-basses-guitars/alembic-japan!!/",
+    "pass": 3
+   },
+   {
+    "quote": "We make special models for different markets. Japan was the first market to have a high acceptance of the guitars, largely contributed to by Katsumi Watanabe's use of a gorgeous flame schedua Series I guitar.",
+    "url": "https://club.alembicguitars.com/alembic-basses-guitars/alembic-japan!!/",
+    "pass": 3
+   },
+   {
+    "quote": "Shinseido is our current importer in Japan. They have specified the Retro models with many features of our early instruments (channel bridge, thicker body, 70's template). When I was in Japan a couple of years ago, I made measurements and recorded the specs for these modles.",
+    "url": "https://club.alembicguitars.com/alembic-basses-guitars/alembic-japan!!/",
+    "pass": 3
+   },
+   {
+    "quote": "Wow, I like that a lot. You know, everytime I see a Japanese guitar or bass site they always have an alembic or two. That is very nice, I like the way they think!",
+    "url": "https://club.alembicguitars.com/alembic-basses-guitars/alembic-japan!!/",
+    "pass": 3
+   },
+   {
+    "quote": "AlembicでPythonのプロジェクトにデータベースマイグレーションを追加する｜株式会社United Code",
+    "url": "https://note.com/united_code/n/n6ed4fc0ec35f",
+    "pass": 3
+   },
+   {
+    "quote": "が日本初の貸レコード店だとずっと思っていたのだが実際には元住吉の「",
+    "url": "https://note.com/hmiyata/n/nfcf9e361de49",
+    "pass": 3
+   },
+   {
+    "quote": "なんと日本製のアレンビック、それが表題のAlembic AJ-II-HBなのである",
+    "url": "https://note.com/hmiyata/n/nfcf9e361de49",
+    "pass": 3
+   },
+   {
+    "quote": "とワクワクしながらお店に行くと「そういえば委託でアレンビックを入荷したんだけど、すぐに売れてしまった」と、しなくても良い話をされた上に、日本製アレンビックのカタログだけはあった",
+    "url": "https://note.com/hmiyata/n/nfcf9e361de49",
+    "pass": 3
+   },
+   {
+    "quote": "日本製アレンビックはロッコーマンという会社がライセンスを取得して製作されている",
+    "url": "https://note.com/hmiyata/n/nfcf9e361de49",
+    "pass": 3
+   },
+   {
+    "quote": "私はこの日本製アレンビックは、時代背景と何かの手違いで誕生した、徒花のような楽器であると思うのだ",
+    "url": "https://note.com/hmiyata/n/nfcf9e361de49",
+    "pass": 3
+   },
+   {
+    "quote": "Alembicをインポートしたときにこのウィンドウが表示された場合は、高確率でファイルのパスの中に日本語（2バイト以上の文字）が含まれている可能性が高いです",
+    "url": "https://note.com/okara3d/n/nda5000ecae3a",
+    "pass": 3
+   },
+   {
+    "quote": "だけど、このエラーメッセージじゃ、フォルダの中に日本語が含まれてるのが原因だって気づけるはずがない……（しばらくハマっていました）",
+    "url": "https://note.com/okara3d/n/nda5000ecae3a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "AlembicでPythonのプロジェクトにデータベースマイグレーションを追加... May 5, 2024 · Alembicとは？ Alembicは、Pythonのデータベースマイグレーションのフレームワークです。 データベースのスキーマやデータのバージョン管理を行い、新しいバージョンへの移行を容易にします。 Welcome to Alembic’s documentation!",
+    "url": "https://note.com/united_code/n/n6ed4fc0ec35f",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic F-2B｜Takumi - note（ノート） Feb 5, 2025 · 特に自社開発のプリアンプを搭載したアクティブの楽器を得意としており、ハイファイで伸びやかなAlembic独特のトーンを持ち味としています。 私自身も代表機種であるMSGを所有しています。 今回紹介するのはそんなAlembicによるプリアンプです。",
+    "url": "https://note.com/takumi_guitar/n/n828de6b98adc",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic AJ-II-HB｜Hitoshi Miyata - note（ノート）3DCG制作日記（第20回）AlembicのヘアーをUE5.6へインポートしてアニ...3DCG Production Diary (Part 19) Exporting Blender Hair to ...3DCG制作日記（第19回）BlenderのヘアーをAlembicエクスポート（Groom...#046：Alembicデータを読み込んでみる｜Blender 初心者 Aug 7, 2020 · 工芸的エレキベースの先駆者と言えば、誰もが「ああ、それならAlembicだよね」と答えるのはベース界の常識だろうし、実際のところかなり高額であり、見た目にも美しく、音のキャラクターも超個性的な楽器だ。 Jul 17, 2025 · そして、今回の記事ですが、前回の続きの 「Blenderで作ったAlembi",
+    "url": "https://note.com/hmiyata/n/nfcf9e361de49",
+    "pass": 3
+   },
+   {
+    "quote": "3DCG制作日記（第20回）AlembicのヘアーをUE5.6へインポートしてアニ... Jul 17, 2025 · そして、今回の記事ですが、前回の続きの 「Blenderで作ったAlembicファイルを、UEでインポートしてアニメーションさせる」 になります。 よろしくお願いいたします。 （Unreal Engine 5.6.0にて作業）",
+    "url": "https://note.com/okara3d/n/nda5000ecae3a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "AlembicでPythonのプロジェクトにデータベースマイグレーションを追加する｜株式会社United Code",
+    "url": "https://note.com/united_code/n/n6ed4fc0ec35f",
+    "pass": 3
+   },
+   {
+    "quote": "AlembicでPythonのプロジェクトにデータベースマイグレーションを追加する",
+    "url": "https://note.com/united_code/n/n6ed4fc0ec35f",
+    "pass": 3
+   },
+   {
+    "quote": "Alembicは、Pythonのデータベースマイグレーションのフレームワークです。データベースのスキーマやデータのバージョン管理を行い、新しいバージョンへの移行を容易にします。",
+    "url": "https://note.com/united_code/n/n6ed4fc0ec35f",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、PythonのプロジェクトにAlembicを追加してデータベースに対するマイグレーションを実施してみます。またPythonのプロジェクトはPipenvによるパッケージ管理が行われている事を想定しています。",
+    "url": "https://note.com/united_code/n/n6ed4fc0ec35f",
+    "pass": 3
+   },
+   {
+    "quote": "pipenv install alembic",
+    "url": "https://note.com/united_code/n/n6ed4fc0ec35f",
+    "pass": 3
+   },
+   {
+    "quote": "Alembicをインストールしたら、マイグレーション環境の作成を行います。",
+    "url": "https://note.com/united_code/n/n6ed4fc0ec35f",
+    "pass": 3
+   },
+   {
+    "quote": "コマンドを実行すると下記のようにalembic.iniという設定ファイルと、alembicディレクトリが生成されます。",
+    "url": "https://note.com/united_code/n/n6ed4fc0ec35f",
+    "pass": 3
+   },
+   {
+    "quote": "│   ├── script.py.mako",
+    "url": "https://note.com/united_code/n/n6ed4fc0ec35f",
+    "pass": 3
+   },
+   {
+    "quote": "ギター用アンプや機材の紹介記事を書いています。",
+    "url": "https://note.com/takumi_guitar/n/n828de6b98adc",
+    "pass": 3
+   },
+   {
+    "quote": "今回はAlembicによるF-2Bを紹介してみたいと思います。",
+    "url": "https://note.com/takumi_guitar/n/n828de6b98adc",
+    "pass": 3
+   },
+   {
+    "quote": "インプット：1 (インピーダンス 1MΩ), 2 (インピーダンス 136kΩ)",
+    "url": "https://note.com/takumi_guitar/n/n828de6b98adc",
+    "pass": 3
+   },
+   {
+    "quote": "コントロール：BRIGHT SW, VOLUME, BASS, MIDDLE, TREBLE",
+    "url": "https://note.com/takumi_guitar/n/n828de6b98adc",
+    "pass": 3
+   },
+   {
+    "quote": "アウトプット：Ch A Out, Ch B Out, Mono Out",
+    "url": "https://note.com/takumi_guitar/n/n828de6b98adc",
+    "pass": 3
+   },
+   {
+    "quote": "Alembicというメーカーをご存じでしょうか。",
+    "url": "https://note.com/takumi_guitar/n/n828de6b98adc",
+    "pass": 3
+   },
+   {
+    "quote": "アンプやエフェクターよりも、ギターやベース本体の方が有名かと思いますが、1969年創業の老舗楽器メーカーです。",
+    "url": "https://note.com/takumi_guitar/n/n828de6b98adc",
+    "pass": 3
+   },
+   {
+    "quote": "クロスオーバー、フュージョンといったジャンルが流行った70～80年代に、Stanley Clarke氏や渡辺香津美氏がAlembicのベースやギターを使用していたことでご存じの方も多いと思います。",
+    "url": "https://note.com/takumi_guitar/n/n828de6b98adc",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic AJ-II-HB｜Hitoshi Miyata",
+    "url": "https://note.com/hmiyata/n/nfcf9e361de49",
+    "pass": 3
+   },
+   {
+    "quote": "工芸的エレキベースの先駆者と言えば、誰もが「ああ、それならAlembicだよね」と答えるのはベース界の常識だろうし、実際のところかなり高額であり、見た目にも美しく、音のキャラクターも超個性的な楽器だ。",
+    "url": "https://note.com/hmiyata/n/nfcf9e361de49",
+    "pass": 3
+   },
+   {
+    "quote": "アレンビックは1969年、アメリカはカリフォルニア州サンタローザで設立された老舗の楽器メーカーである。",
+    "url": "https://note.com/hmiyata/n/nfcf9e361de49",
+    "pass": 3
+   },
+   {
+    "quote": "Alembicのベースを一躍有名にしたのは、間違いなくスタンリー・クラークであろう。",
+    "url": "https://note.com/hmiyata/n/nfcf9e361de49",
+    "pass": 3
+   },
+   {
+    "quote": "私が中学２年生の頃、年齢の離れた兄貴にヤマハのベースを買ってもらった時に「これを練習しろ」と言われてレコードを渡され、何も分からずに初めて練習した曲こそが、スタンリー・クラークの「",
+    "url": "https://note.com/hmiyata/n/nfcf9e361de49",
+    "pass": 3
+   },
+   {
+    "quote": "そのアルバムのジャケットはスプレー缶で壁に落書きを描いているオッサンの絵だったので、当時どんな楽器を使っているのかは分からなかったのだが、初心者の私が聴いても明らかに私のヤマハとは違う音がしていた。",
+    "url": "https://note.com/hmiyata/n/nfcf9e361de49",
+    "pass": 3
+   },
+   {
+    "quote": "それから暫くして、三鷹駅前の貸レコード屋「黎紅堂（れいこうどう）」に出入りするようになって、スタンリー・クラークの別のアルバムを見て衝撃を受けた。※ちなみにこの",
+    "url": "https://note.com/hmiyata/n/nfcf9e361de49",
+    "pass": 3
+   },
+   {
+    "quote": "が日本初の貸レコード店だとずっと思っていたのだが実際には元住吉の「",
+    "url": "https://note.com/hmiyata/n/nfcf9e361de49",
+    "pass": 3
+   },
+   {
+    "quote": "3DCG制作日記（第20回）AlembicのヘアーをUE5.6へインポートしてアニメーションさせる｜okara3d",
+    "url": "https://note.com/okara3d/n/nda5000ecae3a",
+    "pass": 3
+   },
+   {
+    "quote": "3DCG制作日記（第20回）AlembicのヘアーをUE5.6へインポートしてアニメーションさせる",
+    "url": "https://note.com/okara3d/n/nda5000ecae3a",
+    "pass": 3
+   },
+   {
+    "quote": "前回のnoteの記事をアップロードした直後くらいに、Blender 4.5 がリリースされ、Vulkan（ヴァルカン）に対応されました。",
+    "url": "https://note.com/okara3d/n/nda5000ecae3a",
+    "pass": 3
+   },
+   {
+    "quote": "「主にゲームエンジンまたはゲームのアプリケーションに使用されるグラフィックスAPIの名称のこと（※",
+    "url": "https://note.com/okara3d/n/nda5000ecae3a",
+    "pass": 3
+   },
+   {
+    "quote": "で、すごくざっくり言うと、レンダリングがめちゃ早くなる機能になります。UE5でも使われているとのこと。",
+    "url": "https://note.com/okara3d/n/nda5000ecae3a",
+    "pass": 3
+   },
+   {
+    "quote": "で、それがBlender 4.5でも使えるようになったよという話で、それを知った瞬間、",
+    "url": "https://note.com/okara3d/n/nda5000ecae3a",
+    "pass": 3
+   },
+   {
+    "quote": "「Blenderのレンダリングが遅いからUE使い始めたのに、学習にかけた私の半年ィ……！」",
+    "url": "https://note.com/okara3d/n/nda5000ecae3a",
+    "pass": 3
+   },
+   {
+    "quote": "となりかけましたが、実際に自分で作ったファイルで比較してみたところ、BlenderのVulkanのレンダリングは確かにかなり早くはなったものの、現時点では、「まだUE5の方が早さと軽さでは上だという結論になりそうだ」ということがわかりました。UEにはNaniteもありますしね。",
+    "url": "https://note.com/okara3d/n/nda5000ecae3a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Alembic (@teamalembic) / Posts / X Our own @joshprice joined Elixir Mentor to share Claude Code workflows, the origin stories for Alembic’s commitment to Ash Framework, why the only limits left are taste & judgment, plus Clarity, a new tool for visualizing Ash codebases.",
+    "url": "https://x.com/teamalembic",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic Pharmaceuticals (@Alembic_Pharma) / X Alembic Pharmaceuticals receives USFDA Tentative Approval for Treprostinil Injection, 20 mg/20 ml (1 mg/ml), 50 mg/20 ml (2.5 mg/ml), 100 mg/20 ml (5 mg/ml), and 200 mg/20 ml (10 mg/ml), Multiple-Dose Vials.",
+    "url": "https://x.com/Alembic_Pharma",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic Ai Studios (@Alembic_AI) / Posts / X 🚨 BREAKING: We just dropped the first AI agent communication protocol that slashes inter-agent comms to NEARLY ZERO latency!Introducing Blink Sigil System (BSS) by Alembic AI Studios — the revolutionary open-source protocol for truly sovereign local AI agents.No clouds.",
+    "url": "https://x.com/Alembic_AI",
+    "pass": 3
+   },
+   {
+    "quote": "Alembico EMR (@AlembicoEMR) / Posts / X Alembico EMR is a leading solution in Ontario, streamlining your healthcare operations. It’s secure, cloud-based & affordable: get a free demo for a month.",
+    "url": "https://x.com/AlembicoEMR",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic (@teamalembic) / Posts / X Feb 6, 2017 · Our own @joshprice joined Elixir Mentor to share Claude Code workflows, the origin stories for Alembic’s commitment to Ash Framework, why the only limits left are taste & judgment, plus Clarity, a new tool for visualizing Ash codebases.",
+    "url": "https://x.com/teamalembic",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic (@alembiclab) / Posts / X Mar 4, 2026 · Alembic (@alembiclab) - Posts - make your ideas matter alembic.space lab.alembic.space | X (formerly Twitter)",
+    "url": "https://x.com/alembiclab",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Alembic Pharmaceuticals Limited | LinkedIn Established in 1907, Alembic Pharmaceuticals Limited is a leading pharmaceutical company in India. The Company is vertically integrated with the ability to develop, manufacture and market...",
+    "url": "https://in.linkedin.com/company/alembic",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic - LinkedIn Through its Causal AI engine, Alembic is on a mission to make blind, guess-based analysis obsolete by helping global enterprises act with clarity and confidence in the intelligence era.",
+    "url": "https://www.linkedin.com/company/getalembic",
+    "pass": 3
+   },
+   {
+    "quote": "Alembic, LLC - LinkedIn Cathera, Inc, the first Alembic portfolio company, developed the Phenom family of microcatheters optimized for intracranial navigation. Cathera was acquired by Medtronic in 2018.",
+    "url": "https://www.linkedin.com/company/alembic-llc",
+    "pass": 3
+   },
+   {
+    "quote": "ALEMBIC PHARMACEUTICALS LTD | LinkedIn ALEMBIC PHARMACEUTICALS LTD | 6,453 followers on LinkedIn. ALEMBIC PHARMACEUTICALS LTD is a pharmaceuticals company based out of Alembic Road, VADODARA, India.",
+    "url": "https://in.linkedin.com/company/alembic-pharmaceuticals-ltd",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://alembic.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alembic.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alembic.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alembic.com/company/news",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alembic.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alembic.com/resources/case-studies/b2b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alembic.com/resources/case-studies/b2c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alembic.com/platform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alembic.com/methodology",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.sanity.io/images/8dklkuhz/production/866491296f77b1266c2d91aca5e71df25abded79-72x85.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alembic.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F8dklkuhz%2Fproduction%2Fe89686aee1b035fa45c5b75bdfdcb6b635e474ff-1250x250.webp&w=640&q=75",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://qiita.com/banksline_tus/items/44bea159cfa8189b138e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://waka-ds.com/%E9%96%8B%E7%99%BA/2026/06/07/alembic-database-migration-guide.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.issoh.co.jp/tech/details/3417/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://qiita.com/nozomi2025/items/560d25f0dff1b63ab215",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alembic.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alembic.jp/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reverb.com/item/99187271-alembic-japan-1980s-aj-ii-jb-fl",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://club.alembicguitars.com/alembic-basses-guitars/alembic-japan!!/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/alembic/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://govalidation.com/downloads/alembic-paperless-validation-case-study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/alembic-technologies-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/alembic",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://startupintros.com/orgs/alembic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/alembic/__1xo-W7M6Bn4Im1znxdj5SKtaHG0w4hIA41Nfbudx6TI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/united_code/n/n6ed4fc0ec35f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/takumi_guitar/n/n828de6b98adc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hmiyata/n/nfcf9e361de49",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/okara3d/n/nda5000ecae3a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/teamalembic",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Alembic_Pharma",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Alembic_AI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AlembicoEMR",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/alembic",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/getalembic",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/alembic-llc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/alembic-pharmaceuticals-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/teamalembic",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/alembiclab",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Alembic 日本 導入",
+   "results": [
+    "https://qiita.com/banksline_tus/items/44bea159cfa8189b138e",
+    "https://waka-ds.com/開発/2026/06/07/alembic-database-migration-guide.html",
+    "https://www.issoh.co.jp/tech/details/3417/",
+    "https://qiita.com/nozomi2025/items/560d25f0dff1b63ab215",
+    "https://zenn.dev/shimakaze_soft/articles/4c0784d9a87751",
+    "https://www.r-jc.jp/news-blog/6222/alembicの使い方sqlalchemyのマイグレーション手順/",
+    "https://dev.classmethod.jp/articles/alembic-postgres-migration-practice/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alembic 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.arkema.com/japan/ja/",
+    "https://www.cosmobio.co.jp/agency/brevitycode.asp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alembic Japan",
+   "results": [
+    "https://www.alembic.jp/",
+    "https://www.alembic.jp/about-us",
+    "https://reverb.com/item/99187271-alembic-japan-1980s-aj-ii-jb-fl",
+    "https://club.alembicguitars.com/alembic-basses-guitars/alembic-japan!!/",
+    "https://www.digimart.net/cat3/shop64/DS10606039/",
+    "https://tcgakki.com/en/collections/vendors?q=alembic+japan",
+    "https://reverb.com/item/14549965-alembic-japan-aj-ii-hb"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alembic manufacturing customer case study",
+   "results": [
+    "https://alembic.com/resources/case-studies",
+    "https://alembic.com/case-studies/b2b",
+    "https://www.featuredcustomers.com/vendor/alembic/case-studies",
+    "https://govalidation.com/downloads/alembic-paperless-validation-case-study.pdf",
+    "https://www.casestudies.com/company/alembic",
+    "https://www.casestudies.com/company/alembic/case-study/our-client-scales-automotive-service-onboarding-with-alembic-replacing-costly-legacy-systems-and-reducing-dealer-friction",
+    "https://alembic.com.au/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alembic white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alembic founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/alembic-technologies-revenue",
+    "https://compworth.com/company/alembic",
+    "https://startupintros.com/orgs/alembic",
+    "https://tracxn.com/d/companies/alembic/__1xo-W7M6Bn4Im1znxdj5SKtaHG0w4hIA41Nfbudx6TI",
+    "https://pitchbook.com/profiles/company/267672-70",
+    "https://prospeo.io/c/alembic-international-revenue",
+    "https://indexed.vc/companies/alembic"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Alembic",
+   "results": [
+    "https://note.com/united_code/n/n6ed4fc0ec35f",
+    "https://note.com/takumi_guitar/n/n828de6b98adc",
+    "https://note.com/hmiyata/n/nfcf9e361de49",
+    "https://note.com/okara3d/n/nda5000ecae3a",
+    "https://note.com/okara3d/n/n7fd0a8b6b2db",
+    "https://note.com/hey8rou_cg/n/nfd21bd96bb1b",
+    "https://note.com/okara3d/n/n7fd0a8b6b2db?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Alembic",
+   "results": [
+    "https://x.com/teamalembic",
+    "https://x.com/Alembic_Pharma",
+    "https://x.com/Alembic_AI",
+    "https://x.com/AlembicoEMR",
+    "https://x.com/alembicllc",
+    "https://x.com/AlembicAtlas",
+    "https://help.x.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Alembic",
+   "results": [
+    "https://in.linkedin.com/company/alembic",
+    "https://www.linkedin.com/company/getalembic",
+    "https://www.linkedin.com/company/alembic-llc",
+    "https://in.linkedin.com/company/alembic-pharmaceuticals-ltd",
+    "https://ca.linkedin.com/company/alembicoemr",
+    "https://au.linkedin.com/in/suzie-price",
+    "https://sg.linkedin.com/company/alembic-computer-services-inc."
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Alembic",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Alembic note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/alembic",
+    "https://www.wantedly.com/companies/noteinc/members",
+    "https://www.zaikai.jp/articles/detail/2552"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alembic X 投稿",
+   "results": [
+    "https://x.com/teamalembic",
+    "https://x.com/alembiclab",
+    "https://www.cnblogs.com/yaoty-ai/p/19180903",
+    "https://alembic.sqlalchemy.org/",
+    "https://www.alembic.io/index.html",
+    "https://alembic.providence.edu/submissions/",
+    "https://ske48matomember.blogspot.com/2026/12/ske48x622175.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像2件／外部36頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像2件／外部36頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式9頁／PDF・画像2件／外部36頁・検索12回）"
+ }
+}

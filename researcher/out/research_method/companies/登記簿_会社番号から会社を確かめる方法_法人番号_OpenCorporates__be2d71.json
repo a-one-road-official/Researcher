@@ -8,9 +8,223 @@
  ],
  "context": "探し方",
  "kind": "market",
- "researched_at": "2026-11-11T08:54:06.374903+00:00",
+ "researched_at": "2026-12-02T11:25:46.855518+00:00",
  "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "OpenCorporates vs Companies House vs SEC EDGAR for Company ... — May 27, 2026 · OpenCorporates Role: Registry-derived company records across supported jurisdictions First-pass company verification, jurisdiction lookup, company-number checks, officer/director pivots, and public-register source discovery. Read this evidence lane against the comparison methodology and limits instead of treating any p",
+    "url": "https://osint4all.com/comparison/opencorporates-vs-companies-house-vs-sec-edgar-for-company-due-diligence/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "結果は「一致」「食い違い」「確かめられない」に分け、確かめられない主張は保留する",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "架空の法人名を使った検証環境があり、本番の前に動きを試せる（利用にはアプリケーションIDが必要）",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています",
+    "url": "https://note.com/joshima_s/n/nf7b375482338",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "このような場合でも、法人番号は原則として継続して使用されるため、過去情報と現在情報を照合する際には、法人番号を基準に確認するとスムーズです",
+    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": "この記事では、告発記事を読んだときに、主張の種類ごとにどの公的記録を見ればよいか、照らし合わせる手順と注意点を整理します",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "裁判例検索の使い方と、読むときの注意点｜公開情報の読み方④",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号・官報・登記情報の3つのツールを組み合わせて、企業の動きを追う方法をまとめた解説です",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号や登記情報の調べ方｜会社の検索と登記簿謄本の取得方法｜会社のはじめかた",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号や登記情報の調べ方｜会社の検索と登記簿謄本の取得方法",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号はインターネットで無料で調べられ、登記の中身はオンラインで閲覧する方法と、証明書として取得する方法に分かれます",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "検索のコツは、商号を入れすぎないことです",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "取引先の与信確認や、契約前の実在確認で使われることが多い方法です",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一つ目は法務局の窓口で請求する方法で、全国どこの法務局でも、他社の分も含めて請求できます",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "混雑状況によりますが、比較的早く受け取りやすい方法です",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "手数料は請求方法によって異なるため、法務局の公式サイトで最新の金額を確認してください",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "合同会社の法人番号は、株式会社と同じ方法で調べられますか",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "清算中の会社や組織変更と同時の本店移転｜進め方と注意点",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号の調べ方｜公表サイトでの検索手順と出てこないときの確認点 | 企業リスト収集ツール Urizo",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号の調べ方｜公表サイトでの検索手順と出てこないときの確認点",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "全件データのダウンロード方法と使うときのルール",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "調べたい件数と使い方で、次のように選んでください",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公表サイトのトップページにある検索欄に、会社名と所在地の都道府県を入れて検索し、一覧から目当ての法人を選ぶのが基本の手順です",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "外出先で取引先の番号を確かめるだけなら、パソコンと同じ手順で足ります",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "で、差分データの使い方と合わせて説明しています",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号のデータ以外の入手方法や、営業リストに入れる項目の選び方は",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "営業リストとは｜作成の5ステップと入手方法・項目の選び方",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "企業のFAX番号の調べ方｜1社ずつ探す方法とFAX番号リストの作り方",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "会社（企業）の電話番号の調べ方｜載っている場所と一覧にまとめる方法",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "顧客リストの作り方｜入れる項目とエクセルでの管理方法",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "営業リストのテンプレートを無料配布｜エクセルで使える20項目と管理のコツ",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ターゲットリストの作り方｜AIで条件を決めてから企業を絞る手順",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "営業リスト・企業リストを無料で作る方法｜公的データと無料ツールの使い分け",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "You can also download full datasets based on your selected processing level, format, and delivery method, with prices starting from $1,000.",
     "url": "https://veridion.com/insights/articles/opencorporates-alternatives",
@@ -252,197 +466,43 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "失敗・落とし穴": [
-   {
-    "quote": "社外取締役の登記とは？必要書類や期限、できない場合の注意点を解説",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "法人化でよくある失敗は？後悔しないための判断基準やあえて法人化しない選択肢を解説",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "登記申請書の捨印とは？押し方・注意点を法人登記向けに解説",
-    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "確認するときの3つの注意点",
-    "url": "https://note.com/joshima_s/n/nf7b375482338",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "同名の法人、登記上の本店、法人でない事業者の扱いに注意する",
-    "url": "https://note.com/joshima_s/n/nf7b375482338",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "法人成りとの違い、向いている事業者のチェックリスト、会社設立時の注意点を公認会計士が解説しています",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "著者・監修書に『一日も早く起業したい人が「やっておくべきこと・知っておくべきこと」』（明日香出版社）、『オールカラー 個人事業の始め方』『オールカラー 一番わかる会社設立と運営のしかた』（ともに西東社）、『相談件数No.1のプロが教える 失敗しない起業 55の法則』（日本能率協会マネジメントセンター）などがある",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "株式会社などの一般的な会社設立とは、社員の資格や手続きの順序が異なるため注意が…",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "創業融資に源泉徴収票は必要？個人・法人の必要書類と注意点まとめ",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "社会福祉法人とは？設立を検討すべきケースやメリット・注意点を解説",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "会社名のアイデアの出し方は？ネーミングに役立つフレームワークや事例、注意点を解説",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "合資会社とは？特徴・他の会社形態との違い・メリットと注意点を解説",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "納税証明書（その1）とは？その2との違い・取得方法・請求時の注意点を解説",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "いちご農家は儲かる？年収の実態や失敗しないための経営戦略を解説",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "EV充電スタンドは儲かる？仕組みや導入費用・失敗リスクを解説",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "山椒栽培は儲かる？農家の年収や副業での始め方・失敗例を解説",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "入札ビジネスは儲からない？失敗理由や個人でも利益を出すコツを解説",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "自動車整備士の独立で失敗する原因とは？開業準備と成功のコツを解説",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Webマーケティング独立で失敗する原因と回避策とは？AI時代に選ばれるために",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "バーチャルオフィスで東京に法人登記するには？費用や注意点を解説",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、「株式会社○○」と「○○株式会社」では検索結果が異なる場合があるため、会社名の表記順にも注意しなければなりません",
-    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "一方で、法人番号公表サイトの情報を利用する際には、更新タイミングや同名企業の存在などに注意する必要があります",
-    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "国税庁の法人番号公表サイトは非常に便利なサービスですが、利用時にはいくつか注意点があります",
-    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "また、法人情報を確認する際には、同名企業の存在にも注意が必要です",
-    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "古い情報だけを参照してしまうと、既に存在しない法人を誤認するリスクもあるため注意が必要です",
-    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "レンタルオフィスを利用した法人登記は可能？メリット・デメリットや注意点を徹底解説",
-    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "自宅で法人登記は可能？住所利用のメリット・デメリットやオフィス選びの注意点を紹介",
-    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "原本還付の書き方と手続き完全ガイド｜相続・法人登記の注意点をプロが解説",
-    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Helps prevent one of the biggest due-diligence mistakes: researching the wrong company or collapsing several entities into one; API and bulk options support structured review.",
-    "url": "https://osint4all.com/comparison/opencorporates-vs-companies-house-vs-sec-edgar-for-company-due-diligence/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "helps prevent identity mistakes when the company name is not enough.",
-    "url": "https://osint4all.com/comparison/opencorporates-vs-companies-house-vs-sec-edgar-for-company-due-diligence/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "OpenCorporates vs Companies House vs SEC EDGAR for Company ... — May 27, 2026 · OpenCorporates Role: Registry-derived company records across supported jurisdictions First-pass company verification, jurisdiction lookup, company-number checks, officer/director pivots, and public-register source discovery. Read this evidence lane against the comparison methodology and limits instead of treating any p",
-    "url": "https://osint4all.com/comparison/opencorporates-vs-companies-house-vs-sec-edgar-for-company-due-diligence/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "実例": [
+   {
+    "quote": "結果を三つに分ける：「記録と一致した」「記録と食い違った」「記録では確かめられなかった」に振り分ける",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "確かめた結果を人に伝えるときも、目的に必要な範囲にとどめるよう気をつけたいところです",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "結果は「一致」「食い違い」「確かめられない」に分け、確かめられない主張は保留する",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「合同会社」を付けるかどうかで結果が変わることがあるため、まずは屋号部分だけで検索し、都道府県で絞り込むとたどり着きやすくなります",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "結果は法人番号・社名・本店所在地の3つ",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "結果の画面では、存在しない番号や入力の誤りがあった行がエラーとして表示されるので、その行だけ直して検索し直します（",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "クラブチームの運営では、代表者個人名義の口座を利用するなど、法人格を持たない「任意団体」として活動しているケースも多く見られます",
     "url": "https://biz.moneyforward.com/establish/basic/88844/",
@@ -666,41 +726,247 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "突き合わせ・推定": [
-   {
-    "quote": "公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています",
-    "url": "https://note.com/joshima_s/n/nf7b375482338",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "このような場合でも、法人番号は原則として継続して使用されるため、過去情報と現在情報を照合する際には、法人番号を基準に確認するとスムーズです",
-    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "SNS・note（LinkedIn・検索結果の抜粋）": [
-   {
-    "quote": "Luke Shepherd - RegTech, FinTech & AI Platforms | Entity ...Legal-entity data you can trust | OpenCorporates - LinkedIn IndiaEdgar E-File Solutions Pvt. Ltd. | LinkedInOpenCorporates - LinkedInedgar lee - Coillte | LinkedIn Connecting FinTech, RegTech, and AI builders with foundational, primary-sourced corporate registry data. When scaling automated compliance and risk systems, outdated secondary ",
-    "url": "https://uk.linkedin.com/in/luke-shepherd-332a11173",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Luke Shepherd - RegTech, FinTech & AI Platforms | Entity ...Edgar E-File Solutions Pvt. Ltd. | LinkedInOpenCorporates - LinkedInLegal-entity data you can trust | OpenCorporates - LinkedIn IndiaOver 300 million official company officer records are now in ... Connecting FinTech, RegTech, and AI builders with foundational, primary-sourced corporate registry data. When scaling automated compliance and",
-    "url": "https://uk.linkedin.com/in/luke-shepherd-332a11173",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Luke Shepherd - RegTech, FinTech & AI Platforms | Entity ...OpenCorporates - LinkedInEdgar E-File Solutions Pvt. Ltd. | LinkedInLegal-entity data you can trust | OpenCorporates - LinkedIn IndiaEdgar Fuk Hung Lau - MBA, MEC, ACG, MCMI | LinkedIn RegTech, FinTech & AI Platforms | Entity Verification & Financial Crime Compliance | Legal Entity Data @ OpenCorporates · Connecting FinTech, RegTech, and ",
-    "url": "https://uk.linkedin.com/in/luke-shepherd-332a11173",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "一次情報の探し方": [
+   {
+    "quote": "ネットの告発記事を、公開情報でどう確かめるか｜法人番号・登記・官報・裁判例の使い分け｜城島誠一郎",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ネットの告発記事を、公開情報でどう確かめるか｜法人番号・登記・官報・裁判例の使い分け",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "けれども、記事に書かれた主張の中には、誰でも使える公的な記録で確かめられるものと、確かめられないものが混ざっています",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この記事では、告発記事を読んだときに、主張の種類ごとにどの公的記録を見ればよいか、照らし合わせる手順と注意点を整理します",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これまでこのnoteで取り上げてきた法人番号公表サイト・官報・登記事項証明書・裁判例検索・インボイスの公表サイト・行政処分の公表情報を、「確かめる順番」に並べ直したまとめの記事でもあります",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この記事の内容は、2026年11月9日に、国税庁法人番号公表サイト、官報発行サイト、法務省の登記事項証明書の案内、登記情報提供サービス、裁判所の裁判例検索、国税庁適格請求書発行事業者公表サイトの案内を確認して書いています",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公的な記録で確かめられる主張：会社の名前や所在地、役員、設立や移転の時期、合併や解散などの手続き、裁判の判決、行政処分など",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公的な記録では確かめられない主張：会社の内部でのやりとり、人の意図や関係の深さ、匿名の証言、公開されていない資料にもとづく話など",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「誰が役員を務めていたか」「いつ設立されたか」「どんな事業を目的に掲げているか」といった主張は、法務局の登記事項証明書で確かめられます",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "画面で内容を見るだけなら、民事法務協会の登記情報提供サービスも使えます",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "役員の就任・退任の日付は登記に残るので、記事が述べる時期と照らし合わせることができます",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一方で、株主が誰か、実際に経営を動かしているのは誰か、といった点は登記には載っていません",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "登記事項証明書でまず見たい3つの欄｜公開情報の読み方③",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "会社の合併や会社分割、資本金の額の減少、解散や清算などの手続きは、法律で官報への公告が求められるものがあります",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "記事が「会社をたたんだ」「別の会社と一緒になった」と述べている場合は、官報の公告欄が、その手続きがあったことを確かめる手がかりになります",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号や登記情報の調べ方｜会社の検索と登記簿謄本の取得方法｜会社のはじめかた",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号や登記情報の調べ方｜会社の検索と登記簿謄本の取得方法",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「取引先の法人番号を知りたい」「自社の登記簿謄本を出すように言われた」",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号はインターネットで無料で調べられ、登記の中身はオンラインで閲覧する方法と、証明書として取得する方法に分かれます",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "登記の中身を画面で確認したいだけなら登記情報提供サービス、提出用の証明書が必要なら法務局で登記事項証明書（登記簿謄本）を取得します",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "登記事項証明書は、全国どこの法務局の窓口でも、オンライン請求でも取得でき、会社の印鑑がなくても請求できます",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号は、設立の登記をすると国税庁から指定される13桁の番号です",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "合同会社でも株式会社でも同じ仕組みで、申請しなくても登記をすれば自動的に指定され、通知が届きます",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一方、登記事項は法務局が管理している会社の基本情報です",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "つまり、法人番号は「会社を一意に識別する番号」、登記事項は「会社の中身の情報」です",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "そこまで知りたいときは、次に説明する登記情報の確認に進みます",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "登記の中身を見たいとき：登記情報提供サービスという選択肢",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「代表者が誰か」「資本金はいくらか」「本店は移転していないか」まで確認したいときは、登記情報提供サービスを使うと、インターネット上で登記情報をPDFで閲覧できます",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "料金体系や受付時間は変わることがあるため、登記情報提供サービスの公式サイトで最新の案内を確認してください",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "提出用に必要なのは、正式には「登記事項証明書」です",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号が指定されるのは、国の機関、地方公共団体、株式会社や合同会社などの設立登記法人、税法上の届出書を出す法人や団体です",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号、商号又は名称、本店所在地、名称や所在地の変更履歴、登記記録の閉鎖（清算の結了・合併など）の事由と年月日、法人番号指定年月日、フリガナや英語表記（登録した法人だけ）",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号のほかに、代表者・資本金・決算など会社の情報をどこで調べるかは、",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "で、調べたい項目ごとに無料の公的サイトと有料のデータベースを比べています",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "取引の審査で実在を確かめたいときは、登記事項証明書などで確認してください",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "設立したばかり：新しい法人の公表は、原則として設立登記が完了した日の16時か、翌稼働日の11時（国税庁のよくある質問）",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "反対に、清算の結了や合併で登記記録が閉鎖された法人は、閉鎖後も法人番号・名称・所在地が公表され続けます",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号は国税庁が指定する13桁の番号、会社法人等番号は法務局の登記簿に記録される12桁の番号で、株式会社などでは13桁の右側12桁が会社法人等番号です",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "税務署に出す書類には法人番号を、不動産登記・商業登記の申請には会社法人等番号を書くことが多いです",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "上の図は、株式会社などの設立登記法人の法人番号が、どの番号からできているかを示したものです（",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "MCP server for business entity research. Gives AI assistants access to OpenCorporates company data and SEC EDGAR company filings for due diligence.",
     "url": "https://apify.com/martc03/business-entity-mcp",
@@ -1223,23 +1489,317 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "この記事では、告発記事を読んだときに、主張の種類ごとにどの公的記録を見ればよいか、照らし合わせる手順と注意点を整理します",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "裁判例検索の使い方と、読むときの注意点｜公開情報の読み方④",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "検索できるのは登録番号だけで、会社名では探せない点に注意が必要です",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "記録では確かめられなかった主張は、正しいとも誤りとも決めずに保留しておきます",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "記録にないことは、誤りの証明ではない",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公的な記録に載っていないからといって、記事の主張が誤りだとは限りません",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "記録にないことは誤りの証明ではなく、記録は事実であって評価ではない",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "なお、提出先からは「発行後3か月以内」など期限を指定されることがあるので、取得のタイミングにも注意してください",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "登記事項そのものに誤りや古い内容が残っている場合は、変更登記の手続きが必要です",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "清算中の会社や組織変更と同時の本店移転｜進め方と注意点",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "結果の画面では、存在しない番号や入力の誤りがあった行がエラーとして表示されるので、その行だけ直して検索し直します（",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "左端の1桁は「検査用数字（チェックデジット）」と呼ばれ、入力の誤りを見つけるために付けられています",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "取引先から聞いた番号を台帳に入れるときは、この計算で検査用数字が合うかを表計算ソフトで確かめると、1桁の打ち間違いを見つけられます",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "労働保険番号や雇用保険の事業所番号は別の番号なので、書く欄を取り違えないよう注意してください（年末調整の書類は",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "新設法人リストを無料で作る方法｜業種別の絞り込みと電話番号の注意点",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "名簿業者・名簿販売の比較｜料金の目安と比べる5つのポイント、個人名簿の注意点",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Apollo.io（アポロ）とは｜料金プランと機能、日本で使うときの注意点",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "社外取締役の登記とは？必要書類や期限、できない場合の注意点を解説",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "法人化でよくある失敗は？後悔しないための判断基準やあえて法人化しない選択肢を解説",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "登記申請書の捨印とは？押し方・注意点を法人登記向けに解説",
+    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "確認するときの3つの注意点",
+    "url": "https://note.com/joshima_s/n/nf7b375482338",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "同名の法人、登記上の本店、法人でない事業者の扱いに注意する",
+    "url": "https://note.com/joshima_s/n/nf7b375482338",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "法人成りとの違い、向いている事業者のチェックリスト、会社設立時の注意点を公認会計士が解説しています",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "著者・監修書に『一日も早く起業したい人が「やっておくべきこと・知っておくべきこと」』（明日香出版社）、『オールカラー 個人事業の始め方』『オールカラー 一番わかる会社設立と運営のしかた』（ともに西東社）、『相談件数No.1のプロが教える 失敗しない起業 55の法則』（日本能率協会マネジメントセンター）などがある",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "株式会社などの一般的な会社設立とは、社員の資格や手続きの順序が異なるため注意が…",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "創業融資に源泉徴収票は必要？個人・法人の必要書類と注意点まとめ",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "社会福祉法人とは？設立を検討すべきケースやメリット・注意点を解説",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "会社名のアイデアの出し方は？ネーミングに役立つフレームワークや事例、注意点を解説",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "合資会社とは？特徴・他の会社形態との違い・メリットと注意点を解説",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "納税証明書（その1）とは？その2との違い・取得方法・請求時の注意点を解説",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "いちご農家は儲かる？年収の実態や失敗しないための経営戦略を解説",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "EV充電スタンドは儲かる？仕組みや導入費用・失敗リスクを解説",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "山椒栽培は儲かる？農家の年収や副業での始め方・失敗例を解説",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "入札ビジネスは儲からない？失敗理由や個人でも利益を出すコツを解説",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "自動車整備士の独立で失敗する原因とは？開業準備と成功のコツを解説",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Webマーケティング独立で失敗する原因と回避策とは？AI時代に選ばれるために",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "バーチャルオフィスで東京に法人登記するには？費用や注意点を解説",
+    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、「株式会社○○」と「○○株式会社」では検索結果が異なる場合があるため、会社名の表記順にも注意しなければなりません",
+    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "一方で、法人番号公表サイトの情報を利用する際には、更新タイミングや同名企業の存在などに注意する必要があります",
+    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "国税庁の法人番号公表サイトは非常に便利なサービスですが、利用時にはいくつか注意点があります",
+    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "また、法人情報を確認する際には、同名企業の存在にも注意が必要です",
+    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "古い情報だけを参照してしまうと、既に存在しない法人を誤認するリスクもあるため注意が必要です",
+    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "レンタルオフィスを利用した法人登記は可能？メリット・デメリットや注意点を徹底解説",
+    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "自宅で法人登記は可能？住所利用のメリット・デメリットやオフィス選びの注意点を紹介",
+    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "原本還付の書き方と手続き完全ガイド｜相続・法人登記の注意点をプロが解説",
+    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Helps prevent one of the biggest due-diligence mistakes: researching the wrong company or collapsing several entities into one; API and bulk options support structured review.",
+    "url": "https://osint4all.com/comparison/opencorporates-vs-companies-house-vs-sec-edgar-for-company-due-diligence/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "helps prevent identity mistakes when the company name is not enough.",
+    "url": "https://osint4all.com/comparison/opencorporates-vs-companies-house-vs-sec-edgar-for-company-due-diligence/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Luke Shepherd - RegTech, FinTech & AI Platforms | Entity ...Legal-entity data you can trust | OpenCorporates - LinkedIn IndiaEdgar E-File Solutions Pvt. Ltd. | LinkedInOpenCorporates - LinkedInedgar lee - Coillte | LinkedIn Connecting FinTech, RegTech, and AI builders with foundational, primary-sourced corporate registry data. When scaling automated compliance and risk systems, outdated secondary ",
+    "url": "https://uk.linkedin.com/in/luke-shepherd-332a11173",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Luke Shepherd - RegTech, FinTech & AI Platforms | Entity ...Edgar E-File Solutions Pvt. Ltd. | LinkedInOpenCorporates - LinkedInLegal-entity data you can trust | OpenCorporates - LinkedIn IndiaOver 300 million official company officer records are now in ... Connecting FinTech, RegTech, and AI builders with foundational, primary-sourced corporate registry data. When scaling automated compliance and",
+    "url": "https://uk.linkedin.com/in/luke-shepherd-332a11173",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Luke Shepherd - RegTech, FinTech & AI Platforms | Entity ...OpenCorporates - LinkedInEdgar E-File Solutions Pvt. Ltd. | LinkedInLegal-entity data you can trust | OpenCorporates - LinkedIn IndiaEdgar Fuk Hung Lau - MBA, MEC, ACG, MCMI | LinkedIn RegTech, FinTech & AI Platforms | Entity Verification & Financial Crime Compliance | Legal Entity Data @ OpenCorporates · Connecting FinTech, RegTech, and ",
+    "url": "https://uk.linkedin.com/in/luke-shepherd-332a11173",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/splseo/n/n63d7fa262b5e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/geeky_banker/n/n0e619bab49c5",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/houjinbase/n/neff812ed9dec",
+    "url": "https://note.com/joshima_s/n/nf7b375482338",
     "status": "ok",
     "method": "http"
    },
@@ -1249,7 +1809,17 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/konosho/n/n4464324f7443",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tantei_note/n/n533f95ab8e3b",
     "status": "ok",
     "method": "http"
    },
@@ -1269,19 +1839,9 @@
     "method": "pdf"
    },
    {
-    "url": "https://opencorporates.com/",
+    "url": "https://qa-ctjacic.dga.jp/faq_detail.html?id=90",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://note.com/joshima_s/n/nf7b375482338",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://total-slawyer.com/blog/5462/",
-    "status": "ok",
-    "method": "browser"
    },
    {
     "url": "https://www1.touki.or.jp/operate/registered-use/corporation/company-id/",
@@ -1294,17 +1854,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.houjin-bangou.nta.go.jp/website/riyo-hoho/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.soico.jp/no1/news/incorporation/261",
+    "url": "https://opencorporates.com/",
     "status": "ok",
     "method": "http"
    },
@@ -1319,14 +1874,39 @@
     "method": "http"
    },
    {
+    "url": "https://www.secomtrust.net/service/pfw/support/touki.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokyo-smile-seturitu.jp/%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%A8%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/",
+    "url": "https://opencorporates.com/registers",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www1.touki.or.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hojinkai.zenkokuhojinkai.or.jp/takikawa/files/2013/03/%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E5%85%AC%E8%A1%A8%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AE%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://toukishinsei.com/column/a-comprehensive-guide-to-searching-and-viewing-the-corporate-registry/",
@@ -1334,19 +1914,9 @@
     "method": "http"
    },
    {
-    "url": "https://b2bportal.jp/corporate-number",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://houjin.hakusyoportal.com/",
+    "url": "https://urizo.jp/knowhow/98",
     "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
-    "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
     "url": "https://www.sec.gov/edgar/search/",
@@ -1359,24 +1929,24 @@
     "method": "http"
    },
    {
-    "url": "https://www.facebook.com/saidzainab.idris/posts/how-much-can-you-actually-find-out-about-a-company-online-i-came-across-opencorp/2313319522818142/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/OpenCorporates",
+    "url": "https://www.businessdataguide.com/blog/jurisdictions/united-states-company-search-guide",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://veridion.com/insights/articles/opencorporates-alternatives",
+    "url": "https://apify.com/martc03/business-entity-mcp",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sec.gov/search-filings",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://dataharvest.eu/wp-content/uploads/2019/06/2019-05-Using-OpenCorporates-to-Investigate-Companies.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://osint4all.com/tool/opencorporates/",
+    "status": "ok",
+    "method": "http"
    }
   ]
  },
@@ -1384,13 +1954,13 @@
   {
    "query": "登記簿・会社番号から会社を確かめる方法（法人番号・OpenCorporates・EDGAR） site:note.com",
    "results": [
-    "https://note.com/splseo/n/n63d7fa262b5e",
-    "https://note.com/geeky_banker/n/n0e619bab49c5",
-    "https://note.com/houjinbase/n/neff812ed9dec",
+    "https://note.com/joshima_s/n/nf7b375482338",
     "https://note.com/houjinbase/n/n3453fdaa031d",
+    "https://note.com/joshima_s/n/n1adfe91dd30e",
     "https://note.com/konosho/n/n4464324f7443",
+    "https://note.com/tantei_note/n/n533f95ab8e3b",
     "https://note.com/sim_labo/n/n437b7714e770",
-    "https://note.com/tantei_note/n/n533f95ab8e3b"
+    "https://note.com/joshima_s/n/n43f448960fcd"
    ],
    "engines": [
     "ddgs:google"
@@ -1402,20 +1972,20 @@
    "results": [
     "https://www.houjin-bangou.nta.go.jp/",
     "https://houmukyoku.moj.go.jp/toyama/page000017.PDF",
-    "https://opencorporates.com/",
-    "https://note.com/joshima_s/n/nf7b375482338",
-    "https://total-slawyer.com/blog/5462/",
+    "https://qa-ctjacic.dga.jp/faq_detail.html?id=90",
     "https://www1.touki.or.jp/operate/registered-use/corporation/company-id/",
-    "https://www.houjin-bangou.nta.go.jp/website/riyo-hoho/index.html",
-    "https://sovagroup.co.jp/media_article/corporate-number-difference/",
+    "https://www.ssl-store.jp/houjin-bangou/",
     "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
-    "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/"
+    "https://shiodome.co.jp/js/blog/8947",
+    "https://total-slawyer.com/blog/5462/",
+    "https://opencorporates.com/registers",
+    "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 15
   },
   {
    "query": "登記簿・会社番号から会社を確かめる方法（法人番号・OpenCorporates・EDGAR） やり方",
@@ -1424,38 +1994,38 @@
     "https://opencorporates.com/",
     "https://houmukyoku.moj.go.jp/toyama/page000017.PDF",
     "https://www.ssl-store.jp/houjin-bangou/",
-    "https://www.houjin-bangou.nta.go.jp/website/riyo-hoho/index.html",
     "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
-    "https://www.soico.jp/no1/news/incorporation/261",
     "https://shiodome.co.jp/js/blog/8947",
     "https://media.sherpaz.jp/corporate-number/",
-    "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/"
+    "https://www.secomtrust.net/service/pfw/support/touki.html",
+    "https://tokyo-smile-seturitu.jp/%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%A8%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B/",
+    "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 15
   },
   {
    "query": "登記簿・会社番号から会社を確かめる方法（法人番号・OpenCorporates・EDGAR） 事例",
    "results": [
     "https://www.houjin-bangou.nta.go.jp/",
-    "https://opencorporates.com/",
     "https://houmukyoku.moj.go.jp/toyama/page000017.PDF",
     "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
     "https://www.ssl-store.jp/houjin-bangou/",
-    "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
     "https://shiodome.co.jp/js/blog/8947",
-    "https://www.houjin-bangou.nta.go.jp/website/riyo-hoho/index.html",
-    "https://www.soico.jp/no1/news/incorporation/261",
-    "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/"
+    "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
+    "https://opencorporates.com/registers",
+    "https://www1.touki.or.jp/",
+    "https://hojinkai.zenkokuhojinkai.or.jp/takikawa/files/2013/03/%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E5%85%AC%E8%A1%A8%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AE%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
+    "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 15
   },
   {
    "query": "company registry verification OpenCorporates EDGAR",
@@ -1464,45 +2034,45 @@
     "https://www.sec.gov/edgar/search/",
     "https://www.youtube.com/watch?v=grahg9_EQ3c",
     "https://bellingcat.gitbook.io/toolkit/more/all-tools/opencorporates",
-    "https://www.facebook.com/saidzainab.idris/posts/how-much-can-you-actually-find-out-about-a-company-online-i-came-across-opencorp/2313319522818142/",
-    "https://en.wikipedia.org/wiki/OpenCorporates",
-    "https://veridion.com/insights/articles/opencorporates-alternatives",
-    "https://www.sec.gov/search-filings",
-    "https://app.snowflake.com/marketplace/listing/GZTDZM1AK5/opencorporates-company-data",
-    "https://www.edgarcompany.sec.gov/servlet/CompanyDBSearch?page=main"
+    "https://opencorporates.com/registers",
+    "https://www.businessdataguide.com/blog/jurisdictions/united-states-company-search-guide",
+    "https://apify.com/martc03/business-entity-mcp",
+    "https://dataharvest.eu/wp-content/uploads/2019/06/2019-05-Using-OpenCorporates-to-Investigate-Companies.pdf",
+    "https://osint4all.com/tool/opencorporates/",
+    "https://www.sec.gov/edgar/browse/?CIK=l"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 15
   },
   {
    "query": "site:note.com 登記簿・会社番号から会社を確かめる方法（法人番号・OpenCorporates・EDGAR）",
    "results": [
-    "https://note.com/splseo/n/n63d7fa262b5e",
-    "https://note.com/geeky_banker/n/n0e619bab49c5",
-    "https://note.com/houjinbase/n/neff812ed9dec",
+    "https://note.com/joshima_s/n/nf7b375482338",
     "https://note.com/houjinbase/n/n3453fdaa031d",
+    "https://note.com/joshima_s/n/n1adfe91dd30e",
     "https://note.com/konosho/n/n4464324f7443",
-    "https://note.com/sim_labo/n/n437b7714e770",
-    "https://note.com/tantei_note/n/n533f95ab8e3b"
+    "https://note.com/stellacreation/n/n2f1d9c748a18",
+    "https://note.com/tantei_note/n/n533f95ab8e3b",
+    "https://note.com/sim_labo/n/n437b7714e770"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "site:x.com 登記簿・会社番号から会社を確かめる方法（法人番号・OpenCorporates・EDGAR）",
    "results": [
-    "https://x.com/compalyze/status/2075747108737675610",
-    "https://x.com/issei_vaigate/status/2114146010872058348",
+    "https://x.com/tkworks88/status/2118659662270935089",
+    "https://jf.x.com/images/media-preview/2101275561222136061",
+    "https://x.com/fennelofox/status/2108151837157371992",
     "https://x.com/ai_keiei_recipe/status/2105869380928094277",
-    "https://x.com/matsuimusashino/status/2071589769247850720",
-    "https://x.com/badtzryo1979/status/2101189546977235149",
-    "https://x.com/furinfusansei10/status/2029856020760252798",
-    "https://x.com/bz_office/status/2114296271574077854"
+    "https://x.com/reru20260506/status/2126995508107604267",
+    "https://x.com/tkworks88/status/2124623963548483855",
+    "https://x.com/DigimaJapan/status/2119678051672113286"
    ],
    "engines": [
     "ddgs:google"
@@ -1515,10 +2085,26 @@
     "https://jp.linkedin.com/pulse/日本における企業コード-shinichiro-yamashita",
     "https://jp.linkedin.com/company/houjin-bangou",
     "https://www.linkedin.com/company/opencorporates",
-    "https://uk.linkedin.com/in/henriettagriffiths",
+    "https://www.linkedin.com/help/linkedin/answer/a539861/linkedin-?lang=ja",
+    "https://uk.linkedin.com/in/countculture",
     "https://in.linkedin.com/posts/opencorporates_search-300-million-official-company-officer-activity-7009550960427474944-8m_y",
-    "https://nl.linkedin.com/in/rafael-oliveira-11809a1",
-    "https://www.linkedin.com/posts/利明-和泉-331756322_顧客が会社を選ぶとき情報の速さだけでなく分からないことを分からないと言える担当者-activity-7515242863526481920-C59r"
+    "https://about.linkedin.com/ja-jp"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 登記簿・会社番号から会社を確かめる方法（法人番号・OpenCorporates・EDGAR）",
+   "results": [
+    "https://www.facebook.com/tiuabe/videos/会社の登記簿はスマホで取れます必要なのはスマホクレジットカードメールアドレスだけ登記情報提供サービスの操作を3倍速で見せます調査のためならpdf1通330円で十/4545848422362267/",
+    "https://www.facebook.com/opencorporates/",
+    "https://www.facebook.com/keisui/posts/弁護士から事実確認をと言われていた登記簿の番地に本当にその会社があるか確かめることになったもし居なければこちらから内容証明の手紙を送っても戻ってきてしまうその挙/2081863005201439/",
+    "https://www.facebook.com/aoki.legal/posts/登記簿謄本についての話-５回目今回からは商業登記簿についてまずはなぜ商業登記簿会社法人登記記録があるのかということについて一言でいえば取引の安全です例えばあるａ/418048414918307/",
+    "https://www.facebook.com/yurioffice/posts/httpswwwshihou-syoshinetyuriblo202104post-2066html大阪の女性司法書士-悠里司法書士行政書士事務所ブログ/3862446153838312/",
+    "https://www.facebook.com/yurioffice/posts/httpswwwshihou-syoshinetyuriblo201910post-1849html大阪の女性司法書士-悠里司法書士行政書士事務所ブログ/2453858794697062/",
+    "https://www.facebook.com/makotonrp/videos/q-土地の境目が分からないどうする-土地の境目がはっきりしないときに売る前に確かめたい3つです-1-杭と図面を確かめる境界の杭境界標と法務局の図面公図地積測量図/3017343951991096/"
    ],
    "engines": [
     "ddgs:google"
@@ -1526,24 +2112,18 @@
    "n_hits": 7
   },
   {
-   "query": "site:facebook.com 登記簿・会社番号から会社を確かめる方法（法人番号・OpenCorporates・EDGAR）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
    "query": "登記簿・会社番号から会社を確かめる方法（法人番号・OpenCorporates・EDGAR） note 社長",
    "results": [
     "https://www.houjin-bangou.nta.go.jp/",
     "https://opencorporates.com/",
     "https://houmukyoku.moj.go.jp/toyama/page000017.PDF",
-    "https://total-slawyer.com/blog/5462/",
-    "https://www.houjin-bangou.nta.go.jp/website/riyo-hoho/index.html",
-    "https://www1.touki.or.jp/operate/registered-use/corporation/company-id/",
     "https://www.ssl-store.jp/houjin-bangou/",
-    "https://www.machida-legal.com/qa011/",
-    "https://qa-ctjacic.dga.jp/faq_detail.html?id=90",
-    "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/"
+    "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
+    "https://shiodome.co.jp/js/blog/8947",
+    "https://vs-group.jp/startup/accounting/15356.html",
+    "https://media.sherpaz.jp/corporate-number/",
+    "https://biz.trustdock.io/news/ekyc-corporation",
+    "https://toukishinsei.com/column/a-comprehensive-guide-to-searching-and-viewing-the-corporate-registry/"
    ],
    "engines": [
     "ddgs:google",
@@ -1554,69 +2134,626 @@
   {
    "query": "登記簿・会社番号から会社を確かめる方法（法人番号・OpenCorporates・EDGAR） X 投稿",
    "results": [
-    "https://www.houjin-bangou.nta.go.jp/",
     "https://opencorporates.com/",
+    "https://www.houjin-bangou.nta.go.jp/",
     "https://houmukyoku.moj.go.jp/toyama/page000017.PDF",
-    "https://www.ssl-store.jp/houjin-bangou/",
+    "https://www1.touki.or.jp/operate/registered-use/corporation/company-id/",
     "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
-    "https://www.houjin-bangou.nta.go.jp/website/riyo-hoho/index.html",
-    "https://www.soico.jp/no1/news/incorporation/261",
+    "https://www.ssl-store.jp/houjin-bangou/",
     "https://shiodome.co.jp/js/blog/8947",
-    "https://media.sherpaz.jp/corporate-number/",
-    "https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/"
+    "https://www.fill-easy.com/guides/ja/japan-company-search-guide",
+    "https://www.secomtrust.net/service/pfw/support/touki.html",
+    "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 15
   },
   {
    "query": "company registry verification OpenCorporates EDGAR site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/2atai_before-doing-business-with-a-company-make-activity-7523263598849187840-PFdM",
     "https://www.linkedin.com/pulse/five-ways-find-ultimate-beneficial-ownership-christian-focacci",
+    "https://www.linkedin.com/company/regulus-compliance",
+    "https://www.linkedin.com/in/ratzesberger",
+    "https://www.linkedin.com/posts/stan-massueras-45bb564a_elevenlabs-x-kpn-activity-7524437207743557632-e_HB",
+    "https://www.linkedin.com/posts/ajasver_we-partnered-with-anthropic-to-build-an-ai-activity-7404581526753009664-B6PT",
     "https://www.linkedin.com/posts/craigjsilverman_each-edition-of-our-free-weekly-indicator-activity-7412172439423471616-U0r0",
     "https://www.linkedin.com/posts/lauraviji_china-linked-targeting-what-should-activity-7511815374032683008-chjk",
     "https://www.linkedin.com/pulse/osint-powerful-tool-aml-fraud-investigations-mikael-gustafsson-7mqbc",
     "https://www.linkedin.com/posts/virajacharya_max-lemmens-gtm-elevenlabs-on-how-he-explains-activity-7382721903762767872-HcUI",
-    "https://in.linkedin.com/in/nikita-upadhyay-a784151a8",
-    "https://www.linkedin.com/posts/ivaylo-penev-18154295_elevenlabs-has-officially-arrived-in-brussels-activity-7511391428850266112-gSAo",
-    "https://www.linkedin.com/in/vahid-sazegara",
-    "https://www.linkedin.com/in/aaron-rampone-a173521a9"
+    "https://in.linkedin.com/in/nikita-upadhyay-a784151a8"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   }
  ],
  "missing": {},
  "new_this_run": {
-  "失敗・落とし穴": [
+  "突き合わせ・推定": [
    {
-    "quote": "社外取締役の登記とは？必要書類や期限、できない場合の注意点を解説",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "quote": "結果は「一致」「食い違い」「確かめられない」に分け、確かめられない主張は保留する",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "法人化でよくある失敗は？後悔しないための判断基準やあえて法人化しない選択肢を解説",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "quote": "公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "架空の法人名を使った検証環境があり、本番の前に動きを試せる（利用にはアプリケーションIDが必要）",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "この記事では、告発記事を読んだときに、主張の種類ごとにどの公的記録を見ればよいか、照らし合わせる手順と注意点を整理します",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "裁判例検索の使い方と、読むときの注意点｜公開情報の読み方④",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号・官報・登記情報の3つのツールを組み合わせて、企業の動きを追う方法をまとめた解説です",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号や登記情報の調べ方｜会社の検索と登記簿謄本の取得方法｜会社のはじめかた",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号や登記情報の調べ方｜会社の検索と登記簿謄本の取得方法",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号はインターネットで無料で調べられ、登記の中身はオンラインで閲覧する方法と、証明書として取得する方法に分かれます",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "検索のコツは、商号を入れすぎないことです",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "取引先の与信確認や、契約前の実在確認で使われることが多い方法です",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一つ目は法務局の窓口で請求する方法で、全国どこの法務局でも、他社の分も含めて請求できます",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "混雑状況によりますが、比較的早く受け取りやすい方法です",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "手数料は請求方法によって異なるため、法務局の公式サイトで最新の金額を確認してください",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "合同会社の法人番号は、株式会社と同じ方法で調べられますか",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "清算中の会社や組織変更と同時の本店移転｜進め方と注意点",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号の調べ方｜公表サイトでの検索手順と出てこないときの確認点 | 企業リスト収集ツール Urizo",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号の調べ方｜公表サイトでの検索手順と出てこないときの確認点",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "全件データのダウンロード方法と使うときのルール",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "調べたい件数と使い方で、次のように選んでください",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公表サイトのトップページにある検索欄に、会社名と所在地の都道府県を入れて検索し、一覧から目当ての法人を選ぶのが基本の手順です",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "外出先で取引先の番号を確かめるだけなら、パソコンと同じ手順で足ります",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "で、差分データの使い方と合わせて説明しています",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号のデータ以外の入手方法や、営業リストに入れる項目の選び方は",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "営業リストとは｜作成の5ステップと入手方法・項目の選び方",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "企業のFAX番号の調べ方｜1社ずつ探す方法とFAX番号リストの作り方",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "会社（企業）の電話番号の調べ方｜載っている場所と一覧にまとめる方法",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "顧客リストの作り方｜入れる項目とエクセルでの管理方法",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "営業リストのテンプレートを無料配布｜エクセルで使える20項目と管理のコツ",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ターゲットリストの作り方｜AIで条件を決めてから企業を絞る手順",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "営業リスト・企業リストを無料で作る方法｜公的データと無料ツールの使い分け",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    }
   ],
   "実例": [
    {
-    "quote": "クラブチームの運営では、代表者個人名義の口座を利用するなど、法人格を持たない「任意団体」として活動しているケースも多く見られます",
-    "url": "https://biz.moneyforward.com/establish/basic/88844/",
+    "quote": "結果を三つに分ける：「記録と一致した」「記録と食い違った」「記録では確かめられなかった」に振り分ける",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "確かめた結果を人に伝えるときも、目的に必要な範囲にとどめるよう気をつけたいところです",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "結果は「一致」「食い違い」「確かめられない」に分け、確かめられない主張は保留する",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「合同会社」を付けるかどうかで結果が変わることがあるため、まずは屋号部分だけで検索し、都道府県で絞り込むとたどり着きやすくなります",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "結果は法人番号・社名・本店所在地の3つ",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "結果の画面では、存在しない番号や入力の誤りがあった行がエラーとして表示されるので、その行だけ直して検索し直します（",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "ネットの告発記事を、公開情報でどう確かめるか｜法人番号・登記・官報・裁判例の使い分け｜城島誠一郎",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ネットの告発記事を、公開情報でどう確かめるか｜法人番号・登記・官報・裁判例の使い分け",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "けれども、記事に書かれた主張の中には、誰でも使える公的な記録で確かめられるものと、確かめられないものが混ざっています",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この記事では、告発記事を読んだときに、主張の種類ごとにどの公的記録を見ればよいか、照らし合わせる手順と注意点を整理します",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これまでこのnoteで取り上げてきた法人番号公表サイト・官報・登記事項証明書・裁判例検索・インボイスの公表サイト・行政処分の公表情報を、「確かめる順番」に並べ直したまとめの記事でもあります",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この記事の内容は、2026年11月9日に、国税庁法人番号公表サイト、官報発行サイト、法務省の登記事項証明書の案内、登記情報提供サービス、裁判所の裁判例検索、国税庁適格請求書発行事業者公表サイトの案内を確認して書いています",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公的な記録で確かめられる主張：会社の名前や所在地、役員、設立や移転の時期、合併や解散などの手続き、裁判の判決、行政処分など",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公的な記録では確かめられない主張：会社の内部でのやりとり、人の意図や関係の深さ、匿名の証言、公開されていない資料にもとづく話など",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「誰が役員を務めていたか」「いつ設立されたか」「どんな事業を目的に掲げているか」といった主張は、法務局の登記事項証明書で確かめられます",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "画面で内容を見るだけなら、民事法務協会の登記情報提供サービスも使えます",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "役員の就任・退任の日付は登記に残るので、記事が述べる時期と照らし合わせることができます",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一方で、株主が誰か、実際に経営を動かしているのは誰か、といった点は登記には載っていません",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "登記事項証明書でまず見たい3つの欄｜公開情報の読み方③",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "会社の合併や会社分割、資本金の額の減少、解散や清算などの手続きは、法律で官報への公告が求められるものがあります",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "記事が「会社をたたんだ」「別の会社と一緒になった」と述べている場合は、官報の公告欄が、その手続きがあったことを確かめる手がかりになります",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号や登記情報の調べ方｜会社の検索と登記簿謄本の取得方法｜会社のはじめかた",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号や登記情報の調べ方｜会社の検索と登記簿謄本の取得方法",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「取引先の法人番号を知りたい」「自社の登記簿謄本を出すように言われた」",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号はインターネットで無料で調べられ、登記の中身はオンラインで閲覧する方法と、証明書として取得する方法に分かれます",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "登記の中身を画面で確認したいだけなら登記情報提供サービス、提出用の証明書が必要なら法務局で登記事項証明書（登記簿謄本）を取得します",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "登記事項証明書は、全国どこの法務局の窓口でも、オンライン請求でも取得でき、会社の印鑑がなくても請求できます",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号は、設立の登記をすると国税庁から指定される13桁の番号です",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "合同会社でも株式会社でも同じ仕組みで、申請しなくても登記をすれば自動的に指定され、通知が届きます",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一方、登記事項は法務局が管理している会社の基本情報です",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "つまり、法人番号は「会社を一意に識別する番号」、登記事項は「会社の中身の情報」です",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "そこまで知りたいときは、次に説明する登記情報の確認に進みます",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "登記の中身を見たいとき：登記情報提供サービスという選択肢",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「代表者が誰か」「資本金はいくらか」「本店は移転していないか」まで確認したいときは、登記情報提供サービスを使うと、インターネット上で登記情報をPDFで閲覧できます",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "料金体系や受付時間は変わることがあるため、登記情報提供サービスの公式サイトで最新の案内を確認してください",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "提出用に必要なのは、正式には「登記事項証明書」です",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号が指定されるのは、国の機関、地方公共団体、株式会社や合同会社などの設立登記法人、税法上の届出書を出す法人や団体です",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号、商号又は名称、本店所在地、名称や所在地の変更履歴、登記記録の閉鎖（清算の結了・合併など）の事由と年月日、法人番号指定年月日、フリガナや英語表記（登録した法人だけ）",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号のほかに、代表者・資本金・決算など会社の情報をどこで調べるかは、",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "で、調べたい項目ごとに無料の公的サイトと有料のデータベースを比べています",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "取引の審査で実在を確かめたいときは、登記事項証明書などで確認してください",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "設立したばかり：新しい法人の公表は、原則として設立登記が完了した日の16時か、翌稼働日の11時（国税庁のよくある質問）",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "反対に、清算の結了や合併で登記記録が閉鎖された法人は、閉鎖後も法人番号・名称・所在地が公表され続けます",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号は国税庁が指定する13桁の番号、会社法人等番号は法務局の登記簿に記録される12桁の番号で、株式会社などでは13桁の右側12桁が会社法人等番号です",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "税務署に出す書類には法人番号を、不動産登記・商業登記の申請には会社法人等番号を書くことが多いです",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "上の図は、株式会社などの設立登記法人の法人番号が、どの番号からできているかを示したものです（",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "この記事では、告発記事を読んだときに、主張の種類ごとにどの公的記録を見ればよいか、照らし合わせる手順と注意点を整理します",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "裁判例検索の使い方と、読むときの注意点｜公開情報の読み方④",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "検索できるのは登録番号だけで、会社名では探せない点に注意が必要です",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "記録では確かめられなかった主張は、正しいとも誤りとも決めずに保留しておきます",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "記録にないことは、誤りの証明ではない",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公的な記録に載っていないからといって、記事の主張が誤りだとは限りません",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "記録にないことは誤りの証明ではなく、記録は事実であって評価ではない",
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "なお、提出先からは「発行後3か月以内」など期限を指定されることがあるので、取得のタイミングにも注意してください",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "登記事項そのものに誤りや古い内容が残っている場合は、変更登記の手続きが必要です",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "清算中の会社や組織変更と同時の本店移転｜進め方と注意点",
+    "url": "https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "結果の画面では、存在しない番号や入力の誤りがあった行がエラーとして表示されるので、その行だけ直して検索し直します（",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "左端の1桁は「検査用数字（チェックデジット）」と呼ばれ、入力の誤りを見つけるために付けられています",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "取引先から聞いた番号を台帳に入れるときは、この計算で検査用数字が合うかを表計算ソフトで確かめると、1桁の打ち間違いを見つけられます",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "労働保険番号や雇用保険の事業所番号は別の番号なので、書く欄を取り違えないよう注意してください（年末調整の書類は",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "新設法人リストを無料で作る方法｜業種別の絞り込みと電話番号の注意点",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "名簿業者・名簿販売の比較｜料金の目安と比べる5つのポイント、個人名簿の注意点",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Apollo.io（アポロ）とは｜料金プランと機能、日本で使うときの注意点",
+    "url": "https://urizo.jp/knowhow/98",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    }
   ]
  },
- "runs": 26,
+ "runs": 27,
  "first_researched_at": "2026-11-05T02:52:32.017389+00:00"
 }

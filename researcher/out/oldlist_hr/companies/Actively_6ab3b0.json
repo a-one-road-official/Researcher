@@ -1,0 +1,1671 @@
+{
+ "name": "Actively",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜状態なし",
+ "researched_at": "2026-12-02T11:43:23.995066+00:00",
+ "official_url": "https://www.actively.ai",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "1. Seed Round",
+    "value": "01-Jan-2024 $5M $5M  Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/172150-84",
+    "pass": 3
+   },
+   {
+    "label": "Seed",
+    "value": "2,571,471 $0.000010  $1.94 $1.94 1x $1.94 10.56%",
+    "url": "https://pitchbook.com/profiles/company/172150-84",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Chatbots wait on the seller to decide what to do next. That's a problem.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "progressing every account like your top rep would.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Every account gets its own dedicated agent working proactively 24/7/365 throughout the entire prospect and customer lifecycle. Those agents guide your team on what to do next and help them do that work. You go from one seller reactively covering 200 accounts to 200 agents working every single one across SDRs, AEs, AMs, and Leaders simultaneously.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Where agent-completed work surfaces. Prioritized, prepared, ready to act on.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Know who to reach out to and how. Agents monitor signals, prioritize accounts, and draft outreach so you focus on converting pipeline, not building it. All before you open your laptop.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "An agent working every deal, every day. Proactively doing research, prepping meetings, surfacing risks, and helping you close more deals.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Agents that let you focus on driving conversion. Monitoring signals, drafting emails, prioritizing accounts, and all before you open your laptop.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "See how Actively’s team uses Per-Account Agents™ to prepare faster, focus on the right accounts, and progress more work.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by scale-ups and enterprises in every industry.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Actively accurately pinpoints which accounts and contacts are truly ready to engage in an active evaluation by surfacing relevant research and details to new reps. That's driving a faster onboarding ramp time resulting in increased rep productivity.\"",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Something that we really appreciate about Actively is that spans so much of our business. We started with a tight use case, and scaled very quickly from there.\"",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Actively's velocity, ease of integration, and ability to fine-tune its agents were unlike anything we’d seen. Reps booked quality meetings on day one. That’s how seamless it was, and the agents keep improving as they learn our business.\"",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Per-Account Agents™ that work proactively, centralizing and maintaining all context, and working 24/7 to drive outcomes across every function within GTM.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven Enterprise Scale",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Agent Product Managers and Forward-Deployed Engineers embed with your team to ensure success.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "· President, Ironclad",
+    "url": "https://www.actively.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Actively is building the AI-native platform that transforms one of the largest markets: GTM. Our product powers the most important business function at the world's most important companies.",
+    "url": "https://www.actively.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "$68 million raised from top investors including TCV, Bain Capital Ventures, First Round Capital, and First Harmonic. Applied AI team from Stanford, Harvard, CMU, Google, and Instacart with elite GTM team from ZScaler, Clari, Navan, and Asana. Former and future founders working on frontier AI problems. Ambition to unseat the multi-billion dollar incumbents with a new agent-first approach.",
+    "url": "https://www.actively.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Work from first principles",
+    "url": "https://www.actively.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Exceptional products aren’t built on top of assumptions. Seek truth and act with rigor and logic.",
+    "url": "https://www.actively.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Time is a scarce resource, especially in our market. We are here to win. We act with urgency, hunger, and precision.",
+    "url": "https://www.actively.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Think outside of the box and look for opportunities for exponential improvement. Don’t accept incrementally.",
+    "url": "https://www.actively.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We’re doing something really hard and appreciate the rarity of a great team. Let's enjoy the journey together!",
+    "url": "https://www.actively.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligence that drives predictable growth.",
+    "url": "https://www.actively.ai/solutions/cro",
+    "pass": 1
+   },
+   {
+    "quote": "Every account gets the same quality of research, reasoning, and next-step preparation, and tells reps what to do next.",
+    "url": "https://www.actively.ai/solutions/cro",
+    "pass": 1
+   },
+   {
+    "quote": "Proactive risk surfacing",
+    "url": "https://www.actively.ai/solutions/cro",
+    "pass": 1
+   },
+   {
+    "quote": "Agents detect any threats to an account in real-time, and present a strategy to reps so they can course correct immediately.",
+    "url": "https://www.actively.ai/solutions/cro",
+    "pass": 1
+   },
+   {
+    "quote": "Call Prep with Jordan Karr, Account Executive",
+    "url": "https://www.actively.ai/solutions/ae",
+    "pass": 1
+   },
+   {
+    "quote": "Discovery call in five minutes. Your agent built the full prep: account brief, stakeholder map, and a suggested agenda.",
+    "url": "https://www.actively.ai/solutions/ae",
+    "pass": 1
+   },
+   {
+    "quote": "Start every day with the right accounts, people, and next steps already prioritized.",
+    "url": "https://www.actively.ai/solutions/sdr",
+    "pass": 1
+   },
+   {
+    "quote": "Manual account research is a thing of the past. Agents don't just flag triggers, they prepare the game plan. Research done. Email drafted. \"Why now\" written. You review and send.",
+    "url": "https://www.actively.ai/solutions/sdr",
+    "pass": 1
+   },
+   {
+    "quote": "Agents worked overnight and queue up all of your top priority prospects, eliminating hours of manual research.",
+    "url": "https://www.actively.ai/solutions/sdr",
+    "pass": 1
+   },
+   {
+    "quote": "Top prospect: Series B just announced, new VP Sales just started. Outreach drafted and ready. Add one personal line. Send.",
+    "url": "https://www.actively.ai/solutions/sdr",
+    "pass": 1
+   },
+   {
+    "quote": "Actively provides internal teams with a persistent, continuously maintained account state that makes every downstream application faster to build, cheaper to run, and more reliable to ship.",
+    "url": "https://www.actively.ai/solutions/internal-ai-teams",
+    "pass": 1
+   },
+   {
+    "quote": "Don't fall into the trap of building on your own. Actively provides a persistently maintained, compressed account context object. Build on the only foundation that seamlessly unlocks use cases across your GTM org.",
+    "url": "https://www.actively.ai/solutions/internal-ai-teams",
+    "pass": 1
+   },
+   {
+    "quote": "Pull compressed, continuously maintained account context on demand, cited to source, and with cross-source conflicts already reconciled.",
+    "url": "https://www.actively.ai/solutions/internal-ai-teams",
+    "pass": 1
+   },
+   {
+    "quote": "№ 01 · CALL PREP",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "Every call starts already prepared.",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "Call Prep with Jordan Karr, Account Executive",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "№ 02 · PRIORITIZATION",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "Prioritization with Alex Garrow, Manager, Strategic GTM",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "№ 03 · ONBOARDING",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "Before Zane made his first call, his agents had already researched the book, identified where to focus, and prepared the context he needed to begin outreach.",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "Zane Manaa · Enterprise Account Executive",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding with Zane Manaa, Enterprise Account Executive",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "Agents progressing every account, even while your reps are sleeping.",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "You discuss the flagged deal with the AE. The agent has already diagnosed the risk, proposed the new strategy, and drafted the outreach. Review and send in minutes.",
+    "url": "https://www.actively.ai/solutions/sales-leader",
+    "pass": 1
+   },
+   {
+    "quote": "Check in with new rep on week three of ramp. Agents have been working their book before they joined. They provide her full context on every account, and a prioritized list of where to start.",
+    "url": "https://www.actively.ai/solutions/sales-leader",
+    "pass": 1
+   },
+   {
+    "quote": "Actively AI unifies all our valuable and disparate scattered data across Salesforce, Salesloft, Gong, 6Sense—and identifies high-propensity leads with clear hypotheses. It’s not just automation; it’s intelligence with impact.",
+    "url": "https://www.actively.ai/customers/justworks",
+    "pass": 1
+   },
+   {
+    "quote": "AEs target fewer leads and close 3.7x more often",
+    "url": "https://www.actively.ai/customers/justworks",
+    "pass": 1
+   },
+   {
+    "quote": "AEs have little time to prospect but still own the full cycle. Actively flags accounts that match Justworks' best wins, so AEs work fewer leads and close 3.7x more often than with standard outbound.",
+    "url": "https://www.actively.ai/customers/justworks",
+    "pass": 1
+   },
+   {
+    "quote": "The top 1% of accounts ranked by Actively produce 11% of Justworks' outbound new logo opportunities. Actively has driven over $1M in closed-won revenue in nine months.",
+    "url": "https://www.actively.ai/customers/justworks",
+    "pass": 1
+   },
+   {
+    "quote": "Next: onboarding and cross-sell",
+    "url": "https://www.actively.ai/customers/justworks",
+    "pass": 1
+   },
+   {
+    "quote": "Justworks is building Actively into SDR and AE onboarding. As it adds products, Actively will help with cross-sell.",
+    "url": "https://www.actively.ai/customers/justworks",
+    "pass": 1
+   },
+   {
+    "quote": "Actively AI unlocks data and humans to produce more revenue. The more the Actively reasoning model learns and the more ways our teams use the product, the more quality deals flow through our pipeline—without adding more overhead.",
+    "url": "https://www.actively.ai/customers/justworks",
+    "pass": 1
+   },
+   {
+    "quote": "actively seek / encourage / promote",
+    "url": "https://www.eigo-duke.com/word/word/actively.html",
+    "pass": 3
+   },
+   {
+    "quote": "© Cambridge University Press)",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/actively",
+    "pass": 3
+   },
+   {
+    "quote": "Plenty of time was allowed after the presentation of the paired papers providing the opportunity for delegates to",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/actively",
+    "pass": 3
+   },
+   {
+    "quote": "When they are accompanying externalizing problems, the disruptive behaviors may",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/actively",
+    "pass": 3
+   },
+   {
+    "quote": "divert attention away from the anxiety or depression.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/actively",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by scale-ups and enterprises in every industry.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Signal-triggered webhooks, MCP-compatible state queries, and bulk writes to CRM, data warehouses, and more. Intelligence where your stack needs it.",
+    "url": "https://www.actively.ai/solutions/internal-ai-teams",
+    "pass": 1
+   },
+   {
+    "quote": "10 Manufacturing Case Studies [Detailed Review] [2026] - DigitalDefynd Education",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Leadership",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "10 Manufacturing Case Studies [Detailed Review] [2026]",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The manufacturing sector is undergoing a seismic transformation, driven by digital innovation, sustainability imperatives, and the need for operational resilience. In this fast-evolving landscape,",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": ", offering valuable insights into how global leaders are solving complex challenges using cutting-edge technology. From aerospace and automotive to consumer goods and pharmaceuticals, the",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "10 compelling manufacturing case studies",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "By examining these success stories, manufacturing leaders, engineers, and digital transformation teams can extract",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "in real production environments. If you’re looking to future-proof your manufacturing operations, these case studies are a powerful starting point.",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study 1: Tesla’s AI‑Enhanced Smart Factory and Predictive Quality Control",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Tesla’s Gigafactories achieved over 92% production automation by 2025, reducing defect rates by 34% and improving line efficiency by 27% across key manufacturing hubs globally.",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "As Tesla scaled up its Gigafactory operations to meet soaring demand for electric vehicles, a major challenge emerged:",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": ". With thousands of vehicles rolling off production lines weekly, even a",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "could lead to significant warranty costs and delivery delays. Traditional inspection methods, which relied heavily on human supervisors and post-production audits, struggled to keep up with the velocity and complexity of manufacturing operations. Moreover,",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "AI-enhanced manufacturing system",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "at over 500 inspection points across its Gigafactories. These systems could detect microscopic surface defects, alignment errors, and part mismatches in real time—achieving up to",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "to analyze operational data across the supply chain and shop floors. Each Gigafactory was equipped with a",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Data from manufacturing sensors, cameras, and supplier feedback were aggregated through Tesla’s proprietary AI cloud platform. This allowed cross-functional teams to",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Within a year of deployment, Tesla’s AI-driven smart manufacturing ecosystem yielded substantial results.",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": ", directly contributing to improved customer satisfaction scores. The integration of smart factory systems also translated into",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "across three primary Gigafactories.",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "redefine modern manufacturing standards",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "High Paying Jobs in Manufacturing Industry",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study 2: Siemens & Foxconn – Smart Manufacturing and Digital Factory Optimization",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "By 2025, Foxconn operated more than 200 smart production lines globally, while Siemens’ industrial automation technologies supported over 75% of the world’s top electronics manufacturers.",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Complex, high-mix electronics manufacturing resulted in rising defect rates and productivity gaps exceeding 15%.",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/actively-ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "CUSTOMER MANUFACTURING GROUP www.customermanufacturing.com",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "A CUSTOMER MANUFACTURING GROUP CASE STUDY",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Manufacturing Group's Role:",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CUSTOMER MANUFACTURING GROUP • 1900 W YATT DRIVE , S UITE 11, S ANTA CLARA , CA 95054 • T EL (800)947-0140 • F AX (408)727-3949",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "www.customermanufacturing.com ©2010, CMG Inc. Release Date 5/2010",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "had become a huge paper factory, largely \"just because,\" as",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Using the above principles and our Customer Manufacturing ®",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "More About Customer Manufacturing Group",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "launch services, Customer Manufacturing Group can help.",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "If you’d like to learn more about Customer Manufacturing",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Updates, give us a call at (800) 947-0140, fax us at",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(408) 727-3949, visit our website at www.customermanufacturing.com,",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Manufacturing and System to Manufacture Customers are Registered",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "T rademarks of Customer Manufacturing Group, Inc.",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Not many companies in Japan use MiCollab. However, it is sometimes used by the Japanese offices of foreign-affiliated companies or by organizations that have implemented foreign-made phone and conferencing systems through distributors.",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "How Actively Runs Revenue · Watch the Series",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Agents that convert tokens into revenue.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "increasing revenue per rep for ambitious gtm teams",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "One platform. Any revenue workflow.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for every role in revenue.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Stop managing revenue reactively. Per-Account Agents™ show what’s working, what’s stalling, and where to double down, without human limits.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "A revenue organization that isn't limited by human capacity. Execution that survives turnover, and gets smarter every quarter.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "How Actively runs revenue.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"With Actively we are able to cover even more accounts across our Revenue team, giving us a ton of leverage across the funnel. Their solution is a key foundation of our Revenue Intelligence in all that we've done to grow Ramp's customer to over 50,000 over the past few years.\"",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "VP of Revenue Operations",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Transforming teams from human-led execution to Intelligence-Led Revenue.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "How revenue teams run on Actively, in their own words.",
+    "url": "https://www.actively.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "“The ROI we’ve seen makes Actively AI a no-brainer for any GTM org chasing ambitious revenue goals.”",
+    "url": "https://www.actively.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officers | Actively",
+    "url": "https://www.actively.ai/solutions/cro",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officers",
+    "url": "https://www.actively.ai/solutions/cro",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue with unbounded potential.",
+    "url": "https://www.actively.ai/solutions/cro",
+    "pass": 1
+   },
+   {
+    "quote": "Actively gives revenue leaders a system that drives consistent execution across every account, so performance compounds.",
+    "url": "https://www.actively.ai/solutions/cro",
+    "pass": 1
+   },
+   {
+    "quote": "Call Prep with Jordan Karr, Account Executive",
+    "url": "https://www.actively.ai/solutions/ae",
+    "pass": 1
+   },
+   {
+    "quote": "Account Research with Alex Garrow, Manager, Strategic GTM",
+    "url": "https://www.actively.ai/solutions/sdr",
+    "pass": 1
+   },
+   {
+    "quote": "The architecture for Intelligence-Led Revenue.",
+    "url": "https://www.actively.ai/solutions/internal-ai-teams",
+    "pass": 1
+   },
+   {
+    "quote": "See how we run revenue.",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "Jordan Karr · Account Executive",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "Call Prep with Jordan Karr, Account Executive",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "Alex Garrow · Manager, Strategic GTM",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "Prioritization with Alex Garrow, Manager, Strategic GTM",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "Make AI part of the way the team works.",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "Actively partners closely with each customer to shape Per-Account Agents around how their revenue team actually works. By embedding that intelligence into existing workflows, adoption becomes part of the operating model, not a separate AI initiative.",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "Handoffs with Jordan Karr, Account Executive",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "Account Research with Alex Garrow, Manager, Strategic GTM",
+    "url": "https://www.actively.ai/fieldnotes",
+    "pass": 1
+   },
+   {
+    "quote": "How Actively Runs Revenue · Watch the Series",
+    "url": "https://www.actively.ai/customers/justworks",
+    "pass": 1
+   },
+   {
+    "quote": "closed-won revenue in nine months",
+    "url": "https://www.actively.ai/customers/justworks",
+    "pass": 1
+   },
+   {
+    "quote": "The top 1% of accounts ranked by Actively produce 11% of Justworks' outbound new logo opportunities. Actively has driven over $1M in closed-won revenue in nine months.",
+    "url": "https://www.actively.ai/customers/justworks",
+    "pass": 1
+   },
+   {
+    "quote": "Actively AI unlocks data and humans to produce more revenue. The more the Actively reasoning model learns and the more ways our teams use the product, the more quality deals flow through our pipeline—without adding more overhead.",
+    "url": "https://www.actively.ai/customers/justworks",
+    "pass": 1
+   },
+   {
+    "quote": "carried out and published social surveys of urban poverty.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/actively",
+    "pass": 3
+   },
+   {
+    "quote": ", and their statements often carry great weight.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/actively",
+    "pass": 3
+   },
+   {
+    "quote": "Click on the arrows to change the translation direction.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/actively",
+    "pass": 3
+   },
+   {
+    "quote": "Mergers & Acquisitions",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "could lead to significant warranty costs and delivery delays. Traditional inspection methods, which relied heavily on human supervisors and post-production audits, struggled to keep up with the velocity and complexity of manufacturing operations. Moreover,",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Paper-based systems slowed production and compliance, with delays costing millions annually in lost revenue.",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The 6sense Account Engagement Platform helps B2B organizations achieve predictable revenue growth by putting the power of AI, big data, and machine learning behind every member of the revenue team. …",
+    "url": "https://www.featuredcustomers.com/vendor/actively-ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Demandbase is the leader in Account-Based Marketing (ABM) and an indispensable part of the B2B tech stack. The company offers the only end-to-end ABM platform that helps B2B marketers identify, …",
+    "url": "https://www.featuredcustomers.com/vendor/actively-ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/actively-ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "involved in all or at least part of the process activities; they",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "sessions were scheduled for employees who would be tasked",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "approach as part of that culture, it might be best described as one",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "actively support, and be a foundational part of the new \"should-be\"",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/172150-84",
+    "pass": 3
+   },
+   {
+    "quote": "Actively AI has 52 total employees.",
+    "url": "https://pitchbook.com/profiles/company/172150-84",
+    "pass": 3
+   },
+   {
+    "quote": "What is Actively AI’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/172150-84",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Actively AI is",
+    "url": "https://pitchbook.com/profiles/company/172150-84",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Actively have?",
+    "url": "https://fundediq.co/actively-actively-ai-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "the disclosed figures only — a round announced without a number is listed and excluded from",
+    "url": "https://fundediq.co/actively-actively-ai-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Employee counts are reported bands, not exact headcounts. Founder and executive names carry",
+    "url": "https://fundediq.co/actively-actively-ai-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "利用例 #1: RevenueｰOptimizing Recommendations",
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue-Optimizing Recommendations（収益最適化レコメンデーション）",
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "pass": 3
+   },
+   {
+    "quote": "このように、Revenue-Optimizing Recommendationsは、",
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "pass": 3
+   },
+   {
+    "quote": "同時に、財務責任者やRevenue Ops部門の担当者など、",
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.businesswire.com/news/home/20250401198986/en/Actively-AI-Raises-%2422.5M-to-Maximize-Revenue-for-Top-Sales-Teams-with-GTM-Superintelligence",
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.forbes.com/sites/dariashunina/2025/04/09/artisan-raises-25m-to-replace-repetitive-work-with-ai-employees/",
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Go deep on any account. Get back a finished brief, email, or deck — not just an answer.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Agents that let you focus on driving conversion. Monitoring signals, drafting emails, prioritizing accounts, and all before you open your laptop.",
+    "url": "https://www.actively.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Manual account research is a thing of the past. Agents don't just flag triggers, they prepare the game plan. Research done. Email drafted. \"Why now\" written. You review and send.",
+    "url": "https://www.actively.ai/solutions/sdr",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/actively-ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/actively-ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "improve your marketing/sales function, simply contact us and we’d",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "or e-mail us at info@customermfg.com.",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/172150-84",
+    "pass": 3
+   },
+   {
+    "quote": "Contact details for the Actively team: 1 of 1 has an email address on file.",
+    "url": "https://fundediq.co/actively-actively-ai-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "day 15, and we email you 3 days before that. Need something specific?",
+    "url": "https://fundediq.co/actively-actively-ai-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Actively Exploited Vulnerability in Virtualization Management Tool \"Xen Orchestra\" Allows Admin Access Without Login; User Companies Begin Announcing Breaches Following Unauthorized Access to Email Delivery Service \"Mail-Shonin\" (11/26)｜ITxAI×セキュリティ実務ノート",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Actively Exploited Vulnerability in Virtualization Management Tool \"Xen Orchestra\" Allows Admin Access Without Login; User Companies Begin Announcing Breaches Following Unauthorized Access to Email Delivery Service \"Mail-Shonin\" (11/26)",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Unauthorized Access to Email Delivery Service \"Mail-Shonin\": User Companies Begin Disclosing Data Leaks",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On November 12, Mail-Shonin, an email delivery service operated by EMZ Co., Ltd., suffered unauthorized access. In its",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The message bodies of emails sent in bulk by client companies using Mail-Shonin were also illicitly exported. The company states that countermeasures such as cutting off intrusion routes have been completed, and there is no confirmation of ongoing attacks. Furthermore, they note, \"Even if an individual notice has not reached you from us, that does not mean you have not been impacted.\"",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There is also a risk that spoofed emails using your company's name may reach your customers. Preparing customer-facing advisory notices in advance will prevent panic in an emergency. You should also change your Mail Shounin management console password, and if you use the same password across other services, make sure to change those as well.",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On November 24 (US time), Mozilla released version 161 of its email client \"Thunderbird\" along with Extended Support Release version 153.8 (",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Thunderbird is still used as an email client by many small and medium-sized enterprises. Even companies that do not use OpenPGP signatures could be affected by the vulnerability that risks having emails or folders deleted simply by opening a message. Chrome and Firefox are installed on virtually every PC.",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本語WordNet(英和)での「ACTIVELY」の意味",
+    "url": "https://ejje.weblio.jp/content/ACTIVELY",
+    "pass": 3
+   },
+   {
+    "quote": "ACTIVELY in Japanese - Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/actively",
+    "pass": 3
+   },
+   {
+    "quote": "– English–Japanese dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/actively",
+    "pass": 3
+   },
+   {
+    "quote": "Cambridge English–Japanese Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/actively",
+    "pass": 3
+   },
+   {
+    "quote": ") catalog on November 25 (U.S. time). Vates's advisory does not specify when the exploitation began. As of this morning, no damage has been reported within Japan.",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Not many companies in Japan use MiCollab. However, it is sometimes used by the Japanese offices of foreign-affiliated companies or by organizations that have implemented foreign-made phone and conferencing systems through distributors.",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "その中の1件は、「株式会社B・CFOのD様」に向けたアプローチ",
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "英語「ACTIVELY」の意味・使い方・読み方 | Weblio英和辞書 — Eゲイト英和辞典での「ACTIVELY」の意味 actively 音節 ac･tive･ly 発音記号・ 読み方 ǽ kt ɪ vli 変化 more ～; most ～ 副詞 活発 に； 積極的に",
+    "url": "https://ejje.weblio.jp/content/ACTIVELY",
+    "pass": 3
+   },
+   {
+    "quote": "actively introducing - Translation into Japanese - examples ... — We are actively introducing traditional and contemporary Japanese culture, art, music, film, etc. Our Embassy also supports scholarship programs for Georgian students who are willing to study in Japan.",
+    "url": "https://context.reverso.net/translation/english-japanese/actively+introducing",
+    "pass": 3
+   },
+   {
+    "quote": "actively の意味・使い方・語源・例文 | 英単語辞書 — actively（アクティブリー）の意味・使い方を徹底解説。 「活発に・積極的に・能動的に」という副詞の用法を日本語でわかりやすく。 形容詞 active、語源も解説。",
+    "url": "https://www.eigo-duke.com/word/word/actively.html",
+    "pass": 3
+   },
+   {
+    "quote": "ACTIVELY in Japanese - Cambridge Dictionary — ACTIVELY translate: 積極的に, 活発に. Learn more in the Cambridge English-Japanese Dictionary.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/actively",
+    "pass": 3
+   },
+   {
+    "quote": "「積極的に」は英語で？actively・proactively・positivelyの違い — 「積極的に」を英語で自然に言う方法を解説。 actively・proactively・positivelyの違い、語順、仕事・日常の例文、簡単な言い換えを紹介します。",
+    "url": "https://www.b-cafe.net/newsletter/2026/09/sekkyokuteki-ni-english-actively-proactively-positively.php",
+    "pass": 3
+   },
+   {
+    "quote": "10 Actively AI Case Studies, Success Stories, & Customer ... — Discover how other companies use Actively AI, get inspired, and find ways to improve your business.",
+    "url": "https://www.featuredcustomers.com/vendor/actively-ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Actively AI 2026 Company Profile: Valuation, Funding ...founded – Overview – Funding, Revenue & Growth – 2026Actively: Funding, Investors & Team (Nov 2026) | FundedIQActively - 2026 Company Profile, Team, Funding & Competitors ...Actively — Company Profile, Funding & InvestorsActively Valuation & Funding History | Caplight — Information on valuation, funding, cap tables, investors, and executives ",
+    "url": "https://pitchbook.com/profiles/company/172150-84",
+    "pass": 3
+   },
+   {
+    "quote": "Actively: Funding, Investors & Team (Nov 2026) | FundedIQ — How many employees does Actively have? Actively is in the 51-100 employee band. How does Actively's funding compare to other Artificial Intelligence startups? Actively's latest round of $45.0M is above the $6.0M median round size for Artificial Intelligence companies on FundedIQ across 7,247 tracked companies over the last two years.",
+    "url": "https://fundediq.co/actively-actively-ai-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Actively - 2026 Company Profile, Team, Funding & Competitors ... — Feb 6, 2026 · Explore Actively's in-depth company profile, including funding details, key investors, leadership, and competitors.",
+    "url": "https://tracxn.com/d/companies/actively/__qIhiNG1nbvgSQ0FxapJD8LBdO5B42wC4iMLto90OD-8",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Predictive models were customized for each machine type based on historical maintenance logs, OEM guidelines, and operational context. When abnormal patterns were detected, the system generated alerts for preemptive interventions. Maintenance teams received real-time diagnostics, enabling them to schedule repairs during planned downtime windows rather than react to emergencies.",
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "government agencies and departments. Long-",
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Actively Exploited Vulnerability in Virtualization Management ... 6 days ago · Good morning. Here is the security news for November 26.Today, we cover four topics, followed by a brief summary of quick updates and follow-ups on previously reported incidents.The first is a vulnerability in Xen Orchestra, a tool used to manage virtual servers. It is already being actively exp",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When alone, actively enjoy the misses.｜鳥井弘文 I do research when I'm with someone else, but when I'm alone, I actively seek out misses. Enjoying misses in movies too: for the sake of that one-in-a-hundred encounter. If you keep aiming for cost-performance and hits, you will be swayed by the opinions of others.",
+    "url": "https://note.com/hirofumi21/n/nd12bddd3c908?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Actively: トップ営業の「知能」を再現するスーパーインテリジェンス Sep 18, 2025 · 2022年創業のAIスタートアップ、Actively AI。 その中核は「GTM（Go-to-Market）スーパーインテリジェンス」と呼ばれる、企業のトップ営業の「知能」を再現するAI技術です。 主な活用分野は、B2B営業の領域。",
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "pass": 3
+   },
+   {
+    "quote": "Actively Keeping My Wife in Good Spirits｜なこ There are times when my wife suddenly turns blunt. No matter what I say, all I get back are flat, flavorless replies like \"Huh\" or \"Oh, really.\" And of course, during these aloof periods, she never initiates a conversation herself.When we first started living together, I would panic, wondering,",
+    "url": "https://note.com/nako_marketing/n/na3211b101456?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Actively Exploited Vulnerability in Virtualization Management Tool \"Xen Orchestra\" Allows Admin Access Without Login; User Companies Begin Announcing Breaches Following Unauthorized Access to Email Delivery Service \"Mail-Shonin\" (11/26)｜ITxAI×セキュリティ実務ノート",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Actively Exploited Vulnerability in Virtualization Management Tool \"Xen Orchestra\" Allows Admin Access Without Login; User Companies Begin Announcing Breaches Following Unauthorized Access to Email Delivery Service \"Mail-Shonin\" (11/26)",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Good morning. Here is the security news for November 26.",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Today, we cover four topics, followed by a brief summary of quick updates and follow-ups on previously reported incidents.",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The first is a vulnerability in Xen Orchestra, a tool used to manage virtual servers. It is already being actively exploited, and companies that outsource their management to maintenance contractors could also be affected. The second is unauthorized access to the email delivery service Mail-Shonin. Client companies that used the service have begun announcing leaks of their customers' data. The thi",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Vulnerability in Xen Orchestra Allows Admin Access Without Login, Already Exploited; U.S. CISA Adds to Catalog",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A vulnerability (CVE-2026-133469) exists in Xen Orchestra, the web management interface for the XCP-ng virtualization platform, that allows attackers to operate with administrator (Admin) privileges without logging in. The developer, Vates, released an",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "and a fixed version on November 10, assigning it the highest severity rating of \"Critical.\"",
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When alone, actively enjoy the misses.｜鳥井弘文",
+    "url": "https://note.com/hirofumi21/n/nd12bddd3c908?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When alone, actively enjoy the misses.",
+    "url": "https://note.com/hirofumi21/n/nd12bddd3c908?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I think this is a common experience for those who love traveling alone,",
+    "url": "https://note.com/hirofumi21/n/nd12bddd3c908?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "but I often find myself choosing places to visit on a trip based on intuition rather than checking reviews on websites.",
+    "url": "https://note.com/hirofumi21/n/nd12bddd3c908?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When I do that, people often ask me, \"Aren't you afraid of picking a dud?\"",
+    "url": "https://note.com/hirofumi21/n/nd12bddd3c908?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If you ask me if I'm afraid, honestly, I am.",
+    "url": "https://note.com/hirofumi21/n/nd12bddd3c908?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Of course, there are times when I actually pick a dud, and in fact, it might happen overwhelmingly more often than not.",
+    "url": "https://note.com/hirofumi21/n/nd12bddd3c908?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "But through experience, I've learned that \"it's okay not to hit the jackpot; a more interesting turn of events awaits if you miss.\"",
+    "url": "https://note.com/hirofumi21/n/nd12bddd3c908?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Actively: トップ営業の「知能」を再現するスーパーインテリジェンス｜生成AI事例集",
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "pass": 3
+   },
+   {
+    "quote": "Actively: トップ営業の「知能」を再現するスーパーインテリジェンス",
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "pass": 3
+   },
+   {
+    "quote": "2022年創業のAIスタートアップ、Actively AI。その中核は「GTM（Go-to-Market）スーパーインテリジェンス」と呼ばれる、企業のトップ営業の「知能」を再現するAI技術です。主な活用分野は、B2B営業の領域。多くの営業組織が抱える「質の高いパイプラインの枯渇」という課題に対し、AIが企業の独自データを分析し、「誰に、いつ、なぜ」アプローチすべきかという最適解を導き出します。",
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "pass": 3
+   },
+   {
+    "quote": "従来、営業担当者の勘や経験、あるいは非効率な大量アプローチに頼っていた営業活動を、データと論理に基づく質の高い活動へと変革。このアプローチは、RampやIroncladといった急成長企業に受け入れられ、目覚ましい成果を上げています。この実績と、営業の常識を覆す壮大なビジョンがBain Capital Venturesなど米国屈指の投資家を惹きつけ、創業からわずか2年で巨額の資金調達に成功しました。",
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "pass": 3
+   },
+   {
+    "quote": "本稿では、Actively AIがなぜトップ投資家や先進企業から熱狂的な支持を得ているのか、その全貌を解き明かします。",
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "pass": 3
+   },
+   {
+    "quote": "Actively AIが目を付けたのは、多くのB2B企業が抱える「営業」というプロセスです。特に、企業の成長を支える「質の高いパイプライン」の創出は、長年にわたり「属人化・非効率・長時間労働」という三重苦を抱えてきました。",
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "pass": 3
+   },
+   {
+    "quote": "営業成果がトップセールス個人の勘や経験に依存。高い離職率により、成約に至るノウハウが組織に蓄積されません。",
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "pass": 3
+   },
+   {
+    "quote": "定型メールや無差別な電話が氾濫し、価値ある提案もノイズに埋もれます。",
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "pass": 3
+   },
+   {
+    "quote": "Actively Keeping My Wife in Good Spirits｜なこ",
+    "url": "https://note.com/nako_marketing/n/na3211b101456?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Actively Keeping My Wife in Good Spirits",
+    "url": "https://note.com/nako_marketing/n/na3211b101456?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There are times when my wife suddenly turns blunt. No matter what I say, all I get back are flat, flavorless replies like \"Huh\" or \"Oh, really.\" And of course, during these aloof periods, she never initiates a conversation herself.",
+    "url": "https://note.com/nako_marketing/n/na3211b101456?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When we first started living together, I would panic, wondering, \"Did I do something wrong?\" Anxiously wondering what to do, I’d fluster about and just wait for her mood to improve. It was a nerve-wracking time when I felt like I was walking on eggshells.",
+    "url": "https://note.com/nako_marketing/n/na3211b101456?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In those moments, I often ended up asking, \"Are you mad?\" She would reply, \"I'm not mad,\" in a tone that clearly sounded mad. Being asked \"Are you mad?\" doesn't feel good whether you actually are or not. Looking back now, I regret making such a bad move.",
+    "url": "https://note.com/nako_marketing/n/na3211b101456?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "One day, when she was in a good mood, I decided to ask her about it.",
+    "url": "https://note.com/nako_marketing/n/na3211b101456?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Sometimes you suddenly get really cold—are you sure you're really not mad...?\"",
+    "url": "https://note.com/nako_marketing/n/na3211b101456?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The answer that came back was completely unexpected.",
+    "url": "https://note.com/nako_marketing/n/na3211b101456?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Actively - LinkedIn Actively | 21,685 followers on LinkedIn. Proactive and autonomous agents for GTM teams. AI that builds pipeline, wins deals, and expands customers.",
+    "url": "https://www.linkedin.com/company/actively-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Actively: Jobs | LinkedIn Actively | 21,676 followers on LinkedIn. Proactive and autonomous agents for GTM teams. AI that builds pipeline, wins deals, and expands customers.",
+    "url": "https://www.linkedin.com/company/actively-ai/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Tony Sebastian - Actively looking for a new job | LinkedInLucian Dumitrescu - Actively looking for work | LinkedInJoshua Kissoon - CEO, Techlify - Actively hiring for Software ...Pranita Panigrahi - Actively looking for new opportunity ...Sivakaran Mohanarasa - Software Engineer | Actively Seeking ... Actively looking for a new job · Experienced Software Engineer with a demonstrated history of wor",
+    "url": "https://uk.linkedin.com/in/tony-sebastian-8b342aa4",
+    "pass": 3
+   },
+   {
+    "quote": "Lucian Dumitrescu - Actively looking for work | LinkedIn Actively looking for work · Accomplished, organized and reliable Supply Chain Specialist with a proven track record of over 25 experience in improving supply chain and operations efficiency.",
+    "url": "https://ca.linkedin.com/in/lucian-dumitrescu-219ab129a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Actively BLACK - FacebookActively - FacebookFacebook - log in or sign upLog Into FacebookJOY 94.9 | South Melbourne VIC - FacebookEconomic Contribution | Meta ResearchAlysson Bluhm - Facebook 2 days ago · It’s been 4 years since President Obama wore our Actively BLACK watch and it sold out within 48 hours… In those 4 years we have developed multiple new models and upgraded the quality and movement",
+    "url": "https://www.facebook.com/activelyblack/",
+    "pass": 3
+   },
+   {
+    "quote": "Actively - Facebook May 24, 2017 · Actively. 496 likes · 2 talking about this. Find Your Fit. Get moving, sweating and feeling good with a whole new way to find activities near you.",
+    "url": "https://www.facebook.com/getactively/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.actively.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.actively.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.actively.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.actively.ai/solutions/cro",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.actively.ai/solutions/ae",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.actively.ai/solutions/sdr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.actively.ai/solutions/internal-ai-teams",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.actively.ai/fieldnotes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.actively.ai/solutions/sales-leader",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.actively.ai/customers/justworks",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ejje.weblio.jp/content/ACTIVELY",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/translation/english-japanese/actively+introducing",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eigo-duke.com/word/word/actively.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/actively",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.activityjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.activityjapan.com/feature/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.activetraveljapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japanactivity.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mckinsey.com/about-us/case-studies",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/actively-ai/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/replika.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/172150-84",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/founded",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://fundediq.co/actively-actively-ai-funding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hirofumi21/n/nd12bddd3c908?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nako_marketing/n/na3211b101456?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/actively-ai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/actively-ai/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/tony-sebastian-8b342aa4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/lucian-dumitrescu-219ab129a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/activelyblack/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/getactively/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Actively 日本 導入",
+   "results": [
+    "https://ejje.weblio.jp/content/ACTIVELY",
+    "https://context.reverso.net/translation/english-japanese/actively+introducing",
+    "https://www.eigo-duke.com/word/word/actively.html",
+    "https://dictionary.cambridge.org/dictionary/english-japanese/actively",
+    "https://www.b-cafe.net/newsletter/2026/09/sekkyokuteki-ni-english-actively-proactively-positively.php",
+    "https://ja.wiktionary.org/wiki/actively",
+    "https://context.reverso.net/翻訳/日本語-英語/積極的に導入する"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Actively 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Actively Japan",
+   "results": [
+    "https://en.activityjapan.com/",
+    "https://en.activityjapan.com/feature/",
+    "https://www.activetraveljapan.com/",
+    "https://japanactivity.com/",
+    "https://www.activityjapan.co.jp/",
+    "https://activityjapan.com/",
+    "https://www.activejapan.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Actively manufacturing customer case study",
+   "results": [
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.mckinsey.com/about-us/case-studies",
+    "https://www.featuredcustomers.com/vendor/actively-ai/case-studies",
+    "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "https://madisontaylormarketing.com/case-study/manufacturing-case-study/",
+    "https://www.activecampaign.com/customers",
+    "https://aws.amazon.com/solutions/case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Actively white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Actively founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/replika.ai",
+    "https://pitchbook.com/profiles/company/172150-84",
+    "https://compworth.com/company/founded",
+    "https://fundediq.co/actively-actively-ai-funding/",
+    "https://tracxn.com/d/companies/actively/__qIhiNG1nbvgSQ0FxapJD8LBdO5B42wC4iMLto90OD-8",
+    "https://acquirezy.com/organization/actively",
+    "https://www.caplight.com/company/actively-1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Actively",
+   "results": [
+    "https://note.com/ai_sec_note/n/nfe6e991710ff?hl=en",
+    "https://note.com/hirofumi21/n/nd12bddd3c908?hl=en",
+    "https://note.com/gen_ai/n/n33e6ad2e3b4b",
+    "https://note.com/nako_marketing/n/na3211b101456?hl=en",
+    "https://note.com/cybereye/n/n3e3475150706?hl=en",
+    "https://note.com/h_a_t_a_r_a_k_e/n/ndd16733721a2?hl=en",
+    "https://note.com/para7mii/n/n036af9e505b2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Actively",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Actively",
+   "results": [
+    "https://www.linkedin.com/company/actively-ai/",
+    "https://www.linkedin.com/company/actively-ai/jobs",
+    "https://uk.linkedin.com/in/tony-sebastian-8b342aa4",
+    "https://ca.linkedin.com/in/lucian-dumitrescu-219ab129a",
+    "https://gy.linkedin.com/in/jkissoon",
+    "https://in.linkedin.com/in/pranita-panigrahi-b98048196",
+    "https://lk.linkedin.com/in/sivakaran-mohanarasa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Actively",
+   "results": [
+    "https://www.facebook.com/activelyblack/",
+    "https://www.facebook.com/getactively/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://l.facebook.com/JOY949/",
+    "https://www.facebook.com/activelyaly/",
+    "https://research.facebook.com/economiccontribution/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Actively note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.active-note.jp/company/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.active-note.jp/nagasehayumi/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Actively X 投稿",
+   "results": [
+    "https://x.com/JeffBezos/status/2127828099622695164",
+    "https://x.com/inaba_shin_/article/2071883073160147029",
+    "https://note.com/aikachan_ai/n/n5bf03e58300f",
+    "https://www.ichiyajo.jp/notes/2026-05-18-x-auto-post-guide-2026/",
+    "https://tweetan.net/x-viral-posting-schedule/",
+    "https://note.com/mine_ai/n/n25044c8abf0f",
+    "https://www.youtube.com/watch?v=zy9FK9Ttj1A"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

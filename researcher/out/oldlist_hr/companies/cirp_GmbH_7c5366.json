@@ -1,0 +1,681 @@
+{
+ "name": "cirp GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-02T11:18:30.696152+00:00",
+ "official_url": "https://www.cirp.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "cirp GmbH – Rapid Prototyping, 3D-Druck & Spritzguss",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Vom CAD-Modell zur fertigen Serie – 3D-Druck, Vakuumguss & Spritzguss",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Ihr Partner für präzise",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Prototypen, Modellbau, Vorserien & Kleinserien",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": ". Wir fertigen im passenden Verfahren für Ihr Projekt: additiver",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Rapid Tooling & Spritzguss",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Senden Sie CAD-Daten, technische Zeichnungen, PDF-Dokumente oder Referenzbilder direkt mit Ihrer Projektanfrage.",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Projektdaten & Dateien übermitteln",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Egal ob 1 Stück oder 100.000 Stück, wir können nicht nur ein Bauteil „drucken“, sondern viele Bauteile in reproduzierbarer Qualität!nn",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Egal ob Sie Prototypen-Spritzgussteile in seriennaher Qualität oder eine Kleinserie benötigen, mit unserem Rapid Tooling können wir viele gängige Thermoplaste wie PP, ABS, PA, TPU, TPE etc. für Sie umformen!",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Von der Idee zum Produkt",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit gefrästen Werkzeugeinsätzen aus Aluminium zu spritzgegossenen, seriennahen Kunststoff-Prototypen bis hin zur Vor- und Kleinserie in Originalmaterial.",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Unser Modellbau ermöglicht Ihnen eine sauberes Finish bei sehr schneller Bearbeitung von Prototypen aller Art.",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Unser 3D-Printing liefert Ihnen schnell hochpräzise und äußerst detailgetreue Modelle und",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Prototypen direkt aus den CAD-Daten.",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "belastbare Prototypen sowie Urmodelle für Folgeprozesse wie",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "schnell erprobungswürdige Modelle, Prototypen",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "kompetent - schnell - präzise",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Nutzen Sie unsere 32 Jahre Erfahrung aus nationalen und internationalen Industrieaufträgen und Forschungsprojekten im Bereich Additive Fertigung, Modell- und Formenbau und Rapid Tooling. cirp bietet Ihnen viele Vorteile:",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Unser Qualitätsanspruch",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir legen größten Wert auf transparente Abläufe eine professionelle Auftragsabwicklung. Um diesen hohen Standard zu sichern, begleiten regelmäßige Prüfungen Messungen den gesamten Herstellungsprozess. Unsere CNC-gesteuerte 3D-Messmaschine liefert dafür präzise Ergebnisse, die dokumentiert, ausgewertet und für eine kontinuierliche Optimierung genutzt werden.",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir fertigen Modelle und Prototypen mit einer beeindruckenden Genauigkeit und sauberen Detailtreue. Jede Komponente wird sorgfältig hergestellt und geprüft, damit Form, Funktion und Oberflächenqualität exakt Ihren Anforderungen entsprechen. So erhalten Sie zuverlässige Ergebnisse für Entwicklung, Test und Serienvorbereitung.",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Für hochauflösende Bauteile setzen wir modernste Systeme ein: etwa die IProTM8000 SLA®Center von 3D-Systems für große Stereolithographie-Teile oder die Hermle-Bearbeitungszentren C400 und C42U für Rapid Tooling. Ergänzt wird unser Maschinenpark durch die Demag IntElect 450-3000, mit der selbst größere Teile im Originalmaterial präzise realisiert werden können.",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die cirp GmbH präsentiert sich auf der Fakuma am Gemeinschaftsstand des INNONET Kunststoff in Halle 3, Stand 3211. Im Mittelpunkt...",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wie sehen die Operationssäle und Trainingsmethoden der Zukunft aus? Unsere interaktiven Workshops geben exklusive Einblicke.",
+    "url": "https://cirp.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Erpro Groupは1997年以来、製造（3Dプリント、成形、樹脂射出、機械加工、後処理）とサービス（エンジニアリング、設計、トレーニング、アドバイス、3Dプリンタの販売）に基づく完全な提供を通じて、新興企業や企業の製品の設計、開発、製造を支援してきました",
+    "url": "https://www.eos.info/ja/partners/manufacturing-partners/contract-manufacturing-network",
+    "pass": 3
+   },
+   {
+    "quote": "PROTIQ GmbHは、フエニックス・コンタクト・グループのAMコンピタンスであり、金属および樹脂製の高品質コンポーネントの積層造形サービスプロバイダーです",
+    "url": "https://www.eos.info/ja/partners/manufacturing-partners/contract-manufacturing-network",
+    "pass": 3
+   },
+   {
+    "quote": "PROTIQのオンラインプラットフォームであるPROTIQマーケットプレイスには、PROTIQのほかにも多くの優秀な製造サービスプロバイダーが集まっており、幅広い品揃え、多様な専門知識、最高の品質を一箇所でお客様に提供しています",
+    "url": "https://www.eos.info/ja/partners/manufacturing-partners/contract-manufacturing-network",
+    "pass": 3
+   },
+   {
+    "quote": "ベルリンの新興企業LAEMONは、EOS受託製造ネットワークのメンバーであるPROTIQと共同で、初のIoT対応ジュエリー・ブレスレットを開発した",
+    "url": "https://www.eos.info/ja/partners/manufacturing-partners/contract-manufacturing-network",
+    "pass": 3
+   },
+   {
+    "quote": "cirp NEWS – Latest news from 3D printing & manufacturing",
+    "url": "https://cirp.de/en/news-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Current developments, projects and insights from the world of cirp GmbH",
+    "url": "https://cirp.de/en/news-en/",
+    "pass": 3
+   },
+   {
+    "quote": "On our news page you will find everything about current projects, technological innovations and developments in manufacturing. We provide insights into our machinery, report on customer projects and show how we are continuously developing modern 3D printing and manufacturing processes.",
+    "url": "https://cirp.de/en/news-en/",
+    "pass": 3
+   },
+   {
+    "quote": "What will the operating rooms and training methods of the future look like? Our interactive workshops offer exclusive insights.",
+    "url": "https://cirp.de/en/news-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Heimsheim, September 2024: cirp GmbH celebrated its 30th anniversary with presentations, innovations, and insights into production.",
+    "url": "https://cirp.de/en/news-en/",
+    "pass": 3
+   },
+   {
+    "quote": "cirp expands production capacities",
+    "url": "https://cirp.de/en/news-en/",
+    "pass": 3
+   },
+   {
+    "quote": "cirp expands its machine park with the new SLA 750 from 3D Systems – for more precision, speed and capacity in stereolithography.",
+    "url": "https://cirp.de/en/news-en/",
+    "pass": 3
+   },
+   {
+    "quote": "3D-printing materials open new horizons",
+    "url": "https://cirp.de/en/news-en/",
+    "pass": 3
+   },
+   {
+    "quote": "cirp is developing impact-resistant 3D printing materials in the EU project MOAMMM and has already been awarded the title of Key Innovator for DIMAP.",
+    "url": "https://cirp.de/en/news-en/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Materialise Manufacturingでは、幅広い積層造形ソリューションと知識を利用し、お客様が必要とする高品質のパーツを納期通りに、お客様の仕様に合わせて作成することができます",
+    "url": "https://www.eos.info/ja/partners/manufacturing-partners/contract-manufacturing-network",
+    "pass": 3
+   },
+   {
+    "quote": "cirp NEWS – Latest news from 3D printing & manufacturing",
+    "url": "https://cirp.de/en/news-en/",
+    "pass": 3
+   },
+   {
+    "quote": "On our news page you will find everything about current projects, technological innovations and developments in manufacturing. We provide insights into our machinery, report on customer projects and show how we are continuously developing modern 3D printing and manufacturing processes.",
+    "url": "https://cirp.de/en/news-en/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "迅速、効率的、フレキシブル：AMが違いを生むマテリアル・ソリューションズはシーメンス・エナジーの子会社で、AMの主要な産業ユーザーとして10年以上の経験があります",
+    "url": "https://www.eos.info/ja/partners/manufacturing-partners/contract-manufacturing-network",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Latest news from 3D printing & manufacturing - cirp GmbH — Latest news from 3D printing & manufacturing - cirp GmbH cirp GmbH https://cirp.de > news-en",
+    "url": "https://cirp.de/en/news-en/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "cirp GmbH (@CirpGmbh) / X cirp is in @MOAMMM_eu Meeting in @jkulinz Linz. Our printed helmet is with us! @ImdeaMaterials @UCLouvain_be @UniversiteLiege @EU_EISMEA @EUeic @HorizonEU #innovation #3dprinting",
+    "url": "https://x.com/CirpGmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Benefits of #3Dorgan models as #tangible controllers & its # ... May 2, 2022 · cirp GmbH (@CirpGmbh). Benefits of #3Dorgan models as #tangible controllers & its #haptic feedback in #VR for #surgicalplanning. Check out our latest paper https://t ...",
+    "url": "https://x.com/CirpGmbh/status/1521071150192893952",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "cirp GmbH - LinkedIn cirp GmbH - LinkedIn LinkedIn https://de.linkedin.com > cirp-gmbh",
+    "url": "https://de.linkedin.com/company/cirp-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Thomas Lück – Leiter Vertrieb und Innovation bei cirp GmbH Thomas Lück – Leiter Vertrieb und Innovation bei cirp GmbH LinkedIn https://de.linkedin.com > ...",
+    "url": "https://de.linkedin.com/in/thomas-l%C3%BCck-94358a26a",
+    "pass": 3
+   },
+   {
+    "quote": "Andreas Lingner – Projektleitung bei cirp GmbH - LinkedIn Andreas Lingner – Projektleitung bei cirp GmbH - LinkedIn LinkedIn https://de.linkedin.com > ...",
+    "url": "https://de.linkedin.com/in/andreas-lingner-040752a5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "cirp GmbH (@ cirp .news) - Facebook cirp GmbH (@ cirp .news) - Facebook Facebook https://www.facebook.com > ... > Commercial & Industrial",
+    "url": "https://www.facebook.com/cirp.news/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://cirp.de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://cirpj.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jsirc.co.jp/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://business.nikkei.com/article/interview/20141104/273351/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cirpj.net/annual-schedule/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cirpj.net/annual-schedule/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/partners/manufacturing-partners/contract-manufacturing-network",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buffett-code.com/company/46o1sgpuwe/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://lawplayer.com/jp/company/6010005028113",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.irpa.or.jp/english/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scoop-japan.com/kaigi/csi2026/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cirp.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cirpj.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962wT6lJvHSFCIDhIFUUAHKUHi-w3-gTjB2m2kVYTcol-hnDgOcU",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S2212827124013945",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://cirp.de/en/news-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/circula",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://peak.capital/employee-finance-app-circula-closes-eur-12m-series-a-from-peak-alstin-capital-and-storm-ventures/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newmarketpitch.com/blogs/news/ai-revenue-cycle-management-top-startups-fundraising",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gaps.com/finance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/CirpGmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CirpGmbh/status/1521071150192893952",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/cirp-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/thomas-l%C3%BCck-94358a26a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/andreas-lingner-040752a5",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cirp.news/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "cirp GmbH 日本 導入",
+   "results": [
+    "https://cirpj.net/",
+    "https://www.jsirc.co.jp/case/",
+    "https://business.nikkei.com/article/interview/20141104/273351/",
+    "https://cirpj.net/annual-schedule/",
+    "https://capsuletech.com/ja/partners/",
+    "https://www.kosakalab.co.jp/information/detail.html?itemid=347&dispmid=886",
+    "https://www.ciolounge.org/column/column060/",
+    "https://syscomgs.com/ja/erp/blog-cloud-erp/",
+    "https://www.nipponsteel.com/tech/report/nsc/pdf/36603.pdf",
+    "https://english.tpm3d.com/ja/cirp-expands-automotive-am-capacity-in-germany-wiht-s480/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "cirp GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://cirpj.net/annual-schedule/",
+    "https://www.eos.info/ja/partners/manufacturing-partners/contract-manufacturing-network",
+    "https://www.buffett-code.com/company/46o1sgpuwe/",
+    "https://lawplayer.com/jp/company/6010005028113",
+    "https://cirpj.net/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6010005028113",
+    "https://www.broadcom.com/",
+    "https://and-pro.jp/company-info-38697/",
+    "https://1cs.jp/hcs/csc/company/group/displayGroupSalon.do",
+    "https://ja.wikipedia.org/wiki/フィリップモリス"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "cirp GmbH Japan",
+   "results": [
+    "https://www.irpa.or.jp/english/index.html",
+    "https://www.scoop-japan.com/kaigi/csi2026/",
+    "https://www.cirp.net/",
+    "https://cirpj.net/",
+    "https://cirp-lce2026.jspe.or.jp/",
+    "https://www.jsme.or.jp/event/26-12/",
+    "https://cirp.de/en/home/",
+    "https://www.linkedin.com/posts/cirp-the-international-academy-for-production-engineering_cirpdesign2026-design-activity-7356987185180381186-5Dt-",
+    "https://www.tu-chemnitz.de/mb/FertMessTech/aktuelles/index.php.en",
+    "https://cirp.de/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "cirp GmbH manufacturing customer case study",
+   "results": [
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962wT6lJvHSFCIDhIFUUAHKUHi-w3-gTjB2m2kVYTcol-hnDgOcU",
+    "https://www.sciencedirect.com/science/article/pii/S2212827124013945",
+    "https://cirp.de/en/news-en/",
+    "https://www.diva-portal.org/smash/get/diva2:1779357/FULLTEXT01.pdf",
+    "https://markforged.com/resources/case-studies",
+    "https://www.cirp.net/component/cirppubli/?task=searchpublic&year=2019",
+    "https://eprints.sztaki.hu/9793/2/Lanza_823_30789378_ny.pdf",
+    "https://thed2mco.com/case-study",
+    "https://cirp.de/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "cirp GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://webinone.com/reseller-program",
+    "https://www.intermedia.com/resellers",
+    "https://v2cloud.com/blog/white-label-saas-software-to-resell",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "cirp GmbH founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/circula",
+    "https://peak.capital/employee-finance-app-circula-closes-eur-12m-series-a-from-peak-alstin-capital-and-storm-ventures/",
+    "https://newmarketpitch.com/blogs/news/ai-revenue-cycle-management-top-startups-fundraising",
+    "https://gaps.com/finance/",
+    "https://tracxn.com/d/companies/circula/__DPJxe0u_mxLE-XhL7uTjsF-ehWum1dj05BGAJg3n1bM",
+    "https://www.tryspecter.com/companies",
+    "https://cirp.de/en/home/",
+    "https://pitchbook.com/profiles/company/459308-44",
+    "https://weboostam.com/company/cirp-gmbh/",
+    "https://www.crunchbase.com/organization/cirp"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com cirp GmbH",
+   "results": [
+    "https://note.com/nara_preflibrary",
+    "https://note.com/kang",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/tbola/n/nfb0cb0948651",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/fond_clam2634/n/nc5d92c344f1d",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com cirp GmbH",
+   "results": [
+    "https://x.com/wegro_app/status/2045088549998055434",
+    "https://x.com/CirpGmbh",
+    "https://x.com/cirpllc",
+    "https://x.com/CirpGmbh/status/1521071150192893952",
+    "https://x.com/hiscoraline/status/2117883148188909857",
+    "https://x.com/hoIysaintwest/status/2113008540629774789",
+    "https://x.com/KatieMiller/status/2119438200930484357",
+    "https://x.com/EppoTjuchem/status/2127148960976666658"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com cirp GmbH",
+   "results": [
+    "https://de.linkedin.com/company/cirp-gmbh",
+    "https://de.linkedin.com/in/thomas-l%C3%BCck-94358a26a",
+    "https://de.linkedin.com/in/andreas-lingner-040752a5",
+    "https://de.linkedin.com/in/hans-nopper-6b58a392/de",
+    "https://www.linkedin.com/posts/bernadette-de-bakker_hipct-anatomy-embryology-activity-7444284822799409152-Dc8j",
+    "https://www.linkedin.com/posts/sara-scheffer-085438174_cirp-engineeringresearch-augmentedreality-activity-7470091799211020288-AClY",
+    "https://www.linkedin.com/pub/dir/Christof/M%C3%BCller",
+    "https://de.linkedin.com/company/gemineers",
+    "https://de.linkedin.com/posts/cirp-gmbh_formnext-pushingboundaries-innovation-activity-7264578820316315648-aOan",
+    "https://de.linkedin.com/in/thomas-lück-94358a26a"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com cirp GmbH",
+   "results": [
+    "https://www.facebook.com/cirp.news/",
+    "https://www.facebook.com/cirp.news/posts/1010-unser-connectivity-highlight-treffen-sie-unsere-spezialisten-im-live-chat-a/1671147343059190/",
+    "https://www.facebook.com/purmundus.challenge/",
+    "https://www.facebook.com/cirp.news/posts/ein-herzliches-dankesch%C3%B6n-an-unser-langj%C3%A4hriges-partnerunternehmen-eos-insbesond/1068098671789009/",
+    "https://www.facebook.com/ProcessControlBirstein/",
+    "https://www.facebook.com/hannovermesse.fanpage/videos/factory-of-the-year-2025/1123856656494208/",
+    "https://www.facebook.com/groups/1172316116267740/posts/3956417277857596/",
+    "https://www.facebook.com/weiterfuerunserheimsheim/",
+    "https://www.facebook.com/SensorsMDPI/posts/-%F0%9D%97%A6%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%BC%F0%9D%97%BF%F0%9D%98%80-is-pleased-to-welcome-%F0%9D%97%A3%F0%9D%97%BF%F0%9D%97%BC%F0%9D%97%B3-%F0%9D%97%97%F0%9D%97%BF-%F0%9D%97%9E%F0%9D%97%B2%F0%9D%97%BB%F0%9D%97%BB%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B5-%F0%9D%97%9F%F0%9D%97%BC%F0%9D%97%B5-as-an-%F0%9D%97%94%F0%9D%98%80%F0%9D%98%80%F0%9D%97%BC%F0%9D%97%B0%F0%9D%97%B6%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B2-%F0%9D%97%98%F0%9D%97%B1%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%BC%F0%9D%97%BFprof-dr/1449005810720335/",
+    "https://www.facebook.com/cirp.news/about/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "cirp GmbH note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/note_ir/n/n858393bef18a",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://cirp.de/en/cirp-at-intersurge-for-the-surgical-planning-of-the-future/",
+    "https://cirp.de/impressum/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "cirp GmbH X 投稿",
+   "results": [
+    "https://www.cirp.net/how-to-submit-a-paper.html",
+    "https://cirp.de/en/cirp-expands-production-capacities/",
+    "https://www.techpilot.com/en/profiles/cirp-gmbh",
+    "https://weboostam.com/company/cirp-gmbh/",
+    "https://cirp-hpc2026.fr/",
+    "https://cirp2026.org/",
+    "https://www.lane-conference.org/sponsors2024-cirp/",
+    "https://cirpicme.org/index.php/video-presentations-session-2/",
+    "https://www.facebook.com/CIRP.Web.Conference/",
+    "https://x.com/CirpGmbh"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

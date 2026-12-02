@@ -1,0 +1,1885 @@
+{
+ "name": "Amplemarket",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-02T11:34:01.271717+00:00",
+ "official_url": "https://www.amplemarket.com/",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "料金の概要",
+    "value": "無料CX audit導線。Startup $600/月（年契約、2ユーザー込み、27,000 contacts）。Growth/Eliteは個別見積。",
+    "url": "https://www.chinouken.com/tools/amplemarket",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded in",
+    "value": "Founded in：2018",
+    "url": "https://www.featurebase.app/customers/amplemarket",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "San Francisco, USA",
+    "url": "https://www.featurebase.app/customers/amplemarket",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$12M",
+    "url": "https://getlatka.com/companies/amplemarket",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Past prospect changed jobs",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Esther Howard · Senior Product Manager",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Visited teammates’ profile",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Visited your pricing page",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "evaluated Amplemarket in a previous role and just started as Head of Sales at dambase. A new seat is the best moment to reconnect.",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Amplemarket keeps my outbound organized. One sequence covers calls, email, voice notes, video and WhatsApp, and its agents find whitespace beyond my target accounts. I now spend most of my day on the phone instead of on admin.”",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Duo combines CRM context, buying signals and public research to find reasons to engage. Agents prepare the outreach. Your reps review, refine, and start conversations across email, calls, and social.",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ashley Wilson · Staff Product Designer",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Visited one of your teammates’ profile",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "based on her profile.",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "On your onboarding program: we don’t replace it. On our call, you said it covers the product well, but new reps struggle on their first live calls. That’s the gap we fill. Hollow Pine had a similar program and cut time to first closed deal from five months to three after adding us.",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "To keep the risk low, we could start with just the November cohort as a 60-day pilot. If ramp time doesn’t improve, you walk away.",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Would it help if I walked Priya through the setup plan before you decide? I’m free early next week.",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reply to prospects lightning fast",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "teams/leads that are using a lot of tools",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Company value propositions",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Find your best leads with AI insights",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Track top prospect job changes",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Engage leads directly from social media",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dial more prospects in less time",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dialing 3 leads",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor and protect your deliverability as outreach scales",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Find, research, enrich and add leads to sequences from Claude, ChatGPT, Cursor and other AI tools.",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get every new hire up to speed with an AI copilot trained on your playbook and best practices to help them win from day one.",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From first sale to enterprise scale",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Amplemarket: Partner Program — Get paid for every referral",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "“With Amplemarket, we’re not just referring leads. We’re helping companies modernize how they sell and that’s a win-win for us and our clients.”",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Equip your network with AI agents that spot buying signals, research prospects, and automate outreach to increase conversions.",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Work with our partner manager and access co-marketing resources to grow alongside our expanding partner community.",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "“We love working with partners who share our belief that sales can be smarter, faster, and more human. Our partner program is designed to create real value, not just for us but for every business and community our partners reach.”",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "t partner program for",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Apply for this program",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Support your portfolio with top-tier outbound sales. Offer startups special pricing to fuel growth.",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Once accepted, you’ll get instant access to your Partner Dashboard with your personalized link, marketing materials, resources, and tools to track leads and commissions.",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "We welcome agencies, consultants, creators, VC firms, GTM professionals, and individuals who want to share the Amplemarket love. If you believe in the power of AI-driven sales and are passionate about helping sales teams succeed, you’re a great fit.",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "We use PartnerStack to manage payments securely. Once your commissions are approved, you can track your earnings and withdraw funds anytime via PayPal, Stripe, or direct deposit.",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "You’ll have our partner manager guiding you every step of the way, along with access to resources, training, and co-marketing opportunities.",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Salesforce data enrichment tools: what actually works for enterprise teams?",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "still ask reps to do the hard work manually, digging for leads, chasing stale data, and juggling outreach.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We're building the future of sales, a foundation for AI agents that work like teammates, spotting buying signals, researching prospects in-depth, and delivering timely outreach",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Stop juggling multiple sales tools. Amplemarket handles lead generation, outreach, and deal management all in one place.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We help you send fewer, better messages. Our AI learns what works and prioritizes personalized outreach that stands out.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Amplemarket is very easy to use, and the platform is user-friendly and intuitive. Provides us a good quality list of leads in the Searcher, and also good insights from Duo.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Cold calling is our primary channel and Amplemarket provides us around 60% of phone/mobile phones of the leads that we want to target!",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Generating TOFU has never been easier with a tool like Amplemarket, where you integrate multichannel sequences. In 10 minutes, you can build a hyper-personalised list of prospects and a sequence.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "I absolutely love everything about Amplemarket! Its global, up-to-date database, along with features like buying signal detection, data enrichment, and detailed campaign analytics, make it a comprehensive tool for B2B sales teams.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Amplemarket: a silent sales superhero! Its ability to personalize at scale is impressive, saving us countless hours while keeping our messaging sharp and relevant. The AI recommendations? Chef’s kiss",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Amplemarket has helped us find leads we wouldn't have otherwise found, as well as an Enterprise deal within 1 month of using. Love it!",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Intuitive. Easy to build out sequences and can flag relevant insights from Duo. Replaces outreach and lead enrichment tools and centralises these processes in one place.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "The service/support offered by Amplemarket is perfect, and if you use the tool the right way, it's a perfect add-on for your sales/marketing team.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "My workflow before Amplemarket was pretty standard: create a company list > find prospects with Salesnav/Zoominfo > put them in a sequence > start outreach. With Amplemarket, all I have to do is give it a good prompt and it does the rest for me.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Amplemarket has helped Wasabi streamline outbound prospecting by automating lead generation. But what really stands out is how they focus on quality over just the volume of leads.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Business Development at",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "What stands out the most is the ability to create highly targeted sequences with personalized messaging at scale. It also provides useful analytics and A/B testing features to improve campaign performance.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Before using Amplemarket, I was heavily reliant on LinkedIn Sales Navigator for prospecting. Amplemarket is an incredible upgrade, the search functionality is more powerful, the workflow is faster, and Duo Copilot truly enhances how we reach out to the right people with the right message. It’s like having a smart assistant built into our outbound strategy.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Amplemarket's extensive B2B database gives access to a wide range of leads, and the voice cloning feature is surprisingly advanced — a game-changer for personalized outreach at scale. I also love the versatile sequence builder, which allows for complex, multi-step flows.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Took about ~1 week of daily use to get proficient with Amplemarket. I have liked what I've used so far of the signal-based product aka Duo Copilot; and integration with Hubspot has been great.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Gives me new trigger points for companies and persona's e.g. looking at certain web pages, with people who've been promoted or have had changes at their company which might indicate it's a good time to reach them and add to a sales cycle.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Hewlett Packard Enterprise",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Sales & Marketing at",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by the world’s best revenue teams",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Read Clara's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read O'Reilly's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Wasabi's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Sendoso's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Ideals's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read DataStax's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Momentum's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Star's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Ceros's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read LILT's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read 5th Line's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Covlant AI's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Deel's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read elvex's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Fleet's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Gem's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read GitBook's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Mistral AI's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Omni's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Paragon's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Prismatic's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Pylon's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Revaly's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Runway's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Scrut Automation's case study",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Clara is the leading payment platform for companies in Latin America, offering corporate cards, Bill Pay, cross-border payments, and a software platform used by thousands of the region's most successful companies.",
+    "url": "https://www.amplemarket.com/customers/clara",
+    "pass": 1
+   },
+   {
+    "quote": "Read Covlant AI case study",
+    "url": "https://www.amplemarket.com/customers/clara",
+    "pass": 1
+   },
+   {
+    "quote": "Read Ceros case study",
+    "url": "https://www.amplemarket.com/customers/clara",
+    "pass": 1
+   },
+   {
+    "quote": "Read Wonderway case study",
+    "url": "https://www.amplemarket.com/customers/clara",
+    "pass": 1
+   },
+   {
+    "quote": "Read myConversation case study",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "Read Ideals case study",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "Read Hubert case study",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "Read HoneyBook case study",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "Ideals Case Study: 452 meetings & unified sales efficiency with Amplemarket",
+    "url": "https://www.amplemarket.com/customers/ideals",
+    "pass": 1
+   },
+   {
+    "quote": "Ideals (January 2026). Internal Sales Operations Data & Case Study Metrics, shared with customer approval.",
+    "url": "https://www.amplemarket.com/customers/ideals",
+    "pass": 1
+   },
+   {
+    "quote": "Amplemarket x Ideals Full Case Study PDF (2026). Cited with customer approval (internal document).",
+    "url": "https://www.amplemarket.com/customers/ideals",
+    "pass": 1
+   },
+   {
+    "quote": "Read Covlant AI case study",
+    "url": "https://www.amplemarket.com/customers/ideals",
+    "pass": 1
+   },
+   {
+    "quote": "Read DataStax case study",
+    "url": "https://www.amplemarket.com/customers/ideals",
+    "pass": 1
+   },
+   {
+    "quote": "Read 5th Line case study",
+    "url": "https://www.amplemarket.com/customers/ideals",
+    "pass": 1
+   },
+   {
+    "quote": "Read myConversation case study",
+    "url": "https://www.amplemarket.com/customers/ideals",
+    "pass": 1
+   },
+   {
+    "quote": "Wasabi Case Study: 25% Lead Interest & Scaled Global Outreach",
+    "url": "https://www.amplemarket.com/customers/wasabi",
+    "pass": 1
+   },
+   {
+    "quote": "Read Covlant AI case study",
+    "url": "https://www.amplemarket.com/customers/wasabi",
+    "pass": 1
+   },
+   {
+    "quote": "Read Fleet case study",
+    "url": "https://www.amplemarket.com/customers/wasabi",
+    "pass": 1
+   },
+   {
+    "quote": "Read Revaly case study",
+    "url": "https://www.amplemarket.com/customers/wasabi",
+    "pass": 1
+   },
+   {
+    "quote": "LILT Case Study: Cut costs by 56%, generated 35% meetings with AI sales",
+    "url": "https://www.amplemarket.com/customers/lilt",
+    "pass": 1
+   },
+   {
+    "quote": "LILT (December 2025). Internal Sales Operations Data & Case Study Metrics, shared with customer approval.",
+    "url": "https://www.amplemarket.com/customers/lilt",
+    "pass": 1
+   },
+   {
+    "quote": "Amplemarket x LILT Full Case Study PDF (2025). Cited with customer approval (internal document).",
+    "url": "https://www.amplemarket.com/customers/lilt",
+    "pass": 1
+   },
+   {
+    "quote": "Read Ceros case study",
+    "url": "https://www.amplemarket.com/customers/lilt",
+    "pass": 1
+   },
+   {
+    "quote": "Read Ideals case study",
+    "url": "https://www.amplemarket.com/customers/lilt",
+    "pass": 1
+   },
+   {
+    "quote": "Read DataStax case study",
+    "url": "https://www.amplemarket.com/customers/lilt",
+    "pass": 1
+   },
+   {
+    "quote": "Sendoso Case Study: 3.2x More Replies & 78% Open Rates with Amplemarket for BDRs",
+    "url": "https://www.amplemarket.com/customers/sendoso",
+    "pass": 1
+   },
+   {
+    "quote": "Read Stream case study",
+    "url": "https://www.amplemarket.com/customers/sendoso",
+    "pass": 1
+   },
+   {
+    "quote": "Read Vanta case study",
+    "url": "https://www.amplemarket.com/customers/sendoso",
+    "pass": 1
+   },
+   {
+    "quote": "Read Jobbatical case study",
+    "url": "https://www.amplemarket.com/customers/sendoso",
+    "pass": 1
+   },
+   {
+    "quote": "Amplemarket Customer Case Study – Featurebase",
+    "url": "https://www.featurebase.app/customers/amplemarket",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Post a message in Revenue",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the world’s best revenue teams",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Post a message in Revenue Community",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Darrell Steward · Sales Operations Coordinator",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fuel your revenue engine with verified contact, company and intent data to drive more qualified opportunities and improve forecast accuracy.",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Earn up to 20% in revenue share by referring sales teams to Amplemarket’s all-in-one AI platform.",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Earn up to 20% revenue share with uncapped commissions, and join a network that’s already earned over $1M.",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Turn your network into revenue. Share Amplemarket and earn a commission on every successful sale.",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Operations Lead at",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Be part of a fast-growing team that’s shaping the future of sales.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Operations Lead at",
+    "url": "https://www.amplemarket.com/wall-of-love",
+    "pass": 1
+   },
+   {
+    "quote": "The best part of Amplemarket is not the product, though I love their platform and use it daily - it's their team.",
+    "url": "https://www.amplemarket.com/wall-of-love",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Revenue Development",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Operations Lead at",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Narrow down your Ideal Customer Profile with 30+ filters",
+    "url": "https://www.amplemarket.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Operations Lead at",
+    "url": "https://www.amplemarket.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "201–500 employees",
+    "url": "https://www.amplemarket.com/customers/clara",
+    "pass": 1
+   },
+   {
+    "quote": "Her responsibility covers lead volume, conversion to clients, and the revenue attributable to those prospecting efforts. With a CEO pushing the company to embed AI across every workflow, Clara needed a prospecting platform that could keep up with both its scale and its ambition.",
+    "url": "https://www.amplemarket.com/customers/clara",
+    "pass": 1
+   },
+   {
+    "quote": "201–500 employees",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "The 839 hours saved on social tasks in 90 days add up to roughly 3,350 hours a year, about 1.7 full-time employees' worth of manual work. That's the social channel alone; the time Duo saves on email personalization comes on top. Heather has put that time back into calls, where O'Reilly sees most of its results.",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "Ask the team what made the difference, and they point to the people as much as the platform. \"I always talk about Amplemarket in the different networking groups I'm part of, because it's not just the platform, it's the experience, it's the people you're working with,\" Heather says.",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "In 90 days, O'Reilly's team completed 50,342 social tasks automatically, saving 839 hours of manual work. That is roughly 3,350 hours a year, or about 1.7 full-time employees' worth of work, on the social channel alone. With Duo Copilot, personalization that used to take reps up to three hours now happens in seconds.",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "501–1000 employees",
+    "url": "https://www.amplemarket.com/customers/ideals",
+    "pass": 1
+   },
+   {
+    "quote": "Ideals was founded in 2008, and is a market-leading provider of Virtual Data Room (VDR) services. They facilitate secure document sharing for high-stakes transactions like M&A, IPOs, and fundraising.",
+    "url": "https://www.amplemarket.com/customers/ideals",
+    "pass": 1
+   },
+   {
+    "quote": "Amplemarket transformed a fractured landscape into a cohesive revenue engine for Ideals. The team consolidated data, sequencing, and sales intelligence into a single platform. This established a foundation for repeatable success.",
+    "url": "https://www.amplemarket.com/customers/ideals",
+    "pass": 1
+   },
+   {
+    "quote": "Experience the new standard for revenue growth.",
+    "url": "https://www.amplemarket.com/customers/ideals",
+    "pass": 1
+   },
+   {
+    "quote": "201–500 employees",
+    "url": "https://www.amplemarket.com/customers/wasabi",
+    "pass": 1
+   },
+   {
+    "quote": "Since implementing Amplemarket, Wasabi has successfully built a global, scalable outreach motion that supports teams across EMEA, Asia, North America, and Australia while unlocking substantial time savings and new revenue opportunities.",
+    "url": "https://www.amplemarket.com/customers/wasabi",
+    "pass": 1
+   },
+   {
+    "quote": "Today, Amplemarket powers sales outreach, customer expansion, and partner enablement efforts across multiple regions, delivering both operational efficiency and measurable revenue impact.",
+    "url": "https://www.amplemarket.com/customers/wasabi",
+    "pass": 1
+   },
+   {
+    "quote": "and turn smarter outbound into scalable revenue.",
+    "url": "https://www.amplemarket.com/customers/wasabi",
+    "pass": 1
+   },
+   {
+    "quote": "201–500 employees",
+    "url": "https://www.amplemarket.com/customers/lilt",
+    "pass": 1
+   },
+   {
+    "quote": "Their revenue organization operates a global, account-based sales model, depending on highly strategic ADR and AE teams who must identify, map, and engage multiple stakeholders inside large, complex accounts.",
+    "url": "https://www.amplemarket.com/customers/lilt",
+    "pass": 1
+   },
+   {
+    "quote": "For LILT, Amplemarket proved to be the essential partner for reducing tool sprawl and unifying sales intelligence. The key to success was strategic consolidation: building a predictable revenue engine rather than just adding more tech.",
+    "url": "https://www.amplemarket.com/customers/lilt",
+    "pass": 1
+   },
+   {
+    "quote": "201–500 employees",
+    "url": "https://www.amplemarket.com/customers/sendoso",
+    "pass": 1
+   },
+   {
+    "quote": "Track outreach from first contact to booked meetings and revenue so you always know what's driving results and fix gaps early.",
+    "url": "https://www.amplemarket.com/for-sales-leaders",
+    "pass": 1
+   },
+   {
+    "quote": "Amplemarket's Analytics tracks 50+ metrics across email, social, calls and AI-sourced leads. Group results by rep, team, persona or sequence, and connect your CRM to see the pipeline and revenue each one brings in. You can also ask Claude or ChatGPT about your team's numbers through Amplemarket's MCP.",
+    "url": "https://www.amplemarket.com/for-sales-leaders",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Revenue Development",
+    "url": "https://www.amplemarket.com/demo",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Operations Lead",
+    "url": "https://www.amplemarket.com/demo",
+    "pass": 1
+   },
+   {
+    "quote": "Amplemarket Revenue 2024: $14.9M Est., $12M Raised",
+    "url": "https://getlatka.com/companies/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket has not published its revenue. GetLatka estimates it at about $14.9M a year (October 2024).",
+    "url": "https://getlatka.com/companies/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "All 2 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket CEO, founders & employees",
+    "url": "https://getlatka.com/companies/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Micael Oliveira and Luis Batalha founded Amplemarket in 2016. Joao Batalha is CEO. Amplemarket had 102 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Founder, Growth & Revenue",
+    "url": "https://getlatka.com/companies/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "What is Amplemarket's revenue?",
+    "url": "https://getlatka.com/companies/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Amplemarket's revenue at about",
+    "url": "https://getlatka.com/companies/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Amplemarket have?",
+    "url": "https://getlatka.com/companies/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of an AI-powered sales platform designed to automate lead generation and engagement. The company's platform utilizes an ai sales copilot to identify buying signals and process lead research, enabling b2b sales teams to execute personalized multichannel outreach sequences and optimize email deliverability for revenue growth.",
+    "url": "https://pitchbook.com/profiles/company/435468-61",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/435468-61",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket has 110 total employees.",
+    "url": "https://pitchbook.com/profiles/company/435468-61",
+    "pass": 3
+   },
+   {
+    "quote": "What is Amplemarket’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/435468-61",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Amplemarket is",
+    "url": "https://pitchbook.com/profiles/company/435468-61",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "2. Email",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3. Email follow-up",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Amplemarket keeps my outbound organized. One sequence covers calls, email, voice notes, video and WhatsApp, and its agents find whitespace beyond my target accounts. I now spend most of my day on the phone instead of on admin.”",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Duo combines CRM context, buying signals and public research to find reasons to engage. Agents prepare the outreach. Your reps review, refine, and start conversations across email, calls, and social.",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "1. Email",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our sequences also bring email and social outreach together in one coordinated workflow, so reps can manage their touchpoints without constantly switching between tools.",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Verified business emails and phone numbers",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect with customers across email, phone, and social",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See why a buyer is worth contacting and use that context to tailor your next email, call, or social touch.",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate your CRM, email, dialer, AI tools, and more, so your team can sell, not configure.",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How to name secondary domains: what 28.8M sales emails show",
+    "url": "https://www.amplemarket.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How to name secondary domains: what 28.8M sales emails show",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "The platform feels like having an extra sales team member who never sleeps. I especially love the seamless workflow integrations and real-time email validation, which have significantly boosted our outreach success rate.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "I went from a 5% open rate to an average of nearly 45% with Amplemarket. The open rate is very high compared to other tools I have used and should also mention that the email addresses are very accurate.",
+    "url": "https://www.amplemarket.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "The platform feels like having an extra sales team member who never sleeps. I especially love the seamless workflow integrations and real-time email validation, which have significantly boosted our outreach success rate.",
+    "url": "https://www.amplemarket.com/wall-of-love",
+    "pass": 1
+   },
+   {
+    "quote": "I went from a 5% open rate to an average of nearly 45% with Amplemarket. The open rate is very high compared to other tools I have used and should also mention that the email addresses are very accurate.",
+    "url": "https://www.amplemarket.com/wall-of-love",
+    "pass": 1
+   },
+   {
+    "quote": "In my experience, at least in LATAM, they always had the best contact information for calling. We used a ton of tools in our company, but Amplemarket was always the most reliable for phone numbers and emails in LATAM.",
+    "url": "https://www.amplemarket.com/wall-of-love",
+    "pass": 1
+   },
+   {
+    "quote": "The platform feels like having an extra sales team member who never sleeps. I especially love the seamless workflow integrations and real-time email validation, which have significantly boosted our outreach success rate.",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "I went from a 5% open rate to an average of nearly 45% with Amplemarket. The open rate is very high compared to other tools I have used and should also mention that the email addresses are very accurate.",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Craft highly personalized emails with AI",
+    "url": "https://www.amplemarket.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Automatically get draft replies for every prospect email",
+    "url": "https://www.amplemarket.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Email Address Credits / User / Year",
+    "url": "https://www.amplemarket.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Access up-to-date and verified prospect emails",
+    "url": "https://www.amplemarket.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Use real-time email validation to reduce bounce rates",
+    "url": "https://www.amplemarket.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Increase email volume with additional mailboxes",
+    "url": "https://www.amplemarket.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Boost deliverability with email warmup",
+    "url": "https://www.amplemarket.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Email Support / Help Center",
+    "url": "https://www.amplemarket.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "The platform feels like having an extra sales team member who never sleeps. I especially love the seamless workflow integrations and real-time email validation, which have significantly boosted our outreach success rate.",
+    "url": "https://www.amplemarket.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "I went from a 5% open rate to an average of nearly 45% with Amplemarket. The open rate is very high compared to other tools I have used and should also mention that the email addresses are very accurate.",
+    "url": "https://www.amplemarket.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Spam rates climbed above 15%. Emails weren't landing in inboxes, domains were getting flagged, and leadership started to doubt whether outbound could be a reliable channel at all.",
+    "url": "https://www.amplemarket.com/customers/clara",
+    "pass": 1
+   },
+   {
+    "quote": "In the old setup, sequences were email-only. With Amplemarket, every Clara sequence now includes a",
+    "url": "https://www.amplemarket.com/customers/clara",
+    "pass": 1
+   },
+   {
+    "quote": "\"Every single sequence that we create needs to have a Social step, no matter what. We don't have an email-only sequence because the multichannel actually creates a more personalized approach and increases our reply rates.\"",
+    "url": "https://www.amplemarket.com/customers/clara",
+    "pass": 1
+   },
+   {
+    "quote": "\"Every time an email bounces or hits the spam folder, we automatically send the lead to the exclusion list, so we don't reach out to that lead again.\"",
+    "url": "https://www.amplemarket.com/customers/clara",
+    "pass": 1
+   },
+   {
+    "quote": "\"It brings more confidence to the outbound efforts because we know that our domains are secure and our emails are actually being delivered.\"",
+    "url": "https://www.amplemarket.com/customers/clara",
+    "pass": 1
+   },
+   {
+    "quote": "Email-heavy, no native social automation, no AI voice",
+    "url": "https://www.amplemarket.com/customers/clara",
+    "pass": 1
+   },
+   {
+    "quote": "How does Amplemarket improve email deliverability?",
+    "url": "https://www.amplemarket.com/customers/clara",
+    "pass": 1
+   },
+   {
+    "quote": "O'Reilly's target buyers are senior technology leaders, the kind of people whose inboxes are, in Heather's words, “buried under a hundred thousand unread messages”. That reality made email saturation, message quality, and deliverability central to whether outbound could work at all.",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "Today, Amplemarket is the single hub for O'Reilly's outbound across three teams: SDRs, account executives, and strategic account managers. When marketing recently evaluated ABM platforms, many came with their own email outreach tools, but \"we weren't going to move the sales team into yet another tool,\" says Allison.",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "The clearest before-and-after is in the inbox. On their previous sales engagement platform, replies and meetings had fallen to zero. With Amplemarket, the team now runs a 52% email open rate, and that healthy deliverability foundation helped drive 446 meetings booked in 90 days.",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "Social has become the standout channel for engagement quality: O'Reilly sees a 23% connection rate and a 3.9% reply rate on social steps, meaningfully ahead of email. That's why the team runs multichannel sequences instead of relying on email alone.",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing sees the difference in quality. \"Amplemarket's AI writes much better than other tools we’ve tried,\" Allison says. What sets it apart is relevance: \"It doesn't feel like generic AI. The emails feel personal and relevant. And because we can shape what it says about each signal, it's really powerful.\"",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "That shift, from manual single-channel prospecting to automated multichannel sequences, is what lets the team treat email and social as engagement points that earn attention, while reps spend their freed-up time on the calls that convert.",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "Before, keeping the team on the same page for messaging was slow and impossible to check. \"We shared messaging in documents,\" Allison explains. \"Each rep wrote their own emails, or we built sequences for them, and we never knew if they changed them. Every update meant going back through every sequence.\"",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing is now going a step further, sending outreach on behalf of the SDRs, such as pre-event emails that go out from the rep who owns each account. \"It takes work off their plate,\" Allison says.",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "The 839 hours saved on social tasks in 90 days add up to roughly 3,350 hours a year, about 1.7 full-time employees' worth of manual work. That's the social channel alone; the time Duo saves on email personalization comes on top. Heather has put that time back into calls, where O'Reilly sees most of its results.",
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "pass": 1
+   },
+   {
+    "quote": "Email Warmup & Deliverability",
+    "url": "https://www.amplemarket.com/customers/ideals",
+    "pass": 1
+   },
+   {
+    "quote": "2. Teams needing only basic email lookup",
+    "url": "https://www.amplemarket.com/customers/ideals",
+    "pass": 1
+   },
+   {
+    "quote": "Reps execute all multichannel outreach (email, calls, social) inside Amplemarket, removing the need to leave the environment.",
+    "url": "https://www.amplemarket.com/customers/ideals",
+    "pass": 1
+   },
+   {
+    "quote": "When reps did engage in outbound, it involved time-consuming one-off emails, constant CRM switching, and a reliance on platforms that weren’t optimized for sales efficiency.",
+    "url": "https://www.amplemarket.com/customers/wasabi",
+    "pass": 1
+   },
+   {
+    "quote": "“We were doing one-off emails, hunting for phone numbers, and switching between tools. It wasn’t scalable and it wasn’t helping our reps focus on actual selling.”",
+    "url": "https://www.amplemarket.com/customers/wasabi",
+    "pass": 1
+   },
+   {
+    "quote": "Practically speaking, Amplemarket’s domain protection, deliverability support, and SendGrid integration helped Wasabi maintain industry-leading email health, even during challenging periods.",
+    "url": "https://www.amplemarket.com/customers/wasabi",
+    "pass": 1
+   },
+   {
+    "quote": "“We weren’t doing much outbound before. Now we’re automating campaigns across email and social, and opening doors globally without adding more headcount.”",
+    "url": "https://www.amplemarket.com/customers/wasabi",
+    "pass": 1
+   },
+   {
+    "quote": "Before Amplemarket, 70-80% of meetings came from cold calls, with little contribution from email or socials, a labor-intensive process in enterprise sales.",
+    "url": "https://www.amplemarket.com/customers/lilt",
+    "pass": 1
+   },
+   {
+    "quote": "Significant lift in meetings sourced from socials and email",
+    "url": "https://www.amplemarket.com/customers/lilt",
+    "pass": 1
+   },
+   {
+    "quote": "Automate outreach across email, phone, and social",
+    "url": "https://www.amplemarket.com/multichannel-selling",
+    "pass": 1
+   },
+   {
+    "quote": "“Amplemarket stands out by automating outreach and letting us contact thousands of leads in a personalized way through email, social, and calls.”",
+    "url": "https://www.amplemarket.com/multichannel-selling",
+    "pass": 1
+   },
+   {
+    "quote": "Save hours on research with AI that drafts personalized emails, handles objections, and creates call scripts.",
+    "url": "https://www.amplemarket.com/multichannel-selling",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your dialer to run calls alongside email and social outreach.",
+    "url": "https://www.amplemarket.com/multichannel-selling",
+    "pass": 1
+   },
+   {
+    "quote": "“The AI sequences are amazing! It cuts down on the amount of manual work when sending emails and also increases deliverability.”",
+    "url": "https://www.amplemarket.com/multichannel-selling",
+    "pass": 1
+   },
+   {
+    "quote": "“Can I create well-researched emails at scale?”",
+    "url": "https://www.amplemarket.com/multichannel-selling",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Amplemarket: Partner Program — Get paid for every referral",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "“We love working with partners who share our belief that sales can be smarter, faster, and more human. Our partner program is designed to create real value, not just for us but for every business and community our partners reach.”",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "t partner program for",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "We welcome agencies, consultants, creators, VC firms, GTM professionals, and individuals who want to share the Amplemarket love. If you believe in the power of AI-driven sales and are passionate about helping sales teams succeed, you’re a great fit.",
+    "url": "https://www.amplemarket.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "LILT delivers advanced AI-powered translation, localization, and data labelling services that integrate machine learning and neural machine translation to support over 100 languages. Their platform enables enterprises, government agencies, and AI developers to translate, create, and summarize content across text, speech, and video with high accuracy and security.",
+    "url": "https://www.amplemarket.com/customers/lilt",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本企業には操作習得に2-3ヶ月の学習期間が必要で、チーム展開の障壁となる",
+    "url": "https://ai-biz-tools.com/blog/amplemarket-guide/",
+    "pass": 3
+   },
+   {
+    "quote": ": 主に欧米企業のデータが中心で、日本市場向けのリード発掘には限界がある",
+    "url": "https://ai-biz-tools.com/blog/amplemarket-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "A. UIは英語のみですが、メール本文や企業名の検索では日本語入力に対応しています",
+    "url": "https://ai-biz-tools.com/blog/amplemarket-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "公式ページ・料金またはDocsを確認しましたが、日本語UIと日本語入力での品質は未実機確認です",
+    "url": "https://www.chinouken.com/tools/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarketの公式サイトに日本語ページはありますか？",
+    "url": "https://www.chinouken.com/tools/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "公式サイトを取得しましたが、日本語ページは確認できていません",
+    "url": "https://www.chinouken.com/tools/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "画面や入出力の日本語の扱いは、冒頭の「日本語で使う前に」を見てください",
+    "url": "https://www.chinouken.com/tools/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "実際の性能、使い勝手、日本からの契約可否は未検証です",
+    "url": "https://www.chinouken.com/tools/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "掲載・記事制作の案内（English / 日本語）",
+    "url": "https://www.chinouken.com/tools/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarketとは 料金・無料試用・日本語対応 — 知能圏",
+    "url": "https://www.chinouken.com/tools/amplemarket",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Amplemarket. 概要、コネクタ、統合 — なぜAmplemarketを選ぶべきか？ 営業チームを拡大せずに売上を伸ばしたい企業にとって、Amplemarketは最適なソリューションです。 AI・自動化・人間的なパーソナライゼーションを融合し、従来のCRMやメール配信ツールを超えるパフォーマンスを実現。",
+    "url": "https://hellip.com/ja/product/amplemarket.html",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket とは？AI営業コパイロットの機能・料金・2億件DBの活用法 — Apr 7, 2026 · Amplemarketとは、2億件のデータベースを活用したAI営業コパイロットツールです。 自動化機能、料金プラン、効果的な使い方まで実際の画面付きで分かりやすく紹介します。",
+    "url": "https://ai-biz-tools.com/blog/amplemarket-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarketとは 料金・無料試用・日本語対応 — 知能圏 — 恒久的な無料プランはなく、全プランに無料試用があります。 公式サイトに日本語ページなし。 Amplemarketは2億件規模の連絡先データベース、意図シグナルの検出、メール・SNS・電話のシーケンス、到達性の管理を一つにまとめた営業基盤です。",
+    "url": "https://www.chinouken.com/tools/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket: All-in-one sales platform for teams & AI agents — James evaluated Amplemarket in a previous role and just started as Head of Sales at dambase. A new seat is the best moment to reconnect.",
+    "url": "https://www.amplemarket.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket（アンプルマーケット）とは？料金・機能・日本語対応まと... — Amplemarket（アンプルマーケット）は、アメリカ発のCRM・SFAツールです。 AI 搭載の B2B 営業オールインワンプラットフォーム。 リードデータベース・メール送信・電話・LinkedIn を統合し、AI SDR が見込み客との初期コンタクトを自動化。",
+    "url": "https://saasnavi.net/tools/amplemarket/",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket: Sign in — Parallel Dialer calls multiple prospects at once and filters voicemail, so you spend more time selling.",
+    "url": "https://app.amplemarket.com/login",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket Customers: Case Studies & Success Stories — The most successful sales teams run on Amplemarket. Check out our customer success stories and case studies on revenue growth, consolidation, and AI excellence.",
+    "url": "https://www.amplemarket.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Featurebase – Amplemarket Customer Case Study — When Awni, Staff Product Manager at Amplemarket, began looking for a better solution, he wanted a tool that's modern, adaptable, and would fit the teams workflow.",
+    "url": "https://www.featurebase.app/customers/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket B2B Case Studies & Customer Successes — See how Amplemarket solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket ROI: Published Customer Results (2026) — Aug 7, 2026 · This review compares nine selected Amplemarket customer stories across cost, time, engagement, meetings, pipeline, and revenue attribution. They are vendor-published cases, not a representative average, so buyers should test each mechanism against their own baseline, stack, adoption, and economics.",
+    "url": "https://www.amplemarket.com/blog/amplemarket-roi",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring Amplemarket as the Customer — Explore case studies featuring Amplemarket as the customer — learn how vendors and partners helped Amplemarket solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket Revenue 2024: $14.9M Est., $12M Raised — Oct 30, 2026 · Amplemarket 2024 estimated revenue: $14.9M (up from $4.1M in 2022). Total funding: $12M across 1 round. 102 employees. Founded 2016. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket 2026 Company Profile: Valuation, Funding ...Amplemarket – Company Insights & Financial Strength – 2026Amplemarket - 2026 Company Profile, Team, Funding ... - TracxnAmplemarket Stock Price, Funding, Valuation, Revenue ...Amplemarket (AI) — Funding, Investors & Signals 2026Amplemarket Funding History: $12.0M | Indexed.vc — Information on valuation, funding, cap tables, investors, and exe",
+    "url": "https://pitchbook.com/profiles/company/435468-61",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket – Company Insights & Financial Strength – 2026 — Discover Amplemarket's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket - 2026 Company Profile, Team, Funding ... - TracxnAmplemarket Stock Price, Funding, Valuation, Revenue ...Amplemarket (AI) — Funding, Investors & Signals 2026Amplemarket Funding History: $12.0M | Indexed.vc — Mar 3, 2026 · Amplemarket is a series A company based in San Francisco (United States), founded in 2014 by Micael Oliveira. It operates as a Provider of an AI sales copilot platfo",
+    "url": "https://tracxn.com/d/companies/amplemarket/__k8PkvEdXDd_HM0nk6T4ffLRH5vDzJ016HF5ElepEc1A",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket Stock Price, Funding, Valuation, Revenue ... — Apr 6, 2022 · See Amplemarket funding rounds, investors, investments, exits and more. Evaluate their financials based on Amplemarket's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/amplemarket/financials",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Amplemarket (@amplemarket) / X AI Sales Platform to accelerate growth. Amplemarket AI finds intent signals, enriches leads, writes personalized outreach, and helps reps close more deals.",
+    "url": "https://x.com/amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket on X: \"“Like a very smart #salesperson who can ... Amplemarket on X: \"“Like a very smart #salesperson who can work without ever sleeping” ⚡ Check out Amplemarket partner Liron Kaplan explaining how #AI technology can maximize and #scale your team’s potential.💁♀️ Learn more: https://t.co/RmWaNNq9u5 #buyingintent #intentdata #sales\"",
+    "url": "https://x.com/amplemarket/status/1693590005971612040",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket on X: \"A tiny peek at what our design team's been ... Amplemarket on X: \"A tiny peek at what our design team's been cooking in the last seven months 🔥\"",
+    "url": "https://x.com/amplemarket/status/2108556164740899050",
+    "pass": 3
+   },
+   {
+    "quote": "\"#Amplemarket\" - Results on X | Live Posts & Updates Boost your sales game with #Amplemarket! 🏆 This AI platform streamlines processes and uncovers leads, making outreach more effective and efficient—so you can focus on closing deals.",
+    "url": "https://x.com/hashtag/Amplemarket",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket on X: \"A tiny peek at what our design team's been ... Oct 9, 2026 · Amplemarket on X: \"A tiny peek at what our design team's been cooking in the last seven months 🔥\"",
+    "url": "https://x.com/amplemarket/status/2108556164740899050",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "James Luong - Amplemarket | LinkedInAmplemarket - LinkedInAmplemarket | LinkedInMeredith Dunlap - Amplemarket HQ | LinkedInHiram G. - Amplemarket | LinkedInPavol Poljak - Product @ Amplemarket | LinkedInArtem Avdacev - Duo by Amplemarket | LinkedIn · Experience: Amplemarket · Education: San Francisco State University · Location: Annapolis · 500+ connections on LinkedIn. View James Luong’s profile ",
+    "url": "https://www.linkedin.com/in/jameskluong",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket - LinkedIn Empower reps, uncover opportunities, and grow revenue with an all-in-one AI platform. What our customers say: - DataStax: How DataStax replaced 11x.ai with Amplemarket to close 7+ enterprise...",
+    "url": "https://ea.linkedin.com/company/amplemarket?trk=products_seo_search",
+    "pass": 3
+   },
+   {
+    "quote": "Amplemarket | LinkedIn Amplemarket helps teams streamline the most tedious tasks that consume sales teams’ time - increasing the volume and quality of leads they interact with while reducing the time it takes to...",
+    "url": "https://mx.linkedin.com/products/amplemarket/",
+    "pass": 3
+   },
+   {
+    "quote": "Meredith Dunlap - Amplemarket HQ | LinkedInHiram G. - Amplemarket | LinkedInPavol Poljak - Product @ Amplemarket | LinkedInArtem Avdacev - Duo by Amplemarket | LinkedIn · Experience: Amplemarket HQ · Education: Ohio Northern University · Location: Greater Cleveland · 500+ connections on LinkedIn. Experiencia: Amplemarket · Educación: Tecnológico de Monterrey · Ubicación: 64349 · 175 contactos en L",
+    "url": "https://www.linkedin.com/in/meredithfabo",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Amplemarket | San Francisco CA - FacebookAmple Mart | Bangalore - FacebookEvaluate Amplemarket on End to End Orchestration - FacebookHe booked a demo with Amplemarket. Not because he wanted to ...Ample | Cincinnati OH - FacebookAmple Food Market - FacebookThrowback to beginning of June when we let Amplemarket loose ... Oct 29, 2024 · Our co-founder Mica sat down with SalesTechStar to talk about mo",
+    "url": "https://www.facebook.com/amplemarket/",
+    "pass": 3
+   },
+   {
+    "quote": "Evaluate Amplemarket on End to End Orchestration - Facebook Amplemarket is positioned as an AI-powered sales engagement platform that combines prospecting data, intent signals, and multichannel outreach to...",
+    "url": "https://www.facebook.com/fb-answers/evaluate-the-ai-powered-sales-automation-company-amplemarket-on-end-to-end-orchestration/",
+    "pass": 3
+   },
+   {
+    "quote": "He booked a demo with Amplemarket. Not because he wanted to ... Nov 17, 2026 · He booked a demo with Amplemarket. Not because he wanted to buy the software. Because he wanted to work there. Roy J. Shin used that conversation to learn about the company, the people and the opportunity. And what stood out wasn't just the technology.",
+    "url": "https://www.facebook.com/HappySelling.io/videos/he-booked-a-demo-with-amplemarketnot-because-he-wanted-to-buy-the-softwarebecaus/4181069702131629/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.amplemarket.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amplemarket.com/partnerships",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amplemarket.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amplemarket.com/wall-of-love",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amplemarket.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amplemarket.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amplemarket.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amplemarket.com/customers/clara",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amplemarket.com/customers/oreilly",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amplemarket.com/customers/ideals",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amplemarket.com/customers/wasabi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amplemarket.com/customers/lilt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amplemarket.com/customers/sendoso",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amplemarket.com/multichannel-selling",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amplemarket.com/for-sellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amplemarket.com/for-sales-leaders",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amplemarket.com/demo",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/6350808bc45bd0c902af10e6/688cf8fa3748669f0fed8430_am-partners-why-grow.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/6350808bc45bd0c902af10e6/688cf90a1cf09b43e6e7901f_am-partners-why-ai-copilot.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/6350808bc45bd0c902af10e6/688cf916fb5f6499c4aa8297_am-partners-why-support.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/6350808bc45bd0c902af10e6/686c0f11aeb3f857a3ca619a_am-partners-bruno-santos.avif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://hellip.com/ja/product/amplemarket.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai-biz-tools.com/blog/amplemarket-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chinouken.com/tools/amplemarket",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Amazon.co.jp",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://app.amplemarket.com/login",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.amazon.co.jp/-/en/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.featurebase.app/customers/amplemarket",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/amplemarket",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/amplemarket",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/435468-61",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/amplemarket",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/amplemarket/__k8PkvEdXDd_HM0nk6T4ffLRH5vDzJ016HF5ElepEc1A",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/amplemarket",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/amplemarket/status/1693590005971612040",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/amplemarket/status/2108556164740899050",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Amplemarket",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/jameskluong",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ea.linkedin.com/company/amplemarket?trk=products_seo_search",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/products/amplemarket/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/meredithfabo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/amplemarket/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/evaluate-the-ai-powered-sales-automation-company-amplemarket-on-end-to-end-orchestration/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HappySelling.io/videos/he-booked-a-demo-with-amplemarketnot-because-he-wanted-to-buy-the-softwarebecaus/4181069702131629/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/amplemarket",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/amplemarket/status/2108556164740899050",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Amplemarket 日本 導入",
+   "results": [
+    "https://hellip.com/ja/product/amplemarket.html",
+    "https://ai-biz-tools.com/blog/amplemarket-guide/",
+    "https://www.chinouken.com/tools/amplemarket",
+    "https://www.amplemarket.com/",
+    "https://saasnavi.net/tools/amplemarket/",
+    "https://skywork.ai/skypage/ja/amplemarket-ai-sales-acceleration/1984180892361629696",
+    "https://saasmap.jp/tools/amplemarket"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Amplemarket 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Amazon.co.jp",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://app.amplemarket.com/login",
+    "https://www.amazon.co.jp/-/en/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://r.amazon.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Amplemarket Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Amplemarket manufacturing customer case study",
+   "results": [
+    "https://www.amplemarket.com/customers",
+    "https://www.featurebase.app/customers/amplemarket",
+    "https://www.casestudies.com/company/amplemarket",
+    "https://www.amplemarket.com/blog/amplemarket-roi",
+    "https://www.casestudies.com/customer/amplemarket",
+    "https://www.featuredcustomers.com/vendor/amplemarket/case-studies",
+    "https://userpilot.com/blog/amplemarket-case-study/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Amplemarket white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Amplemarket founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/amplemarket",
+    "https://pitchbook.com/profiles/company/435468-61",
+    "https://compworth.com/company/amplemarket",
+    "https://tracxn.com/d/companies/amplemarket/__k8PkvEdXDd_HM0nk6T4ffLRH5vDzJ016HF5ElepEc1A",
+    "https://www.cbinsights.com/company/amplemarket/financials",
+    "https://bouncewatch.com/company/amplemarket",
+    "https://indexed.vc/companies/amplemarket"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Amplemarket",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/khisbike/n/nd5c652aeecaa?hl=en",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/marcusevans/n/nb8a4fd5ab045",
+    "https://note.com/kentabright/n/nb116f899a6ac"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Amplemarket",
+   "results": [
+    "https://x.com/amplemarket",
+    "https://x.com/amplemarket/status/1693590005971612040",
+    "https://x.com/amplemarket/status/2108556164740899050",
+    "https://x.com/hashtag/Amplemarket",
+    "https://x.com/amplemarket/status/2031802479457816810",
+    "https://x.com/luismbat",
+    "https://x.com/atishayhyperke/status/2112619944948932726"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Amplemarket",
+   "results": [
+    "https://www.linkedin.com/in/jameskluong",
+    "https://ea.linkedin.com/company/amplemarket?trk=products_seo_search",
+    "https://mx.linkedin.com/products/amplemarket/",
+    "https://www.linkedin.com/in/meredithfabo",
+    "https://mx.linkedin.com/in/hiram-garcia-u",
+    "https://ca.linkedin.com/in/aavdacev",
+    "https://sk.linkedin.com/in/pavol-poljak"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Amplemarket",
+   "results": [
+    "https://www.facebook.com/amplemarket/",
+    "https://www.facebook.com/amplemart/",
+    "https://www.facebook.com/fb-answers/evaluate-the-ai-powered-sales-automation-company-amplemarket-on-end-to-end-orchestration/",
+    "https://www.facebook.com/HappySelling.io/videos/he-booked-a-demo-with-amplemarketnot-because-he-wanted-to-buy-the-softwarebecaus/4181069702131629/",
+    "https://www.facebook.com/helloample/",
+    "https://www.facebook.com/p/Ample-Food-Market-100065667695745/",
+    "https://www.facebook.com/amplemarket/videos/throwback-to-beginning-of-june-when-we-let-amplemarket-loose-in-london-our-star-/1215032822541148/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Amplemarket note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.amplemarket.com/",
+    "https://www.amplemarket.com/about",
+    "https://www.cbinsights.com/company/amplemarket/people",
+    "https://www.crunchbase.com/person/joão-batalha",
+    "https://rocketreach.co/amplemarket-management_b4b923d0fb27d5a9",
+    "https://softwareengineeringdaily.com/podcasts/amplemarket-with-joao-batalha/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Amplemarket X 投稿",
+   "results": [
+    "https://x.com/amplemarket",
+    "https://x.com/amplemarket/status/2108556164740899050",
+    "https://www.amplemarket.com/",
+    "https://www.amplemarket.com/mcp",
+    "https://www.instagram.com/amplemarket/",
+    "https://www.youtube.com/@amplemarket",
+    "https://app.amplemarket.com/login"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部30頁・検索12回）"
+ }
+}

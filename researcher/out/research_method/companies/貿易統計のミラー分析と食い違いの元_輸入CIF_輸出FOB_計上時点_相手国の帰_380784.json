@@ -8,590 +8,8 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-11-11T10:43:26.190907+00:00",
+ "researched_at": "2026-12-02T11:18:30.039741+00:00",
  "evidence": {
-  "一次情報の探し方": [
-   {
-    "quote": "為替レートに関連して貿易収支が取り上げられる場合、そのデータ元は「国際収支統計」（財務省・日本銀行）",
-    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ただ、国際収支統計は実績値が明らかになるまで時間がかかります",
-    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "速報性が高いのは貿易統計（財務省）における貿易収支",
-    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "と表記されていますが、計算の考え方は国際収支統計と同じです",
-    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2023年３月の貿易統計の速報値は４月20日に公表されてます",
-    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "国際収支統計の貿易収支の赤字は、貿易統計のそれより少ない",
-    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "国際収支統計の貿易収支の赤字は、貿易統計の「貿易収支」より少ない傾向",
-    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "下の図は、それぞれの統計の輸出額から輸入額を差し引いた貿易収支を比較したものです",
-    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "そして、貿易統計の貿易収支から国際収支統計の貿易収支を差し引いた金額を緑色の棒グラフで示しています",
-    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "国際収支統計の貿易収支は貿易統計の貿易収支よりも少ない傾向にあることがわかります",
-    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "（出典）「貿易統計」（財務省）、「国際収支統計」（財務省・日本銀行）をもとに作成",
-    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "輸入額の違いが両統計の貿易収支の違いの主因",
-    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "なぜ国際収支統計における貿易収支の赤字幅が、貿易統計のそれより小さくなる",
-    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "下の図は、貿易統計の輸入額と国際収支統計の輸入額を折れ線グラフで、貿易統計の輸入額から国際収支統計の輸入額を差し引いたものと、緑色の棒グラフで示しています",
-    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "棒グラフは上向き、すなわち、貿易統計の輸入額が一貫して国際収支統計の輸入額より大きいことがわかります",
-    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "国際収支統計の貿易収支と貿易統計（通関ベース）との相違点",
-    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "貿易収支は、財務省関税局が発表している貿易統計（以下「貿易統計」といいます）を基礎資料として作成しています",
-    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "しかし、両統計には以下のように、計上する範囲や時期などの基準が異なるため、国際収支統計に計上する際には、ＩＭＦの基準に従って所要の調整を行っています",
-    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "貿易統計として公表される輸入金額は、我が国通関地点における貨物価格（ＣＩＦ：Cost, Insurance and Freight、貨物代金に加えて、仕向地までの運賃・保険料が含まれた価格）を集計したものです",
-    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "他方、国際収支統計においては、物の取引と、サービスの取引とは区別して計上することを原則としているため、貿易収支には、輸出国における船積み価格（ＦＯＢ：Free On Board、本船渡し価格）を計上し、運賃・保険料等の諸経費については、サービス収支に計上しています",
-    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "貿易統計は、我が国の税関における貨物の通関という観点に立ち、物の輸出入を物理的に捕らえ、税関を通過した時点（関税境界）を計上する時期・範囲としています",
-    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "しかし、国際収支統計は、税関を通過したかどうかに関わらず、居住者と非居住者の間で所有権が移転した貨物を計上しています",
-    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、日本がアメリカ製の人工衛星を購入し、アメリカで打ち上げるケースについては、人工衛星の所有権がアメリカから日本に移転した時点で国際収支統計の貿易収支には計上されますが、人工衛星は関税境界を越えませんので、貿易統計には計上されません",
-    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "※貿易統計に関する詳細については、",
-    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴 | Lanes",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "貿易ニュース×統計×企業データを1画面に集約する分析アプリ",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "答えの筆頭が、国連の貿易統計データベース「UN Comtrade」です",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "UN Comtradeは約200カ国・地域が国連に報告する公式貿易統計を集約したデータベースで、1962年以降の輸出入を品目（HSコード）単位で検索できます",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "「報告国によるデータの欠落・遅延」「鏡像統計の不一致」「再輸出・経由地の扱い」の3点を押さえると、数字の読み間違いを防げます",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "UN Comtradeは、国連統計部が運営する国際貿易統計データベースです",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "各国の税関統計をもとに、約200カ国・地域の輸出入を1962年から収録しています",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ここで選んだ国の税関統計が数字の出どころになります",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "たとえばReporterを日本、Partnerをベトナムにした輸入額は、日本の税関統計から見た数字です",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "対象国の報告が欠けている期間は、相手国側の報告（鏡像統計）で補って読むのが実務の定石です",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "なお、日本の輸入に絞って相手国シェアやHHI（輸入集中度）を財務省貿易統計で調べる通し手順は、別記事「",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "UN Comtrade（comtradeplus.un.org）: 国連統計部の公式貿易統計データベース",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "WTO Stats（stats.wto.org）: WTOの統計ポータル",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "取引先や調達先の国が「何で稼ぎ、何に頼っているか」を、貿易統計で確かめるための入口です",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "4 For IFFs, see for example: https://www.oecd.org/corruption/Illicit_Financial_Flows_from_Developing_Countries.pdf",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "5 For more information, see https://unstats.un.org/unsd/trade/eg-imts/IMTS%202010%20(English).pdf",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://www150.statcan.gc.ca/n1/en/pub/13-605-x/2018001/article/54962-eng.pdf?st=DUPYB3kM",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://unstats.un.org/unsd/tradekb/Knowledgebase/50231/Asymmetry-in-foreign-trade-statistics-in-Mediterranean-",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "trade-statistics-in-Mediterranean-partner-countries",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The UN Comtrade databases, the primary source of official merchandise trade data collected",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴 | Lanes",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "本記事では、登録からデータの落とし穴、類似データベースとの使い分けまでを一気に解説します",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "データの落とし穴3点",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "「報告国によるデータの欠落・遅延」「鏡像統計の不一致」「再輸出・経由地の扱い」の3点を押さえると、数字の読み間違いを防げます",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "注意したいのは、2023年に旧サイトから新プラットフォーム「UN Comtrade Plus」（comtradeplus.un.org）へ移行している点です",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ベトナム側の報告とは一致しません（理由は後述の落とし穴②で説明します）",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Recognising the challenge of adjusting trade in goods data from an overseas trade statistics (OTS) to a balance of payments (BoP) basis, we are reviewing our balance of payments adjustments and we will continue to investigate the potential of alternative reconciliation analysis such as the measurement of bias in global asymmetries.",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "pitfalls of commonly used trade asymmetry measures and is therefore more suited for",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "trade balance using unmirrored (one-sided) data will naturally be biased due to the structural",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "(Farhad et al., 2023). Alternatively, compositional bias can be addressed using complex",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "【示唆】「どこで作られたか」を知りたいときは、再輸出を除いた国産品輸出（Domestic Export）を選べるか確認するか、経由地を挟まない相手国側の輸入報告と突き合わせて読むのが安全です",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "補足すると、BACIはComtradeの生データからCIF費用を推計して取り除き、報告国の信頼性で重み付けすることで、輸出側と輸入側の食い違いを1つの値に調整した研究用データセットです（現行版は202601、HS17版は2017〜2024年を収録）",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "鏡像の突き合わせを自分でやりたくない分析には、BACIのような調整済みデータが向きます",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "HSコードを調べ、ReporterとPartnerを切り替え、鏡像を突き合わせる——一度なら数十分でも、月次のルーチンにするには重い作業です",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "データは鏡像調整済みのCEPII BACI（HS17）なので、輸出側・輸入側の報告を自分で突き合わせる必要もありません",
-    "url": "https://lanes.info/un-comtrade-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "differences, including undetected under and over -declaration of values, different value estimates for",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Source: UN Comtrade estimates",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Estimate of the import value impacted by time lag $",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Estimate as percent (%) of R total imports %",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The m ethod to estimate time lags would depend on dominant mode of transport. In case of sea",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Estimate of the import value in million impacted by time lag $234",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Estimate as percent (%) of CAN total imports 0.5%",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "CIF/FOB valuation estimate –",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "*CIF/FOB estimate 1.2",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "*CIF/FOB estimate 0",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "*CIF/FOB estimate 9",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Seaborne Trade Estimates – Archive",
-    "url": "https://uncomtrade.org/docs/bilateral-asymmetries/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Trade asymmetries exist for many reasons including coverage and methodological differences, timing and valuation differences and discrepancies in the currency conversions of the final estimates. These reasons are",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Trade asymmetries are, as a share of global trade volumes, very small (IMF estimates global current account asymmetries vary between 0.1 to 1.0% in most years). Even though they are relatively small as a percentage of total trade, asymmetries can look large expressed in billions of dollars, and between bilateral pairs of trading partners.",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Those less familiar with international trade data may find the multiplicity of estimates available difficult to navigate. Standard international sources appear to offer multiple versions of UK trade data. For example:",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "shows the value of these adjustments in aggregate as well as the OTS data from HMRC (excluding HMRCs estimate of non-monetary gold, which we estimate separately from a different source). These adjustments are described in more detail in our published balance of payments",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "In the UK we use over 30 different data sources to estimate trade in services including our detailed and recently improved quarterly international trade in services survey. Our",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "UK Trade in Goods estimates and the ‘Rotterdam Effect’",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "For trade in goods data collection HMRC has special below-threshold procedures for EU data that is sourced through the Intrastat survey. This means that for trade below a certain value the HMRC estimates the value of exports and imports. This accounts for around 3% by value for dispatches (exports) and 7% by value for arrivals (imports) of total trade in goods.",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ") and remove the reporting burden on the exporter. Whilst this has the obvious short-coming of not addressing the underlying measurement issues, it is cost effective, pragmatic and reliably produces a single set of trade estimates for the same trade flow. A similar approach is being implemented by the EU for intra-EU trade through the",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Carrère and Grigoriou (2015) estimated that as much as 23% of recorded trade flows on the",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "rate is estimated (and removed) via a gravity-type model before discrepancies are further",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "threshold is a useful, yet rough estimate. This facilitates the need for bilateral asymmetry",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "as weight for the DI. While average and median give an estimate of how most transactions are",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "reported, the weighted average gives an estimate of how most of the trade value is reported.",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "from both accounts is taken as weight for the DI. While average and median give an estimate of",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "how most transactions are reported, weighted average gives an estimate of how most of trade",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "between a pair of countries. However, both export and import values can be estimated using",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "can construct similar profiles and estimates of trade balances by using the software tools",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Mirror data, therefore, is a necessary tool for deriving correct estimates of trade balances. Yet,",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "the disagreements between FOB and CIF estimates can range from very mild (Argentina) to",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "remain the only way to estimate imports. Tables 3 through 14 in the Appendix show the number",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "considers only reported imports (or exports) to estimate international trade flows will inevitably",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "one implies that looking at mirror data might be a better way to estimate the volume of imports",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "mirror data remains the only way to estimate imports. All visualizations relate to 2017, and",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
   "実例": [
    {
     "quote": "例えば、みずほ銀行チーフ・マーケット・エコノミストの唐鎌大輔氏は、下記のnote(comemo）で",
@@ -900,7 +318,329 @@
     "first_seen": "2026-11-09"
    }
   ],
+  "突き合わせ・推定": [
+   {
+    "quote": "【示唆】「どこで作られたか」を知りたいときは、再輸出を除いた国産品輸出（Domestic Export）を選べるか確認するか、経由地を挟まない相手国側の輸入報告と突き合わせて読むのが安全です",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "補足すると、BACIはComtradeの生データからCIF費用を推計して取り除き、報告国の信頼性で重み付けすることで、輸出側と輸入側の食い違いを1つの値に調整した研究用データセットです（現行版は202601、HS17版は2017〜2024年を収録）",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "鏡像の突き合わせを自分でやりたくない分析には、BACIのような調整済みデータが向きます",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "HSコードを調べ、ReporterとPartnerを切り替え、鏡像を突き合わせる——一度なら数十分でも、月次のルーチンにするには重い作業です",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "データは鏡像調整済みのCEPII BACI（HS17）なので、輸出側・輸入側の報告を自分で突き合わせる必要もありません",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "differences, including undetected under and over -declaration of values, different value estimates for",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Source: UN Comtrade estimates",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Estimate of the import value impacted by time lag $",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Estimate as percent (%) of R total imports %",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The m ethod to estimate time lags would depend on dominant mode of transport. In case of sea",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Estimate of the import value in million impacted by time lag $234",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Estimate as percent (%) of CAN total imports 0.5%",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "CIF/FOB valuation estimate –",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "*CIF/FOB estimate 1.2",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "*CIF/FOB estimate 0",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "*CIF/FOB estimate 9",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Seaborne Trade Estimates – Archive",
+    "url": "https://uncomtrade.org/docs/bilateral-asymmetries/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Trade asymmetries exist for many reasons including coverage and methodological differences, timing and valuation differences and discrepancies in the currency conversions of the final estimates. These reasons are",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Trade asymmetries are, as a share of global trade volumes, very small (IMF estimates global current account asymmetries vary between 0.1 to 1.0% in most years). Even though they are relatively small as a percentage of total trade, asymmetries can look large expressed in billions of dollars, and between bilateral pairs of trading partners.",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Those less familiar with international trade data may find the multiplicity of estimates available difficult to navigate. Standard international sources appear to offer multiple versions of UK trade data. For example:",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "shows the value of these adjustments in aggregate as well as the OTS data from HMRC (excluding HMRCs estimate of non-monetary gold, which we estimate separately from a different source). These adjustments are described in more detail in our published balance of payments",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "In the UK we use over 30 different data sources to estimate trade in services including our detailed and recently improved quarterly international trade in services survey. Our",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "UK Trade in Goods estimates and the ‘Rotterdam Effect’",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "For trade in goods data collection HMRC has special below-threshold procedures for EU data that is sourced through the Intrastat survey. This means that for trade below a certain value the HMRC estimates the value of exports and imports. This accounts for around 3% by value for dispatches (exports) and 7% by value for arrivals (imports) of total trade in goods.",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ") and remove the reporting burden on the exporter. Whilst this has the obvious short-coming of not addressing the underlying measurement issues, it is cost effective, pragmatic and reliably produces a single set of trade estimates for the same trade flow. A similar approach is being implemented by the EU for intra-EU trade through the",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Carrère and Grigoriou (2015) estimated that as much as 23% of recorded trade flows on the",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "rate is estimated (and removed) via a gravity-type model before discrepancies are further",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "threshold is a useful, yet rough estimate. This facilitates the need for bilateral asymmetry",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "as weight for the DI. While average and median give an estimate of how most transactions are",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "reported, the weighted average gives an estimate of how most of the trade value is reported.",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "from both accounts is taken as weight for the DI. While average and median give an estimate of",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "how most transactions are reported, weighted average gives an estimate of how most of trade",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "between a pair of countries. However, both export and import values can be estimated using",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "can construct similar profiles and estimates of trade balances by using the software tools",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Mirror data, therefore, is a necessary tool for deriving correct estimates of trade balances. Yet,",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "the disagreements between FOB and CIF estimates can range from very mild (Argentina) to",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "remain the only way to estimate imports. Tables 3 through 14 in the Appendix show the number",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "considers only reported imports (or exports) to estimate international trade flows will inevitably",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "one implies that looking at mirror data might be a better way to estimate the volume of imports",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "mirror data remains the only way to estimate imports. All visualizations relate to 2017, and",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴 | Lanes",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "本記事では、登録からデータの落とし穴、類似データベースとの使い分けまでを一気に解説します",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "データの落とし穴3点",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "「報告国によるデータの欠落・遅延」「鏡像統計の不一致」「再輸出・経由地の扱い」の3点を押さえると、数字の読み間違いを防げます",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "注意したいのは、2023年に旧サイトから新プラットフォーム「UN Comtrade Plus」（comtradeplus.un.org）へ移行している点です",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ベトナム側の報告とは一致しません（理由は後述の落とし穴②で説明します）",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Recognising the challenge of adjusting trade in goods data from an overseas trade statistics (OTS) to a balance of payments (BoP) basis, we are reviewing our balance of payments adjustments and we will continue to investigate the potential of alternative reconciliation analysis such as the measurement of bias in global asymmetries.",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "pitfalls of commonly used trade asymmetry measures and is therefore more suited for",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "trade balance using unmirrored (one-sided) data will naturally be biased due to the structural",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "(Farhad et al., 2023). Alternatively, compositional bias can be addressed using complex",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": "貿易統計と国際収支統計における貿易収支とは、計上時点（国際収支では所有権の移転）、価額の計上方法（国際収支では輸出入ともFOB価格）などの点で統計の計上方法が異なります",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "なお、統計計上時点は、水産品等の洋上輸出、郵便物の輸出入など貨物の性質、取扱方法等により若干の例外があります",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴 | Lanes",
     "url": "https://lanes.info/un-comtrade-guide/",
@@ -1225,6 +965,362 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "なお、統計データは毎月、財務省より公表されています",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "貿易統計と国際収支統計における貿易収支とは、計上時点（国際収支では所有権の移転）、価額の計上方法（国際収支では輸出入ともFOB価格）などの点で統計の計上方法が異なります",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "輸入する貨物の引取申告の際に申告された価格（仕入書その他の輸入取引に係る書類に記載された貨物の価格でも可）を用いて作成する輸入統計",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "輸入する貨物の納税申告の際に申告された価格（CIF価格）を用いて作成する貿易統計",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "なお、統計計上時点は、水産品等の洋上輸出、郵便物の輸出入など貨物の性質、取扱方法等により若干の例外があります",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "品目分類は輸出（入）統計品目表（昭和62年大蔵省告示第94号）によっており、「国際統一商品分類」（HS）に準拠して作成されているものです",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "なお、輸出統計品目表と輸入統計品目表とでは、HS条約の品目表の6桁までの番号区分は共通ですが、統計細分の体系は国ごとに異なっています",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "数量は、統計品目表記載の単位によっており、単位未満は切り捨てています",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "貿易統計における数量および価額の符号は下記によります",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "さらに、各国の貿易統計を比較分析するためにも、品目表は各国同一であることが望ましい",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "HSは、下記に述べる「部」、「類」、「項」及び「号」という区分に分けられており、更に、各表は国内法令等に基づき、号の下に税表細分及び統計細分を設定することで、より詳細な商品分類がなされています",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "輸出入統計品目表に基づくもので、号を統計目的のためさらに分類区分したものであり、3桁の数字で表記",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "輸出統計品目表および輸入統計品目表の階層順テーブル",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1996年4月から貿易統計のドル建て表示が財務省から発表されなくなり、円建てのみの公表となった関係で月次のドル換算レートも発表されなくなりました",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "為替レートに関連して貿易収支が取り上げられる場合、そのデータ元は「国際収支統計」（財務省・日本銀行）",
+    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ただ、国際収支統計は実績値が明らかになるまで時間がかかります",
+    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "速報性が高いのは貿易統計（財務省）における貿易収支",
+    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "と表記されていますが、計算の考え方は国際収支統計と同じです",
+    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2023年３月の貿易統計の速報値は４月20日に公表されてます",
+    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "国際収支統計の貿易収支の赤字は、貿易統計のそれより少ない",
+    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "国際収支統計の貿易収支の赤字は、貿易統計の「貿易収支」より少ない傾向",
+    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "下の図は、それぞれの統計の輸出額から輸入額を差し引いた貿易収支を比較したものです",
+    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "そして、貿易統計の貿易収支から国際収支統計の貿易収支を差し引いた金額を緑色の棒グラフで示しています",
+    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "国際収支統計の貿易収支は貿易統計の貿易収支よりも少ない傾向にあることがわかります",
+    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "（出典）「貿易統計」（財務省）、「国際収支統計」（財務省・日本銀行）をもとに作成",
+    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "輸入額の違いが両統計の貿易収支の違いの主因",
+    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "なぜ国際収支統計における貿易収支の赤字幅が、貿易統計のそれより小さくなる",
+    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "下の図は、貿易統計の輸入額と国際収支統計の輸入額を折れ線グラフで、貿易統計の輸入額から国際収支統計の輸入額を差し引いたものと、緑色の棒グラフで示しています",
+    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "棒グラフは上向き、すなわち、貿易統計の輸入額が一貫して国際収支統計の輸入額より大きいことがわかります",
+    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "国際収支統計の貿易収支と貿易統計（通関ベース）との相違点",
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "貿易収支は、財務省関税局が発表している貿易統計（以下「貿易統計」といいます）を基礎資料として作成しています",
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "しかし、両統計には以下のように、計上する範囲や時期などの基準が異なるため、国際収支統計に計上する際には、ＩＭＦの基準に従って所要の調整を行っています",
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "貿易統計として公表される輸入金額は、我が国通関地点における貨物価格（ＣＩＦ：Cost, Insurance and Freight、貨物代金に加えて、仕向地までの運賃・保険料が含まれた価格）を集計したものです",
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "他方、国際収支統計においては、物の取引と、サービスの取引とは区別して計上することを原則としているため、貿易収支には、輸出国における船積み価格（ＦＯＢ：Free On Board、本船渡し価格）を計上し、運賃・保険料等の諸経費については、サービス収支に計上しています",
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "貿易統計は、我が国の税関における貨物の通関という観点に立ち、物の輸出入を物理的に捕らえ、税関を通過した時点（関税境界）を計上する時期・範囲としています",
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "しかし、国際収支統計は、税関を通過したかどうかに関わらず、居住者と非居住者の間で所有権が移転した貨物を計上しています",
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "例えば、日本がアメリカ製の人工衛星を購入し、アメリカで打ち上げるケースについては、人工衛星の所有権がアメリカから日本に移転した時点で国際収支統計の貿易収支には計上されますが、人工衛星は関税境界を越えませんので、貿易統計には計上されません",
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "※貿易統計に関する詳細については、",
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴 | Lanes",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "貿易ニュース×統計×企業データを1画面に集約する分析アプリ",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "答えの筆頭が、国連の貿易統計データベース「UN Comtrade」です",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "UN Comtradeは約200カ国・地域が国連に報告する公式貿易統計を集約したデータベースで、1962年以降の輸出入を品目（HSコード）単位で検索できます",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "「報告国によるデータの欠落・遅延」「鏡像統計の不一致」「再輸出・経由地の扱い」の3点を押さえると、数字の読み間違いを防げます",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "UN Comtradeは、国連統計部が運営する国際貿易統計データベースです",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "各国の税関統計をもとに、約200カ国・地域の輸出入を1962年から収録しています",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ここで選んだ国の税関統計が数字の出どころになります",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "たとえばReporterを日本、Partnerをベトナムにした輸入額は、日本の税関統計から見た数字です",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "対象国の報告が欠けている期間は、相手国側の報告（鏡像統計）で補って読むのが実務の定石です",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "なお、日本の輸入に絞って相手国シェアやHHI（輸入集中度）を財務省貿易統計で調べる通し手順は、別記事「",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "UN Comtrade（comtradeplus.un.org）: 国連統計部の公式貿易統計データベース",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "WTO Stats（stats.wto.org）: WTOの統計ポータル",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "取引先や調達先の国が「何で稼ぎ、何に頼っているか」を、貿易統計で確かめるための入口です",
+    "url": "https://lanes.info/un-comtrade-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "4 For IFFs, see for example: https://www.oecd.org/corruption/Illicit_Financial_Flows_from_Developing_Countries.pdf",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "5 For more information, see https://unstats.un.org/unsd/trade/eg-imts/IMTS%202010%20(English).pdf",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://www150.statcan.gc.ca/n1/en/pub/13-605-x/2018001/article/54962-eng.pdf?st=DUPYB3kM",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://unstats.un.org/unsd/tradekb/Knowledgebase/50231/Asymmetry-in-foreign-trade-statistics-in-Mediterranean-",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "trade-statistics-in-Mediterranean-partner-countries",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The UN Comtrade databases, the primary source of official merchandise trade data collected",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
   ]
  },
  "figures": {},
@@ -1241,6 +1337,11 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/reading_monkey/n/naf6d70fe91d1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/hirokimiyano/n/na7ae1d5b292b",
     "status": "ok",
     "method": "http"
@@ -1251,37 +1352,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/kagawatomo/n/n56f2676ca976",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.customs.go.jp/toukei/info/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/todobuono/n/n5d38cbc70d73",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/skater_24/n/n8b2baf742fcc",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tag/%E8%B2%BF%E6%98%93%E7%B5%B1%E8%A8%88",
+    "url": "https://note.com/hirokimiyano/n/n5155a9d92e46",
     "status": "ok",
     "method": "http"
    },
@@ -1291,9 +1362,34 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_plan/material/20171129/kank20171129siryo2.pdf",
+    "url": "https://note.com/engawa_koushi/n/nc835437a1504",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
+   },
+   {
+    "url": "https://www.world-economic-review.jp/impact/article1723.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shoji_orihara/n/n0feb3508df14",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/geokomori/n/n5bb4236ddcfa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/_takumi_inoue_/n/n0ff3b7af9086",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.customs.go.jp/toukei/info/",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://tradigi.jp/tradigi-plus/post-1076/",
@@ -1301,13 +1397,13 @@
     "method": "http"
    },
    {
-    "url": "https://www.ide.go.jp/Japanese/Library/Rnavi/stats07.html",
+    "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_plan/material/20171129/kank20171129siryo2.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://hunade.com/trade-tools/trade-insight",
-    "status": "ok",
+    "url": "https://www.ide.go.jp/Japanese/Library/Rnavi/stats07.html",
+    "status": "http_403",
     "method": "http"
    },
    {
@@ -1316,37 +1412,37 @@
     "method": "http"
    },
    {
-    "url": "https://ndlsearch.ndl.go.jp/rnavi/business/post_102099",
+    "url": "https://www.kanzei.or.jp/tradestats/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.mof.go.jp/pri/publication/research_paper_staff_report/research12.pdf",
+    "url": "https://www.altmetric.com/details/doi/10.1038/ja.2016.140",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.wcoomd.org/en/topics/research/activities-and-programmes/~/media/9F730547EF794600ADB7B2012BB5EE63.ashx",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.customs.go.jp/toukei/suii/html/time.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jcer.or.jp/jcer_download_log.php?f=eyJwb3N0X2lkIjo4NzAxMywiZmlsZV9wb3N0X2lkIjo4NzAxMX0=&post_id=87013&file_post_id=87011",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://toyokeizai.net/articles/-/567876?display=b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://researchmap.jp/myom/presentations/21420428",
+    "url": "https://researchmap.jp/mrs1226/presentations/55036300",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://www.meti.go.jp/policy/anpo/gaitameho_document/ihanjireigaitamehou6.pdf",
+    "url": "https://ir.ide.go.jp/records/51851",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://imis.igaku-shoin.co.jp/journal/contents/_internal/ca4e1bed-7248-432b-aa61-906288b3d956/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.keidanren.or.jp/pri/theme/data/241031_report_eu.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -1361,9 +1457,9 @@
     "method": "http"
    },
    {
-    "url": "https://growthlab.hks.harvard.edu/wp-content/uploads/2025/10/2025-07-glwp-251-tackling-discrepancies-in-trade-data.pdf",
+    "url": "https://gfintegrity.org/reports/methodology/trade-misinvoicing-mirror-analysis/",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
     "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
@@ -1371,12 +1467,12 @@
     "method": "pdf"
    },
    {
-    "url": "https://oecdecoscope.blog/2017/12/22/statistical-insights-merchandise-trade-statistics-without-asymmetries/",
+    "url": "https://growthlab.hks.harvard.edu/wp-content/uploads/2025/10/2025-07-glwp-251-tackling-discrepancies-in-trade-data.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
+    "url": "https://oecdecoscope.blog/2017/12/22/statistical-insights-merchandise-trade-statistics-without-asymmetries/",
     "status": "ok",
     "method": "http"
    }
@@ -1388,14 +1484,14 @@
    "results": [
     "https://note.com/hirokimiyano/n/n5cd5eb7cda32",
     "https://note.com/hirokimiyano/n/n7aec801c5f4c",
+    "https://note.com/reading_monkey/n/naf6d70fe91d1",
     "https://note.com/hirokimiyano/n/na7ae1d5b292b",
     "https://note.com/kagawatomo/n/n01fac79cb116",
+    "https://note.com/hirokimiyano/n/n5155a9d92e46",
+    "https://note.com/hirokimiyano/n/n1344c90a4204",
     "https://note.com/kagawatomo/n/n56f2676ca976",
-    "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "https://note.com/ichi_twnovel/n/nb85aec486947",
-    "https://note.com/reading_monkey/n/n935f8f56943b",
-    "https://note.com/ichi_twnovel/n/nc7a804e0096d",
-    "https://note.com/ichi_twnovel/n/nefb3b6c86d61"
+    "https://note.com/ichi_twnovel/n/n882ed4255064",
+    "https://note.com/reading_monkey/n/n935f8f56943b"
    ],
    "engines": [
     "ddgs:google",
@@ -1406,56 +1502,55 @@
   {
    "query": "貿易統計のミラー分析と食い違いの元（輸入CIF・輸出FOB・計上時点・相手国の帰属・再輸出・UN IMTS の編集の手引き・World Customs Journal・日本の財務省の説明・4-117） note",
    "results": [
-    "https://www.customs.go.jp/toukei/info/",
-    "https://note.com/todobuono/n/n5d38cbc70d73",
-    "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
-    "https://note.com/skater_24/n/n8b2baf742fcc",
-    "https://note.com/tag/%E8%B2%BF%E6%98%93%E7%B5%B1%E8%A8%88",
     "https://www2.econ.osaka-u.ac.jp/jsie/14-1.pdf",
-    "https://www.ide.go.jp/Japanese/Library/Rnavi/stats07.html",
-    "https://www.rieti.go.jp/jp/columns/a01_0362.html",
-    "https://lanes.info/trade-statistics-supply-chain-explained/",
-    "https://note.com/ianak_20251121/n/n43e3dbafea1a"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "貿易統計のミラー分析と食い違いの元（輸入CIF・輸出FOB・計上時点・相手国の帰属・再輸出・UN IMTS の編集の手引き・World Customs Journal・日本の財務省の説明・4-117） やり方",
-   "results": [
-    "https://www.customs.go.jp/toukei/info/",
-    "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_plan/material/20171129/kank20171129siryo2.pdf",
-    "https://tradigi.jp/tradigi-plus/post-1076/",
-    "https://www.ide.go.jp/Japanese/Library/Rnavi/stats07.html",
-    "https://hunade.com/trade-tools/trade-insight",
-    "https://officekaisuiyoku.com/trade/",
-    "https://www2.econ.osaka-u.ac.jp/jsie/14-1.pdf",
-    "https://ndlsearch.ndl.go.jp/rnavi/business/post_102099",
-    "https://www.jetro.go.jp/world/statistics/",
+    "https://note.com/engawa_koushi/n/nc835437a1504",
+    "https://www.world-economic-review.jp/impact/article1723.html",
+    "https://note.com/shoji_orihara/n/n0feb3508df14",
+    "https://note.com/geokomori/n/n5bb4236ddcfa",
+    "https://note.com/_takumi_inoue_/n/n0ff3b7af9086",
+    "https://note.com/tag/%E7%B5%B1%E8%A8%88",
+    "https://www.altmetric.com/details/doi/10.1239/jap/1214950365",
+    "https://www.mof.go.jp/pri/research/special_report/f10_40.pdf",
     "https://note.com/ianak_20251121/n/n43e3dbafea1a"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 16
+  },
+  {
+   "query": "貿易統計のミラー分析と食い違いの元（輸入CIF・輸出FOB・計上時点・相手国の帰属・再輸出・UN IMTS の編集の手引き・World Customs Journal・日本の財務省の説明・4-117） やり方",
+   "results": [
+    "https://www.customs.go.jp/toukei/info/",
+    "https://tradigi.jp/tradigi-plus/post-1076/",
+    "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_plan/material/20171129/kank20171129siryo2.pdf",
+    "https://www.ide.go.jp/Japanese/Library/Rnavi/stats07.html",
+    "https://officekaisuiyoku.com/trade/",
+    "https://www.kanzei.or.jp/tradestats/",
+    "https://www2.econ.osaka-u.ac.jp/jsie/14-1.pdf",
+    "https://ndlsearch.ndl.go.jp/rnavi/business/post_102099",
+    "https://hunade.com/trade-tools/trade-insight",
+    "https://www.jstage.jst.go.jp/article/jjce/45/2/45_2_2_31/_pdf/-char/en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   },
   {
    "query": "貿易統計のミラー分析と食い違いの元（輸入CIF・輸出FOB・計上時点・相手国の帰属・再輸出・UN IMTS の編集の手引き・World Customs Journal・日本の財務省の説明・4-117） 事例",
    "results": [
-    "https://www.mof.go.jp/pri/publication/research_paper_staff_report/research12.pdf",
-    "https://www2.econ.osaka-u.ac.jp/jsie/14-1.pdf",
-    "https://www.ide.go.jp/Japanese/Library/Rnavi/stats07.html",
-    "https://www.customs.go.jp/toukei/suii/html/time.htm",
-    "https://www.jcer.or.jp/jcer_download_log.php?f=eyJwb3N0X2lkIjo4NzAxMywiZmlsZV9wb3N0X2lkIjo4NzAxMX0=&post_id=87013&file_post_id=87011",
-    "https://toyokeizai.net/articles/-/567876?display=b",
-    "https://researchmap.jp/myom/presentations/21420428",
-    "https://www.meti.go.jp/policy/anpo/gaitameho_document/ihanjireigaitamehou6.pdf",
-    "https://www.stat.go.jp/library/opac/Index_search/vlist?idx=95&tmtl=3&jcode=000001103&vsw=1&ppg=15",
+    "https://www.altmetric.com/details/doi/10.1038/ja.2016.140",
+    "https://www.wcoomd.org/en/topics/research/activities-and-programmes/~/media/9F730547EF794600ADB7B2012BB5EE63.ashx",
+    "https://researchmap.jp/mrs1226/presentations/55036300",
+    "https://ir.ide.go.jp/records/51851",
+    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/ca4e1bed-7248-432b-aa61-906288b3d956/",
+    "https://www.keidanren.or.jp/pri/theme/data/241031_report_eu.pdf",
+    "https://note.com/reading_monkey/n/naf6d70fe91d1",
+    "https://global-scm.com/blog/?m=202608",
+    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
     "https://note.com/ianak_20251121/n/n43e3dbafea1a"
    ],
    "engines": [
@@ -1469,34 +1564,34 @@
    "results": [
     "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
     "https://uncomtrade.org/docs/bilateral-asymmetries/",
-    "https://growthlab.hks.harvard.edu/sites/projects.iq.harvard.edu/files/2025-07-glwp-251-tackling-discrepancies-in-trade-data.pdf",
+    "https://gfintegrity.org/reports/methodology/trade-misinvoicing-mirror-analysis/",
     "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "https://growthlab.hks.harvard.edu/sites/projects.iq.harvard.edu/files/2025-07-glwp-251-tackling-discrepancies-in-trade-data.pdf",
     "https://oecdecoscope.blog/2017/12/22/statistical-insights-merchandise-trade-statistics-without-asymmetries/",
-    "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
-    "https://www.unescap.org/sites/default/files/AWP%20No.%20156.pdf",
-    "https://escoe-website.s3.amazonaws.com/wp-content/uploads/2020/07/13153449/ESCoE-DP-2018-01-smaller.pdf",
     "https://www.worldcustomsjournal.org/article/116216-mirror-analysis-as-a-support-for-risk-management-and-valuation-a-practical-study.pdf",
-    "https://comtradeplus.un.org/"
+    "https://casrai.org/guides/un-comtrade",
+    "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13",
+    "https://wits.worldbank.org/wits/wits/witshelp/Content/Data_Retrieval/T/Intro/B2.Imports_Exports_and_Mirror.htm"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 13
   },
   {
    "query": "site:note.com 貿易統計のミラー分析と食い違いの元（輸入CIF・輸出FOB・計上時点・相手国の帰属・再輸出・UN IMTS の編集の手引き・World Customs Journal・日本の財務省の説明・4-117）",
    "results": [
     "https://note.com/hirokimiyano/n/n5cd5eb7cda32",
     "https://note.com/hirokimiyano/n/n7aec801c5f4c",
+    "https://note.com/reading_monkey/n/naf6d70fe91d1",
     "https://note.com/hirokimiyano/n/na7ae1d5b292b",
+    "https://note.com/hirokimiyano/n/n1344c90a4204",
     "https://note.com/kagawatomo/n/n01fac79cb116",
+    "https://note.com/hirokimiyano/n/n5155a9d92e46",
     "https://note.com/kagawatomo/n/n56f2676ca976",
-    "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "https://note.com/ichi_twnovel/n/nb85aec486947",
-    "https://note.com/reading_monkey/n/n935f8f56943b",
-    "https://note.com/ichi_twnovel/n/nc7a804e0096d",
-    "https://note.com/ichi_twnovel/n/nefb3b6c86d61"
+    "https://note.com/ichi_twnovel/n/n882ed4255064",
+    "https://note.com/reading_monkey/n/n935f8f56943b"
    ],
    "engines": [
     "ddgs:bing",
@@ -1508,12 +1603,12 @@
    "query": "site:x.com 貿易統計のミラー分析と食い違いの元（輸入CIF・輸出FOB・計上時点・相手国の帰属・再輸出・UN IMTS の編集の手引き・World Customs Journal・日本の財務省の説明・4-117）",
    "results": [
     "https://x.com/crx7601/status/1804154052156035124",
+    "https://x.com/nipo_ko_kan704/status/2125805920898986455",
     "https://x.com/SakemotoMasao/status/2053274689854906556",
-    "https://x.com/yutakarlson/status/691942858312564736",
     "https://x.com/_596_/status/2072631023310176295",
-    "https://x.com/YoichiTakahashi/status/691888060464758784",
+    "https://x.com/manchuu11355/status/2118240017273512396",
     "https://x.com/quant_turk/status/2118443912419303828",
-    "https://x.com/TetsuNitta/status/2034475649008869582"
+    "https://x.com/i/trending/2044858724221890697"
    ],
    "engines": [
     "ddgs:google"
@@ -1523,47 +1618,49 @@
   {
    "query": "site:linkedin.com 貿易統計のミラー分析と食い違いの元（輸入CIF・輸出FOB・計上時点・相手国の帰属・再輸出・UN IMTS の編集の手引き・World Customs Journal・日本の財務省の説明・4-117）",
    "results": [
+    "https://www.linkedin.com/in/guberti",
     "https://business.linkedin.com/sell/resources/SSI",
-    "https://www.linkedin.com/pulse/what-difference-between-mirror-data-regular-importexport-schuck-wei-gddbc",
-    "https://www.linkedin.com/feed/update/urn:li:activity:7055810846718885888/",
-    "https://business.linkedin.com/advertise/ads/sponsored-content/document-ads",
-    "https://uk.linkedin.com/in/simonedegale",
-    "https://jp.linkedin.com/posts/takuroumi_日本のエネルギー輸入額の推移を財務省貿易統計のデータを元に可視化するtakuroumi-activity-7411420171216510976-AaEC",
-    "https://jp.linkedin.com/posts/takashi-shigeta_食い違いはなぜ起こるのか-発注者側と受注者側で起こる-思い違いが-製品が出来上-activity-7298230341733912577-khVI"
+    "https://jp.linkedin.com/pulse/提案書の数字どれが最新か迷わないために食い違いを溜めないai活用4つのコツ-hiroaki-mori-vlj2c",
+    "https://jp.linkedin.com/pulse/how-use-customs-data-expand-global-market-business-tendata-shawn-wang-o8xmc?tl=ja",
+    "https://www.linkedin.com/pulse/話の食い違いがなくなりウィンウィンを生み出すコミュニケーションの習慣-junsuke-iida",
+    "https://jp.linkedin.com/posts/fronteo_1222-セミナーサプライチェーン研究の新展開産業連関表企業データai-activity-7406257880074530816-IuCP",
+    "https://jp.linkedin.com/posts/hirokazukusaba_70億件以上の独自収集データで迅速透明性に強み貿易コンプライアンスリスク分析-activity-7333076067022229504-XbQ7"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "site:facebook.com 貿易統計のミラー分析と食い違いの元（輸入CIF・輸出FOB・計上時点・相手国の帰属・再輸出・UN IMTS の編集の手引き・World Customs Journal・日本の財務省の説明・4-117）",
    "results": [
+    "https://graph.facebook.com/v2.8/1558795824184522/picture/",
     "https://www.facebook.com/Japan.Customs/posts/貿易統計神戸税関は令和8年8月分の神戸港貿易概況速報を発表しました-8月分の神戸港の輸出は重電機器などが減少したものの精油香料及び化粧品類プラスチックなどが増加/1495097772653734/",
-    "https://www.facebook.com/Japan.Customs/posts/貿易統計神戸税関は令和7年分及び令和7年12月分の神戸港貿易概況速報を発表しました-令和7年の神戸港は輸出が無機化合物などが減少したものの非鉄金属原動機などが増/1295742605922586/",
     "https://www.facebook.com/Japan.Customs/posts/貿易統計神戸税関は令和8年7月分の神戸港貿易概況速報を発表しました-7月分の神戸港の輸出は鉄鋼などが減少したものの非鉄金属原動機などが増加し7119億円対前年同/1471717808325064/",
-    "https://www.facebook.com/masato.suzuki.564/videos/簗農水大臣の道路予算大幅カット発言に高橋洋一氏が反論国交省データと食い違いオールドメディアの報道姿勢にも疑問オールドメディア界のニューメディア静岡朝日テレビの情/1753220275790307/",
-    "https://www.facebook.com/457163418126981/posts/統計答弁とメール食い違い-元秘書官の影響否定官邸意識にじむ記載朝日新聞デジタルhttpsprimenewsfunp28731/547438649099457/",
     "https://www.facebook.com/adic.corporation/posts/食違い仕口ずれの計測器最新版katohゲージ-ミニを販売開始しました使いやすい手頃なサイズです/886861173134791/",
-    "https://www.facebook.com/Japan.Customs/posts/貿易統計横浜税関は２０２６年３月分横浜港の貿易速報等を発表しました２０２６年３月分について横浜港の輸出額は9090億円対前年同月比122増となり１４か月連続の増/1371609821669197/"
+    "https://www.facebook.com/hakusuit/videos/ミラー操作で三倍ミラー模型実習で拡大実習してみませんか臨床で使ってみませんか-患者指導で使ってみませんかディーラーさまもしくは白水貿易hpお問い合わせページにて/4176215122593172/",
+    "https://www.facebook.com/masato.suzuki.564/videos/簗農水大臣の道路予算大幅カット発言に高橋洋一氏が反論国交省データと食い違いオールドメディアの報道姿勢にも疑問オールドメディア界のニューメディア静岡朝日テレビの情/1753220275790307/",
+    "https://www.facebook.com/hakusuit/videos/見てみてモトランサー3倍ミラーモトランサー等倍ミラー最後臼歯部の見え方が違います白水貿易-モトランサーミラー-3倍ミラー歯科医師歯科衛生士/935279859380095/",
+    "https://www.facebook.com/Japan.Customs/posts/貿易統計神戸税関は令和7年分及び令和7年12月分の神戸港貿易概況速報を発表しました-令和7年の神戸港は輸出が無機化合物などが減少したものの非鉄金属原動機などが増/1295742605922586/"
    ],
    "engines": [
+    "ddgs:bing",
     "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "貿易統計のミラー分析と食い違いの元（輸入CIF・輸出FOB・計上時点・相手国の帰属・再輸出・UN IMTS の編集の手引き・World Customs Journal・日本の財務省の説明・4-117） note 社長",
    "results": [
-    "https://note.com/glad_auklet4142/n/n3696cc049baf",
-    "https://researchmap.jp/myom/presentations/21420428",
-    "https://note.com/hirokimiyano/n/n7aec801c5f4c",
-    "https://www.jmcti.org/mondai/database/index.php/search?enableKeywordSearch=true",
-    "https://researchdatabase.minneapolisfed.org/concern/publications/jm214p19p?locale=zh",
-    "https://www.keidanren.or.jp/pri/theme/data/241031_report_eu.pdf",
-    "https://news.infoseek.co.jp/article/shueisha_258844/?tpgnr=busi-econ",
-    "https://note.com/hirokimiyano/n/n5cd5eb7cda32",
-    "https://www.jetro.go.jp/ext_images/_Reports/01/599d8aef3f68f9ff/20180001.pdf",
+    "https://note.com/shoji_orihara/n/n0feb3508df14",
+    "https://note.com/tag/%E7%B5%B1%E8%A8%88",
+    "https://note.com/nanto_econ",
+    "https://newsdig.tbs.co.jp/articles/withbloomberg/2887977?display=1",
+    "https://note.com/keisemi",
+    "https://www.altmetric.com/details/doi/10.1239/jap/1214950365",
+    "https://ir.ide.go.jp/records/52657",
+    "https://note.com/todobuono/m/m215eef620834",
+    "https://diamond.jp/articles/-/113957",
     "https://note.com/ianak_20251121/n/n43e3dbafea1a"
    ],
    "engines": [
@@ -1576,14 +1673,14 @@
    "query": "貿易統計のミラー分析と食い違いの元（輸入CIF・輸出FOB・計上時点・相手国の帰属・再輸出・UN IMTS の編集の手引き・World Customs Journal・日本の財務省の説明・4-117） X 投稿",
    "results": [
     "https://www.customs.go.jp/toukei/info/",
-    "https://x.com/MOF_Japan/status/2100082202742767890",
-    "https://www.reuters.com/jp/markets/japan/M4HNNU6I2FJBVDC7GO3MRY6ESU-2025-11-18/",
+    "https://x.com/MOF_Japan/status/2079753523370266822",
     "https://www2.econ.osaka-u.ac.jp/jsie/14-1.pdf",
     "https://www.youtube.com/watch?v=vqGQ7s8QVBU",
     "https://tradigi.jp/tradigi-plus/post-1182/",
-    "https://digitalpr.jp/r/11671",
-    "http://www.world-economic-review.jp/impact/article1723.html",
     "https://www.ide.go.jp/Japanese/Library/Rnavi/stats07.html",
+    "https://www.nli-research.co.jp/report/detail/id=83013?site=nli",
+    "https://www.mof.go.jp/pri/publication/research_paper_staff_report/research12.pdf",
+    "https://www.dir.co.jp/report/research/economics/japan/20251022_025369.html",
     "https://note.com/ianak_20251121/n/n43e3dbafea1a"
    ],
    "engines": [
@@ -1596,11 +1693,11 @@
    "query": "mirror statistics bilateral trade asymmetry CIF FOB reconciliation method Comtrade site:linkedin.com",
    "results": [
     "https://www.linkedin.com/pulse/trade-reconciliation-models-aakanksha-khare-csm-cspo-jqzmc?tl=en",
+    "https://za.linkedin.com/in/tafadzwa-l-mupingashato-phd-economics-45267446",
+    "https://sg.linkedin.com/jobs/view/trade-controls-reconciliation-analyst-bank-contract-at-manpower-singapore-4487093899",
     "https://www.linkedin.com/posts/confiacontrolsystem-livemart_internationaltrade-supplychainstrategy-logistics-activity-7420814827603865600-Yn90",
     "https://www.linkedin.com/posts/pudasainimohan_statsforum-imfdata-tradeasymmetry-activity-7395282989091414017-3qng",
     "https://www.linkedin.com/pulse/exception-management-trade-reconciliation-aakanksha-khare-csm-cspo-oks3c?tl=en",
-    "https://www.linkedin.com/posts/ankitattri07_internationaltrade-logistics-supplychain-activity-7343299551937626114-tzNM",
-    "https://www.linkedin.com/posts/davieingram_globaltrade-macroeconomics-dataanalytics-activity-7360719329161584640-S2-5",
     "https://www.linkedin.com/posts/steven-cassimon-93560210b_glad-to-have-contributed-to-the-newly-released-activity-7323992331748007936-vyTM"
    ],
    "engines": [
@@ -1610,7 +1707,108 @@
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 3,
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "貿易統計と国際収支統計における貿易収支とは、計上時点（国際収支では所有権の移転）、価額の計上方法（国際収支では輸出入ともFOB価格）などの点で統計の計上方法が異なります",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "なお、統計計上時点は、水産品等の洋上輸出、郵便物の輸出入など貨物の性質、取扱方法等により若干の例外があります",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "なお、統計データは毎月、財務省より公表されています",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "貿易統計と国際収支統計における貿易収支とは、計上時点（国際収支では所有権の移転）、価額の計上方法（国際収支では輸出入ともFOB価格）などの点で統計の計上方法が異なります",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "輸入する貨物の引取申告の際に申告された価格（仕入書その他の輸入取引に係る書類に記載された貨物の価格でも可）を用いて作成する輸入統計",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "輸入する貨物の納税申告の際に申告された価格（CIF価格）を用いて作成する貿易統計",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "なお、統計計上時点は、水産品等の洋上輸出、郵便物の輸出入など貨物の性質、取扱方法等により若干の例外があります",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "品目分類は輸出（入）統計品目表（昭和62年大蔵省告示第94号）によっており、「国際統一商品分類」（HS）に準拠して作成されているものです",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "なお、輸出統計品目表と輸入統計品目表とでは、HS条約の品目表の6桁までの番号区分は共通ですが、統計細分の体系は国ごとに異なっています",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "数量は、統計品目表記載の単位によっており、単位未満は切り捨てています",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "貿易統計における数量および価額の符号は下記によります",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "さらに、各国の貿易統計を比較分析するためにも、品目表は各国同一であることが望ましい",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "HSは、下記に述べる「部」、「類」、「項」及び「号」という区分に分けられており、更に、各表は国内法令等に基づき、号の下に税表細分及び統計細分を設定することで、より詳細な商品分類がなされています",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "輸出入統計品目表に基づくもので、号を統計目的のためさらに分類区分したものであり、3桁の数字で表記",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "輸出統計品目表および輸入統計品目表の階層順テーブル",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1996年4月から貿易統計のドル建て表示が財務省から発表されなくなり、円建てのみの公表となった関係で月次のドル換算レートも発表されなくなりました",
+    "url": "https://www.kanzei.or.jp/tradestats/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
+ },
+ "runs": 4,
  "first_researched_at": "2026-11-09T00:59:01.219032+00:00"
 }

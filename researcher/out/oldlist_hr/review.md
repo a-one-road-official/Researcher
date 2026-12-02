@@ -3164,6 +3164,12 @@
 ## COMPOSYST GMBH（https://www.composyst.com/）
 - 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=RRCTf5jTu_c）
 
+## DELTA-PREG（）
+- 「TCM製品は、日本で開発、設計、試作され、タイの子会社であるCarbon Magic Thailandにおいて最適化された工程と最先端の機器を使用して量産されています」（https://www.cf-composites.toray/ja/aboutus/global/）
+- 「Tokyo, Japan, February 21, 2025」（https://www.toray.com/news/article.html?contentId=m17nyael）
+- 「Toray Industries, Inc. (Japan)」（https://www.toray.com/news/article.html?contentId=m17nyael）
+- 「TCM製品は、日本で開発、設計、試作され、タイの子会社であるCarbon Magic Thailandにおいて最適化された工程と最先端の機器を使用して量産されています」（https://www.cf-composites.toray/ja/aboutus/global/）
+
 ## DIAB（https://www.diabgroup.com/）
 - 「The Japan Diabetes Society | The Japan Diabetes Society」（https://www.jds.or.jp/modules/en/index.php?content_id=1）
 - 「The Japan Diabetes Society」（https://www.jds.or.jp/modules/en/index.php?content_id=1）
@@ -3271,11 +3277,22 @@
 - 「しかし、自然言語処理技術の進化に伴い、将来的にはより高度な日本語対応が期待されます」（https://skywork.ai/skypage/ja/polymet-ai-guide/1985188019544858624）
 - 「現時点でも、簡単な日本語プロンプトで基本的な生成は可能です」（https://skywork.ai/skypage/ja/polymet-ai-guide/1985188019544858624）
 
+## TARTLER GmbH（https://www.tartler.com/）
+- 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=Kw4RwVH4zwQ）
+
 ## BCN3D  (AMT SL)（https://www.bcn3d.com）
 - 「Gutenberg is a hardware startup focused on the development and production of industrial grade FFF 3D printers. The company offers additive manufacturing solutions that cater to high performance materials such as PEEK, PEI, and PPS, designed for use in demanding production environments. It was founde」（https://www.cbinsights.com/company/bcn3d/financials）
 
 ## Roland DG EMEA NV（https://www.rolanddg.eu）
 - 「The Embassy of Japan in Lithuania」（https://www.rolanddg.eu/）
+
+## CT CoreTechnologie GmbH（https://www.coretechnologie.com）
+- 「CoreTechnologie is an international software developer with locations in Germany, France,USA, Italy, Japan, India and Great Britain. In the CAD interoperability universe, CoreTechnologie is the leading global producer of the most comprehensive 3D conversion and collaboration software tools available」（https://www.voxelmatters.directory/company/ct-coretechnologie-gmbh/）
+
+## Makino Asia Pte Ltd（https://www.makino.com.sg/am）
+- 「3-19, Nakane 2-chome, Meguro-ku, Tokyo 152, Japan」（https://www.makino.com.sg/en-us/about-us/global-overview）
+- 「3-19 Nakane 2-chome, Meguro-ku, Tokyo 152-8578, Japan」（https://ir.makino.co.jp/en/company/affiliate/）
+- 「4007 Nakatsu, Aikawa-machi, Aiko-gun, Kanagawa 243-0303, Japan」（https://ir.makino.co.jp/en/company/affiliate/）
 
 ## Guangzhou Seal Laser Rapid Prototype Co., Ltd.（https://www.seal-rp.com）
 - 「The company imported the SOUP600Gs laser rapid prototype machines made by CMET Japan, Vacuum plastic spraying machines and its nearly produced TSR821 photo curable ...」（https://www.made-in-china.com/showroom/seal-rp/）
@@ -3308,3 +3325,15 @@
 - 「With over 19 years of real experience in finishing AM parts, the MMP TECHNOLOGY® is one of the most used finishing technologies by the biggest users of AM in the USA, Europe, India, and Japan.」（https://mmptechnology.com/industries/additive/）
 - 「4020-23, Wada, Matsumoto-shi, Nagano, 390-1242, Japan」（https://mmptechnology.com/about-us/）
 - 「BinC Industries has expanded through partnerships in Germany (First Surface), India (Infini Precision), Japan (Infini Japan), and China (Bridge Fine Works). Our joint ventures represent our commitment to global growth and superior products and services for customers.」（https://mmptechnology.com/about-us/）
+
+## Librestream（https://librestream.com/）
+- 「Librestream Brings its Onsight Augmented Reality Solution to Japan and Establishes Localized Sales and Support Operations」（https://www.media-outreach.com/news/company/8015/librestream/）
+- 「Augmented Reality Collaboration Solution Users Grow Over 300% in Japan」（https://growjo.com/company/Librestream_Technologies）
+- 「WINNIPEG, MB, June 17, 2021 /PRNewswire/ -- Librestream, the #1-rated provider of augmented reality (AR) and remote collaboration solutions, expands its investment in Japan with an in region office and staff, supporting its growing customer base in the APAC region.」（https://growjo.com/company/Librestream_Technologies）
+- 「In October 2025, Librestream was acquired by N. Harris Computer Corporation. Harris provides mission-critical software to more than 100,000 clients in utilities, the public sector, government and healthcare, with more than 15,000 employees in over 200 business units worldwide.」（https://librestream.com/about/）
+
+## Amplemarket（https://www.amplemarket.com/）
+- 「日本企業には操作習得に2-3ヶ月の学習期間が必要で、チーム展開の障壁となる」（https://ai-biz-tools.com/blog/amplemarket-guide/）
+- 「: 主に欧米企業のデータが中心で、日本市場向けのリード発掘には限界がある」（https://ai-biz-tools.com/blog/amplemarket-guide/）
+- 「A. UIは英語のみですが、メール本文や企業名の検索では日本語入力に対応しています」（https://ai-biz-tools.com/blog/amplemarket-guide/）
+- 「501–1000 employees」（https://www.amplemarket.com/customers/ideals）

@@ -8,269 +8,457 @@
  ],
  "context": "同一性",
  "kind": "market",
- "researched_at": "2026-11-11T10:41:18.114535+00:00",
+ "researched_at": "2026-12-02T11:19:44.583690+00:00",
  "evidence": {
-  "一次情報の探し方": [
+  "失敗・落とし穴": [
    {
-    "quote": "資料の用途と限界を理解し、登記事項証明書など他の情報と組み合わせることが大切です",
+    "quote": "面白くないので、罠を入れました",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "76行、正解23組、罠は12件",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これがAI活用の注意点として一番大事なところで、同時に一番見落とされます",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIにエクセルの入力を216行任せたら、分け方は1ヶ所も間違いませんでした — 代わりに、頼んでいない41行が増えていました",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "元の記録を消さず、対応表（どの記録とどの記録が同じ相手かを並べた表）で結んでおけば、誤りを後から分け直せる",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "線の間を広げれば、自動で決める組が減るぶん誤りは減り、人が確かめる組は増えます",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "避けたい失敗は3つ：判定の連鎖、単位の決め忘れ、一度きりの作業",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "名寄せで避けたい失敗は、判定の連鎖で別の会社までまとめること、「同じ」の単位を決めずに始めること、一度きりで終えることの3つです",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号は1つの法人に1つなので、番号が違う2件は、入力の誤りが無ければ別の法人です",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "クレンジング（データクレンジング）は、表記をそろえ、誤りや不要なデータを直す作業です",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "the rule like this: It takes $1 to verify a record as it’s entered, $10 to cleanse and dedupe it and $100 if nothing is done, as the ramifications of the mistakes are felt over and over again.",
+    "url": "https://medium.com/data-science/an-introduction-to-entity-resolution-needs-and-challenges-97fba052dde5",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "You make one mistake in the matching criteria and the whole data matching would be uprooted. Many true positives can be missed. Understanding how the attributes and records can be said to be the same is a game-changer.",
+    "url": "https://medium.com/data-science/an-introduction-to-entity-resolution-needs-and-challenges-97fba052dde5",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【基礎から実務まで】名寄せとは？意味・進め方・注意点をわかりやすく解説｜グロービス経営大学院 ナノ単科",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "過去の一定期間で値動きが小さくても、企業の決算、政策変更、災害や地政学的な出来事などで急に価格が動く場合があります",
+    "quote": "【基礎から実務まで】名寄せとは？意味・進め方・注意点をわかりやすく解説",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "計算には、データの散らばり具合を示す統計量である標準偏差がよく使われます",
+    "quote": "寮や集合住宅、事業所なども同じ住所を共有するため、住所の一致だけで世帯を判断すると誤りが生じます",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "例えば年率20％という表示は、一定の統計上の仮定を置いたときに、年間の収益率の標準的な振れ幅を表します",
+    "quote": "データクレンジングとは、データの誤りや欠損、表記のばらつきなどを確認し、決めた基準に沿って修正・整理する作業です",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "株式なら企業の業績見通しの変更、決算発表、新製品や規制に関するニュースなどが、売買の判断を変えるきっかけになります",
+    "quote": "小さな範囲で試行し、結果を業務担当者が確認してから全体に適用すると、影響の大きい誤りを抑えられます",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ただし、統計上のばらつきは上昇と下落の両方を含みます",
+    "quote": "どの程度の誤りを許容できるかは業務によって異なるため、試行結果を確認しながら調整します",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "標準偏差とは、データが平均値の周辺にどの程度散らばっているかを測る統計量です",
+    "quote": "統合後は、無作為に選んだ記録や誤りが起きやすいパターンを確認し、誤統合と見落としの両方を検証します",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "決算や金融政策の発表などを控え、市場参加者が大きな値動きを警戒すると、オプションへの需要が高まり、IVが上昇することがあります",
+    "quote": "顧客情報を修正する担当者、統合を承認する責任者、誤りが見つかった場合の戻し方を決めておくと、継続運用が安定します",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "株式では、個別企業の業績や決算、製品発表、業界の見通しなどが価格変動に影響します",
+    "quote": "ただし、名寄せだけでデータが正確になるわけではなく、欠損や入力誤り、集計条件も別途確認する必要があります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "氏名や所属、雇用契約、勤怠、給与、評価、保有資格、研修履歴などを扱い、採用から入社、配置、育成、退職まで、従業員に関わるさまざまな場面で利用されます",
+    "quote": "名寄せで注意すべきなのは、別の対象を一つにまとめる誤統合です",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "従業員情報の管理を基礎として、労務手続きや勤怠、給与、人事評価、採用、分析などが組み合わされています",
+    "quote": "どちらの誤りが業務に大きな影響を及ぼすのかを検討し、用途に応じた判定基準を設ける必要があります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "特化型は、労務手続き、人事評価、採用、勤怠など、特定の業務に重点を置くシステムです",
+    "quote": "どのシステムから取得した値か、いつ更新されたか、どのルールで統合したかを追えるようにしておけば、誤りを発見した際に原因を調べやすくなります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "分布の形が分析手法の前提に関わる場合は、ヒストグラムや統計的な確認を行い、目的に応じた方法を選びます",
+    "quote": "入力欄の形式をそろえる、必須項目を適切に設定する、選択肢を用意する、既存顧客の候補を表示するといった工夫で、登録時の誤りや重複を抑えやすくなります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "2020年末から2025年末までなら5年ですが、2020年度と2025年度の決算値を比較するときは、各値がどの時点を表すかを確かめます",
+    "quote": "ただし、実際の作業では、照合候補を確認した結果、新たな表記差や誤りが分かり、再度クレンジングが必要になることもあります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "年度のラベルだけで機械的に判断せず、決算期、対象期間、データの基準日をそろえるのが基本です",
+    "quote": "【基礎から解説】ボラティリティの意味とは？リスクとの関係や活用方法、注意点",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "顧客マスタ統合、 文献データベース、 公的統計の事業所集計",
+    "quote": "たとえば、「株式会社」と「(株)」のような表記間違いや入力ミスを防ぐためには、",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "重複データを生み出す原因となるため注意が必要",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "たとえば、顧客数の過大評価やセグメンテーションの誤りが発生する可能性があります",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば、次のようなケースにおいて違いが生じやすいので注意が必要です",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "データクレンジングのプロセスでは、項目ごとに表記ルールを統一させて、誤りのあるデータがあれば正しい表記に修正します",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ただし、企業名は合併による社名変更や略称、後株、前株などのゆれにともない、異なる情報が登録されているケースがあるため注意が必要です",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "操作ミスによりファイルの破損・紛失などが発生するリスクもあり、取り扱いには注意が必要です",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "名寄せを実施する際は、個人情報の取り扱いに細心の注意を払わなければなりません",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "名寄せに失敗し、統合すべき情報が統合されなかった場合には、個人情報の漏えいなど大きなトラブルに発展するリスクがあるからです",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "情報の入力時だけでなく、データクレンジングやマッチングの各段階において誤りがないことを確認する",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "⚠️ 落とし穴（重要） — inner join の「静かな欠落」は集計を黙って歪める",
     "url": "https://www.matsumotolab.com/stats/glossary/name-resolution.html",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "— e-Stat / RESAS / 自治体オープンデータの結合",
+    "quote": "「東京都 ↔ 東京」の名寄せに失敗して東京都の 1 行が落ちると、 合計は",
     "url": "https://www.matsumotolab.com/stats/glossary/name-resolution.html",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "SSDSE-B-2026 の都道府県名は表記揺れが少ないが、 「東京都/東京/トウキョウ/Tokyo」のような複数表記を統一する処理が、 県をキーに別データ (経産省・厚労省の地域統計) と結合する際に必須になる",
-    "url": "https://www.matsumotolab.com/stats/glossary/name-resolution.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "e-Stat 全市町村 (約 1700 件) でも数秒",
-    "url": "https://www.matsumotolab.com/stats/glossary/name-resolution.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "— 名前から国籍を推定する名寄せは、 採用や融資で差別的に作用する可能性",
-    "url": "https://www.matsumotolab.com/stats/glossary/name-resolution.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "— 独立行政法人統計センター、 47 都道府県マスタの参照源",
-    "url": "https://www.matsumotolab.com/stats/glossary/name-resolution.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "列（R01000〜R47000、 JIS X 0401 都道府県コードに基づく 47 個の一意キー）があり、 コード付きの外部統計とはこれで結合すれば表記揺れ問題そのものが消滅します",
-    "url": "https://www.matsumotolab.com/stats/glossary/name-resolution.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ": 設立登記法人(株式会社・合同会社・NPO等)、国・地方公共団体、一定の人格なき社団等",
+    "quote": "「半年ぶりに見たら移転していた」「社名変更に気づかなかった」という手動管理の罠から抜け出せる",
     "url": "https://note.com/sr_mako/n/n611995af6f74",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": ": 13桁(先頭1桁はチェックデジット + 商業登記番号ベースの12桁)",
+    "quote": "唯一の注意点は、個人事業主と外資系の一部には付与されていないことだ",
     "url": "https://note.com/sr_mako/n/n611995af6f74",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "国が全法人に付与し、誰でも使えるようにしている、きわめて珍しい公的識別子だ",
-    "url": "https://note.com/sr_mako/n/n611995af6f74",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "採用動向・プレスリリースから「今アプローチすべき理由」を見つけるシグナル検知",
-    "url": "https://note.com/sr_mako/n/n611995af6f74",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "と、IPアドレス、デバイス、行動といったシグナルから統計的な確信度スコアを算出する",
+    "quote": "匿名のトラフィック、表記の誤りを含むオフラインのレコード",
     "url": "https://cdp.com/ja/glossary/identity-resolution/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "シグナル（IP、デバイス、行動）からの統計的な推定",
+    "quote": "確定的マッチングのルールを骨格とし、確率的マッチングは誤りを許容できる活用事例に限って使い、アイデンティティグラフには統合履歴を残す",
     "url": "https://cdp.com/ja/glossary/identity-resolution/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "名寄せにおける統計的なマッチングは、AIという呼び名よりも古い",
+    "quote": "実運用の多くのCDPは両方を併用しており、即時の認識のためのリアルタイムのイベント統合と、統合の誤りを修正し履歴を再計算するための定期的な完全整合処理を組み合わせている",
     "url": "https://cdp.com/ja/glossary/identity-resolution/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "生成AIに式や判定の条件を相談した場合も、その答えを個人のチャット履歴に置かず、採用した条件だけを台帳に書き写します",
+    "quote": "統合の誤りはエラーとして表に出ないため、名寄せは無条件に信頼するのではなく、指標で監視する必要がある",
+    "url": "https://cdp.com/ja/glossary/identity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "データクレンジング：表記ゆれ、欠損、誤り、重複など、データの汚れを直す作業の全体",
     "url": "https://www.sento.group/concepts/nayose",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "3. Linking and profiling",
-    "url": "https://www.rudderstack.com/blog/what-is-entity-resolution/",
+    "quote": "データクレンジングは、表記ゆれ、欠損、誤り、重複など、データの汚れを直す作業の全体です",
+    "url": "https://www.sento.group/concepts/nayose",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "2. Data Profiling and Standardization",
-    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Matching records across heterogeneous datasets (e.g., SQL and NoSQL databases, spreadsheets, PDFs) can be exceptionally difficult due to different types of entities, encoding, formatting, languages, and schemas. Converting all this different type of data into a pre-defined schema through schema-matching and data exchange is a risky process and can result in the loss of valuable information.",
-    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For example, a government institution performing ER to identify (and prevent) fraudulent tax filings would find manual ER approaches and algorithms severely restricting and overwhelming. The sheer volume of the data in government databases (they have millions, if not trillions, of records) and the complexity of blocking techniques would make the efforts futile.",
-    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2. Scalable Data Profiling and Cleansing",
-    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "pull filings from every jurisdiction (plus SEC, tax, and licensing data).",
+    "quote": "you can reliably collapse duplicates. No matter how rich your datasets or how cutting-edge your graph database, if you match “Acme Holdings LLC” (parent) to “Acme Corp Ltd” (subsidiary) by mistake, your risk scores, supply-chain exposure, and ESG metrics all fall like dominoes. Entity Resolution is the hinge on which the entire narrative, and any real-world compliance program, turns.",
     "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": ", and every field links back to its official filing. That provenance isn’t a nice-to-have; auditors demand it, regulators expect it, and machine-learning teams need it for training sets.",
+    "quote": "Many US states still hide officers, and only a slice of businesses carry LEIs. Bias can creep into machine-learning matches, and survivorship rules require human oversight. Finally, if your downstream teams ignore the golden source and keep editing records locally, duplicates will creep back. Entity resolution is a",
     "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "：統合後に、どのレコードの値を採用するかの取り決め",
+    "quote": "compare librarian, database engineer, investigator, privacy owner and receiver. Each values a different balance between recall and mistaken identity.",
+    "url": "https://edukatesg.com/2026/09/05/how-entity-resolution-works/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "機能に加えて、ファイルの欠損・重複、APIのタイムアウト、再取り込み、途中失敗からの再開も試します",
     "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "代表レコードは、項目ごとに採用基準を決めます",
+    "quote": "：良かった例だけでなく、失敗例や未判定例を示せる会社は、実運用の課題を説明しやすい傾向があります",
     "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "需要予測モデルの種類と選び方｜統計・機械学習の使い分けを解説",
+    "quote": "データクレンジングは個々のレコードの誤りや表記ゆれを修正してデータ品質を高める前処理であり、名寄せは複数のレコードから同一人物・同一企業を特定して統合する作業です",
     "url": "https://geniee.co.jp/media/cdp/datacleansing-datamatching/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "完全一致もしくは部分一致する候補が1件だけなら採用",
+    "quote": "データクレンジングとは、データベースや管理ファイルに含まれる誤り・欠損・表記ゆれ・重複を修正し、データ全体の品質を高める作業です",
+    "url": "https://geniee.co.jp/media/cdp/datacleansing-datamatching/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "値の内容は同じでも、フォーマットが異なると完全一致マッチングは失敗します",
+    "url": "https://geniee.co.jp/media/cdp/datacleansing-datamatching/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "誤統合は顧客情報の混在という深刻な問題につながるため、特に注意が必要です",
+    "url": "https://geniee.co.jp/media/cdp/datacleansing-datamatching/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "需要予測AIとは？仕組み・導入メリット・失敗しない5ステップを解説",
+    "url": "https://geniee.co.jp/media/cdp/datacleansing-datamatching/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "サービス名、店舗名・ブランド名、部署名・拠点名、閉鎖企業、入力誤り、個人事業主、人名、海外法人",
     "url": "https://note.com/sn_osamu_araki/n/n4e7a4ca63b8f",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "今回の自動化にはGoogleスプレッドシートと相性の良いGAS（GoogleAppScript）を採用しました",
-    "url": "https://note.com/sn_osamu_araki/n/n4e7a4ca63b8f",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "SalesNowスコアは、Web更新、採用動向、ニュースなどから企業の活動活発度（アクティビティ）を数値化した指標です",
+    "quote": "また、法人として名寄せできない場合でも、「なぜ非法人と判断されたのか」という背景を推測できるため、単なる失敗ではなく、次の判断につながる情報として扱えるようになります",
     "url": "https://note.com/sn_osamu_araki/n/n4e7a4ca63b8f",
     "pass": 3,
     "first_seen": "2026-11-05"
    }
   ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Gabriel Fernandes Rocha - Identity Resolution | Entity ...Head of Entity Data at Intelix.AI — Greater London, England ...Elad Eran - Co-Founder & CPO at BonData | LinkedInSushant Saurav - Matchbook AI | LinkedInAndy Wong - Quantexa | LinkedIn Identity Resolution | Entity Resolution | Record Linkage | Data Matching | Probabilistic Matching | Data Integration | Deduplication | Real-World Data & Publ",
+    "url": "https://br.linkedin.com/in/gabrielfernandesrocha",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Gabriel Fernandes Rocha - Identity Resolution | Entity ...Head of Entity Data at Intelix.AI — Greater London, England ...Elad Eran - Co-Founder & CPO at BonData | LinkedInSushant Saurav - Matchbook AI | LinkedInHitesh Kapoor - ML @ Google | LinkedIn Identity Resolution | Entity Resolution | Record Linkage | Data Matching | Probabilistic Matching | Data Integration | Deduplication | Real-World Data",
+    "url": "https://br.linkedin.com/in/gabrielfernandesrocha",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Head of Entity Data at Intelix.AI — Greater London, England ... Oct 26, 2026 · THE ROLE: Entity master: company names, identifiers (LEI, Fitch ID, CUSIP, ISIN, BIC, tickers), locations, industries; the cross-reference between them and the rules for when two records are one company Entity resolution: matching rules, match confidence, survivorship, deduplication; accuracy measured against a publishe",
+    "url": "https://uk.linkedin.com/jobs/view/head-of-entity-data-at-intelix-ai-4482961270",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Gabriel Fernandes Rocha - Identity Resolution | Entity ...Head of Entity Data at Intelix.AI — Greater London, England ...Elad Eran - Co-Founder & CPO at BonData | LinkedInPiu Maji - Barclays HackOHire’26 Finalist | 2nd Runner Up at ...Hitesh Kapoor - ML @ Google | LinkedIn Identity Resolution | Entity Resolution | Record Linkage | Data Matching | Probabilistic Matching | Data Integration | Dedupli",
+    "url": "https://br.linkedin.com/in/gabrielfernandesrocha",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "突き合わせ・推定": [
+   {
+    "quote": "社名の隣に法人番号が1列あれば、名寄せは判定ではなく照合になります",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "データはすべて検証用に生成した架空のサンプルで、実在の企業とは関係ありません",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "CRMに顧客が1,200社、基幹システムに1,000社あり、照合して同じ会社と分かったのが800社だとします",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "各部署が持つ取引先の情報を、法人番号をキー（突き合わせの手がかりにする項目）にして共有する使い方です",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "デジタル庁は、このツールで住所の突き合わせや名寄せの手間を減らせると説明しています",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "米国勢調査局の報告は、国勢調査の数え漏れを測るために、大規模に記録を突き合わせた例を挙げています",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "名寄せは、「同じ」の単位を決めてから照合し、結果を対応表に残して、その後も続けます",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "マスターデータ管理は、マスタを会社として一元的に管理し、重複や食い違いの無い状態に保つ取り組みです",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "整合性チェックは、データどうしの食い違いを確かめる作業です",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "照合、人の確認、対応表づくり",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Whether you’re resolving records from multiple sources, enriching internal data or standardizing business information across systems, entity resolution is a critical (and often underestimated) process.",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "Raw data is messy. The first step is to clean and standardize records to make them more comparable. This is a crucial, often underestimated, part of the process. Effective preprocessing significantly improves the accuracy of subsequent matching steps. Common techniques include:",
     "url": "https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources",
@@ -801,6 +989,228 @@
    }
   ],
   "手順・やり方": [
+   {
+    "quote": "やり方は、暦の計算や請求書の突合でやったときと同じです",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AI活用の方法を変えたのは、プロンプトではなく表の列でした",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "役割を与える、手順を番号で書く、出力形式を細かく指定する",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIは請求書の計算を128問すべて当てました — それでもAI活用の方法を変えたのは、マイナス584円を黙って通した1行です",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "名寄せとは？データの名寄せのやり方と、AIに使う前に決めるIDの条件｜Askhub",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "国税庁は、法人番号の使い方の1つとして、取引先の情報の共有を挙げています",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "各部署が持つ取引先の情報を、法人番号をキー（突き合わせの手がかりにする項目）にして共有する使い方です",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "補足：この分け方は、米国勢調査局の報告が紹介する、フェリギとサンターが1969年に示した方法です",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "進め方は6つの手順",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号の欄がシステムに無ければ、手順3の前に、名称と所在地から公表サイトで番号を調べて足しておきます",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "名寄せの研究を広くまとめた論文（総説）は、見つけた一致をそのまま連鎖でつなぐ方法を取り上げています",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "見落としは減る一方で、誤った判定に弱い方法だとしています",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "：名寄せの後に、項目ごとに正しい値の置き場所（正本）を決め、基幹システムへ書き戻す方法です",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "：マスタと出来事の記録の違いと、「何が1つ増えると記録が1件増えるか」で扱う対象を決める方法です",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "オントロジーの作り方：最初の1業務を型にする手順とテンプレート 〜業務オントロジー入門 第7回〜",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "：定義表のID欄に、元のシステムのどの番号を使うかを書く手順があります",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "：どの記録が同じ相手かではなく、「売上」のような指標の計算方法をそろえる仕組みです",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "業務の型（オントロジー）でAIに許す操作を定め、承認を挟みながら任せる範囲を広げ、国産の基幹システムまで書き込めるようにします",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Askhubの導入では、業務の型を決める中で、元のシステムのどの番号をIDにするかを決める作業にも、コンサルタントが伴走します",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For the remainder of this post, we’ll go a bit deeper into each step while following an example. For the purpose of this post, we are entity resolving people, but the same process could be used in other domains.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Entity Resolution Steps",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The first step is getting all the data and combining it into a common schema. In a perfect world, there would be one global database containing",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The remaining challenge is deciding on a common schema. Which fields are relevant? Do we need to know in which country is John Doe born? Is it relevant that he’s a foreigner? Is his birthday actually a date type? After answering these questions and combining the data, one can finally continue with the next steps.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The second step is making sure that the data is clean and in the same format. Each data source might require different actions in order to reach a common schema but all data must pass through the same cleaning steps; thus, we perform it after combining.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Take a look below at the simplistic example for some of these steps, that tackles standardization for characters of the German language using pandas and a dictionary that defines the rules for conversion.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "One must also pay attention to whether the cleaning steps should be done in a certain order. For example, the difference between the german words",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "This is the step where data scientists and machine learning experts can finally use their creativity in finding the appropriate features to entity resolve. With possible edges created, we now need reliable ways to measure the similarity of the entities. Since we are dealing with string columns, we could use string",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "to calculate the Levenshtein distance between two names. In order to increase interpretability and comparability, the next step converts the distance into a similarity metric. To do that, the distance is divided by the maximum length of the two compared strings, then subtracted from 1.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". These help by capturing correlations and hidden patterns we would otherwise miss. Continuing with our example, let’s stick to simple metrics. We compute as features the Levenshtein similarity of the full name and exact match of the birth date. Being numerical features, they would also suit well with state of the art models in the next step.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "We have briefly presented Entity Resolution and its steps. Data needs to be combined through a single schema but also cleaned and formatted. Matching needs to be done in a smart way to avoid unnecessary computations but also thoroughly to maintain good performance. Both business knowledge and clever choices are critical. We followed the resolution of",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "throughout all the phases and the challenges faced. Yet there are still points to cover at each step. How to be resilient when input data sources change schema? How to properly handle data in multiple languages? How to keep track of clusters over time? Stay tuned for our future blog posts in which we tackle such questions in more detail :]",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In high-sensitivity cases, add a manual review step to ensure accuracy",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "By investing in these foundational steps, you will dramatically improve the effectiveness of the matching and entity resolution techniques we’ll cover in the following sections.",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Once your data is clean and structured, the next step is to compare records using deterministic rules. Rule-based matching doesn’t rely on training data or machine learning - it’s transparent, tunable and often highly effective for known patterns and business logic.",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In the next section, we’ll explore how to enhance these methods with some more advanced techniques.",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The first step in ML-based entity resolution is transforming raw data into features that reflect similarity.",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "This section covers a simple example of how to apply a supervised classifier to your entity resolution pipeline, but there is an extremely wide range of additional machine learning approaches and techniques that can also be deployed. However, even this relatively simple solution allows you to begin tackling more complex entity resolution challenges and scale your approach confidently.",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "Step 1: Data Standardization and Preprocessing",
     "url": "https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources",
@@ -1774,33 +2184,187 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "SNS・note（LinkedIn・検索結果の抜粋）": [
-   {
-    "quote": "Gabriel Fernandes Rocha - Identity Resolution | Entity ...Head of Entity Data at Intelix.AI — Greater London, England ...Elad Eran - Co-Founder & CPO at BonData | LinkedInSushant Saurav - Matchbook AI | LinkedInAndy Wong - Quantexa | LinkedIn Identity Resolution | Entity Resolution | Record Linkage | Data Matching | Probabilistic Matching | Data Integration | Deduplication | Real-World Data & Publ",
-    "url": "https://br.linkedin.com/in/gabrielfernandesrocha",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Gabriel Fernandes Rocha - Identity Resolution | Entity ...Head of Entity Data at Intelix.AI — Greater London, England ...Elad Eran - Co-Founder & CPO at BonData | LinkedInSushant Saurav - Matchbook AI | LinkedInHitesh Kapoor - ML @ Google | LinkedIn Identity Resolution | Entity Resolution | Record Linkage | Data Matching | Probabilistic Matching | Data Integration | Deduplication | Real-World Data",
-    "url": "https://br.linkedin.com/in/gabrielfernandesrocha",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Head of Entity Data at Intelix.AI — Greater London, England ... Oct 26, 2026 · THE ROLE: Entity master: company names, identifiers (LEI, Fitch ID, CUSIP, ISIN, BIC, tickers), locations, industries; the cross-reference between them and the rules for when two records are one company Entity resolution: matching rules, match confidence, survivorship, deduplication; accuracy measured against a publishe",
-    "url": "https://uk.linkedin.com/jobs/view/head-of-entity-data-at-intelix-ai-4482961270",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Gabriel Fernandes Rocha - Identity Resolution | Entity ...Head of Entity Data at Intelix.AI — Greater London, England ...Elad Eran - Co-Founder & CPO at BonData | LinkedInPiu Maji - Barclays HackOHire’26 Finalist | 2nd Runner Up at ...Hitesh Kapoor - ML @ Google | LinkedIn Identity Resolution | Entity Resolution | Record Linkage | Data Matching | Probabilistic Matching | Data Integration | Dedupli",
-    "url": "https://br.linkedin.com/in/gabrielfernandesrocha",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "実例": [
+   {
+    "quote": "結果を先に言うと、281行・92組を全部当てました",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "結果は23組すべて的中、誤検出ゼロ",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "でもこのケースでは、どんな指示を書いても31.4パーセントは動きません",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "同じ社名だけのデータで答え直した結果は、こうです",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "同じAIに、同じ仕事を頼んで、結果が「7割が要確認」から「全部確定」に変わった",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "名寄せは、「同じ」の単位を決めてから照合し、結果を対応表に残して、その後も続けます",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "支店ごとの取引を見たい部署には、この結果はそのままでは使えません",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For example,",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "was fined $1.9 billion in 2012 for failure to prevent money laundering by Latin American drug cartels. Another example is",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "being able to find these kind of connections can lead to serious financial and reputation repercussions. Such high-profile cases led to more companies adopting entity resolution as part of their business processes.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For the remainder of this post, we’ll go a bit deeper into each step while following an example. For the purpose of this post, we are entity resolving people, but the same process could be used in other domains.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "characters but also that languages conform to a common translation. A typical choice is converting everything to ASCII. Doing so, Müller and Muller might then become the same. But what about Mueller? Moreover, case isSuES should also be avoided by either uppercasing or lowercasing everything. And what about languages that do not even use the latin alphabet?",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Take a look below at the simplistic example for some of these steps, that tackles standardization for characters of the German language using pandas and a dictionary that defines the rules for conversion.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "One must also pay attention to whether the cleaning steps should be done in a certain order. For example, the difference between the german words",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Trying to find all possible matches is a computationally expensive process. Computing all the pairs has n² complexity in both time and space, which is very expensive when dealing with millions of records. For example, a dataset of only 1,000 rows would yield 499,500 possible combinations! In order to optimise, we want to only save",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Following the same example, let’s try blocking on some simple rules. Creating possible links between people with the same last name correctly omits pairs such as MUELLER and ROSS. However, one might also notice some downsides: MULLER and MUELLER would not be paired. So, let’s add another rule — same birthday. Beware that blocking will be done on the same family name",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "the same birthday. See below how these rules successfully block our Peter Muller (-like) entries while omitting pairs such as John Dough and Bob Ross. Note how, even though both rules are satisfied in the case of PIETER MULLER/PETER MULLER pair, a single row is produced.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In practice, the rules typically rely on more complex logic. Good blocking requires finding the right balance of relaxed yet effective rules. For example, exact name matches are likely to miss typos or errors in translation. In such cases, one could try",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The example below contains an example of using",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". These help by capturing correlations and hidden patterns we would otherwise miss. Continuing with our example, let’s stick to simple metrics. We compute as features the Levenshtein similarity of the full name and exact match of the birth date. Being numerical features, they would also suit well with state of the art models in the next step.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Below, you can see examples of records from both datasets for companies in Switzerland’s financial services industry.",
+    "url": "https://www.dataiku.com/blog/accelerating-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Lowercase conversion:",
+    "url": "https://www.dataiku.com/blog/accelerating-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "All text was converted to lowercase ASCII.",
+    "url": "https://www.dataiku.com/blog/accelerating-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Acronyms would be harder to solve, for example: \"Silicon Valley Bank Financial Group\" is \"SVB Financial Group\" in the external dataset, and \"OCBC Singapore\" is \"Oversea-Chinese Banking Corp Ltd\".",
+    "url": "https://www.dataiku.com/blog/accelerating-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Such cases highlight the importance of domain expertise and human review in the process. Advanced techniques, such as large language models, could further reduce errors, but human validation will remain essential.",
+    "url": "https://www.dataiku.com/blog/accelerating-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "While our example focused on using entity resolution to enrich company data with external sustainability information for ESG reporting and compliance, its applications extend far beyond this scenario. For instance:",
+    "url": "https://www.dataiku.com/blog/accelerating-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "entity resolution example project",
+    "url": "https://www.dataiku.com/blog/accelerating-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In this guide, we’ll walk through both foundational techniques as well as more advanced strategies with clear examples and implementation notes throughout.",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Decide which matching records to merge, flag or hold for manual review (including exact matches, probable matches, uncertain/outlier cases)",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Alice Johnson alice@example.com",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "Converting text to a consistent case (e.g., lowercase), removing punctuation, and stripping whitespace.",
     "url": "https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources",
@@ -2774,297 +3338,321 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "失敗・落とし穴": [
+  "一次情報の探し方": [
    {
-    "quote": "the rule like this: It takes $1 to verify a record as it’s entered, $10 to cleanse and dedupe it and $100 if nothing is done, as the ramifications of the mistakes are felt over and over again.",
-    "url": "https://medium.com/data-science/an-introduction-to-entity-resolution-needs-and-challenges-97fba052dde5",
+    "quote": "商業登記法27条が禁じているのは「同一の商号かつ同一の所在場所」の組み合わせだけです",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "You make one mistake in the matching criteria and the whole data matching would be uprooted. Many true positives can be missed. Understanding how the attributes and records can be said to be the same is a game-changer.",
-    "url": "https://medium.com/data-science/an-introduction-to-entity-resolution-needs-and-challenges-97fba052dde5",
+    "quote": "住所さえ違えば、同じ商号の会社をもう1社登記できます",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "【基礎から実務まで】名寄せとは？意味・進め方・注意点をわかりやすく解説｜グロービス経営大学院 ナノ単科",
+    "quote": "ついでに言うと、登記の上では「株式会社山田商店」と「山田商店株式会社」も別の商号として扱われます",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号公表サイトの仕様や登記のルールは変わることがあるので、業務に組み込むときは公式サイトで最新の内容をご確認ください",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公的機関の例に、NEDO（新エネルギー・産業技術総合開発機構）の調達の仕様書があります",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://www.houjin-bangou.nta.go.jp/setsumei/pamphlet/images/houjinbangou_use_pamphlet.pdf",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://www.census.gov/content/dam/Census/library/working-papers/2006/adrm/rrs2006-02.pdf",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://www.nedo.go.jp/content/800030946.pdf",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://www.ipa.go.jp/digital/data/f55m8k0000005msd-att/dsa003-introduction-to-data-maturity.pdf",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://www.fsa.go.jp/policy/payoff/02.pdf",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "資料の用途と限界を理解し、登記事項証明書など他の情報と組み合わせることが大切です",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "【基礎から実務まで】名寄せとは？意味・進め方・注意点をわかりやすく解説",
+    "quote": "過去の一定期間で値動きが小さくても、企業の決算、政策変更、災害や地政学的な出来事などで急に価格が動く場合があります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "寮や集合住宅、事業所なども同じ住所を共有するため、住所の一致だけで世帯を判断すると誤りが生じます",
+    "quote": "計算には、データの散らばり具合を示す統計量である標準偏差がよく使われます",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "データクレンジングとは、データの誤りや欠損、表記のばらつきなどを確認し、決めた基準に沿って修正・整理する作業です",
+    "quote": "例えば年率20％という表示は、一定の統計上の仮定を置いたときに、年間の収益率の標準的な振れ幅を表します",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "小さな範囲で試行し、結果を業務担当者が確認してから全体に適用すると、影響の大きい誤りを抑えられます",
+    "quote": "株式なら企業の業績見通しの変更、決算発表、新製品や規制に関するニュースなどが、売買の判断を変えるきっかけになります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "どの程度の誤りを許容できるかは業務によって異なるため、試行結果を確認しながら調整します",
+    "quote": "ただし、統計上のばらつきは上昇と下落の両方を含みます",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "統合後は、無作為に選んだ記録や誤りが起きやすいパターンを確認し、誤統合と見落としの両方を検証します",
+    "quote": "標準偏差とは、データが平均値の周辺にどの程度散らばっているかを測る統計量です",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "顧客情報を修正する担当者、統合を承認する責任者、誤りが見つかった場合の戻し方を決めておくと、継続運用が安定します",
+    "quote": "決算や金融政策の発表などを控え、市場参加者が大きな値動きを警戒すると、オプションへの需要が高まり、IVが上昇することがあります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ただし、名寄せだけでデータが正確になるわけではなく、欠損や入力誤り、集計条件も別途確認する必要があります",
+    "quote": "株式では、個別企業の業績や決算、製品発表、業界の見通しなどが価格変動に影響します",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "名寄せで注意すべきなのは、別の対象を一つにまとめる誤統合です",
+    "quote": "氏名や所属、雇用契約、勤怠、給与、評価、保有資格、研修履歴などを扱い、採用から入社、配置、育成、退職まで、従業員に関わるさまざまな場面で利用されます",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "どちらの誤りが業務に大きな影響を及ぼすのかを検討し、用途に応じた判定基準を設ける必要があります",
+    "quote": "従業員情報の管理を基礎として、労務手続きや勤怠、給与、人事評価、採用、分析などが組み合わされています",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "どのシステムから取得した値か、いつ更新されたか、どのルールで統合したかを追えるようにしておけば、誤りを発見した際に原因を調べやすくなります",
+    "quote": "特化型は、労務手続き、人事評価、採用、勤怠など、特定の業務に重点を置くシステムです",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "入力欄の形式をそろえる、必須項目を適切に設定する、選択肢を用意する、既存顧客の候補を表示するといった工夫で、登録時の誤りや重複を抑えやすくなります",
+    "quote": "分布の形が分析手法の前提に関わる場合は、ヒストグラムや統計的な確認を行い、目的に応じた方法を選びます",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ただし、実際の作業では、照合候補を確認した結果、新たな表記差や誤りが分かり、再度クレンジングが必要になることもあります",
+    "quote": "2020年末から2025年末までなら5年ですが、2020年度と2025年度の決算値を比較するときは、各値がどの時点を表すかを確かめます",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "【基礎から解説】ボラティリティの意味とは？リスクとの関係や活用方法、注意点",
+    "quote": "年度のラベルだけで機械的に判断せず、決算期、対象期間、データの基準日をそろえるのが基本です",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "たとえば、「株式会社」と「(株)」のような表記間違いや入力ミスを防ぐためには、",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "重複データを生み出す原因となるため注意が必要",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "たとえば、顧客数の過大評価やセグメンテーションの誤りが発生する可能性があります",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば、次のようなケースにおいて違いが生じやすいので注意が必要です",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "データクレンジングのプロセスでは、項目ごとに表記ルールを統一させて、誤りのあるデータがあれば正しい表記に修正します",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ただし、企業名は合併による社名変更や略称、後株、前株などのゆれにともない、異なる情報が登録されているケースがあるため注意が必要です",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "操作ミスによりファイルの破損・紛失などが発生するリスクもあり、取り扱いには注意が必要です",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "名寄せを実施する際は、個人情報の取り扱いに細心の注意を払わなければなりません",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "名寄せに失敗し、統合すべき情報が統合されなかった場合には、個人情報の漏えいなど大きなトラブルに発展するリスクがあるからです",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "情報の入力時だけでなく、データクレンジングやマッチングの各段階において誤りがないことを確認する",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "⚠️ 落とし穴（重要） — inner join の「静かな欠落」は集計を黙って歪める",
+    "quote": "顧客マスタ統合、 文献データベース、 公的統計の事業所集計",
     "url": "https://www.matsumotolab.com/stats/glossary/name-resolution.html",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "「東京都 ↔ 東京」の名寄せに失敗して東京都の 1 行が落ちると、 合計は",
+    "quote": "— e-Stat / RESAS / 自治体オープンデータの結合",
     "url": "https://www.matsumotolab.com/stats/glossary/name-resolution.html",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "「半年ぶりに見たら移転していた」「社名変更に気づかなかった」という手動管理の罠から抜け出せる",
+    "quote": "SSDSE-B-2026 の都道府県名は表記揺れが少ないが、 「東京都/東京/トウキョウ/Tokyo」のような複数表記を統一する処理が、 県をキーに別データ (経産省・厚労省の地域統計) と結合する際に必須になる",
+    "url": "https://www.matsumotolab.com/stats/glossary/name-resolution.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "e-Stat 全市町村 (約 1700 件) でも数秒",
+    "url": "https://www.matsumotolab.com/stats/glossary/name-resolution.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "— 名前から国籍を推定する名寄せは、 採用や融資で差別的に作用する可能性",
+    "url": "https://www.matsumotolab.com/stats/glossary/name-resolution.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "— 独立行政法人統計センター、 47 都道府県マスタの参照源",
+    "url": "https://www.matsumotolab.com/stats/glossary/name-resolution.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "列（R01000〜R47000、 JIS X 0401 都道府県コードに基づく 47 個の一意キー）があり、 コード付きの外部統計とはこれで結合すれば表記揺れ問題そのものが消滅します",
+    "url": "https://www.matsumotolab.com/stats/glossary/name-resolution.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ": 設立登記法人(株式会社・合同会社・NPO等)、国・地方公共団体、一定の人格なき社団等",
     "url": "https://note.com/sr_mako/n/n611995af6f74",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "唯一の注意点は、個人事業主と外資系の一部には付与されていないことだ",
+    "quote": ": 13桁(先頭1桁はチェックデジット + 商業登記番号ベースの12桁)",
     "url": "https://note.com/sr_mako/n/n611995af6f74",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "匿名のトラフィック、表記の誤りを含むオフラインのレコード",
+    "quote": "国が全法人に付与し、誰でも使えるようにしている、きわめて珍しい公的識別子だ",
+    "url": "https://note.com/sr_mako/n/n611995af6f74",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "採用動向・プレスリリースから「今アプローチすべき理由」を見つけるシグナル検知",
+    "url": "https://note.com/sr_mako/n/n611995af6f74",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "と、IPアドレス、デバイス、行動といったシグナルから統計的な確信度スコアを算出する",
     "url": "https://cdp.com/ja/glossary/identity-resolution/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "確定的マッチングのルールを骨格とし、確率的マッチングは誤りを許容できる活用事例に限って使い、アイデンティティグラフには統合履歴を残す",
+    "quote": "シグナル（IP、デバイス、行動）からの統計的な推定",
     "url": "https://cdp.com/ja/glossary/identity-resolution/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "実運用の多くのCDPは両方を併用しており、即時の認識のためのリアルタイムのイベント統合と、統合の誤りを修正し履歴を再計算するための定期的な完全整合処理を組み合わせている",
+    "quote": "名寄せにおける統計的なマッチングは、AIという呼び名よりも古い",
     "url": "https://cdp.com/ja/glossary/identity-resolution/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "統合の誤りはエラーとして表に出ないため、名寄せは無条件に信頼するのではなく、指標で監視する必要がある",
-    "url": "https://cdp.com/ja/glossary/identity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "データクレンジング：表記ゆれ、欠損、誤り、重複など、データの汚れを直す作業の全体",
+    "quote": "生成AIに式や判定の条件を相談した場合も、その答えを個人のチャット履歴に置かず、採用した条件だけを台帳に書き写します",
     "url": "https://www.sento.group/concepts/nayose",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "データクレンジングは、表記ゆれ、欠損、誤り、重複など、データの汚れを直す作業の全体です",
-    "url": "https://www.sento.group/concepts/nayose",
+    "quote": "3. Linking and profiling",
+    "url": "https://www.rudderstack.com/blog/what-is-entity-resolution/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "you can reliably collapse duplicates. No matter how rich your datasets or how cutting-edge your graph database, if you match “Acme Holdings LLC” (parent) to “Acme Corp Ltd” (subsidiary) by mistake, your risk scores, supply-chain exposure, and ESG metrics all fall like dominoes. Entity Resolution is the hinge on which the entire narrative, and any real-world compliance program, turns.",
+    "quote": "2. Data Profiling and Standardization",
+    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Matching records across heterogeneous datasets (e.g., SQL and NoSQL databases, spreadsheets, PDFs) can be exceptionally difficult due to different types of entities, encoding, formatting, languages, and schemas. Converting all this different type of data into a pre-defined schema through schema-matching and data exchange is a risky process and can result in the loss of valuable information.",
+    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For example, a government institution performing ER to identify (and prevent) fraudulent tax filings would find manual ER approaches and algorithms severely restricting and overwhelming. The sheer volume of the data in government databases (they have millions, if not trillions, of records) and the complexity of blocking techniques would make the efforts futile.",
+    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2. Scalable Data Profiling and Cleansing",
+    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "pull filings from every jurisdiction (plus SEC, tax, and licensing data).",
     "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Many US states still hide officers, and only a slice of businesses carry LEIs. Bias can creep into machine-learning matches, and survivorship rules require human oversight. Finally, if your downstream teams ignore the golden source and keep editing records locally, duplicates will creep back. Entity resolution is a",
+    "quote": ", and every field links back to its official filing. That provenance isn’t a nice-to-have; auditors demand it, regulators expect it, and machine-learning teams need it for training sets.",
     "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "compare librarian, database engineer, investigator, privacy owner and receiver. Each values a different balance between recall and mistaken identity.",
-    "url": "https://edukatesg.com/2026/09/05/how-entity-resolution-works/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "機能に加えて、ファイルの欠損・重複、APIのタイムアウト、再取り込み、途中失敗からの再開も試します",
+    "quote": "：統合後に、どのレコードの値を採用するかの取り決め",
     "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "：良かった例だけでなく、失敗例や未判定例を示せる会社は、実運用の課題を説明しやすい傾向があります",
+    "quote": "代表レコードは、項目ごとに採用基準を決めます",
     "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "データクレンジングは個々のレコードの誤りや表記ゆれを修正してデータ品質を高める前処理であり、名寄せは複数のレコードから同一人物・同一企業を特定して統合する作業です",
+    "quote": "需要予測モデルの種類と選び方｜統計・機械学習の使い分けを解説",
     "url": "https://geniee.co.jp/media/cdp/datacleansing-datamatching/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "データクレンジングとは、データベースや管理ファイルに含まれる誤り・欠損・表記ゆれ・重複を修正し、データ全体の品質を高める作業です",
-    "url": "https://geniee.co.jp/media/cdp/datacleansing-datamatching/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "値の内容は同じでも、フォーマットが異なると完全一致マッチングは失敗します",
-    "url": "https://geniee.co.jp/media/cdp/datacleansing-datamatching/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "誤統合は顧客情報の混在という深刻な問題につながるため、特に注意が必要です",
-    "url": "https://geniee.co.jp/media/cdp/datacleansing-datamatching/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "需要予測AIとは？仕組み・導入メリット・失敗しない5ステップを解説",
-    "url": "https://geniee.co.jp/media/cdp/datacleansing-datamatching/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "サービス名、店舗名・ブランド名、部署名・拠点名、閉鎖企業、入力誤り、個人事業主、人名、海外法人",
+    "quote": "完全一致もしくは部分一致する候補が1件だけなら採用",
     "url": "https://note.com/sn_osamu_araki/n/n4e7a4ca63b8f",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "また、法人として名寄せできない場合でも、「なぜ非法人と判断されたのか」という背景を推測できるため、単なる失敗ではなく、次の判断につながる情報として扱えるようになります",
+    "quote": "今回の自動化にはGoogleスプレッドシートと相性の良いGAS（GoogleAppScript）を採用しました",
+    "url": "https://note.com/sn_osamu_araki/n/n4e7a4ca63b8f",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "SalesNowスコアは、Web更新、採用動向、ニュースなどから企業の活動活発度（アクティビティ）を数値化した指標です",
     "url": "https://note.com/sn_osamu_araki/n/n4e7a4ca63b8f",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -3085,11 +3673,6 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/ai_scout_jp/n/na264a18ce645",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/cute_peony965/n/n356d7d9ecfaa",
     "status": "ok",
     "method": "http"
@@ -3097,20 +3680,15 @@
    {
     "url": "https://note.com/kanai_sho/n/nff1ff5d30eac",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
-    "url": "https://note.com/anomaly_inc/n/n6d00441f4ed8",
+    "url": "https://note.com/minato74_/n/nf2479aea196c",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://zenn.dev/data_and_ai/articles/2f6fffbd6ab45d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://qiita.com/mellowlaunch/items/8822735de5082515a690",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
     "status": "ok",
     "method": "http"
    },
@@ -3120,32 +3698,32 @@
     "method": "http"
    },
    {
-    "url": "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
+    "url": "https://note.com/gati_suraimu/n/n1e02b198642e",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://cdp.com/ja/glossary/identity-resolution/",
+    "url": "https://qiita.com/mellowlaunch/items/8822735de5082515a690",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://techblog.ap-com.co.jp/entry/2025/06/27/154338",
+    "url": "https://note.com/sai_note2222/n/n3455c961f865",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://usonar.co.jp/blog/5890.html",
+    "url": "https://note.com/ai_scout_jp/n/na264a18ce645",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.quantexa.com/ja/platform/entity-resolution-software/",
+    "url": "https://note.com/amour_llmo/n/n8cc4c3c1ade5",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.rudderstack.com/blog/what-is-entity-resolution/",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
     "status": "ok",
     "method": "http"
    },
@@ -3155,7 +3733,17 @@
     "method": "http"
    },
    {
-    "url": "https://cherub.jp/notes/entity-resolution/",
+    "url": "https://zenn.dev/data_and_ai/articles/2f6fffbd6ab45d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://philit.co.jp/glossary/entity-resolution",
     "status": "ok",
     "method": "http"
    },
@@ -3165,17 +3753,22 @@
     "method": "http"
    },
    {
-    "url": "https://data-viz-lab.com/glossary/entity-resolution",
+    "url": "https://www.irwin-and-co.com/articles/salesforce-duplicate-record-mondai",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://zenn.dev/newvillage/articles/061c95599f2717",
+    "url": "https://cherub.jp/notes/entity-resolution/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://cdp.com/glossary/entity-resolution/",
+    "url": "https://qiita.com/kenken38/items/25a78d5e0041ca2f1cd2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rudderstack.com/blog/what-is-entity-resolution/",
     "status": "ok",
     "method": "http"
    },
@@ -3185,7 +3778,12 @@
     "method": ""
    },
    {
-    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
+    "url": "https://cdp.com/glossary/entity-resolution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
     "status": "ok",
     "method": "http"
    },
@@ -3195,14 +3793,9 @@
     "method": "http"
    },
    {
-    "url": "https://neo4j.com/blog/graph-database/what-is-entity-resolution/",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://medium.com/data-science/an-introduction-to-entity-resolution-needs-and-challenges-97fba052dde5",
-    "status": "ok",
-    "method": "browser"
    }
   ]
  },
@@ -3212,11 +3805,11 @@
    "results": [
     "https://note.com/kagawatomo/n/n5425654d0f5d",
     "https://note.com/dragon_0324/n/n9da7a3cb1ec5",
-    "https://note.com/ai_scout_jp/n/na264a18ce645",
     "https://note.com/cute_peony965/n/n356d7d9ecfaa",
     "https://note.com/kanai_sho/n/nff1ff5d30eac",
-    "https://note.com/anomaly_inc/n/n6d00441f4ed8",
-    "https://note.com/ai_komon/n/n9b96b57f965c",
+    "https://note.com/minato74_/n/nf2479aea196c",
+    "https://note.com/m_moon_m/n/n05baca0f0398",
+    "https://note.com/datainformed/n/n2aa02bf512ce",
     "https://note.com/tt_biz/n/n2cc5e4bb5ec7",
     "https://note.com/rmondo/n/n2477484cf8ea"
    ],
@@ -3229,19 +3822,19 @@
   {
    "query": "同じ会社かどうかの判定（エンティティ・レゾリューション、名寄せ） note",
    "results": [
-    "https://zenn.dev/data_and_ai/articles/2f6fffbd6ab45d",
-    "https://qiita.com/mellowlaunch/items/8822735de5082515a690",
     "https://note.com/michibikugroup/n/n138dc00939ca",
-    "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
-    "https://cdp.com/ja/glossary/identity-resolution/",
-    "https://techblog.ap-com.co.jp/entry/2025/06/27/154338",
-    "https://aws.amazon.com/jp/blogs/news/measuring-the-accuracy-of-rule-or-ml-based-matching-in-aws-entity-resolution/",
+    "https://note.com/gati_suraimu/n/n1e02b198642e",
+    "https://qiita.com/mellowlaunch/items/8822735de5082515a690",
     "https://note.com/sai_note2222/n/n3455c961f865",
-    "https://www.quantexa.com/ja/platform/entity-resolution-software/",
+    "https://note.com/ai_scout_jp/n/na264a18ce645",
+    "https://note.com/amour_llmo/n/n8cc4c3c1ade5",
+    "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
+    "https://zenn.dev/data_and_ai/articles/2f6fffbd6ab45d",
+    "https://note.com/atstream/n/n15ddcade7e85",
     "https://aipicks.jp/glossary/entity-resolution"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 14
@@ -3249,56 +3842,56 @@
   {
    "query": "同じ会社かどうかの判定（エンティティ・レゾリューション、名寄せ） やり方",
    "results": [
+    "https://askhub.jp/blog/glossary/name-matching/",
+    "https://aipicks.jp/glossary/entity-resolution",
     "https://zenn.dev/data_and_ai/articles/2f6fffbd6ab45d",
     "https://qiita.com/mellowlaunch/items/8822735de5082515a690",
     "https://docs.aws.amazon.com/ja_jp/entityresolution/latest/userguide/what-is-service.html",
-    "https://cdp.com/ja/glossary/identity-resolution/",
     "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
-    "https://techblog.ap-com.co.jp/entry/2025/06/27/154338",
-    "https://usonar.co.jp/blog/5890.html",
-    "https://www.quantexa.com/ja/platform/entity-resolution-software/",
-    "https://www.rudderstack.com/blog/what-is-entity-resolution/",
-    "https://aipicks.jp/glossary/entity-resolution"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 13
-  },
-  {
-   "query": "同じ会社かどうかの判定（エンティティ・レゾリューション、名寄せ） 事例",
-   "results": [
-    "https://zenn.dev/data_and_ai/articles/2f6fffbd6ab45d",
-    "https://aipicks.jp/glossary/entity-resolution",
-    "https://qiita.com/mellowlaunch/items/8822735de5082515a690",
-    "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
-    "https://cdp.com/ja/glossary/identity-resolution/",
-    "https://aws.amazon.com/jp/blogs/news/resolve-imperfect-data-with-advanced-rule-based-fuzzy-matching-in-aws-entity-resolution/",
-    "https://data-viz-lab.com/glossary/entity-resolution",
+    "https://philit.co.jp/glossary/entity-resolution",
     "https://usonar.co.jp/blog/b_1935.html",
-    "https://note.com/michibikugroup/n/n138dc00939ca",
-    "https://cherub.jp/notes/entity-resolution/"
+    "https://techblog.asia-quest.jp/202512/amazon-entity-resolution-japanese-address-matching",
+    "https://www.sento.group/concepts/nayose"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 12
+   "n_hits": 11
+  },
+  {
+   "query": "同じ会社かどうかの判定（エンティティ・レゾリューション、名寄せ） 事例",
+   "results": [
+    "https://askhub.jp/blog/glossary/name-matching/",
+    "https://aipicks.jp/glossary/entity-resolution",
+    "https://zenn.dev/data_and_ai/articles/2f6fffbd6ab45d",
+    "https://qiita.com/mellowlaunch/items/8822735de5082515a690",
+    "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
+    "https://docs.aws.amazon.com/ja_jp/entityresolution/latest/userguide/what-is-service.html",
+    "https://usonar.co.jp/blog/b_1935.html",
+    "https://philit.co.jp/glossary/entity-resolution",
+    "https://www.irwin-and-co.com/articles/salesforce-duplicate-record-mondai",
+    "https://cherub.jp/notes/entity-resolution/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
   },
   {
    "query": "entity resolution company record matching rules",
    "results": [
-    "https://www.rudderstack.com/blog/what-is-entity-resolution/",
     "https://aws.amazon.com/entity-resolution/",
-    "https://cdp.com/glossary/entity-resolution/",
+    "https://www.rudderstack.com/blog/what-is-entity-resolution/",
     "https://www.reddit.com/r/dataengineering/comments/1k8dmdp/have_you_ever_used_record_linkage_entity/",
-    "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
+    "https://cdp.com/glossary/entity-resolution/",
+    "https://unit8.com/resources/what-is-entity-resolution-2/",
     "https://www.dataiku.com/blog/accelerating-entity-resolution",
-    "https://neo4j.com/blog/graph-database/what-is-entity-resolution/",
+    "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
     "https://medium.com/data-science/an-introduction-to-entity-resolution-needs-and-challenges-97fba052dde5",
-    "https://www.precisely.com/solution/data-matching-and-entity-resolution-solutions/",
-    "https://en.wikipedia.org/wiki/Record_linkage"
+    "https://flur.ee/blog/what-is-entity-resolution",
+    "https://companydata.com/blog/entity-resolution/"
    ],
    "engines": [
     "ddgs:google",
@@ -3311,11 +3904,11 @@
    "results": [
     "https://note.com/kagawatomo/n/n5425654d0f5d",
     "https://note.com/dragon_0324/n/n9da7a3cb1ec5",
-    "https://note.com/ai_scout_jp/n/na264a18ce645",
     "https://note.com/cute_peony965/n/n356d7d9ecfaa",
     "https://note.com/kanai_sho/n/nff1ff5d30eac",
-    "https://note.com/anomaly_inc/n/n6d00441f4ed8",
-    "https://note.com/ai_komon/n/n9b96b57f965c",
+    "https://note.com/minato74_/n/nf2479aea196c",
+    "https://note.com/m_moon_m/n/n05baca0f0398",
+    "https://note.com/datainformed/n/n2aa02bf512ce",
     "https://note.com/tt_biz/n/n2cc5e4bb5ec7",
     "https://note.com/rmondo/n/n2477484cf8ea"
    ],
@@ -3327,45 +3920,25 @@
   },
   {
    "query": "site:x.com 同じ会社かどうかの判定（エンティティ・レゾリューション、名寄せ）",
-   "results": [
-    "https://x.com/kigyoulist/status/2108920610042855467",
-    "https://x.com/mikaeru676523/status/2104470098195230838",
-    "https://x.com/matsuura_AI_oji/status/2078055480996565233",
-    "https://x.com/maes_data/status/2081334657648562333",
-    "https://x.com/gyomu_rakulab/status/2113103058246988066",
-    "https://x.com/ai_x_ow_jp_01/status/2107039843444560161",
-    "https://x.com/takanishi12/status/2087433963375923620"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:linkedin.com 同じ会社かどうかの判定（エンティティ・レゾリューション、名寄せ）",
-   "results": [
-    "https://jp.linkedin.com/pulse/what-entity-resolution-how-works-why-matter-midhun-mathew-iuulc?tl=ja",
-    "https://www.linkedin.com/pulse/googleに本物と認識される方法エンティティという視点のseo-剛-柏崎-f5z0c",
-    "https://jp.linkedin.com/pulse/graph-entity-resolution-nathan-walker?tl=ja",
-    "https://jp.linkedin.com/pulse/what-entity-resolution-why-its-foundational-dr-gurpinder-s-dhillon-mehfc?tl=ja",
-    "https://jp.linkedin.com/pulse/solving-same-problem-probabilistic-entity-linking-theo-marinos-uouze?tl=ja",
-    "https://in.linkedin.com/in/nisa-sehr",
-    "https://jp.linkedin.com/posts/takahiko-nishida-35899838_取引先の一覧を2つのシステムで突き合わせる前に確かめる4点を公開する-claude-activity-7493199656081096705-zUpz"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:facebook.com 同じ会社かどうかの判定（エンティティ・レゾリューション、名寄せ）",
    "results": [
     "https://www.facebook.com/navitinfo/posts/皆さんは名寄せという言葉を聞いたことはありますかなんとなく聞いたことはあるけど具体的にはよく分からない名寄せとデータクレンジングって何か違うの今回はそんな名寄せ/4494330497259358/",
-    "https://www.facebook.com/rosmary.efp.7/",
-    "https://www.facebook.com/nikkeib2b/videos/日経リスクコンプライアンス/1379209237065133/",
-    "https://www.facebook.com/nikkeibusiness/posts/ある中小企業は調査会社の評点などで個別に与信限度額を設定していたが取引先を調査会社のdbと名寄せマッチングした際に旧dbで別会社として認識していた複数の会社が同/5104827656232141/",
     "https://www.facebook.com/japanex.jp/photos/同族会社の判定をどこよりもわかりやすく解説フローチャート式株主が個人で３人以下ならもう同族会社です️ほとんどの中小企業がstep1で判定が終わるのではないでしょ/1229142162334455/",
     "https://www.facebook.com/100063523145751/photos/被支配会社大会社連合で会社を設立した場合申告の別表二に株主上位三位を記載し同族会社の判定をしますが被支配会社でない法人という欄があります同族会社の判定よりこの区/1160241347715277/",
+    "https://www.facebook.com/HTTAX/posts/新着税務トピックス株式保有特定会社の判定基準改正へhttpwwwht-taxorjptopics20130502/602795276399563/",
+    "https://www.facebook.com/NPB.Japan/posts/お札qa-昔のお札で同じ番号のお札は偽札物を整理していたら古いお札が出てきたなんて経験を持つ方もいるのではないでしょうかその中に同じ番号のお札があったら偽札では/3531608376966756/",
+    "https://www.facebook.com/asadakaikei.co.jp/posts/2162128320470992/",
     "https://www.facebook.com/office.sasidesign/videos/経営の次の一手がわかるカードゲーム/2241707230003627/"
    ],
    "engines": [
@@ -3377,15 +3950,15 @@
    "query": "同じ会社かどうかの判定（エンティティ・レゾリューション、名寄せ） note 社長",
    "results": [
     "https://zenn.dev/data_and_ai/articles/2f6fffbd6ab45d",
+    "https://aipicks.jp/glossary/entity-resolution",
     "https://qiita.com/mellowlaunch/items/8822735de5082515a690",
-    "https://note.com/michibikugroup/n/n138dc00939ca",
+    "https://docs.aws.amazon.com/ja_jp/entityresolution/latest/userguide/what-is-service.html",
     "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
-    "https://cdp.com/ja/glossary/identity-resolution/",
-    "https://aws.amazon.com/jp/blogs/news/resolve-imperfect-data-with-advanced-rule-based-fuzzy-matching-in-aws-entity-resolution/",
-    "https://note.com/sai_note2222/n/n3455c961f865",
-    "https://techblog.ap-com.co.jp/entry/2025/06/27/154338",
-    "https://www.se.com/articles/ja/Knowledge/FA281446?r=62&other.LCC_KnowledgeEditAsDraft.knowledgeEditAsDraft=1",
-    "https://aipicks.jp/glossary/entity-resolution"
+    "https://pages.awscloud.com/rs/112-TZM-766/images/AWS-Black-Belt_2025_AWS-Entity-Resolution_0120_v1.pdf",
+    "https://note.com/michibikugroup/n/n138dc00939ca",
+    "https://techblog.asia-quest.jp/202512/amazon-entity-resolution-japanese-address-matching",
+    "https://note.com/mild_serval42/n/n2e4074b4b016",
+    "https://cherub.jp/notes/entity-resolution/"
    ],
    "engines": [
     "ddgs:google",
@@ -3398,13 +3971,13 @@
    "results": [
     "https://zenn.dev/data_and_ai/articles/2f6fffbd6ab45d",
     "https://qiita.com/mellowlaunch/items/8822735de5082515a690",
-    "https://aipicks.jp/glossary/entity-resolution",
     "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
-    "https://github.com/DevRev-JP/tech-blog/blob/main/articles/kg-agent-ontology-design.md",
-    "https://cdp.com/ja/glossary/identity-resolution/",
-    "https://techblog.asia-quest.jp/202512/amazon-entity-resolution-japanese-address-matching",
+    "https://www.quantexa.com/ja/platform/entity-resolution-software/",
     "https://aws.amazon.com/jp/blogs/news/resolve-imperfect-data-with-advanced-rule-based-fuzzy-matching-in-aws-entity-resolution/",
-    "https://www.quantexa.com/ja/platform/entity-resolution-software/"
+    "https://techblog.ap-com.co.jp/entry/2025/06/27/154338",
+    "https://thrive.trellix.com/s/article/KB90825?language=ja",
+    "https://dev.classmethod.jp/articles/aws-entity-resolution-rule-base-matching/",
+    "https://qiita.com/JUMP_IN/items/35bcdb08ab713d82b7c1"
    ],
    "engines": [
     "yahoo_jp"
@@ -3414,25 +3987,625 @@
   {
    "query": "entity resolution company record matching rules site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/entity-resolution-your-data-has-been-trying-tell-you-something-3nhme",
     "https://www.linkedin.com/pulse/what-entity-resolution-how-works-why-matter-midhun-mathew-iuulc",
-    "https://www.linkedin.com/pulse/what-entity-resolution-why-its-foundational-dr-gurpinder-s-dhillon-mehfc",
+    "https://www.linkedin.com/pulse/entity-resolution-your-data-has-been-trying-tell-you-something-3nhme",
+    "https://www.linkedin.com/pulse/modern-entity-resolution-ai-superpower-knowledge-giovanni-tummarello",
     "https://www.linkedin.com/company/match-data-pro",
-    "https://www.linkedin.com/posts/ianbailey_entity-resolution-er-is-at-heart-a-de-duplication-activity-7515379490164998144-Dtpo",
-    "https://www.linkedin.com/company/winpure",
-    "https://www.linkedin.com/posts/deepak-kushwaha818_entity-resolved-knowledge-graphs-a-tutorial-activity-7345732851578847234-6bki",
     "https://www.linkedin.com/pulse/rise-semantic-entity-resolution-building-smarter-knowledge-1yxwc",
-    "https://www.linkedin.com/pulse/addressing-unified-namespace-entity-resolution-ensuring-kathpal-kqeac",
-    "https://www.linkedin.com/company/dataladder-llc"
+    "https://www.linkedin.com/posts/stevenrenwick_we-just-launched-tilores-studio-entity-activity-7474745648924385281-_iYn",
+    "https://www.linkedin.com/company/winpure",
+    "https://www.linkedin.com/company/dataladder-llc",
+    "https://www.linkedin.com/company/senzing",
+    "https://www.linkedin.com/posts/deepak-kushwaha818_entity-resolved-knowledge-graphs-a-tutorial-activity-7345732851578847234-6bki"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 16
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 26,
+ "new_this_run": {
+  "失敗・落とし穴": [
+   {
+    "quote": "面白くないので、罠を入れました",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "76行、正解23組、罠は12件",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これがAI活用の注意点として一番大事なところで、同時に一番見落とされます",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIにエクセルの入力を216行任せたら、分け方は1ヶ所も間違いませんでした — 代わりに、頼んでいない41行が増えていました",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "元の記録を消さず、対応表（どの記録とどの記録が同じ相手かを並べた表）で結んでおけば、誤りを後から分け直せる",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "線の間を広げれば、自動で決める組が減るぶん誤りは減り、人が確かめる組は増えます",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "避けたい失敗は3つ：判定の連鎖、単位の決め忘れ、一度きりの作業",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "名寄せで避けたい失敗は、判定の連鎖で別の会社までまとめること、「同じ」の単位を決めずに始めること、一度きりで終えることの3つです",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号は1つの法人に1つなので、番号が違う2件は、入力の誤りが無ければ別の法人です",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "クレンジング（データクレンジング）は、表記をそろえ、誤りや不要なデータを直す作業です",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "社名の隣に法人番号が1列あれば、名寄せは判定ではなく照合になります",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "データはすべて検証用に生成した架空のサンプルで、実在の企業とは関係ありません",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "CRMに顧客が1,200社、基幹システムに1,000社あり、照合して同じ会社と分かったのが800社だとします",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "各部署が持つ取引先の情報を、法人番号をキー（突き合わせの手がかりにする項目）にして共有する使い方です",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "デジタル庁は、このツールで住所の突き合わせや名寄せの手間を減らせると説明しています",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "米国勢調査局の報告は、国勢調査の数え漏れを測るために、大規模に記録を突き合わせた例を挙げています",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "名寄せは、「同じ」の単位を決めてから照合し、結果を対応表に残して、その後も続けます",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "マスターデータ管理は、マスタを会社として一元的に管理し、重複や食い違いの無い状態に保つ取り組みです",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "整合性チェックは、データどうしの食い違いを確かめる作業です",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "照合、人の確認、対応表づくり",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Whether you’re resolving records from multiple sources, enriching internal data or standardizing business information across systems, entity resolution is a critical (and often underestimated) process.",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "やり方は、暦の計算や請求書の突合でやったときと同じです",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AI活用の方法を変えたのは、プロンプトではなく表の列でした",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "役割を与える、手順を番号で書く、出力形式を細かく指定する",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIは請求書の計算を128問すべて当てました — それでもAI活用の方法を変えたのは、マイナス584円を黙って通した1行です",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "名寄せとは？データの名寄せのやり方と、AIに使う前に決めるIDの条件｜Askhub",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "国税庁は、法人番号の使い方の1つとして、取引先の情報の共有を挙げています",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "各部署が持つ取引先の情報を、法人番号をキー（突き合わせの手がかりにする項目）にして共有する使い方です",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "補足：この分け方は、米国勢調査局の報告が紹介する、フェリギとサンターが1969年に示した方法です",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "進め方は6つの手順",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号の欄がシステムに無ければ、手順3の前に、名称と所在地から公表サイトで番号を調べて足しておきます",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "名寄せの研究を広くまとめた論文（総説）は、見つけた一致をそのまま連鎖でつなぐ方法を取り上げています",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "見落としは減る一方で、誤った判定に弱い方法だとしています",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "：名寄せの後に、項目ごとに正しい値の置き場所（正本）を決め、基幹システムへ書き戻す方法です",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "：マスタと出来事の記録の違いと、「何が1つ増えると記録が1件増えるか」で扱う対象を決める方法です",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "オントロジーの作り方：最初の1業務を型にする手順とテンプレート 〜業務オントロジー入門 第7回〜",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "：定義表のID欄に、元のシステムのどの番号を使うかを書く手順があります",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "：どの記録が同じ相手かではなく、「売上」のような指標の計算方法をそろえる仕組みです",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "業務の型（オントロジー）でAIに許す操作を定め、承認を挟みながら任せる範囲を広げ、国産の基幹システムまで書き込めるようにします",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Askhubの導入では、業務の型を決める中で、元のシステムのどの番号をIDにするかを決める作業にも、コンサルタントが伴走します",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For the remainder of this post, we’ll go a bit deeper into each step while following an example. For the purpose of this post, we are entity resolving people, but the same process could be used in other domains.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Entity Resolution Steps",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The first step is getting all the data and combining it into a common schema. In a perfect world, there would be one global database containing",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The remaining challenge is deciding on a common schema. Which fields are relevant? Do we need to know in which country is John Doe born? Is it relevant that he’s a foreigner? Is his birthday actually a date type? After answering these questions and combining the data, one can finally continue with the next steps.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The second step is making sure that the data is clean and in the same format. Each data source might require different actions in order to reach a common schema but all data must pass through the same cleaning steps; thus, we perform it after combining.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Take a look below at the simplistic example for some of these steps, that tackles standardization for characters of the German language using pandas and a dictionary that defines the rules for conversion.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "One must also pay attention to whether the cleaning steps should be done in a certain order. For example, the difference between the german words",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "This is the step where data scientists and machine learning experts can finally use their creativity in finding the appropriate features to entity resolve. With possible edges created, we now need reliable ways to measure the similarity of the entities. Since we are dealing with string columns, we could use string",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "to calculate the Levenshtein distance between two names. In order to increase interpretability and comparability, the next step converts the distance into a similarity metric. To do that, the distance is divided by the maximum length of the two compared strings, then subtracted from 1.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". These help by capturing correlations and hidden patterns we would otherwise miss. Continuing with our example, let’s stick to simple metrics. We compute as features the Levenshtein similarity of the full name and exact match of the birth date. Being numerical features, they would also suit well with state of the art models in the next step.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "We have briefly presented Entity Resolution and its steps. Data needs to be combined through a single schema but also cleaned and formatted. Matching needs to be done in a smart way to avoid unnecessary computations but also thoroughly to maintain good performance. Both business knowledge and clever choices are critical. We followed the resolution of",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "throughout all the phases and the challenges faced. Yet there are still points to cover at each step. How to be resilient when input data sources change schema? How to properly handle data in multiple languages? How to keep track of clusters over time? Stay tuned for our future blog posts in which we tackle such questions in more detail :]",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In high-sensitivity cases, add a manual review step to ensure accuracy",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "By investing in these foundational steps, you will dramatically improve the effectiveness of the matching and entity resolution techniques we’ll cover in the following sections.",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Once your data is clean and structured, the next step is to compare records using deterministic rules. Rule-based matching doesn’t rely on training data or machine learning - it’s transparent, tunable and often highly effective for known patterns and business logic.",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In the next section, we’ll explore how to enhance these methods with some more advanced techniques.",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The first step in ML-based entity resolution is transforming raw data into features that reflect similarity.",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "This section covers a simple example of how to apply a supervised classifier to your entity resolution pipeline, but there is an extremely wide range of additional machine learning approaches and techniques that can also be deployed. However, even this relatively simple solution allows you to begin tackling more complex entity resolution challenges and scale your approach confidently.",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "結果を先に言うと、281行・92組を全部当てました",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "結果は23組すべて的中、誤検出ゼロ",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "でもこのケースでは、どんな指示を書いても31.4パーセントは動きません",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "同じ社名だけのデータで答え直した結果は、こうです",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "同じAIに、同じ仕事を頼んで、結果が「7割が要確認」から「全部確定」に変わった",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "名寄せは、「同じ」の単位を決めてから照合し、結果を対応表に残して、その後も続けます",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "支店ごとの取引を見たい部署には、この結果はそのままでは使えません",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For example,",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "was fined $1.9 billion in 2012 for failure to prevent money laundering by Latin American drug cartels. Another example is",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "being able to find these kind of connections can lead to serious financial and reputation repercussions. Such high-profile cases led to more companies adopting entity resolution as part of their business processes.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For the remainder of this post, we’ll go a bit deeper into each step while following an example. For the purpose of this post, we are entity resolving people, but the same process could be used in other domains.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "characters but also that languages conform to a common translation. A typical choice is converting everything to ASCII. Doing so, Müller and Muller might then become the same. But what about Mueller? Moreover, case isSuES should also be avoided by either uppercasing or lowercasing everything. And what about languages that do not even use the latin alphabet?",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Take a look below at the simplistic example for some of these steps, that tackles standardization for characters of the German language using pandas and a dictionary that defines the rules for conversion.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "One must also pay attention to whether the cleaning steps should be done in a certain order. For example, the difference between the german words",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Trying to find all possible matches is a computationally expensive process. Computing all the pairs has n² complexity in both time and space, which is very expensive when dealing with millions of records. For example, a dataset of only 1,000 rows would yield 499,500 possible combinations! In order to optimise, we want to only save",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Following the same example, let’s try blocking on some simple rules. Creating possible links between people with the same last name correctly omits pairs such as MUELLER and ROSS. However, one might also notice some downsides: MULLER and MUELLER would not be paired. So, let’s add another rule — same birthday. Beware that blocking will be done on the same family name",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "the same birthday. See below how these rules successfully block our Peter Muller (-like) entries while omitting pairs such as John Dough and Bob Ross. Note how, even though both rules are satisfied in the case of PIETER MULLER/PETER MULLER pair, a single row is produced.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In practice, the rules typically rely on more complex logic. Good blocking requires finding the right balance of relaxed yet effective rules. For example, exact name matches are likely to miss typos or errors in translation. In such cases, one could try",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The example below contains an example of using",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". These help by capturing correlations and hidden patterns we would otherwise miss. Continuing with our example, let’s stick to simple metrics. We compute as features the Levenshtein similarity of the full name and exact match of the birth date. Being numerical features, they would also suit well with state of the art models in the next step.",
+    "url": "https://unit8.com/resources/what-is-entity-resolution-2/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Below, you can see examples of records from both datasets for companies in Switzerland’s financial services industry.",
+    "url": "https://www.dataiku.com/blog/accelerating-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Lowercase conversion:",
+    "url": "https://www.dataiku.com/blog/accelerating-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "All text was converted to lowercase ASCII.",
+    "url": "https://www.dataiku.com/blog/accelerating-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Acronyms would be harder to solve, for example: \"Silicon Valley Bank Financial Group\" is \"SVB Financial Group\" in the external dataset, and \"OCBC Singapore\" is \"Oversea-Chinese Banking Corp Ltd\".",
+    "url": "https://www.dataiku.com/blog/accelerating-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Such cases highlight the importance of domain expertise and human review in the process. Advanced techniques, such as large language models, could further reduce errors, but human validation will remain essential.",
+    "url": "https://www.dataiku.com/blog/accelerating-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "While our example focused on using entity resolution to enrich company data with external sustainability information for ESG reporting and compliance, its applications extend far beyond this scenario. For instance:",
+    "url": "https://www.dataiku.com/blog/accelerating-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "entity resolution example project",
+    "url": "https://www.dataiku.com/blog/accelerating-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In this guide, we’ll walk through both foundational techniques as well as more advanced strategies with clear examples and implementation notes throughout.",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Decide which matching records to merge, flag or hold for manual review (including exact matches, probable matches, uncertain/outlier cases)",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Alice Johnson alice@example.com",
+    "url": "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "商業登記法27条が禁じているのは「同一の商号かつ同一の所在場所」の組み合わせだけです",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "住所さえ違えば、同じ商号の会社をもう1社登記できます",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ついでに言うと、登記の上では「株式会社山田商店」と「山田商店株式会社」も別の商号として扱われます",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人番号公表サイトの仕様や登記のルールは変わることがあるので、業務に組み込むときは公式サイトで最新の内容をご確認ください",
+    "url": "https://note.com/m_moon_m/n/n05baca0f0398",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公的機関の例に、NEDO（新エネルギー・産業技術総合開発機構）の調達の仕様書があります",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://www.houjin-bangou.nta.go.jp/setsumei/pamphlet/images/houjinbangou_use_pamphlet.pdf",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://www.census.gov/content/dam/Census/library/working-papers/2006/adrm/rrs2006-02.pdf",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://www.nedo.go.jp/content/800030946.pdf",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://www.ipa.go.jp/digital/data/f55m8k0000005msd-att/dsa003-introduction-to-data-maturity.pdf",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://www.fsa.go.jp/policy/payoff/02.pdf",
+    "url": "https://askhub.jp/blog/glossary/name-matching/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
+ },
+ "runs": 27,
  "first_researched_at": "2026-11-05T03:02:26.379968+00:00"
 }

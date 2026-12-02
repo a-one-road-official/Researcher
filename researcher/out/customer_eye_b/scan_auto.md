@@ -178,7 +178,7 @@
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：4件／数字のある品目 4件（100%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
   - mix-matsue.jp と www.businessinsider.jp：品目の重なり 2/2（100%）
   - 調査会社 と note.com：品目の重なり 1/3（33%）
-  - www.businessinsider.jp と note.com：品目の重なり 1/3（33%）
+  - note.com と www.businessinsider.jp：品目の重なり 1/3（33%）
   - mix-matsue.jp と note.com：品目の重なり 1/3（33%）
   - finchi.co.jp と 調査会社：品目の重なり 1/3（33%）
 

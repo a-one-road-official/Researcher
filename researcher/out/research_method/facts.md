@@ -1676,6 +1676,8 @@
   - 「今日のデジタル社会でも、対面での諜報と情報源の育成は続いており、企業や外交の場で潜入工作員が摘発された近年の事例がそれを裏づけている」（https://note.com/everprogress/n/nde8351a93d60）
   - 「衛星画像で小売の業績を予測した事例研究は、型破りなデータでも、適切に計測して分析すれば収益につながる知見に変わることを示している」（https://note.com/everprogress/n/nde8351a93d60）
 - 検索結果の抜粋：
+  - 「Analytic Standards - DNI .gov - ODNI — Analytic Standards - DNI .gov - ODNI DNI.gov PDF https://archive.dni.gov > documents > ICD > ICD-203」（https://archive.dni.gov/files/documents/ICD/ICD-203.pdf）
+  - 「ICD 203 Analytic Standards Overview Study Guide - Quizlet — ICD 203 Analytic Standards Overview Study Guide - Quizlet Quizlet https://quizlet.com > study-guides > ic...」（https://quizlet.com/study-guides/icd-203-analytic-standards-overview-9f91d1c5-d52a-4436-a8da-5a1c25dea1b0）
   - 「Analytic Standards - DNI .gov — Analytic Standards - DNI .gov DNI.gov PDF https://archive.dni.gov > documents > ICD > ICD-203」（https://archive.dni.gov/files/documents/ICD/ICD-203.pdf）
   - 「5つの「Analytic Standards」｜データ分析とインテリジェンス — Jul 13, 2026 · 資料をあさっていたら、こんなものを見つけた。 米国のODNI（Office of the Director of National Intelligence、国家情報長官室）が出しているICD 203（Intelligence Community Directive 203）、副題は「Analytic Standards」、分析基準だ。」（https://note.com/shinu/n/n92a701e0f992）
   - 「Alexandru Marcoci, Ans Vercammen and Mark Burgman] ODNI as an ... — Director of National Intelligence (ODNI) charged with ensuring that intelligence reports from across the IC comply with these standards. ICD203 (in its second, January 2, 2015 iteration) contains four analytic standards: objectivity, political independence, timeliness and good tradecraft. The last is broken down into nine analytic」（https://researchonline.lse.ac.uk/id/eprint/90562/1/Marcoci_ODNI+as+analytic+ombudsman_2018.pdf）
@@ -1766,140 +1768,149 @@
 ## 同じ会社かどうかの判定（エンティティ・レゾリューション、名寄せ）（entity resolution company record matching rules）
 - 文脈：同一性
 - 手順・やり方：
-  - 「Step 1: Data Standardization and Preprocessing」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「Raw data is messy. The first step is to clean and standardize records to make them more comparable. This is a crucial, often underestimated, part of the process. Effective preprocessing significantly improves the accuracy of subsequent matching steps. Common techniques include:」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「Step 2: Indexing and Blocking」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「To avoid the O(n²) comparison problem, records are grouped into smaller, manageable blocks. The assumption is that records that are potential matches are more likely to share some common characteristics. Only pairs of records within the same block are considered for comparison. This step dramatically reduces the number of pairs to evaluate.」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「Step 3: Pairwise Comparison and Similarity Scoring」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「The result of this step is a "comparison vector" for each pair, containing the similarity scores for each of the compared attributes (e.g.,」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「Step 4: Classification and Decision Making」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「This is the core decision step where a pair is classified as a」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「Step 5: Clustering and Merging」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「Once pairs are classified as matches, the final step is to group them into clusters where all records in a cluster refer to the same entity. This is effectively a graph problem where records are nodes and a」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「, or building on frameworks like」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「, BigQuery entity resolution framework) can dramatically accelerate deployment. These solutions package the entire pipeline, often with UIs for data stewardship. The tradeoff is cost (licensing fees), potential vendor lock-in, and less customizability.」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「category from the classification step requires manual review by data stewards. This is a significant and ongoing operational cost. The quality of the automated system directly impacts this cost; a more accurate model reduces the number of pairs needing expensive human adjudication. The design of the stewardship interface is critical for efficiency.」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「AI and Graph-based Methods:」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「With increasing data privacy regulations, there's a growing need to perform ER on sensitive data without exposing the raw values. PPRL techniques use methods like cryptographic hashing, homomorphic encryption, and Bloom filters to enable matching on encrypted or anonymized data. This is critical for collaboration between organizations, especially in government and healthcare.」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
+  - 「やり方は、暦の計算や請求書の突合でやったときと同じです」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「AI活用の方法を変えたのは、プロンプトではなく表の列でした」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「役割を与える、手順を番号で書く、出力形式を細かく指定する」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「AIは請求書の計算を128問すべて当てました — それでもAI活用の方法を変えたのは、マイナス584円を黙って通した1行です」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「名寄せとは？データの名寄せのやり方と、AIに使う前に決めるIDの条件｜Askhub」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「国税庁は、法人番号の使い方の1つとして、取引先の情報の共有を挙げています」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「各部署が持つ取引先の情報を、法人番号をキー（突き合わせの手がかりにする項目）にして共有する使い方です」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「補足：この分け方は、米国勢調査局の報告が紹介する、フェリギとサンターが1969年に示した方法です」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「進め方は6つの手順」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「法人番号の欄がシステムに無ければ、手順3の前に、名称と所在地から公表サイトで番号を調べて足しておきます」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「名寄せの研究を広くまとめた論文（総説）は、見つけた一致をそのまま連鎖でつなぐ方法を取り上げています」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「見落としは減る一方で、誤った判定に弱い方法だとしています」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「：名寄せの後に、項目ごとに正しい値の置き場所（正本）を決め、基幹システムへ書き戻す方法です」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「：マスタと出来事の記録の違いと、「何が1つ増えると記録が1件増えるか」で扱う対象を決める方法です」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「オントロジーの作り方：最初の1業務を型にする手順とテンプレート 〜業務オントロジー入門 第7回〜」（https://askhub.jp/blog/glossary/name-matching/）
 - 突き合わせ・推定：
+  - 「社名の隣に法人番号が1列あれば、名寄せは判定ではなく照合になります」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「データはすべて検証用に生成した架空のサンプルで、実在の企業とは関係ありません」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「CRMに顧客が1,200社、基幹システムに1,000社あり、照合して同じ会社と分かったのが800社だとします」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「各部署が持つ取引先の情報を、法人番号をキー（突き合わせの手がかりにする項目）にして共有する使い方です」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「デジタル庁は、このツールで住所の突き合わせや名寄せの手間を減らせると説明しています」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「米国勢調査局の報告は、国勢調査の数え漏れを測るために、大規模に記録を突き合わせた例を挙げています」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「名寄せは、「同じ」の単位を決めてから照合し、結果を対応表に残して、その後も続けます」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「マスターデータ管理は、マスタを会社として一元的に管理し、重複や食い違いの無い状態に保つ取り組みです」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「整合性チェックは、データどうしの食い違いを確かめる作業です」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「照合、人の確認、対応表づくり」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「Whether you’re resolving records from multiple sources, enriching internal data or standardizing business information across systems, entity resolution is a critical (and often underestimated) process.」（https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide）
   - 「Raw data is messy. The first step is to clean and standardize records to make them more comparable. This is a crucial, often underestimated, part of the process. Effective preprocessing significantly improves the accuracy of subsequent matching steps. Common techniques include:」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
   - 「This approach is grounded in the foundational Fellegi-Sunter model of 1969. It uses statistical principles to calculate a match weight. For each attribute, it estimates two probabilities: the」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
   - 「名寄せとは、複数のデータに記録された情報を照合し、同じ人物・企業・世帯などに関するものを判定して、関連付けたり統合したりする作業です」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
   - 「名寄せとは、複数の記録を照合し、同じ対象についての情報であると判断できたものに共通の識別子を付けたり、代表となる情報にまとめたりすることです」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「顧客番号や法人番号のように重複しにくい番号があれば照合に役立ちますが、番号がない場合は氏名、住所、電話番号などの組み合わせを使います」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「氏名、ふりがな、生年月日、住所、電話番号、メールアドレスなどが照合項目になります」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「法人番号のような識別情報が利用できれば、名称だけに頼るより照合しやすくなります」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「旧社名や合併前の情報は削除せず、変更履歴として保持すると、過去の取引記録との照合にも役立ちます」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「仮説を立て、データで検証する思考を身に付ける」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「これに対して名寄せは、整えたデータを照合し、同一の人物や企業などに属する記録を特定して結び付ける作業です」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「データクレンジングは照合しやすい状態をつくる役割を担い、名寄せは同じ対象かどうかを判断する役割を担います」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「その後、照合に使う項目と、最終的に残す項目を定めます」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「マッチングとは、複数の項目を使って、記録が同じ対象を指しているかを照合することです」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「照合に使う項目と統合の条件は、作業前に文書化します」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「そのうえで、決めた照合ルールを適用し、一致した記録、類似する候補、判定できない記録に分けます」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
 - 一次情報の探し方：
+  - 「商業登記法27条が禁じているのは「同一の商号かつ同一の所在場所」の組み合わせだけです」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「住所さえ違えば、同じ商号の会社をもう1社登記できます」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「ついでに言うと、登記の上では「株式会社山田商店」と「山田商店株式会社」も別の商号として扱われます」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「法人番号公表サイトの仕様や登記のルールは変わることがあるので、業務に組み込むときは公式サイトで最新の内容をご確認ください」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「公的機関の例に、NEDO（新エネルギー・産業技術総合開発機構）の調達の仕様書があります」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「https://www.houjin-bangou.nta.go.jp/setsumei/pamphlet/images/houjinbangou_use_pamphlet.pdf」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「https://www.census.gov/content/dam/Census/library/working-papers/2006/adrm/rrs2006-02.pdf」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「https://www.nedo.go.jp/content/800030946.pdf」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「https://www.ipa.go.jp/digital/data/f55m8k0000005msd-att/dsa003-introduction-to-data-maturity.pdf」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「https://www.fsa.go.jp/policy/payoff/02.pdf」（https://askhub.jp/blog/glossary/name-matching/）
   - 「資料の用途と限界を理解し、登記事項証明書など他の情報と組み合わせることが大切です」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
   - 「過去の一定期間で値動きが小さくても、企業の決算、政策変更、災害や地政学的な出来事などで急に価格が動く場合があります」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
   - 「計算には、データの散らばり具合を示す統計量である標準偏差がよく使われます」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
   - 「例えば年率20％という表示は、一定の統計上の仮定を置いたときに、年間の収益率の標準的な振れ幅を表します」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
   - 「株式なら企業の業績見通しの変更、決算発表、新製品や規制に関するニュースなどが、売買の判断を変えるきっかけになります」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「ただし、統計上のばらつきは上昇と下落の両方を含みます」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「標準偏差とは、データが平均値の周辺にどの程度散らばっているかを測る統計量です」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「決算や金融政策の発表などを控え、市場参加者が大きな値動きを警戒すると、オプションへの需要が高まり、IVが上昇することがあります」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「株式では、個別企業の業績や決算、製品発表、業界の見通しなどが価格変動に影響します」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「氏名や所属、雇用契約、勤怠、給与、評価、保有資格、研修履歴などを扱い、採用から入社、配置、育成、退職まで、従業員に関わるさまざまな場面で利用されます」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「従業員情報の管理を基礎として、労務手続きや勤怠、給与、人事評価、採用、分析などが組み合わされています」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「特化型は、労務手続き、人事評価、採用、勤怠など、特定の業務に重点を置くシステムです」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「分布の形が分析手法の前提に関わる場合は、ヒストグラムや統計的な確認を行い、目的に応じた方法を選びます」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「2020年末から2025年末までなら5年ですが、2020年度と2025年度の決算値を比較するときは、各値がどの時点を表すかを確かめます」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「年度のラベルだけで機械的に判断せず、決算期、対象期間、データの基準日をそろえるのが基本です」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
 - 失敗・落とし穴：
+  - 「面白くないので、罠を入れました」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「76行、正解23組、罠は12件」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「これがAI活用の注意点として一番大事なところで、同時に一番見落とされます」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「AIにエクセルの入力を216行任せたら、分け方は1ヶ所も間違いませんでした — 代わりに、頼んでいない41行が増えていました」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「元の記録を消さず、対応表（どの記録とどの記録が同じ相手かを並べた表）で結んでおけば、誤りを後から分け直せる」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「線の間を広げれば、自動で決める組が減るぶん誤りは減り、人が確かめる組は増えます」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「避けたい失敗は3つ：判定の連鎖、単位の決め忘れ、一度きりの作業」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「名寄せで避けたい失敗は、判定の連鎖で別の会社までまとめること、「同じ」の単位を決めずに始めること、一度きりで終えることの3つです」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「法人番号は1つの法人に1つなので、番号が違う2件は、入力の誤りが無ければ別の法人です」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「クレンジング（データクレンジング）は、表記をそろえ、誤りや不要なデータを直す作業です」（https://askhub.jp/blog/glossary/name-matching/）
   - 「the rule like this: It takes $1 to verify a record as it’s entered, $10 to cleanse and dedupe it and $100 if nothing is done, as the ramifications of the mistakes are felt over and over again.」（https://medium.com/data-science/an-introduction-to-entity-resolution-needs-and-challenges-97fba052dde5）
   - 「You make one mistake in the matching criteria and the whole data matching would be uprooted. Many true positives can be missed. Understanding how the attributes and records can be said to be the same is a game-changer.」（https://medium.com/data-science/an-introduction-to-entity-resolution-needs-and-challenges-97fba052dde5）
   - 「【基礎から実務まで】名寄せとは？意味・進め方・注意点をわかりやすく解説｜グロービス経営大学院 ナノ単科」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
   - 「【基礎から実務まで】名寄せとは？意味・進め方・注意点をわかりやすく解説」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
   - 「寮や集合住宅、事業所なども同じ住所を共有するため、住所の一致だけで世帯を判断すると誤りが生じます」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「データクレンジングとは、データの誤りや欠損、表記のばらつきなどを確認し、決めた基準に沿って修正・整理する作業です」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「小さな範囲で試行し、結果を業務担当者が確認してから全体に適用すると、影響の大きい誤りを抑えられます」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「どの程度の誤りを許容できるかは業務によって異なるため、試行結果を確認しながら調整します」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「統合後は、無作為に選んだ記録や誤りが起きやすいパターンを確認し、誤統合と見落としの両方を検証します」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「顧客情報を修正する担当者、統合を承認する責任者、誤りが見つかった場合の戻し方を決めておくと、継続運用が安定します」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「ただし、名寄せだけでデータが正確になるわけではなく、欠損や入力誤り、集計条件も別途確認する必要があります」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「名寄せで注意すべきなのは、別の対象を一つにまとめる誤統合です」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「どちらの誤りが業務に大きな影響を及ぼすのかを検討し、用途に応じた判定基準を設ける必要があります」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「どのシステムから取得した値か、いつ更新されたか、どのルールで統合したかを追えるようにしておけば、誤りを発見した際に原因を調べやすくなります」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「入力欄の形式をそろえる、必須項目を適切に設定する、選択肢を用意する、既存顧客の候補を表示するといった工夫で、登録時の誤りや重複を抑えやすくなります」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
 - 実例：
-  - 「Converting text to a consistent case (e.g., lowercase), removing punctuation, and stripping whitespace.」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「Transforming values to a common format. For example, using a library to parse and standardize street addresses according to postal service standards like those from the」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「Grouping records by how their names sound, using phonetic algorithms. Classic examples include」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「A set of expert-defined rules determines the outcome. For example:」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「After clustering, a single canonical representation, or "golden record," is often created for each entity. This requires defining survivorship rules to decide which value to keep for each attribute. For example, the system might be configured to use the most recently updated address, the most frequently occurring last name, or the first non-null value for a given field.」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「A Concrete Example: Deduplicating Customers」（https://itsmattgeorge.com/blog/entity-resolution-matching-and-deduplicating-records-across-sources）
-  - 「名寄せの結果は、必ずしも全ての項目を一つの行に押し込むことではありません」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「個人の情報では、氏名や住所が似ていても、同一人物と断定できないケースがあります」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「作業結果は、統合した件数だけで評価しないようにします」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「小さな範囲で試行し、結果を業務担当者が確認してから全体に適用すると、影響の大きい誤りを抑えられます」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「例外となるケースや、判断できない場合の扱いも決めておきます」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「どの程度の誤りを許容できるかは業務によって異なるため、試行結果を確認しながら調整します」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「照合の結果をまとめる際は、どの記録を代表情報として扱うかを決めます」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「たとえば、同姓同名、同じ住所に複数の企業があるケース、旧社名と新社名、異体字を含む氏名などを重点的に確認します」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「結果として、郵送やメール配信の無駄を見直し、顧客とのやり取りにおける不自然な重複を減らすことにつながります」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「結果を先に言うと、281行・92組を全部当てました」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「結果は23組すべて的中、誤検出ゼロ」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「でもこのケースでは、どんな指示を書いても31.4パーセントは動きません」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「同じ社名だけのデータで答え直した結果は、こうです」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「同じAIに、同じ仕事を頼んで、結果が「7割が要確認」から「全部確定」に変わった」（https://note.com/m_moon_m/n/n05baca0f0398）
+  - 「名寄せは、「同じ」の単位を決めてから照合し、結果を対応表に残して、その後も続けます」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「支店ごとの取引を見たい部署には、この結果はそのままでは使えません」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「For example,」（https://unit8.com/resources/what-is-entity-resolution-2/）
+  - 「was fined $1.9 billion in 2012 for failure to prevent money laundering by Latin American drug cartels. Another example is」（https://unit8.com/resources/what-is-entity-resolution-2/）
+  - 「being able to find these kind of connections can lead to serious financial and reputation repercussions. Such high-profile cases led to more companies adopting entity resolution as part of their business processes.」（https://unit8.com/resources/what-is-entity-resolution-2/）
+  - 「For the remainder of this post, we’ll go a bit deeper into each step while following an example. For the purpose of this post, we are entity resolving people, but the same process could be used in other domains.」（https://unit8.com/resources/what-is-entity-resolution-2/）
+  - 「characters but also that languages conform to a common translation. A typical choice is converting everything to ASCII. Doing so, Müller and Muller might then become the same. But what about Mueller? Moreover, case isSuES should also be avoided by either uppercasing or lowercasing everything. And what about languages that do not even use the latin alphabet?」（https://unit8.com/resources/what-is-entity-resolution-2/）
+  - 「Take a look below at the simplistic example for some of these steps, that tackles standardization for characters of the German language using pandas and a dictionary that defines the rules for conversion.」（https://unit8.com/resources/what-is-entity-resolution-2/）
+  - 「One must also pay attention to whether the cleaning steps should be done in a certain order. For example, the difference between the german words」（https://unit8.com/resources/what-is-entity-resolution-2/）
+  - 「Trying to find all possible matches is a computationally expensive process. Computing all the pairs has n² complexity in both time and space, which is very expensive when dealing with millions of records. For example, a dataset of only 1,000 rows would yield 499,500 possible combinations! In order to optimise, we want to only save」（https://unit8.com/resources/what-is-entity-resolution-2/）
 
 ## 登記簿・会社番号から会社を確かめる方法（法人番号・OpenCorporates・EDGAR）（company registry verification OpenCorporates EDGAR）
 - 文脈：探し方
 - 手順・やり方：
-  - 「You can also download full datasets based on your selected processing level, format, and delivery method, with prices starting from $1,000.」（https://veridion.com/insights/articles/opencorporates-alternatives）
-  - 「使い方として覚えておきたいのが、変更履歴です」（https://note.com/joshima_s/n/nf7b375482338）
-  - 「公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています」（https://note.com/joshima_s/n/nf7b375482338）
-  - 「方法 1:国税庁 法人番号公表サイトから調べる(おすすめ)」（https://www.ssl-store.jp/houjin-bangou/）
-  - 「最も簡単な方法は、国税庁が運営する法人番号公表サイトで法人番号(13 桁)を検索し、先頭 1 桁を除く方法です」（https://www.ssl-store.jp/houjin-bangou/）
-  - 「方法 2:登記簿謄本から確認」（https://www.ssl-store.jp/houjin-bangou/）
-  - 「会社の登記情報を検索する方法は、法務局の窓口へ行く以外に、オンラインでも行うことができます」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「取引先の信頼性を確かめたい時や、自社の証明書が急ぎで必要な場面など、実務で直面する「情報の正確性」への不安も、正しい検索手順を知ることでスムーズに解消できます」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「会社登記をオンラインで検索する方法として、無料の「国税庁法人番号公表サイト」と、有料ですが詳細な情報が得られる「登記情報提供サービス」があります」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「「使えたのに知らなかった！申請が漏れてた！」といったことを防ぐためにも、会社設立時の資金調達方法の一つとしてお役立てください」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「初めて法人成りを考える方に向けて、法人成りの手続きや全体の流れ、個人事業の整理方法など、必要な情報をわかりやすくご紹介したガイドです」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「法的な証明書（登記事項証明書）をオンラインで請求し、郵送や窓口で受け取る方法です」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「直接法務局（登記所）の窓口に行くという方法もあります」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「操作方法がわからない場合でも、職員に質問できるため、初めての方でも安心して利用できるでしょう」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「は、もうすでに無料ダウンロード済みでしょうか？会社設立による節税の仕組みや節税項目、マイクロ法人の設立方法などがまとまった、充実のガイドです」（https://biz.moneyforward.com/establish/basic/88844/）
+  - 「この記事では、告発記事を読んだときに、主張の種類ごとにどの公的記録を見ればよいか、照らし合わせる手順と注意点を整理します」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「裁判例検索の使い方と、読むときの注意点｜公開情報の読み方④」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「法人番号・官報・登記情報の3つのツールを組み合わせて、企業の動きを追う方法をまとめた解説です」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「法人番号や登記情報の調べ方｜会社の検索と登記簿謄本の取得方法｜会社のはじめかた」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
+  - 「法人番号や登記情報の調べ方｜会社の検索と登記簿謄本の取得方法」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
+  - 「法人番号はインターネットで無料で調べられ、登記の中身はオンラインで閲覧する方法と、証明書として取得する方法に分かれます」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
+  - 「検索のコツは、商号を入れすぎないことです」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
+  - 「取引先の与信確認や、契約前の実在確認で使われることが多い方法です」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
+  - 「一つ目は法務局の窓口で請求する方法で、全国どこの法務局でも、他社の分も含めて請求できます」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
+  - 「混雑状況によりますが、比較的早く受け取りやすい方法です」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
+  - 「手数料は請求方法によって異なるため、法務局の公式サイトで最新の金額を確認してください」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
+  - 「合同会社の法人番号は、株式会社と同じ方法で調べられますか」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
+  - 「清算中の会社や組織変更と同時の本店移転｜進め方と注意点」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
+  - 「法人番号の調べ方｜公表サイトでの検索手順と出てこないときの確認点 | 企業リスト収集ツール Urizo」（https://urizo.jp/knowhow/98）
 - 突き合わせ・推定：
+  - 「結果は「一致」「食い違い」「確かめられない」に分け、確かめられない主張は保留する」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「架空の法人名を使った検証環境があり、本番の前に動きを試せる（利用にはアプリケーションIDが必要）」（https://urizo.jp/knowhow/98）
   - 「公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています」（https://note.com/joshima_s/n/nf7b375482338）
   - 「このような場合でも、法人番号は原則として継続して使用されるため、過去情報と現在情報を照合する際には、法人番号を基準に確認するとスムーズです」（https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/）
 - 一次情報の探し方：
-  - 「MCP server for business entity research. Gives AI assistants access to OpenCorporates company data and SEC EDGAR company filings for due diligence.」（https://apify.com/martc03/business-entity-mcp）
-  - 「Look up company registrations, corporate filings, and business entity data worldwide from your AI assistant.」（https://apify.com/martc03/business-entity-mcp）
-  - 「: complete company record including officers and directors, filing history, registered address, agent information, industry codes, and alternative names.」（https://apify.com/martc03/business-entity-mcp）
-  - 「Search SEC EDGAR for US publicly traded companies and their filings.」（https://apify.com/martc03/business-entity-mcp）
-  - 「: entity name, CIK number, form type, filing date, direct EDGAR URL.」（https://apify.com/martc03/business-entity-mcp）
-  - 「"Find recent 10-K annual report filings from Tesla on SEC EDGAR."」（https://apify.com/martc03/business-entity-mcp）
-  - 「"Search for S-1 IPO filings submitted to the SEC in the last 6 months."」（https://apify.com/martc03/business-entity-mcp）
-  - 「): The largest open database of companies in the world, aggregating official company register data from over 140 jurisdictions. Includes company names, registration numbers, status, officers, filings, and registered addresses.」（https://apify.com/martc03/business-entity-mcp）
-  - 「): The US Securities and Exchange Commission's Electronic Data Gathering, Analysis, and Retrieval system. Full-text search across all public company filings including annual reports (10-K), quarterly reports (10-Q), current reports (8-K), and registration statements.」（https://apify.com/martc03/business-entity-mcp）
-  - 「Search official US Secretary of State business registries across 25 states by company name. Returns normalized entity records — name, type, status, registration date, registered agent, officers/directors, jurisdiction, filing ID — for KYB and due diligence. No API keys.」（https://apify.com/martc03/business-entity-mcp）
-  - 「OpenCorporates provides information like incorporation dates, registered addresses, directors and officers, ultimate beneficial owners, latest company events and filings, and unique identifiers like LEI and UK VAT numbers.」（https://veridion.com/insights/articles/opencorporates-alternatives）
-  - 「You can also view original source documents, like PDFs, or get redirected to the exact government website or publication the data came from.」（https://veridion.com/insights/articles/opencorporates-alternatives）
-  - 「今日から4回にわたって、誰でも無料で使える公的な調べものツールを、1回に1つずつ取り上げます」（https://note.com/joshima_s/n/nf7b375482338）
-  - 「番号を指定するのは国税庁長官で、対象は国の機関、地方公共団体、設立登記をした法人のほか、税法上の届出を行う法人や人格のない社団等です」（https://note.com/joshima_s/n/nf7b375482338）
-  - 「設立登記をした法人は、法律で基本3情報をすべて公表することになっており、公表しないことはできません」（https://note.com/joshima_s/n/nf7b375482338）
+  - 「ネットの告発記事を、公開情報でどう確かめるか｜法人番号・登記・官報・裁判例の使い分け｜城島誠一郎」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「ネットの告発記事を、公開情報でどう確かめるか｜法人番号・登記・官報・裁判例の使い分け」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「けれども、記事に書かれた主張の中には、誰でも使える公的な記録で確かめられるものと、確かめられないものが混ざっています」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「この記事では、告発記事を読んだときに、主張の種類ごとにどの公的記録を見ればよいか、照らし合わせる手順と注意点を整理します」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「これまでこのnoteで取り上げてきた法人番号公表サイト・官報・登記事項証明書・裁判例検索・インボイスの公表サイト・行政処分の公表情報を、「確かめる順番」に並べ直したまとめの記事でもあります」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「この記事の内容は、2026年11月9日に、国税庁法人番号公表サイト、官報発行サイト、法務省の登記事項証明書の案内、登記情報提供サービス、裁判所の裁判例検索、国税庁適格請求書発行事業者公表サイトの案内を確認して書いています」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「公的な記録で確かめられる主張：会社の名前や所在地、役員、設立や移転の時期、合併や解散などの手続き、裁判の判決、行政処分など」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「公的な記録では確かめられない主張：会社の内部でのやりとり、人の意図や関係の深さ、匿名の証言、公開されていない資料にもとづく話など」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「「誰が役員を務めていたか」「いつ設立されたか」「どんな事業を目的に掲げているか」といった主張は、法務局の登記事項証明書で確かめられます」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「画面で内容を見るだけなら、民事法務協会の登記情報提供サービスも使えます」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「役員の就任・退任の日付は登記に残るので、記事が述べる時期と照らし合わせることができます」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「一方で、株主が誰か、実際に経営を動かしているのは誰か、といった点は登記には載っていません」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「登記事項証明書でまず見たい3つの欄｜公開情報の読み方③」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「会社の合併や会社分割、資本金の額の減少、解散や清算などの手続きは、法律で官報への公告が求められるものがあります」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「記事が「会社をたたんだ」「別の会社と一緒になった」と述べている場合は、官報の公告欄が、その手続きがあったことを確かめる手がかりになります」（https://note.com/joshima_s/n/n1adfe91dd30e）
 - 失敗・落とし穴：
-  - 「社外取締役の登記とは？必要書類や期限、できない場合の注意点を解説」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「法人化でよくある失敗は？後悔しないための判断基準やあえて法人化しない選択肢を解説」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「登記申請書の捨印とは？押し方・注意点を法人登記向けに解説」（https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/）
-  - 「確認するときの3つの注意点」（https://note.com/joshima_s/n/nf7b375482338）
-  - 「同名の法人、登記上の本店、法人でない事業者の扱いに注意する」（https://note.com/joshima_s/n/nf7b375482338）
-  - 「法人成りとの違い、向いている事業者のチェックリスト、会社設立時の注意点を公認会計士が解説しています」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「著者・監修書に『一日も早く起業したい人が「やっておくべきこと・知っておくべきこと」』（明日香出版社）、『オールカラー 個人事業の始め方』『オールカラー 一番わかる会社設立と運営のしかた』（ともに西東社）、『相談件数No.1のプロが教える 失敗しない起業 55の法則』（日本能率協会マネジメントセンター）などがある」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「株式会社などの一般的な会社設立とは、社員の資格や手続きの順序が異なるため注意が…」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「創業融資に源泉徴収票は必要？個人・法人の必要書類と注意点まとめ」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「社会福祉法人とは？設立を検討すべきケースやメリット・注意点を解説」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「会社名のアイデアの出し方は？ネーミングに役立つフレームワークや事例、注意点を解説」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「合資会社とは？特徴・他の会社形態との違い・メリットと注意点を解説」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「納税証明書（その1）とは？その2との違い・取得方法・請求時の注意点を解説」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「いちご農家は儲かる？年収の実態や失敗しないための経営戦略を解説」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「EV充電スタンドは儲かる？仕組みや導入費用・失敗リスクを解説」（https://biz.moneyforward.com/establish/basic/88844/）
+  - 「この記事では、告発記事を読んだときに、主張の種類ごとにどの公的記録を見ればよいか、照らし合わせる手順と注意点を整理します」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「裁判例検索の使い方と、読むときの注意点｜公開情報の読み方④」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「検索できるのは登録番号だけで、会社名では探せない点に注意が必要です」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「記録では確かめられなかった主張は、正しいとも誤りとも決めずに保留しておきます」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「記録にないことは、誤りの証明ではない」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「公的な記録に載っていないからといって、記事の主張が誤りだとは限りません」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「記録にないことは誤りの証明ではなく、記録は事実であって評価ではない」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「なお、提出先からは「発行後3か月以内」など期限を指定されることがあるので、取得のタイミングにも注意してください」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
+  - 「登記事項そのものに誤りや古い内容が残っている場合は、変更登記の手続きが必要です」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
+  - 「清算中の会社や組織変更と同時の本店移転｜進め方と注意点」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
+  - 「結果の画面では、存在しない番号や入力の誤りがあった行がエラーとして表示されるので、その行だけ直して検索し直します（」（https://urizo.jp/knowhow/98）
+  - 「左端の1桁は「検査用数字（チェックデジット）」と呼ばれ、入力の誤りを見つけるために付けられています」（https://urizo.jp/knowhow/98）
+  - 「取引先から聞いた番号を台帳に入れるときは、この計算で検査用数字が合うかを表計算ソフトで確かめると、1桁の打ち間違いを見つけられます」（https://urizo.jp/knowhow/98）
+  - 「労働保険番号や雇用保険の事業所番号は別の番号なので、書く欄を取り違えないよう注意してください（年末調整の書類は」（https://urizo.jp/knowhow/98）
+  - 「新設法人リストを無料で作る方法｜業種別の絞り込みと電話番号の注意点」（https://urizo.jp/knowhow/98）
 - 実例：
+  - 「結果を三つに分ける：「記録と一致した」「記録と食い違った」「記録では確かめられなかった」に振り分ける」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「確かめた結果を人に伝えるときも、目的に必要な範囲にとどめるよう気をつけたいところです」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「結果は「一致」「食い違い」「確かめられない」に分け、確かめられない主張は保留する」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「「合同会社」を付けるかどうかで結果が変わることがあるため、まずは屋号部分だけで検索し、都道府県で絞り込むとたどり着きやすくなります」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
+  - 「結果は法人番号・社名・本店所在地の3つ」（https://urizo.jp/knowhow/98）
+  - 「結果の画面では、存在しない番号や入力の誤りがあった行がエラーとして表示されるので、その行だけ直して検索し直します（」（https://urizo.jp/knowhow/98）
   - 「クラブチームの運営では、代表者個人名義の口座を利用するなど、法人格を持たない「任意団体」として活動しているケースも多く見られます」（https://biz.moneyforward.com/establish/basic/88844/）
   - 「MCP server for federal court data. Gives AI assistants access to court opinions, case dockets, and judge information from the CourtListener/RECAP database.」（https://apify.com/martc03/business-entity-mcp）
   - 「Here is an example of a company profile:」（https://veridion.com/insights/articles/opencorporates-alternatives）
@@ -1909,12 +1920,6 @@
   - 「Overall, Success.ai’s data is collected for various use cases, from sales prospecting, lead generation, and account-based marketing to investment research and even supplier vetting.」（https://veridion.com/insights/articles/opencorporates-alternatives）
   - 「なお、登記上の本店の住所が住居表示の実施などで廃止され、今は存在しない表記になっている法人は「検索対象除外法人」として、通常の検索結果から外れています」（https://note.com/joshima_s/n/nf7b375482338）
   - 「検索結果に表示される 13 桁の番号が法人番号です」（https://www.ssl-store.jp/houjin-bangou/）
-  - 「法人登記の検索が必要になる具体的なケースは？」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「補助金の概要や各制度の内容に加え、会社設立直後の企業でも使いやすい補助金や実際の活用事例などについてまとめました」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「マネーフォワード クラウド会社設立の導入事例」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「事業承継におけるお家騒動とは？事例や回避する方法を解説」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「種類株式とは？事業承継に活用するメリット・方法や組み合わせ事例を解説」（https://biz.moneyforward.com/establish/basic/88844/）
-  - 「創業融資に担保は必要？日本政策金融公庫の制度や不要なケースを解説」（https://biz.moneyforward.com/establish/basic/88844/）
 - 検索結果の抜粋：
   - 「OpenCorporates vs Companies House vs SEC EDGAR for Company ... — May 27, 2026 · OpenCorporates Role: Registry-derived company records across supported jurisdictions First-pass company verification, jurisdiction lookup, company-number checks, officer/director pivots, and public-register source discovery. Read this evidence lane against the comparison methodology and limits instead of treating any p」（https://osint4all.com/comparison/opencorporates-vs-companies-house-vs-sec-edgar-for-company-due-diligence/）
 
@@ -10733,6 +10738,11 @@
 ## 突き合わせ（三角測量）の4つの軸と報告の書き方（データ・調べる人・理論・方法・何をどう比べたか）CASRAI・質的研究の手引き（triangulation four types Denzin reporting how sources compared）
 - 文脈：突き合わせ
 - 手順・やり方：
+  - 「方法論のセクションでそう述べることは、あなたがその違いを理解していることを示します」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
+  - 「もしタイプの選択に迷っているなら、関連する「データ対方法論の三角測量」の記事で、どの軸をいつ変化させるべきかを解説しています」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
+  - 「Jenni helps you draft methods sections that say exactly what you did and why」（https://jenni.ai/ja/blog/data-triangulation-vs-methodological-triangulation）
+  - 「If both of your techniques would fail for the same reason, you are doing within-method triangulation. Say so rather than implying the stronger version, because a reader who knows the distinction will notice」（https://jenni.ai/ja/blog/data-triangulation-vs-methodological-triangulation）
+  - 「Ask what you held constant. If the protocol never changed and only the people did, that is data triangulation. If the people never changed and only the technique did, that is methodological」（https://jenni.ai/ja/blog/data-triangulation-vs-methodological-triangulation）
   - 「限られたデータから考察を深める「三角測量」の使い方｜一人研究ラボ｜臨床家の研究と論文化」（https://note.com/hito_lab_pt/n/n4ecd82858019）
   - 「限られたデータから考察を深める「三角測量」の使い方」（https://note.com/hito_lab_pt/n/n4ecd82858019）
   - 「複数の情報源や方法を用いて、一つの現象への理解を深める考え方」（https://note.com/hito_lab_pt/n/n4ecd82858019）
@@ -10743,27 +10753,22 @@
   - 「方法論的三角測量、データ三角測量、研究者三角測量、理論的三角測量の種類と適用、信頼性と妥当性の向上戦略について学ぶ」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
   - 「方法論的三角測量は、異なる研究方法を用いて同じ現象を調査することです」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
   - 「三角測量法のデータ収集におけるサンプリング方法は？」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
-  - 「定量的および定性的なデータ収集方法を組み合わせることが一般的です」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
-  - 「三角測量法におけるデータの信頼性を高める方法は？」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
-  - 「問題設定、データ収集、分析、結果の統合のステップを踏みます」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
-  - 「三角測量法の研究におけるバイアスを減少させる方法は？」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
-  - 「三角測量法は、異なる方法やデータ源を組み合わせて、より信頼性の高い研究結果を得るためのアプローチです」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
 - 突き合わせ・推定：
+  - 「限られたデータから考察を深める「三角測量」の使い方｜一人研究ラボ｜臨床家の研究と論文化」（https://note.com/hito_lab_pt/n/n4ecd82858019）
+  - 「限られたデータから考察を深める「三角測量」の使い方」（https://note.com/hito_lab_pt/n/n4ecd82858019）
+  - 「「三角測量（Triangulation）」」（https://note.com/hito_lab_pt/n/n4ecd82858019）
+  - 「私は、限られた環境で一人で症例報告を書いているので、三角測量の発想をとても重要視しています」（https://note.com/hito_lab_pt/n/n4ecd82858019）
+  - 「三角測量はもともと測量の分野に由来する言葉で、研究では」（https://note.com/hito_lab_pt/n/n4ecd82858019）
+  - 「三角測量は、そんな一人研究の経験を通じて、私が症例報告に取り入れる価値を感じている考え方の一つです」（https://note.com/hito_lab_pt/n/n4ecd82858019）
+  - 「今回のnoteでは、三角測量を症例報告に応用するための具体的な方法を、臨床場面を想定しながら解説します」（https://note.com/hito_lab_pt/n/n4ecd82858019）
+  - 「1．三角測量を症例報告に応用する前に」（https://note.com/hito_lab_pt/n/n4ecd82858019）
+  - 「1-1．三角測量には4つの種類がある」（https://note.com/hito_lab_pt/n/n4ecd82858019）
+  - 「三角測量（Triangulation）は、主に質的研究の方法論で発展してきた考え方です」（https://note.com/hito_lab_pt/n/n4ecd82858019）
+  - 「Carterら（2014）は、三角測量を次の4種類に整理しています」（https://note.com/hito_lab_pt/n/n4ecd82858019）
+  - 「Jenniは、すべての主張がデータに裏付けられているかどうか、下書き、引用、検証をサポートします」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
+  - 「もし2つ目の情報源も同じ盲点を共有しているなら、それは三角測量ではなく、単に音量を大きくしただけにすぎません」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
   - 「企業価値評価（バリュエーション）を読み解く：投資・M&Aにおける「三角測量」の実践的活用法｜Whence@Gallery」（https://note.com/whence278663/n/nd0398e441b32）
   - 「企業価値評価（バリュエーション）を読み解く：投資・M&Aにおける「三角測量」の実践的活用法」（https://note.com/whence278663/n/nd0398e441b32）
-  - 「3. M&Aにおける「三角測量」の枠組み」（https://note.com/whence278663/n/nd0398e441b32）
-  - 「実際のM&Aや投資の現場では、これら3つの視点を掛け合わせる「三角測量」によって、多角的に対象企業を分析します」（https://note.com/whence278663/n/nd0398e441b32）
-  - 「インカムアプローチで「将来収益と買収後の可能性」を検証する」（https://note.com/whence278663/n/nd0398e441b32）
-  - 「この三角測量を行うことで、「価格の妥当性」「交渉で詰めるべき論点」、そして「投資後に企業価値を高めるための具体的な課題」を同時に明らかにすることができます」（https://note.com/whence278663/n/nd0398e441b32）
-  - 「研究における三角測量法 - 複数の方法、データ源、理論、研究者を組み合わせる三角測量の原理と実践」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
-  - 「方法論的三角測量、データ三角測量、研究者三角測量、理論的三角測量の種類と適用、信頼性と妥当性の向上戦略について学ぶ」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
-  - 「三角測量法を用いた研究の例を挙げてください」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
-  - 「三角測量法の研究結果を発表する際のポイントは？」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
-  - 「方法論的三角測量は、異なる研究方法を用いて同じ現象を調査することです」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
-  - 「三角測量法のデータ分析における統計的手法は？」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
-  - 「三角測量法のデータ収集におけるサンプリング方法は？」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
-  - 「三角測量法の結果をどのように活用しますか？」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
-  - 「三角測量法におけるデータの信頼性を高める方法は？」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
 - 一次情報の探し方：
   - 「[PDF] Using Triangulation and Crystallization to Make Qualitative Studies ...」（https://grokipedia.com/page/Triangulation_(social_science)）
   - 「(PDF) The use of Triangulation in Social Sciences Research」（https://grokipedia.com/page/Triangulation_(social_science)）
@@ -10781,22 +10786,30 @@
   - 「[PDF] TRIANGULATION IN SOCIAL WORK RESEARCH: THE THEORY ...」（https://grokipedia.com/page/Triangulation_(social_science)）
   - 「[PDF] ACADEMIA Letters Triangulation in Research - ComplexDiscovery」（https://grokipedia.com/page/Triangulation_(social_science)）
 - 失敗・落とし穴：
+  - 「, 2016) define triangulation as strengthening causal inferences by integrating results from several different approaches, where each approach has different (and assumed to be largely unrelated) key sources of potential bias. They set out five minimum criteria for a study that claims it (」（https://casrai.org/guides/triangulation-in-research）
+  - 「Use at least two approaches whose key sources of bias are different and assumed to be largely unrelated.」（https://casrai.org/guides/triangulation-in-research）
+  - 「State explicitly the key biases of each approach.」（https://casrai.org/guides/triangulation-in-research）
+  - 「State the expected direction of each bias, ideally choosing approaches whose biases act in opposite directions.」（https://casrai.org/guides/triangulation-in-research）
+  - 「Agreement across approaches is a qualitative judgement about whether the results fit one causal story. It is not a pooled estimate, and averaging the approaches would defeat the purpose of keeping their biases separate.」（https://casrai.org/guides/triangulation-in-research）
+  - 「Several approaches with different bias structures」（https://casrai.org/guides/triangulation-in-research）
+  - 「The glucose example shows why discordance is useful: the large gap between the regression and the instrument-based estimates is itself evidence about which biases are operating and in which direction.」（https://casrai.org/guides/triangulation-in-research）
+  - 「Treat the disagreement as a finding. Check that the sources addressed the same question, identify which known weaknesses of each could produce the gap, and report the divergence with that reasoning. Lawlor and colleagues note that disagreement points to the sources of bias at work, and that the inference is strongest when the expected biases act in opposite directions.」（https://casrai.org/guides/triangulation-in-research）
+  - 「Lawlor and colleagues list five: at least two approaches with different, largely unrelated key sources of bias; the same causal question in each; accounting for the duration and timing of exposure; explicit statement of each approach’s key biases; and a stated expected direction for each bias, ideally opposing.」（https://casrai.org/guides/triangulation-in-research）
+  - 「Results from at least two approaches whose key sources of bias differ and are assumed largely unrelated, on the same causal question」（https://casrai.org/guides/triangulation-in-research）
+  - 「write that a triangulation protocol can enhance the validity of findings. Arias Valencia quotes Denzin’s view that its greatest goal is to control researcher bias and so increase validity.」（https://www.thesisroom.com/blog/triangulation-in-research）
+  - 「What mistakes weaken triangulation in a thesis?」（https://www.thesisroom.com/blog/triangulation-in-research）
   - 「この記事では、トライアンギュレーションの意味、デンジンによる4つの種類、目的、具体例、混合研究法との関係、注意点までを、研究法の標準的な文献にもとづいて整理します」（https://scholarcompass.net/columns/184）
   - 「ただし注意点として、「トライアンギュレーション」という言葉は、デンジンが提唱した」（https://scholarcompass.net/columns/184）
   - 「トライアンギュレーションのメリットと注意点」（https://scholarcompass.net/columns/184）
-  - 「それぞれの方法が同じ弱点（バイアス）を共有していれば、いくつ重ねても偏りは補正されません」（https://scholarcompass.net/columns/184）
-  - 「：方法を増やすこと自体が目的化しないよう注意が必要です」（https://scholarcompass.net/columns/184）
-  - 「食い違いは失敗ではなく、重要な手がかりです」（https://scholarcompass.net/columns/184）
-  - 「research, triangulation is a methodological strategy that involves the deliberate combination of multiple data sources, methods, investigators, or theoretical perspectives to examine the same phenomenon, thereby enhancing the validity, reliability, and comprehensiveness of findings by cross-verifying information and mitigating potential biases.」（https://grokipedia.com/page/Triangulation_(social_science)）
-  - 「Unlike single-method studies, which may be constrained by inherent biases, limitations in scope, or contextual insensitivity, triangulation emphasizes the convergence or complementarity of」（https://grokipedia.com/page/Triangulation_(social_science)）
-  - 「began developing multiple validation techniques to mitigate biases in observational data, laying preliminary groundwork that was formalized in 1959 when Campbell and Donald W. Fiske introduced the」（https://grokipedia.com/page/Triangulation_(social_science)）
-  - 「, proposing triangulation as a strategy to combine inquiries and resolve inherent biases. He categorized it into four types—」（https://grokipedia.com/page/Triangulation_(social_science)）
-  - 「A key mechanism underlying these benefits is triangulation's role in controlling for researcher subjectivity by enclosing personal biases within a framework of multiple methods or observers. This approach, as articulated by Denzin, aims to neutralize」（https://grokipedia.com/page/Triangulation_(social_science)）
-  - 「This integration fosters a more holistic understanding of social phenomena, reducing biases associated with any single methodological lens.」（https://grokipedia.com/page/Triangulation_(social_science)）
-  - 「Investigator triangulation refers to the strategy of employing two or more researchers with diverse backgrounds to engage in the collection, analysis, or interpretation of data within a single study, aiming to mitigate the influence of individual researcher biases and enrich the overall understanding of the」（https://grokipedia.com/page/Triangulation_(social_science)）
-  - 「By applying these contrasting theories, researchers can uncover diverse interpretations of the same empirical observations, reducing the risk of theoretical bias and enriching the analytical depth.」（https://grokipedia.com/page/Triangulation_(social_science)）
-  - 「biases and illuminate essential phenomena.」（https://grokipedia.com/page/Triangulation_(social_science)）
 - 実例：
+  - 「一方で「調査結果を三角測量した」という曖昧な記述は検証不可能であり、審査員はそのような曖昧な表現を単なる飾り（装飾）として受け取ります」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
+  - 「なぜ結果がずれたのか（対象・時期・方法の違い、測定の限界など）を考察する」（https://scholarcompass.net/columns/184）
+  - 「The clearest way to see triangulation is to walk through a realistic study end to end. The example below shows methodological and data triangulation working together in a business and organisational-psychology project, and — crucially — how the three strands were actually integrated rather than just reported side by side.」（https://www.researchprospect.com/triangulation/）
+  - 「Triangulation is especially valuable in case-study research, where Robert Yin treats the use of multiple sources of evidence as a defining feature of a rigorous case design and a key way of establishing construct validity.」（https://www.researchprospect.com/triangulation/）
+  - 「Action Research: Cycle, Steps & Examples」（https://www.researchprospect.com/triangulation/）
+  - 「Systematic Literature Review: Steps & Examples」（https://www.researchprospect.com/triangulation/）
+  - 「Interviews in Research: Types & Examples」（https://www.researchprospect.com/triangulation/）
+  - 「Triangulation in Research: 4 Types & Examples — CASRAI」（https://casrai.org/guides/triangulation-in-research）
   - 「アンラーニング（学習棄却）の全体像 ～きっかけ・阻害要因・結果としての影響～」（https://www.courage-sapuri.jp/backnumber/10411/）
   - 「ただし「複数使えば必ず正しくなる」わけではなく、結果が食い違ったときの解釈こそが重要とされます」（https://scholarcompass.net/columns/184）
   - 「例えば看護研究で褥瘡（じょくそう）ケアの効果を調べる場合、異なる患者グループ（高齢者・術後患者・長期臥床患者）、異なる時間帯（朝・昼・夜のケア後）、異なる病棟（内科・外科・集中治療室）からデータを集める、といった形が挙げられます」（https://scholarcompass.net/columns/184）
@@ -10804,15 +10817,10 @@
   - 「重要なのは、トライアンギュレーションは必ずしも「結果を一致させて裏づける」ためだけの手法ではない、という点です」（https://scholarcompass.net/columns/184）
   - 「結果が食い違ったときに、その矛盾を手がかりに理解を深めることも、トライアンギュレーションの大切な役割とされます」（https://scholarcompass.net/columns/184）
   - 「また、質的データと量的データのように性質の異なる結果をどう統合するかは、それ自体が難しい課題です」（https://scholarcompass.net/columns/184）
-  - 「結果が一致しなかったときに、どちらかを切り捨てるのではなく、なぜ食い違ったのかを考察することが、トライアンギュレーションの本質だとされます」（https://scholarcompass.net/columns/184）
-  - 「：結果が食い違ったときの矛盾こそ、理解を深める手がかりになります」（https://scholarcompass.net/columns/184）
-  - 「Q4. 結果が食い違ったらどうすればいいですか？」（https://scholarcompass.net/columns/184）
-  - 「評価結果を一通りまとめたものの、そこから何を考察すればよいのか迷うことが多い人」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「類似する上場企業や過去の取引事例を基準とする評価です」（https://note.com/whence278663/n/nd0398e441b32）
-  - 「例えば、コストアプローチの評価額よりもインカムアプローチの評価額が圧倒的に高い場合、その企業は「目に見える資産以上の強力なブランド力や無形資産（将来の稼ぐ力）を持っている」と読み取れます」（https://note.com/whence278663/n/nd0398e441b32）
-  - 「評価結果の差額は、その企業が持つ独自の強み（超過収益力など）や、潜在的なリスク（事業計画の非現実性など）を如実に表しています」（https://note.com/whence278663/n/nd0398e441b32）
-  - 「財務・事業デューデリジェンス（実態調査）の結果」（https://note.com/whence278663/n/nd0398e441b32）
 - 検索結果の抜粋：
+  - 「大規模言語モデル（LLM）時代のデザインリサーチにおけるトライアンギ...【NAV17】三角測量——複数視点からの3D点復元の数学と精度分析企業価値評価（バリュエーション）を読み解く：投資・M&Aにおける「三...【モーションキャプチャ】計測原理と三角測量の話｜LOGIC＆MAGIC STUD...戦争の三角測量――クラウゼヴィッツ、ジョミニ、そして兵站｜堀口 英利...症例報告の書き方入門｜初心者が最初に知るべき5つのポイント｜臨床AI... — 1970年代の社会科学において、デンジンが「トライアンギュレーション」を提唱した背景には、定性調査において単一の手法だけでなく複数の手法を併用することで、研究の信頼性と妥当性を高める必要性があったからです。 人々の行動や思考などを測定することは困難であり、主観的な評価や質的な調査分析に頼る必要がありましたが、その考察の妥当性については特に定量的」（https://note.com/kasano/n/n5300393c2f30）
+  - 「【NAV17】三角測量——複数視点からの3D点復元の数学と精度分析 — Jun 19, 2026 · 前回はエピポーラ幾何の基礎行列・本質行列を解説しました。 NAV17となる本記事では三角測量を扱います。 複数カメラの観測から3D点の座標を復元する三角測量はVisual SLAMとVIOの基盤操作で、DLT法、最適三角測量、精度に影響する要因を詳しく解説します。」（https://note.com/witty_mango107/n/na39978bdd66e）
+  - 「Triangulation in Research: 4 Types & Examples — CASRAI — Jul 30, 2026 · Triangulation means deliberately comparing multiple data sources, investigators, theories, or methods on the same question. Covers Denzin’s four types, how it differs from mixed-methods research, and how to apply and report it.」（https://casrai.org/guides/triangulation-in-research）
   - 「決算“着地×来期計画”の三角測量——コンセンサス/ガイダンス/KPIを数式... — Sep 7, 2025 · 本稿では、企業の四半期決算を単なる「点」ではなく、過去から未来へと続く「線」として捉え、その傾きと勢いを正確に読み解くための実践的なフレームワークを提示します。」（https://note.com/tatsuya_sabato/n/n59e0b3bad3e6）
   - 「大規模言語モデル（LLM）時代のデザインリサーチにおけるトライアンギ...【モーションキャプチャ】計測原理と三角測量の話｜LOGIC＆MAGIC STUD...企業価値評価（バリュエーション）を読み解く：投資・M&Aにおける「三...戦争の三角測量――クラウゼヴィッツ、ジョミニ、そして兵站｜堀口 英利...必須 No.1 法規・公共測量 ｜測量士 午後 記述式 解き方の型と過去5年...10-51. 原点/基準/アンカー/単位：18.伊能忠敬の測量手順 Copilotによ... — 1970年代の社会科学において、デンジンが「トライアンギュレーション」を提唱した背景には、定性調査において単一の手法だけでなく複数の手法を併用することで、研究の信頼性と妥当性を高める必要性があったからです。 人々の行動や思考などを測定することは困難であり、主観的な評価や質的な調査分析に頼る必要がありましたが、そ」（https://note.com/kasano/n/n5300393c2f30）
   - 「【モーションキャプチャ】計測原理と三角測量の話｜LOGIC＆MAGIC STUD... — Aug 28, 2023 · ★この記事で分かること★ モーションキャプチャの計測原理 三角測量の理論、算出方法 ★こんな人に読んでほしい★ 数学や物理がどのようなことにに役立っているのか知りたい方 ある程度の数学を習熟している学生の方 ★読み終わるまでの目安時間★ 10 ...」（https://note.com/logic_magic/n/nf5651ba8baea）
@@ -10825,9 +10833,6 @@
   - 「大規模言語モデル（LLM）時代のデザインリサーチにおけるトライアンギ...【モーションキャプチャ】計測原理と三角測量の話｜LOGIC＆MAGIC STUD...企業価値評価（バリュエーション）を読み解く：投資・M&Aにおける「三...戦争の三角測量――クラウゼヴィッツ、ジョミニ、そして兵站｜堀口 英利...必須 No.1 法規・公共測量 ｜測量士 午後 記述式 解き方の型と過去5年...【2026年11月確認】令和9年受験向け 測量士補・計算基礎演習28問｜図... — 1970年代の社会科学において、デンジンが「トライアンギュレーション」を提唱した背景には、定性調査において単一の手法だけでなく複数の手法を併用することで、研究の信頼性と妥当性を高める必要性があったからです。 人々の行動や思考などを測定することは困難であり、主観的な評価や質的な調査分析に頼る必要がありましたが、その考察の妥当」（https://note.com/kasano/n/n5300393c2f30）
   - 「【NAV17】三角測量——複数視点からの3D点復元の数学と精度分析｜FUKUSH... — Jun 19, 2026 · 前回はエピポーラ幾何の基礎行列・本質行列を解説しました。 NAV17となる本記事では三角測量を扱います。 複数カメラの観測から3D点の座標を復元する三角測量はVisual SLAMとVIOの基盤操作で、DLT法、最適三角測量、精度に影響する要因を詳しく解説します。」（https://note.com/witty_mango107/n/na39978bdd66e）
   - 「質的研究においてなぜ三角測量（トライアンギュレーション）を用いる... — 以下では、4つのタイプが実際にどのようなものであるか、三角測量によって得られるものと得られないもの、情報源が対立したときの対処法、そして過剰な主張をせずに方法論のセクションに記述する方法を解説します。」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
-  - 「3-2. 4つの道具を役割分担する｜三角測量の実践 | CMO1号 — Aug 1, 2026 · アトリビューション分析の数字をなんとなく信頼しきれていない——その感覚は正しいです。 MMM・アトリビューション・実験・調査、4つの道具を強みと弱みで使い分ける「三角測量」の考え方と、短期P/L・長期B/Sの時間軸を整理します。」（https://1st-cmo.one/essays/measurement-triangulation）
-  - 「研究における三角測量とは？信頼できる調査結果への道 — Oct 8, 2023 · これと同様に、研究における三角測量は、対象を様々な視点から検証することで、収束的かつ徹底的な理解を生み出すことを目的としている。 研究者は、三角測量を用いることで、単一の方法やデータソースに存在する欠点や偏りを減らそうとする。」（https://mindthegraph.com/blog/ja/研究における三角測量とは何か？/）
-  - 「トライアンギュレーション（データの三角測量） - Engineering Skills — Feb 19, 2020 · 社会科学の分野において、トライアンギュレーション (triangulation)という言葉があります。 日本語訳は、「三角測量」です。 測量方法を表す言葉ですが、データソースや検証方法を複数化（複眼化）し、研究の妥当性を高める方法として考案されました。」（https://oceanone.hatenablog.com/entry/2020/02/19/234241）
 
 ## 市場規模推計の実務でトップダウンとボトムアップを照合し仮置きを分ける note の書き手（ヘンザップ梅山など）（market sizing top-down bottom-up reconcile assumptions table）
 - 文脈：推定
@@ -13058,7 +13063,7 @@
   - 「case the arithmetic looks rigorous and the conclusion is confidently wrong, because the analysis answered the question」（https://metricgate.com/blogs/survivorship-bias/）
   - 「It is easy to confuse survivorship bias with its cousins. Selection bias is the general case of any non-random entry into a sample;」（https://metricgate.com/blogs/survivorship-bias/）
   - 「Survivorship bias is a specific flavor of selection bias. Selection bias covers any non-random way units enter a sample; survivorship bias is the case where units are removed over time based on an outcome (failure, death, delisting). See」（https://metricgate.com/blogs/survivorship-bias/）
-- 一次情報の探し方：記載なし（読んだ20頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
 
 ## 指標ごとに基準の出どころを1つ決めて突き合わせる実務（データの照合・許容の幅を指標の種類で変える・食い違いの記録）（data reconciliation single source of truth per metric tolerance thresholds discrepancy log）
 - 文脈：突き合わせ
@@ -14745,6 +14750,8 @@
   - 「契約書に個別の限度額を書き込まないケースが多いため、社内側で「与信管理台帳」に取引先ごとの限度額・格付け・見直し予定日・担当者を登録し、営業と経理が共通の台帳を参照できる状態にします」（https://catalog.monex.co.jp/article/?p=49812）
   - 「想定は「新規取引先A社（卸売業・自社純資産8,000万円）」で、月商法・純資産基準・売掛債権基準を組み合わせるケースです」（https://catalog.monex.co.jp/article/?p=49812）
   - 「取引先の業績が右肩上がりで、取引額の増加が事業拡大の反映であるケースです」（https://catalog.monex.co.jp/article/?p=49812）
+- 検索結果の抜粋：
+  - 「与信管理の方法とは？審査・与信限度額の決め方と途上与信の実務手順... — Aug 15, 2026 · この記事では、与信管理の方法を「情報収集・信用評価・与信限度額の設定・モニタリング・与信見直し」の5工程に分けて業務手順として整理し、与信審査の進め方と決裁権限、限度額を求める3つの計算式、売掛金保証や取引信用保険の使い分け、Excelの ...」（https://www.issoh.co.jp/column/details/16563/）
 
 ## 競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ）（analysis of competing hypotheses empirical study base rates Dhami Mandel intelligence analysts）
 - 文脈：手法・情報分析
@@ -15779,11 +15786,11 @@
 
 ## データの誤りの型の点検表（見せかけの精度・手で作った表の兆し・基準の年の選び方・先頭の0・Quartz の bad data guide の後継と日本語の記事・4-116）（bad data guide false precision hand-edited data red flags journalism checklist）
 - 文脈：裏取り
-- 手順・やり方：記載なし（読んだ28頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ28頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ28頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ28頁・検索12回）
-- 実例：記載なし（読んだ28頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 結論が1つの証拠に寄るときの点検（要の証拠・lynchpin・前提の書き出し Key Assumptions Check・見直しの合図 indicators of change の実務ブログ・4-116）（key assumptions check linchpin evidence indicators of change analyst blog）
 - 文脈：裏取り
@@ -15804,6 +15811,8 @@
 ## 貿易統計のミラー分析と食い違いの元（輸入CIF・輸出FOB・計上時点・相手国の帰属・再輸出・UN IMTS の編集の手引き・World Customs Journal・日本の財務省の説明・4-117）（mirror statistics bilateral trade asymmetry CIF FOB reconciliation method Comtrade）
 - 文脈：推定
 - 手順・やり方：
+  - 「貿易統計と国際収支統計における貿易収支とは、計上時点（国際収支では所有権の移転）、価額の計上方法（国際収支では輸出入ともFOB価格）などの点で統計の計上方法が異なります」（https://www.kanzei.or.jp/tradestats/）
+  - 「なお、統計計上時点は、水産品等の洋上輸出、郵便物の輸出入など貨物の性質、取扱方法等により若干の例外があります」（https://www.kanzei.or.jp/tradestats/）
   - 「UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴 | Lanes」（https://lanes.info/un-comtrade-guide/）
   - 「UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴」（https://lanes.info/un-comtrade-guide/）
   - 「基本の検索手順——指定するのは4点だけ」（https://lanes.info/un-comtrade-guide/）
@@ -15817,8 +15826,6 @@
   - 「Step I. Check existence of bilateral asymmetries」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
   - 「Step II. Examine sources of differences」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
   - 「Methods for estimating freight and insurance on imports」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「application of partner attribution may impact adjustment methodology.」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「methods for estimating the difference due to a time lag should be derived.」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
 - 突き合わせ・推定：
   - 「【示唆】「どこで作られたか」を知りたいときは、再輸出を除いた国産品輸出（Domestic Export）を選べるか確認するか、経由地を挟まない相手国側の輸入報告と突き合わせて読むのが安全です」（https://lanes.info/un-comtrade-guide/）
   - 「補足すると、BACIはComtradeの生データからCIF費用を推計して取り除き、報告国の信頼性で重み付けすることで、輸出側と輸入側の食い違いを1つの値に調整した研究用データセットです（現行版は202601、HS17版は2017〜2024年を収録）」（https://lanes.info/un-comtrade-guide/）
@@ -15836,21 +15843,21 @@
   - 「*CIF/FOB estimate 1.2」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
   - 「*CIF/FOB estimate 0」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
 - 一次情報の探し方：
+  - 「なお、統計データは毎月、財務省より公表されています」（https://www.kanzei.or.jp/tradestats/）
+  - 「貿易統計と国際収支統計における貿易収支とは、計上時点（国際収支では所有権の移転）、価額の計上方法（国際収支では輸出入ともFOB価格）などの点で統計の計上方法が異なります」（https://www.kanzei.or.jp/tradestats/）
+  - 「輸入する貨物の引取申告の際に申告された価格（仕入書その他の輸入取引に係る書類に記載された貨物の価格でも可）を用いて作成する輸入統計」（https://www.kanzei.or.jp/tradestats/）
+  - 「輸入する貨物の納税申告の際に申告された価格（CIF価格）を用いて作成する貿易統計」（https://www.kanzei.or.jp/tradestats/）
+  - 「なお、統計計上時点は、水産品等の洋上輸出、郵便物の輸出入など貨物の性質、取扱方法等により若干の例外があります」（https://www.kanzei.or.jp/tradestats/）
+  - 「品目分類は輸出（入）統計品目表（昭和62年大蔵省告示第94号）によっており、「国際統一商品分類」（HS）に準拠して作成されているものです」（https://www.kanzei.or.jp/tradestats/）
+  - 「なお、輸出統計品目表と輸入統計品目表とでは、HS条約の品目表の6桁までの番号区分は共通ですが、統計細分の体系は国ごとに異なっています」（https://www.kanzei.or.jp/tradestats/）
+  - 「数量は、統計品目表記載の単位によっており、単位未満は切り捨てています」（https://www.kanzei.or.jp/tradestats/）
+  - 「貿易統計における数量および価額の符号は下記によります」（https://www.kanzei.or.jp/tradestats/）
+  - 「さらに、各国の貿易統計を比較分析するためにも、品目表は各国同一であることが望ましい」（https://www.kanzei.or.jp/tradestats/）
+  - 「HSは、下記に述べる「部」、「類」、「項」及び「号」という区分に分けられており、更に、各表は国内法令等に基づき、号の下に税表細分及び統計細分を設定することで、より詳細な商品分類がなされています」（https://www.kanzei.or.jp/tradestats/）
+  - 「輸出入統計品目表に基づくもので、号を統計目的のためさらに分類区分したものであり、3桁の数字で表記」（https://www.kanzei.or.jp/tradestats/）
+  - 「輸出統計品目表および輸入統計品目表の階層順テーブル」（https://www.kanzei.or.jp/tradestats/）
+  - 「1996年4月から貿易統計のドル建て表示が財務省から発表されなくなり、円建てのみの公表となった関係で月次のドル換算レートも発表されなくなりました」（https://www.kanzei.or.jp/tradestats/）
   - 「為替レートに関連して貿易収支が取り上げられる場合、そのデータ元は「国際収支統計」（財務省・日本銀行）」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「ただ、国際収支統計は実績値が明らかになるまで時間がかかります」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「速報性が高いのは貿易統計（財務省）における貿易収支」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「と表記されていますが、計算の考え方は国際収支統計と同じです」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「2023年３月の貿易統計の速報値は４月20日に公表されてます」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「国際収支統計の貿易収支の赤字は、貿易統計のそれより少ない」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「国際収支統計の貿易収支の赤字は、貿易統計の「貿易収支」より少ない傾向」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「下の図は、それぞれの統計の輸出額から輸入額を差し引いた貿易収支を比較したものです」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「そして、貿易統計の貿易収支から国際収支統計の貿易収支を差し引いた金額を緑色の棒グラフで示しています」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「国際収支統計の貿易収支は貿易統計の貿易収支よりも少ない傾向にあることがわかります」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「（出典）「貿易統計」（財務省）、「国際収支統計」（財務省・日本銀行）をもとに作成」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「輸入額の違いが両統計の貿易収支の違いの主因」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「なぜ国際収支統計における貿易収支の赤字幅が、貿易統計のそれより小さくなる」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「下の図は、貿易統計の輸入額と国際収支統計の輸入額を折れ線グラフで、貿易統計の輸入額から国際収支統計の輸入額を差し引いたものと、緑色の棒グラフで示しています」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「棒グラフは上向き、すなわち、貿易統計の輸入額が一貫して国際収支統計の輸入額より大きいことがわかります」（https://note.com/todobuono/n/n5d38cbc70d73）
 - 失敗・落とし穴：
   - 「UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴 | Lanes」（https://lanes.info/un-comtrade-guide/）
   - 「UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴」（https://lanes.info/un-comtrade-guide/）
@@ -17355,38 +17362,39 @@
 ## 2国間の貿易統計の食い違いの調べ方（ミラー統計・CIF/FOB の推計・時間差・相手国の付け方・中継貿易・UN Comtrade・各国統計局の比較の論文・4-128）（bilateral trade asymmetry reconciliation mirror statistics CIF FOB time lag partner attribution re-exports）
 - 文脈：突き合わせ・推定
 - 手順・やり方：
-  - 「IMTS Bilateral asymmetries – how to measure, analyze, reduce and way forward」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「publications on bilateral asymmetries and to offer step-by-step guidance, with templates and examples,」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「• variations in data compilation and estimation methods, and confidentiality among other reasons.」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Step I. Check existence of bilateral asymmetries」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Step II. Examine sources of differences」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Methods for estimating freight and insurance on imports」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「application of partner attribution may impact adjustment methodology.」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「methods for estimating the difference due to a time lag should be derived.」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Step III. Applying Adjustment and Conduct Initial Analysis」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「An i ndicator of remaining asymmetries (RA) can be computed by applying methodological related」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「In the same way as the methodology is used for total trade, it can also be used for commodity」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Step IV. Unexplained discrepancies」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「discrepancies (i.e., reporting errors) . As the first step , relevant raw data from original customs」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「As part of bilateral asymmetrical studies, strateg ies and methods can be developed to conduct」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「• Enhance estimation methods and using additional data sources e.g. sample surveys.」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
+  - 「3. Methods for measuring discrepancies in trade reporting ................................ .................. 7」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「methods for measuring reporting discrepancies in international merchandise trade and provides」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「reasons related to the valuation methods and reporting guidelines for international merchandise」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「structural discrepancies. An example of this structural discrepancy occurs in valuation methods」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「discrepancies that cannot entirely be explained by differences in valuation methods (Carrère &」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「comprehensive methodology that considers re-exporting on a global scale. The challenge of」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「Therefore, structural constraints, such as differences in valuation methods, result in many」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「An important question then is how to infer whether the observed discrepancy is “expected,” i.e.,」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「3. Methods for measuring discrepancies in trade reporting」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「comparison between trade values recorded under different valuation methods. That is, bilateral」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「discussed, because of differences in valuation methods the average 𝐷𝐼𝑎 should ideally be」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「discrepancy that occurs in the valuation method. We empirically demonstrate this point by」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「the study. Finding these countries is a crucial step in empirical investigations, as analysis that」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「Next, we explore how to apply the trade reporting indicators to decide when the use of mirror」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「guidelines or valuation methods are guaranteed to induce certain types of discrepancies, such」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
 - 突き合わせ・推定：
-  - 「differences, including undetected under and over -declaration of values, different value estimates for」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Source: UN Comtrade estimates」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Estimate of the import value impacted by time lag $」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Estimate as percent (%) of R total imports %」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「The m ethod to estimate time lags would depend on dominant mode of transport. In case of sea」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Estimate of the import value in million impacted by time lag $234」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Estimate as percent (%) of CAN total imports 0.5%」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「CIF/FOB valuation estimate –」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「*CIF/FOB estimate 1.2」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「*CIF/FOB estimate 0」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「*CIF/FOB estimate 9」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Seaborne Trade Estimates – Archive」（https://uncomtrade.org/docs/bilateral-asymmetries/）
-  - 「views of the United N ations. The opinions, figures and estimates set forth in this publication」（https://www.unescap.org/sites/default/files/AWP%20No.%20156.pdf）
-  - 「ideal. Nevertheless, UN Statistics Division (UNSD) uses mi rror data to estimate IMTS for」（https://www.unescap.org/sites/default/files/AWP%20No.%20156.pdf）
-  - 「(GVCs) and efforts to estimate trade in value added (TiVA). GVCs and TiVA have, in」（https://www.unescap.org/sites/default/files/AWP%20No.%20156.pdf）
+  - 「Carrère and Grigoriou (2015) estimated that as much as 23% of recorded trade flows on the」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「rate is estimated (and removed) via a gravity-type model before discrepancies are further」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「threshold is a useful, yet rough estimate. This facilitates the need for bilateral asymmetry」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「as weight for the DI. While average and median give an estimate of how most transactions are」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「reported, the weighted average gives an estimate of how most of the trade value is reported.」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「from both accounts is taken as weight for the DI. While average and median give an estimate of」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「how most transactions are reported, weighted average gives an estimate of how most of trade」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「between a pair of countries. However, both export and import values can be estimated using」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「can construct similar profiles and estimates of trade balances by using the software tools」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「Mirror data, therefore, is a necessary tool for deriving correct estimates of trade balances. Yet,」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「the disagreements between FOB and CIF estimates can range from very mild (Argentina) to」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「remain the only way to estimate imports. Tables 3 through 14 in the Appendix show the number」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「considers only reported imports (or exports) to estimate international trade flows will inevitably」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「one implies that looking at mirror data might be a better way to estimate the volume of imports」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「mirror data remains the only way to estimate imports. All visualizations relate to 2017, and」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
 - 一次情報の探し方：
+  - 「The UN Comtrade databases, the primary source of official merchandise trade data collected」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
   - 「4 For IFFs, see for example: https://www.oecd.org/corruption/Illicit_Financial_Flows_from_Developing_Countries.pdf」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
   - 「5 For more information, see https://unstats.un.org/unsd/trade/eg-imts/IMTS%202010%20(English).pdf」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
   - 「https://www150.statcan.gc.ca/n1/en/pub/13-605-x/2018001/article/54962-eng.pdf?st=DUPYB3kM」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
@@ -17394,23 +17402,26 @@
   - 「trade-statistics-in-Mediterranean-partner-countries」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
   - 「ies_in_International_Trade_Statistics.pdf.」（https://www.unescap.org/sites/default/files/AWP%20No.%20156.pdf）
   - 「4 UNDESA, 2012, see http://unstats.un.org/unsd/publication/Seriesm/seriesM_86Rev1e.pdf」（https://www.unescap.org/sites/default/files/AWP%20No.%20156.pdf）
+- 失敗・落とし穴：
+  - 「pitfalls of commonly used trade asymmetry measures and is therefore more suited for」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「trade balance using unmirrored (one-sided) data will naturally be biased due to the structural」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「(Farhad et al., 2023). Alternatively, compositional bias can be addressed using complex」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
 - 実例：
-  - 「publications on bilateral asymmetries and to offer step-by-step guidance, with templates and examples,」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「inclusion of commodities (scope) . In these cases, compensating adjustments are needed if the」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「i. in the case of imports, the country of origin should be recorded,6」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「ii. in the case of exports, the country of last known destination should be recorded.」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「reliable valuation of goods in all cases, especially for problem atic categories and irrespective of」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「4 For IFFs, see for example: https://www.oecd.org/corruption/Illicit_Financial_Flows_from_Developing_Countries.pdf」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「different economic meaning. For example, if the US would record imports on the country of consignment basis then all」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「From examples above, many commodities can be impacted by asymmetries whether they are primary」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「9 The case study is adapted from Statistics Canada (2018), Comparing Canada’s and China’s bilateral trade data. URL:」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Example: Trade between Canada (CAN) and China (CHN)」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「and needs to be assessed further. In this example, inbound trade covers CAN imports and CHN exports,」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Example: Trade between CAN and CHN」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「11 For an example, see MEDSTAT II: Asymmetry in foreign trade statistics in Mediterranean partner countries」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「(see trade system above). Almost in all cases the information of the country of consignment is crucial」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Example: Country of consignment between CAN and CHN」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+  - 「case studies of Senegal and the trade relationship between」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「5.3. The case of Senegal ................................ ................................ ................................ ...38」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「outlines the study’s key findings and results along with examples and country case studies.」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「structural discrepancies. An example of this structural discrepancy occurs in valuation methods」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「structurally create transactions without a corresponding mirror in cases where exports pass」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「through intermediate countries before reaching their final destination. In such cases, reported」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「asymmetry measures will indicate import overreporting in cases where import records simply」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「discrepancies. For example, if the Discrepancy Index of a bilateral transaction is -0.6, the」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「acknowledge that in some cases, transport costs may not be a linear function of the size of」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「For example, the distribution presented in Figure 2 was obtained by allowing A and B to vary」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「example, Lebanon in 2017 had a ratio of six, a clear outlier compared with other countries.」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「consider the case of trade balances. Trade surpluses and deficits are often important drivers of」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「As an example, consider the trade between Madagascar and France. France has consistently」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「in Figure 8. For example, in 2015, Madagascar reported a trade surplus of 253 million USD with」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「0.95, showing little (if any) account of this value in Madagascar’s imports. Therefore, in case of」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
 
 ## ネットの情報の最初の掲載をたどる方法（最も古い掲載・アーカイブ・公開日の確かめ方・コピーサイトの見分け・OSINT・ファクトチェック団体の手順・4-128）（finding earliest publication original source tracing OSINT fact-check archive first appearance）
 - 文脈：一次情報の探し方

@@ -1,0 +1,1391 @@
+{
+ "name": "ASTAR",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-02T12:18:13.283084+00:00",
+ "official_url": "https://www.astarinc.com/",
+ "identified_by": "search:ddgs:yahoo:ASTAR",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$66,000",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Oklahoma City, Oklahoma, United States",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2007",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Training & Learning Development",
+    "url": "https://www.astarinc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ASTAR, Inc. is an evaluation, compliance, training, and software-enabled workforce readiness partner for the energy industry.",
+    "url": "https://www.astarinc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Training & Learning Development",
+    "url": "https://www.astarinc.com/aboutastar",
+    "pass": 1
+   },
+   {
+    "quote": "ASTAR, Inc. is an evaluation, compliance, training, and software-enabled workforce readiness partner for the energy industry.",
+    "url": "https://www.astarinc.com/aboutastar",
+    "pass": 1
+   },
+   {
+    "quote": "Training & Learning Development",
+    "url": "https://www.astarinc.com/industries-served",
+    "pass": 1
+   },
+   {
+    "quote": "ASTAR, Inc. is an evaluation, compliance, training, and software-enabled workforce readiness partner for the energy industry.",
+    "url": "https://www.astarinc.com/industries-served",
+    "pass": 1
+   },
+   {
+    "quote": "Training & Learning Development",
+    "url": "https://www.astarinc.com/aboutastar/our-team",
+    "pass": 1
+   },
+   {
+    "quote": "ASTAR, Inc. is an evaluation, compliance, training, and software-enabled workforce readiness partner for the energy industry.",
+    "url": "https://www.astarinc.com/aboutastar/our-team",
+    "pass": 1
+   },
+   {
+    "quote": "Training & Learning Development",
+    "url": "https://www.astarinc.com/talentnetwork",
+    "pass": 1
+   },
+   {
+    "quote": "ASTAR, Inc. is an evaluation, compliance, training, and software-enabled workforce readiness partner for the energy industry.",
+    "url": "https://www.astarinc.com/talentnetwork",
+    "pass": 1
+   },
+   {
+    "quote": "Web3 Incubation Program By Sony Network Communications And Astar",
+    "url": "https://astar.network/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Total ICT Enterprise AStar",
+    "url": "https://www.astarnet.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "189 lessons from Hiragana all the way to JLPT N1 — with 1,798 interactive exercises, 14 real-life conversation scenarios, 60 particle game drills, 101 listening drills across every JLPT level, 22 reading passages from N5 to N1, JLPT-style Level Tests, timed mock exams for every level from N5 to N1, and stroke-by-stroke writing practice. Gamified, fun, and completely free.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Free · iOS & Android · No ads · Try it without an account",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Start with the anime-style learning path — master writing systems first, build grammar and vocabulary for JLPT N5, level up through N4 and N3, advance into upper-intermediate N2, and finish with the razor-sharp precision grammar of N1 — the final JLPT level. Every level has been expanded with fun, beginner-friendly lessons that make the jump between levels feel natural.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "JLPT N5 kanji with stories behind each character — including money & shopping kanji (円・百・千・万・店・駅) for reading prices, tickets, and signs",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "The kanji behind N1-level precision — ambiguity and subtlety (曖昧・微妙・緻密・顕著・漠然), carrying things out (遂行・執行・妥協・循環・逸脱・随伴), and the formal, humble register of business letters and speeches (弊社・拝見・謹んで・賜る・伺う・恐縮・誠に・克服), law and justice (罰・刑・裁・訴・訟・憲・施・是・偽・虐), economy and change (賃・需・貢・献・奪・衰・抑・促・緩・騰), and the shades of emotion (憤・嘆・悔・恨・惜・慰・慈・惑・偏・懐)",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Don't just read — practise.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "1,478 interactive exercises and 10+ practice modes so learning never gets repetitive.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Reading Practice — N5 to N1",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Listening Comprehension",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Timed practice exams for every JLPT level, N5 through N1. Each has three sections — vocabulary, grammar & reading, and listening — with a pass/fail result that needs a minimum score in every section, just like the real test. The listening section is played aloud in a natural Japanese voice with the text hidden and can be replayed once, and a full answer review with explanations follows.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Race the clock with Rapid Fire, Blitz Mode, and the Kana Speed Test, or take a full 30-question exam across every module — plus a dedicated timed exam for each individual module. A weak-areas banner flags what to practise next based on your quiz history.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Finish a level and prove it. Each JLPT level, N5 through N1, ends with a cumulative Level Test drawn from every module — pass to earn a 合格 badge. Untimed, with explanations after every answer, so it plays as a confidence-building review.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Stroke Order Practice",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "1,620 flashcards across all 17 modules, powered by the SM-2 algorithm — and the deck now remembers what you know. Mark a card \"I Know It!\" and it won't reappear until it's due, with your progress saved across app restarts and devices. Study everything at once with Smart Review, or browse and drill any single module's deck on its own.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "5 personalised questions every day, pulled from your completed lessons and weighted toward your weak areas. Build your review streak and watch your retention grow.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Turn on a gentle daily reminder at the time that suits you — it is off until you choose it. It skips days you have already studied, nudges you in the evening if a streak is at risk, and counts down to your JLPT date when you have set one. Everything is scheduled on your phone, and you can change the time or switch it off in Profile at any time.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Earn XP for every lesson, quiz, and flashcard — plus daily-quest and activity bonuses. Progress from Beginner to Advanced with animated level-up celebrations and achievement badges.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Start right away as a guest with 15 free lessons — all of Hiragana and Katakana plus your first N5 grammar. Create a free account to unlock all 189 lessons and save your progress across devices; everything you did as a guest comes with you.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn & Practice English",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "✨ v2.31.0 — 17 modules · 189 lessons · 1,798 practice exercises · study on the web too",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Astar | Building products that bring users onchain",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "Astar is a web3 collective anchored by Astar Network, with ASTR token aligning product growth and onchain activity.",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "Trusted by Japan's leading enterprises",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "Web3 Incubation Program By Sony Network Communications And Astar",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "The Astar Stack is the Collective's product framework for onchain finance. Astar Network is the live infrastructure hosting dApp Staking, governance, and the projects that use ASTR.",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "Monitor liquidation risk, protocol incidents, and stablecoin depegs before they become losses.",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "Astar Fi is the first product in the Astar Stack.",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "Stake ASTR to back curated onchain projects. 16 active positions across two tiers, one annual cycle.",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "Onchain voting on protocol parameters, treasury allocation, and Astar Staking decisions.",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "Curated dApp Staking projects",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "From DeFi protocols and wallets to games and developer tooling, all connected through ASTR.",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "The leading decentralized exchange. Swap and provide liquidity for ASTR on both Ethereum and Soneium across DeFi's deepest markets.",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "ASTR-anchored CLMM DEX on Astar. Swap tokens, provide liquidity, and route protocol value back to ASTR.",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "Holders commit ASTR to a lock-and-burn process. The reduction is permanent, irreversible, and verifiable onchain. Proof of concept complete.",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "A Kpop concert earns revenue from every ticket sold. IP Bonds on bring that kind of realworld business onchain, as a product eligible users can access. IP Bo...",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn more about this provider",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The provider may use the IP Addresses for ads measurement and ads personalization.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Used in order to detect spam and improve the website's security.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Preserves users states across page requests.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Used to determine when and where certain pop-ups on the website should be presented for the user and remember whether the user has closed these, to keep them from showing multiple times.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Used to send data to Google Analytics about the visitor's device and behavior. Tracks the visitor across devices and marketing channels.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Collects data on the user's visits to the website, such as the number of visits, average time spent on the website and what pages have been loaded with the purpose of generating reports for optimising the website content.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Used to track user’s interaction with embedded content.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Used to measure the efficiency of the website’s advertisement efforts, by collecting data on the conversion rate of the website’s ads across multiple websites.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Registers a unique ID that identifies a returning user's device. The ID is used for targeted ads.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Tracks if the user has shown interest in specific products or events across multiple websites and detects how the user navigates between sites. This is used for measurement of advertisement efforts and facilitates payment of referral-fees between websites.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Used to implement audio-content from Spotify on the website. Can also be used to register user interaction and preferences in context with audio-content - This can serve statistics and marketing purposes.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Necessary for the implementation and functionality of YouTube video-content on the website.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Japan Mobile-Phone Operator NTT Docomo To Invest $4B Into Web3",
+    "url": "https://astar.network/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyu Corporation In Japan Distributes Commemorative NFT's Using Astar Network",
+    "url": "https://astar.network/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Leading Japanese Snack Food Maker Calbee Inc. To Deploy Its Evolving Potato Chip NFTs On Astar Network",
+    "url": "https://astar.network/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "〒100-0005 東京都千代田区丸の内1-11-1 パシフィックセンチュリープレイス丸の内13階",
+    "url": "https://www.astarnet.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Astar Networkの概要と提携事例【日本発のパブリックブロックチェーン】 | Plus Web3",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "Astar Networkの概要と提携事例【日本発のパブリックブロックチェーン】",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "Astar Networkは、渡辺 創太氏がCEOを務めるStake Technologiesが開発をしている日本発のパブリックブロックチェーンです",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "https://medium.com/stake-technologies-japan/x-vm-intro-667adf16551b",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のweb3をNTTドコモと推進します",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "福岡市がAstar Japan Labに参加",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "福岡市さんにもAstar Japan Labに参加していただきました",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "福岡市が自治体として初めてAstar Japan Labに加入しました",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "Astar Japan Labは、Astar Networkを利用したビジネス創出に関心がある事業者の交流・協業を目的としたコンソーシアム組織です",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "福岡市に続き、仙台市や渋谷区もAstar Japan Labに加入しました",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "今後も日本が誇る大企業とのコラボに注力し日本Web3を次のステージに進める土台となります",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "Astar Network×日本市場について",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "渡辺 創太氏は自身のTwitterで日本市場について、このように発言しています",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "特に最初の6ヶ月は自分のリソースも7,8割方日本に向けます",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "グローバルに事業を展開する上で、地の利を活かした戦略に重きを置いており、日本を重要マーケットとして見ているようです",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "Astar Networkは日本の事業者向けの組織を複数設立しています",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "https://astar.network/japan/より",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "HP：https://astar.network/japan/",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "現在はシンガポールで設立されていますが、近々日本でも法人登記される予定となっています",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "Astar Networkはグローバルに展開しながら、地の利を活かして日本の名だたる企業との提携を進めています",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "ネットワーク効果が働き、日本企業がブロックチェーンを活用する時はAstar Network上で展開することが慣例になるかもしれません",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "A Star Japanese — Learn Japanese Free",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Particles, verb conjugation, adjectives, conditionals, giving/receiving — plus daily conversation patterns for ordering, asking directions, and real-world day-one Japanese",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Built specifically for Japanese learners — not a generic flashcard app. Gamified, structured, and designed to keep you coming back.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Timed practice exams for every JLPT level, N5 through N1. Each has three sections — vocabulary, grammar & reading, and listening — with a pass/fail result that needs a minimum score in every section, just like the real test. The listening section is played aloud in a natural Japanese voice with the text hidden and can be replayed once, and a full answer review with explanations follows.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Satisfying sound effects and haptic feedback for correct and incorrect answers. Platform-tuned Japanese voices with natural pauses between sentences.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Complete a lesson and get a full-screen celebration — animated XP counter, streak reminder, confetti burst, and a motivational message in Japanese. がんばった！",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Earn XP for every lesson, quiz, and flashcard, plus daily-quest bonuses. Level up through seven ranks as your Japanese grows from first character to confident reader.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "A Star Japanese is one of a growing family of free, ad-free learning apps from A Star Learner.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Available now on the App Store and Google Play. Free for every learner who wants to read, write, and understand Japanese.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Trusted by Japan's leading enterprises",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Mobile-Phone Operator NTT Docomo To Invest $4B Into Web3",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyu Corporation In Japan Distributes Commemorative NFT's Using Astar Network",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "Leading Japanese Snack Food Maker Calbee Inc. To Deploy Its Evolving Potato Chip NFTs On Astar Network",
+    "url": "https://astar.network/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email:systema_audit@astarnet.jp",
+    "url": "https://www.astarnet.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お見積もりはこちらにご連絡ください Email:secretary@astarnet.jp",
+    "url": "https://www.astarnet.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "■ＡＳｔａｒ システム監査事業部 システム監査部 Email:system_audit@astarnet.jp",
+    "url": "https://www.astarnet.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn more about who we are, how you can contact us and how we process personal data in our Privacy Policy.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Please state your consent ID and date when you contact us regarding your consent.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/astar-production-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Astar | ユーザーをオンチェーンへ導くプロダクトを構築 — ユーザーを オンチェーンへ導く プロダクトを構築。 Astar は Astar Network を基盤とする web3 コレクティブです。 ASTR トークンがプロダクト成長とオンチェーン活動を結びつけます。",
+    "url": "https://astar.network/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "AStarHP — 計画～導入フォロー 大学及び公的研究所との連携 ... 問い合せ先 AStar コンサルティング事業部基礎技術コンサルティング部 〒100-0005 東京都千代田区丸の内1-11-1 パシフィックセンチュリープレイス丸の内13階 〇 システム開発・構築サービス",
+    "url": "https://www.astarnet.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Astar Networkの概要と提携事例【日本発のパブリックブロックチェーン... — Feb 12, 2023 · 福岡市が自治体として初めてAstar Japan Labに加入しました。 Astar Japan Labは、Astar Networkを利用したビジネス創出に関心がある事業者の交流・協業を目的としたコンソーシアム組織です。 福岡市はスタートアップ支援に力を入れていることで有名です。",
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "日本発のブロックチェーン「アスターネットワーク（Astar）」とは？ — 日本発のブロックチェーンAstar Networkとは？ アスターネットワーク は、ポルカドットのパラチェーンとして開発された、分散型アプリケーションを構築するためのプラットフォームであり、日本発のパブリックブロックチェーン。",
+    "url": "https://jp.beincrypto.com/learn/astar-network-japan-blockchain/",
+    "pass": 3
+   },
+   {
+    "quote": "Astar Networkは日本におけるブロックチェーン革命を牽引 — Mar 16, 2026 · PolkadotとEthereum上で運営されているAstarは、Sony Block Solutions Labsによって開発されたEthereumのLayer 2であるSoneiumとの協力を通じて影響力を拡大し、急成長している地域のブロックチェーンエコシステムの中でASTRを重要な資産として確立しています。",
+    "url": "https://jp.cryptonomist.ch/2026/03/16/astar-networkは日本におけるブロックチェーン革命を牽引/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - AstraZeneca日本サムスン - WikipediaHome | ASTER外国企業の日本法人設立・支店設立サービスGlobal - STASTAR — アストラゼネカ日本法人の会社概要、資本金、代表者、住所、所在地などを紹介しています。イギリス・ロンドン本社の製薬会社。日本現地法人は、大阪市のグランフロント大阪内に本社を置いています。 エレクトロニクス製品の輸出入： DRAM 、 NAND型フラッシュメモリ 、 有機EL ディスプレイ、 LED 、アプリケーションプロセッサ、パワーマネジメントIC、スマートカードIC、12インチウェハー、8インチウェハー [1] サムスンは1980年代に日本国内で洗濯機などの白物家電市場に参入したが、販売は ... Aster embodies the spirit of hope and progress. Our brand re",
+    "url": "https://www.astrazeneca.co.jp/azkk/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "Global - STASTAR — Rich product variety More than 20 million registered components and over 200000 in stock items can be shipped immediately.",
+    "url": "https://stastar.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Astar | ユーザーをオンチェーンへ導くプロダクトを構築 — Astar は、ユーザーをオンチェーンへ導くプロダクトを構築する web3 コレクティブです。",
+    "url": "https://astar.network/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "A Star Japanese — Learn Japanese Free — Built specifically for Japanese learners — not a generic flashcard app. Gamified, structured, and designed to keep you coming back. A winding visual path guides you through all 189 lessons with curved dotted trails between each step.",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Astar | Building products that bring users onchain — Building products that bring users onchain. Astar is a web3 collective anchored by Astar Network, with ASTR token aligning product growth and onchain activity.",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "Astar Japan (@astarjapan) • Instagram photos and videos — 785 Followers, 1,689 Following, 25 Posts - Astar Japan (@astarjapan) on Instagram: \"Astar Networkは、Polkadotとパラチェーン接続を目指し開発が進んでいる日本発のWeb3プロジェクト‼️🇯🇵 様々な日本発や日本文化を発信 日本をもっと世界へ届けよう🌏🚀\"",
+    "url": "https://www.instagram.com/astarjapan/",
+    "pass": 3
+   },
+   {
+    "quote": "About - Astar Japan Lab’s Newsletter — Astar Japan Labについて Astar Japan LabはAstar Networkを利用したサービス開発やビジネス創出に関わる事業者が日本国内において必要な情報の調査・研究、知見の集約、意見交換を積極的に行い、Astar経済圏のさらなる発展を目指すために設立されました。",
+    "url": "https://astarjapanlab.substack.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "ASTAR Revenue, Funding & Valuation - prospeo.io — ASTAR was originally established in 2007. Our goal is to establish and maintain the highest standards in the industry. Over the years, we have proved to do just that. We have assembled a highly qualified group of individuals to serve as OQ Evaluators, Trainers, and Certifiers.",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ASTAR – Valuation, Revenue & Market Scope – 2026 — Discover ASTAR's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/astar",
+    "pass": 3
+   },
+   {
+    "quote": "ASTAR 2026 Company Profile: Valuation, Funding & Investors ... — Information on valuation, funding, cap tables, investors, and executives for ASTAR. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/1389806-02",
+    "pass": 3
+   },
+   {
+    "quote": "ASTAR Production Revenue, Funding & Valuation — ASTAR Production is a unique agency that offers a wide range of services in the field of art. We specialize in creating and promoting new art products, organizing and hosting unique art events and exhibitions, clothing design, as well as digital and oil painting.",
+    "url": "https://prospeo.io/c/astar-production-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ASTAR - 2026 Company Profile, Funding, Investors & Team | The ... — ASTAR was established in 2002 in Singapore as a provider of funding and scholarships for science and technology research. Support is extended across disciplines such as biomedical sciences and engineering.",
+    "url": "https://www.thecompanycheck.com/company/b/astar/ihbp37qbzwh7nwr4b",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The kanji behind N1-level precision — ambiguity and subtlety (曖昧・微妙・緻密・顕著・漠然), carrying things out (遂行・執行・妥協・循環・逸脱・随伴), and the formal, humble register of business letters and speeches (弊社・拝見・謹んで・賜る・伺う・恐縮・誠に・克服), law and justice (罰・刑・裁・訴・訟・憲・施・是・偽・虐), economy and change (賃・需・貢・献・奪・衰・抑・促・緩・騰), and the shades of emotion (憤・嘆・悔・恨・惜・慰・慈・惑・偏・懐)",
+    "url": "https://japanese.astarlearner.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Bringing Real-World Revenue Onchain with Soneium’s First IP Bond",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "A Kpop concert earns revenue from every ticket sold. IP Bonds on bring that kind of realworld business onchain, as a product eligible users can access. IP Bo...",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "AE had established itself as a trusted name in abrasive blasting and precision surface finishing. Yet several barriers limited its ability to grow:",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "A*STAR researchers trained AE’s employees to use these digital tools, ensuring adoption was smooth and knowledge transfer sustainable.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Shift from manual, to semi-automatic, automatic and now robotic machines, enabling AE to take on more orders and increasing revenue by over 50%.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "The company’s culture shifted towards continuous improvement and innovation, upskilling their employees to higher value roles.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "ASTAR Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At ASTAR",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of ASTAR?",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ASTAR generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does ASTAR have?",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ASTAR Production Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/astar-production-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ASTAR Production Revenue",
+    "url": "https://prospeo.io/c/astar-production-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At ASTAR Production",
+    "url": "https://prospeo.io/c/astar-production-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/astar-production-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/astar-production-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/astar-production-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of ASTAR Production?",
+    "url": "https://prospeo.io/c/astar-production-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ASTAR Production generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/astar-production-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/astar-production-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/astar-production-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does ASTAR Production have?",
+    "url": "https://prospeo.io/c/astar-production-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/astar-production-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by Japan's leading enterprises",
+    "url": "https://astar.network/",
+    "pass": 3
+   },
+   {
+    "quote": "An Innovation Partnership into Industry 4.0 Manufacturing Abrasive Engineering and ASTAR",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Used by Snowplow Analytics to track how users are browsing and engaging with a website.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Collects information on user preferences and/or interaction with web-campaign content - This is used on CRM-campaign-platform used by website owners for promoting events or products.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "An Innovation Partnership into Industry 4.0 Manufacturing : Abrasive Engineering and A*STAR",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Internet of Things Dashboard",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "to remotely monitor and optimize manufacturing operations in real time",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "for aerospace, marine, offshore, additive and FMCG industries in the Abrasive Engineering - A*STAR Joint Lab set up in 2020",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Multinational clients gained confidence in AE’s precision and reliability, leading to new business opportunities in high value industries such as aerospace.",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "An Innovation Partnership into Industry 4.0 Manufacturing : Abrasive E",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Revolutionising Industrial Cleaning with AI and robotics",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "Digital Transformation in Pallet Manufacturing",
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "pass": 3
+   },
+   {
+    "quote": "ASTAR has a new vision in OQ management. We actively work in the field with both pipeline Operators and Contractors, so we understand the complications that exist while trying to meet OQ requirements.",
+    "url": "https://prospeo.io/c/astar-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Astar Network (@AstarNetwork) / X First up is @Astar_Fi, the app that shows your onchain net worth in one view, across wallets and networks. You can also earn and invest from your own wallet. Since October it has added Astar Fi AI, Robinhood Chain and multi-wallet.",
+    "url": "https://x.com/AstarNetwork",
+    "pass": 3
+   },
+   {
+    "quote": "A*STAR (@ASTARsg) / X Led by researchers from @astar_SIgN, an international team of scientists has uncovered the vital role of microglia, the immune cells in the brain that acts as its dedicated defense team, in early human brain development.",
+    "url": "https://x.com/astarsg",
+    "pass": 3
+   },
+   {
+    "quote": "Astar ⭐️ (@Astarbabyx) / X Mention Follow PostsPosts RepliesReplies RepostsReposts MediaMedia Astar ⭐️ @Astarbabyx Dec 2, 2025",
+    "url": "https://x.com/Astarbabyx",
+    "pass": 3
+   },
+   {
+    "quote": "A*STAR Research (@astar_research) / X 1 163 A*STAR Research @astar_research Jun 24 Firing high-speed laser pulses at a cobalt-strontium iridate device, @ASTARsg researchers achieved terahertz spin-to-charge conversion at room temperature, a key step towards ultrafast electronics and next-gen wireless tech. Read more: bit.ly/4xgCN0h 1",
+    "url": "https://x.com/astar_research",
+    "pass": 3
+   },
+   {
+    "quote": "AP Astar on X: \"オーバーウォッチの達コメが増えたのってここ最近な... オーバーウォッチの達コメが増えたのってここ最近なんだろうか。 これまで大会はコメント欄見てなかったから分からないけど、最近はXの色んな投稿が増えて目に入ってくるようになっただけなのかな？",
+    "url": "https://x.com/arise_astar/status/2092354456893772228",
+    "pass": 3
+   },
+   {
+    "quote": "Astar on X: \"#崩壊スターレイル 投稿してなかったがパールさんはお迎... #崩壊スターレイル 投稿してなかったがパールさんはお迎え済。 見た目柔らかそうでしごく残念。 冷たく硬い肌だったら100点だった。 期間内に引けるだけ引いて凸はする予定。 一応愉悦パに入れてるが、性能よく知らなくて、何が変わってるのか判って ...",
+    "url": "https://x.com/Astar_jp/status/2112313637767459288",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ASTAR, Inc. - LinkedIn ASTAR was originally established in 2007. Our goal is to establish and maintain the highest standards in the industry. Over the years, we have proved to do just that.",
+    "url": "https://www.linkedin.com/company/astarinc",
+    "pass": 3
+   },
+   {
+    "quote": "Astar - LinkedIn About us Astar is a Scotland-based projects agency delivering programmes across the screen industry, talent and skills development, Gaelic and public engagement.",
+    "url": "https://www.linkedin.com/company/astarscot",
+    "pass": 3
+   },
+   {
+    "quote": "Astar | LinkedIn Astar is a privately held IT consulting firm (founded 2024) specializing in artificial intelligence. With young, talented teams, Astar focuses on building practical AI solutions and positions...",
+    "url": "https://no.linkedin.com/company/astarconsulting",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Agency for Science, Technology and Research (A*STAR) - FacebookAStar Air Conditioning, Plumbing & Electric | Dallas TXA*STAR - FacebookAstar Plumbing, Heating & Air Conditioning | Middletown NYA star寵物 | Keelung - FacebookASTAR - FacebookASTAR physiotechnology | Bielsko-Biała - Facebook Nov 7, 2026 · Developed with Infocomm Media Development Authority of Singapore (IMDA), MERaLiON is also being us",
+    "url": "https://www.facebook.com/ASTARSG/",
+    "pass": 3
+   },
+   {
+    "quote": "AStar Air Conditioning, Plumbing & Electric | Dallas TXA*STAR - FacebookAstar Plumbing, Heating & Air Conditioning | Middletown NYA star寵物 | Keelung - FacebookASTAR - FacebookASTAR physiotechnology | Bielsko-Biała - Facebook 1 day ago · At Astar, we make getting your home back to normal easier with reliable heating, cooling, plumbing, and electrical services. The same trusted team, now with a webs",
+    "url": "https://www.facebook.com/astarheatandair/",
+    "pass": 3
+   },
+   {
+    "quote": "A*STAR - FacebookAstar Plumbing, Heating & Air Conditioning | Middletown NYA star寵物 | Keelung - FacebookASTAR - FacebookASTAR physiotechnology | Bielsko-Biała - Facebook Aug 4, 2020 · A*STAR. 77,778 followers · 3 talking about this. \"Dodging Teardrops\" on iTunes now! www.astaronline.com | http://twitter.com/astar When the worst plumbing problems strike, burst pipes, leaks, or unexpected issues - A",
+    "url": "https://www.facebook.com/astar/",
+    "pass": 3
+   },
+   {
+    "quote": "Astar Plumbing, Heating & Air Conditioning | Middletown NYA star寵物 | Keelung - FacebookASTAR - FacebookASTAR physiotechnology | Bielsko-Biała - Facebook When the worst plumbing problems strike, burst pipes, leaks, or unexpected issues - Astar is ready to help. We’ll handle the mess and get your home back on track fast. Nov 6, 2026 · 三款口味，一支一個小驚喜， 邊咬邊玩，也幫助物理性潔牙🦷 #AStar #夾心耐咬棒 #中大型犬 #耐咬零食 🐱 貓咪就是要吃得酥",
+    "url": "https://www.facebook.com/AstarHeatingandAir/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.astarinc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.astarinc.com/aboutastar",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.astarinc.com/industries-served",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.astarinc.com/aboutastar/our-team",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.astarinc.com/talentnetwork",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://astar.network/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.astarnet.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://plus-web3.com/media/astar-overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.beincrypto.com/learn/astar-network-japan-blockchain/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/TRUSTAR",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.astrazeneca.co.jp/azkk/company.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gaishikei.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://astar.network/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japanese.astarlearner.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://astar.network/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/astarjapan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/company/quirk/case-study/astar-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/fujitsu/case-study/astar-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://engagestar.com/industry/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samsung.com/us/business/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/astar-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/astar",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/1389806-02",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/astar-production-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AstarNetwork",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/astarsg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Astarbabyx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/astar_research",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/astarinc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/astarscot",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://no.linkedin.com/company/astarconsulting",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ASTARSG/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/astarheatandair/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/astar/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AstarHeatingandAir/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AstarNetwork",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arise_astar/status/2092354456893772228",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Astar_jp/status/2112313637767459288",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ASTAR",
+   "results": [
+    "https://grokipedia.com/page/astar",
+    "https://ja.wikipedia.org/wiki/Astar_Network",
+    "https://www.astarinc.com/",
+    "https://astar.network/",
+    "https://astarvpn.com/index.html?from=AppAgg.com",
+    "https://chromewebstore.google.com/detail/astar-vpn-free-and-fast-v/jajilbjjinjmgcibalaakngmkilboobh",
+    "https://astarelectricvehicles.com/",
+    "https://www.a-star.edu.sg/",
+    "https://astarattendance.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ASTAR 日本 導入",
+   "results": [
+    "https://astar.network/ja/",
+    "https://www.astarnet.jp/",
+    "https://plus-web3.com/media/astar-overview/",
+    "https://jp.beincrypto.com/learn/astar-network-japan-blockchain/",
+    "https://jp.cryptonomist.ch/2026/03/16/astar-networkは日本におけるブロックチェーン革命を牽引/",
+    "https://note.com/hajimd424/n/n941135841f4e",
+    "https://corp.rakuten.co.jp/innovation/rnn/2026/2611_011/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ASTAR 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/TRUSTAR",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.astrazeneca.co.jp/azkk/company.html",
+    "https://www.gaishikei.net/",
+    "https://stastar.com/",
+    "https://gsat.jp/",
+    "https://www.aster.com.sg/",
+    "https://ja.wikipedia.org/wiki/Astah*",
+    "https://astah.change-vision.com/ja/shopping/partner.html",
+    "https://dairitenboshu.com/column/detail/soudairiten"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ASTAR Japan",
+   "results": [
+    "https://astar.network/ja/",
+    "https://japanese.astarlearner.com/",
+    "https://astar.network/",
+    "https://www.instagram.com/astarjapan/",
+    "https://astarjapanlab.substack.com/about",
+    "https://www.observers.com/astar-japan-labs-ecosystem-and-collaborations/",
+    "https://www.ast-aster.biz/en/about-us-1",
+    "https://ja.wikipedia.org/wiki/ANTOR-Japan"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ASTAR manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/quirk/case-study/astar-customer-case-study",
+    "https://www.casestudies.com/company/fujitsu/case-study/astar-customer-case-study",
+    "https://engagestar.com/industry/manufacturing/",
+    "https://www.a-star.edu.sg/industries/stories/an-innovation-partnership-into-industry-40-manufacturing-abrasive-engineering-and-astar",
+    "https://astromfg.com/case-studies",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.a-star.edu.sg/industries/stories",
+    "https://www.autodesk.com/customer-stories/case-studies"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ASTAR white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.samsung.com/us/business/partners/",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://eulerapp.com/starlink"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ASTAR founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/astar-revenue",
+    "https://compworth.com/company/astar",
+    "https://pitchbook.com/profiles/company/1389806-02",
+    "https://prospeo.io/c/astar-production-revenue",
+    "https://www.thecompanycheck.com/company/b/astar/ihbp37qbzwh7nwr4b",
+    "https://www.thecompanycheck.com/company/b/astar/k5y1uv6649tvs8vyx",
+    "https://pitchbook.com/profiles/company/1607513-95"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ASTAR",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com ASTAR",
+   "results": [
+    "https://x.com/AstarNetwork",
+    "https://x.com/astarsg",
+    "https://x.com/Astarbabyx",
+    "https://x.com/astar_research",
+    "https://x.com/Astar_Fi",
+    "https://x.com/theatre_astar",
+    "https://x.com/AstarNetwork/status/2034209330489401794"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ASTAR",
+   "results": [
+    "https://www.linkedin.com/company/astarinc",
+    "https://www.linkedin.com/company/astarscot",
+    "https://sg.linkedin.com/company/astar-research",
+    "https://no.linkedin.com/company/astarconsulting",
+    "https://in.linkedin.com/company/astar-technologies",
+    "https://in.linkedin.com/company/simtechsg",
+    "https://sg.linkedin.com/company/astarsg"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ASTAR",
+   "results": [
+    "https://www.facebook.com/ASTARSG/",
+    "https://www.facebook.com/astarheatandair/",
+    "https://www.facebook.com/astar/",
+    "https://www.facebook.com/AstarHeatingandAir/",
+    "https://www.facebook.com/Armonto.Astar/",
+    "https://www.facebook.com/astarlofficielle/",
+    "https://www.facebook.com/ASTARphysio/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ASTAR note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/STARNOTE",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://star-note.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ASTAR X 投稿",
+   "results": [
+    "https://x.com/AstarNetwork",
+    "https://x.com/arise_astar/status/2092354456893772228",
+    "https://x.com/Astar_jp/status/2112313637767459288",
+    "https://x.com/Astersvxd/status/2117515239189324271",
+    "https://x.com/Asterinfo_",
+    "https://x.com/aster_str",
+    "https://x.com/Astar__shion/status/2112075781073719599"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部38頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部38頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部38頁・検索13回）"
+ }
+}

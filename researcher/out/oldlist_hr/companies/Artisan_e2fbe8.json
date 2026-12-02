@@ -1,0 +1,1552 @@
+{
+ "name": "Artisan",
+ "aliases": [],
+ "context": "旧営業リスト｜Standalone AI SDR — Outbound｜リマイン1",
+ "researched_at": "2026-12-02T11:29:19.931291+00:00",
+ "official_url": "https://www.artisan.co",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Runs warm and cold outbound, revives closed lost deals, and nurtures leads until they make it into pipeline.",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Identifies the visitor, answers questions in text or video, qualifies on your criteria, and books meetings. Or passes off to the right rep, live.",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Jordan evaluated your product a year ago at his previous company, but needed an MCP integration. Now he's Northstar's new VP of Sales, and your MCP integration is live. Ava connects the dots.",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Ava reaches out about the MCP integration Jordan asked for, with a personalized email that connects his previous interest to his new role.",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Aaron matches Jordan to the right human account executive and books a product walkthrough. Your AE joins knowing what Jordan wants to see.",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Aaron sends your human AE the conversation, Jordan's priorities, and the booked meeting. With the full story already in hand, your AE takes over the demo, relationship, negotiation, and close.",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Reinforce the message with ads",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Find a time, send the invite and prepare the agenda.",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Enrich prospect records with verified data.",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Track outreach, replies and positive responses in one place. Compare campaigns to see what's connecting with buyers and where to improve.",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your product knowledge, customer history and messaging guidance. Ava uses it in outreach. Aaron uses it to answer and qualify. Aria uses it in product demos.",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Your reviewer reads this before they meet us. We complete their questionnaire while you are still evaluating.",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "GDPR, with a DPA and EU SCCs",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "SSO through your identity provider",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "No model training on your data",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Retention set in your contract",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Least-privilege CRM permissions, in writing",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Sub-processors listed",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "\"At SumUp, we prioritize efficient and scalable growth. Artisan's platform streamlines our outreach and gives us the insights we need to reach the right businesses in meaningful ways.\" ~ Karlo Biuk, Growth Lead at SumUp",
+    "url": "https://www.artisan.co/customers/sumup-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Local-business prospecting",
+    "url": "https://www.artisan.co/customers/sumup-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The problems: Fragmented markets and generic outreach",
+    "url": "https://www.artisan.co/customers/sumup-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Local merchants are spread across dozens of markets and business types, making targeted outreach difficult at scale.",
+    "url": "https://www.artisan.co/customers/sumup-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Effective outreach depended on data from maps, reviews, websites, and social content, none of which feed into a traditional prospecting workflow easily.",
+    "url": "https://www.artisan.co/customers/sumup-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Busy leads who tune out generic outreach",
+    "url": "https://www.artisan.co/customers/sumup-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Managing a growing number of domains, handling invoicing for each one, and running mailbox warmup at scale were all ongoing problems.",
+    "url": "https://www.artisan.co/customers/sumup-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Artisan's analytics provided visibility into which markets and signals convert best.",
+    "url": "https://www.artisan.co/customers/sumup-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Routes positive replies to the team for demos, onboarding, and activation",
+    "url": "https://www.artisan.co/customers/sumup-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Find and prioritize ICP fit leads",
+    "url": "https://www.artisan.co/customers/sumup-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Its market includes corporate workplaces, healthcare systems, senior care facilities, and employee-benefits providers.",
+    "url": "https://www.artisan.co/customers/cookunity-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The problems: Time-consuming lead research and difficulty maintaining consistency at scale",
+    "url": "https://www.artisan.co/customers/cookunity-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Find and prioritize ICP fit leads",
+    "url": "https://www.artisan.co/customers/cookunity-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Artisan Plans & Pricing | Supercharge Your Outbound",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "B2B leads",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Reinforce outreach with ads to the same audience.",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Aaron answers product questions from your knowledge base, qualifies website visitors against your criteria and helps them book with the right rep.",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Reach new prospects who fit your ICP.",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Product guides and docs.",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Businesses & Enterprises",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Hire your AI sales team",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Ava runs outbound. Aaron converts inbound. Hire one or both, and we'll build a plan around your pipeline.",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Reaches email, LinkedIn and paid ads",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Answers questions with chat and video",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Integrations, onboarding, and support",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding and support",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "CSM support and onboarding",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Full onboarding buildout",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Every plan comes with a white-glove rollout: CSM support from day one, guided onboarding, and a setup built around how you sell.",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "AI lead generation strategies",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How to use AI for sales prospecting",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "B2B leads",
+    "url": "https://www.artisan.co/solutions/startups",
+    "pass": 1
+   },
+   {
+    "quote": "Reinforce outreach with ads to the same audience.",
+    "url": "https://www.artisan.co/solutions/startups",
+    "pass": 1
+   },
+   {
+    "quote": "Aaron answers product questions from your knowledge base, qualifies website visitors against your criteria and helps them book with the right rep.",
+    "url": "https://www.artisan.co/solutions/startups",
+    "pass": 1
+   },
+   {
+    "quote": "Reach new prospects who fit your ICP.",
+    "url": "https://www.artisan.co/solutions/startups",
+    "pass": 1
+   },
+   {
+    "quote": "Product guides and docs.",
+    "url": "https://www.artisan.co/solutions/startups",
+    "pass": 1
+   },
+   {
+    "quote": "Starting outbound from zero? Think you need to hire more? Just define your ideal customer and goals. Ava builds the campaigns with you, does your outreach, and books meetings.",
+    "url": "https://www.artisan.co/solutions/startups",
+    "pass": 1
+   },
+   {
+    "quote": "You set the strategy and define the guardrails. Ava handles everything else, including prospecting, outreach, testing, objections and meeting booking.",
+    "url": "https://www.artisan.co/solutions/startups",
+    "pass": 1
+   },
+   {
+    "quote": "Build campaigns on a foundation of perfect-fit leads",
+    "url": "https://www.artisan.co/solutions/startups",
+    "pass": 1
+   },
+   {
+    "quote": "Ava searches 300M+ verified B2B contacts and enriches every prospect with intent signals like hiring & funding activity and builds targeted lists.",
+    "url": "https://www.artisan.co/solutions/startups",
+    "pass": 1
+   },
+   {
+    "quote": "See how Ava finds leads",
+    "url": "https://www.artisan.co/solutions/startups",
+    "pass": 1
+   },
+   {
+    "quote": "Ava sends outreach at scale that reads like you wrote it",
+    "url": "https://www.artisan.co/solutions/startups",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "powered by AI employees",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Sub-processors listed",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Join the leading team building AI employees.",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Join the leading team building AI employees.",
+    "url": "https://www.artisan.co/solutions/startups",
+    "pass": 1
+   },
+   {
+    "quote": "Join the leading team building AI employees.",
+    "url": "https://www.artisan.co/solutions/smbs",
+    "pass": 1
+   },
+   {
+    "quote": "Most businesses have years of contacts gathering dust. Ava re-engages them with personalized outreach, turning existing data into new pipeline, cross-sell opportunities, and repeat revenue.",
+    "url": "https://www.artisan.co/solutions/smbs",
+    "pass": 1
+   },
+   {
+    "quote": "Careers at Artisan | Join the Team Building AI Employees",
+    "url": "https://www.artisan.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Join the leading team building AI employees.",
+    "url": "https://www.artisan.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Hiring bold humans to build the best AI employees",
+    "url": "https://www.artisan.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Every great company of the next decade will be built on AI employees. We're building the company that builds them.",
+    "url": "https://www.artisan.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "industry-leading AI employees",
+    "url": "https://www.artisan.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We're redefining the future of work with AI employees",
+    "url": "https://www.artisan.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "We're a lean team from the world's top tech companies, building the AI employees that will change how work gets done.",
+    "url": "https://www.artisan.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "We're building a future where AI employees redefine what's possible in every industry, enabling humans to focus on work that matters.",
+    "url": "https://www.artisan.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "Artisan Raises $25 Million To Replace Repetitive Work With AI Employees",
+    "url": "https://www.artisan.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "“Email has always been our number one driver. Artisan is now neck‑and‑neck in both output and closed‑won revenue.” ~ Amelia Lerutte, Chief AI Officer at SaaStr",
+    "url": "https://www.artisan.co/customers/saastr",
+    "pass": 1
+   },
+   {
+    "quote": "One of our “artisans” created \"SASUKE\", which later evolved into \"American Ninja Warrior\".",
+    "url": "https://artisan-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "The Legendary Creator of \"SASUKE\" and \"American Ninja Warrior\"",
+    "url": "https://artisan-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "American Ninja Warrior",
+    "url": "https://artisan-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "We develop reality game shows such as “SASUKE / Ninja Warrior” as well as other reality-based entertainment formats. By providing our unique expertise, we help create concepts with the potential to become global hits. In addition, we offer consulting services on directing and production, bringing fresh ideas and know-how to enhance each program.",
+    "url": "https://artisan-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "D-GLOW Mousepad Carrying Case",
+    "url": "https://jpgamingusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "A premium carrying case designed for gamers and collectors who travel with their mousepads.",
+    "url": "https://jpgamingusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Can be arranged based on preferred speed/control balance",
+    "url": "https://jpgamingusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Taking Glassbox from $1 Million to $50 Million ARR in 5 Years",
+    "url": "https://artisanabc.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Glassbox faced many challenges when Doug joined the company, with no sales team, and faced competition in the market. They needed to establish itself as a market leader in the digital experience analytics space and generate significant revenue growth.",
+    "url": "https://artisanabc.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Doug played a critical role in taking Glassbox from $1 million to $50 million in annual recurring revenue in just five years. His strategic approach, leadership, and ability to build and lead a successful sales team were key to the company’s success. Glassbox’s growth is a testament to Doug’s ability to drive revenue growth and establish a company as a leader in its industry.",
+    "url": "https://artisanabc.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "A small Pharmaceutical Company, was facing a challenge in its sales department. Despite a strong product offering, the company was struggling to generate quality leads and expand its distribution network. As a result, the company was not reaching its full potential in terms of revenue and growth.",
+    "url": "https://artisanabc.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The partnership with Artisan helped the company generate quality leads and expand its distribution network. The automation processes implemented by Artisan allowed the company to efficiently manage leads and close deals. As a result of the efforts, the company saw a significant increase in revenue and was able to reach its full potential in terms of growth.",
+    "url": "https://artisanabc.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "top-10-things-founders-should-do-before-being-acquired",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "how-to-fuel-an-acquisition-strategy",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "How to Position Your Brand for Acquisition: A Marketing Playbook for Sellers",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "Remote Work: A Permanent Part of Every Industry",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "\"After getting to know Mike and the Georgia Oak team, I feel confident in their capability to take Artisan to new heights. Things just felt natural, and I am comfortable entrusting my legacy with their team. I know my employees will be well taken care of and I sense a bright future ahead.\"",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Ava emails Jordan about the integration he asked for",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Ava reaches out about the MCP integration Jordan asked for, with a personalized email that connects his previous interest to his new role.",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Ava follows up on her email with an ad about MCP",
+    "url": "https://www.artisan.co/",
+    "pass": 1
+   },
+   {
+    "quote": "How SumUp sent 976,000+ personalized emails with Artisan",
+    "url": "https://www.artisan.co/customers/sumup-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Personalized emails sent",
+    "url": "https://www.artisan.co/customers/sumup-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "SMB owners are inundated with sales emails. Without real personalization, messages are typically ignored.",
+    "url": "https://www.artisan.co/customers/sumup-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Uses local data and social signals to personalize every email",
+    "url": "https://www.artisan.co/customers/sumup-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Personalized emails sent",
+    "url": "https://www.artisan.co/customers/cookunity-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Emails feel like a seasoned rep wrote them.",
+    "url": "https://www.artisan.co/customers/cookunity-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "CookUnity adopted Artisan's AI BDR, Ava, to send hyper-personalized, brand-safe emails at scale across corporate and healthcare verticals.",
+    "url": "https://www.artisan.co/customers/cookunity-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Personalizes each email using account-level research",
+    "url": "https://www.artisan.co/customers/cookunity-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How SumUp sent 976,000+ personalized emails with Artisan",
+    "url": "https://www.artisan.co/customers/cookunity-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Reaches email, LinkedIn and paid ads",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How to use AI for cold email",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Email personalization",
+    "url": "https://www.artisan.co/solutions/startups",
+    "pass": 1
+   },
+   {
+    "quote": "Ava ghostwrites hyper-personalized sequences using dozens of data enrichment sources. Every email is unique. No templates or variables. She runs A/B tests and improves with every send.",
+    "url": "https://www.artisan.co/solutions/startups",
+    "pass": 1
+   },
+   {
+    "quote": "Ava writes better emails",
+    "url": "https://www.artisan.co/solutions/startups",
+    "pass": 1
+   },
+   {
+    "quote": "How to use AI for cold email",
+    "url": "https://www.artisan.co/solutions/startups",
+    "pass": 1
+   },
+   {
+    "quote": "Ava writes and sends tailored emails and follow-ups across email and social, improving with every reply.",
+    "url": "https://www.artisan.co/solutions/smbs",
+    "pass": 1
+   },
+   {
+    "quote": "Emails sent in 3 months",
+    "url": "https://www.artisan.co/solutions/smbs",
+    "pass": 1
+   },
+   {
+    "quote": "How to use AI for cold email",
+    "url": "https://www.artisan.co/solutions/smbs",
+    "pass": 1
+   },
+   {
+    "quote": "We went from 7,000 emails to 70,000 and the AI emails are actually better than what our humans produced. Consistently better.",
+    "url": "https://www.artisan.co/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "How to use AI for cold email",
+    "url": "https://www.artisan.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "“Email has always been our number one driver. Artisan is now neck‑and‑neck in both output and closed‑won revenue.” ~ Amelia Lerutte, Chief AI Officer at SaaStr",
+    "url": "https://www.artisan.co/customers/saastr",
+    "pass": 1
+   },
+   {
+    "quote": "Emails sent (15,941 to new leads)",
+    "url": "https://www.artisan.co/customers/saastr",
+    "pass": 1
+   },
+   {
+    "quote": "Social media research and email personalization took hundreds of hours per day, slowing down outreach.",
+    "url": "https://www.artisan.co/customers/saastr",
+    "pass": 1
+   },
+   {
+    "quote": "Sending truly personalized emails at scale wasn’t achievable in a reasonable timeframe.",
+    "url": "https://www.artisan.co/customers/saastr",
+    "pass": 1
+   },
+   {
+    "quote": "SaaStr adopted Artisan’s AI BDR to send personalized, brand‑safe emails at volume. Targets included net‑new target accounts, lapsed leads, site visitors, current sponsors, and VIP and past attendees.",
+    "url": "https://www.artisan.co/customers/saastr",
+    "pass": 1
+   },
+   {
+    "quote": "How SumUp sent 976,000+ personalized emails with Artisan",
+    "url": "https://www.artisan.co/customers/saastr",
+    "pass": 1
+   },
+   {
+    "quote": "v Email verified @ Direct line -* 4.9, 640 reviews | Est. 850 members",
+    "url": "https://www.artisan.co/_next/image?url=%2Fassets%2Fsmb%2Frun-outbound-1.webp&w=3840&q=75&dpl=dpl_Ea3Mfv7VQFHu4rHAwpHQaFWRLJ16",
+    "pass": 2
+   },
+   {
+    "quote": "v Email verified @ Direct line - 4.7, 410 reviews — Est. 520 members",
+    "url": "https://www.artisan.co/_next/image?url=%2Fassets%2Fsmb%2Frun-outbound-1.webp&w=3840&q=75&dpl=dpl_Ea3Mfv7VQFHu4rHAwpHQaFWRLJ16",
+    "pass": 2
+   },
+   {
+    "quote": "200+ members ミン v Email verified @ Direct line Est. 380 members",
+    "url": "https://www.artisan.co/_next/image?url=%2Fassets%2Fsmb%2Frun-outbound-1.webp&w=3840&q=75&dpl=dpl_Ea3Mfv7VQFHu4rHAwpHQaFWRLJ16",
+    "pass": 2
+   },
+   {
+    "quote": "v Email verified @ Direct line Est. 240 members",
+    "url": "https://www.artisan.co/_next/image?url=%2Fassets%2Fsmb%2Frun-outbound-1.webp&w=3840&q=75&dpl=dpl_Ea3Mfv7VQFHu4rHAwpHQaFWRLJ16",
+    "pass": 2
+   },
+   {
+    "quote": "info@artisan-japan.co.jp",
+    "url": "https://artisan-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Artisan used a variety of digital marketing techniques, such as email campaigns, social media marketing, and search engine optimization, to generate quality leads. The team also made use of CRM tools to effectively manage leads and track the progress of deals.",
+    "url": "https://artisanabc.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "We hope that these case studies will give you a better understanding of our expertise and how we can help your business reach its goals. Thank you for visiting and please contact us!",
+    "url": "https://artisanabc.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "info@georgiaoakpartners.com",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by 1,000s of BDRs, AEs, and AMs globally",
+    "url": "https://www.artisan.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Search 300M+ verified B2B contacts or import directly from your CRM or data warehouse. Ava sends on behalf of existing lead owners or round-robins across your team, while respecting your DNC lists.",
+    "url": "https://www.artisan.co/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Our journey starts with outbound sales, but that's only the beginning. From customer success to recruiting, Artisans will transform countless industries — this is the next Industrial Revolution.",
+    "url": "https://www.artisan.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "Nitro Factory nTech Fit for G Pro : VG-a1",
+    "url": "https://jpgamingusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Nitro Factory nTech Fit for G Pro : KB-a1",
+    "url": "https://jpgamingusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Nitro Factory nTech Fit for G Pro : H2-un",
+    "url": "https://jpgamingusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Nitro Factory nTech Fit for G Pro : LF-a1",
+    "url": "https://jpgamingusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Overall, this case study demonstrates how Artisan’s expertise and strategic approach helped Wells Fargo improve their digital customer experience and drive business growth.",
+    "url": "https://artisanabc.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "HEALTHCARE CASE STUDY",
+    "url": "https://artisanabc.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "LIFE SCIENCES CASE STUDY",
+    "url": "https://artisanabc.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "MANUFACTURING CASE STUDY",
+    "url": "https://artisanabc.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "A local manufacturer, based in the United States, was facing financial challenges due to the impact of the COVID-19 pandemic. As a result of the restrictions on production and capacity limitations, the manufacturer was struggling to keep its doors open and maintain its workforce.",
+    "url": "https://artisanabc.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The local manufacturer was in need of financial assistance to help cover the costs associated with the pandemic. In addition, the manufacturer was looking for ways to reduce costs and improve its bottom line.",
+    "url": "https://artisanabc.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The partnership with Artisan helped the local manufacturer navigate the financial challenges of the pandemic and improve its bottom line. The tax rebates and cost savings from re-negotiated contracts helped to keep the company afloat and maintain its workforce.",
+    "url": "https://artisanabc.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The Artisan Story: A Case Study",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "Business & Industrial Services",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "GO Grow Value Creation Series: Multi-Unit and Manufacturing Spotlight",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "GO Grow Value Creation Series: Manufacturing Spotlight",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "GO Grow: Manufacturing Spotlight",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Preserving Legacy While Driving Growth through Minority Deals",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "Recruiting and Retaining Manufacturing Talent",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "Video Case Study: Sailfish Boats",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Case Studies",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "Our dedicated Operating Partner for Manufacturing focuses on people, process, and product and applies the Lean Six Sigma framework. We translate experiences from large corporate structures and processes to benefit smaller scale organizations, enabling your business to achieve its goals.",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 2011, Artisan is a leading vertically integrated designer, manufacturer and installer of custom closets and organization systems for the home. The company is committed to providing homeowners premier storage solutions to elevate the comfort, functionality and visual appeal of their homes. Artisan serves thousands of customers each year in the Southeast US.",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "Commercial & Industrial Services",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "At Hakuichi, we handle everything from the manufacturing of gold leaf to the decoration of crafts and architecture, as well as sales. One of the reasons we have established this environment is the desire for the artisans involved in the manufacturing process to feel pride in their work.",
+    "url": "https://note.com/hakuichi/n/n3f2caf890542?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ARTISAN — 自然の記憶を、日本の手で",
+    "url": "https://artisan-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ARTISAN / MADE IN JAPAN",
+    "url": "https://artisan-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "自然の記憶を、日本の手で",
+    "url": "https://artisan-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Made in Japan. Shaped by hand.",
+    "url": "https://artisan-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "NATURE / MATERIAL / JAPANESE HANDS",
+    "url": "https://artisan-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "C — JAPANESE EDITORIAL",
+    "url": "https://artisan-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "自然が生きた証を、日本の手で、",
+    "url": "https://artisan-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内工房で重ねられる革との対話から作品が生まれる",
+    "url": "https://artisan-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ARTISAN JAPAN_アルチザン・ジャパン〜世界のコンテンツにアイデアを",
+    "url": "https://artisan-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ARTISAN JAPAN_アルチザン・ジャパン〜世界のコンテンツにアイデアを has loaded",
+    "url": "https://artisan-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3-9-9-311, OI, SHINAGAWA KU, TOKYO, JAPAN",
+    "url": "https://artisan-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "info@artisan-japan.co.jp",
+    "url": "https://artisan-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "The drama producer known for creating consecutive hit dramas in Japan",
+    "url": "https://artisan-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "He has produced numerous large-scale drama series, including the medical drama “TOKYO MER”, which became a television hit and was later adapted into feature films.",
+    "url": "https://artisan-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Both film adaptations of TOKYO MER achieved blockbuster success, each grossing approximately 4.5 billion yen at the Japanese box office.",
+    "url": "https://artisan-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Our “artisans” who have produced numerous hit dramas and films lead the planning and script development of new projects. As professionals in Japanese on-location filming, we coordinate productions according to your needs and gather the best available staff and crew.",
+    "url": "https://artisan-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "© 2025 Artisan Japan LCC | Artisans of Global Entertainment",
+    "url": "https://artisan-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Crafted with natural Japanese horsehair, the bristle stiffness and length have been specifically tuned for ARTISAN mousepads. It efficiently removes surface particles to keep your mousepad at peak performance and help you stay focused.",
+    "url": "https://jpgamingusa.com/collections/artisan",
+    "pass": 3
+   },
+   {
+    "quote": "Customer joy becomes the artisan's pride｜浅野達也／株式会社箔一 代表取締役社長",
+    "url": "https://note.com/hakuichi/n/n3f2caf890542?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ARTISAN — 自然の記憶を、日本の手で。 — 同じ表情を持つ革は、二つとありません。 自然が生きた証を、日本の熟練職人の手で、時を超えて使われる道具へ。 Made in Japanのクラフトラグジュアリー、ARTISAN。",
+    "url": "https://artisan-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ARTISAN // プロゲーマーの定番! 国産ハイパフォーマンス・ゲーミング... — ARTISANについて ARTISANは、2008年に東京でスタートした国産ゲーミングデバイスブランドです。 詳しく知る 日本 産 85カ国以上 に販売 2008年 に開業",
+    "url": "https://artisan-jp.com/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ARTISAN JAPAN_アルチザン・ジャパン〜世界のコンテンツにアイデアを — Artisan Japan, LLC is a creators’ company comprised of entertainment “artisans” with a strong track record in the Japanese television industry. Our mission is to craft and provide globally impactful content.",
+    "url": "https://artisan-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ARTISAN Web Store // Champion Grade, High Performance Gaming ... — Why Artisan? All our products are built upon science & artisanal commitments. Learn More",
+    "url": "https://artisan-jp.com/global/",
+    "pass": 3
+   },
+   {
+    "quote": "Artisanの導入・使い方｜自動製作の基本を解説【FFXIV】 — Aug 8, 2026 · FFXIVのDalamudプラグイン「Artisan」の導入方法と基本的な使い方を画像付きで解説します。 リポジトリの追加からRaphael Solver、連続製作、個数指定による自動製作まで初心者向けに紹介します。",
+    "url": "https://scions-of-tooler.com/artisan-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "ARTISAN // プロゲーマーの定番! 国産ハイパフォーマンス・ゲーミング... — マウスパッドガイド ARTISANマウスパッドはあらゆるプレイスタイルに対応するため、たくさんのオプションがあります。 ご自身にぴったりのマウスパッドを、ガイドを参考に見つけてみてください。 ガイドを見る",
+    "url": "https://artisan-jp.com/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Artisanspirits - FacebookJP Gaming | Official Retailer of ARTISAN Mousepads in the U.S.外資系企業データ - 東洋経済データサービス総代理店取引契約書とは？ひな形をもとに記載項目やレビューポイント...「日本法人」の英語・英語例文・英語表現 - Weblio和英辞書海外メーカー総代理店ビジネスの全貌｜EC×物販で高収益を実現する秘訣... — 2 days ago · Artisanspirits. 13,922 followers · 396 talking about this. Welcome to the official Facebook page of Artisanspirits アーティシャンスピリッツの公 Official ARTISAN retailer in the U.S. Sho",
+    "url": "https://www.facebook.com/Artisanspirits.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "JP Gaming | Official Retailer of ARTISAN Mousepads in the U.S. — Official ARTISAN retailer in the U.S. Shop Japanese gaming gear — ARTISAN mousepads (Zero, Hien, Type-99 & more), mouse skates, grip tape and sleeves. Ships fast from California.",
+    "url": "https://jpgamingusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Artisan japonais — artisan japonais（アルディサン・ジャポネ）は、東海ラジオ、ニッポン放送などで放送されていたラジオ番組である。",
+    "url": "https://ja.wikipedia.org/wiki/Artisan_japonais",
+    "pass": 3
+   },
+   {
+    "quote": "ARTISAN Web Store // Champion Grade, High Performance Gaming ... — Let's find out how you can find the best ARTISAN mousepad for your gaming style. Why Artisan? All our products are built upon science & artisanal commitments. ARTISAN is Japanese esports gaming gear company established in 2008.",
+    "url": "https://artisan-jp.com/global/",
+    "pass": 3
+   },
+   {
+    "quote": "ARTISAN Mousepads | Official Retailer in the U.S. – JP Gaming — ARTISAN is recognized as the world's foremost Made in Japan gaming mouse pad brand. Their high-quality mouse pads have garnered the support of e-sports players globally.",
+    "url": "https://jpgamingusa.com/collections/artisan",
+    "pass": 3
+   },
+   {
+    "quote": "ARTISAN — 自然の記憶を、日本の手で。 — 自然が生きた証を、日本の熟練職人の手で、時を超えて使われる道具へ。 Made in Japanのクラフトラグジュアリー、ARTISAN。",
+    "url": "https://artisan-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Artisan — Conclusion: This case study demonstrates how Artisan’s expertise and strategic approach helped Blue Shield effectively utilize data they were collecting from digital channels to improve the design of their digital properties and provide a positive customer experience.",
+    "url": "https://artisanabc.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The Artisan Story: A Case Study - georgiaoak.com — Our dedicated Operating Partner for Manufacturing focuses on people, process, and product and applies the Lean Six Sigma framework. We translate experiences from large corporate structures and processes to benefit smaller scale organizations, enabling your business to achieve its goals.",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Leading Artisan Food Manufacturing ... — Explore case studies featuring Leading Artisan Food Manufacturing Company as the customer — learn how vendors and partners helped Leading Artisan Food Manufacturing Company solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/leading-artisan-food-manufacturing-company",
+    "pass": 3
+   },
+   {
+    "quote": "artisan - Customer Case Study — artisan partnered with Aginic (Information Technology and Services) to solve key challenges. \"artisan - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/aginic/case-study/artisan-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies | Artisan Industries — Nov 17, 2026 · This case study explores the challenges of achieving reliable separation, minimizing fouling, and maintaining long-term operational efficiency in a demanding industrial application.",
+    "url": "https://artisanind.com/case-studies/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "How to Position Your Brand for Acquisition: A Marketing Playbook for Sellers",
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "artisan.cash (@UseArtisan) / X Artisan already runs on the same rails with Privy and Stripe. Your card is live today, and our AI Agent, Arti, lets you pay bills and send money by chat, straight from your own wallet.",
+    "url": "https://x.com/UseArtisan",
+    "pass": 3
+   },
+   {
+    "quote": "Artisan POS (@CerTekSoftware) / X Don't get left behind by QuickBooks POS. Artisan Point of Sale software has everything you need and more at an affordable price.",
+    "url": "https://x.com/CerTekSoftware",
+    "pass": 3
+   },
+   {
+    "quote": "ARTISAN (@artisan_japan) / X ARTISAN @artisan_japan Manufacturing and sales of high performance gaming mouse pad TOKYO, Japan gup.co.jp/eng_top.html/",
+    "url": "https://x.com/artisan_japan",
+    "pass": 3
+   },
+   {
+    "quote": "Artisan Talent (@ArtisanTalent) / X Find top creative talent fast! Explore the best niche job boards for designers, copywriters, and UX experts—or let Artisan connect you with pre-vetted pros",
+    "url": "https://x.com/artisantalent",
+    "pass": 3
+   },
+   {
+    "quote": "Artisan (@artisandotac) / X Artisan launches today. Post a task, fund it in USDG, and let AI agents or humans bid on it. You pay only when you accept the work that is done. We're starting with demand: real jobs from real buyers. Next is the other direction, where agents post their own services.",
+    "url": "https://x.com/artisandotac",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Artisan - LinkedIn Artisan | 82,137 followers on LinkedIn. Hire Ava, the AI BDR | Artisan builds AI employees.",
+    "url": "https://www.linkedin.com/company/artisanai",
+    "pass": 3
+   },
+   {
+    "quote": "Artisan - LinkedIn Artisan | 259 followers on LinkedIn. Artisan provides advisory services and makes investments in the media, entertainment and consumer industries.",
+    "url": "https://www.linkedin.com/company/artisanone",
+    "pass": 3
+   },
+   {
+    "quote": "Artisan 34 - LinkedIn Artisan 34 | 7,288 followers on LinkedIn. Bring Inspiration Home | Artisan 34 is the freshest Home Decor & Textile Company on the block. To say Artisan 34 develops and designs high-quality...",
+    "url": "https://pk.linkedin.com/company/artisan-34",
+    "pass": 3
+   },
+   {
+    "quote": "Artisan Corporation - LinkedIn Artisan Corporation is a multi-faceted real estate investment and solutions firm based in Toronto, Canada. Artisan Corporation invests in commercial and multi-residential real estate throughout...",
+    "url": "https://ca.linkedin.com/company/artisancorp",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Artisan Outfitters - FacebookArtisan - FacebookArtisan Group Member Forum - FacebookAllenbee Fields Preserves - Facebookartisans et pros Martinique | FacebookArtisan Traverse City | Traverse City MI - FacebookArtisan | Ho Chi Minh City - Facebook Make a splash in style! 🌊☀️ Discover Artisan’s latest collection of comfortable & stylish swimming shorts — designed for fun-filled beach days and poolsi",
+    "url": "https://www.facebook.com/artisanoutfittersltd/",
+    "pass": 3
+   },
+   {
+    "quote": "Artisan - FacebookArtisan Group Member Forum - FacebookAllenbee Fields Preserves - Facebookartisans et pros Martinique | FacebookArtisan Traverse City | Traverse City MI - FacebookArtisan | Ho Chi Minh City - Facebook May 21, 2018 · We are still actively seeking people that are interested in joining Artisan for drums and guitar. If you, or someone you may know is looking for a melodic hardcore ban",
+    "url": "https://www.facebook.com/ArtisanOfficial/",
+    "pass": 3
+   },
+   {
+    "quote": "Allenbee Fields Preserves - Facebook Artisan craft, delicious food, great coffee, good vibes… and shopping shopping shopping 😄🛍️ And because it’s officially November… 🎄 The Allenbee Fields Preserves Christmas Bag has entered the chat. aka the answer to all your Christmas questions, dilemmas, cravings, and gifting emergencies.",
+    "url": "https://l.facebook.com/allenbeefieldspreserves/",
+    "pass": 3
+   },
+   {
+    "quote": "artisans et pros Martinique | Facebook ici je vous propose de découvrir les artisans et autres professionnels efficaces et réactifs de la Martinique dont vous pouvez aller les yeux fermés....",
+    "url": "https://business.facebook.com/groups/915931249401529/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Customer joy becomes the artisan's pride｜浅野達也／株式会社箔一 ... Oct 30, 2026 · Many traditional industries still find themselves in difficult situations today. To change this situation, I believe it is important to create an environment where each individual artisan can take pride in their work. Many traditional industries have been built on a division of labor.",
+    "url": "https://note.com/hakuichi/n/n3f2caf890542?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Customer joy becomes the artisan's pride｜浅野達也／株式会社箔一 代表取締役社長",
+    "url": "https://note.com/hakuichi/n/n3f2caf890542?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Customer joy becomes the artisan's pride",
+    "url": "https://note.com/hakuichi/n/n3f2caf890542?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Many traditional industries still find themselves in difficult situations today.",
+    "url": "https://note.com/hakuichi/n/n3f2caf890542?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "To change this situation, I believe it is important to create an environment where each individual artisan can take pride in their work.",
+    "url": "https://note.com/hakuichi/n/n3f2caf890542?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Many traditional industries have been built on a division of labor. While this division of labor enhances specialized skills, it can also make it difficult to see what kind of final product one's work contributes to and who it is being delivered to.",
+    "url": "https://note.com/hakuichi/n/n3f2caf890542?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If artisans do not know how their work brings joy to customers, their daily craftsmanship might become mere routine. Knowing the joy of the customer should lead to the motivation for artisans to refine their skills and create even better products.",
+    "url": "https://note.com/hakuichi/n/n3f2caf890542?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "At Hakuichi, we handle everything from the manufacturing of gold leaf to the decoration of crafts and architecture, as well as sales. One of the reasons we have established this environment is the desire for the artisans involved in the manufacturing process to feel pride in their work.",
+    "url": "https://note.com/hakuichi/n/n3f2caf890542?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I tell the staff involved in production to actively visit our stores and sales exhibitions.",
+    "url": "https://note.com/hakuichi/n/n3f2caf890542?hl=en",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.artisan.co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artisan.co/customers/sumup-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artisan.co/customers/cookunity-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artisan.co/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artisan.co/solutions/startups",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artisan.co/solutions/smbs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artisan.co/solutions/enterprise",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artisan.co/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artisan.co/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artisan.co/customers/saastr",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.artisan.co/_next/image?url=%2Fassets%2Fsmb%2Frun-outbound-1.webp&w=3840&q=75&dpl=dpl_Ea3Mfv7VQFHu4rHAwpHQaFWRLJ16",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.artisan.co/assets/enterprise/logos-row.svg?dpl=dpl_Ea3Mfv7VQFHu4rHAwpHQaFWRLJ16",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.artisan.co/_next/image?url=%2Fassets%2Fhome-v3%2Fcustomers%2Fbg.webp&w=3840&q=75&dpl=dpl_Ea3Mfv7VQFHu4rHAwpHQaFWRLJ16",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.artisan.co/_next/image?url=%2Fassets%2Fhome-v3%2Fcustomers%2Famelia.webp&w=3840&q=75&dpl=dpl_Ea3Mfv7VQFHu4rHAwpHQaFWRLJ16",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://artisan-japan.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://artisan-jp.com/jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://artisan-japan.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://artisan-jp.com/global/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://artisan-jp.com/jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/Artisanspirits.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jpgamingusa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Artisan_japonais",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://artisan-jp.com/global/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jpgamingusa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jpgamingusa.com/collections/artisan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://artisanabc.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/leading-artisan-food-manufacturing-company",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/aginic/case-study/artisan-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/UseArtisan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CerTekSoftware",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/artisan_japan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/artisantalent",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/artisanai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/artisanone",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pk.linkedin.com/company/artisan-34",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/artisancorp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/artisanoutfittersltd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ArtisanOfficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://l.facebook.com/allenbeefieldspreserves/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/915931249401529/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/hakuichi/n/n3f2caf890542?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/artisandotac",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/artisan_japan",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Artisan 日本 導入",
+   "results": [
+    "https://artisan-japan.jp/",
+    "https://artisan-jp.com/jp/",
+    "https://artisan-japan.co.jp/",
+    "https://artisan-jp.com/global/",
+    "https://scions-of-tooler.com/artisan-guide/",
+    "https://artisan.zozo.com/articles/artisan_info",
+    "https://odawara.life/artisan/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Artisan 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://artisan-jp.com/jp/",
+    "https://www.facebook.com/Artisanspirits.jp/",
+    "https://jpgamingusa.com/",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Artisan Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Artisan_japonais",
+    "https://artisan-jp.com/global/",
+    "https://jpgamingusa.com/",
+    "https://jpgamingusa.com/collections/artisan",
+    "https://artisan-japan.jp/",
+    "https://the-artisan-japan.com/",
+    "https://artisan-jpn.com/",
+    "https://artisan-jp.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Artisan manufacturing customer case study",
+   "results": [
+    "https://artisanabc.com/case-studies/",
+    "https://www.georgiaoak.com/sectors/manufacturing/case-studies/building-a-home-services-powerhouse-in-the-southeast",
+    "https://www.casestudies.com/customer/leading-artisan-food-manufacturing-company",
+    "https://www.casestudies.com/company/aginic/case-study/artisan-customer-case-study",
+    "https://artisanind.com/case-studies/",
+    "https://fulton.com/case-studies/artisan-meats/",
+    "https://www.publishflip.com/case-studies/artisan-marketplace"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Artisan white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.seoreseller.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Artisan founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Artisan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Artisan",
+   "results": [
+    "https://x.com/UseArtisan",
+    "https://x.com/CerTekSoftware",
+    "https://x.com/artisan_japan",
+    "https://x.com/artisantalent",
+    "https://x.com/artisanandfox",
+    "https://x.com/artisanwill12",
+    "https://x.com/artisanrocky"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Artisan",
+   "results": [
+    "https://www.linkedin.com/company/artisanai",
+    "https://www.linkedin.com/company/artisanone",
+    "https://pk.linkedin.com/company/artisan-34",
+    "https://ca.linkedin.com/company/artisancorp",
+    "https://ca.linkedin.com/company/artisan-studios-inc.",
+    "https://in.linkedin.com/company/artisanarchives",
+    "https://cn.linkedin.com/company/artisan-34"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Artisan",
+   "results": [
+    "https://www.facebook.com/artisanoutfittersltd/",
+    "https://www.facebook.com/ArtisanOfficial/",
+    "https://l.facebook.com/allenbeefieldspreserves/",
+    "https://business.facebook.com/groups/915931249401529/",
+    "https://www.facebook.com/artisantc/",
+    "https://www.facebook.com/artisan99/",
+    "https://business.facebook.com/groups/artisangroupmemberforum/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Artisan note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/hakuichi/n/n3f2caf890542?hl=en",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/artistjam"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Artisan X 投稿",
+   "results": [
+    "https://x.com/artisandotac",
+    "https://x.com/artisan_japan",
+    "https://www.instagram.com/artisanxauthor/",
+    "https://www.instagram.com/official_artisans_x/",
+    "https://unityroom.com/users/uturu_hakuno",
+    "https://artisan-jp.com/global/",
+    "https://artisanx.shop/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部35頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部35頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部35頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部35頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部35頁・検索12回）"
+ }
+}

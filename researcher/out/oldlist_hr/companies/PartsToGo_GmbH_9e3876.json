@@ -1,0 +1,1001 @@
+{
+ "name": "PartsToGo GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-02T11:29:37.867730+00:00",
+ "official_url": "https://www.parts-to-go.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Reduzieren Sie Ihre Time-to-Market ohne Kompromisse bei der Qualität. Von komplexen Konstruktionen bis hin zu Serienbauteilen – unterstützt von Ingenieuren, die Ihre Anforderungen verstehen.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit einem Experten sprechen",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ausgelieferte Bauteile pro Jahr",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Kein Vor und Zurück, kein Rätselraten – laden Sie Ihre CAD-Datei hoch, erhalten Sie sofort eine Preisindikation und platzieren Sie Ihre Bestellung mit Sicherheit.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fünf validierte Phasen reduzieren technische Risiken, optimieren die Verfahrensauswahl und verifizieren die Umsetzbarkeit vor der Serienproduktion.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir analysieren die Anforderungen, prüfen die Umsetzbarkeit und identifizieren geeignete additive Fertigungstechnologien.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir definieren KPIs, wählen das passende Verfahren und Material und entwickeln das Produktionskonzept.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Referenzbauteile und Fähigkeitsanalysen bestätigen Performance, Prozessstabilität und Kosteneffizienz.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Die erste Produktionsserie bestätigt die Herstellbarkeit und bereitet das Bauteil auf die Skalierung vor.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wählen Sie Stratasys FDM, wenn Sie zuverlässige Thermoplast-Leistung für funktionale Prototypen, Fertigungshilfsmittel und Endanwendungsteile benötigen. Besonders attraktiv für Kunden, die robuste Geometrien, stabile technische Werkstoffe und die Sicherheit eines industriellen Prozesses erwarten – weit verbreitet in Fertigungsumgebungen.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wählen Sie Stratasys SLA, wenn Sie großformatige Resin-Bauteile mit präzisen Details, glatten Seitenwänden und hervorragender Nachbearbeitungseffizienz wünschen. Es ist besonders stark für Visualisierungsmodelle, Tooling, Mastermuster und Anwendungen, bei denen Maßhaltigkeit und eine erstklassige Oberflächenqualität wichtiger sind als Multi-Material-Fähigkeit.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wählen Sie Stratasys SAF, wenn Ihre Priorität auf zuverlässigen Produktionsergebnissen bei größeren Stückzahlen von Funktionsbauteilen liegt. Dieses Verfahren ist besonders attraktiv für die Serienproduktion, eine reproduzierbare Maßhaltigkeit und für Anwendungen, bei denen die Konsistenz von Bauteil zu Bauteil ebenso wichtig ist wie die geometrische Gestaltungsfreiheit.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wählen Sie PolyJet, wenn Sie einen realistischsten Prototypen vor dem Werkzeugbau benötigen. Es ist die ideale Wahl für Anschauungsmodelle, ergonomische Validierungen und farbige Prototypen, die unterschiedliche Materialeigenschaften in einem einzigen Bauprozess vereinen. Für mechanisch anspruchsvolle Endbauteile ist das Verfahren jedoch weniger geeignet als technisches SLA oder P3.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wählen Sie Stratasys DLP/P3, wenn Ihre Bauteile mehr leisten müssen als nur gut auszusehen. Dieser Prozess ist besonders attraktiv für funktionale Prototypen, Steckverbindungen, Dichtungen, Vorrichtungen, Halterungen, Formwerkzeuge und Kleinserien-Endbauteile, bei denen Reproduzierbarkeit, mechanische Performance und Oberflächenqualität gleichermaßen entscheidend sind.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wählen Sie Nexa3D SLS, wenn Sie robuste Nylon-Teile mit einer starken Balance aus Geschwindigkeit, Flexibilität und Wirtschaftlichkeit benötigen. Es ist besonders nützlich für funktionale Prototypen und die Serienfertigung, bei der mehrere Teile effizient verschachtelt werden können und die Pulvernutzung eine Rolle spielt.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wählen Sie Raise3D FFF, wenn Sie kosteneffiziente, funktionale Bauteile und schnelle Iterationen mit Thermoplasten realisieren möchten. Es ist eine hervorragende Wahl für Halterungen, Abdeckungen, Fertigungshilfsmittel, Prototypen und maßgeschneiderte Komponenten, bei denen die Funktion im Vordergrund steht und die Oberflächenoptik zweitrangig ist.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fertigung nach ISO 9001, EN 9100, ISO 14001 und TISAX Level 3 mit dokumentierter Prozesskontrolle, Prüfung und vollständiger Rückverfolgbarkeit.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Standard: 3–5 Tage. Express: 1–2 Tage. Kürzere Durchlaufzeiten ohne Einschränkungen bei Qualitätssicherung oder Prozessstabilität.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Anwendungstechniker, Materialspezialisten und Prozessexperten unterstützen die Designüberprüfung, Prozessdefinition und den Produktionsanlauf.",
+    "url": "https://parts-to-go.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PartsToGo utilizes one of Europe’s most extensive additive manufacturing facilities, offering advanced technologies including resin, powder and filament processes. Serving diverse industrial sectors, the company manages the full manufacturing lifecycle—from application validation and functional prototyping to ISO-certified series production and automated post-processing.",
+    "url": "https://www.pmw-expo.com/exhibitors/partstogo-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Our comprehensive service portfolio",
+    "url": "https://www.pmw-expo.com/exhibitors/partstogo-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Whether you need a single prototype or a global supply chain partner — we provide the expertise to make it happen.",
+    "url": "https://www.pmw-expo.com/exhibitors/partstogo-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Powder 3D-Printing",
+    "url": "https://www.pmw-expo.com/exhibitors/partstogo-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Strong, support-free components for complex designs and series production",
+    "url": "https://www.pmw-expo.com/exhibitors/partstogo-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Filament 3D-Printing",
+    "url": "https://www.pmw-expo.com/exhibitors/partstogo-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Resin 3D Printing",
+    "url": "https://www.pmw-expo.com/exhibitors/partstogo-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Precise, detail-rich components for prototyping and mold making.",
+    "url": "https://www.pmw-expo.com/exhibitors/partstogo-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "PartsToGo – Your Certified Partner for Industrial 3D Printing Services",
+    "url": "https://www.pmw-expo.com/exhibitors/partstogo-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Reduce your time-to-market without compromising on quality. From complex designs to production parts—supported by engineers who understand your requirements.PartsToGo helps companies optimize both pro",
+    "url": "https://www.pmw-expo.com/exhibitors/partstogo-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing, 3D-printing",
+    "url": "https://www.zurich.allaboutautomation.de/en/exhibitors/partstogo-gmbh-252266/",
+    "pass": 3
+   },
+   {
+    "quote": "High-precision 3D printing (resin, filament, powder) in DACH/BENELUX. ISO & TISAX certified quality.",
+    "url": "https://www.zurich.allaboutautomation.de/en/exhibitors/partstogo-gmbh-252266/",
+    "pass": 3
+   },
+   {
+    "quote": "PartsToGo offers high-precision 3D printing with resin, filament, and powder in the DACH and BENELUX regions. Certified according to ISO 9001, EN 9100, and ISO 14001, we guarantee the highest quality and sustainability for demanding industries. With TISAX Level 3, we ensure maximum data security for your industrial manufacturing projects.",
+    "url": "https://www.zurich.allaboutautomation.de/en/exhibitors/partstogo-gmbh-252266/",
+    "pass": 3
+   },
+   {
+    "quote": "With more than 220 industrial printing systems and an experienced team of over 100 specialists, we realize customized solutions – from prototypes and functional components to series production parts with dimensions up to 1,000 × 1,000 × 1,000 mm. Over 200 materials and numerous post-processing options, such as painting or chemical smoothing, are available.",
+    "url": "https://www.zurich.allaboutautomation.de/en/exhibitors/partstogo-gmbh-252266/",
+    "pass": 3
+   },
+   {
+    "quote": "We support our clients throughout the entire project lifecycle – from feasibility testing and production to seamless integration into existing supply chains.",
+    "url": "https://www.zurich.allaboutautomation.de/en/exhibitors/partstogo-gmbh-252266/",
+    "pass": 3
+   },
+   {
+    "quote": "This site is protected by reCAPTCHA and the Google",
+    "url": "https://www.zurich.allaboutautomation.de/en/exhibitors/partstogo-gmbh-252266/",
+    "pass": 3
+   },
+   {
+    "quote": "In this company's full profile: revenue estimate, multi-year financial figures, representation rules, 7 more similar companies, and 1 more. A free account opens 20 full profiles to start with and 5 every month.",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "Stability assessment in the full profile",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "Financial figures, signals and the complete history are in the full profile.",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "Computer programming activities",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "Available in the full profile",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "The current printout from the commercial register as a PDF: name, seat, purpose, capital, representation and procuration as registered.",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, result, equity and the multi-year history are in the full profile.",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "A revenue estimate is on file for this company, in the full profile.",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "Four dimensions from hard data: age, financials, register events, compliance. The ratings themselves are in the full profile.",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "A further 1 registered persons are in the full profile.",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "AI-powered research across press, social media and job postings from the last six months.",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with a similar profile",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "7 more similar companies in the full profile",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "Ready-made tasks for your AI assistant, with this company already filled in. The assistant reads the public profile and works from there, for a weekly check or your CRM.",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "Check the company PartsToGo GmbH using its Implisense profile: https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "Repeat this check every Monday and report only what has changed since the previous check.",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "Three ways to access this company's data programmatically:",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "company_profile(name=\"PartsToGo GmbH\")",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "Plus opens every profile",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "Every company profile in full, without spending Implicents on it, plus wider search reach, unlimited lists and the enriched export.",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "The full commercial register history, on every profile",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "2.3M company profiles",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how PartsToGo supports companies step by step in integrating 3D printing – from the initial idea to series production. Benefit from customised advice and innovative solutions for your manufacturing!",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "It is now common knowledge that 3D printing has a number of advantages over traditional manufacturing methods. Whether it's speed, component complexity, production independence or much more, additive manufacturing offers invaluable benefits for companies and organisations.",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "However, taking the step towards this technology can seem daunting. The task of changing long-established structures and a certain rethinking in production planning, execution and control can be daunting for some companies, whether large or small.",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Ihr zertifizierter 3D-Druck-Dienstleister - PartsToGo — PartsToGo GmbH Reutäckerstraße 7 76307 Karlsbad Deutschland ISO 9001 EN9100 ISO 14001 TISAX Level 3 Anwendungen Windkanal- und Motorsportanwendungen ESD-sicher Flammhemmend Transparent Großformatig Hochtemperaturanwendungen Carbonfaser Flexibel Vorrichtungen und Halterungen Modellbau Prototypen Serienfertigung Werkzeuge und Gussformen ...",
+    "url": "https://parts-to-go.com/",
+    "pass": 3
+   },
+   {
+    "quote": "PartsToGo GmbH - PMW Expo 2026 — Aug 11, 2026 · PartsToGo utilizes one of Europe’s most extensive additive manufacturing facilities, offering advanced technologies including resin, powder and filament processes. Serving diverse industrial sectors, the company manages the full manufacturing lifecycle—from application validation and functional prototyping to ISO-certified series production and autom",
+    "url": "https://www.pmw-expo.com/exhibitors/partstogo-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "PartsToGo GmbH Company Profile | Karlsbad, Baden-Württemberg ... — Find company research, competitor information, contact details & financial data for PartsToGo GmbH of Karlsbad, Baden-Württemberg. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.partstogo_gmbh.393da1a4de1dc633cccdf0bed0e8b0dd.html",
+    "pass": 3
+   },
+   {
+    "quote": "PartsToGo GmbH - zurich.allaboutautomation.de — PartsToGo offers high-precision 3D printing with resin, filament, and powder in the DACH and BENELUX regions. Certified according to ISO 9001, EN 9100, and ISO 14001, we guarantee the highest quality and sustainability for demanding industries.",
+    "url": "https://www.zurich.allaboutautomation.de/en/exhibitors/partstogo-gmbh-252266/",
+    "pass": 3
+   },
+   {
+    "quote": "PartsToGo GmbH - Implisense — Discover PartsToGo GmbH on Implisense, the B2B company information portal. Profile, contact details, news - everything at a glance!",
+    "url": "https://implisense.com/en/companies/partstogo-gmbh-karlsbad-DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "PartsToGo GmbH, Karlsbad, Germany - North Data — PartsToGo GmbH, Karlsbad, Germany, District Court of Mannheim HRB 740713: Earnings, Total assets, Revenue, Employees, Network, Financial information",
+    "url": "https://www.northdata.com/PartsToGo+GmbH,+Karlsbad/Amtsgericht+Mannheim+HRB+740713",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "PartsToGo utilizes one of Europe’s most extensive additive manufacturing facilities, offering advanced technologies including resin, powder and filament processes. Serving diverse industrial sectors, the company manages the full manufacturing lifecycle—from application validation and functional prototyping to ISO-certified series production and automated post-processing.",
+    "url": "https://www.pmw-expo.com/exhibitors/partstogo-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "PartsToGo – Your Certified Partner for Industrial 3D Printing Services",
+    "url": "https://www.pmw-expo.com/exhibitors/partstogo-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing, 3D-printing",
+    "url": "https://www.zurich.allaboutautomation.de/en/exhibitors/partstogo-gmbh-252266/",
+    "pass": 3
+   },
+   {
+    "quote": "PartsToGo offers high-precision 3D printing with resin, filament, and powder in the DACH and BENELUX regions. Certified according to ISO 9001, EN 9100, and ISO 14001, we guarantee the highest quality and sustainability for demanding industries. With TISAX Level 3, we ensure maximum data security for your industrial manufacturing projects.",
+    "url": "https://www.zurich.allaboutautomation.de/en/exhibitors/partstogo-gmbh-252266/",
+    "pass": 3
+   },
+   {
+    "quote": "With more than 220 industrial printing systems and an experienced team of over 100 specialists, we realize customized solutions – from prototypes and functional components to series production parts with dimensions up to 1,000 × 1,000 × 1,000 mm. Over 200 materials and numerous post-processing options, such as painting or chemical smoothing, are available.",
+    "url": "https://www.zurich.allaboutautomation.de/en/exhibitors/partstogo-gmbh-252266/",
+    "pass": 3
+   },
+   {
+    "quote": "Mechanical and Plant Engineering",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how PartsToGo supports companies step by step in integrating 3D printing – from the initial idea to series production. Benefit from customised advice and innovative solutions for your manufacturing!",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "It is now common knowledge that 3D printing has a number of advantages over traditional manufacturing methods. Whether it's speed, component complexity, production independence or much more, additive manufacturing offers invaluable benefits for companies and organisations.",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "In this blog post, I would like to show you the steps we take to support our customers and partners and how they benefit from our collaboration. To provide a comprehensive overview, we will start with the support we can provide even before additive manufacturing has been verified for a specific application.",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "Unlike other service providers, we don't expect a completed plan for every project, one that results in a complete digital model. We also sit down with potential partners who have had no contact with additive manufacturing to date and work with them to determine whether and how additive manufacturing can be used.",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "Once the fundamental requirements have been defined, our experts evaluate the fundamental feasibility of additive manufacturing for the respective project. We would like to be able to say that we can easily implement any project, but since we value the time and trust of our partners, honesty is our top priority. If something is not feasible, we communicate this clearly.",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "In most cases, however, we come to the conclusion that additive manufacturing and our production capacity are suitable for meeting our partners' needs. This automatically results in an initial pre-selection of technologies and materials, with the final decision only being made in the third phase.",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "Once the component verification has been completed, or in the case of an already developed application, the customer has chosen us as a partner, the aim of this phase, which lasts between one and two months, is to establish both additive manufacturing and our production capacities as a long-term solution.",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "To do this, the application experts from ProductionToGo sit down with the project partner to find an ideal solution. Due to the individuality of each production plant, this process cannot be described in general terms, but we estimate that it takes about one to two months to include all eventualities in the integration.",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": ". We will be happy to advise you individually on your requirements and find the best way to integrate additive manufacturing into your production.",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "Services & Contract Manufacturing",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "Mechanical/Plant Engineering",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "Increasing competitive pressure demands new solutions. Additive manufacturing opens up real added value in mechanical engineering - from function-optimized components to fast metal prototypes without toolmaking. Discover real practical examples.",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "We believe in big layers. And we believe in anyone should have access to LFAM. At Ginger Additive we build affordable large format additive manufacturing Systems. We are excited to showcase the new G1 Printer at rapid.tech 3D!",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "In this company's full profile: revenue estimate, multi-year financial figures, representation rules, 7 more similar companies, and 1 more. A free account opens 20 full profiles to start with and 5 every month.",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, result, equity and the multi-year history are in the full profile.",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "A revenue estimate is on file for this company, in the full profile.",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, result and equity across every available year",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "For this process, dedicated employees are selected from our group of companies and assigned to the project from the outset. In addition to our commercial specialists, these include experts in design creation and optimisation, as well as application development and implementation.",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "Over time, these experts develop increasingly precise project parameters. Starting with the creation or optimisation of the design and the selection of possible technologies, through to an ever-narrowing down of the material options and the selection of specific printers, and finally to the precise fine-tuning of the print settings.",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "We then carry out a final process optimisation in which a few details are improved. In doing so, we focus in particular on optimising costs for the customer, for example by trying to minimise material waste or, if polymer powder is used, to increase recycling rates.",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "This is followed by the installation of the system and intensive training for the users. In the process, the employees are familiarised step by step with the machine and the associated software and gain an intensive insight into our production process and our printing parameters, so that our project partners can implement the process ideally at their own site.",
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "pass": 3
+   },
+   {
+    "quote": "For this company, Revenue numbers are only available to",
+    "url": "https://www.northdata.com/PartsToGo+GmbH,+Karlsbad/Amtsgericht+Mannheim+HRB+740713",
+    "pass": 3
+   },
+   {
+    "quote": "For this company, Employees numbers are only available to",
+    "url": "https://www.northdata.com/PartsToGo+GmbH,+Karlsbad/Amtsgericht+Mannheim+HRB+740713",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "AI-powered research for publicly available contacts: name, role, phone, email, LinkedIn.",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "The tasks work without an account; the assistant then sees only the public information. With a free account you connect Implisense directly to Claude or ChatGPT, and it also gets e-mail, VAT ID and financials. 100 Implicents to start.",
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "pass": 3
+   },
+   {
+    "quote": "If you put a company on your watch list, we'll notify you on your email",
+    "url": "https://www.northdata.com/PartsToGo+GmbH,+Karlsbad/Amtsgericht+Mannheim+HRB+740713",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "PartsToGo GmbH | LinkedIn PartsToGo ist ein Massenhersteller von qualitativ hochwertigen Komponenten. Wir bieten unseren Kunden einen exklusiven Zugang zu unseren Fertigungsmöglichkeiten und unserem Anwendungswissen.",
+    "url": "https://de.linkedin.com/company/partstogo-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Partstogo Gmbh Jobs in Worldwide (9,000+ Open Roles) | LinkedIn Today’s top 9,000+ Partstogo Gmbh jobs in Worldwide. Leverage your professional network, and get hired. New Partstogo Gmbh jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/partstogo-gmbh-jobs-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Tobias Röcker – Geschäftsführer bei PartsToGo GmbH | LinkedInPaul Binet - Technical Manager France at PartsToGo GmbH ...Créer une page d'enterprise sur LinkedIn | LinkedIn AdsPartsToGo GmbH auf LinkedIn: #projekt #3ddruck #partstogo # ... Geschäftsführer bei PartsToGo GmbH · Berufserfahrung: PartsToGo GmbH · Ausbildung: Fachhochschule Wimberg · Standort: Langensteinbach · 500+ Kontakte auf LinkedI",
+    "url": "https://de.linkedin.com/in/tobias-röcker-961758104",
+    "pass": 3
+   },
+   {
+    "quote": "Paul Binet - Technical Manager France at PartsToGo GmbH ...Créer une page d'enterprise sur LinkedIn | LinkedIn AdsPartsToGo GmbH auf LinkedIn: #projekt #3ddruck #partstogo # ... Technical Manager France at PartsToGo GmbH · Expérience : PartsToGo GmbH · Formation : Open Edge · Lieu : France · 316 relations sur LinkedIn. Consultez le profil de Paul Binet sur... Créez une page d’entreprise sur Linked",
+    "url": "https://fr.linkedin.com/in/paul-binet-467286147",
+    "pass": 3
+   },
+   {
+    "quote": "Tobias Röcker – Geschäftsführer bei PartsToGo GmbH | LinkedInPartsToGo GmbH Company Profile | Karlsbad, Baden-Württemberg ...Markos Kücük – Account Manager bei PartsToGo GmbH | LinkedInPartsToGo GmbH, Karlsbad, Germany - North Data Geschäftsführer bei PartsToGo GmbH · Berufserfahrung: PartsToGo GmbH · Ausbildung: Fachhochschule Wimberg · Standort: Langensteinbach · 500+ Kontakte auf LinkedIn. Sehe",
+    "url": "https://de.linkedin.com/in/tobias-röcker-961758104",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Stratasys - German service bureau PartsToGo GmbH is... - Facebook German service bureau PartsToGo GmbH is scaling it’s additive manufacturing capabilities with Stratasys Neo SLA 3D printers, for the production of high-quality, accurate and repeatable parts for their customers’ industrial-level application needs.",
+    "url": "https://www.facebook.com/stratasys/posts/german-service-bureau-partstogo-gmbh-is-scaling-its-additive-manufacturing-capab/802118831953166/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://parts-to-go.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://parts-to-go.com/media/pages/home/8ebf535a80-1782114990/1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://parts-to-go.com/media/pages/home/504ec1bdfc-1782114990/2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://parts-to-go.com/media/pages/home/f495f12c2b-1782114990/3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://parts-to-go.com/media/pages/home/ec5aed62de-1782114990/4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://parts-to-go.com/media/pages/home/44b89e201b-1782114990/5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://parts-to-go.com/media/pages/home/b145008963-1782114996/6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://parts-to-go.com/media/pages/home/0fa04a4085-1782114996/7.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://parts-to-go.com/media/pages/home/f002a50303-1782114996/8.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://parts-to-go.com/media/pages/home/7bd0e76d59-1782114996/9.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://parts-to-go.com/media/pages/home/8b01247267-1782114996/10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://parts-to-go.com/media/pages/home/93fb56011c-1782114990/11.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://parts-to-go.com/media/pages/home/e33ea92073-1782114990/12.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://parts-to-go.com/media/pages/home/a2c76a0701-1782114996/13.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://parts-to-go.com/media/pages/home/227f137c4e-1782114989/14.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://parts-to-go.com/media/pages/home/c68a6ea5a8-1782114996/15.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://parts-to-go.com/media/pages/anwendungen/serienfertigung/d4002672a7-1779963636/serial-manufacturing-768x.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.stratasys.co.jp/resources/videos/partstogo-testimonial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://parts-to-go.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://parts-to-go.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ampulse.online/company/partstogo-gmbh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://parts-to-go.com/en/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pmw-expo.com/exhibitors/partstogo-gmbh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://parts-to-go.com/en/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.partstogo_gmbh.393da1a4de1dc633cccdf0bed0e8b0dd.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zurich.allaboutautomation.de/en/exhibitors/partstogo-gmbh-252266/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.implisense.com/en/companies/partstogo-gmbh-karlsbad--DEF8ZBYMR558",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://parts-to-go.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://parts-to-go.com/en/blog/customer-journey-at-partstogo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/videos/partstogo-testimonial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Forcepoint",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/partstogo-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/PartsToGo+GmbH,+Karlsbad/Amtsgericht+Mannheim+HRB+740713",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/partstown-addison-il/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/partstogo-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/partstogo-gmbh-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/tobias-röcker-961758104",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/in/paul-binet-467286147",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/stratasys/posts/german-service-bureau-partstogo-gmbh-is-scaling-its-additive-manufacturing-capab/802118831953166/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/tobias-röcker-961758104",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/partstogo-gmbh-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "PartsToGo GmbH 日本 導入",
+   "results": [
+    "https://www.stratasys.co.jp/resources/videos/partstogo-testimonial/",
+    "https://parts-to-go.com/",
+    "https://parts-to-go.com/en/",
+    "https://www.ampulse.online/company/partstogo-gmbh",
+    "https://production-to-go.com/partstogo/ueber-uns",
+    "https://production-to-go.com/",
+    "https://www.cargoods.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PartsToGo GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://parts-to-go.com/en/company",
+    "https://www.pmw-expo.com/exhibitors/partstogo-gmbh",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://parts-to-go.com/en/",
+    "https://production-to-go.com/en",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://ja.wikipedia.org/wiki/船舶代理店",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.tokyo-cci.or.jp/shomei/preparation/other_01/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "PartsToGo GmbH Japan",
+   "results": [
+    "https://parts-to-go.com/en/company",
+    "https://www.dnb.com/business-directory/company-profiles.partstogo_gmbh.393da1a4de1dc633cccdf0bed0e8b0dd.html",
+    "https://www.zurich.allaboutautomation.de/en/exhibitors/partstogo-gmbh-252266/",
+    "https://implisense.com/en/companies/partstogo-gmbh-karlsbad-DEF8ZBYMR558",
+    "https://parts-to-go.com/en/",
+    "https://www.protiq.com/en/marketplace-merchants/partstogo-gmbh/",
+    "https://production-to-go.com/partstogo/ueber-uns"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PartsToGo GmbH manufacturing customer case study",
+   "results": [
+    "https://parts-to-go.com/en/",
+    "https://parts-to-go.com/en/blog/customer-journey-at-partstogo",
+    "https://www.stratasys.com/en/resources/videos/partstogo-testimonial/",
+    "https://www.rapidtech-3d.de/en/news-detail-page/for-every-step-of-the-integration-the-customer-journey-at-partstogo.64069",
+    "https://www.youtube.com/watch?v=8dT_aeNhvBM",
+    "https://www.youtube.com/watch?v=ciXCuJvj0Bs",
+    "https://3druck.com/en/industry-2/partstogo-speeds-up-3d-printing-of-wind-tunnel-components-for-rapid-development-cycles-13163252/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PartsToGo GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.autodesk.com/support/partners",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.adobe.com/digitalexperience/",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PartsToGo GmbH founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Forcepoint",
+    "https://prospeo.io/c/partstogo-revenue",
+    "https://www.northdata.com/PartsToGo+GmbH,+Karlsbad/Amtsgericht+Mannheim+HRB+740713",
+    "https://incfact.com/company/partstown-addison-il/",
+    "https://www.crunchbase.com/organization/partstogo",
+    "https://www.cbinsights.com/company/partstogo",
+    "https://parts-to-go.com/en/company"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com PartsToGo GmbH",
+   "results": [
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/para7mii/n/n036af9e505b2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com PartsToGo GmbH",
+   "results": [
+    "https://x.com/",
+    "https://about.x.com/en",
+    "https://x.com/tssparts",
+    "https://help.x.com/en/using-x/about-grok",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/humilliatedTina",
+    "https://x.com/hiscoraline/status/2117883148188909857"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com PartsToGo GmbH",
+   "results": [
+    "https://de.linkedin.com/company/partstogo-gmbh",
+    "https://www.linkedin.com/jobs/partstogo-gmbh-jobs-worldwide",
+    "https://de.linkedin.com/in/tobias-röcker-961758104",
+    "https://fr.linkedin.com/in/paul-binet-467286147",
+    "https://business.linkedin.com/fr/fr/advertise/linkedin-pages",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7102938982090436608",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7305168173627043840"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com PartsToGo GmbH",
+   "results": [
+    "https://www.facebook.com/PARTSTOGO/",
+    "https://www.facebook.com/Partstogocom-477020195739478/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/stratasys/posts/german-service-bureau-partstogo-gmbh-is-scaling-its-additive-manufacturing-capab/802118831953166/",
+    "https://www.facebook.com/productiontogo/posts/partstogo-ihre-3d-druck-experten-an-ihrer-seiteals-schwesterunternehmen-von-prod/1267349108747113/",
+    "https://www.facebook.com/poolpartstogo/",
+    "https://www.facebook.com/productiontogo/videos/zwei-materialien-großes-bauteil-ganz-ohne-unterbrechung-unsere-schwesterfirma-pa/1107740767958614/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PartsToGo GmbH note 社長",
+   "results": [
+    "https://parts-to-go.com/en/company",
+    "https://rocketreach.co/partstogo-gmbh-management_b79370a8c212d74d",
+    "https://de.linkedin.com/in/tobias-röcker-961758104",
+    "https://www.dnb.com/business-directory/company-profiles.partstogo_gmbh.393da1a4de1dc633cccdf0bed0e8b0dd.html",
+    "https://de.linkedin.com/in/markos-kücük-a03006329",
+    "https://www.northdata.com/PartsToGo+GmbH,+Karlsbad/Amtsgericht+Mannheim+HRB+740713",
+    "https://parts-to-go.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PartsToGo GmbH X 投稿",
+   "results": [
+    "https://parts-to-go.com/",
+    "https://www.linkedin.com/jobs/partstogo-gmbh-jobs-worldwide",
+    "https://parts-to-go.com/en/",
+    "https://www.youtube.com/@PartsToGo",
+    "https://www.youtube.com/watch?v=KET6q5jfb14",
+    "https://production-to-go.com/partstogo/ueber-uns",
+    "https://www.instagram.com/p/Df4h-X5DY5n/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部31頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部31頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部31頁・検索12回）"
+ }
+}
