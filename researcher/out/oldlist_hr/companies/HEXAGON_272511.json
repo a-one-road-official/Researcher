@@ -1,0 +1,1997 @@
+{
+ "name": "HEXAGON",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AUMS不適合",
+ "researched_at": "2026-12-02T22:25:19.137304+00:00",
+ "official_url": "https://hexagon.com/",
+ "identified_by": "search:ddgs:bing:HEXAGON",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "東京都港区虎ノ門4-3-1\n城山トラストタワー35階",
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000148625.html",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "Stockholm, Sweden",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1975 ; 51 years ago ( 1975 )",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue",
+    "value": "3.7 bn EUR (2025)",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Hexagon’s precision measurement, positioning, and autonomous solutions transform the world’s most vital industries.",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision measurement & positioning",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sensors that can measure with precision to the micron",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover robotics uniquely invented with cutting-edge precision, sensor suite, spatial intelligence and AI-driven motion control.",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Use advanced scanners and sensors to precisely capture your physical assets, then combine them with spatial technology and AI to deliver actionable insights.",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch China's oldest railway survey and design institute use precision surveying and digital twins to transform 1,776 km of extreme terrain.",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wyve: 3D-printed surfboards, built from digital twins",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch the founders of French surfboard manufacturer Wyve use Hexagon's scanning tools to 3D-print the magic surfboard every time.",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Driving precision with Oracle Red Bull Racing",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Are we alone in the universe? OHB System AG makes the technology that looks to answer one of life’s biggest questions, utilising Hexagon’s precision solutions.",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connecting Norway through Project Rogfast",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how ITER is laying the foundations for a clean energy future in the South of France, powered by precision metrology solutions.",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Drawing on insights from more than 18,000 adults and children across nine countries, the conclusion of our three-part study analyses the impact of a generational robot gap, and how we can close it with practical experience.",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon's Robot Generation study reveals people welcome robots for physical tasks but strongly prefer humans in care settings - resisting them wherever empathy and human connection are at stake. 86% demand clear rules for robot use.",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Leica Geosystems’ Leica RTC series sets the new benchmark in scanning accuracy and productivity",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industry-leading sensors paired with a real-time collaboration workflow let teams scan faster, start collaborating immediately, and keep projects moving towards deliverables",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "President and CEO Anders Svensson, CFO Enrique Patrickson and the Presidents of Hexagon's Business Areas set out Hexagon's ambitious growth strategy and its new 2026–2030 financial targets.",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Waygate Technologies is a global market leader in computed tomography (CT), radiography, and remote visual inspection (RVI), with approximately $630 million in revenue and ~1,500 employees across 25 locations.",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Designed and engineered from the ground up with a deep understanding of surveyors’ workflows, the Leica TS20 elevates everyday productivity even in the toughest conditions.",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As Official Positioning Technology Partner of The Ocean Race, Hexagon brings precision, reliability, and resilience to 35,000 nautical miles of the most remote and demanding water on Earth.",
+    "url": "https://hexagon.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve partnered with Siemens Gamesa to develop ground breaking new solutions for ensuring quality without compromising productivity in the world of large-scale turbine manufacturing.",
+    "url": "https://hexagon.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Partner programmes and resources",
+    "url": "https://hexagon.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Infrastructure & Geospatial specific partners and programmes",
+    "url": "https://hexagon.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "The partners in our programme help you make the most of our products, capabilities, and complete solutions.",
+    "url": "https://hexagon.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Automation integrator programme",
+    "url": "https://hexagon.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing specific partner and partner programmes",
+    "url": "https://hexagon.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Precision measurement & positioning, digital twins & 3D environments, and spatial & operational intelligence give our customers the foundations to enable true autonomy.",
+    "url": "https://hexagon.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Measurement technology - why precision matters | Hexagon",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "From microns to Mars, measurement powers our progress",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "“If you want to understand the reach of measurement technology, look at any item in your house, step into your car, look up at the planes in the sky – everything you see has been made possible by precision measurement technology.”",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "Anders Svensson, President and CEO, Hexagon",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "Every building, bridge, tunnel, and piece of infrastructure in human history has relied on measurement for design, construction, and verification. Today, Skanska is using Hexagon’s precision measurement technologies to help build the world’s longest and deepest subsea road tunnel.",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "The global automotive industry relies on precision measurement to assure the quality of thousands of parts and components. At the extremes of performance, it helps Oracle Red Bull Racing turn thousands of rapidly evolving components into race-ready cars.",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "Mining requires precise measurement to safely extract and sort over 2.6 billion tonnes of usable iron ore, used in construction, infrastructure and manufacturing globally. At the Mansourah-Massarah mine in Saudi Arabia, Maaden uses digital mine technology to increase operational efficiency and productivity.",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "Across precision measurement and positioning, digital twin and 3D environments, and spatial and operational intelligence.",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "What is precision measurement?",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "Precision measurement is the capture of the physical environment at the highest possible level of detail. It means knowing with verified, repeatable certainty the exact dimensions of a component, the true position of a structure, or the real‑time location of a machine moving at speed. Modern measurement technology enables us to see down to a micron – smaller than a bacterium.",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "With digital twins, we can develop, test, and perfect ideas before anything is real. AI strengthens this intelligence. AI systems learn from data, and the quality of their learning depends entirely on the quality of the data going in. Precision gives artificial intelligence a accuracy and certainty needed to create impact and outcomes.",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "Gain AI-powered precision",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "Explore how Hexagon brings AI and precision measurement technologies together to create smarter, more autonomous ways of working.",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "For more than 25 years, Hexagon’s precision measurement, positioning, and autonomous solutions have transformed the world’s most vital industries.",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how Hexagon turns real-world data into smarter decisions; improving resource efficiency and reducing environmental impact for customers across key industries.",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "At Hexagon, we build artificial intelligence into our technology to improve your business.",
+    "url": "https://hexagon.com/ai/ai-products",
+    "pass": 1
+   },
+   {
+    "quote": "Save time and improve the accuracy of simulation, modelling, and production.",
+    "url": "https://hexagon.com/ai/ai-products",
+    "pass": 1
+   },
+   {
+    "quote": "FSDI: high-speed rail infrastructure built to sub-millimetre precision | Hexagon",
+    "url": "https://hexagon.com/customer-stories/fsdi-high-speed-rail-digital-twin-surveying",
+    "pass": 1
+   },
+   {
+    "quote": "FSDI, the institute behind Western China’s high-speed rail expansion, used technology from Leica Geosystems, part of Hexagon to built 1,776 km of track through extreme terrain, connecting some of the region’s most remote communities and improving journey time by 6 hours.",
+    "url": "https://hexagon.com/customer-stories/fsdi-high-speed-rail-digital-twin-surveying",
+    "pass": 1
+   },
+   {
+    "quote": "Wyve: 3D-printed surfboards built from digital twins | Hexagon",
+    "url": "https://hexagon.com/customer-stories/wyve-surfboard-engineering-digital-twin",
+    "pass": 1
+   },
+   {
+    "quote": "French surfboard manufacturer Wyve uses precision scanning, photogrammetry, and CT analysis to create a digital twin of a product, before 3D printing the perfect board every time.",
+    "url": "https://hexagon.com/customer-stories/wyve-surfboard-engineering-digital-twin",
+    "pass": 1
+   },
+   {
+    "quote": "50% fewer faults over two years, improving reliability and speed to track.",
+    "url": "https://hexagon.com/customer-stories/oracle-red-bull-racing-quality-at-speed",
+    "pass": 1
+   },
+   {
+    "quote": "Project Rogfast will help connect local communities and cut travel time by half between major cities",
+    "url": "https://hexagon.com/customer-stories/shaping-connection-skanska",
+    "pass": 1
+   },
+   {
+    "quote": "Get support, training and services",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "A battle-proven A-PNT solution that prevents interference and jamming",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Discover enhanced scanning accuracy and productivity with state-of-the-art laser trackers",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "All the tools an engineer needs to produce short-term tactical schedules for open pit mines",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Protect people, vehicles, and equipment with 360-degree awareness and ongoing safety upgrades",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions to increase accuracy, productivity, and uptime on-site",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Find AI-enabled technologies to improve your business",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Improve mining efficiency with connected fleet management and drill and blast optimisation technologies",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Precision agriculture",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate precision farming technologies into agricultural machinery with customisable OEM hardware and software",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Watch the founders of French surfboard manufacturer Wyve use Hexagon's scanning tools to 3D-print the magic surfboard every time.",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "People want robots in warehouses and factories, not hospitals or schools, Hexagon study finds",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon and Schaeffler to deploy a fleet of AEON humanoids across global factory network",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Following a successful pilot, Schaeffler to deploy at least 1,000 AEON humanoids across Schaeffler’s global factory network over 7 years.",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon and Hendrick Motorsports bring together manufacturing and measurement expertise to support the demands of elite motorsport.",
+    "url": "https://hexagon.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve partnered with Siemens Gamesa to develop ground breaking new solutions for ensuring quality without compromising productivity in the world of large-scale turbine manufacturing.",
+    "url": "https://hexagon.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing specific partner and partner programmes",
+    "url": "https://hexagon.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Our manufacturing partner network offers our customers access to the best industry solutions, technology, and experience.",
+    "url": "https://hexagon.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "The global automotive industry relies on precision measurement to assure the quality of thousands of parts and components. At the extremes of performance, it helps Oracle Red Bull Racing turn thousands of rapidly evolving components into race-ready cars.",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "Mining requires precise measurement to safely extract and sort over 2.6 billion tonnes of usable iron ore, used in construction, infrastructure and manufacturing globally. At the Mansourah-Massarah mine in Saudi Arabia, Maaden uses digital mine technology to increase operational efficiency and productivity.",
+    "url": "https://hexagon.com/about/measurement",
+    "pass": 1
+   },
+   {
+    "quote": "French surfboard manufacturer Wyve uses precision scanning, photogrammetry, and CT analysis to create a digital twin of a product, before 3D printing the perfect board every time.",
+    "url": "https://hexagon.com/customer-stories/wyve-surfboard-engineering-digital-twin",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon’s advanced 3D metrology, laser scanning, and digital inspection tools enhance critical design and manufacturing workflows.",
+    "url": "https://hexagon.com/customer-stories/oracle-red-bull-racing-quality-at-speed",
+    "pass": 1
+   },
+   {
+    "quote": "Detect manufacturing defects earlier with automated measurement technologies that support faster corrective action",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Drive efficiency with integrated manufacturing and autonomy",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "General manufacturing",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance productivity with smart manufacturing",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Expert perspectives on robotics, automation, and autonomy for the next industrial era",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced manufacturing report",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Strategy-defining insights on data, collaboration, and automation for manufacturing leadership",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Develops multi-purpose industrial humanoids powered by Hexagon's sensor expertise, AI-driven autonomy, and spatial intelligence",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial leaders say autonomy will be biggest competitive advantage of the next decade | Hexagon",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/industrial-leaders-say-autonomy-will-be-biggest-competitive-advantage-of-the-next-decade-despite-gen",
+    "pass": 1
+   },
+   {
+    "quote": "– The global race towards industrial autonomy is accelerating, but new research from Hexagon, the global leader in measurement technologies, raises questions about whether businesses are ready to deliver on their ambitions.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/industrial-leaders-say-autonomy-will-be-biggest-competitive-advantage-of-the-next-decade-despite-gen",
+    "pass": 1
+   },
+   {
+    "quote": "This race reflects the ambitious expectations leaders have for industrial autonomy: while just 24% of respondents say their companies have reached high or full autonomy today, 61% expect to reach those levels within the next decade.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/industrial-leaders-say-autonomy-will-be-biggest-competitive-advantage-of-the-next-decade-despite-gen",
+    "pass": 1
+   },
+   {
+    "quote": "But questions remain over whether businesses understand what it takes to deliver industrial autonomy. Just 22% cite a lack of trusted measurement or precision data as a barrier to adoption.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/industrial-leaders-say-autonomy-will-be-biggest-competitive-advantage-of-the-next-decade-despite-gen",
+    "pass": 1
+   },
+   {
+    "quote": "Mike Wilson, Chief Automation Officer at Manufacturing Technology Centre, added:",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/industrial-leaders-say-autonomy-will-be-biggest-competitive-advantage-of-the-next-decade-despite-gen",
+    "pass": 1
+   },
+   {
+    "quote": "The Hexagon Autonomy Unlocked study surveyed 3,600 operational technology (OT) decision-makers and senior leaders, including C-suite executives, across the UK, USA, India, France, Germany, and China. The research covered six industries: General Manufacturing, Construction, Agriculture, Aerospace & Defence, Automotive, and Mining, with 100 respondents per industry in each country.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/industrial-leaders-say-autonomy-will-be-biggest-competitive-advantage-of-the-next-decade-despite-gen",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon is the global leader in measurement technologies. Our precision measurement, positioning, and autonomous solutions transform the world’s most vital industries. From aerospace & defence, automotive, construction, general manufacturing, to mining and more, we provide the confidence that customers rely on to build, navigate, and innovate.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/industrial-leaders-say-autonomy-will-be-biggest-competitive-advantage-of-the-next-decade-despite-gen",
+    "pass": 1
+   },
+   {
+    "quote": "People want robots in warehouses and factories not hospitals or schools Hexagon study finds | Hexagon",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/the-first-generation-to-grow-up-with-ai-has-higher-expectations-of-robots-hexagon-study-finds",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon is the global leader in measurement technologies. Our precision measurement, positioning, and autonomous solutions transform the world’s most vital industries. From aerospace & defence, automotive, construction, general manufacturing, to mining and more, we provide the confidence that customers rely on to build, navigate, and innovate.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/the-first-generation-to-grow-up-with-ai-has-higher-expectations-of-robots-hexagon-study-finds",
+    "pass": 1
+   },
+   {
+    "quote": "People want robots in warehouses and factories not hospitals or schools Hexagon study finds | Hexagon",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/people-want-robots-in-warehouses-and-factories-not-hospitals-or-schools-hexagon-study-finds",
+    "pass": 1
+   },
+   {
+    "quote": ". “Industrial environments are where the tasks for robots are the most defined, the safety cases are mature, and governance is in public view. That is where people feel most comfortable working alongside humanoids, and it’s precisely where our technologies already operate. This data confirms that the path to adoption runs through industry, not around it.”",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/people-want-robots-in-warehouses-and-factories-not-hospitals-or-schools-hexagon-study-finds",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon is the global leader in measurement technologies. Our precision measurement, positioning, and autonomous solutions transform the world’s most vital industries. From aerospace & defence, automotive, construction, general manufacturing, to mining and more, we provide the confidence that customers rely on to build, navigate, and innovate.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/people-want-robots-in-warehouses-and-factories-not-hospitals-or-schools-hexagon-study-finds",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon is the global leader in measurement technologies. Our precision measurement, positioning, and autonomous solutions transform the world’s most vital industries. From aerospace & defence, automotive, construction, general manufacturing, to mining and more, we provide the confidence that customers rely on to build, navigate, and innovate.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/leica-geosystems-new-leica-rtc-series-sets-the-new-benchmark-in-scanning-accuracy-and-productivity",
+    "pass": 1
+   },
+   {
+    "quote": "\"Hexagon enters this new phase as a focused global leader in precision measurement and positioning, with a solutions portfolio essential to enabling industrial autonomy,\"",
+    "url": "https://hexagon.com/about/news-media/press-releases/2448836/hexagon-releases-new-targets-at-its-capital-markets-day-2026",
+    "pass": 1
+   },
+   {
+    "quote": "A focused group focused on enabling industrial autonomy",
+    "url": "https://hexagon.com/about/news-media/press-releases/2448836/hexagon-releases-new-targets-at-its-capital-markets-day-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon is organised into three business areas - Manufacturing Intelligence, Infrastructure & Geospatial (formerly Geosystems) and Autonomous Solutions – alongside the Robotics Division, currently in an investment phase.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2448836/hexagon-releases-new-targets-at-its-capital-markets-day-2026",
+    "pass": 1
+   },
+   {
+    "quote": "The overarching growth opportunity that underpins Hexagon's long-term strategy is enabling customers to move towards true autonomy in their industrial operations.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2448836/hexagon-releases-new-targets-at-its-capital-markets-day-2026",
+    "pass": 1
+   },
+   {
+    "quote": "President and CEO Anders Svensson will outline how Hexagon's precision measurement and positioning technologies, digital twins and spatial intelligence capabilities are essential to enabling this true industrial autonomy. Hexagon holds market leadership positions across its serviceable addressable market, which is estimated to grow to ~€38bn by 2030.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2448836/hexagon-releases-new-targets-at-its-capital-markets-day-2026",
+    "pass": 1
+   },
+   {
+    "quote": ", President, Manufacturing Intelligence Business Area",
+    "url": "https://hexagon.com/about/news-media/press-releases/2448836/hexagon-releases-new-targets-at-its-capital-markets-day-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon (Nasdaq Stockholm: HEXA B) is the global leader in measurement technologies. Our precision measurement, positioning, and autonomous solutions transform the world's most vital industries. From aerospace & defence, automotive, construction, general manufacturing, to mining and more, we provide the confidence that customers rely on to build, navigate, and innovate.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2448836/hexagon-releases-new-targets-at-its-capital-markets-day-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Detect manufacturing defects earlier with automated measurement technologies that support faster corrective action",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Drive efficiency with integrated manufacturing and autonomy",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "General manufacturing",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance productivity with smart manufacturing",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Expert perspectives on robotics, automation, and autonomy for the next industrial era",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced manufacturing report",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Strategy-defining insights on data, collaboration, and automation for manufacturing leadership",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Develops multi-purpose industrial humanoids powered by Hexagon's sensor expertise, AI-driven autonomy, and spatial intelligence",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Intelligence | Hexagon",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi",
+    "pass": 1
+   },
+   {
+    "quote": "Detect manufacturing defects earlier with automated measurement technologies that support faster corrective action",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi",
+    "pass": 1
+   },
+   {
+    "quote": "Drive efficiency with integrated manufacturing and autonomy",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi",
+    "pass": 1
+   },
+   {
+    "quote": "General manufacturing",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance productivity with smart manufacturing",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi",
+    "pass": 1
+   },
+   {
+    "quote": "Expert perspectives on robotics, automation, and autonomy for the next industrial era",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced manufacturing report",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi",
+    "pass": 1
+   },
+   {
+    "quote": "Strategy-defining insights on data, collaboration, and automation for manufacturing leadership",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi",
+    "pass": 1
+   },
+   {
+    "quote": "Develops multi-purpose industrial humanoids powered by Hexagon's sensor expertise, AI-driven autonomy, and spatial intelligence",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Intelligence",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Intelligence division partner and partner programmes",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi",
+    "pass": 1
+   },
+   {
+    "quote": "Our manufacturing partner network offers our customers access to the best industry solutions, technology and experience.",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Waygate Technologies is a global market leader in computed tomography (CT), radiography, and remote visual inspection (RVI), with approximately $630 million in revenue and ~1,500 employees across 25 locations.",
+    "url": "https://hexagon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FSDI, the institute behind Western China’s high-speed rail expansion, used technology from Leica Geosystems, part of Hexagon to built 1,776 km of track through extreme terrain, connecting some of the region’s most remote communities and improving journey time by 6 hours.",
+    "url": "https://hexagon.com/customer-stories/fsdi-high-speed-rail-digital-twin-surveying",
+    "pass": 1
+   },
+   {
+    "quote": "A worrying awareness gap highlights the need for greater education on autonomy, with just 22% of industry leaders identifying a lack of trusted measurement and precision data as a barrier to adoption",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/industrial-leaders-say-autonomy-will-be-biggest-competitive-advantage-of-the-next-decade-despite-gen",
+    "pass": 1
+   },
+   {
+    "quote": "Nearly four in ten (39%) leaders believe their industry is entering an urgent race towards autonomy, with 35% saying autonomy will be the biggest driver of competitive advantage over the next decade. This finding is part of Hexagon’s research surveying 3,600 operational technology decision-makers and senior leaders across six major markets on autonomy ambitions and operational readiness.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/industrial-leaders-say-autonomy-will-be-biggest-competitive-advantage-of-the-next-decade-despite-gen",
+    "pass": 1
+   },
+   {
+    "quote": "But questions remain over whether businesses understand what it takes to deliver industrial autonomy. Just 22% cite a lack of trusted measurement or precision data as a barrier to adoption.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/industrial-leaders-say-autonomy-will-be-biggest-competitive-advantage-of-the-next-decade-despite-gen",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon (Nasdaq Stockholm: HEXA B) has approximately 17,500 employees in 50 countries and net sales of approximately 3.7bn EUR.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/industrial-leaders-say-autonomy-will-be-biggest-competitive-advantage-of-the-next-decade-despite-gen",
+    "pass": 1
+   },
+   {
+    "quote": "The Hexagon Robot Generation study surveyed 9,000 adults and 9,000 children aged 8–18 across the USA, UK, Germany, Switzerland, Japan, South Korea, China, Brazil and India. The survey was carried out by Vitreous World on behalf of Hexagon between Oct – Nov 2025.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/the-first-generation-to-grow-up-with-ai-has-higher-expectations-of-robots-hexagon-study-finds",
+    "pass": 1
+   },
+   {
+    "quote": "‘Robot’ in this context means a machine that can carry out tasks either completely on its own or with human guidance. These tasks could be pre-programmed or the robot could be acting independently. Robots can be found in many forms – for example, machines that build products, deliver goods, or help at home. They don’t always look like people.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/the-first-generation-to-grow-up-with-ai-has-higher-expectations-of-robots-hexagon-study-finds",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon (Nasdaq Stockholm: HEXA B) has approximately 17,500 employees in 50 countries and net sales of approximately 3.7bn EUR.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/the-first-generation-to-grow-up-with-ai-has-higher-expectations-of-robots-hexagon-study-finds",
+    "pass": 1
+   },
+   {
+    "quote": "The Hexagon Robot Generation study surveyed 9,000 adults and 9,000 children aged 8–18 across the USA, UK, Germany, Switzerland, Japan, South Korea, China, Brazil and India. The survey was carried out by Vitreous World on behalf of Hexagon between Oct – Nov 2025.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/people-want-robots-in-warehouses-and-factories-not-hospitals-or-schools-hexagon-study-finds",
+    "pass": 1
+   },
+   {
+    "quote": "means a machine that can carry out tasks either completely on its own or with human guidance. These tasks could be pre-programmed or the robot could be acting independently. Robots can be found in many forms – for example, machines that build products, deliver goods, or help at home. They don’t always look like people.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/people-want-robots-in-warehouses-and-factories-not-hospitals-or-schools-hexagon-study-finds",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon (Nasdaq Stockholm: HEXA B) has approximately 17,500 employees in 50 countries and net sales of approximately 3.7bn EUR.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/people-want-robots-in-warehouses-and-factories-not-hospitals-or-schools-hexagon-study-finds",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon (Nasdaq Stockholm: HEXA B) has approximately 17,500 employees in 50 countries and net sales of approximately 3.7bn EUR.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/leica-geosystems-new-leica-rtc-series-sets-the-new-benchmark-in-scanning-accuracy-and-productivity",
+    "pass": 1
+   },
+   {
+    "quote": "strong leadership team and the financial flexibility to invest behind our growth priorities both organically and through synergistic acquisitions, we are well placed to deliver value creation for shareholders",
+    "url": "https://hexagon.com/about/news-media/press-releases/2448836/hexagon-releases-new-targets-at-its-capital-markets-day-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Average annual organic revenue growth of 4-6%",
+    "url": "https://hexagon.com/about/news-media/press-releases/2448836/hexagon-releases-new-targets-at-its-capital-markets-day-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon has undertaken significant portfolio changes, namely the upcoming spin-off of Octave and the sale of the Design & Engineering business. The resulting business is a focused global leader in precision measurement and positioning with proforma 2025 revenue of €3.7bn, EBITAC of €826m (22% EBITAC margin) and ~17,000 employees.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2448836/hexagon-releases-new-targets-at-its-capital-markets-day-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Average annual organic revenue growth of 4–6% (CAGR 2026–2030)",
+    "url": "https://hexagon.com/about/news-media/press-releases/2448836/hexagon-releases-new-targets-at-its-capital-markets-day-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon (Nasdaq Stockholm: HEXA B) is the global leader in measurement technologies. Our precision measurement, positioning, and autonomous solutions transform the world's most vital industries. From aerospace & defence, automotive, construction, general manufacturing, to mining and more, we provide the confidence that customers rely on to build, navigate, and innovate.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2448836/hexagon-releases-new-targets-at-its-capital-markets-day-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Tiered commission incentive plans based on your annual revenue performance and sales growth.",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon（Nasdaq Stockholm: HEXA B）は、世界50カ国に約24,500人の従業員を擁し、純売上高は約54億ユーロです",
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000148625.html",
+    "pass": 3
+   },
+   {
+    "quote": "©2026 Leica Geosystems AG - Part of",
+    "url": "https://leica-geosystems.com/ja-jp/about-us/news-room/news-overview/2026/11/jp_geocloud_release",
+    "pass": 3
+   },
+   {
+    "quote": "List of acquisitions and subsidiaries",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "After its founding, between 2000 and 2022, Hexagon completed more than 170 acquisitions,",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "With around 24,000 employees, the company reported net sales of approximately 3.7",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon AB also acquired",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon AB acquired the Israel-based 3D optics company",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "was acquired by Hexagon AB in July 2010 for US$2.1",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "million in 2017, using the acquisition to boost its portfolio of products related to automated manufacturing.",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "In 2018, Hexagon acquired both",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon's revenues in 2023 were US$5.5",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "billion, and the company listed 24,000 employees",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "The acquisition includes MSC Software which Hexagon acquired in 2017.",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "List of Hexagon AB subsidiaries and acquisitions",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "Between 2000 and 2022, Hexagon completed more than 170 acquisitions.",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "The following table lists major acquisitions by year, also noting the division of Hexagon AB that the acquisition was made a part of.",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "\"Hexagon CEO was under arrest during results call, investors unaware\"",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "\"Deals of the day-Mergers and acquisitions\"",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "\"Cadence Bolsters Multiphysics Simulation with $3.16bn Acquisition\"",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "\"Hexagon's Acquisition of Veripos: Why Did This Go Down? - GPS World\"",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "\"Hexagon | Veripos expands SPAN GNSS+INS portfolio for dynamic positioning – GPS World\"",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon completes the acquisition of ETQ",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon furthers its commitment to innovation in the Operations & Maintenance (O&M) segment with the acquisition of Innovatia Accelerator",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon strengthens its life-of-mine solutions portfolio with the acquisition of Minnovare",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon expands its Smart Digital Reality capabilities across the construction sector with the acquisition of iConstruct",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "\"Qognify becomes part of Hexagon\"",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon enhances its additive manufacturing solutions with the acquisition of CADS Additive",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "7,500 employees",
+    "url": "https://www.ptc.com/en/case-studies/hexagon-harvesting-service-data",
+    "pass": 3
+   },
+   {
+    "quote": "brands they have acquired over the year, so they also use ServiceMax as a place to store those product details for",
+    "url": "https://www.ptc.com/en/case-studies/hexagon-harvesting-service-data",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/hexagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Hexagon",
+    "url": "https://prospeo.io/c/hexagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/hexagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/hexagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/hexagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Hexagon?",
+    "url": "https://prospeo.io/c/hexagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/hexagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/hexagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/hexagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Hexagon have?",
+    "url": "https://prospeo.io/c/hexagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/hexagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The \"six directions\" here refer to the four cardinal directions—east, west, south, and north—plus straight up (the zenith) and straight down (the nadir). It meant expanding love from oneself at the center into all directions in three dimensions: front, back, left, right, up, and down. However, what he chose in his mind were six points arranged at equal intervals on a flat, horizontal circle.",
+    "url": "https://note.com/orionova/n/n14775e525cf0?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Partner programmes and resources",
+    "url": "https://hexagon.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing specific partner and partner programmes",
+    "url": "https://hexagon.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Become an authorised reseller",
+    "url": "https://hexagon.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Offer Hexagon technologies to your customers through our reseller network.",
+    "url": "https://hexagon.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate precision farming technologies into agricultural machinery with customisable OEM hardware and software",
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Become an Authorised Geosystems Reseller | Hexagon",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate precision farming technologies into agricultural machinery with customisable OEM hardware and software",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Become an authorised reseller",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Become an Authorised Reseller",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "We've designed our partner program to support your business goals while fostering joint growth and success. There are many benefits to partnering with Hexagon:",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "We evaluate our reseller network performance annually using the following criteria:",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us to start your application to become an authorised reseller.",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate precision farming technologies into agricultural machinery with customisable OEM hardware and software",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Intelligence division partner and partner programmes",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi",
+    "pass": 1
+   },
+   {
+    "quote": "Our channel partners provide local support to customers globally, using Hexagon's solutions to provide value-added services.",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate precision farming technologies into agricultural machinery with customisable OEM hardware and software",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/partner-directory",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate precision farming technologies into agricultural machinery with customisable OEM hardware and software",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi/hendrick-motorsports",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "The Hexagon Robot Generation study surveyed 9,000 adults and 9,000 children aged 8–18 across the USA, UK, Germany, Switzerland, Japan, South Korea, China, Brazil and India. The survey was carried out by Vitreous World on behalf of Hexagon between Oct – Nov 2025.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/the-first-generation-to-grow-up-with-ai-has-higher-expectations-of-robots-hexagon-study-finds",
+    "pass": 1
+   },
+   {
+    "quote": "The Hexagon Robot Generation study surveyed 9,000 adults and 9,000 children aged 8–18 across the USA, UK, Germany, Switzerland, Japan, South Korea, China, Brazil and India. The survey was carried out by Vitreous World on behalf of Hexagon between Oct – Nov 2025.",
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/people-want-robots-in-warehouses-and-factories-not-hospitals-or-schools-hexagon-study-finds",
+    "pass": 1
+   },
+   {
+    "quote": "精密技術のグローバルリーダー、Hexagonが日本進出50周年 | Hexagon Manufacturing Intelligence株式会社のプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000148625.html",
+    "pass": 3
+   },
+   {
+    "quote": "精密技術のグローバルリーダー、Hexagonが日本進出50周年",
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000148625.html",
+    "pass": 3
+   },
+   {
+    "quote": "AI・デジタルツインなど最新技術で日本の製造業の競争力強化に貢献",
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000148625.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon Manufacturing Intelligence株式会社",
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000148625.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本法人本社：東京都千代田区 代表：今野真生）は、2025年、日本市場進出50周年を迎えました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000148625.html",
+    "pass": 3
+   },
+   {
+    "quote": "1975年の日本法人設立以来、Hexagonは高精度計測技術と革新的な製造ソリューションを通じ、自動車、航空宇宙、精密機械など多様な製造分野において、日本のものづくりの高度化を支えてきました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000148625.html",
+    "pass": 3
+   },
+   {
+    "quote": "これらの取り組みは、製造業における生産性向上と環境負荷軽減の両立を可能にし、日本企業のグローバル競争力強化につながります",
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000148625.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本の主要製造業とのパートナーシップを強化し、スマートファクトリーの導入を加速",
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000148625.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagonは日本市場進出50周年を記念し、4月2日（水）にメディアカンファレンスを開催します",
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000148625.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区虎ノ門4-3-1",
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000148625.html",
+    "pass": 3
+   },
+   {
+    "quote": "「Hexagon GeoCloud」を日本で提供開始 | Leica Geosystems",
+    "url": "https://leica-geosystems.com/ja-jp/about-us/news-room/news-overview/2026/11/jp_geocloud_release",
+    "pass": 3
+   },
+   {
+    "quote": "「Hexagon GeoCloud」を日本で提供開始",
+    "url": "https://leica-geosystems.com/ja-jp/about-us/news-room/news-overview/2026/11/jp_geocloud_release",
+    "pass": 3
+   },
+   {
+    "quote": "ライカジオシステムズ、リアリティキャプチャのクラウドプラットフォーム「Hexagon GeoCloud」を日本で提供開始",
+    "url": "https://leica-geosystems.com/ja-jp/about-us/news-room/news-overview/2026/11/jp_geocloud_release",
+    "pass": 3
+   },
+   {
+    "quote": "データの保存先として日本リージョンを選択可能に、国内企業のクラウド活用をサポート",
+    "url": "https://leica-geosystems.com/ja-jp/about-us/news-room/news-overview/2026/11/jp_geocloud_release",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年11月27日 東京】",
+    "url": "https://leica-geosystems.com/ja-jp/about-us/news-room/news-overview/2026/11/jp_geocloud_release",
+    "pass": 3
+   },
+   {
+    "quote": "」（以下、GeoCloud）日本での提供を開始しました",
+    "url": "https://leica-geosystems.com/ja-jp/about-us/news-room/news-overview/2026/11/jp_geocloud_release",
+    "pass": 3
+   },
+   {
+    "quote": "今回の日本での提供開始にあわせて、ユーザーは新規プロジェクトの作成時に、データの保存先として日本リージョンを選択できます",
+    "url": "https://leica-geosystems.com/ja-jp/about-us/news-room/news-overview/2026/11/jp_geocloud_release",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、日本国内でのデータ保存を要件とする組織やプロジェクトにおいても、それぞれのデータ管理方針に応じて",
+    "url": "https://leica-geosystems.com/ja-jp/about-us/news-room/news-overview/2026/11/jp_geocloud_release",
+    "pass": 3
+   },
+   {
+    "quote": "海外サーバーリージョンに加え、日本リージョンを選択肢として用意することで、日本国内でのデータ保存を要件とする官公庁、企業、プロジェクトにおいても、各組織のデータ管理方針に応じたクラウド活用をサポートします",
+    "url": "https://leica-geosystems.com/ja-jp/about-us/news-room/news-overview/2026/11/jp_geocloud_release",
+    "pass": 3
+   },
+   {
+    "quote": "日本リージョンの選択は、",
+    "url": "https://leica-geosystems.com/ja-jp/about-us/news-room/news-overview/2026/11/jp_geocloud_release",
+    "pass": 3
+   },
+   {
+    "quote": "にアップロードするデータの保存地域を日本国内に指定するものです",
+    "url": "https://leica-geosystems.com/ja-jp/about-us/news-room/news-overview/2026/11/jp_geocloud_release",
+    "pass": 3
+   },
+   {
+    "quote": "クラウド上で行われるすべての処理が日本国内で実行されることを意味するものではありません",
+    "url": "https://leica-geosystems.com/ja-jp/about-us/news-room/news-overview/2026/11/jp_geocloud_release",
+    "pass": 3
+   },
+   {
+    "quote": "Venue: Within Tokyo (Toranomon area planned) *Venue details will be provided only to those who register",
+    "url": "https://note.com/vracademy/n/nab533f9870b5?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us to start your application to become an authorised reseller.",
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/hexagon-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "顧客事例 | Hexagon — 業界リーダーたちが、効率性や品質を向上させ、持続可能な慣行を改善するためにどのように Hexagon の測定技術を使用しているかご覧ください。",
+    "url": "https://hexagon.com/ja/customer-stories",
+    "pass": 3
+   },
+   {
+    "quote": "ヘキサゴンは世界を計測し、未来を創造する | Hexagon — Hexagonの「Robot Generation」調査は、人々が物理的な作業にロボットを歓迎する一方で、共感や人間のつながりが重要な場面では人間を強く支持することを明らかにしました。 86%がロボット使用に関する明確なルールを求めています。",
+    "url": "https://hexagon.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "精密技術のグローバルリーダー、Hexagonが日本進出50周年 — Mar 25, 2025 · 精密技術のグローバルリーダー、Hexagonが日本進出50周年 AI・デジタルツインなど最新技術で日本の製造業の競争力強化に貢献",
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000148625.html",
+    "pass": 3
+   },
+   {
+    "quote": "「Hexagon GeoCloud」を日本で提供開始 | Leica Geosystems — 5 days ago · ライカジオシステムズ、リアリティキャプチャのクラウドプラットフォーム「Hexagon GeoCloud」を日本で提供開始 データの保存先として日本リージョンを選択可能に、国内企業のクラウド活用をサポート 【2026年11月27日 東京】",
+    "url": "https://leica-geosystems.com/ja-jp/about-us/news-room/news-overview/2026/11/jp_geocloud_release",
+    "pass": 3
+   },
+   {
+    "quote": "生産現場の運転管理高度化 - Hexagon PPM — 現状調査の実施 課題の整理 あるべき姿の整理 問題の明確化 問題解決の目標の設定 問題解決のコンセプト決定 報告書のイメージ j5導入サービス Hexagon の「j5」は、製造業の運転現場に求められる多様な業務に対処する包括的な運転管理システムです。",
+    "url": "https://connect.hexagonppm.com/j5-japan-consultation",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon AB - Wikipedia — Hexagon AB is a multinational industrial technology company. [5] Headquartered in Stockholm, Sweden, [3] and publicly traded on the Nasdaq Stockholm exchange, [6] the company since 2000 has had a particular focus on measuring technology [7] and geospatial tools and software. [3] After its founding, between 2000 and 2022, Hexagon completed more than 170 acquisitions, [8] an",
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon measures the world and shapes its future | Hexagon — As the global leader in measurement technologies, Hexagon provides the confidence that vital industries rely on to build, navigate, and innovate.",
+    "url": "https://hexagon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer stories | Hexagon — Discover how Hexagon’s measurement technologies allow our customers to drive efficiency, quality, and sustainability.",
+    "url": "https://hexagon.com/customer-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon B2B Case Studies & Customer Successes — Hexagon is a global leader in digital reality solutions. They are putting data to work to boost efficiency, productivity, quality and safety across industrial, manufacturing, infrastructure, public sector, and mobility applications. Their technologies are shaping production and people-related ecosystems to become increasingly connected and autonomous",
+    "url": "https://www.casestudies.com/company/hexagon",
+    "pass": 3
+   },
+   {
+    "quote": "Resource library - Hexagon — Resource library Access case studies, white paper, magazines, podcasts, videos and more.",
+    "url": "https://hexagon.com/resources/resource-library",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon Manufacturing Uses Service Data to Enhance CX | PTC — Hexagon is extremely focused on driving smart solutions for their customer’s productivity. They plan on continuing to gather and analyze data that will help speed up customers’ business and manufacturing processes, while maintaining high-quality products and support.",
+    "url": "https://www.ptc.com/en/case-studies/hexagon-harvesting-service-data",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Hexagon Uses Software & Services — Hexagon is a global leader in digital reality solutions. They are putting data to work to boost efficiency, productivity, quality and safety across industrial, manufacturing, infrastructure, public sector, and mobility applications. Their technologies are shaping production and people-related ecosystems to become increasingly connected and a",
+    "url": "https://www.casestudies.com/customer/hexagon",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon - 2026 Company Profile, Team, Funding, Competitors ...Hexagon AB - WikipediaHexagon Revenue, Funding & Valuation - prospeo.ioHexagon Bio - 2026 Company Profile, Funding & Investors | The ...Financial information | HexagonHexagon Worldwide Revenue, Funding & ValuationFinancial statements | Hexagon — Sep 29, 2026 · Hexagon is a public company based in Stockholm (Sweden), founded in 1975 by C",
+    "url": "https://tracxn.com/d/companies/hexagon/__2NfC-l3PFv--g5DShqzK0s_GqaGuT8fZwANb047_PaA",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon Revenue, Funding & Valuation - prospeo.io — Hexagon has revenue of $256,665, estimated valuation of $821,328. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/hexagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon Bio - 2026 Company Profile, Funding & Investors | The ... — Oct 28, 2026 · Hexagon Bio is a Healthcare company based in Menlo Park (United States) founded in 2017. Bioinformatics tools are provided for analyzing microbial genomic sequencing data. Hexagon Bio has raised $267.6 million across 6 funding rounds from investors including CPP Investments, SoftBank Vision Fund and The Column Group",
+    "url": "https://www.thecompanycheck.com/company/b/hexagon-bio/ru1mqos33v60k2056",
+    "pass": 3
+   },
+   {
+    "quote": "Financial information | Hexagon — Hexagon’s commitment to financial transparency is backed by comprehensive accounting policies and financial reporting structures within the company.",
+    "url": "https://investors.hexagon.com/financial-information",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Why Did a Hexagon Appear When Thoughts Were Sent in Six ... The focus of this article is Figure 39 from that collection. Six streams radiate outward from a pale pink center, with a green outline forming a hexagon. However, rather than bulging outward, the sides of this hexagon curve inward toward the center. According to the two authors, this peculiar shape directly captures a \"minor misunderstand",
+    "url": "https://note.com/orionova/n/n14775e525cf0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What Is the Fraud Polygon? The Perspective That Committing ... Conclusion The Fraud Polygon is a model that adds the perspective of the pleasure and thrill of taking risks to the six elements that constitute the Fraud Hexagon. Fraud is not necessarily committed solely for financial gain or the achievement of performance goals.",
+    "url": "https://note.com/cactusbreeze/n/n8799851538b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "3DCG Hexagon2.5基本操作 チュートリアル 第3弾 Jul 14, 2020 · オブジェクト（造形物）に模様をつける ※記事の下部にチュートリアル動画URLがあります。 今回の内容 UV-map／UV展開 テクスチャー 以下の図のような『サイコロ』を練習として作ってみます。 1.UV-map／UV展開 ①オブジェクトを配置してみましょう。（図では『立方体』を配置しています。） ② ...",
+    "url": "https://note.com/shiatsuatsr/n/n524cf7c93af8",
+    "pass": 3
+   },
+   {
+    "quote": "Volvo Trains Humanoid Robot \"AEON\" at Factory, Aiming for ... Volvo Cars Begins Training Hexagon's Humanoid Robot \"AEON\" at Ghent Plant in Belgium On November 26, 2026, Hexagon Robotics, the robotics division of Swedish measurement and software company Hexagon, announced that Volvo Cars has introduced the humanoid robot \"AEON\" to its Ghent plant in Belgium and has begun training and validation tar",
+    "url": "https://note.com/vracademy/n/nab533f9870b5?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Why Did a Hexagon Appear When Thoughts Were Sent in Six Directions? The Secret of Figure 39 in Thought-Forms｜織音ノヴァ",
+    "url": "https://note.com/orionova/n/n14775e525cf0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Why Did a Hexagon Appear When Thoughts Were Sent in Six Directions? The Secret of Figure 39 in Thought-Forms",
+    "url": "https://note.com/orionova/n/n14775e525cf0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Feelings are invisible. That is how we usually think. Yet more than a century ago, two people declared that they had \"seen\" them, and they even turned them into full-color illustrations for a book: Annie Besant and C. W. Leadbeater of the Theosophical Society. In Thought-Forms, published in 1901, dozens of plates illustrate the shapes that are said to manifest around people whenever they think.",
+    "url": "https://note.com/orionova/n/n14775e525cf0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The focus of this article is Figure 39 from that collection. Six streams radiate outward from a pale pink center, with a green outline forming a hexagon. However, rather than bulging outward, the sides of this hexagon curve inward toward the center. According to the two authors, this peculiar shape directly captures a \"minor misunderstanding\" that even the practitioner himself was unaware of.",
+    "url": "https://note.com/orionova/n/n14775e525cf0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "You can view Figure 39 from the original work on",
+    "url": "https://note.com/orionova/n/n14775e525cf0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Project Gutenberg's public edition",
+    "url": "https://note.com/orionova/n/n14775e525cf0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". Below is an illustration recreating that shape for this article.",
+    "url": "https://note.com/orionova/n/n14775e525cf0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The shape of Figure 39 (recreated for this article)",
+    "url": "https://note.com/orionova/n/n14775e525cf0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What Is the Fraud Polygon? The Perspective That Committing Fraud Itself Becomes a \"Pleasure\"｜サボテンの風に吹かれて",
+    "url": "https://note.com/cactusbreeze/n/n8799851538b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What Is the Fraud Polygon? The Perspective That Committing Fraud Itself Becomes a \"Pleasure\"",
+    "url": "https://note.com/cactusbreeze/n/n8799851538b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Why do individuals who have already gained sufficient profit through fraud continue to take risks and repeat their fraudulent acts?",
+    "url": "https://note.com/cactusbreeze/n/n8799851538b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There are people who, despite having already achieved social status and financial wealth, continue to engage in actions that could cost them everything.",
+    "url": "https://note.com/cactusbreeze/n/n8799851538b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Behind such behavior, there may exist psychological factors that cannot be fully explained by financial gain alone.",
+    "url": "https://note.com/cactusbreeze/n/n8799851538b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In 2025, a study introducing a new perspective on the drivers of fraud was published.",
+    "url": "https://note.com/cactusbreeze/n/n8799851538b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "That concept is the **\"Fraud Polygon.\"**",
+    "url": "https://note.com/cactusbreeze/n/n8799851538b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. What Is the Fraud Polygon?",
+    "url": "https://note.com/cactusbreeze/n/n8799851538b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "3DCG Hexagon2.5基本操作 チュートリアル 第3弾｜shiatsuATSR（NSST）",
+    "url": "https://note.com/shiatsuatsr/n/n524cf7c93af8",
+    "pass": 3
+   },
+   {
+    "quote": "3DCG Hexagon2.5基本操作 チュートリアル 第3弾",
+    "url": "https://note.com/shiatsuatsr/n/n524cf7c93af8",
+    "pass": 3
+   },
+   {
+    "quote": "※記事の下部にチュートリアル動画URLがあります。",
+    "url": "https://note.com/shiatsuatsr/n/n524cf7c93af8",
+    "pass": 3
+   },
+   {
+    "quote": "以下の図のような『サイコロ』を練習として作ってみます。",
+    "url": "https://note.com/shiatsuatsr/n/n524cf7c93af8",
+    "pass": 3
+   },
+   {
+    "quote": "①オブジェクトを配置してみましょう。（図では『立方体』を配置しています。）",
+    "url": "https://note.com/shiatsuatsr/n/n524cf7c93af8",
+    "pass": 3
+   },
+   {
+    "quote": "②立方体を選択した状態で、画面上部の『UV&ペイント』より『展開』をクリックします。（下写真参照）",
+    "url": "https://note.com/shiatsuatsr/n/n524cf7c93af8",
+    "pass": 3
+   },
+   {
+    "quote": "③すると、画面が２画面となります。（右に３Dビューと左にUVビューの2画面表示となります。：下写真参照）",
+    "url": "https://note.com/shiatsuatsr/n/n524cf7c93af8",
+    "pass": 3
+   },
+   {
+    "quote": "⑤以下の写真のようにエッジを複数選択します。（下写真参照）",
+    "url": "https://note.com/shiatsuatsr/n/n524cf7c93af8",
+    "pass": 3
+   },
+   {
+    "quote": "Volvo Trains Humanoid Robot \"AEON\" at Factory, Aiming for Full Deployment by Mid-2027｜VRアカデミー 編集部ハナ",
+    "url": "https://note.com/vracademy/n/nab533f9870b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Volvo Trains Humanoid Robot \"AEON\" at Factory, Aiming for Full Deployment by Mid-2027",
+    "url": "https://note.com/vracademy/n/nab533f9870b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello, this is Hana from VR Professional Academy PR! 🌸",
+    "url": "https://note.com/vracademy/n/nab533f9870b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This time, we will cover the news that Swedish automaker Volvo Cars has begun training humanoid robots for real-world tasks at its factory in Belgium.",
+    "url": "https://note.com/vracademy/n/nab533f9870b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Volvo Cars Begins Training Hexagon's Humanoid Robot \"AEON\" at Ghent Plant in Belgium",
+    "url": "https://note.com/vracademy/n/nab533f9870b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On November 26, 2026, Hexagon Robotics, the robotics division of Swedish measurement and software company Hexagon, announced that Volvo Cars has introduced the humanoid robot \"AEON\" to its Ghent plant in Belgium and has begun training and validation targeting actual production line tasks. The training is being conducted by an internal team at Volvo Cars in collaboration with Hexagon Robotics, with",
+    "url": "https://note.com/vracademy/n/nab533f9870b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Source: Hexagon Robotics, \"Volvo Cars trains Hexagon Robotics' humanoids for manufacturing\" (November 26, 2026)",
+    "url": "https://note.com/vracademy/n/nab533f9870b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "https://robotics.hexagon.com/volvo-cars-aeon-humanoid-robots-for-manufacturing/",
+    "url": "https://note.com/vracademy/n/nab533f9870b5?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Hexagon (@HexagonAB) / X Apr 8, 2011 · Hexagon @HexagonAB Feb 27 AEON is on the move, and this next stop is a big one. 🤖 @BMWGroup is piloting AEON across battery assembly and component manufacturing at their Leipzig plant – exploring how humanoid robots can enable efficiency across different production environments. hxgn.biz/4u0uGDk",
+    "url": "https://x.com/hexagonab",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon | Manufacturing Intelligence (@HexagonMI) / X Hexagon's Manufacturing Intelligence division | The manufacturing sector’s partner for quality | Part of @HexagonAB | #QualityForLife",
+    "url": "https://x.com/HexagonMI",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon (@hexagonxyz) / X 3 19 33 Hexagon @hexagonxyz Feb 18, 2022 the public mint for @metavatar_app will open tues, feb 22 at 12pm est nft.metavatar.app",
+    "url": "https://x.com/hexagonxyz",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon (@HexagonArtz) / X Oct 11, 2023 · Hexagon 2,287 posts Hexagon @HexagonArtz 🚀HIGH QUALITY assets to fit into your GAMES! ️ Discord: HexagonArtz Joined October 2023",
+    "url": "https://x.com/HexagonArtz",
+    "pass": 3
+   },
+   {
+    "quote": ". (@hexagon_DX) / X 1 115 . @hexagon_DX Nov 26 数値からしか得られない質感もあると思うからね アイマスよろしく身長だけじゃなく体重とスリーサイズまで教えてもらわないと 52",
+    "url": "https://x.com/hexagon_DX",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "HEXAGON - LinkedIn HEXAGON is a Saudi EPC contractor (founded 2017) delivering buildings, infrastructure, utilities and industrial projects across the Kingdom for clients including Saudi Aramco, NEOM, Ma’aden ...",
+    "url": "https://www.linkedin.com/company/hexagonsa",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon AB - LinkedIn Hexagon AB | 97,265 followers on LinkedIn. At Hexagon, we don’t just measure the world – we define its future. As the global leader in measurement technologies, we provide the confidence that ...",
+    "url": "https://www.linkedin.com/company/hexagon-ab",
+    "pass": 3
+   },
+   {
+    "quote": "HEXAGON - LinkedIn HEXAGON | 6542 seguidores en LinkedIn. Hace 15 años lideramos viajes de transformación digital exitosos. | Lideramos viajes de transformación digital exitosos. Trabajamos como aliados de nuestros clientes para llevar a cabo los cambios necesarios y construir el futuro digital. Evolucionamos continuamente para satisfacer sus necesidades e implementar soluciones a medida de sus pr",
+    "url": "https://ar.linkedin.com/company/hexagon-consulting",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon Manufacturing Intelligence - LinkedIn Hexagon Manufacturing Intelligence | 183,437 followers on LinkedIn. At Hexagon, we don’t just measure the world – we define its future. As the global leader in measurement technologies, we provide the confidence that vital industries rely on to build, navigate, and innovate. From microns to Mars, our solutions drive productivity, quality, safety, and s",
+    "url": "https://uk.linkedin.com/company/hexagon-manufacturing-intelligence",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Hexagon AB - FacebookHexagon Manufacturing Intelligence - FacebookFacebookFacebook - log in or sign upHexagon HQ - FacebookHexagon | Washington D.C. DC - FacebookHexagon - Facebook Sep 22, 2026 · Hexagon AB. 8,344 followers · 14 talking about this. When it has to be right. Hexagon - the global leader in measurement technologies. From micron to Mars, we measure what matters for the future. Nov 10, ",
+    "url": "https://www.facebook.com/HexagonAB/",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon Manufacturing Intelligence - FacebookFacebookFacebook - log in or sign upHexagon HQ - FacebookHexagon | Washington D.C. DC - FacebookHexagon - Facebook Nov 10, 2026 · Hexagon Manufacturing Intelligence. 16,293 followers · 22 talking about this. From microns to Mars, we measure what matters for the future. Introduces a unique twist to the classic sorting puzzle concept, inviting players to ",
+    "url": "https://www.facebook.com/HexagonMI/",
+    "pass": 3
+   },
+   {
+    "quote": "Facebook Introduces a unique twist to the classic sorting puzzle concept, inviting players to explore the art of shuffling, connecting, matching and organizing hexagon tile stacks. With the goal of achieving...",
+    "url": "https://apps.facebook.com/gaming/play/742360798797220/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://hexagon.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/about/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/about/measurement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/ai/ai-products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/customer-stories/fsdi-high-speed-rail-digital-twin-surveying",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/customer-stories/wyve-surfboard-engineering-digital-twin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/customer-stories/oracle-red-bull-racing-quality-at-speed",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/customer-stories/shaping-connection-skanska",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/resources/customer-success-stories/shaping-discovery",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/industrial-leaders-say-autonomy-will-be-biggest-competitive-advantage-of-the-next-decade-despite-gen",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/the-first-generation-to-grow-up-with-ai-has-higher-expectations-of-robots-hexagon-study-finds",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/people-want-robots-in-warehouses-and-factories-not-hospitals-or-schools-hexagon-study-finds",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/about/news-media/press-releases/2026/leica-geosystems-new-leica-rtc-series-sets-the-new-benchmark-in-scanning-accuracy-and-productivity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/about/news-media/press-releases/2448836/hexagon-releases-new-targets-at-its-capital-markets-day-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/geo/become-authorised-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/partner-directory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/mi/hendrick-motorsports",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://hexagon.com/_next/image?url=https%3A%2F%2Fichs-p-001.sitecorecontenthub.cloud%2Fapi%2Fpublic%2Fcontent%2Fa-s-s-e-t---6-6-8-1-5-66815%3Fv%3D561fe8fd&w=3840&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://hexagon.com/-/media/project/one-web/master-site/mi/other/partners-hand-shake.jpg?h=680&iar=0&w=2560&hash=B3C532E5CF57A788565EAC4A136088DE",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://hexagon.com/-/media/project/one-web/master-site/mi/oem-partners/vertical-card-oem-partners.jpg?h=334&iar=0&w=592&hash=E0388AC77D37D3885565AA37B621C865",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://hexagon.com/-/media/project/one-web/master-site/mi/other/channel-partners.jpg?h=334&iar=0&w=592&hash=FDAAB0BCA27D824645C03A53D1AFE3EB",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000148625.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://leica-geosystems.com/ja-jp/about-us/news-room/news-overview/2026/11/jp_geocloud_release",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/hexagon",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ptc.com/en/case-studies/hexagon-harvesting-service-data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/hexagon/__2NfC-l3PFv--g5DShqzK0s_GqaGuT8fZwANb047_PaA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prospeo.io/c/hexagon-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/hexagon-bio/ru1mqos33v60k2056",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/orionova/n/n14775e525cf0?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cactusbreeze/n/n8799851538b3?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shiatsuatsr/n/n524cf7c93af8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/vracademy/n/nab533f9870b5?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hexagonab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HexagonMI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hexagonxyz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HexagonArtz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/hexagonsa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/hexagon-ab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ar.linkedin.com/company/hexagon-consulting",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/hexagon-manufacturing-intelligence",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HexagonAB/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HexagonMI/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://apps.facebook.com/gaming/play/742360798797220/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hexagon_DX",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HEXAGON",
+   "results": [
+    "https://grokipedia.com/page/Hexagon",
+    "https://ja.wikipedia.org/wiki/Hexagon_(ソフトウェア)",
+    "https://en.wikipedia.org/wiki/Hexagon",
+    "https://hexagon.com/",
+    "https://hexagonmath.org/",
+    "https://nexus.hexagon.com/home/",
+    "https://www.mathsisfun.com/geometry/hexagon.html",
+    "https://www.omnicalculator.com/math/hexagon",
+    "https://hexanaut.io/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "HEXAGON 日本 導入",
+   "results": [
+    "https://hexagon.com/ja/customer-stories",
+    "https://hexagon.com/ja",
+    "https://prtimes.jp/main/html/rd/p/000000005.000148625.html",
+    "https://leica-geosystems.com/ja-jp/about-us/news-room/news-overview/2026/11/jp_geocloud_release",
+    "https://connect.hexagonppm.com/j5-japan-consultation",
+    "https://www.hexogonsol.jp/",
+    "https://espritcam.hexagon.com/ja-jp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEXAGON 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "https://hexagon.com/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.hexogonsol.jp/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEXAGON Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HEXAGON manufacturing customer case study",
+   "results": [
+    "https://hexagon.com/customer-stories",
+    "https://www.casestudies.com/company/hexagon",
+    "https://hexagon.com/resources/resource-library",
+    "https://www.ptc.com/en/case-studies/hexagon-harvesting-service-data",
+    "https://www.casestudies.com/customer/hexagon",
+    "https://wearecairn.com/work/hexagon-manufacturing-report/",
+    "https://multivistaservices.hexagon.com/case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEXAGON white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/partner",
+    "https://partners.wiz.io/",
+    "https://upcloud.com/partner-program/",
+    "https://www.seoreseller.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEXAGON founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Hexagon_AB",
+    "https://tracxn.com/d/companies/hexagon/__2NfC-l3PFv--g5DShqzK0s_GqaGuT8fZwANb047_PaA",
+    "https://prospeo.io/c/hexagon-revenue",
+    "https://www.thecompanycheck.com/company/b/hexagon-bio/ru1mqos33v60k2056",
+    "https://investors.hexagon.com/financial-information",
+    "https://prospeo.io/c/hexagon-worldwide-revenue",
+    "https://investors.hexagon.com/financial-information/financial-statements"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HEXAGON",
+   "results": [
+    "https://note.com/orionova/n/n14775e525cf0?hl=en",
+    "https://note.com/cactusbreeze/n/n8799851538b3?hl=en",
+    "https://note.com/shiatsuatsr/n/n524cf7c93af8",
+    "https://note.com/vracademy/n/nab533f9870b5?hl=en",
+    "https://note.com/hexa_penta1025/n/na3bbeca49992?hl=en",
+    "https://note.com/rita_robotics/n/n005c9012f614?hl=en",
+    "https://note.com/cactusbreeze/n/ne4a667b92fc4?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HEXAGON",
+   "results": [
+    "https://x.com/hexagonab",
+    "https://x.com/HexagonMI",
+    "https://x.com/hexagonxyz",
+    "https://x.com/HexagonArtz",
+    "https://x.com/HexagonAP",
+    "https://x.com/Hexagon_lol_/status/2127781946084512074",
+    "https://x.com/HexagonNSFW/status/2126580772228432174"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HEXAGON",
+   "results": [
+    "https://www.linkedin.com/company/hexagonsa",
+    "https://www.linkedin.com/company/hexagon-ab",
+    "https://ar.linkedin.com/company/hexagon-consulting",
+    "https://uk.linkedin.com/company/hexagon-manufacturing-intelligence",
+    "https://ca.linkedin.com/company/hexagonap",
+    "https://in.linkedin.com/company/hexagon-geosystems-services-ag",
+    "https://br.linkedin.com/company/hexagonbrasil"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HEXAGON",
+   "results": [
+    "https://www.facebook.com/HexagonAB/",
+    "https://www.facebook.com/HexagonMI/",
+    "https://apps.facebook.com/gaming/play/742360798797220/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/HexagonHQ/",
+    "https://www.facebook.com/HexagonDC/",
+    "https://www.facebook.com/hexagonedu/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEXAGON note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://hexagon.com/ja/about/leadership",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://hexagon.com/about/leadership",
+    "https://hxgon.jp/free/greeting",
+    "https://jp.linkedin.com/posts/hexagonmij_週末は別人ヘキサゴンエムエスシーソフトウェア社長今野ソックス真生氏-activity-7278218072136544256-Ktdn"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEXAGON X 投稿",
+   "results": [
+    "https://hexagonmath.org/about",
+    "https://x.com/hexagon_DX",
+    "https://space.bilibili.com/1585243741/video",
+    "https://hexagonmagazine.ca/submit/",
+    "https://hexagonx.ro/",
+    "https://x.com/hottaqu/status/2127634817676386771",
+    "https://jp.hexgaming.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索13回）"
+ }
+}

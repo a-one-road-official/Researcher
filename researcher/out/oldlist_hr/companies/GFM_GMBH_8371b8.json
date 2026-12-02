@@ -1,0 +1,503 @@
+{
+ "name": "GFM - GMBH",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-02T22:03:54.647255+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "GFM GmbH Steyr - LinkedIn Website https://www.gfm.at Industry Machinery Manufacturing Company size 201-500 employees Headquarters Steyr, Upper Austria",
+    "url": "https://www.linkedin.com/company/gfmsteyr",
+    "pass": 3
+   },
+   {
+    "quote": "GFM Bau- und Umweltingenieure GmbH | LinkedIn Info vertrauensvoll beraten - innovativ arbeiten - nachhaltig planen und bauen Die GFM Bau- und Umweltingenieure GmbH ist ein unabhängiges bayerisches Ingenieurbüro.",
+    "url": "https://de.linkedin.com/company/gfm-ingenieure",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Gesellschaft für Micronisierung Mbh | Bremen - FacebookGFM GmbH | Steyr - FacebookGrip Factory Munich - GFM - FacebookGFM Bau- und Umweltingenieure | Munich - FacebookGFM Scaffold Solution GmbH - FacebookGfM GmbH - FacebookGFM Scaffold Solution GmbH - Facebook Aug 17, 2026 · At GfM, we are proud to support the women's football team of ATSV Scharmbeckstostel and contribute to the development of loc",
+    "url": "https://www.facebook.com/gfmmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "GFM GmbH | Steyr - FacebookGrip Factory Munich - GFM - FacebookGFM Bau- und Umweltingenieure | Munich - FacebookGFM Scaffold Solution GmbH - FacebookGfM GmbH - FacebookGFM Scaffold Solution GmbH - Facebook Oct 30, 2026 · Mit der GFM GmbH hat das Rote Kreuz Steyr-Stadt einen Kooperationspartner, auf den wir uns verlassen können. „Die Unterstützung des Roten Kreuzes ist für mich eine echte Herzensan",
+    "url": "https://www.facebook.com/gfmsteyr/",
+    "pass": 3
+   },
+   {
+    "quote": "Grip Factory Munich - GFM - FacebookGFM Bau- und Umweltingenieure | Munich - FacebookGFM Scaffold Solution GmbH - FacebookGfM GmbH - FacebookGFM Scaffold Solution GmbH - Facebook It works seamlessly with all GFM Dollies and Sliders, and paired with the rotatable Column it unlocks movements you simply couldn’t pull off before. Quick to set up, easy to love — the adjustable camera mount lets you go ",
+    "url": "https://www.facebook.com/gripfactorymunich/",
+    "pass": 3
+   },
+   {
+    "quote": "GFM Bau- und Umweltingenieure | Munich - Facebook Aug 12, 2026 · Ein wichtiger Schritt für die weitere Entwicklung von GFM: Mit der HOLINGER AG gewinnt GFM Bau- und Umweltingenieure GmbH eine starke strategische Partnerin. GFM bleibt ein eigenständiges und inhabergeführtes Ingenieurunternehmen.",
+    "url": "https://www.facebook.com/gfm.home/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.kgk-j.co.jp/solution/solution-import/solution-imp-metal/solution-imp-metal-gmf/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gfm.at/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gfm.at/company/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iown.city/glossary/grid-forming-inverter-gfm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gfm.at/company/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gfm-gmbh.com/en/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/0028579D:AV",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gfm.at/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/maxcontact/case-study/gfm-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/gfm",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.gfmspa.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gfm-uk.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/gfm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/gfm-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/gfm-systems-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/GFM",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/gfmsteyr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/gfm-ingenieure",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gfmmbh/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gfmsteyr/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gripfactorymunich/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gfm.home/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GFM - GMBH",
+   "results": [
+    "https://ja.wikipedia.org/wiki/GGmbH",
+    "https://gfm-gmbh.com/en/home/",
+    "https://www.gfm.at/company/?lang=en",
+    "https://www.gfm.de/",
+    "https://www.gfmspa.com/en/",
+    "https://gfm-gmbh.com/",
+    "https://www.gfm.at/?lang=en",
+    "https://www.gfm-global.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社GFM - GMBH",
+   "results": [
+    "https://g-fm.co.jp/",
+    "https://www.bloomberg.com/profile/company/0028579D:AV",
+    "https://www.gfm.at/company/?lang=en",
+    "https://www.gfm-global.com/",
+    "https://www.gfm.at/?lang=en",
+    "https://gfm-gmbh.com/en/home/",
+    "https://www.gfmspa.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GFM - GMBH 株式会社",
+   "results": [
+    "https://www.gfm.at/",
+    "https://www.gfm.at/?lang=en",
+    "https://gfm-gmbh.com/en/home/",
+    "https://g-fm.co.jp/",
+    "https://www.bloomberg.com/profile/company/0028579D:AV",
+    "https://www.advantageaustria.org/jp/company/en/gfm-gmbh",
+    "https://g-fm.co.jp/pages/3/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＧＦＭ　－　ＧＭＢＨ",
+   "results": [
+    "https://ja.wikipedia.org/wiki/GGmbH"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "GFM-GMBH",
+   "results": [
+    "https://ja.wikipedia.org/wiki/GGmbH",
+    "https://www.gfm.at/",
+    "https://gfm-gmbh.com/en/home/",
+    "https://www.gfm.de/",
+    "https://gfm-gmbh.com/",
+    "https://www.automotivepowertraintechnologyinternational.com/supplier-spotlight/gfm-gmbh",
+    "https://www.gfm.at/?lang=en",
+    "https://www.gfm-global.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "GFM - GMBH Japan",
+   "results": [
+    "https://www.gfm.at/company/?lang=en",
+    "https://gfm-gmbh.com/en/home/",
+    "https://www.bloomberg.com/profile/company/0028579D:AV",
+    "https://www.gfm.at/?lang=en",
+    "https://g-fm.co.jp/",
+    "https://www.gfm-global.com/",
+    "https://www.gfmspa.com/en/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GFM - GMBH 日本",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GFM - GMBH K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GFM - GMBH 日本 導入",
+   "results": [
+    "https://www.kgk-j.co.jp/solution/solution-import/solution-imp-metal/solution-imp-metal-gmf/",
+    "https://www.gfm.at/?lang=en",
+    "https://www.gfm.at/company/?lang=en",
+    "https://iown.city/glossary/grid-forming-inverter-gfm/",
+    "https://www.kgk-j.co.jp/solution/solution-import/solution-imp-ultrasound/solution-imp-ultrasound-gfm/",
+    "https://gfm-gmbh.com/en/home/",
+    "https://www.global.toshiba/jp/news/energy/2026/06/news-20260629-01.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GFM - GMBH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://industrial.filtrationgroup.com/ja/联系我们/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GFM - GMBH Japan",
+   "results": [
+    "https://www.gfm.at/company/?lang=en",
+    "https://gfm-gmbh.com/en/home/",
+    "https://www.bloomberg.com/profile/company/0028579D:AV",
+    "https://www.gfm.at/?lang=en",
+    "https://g-fm.co.jp/",
+    "https://www.gfm-global.com/",
+    "https://www.gfmspa.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GFM - GMBH manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/maxcontact/case-study/gfm-customer-case-study",
+    "https://www.casestudies.com/customer/gfm",
+    "https://www.gfmspa.com/en/",
+    "https://gfm-uk.com/case-studies/",
+    "https://www.monticello-analytics.com/case-studies/case-study-5-market-research",
+    "https://www.monticello-analytics.com/case-studies/case-study-1-customer-value",
+    "https://www.gfm.at/?lang=en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GFM - GMBH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.seoreseller.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.shopify.com/partners",
+    "https://www.salesforce.com/partners/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GFM - GMBH founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/gfm",
+    "https://prospeo.io/c/gfm-revenue",
+    "https://prospeo.io/c/gfm-systems-revenue",
+    "https://growjo.com/company/GFM",
+    "https://pitchbook.com/profiles/company/481328-29",
+    "https://www.northdata.com/GFM+Gesellschaft+für+Microdatentechnik+mbH,+Düsseldorf/HRB+22486",
+    "https://www.firmenatlas.com/firma/106678f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com GFM - GMBH",
+   "results": [
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/dashboard",
+    "https://note.com/seigo77",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/sikakusiken/n/n5a35f88034a3",
+    "https://note.com/sikakusiken/n/nc6e4f43a9299"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com GFM - GMBH",
+   "results": [
+    "https://x.com/gfmsocial",
+    "https://x.com/GFM_Films",
+    "https://x.com/pcfantasyfball",
+    "https://x.com/",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://x.com/humilliatedTina"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com GFM - GMBH",
+   "results": [
+    "https://www.linkedin.com/company/gfmsteyr",
+    "https://www.linkedin.com/company/gfm-gesellschaft-fuer-micronisierung",
+    "https://de.linkedin.com/company/gfm-gesellschaft-fuer-micronisierung",
+    "https://de.linkedin.com/company/gfm-ingenieure",
+    "https://li.linkedin.com/company/gfm-gesellschaft-für-maschinendiagnose-mbh",
+    "https://ch.linkedin.com/company/gfm-schweizerische-gesellschaft-für-marketing",
+    "https://at.linkedin.com/in/philip-holzner-ab7a2a194"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com GFM - GMBH",
+   "results": [
+    "https://www.facebook.com/gfmmbh/",
+    "https://www.facebook.com/gfmsteyr/",
+    "https://www.facebook.com/gripfactorymunich/",
+    "https://www.facebook.com/gfm.home/",
+    "https://www.facebook.com/p/GFM-Scaffold-Solution-GmbH-100095188428735/",
+    "https://www.facebook.com/GfM-GmbH-203826713439816/",
+    "https://www.facebook.com/100095188428735/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GFM - GMBH note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GFM - GMBH X 投稿",
+   "results": [
+    "https://x.com/LoneRecolor",
+    "https://x.com/GFM_Publishing",
+    "http://www.gfm.at/",
+    "https://www.gfm.at/?lang=en",
+    "https://www.gfm.de/",
+    "https://www.instagram.com/gfmsteyr/",
+    "https://gfm-gmbh.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）"
+ }
+}

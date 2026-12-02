@@ -3557,7 +3557,7 @@
 - 実例：
   - 「例えば「人口推計 (都道府県別 5 歳階級)」を開くと、関連として」（https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable）
   - 「(無料、データ加工実例)」（https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable）
-- 失敗・落とし穴：記載なし（読んだ25頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
 
 ## 官報・電子公告の決算公告で中小の財務を読む実務（探し方・単位・公告が無い理由）（reading Japanese public financial notices kanpo SME balance sheet units）
 - 文脈：一次情報の探し方
@@ -4446,10 +4446,11 @@
   - 「politicization, biased reporting, or lack of objectivity in intelligence analysis.」（https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf）
   - 「of collection as well as source access, validation, motivation, possible bias, or expertise. When a」（https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf）
 - 検索結果の抜粋：
+  - 「Show Your Work: The Intelligence Standard for Sourcing — Feb 13, 2026 · Source summary statements provide a holistic assessment of the entire source base supporting a product (ICD 206 2015). Where source descriptors address individual sources, source summary statements address the collection of sources as a whole.」（https://pangearesearch.substack.com/p/show-your-work-the-intelligence-standard）
   - 「ICD 206: Sourcing Requirements for Disseminated Analytic ... — It mandates the inclusion of sourcing information, such as source reference citations (SRCs), appended reference citations (ARCs), source descriptors, and source summary statements, to enhance the credibility and transparency of intelligence analysis.」（https://policycommons.net/artifacts/18286813/rements-products/19187285/）
   - 「ICD 206: Sourcing Requirements for Disseminated Analytic ... — Intelligence Community Directive (ICD) 206 establishes requirements for sourcing information in disseminated analytic products within the Intelligence Community (IC). It mandates the inclusion of sourcing information, such as source reference citations (SRCs), appended reference citations (ARCs), source descriptors, and source summary 」（https://policycommons.net/artifacts/18286813/rements-products/19187285/）
-- 一次情報の探し方：記載なし（読んだ28頁・検索12回）
-- 実例：記載なし（読んだ28頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ12頁・検索12回）
+- 実例：記載なし（読んだ12頁・検索12回）
 
 ## 非上場の売上を2つの切り口の幅で出す実務（人数×1人あたりと、人件費÷人件費の割合・幅が重ならないときの扱い）（private company revenue estimate payroll method revenue per employee range overlap）
 - 文脈：推定
@@ -5482,6 +5483,10 @@
 ## ウェブページの本文抽出の評価（メニュー・関連記事・定型文を外す方法と精度の測り方）（web main text extraction boilerplate removal evaluation precision recall）
 - 文脈：取り方
 - 手順・やり方：
+  - 「ヘッダーやフッター、広告、関連記事リンクといった定型要素(ボイラープレート)がHTML内に混在しており、単純なHTMLパースでは本文とノイズを区別できません」（https://qiita.com/gitmeshi/items/df777bd66186576d2bc8）
+  - 「Pythonからの利用例としては、fetch_url関数でページを取得し、extract関数に渡して本文テキストを得る、またoutput_formatをjsonに指定しwith_metadataを有効にすることでタイトルや著者を含むJSON形式の結果を得られる、という使い方がREADMEに示されています」（https://qiita.com/gitmeshi/items/df777bd66186576d2bc8）
+  - 「クローリング機能の並行処理における負荷制御の具体的な設定方法や、大規模運用時の挙動についても、READMEの範囲では判断材料が限られています」（https://qiita.com/gitmeshi/items/df777bd66186576d2bc8）
+  - 「Form Submission and Multi-Step Flows」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
   - 「tokens are content. Similarly, Weninger et al. [36]’s CETR method」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
   - 「HTML code.3 Newer approaches use sequence labeling methods and」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
   - 「this section, we describe the individual datasets and steps taken to」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
@@ -5493,10 +5498,6 @@
   - 「Martin Potthast. 2020. Web Page Segmentation Revisited: Evaluation Framework」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
   - 「Networks and Statistical Methods. In Proceedings of the 32nd Pacific Asia Confer-」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
   - 「新製品の提案書に、メーカーが説明している使い方を引用したい」（https://note.com/ai_hexwrench/n/n9bb6e7c6d135）
-  - 「JavaScriptを実行して画面を操作することや、画像の文字を読むことは、この手順の役割に含めません」（https://note.com/ai_hexwrench/n/n9bb6e7c6d135）
-  - 「持ち帰るのは、短くなった文章だけでなく、その文章を使ってよいか確かめる手順です」（https://note.com/ai_hexwrench/n/n9bb6e7c6d135）
-  - 「Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方｜NITI Technology」（https://note.com/niti_technology/n/nf614a498b089）
-  - 「Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方」（https://note.com/niti_technology/n/nf614a498b089）
 - 突き合わせ・推定：
   - 「plexity, one has to estimate it. To show that such an estimation is」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
   - 「that more complex models with better features can estimate page」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
@@ -5514,6 +5515,7 @@
   - 「公開ページでの文章検証は、実ニュース記事ではなく商品説明ブロックを使った」（https://thunderbit.com/ja/blog/trafilatura-review）
   - 「phrases rather than individual words. Per-type 95% confidence intervals are estimated by non-parametric」（https://arxiv.org/pdf/2605.21097）
 - 一次情報の探し方：
+  - 「PDF and Document Extraction」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
   - 「有料部分では、導入から抽出、設定の比較、欄外の欠落の発見、題名と日付の照合、資料の保存、人による採用確認まで進めます」（https://note.com/ai_hexwrench/n/n9bb6e7c6d135）
   - 「Python、R、Java、統計学における深い専門性は同業者からも高く評価されており、理論段階の複雑な AI アルゴリズムを本番運用レベルのアーキテクチャへと落とし込むための、実践に裏打ちされた知見を共有しています」（https://thunderbit.com/ja/blog/trafilatura-review）
   - 「PDF-converted pages, scanned-document OCR outputs, and academic preprints served as HTML tend to have unusual DOM structures. Extractors trained on the distribution of general news sites may perform poorly on these, either hallucinating structure (including headers and footers from the PDF rendering layer) or failing to extract anything.」（https://praveentn.live/learn/concepts/text-extraction-and-boilerplate-removal）
@@ -5535,6 +5537,12 @@
   - 「[3] under multilingual conditions. We first identified biases in exist-」（https://dias.users.greyc.fr/publications/sigir2025.pdf）
   - 「configured not to extract comments, which can introduce a bias in」（https://dias.users.greyc.fr/publications/sigir2025.pdf）
 - 実例：
+  - 「抽出結果の出力形式については、TXT、Markdown、CSV、JSON、HTML、XML、XML-TEIに対応すると記載されています」（https://qiita.com/gitmeshi/items/df777bd66186576d2bc8）
+  - 「Pythonからの利用例としては、fetch_url関数でページを取得し、extract関数に渡して本文テキストを得る、またoutput_formatをjsonに指定しwith_metadataを有効にすることでタイトルや著者を含むJSON形式の結果を得られる、という使い方がREADMEに示されています」（https://qiita.com/gitmeshi/items/df777bd66186576d2bc8）
+  - 「The examples run against a saved test page,」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
+  - 「url="https://news.example.com/travel/night-trains",」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
+  - 「drops known junk first, for example」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
+  - 「"news.example.com": {"body": "main article", "drop": [".ad-slot", "aside.related", "p.byline"]},」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
   - 「specific use case, an individual page’s extraction precision may not」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
   - 「deep neural networks. For example, Web2Text [32] uses a hidden」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
   - 「scarce. For example, Leonhardt et al . [24] used a dataset of only」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
@@ -5544,12 +5552,6 @@
   - 「of 115 test cases with raw HTML pages and cleaned versions with」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
   - 「dataset, we had to correct several cases of text duplication in the」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
   - 「truth files. There was also one such case in the CleanEval dataset,」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「correct all of these cases (and a browser-based extractor could tech-」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「the JVM and the trained model, classification of a single example」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「was the case, we recorded a “vote” for this token. In the end, we」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「simple models may be a better way forward, instead. In any case,」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「設定、実行結果、原文の画面を本文に載せ、どこまで確認したかを説明します」（https://note.com/ai_hexwrench/n/n9bb6e7c6d135）
-  - 「付属資料には実験コード、架空HTML、実行結果、資料を書き出す補助を収録しました」（https://note.com/ai_hexwrench/n/n9bb6e7c6d135）
 - 検索結果の抜粋：
   - 「スクレイピング時に本文だけを抽出する最高精度ツールが優秀！【日本...Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方Defuddle ─ Web ページの本文だけをきれいな Markdown に変換する、オ...Defuddle — ウェブページ本文抽出ライブラリブラウザを開かない記事抽出ツール — しかもきれいに整える | Thunder... — スクレイピングでテキストを抽出するとルールベースでは除外できないヘッダーなどが大量に混ざってノイズになりますよね。 それをフィルタリングするツールの最高精度モデル(BoilerNet)が良い感じだったので紹介します。日本語対応版のソースコードも公開しています。 See full list on qiita.com See full list on qiita.com 日本語対応版のソースコード、モデルはこちらに置」（https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57）
   - 「スクレイピング時に本文だけを抽出する最高精度ツールが優秀！【日本...Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方Webページの本文抽出 (主要コンテンツ抽出) - Notes - 64p.orgDefuddle ─ Web ページの本文だけをきれいな Markdown に変換する、オ...Defuddle — ウェブページ本文抽出ライブラリ — スクレイピングでテキストを抽出するとルールベースでは除外できないヘッダーなどが大量に混ざってノイズになりますよね。 それをフィルタリングするツールの最高精度モデル(BoilerNet)が良い感じだったので紹介します。日本語対応版のソースコードも公開しています。 See full list on qiita.com See full list on qiita.com 日本語対応版のソースコード、モデルはこちらに置い」（https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57）
@@ -10256,9 +10258,9 @@
   - 「All's well literature bias」（https://catalogofbias.org/biases/outcome-reporting-bias/）
   - 「Diagnostic access bias」（https://catalogofbias.org/biases/outcome-reporting-bias/）
   - 「Diagnostic suspicion bias」（https://catalogofbias.org/biases/outcome-reporting-bias/）
-- 突き合わせ・推定：記載なし（読んだ22頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ22頁・検索12回）
-- 実例：記載なし（読んだ22頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ21頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ21頁・検索12回）
+- 実例：記載なし（読んだ21頁・検索12回）
 
 ## 1人あたり売上の分母の数え方（期末人数・期中平均・常勤換算）と系列の途中で数え方が変わる偽の向き（revenue per employee headcount vs FTE average headcount false trend）
 - 文脈：手順
@@ -12469,7 +12471,7 @@
   - 「たとえば、生年月日が未来の日付になっているケースや、郵便番号と住所が一致しないケースなどが対象となります」（https://jp.sansan.com/media/aggregation-of-names/）
   - 「例えば、企業名や住所、電話番号の3項目をキーに設定する場合、ほかの情報に相違があっても同一企業であるとみなされます」（https://jp.sansan.com/media/aggregation-of-names/）
   - 「ただし、企業名は合併による社名変更や略称、後株、前株などのゆれにともない、異なる情報が登録されているケースがあるため注意が必要です」（https://jp.sansan.com/media/aggregation-of-names/）
-- 一次情報の探し方：記載なし（読んだ20頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ13頁・検索12回）
 
 ## 決算公告の貸借対照表を内訳の合計と資産合計で照合して読む実務と、株式会社以外の法人（医療法人・協同組合・社団）の決算の科目の違い（開示ワイヤー 決算公告ガイドの書き手）（reading Japanese statutory balance sheet notices verify totals non-stock corporations accounts）
 - 文脈：手法
@@ -12540,6 +12542,8 @@
 ## 検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り）（PRISMA-S reporting literature search platform database limits grey literature personalization bias reproducible）
 - 文脈：手法
 - 手順・やり方：
+  - 「how to provide feedback on the draft checklist items」（https://jmla.mlanet.org/ojs/jmla/article/download/962/1274）
+  - 「on search methods was consistent between the PRISMA」（https://jmla.mlanet.org/ojs/jmla/article/download/962/1274）
   - 「Clinical Research Institute, American University of Beirut, Beirut, Lebanon; Department of Health Research Methods, Evidence, and Impact, McMaster University, Hamilton, Ontario, Canada」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
   - 「Methods Centre, Bruyère Research Institute, Ottawa, Ontario, Canada; School of Epidemiology and Public Health, Faculty of Medicine, University of Ottawa, Ottawa, Canada」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
   - 「We have updated the PRISMA 2009 statement (to PRISMA 2020) to ensure currency and relevance and to reflect advances in systematic review methodology and terminology.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
@@ -12553,8 +12557,6 @@
   - 「Specify the methods used to present and synthesise results」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
   - 「An abstract providing key information about the main objective(s) or question(s) that the review addresses, methods, results, and implications of the findings should help readers decide whether to access the full report.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
   - 「), consider presenting a logic model (sometimes referred to as a conceptual framework or theory of change) to visually display the hypothesised relationship between intervention components and outcomes.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
-  - 「Provide an explicit statement of all objective(s) or question(s) the review addresses, expressed in terms of a relevant question formulation framework (see Booth et al」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
-  - 「for various frameworks).」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
 - 突き合わせ・推定：
   - 「—The combination of quantitative results of two or more studies. This encompasses meta-analysis of effect estimates (described below) and other methods, such as combining P values, calculating the range and distribution of observed effects, and vote counting based on the direction of effect (see McKenzie and Brennan」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
   - 「Meta-analysis of effect estimates」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
@@ -12604,6 +12606,8 @@
   - 「Quality is not well defined, but has been shown to encompass constructs beyond those that may bias the findings, including, for example, imprecision, reporting completeness, ethics, and applicability.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
   - 「In systematic reviews, focus should be given to the design, conduct, and analysis features that may lead to important bias in the findings.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
 - 実例：
+  - 「As in the example above, researchers may rely on」（https://jmla.mlanet.org/ojs/jmla/article/download/962/1274）
+  - 「to update the existing systematic review. In either case, it」（https://jmla.mlanet.org/ojs/jmla/article/download/962/1274）
   - 「In this article we explain why reporting of each item is recommended, present bullet points that detail the reporting recommendations, and present examples from published reviews」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
   - 「Consider providing additional information in the title, such as the method of analysis used (for example, “a systematic review with meta-analysis”), the designs of included studies (for example, “a systematic review of randomised trials”), or an indication that the review is an update of an existing review or a continually updated (“living”) systematic review.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
   - 「Example of item 1 of PRISMA 2020 checklist.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
@@ -12617,8 +12621,6 @@
   - 「Authors should fully report the “what, when, and how” of the sources searched; the “what” and “when” are covered in item #6, and the “how” is covered in item #7. Further guidance and examples about searching can be found in PRISMA-Search, an extension to the PRISMA statement for reporting literature searches in systematic reviews.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
   - 「Example of item 6 of PRISMA 2020 checklist.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
   - 「Further guidance and examples of reporting search strategies can be found in PRISMA-Search.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
-  - 「If published approaches such as search filters designed to retrieve specific types of records (for example, filter for randomised trials)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
-  - 「or search strategies from other systematic reviews, were used, cite them. If published approaches were adapted—for example, if existing search filters were amended—note the changes made.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
 
 ## e-Stat の統計表の前処理で単位の行・結合した見出し・注記・欠損の記号（-・***・X・秘匿）・和暦のシート名を扱い、全国の合計で原典と突き合わせる実務（stats47 の書き手）（e-Stat table preprocessing unit row merged header footnotes missing symbols japanese era year verify totals）
 - 文脈：手法
@@ -14948,11 +14950,11 @@
 
 ## 人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方（headcount definitions full-time equivalent persons engaged statistics vs payroll employees revenue per employee comparison）
 - 文脈：手法・企業調査
-- 手順・やり方：記載なし（読んだ20頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ20頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ20頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
-- 実例：記載なし（読んだ20頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 県・市の統計年鑑の用語の説明（製造品出荷額等・付加価値額の規模の境目・従業者の定義・凡例の無い x と -・市町村別と産業別の合計の照合）（prefectural statistical yearbook definitions manufacturing shipments value added size threshold）
 - 文脈：手法・統計
@@ -15017,33 +15019,40 @@
 ## 中小製造業の生産性を統計から読む実務家の連載（小川真由 MONOist「ファクトから考える中小製造業の生きる道」：資本金区分・時間あたり・為替）（SME manufacturing productivity statistics practitioner column Japan per hour capital size）
 - 文脈：統計の読み方
 - 手順・やり方：
+  - 「経済統計データを参照しながら、中小企業が付加価値を重視する付加価値経営を実践していく考え方や方法について共有していきます」（https://ogawa-tech.jp/company/articles/）
+  - 「5軸加工の上手な活用方法とは？」（https://ogawa-tech.jp/company/articles/）
+  - 「工業が縮小する工業立国である日本、歪な「日本型グローバリズム」とは」（https://ogawa-tech.jp/company/articles/）
+  - 「「人口減による経済停滞」は本当か？ 自己実現型停滞から脱するために必要なもの」（https://ogawa-tech.jp/company/articles/）
+  - 「日本型グローバリズム 実は産業の空洞化は日本だけ」（https://ogawa-tech.jp/company/articles/）
   - 「経済統計データを参照しながら、中小企業が付加価値を重視する付加価値経営を実践していく考え方や方法について共有していきます」（https://newspicks.com/topics/ogawa-tech/）
   - 「先達のやり方は、正解ではない」（https://newspicks.com/topics/ogawa-tech/）
 - 突き合わせ・推定：
+  - 「先進国では最低クラス、日本の「実質的な」平均給与の成長率を検証する」（https://ogawa-tech.jp/company/articles/）
   - 「この記事では、私たちの経済活動を体系的・網羅的に集計した経済統計であるSNAと、企業会計の類似性について、統計データで検証した結果をご紹介します」（https://newspicks.com/topics/ogawa-tech/）
 - 一次情報の探し方：
-  - 「経済統計データを参照しながら、中小企業が付加価値を重視する付加価値経営を実践していく考え方や方法について共有していきます」（https://newspicks.com/topics/ogawa-tech/）
-  - 「本トピックス「中小企業の付加価値経営」は、経済の構造(SNA)や統計データに実務から見た視点を加え、日本経済の現在地と課題を抽出した上で、私たち「働く当事者」がこれから持つべきマインドセットとは何かを考えるという試みです」（https://newspicks.com/topics/ogawa-tech/）
-  - 「私たちの経済活動を網羅的に整理・集計している経済統計であるSNA(System of National Accounts)では、金融バランスシート(Financial Balance Sheets)の中で、現金・預金、貸出・借入、株式、年金・保険などの金融資産と負債の残高(ストック)が集計されています」（https://newspicks.com/topics/ogawa-tech/）
-  - 「この記事では、企業規模別の平均給与について、最新の統計データをご紹介します」（https://newspicks.com/topics/ogawa-tech/）
-  - 「先日、日本の民間企業における労働者数(給与所得者数)や平均給与を集計した民間給与実態統計調査が更新され、2025年の最新値が公開されました」（https://newspicks.com/topics/ogawa-tech/）
-  - 「先日(9/29)、民間給与実態統計調査が更新され、2025年の最新データが公開されました」（https://newspicks.com/topics/ogawa-tech/）
-  - 「この記事では、経済統計(SNA: System of National Accounts)の体系について、家計・企業・政府の関係性を中心に図解した結果をご紹介します」（https://newspicks.com/topics/ogawa-tech/）
-  - 「GDP統計としても知られる国民経済計算(SNA: System of National Accounts)では、GDPを集計するだけでなく、その後に続く再分配や消費、投資、貯蓄といった私たちの経済活動が網羅的に整理・体系化され、統計データとして集計されています」（https://newspicks.com/topics/ogawa-tech/）
-  - 「【最新】 日本企業の資産はどれだけ増えた？ 2025年 法人企業統計調査 ストック面」（https://newspicks.com/topics/ogawa-tech/）
-  - 「この記事では、法人企業統計調査のストック面における最新値をご紹介します」（https://newspicks.com/topics/ogawa-tech/）
-  - 「先日法人企業統計調査が更新され、2025年の最新値が公開されました」（https://newspicks.com/topics/ogawa-tech/）
-  - 「【最新】 日本企業の利益は増えたのか？ 2025年 法人企業統計調査 フロー面」（https://newspicks.com/topics/ogawa-tech/）
-  - 「この記事では先日公開された法人企業統計調査の最新値を共有します」（https://newspicks.com/topics/ogawa-tech/）
-  - 「先日、法人企業統計調査が更新され、2025年度の最新値が公開されました」（https://newspicks.com/topics/ogawa-tech/）
-  - 「法人企業統計調査では、企業会計における損益計算書と同じ流れでフロー面の項目が整理・集計されています」（https://newspicks.com/topics/ogawa-tech/）
+  - 「経済統計データを参照しながら、中小企業が付加価値を重視する付加価値経営を実践していく考え方や方法について共有していきます」（https://ogawa-tech.jp/company/articles/）
+  - 「統計から見ると経済活動はどのように変化した？」（https://ogawa-tech.jp/company/articles/）
+  - 「公共的な仕事の価値とは？統計から見る公務の特徴」（https://ogawa-tech.jp/company/articles/）
+  - 「誰のお金が増えたのか？ 2024年 資金循環統計 ストック&フロー」（https://ogawa-tech.jp/company/articles/）
+  - 「医療・福祉の賃金水準は高いのか？ - 労働者が大幅増加する分野の統計的特徴」（https://ogawa-tech.jp/company/articles/）
+  - 「日本企業はどれだけ稼ぎ、儲けたのか？ 2024年 法人企業統計調査 フロー編」（https://ogawa-tech.jp/company/articles/）
+  - 「日本企業はどれだけ貯め込んでいるのか？ 2024年 法人企業統計調査 ストック編」（https://ogawa-tech.jp/company/articles/）
+  - 「日本人の給料は増えたのか？ 2024年 民間給与実態統計調査」（https://ogawa-tech.jp/company/articles/）
+  - 「人口減少でも増える日本の労働者 2024年 民間給与実態統計調査」（https://ogawa-tech.jp/company/articles/）
+  - 「大手・中小企業の給与は上がったのか？ 2024年 民間給与実態統計調査」（https://ogawa-tech.jp/company/articles/）
+  - 「統計から見ると日本の経済活動はどう変わった？ 経済活動別 国内総生産・就業者数」（https://ogawa-tech.jp/company/articles/）
+  - 「2025年 日本の「お金」はどれだけ増えた？ 資金循環統計による金融資産・負債残高」（https://ogawa-tech.jp/company/articles/）
+  - 「経済統計(SNA)と企業会計の類似性とは？ 所得支出勘定と損益計算書」（https://ogawa-tech.jp/company/articles/）
+  - 「日本企業の利益は増えたのか？ 2025年 法人企業統計調査 フロー面」（https://ogawa-tech.jp/company/articles/）
+  - 「日本企業の資産はどれだけ増えた？ 2025年 法人企業統計調査 ストック面」（https://ogawa-tech.jp/company/articles/）
 - 実例：
+  - 「私たちの給料は「付加価値の分配」の結果、ってどういうことだろう？」（https://ogawa-tech.jp/company/articles/）
   - 「この記事では、私たち中小企業が持続的に成長していくための取り組み事例として、東京都の城東地区4社が連携して挑戦する「ものづくり人材・技能継承プラットフォーム」について、そのねらいと概要についてご紹介します」（https://newspicks.com/topics/ogawa-tech/）
   - 「今回は、企業規模別に見た給与水準について可視化した結果をご紹介したいと思います」（https://newspicks.com/topics/ogawa-tech/）
   - 「この記事では、経済統計(SNA: System of National Accounts)の体系について、家計・企業・政府の関係性を中心に図解した結果をご紹介します」（https://newspicks.com/topics/ogawa-tech/）
   - 「この記事では、中小製造業の技術を自社製品として昇華し、その販路開拓を伴走する合同会社メイクスアンドシングスと町工場プロダクツの取り組み事例をご紹介します」（https://newspicks.com/topics/ogawa-tech/）
   - 「この記事では、私たちの経済活動を体系的・網羅的に集計した経済統計であるSNAと、企業会計の類似性について、統計データで検証した結果をご紹介します」（https://newspicks.com/topics/ogawa-tech/）
-- 失敗・落とし穴：記載なし（読んだ18頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ26頁・検索12回）
 
 ## 登記簿をまたいで会社のつながり（親会社・役員・株主）をたどる実務（OpenCorporates・GIJN の企業記録の手引き・登記番号・届出の日付・住所の共有は根拠にしない）（tracing companies across corporate registries officers shareholders filing dates methodology OpenCorporates GIJN）
 - 文脈：裏取り

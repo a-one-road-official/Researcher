@@ -1,0 +1,944 @@
+{
+ "name": "MULTHEM",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial materials｜未接触",
+ "researched_at": "2026-12-02T22:34:20.676794+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Multi Material Additive Manufacturing for Lightweight and Thermal Management",
+    "url": "https://multhem.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM Final Conference & Industrial Workshop",
+    "url": "https://multhem.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "multi-material additive manufacturing",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "opened the event with a presentation on the Design and Manufacturing of the Radioaltimeter Casing.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM Final Conference & Industrial Workshop",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "The final conference and industrial workshop of the",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "(Royal Netherlands Aerospace Centre) —",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "for sharing valuable insights on industrial applications and the future of lightweight manufacturing. Special thanks to all project partners and the industrial workshop participants who also delivered their presentations.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "The Fifth International Conference on Simulation for Additive Manufacturing",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "the Fifth International Conference on Simulation for Additive Manufacturing",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "\"Innovative Additive Manufacturing Design Strategies for Integrating Carbon Fibre Composites with Metallic Structures\"",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": ", highlighted the project’s innovative contributions to additive manufacturing and advanced materials integration.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "The MULTHEM project was successfully presented at the TCT 3Sixty conference by our partner Brunel University of London. The event, held on June 4-5, 2025, at the NEC in Birmingham, UK, provided an excellent platform to showcase the latest innovations and advancements in 3D printing and additive manufacturing.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "Thank you to everyone who visited us and explored how MULTHEM is revolutionising manufacturing technology.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "We are delighted to announce the successful conclusion of the MULTHEM Webinar, held on October 2nd, 2024! The event featured insightful discussions on the advancements in multi-materials for additive manufacturing.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "Thanks to all who visited and explored the possibilities of Continuous Fiber Additive Manufacturing with us.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "and advancements in 3D printing and additive manufacturing. Thank you to everyone who visited us",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "and explored how MULTHEM is revolutionising manufacturing technology.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "In our inaugural year, we have harnessed the power of Additive Manufacturing to redefine possibilities.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "Formnext Expo of Additive Manufacturing",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM partners attended the Formnext Expo of Additive Manufacturing held from 7 – 10 November 2023 in Frankfurt, Germany.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing (AM) and innovative",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "Multi Material Additive Manufacturing for Lightweight and Thermal Management",
+    "url": "https://www.ipk.fraunhofer.de/en/references/multhem.html",
+    "pass": 3
+   },
+   {
+    "quote": "Our objective is to develop new methods for manufacturing multi-material joints for various applications and to understand the factors that influence these joints. This will enable MULTHEM to produce high-quality multi-material joints wherever needed, supported by the simulation of joining processes to better understand these influencing factors.",
+    "url": "https://www.ipk.fraunhofer.de/en/references/multhem.html",
+    "pass": 3
+   },
+   {
+    "quote": "simulation and modelling studies of the joining processes as well as the manufacturing and",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing and testing activities required to validate the improved characteristics of the innovative",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "Multi-material additive manufacturing for lightweight and thermal management | MULTHEM | Project | Fact Sheet | HORIZON | CORDIS | European Commission",
+    "url": "https://cordis.europa.eu/project/id/101091495",
+    "pass": 3
+   },
+   {
+    "quote": "Multi-material additive manufacturing for lightweight and thermal management",
+    "url": "https://cordis.europa.eu/project/id/101091495",
+    "pass": 3
+   },
+   {
+    "quote": "aerospace engineering",
+    "url": "https://cordis.europa.eu/project/id/101091495",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://cordis.europa.eu/project/id/101091495",
+    "pass": 3
+   },
+   {
+    "quote": "UDARAS INDUSTRIAL ESTATE AN CHOILL RUA",
+    "url": "https://cordis.europa.eu/project/id/101091495",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "as part of the MULTHEM Project entitled",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "Team Members: Justine Barrera Bravo, Ashar Mahmood, Nuria Martin Jimenez, Matias Lenton, Alice Hunter",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "Stay tuned as we embark on another year of innovation, collaboration, and transformative impact. Thank you for being part of this incredible journey!",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "As part of the project, an international consortium of experts from research and industry was created. Together, we plan to research the theoretical foundations and practical applications of this promising process. Our approach is to promote cooperative research and development work in order to eventually create commercially viable products that offer both ecological and economic benefits.",
+    "url": "https://www.ipk.fraunhofer.de/en/references/multhem.html",
+    "pass": 3
+   },
+   {
+    "quote": "Harrow and Hillingdon",
+    "url": "https://cordis.europa.eu/project/id/101091495",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://multhem.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM Project Successfully Concludes",
+    "url": "https://multhem.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM Project Successfully Concludes",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "project officially concluded on",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "A sincere thank you to all our partners for their dedication, collaboration, and commitment throughout the project.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "European Union's Horizon Europe Programme",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "Although the project has now concluded, the MULTHEM team remains open to further collaboration and future research opportunities.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "Thank you to everyone who contributed to making this project a success.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "Our team demonstrated how combining various materials can lead to stronger, more efficient parts, improved designs, and optimized production processes.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "Throughout the event, we highlighted key advancements such as multi-material printing for creating complex and reliable components, sustainable workflows that minimize waste, and simplified design methods that accelerate development.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "It was a pleasure engaging with visitors, sharing our progress, and exploring new ideas for future projects. MULTHEM was featured in Hall 11.0 at Stand E35.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "as part of the MULTHEM Project entitled",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "The event aimed to disseminate recent developments and collaborative achievements within the consortium. The session featured four expert presentations, each lasting approximately ten minutes and followed by an engaging Q&A segment.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "opened the event with a presentation on the Design and Manufacturing of the Radioaltimeter Casing.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": ", who presented Latest Findings on the Innovative Interlocking Strategy in Multi-Material Metal-Polymer Joints Using Friction-Stir Welding.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "The event brought together experts from academia and industry to present and discuss the project’s results in",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": ", including continuous carbon fiber composites (FDM), aluminium alloy 3D printing (DED-wire), and composite/metal joining (FSW and EBW).",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "(Thales) for opening the event, followed by the project coordinator who gave a warm welcome speech by",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "for sharing valuable insights on industrial applications and the future of lightweight manufacturing. Special thanks to all project partners and the industrial workshop participants who also delivered their presentations.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM Hackathon took place virtually on October 17, 2025 via Microsoft Teams, bringing together the selected finalist teams, jury members, mentors, and members of the project consortium. The event served not only as the culmination of the competition but also as a platform to highlight the creativity, innovation, and engineering excellence of the participating students.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "The presentation, entitled",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": ", highlighted the project’s innovative contributions to additive manufacturing and advanced materials integration.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "The MULTHEM project was successfully presented at the TCT 3Sixty conference by our partner Brunel University of London. The event, held on June 4-5, 2025, at the NEC in Birmingham, UK, provided an excellent platform to showcase the latest innovations and advancements in 3D printing and additive manufacturing.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "The MULTHEM Project successfully held its Month 30 (M30) General Assembly Meeting on May 20–21, 2025, at FUNDACIÓN CETEMET in Linares, Spain.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "Throughout the two-day meeting, consortium partners presented updates on their work packages, shared progress on ongoing tasks, and participated in dynamic discussions. Together, we evaluated current developments and laid the groundwork for the exciting next phase of the project.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "We are delighted to share that our ECCOMAS conference proceedings paper, titled ‘Weight Optimization Using Design Topology and Multi-materials for AM Application in Multhem Project’",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "has been published! The paper is based on the research presented by Azeem Uddin at the ECCOMAS 2024 conference.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "This innovative development seeks to improve mechanical properties and thermal management while reducing weight for applications such as electric motor housings, power electronics housings, and battery cases.",
+    "url": "https://www.ipk.fraunhofer.de/en/references/multhem.html",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM focuses on researching and improving advanced components made of a variety of materials such as CFCs and aluminium alloys. Particular emphasis is placed on increasing thermal conductivity by using innovative nanotechnology and synergetic material combinations, applying innovative joining technologies.",
+    "url": "https://www.ipk.fraunhofer.de/en/references/multhem.html",
+    "pass": 3
+   },
+   {
+    "quote": "Our objective is to develop new methods for manufacturing multi-material joints for various applications and to understand the factors that influence these joints. This will enable MULTHEM to produce high-quality multi-material joints wherever needed, supported by the simulation of joining processes to better understand these influencing factors.",
+    "url": "https://www.ipk.fraunhofer.de/en/references/multhem.html",
+    "pass": 3
+   },
+   {
+    "quote": "As part of the project, an international consortium of experts from research and industry was created. Together, we plan to research the theoretical foundations and practical applications of this promising process. Our approach is to promote cooperative research and development work in order to eventually create commercially viable products that offer both ecological and economic benefits.",
+    "url": "https://www.ipk.fraunhofer.de/en/references/multhem.html",
+    "pass": 3
+   },
+   {
+    "quote": "This project has received funding from the European Union’s Horizon Europe Research & Innovation programme 2021–2027 under grant agreement number: 101091495",
+    "url": "https://www.ipk.fraunhofer.de/en/references/multhem.html",
+    "pass": 3
+   },
+   {
+    "quote": "Additively Manufactured (AM) CFC process with enhanced thermal",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "This innovative approach will allow the development of components,",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "such as battery and motor housings with dual functionality comprising",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "structural and cooling features and with a more cost-effective approach",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "than traditional methods. This solution will enhance the product performance,",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "distribution across Europe, and RTO, HEI, SME and IND being represented in MULTHEM. The consortium",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "for the MULTHEM project. The project is divided into 8 Work-Packages (WP), each with its own tasks,",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "deliverables and associated milestones. The project management and coordination activities are centred in",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "WP1. The materials selection, AM production technologies, simulation and modelling of AM processes as well",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "as the production and characterization of test coupons for proving multi-functionality are focused on",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "“Material & Production Technologies” in WP2. Adaptation and joining of multi-materials and structures,",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "simulation and modelling studies of the joining processes as well as the manufacturing and",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "Technologies” in WP3. Sustainability aspects of the technical solutions of the project will be studied in",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "using the new multi-material approach applied to use cases is centred in “Use cases design” in WP6. The",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing and testing activities required to validate the improved characteristics of the innovative",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "multi-material approach is centred in “Use cases validation” in WP7. Finally, the communication,",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "dissemination, training and connection to Horizon Europe and HE ecosystem are the core of “Dissemination,",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "Communication & Training” in WP8.",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "to our groundbreaking project. Here, you'll find a curated collection of information, tools, and references",
+    "url": "https://multhem.eu/resources.html",
+    "pass": 3
+   },
+   {
+    "quote": "Centro Tecnológico Metalmecánco y del Transporte, Parque Empresarial Santana. Avda. Primero de Mayo, s/n, 23700 Linares, Jaén, España.",
+    "url": "https://multhem.eu/report.html",
+    "pass": 3
+   },
+   {
+    "quote": "This project has received funding from the European Union’s Horizon Europe Research & Innovation Programme 2021–2027 under Grant Agreement No. 101091495. UK participant, Brunel University of London is supported by UKRI under project number 10061985.",
+    "url": "https://multhem.eu/report.html",
+    "pass": 3
+   },
+   {
+    "quote": "Multi-material additive manufacturing for lightweight and thermal management | MULTHEM | Project | Fact Sheet | HORIZON | CORDIS | European Commission",
+    "url": "https://cordis.europa.eu/project/id/101091495",
+    "pass": 3
+   },
+   {
+    "quote": "Show the project objective",
+    "url": "https://cordis.europa.eu/project/id/101091495",
+    "pass": 3
+   },
+   {
+    "quote": "Hide the project objective",
+    "url": "https://cordis.europa.eu/project/id/101091495",
+    "pass": 3
+   },
+   {
+    "quote": "CORDIS classifies projects with EuroSciVoc, a multilingual taxonomy of fields of science, through a semi-automatic process based on NLP techniques. See:",
+    "url": "https://cordis.europa.eu/project/id/101091495",
+    "pass": 3
+   },
+   {
+    "quote": "Project’s keywords as indicated by the project coordinator. Not to be confused with the EuroSciVoc taxonomy (Fields of science)",
+    "url": "https://cordis.europa.eu/project/id/101091495",
+    "pass": 3
+   },
+   {
+    "quote": "Multi-annual funding programmes that define the EU’s priorities for research and innovation.",
+    "url": "https://cordis.europa.eu/project/id/101091495",
+    "pass": 3
+   },
+   {
+    "quote": "See all projects funded under this programme",
+    "url": "https://cordis.europa.eu/project/id/101091495",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MULTHEM — Welcome to MULTHEM, where innovation in Additive Manufacturing and advanced materials creates lighter, stronger, and more efficient components. Discover our mission and latest projects.",
+    "url": "https://multhem.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM - News — Nov 30, 2025 · Stay updated with the latest news from MULTHEM. Discover innovations in Additive Manufacturing, advanced materials, and project milestones that are shaping the future of technology.",
+    "url": "https://multhem.eu/news.html",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM - YouTube — MULTHEM aims to develop a reliable and validated Additively Manufactured (AM) CFC process to satisfy light-weight manufacturing and improved heat transfer performance for efficient cooling, and...",
+    "url": "https://www.youtube.com/@MULTHEM",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM - Fraunhofer IPK — Dec 1, 2022 · The MULTHEM project aims to develop reliable, cost-effective AM CFC components with improved thermal conductivity for lighter and stronger battery and motor housings.",
+    "url": "https://www.ipk.fraunhofer.de/en/references/multhem.html",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM | Composite Research Project | MatDB — MULTHEM — Horizon Europe. Additively manufactured carbon-composite/metal structures combining load bearing and thermal management",
+    "url": "https://matdatabase.com/funded-projects/project/multhem/",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM - About Us — The Consortium and Work Packages The consortium has well-balanced skill sets from 7 different member states (Spain, Germany, Luxembourg, The Netherlands, Ireland, Italy, and France) and 1 associated country (UK) with a balanced geographical distribution across Europe, and RTO, HEI, SME and IND being represented in MULTHEM. The consortium embodies the best state-of-the-art know",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM - About Us — The consortium embodies the best state-of-the-art knowledge about multi-materials, joining technologies, design, and AM for the MULTHEM project. The project is divided into 8 Work-Packages (WP), each with its own tasks, deliverables and associated milestones.",
+    "url": "https://multhem.eu/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM - Resources — Explore a variety of resources provided by MULTHEM, including research papers, technical documents, and guides on Additive Manufacturing and advanced materials.",
+    "url": "https://multhem.eu/resources.html",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM - Resources — Explore a variety of resources provided by MULTHEM, including research papers, technical documents, and guides on Additive Manufacturing and advanced materials.",
+    "url": "https://multhem.eu/report.html",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM - Fraunhofer IPK — Dec 1, 2022 · Our objective is to develop new methods for manufacturing multi-material joints for various applications and to understand the factors that influence these joints. This will enable MULTHEM to produce high-quality multi-material joints wherever needed, supported by the simulation of joining processes to better understand these influencing factors.",
+    "url": "https://www.ipk.fraunhofer.de/en/references/multhem.html",
+    "pass": 3
+   },
+   {
+    "quote": "MULTHEM — Centro Tecnológico Metalmecánco y del Transporte, Parque Empresarial Santana. Avda. Primero de Mayo, s/n, 23700 Linares, Jaén, España. This project has received funding from the European Union’s Horizon Europe Research & Innovation Programme 2021–2027 under Grant Agreement No. 101091495.",
+    "url": "https://multhem.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "D1.2. First Progress and Financial Report - multhem.eu — The aim of the MULTHEM project is to develop polymer-metal based lightweight structures with good thermal management using Additive Manufacturing (AM) and joining technologies.",
+    "url": "https://multhem.eu/documents/MULTHEM_D1-2_20231128_First+Progress+and+Financial+Report.pdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "#multhem #additivemanufacturing #multimaterial #3dprinting # ... The MULTHEM project held its 3rd General Assembly Meeting corresponding to the month 18 (M18) of the Project last May 29th and 30th, 2024, in the city of Galway, Ireland, graciously hosted by ...",
+    "url": "https://www.linkedin.com/posts/multhem_multhem-additivemanufacturing-multimaterial-activity-7206940929050497024--7tB",
+    "pass": 3
+   },
+   {
+    "quote": "#advancedmanufacturing #composites #metalmatrix # ... - LinkedIn Join our last online event “Next-generation Metal-Composite Technologies: From Research to Use-Case” and take a deep dive into the cutting-edge innovations of the MULTHEM project that are ...",
+    "url": "https://www.linkedin.com/posts/activity-7392188853379325952-IhBy",
+    "pass": 3
+   },
+   {
+    "quote": "Really pleased to see our MULTHEM project on multimaterial ... Excited to share a glimpse into the fascinating world of the MULTHEM project! In our latest video, we highlight the cutting-edge technology employed by our partner Luxembourg Institute of Science...",
+    "url": "https://pe.linkedin.com/posts/eujinpei_really-pleased-to-see-our-multhem-project-activity-7193996843352006656-I4sM",
+    "pass": 3
+   },
+   {
+    "quote": "#multhem #hackathon2025 #innovation #sustainabledesign # ... 🚀 Calling All Student Innovators Across the EU & UK! 🌍 We are excited to announce the MULTHEM Hackathon — a design challenge inspired by cutting-edge research in multi-material components and...",
+    "url": "https://pe.linkedin.com/posts/multhem_multhem-hackathon2025-innovation-activity-7339218627855904770-JjiU",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://multhem.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multhem.eu/news.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/@MULTHEM",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ipk.fraunhofer.de/en/references/multhem.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://multhem.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multhem.eu/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multhem.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multhem.eu/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multhem.eu/resources.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multhem.eu/news.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multhem.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multhem.eu/report.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cordis.europa.eu/project/id/101091495",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipk.fraunhofer.de/en/references/multhem.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multhem.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multhem.eu/documents/MULTHEM_D1-2_20231128_First+Progress+and+Financial+Report.pdf",
+    "status": "http_404",
+    "method": "pdf"
+   },
+   {
+    "url": "https://compworth.com/company/founded",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/multichem-r-d-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/multhem_multhem-additivemanufacturing-multimaterial-activity-7206940929050497024--7tB",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/activity-7392188853379325952-IhBy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pe.linkedin.com/posts/eujinpei_really-pleased-to-see-our-multhem-project-activity-7193996843352006656-I4sM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pe.linkedin.com/posts/multhem_multhem-hackathon2025-innovation-activity-7339218627855904770-JjiU",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MULTHEM 日本 導入",
+   "results": [
+    "https://multhem.eu/",
+    "https://multhem.eu/news.html",
+    "https://www.youtube.com/@MULTHEM",
+    "https://www.ipk.fraunhofer.de/en/references/multhem.html",
+    "https://matdatabase.com/funded-projects/project/multhem/",
+    "https://cordis.europa.eu/project/id/101091495",
+    "https://www.pwc.com/jp/ja/knowledge/glossary/domestic-minimum.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MULTHEM 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://multhem.eu/",
+    "https://multhem.eu/about.html",
+    "https://moheim.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "http://www.maruemu.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MULTHEM Japan",
+   "results": [
+    "https://multhem.eu/",
+    "https://multhem.eu/about.html",
+    "https://multhem.eu/resources.html",
+    "https://multhem.eu/news.html",
+    "https://www.youtube.com/@MULTHEM",
+    "https://multhem.eu/multhemconference.html",
+    "https://multhem.eu/multhemtraining.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MULTHEM manufacturing customer case study",
+   "results": [
+    "https://multhem.eu/",
+    "https://multhem.eu/report.html",
+    "https://cordis.europa.eu/project/id/101091495",
+    "https://www.ipk.fraunhofer.de/en/references/multhem.html",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.youtube.com/@MULTHEM",
+    "https://www.researchgate.net/publication/388243211_Weight_Optimization_Using_Design_Topology_And_Multi-Materials_for_AM_Application_in_MULTHEM_Project"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MULTHEM white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.target.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MULTHEM founded funding employees revenue",
+   "results": [
+    "https://multhem.eu/",
+    "https://multhem.eu/documents/MULTHEM_D1-2_20231128_First+Progress+and+Financial+Report.pdf",
+    "https://compworth.com/company/founded",
+    "https://prospeo.io/c/multichem-r-d-revenue",
+    "https://www.crunchbase.com/organization/multichem-eb03",
+    "https://www.ampulse.online/company/multhem",
+    "https://matdatabase.com/funded-projects/project/multhem/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MULTHEM",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/trend",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/mogura2001",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/10works/n/n136cb79c9035",
+    "https://note.com/katsuo_stock/n/n1cf15991d7a9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MULTHEM",
+   "results": [
+    "https://x.com/",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://help.x.com/en",
+    "https://x.com/SarahisCensored/status/1887237843279286413",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MULTHEM",
+   "results": [
+    "https://www.linkedin.com/posts/multhem_multhem-additivemanufacturing-multimaterial-activity-7206940929050497024--7tB",
+    "https://www.linkedin.com/posts/activity-7392188853379325952-IhBy",
+    "https://pe.linkedin.com/posts/eujinpei_really-pleased-to-see-our-multhem-project-activity-7193996843352006656-I4sM",
+    "https://pe.linkedin.com/posts/multhem_multhem-hackathon2025-innovation-activity-7339218627855904770-JjiU",
+    "https://ie.linkedin.com/posts/eirecomposites-teo_multhem-europeancommission-additivemanufacturing-activity-7072958020833447937-WUPZ",
+    "https://es.linkedin.com/posts/fundacion-cetemet_multhem-fabricaciónavanzada-materialescompuestos-activity-7394055313789743104-T_fM",
+    "https://ie.linkedin.com/posts/eirecomposites-teo_multhem-innovation-sustainability-activity-7064149320664526849-Vr5o"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MULTHEM",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MULTHEM note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://multhem.eu/",
+    "https://note.com/koala_president",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MULTHEM X 投稿",
+   "results": [
+    "https://multhem.eu/",
+    "https://www.youtube.com/@MULTHEM",
+    "https://www.youtube.com/watch?v=zIb9AvUtERc",
+    "https://multhem.eu/news.html",
+    "https://x.com/tsumagurohyomon/status/2127380817307750623",
+    "https://fantia.jp/fanclubs/5644",
+    "https://newsmatomedia.com/tumuutan"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）"
+ }
+}

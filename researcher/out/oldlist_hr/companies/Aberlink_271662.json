@@ -1,0 +1,1764 @@
+{
+ "name": "Aberlink",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T22:34:28.725361+00:00",
+ "official_url": "https://www.aberlink.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "大阪府東大阪市荒本新町1-20",
+    "url": "https://prtimes.jp/main/html/rd/p/000000291.000140772.html",
+    "pass": 3
+   },
+   {
+    "label": "■本社所在地",
+    "value": "イギリス・グロスターシャー州",
+    "url": "https://prtimes.jp/main/html/rd/p/000000291.000140772.html",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "Vatch Lane, Eastcombe, England GL6 7DY, GB",
+    "url": "https://prospeo.io/c/aberlink-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1992年06月",
+    "url": "https://prtimes.jp/main/html/rd/p/000000291.000140772.html",
+    "pass": 3
+   },
+   {
+    "label": "■設立",
+    "value": "■設立：1993年",
+    "url": "https://prtimes.jp/main/html/rd/p/000000291.000140772.html",
+    "pass": 3
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：1993",
+    "url": "https://prospeo.io/c/aberlink-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/aberlink-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/aberlink-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Taiwan, Province of China",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Which CMM probing option do you need?",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aberlink 3D software module - generate programmes offline",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve the performance and capability of your measuring equipment",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM operator and programmer training for all levels of experience",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Use our online form to book your training now",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Let us write and maintain your library of inspection programs",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Since the launch of our first ground-breaking Coordinate Measuring Machine, the best-selling Axiom, Aberlink have earned a global reputation for producing a range of affordable CMMs and Optical Measuring Systems - recognised internationally for quality, accuracy, robustness, speed and ease of use.",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "View our fully interactive product catalogue with embedded product videos and links",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Download our full product cataloge in PDF format",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A classic, bridge-style coordinate Measuring Machine (CMM) accurately measures the geometry of an object along X, Y and Z axes using a touch-trigger, scanning or vision probe to take a series of precise points on the surface of an object.",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aberlink CMMs built over 20 years ago, continue to see daily use by busy inspection departments, all while providing the same precise results as when they were first installed.",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aberlink 3D measurement software is not only ahead of its competition in being the industry standard for 'easy-to-use' software, but also has the depth of functionality to make it the choice for either occasional users or full-time inspection professionals.",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All pictures shown are for illustration purpose only. Actual product may vary due to product enhancement.",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy Policy & Terms",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Taiwan, Province of China",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Which CMM probing option do you need?",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Aberlink 3D software module - generate programmes offline",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve the performance and capability of your measuring equipment",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM operator and programmer training for all levels of experience",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Use our online form to book your training now",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Let us write and maintain your library of inspection programs",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Since the launch of our first ground-breaking Coordinate Measuring Machine, the best-selling Axiom, Aberlink have earned a global reputation for producing a range of affordable CMMs and Optical Measuring Systems - recognised internationally for quality, accuracy, robustness, speed and ease of use.",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "View our fully interactive product catalogue with embedded product videos and links",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Download our full product cataloge in PDF format",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "A classic, bridge-style coordinate Measuring Machine (CMM) accurately measures the geometry of an object along X, Y and Z axes using a touch-trigger, scanning or vision probe to take a series of precise points on the surface of an object.",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Bloodhound Project - Land Speed Record Attempt",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "What followed was rapid, staged growth: from a borrowed corner of a friend's unit, to a first premises of their own, to their current facility, around four times larger than their previous site, with dedicated office space, an inspection lab, and room to grow both the shop floor and quality department. TJMS is already filling that space and looking toward its next move.",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "\"“The 3D package for the Aberlink is very good. I feel like Aberlink hits a really good middle point between being easy and being capable. It's beyond user-friendly. On top of that, the training was flexible, and we were able to bring our own components and drawings, and the team tailored the training around that, which doesn't happen very often.”",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "That shift has changed how the quality department runs day to day. Jobs can now be pre-planned and pre-programmed on the Aberlink offline programming module well before a part is ready for inspection. \"All the guy's doing when that part is ready is referencing it, boom, he can leave it and go do something else,\" the founders explain. \"Rather than being series, we're now going parallel.\"",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "All pictures shown are for illustration purpose only. Actual product may vary due to product enhancement.",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy Policy & Terms",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Which CMM probing option do you need?",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Aberlink 3D software module - generate programmes offline",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve the performance and capability of your measuring equipment",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM operator and programmer training for all levels of experience",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Use our online form to book your training now",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Let us write and maintain your library of inspection programs",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Since the launch of our first ground-breaking Coordinate Measuring Machine, the best-selling Axiom, Aberlink have earned a global reputation for producing a range of affordable CMMs and Optical Measuring Systems - recognised internationally for quality, accuracy, robustness, speed and ease of use.",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "View our fully interactive product catalogue with embedded product videos and links",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Download our full product cataloge in PDF format",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "A classic, bridge-style coordinate Measuring Machine (CMM) accurately measures the geometry of an object along X, Y and Z axes using a touch-trigger, scanning or vision probe to take a series of precise points on the surface of an object.",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Incorporated in 1993, Aberlink has an impressive record of growth founded on innovation. This has been the background for all our patent protected product development over the last 33 years with the tagline 'Innovative Metrology' firmly at the heart of company philosophy.",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "From our headquarters in Eastcombe, Gloucestershire, England we are engaged in every aspect of providing industry with innovative metrology products that are reliable, cost effective and above all easy to use. Through our distributor network in over 40 countries worldwide we provide all sectors of manufacturing with world class sales and aftercare service.",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "With unprecedented demand for products and years of continued growth, a new global HQ is built in Eastcombe, Gloucestershire.",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Additional directors of Aberlink are assigned; Rachel cook as Managing Director, Ian Rhodes as Product Development Director and Chris Davies as Sales & Marketing Director.",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Aberlink opens it's brand new training and demo facility in South Shields.",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Due to continued growth, Aberlink builds a dedicated paint shop at their gloucestershire site.",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "WMH Robotics is appointed as the preferred supplier of automation solutions for Aberlink’s entire CNC CMM range.",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "All pictures shown are for illustration purpose only. Actual product may vary due to product enhancement.",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy Policy & Terms",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "Taiwan, Province of China",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "Which CMM probing option do you need?",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "Aberlink 3D software module - generate programmes offline",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "TJ Manufacturing Solutions",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Subcontract Manufacturing",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Application stories from Aberlink customers across all major manufacturing industries and sectors",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The largest UK-owned manufacturer of Coordinate Measuring Machines (CMM), vision systems and 3D measurement software.",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Next Generation Shop Floor Hardened, Non-cartesian CMM",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Complete inspection system ready for the shop floor",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aberlink CMMs, Trusted by Industry",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aberlink 3D can work in 2D or 3D, on manual or CNC CMMs and is equally at home when used with either touch, scanning or vision systems. Such is the ease of use, that Aberlink 3D is now the software of choice not only for Aberlink, but for numerous other manufacturers of measuring devices around the world.",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The largest UK-owned manufacturer of Coordinate Measuring Machines.",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "TJ Manufacturing Solutions - CMM Case Study | Aberlink",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "TJ Manufacturing Solutions",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Subcontract Manufacturing",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Application stories from Aberlink customers across all major manufacturing industries and sectors",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Follow TJ Manufacturing Solutions",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Delphi - Automotive Parts Manufacturer",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "What followed was rapid, staged growth: from a borrowed corner of a friend's unit, to a first premises of their own, to their current facility, around four times larger than their previous site, with dedicated office space, an inspection lab, and room to grow both the shop floor and quality department. TJMS is already filling that space and looking toward its next move.",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "The best way to show you how quick and easy the Axiom is to use is to arrange a demonstration at your factory, measuring your parts. Please get in contact via the info request button if you would like a demonstration of the Axiom CMM.",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "The largest UK-owned manufacturer of Coordinate Measuring Machines.",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "TJ Manufacturing Solutions",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Subcontract Manufacturing",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Application stories from Aberlink customers across all major manufacturing industries and sectors",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "From our headquarters in Eastcombe, Gloucestershire, England we are engaged in every aspect of providing industry with innovative metrology products that are reliable, cost effective and above all easy to use. Through our distributor network in over 40 countries worldwide we provide all sectors of manufacturing with world class sales and aftercare service.",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Aberlink launch two new cutting-edge CMMs, the shop floor hardened,",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The largest UK-owned manufacturer of Coordinate Measuring Machines.",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "West Special Fasteners - CMM Case Study | Aberlink",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "TJ Manufacturing Solutions",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "Subcontract Manufacturing",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "Application stories from Aberlink customers across all major manufacturing industries and sectors",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "Frazer-Nash Manufacturing - Precision Engineering",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "As a manufacturer of special fasteners and precision-engineered components, West Special Fasteners supports a diverse customer base with an equally diverse product range.",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "By combining touch-probe and camera-based measurement capabilities within a single machine, operators can select the most appropriate inspection method for each application while working from one software environment.",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "A key factor in the decision was the simplicity of Aberlink 3D software. Designed to minimise training requirements and accelerate adoption, the software allows operators of varying experience levels to quickly create and run inspection routines.",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to the intuitive nature of Aberlink 3D software, operators were confidently programming parts within hours, helping the business realise value from the system almost immediately.",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "The best way to show you how quick and easy the Axiom is to use is to arrange a demonstration at your factory, measuring your parts. Please get in contact via the info request button if you would like a demonstration of the Axiom CMM.",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "The largest UK-owned manufacturer of Coordinate Measuring Machines.",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "TJ Manufacturing Solutions",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Subcontract Manufacturing",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Application stories from Aberlink customers across all major manufacturing industries and sectors",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Application stories from Aberlink customers across all major manufacturing industries and sectors. From Aerospace to tooling, oil and gas to automotive; learn how Aberlink CMMs and measurement solutions have helped companies improve quality standards and inspection capabilities while aiding production efficiencies and removing bottlenecks.",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Subcontract Manufacturing | Axiom",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Subcontract Manufacturing | Halo",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Subcontract Manufacturing | Horizon",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Measurement at the heart of the shop floor, Hi-Spec Precision comment on their latest CMM purchases",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Subcontract Manufacturing | Extol",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Subcontract Manufacturing | Zenith Too",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Extolling the Virtues of Shop Floor Inspection",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive | Axiom Too",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Subcontract Manufacturing | Xtreme",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Subcontract Manufacturing | Zenith Three",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Nasmyth Bulwell - Global Aerospace Manufacturing",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Martin Aerospace - Precision Manufactured Products",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Aberlink CMM passes 'Xtreme' Shop Floor Test",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Aberlink Shop Floor CMM Improves Pact's Pace and Precision",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Currie and Warner - Turned Parts Manufacturer",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive | Zenith Three",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Subcontract Manufacturing | Axiom Too",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Aberlink CMM Integral to Manufacturing Developments at Vert Rotors",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Frictec - Wear Parts and Industrial Blades",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace | Axiom Too",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Subcontract Manufacturing | Azimuth",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "The best way to show you how quick and easy the Axiom is to use is to arrange a demonstration at your factory, measuring your parts. Please get in contact via the info request button if you would like a demonstration of the Axiom CMM.",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "The best way to show you how quick and easy the Axiom is to use is to arrange a demonstration at your factory, measuring your parts. Please get in contact via the info request button if you would like a demonstration of the Axiom CMM.",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/company/news/kings-award/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/company/news/kings-award/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/company/news/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/company/news/",
+    "pass": 1
+   },
+   {
+    "quote": ", giving students hands on experience with real industrial metrology as part of their CNC and manufacturing training.",
+    "url": "https://www.aberlink.com/company/news/",
+    "pass": 1
+   },
+   {
+    "quote": "Additional responsibilities may include supporting exhibitions and carrying out equipment demonstrations.",
+    "url": "https://www.aberlink.com/company/news/",
+    "pass": 1
+   },
+   {
+    "quote": "Only £272/month (£1,500 deposit) | 3-year warranty, 6 months free CAD comparison software, training included and you own the CMM after the 3 year period.",
+    "url": "https://www.aberlink.com/company/news/",
+    "pass": 1
+   },
+   {
+    "quote": "⚡ A new Aberlink 3D Tips & Tricks guide showing how Feature & Dimension Arrays can dramatically reduce programming time.",
+    "url": "https://www.aberlink.com/company/news/",
+    "pass": 1
+   },
+   {
+    "quote": "We recently installed a Measur3D desktop CMM as part of our education package at the",
+    "url": "https://www.aberlink.com/company/news/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/company/events/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/company/events/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you’re looking to invest in new technologies, explore groundbreaking advancements in machinery, or network with industry leaders, MACH 2026 is the event for you. Don’t miss the opportunity to be part of this dynamic showcase of the UK’s manufacturing sector’s resilience, ingenuity, and innovation.",
+    "url": "https://www.aberlink.com/company/events/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/company/catalogue/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/company/catalogue/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/company/what-is-a-cmm/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/company/what-is-a-cmm/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/case-studies/education/st-helens-college/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/case-studies/education/st-helens-college/",
+    "pass": 1
+   },
+   {
+    "quote": "Rather than treating metrology as a standalone subject, the college now teaches it hands on as its own module, and then carries advanced quality control techniques through the rest of its engineering curriculum.",
+    "url": "https://www.aberlink.com/case-studies/education/st-helens-college/",
+    "pass": 1
+   },
+   {
+    "quote": "Having quality control built into every module means our students work the way they will in industry from the start. It is not something they meet once and forget, it is part of how they make every part.",
+    "url": "https://www.aberlink.com/case-studies/education/st-helens-college/",
+    "pass": 1
+   },
+   {
+    "quote": "From the manual lathes to the automation section, there is real energy in the workshops, and inspection is treated as part of making rather than something that happens afterwards.",
+    "url": "https://www.aberlink.com/case-studies/education/st-helens-college/",
+    "pass": 1
+   },
+   {
+    "quote": "The best way to show you how quick and easy the Extol is to use is to arrange a demonstration at your factory, measuring your parts. Please get in contact via the info request button if you would like a demonstration of the Extol CMM.",
+    "url": "https://www.aberlink.com/case-studies/education/st-helens-college/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/case-studies/energy/fetu/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/case-studies/energy/fetu/",
+    "pass": 1
+   },
+   {
+    "quote": "Steven carried out extensive research before choosing Aberlink, and settled on a Horizon CNC CMM fitted with a Renishaw SP25M tactile scanning probe, Aberlink's most accurate CMM configuration with a base specification of 1.5 microns.",
+    "url": "https://www.aberlink.com/case-studies/energy/fetu/",
+    "pass": 1
+   },
+   {
+    "quote": "The best way to show you how quick and easy the Horizon is to use is to arrange a demonstration at your factory, measuring your parts. Please get in contact via the info request button if you would like a demonstration of the Horizon CMM.",
+    "url": "https://www.aberlink.com/case-studies/energy/fetu/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/case-studies/oem/sonardyne/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/case-studies/oem/sonardyne/",
+    "pass": 1
+   },
+   {
+    "quote": "Sonardyne’s product range is operational from shallow water coastal work to the greatest depths of the oceans. In recent years they have seen growth in autonomous and uncrewed vehicles. Autonomous underwater vehicles (AUVs), remotely operated vehicles (ROVs) and even uncrewed surface vehicles) (USVs) are increasingly being used offshore to carry inspection and survey work.",
+    "url": "https://www.aberlink.com/case-studies/oem/sonardyne/",
+    "pass": 1
+   },
+   {
+    "quote": "The best way to show you how quick and easy the Axiom is to use is to arrange a demonstration at your factory, measuring your parts. Please get in contact via the info request button if you would like a demonstration of the Axiom CMM.",
+    "url": "https://www.aberlink.com/case-studies/oem/sonardyne/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/case-studies/?category=.aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/case-studies/?category=.aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/products/coordinate-measuring-machines/axiom/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/products/coordinate-measuring-machines/axiom/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/leeds-bronze-cmm-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/leeds-bronze-cmm-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "The Xtreme has a novel, non-Cartesian structure and makes use of linear motors and mechanical bearings, this advantageous arrangement guarantees that the CMM maintains its impressive accuracy performance at very fast measuring speeds and ensures that it does not suffer from the accumulative inaccuracies that occur in conventional 3-axis Cartesian arrangements.",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/leeds-bronze-cmm-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "The best way to show you how quick and easy the Xtreme is to use is to arrange a demonstration at your factory, measuring your parts. Please get in contact via the info request button if you would like a demonstration of the Xtreme CMM.",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/leeds-bronze-cmm-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/case-studies/education/a-partnership-driving-industry-relevant-learning/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/case-studies/education/a-partnership-driving-industry-relevant-learning/",
+    "pass": 1
+   },
+   {
+    "quote": "The best way to show you how quick and easy the Extol is to use is to arrange a demonstration at your factory, measuring your parts. Please get in contact via the info request button if you would like a demonstration of the Extol CMM.",
+    "url": "https://www.aberlink.com/case-studies/education/a-partnership-driving-industry-relevant-learning/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/products/coordinate-measuring-machines/horizon/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/products/coordinate-measuring-machines/horizon/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/morgan-advanced-materials/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/morgan-advanced-materials/",
+    "pass": 1
+   },
+   {
+    "quote": "The best way to show you how quick and easy the Axiom is to use is to arrange a demonstration at your factory, measuring your parts. Please get in contact via the info request button if you would like a demonstration of the Axiom CMM.",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/morgan-advanced-materials/",
+    "pass": 1
+   },
+   {
+    "quote": "CMM aftercare support and assistance for maintenance and warranty queries",
+    "url": "https://aberlink.uk/case-studies/subcontract-manufacturing/leeds-bronze-cmm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Connect to a pre-arranged service engineer support session",
+    "url": "https://aberlink.uk/case-studies/subcontract-manufacturing/leeds-bronze-cmm-case-study/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/company/news/kings-award/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/company/news/",
+    "pass": 1
+   },
+   {
+    "quote": "To apply, please email your CV to rachel@aberlink.co.uk.",
+    "url": "https://www.aberlink.com/company/news/",
+    "pass": 1
+   },
+   {
+    "quote": "📩 Contact us to learn more about how Aberlink can support your inspection needs:",
+    "url": "https://www.aberlink.com/company/news/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/company/events/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/company/catalogue/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/company/what-is-a-cmm/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/case-studies/education/st-helens-college/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/case-studies/energy/fetu/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/case-studies/oem/sonardyne/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/case-studies/?category=.aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/products/coordinate-measuring-machines/axiom/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/leeds-bronze-cmm-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/case-studies/education/a-partnership-driving-industry-relevant-learning/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/products/coordinate-measuring-machines/horizon/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/morgan-advanced-materials/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://aberlink.uk/case-studies/subcontract-manufacturing/leeds-bronze-cmm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Click to email helpdesk",
+    "url": "https://aberlink.com/case-studies/subcontract-manufacturing/aberlink-cmm-passes-xtreme-shop-floor-test/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/aberlink-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "– Due to its easy to understand graphical user interface and 1-day learning curve, the industry-standard Aberlink 3D measurement software, supplied with every Aberlink CMM, is considered to be the most user-friendly measurement package available. The software is also the inspection tool of choice for many other CMM and articulating arm OEMs throughout the world.",
+    "url": "https://www.aberlink.com/company/what-is-a-cmm/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "英国の三次元測定機メーカー ABERLINK社の測定ソフトウェア ABERLINK3D V4.23 をリリース！ | 株式会社システムクリエイトのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000291.000140772.html",
+    "pass": 3
+   },
+   {
+    "quote": "英国の3次元測定器メーカー ABERLINK社の国内総代理店を務める",
+    "url": "https://prtimes.jp/main/html/rd/p/000000291.000140772.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社システムクリエイトは、ものづくり企業向けのソリューションプロバイダーとして、3Dプリンタや3Dスキャナなどの3Dツール、工作機械の販売からCAD/CAMなどのソフトウェア、技術サポート、トレーニングまで幅広くご提供しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000291.000140772.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Aberlink 三次元測定機 | 手動CMM システムクリエイト — 英国Aberlink（アバリンク）社の手動三次元測定機「Fulcrum（フルクラム）」紹介ページ。 卓上サイズのコンパクト設計で工作機械のすぐ横に設置可能。 付属の直感的3D測定ソフトにより専門知識なしで高精度な寸法検査を実現します。",
+    "url": "https://systemcreate-inc.co.jp/products/aberlink-brand",
+    "pass": 3
+   },
+   {
+    "quote": "Aberlink | CMM Coordinate Measuring Machines — Aberlink 3D measurement software is not only ahead of its competition in being the industry standard for 'easy-to-use' software, but also has the depth of functionality to make it the choice for either occasional users or full-time inspection professionals.",
+    "url": "https://www.aberlink.com/",
+    "pass": 3
+   },
+   {
+    "quote": "英国の三次元測定機メーカー ABERLINK社の測定ソフトウェア ABERLINK3... — Apr 21, 2025 · 英国の3次元測定器メーカー ABERLINK社の国内総代理店を務める 株式会社システムクリエイト （本社：大阪府東大阪市荒本新町、代表：川上正義 ...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000291.000140772.html",
+    "pass": 3
+   },
+   {
+    "quote": "Aberlinkのすべてのカタログと技術パンフレット — CMM Fixture Kit 2 ページ CMM Camera System 2 ページ product catalogue 2015 20 ページ Touch screen joystick 2 ページ Aberlink Vision (Data Sheet) 2 ページ Aberlink 3D Vision 2 ページ Aberlink CAD Comparison 2 ページ Aberlink 3D 2 ページ",
+    "url": "https://pdf.directindustry.com/ja/pdf/aberlink-54078.html",
+    "pass": 3
+   },
+   {
+    "quote": "3次元測定器の『ABERLINK』社と、販売代理店契約を締結！ — Aug 2, 2024 · 株式会社システムクリエイト（本社：大阪府東大阪市荒本新町、代表：川上正義）は、英国ABERLINK社と、卓上3次元測定器『Fulcrum CMM』の国内販売 ...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000061.000140772.html",
+    "pass": 3
+   },
+   {
+    "quote": "Aberlink | CMM Coordinate Measuring Machines — Leading-edge coordinate measuring machines (CMMs) and 3D measurement inspection software. Aberlink provides industry with cost-effective metrology solutions.",
+    "url": "https://www.aberlink.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact - Worldwide Offices | Aberlink — Customers outside of the UK can request further product sales information or access technical support by filling out the form below. Your request will be automatically sent directly to your nearest authorized Aberlink distributor.",
+    "url": "https://www.aberlink.com/contact/worldwide-offices/",
+    "pass": 3
+   },
+   {
+    "quote": "Aberlink 三次元測定機 | 手動CMM システムクリエイト — ABERLINK社は設立から今日に至るまで様々な三次元測定機 (CMM)を製造してきました。 その優れた品質や精度、堅牢性、速度、使いやすさ、コストパフォーマンスなどが国際的に認められ、これまで、世界40ヵ国以上で販売されてきました。",
+    "url": "https://systemcreate-inc.co.jp/products/aberlink-brand",
+    "pass": 3
+   },
+   {
+    "quote": "Axiom too HS CMM - Coordinate Measuring Machine | Aberlink — Improving on the standard model, the Axiom too HS is both faster and more accurate without compromising the fantastic value for money for which Aberlink CMMs are renowned.",
+    "url": "https://www.aberlink.com/products/coordinate-measuring-machines/axiom-too/hs/",
+    "pass": 3
+   },
+   {
+    "quote": "CMMs, Vision Systems and 3D Measurement Software | Aberlink — Aberlink offer a wide range metrology solutions to suit all applications and budgets including bridge and hexapod CMMs, probes and non-contact measurement options and industry standard, easy-to-use 3D measurement software.",
+    "url": "https://www.aberlink.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "CMM Case Studies | Aberlink — CMM case studies and application stories from Aberlink customers across all major manufacturing industries and sectors - from aerospace to tooling, oil and gas to automotive.",
+    "url": "https://www.aberlink.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Leeds Bronze Engineering - CMM Case Study | Aberlink — The global success of the Xtreme recently prompted Aberlink to launch a larger capacity Xtreme CMM. Aberlink's Gloucestershire based manufacturing facility is now working flat-out to keep pace with both UK and overseas demand for this unique range of robust CMMs.",
+    "url": "https://aberlink.uk/case-studies/subcontract-manufacturing/leeds-bronze-cmm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Holtex Engineering Solutions - CMM Case Study | Aberlink — The remarkable sales success of Aberlink's recently launched Xtreme CMM has justified the company's contention that industry needed a cost-effective, robust Coordinate Measuring Machine that could provide accurate measurements at the point of manufacture.",
+    "url": "https://aberlink.com/case-studies/subcontract-manufacturing/aberlink-cmm-passes-xtreme-shop-floor-test/",
+    "pass": 3
+   },
+   {
+    "quote": "TJ Manufacturing Solutions - CMM Case Study | Aberlink — Aberlink designs, machines, assembles, and supports its CMMs entirely in-house at its Stroud, Gloucestershire headquarters, something that resonated with a company built entirely in the UK from a standing start.",
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "pass": 3
+   },
+   {
+    "quote": "Pact Engineering - CMM Case Study | Aberlink — To enable potential UK Xtreme customers, who are unable to visit Aberlink's HQ or its regional demonstration facilities, to witness the cost-effective machine in action, the company has manufactured several smaller, portable versions.",
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/aberlink-xtreme-cmm-improves-pacts-pace-and-precision/",
+    "pass": 3
+   },
+   {
+    "quote": "Aberlink Revenue, Funding & Valuation - prospeo.io — Incorporated in 1993, Aberlink has an impressive record of growth founded on innovation. This has been the background for all our patent protected product development over the last 20+ years with the tagline ‘Innovative Metrology’ firmly at the heart of company philosophy.",
+    "url": "https://prospeo.io/c/aberlink-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Aberlink Stock Price, Funding, Valuation, Revenue & Financial ... — See Aberlink funding rounds, investors, investments, exits and more. Evaluate their financials based on Aberlink's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/aberlink/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Aberlink - Crunchbase Company Profile & FundingAberlink - Products, Competitors, Financials, Employees ...Aberlink Ltd - Manufacturing Company Profile, Funding Rounds ...About Form W-9, Request for Taxpayer Identification Number ...Aberlink Ltd Information - RocketReach — Explore a company's products and services to assess its market position, identify relevant prospects, and tailor your outreach.",
+    "url": "https://www.crunchbase.com/organization/aberlink",
+    "pass": 3
+   },
+   {
+    "quote": "Aberlink - Products, Competitors, Financials, Employees ... — The company offers CMMs and optical measuring systems, along with software for 2D and 3D measurement. Aberlink's products are utilized across various sectors, including aerospace, automotive, medical, and energy industries. It was founded in 1993 and is based in United Kingdom.",
+    "url": "https://www.cbinsights.com/company/aberlink",
+    "pass": 3
+   },
+   {
+    "quote": "Aberlink Ltd - Manufacturing Company Profile, Funding Rounds ... — With a solid track record of growth and a commitment to innovation, Aberlink Ltd presents an attractive opportunity for investors looking to tap into the manufacturing industry and the metrology market specifically.",
+    "url": "https://bouncewatch.com/explore/startup/aberlink-ltd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Aberlink (@Aberlink) / X We have hit another milestone this week with the grand opening of our new Aberlink NE office in South Shields. This expansion allows us to extend our reach across the UK and cater to our northern-based customers by offering product demos and training right at their doorstep.",
+    "url": "https://x.com/aberlink",
+    "pass": 3
+   },
+   {
+    "quote": "Swarajya on X: \"Every precision part made in India is only as ... Even Baker Gauges, a domestic gauge maker, distributes Aberlink CMMs built on UK Renishaw probes. - CSIR-NPL, India's national metrology institute, serves close to 4,200 customers, and its length standard traces to an iodine-stabilised He-Ne laser.",
+    "url": "https://x.com/SwarajyaMag/status/2128106433350951340",
+    "pass": 3
+   },
+   {
+    "quote": "DP Engineering Ltd (@DPEngineering1) / X Check out this latest case study from @Aberlink where it introduces our latest #CNC #CMM. aberlink.com/case-studies/s… As always if you would like to find out more then get in touch with one of the team or visit dpengineeringltd.co.uk",
+    "url": "https://x.com/DPEngineering1",
+    "pass": 3
+   },
+   {
+    "quote": "Aberlink (@Aberlink) / X In line with this year's great British bake-off, our software dev Matthew Breckon organised our very own Aberlink bake-off. Congrats Daniel Wright for winning the first of many Aberlink Bake-Off!",
+    "url": "https://x.com/aberlink",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Aberlink Ltd - LinkedIn Aberlink Ltd | 2,844 followers on LinkedIn. The largest UK-owned manufacturer of CMMs, vision systems and 3D measurement software.",
+    "url": "https://www.linkedin.com/company/aberlink-ltd/",
+    "pass": 3
+   },
+   {
+    "quote": "Aberlink Amplified - LinkedIn Oct 30, 2026 · Monthly insights into all things Aberlink, tailored around metrology software development and product innovation.",
+    "url": "https://www.linkedin.com/newsletters/aberlink-amplified-7130162077683322880",
+    "pass": 3
+   },
+   {
+    "quote": "Marcus Eales - Owner/Director at Aberlink Ltd | LinkedInJohn P. - Software Engineer at Aberlink Ltd | LinkedInLeszek P. – Aberlink Polska Sp. z o.o. | LinkedInOberon Performance Limited – Case study - LinkedIn Perú#tecnimetal #aberlink #kreon #polyworks #metrología3d # ... Owner/Director at Aberlink Ltd · Experience: Aberlink Ltd · Location: GL6 0AA. View Marcus Eales’ profile on LinkedIn, a profe",
+    "url": "https://uk.linkedin.com/in/marcus-eales-6475141b9",
+    "pass": 3
+   },
+   {
+    "quote": "John P. - Software Engineer at Aberlink Ltd | LinkedIn Software Engineer at Aberlink Ltd · Location: United Kingdom · 149 connections on LinkedIn. View John P.’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://uk.linkedin.com/in/johnpagedev",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Aberlink Ltd | Stroud - FacebookAberlink Ltd - Version 4.22 of our powerful metrology ...Aberlink Ltd - Version 30.35 Build 18 of Aberlink 3D is ...DATUM WITH LOBING (TP20) The lobing error that ... - FacebookAberlink - Version 4.22 of our powerful metrology software is ...USER DEFINED DIMENSIONS Bring manual checks into your CMM ...Aberlink 3D MKIV for FARO arms - Facebook Oct 17, 2026 · Here’s a",
+    "url": "https://www.facebook.com/aberlinkltd/",
+    "pass": 3
+   },
+   {
+    "quote": "Aberlink Ltd - Version 4.22 of our powerful metrology ... Nov 29, 2023 · Great to see so much interest in the Aberlink solutions on display and to catch up with customers, partners, and new faces throughout the event. Still thinking about visiting the show?",
+    "url": "https://www.facebook.com/aberlinkltd/posts/version-422-of-our-powerful-metrology-software-is-now-available-to-downloadas-al/805707224899993/",
+    "pass": 3
+   },
+   {
+    "quote": "Aberlink Ltd - Version 30.35 Build 18 of Aberlink 3D is ... Jul 8, 2013 · 🚀 Aberlink & InnovMetric Announce Global Partnership We're excited to announce a new global partnership between Aberlink and InnovMetric, bringing PolyWorks® software directly to Aberlink CMM users worldwide.",
+    "url": "https://www.facebook.com/aberlinkltd/posts/577408022298183/",
+    "pass": 3
+   },
+   {
+    "quote": "DATUM WITH LOBING (TP20) The lobing error that ... - FacebookAberlink - Version 4.22 of our powerful metrology software is ...USER DEFINED DIMENSIONS Bring manual checks into your CMM ...Aberlink 3D MKIV for FARO arms - Facebook Feb 19, 2024 · Check out this video to understand what 'lobing' is and how Aberlink3D combats it! #aberlink #renishaw #metrology #software Caldeaz Manufacturing Technologi",
+    "url": "https://www.facebook.com/aberlinkltd/videos/aberlink3d-datum-with-lobing-tp20/770335121205412/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.aberlink.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/company/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/west-special-fasteners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/company/news/kings-award/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/company/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/company/events/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/company/catalogue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/company/what-is-a-cmm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/case-studies/education/st-helens-college/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/case-studies/energy/fetu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/case-studies/oem/sonardyne/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/case-studies/?category=.aerospace",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/products/coordinate-measuring-machines/axiom/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/leeds-bronze-cmm-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/case-studies/education/a-partnership-driving-industry-relevant-learning/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/img/linkedin/b4dc60727b596a5032e2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.aberlink.com/products/coordinate-measuring-machines/horizon/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aberlink.com/case-studies/subcontract-manufacturing/morgan-advanced-materials/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://eng.aberlink.uk/pfile/aberlink_case_studies/TJ%20Manufacturing%20Solutions-Header.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eng.aberlink.uk/pfile/aberlink_case_studies/TJ%20Manufacturing%20Solutions-Aside.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eng.aberlink.uk/pfile/aberlink_case_studies/TJ%20Manufacturing%20Solutions-Header.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eng.aberlink.uk/pfile/aberlink_case_studies/Frazer-Nash%20Manufacturing%20-%20Precision%20Engineering-Header.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://systemcreate-inc.co.jp/products/aberlink-brand",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000291.000140772.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/aberlink-54078.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/ABB%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/IFS_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.interlink.or.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://systemcreate-inc.co.jp/products/aberlink-brand",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aberlink.uk/case-studies/subcontract-manufacturing/leeds-bronze-cmm-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aberlink.com/case-studies/subcontract-manufacturing/aberlink-cmm-passes-xtreme-shop-floor-test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/aberlink-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/aberlink/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/aberlink",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/aberlink",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/aberlink",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SwarajyaMag/status/2128106433350951340",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DPEngineering1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aberlink-ltd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/newsletters/aberlink-amplified-7130162077683322880",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/marcus-eales-6475141b9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/johnpagedev",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aberlinkltd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aberlinkltd/posts/version-422-of-our-powerful-metrology-software-is-now-available-to-downloadas-al/805707224899993/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aberlinkltd/posts/577408022298183/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aberlinkltd/videos/aberlink3d-datum-with-lobing-tp20/770335121205412/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aberlink",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aberlink 日本 導入",
+   "results": [
+    "https://systemcreate-inc.co.jp/products/aberlink-brand",
+    "https://www.aberlink.com/",
+    "https://prtimes.jp/main/html/rd/p/000000291.000140772.html",
+    "https://pdf.directindustry.com/ja/pdf/aberlink-54078.html",
+    "https://prtimes.jp/main/html/rd/p/000000061.000140772.html",
+    "https://prtimes.jp/main/html/rd/p/000000088.000140772.html",
+    "https://systemcreate-inc.co.jp/products__category/measurement/aberlink"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aberlink 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ABBグループ",
+    "https://ja.wikipedia.org/wiki/IFS_(企業)",
+    "https://www.interlink.or.jp/service/",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.jlinksjapan.com/",
+    "https://www.ablic.com/jp/semicon/corp/outline/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aberlink Japan",
+   "results": [
+    "https://www.aberlink.com/",
+    "https://www.aberlink.com/contact/worldwide-offices/",
+    "https://systemcreate-inc.co.jp/products/aberlink-brand",
+    "https://www.aberlink.com/products/coordinate-measuring-machines/axiom-too/hs/",
+    "https://www.aberlink.com/products/",
+    "http://aberlink.com/company/about-us/",
+    "https://www.cmm-guide.com/maker/aberlink.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aberlink manufacturing customer case study",
+   "results": [
+    "https://www.aberlink.com/case-studies/",
+    "https://aberlink.uk/case-studies/subcontract-manufacturing/leeds-bronze-cmm-case-study/",
+    "https://aberlink.com/case-studies/subcontract-manufacturing/aberlink-cmm-passes-xtreme-shop-floor-test/",
+    "https://www.aberlink.com/case-studies/automotive/TJMS/",
+    "https://www.aberlink.com/case-studies/subcontract-manufacturing/aberlink-xtreme-cmm-improves-pacts-pace-and-precision/",
+    "https://aberlink.com/case-studies/subcontract-manufacturing/dp-engineering-extend-their-horizon/",
+    "https://www.aberlink.com/case-studies/subcontract-manufacturing/extolling-shop-floor-inspection-virtues/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aberlink white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.autodesk.com/support/partners",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.salesforce.com/partners/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aberlink founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/aberlink-revenue",
+    "https://www.cbinsights.com/company/aberlink/financials",
+    "https://www.crunchbase.com/organization/aberlink",
+    "https://www.cbinsights.com/company/aberlink",
+    "https://bouncewatch.com/explore/startup/aberlink-ltd",
+    "https://rocketreach.co/aberlink-ltd-profile_b453c41efc847042",
+    "https://www.irs.gov/forms-pubs/about-form-w-9"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Aberlink",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/bardotnesan",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/rk611/n/n56e6db823eb1",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Aberlink",
+   "results": [
+    "https://x.com/aberlink",
+    "https://x.com/",
+    "https://x.com/SwarajyaMag/status/2128106433350951340",
+    "https://x.com/DPEngineering1",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://x.com/0Heiwuchang0/status/2095779849931763916"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Aberlink",
+   "results": [
+    "https://www.linkedin.com/company/aberlink-ltd/",
+    "https://www.linkedin.com/newsletters/aberlink-amplified-7130162077683322880",
+    "https://uk.linkedin.com/in/marcus-eales-6475141b9",
+    "https://uk.linkedin.com/in/johnpagedev",
+    "https://pl.linkedin.com/in/leszek-p-4a7406200",
+    "https://pe.linkedin.com/pulse/oberon-performance-limited-case-study-aberlink-ltd-ahatc",
+    "https://es.linkedin.com/posts/tecnimetal_tecnimetal-aberlink-kreon-activity-7533062484069425152-o-2a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Aberlink",
+   "results": [
+    "https://www.facebook.com/aberlinkltd/",
+    "https://www.facebook.com/aberlinkltd/posts/version-422-of-our-powerful-metrology-software-is-now-available-to-downloadas-al/805707224899993/",
+    "https://www.facebook.com/aberlinkltd/posts/577408022298183/",
+    "https://www.facebook.com/aberlinkltd/videos/aberlink3d-datum-with-lobing-tp20/770335121205412/",
+    "https://www.facebook.com/aberlinkltd/photos/version-422-of-our-powerful-metrology-software-is-now-available-to-downloadas-al/805706408233408/",
+    "https://www.facebook.com/aberlinkltd/videos/aberlink-3d-mkiv-for-faro-arms/274712560118973/",
+    "https://www.facebook.com/aberlinkltd/videos/user-defined-dimensionsbring-manual-checks-into-your-cmm-routines-with-aberlink3/1493889041899125/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aberlink note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.aberlink.com/",
+    "https://note.com/albalink_company/m/m3a533cdf7611"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aberlink X 投稿",
+   "results": [
+    "https://x.com/aberlink",
+    "https://www.aberlink.com/products/vision-measurement-system/project-x/",
+    "https://www.aberlink.com/",
+    "https://aberlink.com/support/",
+    "https://www.aberlink.com/support/software-and-documentation/",
+    "https://www.youtube.com/watch?v=V__iN_g_7-Y",
+    "https://kelu.jp/?lang=zh-TW"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部30頁・検索12回）"
+ }
+}

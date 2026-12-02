@@ -1,0 +1,853 @@
+{
+ "name": "Hainbuch",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T22:00:22.994200+00:00",
+ "official_url": "https://www.hainbuch.com/",
+ "identified_by": "search:yahoo_jp:Hainbuch",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Mehr Effizienz und Präzision: Produktivität um 20 % erhöht bei Fertigung von Getriebeteilen für Elektroautos",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "HAINBUCH gewinnt den AMB Award in der Kategorie Präzisionswerkzeuge für den Spanndorn Maxxos T212. Die Fachjury prämierte den Spanndorn auf der AMB…",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Effizienz steigern und Kosten senken: Hainbuch präsentiert Lösungen zur Prozessoptimierung",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hochpräzise und wartungsarme Spanntechnik für die Feinbearbeitung",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ob Halbleiterchips in Smartphones oder Getriebeteile in der Mobilität – all diese Komponenten basieren auf einer absolut präzisen Bearbeitung im…",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Handling Line: Effiziente Arbeitsvorbereitung und Rüstprozessoptimierung in einem",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fertigungsumstellung bei Gussgehäusen für Vakuumpumpen: Prozesse vereinfachen und Output steigern",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ehrung mit Marbacher-Miteinander Preis 2023",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Die HAINBUCH Azubis sind Preisträger des Marbacher #Miteinander-Preises, der freiwilliges Engagement für das lokale Gemeinwesen ehrt!",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "HAINBUCH weiht Produktionsneubau in der Slowakei ein",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Der neue Produktionsstandort von HAINBUCH in der Slowakei ist mit einem großen Festakt eingeweiht worden.",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Kindersommerferienprogramm 2023",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Auch dieses Jahr fand wieder das jährliche HAINBUCH Sommerferienprogramm für Mitarbeiterkinder und –enkelkinder statt.",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "EMO Hannover 2023: Lösungen für den gesamten Prozess",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hainbuch präsentiert sich auf der EMO 2023 als Komplettanbieter rund ums Rüsten, Spannen, Messen und Automatisieren. Von den intelligenten Lösungen…",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Erneut konnte sich die Firma Wedel aus Hochdorf aus dem Landkreis Esslingen den Preis sichern.",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Kosten schrumpfen und Produktivität steigt.",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "1-152 Namik · Nakamura-Ku · Nagoya City · Aichi Pref. 453-0856 Japan",
+    "url": "https://www.hainbuch.jp/fileadmin/Mediendatenbank/Japan/Documentation/Catalogue_brochures/Image-Booklet-Workholding-Automation_JP.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Clamping heads [collets]",
+    "url": "https://www.hainbuchamerica.com/",
+    "pass": 3
+   },
+   {
+    "quote": "[Translate to USA:] Impressum",
+    "url": "https://www.hainbuchamerica.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hainbuch goes digital - from automatic loading, to unattended machining of a range of different parts and even process control",
+    "url": "https://www.industryemea.com/news/8578-%C3%AFndustry-4-0-hainbuch-goes-digital-and-introduces-automation-and-networked-manufacturing-solutions-at-the-amb",
+    "pass": 3
+   },
+   {
+    "quote": "Paving the way for Industry 4.0. Hainbuch has recently proven how two networking production solutions have propelled its own manufacturing into the digital age. This achievement even resulted in Hainbuch winning an award from the Baden-WÃ¼rttemberg Industry 4.0 alliance. Customers are now benefiting from this as well.",
+    "url": "https://www.industryemea.com/news/8578-%C3%AFndustry-4-0-hainbuch-goes-digital-and-introduces-automation-and-networked-manufacturing-solutions-at-the-amb",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Factory: fully automated flexible production, even for small quantities",
+    "url": "https://www.industryemea.com/news/8578-%C3%AFndustry-4-0-hainbuch-goes-digital-and-introduces-automation-and-networked-manufacturing-solutions-at-the-amb",
+    "pass": 3
+   },
+   {
+    "quote": "In a new league: the Toplus premium chuck with ≤ 5 μm accuracy",
+    "url": "https://www.industryemea.com/news/8578-%C3%AFndustry-4-0-hainbuch-goes-digital-and-introduces-automation-and-networked-manufacturing-solutions-at-the-amb",
+    "pass": 3
+   },
+   {
+    "quote": "HAINBUCH continues to revolutionize the field of precise, adaptable, and quick-change collet chucks and workholding. Our business philosophy: A commitment and focus to helping our customers solve their immediate and long-term productivity challenges in the United States and Canada.",
+    "url": "https://directory.imts.com/8_0/exhibitor/00006509/HAINBUCH-America-Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Tooling and Workholding>Workholding > Chucks, Precision",
+    "url": "https://directory.imts.com/8_0/exhibitor/00006509/HAINBUCH-America-Corporation",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Anwenderbericht: Blick in die Smart Factory von WTO",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "〒 21140 タイ ラヨーン県 Eastern Seaboard Industrial Estate, Moo 4, Pluak Daeng",
+    "url": "https://thai.emidas.com/ja/company/detail/276",
+    "pass": 3
+   },
+   {
+    "quote": "ïndustry 4.0: Hainbuch goes digital and introduces automation and networked manufacturing solutions at the AMB | Industry EMEA",
+    "url": "https://www.industryemea.com/news/8578-%C3%AFndustry-4-0-hainbuch-goes-digital-and-introduces-automation-and-networked-manufacturing-solutions-at-the-amb",
+    "pass": 3
+   },
+   {
+    "quote": "ïndustry 4.0: Hainbuch goes digital and introduces automation and networked manufacturing solutions at the AMB",
+    "url": "https://www.industryemea.com/news/8578-%C3%AFndustry-4-0-hainbuch-goes-digital-and-introduces-automation-and-networked-manufacturing-solutions-at-the-amb",
+    "pass": 3
+   },
+   {
+    "quote": "Paving the way for Industry 4.0. Hainbuch has recently proven how two networking production solutions have propelled its own manufacturing into the digital age. This achievement even resulted in Hainbuch winning an award from the Baden-WÃ¼rttemberg Industry 4.0 alliance. Customers are now benefiting from this as well.",
+    "url": "https://www.industryemea.com/news/8578-%C3%AFndustry-4-0-hainbuch-goes-digital-and-introduces-automation-and-networked-manufacturing-solutions-at-the-amb",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Factory: fully automated flexible production, even for small quantities",
+    "url": "https://www.industryemea.com/news/8578-%C3%AFndustry-4-0-hainbuch-goes-digital-and-introduces-automation-and-networked-manufacturing-solutions-at-the-amb",
+    "pass": 3
+   },
+   {
+    "quote": "International Manufacturing Technology Show 2026 | HAINBUCH America Corporation",
+    "url": "https://directory.imts.com/8_0/exhibitor/00006509/HAINBUCH-America-Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Tim has been in the manufacturing sector for over 30 years, starting his career as a machinist and learning the trade from the ground up. He also worked as an applications engineer, moved into sales, and has worked directly for machine tool builders.",
+    "url": "https://directory.imts.com/8_0/exhibitor/00006509/HAINBUCH-America-Corporation",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Karriere bei HAINBUCH",
+    "url": "https://www.hainbuch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ハインブッフ海外子会社・代理店についてはこちら www.hainbuch.jp",
+    "url": "https://www.hainbuch.jp/fileadmin/Mediendatenbank/Japan/Documentation/Catalogue_brochures/Image-Booklet-Workholding-Automation_JP.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "海外の子会社や代理店によりグローバルにサービスを提供しています",
+    "url": "https://www.hainbuch.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 3
+   },
+   {
+    "quote": "海外子会社11拠点 [中国2拠点、フランス、イギリス、イタリア、スウェーデン、スロバキア、アメリカ、オーストリア、メキシコ、日本]",
+    "url": "https://www.hainbuch.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 3
+   },
+   {
+    "quote": "As National Sales Manager, Jarred oversees the entire sales team in the United States and Canada.",
+    "url": "https://directory.imts.com/8_0/exhibitor/00006509/HAINBUCH-America-Corporation",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Hainbuch | Engineering Japan",
+    "url": "https://www.engineering-japan.com/companies/306-hainbuch",
+    "pass": 3
+   },
+   {
+    "quote": "ハインブッフ海外子会社・代理店についてはこちら www.hainbuch.jp",
+    "url": "https://www.hainbuch.jp/fileadmin/Mediendatenbank/Japan/Documentation/Catalogue_brochures/Image-Booklet-Workholding-Automation_JP.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "HAINBUCH Japan K.K. · WORKHOLDING TECHNOLOGY",
+    "url": "https://www.hainbuch.jp/fileadmin/Mediendatenbank/Japan/Documentation/Catalogue_brochures/Image-Booklet-Workholding-Automation_JP.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1-152 Namik · Nakamura-Ku · Nagoya City · Aichi Pref. 453-0856 Japan",
+    "url": "https://www.hainbuch.jp/fileadmin/Mediendatenbank/Japan/Documentation/Catalogue_brochures/Image-Booklet-Workholding-Automation_JP.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本工作機械輸入協会 - MEMBER : ハインブッフ・ジャパン株式会社",
+    "url": "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=230",
+    "pass": 3
+   },
+   {
+    "quote": "ハインブッフ・ジャパン株式会社（HAINBUCH Japan K.K.）",
+    "url": "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=230",
+    "pass": 3
+   },
+   {
+    "quote": "「HAINBUCH」ブランドの製造販売代理店",
+    "url": "https://thai.emidas.com/ja/company/detail/276",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ＮＣネットワークは、利用者の皆様に快適かつ安心してサービスをご利用いただけるよう、個人情報に関する法令およびその他の規範を遵守するとともに、個人情報の扱い・保護に最大限の注意を払っています",
+    "url": "https://thai.emidas.com/ja/company/detail/276",
+    "pass": 3
+   },
+   {
+    "quote": "海外の子会社や代理店によりグローバルにサービスを提供しています",
+    "url": "https://www.hainbuch.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 3
+   },
+   {
+    "quote": "海外子会社11拠点 [中国2拠点、フランス、イギリス、イタリア、スウェーデン、スロバキア、アメリカ、オーストリア、メキシコ、日本]",
+    "url": "https://www.hainbuch.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 3
+   },
+   {
+    "quote": "世界に約40社の代理店",
+    "url": "https://www.hainbuch.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ハインブッフシステム： HAINBUCH システム — ハインブッフシステム： HAINBUCH システム hainbuch.jp https://www.hainbuch.jp > hainbuch.jp > 製品一覧",
+    "url": "https://www.hainbuch.jp/%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/%E3%83%8F%E3%82%A4%E3%83%B3%E3%83%96%E3%83%83%E3%83%95%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "SPANNTOP [nova] — SPANNTOP [nova] hainbuch.jp PDF https://www.hainbuch.jp > Japan > Spannfutter",
+    "url": "https://www.hainbuch.jp/fileadmin/Mediendatenbank/Japan/Documentation/Installation_manuals/Spannfutter/80001_0001_ja_10.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Hainbuch - Engineering Japan | ニュース — Hainbuch - Engineering Japan | ニュース engineering-japan.com https://www.engineering-japan.com > 306-hainbuch",
+    "url": "https://www.engineering-japan.com/companies/306-hainbuch",
+    "pass": 3
+   },
+   {
+    "quote": "ハインブッフが提案する ワークホールディングと ... — ハインブッフが提案する ワークホールディングと ... hainbuch.jp PDF https://www.hainbuch.jp > Catalogue_brochures > I...",
+    "url": "https://www.hainbuch.jp/fileadmin/Mediendatenbank/Japan/Documentation/Catalogue_brochures/Image-Booklet-Workholding-Automation_JP.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "HAINBUCH (THAILAND) CO., LTD. - EMIDAS — HAINBUCH (THAILAND) CO., LTD. - EMIDAS thai.emidas.com https://thai.emidas.com > company > detail",
+    "url": "https://thai.emidas.com/ja/company/detail/276",
+    "pass": 3
+   },
+   {
+    "quote": "会社| 愛好家は HAINBUCH に熱心です — 会社| 愛好家は HAINBUCH に熱心です hainbuch.jp https://www.hainbuch.jp > 会社概要",
+    "url": "https://www.hainbuch.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 3
+   },
+   {
+    "quote": "ハインブッフ システム — ハインブッフ システム hainbuch.jp https://www.hainbuch.jp",
+    "url": "https://www.hainbuch.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "hainbuch .com — hainbuch .com hainbuch.com https://www.hainbuch.com > ...",
+    "url": "https://www.hainbuch.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "HAINBUCH Japan K.K. - Jobs in Japan - CareerCross — HAINBUCH Japan K.K. - Jobs in Japan - CareerCross キャリアクロス https://www.careercross.com > detail-...",
+    "url": "https://www.careercross.com/en/company/detail-580702",
+    "pass": 3
+   },
+   {
+    "quote": "HAINBUCH America WORKHOLDING TECHNOLOGY | Collet ... — HAINBUCH America WORKHOLDING TECHNOLOGY | Collet ... HAINBUCH America https://www.hainbuchamerica.com",
+    "url": "https://www.hainbuchamerica.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Fast, flexible, and repeatable - HAINBUCH GmbH — Fast, flexible, and repeatable - HAINBUCH GmbH hainbuch.com PDF https://www.hainbuch.com > English > Success-stories",
+    "url": "https://www.hainbuch.com/fileadmin/Mediendatenbank/English/Company/Success-stories/Seeger-success-story-hydraulic-stationary-chuck-HYDROK.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "HAINBUCH America Corporation - LinkedIn — HAINBUCH America Corporation - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/hainbuch-america-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "ïndustry 4.0: Hainbuch goes digital and introduces automation ... — ïndustry 4.0: Hainbuch goes digital and introduces automation ... Industry EMEA https://www.industryemea.com > news",
+    "url": "https://www.industryemea.com/news/8578-%C3%AFndustry-4-0-hainbuch-goes-digital-and-introduces-automation-and-networked-manufacturing-solutions-at-the-amb",
+    "pass": 3
+   },
+   {
+    "quote": "Hainbuch Case Study - Icon Exhibitions — Hainbuch Case Study - Icon Exhibitions Icon Exhibitions https://www.iconexhibitions.co.uk > h...",
+    "url": "https://www.iconexhibitions.co.uk/hainbuch-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "History | The HAINBUCH story in a timeline — History | The HAINBUCH story in a timeline hainbuch.com https://www.hainbuch.com > history",
+    "url": "https://www.hainbuch.com/en/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "HAINBUCH America Corporation — HAINBUCH America Corporation IMTS 2026 https://directory.imts.com > exhibitor",
+    "url": "https://directory.imts.com/8_0/exhibitor/00006509/HAINBUCH-America-Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "ANNIVERSARY REPORT - HAINBUCH GmbH — ANNIVERSARY REPORT - HAINBUCH GmbH hainbuch.com PDF https://www.hainbuch.com > Downloads > report",
+    "url": "https://www.hainbuch.com/fileadmin/Mediendatenbank/English/Service/Downloads/report/HAINBUCH-report42_en.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Hainbuch GmbH Spannende Technik Headquarters — Hainbuch GmbH Spannende Technik Headquarters GraphIQ.ai https://graphiq.ai > Dossier",
+    "url": "https://graphiq.ai/dossier/hainbuch-gmbh-spannende-technik",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Tel. +81 52 485 4981 · Fax +81 52 485 4982 · sales@hainbuch.jp · www.hainbuch.jp",
+    "url": "https://www.hainbuch.jp/fileadmin/Mediendatenbank/Japan/Documentation/Catalogue_brochures/Image-Booklet-Workholding-Automation_JP.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "sales@hainbuchamerica.com",
+    "url": "https://www.hainbuchamerica.com/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "HAINBUCH America Corp. on X HAINBUCH America Corp. on X X https://x.com > status",
+    "url": "https://x.com/HAINBUCHAmerica/status/1835680136668045683",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "HAINBUCH America Corporation - LinkedIn HAINBUCH America Corporation - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/hainbuch-america-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "HAINBUCH UK - LinkedIn HAINBUCH UK - LinkedIn LinkedIn https://uk.linkedin.com > hainbuch-uk",
+    "url": "https://uk.linkedin.com/company/hainbuch-uk",
+    "pass": 3
+   },
+   {
+    "quote": "HAINBUCH America - Revolutionizing precision workholding ... HAINBUCH America - Revolutionizing precision workholding ... LinkedIn https://www.linkedin.com > hainbuch...",
+    "url": "https://www.linkedin.com/in/hainbuchamerica",
+    "pass": 3
+   },
+   {
+    "quote": "Jarred Roberts - HAINBUCH America Corporation - LinkedIn Jarred Roberts - HAINBUCH America Corporation - LinkedIn LinkedIn https://www.linkedin.com > jarred-ro...",
+    "url": "https://www.linkedin.com/in/jarred-roberts-68229285",
+    "pass": 3
+   },
+   {
+    "quote": "Hainbuch GmbH Celebrates 75 Years of Workholding ... Hainbuch GmbH Celebrates 75 Years of Workholding ... LinkedIn https://www.linkedin.com > posts > th...",
+    "url": "https://www.linkedin.com/posts/themachinemaker_workholding-innovation-production-activity-7434202105281662977-vbOi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Stefen Hainbuch - Facebook Stefen Hainbuch - Facebook Facebook https://www.facebook.com > ... > Digital creator",
+    "url": "https://www.facebook.com/stefen.hainbuch/",
+    "pass": 3
+   },
+   {
+    "quote": "Thomas Hainbuch (@tthetankengine) - Facebook Thomas Hainbuch (@tthetankengine) - Facebook Facebook https://www.facebook.com > tthetankengine",
+    "url": "https://www.facebook.com/tthetankengine/",
+    "pass": 3
+   },
+   {
+    "quote": "Adventmarkt Hainbuch - Facebook Adventmarkt Hainbuch - Facebook Facebook https://www.facebook.com > adventmarkt-hainbuch",
+    "url": "https://www.facebook.com/events/informationszentrum-ennskraftwerk-staning/adventmarkt-hainbuch/1743867550019253/",
+    "pass": 3
+   },
+   {
+    "quote": "HAINBUCH MÉXICO (@hainbuchmexico) - Facebook HAINBUCH MÉXICO (@hainbuchmexico) - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/hainbuchmexico/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hainbuch.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.hainbuch.jp/%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/%E3%83%8F%E3%82%A4%E3%83%B3%E3%83%96%E3%83%83%E3%83%95%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/40446/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hainbuch.jp/fileadmin/Mediendatenbank/Japan/Documentation/Installation_manuals/Spannfutter/80001_0001_ja_10.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.engineering-japan.com/companies/306-hainbuch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hainbuch.jp/fileadmin/Mediendatenbank/Japan/Documentation/Catalogue_brochures/Image-Booklet-Workholding-Automation_JP.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=230",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://thai.emidas.com/ja/company/detail/276",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hainbuch.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hainbuch.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.careercross.com/en/company/detail-580702",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hainbuchamerica.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/hainbuch-america-corporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.industrial-tool.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.industryemea.com/news/8578-%C3%AFndustry-4-0-hainbuch-goes-digital-and-introduces-automation-and-networked-manufacturing-solutions-at-the-amb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/hainbuch-america-corporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://directory.imts.com/8_0/exhibitor/00006509/HAINBUCH-America-Corporation",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/HAINBUCHAmerica/status/1835680136668045683",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/hainbuch-america-corporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/hainbuch-uk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/hainbuchamerica",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/jarred-roberts-68229285",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/stefen.hainbuch/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tthetankengine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/events/informationszentrum-ennskraftwerk-staning/adventmarkt-hainbuch/1743867550019253/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hainbuchmexico/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/themachinemaker_workholding-innovation-production-activity-7434202105281662977-vbOi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HAINBUCHAmerica/status/1835680136668045683",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Hainbuch",
+   "results": [
+    "https://www.hainbuch.com/en",
+    "https://www.hainbuchamerica.com/",
+    "https://www.hainbuch.jp/",
+    "https://shop.hainbuch.com/",
+    "https://hainbuch.partcommunity.com/",
+    "https://www.hainbuchamerica.com/products/",
+    "https://www.hainbuch.com/en/products/",
+    "https://www.hainbuchamerica.com/products/hainbuch-system/",
+    "http://www.info-tool.hainbuch.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Hainbuch 日本 導入",
+   "results": [
+    "https://www.hainbuch.jp/%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/%E3%83%8F%E3%82%A4%E3%83%B3%E3%83%96%E3%83%83%E3%83%95%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0/",
+    "https://metoree.com/companies/40446/",
+    "https://www.hainbuch.jp/fileadmin/Mediendatenbank/Japan/Documentation/Installation_manuals/Spannfutter/80001_0001_ja_10.pdf",
+    "https://www.engineering-japan.com/companies/306-hainbuch",
+    "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015986196/",
+    "https://www.hainbuch.jp/fileadmin/Mediendatenbank/Japan/Documentation/Installation_manuals/Spanndorne/80001_0111_ja_9.pdf",
+    "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=230",
+    "https://mono.ipros.com/company/detail/2080315/catalog/",
+    "https://en-hyouban.com/company/10200189563/kuchikomi/",
+    "https://www.hainbuch.com/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Hainbuch 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.hainbuch.jp/fileadmin/Mediendatenbank/Japan/Documentation/Catalogue_brochures/Image-Booklet-Workholding-Automation_JP.pdf",
+    "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=230",
+    "https://thai.emidas.com/ja/company/detail/276",
+    "https://www.hainbuch.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "https://metoree.com/companies/40446/",
+    "https://www.careercross.com/company/detail-580702",
+    "https://jobtalk.jp/companies/9352548",
+    "https://mect-japan.com/2025/visitor/Information/index/charge_no=421",
+    "https://fumadata.com/search/detail/2845391",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Hainbuch Japan",
+   "results": [
+    "https://www.hainbuch.jp/",
+    "https://www.hainbuch.com/en",
+    "https://www.careercross.com/en/company/detail-580702",
+    "https://www.hainbuchamerica.com/",
+    "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=230",
+    "https://www.okuma.com/partners/hainbuch-america",
+    "https://www.engineering-japan.com/companies/306-hainbuch",
+    "https://www.hainbuch.jp/会社概要",
+    "https://www.hainbuch.com/en/contact/contact-details/",
+    "https://www.careercross.com/en/company/jobs-580702"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Hainbuch manufacturing customer case study",
+   "results": [
+    "https://www.hainbuch.com/fileadmin/Mediendatenbank/English/Company/Success-stories/Seeger-success-story-hydraulic-stationary-chuck-HYDROK.pdf",
+    "https://www.linkedin.com/company/hainbuch-america-corporation",
+    "https://www.industrial-tool.com/case-studies",
+    "https://www.industryemea.com/news/8578-%C3%AFndustry-4-0-hainbuch-goes-digital-and-introduces-automation-and-networked-manufacturing-solutions-at-the-amb",
+    "https://www.iconexhibitions.co.uk/hainbuch-case-study/",
+    "https://www.hubs.com/case-studies/",
+    "https://www.all-about-industries.com/hainbuch-automation-solutions-efficiency-productivity-a-a6c2a1fb4300c7594c86ca7be0c98bd7/",
+    "https://www.geartechnology.com/videos/hainbuch-centrotex-demo",
+    "https://www.hainbuch.com/fileadmin/Mediendatenbank/English/Service/Downloads/report/HAINBUCH-report27_en.pdf",
+    "https://www.casestudies.com/company/hitachi-vantara/case-study/hainbuch-improves-operations-and-kpi-management"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Hainbuch white label OR reseller OR partner program",
+   "results": [
+    "https://www.hainbuch.com/en",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://webinone.com/reseller-program",
+    "https://wayfront.com/features/resellers",
+    "https://www.agentz.ai/partners",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.agencyplatform.com/seo-reseller-program/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Hainbuch founded funding employees revenue",
+   "results": [
+    "https://www.hainbuch.com/en/company/history/",
+    "https://www.linkedin.com/company/hainbuch-america-corporation",
+    "https://directory.imts.com/8_0/exhibitor/00006509/HAINBUCH-America-Corporation",
+    "https://www.hainbuch.com/fileadmin/Mediendatenbank/English/Service/Downloads/report/HAINBUCH-report42_en.pdf",
+    "https://graphiq.ai/dossier/hainbuch-gmbh-spannende-technik",
+    "https://fabricatingandmetalworking.com/hainbuch-america-pushing-the-boundaries-of-innovation-in-workholding/",
+    "https://www.owler.com/company/heidenhain",
+    "https://www.youtube.com/watch?v=jZPLMVAZKas",
+    "https://www.youtube.com/channel/UCgPNDosdZMi9kppC2wbUu3A",
+    "https://compworth.com/company/hainbuch-america-corporation"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Hainbuch",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/fab_kanano",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/shida_huit/n/n351e0b61240e",
+    "https://note.com/social_explorer/n/n7abe50fb1883",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Hainbuch",
+   "results": [
+    "https://x.com/HAINBUCHAmerica/status/1835680136668045683",
+    "https://x.com/search?q=%23cncvideos",
+    "https://x.com/hashtag/KITAGAWANORTHECH?src=hashtag_click",
+    "https://x.com/roteskreuznoe",
+    "https://x.com/hashtag/CADAVSHMEIP?src=hashtag_click",
+    "https://x.com/Miguel_Altuna",
+    "https://x.com/s6ZEXwllzbaWQDg/status/2111453352303513984?utm_source=yjrealtime&utm_medium=search"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Hainbuch",
+   "results": [
+    "https://www.linkedin.com/company/hainbuch-america-corporation",
+    "https://uk.linkedin.com/company/hainbuch-uk",
+    "https://www.linkedin.com/in/hainbuchamerica",
+    "https://www.linkedin.com/in/jarred-roberts-68229285",
+    "https://de.linkedin.com/company/hainbuch",
+    "https://www.linkedin.com/posts/themachinemaker_workholding-innovation-production-activity-7434202105281662977-vbOi",
+    "https://www.linkedin.com/in/timothy-j-wachs-a53b4620",
+    "https://www.linkedin.com/in/jason-maize-89a2aa27",
+    "https://ca.linkedin.com/in/jeff-hainbuch-487139106",
+    "https://uk.linkedin.com/company/hainbuch"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Hainbuch",
+   "results": [
+    "https://www.facebook.com/stefen.hainbuch/",
+    "https://www.facebook.com/tthetankengine/",
+    "https://www.facebook.com/events/informationszentrum-ennskraftwerk-staning/adventmarkt-hainbuch/1743867550019253/",
+    "https://www.facebook.com/hainbuchmexico/",
+    "https://www.facebook.com/TMTS.Taiwan/posts/%E5%87%B1%E5%9C%8B%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%B2%BE%E5%AF%86%E5%A4%BE%E6%8C%81-%E6%99%BA%E6%85%A7%E5%88%80%E5%85%B7-%EF%B8%8F%EF%B8%8F%E6%99%BA%E6%85%A7%E8%A3%BD%E9%80%A0%E6%96%B0%E7%B5%84%E5%90%88%E6%95%88%E7%8E%87%E8%88%87%E6%B0%B8%E7%BA%8C%E5%85%BC%E5%85%B7-%E5%87%B1%E5%9C%8B%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%B0%87%E6%96%BC-tmts-2026-%E5%B1%95%E5%87%BA%E5%85%A9%E5%A4%A7%E6%A0%B8%E5%BF%83%E6%8A%80%E8%A1%93hainbuch-%E7%B2%BE%E5%AF%86%E5%A4%BE%E6%8C%81%E7%B3%BB%E7%B5%B1%E6%A8%A1%E7%B5%84%E5%8C%96%E9%AB%98%E5%89%9B/1474818084651002/",
+    "https://www.facebook.com/hainbuchmexico/posts/detr%C3%A1s-de-cada-soluci%C3%B3n-hay-experiencia-en-hainbuch-contamos-con-un-equipo-exper/122299186604235951/",
+    "https://www.facebook.com/groups/1845908032375682/posts/3651263928506741/",
+    "https://www.facebook.com/hainbuchmexico/posts/no-todas-las-piezas-son-iguales-tu-sistema-de-sujeci%C3%B3n-tampoco-deber%C3%ADa-serlo-la/122314354160235951/",
+    "https://www.facebook.com/vacmotorsports/videos/minute-monday-today-the-professor-tony-salloum-breaks-down-the-difference-betwee/2863576844026361/",
+    "https://www.facebook.com/p/Hainbuch-UK-61586144372538/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Hainbuch note 社長",
+   "results": [
+    "https://www.hainbuch.com/en/company/history/",
+    "https://www.linkedin.com/posts/themachinemaker_workholding-innovation-production-activity-7434202105281662977-vbOi",
+    "https://www.hainbuch.com/en/company/about-us/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://x.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/leafworks_touch/m/m2b20fbb62728",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.hainbuch.com/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Hainbuch X 投稿",
+   "results": [
+    "https://www.hainbuch.com/en",
+    "https://www.hainbuchamerica.com/",
+    "https://x.com/HAINBUCHAmerica/status/1835680136668045683",
+    "https://directory.imts.com/8_0/exhibitor/00006509/HAINBUCH-America-Corporation",
+    "https://www.youtube.com/watch?v=Lotnult8IGY",
+    "https://www.youtube.com/channel/UCgPNDosdZMi9kppC2wbUu3A",
+    "https://www.geartechnology.com/videos/hainbuch-centrotex-demo",
+    "https://www.youtube.com/watch?v=jZPLMVAZKas",
+    "https://x.com/HAINBUCHAmerica/with_replies",
+    "https://x.com/hainbuch1957"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索13回）"
+ }
+}

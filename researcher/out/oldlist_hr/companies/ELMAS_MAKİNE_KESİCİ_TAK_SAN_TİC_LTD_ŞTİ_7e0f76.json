@@ -1,0 +1,384 @@
+{
+ "name": "ELMAS MAKİNE KESİCİ TAK SAN TİC LTD ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T22:05:06.602338+00:00",
+ "official_url": "https://www.elmaskeles.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Kanal açma, profil bileme, polisaj, puntasız ve satıh taşlama grupları.",
+    "url": "https://www.elmaskeles.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cardiff Premium 938 - Kanal Açma Taşı - 1A1 100×10×20×10 D64",
+    "url": "https://www.elmaskeles.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cardiff Premium 938 bağlayıcılı 1A1 geometrili kanal açma taşı. Ölçü: 100 × 10 × 20 × 10 mm; tane: D64; konsantrasyon: C100.",
+    "url": "https://www.elmaskeles.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cardiff Premium 938 - Kanal Açma Taşı - 1A1 125×12×20×10 D64",
+    "url": "https://www.elmaskeles.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cardiff Premium 938 bağlayıcılı 1A1 geometrili kanal açma taşı. Ölçü: 125 × 12 × 20 × 10 mm; tane: D64; konsantrasyon: C100.",
+    "url": "https://www.elmaskeles.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cardiff Premium 938 - Kanal Açma Taşı - 1A1 150×10×20×10 D64",
+    "url": "https://www.elmaskeles.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cardiff Premium 938 bağlayıcılı 1A1 geometrili kanal açma taşı. Ölçü: 150 × 10 × 20 × 10 mm; tane: D64; konsantrasyon: C100.",
+    "url": "https://www.elmaskeles.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cardiff Premium 938 - Kanal Açma Taşı - 1A1 100×6×20×10 D64",
+    "url": "https://www.elmaskeles.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cardiff Premium 938 bağlayıcılı 1A1 geometrili kanal açma taşı. Ölçü: 100 × 6 × 20 × 10 mm; tane: D64; konsantrasyon: C100.",
+    "url": "https://www.elmaskeles.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cardiff Premium 938 - Profil ve Alın Sivriltme Taşı - 12V9 150×25×20×10×3 D91",
+    "url": "https://www.elmaskeles.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cardiff Premium 938 bağlayıcılı 12V9 geometrili profil ve alın sivriltme taşı. Ölçü: 150 × 25 × 20 × 10 × 3 mm; tane: D91; konsantr...",
+    "url": "https://www.elmaskeles.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cardiff Premium 938 - Kanal Açma Taşı - 1A1 125×10×20×10 D64",
+    "url": "https://www.elmaskeles.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cardiff Premium 938 bağlayıcılı 1A1 geometrili kanal açma taşı. Ölçü: 125 × 10 × 20 × 10 mm; tane: D64; konsantrasyon: C100.",
+    "url": "https://www.elmaskeles.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/elmas-makine-kesici-tak-san-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ELMAS MAKİNE KESİCİ TAK SAN TİC LTD ŞTİ. - maktekfuari.com — Elmas Keleş is currently a leading company in its sector. Our company, which aims to grow technologically in the coming years, will have even more say in its sector and will offer much higher quality services to our valued customers.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/elmas-makine-kesici-tak-san-tic-ltd-sti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.elmaskeles.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://elmasmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmasmakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elmasmakina.com/index.php/bize-ulasin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/elmas-makine-kesici-tak-san-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elmasmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmasmakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmasmakina.com.tr/iletisim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elmasmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Elmas_Makina_Kesici_Takim_San_Ve_Tic_Ltd_Sti_en_4082033.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/elmas-makine-kesici-tak-san-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elmasmakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://dor.wa.gov/taxes-rates/retail-sales-tax/reseller-permits/how-verify-reseller-permits",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Elmas_Makina_Kesici_Takim_San_Ve_Tic_Ltd_Sti_en_4082033.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.cn/php/company-profile/TR/Elmas_Makina_Kesici_Takim_San_Ve_Tic_Ltd_Sti_en_4082033.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ae.kompass.com/c/elmas-makina-kesici-tak%C4%B1m-sanayi-ve-ticaret-ltd-sti/tr046394/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://in.kompass.com/en/c/elmas-makina-kesici-tak%C4%B1m-sanayi-ve-ticaret-ltd-sti/tr046394/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ELMAS MAKİNE KESİCİ TAK SAN TİC LTD ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ELMAS MAKİNE KESİCİ TAK SAN TİC LTD ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://elmasmakina.com/",
+    "https://www.elmasmakina.com.tr/",
+    "https://elmasmakina.com/index.php/bize-ulasin/",
+    "https://www.maktekfuari.com/brand/elmas-makine-kesici-tak-san-tic-ltd-sti",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.maktekfuari.com/en/brand/elmas-makine-kesici-tak-san-tic-ltd-sti",
+    "https://www.turkiye.gov.tr/gtb-ticari-isletme-ve-sirket-sorgulama"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELMAS MAKİNE KESİCİ TAK SAN TİC LTD ŞTİ. Japan",
+   "results": [
+    "https://elmasmakina.com/",
+    "https://www.elmasmakina.com.tr/",
+    "https://www.elmaskeles.com/",
+    "https://www.elmasmakina.com.tr/iletisim/",
+    "https://www.emis.com/php/company-profile/TR/Elmas_Makina_Kesici_Takim_San_Ve_Tic_Ltd_Sti_en_4082033.html",
+    "https://elmasmakina.com/index.php/bize-ulasin/",
+    "https://elmaskesici.com.tr/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELMAS MAKİNE KESİCİ TAK SAN TİC LTD ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://elmasmakina.com/",
+    "https://www.emis.com/php/company-profile/TR/Elmas_Makina_Kesici_Takim_San_Ve_Tic_Ltd_Sti_en_4082033.html",
+    "https://www.maktekfuari.com/en/product-detail/brand/elmas-makine-kesici-tak-san-tic-ltd-sti",
+    "https://www.elmasmakina.com.tr/",
+    "https://tr.linkedin.com/in/elmas-makina-a15a85110",
+    "https://www.elmasmakina.com.tr/uretim/",
+    "https://www.takimsan.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELMAS MAKİNE KESİCİ TAK SAN TİC LTD ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://dor.wa.gov/taxes-rates/retail-sales-tax/reseller-permits/how-verify-reseller-permits",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.sap.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELMAS MAKİNE KESİCİ TAK SAN TİC LTD ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Elmas_Makina_Kesici_Takim_San_Ve_Tic_Ltd_Sti_en_4082033.html",
+    "https://www.emis.cn/php/company-profile/TR/Elmas_Makina_Kesici_Takim_San_Ve_Tic_Ltd_Sti_en_4082033.html",
+    "https://ae.kompass.com/c/elmas-makina-kesici-takım-sanayi-ve-ticaret-ltd-sti/tr046394/",
+    "https://in.kompass.com/en/c/elmas-makina-kesici-takım-sanayi-ve-ticaret-ltd-sti/tr046394/",
+    "https://tr.kompass.com/c/elmas-makina-kesici-takım-sanayi-ve-ticaret-ltd-sti/tr046394/",
+    "https://tr.linkedin.com/in/elmas-makina-a15a85110",
+    "https://elmasmakina.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ELMAS MAKİNE KESİCİ TAK SAN TİC LTD ŞTİ.",
+   "results": [
+    "https://note.com/tag/ストリクスヘイヴンの秘密",
+    "https://note.com/santak/n/nc197c8c66d2e",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tag/金子光晴",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/santak/n/n948016e9dd94",
+    "https://note.com/shinsuke510/n/n383a2d993990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ELMAS MAKİNE KESİCİ TAK SAN TİC LTD ŞTİ.",
+   "results": [
+    "https://x.com/ElmasTesir",
+    "https://x.com/kesicialetler",
+    "https://jf.x.com/images/media-preview/2103621899872014571",
+    "https://x.com/TEKNKHIRD",
+    "https://x.com/kaankesicikonya",
+    "https://x.com/AtronmacMakine",
+    "https://x.com/TamirveTadilat/status/2106625368597610560"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ELMAS MAKİNE KESİCİ TAK SAN TİC LTD ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/in/elmas-makina-a15a85110",
+    "https://tr.linkedin.com/in/elmas-makina-9ab68513a",
+    "https://www.linkedin.com/pub/dir/Elmas/Makina",
+    "https://www.linkedin.com/company/elmas-yay-san-ti̇c-ve-ltd-şti̇",
+    "https://ca.linkedin.com/company/omegakesici",
+    "https://tr.linkedin.com/in/elmas-makina-kesici-takım-sanayi-401b562bb",
+    "https://tr.linkedin.com/in/erdoğan-taşcı-175605166"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ELMAS MAKİNE KESİCİ TAK SAN TİC LTD ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ELMAS MAKİNE KESİCİ TAK SAN TİC LTD ŞTİ. note 社長",
+   "results": [
+    "https://tr.linkedin.com/in/elmas-makina-a15a85110",
+    "https://tr.linkedin.com/in/elmas-makina-kesici-takım-sanayi-401b562bb",
+    "https://www.emis.com/php/company-profile/TR/Elmas_Makina_Kesici_Takim_San_Ve_Tic_Ltd_Sti_en_4082033.html",
+    "https://elmasmakina.com/",
+    "https://gb.kompass.com/c/elmas-makina-kesici-takım-sanayi-ve-ticaret-ltd-sti/tr046394/",
+    "https://www.elmasmakina.com.tr/",
+    "https://ae.kompass.com/c/elmas-makina-kesici-takım-sanayi-ve-ticaret-ltd-sti/tr046394/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELMAS MAKİNE KESİCİ TAK SAN TİC LTD ŞTİ. X 投稿",
+   "results": [
+    "https://elmasmakina.com/",
+    "https://tr.linkedin.com/in/elmas-makina-a15a85110",
+    "https://www.elmasmakina.com.tr/",
+    "https://tr.linkedin.com/in/elmas-makina-kesici-takım-sanayi-401b562bb",
+    "https://www.facebook.com/emt.elmas/",
+    "https://www.emis.com/php/company-profile/TR/Elmas_Makina_Kesici_Takim_San_Ve_Tic_Ltd_Sti_en_4082033.html",
+    "https://www.elmasmakina.com.tr/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

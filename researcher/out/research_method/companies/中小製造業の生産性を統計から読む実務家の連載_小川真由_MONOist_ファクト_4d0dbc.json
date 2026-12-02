@@ -8,9 +8,29 @@
  ],
  "context": "統計の読み方",
  "kind": "market",
- "researched_at": "2026-12-01T07:40:04.838072+00:00",
+ "researched_at": "2026-12-02T21:59:37.011529+00:00",
  "evidence": {
+  "突き合わせ・推定": [
+   {
+    "quote": "先進国では最低クラス、日本の「実質的な」平均給与の成長率を検証する",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この記事では、私たちの経済活動を体系的・網羅的に集計した経済統計であるSNAと、企業会計の類似性について、統計データで検証した結果をご紹介します",
+    "url": "https://newspicks.com/topics/ogawa-tech/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
   "実例": [
+   {
+    "quote": "私たちの給料は「付加価値の分配」の結果、ってどういうことだろう？",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "この記事では、私たち中小企業が持続的に成長していくための取り組み事例として、東京都の城東地区4社が連携して挑戦する「ものづくり人材・技能継承プラットフォーム」について、そのねらいと概要についてご紹介します",
     "url": "https://newspicks.com/topics/ogawa-tech/",
@@ -42,29 +62,97 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "手順・やり方": [
+  "一次情報の探し方": [
    {
     "quote": "経済統計データを参照しながら、中小企業が付加価値を重視する付加価値経営を実践していく考え方や方法について共有していきます",
-    "url": "https://newspicks.com/topics/ogawa-tech/",
+    "url": "https://ogawa-tech.jp/company/articles/",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "先達のやり方は、正解ではない",
-    "url": "https://newspicks.com/topics/ogawa-tech/",
+    "quote": "統計から見ると経済活動はどのように変化した？",
+    "url": "https://ogawa-tech.jp/company/articles/",
     "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "突き合わせ・推定": [
+    "first_seen": "2026-12-02"
+   },
    {
-    "quote": "この記事では、私たちの経済活動を体系的・網羅的に集計した経済統計であるSNAと、企業会計の類似性について、統計データで検証した結果をご紹介します",
-    "url": "https://newspicks.com/topics/ogawa-tech/",
+    "quote": "公共的な仕事の価値とは？統計から見る公務の特徴",
+    "url": "https://ogawa-tech.jp/company/articles/",
     "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "一次情報の探し方": [
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "誰のお金が増えたのか？ 2024年 資金循環統計 ストック&フロー",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "医療・福祉の賃金水準は高いのか？ - 労働者が大幅増加する分野の統計的特徴",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本企業はどれだけ稼ぎ、儲けたのか？ 2024年 法人企業統計調査 フロー編",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本企業はどれだけ貯め込んでいるのか？ 2024年 法人企業統計調査 ストック編",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本人の給料は増えたのか？ 2024年 民間給与実態統計調査",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "人口減少でも増える日本の労働者 2024年 民間給与実態統計調査",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "大手・中小企業の給与は上がったのか？ 2024年 民間給与実態統計調査",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "統計から見ると日本の経済活動はどう変わった？ 経済活動別 国内総生産・就業者数",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2025年 日本の「お金」はどれだけ増えた？ 資金循環統計による金融資産・負債残高",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "経済統計(SNA)と企業会計の類似性とは？ 所得支出勘定と損益計算書",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本企業の利益は増えたのか？ 2025年 法人企業統計調査 フロー面",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本企業の資産はどれだけ増えた？ 2025年 法人企業統計調査 ストック面",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "経済統計データを参照しながら、中小企業が付加価値を重視する付加価値経営を実践していく考え方や方法について共有していきます",
     "url": "https://newspicks.com/topics/ogawa-tech/",
@@ -155,48 +243,62 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "経済統計データを参照しながら、中小企業が付加価値を重視する付加価値経営を実践していく考え方や方法について共有していきます",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "5軸加工の上手な活用方法とは？",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "工業が縮小する工業立国である日本、歪な「日本型グローバリズム」とは",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「人口減による経済停滞」は本当か？ 自己実現型停滞から脱するために必要なもの",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本型グローバリズム 実は産業の空洞化は日本だけ",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "経済統計データを参照しながら、中小企業が付加価値を重視する付加価値経営を実践していく考え方や方法について共有していきます",
+    "url": "https://newspicks.com/topics/ogawa-tech/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "先達のやり方は、正解ではない",
+    "url": "https://newspicks.com/topics/ogawa-tech/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/xborder/n/n98883cf6a464",
+    "url": "https://monoist.itmedia.co.jp/mn/series/22843/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ogawa_tech/n/n50af1e1e8268",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/chic_deer1160/n/n69df2434bb0e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/keiei_lab_note/n/nbfb89bcc221f",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/light_laelia6722/n/n2a84d5e8fa4c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ai_funtouki/n/n5fe9657894d3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://tokyo-fabhub.com/ogawa-monoist/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jp.meviy.misumi-ec.com/info/ja/writer/ogawa/",
+    "url": "https://mono.ipros.com/news/detail/94709/",
     "status": "ok",
     "method": "http"
    },
@@ -206,14 +308,84 @@
     "method": "http"
    },
    {
+    "url": "https://newspicks.com/news/10647184/body/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2106/14/news001_2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/OgawaSeisakusho",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://podcasts.apple.com/us/podcast/21-%E7%94%BA%E5%B7%A5%E5%A0%B4%E3%81%AE%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%8C%E7%B5%B1%E8%A8%88%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A7%E8%AA%AD%E3%81%BF%E8%A7%A3%E3%81%8F-%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AC%E6%97%A5%E6%9C%AC%E3%81%AE%E5%AE%89%E3%81%84%E8%B3%83%E9%87%91-%E5%89%8D%E7%B7%A8/id1842025653?i=1000792635616&l=ko",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/speaking-hall/202112-1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://senkenkeizai.com/2021/10/%E3%80%8C%E4%B8%AD%E5%B0%8F%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E3%80%81%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E3%81%AE%E7%94%9F%E3%81%8D%E3%82%8B%E9%81%93%E3%80%8D%EF%BC%881118%E3%80%81%E5%B0%8F/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.meviy.misumi-ec.com/info/ja/blog/ogawa2/35112/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokyo-fabhub.com/ogawa-monoist/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokyo-fabhub.com/keizai-hanashi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ogawa_tech/m/m3f6ab608ca2e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mejapan.com/09_172.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.meviy.misumi-ec.com/info/ja/writer/ogawa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://x.com/OgawaSeisakusho/status/1493396169623764996",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://www.machinist.co.jp/2022/10/17371/",
+    "url": "https://podcasts.apple.com/jp/podcast/21-%E7%94%BA%E5%B7%A5%E5%A0%B4%E3%81%AE%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%8C%E7%B5%B1%E8%A8%88%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A7%E8%AA%AD%E3%81%BF%E8%A7%A3%E3%81%8F-%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AC%E6%97%A5%E6%9C%AC%E3%81%AE%E5%AE%89%E3%81%84%E8%B3%83%E9%87%91-%E5%89%8D%E7%B7%A8/id1842025653?i=1000792635616",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://open.spotify.com/episode/08Kq2HdSYwSphScjQcj81T",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://monoist.itmedia.co.jp/mn/articles/2310/24/news005_2.html",
@@ -221,34 +393,34 @@
     "method": "http"
    },
    {
-    "url": "https://jpc.jpc-net.jp/eng/stats/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mckinsey.com/~/media/mckinsey/mckinsey+global+institute/our+research/a+microscope+on+small+businesses+the+productivity+opportunity+by+country/a-microscope-on-small-businesses-japan.pdf",
-    "status": "network_error:ReadTimeout",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.meti.go.jp/english/statistics/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.oecd.org/en/publications/oecd-compendium-of-productivity-indicators-2026_734a5e68-en/full-report/labour-productivity-patterns-across-firm-sizes_7edc4fb8.html",
+    "url": "https://cepr.org/voxeu/columns/japans-productivity-transformation-within-firm-stagnation-market-driven-reallocation",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://note.com/kens_reading1/n/n50c3f4f71134?hl=en",
-    "status": "ok",
+    "url": "https://www.oecd.org/en/publications/oecd-compendium-of-productivity-indicators-2025_b024d9e1-en/full-report/productivity-in-smes-and-large-firms_968cffa9.html",
+    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.statista.com/topics/13372/smes-in-japan/",
+    "url": "https://www.brookings.edu/wp-content/uploads/2020/01/es-1.30.20-bailybosworthdoshi.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nber.org/system/files/chapters/c8452/c8452.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.apo-tokyo.org/wp-content/uploads/2025/06/SME-Productivity-and-Innovation-in-Asia_PUB.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.boj.or.jp/en/research/wps_rev/wps_2022/data/wp22e10.pdf",
+    "status": "ok",
+    "method": "pdf"
    }
   ]
  },
@@ -256,73 +428,113 @@
   {
    "query": "中小製造業の生産性を統計から読む実務家の連載（小川真由 MONOist「ファクトから考える中小製造業の生きる道」：資本金区分・時間あたり・為替） site:note.com",
    "results": [
-    "https://note.com/xborder/n/n98883cf6a464",
-    "https://note.com/ogawa_tech/n/n50af1e1e8268",
-    "https://note.com/chic_deer1160/n/n69df2434bb0e",
-    "https://note.com/keiei_lab_note/n/nbfb89bcc221f",
-    "https://note.com/light_laelia6722/n/n2a84d5e8fa4c",
-    "https://note.com/ai_funtouki/n/n5fe9657894d3",
-    "https://note.com/sghr_tkn/n/n3fdd6b4b0a55"
+    "https://monoist.itmedia.co.jp/mn/series/22843/",
+    "https://mono.ipros.com/news/detail/94709/",
+    "https://jp.meviy.misumi-ec.com/info/ja/category/blog/ogawa2/",
+    "https://newspicks.com/news/10647184/body/",
+    "https://monoist.itmedia.co.jp/mn/articles/2106/14/news001_2.html",
+    "https://x.com/OgawaSeisakusho",
+    "https://tokyo-fabhub.com/keizai-hanashi/",
+    "https://note.com/ogawa_tech/m/m3f6ab608ca2e",
+    "https://www.mejapan.com/09_172.html",
+    "https://note.com/xborder/n/n98883cf6a464"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "中小製造業の生産性を統計から読む実務家の連載（小川真由 MONOist「ファクトから考える中小製造業の生きる道」：資本金区分・時間あたり・為替） note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://monoist.itmedia.co.jp/mn/series/22843/",
+    "https://podcasts.apple.com/us/podcast/21-%E7%94%BA%E5%B7%A5%E5%A0%B4%E3%81%AE%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%8C%E7%B5%B1%E8%A8%88%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A7%E8%AA%AD%E3%81%BF%E8%A7%A3%E3%81%8F-%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AC%E6%97%A5%E6%9C%AC%E3%81%AE%E5%AE%89%E3%81%84%E8%B3%83%E9%87%91-%E5%89%8D%E7%B7%A8/id1842025653?i=1000792635616&l=ko",
+    "https://mono.ipros.com/news/detail/94709/",
+    "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/speaking-hall/202112-1/",
+    "https://senkenkeizai.com/2021/10/%E3%80%8C%E4%B8%AD%E5%B0%8F%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E3%80%81%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E3%81%AE%E7%94%9F%E3%81%8D%E3%82%8B%E9%81%93%E3%80%8D%EF%BC%881118%E3%80%81%E5%B0%8F/",
+    "https://ogawa-tech.jp/company/articles/",
+    "https://x.com/OgawaSeisakusho",
+    "https://jp.meviy.misumi-ec.com/info/ja/blog/ogawa2/35112/",
+    "https://monoist.itmedia.co.jp/mn/articles/2106/14/news001_2.html",
+    "https://tokyo-fabhub.com/ogawa-monoist/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "中小製造業の生産性を統計から読む実務家の連載（小川真由 MONOist「ファクトから考える中小製造業の生きる道」：資本金区分・時間あたり・為替） やり方",
    "results": [
-    "https://tokyo-fabhub.com/ogawa-monoist/",
-    "https://jp.meviy.misumi-ec.com/info/ja/writer/ogawa/",
+    "https://monoist.itmedia.co.jp/mn/series/22843/",
+    "https://mono.ipros.com/news/detail/94709/",
     "https://jp.meviy.misumi-ec.com/info/ja/category/blog/ogawa2/",
-    "https://x.com/OgawaSeisakusho/status/1493396169623764996",
-    "https://www.machinist.co.jp/2022/10/17371/",
-    "https://monoist.itmedia.co.jp/mn/articles/2310/24/news005_2.html",
-    "https://podcasts.apple.com/jp/podcast/21-町工場の経営者が統計データで読み解く-インフレ日本の安い賃金-前編/id1842025653?i=1000792635616"
+    "https://newspicks.com/news/10647184/body/",
+    "https://monoist.itmedia.co.jp/mn/articles/2106/14/news001_2.html",
+    "https://x.com/OgawaSeisakusho",
+    "https://tokyo-fabhub.com/keizai-hanashi/",
+    "https://note.com/ogawa_tech/m/m3f6ab608ca2e",
+    "https://www.mejapan.com/09_172.html",
+    "https://tokyo-fabhub.com/ogawa-monoist/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "中小製造業の生産性を統計から読む実務家の連載（小川真由 MONOist「ファクトから考える中小製造業の生きる道」：資本金区分・時間あたり・為替） 事例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://monoist.itmedia.co.jp/mn/series/22843/",
+    "https://podcasts.apple.com/us/podcast/21-%E7%94%BA%E5%B7%A5%E5%A0%B4%E3%81%AE%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%8C%E7%B5%B1%E8%A8%88%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A7%E8%AA%AD%E3%81%BF%E8%A7%A3%E3%81%8F-%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AC%E6%97%A5%E6%9C%AC%E3%81%AE%E5%AE%89%E3%81%84%E8%B3%83%E9%87%91-%E5%89%8D%E7%B7%A8/id1842025653?i=1000792635616&l=ko",
+    "https://mono.ipros.com/news/detail/94709/",
+    "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/speaking-hall/202112-1/",
+    "https://senkenkeizai.com/2021/10/%E3%80%8C%E4%B8%AD%E5%B0%8F%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E3%80%81%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E3%81%AE%E7%94%9F%E3%81%8D%E3%82%8B%E9%81%93%E3%80%8D%EF%BC%881118%E3%80%81%E5%B0%8F/",
+    "https://ogawa-tech.jp/company/articles/",
+    "https://x.com/OgawaSeisakusho",
+    "https://jp.meviy.misumi-ec.com/info/ja/blog/ogawa2/35112/",
+    "https://monoist.itmedia.co.jp/mn/articles/2106/14/news001_2.html",
+    "https://tokyo-fabhub.com/ogawa-monoist/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "SME manufacturing productivity statistics practitioner column Japan per hour capital size",
    "results": [
-    "https://jpc.jpc-net.jp/eng/stats/index.html",
-    "https://www.mckinsey.com/~/media/mckinsey/mckinsey+global+institute/our+research/a+microscope+on+small+businesses+the+productivity+opportunity+by+country/a-microscope-on-small-businesses-japan.pdf",
-    "https://www.meti.go.jp/english/statistics/",
-    "https://www.oecd.org/en/publications/oecd-compendium-of-productivity-indicators-2026_734a5e68-en/full-report/labour-productivity-patterns-across-firm-sizes_7edc4fb8.html",
-    "https://note.com/kens_reading1/n/n50c3f4f71134?hl=en",
-    "https://www.statista.com/topics/13372/smes-in-japan/",
-    "https://www.jpc-net.jp/research/rd/db/"
+    "https://cepr.org/voxeu/columns/japans-productivity-transformation-within-firm-stagnation-market-driven-reallocation",
+    "https://www.oecd.org/en/publications/oecd-compendium-of-productivity-indicators-2025_b024d9e1-en/full-report/productivity-in-smes-and-large-firms_968cffa9.html",
+    "https://www.brookings.edu/wp-content/uploads/2020/01/es-1.30.20-bailybosworthdoshi.pdf",
+    "https://www.nber.org/system/files/chapters/c8452/c8452.pdf",
+    "https://www.apo-tokyo.org/wp-content/uploads/2025/06/SME-Productivity-and-Innovation-in-Asia_PUB.pdf",
+    "https://www.boj.or.jp/en/research/wps_rev/wps_2022/data/wp22e10.pdf",
+    "https://www.jcer.or.jp/english/how-productive-is-the-japanese-manufacturing-sector",
+    "https://www.employee-monitoring.net/blog/workplace-productivity-statistics-by-country",
+    "https://www.pecc.org/resources/labor/1337-human-capacity-building-in-smes-japanese-experiences-and-regional-challenges/file",
+    "https://jpc.jpc-net.jp/eng/stats/index.html"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:note.com 中小製造業の生産性を統計から読む実務家の連載（小川真由 MONOist「ファクトから考える中小製造業の生きる道」：資本金区分・時間あたり・為替）",
    "results": [
-    "https://note.com/xborder/n/n98883cf6a464",
+    "https://note.com/xborder/n/n96a630a86a23",
+    "https://note.com/kens_reading1/n/n502ebeaf1635",
     "https://note.com/chic_deer1160/n/n69df2434bb0e",
     "https://note.com/keiei_lab_note/n/nbfb89bcc221f",
-    "https://note.com/kens_reading1/n/n502ebeaf1635",
     "https://note.com/ai_funtouki/n/n5fe9657894d3",
-    "https://note.com/light_laelia6722/n/n2a84d5e8fa4c",
-    "https://note.com/xborder/n/n96a630a86a23"
+    "https://note.com/kens_reading1/n/n17626df2cb9d",
+    "https://note.com/light_laelia6722/n/n2a84d5e8fa4c"
    ],
    "engines": [
     "ddgs:google"
@@ -334,14 +546,14 @@
    "results": [
     "https://x.com/OgawaSeisakusho/status/1493396169623764996",
     "https://x.com/OgawaSeisakusho/status/2058657237661569341",
-    "https://x.com/OgawaSeisakusho/status/2022859045397569812",
-    "https://x.com/OgawaSeisakusho/status/2028996596885520632",
     "https://x.com/ogawaseisakusho/status/2065542442812924243",
-    "https://x.com/OgawaSeisakusho/status/2100329360326811983",
-    "https://x.com/OgawaSeisakusho/status/2028709706248724601"
+    "https://x.com/OgawaSeisakusho/status/2028996596885520632",
+    "https://x.com/OgawaSeisakusho/status/2022859045397569812",
+    "https://x.com/OgawaSeisakusho/status/2028709706248724601",
+    "https://x.com/OgawaSeisakusho/status/2100329360326811983"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -365,71 +577,224 @@
    "query": "site:facebook.com 中小製造業の生産性を統計から読む実務家の連載（小川真由 MONOist「ファクトから考える中小製造業の生きる道」：資本金区分・時間あたり・為替）",
    "results": [
     "https://www.facebook.com/MONOist/posts/本連載ではあらためて中小製造業がiot導入を進められるように成功事例を基に実践的な手順を紹介していく第5回はiotを活用した品質管理の強化に向けて検査結果や製造/1287604233365852/",
+    "https://www.facebook.com/seisanzaimarketingmagazine/",
     "https://www.facebook.com/MONOist/posts/本連載ではあらためて中小製造業がiot導入を進められるように成功事例を基に実践的な手順を紹介していく第2回のテーマはiot導入成功に向けた進め方だ経営者が何をす/1084608593665418/",
-    "https://www.facebook.com/itckyoto/posts/コラム中小製造業の中国における情報システム活用のツボを更新国際経験豊富でグローバル人材育成センターのアドバイザーをされている坂口幸雄さんのコラムですポイントはや/474143539311570/",
     "https://www.facebook.com/recruit.ms.co.jp/posts/連載コラム本連載では中小企業の組織づくりをテーマに組織における階層別育成の考え方をご紹介しています第7回は中堅社員のなかでもリーダークラスに期待される能力や役割/1192270316243240/",
-    "https://www.facebook.com/mobio.osaka/posts/aiを活用したいけれど何から始めればいいitツールを導入しても現場で使いこなせるか心配そんな中小製造業の皆さまに向けたセミナーを開催します今回のテーマは中小製造/1587597330069604/",
     "https://www.facebook.com/p/一般社団法人おかやま中小企業支援実務家協議会-100057524054914/",
-    "https://www.facebook.com/hiroshi.kanaya/videos/ビジネスフェア2024企業をつなぐ未来を創る中小企業の未来を支える賃上げと生産性向上のカギ今日は人気経済アナリストの馬渕磨理子さんが中小企業がこれからの時代に取/3621606794797132/"
+    "https://www.facebook.com/hiroshi.kanaya/videos/ビジネスフェア2024企業をつなぐ未来を創る中小企業の未来を支える賃上げと生産性向上のカギ今日は人気経済アナリストの馬渕磨理子さんが中小企業がこれからの時代に取/3621606794797132/",
+    "https://www.facebook.com/jkeiei/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "中小製造業の生産性を統計から読む実務家の連載（小川真由 MONOist「ファクトから考える中小製造業の生きる道」：資本金区分・時間あたり・為替） note 社長",
    "results": [
-    "https://tokyo-fabhub.com/ogawa-monoist/",
-    "https://jp.meviy.misumi-ec.com/info/ja/writer/ogawa/",
-    "https://jp.meviy.misumi-ec.com/info/ja/category/blog/ogawa2/",
-    "https://note.com/xborder/n/n98883cf6a464",
-    "https://monoist.itmedia.co.jp/mn/articles/2310/24/news005_2.html",
-    "https://note.com/xborder/n/n96a630a86a23",
-    "https://podcasts.apple.com/jp/podcast/21-町工場の経営者が統計データで読み解く-インフレ日本の安い賃金-前編/id1842025653?i=1000792635616"
+    "https://monoist.itmedia.co.jp/mn/series/22843/",
+    "https://podcasts.apple.com/us/podcast/21-%E7%94%BA%E5%B7%A5%E5%A0%B4%E3%81%AE%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%8C%E7%B5%B1%E8%A8%88%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A7%E8%AA%AD%E3%81%BF%E8%A7%A3%E3%81%8F-%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AC%E6%97%A5%E6%9C%AC%E3%81%AE%E5%AE%89%E3%81%84%E8%B3%83%E9%87%91-%E5%89%8D%E7%B7%A8/id1842025653?i=1000792635616&l=ko",
+    "https://mono.ipros.com/news/detail/94709/",
+    "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/speaking-hall/202112-1/",
+    "https://senkenkeizai.com/2021/10/%E3%80%8C%E4%B8%AD%E5%B0%8F%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E3%80%81%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E3%81%AE%E7%94%9F%E3%81%8D%E3%82%8B%E9%81%93%E3%80%8D%EF%BC%881118%E3%80%81%E5%B0%8F/",
+    "https://ogawa-tech.jp/company/articles/",
+    "https://x.com/OgawaSeisakusho",
+    "https://jp.meviy.misumi-ec.com/info/ja/blog/ogawa2/35112/",
+    "https://monoist.itmedia.co.jp/mn/articles/2106/14/news001_2.html",
+    "https://tokyo-fabhub.com/ogawa-monoist/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "中小製造業の生産性を統計から読む実務家の連載（小川真由 MONOist「ファクトから考える中小製造業の生きる道」：資本金区分・時間あたり・為替） X 投稿",
    "results": [
-    "https://tokyo-fabhub.com/ogawa-monoist/",
-    "https://jp.meviy.misumi-ec.com/info/ja/writer/ogawa/",
-    "https://x.com/OgawaSeisakusho/status/1493396169623764996",
+    "https://monoist.itmedia.co.jp/mn/series/22843/",
+    "https://mono.ipros.com/news/detail/94709/",
     "https://jp.meviy.misumi-ec.com/info/ja/category/blog/ogawa2/",
-    "https://note.com/xborder/n/n98883cf6a464",
-    "https://monoist.itmedia.co.jp/mn/articles/2310/24/news005_2.html",
-    "https://podcasts.apple.com/jp/podcast/21-町工場の経営者が統計データで読み解く-インフレ日本の安い賃金-前編/id1842025653?i=1000792635616"
+    "https://newspicks.com/news/10647184/body/",
+    "https://monoist.itmedia.co.jp/mn/articles/2106/14/news001_2.html",
+    "https://x.com/OgawaSeisakusho",
+    "https://tokyo-fabhub.com/keizai-hanashi/",
+    "https://note.com/ogawa_tech/m/m3f6ab608ca2e",
+    "https://www.mejapan.com/09_172.html",
+    "https://tokyo-fabhub.com/ogawa-monoist/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "SME manufacturing productivity statistics practitioner column Japan per hour capital size site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/ryo1989_the-shift-in-sme-productivity-from-back-office-activity-7442573780780216320-l-wg",
-    "https://www.linkedin.com/pulse/japan-key-base-market-manufacturing-productivity-landscape-veauf",
-    "https://www.linkedin.com/pulse/japans-productivity-paradox-why-more-people-hasnt-meant-hoshino-tlxic",
-    "https://www.linkedin.com/posts/hirotaka-mizutani-60a8b324_japans-sme-landscape-2024-key-insights-activity-7273230993249964033-IWTm",
-    "https://www.linkedin.com/pulse/japan-digital-manufacturing-market-mspkc/",
-    "https://www.linkedin.com/pulse/japan-uldpe-market-manufacturing-productivity-landscape-phvgf",
-    "https://www.linkedin.com/posts/michal-trunec-aa243835_japan-is-the-worlds-4th-largest-economy-activity-7471046265364033536-qWHc"
+    "https://fr.linkedin.com/in/dirk-pilat-a1574a8",
+    "https://www.linkedin.com/pulse/state-union-2026-stronger-more-independent-europe-von-der-leyen-ldyxc",
+    "https://www.linkedin.com/in/minevichm",
+    "https://www.linkedin.com/in/tanujkaria",
+    "https://hk.linkedin.com/in/carmanchan",
+    "https://www.linkedin.com/in/richardplatt",
+    "https://www.linkedin.com/in/ilaria-raniero/it",
+    "https://uk.linkedin.com/in/daniel-turner-140ba61b4",
+    "https://fr.linkedin.com/in/cem-%C3%B6zg%C3%BCzel-9a7a3031",
+    "https://in.linkedin.com/in/parakhshah"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {
-  "失敗・落とし穴": "記載なし（読んだ18頁・検索12回）"
+  "失敗・落とし穴": "記載なし（読んだ26頁・検索12回）"
  },
- "new_this_run": {},
- "runs": 5,
+ "new_this_run": {
+  "突き合わせ・推定": [
+   {
+    "quote": "先進国では最低クラス、日本の「実質的な」平均給与の成長率を検証する",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "私たちの給料は「付加価値の分配」の結果、ってどういうことだろう？",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "経済統計データを参照しながら、中小企業が付加価値を重視する付加価値経営を実践していく考え方や方法について共有していきます",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "統計から見ると経済活動はどのように変化した？",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公共的な仕事の価値とは？統計から見る公務の特徴",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "誰のお金が増えたのか？ 2024年 資金循環統計 ストック&フロー",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "医療・福祉の賃金水準は高いのか？ - 労働者が大幅増加する分野の統計的特徴",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本企業はどれだけ稼ぎ、儲けたのか？ 2024年 法人企業統計調査 フロー編",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本企業はどれだけ貯め込んでいるのか？ 2024年 法人企業統計調査 ストック編",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本人の給料は増えたのか？ 2024年 民間給与実態統計調査",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "人口減少でも増える日本の労働者 2024年 民間給与実態統計調査",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "大手・中小企業の給与は上がったのか？ 2024年 民間給与実態統計調査",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "統計から見ると日本の経済活動はどう変わった？ 経済活動別 国内総生産・就業者数",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2025年 日本の「お金」はどれだけ増えた？ 資金循環統計による金融資産・負債残高",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "経済統計(SNA)と企業会計の類似性とは？ 所得支出勘定と損益計算書",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本企業の利益は増えたのか？ 2025年 法人企業統計調査 フロー面",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本企業の資産はどれだけ増えた？ 2025年 法人企業統計調査 ストック面",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "経済統計データを参照しながら、中小企業が付加価値を重視する付加価値経営を実践していく考え方や方法について共有していきます",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "5軸加工の上手な活用方法とは？",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "工業が縮小する工業立国である日本、歪な「日本型グローバリズム」とは",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「人口減による経済停滞」は本当か？ 自己実現型停滞から脱するために必要なもの",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本型グローバリズム 実は産業の空洞化は日本だけ",
+    "url": "https://ogawa-tech.jp/company/articles/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
+ },
+ "runs": 6,
  "first_researched_at": "2026-11-08T12:19:56.082302+00:00"
 }

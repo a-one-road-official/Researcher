@@ -3091,6 +3091,11 @@
 - 「Interspectral will be exhibiting at TCT Japan, 2025!」（https://interspectral.com/news/）
 - 「Interspectral is kicking off 2025 by participating for the first trade exhibition in Japan at TCT Japan 2025, the country’s premier event for additive manufacturing and 3D printing. TCT Japan creates…」（https://interspectral.com/news/）
 
+## Linde AMT GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「Hyogo Pref., 679-5641 Japan」（https://www.linde-amt.com/about-us/locations）
+- 「Saitmama Pref., 364-0028 Japan」（https://www.linde-amt.com/about-us/locations）
+- 「Saitama Pref, 330-0063 Japan」（https://www.linde-amt.com/about-us/locations）
+
 ## LÖMI GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Neue Handels­vertretung für Japan, Korea und Taiwan | LÖMI」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
 - 「Neue Handels­vertretung für Japan, Korea und Taiwan」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
@@ -3109,6 +3114,9 @@
 - 「MachineWorks社のGPU技術が、Hexagonの最新NC加工（CNC）シミュレーションソフトNCSIMULに採用 | CAD Japan.com（大塚商会）」（https://www.cadjapan.com/news/2026/d20260609_01.html）
 - 「MachineWorks社がCNCシミュレーションソフトウェア「MachineWorks v8.6」をリリース | CAD Japan.com（大塚商会）」（https://www.cadjapan.com/news/2024/d20240830_01.html）
 - 「. Since then MachineWorks Ltd has been a wholly owned subsidiary of Heidenhain, but continues to operate as an independent British limited company, providing advanced 3D software libraries to a wide range of customers in the manufacturing, construction, dental and medical markets.」（https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/）
+
+## Matsuura Europe GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「4-201 Higashimorida, Fukui-city 910-8530 Japan」（https://www.matsuura.co.jp/english/company/office）
 
 ## Metalpine GmbH（https://www.metalpine.at）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）
@@ -3214,10 +3222,18 @@
 - 「From Burgundy to the 24 Hours of Le Mans: Enzo Peugeot, the 20-Year-Old European Champion with a Japanese Mother」（https://note.com/winenokaori/n/n801632351055?hl=en）
 - 「. Born to a French father and a Japanese mother, he is a 20-year-old who grew up in Burgundy.」（https://note.com/winenokaori/n/n801632351055?hl=en）
 
+## EMIL FREI（https://www.emilfrei.com/）
+- 「Japan New Energy and Industrial Technology Development Organizat ion」（https://windenergy.co.jp/ieawindseminar/12th_slide/Task46_%E7%94%B0%E4%B8%AD%E6%A7%98.pdf）
+
 ## FIBRECOAT（https://www.fibrecoat.com/）
 - 「When partnering with international startups, the biggest challenge is rarely discovering new technologies. The real challenge is determining whether both the technology and the company behind it are the right fit for the Japanese market—before your competitors do.」（https://www.start2.group/customer-stories/fibrecoat-accelerating-market-entry-into-japan-how-early-access-reduced-risk-and-accelerated-market-entry）
 - 「This case study explores how FibreCoat, a German deep-tech materials company, successfully entered the Japanese market with support from Start2 Group through the German Accelerator Japan program.」（https://www.start2.group/customer-stories/fibrecoat-accelerating-market-entry-into-japan-how-early-access-reduced-risk-and-accelerated-market-entry）
 - 「Through the German Accelerator Japan program, Start2 Group supported FibreCoat throughoutits market entry journey by providing:」（https://www.start2.group/customer-stories/fibrecoat-accelerating-market-entry-into-japan-how-early-access-reduced-risk-and-accelerated-market-entry）
+
+## FRP SERVICES（https://frpservices.fr/）
+- 「Japan, USA, Singapore, Dubai, China and France」（https://frpservices.fr/）
+- 「Nishi-ku, Osaka Japan 550-0011」（https://frpservices.fr/）
+- 「8F 3-9-4, Nihonbashi-honcho, Chuo-ku,Tokyo Japan 103-0023」（https://frpservices.fr/）
 
 ## FUTURE MATERIALS（https://futurematerials.co/）
 - 「Japan – Future Materials Bank」（https://www.futurematerialsbank.com/country/japan/）
@@ -3228,6 +3244,9 @@
 
 ## GRAPHENANO COMPOSITES（https://www.graphenano.com/）
 - 「Graphenano to supply graphene flakes for cleaning radioactive water in Japan」（https://www.graphene-info.com/graphenano）
+
+## HARPER INTERNATIONAL（https://www.harperintl.com/）
+- 「Osaka 530-8689, Japan」（https://www.harperintl.com/about-us/international-partners/）
 
 ## HEATCON COMPOSITE SYSTEMS（https://www.heatcon.com/）
 - 「Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.」（https://www.compositesworld.com/news/heatcon-to-partner-with-solvay-expand-composite-material-offerings）
@@ -3443,10 +3462,20 @@
 - 「WINNIPEG, MB, June 17, 2021 /PRNewswire/ -- Librestream, the #1-rated provider of augmented reality (AR) and remote collaboration solutions, expands its investment in Japan with an in region office and staff, supporting its growing customer base in the APAC region.」（https://growjo.com/company/Librestream_Technologies）
 - 「In October 2025, Librestream was acquired by N. Harris Computer Corporation. Harris provides mission-critical software to more than 100,000 clients in utilities, the public sector, government and healthcare, with more than 15,000 employees in over 200 business units worldwide.」（https://librestream.com/about/）
 
+## Attention（https://www.attention.com）
+- 「Attention deficit hyperactivity disorder in Japan — Grokipedia」（https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan）
+- 「Attention deficit hyperactivity disorder (ADHD) in Japan」（https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan）
+- 「The conceptualization of attention-related difficulties in Japan traces back to the early 20th century. Psychologist Yujiro Motora developed training methods to address distractibility in schoolchildren, offering the earliest documented recognition of symptoms resembling those of attention deficit h」（https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan）
+
 ## Astrix（https://astrix.security）
 - 「Astrix Japan - YouTube」（https://www.youtube.com/watch?v=O_esWMqGqsk）
 - 「Astrix - Scientific Reality - Japan 2002 - YouTube」（https://www.youtube.com/watch?v=vnMEvex1YF8）
 - 「Astrix - Scientific Reality - Japan 2002」（https://www.youtube.com/watch?v=vnMEvex1YF8）
+
+## Anyware Robotics（https://anyware-robotics.com/）
+- 「2024年3月5日付 Anyware Robotics Press Release（日本語）」（https://note.com/robizy/n/n6e39427c9888）
+- 「【LIVE】浅間山ライブカメラ 24時間｜群馬県嬬恋村 標高1,444m｜Mt. Asama Live Cam, Japan」（https://www.youtube.com/watch?v=97pQch0o2d0）
+- 「March 5, 2024 Anyware Robotics Press Release (Japanese)」（https://note.com/robizy/n/n6e39427c9888?hl=en）
 
 ## Anecdotes（https://www.anecdotes.ai）
 - 「Japan Rail Pass 2026」（https://furansujapon.com/culture/japon-anecdotes/）
@@ -3459,6 +3488,12 @@
 - 「: 主に欧米企業のデータが中心で、日本市場向けのリード発掘には限界がある」（https://ai-biz-tools.com/blog/amplemarket-guide/）
 - 「A. UIは英語のみですが、メール本文や企業名の検索では日本語入力に対応しています」（https://ai-biz-tools.com/blog/amplemarket-guide/）
 - 「501–1000 employees」（https://www.amplemarket.com/customers/ideals）
+
+## Ally Robotics（https://allyrobotics.com/）
+- 「日本流、フィジカルAIのつくり方」（https://xtech.nikkei.com/atcl/nxt/mag/rob/18/00006/00109/）
+- 「見えた再使用ロケットの頻出課題、特許643件から探る日本参入の手掛かり」（https://xtech.nikkei.com/atcl/nxt/mag/rob/18/00006/00109/）
+- 「決算調査で判明、日本の大規模ITプロジェクトの真実」（https://xtech.nikkei.com/atcl/nxt/mag/rob/18/00006/00109/）
+- 「旭化成ホームズが森組にTOB、完全子会社化で施工力確保 不動産開発強化」（https://xtech.nikkei.com/atcl/nxt/mag/rob/18/00006/00109/）
 
 ## Alex（https://www.alex.com/）
 - 「Alex Kerr (Japanologist) — Grokipedia」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)）
@@ -3518,6 +3553,11 @@
 ## E-TECH Machinery Inc（https://www.etechtw.com/）
 - 「Our R&D products resonate with those of Europe, America, and Japan, with a focus on meeting customer and market demands. We closely monitor future industry trends and developments.」（https://www.etechtw.com/company-profile）
 
+## FFG DMC（https://www.dmcmt.com/）
+- 「Start OEM for TAKAMAZ（Japan）」（http://ffg-dmc.com/eng/company/history.html）
+- 「Start OEM for KIRA（Japan）」（http://ffg-dmc.com/eng/company/history.html）
+- 「Start OEM for KIRIU（Japan）」（http://ffg-dmc.com/eng/company/history.html）
+
 ## GREENLEAF CORPORATION（https://greenleafcorporation.com/）
 - 「6728033 — Japan」（https://www.greenleafcorporation.com/intellectual-property.php）
 
@@ -3532,9 +3572,21 @@
 - 「TEL：050-5840-2692（日本）；0081-5058402692（グローバル）」（https://note.com/yhresearch_news/n/nc7961fb5c59c）
 - 「First spindle enterprise listed on the market」（https://haozhispindle.com/）
 
+## HAN SONG（https://official.website.test.hansonggroup.com/）
+- 「・Song Kang Japan Official Site: "My Demon" appearance information」（https://note.com/kpop_sonosaki/n/n3e5741b2d18d?hl=en）
+- 「While headquartered in Nanjing/China with R&D, Supply Chain Management and Manufacturing, Hansong today also operates R&D centers in Denmark and India, as well as manufacturing sites in Vietnam and the USA. With a global workforce of over 2,000 employees, including more than 300 R&D engineers, Hanso」（https://official.website.test.hansonggroup.com/about/company/）
+
 ## HOWFIT SCIENCE AND TECHNOLOGY CO.LTD.（https://www.howfit-press.com/）
 - 「RIKEN bottom dead center detector from Japan」（https://www.howfit-press.com/howfit/）
 - 「HOWFIT’s technological strength has earned high recognition from both capital markets and the industry. The company was listed on the New Third Board (NEEQ) in 2017 (Stock Code: 870520) and has since been awarded titles such as “National High-Tech Enterprise” and “Guangdong Contract-Honoring & Credi」（https://www.howfit-press.com/news/howfit-driving-global-smart-manufacturing-with-precision-press-tech/）
+
+## IMAO CLAMP（）
+- 「(Japan). IMAO’s Quarter Turn Fasteners are used on assembly fixtures for motor actuators.」（https://romheld.com.au/imao-quick-release-fastener-case-studies/）
+
+## KITAGAWA EUROPE（https://kitagawa.global/）
+- 「Fuchu, Hiroshima, Japan」（https://kitagawa.com/）
+- 「kitagawa 上海北川铁社贸易有限公司 日本 卡盘 数控分度盘」（https://www.kitagawa.com.cn/）
+- 「Fuchu, Hiroshima, Japan」（https://www.kitagawa.com.cn/）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

@@ -1,0 +1,1205 @@
+{
+ "name": "Blue Danube Robotics (AIRSKIN)",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-02T22:00:49.752241+00:00",
+ "official_url": "https://www.airskin.io/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AIRSKIN-equipped robots perform at high speeds to meet cycle time requirements and ensure maximum productivity.",
+    "url": "https://airskin.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Without having to compromise on reach, speed, payload and reliability.",
+    "url": "https://airskin.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The TX2touch-60 and TX2touch-90 series come pre-installed with AIRSKIN.",
+    "url": "https://airskin.io/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide tactile safety solutions for industrial robots, end effectors, AMRs and other moving machinery.",
+    "url": "https://airskin.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We support our customers with our extenstive safety expertise, to develop solutions that provide maximum productivity and fulfill the highest standards of safety for human-robot collaboration.",
+    "url": "https://airskin.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "AIRSKIN was originally founded as Blue Danube Robotics GmbH in 2015 and provided safety products, services and system integration.",
+    "url": "https://airskin.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "It was re-established as AIRSKIN GmbH in 2025, when Quantum Holding GmbH acquired the product portfolio and IP.",
+    "url": "https://airskin.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Today, AIRSKIN focuses entirely on AIRSKIN products and safety services, ensuring continuous development, technical support, and customer service.",
+    "url": "https://airskin.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We are no longer active in project-based business and general contracting. Instead, we are fully committed to our core mission:",
+    "url": "https://airskin.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "developing, producing, and distributing AIRSKIN products, alongside providing expert safety consulting services",
+    "url": "https://airskin.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We proudly collaborate with industry leaders, like",
+    "url": "https://airskin.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "New Research: AIRSKIN-Equipped Robot Achieves Productivity Gains Through Smarter Collision Handling",
+    "url": "https://airskin.io/success-stories-news/",
+    "pass": 1
+   },
+   {
+    "quote": "AAT Automation is a German-based engineering company specializing in the development of advanced automation systems for logistics, industrial production, and airport applications. With more than 30 years of experience, the company designs and implements complete turnkey solutions combining conveyor technology, robotics, and autonomous transport systems.",
+    "url": "https://airskin.io/aat-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "AIRSKIN for KUKA Agilus was presented at PTE World 2026 in London at the booth of our partner AAT Automation GmbH.",
+    "url": "https://airskin.io/aat-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "As a strong partner of AIRSKIN, EEP-Robotics GmbH integrates innovative robotic solutions with advanced safety technology, enabling efficient and flexible production environments. Their expertise in system integration, gripper technology, and complete automation concepts ensures highly productive and future-ready manufacturing systems.",
+    "url": "https://airskin.io/eep-robotics-gmbh-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Together with AIRSKIN, EEP-Robotics GmbH supports the vision of safe, open, and fenceless production.",
+    "url": "https://airskin.io/eep-robotics-gmbh-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "LAS A&S is an Italian expert in industrial safety and process control, supporting manufacturers and automation integrators with high-quality components, technical expertise, and tailored system solutions. With more than 30 years of industry experience, the company acts as a trusted link between leading global technology providers and the needs of modern production environments.",
+    "url": "https://airskin.io/las-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond product supply, LAS A&S offers comprehensive engineering support, consultancy, and project assistance—from risk analysis and system design to implementation and long-term technical support. Their strong focus lies in delivering reliable, compliant, and future-oriented solutions for complex industrial applications.",
+    "url": "https://airskin.io/las-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "As a partner of AIRSKIN, LAS A&S brings deep expertise in machine safety integration and industrial automation networks. Their role ensures that innovative safety technologies are effectively introduced into real-world production systems through strong technical guidance and local market knowledge.",
+    "url": "https://airskin.io/las-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Soft, pressure-sensitive AIRSKIN pads use air as sensing medium to detect collisions, enabling a safe workspace where humans and robots can collaborate freely.",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "to upgrade industrial robots and EoAT with pressure-sensitive sensors.",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Dual channel pressure sensors inside the hull detect pressure changes when the pad is deformed as the result of a contact anywhere on the pad surface. Each pad monitors correct operation by maintaining",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "an internal overpressure of 400 pascal",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "All pads are connected in series and monitor each other’s presence every 4 ms.",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": ", meaning regardless where you come in contact with the AIRSKIN, the robot will go into safety rated protected stop.",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "First a support structure is mounted on your current industrial robot using pre-existing screw locations. No modification is required to your robot. Then all you need to do is magnetically connect the AIRSKIN Modules to the support structure and connect the modules using our proprietary 6-pin magnetic connection cables.",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "and will detect all collisions with the robot (free-space, clamping and shearing) and bring the robot to a safety rated protective stop.",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "The soft, thick pads will dampen collisions, absorb collision energy and avoid any high local pressures (see force and pressure limits in the ISO/TS 15066).",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "You can select the robot speed according to the potential collision hazard associated with your manufacturing process.",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "The robot system can achieve full production speeds when the area is free of potential hazards.",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "AIRSKIN modular pads are held into place using special rare earth NdFeB N52 magnets. Electrical wiring is daisy-chained via our proprietary 6-pin IP54 magnetic plugs. This system enables you to simply add additional safety modules.",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "• Save production space",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "• Work alongside moving production lines",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "• Reduce implementation time by maintaining the same programming interface for the integrator",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Up to 15 AIRSKIN pads can be connected in a series. On larger robots, for example Cybertech, we use four lanes with 12 pads on each lane, grouping them into “gripper”, “axis 4-6” and so on.",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "As with any robot application a risk analysis is mandatory. With AIRSKIN® the procedure is the same as using a lightweight cobot: identify possible collision zones and measure force and pressure. Set the robot speed at this position to meet the threshold in the ISO/TS 15066.",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "人 vmacna A) inprociene Pi",
+    "url": "https://airskin.io/wordpress/wp-content/uploads/elementor/thumbs/airskin-logos-rjxzhjyd1zv36w0rgg6jgr7oqcgx5wlrrylwzli58y.png",
+    "pass": 2
+   },
+   {
+    "quote": "focuses on safe human – robot collaboration in mass production.",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "Their equipment offers you safety solutions to easily transform your industrial robots to collaborate with humans safely at high speeds. They also provide equipment for Cobots and End-of-Arm-Tooling (EOAT).",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Danube Robotics offers you patented AIRSKIN®, a sturdy, pressure sensitive skin that you can easily mount directly onto the robot. It is available for almost any standard industrial robot and application and provides the only solution for End of Arm Tooling (EOAT).",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "Although they focus on palletizing, visual inspection and screw driving applications, they also provide you with their expertise and create solutions to satisfy your other needs to the fullest. They have developed own production method for mass manufacturing of AIRSKIN® and a lot-size-1 3D printing process of creating airtight, soft TPU pads.",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "Get professional answers",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "Do you desire practical and flexible safety solutions for robots and grippers? Do you desire to go fenceless and you are uncertain about feasibility and normative situation?",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "The AIRSKIN collision sensor from Blue Danube Robotics is a comprehensive safety cover for robots and grippers. It is quickly installed and connects directly to the robot controller instead of a safety fence and thus enables collaborative applications. It operates on the highest safety level. The system is ISO 13849 Cat. 3/PLe safety certified and ideal for ISO/TS 15066 compliant applications.",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Danube Robotics offers also pressure sensitive, PLe / Cat. 3 safety certified AIRSKIN® Module pads. You can quickly mount their modular pads that come in various sizes, shapes and thicknesses on your robot via Easy-On magnetic safety mount.",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "With AIRSKIN you can make your robots, cobots and your robot’s End-of-Arm-Tooling safe for collaboration with humans. As it is connected to the robot like a traditional safety fence, there are no unexpected challenges in programming.",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "Robots can perform simple, repetitive and ergonomically inappropriate tasks that would harm your employees in the long term. This way employees can perform more complex tasks.",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "Increase quality and productivity",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "AIRSKIN helps you eliminate fences, use your shopfloor more efficiently, and improve your machine utilization while increasing quality and productivity of your production.",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "The safety touch sensor Airskin, represents a revolution in robotics increasing collaboration between humans and robots.",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "Publishing / Media / Advertising",
+    "url": "https://www.advantageaustria.org/dm/company/en/blue-danube-robotics-og",
+    "pass": 3
+   },
+   {
+    "quote": "Metals / Metal processing",
+    "url": "https://www.advantageaustria.org/dm/company/en/blue-danube-robotics-og",
+    "pass": 3
+   },
+   {
+    "quote": "With AIRSKIN®, Blue Danube Robotics ushers in the future of open and flexible production by enabling industrial robots to work productively without a fence.",
+    "url": "https://www.advantageaustria.org/dm/company/en/blue-danube-robotics-og",
+    "pass": 3
+   },
+   {
+    "quote": "ADVANTAGE AUSTRIA works to generate more international business opportunities by promoting the products and services of Austrian businesses around the world, by helping companies and organisations outside Austria to build strong relationships with Austrian companies and by fostering the exchange of the world’s and Austria’s best minds and innovations.",
+    "url": "https://www.advantageaustria.org/dm/company/en/blue-danube-robotics-og",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Danube Robotics chose the Carbon DLS™ process for the wide range of materials available and level of accuracy achievable to create customized elastomeric sensor pads, wiring harnesses, and brackets for its AIRSKIN",
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "With Carbon, Blue Danube Robotics was able to reduce time to design and produce a custom part piece from one week to one day",
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "With the mission to create safe human-robot collaboration in mass production,",
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Based in Vienna, Austria, the company produces add-on safety sensor solutions for robots to make medium-sized and large companies more efficient and productive while also prioritizing safety precautions.",
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "AIRSKIN for the KUKA Cybertech robot utilizing customized parts created on the Carbon M2 printer",
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Early prototypes of AIRSKIN models were made using various processes and materials, including shaped open-cell foam coated with polyurethane, and roto-casted shells later filled with open-cell foams.",
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Unleash the full power of industrial automation",
+    "url": "https://airskin.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Upgrade your industrial robots with AIRSKIN",
+    "url": "https://airskin.io/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide tactile safety solutions for industrial robots, end effectors, AMRs and other moving machinery.",
+    "url": "https://airskin.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": ", to shape a future of collaborative and fenceless industrial automation.",
+    "url": "https://airskin.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "AAT Automation is a German-based engineering company specializing in the development of advanced automation systems for logistics, industrial production, and airport applications. With more than 30 years of experience, the company designs and implements complete turnkey solutions combining conveyor technology, robotics, and autonomous transport systems.",
+    "url": "https://airskin.io/aat-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Their expertise ranges from complex baggage handling systems in international airports to highly customized industrial automation lines, always with a focus on efficiency, reliability, and scalable system integration.",
+    "url": "https://airskin.io/aat-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "As a partner of AIRSKIN, AAT Automation contributes deep system integration know-how and long-standing robotics experience. Their ability to design and implement complete automation ecosystems ensures that innovative safety technologies like AIRSKIN can be seamlessly embedded into large-scale industrial and logistics environments.",
+    "url": "https://airskin.io/aat-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "EEP-Robotics GmbH is a leading Austrian automation company with more than 25 years of experience in industrial robotics and customized automation solutions. The company develops tailor-made systems for a wide range of industries, including manufacturing, food, automotive, and logistics.",
+    "url": "https://airskin.io/eep-robotics-gmbh-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "As a strong partner of AIRSKIN, EEP-Robotics GmbH integrates innovative robotic solutions with advanced safety technology, enabling efficient and flexible production environments. Their expertise in system integration, gripper technology, and complete automation concepts ensures highly productive and future-ready manufacturing systems.",
+    "url": "https://airskin.io/eep-robotics-gmbh-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "LAS A&S is an Italian expert in industrial safety and process control, supporting manufacturers and automation integrators with high-quality components, technical expertise, and tailored system solutions. With more than 30 years of industry experience, the company acts as a trusted link between leading global technology providers and the needs of modern production environments.",
+    "url": "https://airskin.io/las-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond product supply, LAS A&S offers comprehensive engineering support, consultancy, and project assistance—from risk analysis and system design to implementation and long-term technical support. Their strong focus lies in delivering reliable, compliant, and future-oriented solutions for complex industrial applications.",
+    "url": "https://airskin.io/las-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "As a partner of AIRSKIN, LAS A&S brings deep expertise in machine safety integration and industrial automation networks. Their role ensures that innovative safety technologies are effectively introduced into real-world production systems through strong technical guidance and local market knowledge.",
+    "url": "https://airskin.io/las-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Highest industrial safety rating",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Turning industrial robots into collaborative",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "to upgrade industrial robots and EoAT with pressure-sensitive sensors.",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "First a support structure is mounted on your current industrial robot using pre-existing screw locations. No modification is required to your robot. Then all you need to do is magnetically connect the AIRSKIN Modules to the support structure and connect the modules using our proprietary 6-pin magnetic connection cables.",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "AIRSKIN enables your industrial robot to achieve",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "helps you turn an industrial robot application into a collaborative application.",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "You can select the robot speed according to the potential collision hazard associated with your manufacturing process.",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "• Work alongside moving production lines",
+    "url": "https://airskin.io/airskin-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Blue Danube Robotics - Full power of industrial automation",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "Their equipment offers you safety solutions to easily transform your industrial robots to collaborate with humans safely at high speeds. They also provide equipment for Cobots and End-of-Arm-Tooling (EOAT).",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Danube Robotics offers you patented AIRSKIN®, a sturdy, pressure sensitive skin that you can easily mount directly onto the robot. It is available for almost any standard industrial robot and application and provides the only solution for End of Arm Tooling (EOAT).",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "Although they focus on palletizing, visual inspection and screw driving applications, they also provide you with their expertise and create solutions to satisfy your other needs to the fullest. They have developed own production method for mass manufacturing of AIRSKIN® and a lot-size-1 3D printing process of creating airtight, soft TPU pads.",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "With Blue Danube Robotics' AIRSKIN, you can turn an industrial robot into a collaborative robot or upgrade collaborative robot’s security.",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "Plant Engineering & Construction / Smart Factory",
+    "url": "https://www.advantageaustria.org/dm/company/en/blue-danube-robotics-og",
+    "pass": 3
+   },
+   {
+    "quote": "With AIRSKIN®, Blue Danube Robotics ushers in the future of open and flexible production by enabling industrial robots to work productively without a fence.",
+    "url": "https://www.advantageaustria.org/dm/company/en/blue-danube-robotics-og",
+    "pass": 3
+   },
+   {
+    "quote": "is constantly looking for ways to upgrade standard industrial robots to fenceless collaborative applications. Fenceless applications enable human workers and robots to collaborate on tasks while maintaining the necessary safety. Through sensors, robots can automatically turn off when a safety hazard is detected, helping to streamline the workflow and reduce unnecessary downtime.",
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Danube Robotics surveyed the 3D printing market for years and tested out more than 20 different printer manufacturers and part producers to produce the different parts of the AIRSKIN model. Given that every AIRSKIN model for each client is different, Blue Danube Robotics wanted a manufacturing method that would allow for low-volume custom production of each piece.",
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "For AIRSKIN pads, Blue Danube Robotics required high resiliency and needed a material that had strong flexibility, along with sufficient tear resistance to withstand an industrial environment.",
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "For the AIRSKIN cable mounting for industrial robots that provide cable routing from the controller to the tool attached to the robot, Blue Danube Robotics needed a flexible and strong material to support zip tie holes in the design. Blue Danube Robotics selected",
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "AIRSKIN cable mountings for industrial robots made from Carbon EPU 40",
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "AIRSKIN mounting brackets for big industrial robots made from Carbon UMA 90",
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Humans should work together with industrial robots, is that possible?",
+    "url": "https://www.kuka.com/en-us/industries/solutions-database/2021/02/airskin-sick-und-kuka",
+    "pass": 3
+   },
+   {
+    "quote": ". The advantages of a classic industrial robot cell, such as",
+    "url": "https://www.kuka.com/en-us/industries/solutions-database/2021/02/airskin-sick-und-kuka",
+    "pass": 3
+   },
+   {
+    "quote": "cannot serve these high demands of industry, as they work at significantly lower speeds and with lower payloads than industrial robots. The limits also quickly become apparent in the area of connectivity and integration options in existing systems. For this reason, KUKA, together with",
+    "url": "https://www.kuka.com/en-us/industries/solutions-database/2021/02/airskin-sick-und-kuka",
+    "pass": 3
+   },
+   {
+    "quote": "Safety concept for industrial robots",
+    "url": "https://www.kuka.com/en-us/industries/solutions-database/2021/02/airskin-sick-und-kuka",
+    "pass": 3
+   },
+   {
+    "quote": "optional package is used to ensure that the operation between the industrial robot and human is also as practical and efficient as possible. The control package",
+    "url": "https://www.kuka.com/en-us/industries/solutions-database/2021/02/airskin-sick-und-kuka",
+    "pass": 3
+   },
+   {
+    "quote": "enables wireless hand-guiding of industrial robots in an extremely user-friendly way",
+    "url": "https://www.kuka.com/en-us/industries/solutions-database/2021/02/airskin-sick-und-kuka",
+    "pass": 3
+   },
+   {
+    "quote": "KUKA industrial robot",
+    "url": "https://www.kuka.com/en-us/industries/solutions-database/2021/02/airskin-sick-und-kuka",
+    "pass": 3
+   },
+   {
+    "quote": "With this complete package of industrial robot, AIRSKIN and SICK safety system, the demands of collaborative robotics can be realised with maximum productivity. The advantages are clear:",
+    "url": "https://www.kuka.com/en-us/industries/solutions-database/2021/02/airskin-sick-und-kuka",
+    "pass": 3
+   },
+   {
+    "quote": "High productivity & quality through the use of industrial robots and components",
+    "url": "https://www.kuka.com/en-us/industries/solutions-database/2021/02/airskin-sick-und-kuka",
+    "pass": 3
+   },
+   {
+    "quote": "of various industrial robots including AIRSKIN.",
+    "url": "https://www.kuka.com/en-us/industries/solutions-database/2021/02/airskin-sick-und-kuka",
+    "pass": 3
+   },
+   {
+    "quote": "START:IP is a technology marketplace where research results are offered and entrepreneurs can commercialize selected, hand-picked technologies from academic or industrial research.",
+    "url": "https://www.inits.at/en/viennas-high-tech-incubator/",
+    "pass": 3
+   },
+   {
+    "quote": "ecop is a technology company that manufactures rotary heat pumps for industrial use using a novel, multi-patented technology. In this way, ecop supports companies in recovering energy, protecting the environment and saving costs.",
+    "url": "https://www.inits.at/en/viennas-high-tech-incubator/",
+    "pass": 3
+   },
+   {
+    "quote": "Lexogen is a biotech company focused on RNA and whole transcriptome studies using Next Generation Sequencing technologies. The technologies and products developed since 2007 are used by thousands of scientists around the world.",
+    "url": "https://www.inits.at/en/viennas-high-tech-incubator/",
+    "pass": 3
+   },
+   {
+    "quote": "The two technicians Christian Lembacher (chemist) and Akos Kertesz (mechanical engineer) are the founders of Tubolito. Starting from a durable, lightweight and robust material for speaker membranes in the smartphone industry, the two developed a unique technology to produce high-tech bicycle tubes from a special thermoplastic elastomer.",
+    "url": "https://www.inits.at/en/viennas-high-tech-incubator/",
+    "pass": 3
+   },
+   {
+    "quote": "usePAT is a provider of accurate measuring solutions. With a patented ultrasonic technology, well-controlled ultrasonic fields are used for spatial particle manipulation in liquids to improve measurements in industrial fluids.",
+    "url": "https://www.inits.at/en/viennas-high-tech-incubator/",
+    "pass": 3
+   },
+   {
+    "quote": "AIRSKIN, pressure-sensitive protective skin for industrial robots",
+    "url": "https://www.antonioblago.com/founder-intelligence/blue-danube-robotics",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "It was re-established as AIRSKIN GmbH in 2025, when Quantum Holding GmbH acquired the product portfolio and IP.",
+    "url": "https://airskin.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Robots can perform simple, repetitive and ergonomically inappropriate tasks that would harm your employees in the long term. This way employees can perform more complex tasks.",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "The AIRSKIN design is user-friendly: a snap-on system ensures you quick installation and easy maintenance. Even untrained employees can install it on a robot in less than 30 minutes. You will lower costs of application integration.",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "The wide array of 3D printing materials available in the Carbon material portfolio allowed Blue Danube Robotics to explore many options for creating the various part components in AIRSKIN. After extensive testing between Carbon materials and other 3D materials, Blue Danube Robotics chose to use Carbon EPU 41, EPU 40, and UMA 90.",
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "An application in which components are assembled manually and then a visual inspection is carried out by the robot serves as an example application. The",
+    "url": "https://www.kuka.com/en-us/industries/solutions-database/2021/02/airskin-sick-und-kuka",
+    "pass": 3
+   },
+   {
+    "quote": "Building a startup in a crowded market can feel a bit like arriving late to a dinner party where everyone is already talking at",
+    "url": "https://www.inits.at/en/viennas-high-tech-incubator/",
+    "pass": 3
+   },
+   {
+    "quote": "The mySugr team has developed a diabetes app in collaboration with doctors and psychologists to replace the necessary but unpopular diabetes diary and improve the quality of life of those affected. The mySugr app is a certified medical device and carries the CE mark. mySugr was founded in 2012 and acquired by Roche in 2017 with more than 100 employees and over one million users.",
+    "url": "https://www.inits.at/en/viennas-high-tech-incubator/",
+    "pass": 3
+   },
+   {
+    "quote": "ONDEWO aims to revolutionize the way machines and humans communicate. The sophisticated call center AI provides a high-quality and automated interaction that improves the customer experience, relieves employees and increases efficiency.",
+    "url": "https://www.inits.at/en/viennas-high-tech-incubator/",
+    "pass": 3
+   },
+   {
+    "quote": "Since 2012, Shpock has become one of the largest and fastest growing mobile-first classifieds marketplaces. The goal was to provide a platform where second hand buying and selling is easy and fun, and beautiful used things don't end up in the trash. Shpock was acquired by Schibsted, one of the long-established giants in the classifieds sector.",
+    "url": "https://www.inits.at/en/viennas-high-tech-incubator/",
+    "pass": 3
+   },
+   {
+    "quote": "Themis has focused on vaccines and immunomodulation therapies for infectious diseases and cancer through its measles virus vector platform. The company was acquired by MSD, a subsidiary of US-based Merck & Co, Inc.",
+    "url": "https://www.inits.at/en/viennas-high-tech-incubator/",
+    "pass": 3
+   },
+   {
+    "quote": "Zoovu is the leading technology provider for AI Conversational Search. Companies around the world use Zoovu to increase their reach, drive revenue, and gain valuable insights into customer behavior. As a proven enterprise software, Zoovu solves the problem of low conversions on digital channels and drives future growth.",
+    "url": "https://www.inits.at/en/viennas-high-tech-incubator/",
+    "pass": 3
+   },
+   {
+    "quote": "Founders, first revenue and learnings",
+    "url": "https://www.antonioblago.com/founder-intelligence/blue-danube-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Log in for free with your Visibly AI account: the founding team, first revenue, channels in detail, decisions and, for failures, the causes for 5 companies for free, with Visibly AI Starter for all 872.",
+    "url": "https://www.antonioblago.com/founder-intelligence/blue-danube-robotics",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "sales@carbon3d.com",
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Figures are founders' own statements from interviews or public information, not audited business figures. Want a correction? Write to info@antonioblago.com.",
+    "url": "https://www.antonioblago.com/founder-intelligence/blue-danube-robotics",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AIRSKIN — AIRSKIN AIRSKIN https://airskin.io",
+    "url": "https://airskin.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Danube Robotics - Full power of industrial automation — Blue Danube Robotics - Full power of industrial automation Tipteh https://tipteh.com > EN",
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Danube Robotics GmbH - Advantage Austria — Blue Danube Robotics GmbH - Advantage Austria advantageaustria.org https://www.advantageaustria.org > bl...",
+    "url": "https://www.advantageaustria.org/dm/company/en/blue-danube-robotics-og",
+    "pass": 3
+   },
+   {
+    "quote": "AIRSKIN by Blue Danube Robotics - YouTube — AIRSKIN by Blue Danube Robotics - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=5ljMxWZMLvc",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Danube Robotics GmbH - Advantage Austria — Blue Danube Robotics GmbH - Advantage Austria advantageaustria.org https://www.advantageaustria.org > company > blue-danu...",
+    "url": "https://www.advantageaustria.org/jp/company/ja/blue-danube-robotics-og",
+    "pass": 3
+   },
+   {
+    "quote": "AIRSKIN - LinkedIn — AIRSKIN - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/airskin-by-blue-danube-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Danube Robotics — Funding , Investors & Team — Blue Danube Robotics — Funding , Investors & Team Seedtable https://seedtable.com > companies > b...",
+    "url": "https://seedtable.com/companies/blue-danube-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "About us - AIRSKIN — About us - AIRSKIN AIRSKIN https://airskin.io > about-us",
+    "url": "https://airskin.io/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Danube Robotics · founding , status, funding — Blue Danube Robotics · founding , status, funding antonioblago.com https://www.antonioblago.com > blue...",
+    "url": "https://www.antonioblago.com/founder-intelligence/blue-danube-robotics",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Blue Danube Robotics (@bdr_vienna) / Posts / X Jun 29, 2016 · Blue Danube Robotics (@bdr_vienna) - Posts - Enabling Collaborative Robotics | X (formerly Twitter)",
+    "url": "https://x.com/bdr_vienna",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AIRSKIN - LinkedIn AIRSKIN - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/airskin-by-blue-danube-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "# airskin #safetyflange #safety #collision #tüv #palletizing ... # airskin #safetyflange #safety #collision #tüv #palletizing ... LinkedIn https://www.linkedin.com > posts > ai...",
+    "url": "https://www.linkedin.com/posts/airskin-by-blue-danube-robotics_airskin-safetyflange-safety-activity-7530897142681632771-m33a",
+    "pass": 3
+   },
+   {
+    "quote": "# airskin #robotsafety #riskassessment #industrialautomation ... # airskin #robotsafety #riskassessment #industrialautomation ... LinkedIn https://www.linkedin.com > posts > ai...",
+    "url": "https://www.linkedin.com/posts/airskin-by-blue-danube-robotics_airskin-robotsafety-riskassessment-activity-7533123678142611456-tNP2",
+    "pass": 3
+   },
+   {
+    "quote": "Michael Zillich – AIRSKIN - An open world for robots | LinkedIn Michael Zillich – AIRSKIN - An open world for robots | LinkedIn LinkedIn Österreich https://at.linkedin.com > michael-zilli...",
+    "url": "https://at.linkedin.com/in/michael-zillich-2435617",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Blue Danube Robotics AIRSKIN Empowers Plug-and-Play Human ... Blue Danube Robotics AIRSKIN enables safe human-robot collaboration in mass production environments. >>> Learn more about it below.",
+    "url": "https://www.facebook.com/behcomrm/videos/blue-danube-robotics-airskin-empowers-plug-and-play-human-robot-collaboration/236162337780814/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://airskin.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airskin.io/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airskin.io/success-stories-news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airskin.io/aat-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airskin.io/eep-robotics-gmbh-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airskin.io/las-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airskin.io/airskin-technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airskin.io/wordpress/wp-content/uploads/2026/06/LAS_FIERA-163-scaled.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://airskin.io/wordpress/wp-content/uploads/2026/06/5.-LAS_FIERA-352-scaled.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://airskin.io/wordpress/wp-content/uploads/2026/06/1.-LAS_FIERA-562-2-scaled-e1782303521365.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://airskin.io/wordpress/wp-content/uploads/2026/06/LAS_FIERA-8-scaled.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://airskin.io/wordpress/wp-content/uploads/2026/06/6.-LAS_FIERA-351-scaled.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://airskin.io/wordpress/wp-content/uploads/2026/06/11.-LAS_FIERA-1-scaled.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://airskin.io/wordpress/wp-content/uploads/2026/03/airskin-logos.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://airskin.io/wordpress/wp-content/uploads/elementor/thumbs/airskin-logos-rjxzhjyd1zv36w0rgg6jgr7oqcgx5wlrrylwzli58y.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://airskin.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantageaustria.org/dm/company/en/blue-danube-robotics-og",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airskin.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantageaustria.org/dm/company/en/blue-danube-robotics-og",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantageaustria.org/jp/company/ja/blue-danube-robotics-og",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://and-pro.jp/company-info-40605/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/airskin-by-blue-danube-robotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airskin.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuka.com/en-us/industries/solutions-database/2021/02/airskin-sick-und-kuka",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airskin.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airskin.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tipteh.com/blue-danube-robotics-airskin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/airskin-by-blue-danube-robotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://seedtable.com/companies/blue-danube-robotics",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://airskin.io/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inits.at/en/viennas-high-tech-incubator/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.antonioblago.com/founder-intelligence/blue-danube-robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/bdr_vienna",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/airskin-by-blue-danube-robotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/airskin-by-blue-danube-robotics_airskin-safetyflange-safety-activity-7530897142681632771-m33a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/airskin-by-blue-danube-robotics_airskin-robotsafety-riskassessment-activity-7533123678142611456-tNP2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://at.linkedin.com/in/michael-zillich-2435617",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/behcomrm/videos/blue-danube-robotics-airskin-empowers-plug-and-play-human-robot-collaboration/236162337780814/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/airskin-by-blue-danube-robotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Blue Danube Robotics (AIRSKIN) 日本 導入",
+   "results": [
+    "https://airskin.io/",
+    "https://tipteh.com/blue-danube-robotics-airskin/",
+    "https://www.advantageaustria.org/dm/company/en/blue-danube-robotics-og",
+    "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "https://www.youtube.com/watch?v=5ljMxWZMLvc",
+    "https://www.linkedin.com/company/airskin-by-blue-danube-robotics/",
+    "https://www.kuka.com/en-us/industries/solutions-database/2021/02/airskin-sick-und-kuka",
+    "https://www.advancedmotion.com/how-blue-danubes-airskin-collision-sensor-solves-common-cobot-issues/",
+    "https://cordis.europa.eu/project/id/808534",
+    "https://cobot-system.com/web_showroom/movie_airskin.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Blue Danube Robotics (AIRSKIN) 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://airskin.io/",
+    "https://www.advantageaustria.org/dm/company/en/blue-danube-robotics-og",
+    "https://www.advantageaustria.org/jp/company/ja/blue-danube-robotics-og",
+    "https://and-pro.jp/company-info-40605/",
+    "https://e-shop.robotis.co.jp/page/distributors",
+    "https://compalyze.co.jp/api/company/5130001079883/export",
+    "https://www.yolo-japan.com/ja/work/company/5058",
+    "https://ier.co.jp/partner/",
+    "https://www.salesondemand.co.jp/",
+    "https://en.wikipedia.org/wiki/Boston_Dynamics"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "Blue Danube Robotics (AIRSKIN) Japan",
+   "results": [
+    "https://tipteh.com/blue-danube-robotics-airskin/",
+    "https://www.linkedin.com/company/airskin-by-blue-danube-robotics/",
+    "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "https://airskin.io/",
+    "https://www.advantageaustria.org/dm/company/en/blue-danube-robotics-og",
+    "https://www.kuka.com/en-us/industries/solutions-database/2021/02/airskin-sick-und-kuka",
+    "https://www.advancedmotion.com/the-benefits-of-blue-danube-airskin-space-speed-and-safety/",
+    "https://www.youtube.com/watch?v=5ljMxWZMLvc",
+    "https://cordis.europa.eu/project/id/808534/reporting",
+    "https://airskin.io/about-us/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Blue Danube Robotics (AIRSKIN) manufacturing customer case study",
+   "results": [
+    "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "https://www.kuka.com/en-us/industries/solutions-database/2021/02/airskin-sick-und-kuka",
+    "https://airskin.io/",
+    "https://tipteh.com/blue-danube-robotics-airskin/",
+    "https://motioncontrolsrobotics.com/about/case-studies/",
+    "https://cordis.europa.eu/project/id/808534",
+    "https://bostondynamics.com/case-studies/",
+    "https://industrialrobotics.com/case-studies/",
+    "https://www.youtube.com/watch?v=5ljMxWZMLvc",
+    "https://www.casestudies.com/company/carbon3d/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Blue Danube Robotics (AIRSKIN) white label OR reseller OR partner program",
+   "results": [
+    "https://airskin.io/",
+    "https://tipteh.com/blue-danube-robotics-airskin/",
+    "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "https://www.linkedin.com/company/airskin-by-blue-danube-robotics/",
+    "https://www.advantageaustria.org/dm/company/en/blue-danube-robotics-og",
+    "https://www.kuka.com/en-us/industries/solutions-database/2021/02/airskin-sick-und-kuka",
+    "https://cordis.europa.eu/project/id/808534/reporting",
+    "https://kuz.wien/project/airskin/",
+    "https://www.keiko.at/en/customer-projects/blue-danube-robotics-gmbh/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Blue Danube Robotics (AIRSKIN) founded funding employees revenue",
+   "results": [
+    "https://seedtable.com/companies/blue-danube-robotics",
+    "https://airskin.io/about-us/",
+    "https://www.inits.at/en/viennas-high-tech-incubator/",
+    "https://www.antonioblago.com/founder-intelligence/blue-danube-robotics",
+    "https://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=9156137&fileOId=9156148",
+    "https://www.advantageaustria.org/dm/company/en/blue-danube-robotics-og",
+    "https://www.bmfwf.gv.at/en/research/research-public/events-awards.html",
+    "https://www.futuremarketsinc.com/the-global-market-for-collaborative-robots-cobots-2027-2037/",
+    "https://www.inits.at/en/investors/",
+    "https://tracxn.com/d/companies/blue-danube-robotics/__gR7KB3M1Of7AM6f83iKnS41LWhi4U5ESyA60vrcOcE8"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Blue Danube Robotics (AIRSKIN)",
+   "results": [
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/math_translator/n/n5d2600a29405",
+    "https://note.com/basebowyer/n/nea46cf874b40",
+    "https://note.com/sikakusiken/n/n5a35f88034a3",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/mayco/n/ne74c72d8122a",
+    "https://note.com/hirokimiyano/n/n41a6fb0dd578"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Blue Danube Robotics (AIRSKIN)",
+   "results": [
+    "https://x.com/bdr_vienna",
+    "https://x.com/hashtag/Bluedanube?f=user",
+    "https://x.com/BlueOceanRobot",
+    "https://x.com/Aptomica",
+    "https://x.com/Robotsindepth",
+    "https://x.com/bcwien",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Blue Danube Robotics (AIRSKIN)",
+   "results": [
+    "https://www.linkedin.com/company/airskin-by-blue-danube-robotics/",
+    "https://www.linkedin.com/posts/airskin-by-blue-danube-robotics_airskin-safetyflange-safety-activity-7530897142681632771-m33a",
+    "https://www.linkedin.com/posts/airskin-by-blue-danube-robotics_airskin-robotsafety-riskassessment-activity-7533123678142611456-tNP2",
+    "https://at.linkedin.com/in/michael-zillich-2435617",
+    "https://www.linkedin.com/posts/airskin-by-blue-danube-robotics_airskin-newteammember-leadership-activity-7491372567413456898-tKQs",
+    "https://at.linkedin.com/in/meyerroessl",
+    "https://nl.linkedin.com/in/serapipek",
+    "https://at.linkedin.com/jobs/view/supportmitarbeiter-w-m-d-at-airskin-3512826852",
+    "https://at.linkedin.com/in/lukas-klemen",
+    "https://www.linkedin.com/posts/airskin-by-blue-danube-robotics_airskin-production-automation-activity-7506358805354631169-9jpG"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Blue Danube Robotics (AIRSKIN)",
+   "results": [
+    "https://www.facebook.com/KUKAGlobal/posts/%E6%9C%AC%E6%97%A50%E5%B9%B42%E6%9C%8812%E6%97%A514%E6%97%A5%E3%81%AE3%E6%97%A5%E9%96%93%E6%9D%B1%E4%BA%AC%E3%83%93%E3%83%83%E3%82%B0%E3%82%B5%E3%82%A4%E3%83%88%E3%81%A7%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%82%8B%E7%AC%AC4%E5%9B%9E%E3%83%AD%E3%83%9C%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9%E4%BC%8A%E8%97%A4%E5%BF%A0%E3%83%9E%E3%82%B7%E3%83%B3%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%A7%98%E3%83%96%E3%83%BC%E3%82%B9%E3%81%ABblue-danube-robotics%E7%A4%BE%E3%81%AE/10156619514566956/",
+    "https://www.facebook.com/DassaultSystemes/posts/weve-got-the-stage-weve-got-the-ideas-now-meet-the-people-bringing-them-to-lifef/1513644544129689/",
+    "https://www.facebook.com/profile.php?id=100063625355399&locale=it_IT",
+    "https://www.facebook.com/behcomrm/videos/blue-danube-robotics-airskin-empowers-plug-and-play-human-robot-collaboration/236162337780814/",
+    "https://www.facebook.com/EasyEngineeringMagazine/posts/bluedanuberobotics-is-specialized-as-fenceless-experts-with-its-tactile-safet-so/811837737618372/",
+    "https://www.facebook.com/InmotionTechnologyDistribution/videos/gte-cobosafe-measurement-with-airskin-bluedanuberobotics-httpswwwinmotionglobalc/3670007693021744/",
+    "https://www.facebook.com/Lanfer.Automation/videos/am-donnerstag-den-1803-besuchte-uns-jens-müller-von-blue-danube-robotics-um-die-/1838318776339063/",
+    "https://www.facebook.com/airskin.io/",
+    "https://www.facebook.com/austriainJP/photos/ウィーンに拠点を置くblue-danube-robotics-の製品である-airskin-はオープンでフェンスのない生産の未来に向けて新しい基準を設定していま/518179983677003/",
+    "https://www.facebook.com/bluedanuberobotics/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Blue Danube Robotics (AIRSKIN) note 社長",
+   "results": [
+    "https://tipteh.com/blue-danube-robotics-airskin/",
+    "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "https://airskin.io/",
+    "https://www.advantageaustria.org/dm/company/en/blue-danube-robotics-og",
+    "https://www.youtube.com/watch?v=5ljMxWZMLvc",
+    "https://www.linkedin.com/company/airskin-by-blue-danube-robotics/",
+    "https://airskin.io/about-us/",
+    "https://www.keiko.at/en/customer-projects/blue-danube-robotics-gmbh/",
+    "https://www.crunchbase.com/person/andreas-baldinger",
+    "https://www.crunchbase.com/organization/blue-danube-robotics"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Blue Danube Robotics (AIRSKIN) X 投稿",
+   "results": [
+    "https://www.carbon3d.com/resources/case-study/enabling-safe-human-and-robot-collaboration-with-blue-danube-robotics",
+    "https://airskin.io/",
+    "https://www.linkedin.com/company/airskin-by-blue-danube-robotics/",
+    "https://www.advantageaustria.org/dm/company/en/blue-danube-robotics-og",
+    "https://cordis.europa.eu/project/id/808534/reporting",
+    "https://www.keiko.at/en/customer-projects/blue-danube-robotics-gmbh/",
+    "https://brutkasten.com/artikel/blue-danube-robotics-konkurs-hintergrund",
+    "https://airskin.io/about-us/",
+    "https://www.linkedin.com/posts/airskin-by-blue-danube-robotics_airskin-partnership-collaboration-activity-7502731173442437120-xn1m",
+    "https://www.linkedin.com/posts/airskin-by-blue-danube-robotics_advancedintelligentsystems-airskin-robotsafety-activity-7492942910536073218-w6cJ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部31頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部31頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部31頁・検索12回）"
+ }
+}

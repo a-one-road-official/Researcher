@@ -1,0 +1,1741 @@
+{
+ "name": "KTI",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T22:46:48.515324+00:00",
+ "official_url": "https://ktihydraulicsinc.com/",
+ "identified_by": "search:ddgs:google:KTI",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1992",
+    "url": "https://startupintros.com/orgs/kti",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "7550 Quantum Court, Machesney Park, IL 61011 USA",
+    "url": "https://startupintros.com/orgs/kti",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Reliable products are a direct result of a quality design. KTI Hydraulics has been successful in providing hydraulic power units for over 20 years. Excellence in engineering has resulted in designs that have exceeded customer expectations. Whether it be AC or DC motors, manifolds, pumps, reservoirs, controls or complete power units, KTI designs stand the test of time.",
+    "url": "https://ktihydraulicsinc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our transportation infrastructure for on-time deliveries has been a cornerstone of KTI’s business since the start. Our well-trained and experienced staff will ensure that the products you ordered will arrive on-time in secure, durable KTI shipping boxes. Plan your success in advance with KTI’s reliable delivery fulfillment system",
+    "url": "https://ktihydraulicsinc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See the KTI Order Process",
+    "url": "https://ktihydraulicsinc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "KTI Hydraulics is a 9001:2015 ISO certified manufacturing and technological company that offers a wide range of products and services in the areas of commercial, industrial hydraulic equipment and is widely recognized for our engineering capabilities, product excellence and customer service.",
+    "url": "https://ktihydraulicsinc.com/kti/",
+    "pass": 1
+   },
+   {
+    "quote": "The core products we supply our customers include hydraulic power units, AC and DC motors, manifolds, gear pumps, reservoirs and remotes. Our hydraulic power units are ideal for mobile and industrial needs and are trusted for use in heavy machinery like snowplows, dump trucks, backhoes, front loaders and rear loaders as well as industrial machinery including dock lifts, dock locks and compactors.",
+    "url": "https://ktihydraulicsinc.com/kti/",
+    "pass": 1
+   },
+   {
+    "quote": "Reliable products are a direct result of a quality design. KTI Hydraulics has been successful in providing hydraulic power units for over 20 years. Excellence in engineering has resulted in designs that have exceeded customer expectations. Whether it be AC or DC motors, manifolds, pumps, reservoirs, controls or complete power units, KTI designs stand the test of time.",
+    "url": "https://ktihydraulicsinc.com/kti/",
+    "pass": 1
+   },
+   {
+    "quote": "Our transportation infrastructure for on-time deliveries has been a cornerstone of KTI’s business since the start. Our well-trained and experienced staff will ensure that the products you ordered will arrive on-time in secure, durable KTI shipping boxes. Plan your success in advance with KTI’s reliable delivery fulfillment system.",
+    "url": "https://ktihydraulicsinc.com/kti/",
+    "pass": 1
+   },
+   {
+    "quote": "See the KTI Order Process",
+    "url": "https://ktihydraulicsinc.com/kti/",
+    "pass": 1
+   },
+   {
+    "quote": "The KTI product line is versatile enough to provide my company with parts and service for all of our heavy equipment.",
+    "url": "https://ktihydraulicsinc.com/kti/",
+    "pass": 1
+   },
+   {
+    "quote": "KTI allows my business to Power Up it's sales by providing high-quality engineered hydraulic power assets.",
+    "url": "https://ktihydraulicsinc.com/kti/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Products & Services",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Our company started business in Japan in November 2005, and our global marketing activities have continued ever since. Many customers in global industries such as semiconductors, automobiles and new energy are using our products.",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "During this period, KTI Semiconductor Manufacturing Equipment Co., Ltd. and KTI Intelligent Equipment Manufacturing Co., Ltd. were established in China, forming the KTI Enterprise Group together with KTI Corporation of Japan.",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "to provide customers with the best products and services.",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "The KTI Enterprise Group will continue to serve as a professional technical team, providing automated, intelligent and high-efficiency equipment for the production sites of global customers through cooperative development, design and manufacturing, installation and service.",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Processing & assembly plants",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Streamlining Cross-Border Procurement: From Direct Overseas Delivery to Domestic Supply",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Connecting directly with global manufacturing partners, we build optimal logistics routes—including triangle trade, import, and export. As international trade specialists, we deliver tailored solutions ranging from direct delivery to your overseas facilities to domestic procurement in Japan.",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Strategic Procurement Capabilities - Proven Sourcing Capabilities to Select Optimal Products",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We meticulously select products tailored to your exact specifications from a global network of suppliers. By optimizing cost, quality, and delivery schedules, we enhance your competitive advantage in the market.",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Quality Control System - Rigorous Pre-Shipment Inspection to Eliminate Defect Risks",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We supply high-quality fasteners and hardware essential for construction projects, including houses and buildings, thereby supporting the safety and durability of these structures.",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We supply highly reliable and robust fasteners for essential components required in the assembly of production equipment and various plants for numerous projects.",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Fasteners for Precision Machining and Factory Automation Equipment",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Nylon Nuts, Special Precision Components",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We provide a wide variety of fasteners and parts optimized for components across all mobility sectors, from engines and bodies to interior parts.",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Components for Automotive Engines / Tire Nuts & Bolts",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Titanium Fasteners for Premium Bicycles",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our specialized fasteners, which are used in mounting systems for solar and wind power generation equipment, endure harsh outdoor environments, with numerous achievements attesting to their proven quality.",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Breakdown (HS Code)",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "U.S. Customs and Border Protection",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "HTS Codes Pulled from Product Descriptions (Top 10)",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Screws, bolts, nuts, coach screws, screw hooks, rivets, cotters, cotter pins, washers (including spring washers) and similar articles, of iron or steel: Threaded articles: Self-tapping screws: Having shanks or threads with a diameter of less than 6 mm",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Screws, bolts, nuts, coach screws, screw hooks, rivets, cotters, cotter pins, washers (including spring washers) and similar articles, of iron or steel: Threaded articles: Other screws and bolts, whether or not with their nuts or washers: Studs",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Screws, bolts, nuts, coach screws, screw hooks, rivets, cotters, cotter pins, washers (including spring washers) and similar articles, of iron or steel: Threaded articles: Self-tapping screws:",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Screws Screws As Per Po# 15446 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@ H.S.Code 731814 24 Plt = 1101 Ctn \"Feight Prepaid\" \"Door Service\" Door Address 13422 Be. Jarrett St, Portland Or. 97230 Usa Tel 9186224535 Fax 9186224536",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Interchangeable tools for handtools, whether or not power operated, or for machine-tools (for example, for pressing, stamping, punching, tapping, threading, drilling, boring, broaching, milling, turning or screwdriving), including dies for drawing or extruding metal, and rock drilling or earth boring tools; base metal parts thereof: Other interchangeable tools, and parts thereof:",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "KTI is a managed IT service provider and consultancy. The company",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "an organization or integrate with internal IT and other IT providers. KTI is",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "work with clients to provide the people, processes, and expertise they",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CS1: SUPPORTING A HIGHLY DISPERSED WORKFORCE",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Learn how KTI helped their IT provider supporting users across 6 time zones in Canada.",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Learn how KTI developed and deployed a new system architecture to solve problems with",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "aging, insecure, and failure-prone mission-critical infrastructure—resulting in 99.99% uptime.",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CS3: PROVIDING LEADERSHIP THROUGH CHANGE (AND ON A BUDGET)",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "process, and successfully manage the transition for the new company and leadership.",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CS 6: MANAGEMENT, INTEGRATION AND PROCUREMENT",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "KTI helped a leading storage and logistics provider reduce Azure cloud costs by 32% and in doing",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "so, enabled reinvestment in other projects.",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "SUPPORTING A HIGHLY DISPERSED WORKFORCE",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Our client, an international Labour Union, provides services to 5,500 members as well",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "as training facilities supporting 1,000 full time students, 2,000 continuing education,",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Ensuring coverage and proper resourcing based on time-of-day metrics of issue",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "submission, providing cost efficiencies and providing superior coverage",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "As providing services is a core part of KTI's offerings, the KTI team published",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "documents and videos to address gaps in training. These gaps were identified through",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "vendors to provide the best level of support. Some notable outcomes include:",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Provided ticket analytics so that other teams could iterate in their development to",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• All published content became available through a self-service portal and now used",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "as part of employee and student orientation and onboarding",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "KTI Hydraulics, Inc. – Manufacturer of DC and AC Power Units",
+    "url": "https://ktihydraulicsinc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our hydraulic power units are ideal for mobile and industrial needs. They are trusted for use in heavy machinery like snowplows, dump trucks, backhoes, front-end loaders and scissors lifts as well as industrial machinery including dock lifts, dock locks and compactors.",
+    "url": "https://ktihydraulicsinc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturer of DC and AC Power Units",
+    "url": "https://ktihydraulicsinc.com/kti/",
+    "pass": 1
+   },
+   {
+    "quote": "KTI Hydraulics is a 9001:2015 ISO certified manufacturing and technological company that offers a wide range of products and services in the areas of commercial, industrial hydraulic equipment and is widely recognized for our engineering capabilities, product excellence and customer service.",
+    "url": "https://ktihydraulicsinc.com/kti/",
+    "pass": 1
+   },
+   {
+    "quote": "The core products we supply our customers include hydraulic power units, AC and DC motors, manifolds, gear pumps, reservoirs and remotes. Our hydraulic power units are ideal for mobile and industrial needs and are trusted for use in heavy machinery like snowplows, dump trucks, backhoes, front loaders and rear loaders as well as industrial machinery including dock lifts, dock locks and compactors.",
+    "url": "https://ktihydraulicsinc.com/kti/",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligent Manufacturing Machine",
+    "url": "http://www.kti-machine.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "KTI Co., Ltd | Knowledge, Technology, Innovation — Intelligent Manufacturing Machines",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Intelligent Manufacturing Machine",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "During this period, KTI Semiconductor Manufacturing Equipment Co., Ltd. and KTI Intelligent Equipment Manufacturing Co., Ltd. were established in China, forming the KTI Enterprise Group together with KTI Corporation of Japan.",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "The KTI Enterprise Group will continue to serve as a professional technical team, providing automated, intelligent and high-efficiency equipment for the production sites of global customers through cooperative development, design and manufacturing, installation and service.",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Design & manufacturing experience",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Suzhou KTI Semiconductor Manufacturing Machine Co., Ltd",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nantong KTI Intelligent Machine Manufacturing Co., Ltd",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Processing & assembly plants",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Connecting directly with global manufacturing partners, we build optimal logistics routes—including triangle trade, import, and export. As international trade specialists, we deliver tailored solutions ranging from direct delivery to your overseas facilities to domestic procurement in Japan.",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We specialize in triangle trade, delivering components directly from overseas manufacturing hubs to your designated international facilities. This eliminates unnecessary transit steps, significantly reducing freight costs and lead times.",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Through direct engagement with vetted overseas manufacturers and partner plants, we deliver high-value, cost-effective solutions while strictly adhering to Japanese quality standards and technical specifications.",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We supply highly reliable and robust fasteners for essential components required in the assembly of production equipment and various plants for numerous projects.",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Fasteners for Precision Machining and Factory Automation Equipment",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Components for Automotive Engines / Tire Nuts & Bolts",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Other addresses, names and contact information used by",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY 01 (ONE)",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY 01",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY 02 (TWO)",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY 02",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Our Food-Tech client, is a rapidly growing food manufacturing and logistics company",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "interruption in logistics, production, or warehouse technology can result in cascading",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY 03 (THREE)",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY 03",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY 04 (FOUR)",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY 04",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY 05 (FIVE)",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY 05",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY 06 (SIX)",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY 06",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY 07 (SEVEN)",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY 07",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "diverse range of industries. The company specializes in optimizing warehouse",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "comprehensive suite of products and services including warehouse design, shelving and",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "KTI Case Study - Manufacturing Safety Alliance of BC (2026)",
+    "url": "https://safetyalliancebc.ca/presentation/kti-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Electronics Manufacturing",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hardware Manufacturing",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced PCB manufacturing and CNC machinery solutions that power innovation and drive industry forward.",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Proudly manufactured in the USA. Combining American manufacturing standards with a global mindset to serve customers around the world.",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "American Manufacturing",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "For decades, companies outsourced production overseas in search of lower costs and faster turnaround times. We asked a different question: What if American manufacturing could deliver the same efficiency without sacrificing communication, transparency, and trust?",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "KTI MFG combines American manufacturing standards with advanced automation to deliver competitive pricing, responsive communication, and dependable production for customers worldwide.",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "PCB assembly and precision manufacturing for robotics",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Electronics manufacturing for next-generation vehicles.",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "High-reliability manufacturing for aerospace and defense.",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Automation",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Integrated manufacturing for industrial automation systems.",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Scalable manufacturing for consumer electronics.",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision manufacturing for medical devices.",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing solutions for power and energy systems.",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Creating a smarter, faster, and more connected manufacturing experience for innovators worldwide.",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Building the future of the manufacturing.",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Success Stories | ITI Manufacturing",
+    "url": "https://itimanufacturing.com/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Top Global Manufacturing Factors",
+    "url": "https://itimanufacturing.com/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Distribution Guide: Navigating Today’s Import Challenges",
+    "url": "https://itimanufacturing.com/success-stories/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Our transportation infrastructure for on-time deliveries has been a cornerstone of KTI’s business since the start. Our well-trained and experienced staff will ensure that the products you ordered will arrive on-time in secure, durable KTI shipping boxes. Plan your success in advance with KTI’s reliable delivery fulfillment system",
+    "url": "https://ktihydraulicsinc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our transportation infrastructure for on-time deliveries has been a cornerstone of KTI’s business since the start. Our well-trained and experienced staff will ensure that the products you ordered will arrive on-time in secure, durable KTI shipping boxes. Plan your success in advance with KTI’s reliable delivery fulfillment system.",
+    "url": "https://ktihydraulicsinc.com/kti/",
+    "pass": 1
+   },
+   {
+    "quote": "Screws Screws As Per Po# 15446 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@ H.S.Code 731814 24 Plt = 1101 Ctn \"Feight Prepaid\" \"Door Service\" Door Address 13422 Be. Jarrett St, Portland Or. 97230 Usa Tel 9186224535 Fax 9186224536",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "As providing services is a core part of KTI's offerings, the KTI team published",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "as part of employee and student orientation and onboarding",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "with 24x7 operations throughout Southern Ontario and 750 employees. The",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "issues for the company and staff, and impact revenue.",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Over the years, the company has grown through the acquisition and sale of companies",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "within its portfolio. It has over 1,200 employees globally.",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Companies were frequently being acquired and divested, making it crucial to have up-to-",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Your ideas are yours. We understand what it means to invest years into innovation. That's why protecting your intellectual property is part of everything we do.",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "An LED manufacturer stopped chasing vendors for answers. The answers now arrive every week.",
+    "url": "https://itimanufacturing.com/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": ": ITI met with their supply chain team, mapped the vendor and logistics problems, and sourced a new production factory partner. Samples were produced and approved, and the first order arrived ahead of schedule. Lead times came back within expectations, and weekly updates now keep every step visible.",
+    "url": "https://itimanufacturing.com/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": ": A Florida-based leader in pet supply products was losing time and money to overseas quality control issues. Time zones, language barriers, and unproductive trips to Asia consumed their resources, and the rework and production delays hit their bottom line directly.",
+    "url": "https://itimanufacturing.com/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "KTI Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/kti-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At KTI",
+    "url": "https://prospeo.io/c/kti-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/kti-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "KTI LTD is a general freight carrier that focuses on providing its customers with first-class service. The company is an S corporation incorporated in the Commonwealth of Pennsylvania in 1995. Over its 20 years of experience in this industry, KTI LTD has developed the skills and capabilities of meeting strict and demanding customer requirements.",
+    "url": "https://prospeo.io/c/kti-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/kti-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/kti-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of KTI?",
+    "url": "https://prospeo.io/c/kti-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "KTI generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/kti-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/kti-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/kti-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does KTI have?",
+    "url": "https://prospeo.io/c/kti-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/kti-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1984 with 114 employees and led by CEO Gordon Loke, KTI operates through three segments: Property Development, Construction, and Others, delivering a portfolio of acclaimed housing and mixed developments.[1][3]",
+    "url": "https://startupintros.com/orgs/kti",
+    "pass": 3
+   },
+   {
+    "quote": ": Strong past performance (4/6 Snowflake score) with RM 19.42m TTM earnings on RM 259.25m revenue, despite weaker future growth outlook.[1]",
+    "url": "https://startupintros.com/orgs/kti",
+    "pass": 3
+   },
+   {
+    "quote": ": 114 employees supporting end-to-end project management in a competitive real estate landscape.[1][3]",
+    "url": "https://startupintros.com/orgs/kti",
+    "pass": 3
+   },
+   {
+    "quote": "The story is set in a workplace with young employees lost in their careers and managers facing their team members in isolation. The AI agent KTi appears there, and while standing by their worries, provides insights and thinks about the next move together with them.",
+    "url": "https://note.com/kaonavi/n/nc062e381a6da?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The AI agent KTi depicted in this commercial is a presence that accompanies decision-making, standing by the side of field employees struggling with their careers or managers facing their team members in solitude.",
+    "url": "https://note.com/kaonavi/n/nc062e381a6da?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The old Phnom Penh International Airport was close to the city, and you could arrive in about 20 minutes if there was no traffic. However, since the new airport has moved quite far to the south, you should expect",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "✅ Depart immediately after arrival",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "✅ Wait according to arrival time even if the flight is delayed",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A friend of mine actually arrived at the new Phnom Penh airport early in the morning and was able to get to the city without any issues using Grab. However, in Phnom Penh,",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Luxury hotels and some other hotels offer airport transfer services. This is also convenient if you have a lot of luggage or are arriving late at night.",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When you exit the airport arrival lobby, there are many touts. However, since you need to negotiate the fare, I don't really recommend it for first-timers.",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@ktihydraulicsinc.com",
+    "url": "https://ktihydraulicsinc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us to discuss your power unit needs",
+    "url": "https://ktihydraulicsinc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "info@ktihydraulicsinc.com",
+    "url": "https://ktihydraulicsinc.com/kti/",
+    "pass": 1
+   },
+   {
+    "quote": "Email：info@kti-japan.jp",
+    "url": "https://kti-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Please feel free to contact us with any questions or inquiries regarding our business or services.",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Email：info@kti-japan.jp",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Screws Screws As Per Po# 04-00115067,04-00115255,04-00115383 . H.S.Code 731814 1,185 Ctn(On 28 Plt) . . . . . . . . . @ Email Antoniapizano@Earth- Services.Com",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "• The deployment of advanced endpoint protection, email filtering solutions, and",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/kti-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "海外拠点へのダイレクト納入から日本国内への調達まで、",
+    "url": "https://kti-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "世界と日本を結び、",
+    "url": "https://kti-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "KTI JAPANは、34年間、アジアから日本、そして北中米へ、",
+    "url": "https://kti-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "海外製ならではのコストメリットを活かしつつ、日本の高い品質基準・技術要求に沿った製品をお届けします",
+    "url": "https://kti-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Email：info@kti-japan.jp",
+    "url": "https://kti-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "KTI株式会社 | Knowledge, Technology, Innovation — 知能製造装置のリーディングカンパニー",
+    "url": "http://www.kti-machine.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "KTIは2005年11月に日本・東京で創業しました",
+    "url": "http://www.kti-machine.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "この間、KTI半導体製造設備有限公司、KTI知能設備製造有限公司が中国で設立され、日本KTIとともにKTIグループとして運営されています",
+    "url": "http://www.kti-machine.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Our company started business in Japan in November 2005, and our global marketing activities have continued ever since. Many customers in global industries such as semiconductors, automobiles and new energy are using our products.",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "During this period, KTI Semiconductor Manufacturing Equipment Co., Ltd. and KTI Intelligent Equipment Manufacturing Co., Ltd. were established in China, forming the KTI Enterprise Group together with KTI Corporation of Japan.",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Locations (Japan, China, Vietnam)",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Meguro, Tokyo, Japan",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Connecting directly with global manufacturing partners, we build optimal logistics routes—including triangle trade, import, and export. As international trade specialists, we deliver tailored solutions ranging from direct delivery to your overseas facilities to domestic procurement in Japan.",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Connecting Japan and the World to Support the Future of Industry.",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Three Pillars of KTI JAPAN's Business Strategy",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Through direct engagement with vetted overseas manufacturers and partner plants, we deliver high-value, cost-effective solutions while strictly adhering to Japanese quality standards and technical specifications.",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Email：info@kti-japan.jp",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "16-5 Miyatsuka-Cho Ashiya-City Hyogo 659-0063 Japantai Id: Hyogo Jp - supplier Report -",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "16-5 Miyatsuka-Cho Ashiya-City Hyogo 659-0063 Japantai Id: Hyogo Jp",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Kti Japan's Total Sea Shipments Over Time",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Kti Japan's Customers",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Kti Japan's Annual Exporting Frequency",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Kti Japan's Most Recent Sea Shipments",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Hanavi Cambodia Travel is a Japanese-owned local travel agency based in Siem Reap. While we usually only post about Siem Reap, this time we have an article about the airport in the capital, Phnom Penh! 🇰🇭",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "KTI Japan — 世界と日本を結び、 産業の未来を支える。 KTI JAPANは、34年間、アジアから日本、そして北中米へ、 ファスナーを中心とした金物商材で産業を支え続けてきました。 34年間で積み重ねた信頼できるアジアを中心とした戦略的パートナー企業、 そして海外拠点と連携し、グローバルサプライ ...",
+    "url": "https://kti-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "KTI株式会社 | Knowledge, Technology, Innovation — 知能製造装置の... — KTIは2005年11月に日本・東京で創業しました。半導体、自動車、新エネルギーなどの世界的な関連産業の多くのお客様に、私達の製品をご使用いただいています。 この間、KTI半導体製造設備有限公司、KTI知能設備製造有限公司が中国で設立され、日本KTIとともにKTIグループとして運営されてい ...",
+    "url": "http://www.kti-machine.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "KTI Co., Ltd | Knowledge, Technology, Innovation ... — Our company started business in Japan in November 2005, and our global marketing activities have continued ever since. Many customers in global industries such as semiconductors, automobiles and new energy are using our products. During this period, KTI Semiconductor Manufacturing Equipment Co., Ltd. and KTI Intelligent Equipment Manufacturing",
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "スマート自動化製造設備 - kti-machine.com — 自動搬送マニピュレーシステムライン KTIはシステム化された高速ロボットコンベアラインの開発・製造に精通しており、インテリジェント工場におけるフレキシブルでモジュール化された生産の実現に向けて、優れた技術・設備サポートを提供しています。",
+    "url": "https://kti-machine.com/Catalogues-PDF/KTI_総合カタログ_2024001_J.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "PCB電子回路基板 - kti-machine.com — 私達の会社“KTI” は2005 年11月に日本で事業を始めました。その後、当社の世界的なマーケティング活動は16年以上も経ちました。半導体、自動車、新エネルギーなどの世界的な関連産業の多くの顧客は、私達のプロダクトを使用しています。 この期間中、KTI 半導体製造設備有限公司、およびKTI ...",
+    "url": "http://www.kti-machine.com/Catalogues-PDF/PCB電子基板組立製造用設備シリーズカタログ_P2024-Ver0.1_Japanese.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ケーティアイ（KTI）建設工業は賃貸アパート建築のパイオニアです。 — 株式会社ケーティアイ建設工業（KTI建設工業）一級建築士事務所は、大阪や京阪神など関西一円を中心に、集合住宅・賃貸アパートなどデザイナーズアパートの設計・建築を主に手がける企業です。土地活用・賃貸住宅経営をお考えの方はぜひ私たちにご相談ください。また、注文住宅の企画 ...",
+    "url": "https://kti-net.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "KTI Japan — Streamlining Cross-Border Procurement: From Direct Overseas Delivery to Domestic Supply Connecting directly with global manufacturing partners, we build optimal logistics routes—including triangle trade, import, and export. As international trade specialists, we deliver tailored solutions ranging from direct delivery to your overseas facilities to domestic procurement in Japan.",
+    "url": "https://kti-japan.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Kti Japan - 16-5 Miyatsuka-Cho Ashiya-City Hyogo 659-0063 ... — Nov 18, 2026 · Kti Japan's full export history & customer list. Kti Japan's top customer is Db Bldg Fasteners. They primarily export from Japan with 374 shipments",
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDIES - safetyalliancebc.ca — In the following case studies, you'll learn about a selection of KTI's engagements where they have helped companies achieve their goals and successfully navigate through transformation.",
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "KTI Case Study - Manufacturing Safety Alliance of BC (2026) — Address: 12-8465 Harvard Place, Chilliwack, BC V2P 7Z5 Phone: 604.795.9595 Email: manufacturing@safetyalliancebc.ca",
+    "url": "https://safetyalliancebc.ca/presentation/kti-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "KTI MFG — KTI MFG combines American manufacturing standards with advanced automation to deliver competitive pricing, responsive communication, and dependable production for customers worldwide.",
+    "url": "https://ktimfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: KTI Ltd. achieves 4x fleet growth and streamlined ... — Quadrupled in Size With Axon Software KTI Ltd., a transportation and warehousing company in Pulaski, VA, faced growing pains as it scaled from a small fleet—struggling with manual IFTA/fuel reporting, data entry, invoicing, payroll and administrative overhead. To address this, KTI Ltd. implemented Axon Software in 2009 to centrali",
+    "url": "https://www.casestudies.com/company/axon-software/case-study/quadrupled-in-size-with-axon-software",
+    "pass": 3
+   },
+   {
+    "quote": "KTI – Financials, Industry Trends & Funding Info – 2026 — KTI’s numbers show estimated revenue of $612.5K, team of around 1-10 employees, based in Los Angeles, pointing to stable expansion.",
+    "url": "https://compworth.com/company/teamkticom",
+    "pass": 3
+   },
+   {
+    "quote": "KTI – Growth Analysis & Alternative Companies – 2026 — KTI’s team and funding include estimated revenue of $136.1M, team of around 300+ employees, based in Minnetonka, helping drive core operations.",
+    "url": "https://compworth.com/company/kti",
+    "pass": 3
+   },
+   {
+    "quote": "KTI Revenue, Funding & Valuation - prospeo.io — KTI has revenue of $23,500,000, estimated valuation of $75,200,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/kti-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "KTI: Funding, Team & Investors | Startup Intros — Jul 13, 2026 · The organization reports over 3,500 machines operating in more than 24 countries, generating revenue under $5 million with fewer than 25 employees. KTI was acquired by Quantum Design Inc. in February 2014, subsequently merging into Quantum Design as a product line in April 2018. The company was founded in 1985 by John.",
+    "url": "https://startupintros.com/orgs/kti",
+    "pass": 3
+   },
+   {
+    "quote": "KTI Limited Revenue, Funding & Valuation - prospeo.ioAnnual Revenue, Growth & Competitor Analysis Report for Kti ...Annual Revenue, Growth & Competitor Analysis Report for Kti ... — KTI Limited has revenue of $29,800,000, estimated valuation of $95,200,000. Find contacts and company information on Prospeo. Oct 19, 2026 · Kti Logistics's Annual Report & Profile shows critical firmographic facts: Wh",
+    "url": "https://prospeo.io/c/kti-limited-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "COR / OSSE Business Referral Program",
+    "url": "https://safetyalliancebc.ca/presentation/kti-case-study/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【2026年最新】プノンペン新空港「テチョ国際空港（KTI）」｜市内アク... Jun 26, 2026 · Hanavi Cambodia Travelは、シェムリアップ拠点の日系現地旅行会社で普段はシェムリアップについての発信ばかりですが、今回は首都プノンペンの空港についての記事です！🇰🇭 2025年9月9日、カンボジアの首都プノンペンに新たな国際空港「テチョ国際空港（Techo International Airport / KTI）」が開業し ...",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c",
+    "pass": 3
+   },
+   {
+    "quote": "Shingo Katori becomes the AI agent 'KTi'. Behind the scenes ... Oct 16, 2026 · The AI agent KTi depicted in this commercial is a presence that accompanies decision-making, standing by the side of field employees struggling with their careers or managers facing their team members in solitude. We hope that through this commercial, positive emotions will spread—a sense of hope for the future and a ge",
+    "url": "https://note.com/kaonavi/n/nc062e381a6da?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【現地速報 第二弾】カンボジアに新空港「テチョ国際空港（KTI）」誕... Sep 11, 2025 · こんにちわ！ののこです。 「テチョ国際空港（Techo International Airport）」の開港から2日目の朝、実際に市内から空港まで移動した方からの情報をシェアします。まだ混雑が少ない今だからこそ、リアルなアクセス感覚を残しておきたいと思います。 開港初日のレポートは下記をご覧ください ...",
+    "url": "https://note.com/jcilab/n/n0f935d5f56c0",
+    "pass": 3
+   },
+   {
+    "quote": "[2026 Latest] Phnom Penh New Airport \"Techo International ... Jun 26, 2026 · Hanavi Cambodia Travel is a Japanese-owned local travel agency based in Siem Reap. While we usually only post about Siem Reap, this time we have an article about the airport in the capital, Phnom Penh! 🇰🇭On September 9, 2025, a new international airport, \"Techo International Airport (KTI),\" op",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【2026年最新】プノンペン新空港「テチョ国際空港（KTI）」｜市内アクセス5選・格安バス・プライオリティラウンジレポ｜Hanavi🇰🇭シェムリアップのあれこれ",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年最新】プノンペン新空港「テチョ国際空港（KTI）」｜市内アクセス5選・格安バス・プライオリティラウンジレポ",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c",
+    "pass": 3
+   },
+   {
+    "quote": "Hanavi Cambodia Travelは、シェムリアップ拠点の日系現地旅行会社で普段はシェムリアップについての発信ばかりですが、今回は首都プノンペンの空港についての記事です！🇰🇭",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c",
+    "pass": 3
+   },
+   {
+    "quote": "カンボジアの首都プノンペンに新たな国際空港「テチョ国際空港（Techo International Airport / KTI）」が開業",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c",
+    "pass": 3
+   },
+   {
+    "quote": "しました。これまで利用されていたプノンペン国際空港（PNH）は2025年9月8日をもって運用を終了し、",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c",
+    "pass": 3
+   },
+   {
+    "quote": "すべての国際線・国内線がテチョ国際空港へ移管",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c",
+    "pass": 3
+   },
+   {
+    "quote": "・格安で移動できるAirport Express Bus",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c",
+    "pass": 3
+   },
+   {
+    "quote": "などを実際の利用体験も交えながらご紹介します。",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c",
+    "pass": 3
+   },
+   {
+    "quote": "Shingo Katori becomes the AI agent 'KTi'. Behind the scenes of Kaonavi's new commercial 'Towards Talent Intelligence'｜カオナビ公式note",
+    "url": "https://note.com/kaonavi/n/nc062e381a6da?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Shingo Katori becomes the AI agent 'KTi'. Behind the scenes of Kaonavi's new commercial 'Towards Talent Intelligence'",
+    "url": "https://note.com/kaonavi/n/nc062e381a6da?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello! This is Takahashi from Public Relations.",
+    "url": "https://note.com/kaonavi/n/nc062e381a6da?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Kaonavi is now moving beyond 'talent management' and stepping into 'talent intelligence'.",
+    "url": "https://note.com/kaonavi/n/nc062e381a6da?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "To expand the potential of the 'individual,' we are working with all of Kaonavi's strength—including functional development, support, and user communities—to determine how to combine human resources data with AI and how to support decision-making in the field and at the management level.",
+    "url": "https://note.com/kaonavi/n/nc062e381a6da?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "we will begin offering the AI agent 'KTi'.",
+    "url": "https://note.com/kaonavi/n/nc062e381a6da?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A new commercial conveying that worldview has been released.",
+    "url": "https://note.com/kaonavi/n/nc062e381a6da?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "↑ You can watch the commercial on the",
+    "url": "https://note.com/kaonavi/n/nc062e381a6da?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【現地速報 第二弾】カンボジアに新空港「テチョ国際空港（KTI）」誕生！送迎・アクセスのリアルレポート｜ののこ｜現地から、カンボジア投資のメモ",
+    "url": "https://note.com/jcilab/n/n0f935d5f56c0",
+    "pass": 3
+   },
+   {
+    "quote": "【現地速報 第二弾】カンボジアに新空港「テチョ国際空港（KTI）」誕生！送迎・アクセスのリアルレポート",
+    "url": "https://note.com/jcilab/n/n0f935d5f56c0",
+    "pass": 3
+   },
+   {
+    "quote": "「テチョ国際空港（Techo International Airport）」の開港から2日目の朝、実際に市内から空港まで移動した方からの情報をシェアします。まだ混雑が少ない今だからこそ、リアルなアクセス感覚を残しておきたいと思います。",
+    "url": "https://note.com/jcilab/n/n0f935d5f56c0",
+    "pass": 3
+   },
+   {
+    "quote": "開港初日のレポートは下記をご覧ください＾＾",
+    "url": "https://note.com/jcilab/n/n0f935d5f56c0",
+    "pass": 3
+   },
+   {
+    "quote": "BKK1エリアを朝6時半に出発し、空港には6時55分に到着。早朝なら市内から約30分で到着できることが分かりました。",
+    "url": "https://note.com/jcilab/n/n0f935d5f56c0",
+    "pass": 3
+   },
+   {
+    "quote": "ただし夕方の通勤ラッシュ時は、道路がかなり混み合い1時間ほどかかりそうです。",
+    "url": "https://note.com/jcilab/n/n0f935d5f56c0",
+    "pass": 3
+   },
+   {
+    "quote": "ルートはモニボン通りを真っ直ぐ南下するだけなので、とてもシンプル。",
+    "url": "https://note.com/jcilab/n/n0f935d5f56c0",
+    "pass": 3
+   },
+   {
+    "quote": "新空港アクセスの要となる Preah Monivong Boulevard（モニボン通り）は、プノンペン中心部を縦断する幹線道路です。",
+    "url": "https://note.com/jcilab/n/n0f935d5f56c0",
+    "pass": 3
+   },
+   {
+    "quote": "[2026 Latest] Phnom Penh New Airport \"Techo International Airport (KTI)\" | 5 Ways to Access the City, Budget Buses, and Priority Lounge Report｜Hanavi🇰🇭シェムリアップのあれこれ",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[2026 Latest] Phnom Penh New Airport \"Techo International Airport (KTI)\" | 5 Ways to Access the City, Budget Buses, and Priority Lounge Report",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hanavi Cambodia Travel is a Japanese-owned local travel agency based in Siem Reap. While we usually only post about Siem Reap, this time we have an article about the airport in the capital, Phnom Penh! 🇰🇭",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On September 9, 2025,",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "a new international airport, \"Techo International Airport (KTI),\" opened in Cambodia's capital, Phnom Penh.",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The previously used Phnom Penh International Airport (PNH) ceased operations as of September 8, 2025, and",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "all international and domestic flights have been transferred to Techo International Airport.",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, I will introduce:",
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "KTI Express Courier (@KTIcourier) / X KTi Express Courier provides Same Day Delivery and Courier Services to businesses and households across the country.",
+    "url": "https://x.com/KTIcourier",
+    "pass": 3
+   },
+   {
+    "quote": "KTI (@KTI52924855) / X 290 followers · 124 following. Joined Nov 2021. See the latest conversations with @KTI52924855",
+    "url": "https://x.com/KTI52924855",
+    "pass": 3
+   },
+   {
+    "quote": "KTI Connect (@KTIconnect) / Posts / X Knowledge Transfer Ireland (KTI) works with Ireland’s publicly-funded research sector to make it easy for business to access technology, IP and expertise.",
+    "url": "https://x.com/KTIconnect",
+    "pass": 3
+   },
+   {
+    "quote": "bisnis-kti.com (@bisnisktidotcom) / X Portal berita ekonomi dan bisnis Perwakilan Bisnis Indonesia KTI. Office:Metro Tanjung Bunga,Mall GTC GA-9 No16/17. Email:makassar@bisnis.co.id, Tlp 04118114203",
+    "url": "https://x.com/bisnisktidotcom",
+    "pass": 3
+   },
+   {
+    "quote": "Aきち (@A_KTi_) / X PostsPosts RepliesReplies RepostsReposts MediaMedia Pinned Aきち @A_KTi_ Jul 13 直筆クッション…当たったぁぁぁぁぁぁぁぁぁぁあ すいちゃんありがとう😭😭😭 1階11列24番です #星詠みぱじゃぱ 撮影 (連番者) : @874S_tar 42",
+    "url": "https://x.com/A_KTi_",
+    "pass": 3
+   },
+   {
+    "quote": "KAWADAグループ【公式】│次は何にチャレンジしよう？ (@KTI_official)... ！ ホームゲーム観戦ペアチケット引換券を、抽選で10組20名様にプレゼント🎉 【応募方法】 ☆step1☆ KAWADAグループ【公式】Xをフォロー ☆step2☆ この投稿を「#グラッキーに会いたい」をつけてリポスト",
+    "url": "https://x.com/KTI_official",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "KTI - Facebook Aug 1, 2026 · KTI. 117 followers · 1 talking about this. KTI is an indigenous Information Technology company that is committed to alleviate the world's tech",
+    "url": "https://www.facebook.com/ktiworld/",
+    "pass": 3
+   },
+   {
+    "quote": "Kingstown Technical Institute - Facebook Nov 8, 2026 · Garifuna Chefs Olga Leiva, Zulma Bermudez, Silvia Leiva y Nilson Gamboa, part of the visiting Garifuna delegation for the National Hero's Day celebrations, in St Vincent and the Grenadines, imparted Garifuna cuisine preparation to the Food Preparation and Cookery CVQ level 2 class at the Kingstown Technical Institute (KTI) earlier this week.",
+    "url": "https://www.facebook.com/p/Kingstown-Technical-Institute-61550358012009/",
+    "pass": 3
+   },
+   {
+    "quote": "KTI Promo | Houston TX - FacebookK.T.I | Kumasi - FacebookKTI LTD - FacebookKTI LLC. | Marion AR - FacebookKingstown Technical Institute | Kingstown - Facebook Nov 4, 2026 · KTI Promo, Houston. 565 followers · 1 talking about this · 10 were here. The leader in the promotional product industry specializing in development, production, & marketing for high quality,... Jun 12, 2017 · K.T.I, Kumasi. 9,",
+    "url": "https://www.facebook.com/ktipromo/",
+    "pass": 3
+   },
+   {
+    "quote": "K.T.I | Kumasi - FacebookKTI LTD - FacebookKTI LLC. | Marion AR - FacebookKingstown Technical Institute | Kingstown - Facebook Jun 12, 2017 · K.T.I, Kumasi. 9,640 followers · 3 talking about this · 14,035 were here. Kumasi Technical Institute ''Training For Industry'' Dec 6, 2023 · KTI Ltd is currently seeking to fill multiple driver positions of all types - Local, Regional, OTR. Competitive pay a",
+    "url": "https://www.facebook.com/KTI.edu/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ktihydraulicsinc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ktihydraulicsinc.com/kti/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kti-japan.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kti-machine.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kti-machine.co.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kti-machine.com/Catalogues-PDF/KTI_総合カタログ_2024001_J.pdf",
+    "status": "network_error:SSLError",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kti-net.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/K-JAPAN",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://kti-japan.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kti-japan.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.importyeti.com/supplier/kti-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://safetyalliancebc.ca/presentation/kti-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ktimfg.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://itimanufacturing.com/success-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/teamkticom",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/kti",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/kti-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://startupintros.com/orgs/kti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kaonavi/n/nc062e381a6da?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jcilab/n/n0f935d5f56c0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/KTIcourier",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/KTI52924855",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/KTIconnect",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/bisnisktidotcom",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ktiworld/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Kingstown-Technical-Institute-61550358012009/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ktipromo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KTI.edu/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/A_KTi_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/KTI_official",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KTI",
+   "results": [
+    "https://ja.wikipedia.org/wiki/KTM-5",
+    "https://ktihydraulicsinc.com/",
+    "https://ktitrans.com/",
+    "https://www.ktiusa.com/",
+    "https://www.ktipromo.com/",
+    "http://www.ktionline.com/",
+    "https://ktihydraulicsinc.com/distributors/",
+    "https://grokipedia.com/page/karachi_transport_ittehad",
+    "https://ktinteriors.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "KTI 日本 導入",
+   "results": [
+    "https://kti-japan.jp/",
+    "http://www.kti-machine.co.jp/",
+    "http://www.kti-machine.co.jp/en/index.html",
+    "https://kti-machine.com/Catalogues-PDF/KTI_総合カタログ_2024001_J.pdf",
+    "http://www.kti-machine.com/Catalogues-PDF/PCB電子基板組立製造用設備シリーズカタログ_P2024-Ver0.1_Japanese.pdf",
+    "https://kti-japan.jp/en/",
+    "https://car.watch.impress.co.jp/docs/news/impression/2159046.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KTI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kti-net.jp/",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.weblio.jp/content/総代理店",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://taimen-eigyo.com/words/so-dairiten/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "KTI Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/K-JAPAN",
+    "https://kti-japan.jp/en/",
+    "https://kti-japan.jp/",
+    "https://www.importyeti.com/supplier/kti-japan",
+    "https://kti-net.jp/",
+    "http://www.kti-machine.co.jp/",
+    "http://www.kti-machine.com/English/",
+    "https://www.kti-machine.com/en/contact.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "KTI manufacturing customer case study",
+   "results": [
+    "https://safetyalliancebc.ca/wp-content/uploads/presentation/152885/KTI-Case-Study-2025.pdf",
+    "https://safetyalliancebc.ca/presentation/kti-case-study/",
+    "https://ktimfg.com/",
+    "https://itimanufacturing.com/success-stories/",
+    "https://www.casestudies.com/company/axon-software/case-study/quadrupled-in-size-with-axon-software",
+    "https://www.kdimfg.com/projects/case-studies/",
+    "https://www.wisoftsolutions.com/case-studies/kti-b2b-community-growth"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KTI white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.databricks.com/partners",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.autodesk.com/support/partners",
+    "https://www.se.com/us/en/partners/it-partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KTI founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/teamkticom",
+    "https://compworth.com/company/kti",
+    "https://prospeo.io/c/kti-revenue",
+    "https://startupintros.com/orgs/kti",
+    "https://prospeo.io/c/kti-limited-revenue",
+    "https://incfact.com/company/ktilogistics-white-ga/",
+    "https://incfact.com/company/kti-sanantonio-tx/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com KTI",
+   "results": [
+    "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c",
+    "https://note.com/kaonavi/n/nc062e381a6da?hl=en",
+    "https://note.com/jcilab/n/n0f935d5f56c0",
+    "https://note.com/hanavi_cambodia/n/nc101e7d8fd3c?hl=en",
+    "https://note.com/kumafujidream/n/n91f92d7b3cc2?hl=en",
+    "https://note.com/tsukasa_holiday/n/n9423fd0e82f3?hl=en",
+    "https://note.com/footabi/n/ned571cc6ac3b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com KTI",
+   "results": [
+    "https://x.com/KTIcourier",
+    "https://x.com/KTI52924855",
+    "https://x.com/KTIconnect",
+    "https://x.com/bisnisktidotcom",
+    "https://x.com/ktijin",
+    "https://x.com/sunita_hot12",
+    "https://x.com/i7kti/status/2117594745547743603"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com KTI",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com KTI",
+   "results": [
+    "https://www.facebook.com/ktiworld/",
+    "https://www.facebook.com/p/Kingstown-Technical-Institute-61550358012009/",
+    "https://www.facebook.com/ktipromo/",
+    "https://www.facebook.com/KTI.edu/",
+    "https://www.facebook.com/KTILTD/",
+    "https://www.facebook.com/p/KTI-LLC-100062935436463/",
+    "https://www.facebook.com/profile.php/?id=61550358012009"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KTI note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://shachojp.com/p/note/",
+    "https://jp.linkedin.com/in/yoshihito-kita-625852100",
+    "https://diamond.jp/articles/-/388572"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KTI X 投稿",
+   "results": [
+    "https://x.com/A_KTi_",
+    "https://www.tiktok.com/@kti._.x",
+    "https://x.com/KTI_official",
+    "https://ske48matomember.blogspot.com/2026/12/ske48x622175.html",
+    "https://www.instagram.com/p/DgaL1UQDCWX/",
+    "https://xfolio.jp/portfolio/2nem_g_kti/works/2648451",
+    "https://xfolio.jp/portfolio/official/fan_community/49770"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部38頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部38頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部38頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部38頁・検索13回）"
+ }
+}

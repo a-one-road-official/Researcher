@@ -1,0 +1,463 @@
+{
+ "name": "FIBERMAX LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜CFRP / Composite materials｜未接触",
+ "researched_at": "2026-12-02T21:59:21.766456+00:00",
+ "official_url": "https://aramid.eu/",
+ "identified_by": "search:yahoo_jp:FIBERMAX LTD",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "Manufacturing Methods",
+    "url": "https://aramid.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Methods: Crafting Aramid Composites - Aramid Fiber",
+    "url": "https://aramid.eu/manufacturing-methods/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Methods",
+    "url": "https://aramid.eu/manufacturing-methods/",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Return to previous page",
+    "url": "https://aramid.eu/manufacturing-methods/",
+    "pass": 1
+   },
+   {
+    "quote": "Like RTM, two matching metal molds are heated. Instead of dry reinforcement, prepregs or pre-impregnated preforms are used. Prepregs are fabrics that are pre-impregnated with resin (sometimes resin and fillers) and treated with temperature in such a way that are partially cured (the so called “B stage” of cure.) When reheated in hot press molding, the resin becomes liquid again, and finally cures.",
+    "url": "https://aramid.eu/manufacturing-methods/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Strong Aramid Fibers by Fibermax Ltd - Aramid Fiber — Strong Aramid Fibers by Fibermax Ltd - Aramid Fiber aramid.eu https://aramid.eu",
+    "url": "https://aramid.eu/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "FIBERMAX SERVICES PVT LTD - LinkedIn FIBERMAX SERVICES PVT LTD - LinkedIn LinkedIn India https://in.linkedin.com > company > f...",
+    "url": "https://in.linkedin.com/company/fibermax-services-pvt-ltd",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://aramid.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aramid.eu/manufacturing-methods/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://windjournal.jp/119306/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ushio.co.jp/jp/products/4740.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.akita.lg.jp/jigyosha/1038525/1048920/1048922.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airu-eng.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://windjournal.jp/125102/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ushio.co.jp/jp/products/4740.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.fibermax.pro/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8219",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fibermax.eu/our-company-63.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in.linkedin.com/company/fibermax-services-pvt-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Fibermax-100068320584510/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962ha3Iu0CDMm7M8MKjXWBhwOTidb_Veu8WGbgzGafRHD4UzBqvF",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fibreworkscomposites.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viaphoton.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mywifinetworks.com/blog/best-white-label-wifi-platform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelsim.com/broadband-internet-mobile-tv-wireless-wholesale-agent-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/legal-entities/india/fibermax-services-private-limited/__s6nqatx7CBK3Z0d-znumyZBPUiVHQ_lZUGjlweDTX4E",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/550090-54",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=hpiPXquMx_c",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/p/Fibermax-100068320584510/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/fibermax-services-pvt-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FIBERMAX LTD",
+   "results": [
+    "https://www.fibermax.eu/",
+    "https://aramid.eu/",
+    "https://www.instagram.com/fibremax_ltd/",
+    "https://www.facebook.com/100068320584510/mentions/",
+    "https://pvcfoam.eu/contact-us/",
+    "https://in.linkedin.com/company/fibermax-services-pvt-ltd",
+    "http://www.fiber-max.com/",
+    "https://fibermax.co.in/",
+    "http://fibermax.pro/",
+    "https://www.fibermax.eu/contact-us.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "FIBERMAX LTD 日本 導入",
+   "results": [
+    "https://windjournal.jp/119306/",
+    "https://www.ushio.co.jp/jp/products/4740.html",
+    "https://www.city.akita.lg.jp/jigyosha/1038525/1048920/1048922.html",
+    "https://airu-eng.com/",
+    "https://windjournal.jp/125102/",
+    "https://www.fibertech.co.jp/",
+    "https://www.nikkan.co.jp/articles/view/726821",
+    "https://www.wsew.jp/spring/ja-jp/search/2026/directory/directory-details.org-cd9539dd-1a3d-4112-a0b3-af6a092df19e.html",
+    "https://fiberjapan.co.jp/",
+    "https://fibremax.nl/projects/fibremax-akita-energy-transition/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "FIBERMAX LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://windjournal.jp/125102/",
+    "https://www.ushio.co.jp/jp/products/4740.html",
+    "http://www.fibermax.pro/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8219",
+    "https://www.city.akita.lg.jp/jigyosha/1038525/1048920/1048922.html",
+    "https://metoree.com/companies/9967/distributors/",
+    "https://tokyo-equipment.co.jp/2023/03/23/fibremax%E7%A4%BE%E3%81%A8%E3%81%AE%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84%E8%A7%A3%E6%B6%88%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "https://windjournal.jp/121349/",
+    "https://www.f-com.co.jp/index.php",
+    "https://www.fibermax.eu/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FIBERMAX LTD Japan",
+   "results": [
+    "https://www.fibermax.eu/our-company-63.html",
+    "https://in.linkedin.com/company/fibermax-services-pvt-ltd",
+    "https://aramid.eu/",
+    "https://www.facebook.com/p/Fibermax-100068320584510/",
+    "https://www.isolite.co.jp/en/document/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%90%E3%83%BC%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9%EF%BC%88fibermax%EF%BC%89",
+    "https://www.instagram.com/fibremax_ltd/",
+    "https://koueitrading.com/global/product/isolite-insulating-fibermax-vacuum-formed-shapes/",
+    "http://www.fiber-max.com/company-profile",
+    "https://www.fibermax.eu/career-70.html",
+    "https://freshdi.com/supplier/FIBERMAX-CO-LTD-"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FIBERMAX LTD manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962ha3Iu0CDMm7M8MKjXWBhwOTidb_Veu8WGbgzGafRHD4UzBqvF",
+    "https://www.fibreworkscomposites.com/case-studies/",
+    "https://viaphoton.com/case-studies/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.fibermax.eu/our-company-63.html",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.f5.com/case-studies",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://business.bt.com/insights/case-studies/manufacturing/",
+    "https://www.casestudies.com/company/rhea-kaiser/case-study/fibermax-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FIBERMAX LTD white label OR reseller OR partner program",
+   "results": [
+    "https://webinone.com/reseller-program",
+    "https://www.mywifinetworks.com/blog/best-white-label-wifi-platform",
+    "https://whitelabelsim.com/broadband-internet-mobile-tv-wireless-wholesale-agent-reseller-programs",
+    "https://wayfront.com/features/resellers",
+    "https://www.agentz.ai/partners",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.airstride.ai/platform/whitelabelling",
+    "https://www.youtube.com/watch?v=UHSbzGSpTBQ",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FIBERMAX LTD founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/legal-entities/india/fibermax-services-private-limited/__s6nqatx7CBK3Z0d-znumyZBPUiVHQ_lZUGjlweDTX4E",
+    "https://pitchbook.com/profiles/company/550090-54",
+    "https://www.youtube.com/watch?v=hpiPXquMx_c",
+    "https://www.facebook.com/p/Fibermax-100068320584510/",
+    "https://www.compositesworld.com/news/fiber-elements-raises-26-million-seed-funding-for-3d-basalt-fiber",
+    "https://www.fibermax.eu/",
+    "https://growjo.com/company/Infinited_Fiber_Company",
+    "https://www.cbinsights.com/company/fiberlight/financials",
+    "https://www.esgtoday.com/fiber-global-raises-20-million-to-turn-waste-streams-into-low-carbon-building-materials/",
+    "https://prospeo.io/c/fibermax-center-for-discovery-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com FIBERMAX LTD",
+   "results": [
+    "https://note.com/jpss4691/n/n62841d522585?hl=ko",
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/login",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com FIBERMAX LTD",
+   "results": [
+    "https://x.com/BASFAgProducts",
+    "https://x.com/bsnl_tt/status/2127624212919844949",
+    "https://x.com/BSNL_CHTD",
+    "https://x.com/bsnl_tt",
+    "https://x.com/BSNL_BIHAR",
+    "https://x.com/Nuldam_kr/status/2099370602020954274/photo/2",
+    "https://x.com/Nuldam_kr/status/2118221351504998402",
+    "https://x.com/Nuldam_kr/status/2090718400469406081",
+    "https://x.com/aurorxxaa",
+    "https://x.com/FibermaxLtd"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com FIBERMAX LTD",
+   "results": [
+    "https://in.linkedin.com/company/fibermax-services-pvt-ltd",
+    "https://in.linkedin.com/in/rakesh-shaw-558505156",
+    "https://www.linkedin.com/company/fibermaxcenter",
+    "https://www.linkedin.com/in/laceehoelting",
+    "https://in.linkedin.com/in/amit-kiran-kar-975744277",
+    "https://www.linkedin.com/company/segurmax-technical-textile-co-ltd-",
+    "https://in.linkedin.com/in/sidhartha-sankar-behera",
+    "https://au.linkedin.com/company/fibremax",
+    "https://in.linkedin.com/in/rahul-bera-674757251",
+    "https://in.linkedin.com/in/jyotisha-kumar-pradhan-bb0b24227"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com FIBERMAX LTD",
+   "results": [
+    "https://www.facebook.com/p/Fibermax-100068320584510/",
+    "https://www.facebook.com/100068320584510/mentions/",
+    "https://www.facebook.com/fibermaxnet/",
+    "https://www.facebook.com/100068320584510/posts/behind-the-scenes-vacuum-resin-infusion-process-of-a-12-meter-rib-boat-hullfiber/1023284256625584/",
+    "https://www.facebook.com/mbtractortiltonnh/posts/visit-mb-tractor-at-both-fairs-this-weekend-fryeburg-fair-october-411-sandwich-f/1756684263131816/",
+    "https://www.facebook.com/interestingengineering/posts/carbon-fiber-max-gx-f-has-been-designed-with-scalability-and-manufacturability-i/1454264070078359/",
+    "https://www.facebook.com/CompetitionandConsumerAuthorityBotswana/posts/%F0%9D%90%8C%F0%9D%90%9E%F0%9D%90%AB%F0%9D%90%A0%F0%9D%90%9E%F0%9D%90%AB-%F0%9D%90%8D%F0%9D%90%A8%F0%9D%90%AD%F0%9D%90%A2%F0%9D%90%9C%F0%9D%90%9E-%F0%9D%90%8D%F0%9D%90%A8-%F0%9D%9F%91%F0%9D%9F%94-%F0%9D%90%A8%F0%9D%90%9F-%F0%9D%9F%90%F0%9D%9F%8E%F0%9D%9F%90%F0%9D%9F%94-the-competition-and-consumer-authority-cca-has-recei/1540030318163079/",
+    "https://www.facebook.com/FiberMaxCenterforDiscovery/posts/happy-travelbacktuesdaysometimes-the-smallest-inventions-make-the-biggest-impact/1613077957486576/",
+    "https://www.facebook.com/groups/236624803080561/posts/7572119632864338/",
+    "https://www.facebook.com/people/Fibermax/100068320584510/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "FIBERMAX LTD note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://plus-note.jp/blog-vol-0/",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.isolite.co.jp/en/products/aes/fiber-board/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/firstloop_tech/n/na2dcd07890f5",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FIBERMAX LTD X 投稿",
+   "results": [
+    "https://www.instagram.com/fibremax_ltd/",
+    "https://thermal-industrial-ceramic-products.thermalproductsco.com/Asset/C-Boards-Fibermax-1.pdf",
+    "https://www.prairie.com/product/fibermax-macro-fiber-reinforced-concrete/",
+    "http://www.fibermax.pro/",
+    "https://fibremax.nl/",
+    "https://www.ushio.co.jp/jp/products/4740.html",
+    "https://x.com/fiberkshire/following",
+    "https://fiberxproducts.com/news/",
+    "https://www.fiberxpro.com/about",
+    "https://x.com/FibermaxLtd"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索13回）"
+ }
+}

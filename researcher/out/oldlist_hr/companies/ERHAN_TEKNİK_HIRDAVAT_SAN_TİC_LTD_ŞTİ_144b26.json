@@ -1,0 +1,335 @@
+{
+ "name": "ERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T22:13:55.080401+00:00",
+ "official_url": "https://erhanteknik.com.tr",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Müşterilerimizin bütçesine ve kullanım amaçlarına uygun, farklı fiyat ve malzeme kalitesine ait Parmak Freze, Düz Kılavuz, Helis Kılavuz, Matkap Ucu, Pafta, T-Freze, Kanal Freze, Konik Alın Freze, Prizma Freze ve Karbür Kalıpçı Freze Çeşitlerini; NAREX, DECO, FERRE, ERT, GSP, CHUAN BRAND ve ALTON markalarımızla bulabilirsiniz.",
+    "url": "https://erhanteknik.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Ülkemize katma değer katan üreticilerimizin kullandığı süper hassas Mekanik Kumpas, Dijital Kumpas, Derinklik Kumpası, Saatli Kumpas, Mekanik Mikrometre, Dijital Mikrometre, Derinlik Mikrometresi, Kompratör Saati, Salgı Saati, Sıfırlama Saati, Antimanyetik Prop ve Su Terazisi çeşitlerimizi WATANO, VERTEX, ALTON, ERT ve KİNEX markalarımızda bulabilirsiniz.",
+    "url": "https://erhanteknik.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "With nearly 10,000 products, the company offers lathe chucks, cutting tools, precision vises, measuring instruments, machine accessories, sharpening machines and professional hand tools.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/erhan-teknik-hirdavat-san-tic-ltd-sti-146962-3162",
+    "pass": 3
+   },
+   {
+    "quote": "Its portfolio includes trusted international brands such as WATANO, TOS SVITAVY, BISON, NAREX, DECO, VERTEX, TOKİWA, ALTON and many others, providing reliable solutions for various industrial applications.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/erhan-teknik-hirdavat-san-tic-ltd-sti-146962-3162",
+    "pass": 3
+   },
+   {
+    "quote": "Supported by strong inventory, efficient logistics and a nationwide dealer network, Erhan Teknik Hırdavat provides reliable supply, competitive solutions and customer-focused service to customers in Türkiye and international markets.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/erhan-teknik-hirdavat-san-tic-ltd-sti-146962-3162",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/erhan-teknik-hirdavat-san-tic-ltd-sti-146962-3162",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ | Machineer — Oct 13, 2026 · ERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ - Yardımcı Ekipmanlar ve Makineler - Bayrampaşa, İstanbul. Metal işleme ve yan sanayi firmalarını, ürünlerini ve satı...",
+    "url": "https://machineer.com.tr/tr/firmalar/erhan-teknik-hirdavat",
+    "pass": 3
+   },
+   {
+    "quote": "Erhan Teknik Hırdavat - Crunchbase Company Profile & FundingERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ - maktekfuari.comErhan Teknik - Overview, News & Competitors | ZoomInfo.comERHAN TEKNIK HIRDAVAT SANAYI VE TICARET LIMITED SIRKETIErhan Teknik Hirdavat Sanayi Ve Ticaret Ltd Sti (Cables ... — Erhan Teknik Hırdavat specializes in the import and distribution of machine parts, measuring tools, cutting ",
+    "url": "https://www.crunchbase.com/organization/erhan-teknik-hırdavat",
+    "pass": 3
+   },
+   {
+    "quote": "ERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ - maktekfuari.com — Founded in 1977, Erhan Teknik Hırdavat is a well-established Turkish supplier of industrial hardware, tooling and machining solutions, serving the industry with nearly half a century of experience.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/erhan-teknik-hirdavat-san-tic-ltd-sti-146962-3162",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Founded in 1977, Erhan Teknik Hırdavat is a well-established Turkish supplier of industrial hardware, tooling and machining solutions, serving the industry with nearly half a century of experience.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/erhan-teknik-hirdavat-san-tic-ltd-sti-146962-3162",
+    "pass": 3
+   },
+   {
+    "quote": "Its portfolio includes trusted international brands such as WATANO, TOS SVITAVY, BISON, NAREX, DECO, VERTEX, TOKİWA, ALTON and many others, providing reliable solutions for various industrial applications.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/erhan-teknik-hirdavat-san-tic-ltd-sti-146962-3162",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://erhanteknik.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Erhan_Teknik_Hirdavat_San_Ve_Tic_Ltd_Sti_en_3326346.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/tr/firmalar/erhan-teknik-hirdavat",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Erhan_Teknik_Hirdavat_San_Ve_Tic_Ltd_Sti_en_3326346.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/tr/firmalar/erhan-teknik-hirdavat",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Erhan_Teknik_Hirdavat_San_Ve_Tic_Ltd_Sti_en_3326346.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Erhan_Teknik_Hirdavat_San_Ve_Tic_Ltd_Sti_en_3326346.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/erhan-teknik/1306220449",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/erhan-teknik-h%C4%B1rdavat",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/erhan-teknik-hirdavat-san-tic-ltd-sti-146962-3162",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://www.emis.com/php/company-profile/TR/Erhan_Teknik_Hirdavat_San_Ve_Tic_Ltd_Sti_en_3326346.html",
+    "https://machineer.com.tr/tr/firmalar/erhan-teknik-hirdavat",
+    "https://erhanteknik.com.tr/tescilli-markalarimiz/",
+    "https://search.infobelpro.com/turkey/en/businessdetails/TR/0465831343",
+    "https://panjiva.com/Erhan-Teknik-Hirdavat-San-Ve-Tic-Ltdsti/177635316",
+    "https://www.maktekfuari.com/en/exhibitor-list/erhan-teknik-hirdavat-san-tic-ltd-sti-146962-3162"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ Japan",
+   "results": [
+    "https://erhanteknik.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Erhan_Teknik_Hirdavat_San_Ve_Tic_Ltd_Sti_en_3326346.html",
+    "https://erhanteknik.com.tr/iletisim/",
+    "https://machineer.com.tr/tr/firmalar/erhan-teknik-hirdavat",
+    "https://www.marketinsidedata.com/en/company/erhan-teknik-hirdavat/0d186eb7b7db18aba335b8de9fc7fd3f",
+    "https://search.infobelpro.com/turkey/en/businessdetails/TR/0465831343",
+    "https://bayiportal.erhanteknik.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.emis.com/php/company-profile/TR/Erhan_Teknik_Hirdavat_San_Ve_Tic_Ltd_Sti_en_3326346.html",
+    "https://aws.amazon.com/partners/programs/",
+    "https://dor.wa.gov/taxes-rates/retail-sales-tax/reseller-permits/how-verify-reseller-permits",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.upcounsel.com/reseller-agreement"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Erhan_Teknik_Hirdavat_San_Ve_Tic_Ltd_Sti_en_3326346.html",
+    "https://www.zoominfo.com/c/erhan-teknik/1306220449",
+    "https://www.crunchbase.com/organization/erhan-teknik-hırdavat",
+    "https://www.maktekfuari.com/en/exhibitor-list/erhan-teknik-hirdavat-san-tic-ltd-sti-146962-3162",
+    "https://www.zoominfo.com/c/erhan-teknik/435686041",
+    "https://search.infobelpro.com/turkey/en/businessdetails/TR/0465831343",
+    "https://us.kompass.com/c/erhan-teknik-hirdavat-sanayi-ve-ticaret-ltd-sti/tr041235/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tag/工藤公康",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/hikarusan",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/note0701525/n/n09e65facc784",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ",
+   "results": [
+    "https://x.com/erhancelik",
+    "https://x.com/eerhan1903",
+    "https://jf.x.com/images/media-preview/2094984799698243753",
+    "https://x.com/TeknikHis",
+    "https://x.com/dizayntekteknik",
+    "https://x.com/hirdavatkolik/status/441117189869813760",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ",
+   "results": [
+    "https://tr.linkedin.com/company/erhanteknikhirdavat",
+    "https://tr.linkedin.com/company/erhan-teknoloji-ve-mühendislik-san-tic-ltd-şti",
+    "https://www.linkedin.com/in/erhan-ertek-753229295",
+    "https://www.linkedin.com/company/erhan-m-hendislik-makina-otomasyon-san.-tic.-ltd.-ti.",
+    "https://ca.linkedin.com/company/erhan-plastik-rt-san-tic-ltd-ti-",
+    "https://tr.linkedin.com/in/emin-emirci-38198a98",
+    "https://tr.linkedin.com/in/ziya-erhan-ab3984134"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ",
+   "results": [
+    "https://www.facebook.com/Erhan-Teknik-Hirdavat-Sanayi-Ticaret-Limited-Sirketi-115934048554579/",
+    "https://www.facebook.com/groups/33804824594/posts/10162971966709595/",
+    "https://www.facebook.com/p/Teknik-Hırdavat-61556500850945/",
+    "https://www.facebook.com/groups/928305185181176/posts/1360542305290793/",
+    "https://www.facebook.com/profile.bir/",
+    "https://www.facebook.com/p/NİSAN-TEKNİK-HIRDAVAT-SANTİCLTDŞTİ-100067794873135/",
+    "https://www.facebook.com/erbuteknik/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ note 社長",
+   "results": [
+    "https://erhanteknik.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Erhan_Teknik_Hirdavat_San_Ve_Tic_Ltd_Sti_en_3326346.html",
+    "https://erhanteknik.com.tr/iletisim/",
+    "https://search.infobelpro.com/turkey/en/businessdetails/TR/0465831343",
+    "https://www.marketinsidedata.com/en/company/erhan-teknik-hirdavat/0d186eb7b7db18aba335b8de9fc7fd3f",
+    "https://tr.linkedin.com/company/erhanteknikhirdavat",
+    "https://bayiportal.erhanteknik.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERHAN TEKNİK HIRDAVAT SAN. TİC. LTD ŞTİ X 投稿",
+   "results": [
+    "https://erhanteknik.com.tr/",
+    "https://erhanteknik.com.tr/iletisim/",
+    "https://www.emis.com/php/company-profile/TR/Erhan_Teknik_Hirdavat_San_Ve_Tic_Ltd_Sti_en_3326346.html",
+    "https://search.infobelpro.com/turkey/en/businessdetails/TR/0465831343",
+    "https://machineer.com.tr/tr/firmalar/erhan-teknik-hirdavat",
+    "https://www.marketinsidedata.com/en/company/erhan-teknik-hirdavat/0d186eb7b7db18aba335b8de9fc7fd3f",
+    "https://bayiportal.erhanteknik.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）"
+ }
+}

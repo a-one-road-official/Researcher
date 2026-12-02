@@ -1,0 +1,429 @@
+{
+ "name": "JIANGSU SAMMLITE MACHINERY CO.,LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T22:09:39.606969+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "FOLLOWING US ON SOCIAL MEDIA",
+    "url": "https://sammlite.com/contact-us/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Liuqiao industrial zone, Nantong city, Jiangsu, China",
+    "url": "https://sammlite.com/contact-us/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://sammliteedm.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sammlite.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sammliteedm.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.edmsammlite.com/sammlite-edm-product-page/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sammliteedm.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sammlite.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sammliteedm.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.edmsammlite.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sammliteedm.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sammliteedm.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sammlite.com/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sammlite.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nutanix.com/partners/find-a-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://translate.google.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sammliteedm.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sammliteedm.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnverify.com/company/Jiangsu-Sammlite-Machinery-Co-Ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://sammlite.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "JIANGSU SAMMLITE MACHINERY CO.,LTD.",
+   "results": [
+    "https://sammliteedm.com/about-us/",
+    "https://sammlite.com/contact-us/",
+    "https://sammliteedm.com/",
+    "https://sammlite.com/",
+    "https://en.industryarena.com/sammlite",
+    "https://www.edmsammlite.com/about",
+    "https://www.edmsammlite.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社JIANGSU SAMMLITE MACHINERY CO.,LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "JIANGSU SAMMLITE MACHINERY CO.,LTD. 株式会社",
+   "results": [
+    "https://sammliteedm.com/about-us/",
+    "https://sammlite.com/contact-us/",
+    "https://sammliteedm.com/",
+    "https://sammlite.com/",
+    "https://en.industryarena.com/sammlite",
+    "https://www.edmsammlite.com/about",
+    "https://www.edmsammlite.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＪＩＡＮＧＳＵ　ＳＡＭＭＬＩＴＥ　ＭＡＣＨＩＮＥＲＹ　ＣＯ．，ＬＴＤ．",
+   "results": [
+    "https://sammliteedm.com/about-us/",
+    "https://sammlite.com/",
+    "https://sammlite.com/contact-us/",
+    "https://sammliteedm.com/",
+    "https://www.edmsammlite.com/",
+    "https://en.industryarena.com/sammlite",
+    "https://www.facebook.com/sammlite/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIANGSUSAMMLITEMACHINERYCO.,LTD.",
+   "results": [
+    "https://www.edmsammlite.com/about",
+    "https://en.industryarena.com/sammlite",
+    "https://sammliteedm.com/about-us/",
+    "https://sammliteedm.com/",
+    "https://sammlite.com/",
+    "https://sammlite.com/contact-us/",
+    "https://www.edmsammlite.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIANGSU SAMMLITE MACHINERY CO.,LTD. Japan",
+   "results": [
+    "https://sammliteedm.com/about-us/",
+    "https://sammlite.com/",
+    "https://sammliteedm.com/",
+    "https://www.edmsammlite.com/",
+    "https://www.edmsammlite.com/about",
+    "https://en.industryarena.com/sammlite",
+    "https://sammlite.com/contact-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIANGSU SAMMLITE MACHINERY CO.,LTD. 日本",
+   "results": [
+    "https://sammliteedm.com/about-us/",
+    "https://sammlite.com/",
+    "https://sammliteedm.com/",
+    "https://www.edmsammlite.com/sammlite-edm-product-page/",
+    "https://sammlite.com/contact-us/",
+    "https://www.edmsammlite.com/",
+    "https://www.maktekfuari.com/en/brand/jiangsu-sammlite-machinery-coltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIANGSU SAMMLITE MACHINERY CO.,LTD. K.K.",
+   "results": [
+    "https://sammliteedm.com/about-us/",
+    "https://sammliteedm.com/",
+    "https://sammlite.com/",
+    "https://sammlite.com/contact-us/",
+    "https://en.industryarena.com/sammlite",
+    "https://www.edmsammlite.com/sammlite-edm-product-page/",
+    "https://www.edmsammlite.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIANGSU SAMMLITE MACHINERY CO.,LTD. 日本 導入",
+   "results": [
+    "https://sammliteedm.com/about-us/",
+    "https://sammlite.com/",
+    "https://sammliteedm.com/",
+    "https://www.edmsammlite.com/sammlite-edm-product-page/",
+    "https://sammlite.com/contact-us/",
+    "https://www.edmsammlite.com/about",
+    "https://www.edmsammlite.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIANGSU SAMMLITE MACHINERY CO.,LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "JIANGSU SAMMLITE MACHINERY CO.,LTD. Japan",
+   "results": [
+    "https://sammliteedm.com/about-us/",
+    "https://sammlite.com/",
+    "https://sammliteedm.com/",
+    "https://www.edmsammlite.com/",
+    "https://www.edmsammlite.com/about",
+    "https://en.industryarena.com/sammlite",
+    "https://sammlite.com/contact-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIANGSU SAMMLITE MACHINERY CO.,LTD. manufacturing customer case study",
+   "results": [
+    "https://sammliteedm.com/about-us/",
+    "https://sammliteedm.com/",
+    "https://sammlite.com/contact-us/",
+    "https://sammlite.com/",
+    "https://www.edmsammlite.com/sammlite-edm-product-page/",
+    "https://www.edmsammlite.com/contact/",
+    "https://www.maktekfuari.com/en/brand/jiangsu-sammlite-machinery-coltd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIANGSU SAMMLITE MACHINERY CO.,LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.nutanix.com/partners/find-a-partner",
+    "https://www.google.com/",
+    "https://translate.google.com/",
+    "https://maps.google.com/",
+    "https://wa.me/",
+    "https://channelservices.cloud.google.com/",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.youtube.com/shorts/mfASoocezg8"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "JIANGSU SAMMLITE MACHINERY CO.,LTD. founded funding employees revenue",
+   "results": [
+    "https://sammliteedm.com/about-us/",
+    "https://sammliteedm.com/",
+    "https://www.cnverify.com/company/Jiangsu-Sammlite-Machinery-Co-Ltd",
+    "https://sammlite.com/",
+    "https://www.zoominfo.com/c/jiangsu-sammlite-machinery-co-ltd/398649956",
+    "https://sammlite.com/contact-us/",
+    "https://aiqicha.baidu.com/company_detail_26611366252154"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com JIANGSU SAMMLITE MACHINERY CO.,LTD.",
+   "results": [
+    "https://note.com/hirokimiyano",
+    "https://note.com/muratamika2021",
+    "https://note.com/tag/LoL",
+    "https://note.com/ideal_condor7782/n/n5941517efbf8",
+    "https://note.com/bold_python7608/n/na72dfe2e1491",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/azu_mbti/n/na3e2d167ffd5"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com JIANGSU SAMMLITE MACHINERY CO.,LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com JIANGSU SAMMLITE MACHINERY CO.,LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com JIANGSU SAMMLITE MACHINERY CO.,LTD.",
+   "results": [
+    "https://www.facebook.com/sammlite/",
+    "https://www.facebook.com/people/Jiangsu-Sammlite-Machinery-COLTD/100068292347962/",
+    "https://www.facebook.com/sammlite/photos/979028983529023/",
+    "https://www.facebook.com/sammlite/videos/edm-spark-machine-testing-jiangsu-sammlite-machinery/2009463346002797/",
+    "https://www.facebook.com/sammlite/videos/die-sinking-edm-dalma-erozyon-from-jiangsu-sammlite-machinery/2050742305208234/",
+    "https://www.facebook.com/sammlite/videos/testing-our-sammlite-die-sinking-edm-machine-in-customers-workshop/2081649742117490/",
+    "https://www.facebook.com/sammlite/videos/controller-on-machine-frame-znc-die-sinking-edm-at-jiangsu-sammlite-machinery/2074593406156457/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIANGSU SAMMLITE MACHINERY CO.,LTD. note 社長",
+   "results": [
+    "https://sammliteedm.com/about-us/",
+    "https://sammlite.com/contact-us/",
+    "https://sammlite.com/",
+    "https://sammliteedm.com/",
+    "https://www.edmsammlite.com/contact/",
+    "https://www.edmsammlite.com/about",
+    "https://en.industryarena.com/sammlite"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIANGSU SAMMLITE MACHINERY CO.,LTD. X 投稿",
+   "results": [
+    "https://sammlite.com/contact-us/",
+    "https://sammliteedm.com/about-us/",
+    "https://www.edmsammlite.com/",
+    "https://sammliteedm.com/",
+    "https://sammlite.com/",
+    "https://www.edmsammlite.com/contact/",
+    "https://en.industryarena.com/sammlite"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

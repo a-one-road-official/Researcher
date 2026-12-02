@@ -1,0 +1,438 @@
+{
+ "name": "DORMATEC BV",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T21:55:38.259395+00:00",
+ "official_url": "https://www.dormatec.eu/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Envotherm, innovatieve technologie voor schoon afvalwater. Envotherm levert gepatenteerde afvalwaterzuiveringsinstallaties aan een grote verscheidenheid aan industrieën, zoals o.a. de metaal-, kunststof-, energieproductie-, auto-, luchtvaart en defensie en bijvoorbeeld de farmaceutische industrie.",
+    "url": "https://www.dormatec.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Procesoptimalisatie in beeld",
+    "url": "https://www.dormatec.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "In de komende weken zullen wij een aantal nieuwe video's plaatsen met onze optimalisatie oplossingen in de hoofdrol. In deze video is het de beurt aan onze compacte drumfilter; de DF-200. Deze compacte installatie neemt weinig vloeroppervlakte in gebruik en is beschikbaar in capaciteiten tot wel 2.000 liter per minuut.",
+    "url": "https://www.dormatec.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Bekijk de economische voordelen die u kunt behalen met de briketteerpers in deze video en lees er meer over op de productpagina.",
+    "url": "https://www.dormatec.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Derde in de rij van optimalisatie video's is de Dormatec Aircleaner. Laag in energieverbruik, hoog in filtereffectiviteit; maarliefst 99.97%. De filters zijn voorzien van een 4-traps filtratie waarbij schadelijke stoffen, emissies en aërosolen op effectieve wijze worden verwijderd. Geen rook meer in uw machine en nog belangrijker; geen rook in het gezicht van uw machinebediener.",
+    "url": "https://www.dormatec.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "In deze video demonstreren we de ontwikkeling van rook in een 3-assige freesbank. Meer informatie kunt vinden door op onderstaande knop te klikken.",
+    "url": "https://www.dormatec.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Als we uw stof en rook probleem konden oplossen binnen enkele minuten.. zou u dan geïnteresseerd zijn?",
+    "url": "https://www.dormatec.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Aanzienlijk verminderen van de virusconcentraties in het binnenklimaat en het reduceren van het risico op infectie – dat is waar het elektrostatische filter systeem van Dormatec voor staat. De afgezogen lucht wordt optimaal gereinigd volgens het beproefde scheidingsprincipe. Het filtratie system wordt gekarakteriseerd door een lange levensduur en duurzame prestaties.",
+    "url": "https://www.dormatec.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Meer spiluren en minder stilstand zijn al jaren centrale thema’s in het streven naar een hogere efficiëntie in de verspanende productie. Steeds meer draai- en freesbanken worden om die reden geautomatiseerd en daarmee 24/7 ingezet.",
+    "url": "https://www.dormatec.eu/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Dit e-mailadres wordt beveiligd tegen spambots. JavaScript dient ingeschakeld te zijn om het te bekijken.",
+    "url": "https://www.dormatec.eu/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dormatec.eu/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.dormerpramet.com/us/ja/p/5976647",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jetro.go.jp/invest/newsroom/2020/13b9a099a1911e80.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://viivhealthcare.com/ja-jp/news/press-releases/2026/july/two-drug-regimen/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vetter-pharma.com/ja/cdmo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dormerpramet.com/us/ja/store-finder/find/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.denmatpartnerjapan.com/aboutus/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dormakaba.com/jp-en/service/service-enquiry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/api/company/8180001042017/export",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://dev.dormatec.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dormakaba.com/jp-en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bottegaveneta.com/experience/us/store/bottega-veneta-ginza-flagship/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Dormatec/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deltamodtech.com/blog/category/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.savillex.com/en/content/customer-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.godaddy.com/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Modular_Finance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.terma.com/news-events/news/news-archive/2024/terma-delivers-record-financial-results-and-announces-new-growth-strategy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dormakabagroup.com/en/news/8671143f-ffea-4123-b225-a4871ed3402e/ready-for-the-growth-chapter-dormakaba-successfully-completes-transformation-with-record-16-1-adjusted-ebitda-margin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealroom.co/lists/home-living-startups-europe/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DORMATEC BV 日本 導入",
+   "results": [
+    "https://www.dormerpramet.com/us/ja/p/5976647",
+    "https://www.jetro.go.jp/invest/newsroom/2020/13b9a099a1911e80.html",
+    "https://viivhealthcare.com/ja-jp/news/press-releases/2026/july/two-drug-regimen/",
+    "https://www.vetter-pharma.com/ja/cdmo/",
+    "https://medgaea.co.jp/",
+    "https://www.bottegaveneta.com/ja-jp/timeless-bags-macro.html",
+    "https://www.arkema.com/files/live/sites/shared_arkema/files/downloads/20180517-bostik-accelerates-its-development-in-japan-jp.pdf",
+    "https://www.modernatx.com/press-release/2026?slug=press-release%2F2026&fromLocale=ja-JP",
+    "https://www.corteva.com/jp/media-center/20210108announcement.html",
+    "https://www.maktekfuari.com/en/brand/dormatec-bv"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "DORMATEC BV 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.dormerpramet.com/us/ja/store-finder/find/",
+    "http://www.denmatpartnerjapan.com/aboutus/",
+    "https://www.dormakaba.com/jp-en/service/service-enquiry",
+    "https://compalyze.co.jp/api/company/8180001042017/export",
+    "http://www.dimac.co.jp/index.php",
+    "https://obducat.jp/company/corporate-structure/",
+    "https://www.ultradent.jp/company/privacy-policy",
+    "https://www.draimior-global.com/ja/home/?srsltid=AY6E9615rzkaEIdTbg4WYIo96V7-sU4crQC7IXpf3LYB1EVpe_UqM71Z",
+    "https://www.docomap.jp/en/sales-partners",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "DORMATEC BV Japan",
+   "results": [
+    "https://dev.dormatec.eu/",
+    "https://www.dormakaba.com/jp-en",
+    "https://www.bottegaveneta.com/experience/us/store/bottega-veneta-ginza-flagship/",
+    "https://www.facebook.com/Dormatec/?locale=ja_JP",
+    "https://nl.linkedin.com/company/dormatec-environment-systems",
+    "https://www.dormerpramet.com/jap/ja/p/7227957",
+    "https://www.narita-airport.jp/en/shop/shop-search/t1_bottega/",
+    "http://www.odec.jp/company_en.html",
+    "https://www.dowa.co.jp/metaltech/en/products_coat/bases.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/dormatec-bv-nl03273196"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "DORMATEC BV manufacturing customer case study",
+   "results": [
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.deltamodtech.com/blog/category/case-study/",
+    "https://www.savillex.com/en/content/customer-case-studies",
+    "https://www.mdpi.com/2305-6290/6/2/36",
+    "https://www.modusadvanced.com/customers",
+    "https://business.bt.com/insights/case-studies/manufacturing/",
+    "https://www.tth.com/resources/case-studies",
+    "https://www.dematic.com/en-us/insights/case-studies/",
+    "https://www.appsruntheworld.com/customers-database/customers/view/dormatec-environment-systems-netherlands"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "DORMATEC BV white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://www.godaddy.com/reseller-program",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://hypermail.com/white-label-email-marketing-software",
+    "https://wayfront.com/features/resellers",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "DORMATEC BV founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/Modular_Finance",
+    "https://www.terma.com/news-events/news/news-archive/2024/terma-delivers-record-financial-results-and-announces-new-growth-strategy/",
+    "https://www.dormakabagroup.com/en/news/8671143f-ffea-4123-b225-a4871ed3402e/ready-for-the-growth-chapter-dormakaba-successfully-completes-transformation-with-record-16-1-adjusted-ebitda-margin",
+    "https://dealroom.co/lists/home-living-startups-europe/",
+    "https://www.dormatec.eu/",
+    "https://stockanalysis.com/stocks/dorm/revenue/",
+    "https://report.dormakaba.com/2024_25/key-figures",
+    "https://www.owler.com/company/alpha-deuren",
+    "https://rekvizitai.vz.lt/en/company/studio_moderna/turnover/",
+    "https://en.wikipedia.org/wiki/Dometic_Group"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com DORMATEC BV",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/dsm_niigata/n/n8640134d27c2",
+    "https://note.com/osirius3150/n/n164c9a6f7cf8",
+    "https://note.com/math_translator/n/n5d2600a29405",
+    "https://note.com/kappalyno/n/n20fc13a71829"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DORMATEC BV",
+   "results": [
+    "https://x.com/Dormatec",
+    "https://x.com/",
+    "https://x.com/NickiJhabvala/status/2127129414702190677",
+    "https://x.com/bigmonkeong/status/2125283574727282817",
+    "https://x.com/DanJoergensen/status/2115414660283355233",
+    "https://x.com/hiscoraline/status/2117883148188909857",
+    "https://x.com/JesseRogersESPN/status/2126779497932579082"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DORMATEC BV",
+   "results": [
+    "https://nl.linkedin.com/company/dormatec-environment-systems",
+    "https://nl.linkedin.com/in/arjan-zaalberg-443020188",
+    "https://nl.linkedin.com/company/dormac-import-bv",
+    "https://de.linkedin.com/in/maximilian-schnock-0551aa298",
+    "https://nl.linkedin.com/in/manuelschippers",
+    "https://nl.linkedin.com/in/hendrik-verhoeven-843ba4a3",
+    "https://www.linkedin.com/in/todd-stoddard-12a2a01a",
+    "https://www.linkedin.com/in/blake-mattson-646b938b",
+    "https://nl.linkedin.com/in/bas-wijnhoven-9390b6117"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com DORMATEC BV",
+   "results": [
+    "https://www.facebook.com/DormacCNCsolutions/",
+    "https://www.facebook.com/roboticsbenelux/",
+    "https://www.facebook.com/p/GeTech-bv-100042073676148/",
+    "https://www.facebook.com/p/Machinefabriek-Harderwijk-BV-100057349124501/",
+    "https://www.facebook.com/ruitersneek/",
+    "https://www.facebook.com/MetaalNieuws/",
+    "https://www.facebook.com/HeuvelingMetaal/",
+    "https://www.facebook.com/vdgrijpmetaaldraaierij/?locale=nl_NL"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "DORMATEC BV note 社長",
+   "results": [
+    "https://note.com/sadaaki",
+    "https://note.com/shinji_ueno82/m/mcd3be4a36e69/archive",
+    "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E8%B2%9E%E9%A1%95",
+    "https://note.com/efalcon_ceo",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://www.facebook.com/DomoJapan/posts/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9Bnote%E3%81%AB%E3%81%A6domo%E5%85%AC%E5%BC%8F%E3%81%AB%E3%82%88%E3%82%8B%E9%9D%9E%E5%85%AC%E5%BC%8Fblog%E5%B1%95%E9%96%8B%E4%B8%AD-8%E6%9C%8826-%E6%97%A5%E5%85%AC%E9%96%8Bdomo%E3%81%A7%E5%83%8D%E3%81%8F%E4%BA%BA%E3%81%A3%E3%81%A6%E3%81%A9%E3%82%93%E3%81%AA%E4%BA%BA%E3%81%A7%E3%81%AFcsm%E3%81%AEli%E3%81%8C%E7%99%BB%E5%A0%B4%E3%81%97%E3%81%BE%E3%81%99domosapiens%E3%81%A8%E5%91%BC%E3%81%B0/4148975958484892/",
+    "https://note.com/gustavodore",
+    "https://www.kering.com/jp/houses/fashion-and-leather-goods/bottega-veneta/",
+    "https://note.valtes.co.jp/n/n1cbb45a66682",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "DORMATEC BV X 投稿",
+   "results": [
+    "https://x.com/domaVALORANT",
+    "https://www.dormerpramet.com/us/ja/c/7662/",
+    "https://www.facebook.com/Dormatec/?locale=ja_JP",
+    "https://www.youtube.com/watch?v=JNKhQCssd3g",
+    "https://www.youtube.com/watch?v=shvL-Pg-HnQ",
+    "https://blog.nicter.jp/2022/03/topic_emotet_2022/",
+    "https://my.dormakaba.com/medias/933840-Floating-Headers-RTS88-INS-1018.pdf?context=bWFzdGVyfHJvb3R8Mzk3NjIxfGFwcGxpY2F0aW9uL3BkZnxoMTUvaGExLzg5MTM0MjAzNTM1NjYucGRmfDRkOTNjNzE4N2E2ZGNjZWQ5NTMwNGFjMTc1NzgwZTE4MDYwZTg1NzQwZmJlMDQ1N2JlMzg4NTVmZTYzY2UzODI",
+    "https://www.bft-international.com/en/artikel/bft_Innovation_Via_Domo_Smart_Wetcast_reinforced_polyurethane_molds-2791686.html",
+    "https://forum.domoticz.com/viewtopic.php?t=15583",
+    "https://www.metaalnieuws.nl/tag/dormatec/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

@@ -1,0 +1,369 @@
+{
+ "name": "Enar Makina & Metal San ve Tic.Ltd.Şti",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-02T21:55:43.580513+00:00",
+ "official_url": "http://www.enarmakina.com/tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.enarmakina.com/tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://newsroom.arm.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://2021-2025.state.gov/office-of-the-spokesperson/releases/2025/01/sanctions-to-disrupt-russias-military-industrial-base-and-sanctions-evasion/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mermecgroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.system-square.com/company/overseas-agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.putzmeister.com/web/european-union",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.r-i.co.jp:443/eng/mainmenu.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.enargroup.com/cn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmtba.or.jp/english/members-directory/directory-of-products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arigatocorp.jp/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/enargroup",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960bcVhxy95tlDhiLajUFYbLd9Ziy8sSiMQGsPHuQXoxBYpx3uXu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anrltd.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.euroblech.com/en-gb/exhibitor-directory.html?page=10",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://2021-2025.state.gov/office-of-the-spokesperson/releases/2025/01/sanctions-to-disrupt-russias-military-industrial-base-and-sanctions-evasion/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.aluminium-exhibition.com/germany/en-gb/exhibitor-directory.html?page=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://home.treasury.gov/news/press-releases/jy1636",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://2021-2025.state.gov/office-of-the-spokesperson/releases/2025/01/sanctions-to-disrupt-russias-military-industrial-base-and-sanctions-evasion/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.machinetools.com/en/companies/342199-enar-makina-and-metal-san-ve-tic-dot-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Enamak_Makina_San_Ve_Tic_Ltd_Sti_en_16835244.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Enar Makina & Metal San ve Tic. Şti 日本 導入",
+   "results": [
+    "http://www.arm.com/news/23119.html",
+    "http://www.enarmakina.com/tr/",
+    "https://2021-2025.state.gov/office-of-the-spokesperson/releases/2025/01/sanctions-to-disrupt-russias-military-industrial-base-and-sanctions-evasion/",
+    "https://www.mermecgroup.com/japan/pageview.php?i=61",
+    "https://www.hardoxwearparts.com/find-center/all/",
+    "https://www.federalregister.gov/documents/2025/10/09/2025-19508/additions-to-the-entity-list",
+    "https://group.nagase.com/mobilitysolutions/en/case-studies/insert-molding-2/",
+    "https://www.putzmeister.com/web/european-union",
+    "https://www.kuka.com/en-us/industries/kuka-partners",
+    "https://www.linkedin.com/company/enar-makina"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Enar Makina & Metal San ve Tic. Şti 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://www.enarmakina.com/tr/",
+    "https://www.system-square.com/company/overseas-agency/",
+    "https://www.putzmeister.com/web/european-union",
+    "http://www.r-i.co.jp/eng/mainmenu.html",
+    "https://rsv.nta.co.jp/Affiliate/set/AF100101.aspx",
+    "https://smd.co.jp/en/dealers/",
+    "http://a-eru.co.jp/index.php",
+    "https://wrs.nedo.go.jp/en/outline/wre/exhibitor.html",
+    "http://www.raiden.co.jp/cgi-bin/index.cgi",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Enar Makina & Metal San ve Tic. Şti Japan",
+   "results": [
+    "https://www.enargroup.com/cn",
+    "https://www.jmtba.or.jp/english/members-directory/directory-of-products/",
+    "https://www.arigatocorp.jp/",
+    "https://www.youtube.com/enargroup",
+    "http://www.enarmakina.com/tr/",
+    "https://www.posalux.com/contact",
+    "https://www.linkedin.com/company/enargroup",
+    "https://www.instagram.com/enar.concretevibrator/",
+    "https://enarweld.com/Aluminium%20Welding%20Products.html",
+    "https://kimuretir.com/en/company/enar-makina-metal-san-ve-tic-ltd-sti-temsilci-firma"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Enar Makina & Metal San ve Tic. Şti manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960bcVhxy95tlDhiLajUFYbLd9Ziy8sSiMQGsPHuQXoxBYpx3uXu",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.anrltd.com/case-studies",
+    "https://www.mceneryautomation.com/case-studies",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.xometry.com/resources/case-studies/",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://www.industrial-tool.com/case-studies",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Enar Makina & Metal San ve Tic. Şti white label OR reseller OR partner program",
+   "results": [
+    "https://www.euroblech.com/en-gb/exhibitor-directory.html?page=10",
+    "https://2021-2025.state.gov/office-of-the-spokesperson/releases/2025/01/sanctions-to-disrupt-russias-military-industrial-base-and-sanctions-evasion/",
+    "http://www.enarmakina.com/tr/",
+    "https://www.aluminium-exhibition.com/germany/en-gb/exhibitor-directory.html?page=2",
+    "https://es.panjiva.com/sitemap/supplier_country_detail/turkey/221/12",
+    "https://web.global-e.com/merchant/clientsdk/1562",
+    "https://www.hannovermesse.de/apollo/hannover_messe_2024/obs/Binary/A1351338/Company%20Profile.pdf",
+    "https://een.ec.europa.eu/partnering-opportunities/turkish-start-company-offering-integrated-cadcam-cnc-control-and",
+    "https://app.partstech.com/suppliers/all",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Enar Makina & Metal San ve Tic. Şti founded funding employees revenue",
+   "results": [
+    "https://home.treasury.gov/news/press-releases/jy1636",
+    "https://2021-2025.state.gov/office-of-the-spokesperson/releases/2025/01/sanctions-to-disrupt-russias-military-industrial-base-and-sanctions-evasion/",
+    "https://www.machinetools.com/en/companies/342199-enar-makina-and-metal-san-ve-tic-dot-ltd",
+    "https://www.emis.com/php/company-profile/TR/Enamak_Makina_San_Ve_Tic_Ltd_Sti_en_16835244.html",
+    "https://www.enargroup.com/us/information/about-us",
+    "https://pitchbook.com/profiles/company/548134-57",
+    "https://www.indragroup.com/en/news/indra-group-earns-58-brings-forward-compliance-first-phase-strategic-plan-one-year",
+    "https://dodsoco.ogc.osd.mil/Portals/102/Documents/Conflicts/2024%2025K%20FY2023.pdf",
+    "https://www.emakgroup.com/media/filer_public/1a/91/1a917ba7-a541-4296-a481-65a2a782a6b8/emak_annual_report_2024_final.pdf",
+    "https://www.linkedin.com/company/enar-makina"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Enar Makina & Metal San ve Tic. Şti",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/nagimys5/n/nabe3b25d342e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Enar Makina & Metal San ve Tic. Şti",
+   "results": [
+    "https://x.com/neri_ltd",
+    "https://x.com/onder_metal",
+    "https://jf.x.com/images/media-preview/2111049519974527377",
+    "https://x.com/TecerMetal",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/EthanHullihen/status/2117436860394082760",
+    "https://x.com/harding_at_mlb/status/2123152015366947183"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Enar Makina & Metal San ve Tic. Şti",
+   "results": [
+    "https://tr.linkedin.com/in/engin-arat-50890b120",
+    "https://tr.linkedin.com/in/ahmet-%C5%9Fevki-arat-69a2177b",
+    "https://tr.linkedin.com/in/enesyesiloz",
+    "https://tr.linkedin.com/in/aycabuyukcinar",
+    "https://si.linkedin.com/company/metal-mikulic"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "site:facebook.com Enar Makina & Metal San ve Tic. Şti",
+   "results": [
+    "https://www.facebook.com/groups/246872630961074/",
+    "https://www.facebook.com/groups/nalburhirdavatalimsatim/",
+    "https://www.facebook.com/groups/1839388956106309/",
+    "https://www.facebook.com/enarmuhendislik/",
+    "https://www.facebook.com/sametkurt.ensarmakina/",
+    "https://www.facebook.com/61555212776535/",
+    "https://www.facebook.com/100066674762106/",
+    "https://www.facebook.com/enarinsaat/",
+    "https://business.facebook.com/",
+    "https://www.facebook.com/anerkamakina/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Enar Makina & Metal San ve Tic. Şti note 社長",
+   "results": [
+    "https://www.enargroup.com/us/information/about-us",
+    "http://www.enarmakina.com/tr/",
+    "https://www.machinetools.com/tr/companies/342199-enar-makina-and-metal-san-ve-tic-dot-ltd",
+    "https://anarmetal.com/en",
+    "https://tr.linkedin.com/in/engin-arat-a5944b242",
+    "https://note.com/ninaite_inc",
+    "https://note.com/arent3d",
+    "https://ir.note.jp/en/aboutus",
+    "https://makinatakim.com.tr/en/corporate/about-us/",
+    "https://www.endustri.io/firma/enar-makina-metal/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Enar Makina & Metal San ve Tic. Şti X 投稿",
+   "results": [
+    "https://x.com/NA1_C30A_NSX/media",
+    "http://www.enarmakina.com/tr/",
+    "https://anarmetal.com/en",
+    "https://tr.linkedin.com/in/ercan-kazan-067906194",
+    "https://www.instagram.com/enarmakina/",
+    "http://twitter.com/EnergateInc",
+    "https://www.facebook.com/MakinaMetalGazetesi?locale=ur_PK",
+    "https://www.instagram.com/reel/DWn1M1sDAwT/?hl=ja",
+    "https://www.facebook.com/ensarshopcom/videos/bir-fuardan-%C3%A7ok-daha-fazlasiydi-instagram-kurallar%C4%B1-gere%C4%9Fi-videomuzun-son-k%C4%B1sm%C4%B1n/1115897131325530/",
+    "https://www.linkedin.com/company/enar-makina"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

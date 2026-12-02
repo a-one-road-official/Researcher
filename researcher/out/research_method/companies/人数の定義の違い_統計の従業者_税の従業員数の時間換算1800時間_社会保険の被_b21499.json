@@ -8,108 +8,158 @@
  ],
  "context": "手法・企業調査",
  "kind": "market",
- "researched_at": "2026-12-01T06:17:32.092841+00:00",
+ "researched_at": "2026-12-02T21:55:48.395553+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/sharoushisignal/n/n4cb588193e96",
+    "url": "https://www.gov-online.go.jp/article/202209/entry-10068.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/sharoushisignal/n/neacc987f5ee0",
+    "url": "https://www.mhlw.go.jp/tekiyoukakudai/jugyouin/taisho/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/nice_oxalis920/n/n7bca172d4fe3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/toaru_/n/n99badf3f9aaa",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ogawa_tech/n/nbbd7ee45487e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/sharoushisignal/n/na3263a8cfb0b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000495533.pdf",
+    "url": "https://www.nenkin.go.jp/oshirase/topics/2021/0219.files/guidebook_jigyounushi.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.stat.go.jp/info/kenkyu/servstat/pdf/si5-3b.pdf",
+    "url": "https://www.tax.metro.tokyo.lg.jp/documents/d/tax/houjin_bunkatu",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.soumu.go.jp/main_content/000928642.pdf",
+    "url": "https://ascent-sr.jp/blog-employee-count.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000173244.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sr-shain.com/work/%E3%80%90%E7%A4%BE%E5%8A%B4%E5%A3%AB%E3%81%8C%E8%A7%A3%E8%AA%AC%E3%80%9151%E4%BA%BA%E6%9C%AA%E6%BA%80%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%80%E3%82%82%E8%A6%81%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%EF%BC%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/wp/hakusyo/roudou/24/dl/24-1.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.stat.go.jp/data/roudou/pdf/definit.pdf",
+    "url": "https://kyuyo-romu-hikaku.com/blog/shakaihoken-kigyoukibo-yoken-schedule",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zeiken.co.jp/zeimuqa/article/202005/QA2020050401.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sharoushi-kakomon.com/q/r2020-s3/3b.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/content/11601000/001159861.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://asset.smbcc-businessclub.jp/asset/172_netpress2246_jvuCdrVHk3_20230130.pdf",
-    "status": "ok",
-    "method": "pdf"
+    "url": "https://biz.moneyforward.com/payroll/basic/57460/",
+    "status": "http_403",
+    "method": "http"
    },
    {
-    "url": "https://taxjudge.com/2026/03/22/division-criteria-guidebook-2/",
+    "url": "https://www.kaiketsu-j.com/compliance/5849/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.jil.go.jp/kokunai/statistics/yougo/d05.html",
+    "url": "https://legacy.ne.jp/legacy-cloud/tax_practice/064-chihouzei-bunkatsukijyun-jitsumu-keisanmiss/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.e-stat.go.jp/surveyitems/definitions/28923",
+    "url": "https://www.intmath.com/help/problem-solver.php",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.salary.com/resources/hr-glossary/fte-vs-headcount-meaning-differences-and-calculation",
+    "url": "https://calculator-online.net/word-problem-solver/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.hrcloud.com/resources/glossary/fte-vs-headcount",
+    "url": "https://www.symbolab.com/solver/word-problems-calculator",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.thehumancapitalhub.com/articles/fte-vs-headcount-a-comprehensive-guide-for-workforce-planning",
+    "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.401.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.hrcloud.com/resources/glossary/headcount-vs-fte",
+    "url": "https://articles.alperlaw.com/florida-asset-protection/florida-homestead-law/spousal-consent-and-rights/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.hrbench.com/resource/learn/revenue-per-employee",
+    "url": "https://bridgelegal.org/florida-homestead-law-spousal-rights-legal-implications/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vertexlegal.org/florida-homestead-law-spousal-rights-legal-implications/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.leg.state.fl.us/STATUTES/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.7025.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thelegalguide.org/florida-homestead-law-spousal-rights-legal-implications/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://peopleforce.io/hr-glossary/full-time-equivalent",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indeed.com/hire/c/info/full-time-equivalent",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.compono.com/hr-glossary/revenue-per-employee",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://www.aihr.com/blog/fte-vs-headcount/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hivedesk.com/glossary/headcount",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://productive.io/blog/revenue-per-employee/",
     "status": "ok",
     "method": "http"
    }
@@ -119,204 +169,233 @@
   {
    "query": "人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方 site:note.com",
    "results": [
-    "https://note.com/sharoushisignal/n/n4cb588193e96",
-    "https://note.com/sharoushisignal/n/neacc987f5ee0",
-    "https://note.com/nice_oxalis920/n/n7bca172d4fe3",
-    "https://note.com/toaru_/n/n99badf3f9aaa",
-    "https://note.com/ogawa_tech/n/nbbd7ee45487e",
-    "https://note.com/sharoushisignal/n/na3263a8cfb0b",
-    "https://note.com/mousoubiz/n/n6274d803ce0a"
+    "https://www.gov-online.go.jp/article/202209/entry-10068.html",
+    "https://www.mhlw.go.jp/tekiyoukakudai/jugyouin/taisho/",
+    "https://www.nenkin.go.jp/oshirase/topics/2021/0219.files/guidebook_jigyounushi.pdf",
+    "https://www.tax.metro.tokyo.lg.jp/documents/d/tax/houjin_bunkatu",
+    "https://ascent-sr.jp/blog-employee-count.html",
+    "https://www.city.kyoto.lg.jp/gyozai/page/0000173244.html",
+    "https://biz.moneyforward.com/payroll/basic/57460/",
+    "https://www.kaiketsu-j.com/compliance/5849/",
+    "https://www.hrc-j.com/glossarys/social-insurance-company-size-requirement/",
+    "https://www.yellowpages.com/hinckley-oh/flight-trampoline-park"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 19
   },
   {
    "query": "人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方 note",
    "results": [
-    "https://note.com/nice_oxalis920/n/n7bca172d4fe3",
-    "https://www.soumu.go.jp/main_content/000495533.pdf",
-    "https://www.stat.go.jp/info/kenkyu/servstat/pdf/si5-3b.pdf",
-    "https://www.soumu.go.jp/main_content/000928642.pdf",
-    "https://www.stat.go.jp/data/roudou/pdf/definit.pdf",
-    "https://asset.smbcc-businessclub.jp/asset/172_netpress2246_jvuCdrVHk3_20230130.pdf",
-    "https://taxjudge.com/2026/03/22/division-criteria-guidebook-2/"
+    "https://sr-shain.com/work/%E3%80%90%E7%A4%BE%E5%8A%B4%E5%A3%AB%E3%81%8C%E8%A7%A3%E8%AA%AC%E3%80%9151%E4%BA%BA%E6%9C%AA%E6%BA%80%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%80%E3%82%82%E8%A6%81%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%EF%BC%81/",
+    "https://www.mhlw.go.jp/wp/hakusyo/roudou/24/dl/24-1.pdf",
+    "https://kyuyo-romu-hikaku.com/blog/shakaihoken-kigyoukibo-yoken-schedule",
+    "https://www.zeiken.co.jp/zeimuqa/article/202005/QA2020050401.php",
+    "https://sharoushi-kakomon.com/q/r2020-s3/3b.html",
+    "https://www.mhlw.go.jp/content/11601000/001159861.pdf",
+    "https://sharosi.j-tatsujin.com/archives/25517",
+    "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260402/02_siryou2.pdf",
+    "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/proceedings/material/zaiseia20231101/01.pdf",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 19
   },
   {
    "query": "人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方 やり方",
    "results": [
-    "https://www.stat.go.jp/data/roudou/pdf/definit.pdf",
-    "https://www.stat.go.jp/info/kenkyu/servstat/pdf/si5-3b.pdf",
-    "https://note.com/nice_oxalis920/n/n7bca172d4fe3",
-    "https://www.soumu.go.jp/main_content/000495533.pdf",
-    "https://www.soumu.go.jp/main_content/000928642.pdf",
-    "https://asset.smbcc-businessclub.jp/asset/172_netpress2246_jvuCdrVHk3_20230130.pdf",
-    "https://www.jil.go.jp/kokunai/statistics/yougo/d05.html"
+    "https://www.gov-online.go.jp/article/202209/entry-10068.html",
+    "https://www.mhlw.go.jp/tekiyoukakudai/jugyouin/taisho/",
+    "https://www.nenkin.go.jp/oshirase/topics/2021/0219.files/guidebook_jigyounushi.pdf",
+    "https://www.tax.metro.tokyo.lg.jp/documents/d/tax/houjin_bunkatu",
+    "https://ascent-sr.jp/blog-employee-count.html",
+    "https://www.city.kyoto.lg.jp/gyozai/page/0000173244.html",
+    "https://biz.moneyforward.com/payroll/basic/57460/",
+    "https://www.kaiketsu-j.com/compliance/5849/",
+    "https://legacy.ne.jp/legacy-cloud/tax_practice/064-chihouzei-bunkatsukijyun-jitsumu-keisanmiss/",
+    "https://www.intmath.com/help/problem-solver.php"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 29
   },
   {
    "query": "人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方 事例",
    "results": [
-    "https://www.stat.go.jp/data/roudou/pdf/definit.pdf",
-    "https://www.stat.go.jp/info/kenkyu/servstat/pdf/si5-3b.pdf",
-    "https://www.soumu.go.jp/main_content/000495533.pdf",
-    "https://www.soumu.go.jp/main_content/000928642.pdf",
-    "https://note.com/nice_oxalis920/n/n7bca172d4fe3",
-    "https://www.jil.go.jp/kokunai/statistics/yougo/d05.html",
-    "https://www.e-stat.go.jp/surveyitems/definitions/28923"
+    "https://www.gov-online.go.jp/article/202209/entry-10068.html",
+    "https://www.mhlw.go.jp/tekiyoukakudai/jugyouin/taisho/",
+    "https://www.nenkin.go.jp/oshirase/topics/2021/0219.files/guidebook_jigyounushi.pdf",
+    "https://www.tax.metro.tokyo.lg.jp/documents/d/tax/houjin_bunkatu",
+    "https://ascent-sr.jp/blog-employee-count.html",
+    "https://www.city.kyoto.lg.jp/gyozai/page/0000173244.html",
+    "https://biz.moneyforward.com/payroll/basic/57460/",
+    "https://www.kaiketsu-j.com/compliance/5849/",
+    "https://legacy.ne.jp/legacy-cloud/tax_practice/064-chihouzei-bunkatsukijyun-jitsumu-keisanmiss/",
+    "http://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.401.html"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 19
   },
   {
    "query": "headcount definitions full-time equivalent persons engaged statistics vs payroll employees revenue per employee comparison",
    "results": [
-    "https://www.salary.com/resources/hr-glossary/fte-vs-headcount-meaning-differences-and-calculation",
-    "https://www.hrcloud.com/resources/glossary/fte-vs-headcount",
-    "https://www.thehumancapitalhub.com/articles/fte-vs-headcount-a-comprehensive-guide-for-workforce-planning",
-    "https://www.hrcloud.com/resources/glossary/headcount-vs-fte",
-    "https://www.hrbench.com/resource/learn/revenue-per-employee",
+    "https://peopleforce.io/hr-glossary/full-time-equivalent",
+    "https://www.indeed.com/hire/c/info/full-time-equivalent",
+    "https://www.compono.com/hr-glossary/revenue-per-employee",
     "https://www.aihr.com/blog/fte-vs-headcount/",
-    "https://www.calamari.io/blog/headcount-vs-fte-key-differences-and-why-they-matter"
+    "https://www.hivedesk.com/glossary/headcount",
+    "https://productive.io/blog/revenue-per-employee/",
+    "https://www.irs.gov/newsroom/small-business-health-care-tax-credit-questions-and-answers-determining-ftes-and-average-annual-wages",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4947240/",
+    "https://www.wallstreetprep.com/knowledge/fte-full-time-equivalent/",
+    "https://en.wikipedia.org/wiki/HeadCount"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 19
   },
   {
    "query": "site:note.com 人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方",
    "results": [
-    "https://note.com/sharoushisignal/n/n4cb588193e96",
-    "https://note.com/sharoushisignal/n/neacc987f5ee0",
-    "https://note.com/nice_oxalis920/n/n7bca172d4fe3",
-    "https://note.com/ogawa_tech/n/nbbd7ee45487e",
-    "https://note.com/toaru_/n/n99badf3f9aaa",
-    "https://note.com/asagaya106/n/n7857b8a4fdf1",
-    "https://note.com/mousoubiz/n/n6274d803ce0a"
+    "https://note.com/konkon4192/n/nc04b0ed3a10f",
+    "https://note.com/bearcapital/n/n4f3d135558b3",
+    "https://note.com/ocaml/n/na588eab9a296"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 3
   },
   {
    "query": "site:x.com 人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方",
-   "results": [
-    "https://x.com/fm_suisinkyo/status/2039220716113993898",
-    "https://x.com/seki0018/status/2102721152745680916",
-    "https://x.com/ishiwatahiroshi/status/2040684349394502027",
-    "https://x.com/subsidy_jp/status/2107003040662466966",
-    "https://x.com/NEWMAN_DAI/status/2033460439045091626",
-    "https://x.com/crearshraroshi/status/2025757278809497809",
-    "https://x.com/mayu_suzu8/status/2046230587736997927"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:linkedin.com 人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方",
    "results": [
-    "https://za.linkedin.com/in/muziwandile-qiniso-luthuli-mphil-9b401b135",
-    "https://www.linkedin.com/posts/tatsuhiko-higashiki-81898139_httpslnkdingbumg7sj-推測統計学においてサンプル数-activity-6954177759879340032-6GVN",
-    "https://jp.linkedin.com/pulse/difference-between-1x-10x-employee-how-hire-one-silas-mähner?tl=ja",
-    "https://jp.linkedin.com/posts/株式会社hrマネジメント_36協定-労務管理-従業員数数え方-activity-7396093957618769920--HkI",
-    "https://jp.linkedin.com/posts/航-中山-660b26304_従業員数の開示についてご相談を受けることがあります-開示済みの有価証券報告書-activity-7488367763875602435-vwYc",
-    "https://www.linkedin.com/posts/yoichirotakehora_割合-比率-確率-の違い-毎年このお話は面白い-ここから記述統計-activity-6900613640228102144--uSe",
-    "https://jp.linkedin.com/posts/永耶-川端-175a15397_安全衛生推進者衛生推進者衛生管理者の違いは会社の人数別に整理-企業ストレッチ-activity-7509024637411053568-QA0z"
+    "https://en.wikipedia.org/wiki/Digital_marketing",
+    "https://neilpatel.com/digital-marketing/",
+    "https://blog.hubspot.com/marketing/what-is-digital-marketing",
+    "https://www.forbes.com/advisor/business/what-is-digital-marketing/",
+    "https://www.geeksforgeeks.org/blogs/what-is-digital-marketing/",
+    "https://www.coursera.org/articles/digital-marketing",
+    "https://www.investopedia.com/terms/d/digital-marketing.asp",
+    "https://www.forbes.com/advisor/business/digital-marketing-strategy/",
+    "https://business.adobe.com/blog/basics/digital-marketing",
+    "https://www.simplilearn.com/tutorials/digital-marketing-tutorial/what-is-digital-marketing"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
-   "n_hits": 7
+   "n_hits": 20
   },
   {
    "query": "site:facebook.com 人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方",
    "results": [
-    "https://www.facebook.com/naganokentokei/",
-    "https://www.facebook.com/moneyforward.jp/posts/中小企業の人数とは法律上の定義と助成金の利用要件中小企業という言葉は普段何気なく使っていますが法律的な定義があるため勝手に判断することはできませんまた中小企業が/1514908895191453/",
-    "https://www.facebook.com/motokokuzei/posts/混乱しがちな従業者の数の判定法人住民税法人事業税の分割基準と法人住民税の均等割の計算で細かいところが変わりますこの点先日の月刊税務ｑａ２０２０年５月号にまとめら/2803356233125330/",
-    "https://www.facebook.com/QingMuGongRenHuiJiShishuiLiShiShiWuSuo/posts/経営者と従業員の数字に対する考え方の違い経営者は時間単価で考え従業員はコストの額そのもので考える例えば2時間の作業時間削減コスト1万円増の提案売上の時間単価が2/1511068780626950/",
-    "https://www.facebook.com/kanagawa.tokei.ch/",
-    "https://www.facebook.com/mana.iwamoto/posts/その統計問いを潰していませんか記述疫学と分析疫学の違いから考える疑うことを科学のまな板に乗せ続けるために-なぜ1800万件のデータでも結論が割れるのか-民間ボラ/10238759882246768/",
-    "https://www.facebook.com/JSDA.PR/posts/2025年6月末における協会員の従業員数登録外務員数をとりまとめましたので是非ご覧ください証券-従業員数-登録外務員/1071559741779124/"
+    "https://www.wbay.com/",
+    "https://www.wbay.com/politics/election-results/",
+    "https://www.wbay.com/page/featured-links/",
+    "https://www.wbay.com/livestream/weather/",
+    "https://www.wbay.com/weather/",
+    "https://www.wbay.com/news/small-towns/",
+    "https://www.wbay.com/weather/radar/",
+    "https://www.wbay.com/news/",
+    "https://www.wbay.com/about-us/meet-the-team/",
+    "https://www.wbay.com/page/gas-tracker/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 20
   },
   {
    "query": "人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方 note 社長",
    "results": [
-    "https://www.soumu.go.jp/main_content/000928642.pdf",
-    "https://www.soumu.go.jp/main_content/000495533.pdf",
-    "https://www.stat.go.jp/info/kenkyu/servstat/pdf/si5-3b.pdf",
-    "https://note.com/nice_oxalis920/n/n7bca172d4fe3",
-    "https://www.stat.go.jp/data/roudou/pdf/definit.pdf",
-    "https://www.jil.go.jp/kokunai/statistics/yougo/d05.html",
-    "https://asset.smbcc-businessclub.jp/asset/172_netpress2246_jvuCdrVHk3_20230130.pdf"
+    "https://www.mhlw.go.jp/wp/hakusyo/roudou/24/dl/24-1.pdf",
+    "https://sr-shain.com/work/%E3%80%90%E7%A4%BE%E5%8A%B4%E5%A3%AB%E3%81%8C%E8%A7%A3%E8%AA%AC%E3%80%9151%E4%BA%BA%E6%9C%AA%E6%BA%80%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%80%E3%82%82%E8%A6%81%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%EF%BC%81/",
+    "https://sharosi.j-tatsujin.com/archives/25517",
+    "https://kyuyo-romu-hikaku.com/blog/shakaihoken-kigyoukibo-yoken-schedule",
+    "https://sharoushi-kakomon.com/q/r2020-s3/3b.html",
+    "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260402/02_siryou2.pdf",
+    "https://s-roumu.com/",
+    "https://www.sv-web.jp/information/",
+    "https://www.zeiken.co.jp/zeimuqa/article/202005/QA2020050401.php",
+    "https://www.eltiogrill.com/menu"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 37
   },
   {
    "query": "人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方 X 投稿",
    "results": [
-    "https://www.stat.go.jp/data/roudou/pdf/definit.pdf",
-    "https://www.stat.go.jp/info/kenkyu/servstat/pdf/si5-3b.pdf",
-    "https://www.soumu.go.jp/main_content/000495533.pdf",
-    "https://note.com/nice_oxalis920/n/n7bca172d4fe3",
-    "https://www.e-stat.go.jp/surveyitems/definitions/50060",
-    "https://www.soumu.go.jp/main_content/000928642.pdf",
-    "https://asset.smbcc-businessclub.jp/asset/172_netpress2246_jvuCdrVHk3_20230130.pdf"
+    "https://www.gov-online.go.jp/article/202209/entry-10068.html",
+    "https://www.mhlw.go.jp/tekiyoukakudai/jugyouin/taisho/",
+    "https://www.nenkin.go.jp/oshirase/topics/2021/0219.files/guidebook_jigyounushi.pdf",
+    "https://www.tax.metro.tokyo.lg.jp/documents/d/tax/houjin_bunkatu",
+    "https://ascent-sr.jp/blog-employee-count.html",
+    "https://www.city.kyoto.lg.jp/gyozai/page/0000173244.html",
+    "https://biz.moneyforward.com/payroll/basic/57460/",
+    "https://www.kaiketsu-j.com/compliance/5849/",
+    "https://www.hrc-j.com/glossarys/social-insurance-company-size-requirement/",
+    "https://www.amazon.com/amazonprime"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 19
   },
   {
    "query": "headcount definitions full-time equivalent persons engaged statistics vs payroll employees revenue per employee comparison site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/headcount-vs-fte-why-workforce-metrics-keep-getting-up-tskhay-phd-b9tec",
-    "https://www.linkedin.com/pulse/hr-analytics-headcount-fte-jonne-poutiainen",
-    "https://www.linkedin.com/pulse/hr-controlling-management-part-1-what-headcount-fte-yusuf-8klie",
-    "https://www.linkedin.com/posts/moustafa-elmasri-mba-pmp®-74b76138_hranalytics-datagovernance-aireadiness-activity-7510926771093934080-JyCa",
-    "https://www.linkedin.com/pulse/revenue-per-employee-most-overlooked-metric-scaling-gary-macdermid-ru9ac/",
-    "https://www.linkedin.com/posts/dalyrachel_whats-the-difference-headcount-vs-fte-activity-7385904175626489856-MTqs",
-    "https://www.linkedin.com/pulse/revenue-per-employee-only-kpi-matters-tight-market-ej-bowen-q2ige/"
+    "https://www.linkedin.com/pulse/updated-pt-2-interview-unusual-people-analytics-expert-rosenow-ezu0e",
+    "https://www.linkedin.com/top-content/technology/tech-industry-trends/attrition-trends-in-it-industry/",
+    "https://www.linkedin.com/in/marcussjoseph",
+    "https://www.linkedin.com/pulse/how-hire-your-first-employee-philippines-2025-guide-connie-mdxoc",
+    "https://www.linkedin.com/pulse/definitive-guide-people-operations-metrics-indicators-enrique-rubio-r4xgc",
+    "https://www.linkedin.com/posts/yuvaraja-hr-compliance_allahabadhighcourt-contractlabour-equalpayforequalwork-activity-7517196369829367810-N_Jb",
+    "https://www.linkedin.com/top-content/recruitment-hr/human-resources-management/employee-productivity-improvement/",
+    "https://www.linkedin.com/posts/sstruan_here-are-my-3-options-to-consider-when-asked-activity-7374457116776099841-Ild0",
+    "https://www.linkedin.com/pulse/oracle-license-models-itam-professionals-redresscompliancellc-jdq4f",
+    "https://www.linkedin.com/in/michaelmshim"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 20
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ20頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ20頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ20頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ20頁・検索12回）",
-  "実例": "記載なし（読んだ20頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ30頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）",
+  "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 5,
+ "runs": 6,
  "first_researched_at": "2026-11-08T12:01:54.418255+00:00"
 }

@@ -1,0 +1,627 @@
+{
+ "name": "FFG DMC",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T22:33:02.549174+00:00",
+ "official_url": "https://www.dmcmt.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "FFG DMC advance our solutions to approach customer’s demands.",
+    "url": "http://ffg-dmc.com/eng/main/main.html",
+    "pass": 3
+   },
+   {
+    "quote": "Highly productive and efficient gang type lathe for great repeatability on small sized components. Great accuracy flat dovetail design.",
+    "url": "http://ffg-dmc.com/eng/main/main.html",
+    "pass": 3
+   },
+   {
+    "quote": "Fast, precise and productive gang type CNC turning center",
+    "url": "http://ffg-dmc.com/eng/main/main.html",
+    "pass": 3
+   },
+   {
+    "quote": "A new generation high speed precision turning center",
+    "url": "http://ffg-dmc.com/eng/main/main.html",
+    "pass": 3
+   },
+   {
+    "quote": "Y axis Multi-task CNC Turning Center, which can cover all machining process with only one initial setting (DL 25Y / 25SY)",
+    "url": "http://ffg-dmc.com/eng/main/main.html",
+    "pass": 3
+   },
+   {
+    "quote": "DL V series offers high-precision machining along with the minimal heat distortion. he box guideway, made of meehanite cast, provides necessary robustness for the greater accuracy in machining.",
+    "url": "http://ffg-dmc.com/eng/main/main.html",
+    "pass": 3
+   },
+   {
+    "quote": "High precision machining. The wide table that easily accomodates large workpiece, and the LM guide with greater speed and higher accuracy satisfiy you with optimal productivity.",
+    "url": "http://ffg-dmc.com/eng/main/main.html",
+    "pass": 3
+   },
+   {
+    "quote": "High productivity with rapid change of dual pallet Precised machining with BIG Plus system of Spindle High productivity with High power, Heavy duty cutting with Rapid travers",
+    "url": "http://ffg-dmc.com/eng/main/main.html",
+    "pass": 3
+   },
+   {
+    "quote": "Certificate of Internal Compliance Program",
+    "url": "http://ffg-dmc.com/eng/main/main.html",
+    "pass": 3
+   },
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "Service Spectrum: Represented in 15 categories",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.category_title_singular }}",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.categories }}",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "{{ stripHTML(product.description) }}",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "With a new motto “Synergy Leads Development, Teamwork Achieves Success. FFG DMC is working hard toward the goal of ‘Joint development’ through technical cooperation with FFG affiliates, ‘Localized manufacturing’ for cost reduction, and ‘Global marketing’.",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "The controller within the meaning of Art. 4(7) GDPR is: IndustryArena GmbH, Schneiderstr. 6, 40764 Langenfeld, Germany.",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "You may reach our data protection officer under",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose of processing",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR.",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "Personal data will only be transmitted to third parties if this is necessary for the aforementioned purposes or if another legal basis exists. If necessary, we conclude the corresponding data protection agreements with third parties, in particular pursuant to Art. 28 GDPR.",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transmitted to the company of the newsroom for further processing. The period of storing is the duration of the processing of your request by the respective company.",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé and Príncipe",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "More information of each product?",
+    "url": "http://www.dmcmachinetool.com/eng/product/turning_v.html",
+    "pass": 3
+   },
+   {
+    "quote": "the photo below to see more information of the product.",
+    "url": "http://www.dmcmachinetool.com/eng/product/turning_v.html",
+    "pass": 3
+   },
+   {
+    "quote": "DL V series offers high-precision machining along with the minimal heat distortion. he box guideway, made of meehanite cast, provides necessary robustness for the greater accuracy in machining.",
+    "url": "http://www.dmcmachinetool.com/eng/product/turning_v.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Specialist in turning center and machining center manufacturing with 70 years experiences.",
+    "url": "http://ffg-dmc.com/eng/main/main.html",
+    "pass": 3
+   },
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "With a new motto “Synergy Leads Development, Teamwork Achieves Success. FFG DMC is working hard toward the goal of ‘Joint development’ through technical cooperation with FFG affiliates, ‘Localized manufacturing’ for cost reduction, and ‘Global marketing’.",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Start OEM for TAKAMAZ（Japan）",
+    "url": "http://ffg-dmc.com/eng/company/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "Start OEM for KIRA（Japan）",
+    "url": "http://ffg-dmc.com/eng/company/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "Start OEM for KIRIU（Japan）",
+    "url": "http://ffg-dmc.com/eng/company/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "Start OEM for HYUNDAI（V3，V5，HIT）",
+    "url": "http://ffg-dmc.com/eng/company/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "Start OEM for DOOSAN（Puma）",
+    "url": "http://ffg-dmc.com/eng/company/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "Start OEM for DAEWOO（ Manual Lathe & Milling machine )",
+    "url": "http://ffg-dmc.com/eng/company/history.html",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Start OEM for TAKAMAZ（Japan）",
+    "url": "http://ffg-dmc.com/eng/company/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "Start OEM for KIRA（Japan）",
+    "url": "http://ffg-dmc.com/eng/company/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "Start OEM for KIRIU（Japan）",
+    "url": "http://ffg-dmc.com/eng/company/history.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "FFG DMC — Specialist in turning center and machining center manufacturing with 70 years experiences. Through cooperation and globalization with affiliates of FFG group, FFG DMC advance our solutions to approach customer’s demands.",
+    "url": "http://ffg-dmc.com/eng/main/main.html",
+    "pass": 3
+   },
+   {
+    "quote": "FFG DMC DL 45 CNC旋盤 - MachineTools.com — FFG DMC タイプ CNC旋盤 コントロール お問い合わせ担当販売員 お問い合わせ担当販売員 スペック メトリックに仕様を変換します スイング 30.512\" 加工長 57.677\" #Axis 2 チャック サイズ 18\" 棒 能力 4.685\" パワー 49.6 hp 最大回転数 2,000 RPM ターニング 径 27.165\" 心押し ...",
+    "url": "https://www.machinetools.com/ja/models/ffg-dmc-dl-45",
+    "pass": 3
+   },
+   {
+    "quote": "History - FFG DMC — History 2016 2016 Relocated to Changwon Established “FFG Korea”, FFG’s high-end machine sales and service organization",
+    "url": "http://ffg-dmc.com/eng/company/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "FFG DMCモデル、販売、オークション、探し求める、販売店、販売代理店... — FFG DMC 会社 FFG DMC Co., Ltd. 場所 86, Sandan 2-gil, Jinbuk-myeon Masanhappo-gu Changwon-si, Kyongsang-namdo 大韓民国 向こうのローカル時間 この場所を地図で見る お問い合わせ担当販売員 お問い合わせ担当販売員 新機械モデル69 メールこのブランド関連付けること ブランド FFG ...",
+    "url": "https://www.machinetools.com/ja/brands/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "FFG DMC — FFG,DMC,터닝,머시닝,탭핑,센터,자동화,라인,반도체,장비,지게차",
+    "url": "http://ffg-dmc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "History - FFG DMC — 2007 2007 Start OEM for KIRIU（Japan） Develop the highest speed intelligent spindle （40,000rpm）",
+    "url": "http://ffg-dmc.com/eng/company/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "Home - FFG DMC Co., Ltd — FFG DMC is working hard toward the goal of ‘Joint development’ through technical cooperation with FFG affiliates, ‘Localized manufacturing’ for cost reduction, and ‘Global marketing’. We believe in the power of technology and quality, and trust the service will drive the quality.",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   },
+   {
+    "quote": "FFG DMC | Vertical — FFG DMC Adress : 86, Sandan 2-gil, Jinbuk-myeon, Masanhappo-gu, Changwon-si, Gyeongsangnam-do, Korea (51787) TEL : 055-340-8200 / FAX : 055-340-8394 / E-MAIL : sales@dmcmt.com",
+    "url": "http://www.dmcmachinetool.com/eng/product/turning_v.html",
+    "pass": 3
+   },
+   {
+    "quote": "FFG DMC | Overview — A global leader in smart factory and industry 4.0 solutionFFG DMC believes in the power of technology and quality, and trust the service will drive the quality.",
+    "url": "http://ffg-dmc.com/eng/company/overview.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "David CHU 님 - President（FFG DMC） | LinkedInFFG Fair Friend Group | LinkedInFFG Fair Friend Group | LinkedInRachel Hong님 - FFG DMC Co., Tld | LinkedInFFG Fair Friend Group | 领英 - 领英 (中国) President（FFG DMC） · 경력: FFG DMC · 지역: 대한민국 · LinkedIn의 1촌 6명. LinkedIn에서 David CHU님 프로필 조회, 10억 명의 회원이 있는 전문가 커뮤니티. Worldwide technology for cutting machine tools and systems | FFG combines the rich traditions of ",
+    "url": "https://kr.linkedin.com/in/david-chu-7625b9110",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "FFG DMC has been designing and building quality ... - Facebook Nov 20, 2023 · For a proposal for a FFG DMC lathe or to learn about the 120+ additional US based #stock FFG DMC and FEELER machines available for immediate delivery, contact Michael Judge at 616-340-3140 or michael.judge@mag-ias.com.",
+    "url": "https://www.facebook.com/MAGMachines/videos/ffg-dmc-has-been-designing-and-building-quality-machine-tools-since-1944-and-joi/1816577092153036/",
+    "pass": 3
+   },
+   {
+    "quote": "FFG Americas - DMC = DO MORE CUTTING !! FFG DMC has been ... Dec 18, 2023 · FFG DMC has been designing and building quality machine tools since 1944 and joined the FFG Machine",
+    "url": "https://www.facebook.com/MAGMachinery/posts/dmc-do-more-cutting-ffg-dmc-has-been-designing-and-building-quality-machine-tool/122116295198108410/",
+    "pass": 3
+   },
+   {
+    "quote": "DMC = DO MORE CUTTING !! FFG DMC has been designing and ... For a proposal for a FFG DMC lathe or to learn about the 120+ additional US based #STOCK FFG DMC and FEELER machines available for immediate delivery, contact Michael Judge at 616-340-3140 or michael.judge@mag-ias.com.",
+    "url": "https://www.facebook.com/MAGMachines/videos/dmc-do-more-cutting-ffg-dmc-has-been-designing-and-building-quality-machine-tool/3811215269050382/",
+    "pass": 3
+   },
+   {
+    "quote": "FFG DMC DL 6G | The DL 6G is designed by FFG DMC ... - Facebook The DL 6G is designed by FFG DMC with years of expertise and the latest technology. It’s designed to maximize productivity by enhancing both technical performances.",
+    "url": "https://www.facebook.com/MAGMachines/videos/ffg-dmc-dl-6g/1243908896987552/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dmcmt.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://ffg-dmc.com/eng/main/main.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/ja/models/ffg-dmc-dl-45",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://ffg-dmc.com/eng/company/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/ja/brands/ffg-dmc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "http://ffg-dmc.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mmsonline.com/news/ffg-dmc-names-heartland-machine-engineering-exclusive-us-distributor",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://ffg-dmc.com/eng/main/main.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://ffg-dmc.com/eng/company/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/ffg-dmc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.dmcmachinetool.com/eng/product/turning_v.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ffg-industrial.com/case-studies/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://ffg-dmc.com/eng/main/main.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ffg-bags.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/visual-components/case-study/fair-friend-group-ffg-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Fantasy_Flight_Games",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Flensburger_Fahrzeugbau",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/boom/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/ffg/__hHc04kmc45K0j3VcmgQEBB_1pUqJC0wpjOiPsO0htHg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kr.linkedin.com/in/david-chu-7625b9110",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MAGMachines/videos/ffg-dmc-has-been-designing-and-building-quality-machine-tools-since-1944-and-joi/1816577092153036/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MAGMachinery/posts/dmc-do-more-cutting-ffg-dmc-has-been-designing-and-building-quality-machine-tool/122116295198108410/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MAGMachines/videos/dmc-do-more-cutting-ffg-dmc-has-been-designing-and-building-quality-machine-tool/3811215269050382/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MAGMachines/videos/ffg-dmc-dl-6g/1243908896987552/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FFG DMC 日本 導入",
+   "results": [
+    "http://ffg-dmc.com/eng/main/main.html",
+    "https://www.machinetools.com/ja/models/ffg-dmc-dl-45",
+    "http://ffg-dmc.com/eng/company/history.html",
+    "https://www.machinetools.com/ja/brands/ffg-dmc",
+    "https://www.fukuoka-fg.com/news_info_pdf/2026/20261021_release.pdf",
+    "https://www.fukuoka-fg.com/news_info_pdf/2026/20260724_release.pdf",
+    "https://www.ibm.com/jp-ja/think/insights/ffg-ai-platform-dx-05"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FFG DMC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "http://ffg-dmc.com/",
+    "https://www.mmsonline.com/news/ffg-dmc-names-heartland-machine-engineering-exclusive-us-distributor",
+    "https://www.aiag.org/international/japan",
+    "https://www.kelacyber.com/ja/",
+    "https://www.anthropic.com/news/opening-our-tokyo-office"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FFG DMC Japan",
+   "results": [
+    "http://ffg-dmc.com/eng/main/main.html",
+    "http://ffg-dmc.com/eng/company/history.html",
+    "https://en.industryarena.com/ffg-dmc",
+    "http://www.dmcmachinetool.com/eng/product/turning_v.html",
+    "https://www.ffg-tw.com/en/",
+    "https://bfgmt.com/ffg-dmc-machine-catalogs/",
+    "https://bfgmt.com/ffg-dmc/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FFG DMC manufacturing customer case study",
+   "results": [
+    "https://ffg-industrial.com/case-studies/",
+    "http://ffg-dmc.com/eng/main/main.html",
+    "https://www.ffg-bags.com/case-studies/",
+    "https://www.casestudies.com/company/visual-components/case-study/fair-friend-group-ffg-customer-case-study",
+    "http://ffg-dmc.com/eng/company/overview.html",
+    "https://www.casestudies.com/company/dmc2/case-study/automotive-manufacturer-customer-case-study",
+    "https://inductiveautomation.com/resources/casestudy/dmc-manufacturing-center"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FFG DMC white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FFG DMC founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Fantasy_Flight_Games",
+    "https://en.wikipedia.org/wiki/Flensburger_Fahrzeugbau",
+    "https://stockanalysis.com/stocks/boom/revenue/",
+    "https://tracxn.com/d/companies/ffg/__hHc04kmc45K0j3VcmgQEBB_1pUqJC0wpjOiPsO0htHg",
+    "https://stockanalysis.com/stocks/boom/financials/",
+    "https://craft.co/ffg",
+    "http://ffg-dmc.com/eng/company/overview.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com FFG DMC",
+   "results": [
+    "https://note.com/dreamfv/n/n35f5470ae87b?hl=en",
+    "https://note.com/ffg_oig/n/n3b7efc284d05",
+    "https://note.com/ffg_oig/n/n3411a4b8ad05",
+    "https://note.com/ffg_oig",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/silverwolf1000/n/n2a9176974f1c"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FFG DMC",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com FFG DMC",
+   "results": [
+    "https://www.linkedin.com/company/ffgamericas",
+    "https://www.linkedin.com/company/ffg-fairfriendgroup",
+    "https://kr.linkedin.com/in/david-chu-7625b9110",
+    "https://it.linkedin.com/company/ffg-fairfriendgroup",
+    "https://in.linkedin.com/company/ffg-fairfriendgroup",
+    "https://kr.linkedin.com/in/rachel-hong-69b056108",
+    "https://cn.linkedin.com/company/ffg-fairfriendgroup"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com FFG DMC",
+   "results": [
+    "https://www.facebook.com/MAGMachines/videos/ffg-dmc-has-been-designing-and-building-quality-machine-tools-since-1944-and-joi/1816577092153036/",
+    "https://www.facebook.com/MAGMachinery/posts/dmc-do-more-cutting-ffg-dmc-has-been-designing-and-building-quality-machine-tool/122116295198108410/",
+    "https://www.facebook.com/MAGMachines/videos/dmc-do-more-cutting-ffg-dmc-has-been-designing-and-building-quality-machine-tool/3811215269050382/",
+    "https://www.facebook.com/MAGMachines/videos/ffg-dmc-dl-6g/1243908896987552/",
+    "https://www.facebook.com/MAGMachines/photos/feeler-leadwell-dmc-parts-start-with-magyour-cnc-equipment-is-built-to-make-part/1669764504937603/",
+    "https://www.facebook.com/MAGMachinery/videos/dmc-do-more-cutting-ffg-dmc-has-been-designing-and-building-quality-machine-tool/369836318873476/",
+    "https://www.facebook.com/MAGMachines/videos/dmc-do-more-cutting-ffg-dmc-has-been-designing-and-building-quality-machine-tool/211489468673777/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FFG DMC note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FFG DMC X 投稿",
+   "results": [
+    "https://x.com/jsbtk/status/2128217647544496215",
+    "http://ffg-dmc.com/eng/main/main.html",
+    "http://ffg-dmc.com/",
+    "https://x.com/FFgame_s",
+    "https://www.youtube.com/channel/UCiDSa37f0izkJIJOYqRR1EQ",
+    "https://www.youtube.com/watch?v=xxEziAYLwcs",
+    "https://www.instagram.com/p/DVGXaLCF4v5/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

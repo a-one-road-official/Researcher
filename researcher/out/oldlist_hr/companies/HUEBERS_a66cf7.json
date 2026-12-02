@@ -1,0 +1,432 @@
+{
+ "name": "HUEBERS",
+ "aliases": [],
+ "context": "旧営業リスト｜Composite manufacturing equipment｜未接触",
+ "researched_at": "2026-12-02T22:16:48.526479+00:00",
+ "official_url": "https://huebers.de/",
+ "identified_by": "search:ddgs:google:HUEBERS",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Verguss-, Infusions- und Imprägniertechnik vom Spezialisten",
+    "url": "https://huebers.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Vakuum-Misch- und Dosieranlagen für sämtliche Anwendungen, Harzsysteme und Produktionsgrößen",
+    "url": "https://huebers.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Vakuum-Vergussanlagen für hochpräzise Anwendungen mit kleinsten Dosiermengen",
+    "url": "https://huebers.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Hier klicken, um Videoeinbettungen zu aktivieren/deaktivieren.",
+    "url": "https://huebers.de/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Automotive und e-Mobility",
+    "url": "https://huebers.de/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "About us | HÜBERS - huebers.de — Media error: Format (s) not supported or source (s) not found Download File: https://huebers.de/wp-content/uploads/Impressionen_HUEBERS_Headquarters_480p_10kbps.mp4",
+    "url": "https://huebers.de/06_unternehmen_jp/?lang=ja",
+    "pass": 3
+   },
+   {
+    "quote": "HÜBERS | Mixing and Metering, Potting Systems - huebers.de — HÜBERS is an expert and one of the world market leaders in system engineering and construction for resin casting and infusion applications – from development to all aspects of daily plant operation.",
+    "url": "https://huebers.de/?lang=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Your Contacts at HÜBERS - huebers.de — Telephone numbers, e-mail addresses, and contact form of HÜBERS in Germany, Japan, China as well as of our worldwide trade representatives.",
+    "url": "https://huebers.de/contact/?lang=en",
+    "pass": 3
+   },
+   {
+    "quote": "HÜBERS | Mixing and Metering, Potting Systems - huebers.de — HÜBERS is an expert and one of the world market leaders in system engineering and construction for resin casting and infusion applications – from development to all aspects of daily plant operation.",
+    "url": "https://huebers.de/?lang=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Andreas Hübers (@AHuebers) / X Public Affairs Consultant, former Head of Advocacy, @dsw_de; formerly @onecampaign. Passionate about # sdgs, #globalhealth and #PRNDs. Views are my own.",
+    "url": "https://x.com/AHuebers",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "HUEBERS Technologies Inc. - LinkedIn HUEBERS Technologies Inc. | 309 followers on LinkedIn. HUEBERS North America is a subsidiary of HÜBERS Verfahrenstechnik Maschinenbau GmbH, Germany.",
+    "url": "https://www.linkedin.com/company/huebers-technologies-inc",
+    "pass": 3
+   },
+   {
+    "quote": "HÜBERS Verfahrenstechnik Maschinenbau GmbH | LinkedIn Website http://www.huebers.de External link for HÜBERS Verfahrenstechnik Maschinenbau GmbH",
+    "url": "https://www.linkedin.com/company/hübers-verfahrenstechnik-maschinenbau-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Hilmar Huebers – Chief Executive Officer at Lekkerland SE ...Malte Hübers – Dr. Clauder solutions for pets GmbH | LinkedInanouk huebers - Student at Hogeschool Zuyd | LinkedIn · Berufserfahrung: Lekkerland SE · Ausbildung: Karlsruhe Institute of Technology (KIT) · Standort: Köln · 500+ Kontakte auf LinkedIn. Sehen Sie sich das Profil von Hilmar Huebers auf... Themen: #socialmedia #retail #sales #d",
+    "url": "https://de.linkedin.com/in/hilmar-huebers-7248393",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Hueber Feed LLC | Creston IL - FacebookHübers | Essen - FacebookSylvia Hübers (@sylvia.hubers.5) • Facebook, Connect with friendsAllianz Guido Hübers | Ochtrup - FacebookHueber Show Feeds - FacebookKieferorthopädische Praxis Dr. Renate Hübers | Offenburg Oct 15, 2026 · Hueber Feed LLC, Creston. 3,542 followers · 54 talking about this · 7 were here. Hueber Feed is family owned and operated since 19",
+    "url": "https://www.facebook.com/HueberFeedLLC/",
+    "pass": 3
+   },
+   {
+    "quote": "Allianz Guido Hübers | Ochtrup - Facebook Oct 14, 2026 · Was passiert mit bestehenden Riesterverträgen? Und warum ist Beratung jetzt wichtiger denn je? Genau darüber spricht er mit Lea Wagner in der neuen Folge der Allianz MiniTalks. 👉 Hör oder schau dir die ganze Folge direkt an: https: //www.allianz.de/themen/minitalks/#agentur=guido. huebers Deine/Eure Agentur in und um Ochtrup .",
+    "url": "https://www.facebook.com/allianz.huebers/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://huebers.de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.hubers_japan_limited.6114fee8ba20c7feaa5517c7f6919e6a.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fidx.co.jp/ai-harvey-japanese-law-support-timeline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uber.com/jp/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.hubers_japan_limited.6114fee8ba20c7feaa5517c7f6919e6a.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1477262D:JP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/hübers-japan-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.hubert.com/content/customer-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/hubers/meawdpow681q3huyl",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/h%C3%BCbers-verfahrenstechnik-maschinenbau-gmbh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/H%C3%BCbers+Verfahrenstechnik+Maschinenbau+GmbH,+Bocholt/Amtsgericht+Coesfeld+HRB+11556",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/H%C3%9CBERS_Verfahrenstechnik_Maschinenbau_GmbH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AHuebers",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/huebers-technologies-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/hübers-verfahrenstechnik-maschinenbau-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/hilmar-huebers-7248393",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HueberFeedLLC/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/allianz.huebers/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AHuebers",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HUEBERS",
+   "results": [
+    "https://en.wikipedia.org/wiki/Hübers",
+    "https://www.youtube.com/@HUEBERS",
+    "https://huebers.de/?lang=en",
+    "https://huebers.de/company/?lang=en",
+    "https://www.linkedin.com/company/huebers-technologies-inc",
+    "https://www.hubers.com/",
+    "https://hueberfeed.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HUEBERS 日本 導入",
+   "results": [
+    "https://huebers.de/06_unternehmen_jp/?lang=ja",
+    "https://huebers.de/?lang=ja",
+    "https://www.dnb.com/business-directory/company-profiles.hubers_japan_limited.6114fee8ba20c7feaa5517c7f6919e6a.html",
+    "https://www.fidx.co.jp/ai-harvey-japanese-law-support-timeline/",
+    "https://kaisharesearch.com/company/detail/9011001098659/",
+    "https://toyokeizai.net/articles/-/331331",
+    "https://jp.linkedin.com/company/hübers-verfahrenstechnik-maschinenbau-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HUEBERS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.uber.com/jp/en/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://help.uber.com/ja-JP/",
+    "https://jp.ext.hp.com/hp-information/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HUEBERS Japan",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.hubers_japan_limited.6114fee8ba20c7feaa5517c7f6919e6a.html",
+    "https://huebers.de/contact/?lang=en",
+    "https://www.bloomberg.com/profile/company/1477262D:JP",
+    "https://www.linkedin.com/jobs/hübers-japan-jobs",
+    "https://huebers.de/?lang=ja",
+    "https://jp.linkedin.com/company/hübers-verfahrenstechnik-maschinenbau-gmbh",
+    "https://huber.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HUEBERS manufacturing customer case study",
+   "results": [
+    "https://www.hubert.com/content/customer-case-studies",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://huebers.de/?lang=en",
+    "https://www.scientiasc.com.br/pdf/huebers_catologo_geral.pdf",
+    "https://huebers.de/products/?lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HUEBERS white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HUEBERS founded funding employees revenue",
+   "results": [
+    "https://www.thecompanycheck.com/company/b/hubers/meawdpow681q3huyl",
+    "https://compworth.com/company/hübers-verfahrenstechnik-maschinenbau-gmbh",
+    "https://www.northdata.com/Hübers+Verfahrenstechnik+Maschinenbau+GmbH,+Bocholt/Amtsgericht+Coesfeld+HRB+11556",
+    "https://growjo.com/company/HÜBERS_Verfahrenstechnik_Maschinenbau_GmbH",
+    "https://app.implisense.com/en/companies/huebers-verfahrenstechnik-maschinenbau-gmbh-bocholt--DEXP0GM1X803",
+    "https://pitchbook.com/profiles/company/220697-92",
+    "https://www.northdata.com/Hübers+GmbH,+Schwelm/Amtsgericht+Hagen+HRB+6530"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HUEBERS",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com HUEBERS",
+   "results": [
+    "https://x.com/AHuebers",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://x.com/HEI/status/2126756502111154623",
+    "https://x.com/Nickpepse",
+    "https://x.com/fckoeln_en/status/1799714932717461939",
+    "https://x.com/Ralf_Hoecker/status/2087761779648507941"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HUEBERS",
+   "results": [
+    "https://www.linkedin.com/company/huebers-technologies-inc",
+    "https://www.linkedin.com/company/hübers-verfahrenstechnik-maschinenbau-gmbh",
+    "https://jp.linkedin.com/company/hübers-verfahrenstechnik-maschinenbau-gmbh",
+    "https://de.linkedin.com/in/hilmar-huebers-7248393",
+    "https://de.linkedin.com/in/maltehuebers",
+    "https://nl.linkedin.com/in/anouk-huebers-ba74b41b",
+    "https://cn.linkedin.com/company/hübers-verfahrenstechnik-maschinenbau-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HUEBERS",
+   "results": [
+    "https://www.facebook.com/HueberFeedLLC/",
+    "https://www.facebook.com/sylvia.hubers.5/",
+    "https://www.facebook.com/allianz.huebers/",
+    "https://www.facebook.com/optik.huebers/",
+    "https://www.facebook.com/huebershowfeed/",
+    "https://www.facebook.com/people/Hübers-Verfahrenstechnik-Maschinenbau-GmbH/100084214727055/",
+    "https://www.facebook.com/Praxis.Huebers.Offenburg/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HUEBERS note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/hyu_nisworks/n/ndca124cefc01",
+    "https://x.com/matomerunote/status/2126346632061235574"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HUEBERS X 投稿",
+   "results": [
+    "https://www.instagram.com/huebers_/",
+    "https://huebers.de/company/?lang=en",
+    "https://x.com/AHuebers",
+    "https://huebers.de/?lang=en",
+    "https://huebers.de/?lang=zh-hant",
+    "https://x.com/HEI/status/2126756502111154623",
+    "https://huebers.de/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）"
+ }
+}

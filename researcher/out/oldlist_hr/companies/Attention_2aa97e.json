@@ -1,0 +1,1755 @@
+{
+ "name": "Attention",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜リマイン1",
+ "researched_at": "2026-12-02T22:04:01.973835+00:00",
+ "official_url": "https://www.attention.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Unify’s 40% Win Rate Improvement With Attention’s AI-Powered Sales Intelligence",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Preply Is Building an AI-Native GTM Organization with Attention",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Transforming Sales: Attention's Role in Gladia's Productivity Surge",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Churn Reduction and Retention",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "\"Attention serves as a fundamental operating layer across our go-to-market. It's one of those win-win-win solutions - a win for the rep, a win for the company, and a win for managers. The ability to customize prompts and workflows has been a game changer for our forecasting accuracy and pipeline hygiene.\"",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "“Attention is so much more than a call recorder. It’s a company-wide solution that breaks down silos and provides unprecedented visibility into customer interactions.”",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President Enterprise Sales @ Case Status",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "\"Attention has helped our reps to make sure they follow their “North Star” along the sales process.\"",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Sales Operations @ Leadoo Marketing",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "\"Attention's scorecards have revolutionized our forecasting accuracy. With a margin of error reduced to just 5%, down from 15%, our revenue predictions are now spot-on. It's like having a crystal ball for sales, ensuring we hit our targets with precision.\"",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Jamie Chen is the founding rev ops hire at Lovable, the platform that empowers anyone to turn ideas into real, working software by chatting with AI. Before him, there was no formal operations function. He was brought in to build B2B operations from 0 to 1.",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "The structural problem was linking. Connecting call insights to the right deals and companies was difficult, especially when deals got created after meetings had already happened. Maintaining a clear historical view of account context was hard when data lived across multiple systems, making handoffs between Sales and CS largely manual.",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "He wasn't going to ask reps to fill out 20 different fields before progressing a deal. He needed a way to collect the right information without manual entry.",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "Democratizing enterprise customer insights for the entire company via Super Agent.",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "Managers started noticing the difference. They're \"impressed by the level of detail\" extracted from calls. Multiple tools consolidated into one platform. The transcript download workflow? Gone.",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "A broad set of Lovable employees, including people who don't even record calls in Attention, now use the Super Agent channel in Slack every day. Product marketing queries it for messaging insights. Product managers ask about feature requests. The CRO checks in on enterprise deal context. CS pulls historical customer information before renewal conversations.",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "\"Reps can easily know what's happening in a deal or company at any given moment. But not just reps. Product marketing, product teams, anyone interested in enterprise insights can self-serve by just prompting Super Agent.\"",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise sales calls proved to be a gold mine of information that the entire company wanted access to. Super Agent, living directly inside Slack where everyone already works, became the unlock. No login required. No training needed. Just ask a question, get an insight.",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "Nick and Noah were highly responsive throughout the process. Jamie notes that Nick likely spent more time with them than he'd admit. The buying decision wasn't just about software.",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "The ultimate vision is a \"future command center\" for sales and success teams. A way to prioritize their day, surface the right next actions, and display insights in an organized way. Attention is foundational to making that happen.",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "Lovable moved from fragmented call recordings across multiple tools to a unified system, achieving 70-80% automated field population by contract stage. The admin burden dropped. The data quality improved. That's the real unlock: consolidate the data, and the whole organization benefits.",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "Unify’s 40% Win Rate Improvement With Attention’s AI-Powered Sales Intelligence",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "How Preply Is Building an AI-Native GTM Organization with Attention",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "Transforming Sales: Attention's Role in Gladia's Productivity Surge",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "When you're selling to the largest health systems in America, a market of just 350 organizations where every conversation matters, there's no room for inefficiency. For Abridge, the healthcare AI company revolutionizing clinical documentation, scaling their sales operation from 80 to 300+ employees in 18 months meant solving problems most companies never face.",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Every rep needed to master complex, multi-stakeholder sales cycles. Every conversation is crucial for advancing million-dollar deals. And every new hire needed to reach peak performance faster than seemed humanly possible.",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "The Problem: When Good Isn't Good Enough",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "The irony wasn't lost on anyone at Abridge. Here was a company building AI to eliminate documentation burdens for doctors, yet their sales team was drowning in manual processes.",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Need for real-time customer intelligence across multiple product lines",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Watching helplessly as rapid hiring outpaced his ability to maintain quality",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Turning voice-of-customer feedback into product roadmap insights",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Moving from anecdotal evidence to data-driven product decisions",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "The existing solution? Gong promised a lot but delivered what Jeremy calls \"the same call transcripts it's always been.\" In an era of AI transformation, that wasn't nearly enough, especially for Andy's macro-level analysis needs that required mining insights across entire deal lifecycles, not just individual calls.",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Jeremy's decision came down to one pivotal demo. When he asked Gong about customizing prompts to run across conversations, the response was disappointing. When he asked Attention the same question?",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": ": Direct collaboration with technical teams, not enterprise bureaucracy",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "The results were immediate and measurable. David's coaching operation went from reactive to predictive, from limited to limitless.",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Random sampling, hoping to find improvement opportunities",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Manual tracking across multiple new hire cohorts",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Systematic coverage of entire cohorts while simultaneously training new waves",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "\"The beautiful thing about having this automated is I get through my coaching queue every day, every single day. When we tripled from 6 to 22 reps in two months, I was able to follow entire cohorts while training the next group. That's when this became hugely valuable.\"",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "375% company growth maintained without sacrificing sales quality or training standards",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Sophisticated scorecard systems automatically identify coaching opportunities, route insights to appropriate teams, and flag critical moments across discovery calls, demos, and competitive situations.",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Product Intelligence Network",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time monitoring of product mentions - particularly their expanding nursing solutions - creates instant feedback loops for product development and go-to-market strategy.",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Andy's team has transformed how Abridge tracks competitors and market positioning. Instead of relying on anecdotal evidence, they now have data-driven insights: \"We can say 'we've heard this 12 times this month' instead of 'I feel like this is important.' We have a leg to stand on for why we need to prioritize something.\"",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Clinical success calls with healthcare providers generate up to 20 discrete pieces of feedback per conversation. Attention automatically categorizes and prioritizes this feedback, directly informing product roadmap decisions through monthly reports to product teams.",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Automated grading of role-play scenarios before live customer interactions, ensuring consistent quality across rapid hiring cycles.",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Andy's team processes hundreds of conversations monthly to extract competitive insights, product feedback, and market intelligence that directly informs product roadmaps and go-to-market strategy. What once required expensive win-loss consulting firms now happens automatically and continuously.",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Customer feedback flows seamlessly from sales conversations to product development, marketing messaging, and strategic planning across the organization. Andy's commercial insights team transforms hundreds of conversations into monthly product roadmap guidance, moving the organization from gut-feel decisions to data-driven prioritization.",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "onboarding acceleration to quota",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "Jack had used Gong at his previous company. He knew exactly what he wanted. And Gong didn't have it.",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "Before Attention, onboarding was a grind. New reps would join and you'd point them at recordings, hope osmosis did its job, and spend your limited time chasing people to update their CRM.",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "Now new reps ask for Attention access two weeks before they start. The most active users on Avoca's Helper channel are the new hires, asking questions like",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "The result: reps productive in week 3 or 4. Everyone fully ramped and hitting or exceeding quota by month three.",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "This had an unexpected downstream effect: it changed how Avoca handles inbound leads. They removed questions from their demo request form because they knew Attention would capture the information on the first call. The result was higher form conversion rates, which directly correlated to revenue.",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "3. Product feedback loops",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "Once a week, a Slack notification surfaces feature requests from customer and prospect conversations. The engineering and product teams see what people are actually asking for without anyone having to manually compile it.",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "What actually improved",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding accelerated.",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "Lead conversion improved.",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/customers/preply",
+    "pass": 1
+   },
+   {
+    "quote": "Too many operators find themselves sitting in a traditional workflow-style builder, trying to puzzle their way into analyzing 500 calls. They're hitting rate limits. They're looping through iterations. They're spending hours on setup.",
+    "url": "https://attention.com/customers/tracksuit",
+    "pass": 1
+   },
+   {
+    "quote": "But here's where it gets interesting: The system then evaluates whether the call is a good candidate for a case study. It checks criteria in the CRM to make sure it fits. If it does, it pulls from Tracksuit's Notion pages (the \"brain\" of the agent) to understand what a good Tracksuit case study actually looks like, what voice to use, what structure to follow.",
+    "url": "https://attention.com/customers/tracksuit",
+    "pass": 1
+   },
+   {
+    "quote": "Then it writes the case study and drops it into a Notion doc in their marketing database, ready for the team to pull from.",
+    "url": "https://attention.com/customers/tracksuit",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/customers/tracksuit",
+    "pass": 1
+   },
+   {
+    "quote": ", a rapidly growing startup revolutionizing automated outbound sales, the quest for sales excellence led them to Attention. This case study explores how Unify leveraged Attention's AI-powered platform to transform its sales process, dramatically improve performance metrics, and drive substantial revenue growth.",
+    "url": "https://attention.com/customers/unify",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/customers/unify",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/solutions/revenue-teams",
+    "pass": 1
+   },
+   {
+    "quote": "Certificial's patented software uses real-time data to ensure businesses have continuous, compliant insurance coverage in their supply chains. Their Smart COI Network is used by over 12,000 insurance agencies, providing over 90% of commercial business insurance in the US and Canada.",
+    "url": "https://attention.com/customers/certificial",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/customers/certificial",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/solutions/sales-leaders",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/solutions/sales-reps",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/solutions/customer-success",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/customers/elite-insurance-partners",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Sr. Revenue Enablement Manager @ Tracksuit",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "VP Revenue Operations",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Certificial Achieved 85% Revenue Forecasting Accuracy with Attention",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "\"Attention isn’t just another tool—it’s become an integral part of how we operate as a sales team. From saving hours on follow-up emails every week to helping us manage more opportunities without letting anything slip through the cracks—it’s transformed how we work.\"",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "\"Attention's scorecards have revolutionized our forecasting accuracy. With a margin of error reduced to just 5%, down from 15%, our revenue predictions are now spot-on. It's like having a crystal ball for sales, ensuring we hit our targets with precision.\"",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Attention allowed us to move from intuition-driven sales to an AI-supported revenue system. Now we have a confidence indicator, a yes or no, and the reasons behind it.",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "A broad set of Lovable employees, including people who don't even record calls in Attention, now use the Super Agent channel in Slack every day. Product marketing queries it for messaging insights. Product managers ask about feature requests. The CRO checks in on enterprise deal context. CS pulls historical customer information before renewal conversations.",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "\"The next iteration I want to do is, how do we make our team smarter? What companies, what people to go after, how do you move deals faster? How do we acquire revenue faster?\"",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "Sr. Revenue Enablement Manager @ Tracksuit",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "VP Revenue Operations",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "How Certificial Achieved 85% Revenue Forecasting Accuracy with Attention",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/customers/lovable",
+    "pass": 1
+   },
+   {
+    "quote": "VP Revenue Operations",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "When you're selling to the largest health systems in America, a market of just 350 organizations where every conversation matters, there's no room for inefficiency. For Abridge, the healthcare AI company revolutionizing clinical documentation, scaling their sales operation from 80 to 300+ employees in 18 months meant solving problems most companies never face.",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "- VP of Revenue Operations & Chief of Staff to CCO",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "- Director of Revenue Enablement",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "From Jeremy von Halle, VP Revenue Operations:",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "across the entire revenue organization",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "\"To me, Attention is table stakes now. I believe in the technology foundationally. It's about creating the most incredible selling experience possible, and Attention is a fundamental part of that.\"",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "In healthcare sales, every conversation carries weight. Every insight drives decisions. Every efficiency gain multiplies across the organization.",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Sr. Revenue Enablement Manager @ Tracksuit",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "How Certificial Achieved 85% Revenue Forecasting Accuracy with Attention",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/customers/abridge",
+    "pass": 1
+   },
+   {
+    "quote": "This had an unexpected downstream effect: it changed how Avoca handles inbound leads. They removed questions from their demo request form because they knew Attention would capture the information on the first call. The result was higher form conversion rates, which directly correlated to revenue.",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "The Avoca team has thrown tons of requests at Attention, maybe a dozen a day, and Attention meets them with rapid speed. That responsiveness has become part of what makes the partnership work.",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "Jack and his rev ops lead Diego, have a mandate: everything starts with \"can an agent do this?\" They're scaling quickly in headcount and revenue. Doing stuff manually is a slowdown. Anytime they can automate, they do.",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "Sr. Revenue Enablement Manager @ Tracksuit",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "VP Revenue Operations",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "How Certificial Achieved 85% Revenue Forecasting Accuracy with Attention",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/customers/avoca",
+    "pass": 1
+   },
+   {
+    "quote": "Rather than treating Attention as a point solution, Preply approached it as a foundational AI layer embedded into daily workflows across the revenue organization.",
+    "url": "https://attention.com/customers/preply",
+    "pass": 1
+   },
+   {
+    "quote": "“Attention allowed us to move from intuition-driven sales to an AI-supported revenue system.",
+    "url": "https://attention.com/customers/preply",
+    "pass": 1
+   },
+   {
+    "quote": "With a team of ~100 GTM professionals, Preply leverages AI to enhance coaching, improve decision-making, and automate execution—setting a new standard for how modern revenue teams operate.",
+    "url": "https://attention.com/customers/preply",
+    "pass": 1
+   },
+   {
+    "quote": "Sr. Revenue Enablement Manager @ Tracksuit",
+    "url": "https://attention.com/customers/preply",
+    "pass": 1
+   },
+   {
+    "quote": "VP Revenue Operations",
+    "url": "https://attention.com/customers/preply",
+    "pass": 1
+   },
+   {
+    "quote": "How Certificial Achieved 85% Revenue Forecasting Accuracy with Attention",
+    "url": "https://attention.com/customers/preply",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/customers/preply",
+    "pass": 1
+   },
+   {
+    "quote": "Sr. Revenue Enablement Manager @ Tracksuit",
+    "url": "https://attention.com/customers/tracksuit",
+    "pass": 1
+   },
+   {
+    "quote": "When Saahil Bijlani joined Tracksuit as Revenue Enablement Manager, Attention was already installed.",
+    "url": "https://attention.com/customers/tracksuit",
+    "pass": 1
+   },
+   {
+    "quote": "Tracksuit's entire value proposition centers on getting brand data into boardrooms. They need customers to internalize this language, to make it their own, to carry it back to their teams.",
+    "url": "https://attention.com/customers/tracksuit",
+    "pass": 1
+   },
+   {
+    "quote": "By the time Tracksuit approached their Gong renewal, the team had a clear realization: they were only using Gong for the most basic part of the job, which was recording calls. Everything beyond that felt underpowered or outdated for where they wanted to take their go-to-market motion.",
+    "url": "https://attention.com/customers/tracksuit",
+    "pass": 1
+   },
+   {
+    "quote": "Saahil’s take on Gong's evolution? \"As Gong transitioned more and more into a full service platform, its specific revenue and conversation intelligence capabilities became probably less of a priority and didn't give us as much functionality as we needed.\"",
+    "url": "https://attention.com/customers/tracksuit",
+    "pass": 1
+   },
+   {
+    "quote": "VP Revenue Operations",
+    "url": "https://attention.com/customers/tracksuit",
+    "pass": 1
+   },
+   {
+    "quote": "How Certificial Achieved 85% Revenue Forecasting Accuracy with Attention",
+    "url": "https://attention.com/customers/tracksuit",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/customers/tracksuit",
+    "pass": 1
+   },
+   {
+    "quote": ", a rapidly growing startup revolutionizing automated outbound sales, the quest for sales excellence led them to Attention. This case study explores how Unify leveraged Attention's AI-powered platform to transform its sales process, dramatically improve performance metrics, and drive substantial revenue growth.",
+    "url": "https://attention.com/customers/unify",
+    "pass": 1
+   },
+   {
+    "quote": "By leveraging Attention's AI-powered insights, we've achieved a remarkable 30% increase in revenue from closed-won deals. The platform's ability to provide scalable performance analysis has been a game-changer for our team, turning data into our most powerful sales asset",
+    "url": "https://attention.com/customers/unify",
+    "pass": 1
+   },
+   {
+    "quote": "Attention has bridged the gap between our Account Executives and Post-Sales teams. By providing comprehensive call insights, we've unlocked a 50% increase in upselling opportunities. It's more than a tool—it's a collaborative intelligence platform that aligns our entire revenue engine",
+    "url": "https://attention.com/customers/unify",
+    "pass": 1
+   },
+   {
+    "quote": "It's been really powerful and impactful for us. The level of insights we now have access to is game-changing. Attention has become an indispensable part of our tech stack, driving our sales performance to new heights",
+    "url": "https://attention.com/customers/unify",
+    "pass": 1
+   },
+   {
+    "quote": "Sr. Revenue Enablement Manager @ Tracksuit",
+    "url": "https://attention.com/customers/unify",
+    "pass": 1
+   },
+   {
+    "quote": "VP Revenue Operations",
+    "url": "https://attention.com/customers/unify",
+    "pass": 1
+   },
+   {
+    "quote": "How Certificial Achieved 85% Revenue Forecasting Accuracy with Attention",
+    "url": "https://attention.com/customers/unify",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/customers/unify",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue teams | Attention",
+    "url": "https://attention.com/solutions/revenue-teams",
+    "pass": 1
+   },
+   {
+    "quote": "VP Revenue Operations",
+    "url": "https://attention.com/solutions/revenue-teams",
+    "pass": 1
+   },
+   {
+    "quote": "Attention's AI-native platform is trusted by the world's leading revenue organizations",
+    "url": "https://attention.com/solutions/revenue-teams",
+    "pass": 1
+   },
+   {
+    "quote": "How Certificial Achieved 85% Revenue Forecasting Accuracy with Attention",
+    "url": "https://attention.com/customers/certificial",
+    "pass": 1
+   },
+   {
+    "quote": "In today's fast-paced insurance technology landscape, maintaining accurate revenue forecasts while scaling operations can be challenging. For Certificial, a leading provider of real-time insurance verification solutions, this challenge became an opportunity for innovation through their partnership with Attention. We sat down with",
+    "url": "https://attention.com/customers/certificial",
+    "pass": 1
+   },
+   {
+    "quote": ", VP of Revenue at",
+    "url": "https://attention.com/customers/certificial",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Now, being able to connect it to our Snowflake instance, to Salesforce, to send emails, to do all that type of stuff. You can do anything you can dream of. You can do it.",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "\"Attention isn’t just another tool—it’s become an integral part of how we operate as a sales team. From saving hours on follow-up emails every week to helping us manage more opportunities without letting anything slip through the cracks—it’s transformed how we work.\"",
+    "url": "https://attention.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Post-call admin, from updating Salesforce fields to drafting follow-up emails, was slow, inconsistent, and forcing high-value sellers to spend time on low-value, non-differentiated tasks",
+    "url": "https://attention.com/customers/preply",
+    "pass": 1
+   },
+   {
+    "quote": "The old way: Look at dashboards. Review loss reasons in the CRM. Check comments and notes. Read through emails. Schedule calls with reps to get their perspective. Manually analyze recorded calls if they exist. Synthesize everything into something coherent.",
+    "url": "https://attention.com/customers/tracksuit",
+    "pass": 1
+   },
+   {
+    "quote": "Give your sales team back 50% of their time with 1 click CRM updates and AI follow-up emails.",
+    "url": "https://attention.com/solutions/sales-leaders",
+    "pass": 1
+   },
+   {
+    "quote": "Send any follow-up email in less than 60 seconds",
+    "url": "https://attention.com/solutions/sales-reps",
+    "pass": 1
+   },
+   {
+    "quote": "One click to generate an email with your customer's words.",
+    "url": "https://attention.com/solutions/sales-reps",
+    "pass": 1
+   },
+   {
+    "quote": "Automate follow-up emails",
+    "url": "https://attention.com/solutions/sales-reps",
+    "pass": 1
+   },
+   {
+    "quote": "Attention’s AI uses the customer’s voice on calls to craft followup emails in less than 60 seconds and increase response rates.",
+    "url": "https://attention.com/solutions/sales-reps",
+    "pass": 1
+   },
+   {
+    "quote": "What set Attention apart was the agent builder. It was the ability to take scored data and actually act on it. Connect it to Snowflake. Push it to Salesforce. Send targeted coaching emails to individual agents. Pull in examples from top performers. Trigger alerts. Build workflows that run automatically, every single day, without requiring a supervisor to initiate anything.",
+    "url": "https://attention.com/customers/elite-insurance-partners",
+    "pass": 1
+   },
+   {
+    "quote": "“The agent builder, the behind-the-scenes – that’s what really sold us. Now being able to connect it to our Snowflake instance, to Salesforce, to send emails, to do all that type of stuff. You can do anything you can dream of. You can do it.”",
+    "url": "https://attention.com/customers/elite-insurance-partners",
+    "pass": 1
+   },
+   {
+    "quote": "It sends targeted coaching emails to those agents with three components: what they said, what they should have said, and peer examples from agents who scored a 4 or 5 on that same item",
+    "url": "https://attention.com/customers/elite-insurance-partners",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Certificial's patented software uses real-time data to ensure businesses have continuous, compliant insurance coverage in their supply chains. Their Smart COI Network is used by over 12,000 insurance agencies, providing over 90% of commercial business insurance in the US and Canada.",
+    "url": "https://attention.com/customers/certificial",
+    "pass": 1
+   },
+   {
+    "quote": "Certificial's Smart COI Network serves over 12,000 insurance agencies, providing digital insurance verification solutions that streamline certificate issuance and compliance management. As the company continued to grow, Austin Myers faced a familiar challenge: how to maintain high-quality sales execution at scale without being personally involved in every deal.",
+    "url": "https://attention.com/customers/certificial",
+    "pass": 1
+   },
+   {
+    "quote": "Partner Program | Attention",
+    "url": "https://attention.com/partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "Sales Enablement Agencies",
+    "url": "https://attention.com/partner-program",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Attention deficit hyperactivity disorder in Japan — Grokipedia",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Attention deficit hyperactivity disorder (ADHD) in Japan",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "The conceptualization of attention-related difficulties in Japan traces back to the early 20th century. Psychologist Yujiro Motora developed training methods to address distractibility in schoolchildren, offering the earliest documented recognition of symptoms resembling those of attention deficit hyperactivity disorder (ADHD).",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "ADHD as a formally recognized disorder has a comparatively shorter history in Japan than in many other countries, with structured clinical and diagnostic adoption emerging more recently.",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese terminology for the condition has aligned with evolving international diagnostic frameworks. Following the",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "(2013) emphases on neurodevelopmental aspects, Japanese psychiatric organizations recommended the updated term 注意欠如多動症 (attention deficit hyperactivity disorder, using \"ketsujo\" for deficiency) around 2014.",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Contributing factors include heightened clinical awareness of adult ADHD, the 2012 approval of the first ADHD medication for adults in Japan, and the 2013 release of",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Prevalence estimates of attention deficit hyperactivity disorder (ADHD) in Japan have historically been lower than global averages, particularly for adults. An epidemiological study in",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Subsequent research has suggested that undiagnosed cases contribute to underestimation of ADHD in Japanese adults. One cross-sectional study found that among undiagnosed respondents, approximately 3.2% screened positive for ADHD symptoms using the Adult ADHD Self-Report Scale, indicating that the true prevalence may be closer to international figures when accounting for these cases.",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "ADHD medication use remains notably lower in Japan compared to other countries. The prevalence of ADHD drug use among children and adolescents was 0.4% in fiscal year 2014, substantially below the 5.3% rate reported in the",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "In Japan, the diagnosis of attention deficit hyperactivity disorder (ADHD) is primarily conducted by psychiatrists, who rely on established international criteria adapted to the local context.",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Standardized rating scales and questionnaires are commonly used to quantify symptoms and support diagnostic decisions, such as the Japanese versions of the ADHD Rating Scale (ADHD-RS), which evaluate symptom severity across home and school environments through parent and teacher reports, and the Adult ADHD Self-Report Scale (ASRS-J) for self-assessment in adults.",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "For adults, specialized tools like the Assessment System for Individuals with ADHD (ASIA), a Japanese semi-structured diagnostic interview compatible with",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": ", supplemented by these adapted Japanese instruments to ensure cultural relevance and reliable symptom evaluation.",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Challenges in the Japanese context",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "In Japan, pharmacological treatment for attention-deficit hyperactivity disorder (ADHD) typically follows the 2022 Japanese guidelines for the diagnosis and treatment of ADHD, which position psychosocial interventions as the first-line approach and medications as a second-line option.",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Amphetamine-based medications such as Adderall are not approved and are prohibited in Japan.",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "In Japan, non-pharmacological interventions form an essential component of attention deficit hyperactivity disorder (ADHD) management, particularly for children, where guidelines emphasize multimodal approaches that prioritize behavioral and psychosocial strategies alongside or prior to medication.",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese clinical guidelines for ADHD treatment recommend combining parent guidance, collaborative support with schools, and individual counseling for the child to address symptoms and support development.",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese parenting norms",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "In Japan, ADHD is frequently perceived primarily as a childhood condition, with limited societal awareness that symptoms can persist into adulthood. This view contributes to surprise and resistance among adults receiving a diagnosis later in life, as many associate the disorder mainly with children, particularly boys.",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "ADHD's classification as a developmental disorder in Japan carries substantial stigma, often linked to negative stereotypes of intellectual inferiority, abnormality, or \"lack of development.\" Individuals may internalize these perceptions, viewing the label as implying personal inadequacy or oddity.",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "In Japan, adults with attention deficit hyperactivity disorder (ADHD) experience substantial functional impairments in daily life and work, often intensified by the country's highly structured societal norms and demanding professional environment.",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Such impairments commonly stem from core ADHD symptoms, including difficulties with sustained attention, time management, task organization, and prioritizing responsibilities—challenges that are particularly pronounced in Japan's workplace culture, which emphasizes long hours, conformity, high productivity, and perseverance (often encapsulated in the cultural value of",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "In Japan, individuals with ADHD, particularly adults, may seek peer support through various communities to share experiences, exchange advice, and reduce isolation, given the cultural tendency to associate ADHD primarily with children.",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "ATTENTION in Japanese - Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/attention",
+    "pass": 3
+   },
+   {
+    "quote": "– English–Japanese dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/attention",
+    "pass": 3
+   },
+   {
+    "quote": "Cambridge English–Japanese Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/attention",
+    "pass": 3
+   },
+   {
+    "quote": "| GLOBAL English–Japanese Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/attention",
+    "pass": 3
+   },
+   {
+    "quote": "GLOBAL English–Japanese",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/attention",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say \"Attention\" in Japanese - How To Say Guide",
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Attention” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "In Japanese, attention can be expressed as",
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "“attention” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "While English speakers 'pay attention', Japanese speakers use the phrase",
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Pay Attention” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Distracted” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Memory” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Stare” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Task” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Stay Focused” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Stimulus” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Listening” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "on saying things in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese, spoken by about 128 million people in Japan, has polite verb forms ending in",
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to say attention in Japanese",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-d0278de5f6e5df29d9c928bcb6d5a285ea17ce11.html",
+    "pass": 3
+   },
+   {
+    "quote": "More Japanese words for attention",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-d0278de5f6e5df29d9c928bcb6d5a285ea17ce11.html",
+    "pass": 3
+   },
+   {
+    "quote": "Translate to Japanese",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-d0278de5f6e5df29d9c928bcb6d5a285ea17ce11.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Attention deficit hyperactivity disorder in Japan — Attention deficit hyperactivity disorder (ADHD) in Japan refers to the neurodevelopmental disorder's manifestation, recognition, diagnosis, treatment, and sociocultural context within the country, where diagnoses have risen sharply across age groups…",
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "ATTENTION in Japanese - Cambridge Dictionary — ATTENTION translate: 注意, 注目, 注目（ちゅうもく）, 手当（てあ）て. Learn more in the Cambridge English-Japanese Dictionary.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/attention",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Attention” in Japanese — Oct 7, 2026 · In Japanese, attention can be expressed as 注意 or 注目. Use 注意 when the required attention involves caution, mindfulness of a rule or avoiding a mistake.",
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to say attention in Japanese - WordHippo — Need to translate \"attention\" to Japanese? Here are 11 ways to say it.",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-d0278de5f6e5df29d9c928bcb6d5a285ea17ce11.html",
+    "pass": 3
+   },
+   {
+    "quote": "英語「attention」の意味・使い方・読み方 | Weblio英和辞書 — Attention! was the third studio album from pop music singer Alexander Klaws, and was released in 2006. From this album, two singles were released; \" All (I Ever Want)\" & \" Not like You \".",
+    "url": "https://ejje.weblio.jp/content/attention",
+    "pass": 3
+   },
+   {
+    "quote": "Customers | Attention — We help companies from startups to enterprises bring cutting-edge AI applications to the market. Empower your team with Attention — the AI platform trusted by fast-growing startups and enterprises to launch innovative, market-ready AI solutions at scale.",
+    "url": "https://attention.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Attention B2B Case Studies & Customer Successes — See how Attention solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/attention",
+    "pass": 3
+   },
+   {
+    "quote": "Collective attention overload in a global manufacturing ... — Nov 6, 2024 · To understand the IT impact on collective attention, we conducted a case study in a multinational organization in the engineering and electronics sector.",
+    "url": "https://www.researchgate.net/publication/385594960_Collective_attention_overload_in_a_global_manufacturing_company_a_case_study",
+    "pass": 3
+   },
+   {
+    "quote": "Collective attention overload in a global manufacturing ... — Nov 6, 2024 · Since this article focuses on a single-site case study of a particular IT artifact, further research is warranted to gather evidence regarding the impact of other IT artifacts on collective attention and mindfulness.",
+    "url": "https://link.springer.com/article/10.1007/s10257-024-00693-z",
+    "pass": 3
+   },
+   {
+    "quote": "Attention Insight B2B Case Studies & Customer Successes — See how Attention Insight solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/attention-insight",
+    "pass": 3
+   },
+   {
+    "quote": "Attention Funding History: $47.1M | Indexed.vc — Sep 29, 2026 · Attention is an artificial intelligence company in New York, United States, founded in 2021. It has raised $47.1M across 3 rounds, most recently a $30.0M Series B in June 2026.",
+    "url": "https://indexed.vc/companies/attention",
+    "pass": 3
+   },
+   {
+    "quote": "Attention – Performance Metrics & Competitor Intelligence – 2026 — At Attention, each employee is estimated to contribute about $139.2K in annual revenue. Attention has secured approximately $17M through various funding rounds. More than 50+ individuals currently work at Attention. Over the past year, Attention expanded its team size by 97%.",
+    "url": "https://compworth.com/company/attentiontech",
+    "pass": 3
+   },
+   {
+    "quote": "Attention – Company Insights & Financial Strength – 2026 — Discover Attention's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/attention",
+    "pass": 3
+   },
+   {
+    "quote": "Attention - 2026 Company Profile, Team, Funding & Competitors ... — Nov 18, 2026 · Attention is a seed company based in Palo Alto (United States), founded in 2025 by Aidan Guo and Julian Windeck. It operates as a Software company providing artificial intelligence-powered productivity tools and automation solutions for businesses.",
+    "url": "https://tracxn.com/d/companies/attention/__UnFrFMSpHnLWiIDbN-HHNoQFbr-RPOHR6AIfA743xa8",
+    "pass": 3
+   },
+   {
+    "quote": "Attention 2026 Company Profile: Valuation, Funding ...Attentive Revenue 2024: $308.7M Est., $863M Raised - LATKAAttention Valuation & Funding History | Caplight — Information on valuation, funding, cap tables, investors, and executives for Attention. Use the PitchBook Platform to explore the full profile. Oct 30, 2026 · How much funding has Attentive raised? Attentive has raised $863M across six f",
+    "url": "https://pitchbook.com/profiles/company/491367-52",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "What Even Is Attention? Nigiri Explains It Simply (2 min) In English, it means attention or focus. In the AI world, it's a mechanism where words in a sentence look at each other to see \"which ones are related to which.\"",
+    "url": "https://note.com/nigiri_ai/n/nb25887aa54c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "TransformerにおけるAttentionメカニズムの詳細説明 (1/6) Dec 28, 2025 · 1.1. Attentionとは何か？ (What is Attention?) Attentionメカニズムは、ニューラルネットワークが入力シーケンスのどの部分に「注意」を向けるべきかを学習する仕組みです。",
+    "url": "https://note.com/hokuto_tech/n/n688b1ba91a3e",
+    "pass": 3
+   },
+   {
+    "quote": "今日の英単語#191 - attention｜Tatsuo - note（ノート） Oct 10, 2025 · 例文: \"Did you notice the change?\"（変化に気づきましたか） 学習のコツとしては、\"pay attention\" という動詞句で覚えると使いやすくなります。 また、軍隊用語としての \"Attention!\" も映画などでよく耳にする表現なので、併せて覚えておくと良いでしょう。",
+    "url": "https://note.com/cloudavenue/n/n555886135bc6",
+    "pass": 3
+   },
+   {
+    "quote": "[和訳]Attention〜Charlie Puth〜｜_tukemono Apr 20, 2024 · You just want attention, you don't want my heart 君は興味を持たれたいだけなんだ、僕の気持ちなんてどうでもいいのさ Maybe you just hate the thought of me with someone new どうせ、僕が他の人に目移りするのが気に入らないんだろう？ Yeah, you just want attention, I knew from the start",
+    "url": "https://note.com/_tukemono/n/n50e0e76e7020",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "What Even Is Attention? Nigiri Explains It Simply (2 min)｜にぎり",
+    "url": "https://note.com/nigiri_ai/n/nb25887aa54c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What Even Is Attention? Nigiri Explains It Simply (2 min)",
+    "url": "https://note.com/nigiri_ai/n/nb25887aa54c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When you have an AI read a text, it doesn't mix up the meaning even if it's the exact same word, right? Take the word \"bank\"—is it a financial bank, or the bank of a river? You can easily tell from context, but how do you think an AI figures it out? Today, I'll explain \"attention\"—the core mechanism behind how it tells them apart—in two minutes.",
+    "url": "https://note.com/nigiri_ai/n/nb25887aa54c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What Even Is Attention?",
+    "url": "https://note.com/nigiri_ai/n/nb25887aa54c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Student: Attention just means paying attention, right?",
+    "url": "https://note.com/nigiri_ai/n/nb25887aa54c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nigiri: Exactly. In English, it means attention or focus. In the AI world, it's",
+    "url": "https://note.com/nigiri_ai/n/nb25887aa54c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "a mechanism where words in a sentence look at each other to see \"which ones are related to which.\"",
+    "url": "https://note.com/nigiri_ai/n/nb25887aa54c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Student: What does it mean for words to look at each other?",
+    "url": "https://note.com/nigiri_ai/n/nb25887aa54c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "TransformerにおけるAttentionメカニズムの詳細説明(1/6)｜Hokuto Engineering",
+    "url": "https://note.com/hokuto_tech/n/n688b1ba91a3e",
+    "pass": 3
+   },
+   {
+    "quote": "TransformerにおけるAttentionメカニズムの詳細説明(1/6)",
+    "url": "https://note.com/hokuto_tech/n/n688b1ba91a3e",
+    "pass": 3
+   },
+   {
+    "quote": "第1章: はじめに (Introduction)",
+    "url": "https://note.com/hokuto_tech/n/n688b1ba91a3e",
+    "pass": 3
+   },
+   {
+    "quote": "この章では、ニューラルネットワーク、特にTransformerモデルにおけるAttentionメカニズムの基本的な概念と、その重要性について解説します。",
+    "url": "https://note.com/hokuto_tech/n/n688b1ba91a3e",
+    "pass": 3
+   },
+   {
+    "quote": "1.1. Attentionとは何か？ (What is Attention?)",
+    "url": "https://note.com/hokuto_tech/n/n688b1ba91a3e",
+    "pass": 3
+   },
+   {
+    "quote": "Attentionメカニズムは、ニューラルネットワークが入力シーケンスのどの部分に「注意」を向けるべきかを学習する仕組みです。人間が文章を読むとき、特定の単語やフレーズに強く意識を集中させるように、Attentionはモデルが関連性の高い情報に重み付けを行うことを可能にします。",
+    "url": "https://note.com/hokuto_tech/n/n688b1ba91a3e",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、機械翻訳において、入力文の単語「我々」を翻訳して出力文の「We」を生成する際、Attentionメカニズムは入力文中の「我々」という単語に高い重みを割り当てます。これにより、モデルは入力全体を均一に処理するのではなく、出力生成に必要な情報に焦点を絞ることができます。",
+    "url": "https://note.com/hokuto_tech/n/n688b1ba91a3e",
+    "pass": 3
+   },
+   {
+    "quote": "Attentionは、特にシーケンスデータ（テキスト、音声など）を扱う際に、入力シーケンスの長さに依存しない柔軟な情報処理を可能にし、モデルの性能を大幅に向上させました。",
+    "url": "https://note.com/hokuto_tech/n/n688b1ba91a3e",
+    "pass": 3
+   },
+   {
+    "quote": "今日の英単語#191 - attention｜Tatsuo",
+    "url": "https://note.com/cloudavenue/n/n555886135bc6",
+    "pass": 3
+   },
+   {
+    "quote": "今日の英単語#191 - attention",
+    "url": "https://note.com/cloudavenue/n/n555886135bc6",
+    "pass": 3
+   },
+   {
+    "quote": "注意、気をつけ（命令や警告を促すときに使用）。",
+    "url": "https://note.com/cloudavenue/n/n555886135bc6",
+    "pass": 3
+   },
+   {
+    "quote": ": 通常は不可算名詞として使われるため複数形はありませんが、特定の状況では \"attentions\"（親切な行為、世話）として使われることがあります。",
+    "url": "https://note.com/cloudavenue/n/n555886135bc6",
+    "pass": 3
+   },
+   {
+    "quote": "不可算名詞として: 一般的な「注意」「注目」の概念を表すときは冠詞を伴いません。",
+    "url": "https://note.com/cloudavenue/n/n555886135bc6",
+    "pass": 3
+   },
+   {
+    "quote": "例文: \"Pay attention to the teacher.\"（先生に注意を払いなさい）",
+    "url": "https://note.com/cloudavenue/n/n555886135bc6",
+    "pass": 3
+   },
+   {
+    "quote": "可算名詞として: 特定の注意や関心を示す場合、冠詞が使われることがあります。",
+    "url": "https://note.com/cloudavenue/n/n555886135bc6",
+    "pass": 3
+   },
+   {
+    "quote": "例文: \"She received a lot of attention from the media.\"（彼女はメディアから多くの注目を受けた）",
+    "url": "https://note.com/cloudavenue/n/n555886135bc6",
+    "pass": 3
+   },
+   {
+    "quote": "［和訳］Attention〜Charlie Puth〜｜_tukemono",
+    "url": "https://note.com/_tukemono/n/n50e0e76e7020",
+    "pass": 3
+   },
+   {
+    "quote": "［和訳］Attention〜Charlie Puth〜",
+    "url": "https://note.com/_tukemono/n/n50e0e76e7020",
+    "pass": 3
+   },
+   {
+    "quote": "You've been runnin' 'round, runnin' 'round, runnin' 'round",
+    "url": "https://note.com/_tukemono/n/n50e0e76e7020",
+    "pass": 3
+   },
+   {
+    "quote": "Throwin' that dirt all on my name",
+    "url": "https://note.com/_tukemono/n/n50e0e76e7020",
+    "pass": 3
+   },
+   {
+    "quote": "'Cause you knew that I, knew that I, knew that I'd call you up (Ah)",
+    "url": "https://note.com/_tukemono/n/n50e0e76e7020",
+    "pass": 3
+   },
+   {
+    "quote": "You've been going 'round, going 'round, going 'round",
+    "url": "https://note.com/_tukemono/n/n50e0e76e7020",
+    "pass": 3
+   },
+   {
+    "quote": "'Cause you knew that I, knew that I, knew that I'd be at one, oh",
+    "url": "https://note.com/_tukemono/n/n50e0e76e7020",
+    "pass": 3
+   },
+   {
+    "quote": "I know that dress is karma, perfume regret",
+    "url": "https://note.com/_tukemono/n/n50e0e76e7020",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Attention+ (@AttentionAgents) / X Hey @alexandr_wang we're a tiny indie game studio and we built a world for muses please take a look at our project and we would love to have your help/guidance with the project. We built Attention agents which is a 3D metaverse where ai agents actually live and play alongside Show more",
+    "url": "https://x.com/AttentionAgents",
+    "pass": 3
+   },
+   {
+    "quote": "Attention Inc. (@attentioninc) / X @attentioninc learning through human intelligence Palo Alto, CA attention.inc Joined July 2026 2 Following 4,021 Followers",
+    "url": "https://x.com/attentioninc",
+    "pass": 3
+   },
+   {
+    "quote": "Attention (@Attention_PF) / X In a world of free content, paid attention is the flex. $ATTENTION isn’t begging for eyes. It’s rewarding the ones who bring them.",
+    "url": "https://x.com/Attention_PF",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Attention - LinkedIn Join thousands of teams using Attention to close deals faster and boost revenue.",
+    "url": "https://www.linkedin.com/company/attentiontech",
+    "pass": 3
+   },
+   {
+    "quote": "ATTENTION GLOBAL - LinkedIn ATTENTION GLOBAL | 4,720 followers on LinkedIn. We help brands explore what’s new to inspire what’s next.",
+    "url": "https://www.linkedin.com/company/attention_98919",
+    "pass": 3
+   },
+   {
+    "quote": "The Attention Institute | LinkedIn The Attention Institute teaches professionals how to pay attention in a distracted world, and helps organizations build a culture of excellence: getting it right first time, every time.",
+    "url": "https://in.linkedin.com/company/the-attention-institute",
+    "pass": 3
+   },
+   {
+    "quote": "Claire Coady, FRSA - Founder, The Attention Practice. Co-host ...Attention Company Limited (Thailand) - LinkedInDavid Joohun Kim - co-founder @ attention labs | LinkedIn · Experience: The Attention Practice · Education: University of York · Location: London · 500+ connections on LinkedIn. View Claire Coady, FRSA’s profile on LinkedIn, a professional community... Attention is a specialist provider ",
+    "url": "https://uk.linkedin.com/in/clairecoady",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://attention.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/customers/lovable",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/customers/abridge",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/customers/avoca",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/customers/preply",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/customers/tracksuit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/customers/unify",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/solutions/revenue-teams",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/customers/certificial",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/solutions/sales-leaders",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/solutions/sales-reps",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/solutions/customer-success",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/customers/elite-insurance-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/solutions/revenue-teams",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/solutions/sales-leaders",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/solutions/sales-reps",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/solutions/customer-success",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/66c711ad59cec877f229c565/69c29aa9a20f04e8cec98969_EIP-logo_FINAL-R%202.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/66c711ad59cec877f229c565/69c155cd17f7f8ff02ce52b8_EIP-logo_FINAL-R.avif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/attention",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-d0278de5f6e5df29d9c928bcb6d5a285ea17ce11.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://attention.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/attention",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/385594960_Collective_attention_overload_in_a_global_manufacturing_company_a_case_study",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://link.springer.com/article/10.1007/s10257-024-00693-z",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://indexed.vc/companies/attention",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/attentiontech",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/attention",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/attention/__UnFrFMSpHnLWiIDbN-HHNoQFbr-RPOHR6AIfA743xa8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/nigiri_ai/n/nb25887aa54c7?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hokuto_tech/n/n688b1ba91a3e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cloudavenue/n/n555886135bc6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/_tukemono/n/n50e0e76e7020",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AttentionAgents",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/attentioninc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Attention_PF",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/attentiontech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/attention_98919",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/the-attention-institute",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/clairecoady",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AttentionAgents",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Attention 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Attention 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://biz.moneyforward.com/contract/templates/990/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Attention Japan",
+   "results": [
+    "https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan",
+    "https://dictionary.cambridge.org/dictionary/english-japanese/attention",
+    "https://howtosayguide.com/how-to-say-attention-in-japanese/",
+    "https://www.wordhippo.com/what-is/the/japanese-word-for-d0278de5f6e5df29d9c928bcb6d5a285ea17ce11.html",
+    "https://ejje.weblio.jp/content/attention",
+    "https://nihongoclassroom.com/how-to-say-it-in-japanese/attention-F5mqSc31sZ",
+    "https://jisho.org/search/attention",
+    "https://attentioninteractive.com/attention-japan/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Attention manufacturing customer case study",
+   "results": [
+    "https://attention.com/customers",
+    "https://www.casestudies.com/company/attention",
+    "https://www.researchgate.net/publication/385594960_Collective_attention_overload_in_a_global_manufacturing_company_a_case_study",
+    "https://link.springer.com/article/10.1007/s10257-024-00693-z",
+    "https://www.casestudies.com/company/attention-insight",
+    "https://attentioninsight.com/case-studies/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Attention white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Attention founded funding employees revenue",
+   "results": [
+    "https://indexed.vc/companies/attention",
+    "https://compworth.com/company/attentiontech",
+    "https://compworth.com/company/attention",
+    "https://tracxn.com/d/companies/attention/__UnFrFMSpHnLWiIDbN-HHNoQFbr-RPOHR6AIfA743xa8",
+    "https://pitchbook.com/profiles/company/491367-52",
+    "https://getlatka.com/companies/attentive-1",
+    "https://www.caplight.com/company/getattention"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Attention",
+   "results": [
+    "https://note.com/nigiri_ai/n/nb25887aa54c7?hl=en",
+    "https://note.com/hokuto_tech/n/n688b1ba91a3e",
+    "https://note.com/cloudavenue/n/n555886135bc6",
+    "https://note.com/_tukemono/n/n50e0e76e7020",
+    "https://note.com/holy_tern4344/n/n70b8758fb006?hl=en",
+    "https://note.com/crymikan/n/n5749f4dbdc66",
+    "https://note.com/moral_coyote3851/n/n5497a48f0c9a?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Attention",
+   "results": [
+    "https://x.com/AttentionAgents",
+    "https://x.com:8443/Attention",
+    "https://x.com/attentioninc",
+    "https://x.com/Attention_PF",
+    "https://x.com/attentionanyone",
+    "https://x.com/attentiontoken",
+    "https://help.x.com/ja/using-x/spaces"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Attention",
+   "results": [
+    "https://www.linkedin.com/company/attentiontech",
+    "https://www.linkedin.com/company/attention_98919",
+    "https://in.linkedin.com/company/the-attention-institute",
+    "https://uk.linkedin.com/in/clairecoady",
+    "https://th.linkedin.com/company/attentionth",
+    "https://ca.linkedin.com/in/davidjoohunkim",
+    "https://jp.linkedin.com/pulse/architecture-attention-lee-schlenker-6ymme?tl=ja"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Attention",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Attention note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Attention X 投稿",
+   "results": [
+    "https://x.com/AttentionAgents",
+    "https://www.instagram.com/attentionx.ai/",
+    "https://www.instagram.com/attentionx___/",
+    "https://huggingface.co/AttentionX",
+    "https://medium.com/@attentionx",
+    "https://www.attentionx.org/",
+    "https://x.com/SekikaJoshi/status/2108633117636628583"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部28頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部28頁・検索12回）"
+ }
+}

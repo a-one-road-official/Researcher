@@ -1,0 +1,672 @@
+{
+ "name": "Headmade Materials GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Metal materials/AM｜未接触",
+ "researched_at": "2026-12-02T21:58:42.013702+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "The heart of our ColdMetalFusion manufacturing process.",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Headmade Materials releases new high-performance materials for ColdMetalFusion to reduce costs for industrial manufacturing with Inconel 625 and Titanium Aluminide TiAl4822",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Component manufacturing",
+    "url": "https://www.bayern-innovativ.de/en/kompetenzen/additive-manufacturing-expertise/headmade-materials-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Headmade Materials joins ColdMetalFusion Alliance to unite sinter industry & AM around robust manufacturing standards - ColdMetalFusion",
+    "url": "https://www.coldmetalfusion.am/en/news/post/headmade-materials-joins-coldmetalfusion",
+    "pass": 3
+   },
+   {
+    "quote": "Headmade Materials joins ColdMetalFusion Alliance to unite sinter industry & AM around robust manufacturing standards",
+    "url": "https://www.coldmetalfusion.am/en/news/post/headmade-materials-joins-coldmetalfusion",
+    "pass": 3
+   },
+   {
+    "quote": "ColdMetalFusion is an alliance of industry leaders with decades of experience in the fields of sintering, 3D printing and classical industrial manufacturing. Together, the Alliance members provide services, equipment, material, software and know-how to customers in the metal manufacturing industry.",
+    "url": "https://www.coldmetalfusion.am/en/news/post/headmade-materials-joins-coldmetalfusion",
+    "pass": 3
+   },
+   {
+    "quote": "On the Formnext exhibition in November in Frankfurt, Germany, ColdMetalFusion members will demonstrate the alliance’s mission of industrialization. Headmade Material will be present on the ColdMetalFusion booth where customers can experience the newly qualified materials for the first time in hall 11.1, booth D48.",
+    "url": "https://www.coldmetalfusion.am/en/news/post/headmade-materials-joins-coldmetalfusion",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "The EIC Accelerator is part of the EUR 95.5 billion Horizon Europe programme to promote innovation and entrepreneurship from 2021 to 2027, with the Horizon Europe programme also aiming to slow climate change, meet the UN Sustainable Development Goals, foster innovation and create jobs in Europe.",
+    "url": "https://www.headmade-materials.de/en/news/post/headmade-materials-receives-eu-funding-of-eur-5-8-million",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Metal 3D printing",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our sinterbased ColdMetalFusion-technology takes the serial production of metal parts to a new level",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Simplify your supply chain with economical series production",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We offer: The lowest investment costs of all metal 3D printing processes for series production and a scalable machinery solutions.",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Economical series production and freedom from complex supply chains",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "High green part stability enables the production of high part quantities",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our very high strength of the green parts not only simplifies cleaning and handling, but also enables post-processing before the sintering step to the metal component",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "The heart of the 3D printing process ColdMetalFusion is our feedstock.",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "to fit seamlessly into an existing ecosystem of machines and processes, to achieve high green part stability and without having to accept any compromises in the metal part properties.",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "The machine park can be combined according to the respective requirements or you can use your existing processes and equipment.",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Get in Contact with the future of 3D printing",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our ColdMetalFusion-process is a sinter-based 3D printing process that combines the advantages of laser sintering for plastics (SLS) with established powder metallurgy processes (e.g. metal powder injection molding).",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "The heart of our ColdMetalFusion manufacturing process.",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our feedstocks are free-flowing and optimized for processing on laser sintering systems (SLS) and the subsequent debinding & sintering process.",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "3D printing services",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We offer support in evaluating your first idea to process-reliable design and production.",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "whether you favor an in-house production or the final part ready-to-use.",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn more about our metal 3D printing technology?",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn more about our 3D printing process, advantages, field of application, design guidelines and comparisons with other 3D printing technologies",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Headmade Materials, AM Solutions and Neue Materialien Bayreuth jointly launch the \"AutoSmooth\" project to develop a continuous process chain for the CMF technology from powder to smoothed component",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Headmade Materials GmbH has started the groundbreaking project \"AutoSmooth\" in cooperation with AM Solutions, a brand of the Rösler Group, and Neue Materialien Bayreuth GmbH.",
+    "url": "https://www.headmade-materials.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "The best of both worlds - We've combined the benefits of 3D printing with the advantages of powder metallurgy to create a 3D printing solution that will permanently shape the possibilities of metal 3D printing with robust processes.",
+    "url": "https://www.bayern-innovativ.de/en/kompetenzen/additive-manufacturing-expertise/headmade-materials-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Metal 3D printing",
+    "url": "https://www.bayern-innovativ.de/en/kompetenzen/additive-manufacturing-expertise/headmade-materials-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Headmade Materials GmbH, the pioneer of ColdMetalFusion adds its self-developed and in-house manufactured binder system technology to the ColdMetalFusion Alliance for powder metallurgy, which enable customers to produce metal parts cost-effectively and in serial production. Further partners will join ColdMetalFusion later this year.",
+    "url": "https://www.coldmetalfusion.am/en/news/post/headmade-materials-joins-coldmetalfusion",
+    "pass": 3
+   },
+   {
+    "quote": "ColdMetalFusion is an alliance of industry leaders with decades of experience in the fields of sintering, 3D printing and classical industrial manufacturing. Together, the Alliance members provide services, equipment, material, software and know-how to customers in the metal manufacturing industry.",
+    "url": "https://www.coldmetalfusion.am/en/news/post/headmade-materials-joins-coldmetalfusion",
+    "pass": 3
+   },
+   {
+    "quote": "On the Formnext exhibition in November in Frankfurt, Germany, ColdMetalFusion members will demonstrate the alliance’s mission of industrialization. Headmade Material will be present on the ColdMetalFusion booth where customers can experience the newly qualified materials for the first time in hall 11.1, booth D48.",
+    "url": "https://www.coldmetalfusion.am/en/news/post/headmade-materials-joins-coldmetalfusion",
+    "pass": 3
+   },
+   {
+    "quote": "Further information on data protection and the individual features of our websites as well as data transfers to a third country can be found in our",
+    "url": "https://www.headmade-materials.de/en/news/post/headmade-materials-receives-eu-funding-of-eur-5-8-million",
+    "pass": 3
+   },
+   {
+    "quote": "general data protection information",
+    "url": "https://www.headmade-materials.de/en/news/post/headmade-materials-receives-eu-funding-of-eur-5-8-million",
+    "pass": 3
+   },
+   {
+    "quote": "With its technological advantages and broad fields of application, Headmade Materials was able to convince the EU Innovation Council (EIC) and is one of the 99 out of 1,109 applicant startups that have a strategic relevance for the European economic system and can define industries with their innovative power.",
+    "url": "https://www.headmade-materials.de/en/news/post/headmade-materials-receives-eu-funding-of-eur-5-8-million",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing with ColdMetalFusion",
+    "url": "https://www.headmade-materials.de/en/news/post/headmade-materials-receives-eu-funding-of-eur-5-8-million",
+    "pass": 3
+   },
+   {
+    "quote": "However, a special feedstock material consisting of metal powder and a plastic binder is required to use the printing process. The material availability can thereby cover the full spectrum of powder metallurgy.",
+    "url": "https://www.headmade-materials.de/en/news/post/headmade-materials-receives-eu-funding-of-eur-5-8-million",
+    "pass": 3
+   },
+   {
+    "quote": "EIC Accelerator Programme",
+    "url": "https://www.headmade-materials.de/en/news/post/headmade-materials-receives-eu-funding-of-eur-5-8-million",
+    "pass": 3
+   },
+   {
+    "quote": "The EIC Accelerator is part of the EUR 95.5 billion Horizon Europe programme to promote innovation and entrepreneurship from 2021 to 2027, with the Horizon Europe programme also aiming to slow climate change, meet the UN Sustainable Development Goals, foster innovation and create jobs in Europe.",
+    "url": "https://www.headmade-materials.de/en/news/post/headmade-materials-receives-eu-funding-of-eur-5-8-million",
+    "pass": 3
+   },
+   {
+    "quote": "Headmade Materials will use the funds from the EIC Accelerator programme primarily for the scale-up of its feedstock production, the expansion of the product portfolio to include additional materials and alloys, and the intensification of international sales.",
+    "url": "https://www.headmade-materials.de/en/news/post/headmade-materials-receives-eu-funding-of-eur-5-8-million",
+    "pass": 3
+   },
+   {
+    "quote": "\"The funds from the EIC Accelerator programme will give us the additional resources we need to increase our speed even more and offer our technology to a broader international customer base. Speed is one of the keys to success, especially in the international competitive environment\" says CFO Marius Geldner.",
+    "url": "https://www.headmade-materials.de/en/news/post/headmade-materials-receives-eu-funding-of-eur-5-8-million",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Headmade Materials GmbH | LinkedIn — Headmade Materials GmbH | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/headmade-materials-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Headmade Materials GmbH - Bayern Innovativ — Headmade Materials GmbH - Bayern Innovativ Bayern Innovativ https://www.bayern-innovativ.de > he...",
+    "url": "https://www.bayern-innovativ.de/en/kompetenzen/additive-manufacturing-expertise/headmade-materials-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Headmade Materials GmbH : EU funding , projects and partners — Headmade Materials GmbH : EU funding , projects and partners euacc.ai https://www.euacc.ai > organisations",
+    "url": "https://www.euacc.ai/organisations/headmade-materials-gmbh-898679296",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Headmade Materials GmbH | LinkedIn Headmade Materials GmbH | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/headmade-materials-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Headmade Materials GmbH - LinkedIn Headmade Materials GmbH - LinkedIn LinkedIn https://de.linkedin.com > company",
+    "url": "https://de.linkedin.com/company/headmade-materials-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Headmade Materials GmbH's Post - LinkedIn Headmade Materials GmbH's Post - LinkedIn LinkedIn https://www.linkedin.com > posts > h...",
+    "url": "https://www.linkedin.com/posts/headmade-materials-gmbh_following-our-first-joint-steps-at-formnext-activity-7422572084431843328-woHZ",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.instagram.com/p/DexoHphktMX/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cadjapan.com/news/2023/d20230921_03.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moulage.jp/single-project",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.headmade-materials.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/hiroyukimaruoka/en",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hdc3d.com/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%BB%E9%80%A3%E7%B5%A1%E5%85%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yolo-japan.com/ja/login?callbackUrl=%2Fwork%2Fcompany%2F5058",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://value-finder.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/headmade-materials-gmbh/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.headmade-materials.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ventures.jetinvestment.cz/portfolio/headmade-materials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bayern-innovativ.de/en/kompetenzen/additive-manufacturing-expertise/headmade-materials-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962pgKFAHV0t-gPaa1mHjx9uxLnsADyfrPw1WPFpKOMOP6o7jps6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/headmade-materials-gmbh/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.headmade-materials.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/headmade-materials-gmbh/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.coldmetalfusion.am/en/news/post/headmade-materials-joins-coldmetalfusion",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amventures.com/company-portfolios/headmade-materials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matterwave.vc/blog/matterwave-ventures-continues-investment-in-headmade-materials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxelmatters.com/headmade-materials-closes-new-funding-round-with-jet-ventures/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.headmade-materials.de/en/news/post/headmade-materials-receives-eu-funding-of-eur-5-8-million",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://amventures.com/company-portfolios/headmade-materials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/headmade-materials-gmbh/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/headmade-materials-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/headmade-materials-gmbh_following-our-first-joint-steps-at-formnext-activity-7422572084431843328-woHZ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/headmade-materials-gmbh/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/headmade-materials-gmbh/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Headmade Materials GmbH 日本 導入",
+   "results": [
+    "https://www.instagram.com/p/DexoHphktMX/",
+    "https://www.cadjapan.com/news/2023/d20230921_03.html",
+    "https://www.moulage.jp/single-project",
+    "https://www.headmade-materials.de/en/",
+    "https://idarts.co.jp/3dp/nexa3d-enters-metal-3d-printing-market/?srsltid=AY6E963zt7pIpSV1YNj6oqbToJco3D_tR5WwJepvNz_HKh2TfpdjFtIj",
+    "https://make.dmm.com/blog/modelingmethod/international-metal-3dprint/",
+    "https://www.linkedin.com/company/headmade-materials-gmbh/",
+    "https://www.coldmetalfusion.am/en/news/post/headmade-materials-joins-coldmetalfusion",
+    "https://www.instagram.com/p/C9pUoi6Tf6P/",
+    "https://jp.linkedin.com/company/headmade-materials-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Headmade Materials GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://jp.linkedin.com/in/hiroyukimaruoka/en",
+    "https://hdc3d.com/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%BB%E9%80%A3%E7%B5%A1%E5%85%88/",
+    "https://www.yolo-japan.com/ja/work/company/5058",
+    "https://value-finder.co.jp/about/",
+    "https://confit.atlas.jp/guide/event/jgs58/exhibitor/1070/list/ja?page=2&initial=&&lang=ja",
+    "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "https://factorism.jp/en/exhibitor/14064.html/",
+    "https://en.nc-net.com/search/search/?08&pno=2321",
+    "https://www.e-hashimoto.co.jp/company/",
+    "https://www.headmade-materials.de/en/materials"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Headmade Materials GmbH Japan",
+   "results": [
+    "https://www.linkedin.com/company/headmade-materials-gmbh/",
+    "https://www.headmade-materials.de/en/",
+    "https://ventures.jetinvestment.cz/portfolio/headmade-materials",
+    "https://www.bayern-innovativ.de/en/kompetenzen/additive-manufacturing-expertise/headmade-materials-gmbh/",
+    "https://www.pim-international.com/articles/headmade-materials-and-cold-metal-fusion-an-innovative-approach-to-sinter-based-additive-manufacturing/",
+    "https://www.facebook.com/HeadmadeMaterials/",
+    "https://www.coldmetalfusion.am/en/news/post/headmade-materials-joins-coldmetalfusion",
+    "https://www.voxelmatters.com/headmade-materials-installs-farsoon-polymer-pbf-system-to-advance-cmf/",
+    "https://www.instagram.com/headmadematerials/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Headmade Materials GmbH manufacturing customer case study",
+   "results": [
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962pgKFAHV0t-gPaa1mHjx9uxLnsADyfrPw1WPFpKOMOP6o7jps6",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.linkedin.com/company/headmade-materials-gmbh/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://proto3000.com/resources/case_studies/",
+    "https://www.pim-international.com/articles/headmade-materials-and-cold-metal-fusion-an-innovative-approach-to-sinter-based-additive-manufacturing/",
+    "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "https://www.headmade-materials.de/en/career",
+    "https://www.headmade-materials.de/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Headmade Materials GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://www.headmade-materials.de/en/",
+    "https://www.linkedin.com/company/headmade-materials-gmbh/",
+    "https://www.coldmetalfusion.am/en/news/post/headmade-materials-joins-coldmetalfusion",
+    "https://amventures.com/company-portfolios/headmade-materials/",
+    "https://www.bayern-innovativ.de/en/kompetenzen/additive-manufacturing-expertise/headmade-materials-gmbh/",
+    "https://ventures.jetinvestment.cz/portfolio/headmade-materials",
+    "https://www.matterwave.vc/blog/matterwave-ventures-continues-investment-in-headmade-materials",
+    "https://www.pim-international.com/articles/headmade-materials-and-cold-metal-fusion-an-innovative-approach-to-sinter-based-additive-manufacturing/",
+    "https://www.voxelmatters.com/headmade-materials-installs-farsoon-polymer-pbf-system-to-advance-cmf/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Headmade Materials GmbH founded funding employees revenue",
+   "results": [
+    "https://www.matterwave.vc/blog/matterwave-ventures-continues-investment-in-headmade-materials",
+    "https://www.voxelmatters.com/headmade-materials-closes-new-funding-round-with-jet-ventures/",
+    "https://www.headmade-materials.de/en/news/post/headmade-materials-receives-eu-funding-of-eur-5-8-million",
+    "https://amventures.com/company-portfolios/headmade-materials/",
+    "https://www.euacc.ai/organisations/headmade-materials-gmbh-898679296",
+    "https://www.linkedin.com/company/headmade-materials-gmbh/",
+    "https://ventures.jetinvestment.cz/portfolio/headmade-materials",
+    "https://nordic9.com/news/headmade-materials-secures-1-9-million-from-the-industrial-technologies-fund-of-btov-partners-news1164696974",
+    "https://www.coldmetalfusion.am/en/news/post/headmade-materials-joins-coldmetalfusion",
+    "https://pitchbook.com/profiles/company/436249-99"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Headmade Materials GmbH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Headmade Materials GmbH",
+   "results": [
+    "https://x.com/EOS3DPrinting",
+    "https://x.com/HeadMade",
+    "https://x.com/HeadmadeGames",
+    "https://x.com/3dprintindustry/status/1598276708611887104",
+    "https://x.com/DorileelaKutai",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/en/using-x/about-grok",
+    "https://x.com/EOS3DPrinting/status/2025978598075613613"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com Headmade Materials GmbH",
+   "results": [
+    "https://www.linkedin.com/company/headmade-materials-gmbh/",
+    "https://de.linkedin.com/company/headmade-materials-gmbh",
+    "https://www.linkedin.com/posts/headmade-materials-gmbh_following-our-first-joint-steps-at-formnext-activity-7422572084431843328-woHZ",
+    "https://www.linkedin.com/company/cadmore-metal",
+    "https://de.linkedin.com/in/andreas-schertler-169834225",
+    "https://de.linkedin.com/in/christian-fischer-3084801b3",
+    "https://de.linkedin.com/in/julian-reeh-ba97531b3",
+    "https://de.linkedin.com/in/christian-staudigel-ba710219a",
+    "https://www.linkedin.com/posts/thomas-wei%C3%9Fg%C3%A4rber-466ba379_advancing-sinter-based-additive-manufacturing-activity-7395106872212606977-yxAL"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Headmade Materials GmbH",
+   "results": [
+    "https://www.facebook.com/HeadmadeMaterials/",
+    "https://www.facebook.com/pressebeck/",
+    "https://www.facebook.com/CE3SHarrisburg/posts/semiconductor-manufacturing-demands-precision-at-every-stage-and-the-products-su/1512160250929714/",
+    "https://www.facebook.com/sturdycycles/mentions/",
+    "https://www.facebook.com/groups/malaysia3Dprinting/posts/29393683820274252/",
+    "https://www.facebook.com/DrScottArthur/posts/this-week-i-was-back-at-heriot-watt-university-to-visit-the-react-team-and-hear/1637048411758143/",
+    "https://www.facebook.com/100063759242312/posts/irus-deltrak-v3-with-xhd-forsetry-mulcher-in-action-at-elmstar-arboriculture-gro/1506429081492386/",
+    "https://www.facebook.com/groups/217081992029067/posts/2197955857274994/",
+    "https://www.facebook.com/groups/holographyforum/posts/27511212005194679/",
+    "https://www.facebook.com/HeadmadeMaterials/posts/190987216789283/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Headmade Materials GmbH note 社長",
+   "results": [
+    "https://www.linkedin.com/company/headmade-materials-gmbh/",
+    "https://www.headmade-materials.de/en/",
+    "https://amventures.com/company-portfolios/headmade-materials/",
+    "https://www.facebook.com/HeadmadeMaterials/",
+    "https://3dprint.com/319742/headmade-uses-the-formlabs-fuse1-to-3d-print-titanium/",
+    "https://note.com/nagoya_ura/n/nf2fdc893b5a2?hl=en",
+    "https://www.sciencedirect.com/science/article/pii/S2666912926000152",
+    "https://www.headmade-materials.de/en/about-us",
+    "https://www.dnb.com/business-directory/company-profiles.headmade_materials_gmbh.c99450550b2e456c1011f588f1ff2515.html",
+    "https://www.companyhouse.de/en/Headmade-Materials-GmbH-Unterpleichfeld"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Headmade Materials GmbH X 投稿",
+   "results": [
+    "https://www.linkedin.com/company/headmade-materials-gmbh/",
+    "https://www.headmade-materials.de/en/",
+    "https://www.facebook.com/HeadmadeMaterials/",
+    "https://www.youtube.com/watch?v=5j4BjV4fYJM",
+    "https://sinterit.com/blog/news/coldmetalfusion-on-sinterit-lisa-x/",
+    "https://www.coldmetalfusion.am/en/news/post/headmade-materials-joins-coldmetalfusion",
+    "https://www.voxelmatters.com/headmade-materials-installs-farsoon-polymer-pbf-system-to-advance-cmf/",
+    "https://www.pim-international.com/articles/headmade-materials-and-cold-metal-fusion-an-innovative-approach-to-sinter-based-additive-manufacturing/",
+    "https://www.instagram.com/headmadematerials/",
+    "https://x.com/hashtag/headmade"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）"
+ }
+}

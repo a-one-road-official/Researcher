@@ -1,0 +1,381 @@
+{
+ "name": "Lunovu by Sato Maschinenbau GmbH & Co. KG",
+ "aliases": [],
+ "context": "旧営業リスト｜Powder processing｜未接触",
+ "researched_at": "2026-12-02T22:13:49.820619+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SATO Maschinenbau GmbH & Co. KG | Premium Schneidmaschinen ...Additive Fertigung | SATO Maschinenbau GmbH & Co. KG#zfwindpower #lunovu #sato #zfwindpower #windenergy #wirelmd ...LUNOVU - TechnologyAccelerating innovation in laser cladding | voestalpine ... — With over 30 years of experience, we offer tailor-made solutions in the field of CNC cutting technology and additive manufacturing - from con",
+    "url": "https://www.sato.de/en",
+    "pass": 3
+   },
+   {
+    "quote": "#zfwindpower #lunovu #sato #zfwindpower #windenergy #wirelmd ... — This is definitely one of them. At LUNOVU by SATO Maschinenbau GmbH & Co. KG, we had the opportunity to realize a system for coating of plain bearing seats for wind turbine gearboxes.",
+    "url": "https://www.linkedin.com/posts/activity-7503327647364575232-SYfw",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://lunovu.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato.de/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lunovu.com/en/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lunovu.com/en/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/lunovu/?originalSubdomain=de",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://lunovu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lunovu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lunovu.com/en/machine-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato.de/additivemanufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lunovu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato.de/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato.de/additivemanufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/439107-40",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/lunovu",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/lunovu/?originalSubdomain=de",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cbinsights.com/company/lunovu/financials",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Lunovu by Sato Maschinenbau GmbH & Co. KG 日本 導入",
+   "results": [
+    "https://lunovu.com/en/",
+    "https://www.sato.de/en/additivemanufacturing",
+    "https://www.sato.de/en",
+    "https://lunovu.com/en/technology/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/sato-maschinenbau-gmbh--co-kg/mf_6_0052600921_4895096_10000133202501.html",
+    "https://www.linkedin.com/company/lunovu/?originalSubdomain=de",
+    "https://www.linkedin.com/posts/voestalpine-boehler-welding_accelerating-innovation-in-laser-cladding-activity-7491040501371027456-6WEQ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lunovu by Sato Maschinenbau GmbH & Co. KG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.sato.de/en/additivemanufacturing",
+    "https://lunovu.com/en/contact/",
+    "https://www.linkedin.com/company/lunovu/?originalSubdomain=de",
+    "https://lunovu.com/",
+    "https://www.cbinsights.com/company/lunovu",
+    "https://www.linkedin.com/company/sato-maschinenbau",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/sato-maschinenbau-gmbh--co-kg/mf_6_0052600921_4895096_10000133202501.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lunovu by Sato Maschinenbau GmbH & Co. KG Japan",
+   "results": [
+    "https://lunovu.com/",
+    "https://www.sato.de/en/additivemanufacturing",
+    "https://lunovu.com/en/machine-solutions/",
+    "https://www.sato.de/additivemanufacturing",
+    "https://www.cbinsights.com/company/lunovu",
+    "https://web2.cylex.de/firma-home/lunovu---eine-marke-der-sato-maschinenbau-gmbh-_-co--kg-10625547.html",
+    "https://www.linkedin.com/company/lunovu/?originalSubdomain=de"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lunovu by Sato Maschinenbau GmbH & Co. KG manufacturing customer case study",
+   "results": [
+    "https://www.sato.de/en/additivemanufacturing",
+    "https://lunovu.com/",
+    "https://www.sato.de/en",
+    "https://www.sato.de/additivemanufacturing",
+    "https://www.linkedin.com/posts/activity-7503327647364575232-SYfw",
+    "https://lunovu.com/en/technology/",
+    "https://www.linkedin.com/posts/voestalpine-boehler-welding_accelerating-innovation-in-laser-cladding-activity-7491040501371027456-6WEQ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lunovu by Sato Maschinenbau GmbH & Co. KG white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://www.samsung.com/us/business/partners/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lunovu by Sato Maschinenbau GmbH & Co. KG founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/439107-40",
+    "https://www.crunchbase.com/organization/lunovu",
+    "https://www.linkedin.com/company/lunovu/?originalSubdomain=de",
+    "https://www.cbinsights.com/company/lunovu/financials",
+    "https://www.cbinsights.com/company/lunovu",
+    "https://www.zoominfo.com/c/lunovu-gmbh/368267059",
+    "https://craft.co/lunovu"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Lunovu by Sato Maschinenbau GmbH & Co. KG",
+   "results": [
+    "https://note.com/sato_hunt",
+    "https://note.com/seigo77",
+    "https://note.com/tag/きのこ書店",
+    "https://note.com/hirokimiyano",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kohei008jp/n/nfff4a656fadd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Lunovu by Sato Maschinenbau GmbH & Co. KG",
+   "results": [
+    "https://jf.x.com/images/media-preview/2124542868379578555",
+    "https://x.com/SatoCompany",
+    "https://x.com/Sheep_VALORANT/status/2100295555981152627",
+    "https://x.com/SatoShokoh",
+    "https://x.com/popbase/status/2115027390334386543",
+    "https://x.com/Feinsand/status/2127232386325000328",
+    "https://x.com/paygoddesslilly/status/2115668034924781701"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Lunovu by Sato Maschinenbau GmbH & Co. KG",
+   "results": [
+    "https://www.linkedin.com/company/lunovu/?originalSubdomain=de",
+    "https://de.linkedin.com/company/sato-maschinenbau",
+    "https://de.linkedin.com/posts/lunovu_sato-innovation-maschinenbau-activity-7264902862298615809-B_zz",
+    "https://www.linkedin.com/pub/dir/Sally/Sato",
+    "https://de.linkedin.com/posts/sato-maschinenbau_sato-lunovu-activity-7409189371922432000-kF1O",
+    "https://de.linkedin.com/posts/lunovu_sato-lunovu-innovation-activity-7276886112961236992-AmqK",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Lunovu by Sato Maschinenbau GmbH & Co. KG",
+   "results": [
+    "https://www.facebook.com/61554383311500/",
+    "https://www.facebook.com/61554383311500/posts/hinter-den-kulissen-die-meister-ihres-fachs-beim-aufbau-unserer-maschinen-teamwo/122141254868146110/",
+    "https://www.facebook.com/LunoVu/",
+    "https://www.facebook.com/dileima.de/",
+    "https://www.facebook.com/asdmaschinenbau/",
+    "https://www.facebook.com/LostFoundPetsCheyenneWY/",
+    "https://www.facebook.com/ModuleWorks/posts/this-tuesday-we-wanna-show-you-some-news-from-our-partner-lunovu-who-is-using-ou/5378724772171341/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lunovu by Sato Maschinenbau GmbH & Co. KG note 社長",
+   "results": [
+    "https://www.cbinsights.com/company/lunovu/people",
+    "https://www.ampulse.online/company/lunovu-by-sato-maschinenbau-gmbh-co-kg",
+    "https://lunovu.com/",
+    "https://de.linkedin.com/in/gregor-bultel-477734162",
+    "https://craft.co/lunovu",
+    "https://laserregionaachen.de/beteiligte-partner/partner/unternehmenssteckbriefe/lunovu",
+    "https://www.sato.de/en/additivemanufacturing"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lunovu by Sato Maschinenbau GmbH & Co. KG X 投稿",
+   "results": [
+    "https://www.sato.de/en/additivemanufacturing",
+    "https://lunovu.com/",
+    "https://www.sato.de/en",
+    "https://lunovu.com/en/technology/",
+    "https://www.linkedin.com/posts/activity-7503327647364575232-SYfw",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/sato-maschinenbau-gmbh--co-kg/mf_6_0052600921_4895096_10000133202501.html",
+    "https://www.linkedin.com/posts/voestalpine-boehler-welding_accelerating-innovation-in-laser-cladding-activity-7491040501371027456-6WEQ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}
