@@ -1,0 +1,507 @@
+{
+ "name": "Shanghai Hangrui Advanced Material Technologies Co., Ltd.",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-02T21:16:50.051897+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Company Overview - Shanghai Hangrui Advanced Material ... — Shanghai Hangrui Advanced Material Technologies Co., Ltd. Products:Stainless Steel Powder, Aluminum Alloy Powder, Copper Alloy Powder, Titanium Alloy Powder, Wire Rod",
+    "url": "https://shhangrui.en.alibaba.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Shanghai Hangrui Advanced Material Technologies Co., Ltd. — Shanghai Hangrui Advanced Material Technologies Co., LTD. is a trusted pioneer in advanced materials manufacturing. Specializing in metal powder producing, our innovative powders are at the heart of additive manufacturing industries, driving performance in aerospace, automotive, energy, and medical applications. With 3 large-scale plants ",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/shanghai-hangrui-advanced-material-technologies-co-ltd.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Hangrui Shanghai Advanced Materials Manufacturing Solutions At Hangrui Shanghai Advanced Material Technologies Co., LTD., we are setting new standards in advanced materials manufacturing. Backed by over 15 years of expertise and innovation, we specialize ...",
+    "url": "https://www.linkedin.com/posts/powdmax_advancedmaterials-additivemanufacturing-activity-7488051411025309697-4gwG",
+    "pass": 3
+   },
+   {
+    "quote": "Shanghai Hangrui Advanced Materials for Sustainable ... 🌟 Innovating Materials for a Sustainable Future🌟 🔧 Shanghai Hangrui Advanced Material Technologies Co., Ltd.stands at the forefront of advanced material manufacturing, specializing in ...",
+    "url": "https://www.linkedin.com/posts/powdmax_advancedmaterials-innovation-3dprinting-activity-7485155532144631808-oQkK",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.powdmax.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shhangrui.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/shanghai-hangrui-advanced-material-technologies-co-ltd.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxelmatters.directory/company/hangrui-shanghai-advanced-material-technologies-co-ltd-powdmax/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://shhangrui.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.powdmax.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxelmatters.directory/company/hangrui-shanghai-advanced-material-technologies-co-ltd-powdmax/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/shanghai-hangrui-advanced-material-technologies-co-ltd.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.powdmax.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shhangrui.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shanghaihengrui.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.powdmax.com/Metal-Powder",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.powdmax.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advancedmim.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shhangrui.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worlddefenseshow.com/en/exhibitors/AC-016484",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shhangrui.en.alibaba.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/shanghai-hangrui-advanced-material-technologies-co-ltd.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxelmatters.directory/company/hangrui-shanghai-advanced-material-technologies-co-ltd-powdmax/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://online.gefera.ru/eng/info/RM26/catalog/27bd166b-90fa-4c82-02d7-24bd2e916a07/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shhangrui.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.powdmax.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ampulse.online/company/hangrui-shanghai-advanced-material-technology-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/229534-93",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/powdmax_advancedmaterials-additivemanufacturing-activity-7488051411025309697-4gwG",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/powdmax_advancedmaterials-innovation-3dprinting-activity-7485155532144631808-oQkK",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Shanghai Hangrui Advanced Material Technologies",
+   "results": [
+    "https://www.powdmax.com/",
+    "https://shhangrui.en.alibaba.com/",
+    "https://www.powdmax.com/Metal-Powder",
+    "https://www.shanghaihengrui.com/",
+    "https://www.voxelmatters.directory/company/hangrui-shanghai-advanced-material-technologies-co-ltd-powdmax/",
+    "https://www.worlddefenseshow.com/en/exhibitors/AC-016484",
+    "https://www.hps-sh.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Shanghai Hangrui Advanced Material Technologies",
+   "results": [
+    "https://www.powdmax.com/",
+    "https://shhangrui.en.alibaba.com/",
+    "https://www.voxelmatters.directory/company/hangrui-shanghai-advanced-material-technologies-co-ltd-powdmax/",
+    "https://shhangrui.en.alibaba.com/productlist.html",
+    "https://www.worlddefenseshow.com/en/exhibitors/AC-016484",
+    "https://www.powdmax.com/Metal-Powder",
+    "https://www.shanghaihengrui.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Hangrui Advanced Material Technologies 株式会社",
+   "results": [
+    "https://www.powdmax.com/",
+    "https://shhangrui.en.alibaba.com/",
+    "https://www.shanghaihengrui.com/",
+    "https://www.powdmax.com/Metal-Powder",
+    "https://www.voxelmatters.directory/company/hangrui-shanghai-advanced-material-technologies-co-ltd-powdmax/",
+    "https://www.worlddefenseshow.com/en/exhibitors/AC-016484",
+    "https://shhangrui.en.alibaba.com/productlist.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｓｈａｎｇｈａｉ　Ｈａｎｇｒｕｉ　Ａｄｖａｎｃｅｄ　Ｍａｔｅｒｉａｌ　Ｔｅｃｈｎｏｌｏｇｉｅｓ",
+   "results": [
+    "https://www.powdmax.com/",
+    "https://shhangrui.en.alibaba.com/",
+    "https://www.shanghaihengrui.com/",
+    "https://www.powdmax.com/Metal-Powder",
+    "https://www.facebook.com/powdmaxofficial/",
+    "https://www.voxelmatters.directory/company/hangrui-shanghai-advanced-material-technologies-co-ltd-powdmax/",
+    "https://www.worlddefenseshow.com/en/exhibitors/AC-016484"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ShanghaiHangruiAdvancedMaterialTechnologies",
+   "results": [
+    "https://shhangrui.en.alibaba.com/",
+    "https://www.powdmax.com/Metal-Powder",
+    "https://www.powdmax.com/about-us.html",
+    "https://shhangrui.en.alibaba.com/productlist.html",
+    "https://www.voxelmatters.directory/company/hangrui-shanghai-advanced-material-technologies-co-ltd-powdmax/",
+    "https://online.gefera.ru/eng/info/RM26/catalog/27bd166b-90fa-4c82-02d7-24bd2e916a07/",
+    "https://www.worlddefenseshow.com/en/exhibitors/AC-016484"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Hangrui Advanced Material Technologies Japan",
+   "results": [
+    "https://www.powdmax.com/",
+    "https://shhangrui.en.alibaba.com/",
+    "https://www.shanghaihengrui.com/",
+    "https://www.powdmax.com/Metal-Powder",
+    "https://www.voxelmatters.directory/company/hangrui-shanghai-advanced-material-technologies-co-ltd-powdmax/",
+    "https://www.worlddefenseshow.com/en/exhibitors/AC-016484",
+    "https://shhangrui.en.alibaba.com/productlist.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Hangrui Advanced Material Technologies 日本",
+   "results": [
+    "https://www.powdmax.com/",
+    "https://shhangrui.en.alibaba.com/",
+    "https://www.shanghaihengrui.com/",
+    "https://www.powdmax.com/Metal-Powder",
+    "https://www.voxelmatters.directory/company/hangrui-shanghai-advanced-material-technologies-co-ltd-powdmax/",
+    "https://www.worlddefenseshow.com/en/exhibitors/AC-016484",
+    "https://shhangrui.en.alibaba.com/productlist.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Hangrui Advanced Material Technologies K.K.",
+   "results": [
+    "https://www.powdmax.com/",
+    "https://shhangrui.m.en.alibaba.com/",
+    "https://www.powdmax.com/Metal-Powder",
+    "https://www.voxelmatters.directory/company/hangrui-shanghai-advanced-material-technologies-co-ltd-powdmax/",
+    "https://www.shanghaihengrui.com/",
+    "https://www.worlddefenseshow.com/en/exhibitors/AC-016484",
+    "https://shhangrui.en.alibaba.com/productlist.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Hangrui Advanced Material Technologies 日本 導入",
+   "results": [
+    "https://www.powdmax.com/",
+    "https://shhangrui.en.alibaba.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/shanghai-hangrui-advanced-material-technologies-co-ltd.html",
+    "https://www.voxelmatters.directory/company/hangrui-shanghai-advanced-material-technologies-co-ltd-powdmax/",
+    "https://www.powdmax.com/Automotive.html",
+    "https://www.facebook.com/powdmaxofficial/videos/shanghai-hangrui-advanced-materials-technology-co-ltd-pioneering-advanced-metal/1655028022837358/",
+    "https://www.qcc.com/firm/e010be6f3b06b799d9df06ba531b3309.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Hangrui Advanced Material Technologies 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://shhangrui.en.alibaba.com/",
+    "https://www.powdmax.com/",
+    "https://www.voxelmatters.directory/company/hangrui-shanghai-advanced-material-technologies-co-ltd-powdmax/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/shanghai-hangrui-advanced-material-technologies-co-ltd.html",
+    "https://online.gefera.ru/eng/info/RM26/catalog/27bd166b-90fa-4c82-02d7-24bd2e916a07/",
+    "https://www.powdmax.com/contact-us.html",
+    "https://www.qcc.com/firm/e010be6f3b06b799d9df06ba531b3309.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Hangrui Advanced Material Technologies Japan",
+   "results": [
+    "https://www.powdmax.com/",
+    "https://shhangrui.en.alibaba.com/",
+    "https://www.shanghaihengrui.com/",
+    "https://www.powdmax.com/Metal-Powder",
+    "https://www.voxelmatters.directory/company/hangrui-shanghai-advanced-material-technologies-co-ltd-powdmax/",
+    "https://www.worlddefenseshow.com/en/exhibitors/AC-016484",
+    "https://shhangrui.en.alibaba.com/productlist.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Hangrui Advanced Material Technologies manufacturing customer case study",
+   "results": [
+    "https://www.powdmax.com/",
+    "https://www.advancedmim.com/",
+    "https://shhangrui.en.alibaba.com/",
+    "https://www.worlddefenseshow.com/en/exhibitors/AC-016484",
+    "https://www.powdmax.com/how-hangruis-high-purity-titanium-powders-drive-performance-and-precision-in-advanced-additive-manufacturing-processes.html",
+    "https://www.voxelmatters.directory/company/hangrui-shanghai-advanced-material-technologies-co-ltd-powdmax/",
+    "https://www.hps-sh.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Hangrui Advanced Material Technologies white label OR reseller OR partner program",
+   "results": [
+    "https://shhangrui.en.alibaba.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/shanghai-hangrui-advanced-material-technologies-co-ltd.html",
+    "https://www.voxelmatters.directory/company/hangrui-shanghai-advanced-material-technologies-co-ltd-powdmax/",
+    "https://online.gefera.ru/eng/info/RM26/catalog/27bd166b-90fa-4c82-02d7-24bd2e916a07/",
+    "https://partner.vw.com/",
+    "https://www.facebook.com/powdmaxofficial/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Hangrui Advanced Material Technologies founded funding employees revenue",
+   "results": [
+    "https://shhangrui.en.alibaba.com/",
+    "https://www.powdmax.com/",
+    "https://www.ampulse.online/company/hangrui-shanghai-advanced-material-technology-co-ltd",
+    "https://pitchbook.com/profiles/company/229534-93",
+    "https://www.crunchbase.com/organization/hengrui",
+    "https://www.zoominfo.com/c/hengrui-corp/395668682",
+    "https://www.qcc.com/firm/e010be6f3b06b799d9df06ba531b3309.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Shanghai Hangrui Advanced Material Technologies",
+   "results": [
+    "https://note.com/better_equation/n/n0292d83a290d?hl=en",
+    "https://note.com/light_coot554",
+    "https://tales.note.com/menmennovel2/works",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/echizencoast/n/n82283a417223",
+    "https://note.com/sippo79_/n/nefd801448c65",
+    "https://note.com/michael_pwe/n/n6fc798dd7c56"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Shanghai Hangrui Advanced Material Technologies",
+   "results": [
+    "https://x.com/hangrui_cao",
+    "https://x.com/ComposerHangrui",
+    "https://jf.x.com/images/media-preview/2124375809884618794",
+    "https://x.com/hangrui_outdoor",
+    "https://x.com/hengrui_wang/status/2108022493248442420",
+    "https://x.com/FINANCIERNEWS/status/2119691550657569161",
+    "https://x.com/ArxivSound/status/1958505887884255281"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Shanghai Hangrui Advanced Material Technologies",
+   "results": [
+    "https://www.linkedin.com/posts/powdmax_advancedmaterials-additivemanufacturing-activity-7488051411025309697-4gwG",
+    "https://www.linkedin.com/posts/powdmax_advancedmaterials-innovation-3dprinting-activity-7485155532144631808-oQkK",
+    "https://cn.linkedin.com/in/da-lee-16a520240",
+    "https://cn.linkedin.com/in/maggie-zhang-825b63204/en",
+    "https://hk.linkedin.com/company/shaoxing-hengrui-new-material-technology-co-ltd",
+    "https://hk.linkedin.com/company/cngradvancedmaterial",
+    "https://ca.linkedin.com/in/hangrui-bi-87122a222"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Shanghai Hangrui Advanced Material Technologies",
+   "results": [
+    "https://www.facebook.com/powdmaxofficial/",
+    "https://www.facebook.com/powdmaxofficial/videos/shanghai-hangrui-advanced-materials-technology-co-ltd-pioneering-advanced-metal/1655028022837358/",
+    "https://www.facebook.com/powdmaxofficial/posts/388604196708226/",
+    "https://www.facebook.com/powdmaxofficial/posts/inside-an-aircraft-engine-combustion-chamber-components-face-extreme-temperature/1485880360318765/",
+    "https://www.facebook.com/HengruiFastener/",
+    "https://www.facebook.com/powdmaxofficial/posts/-welcome-2026-thank-you-for-building-the-future-with-hangrui-2025-was-a-year-of-/1220666890173448/",
+    "https://www.facebook.com/powdmaxofficial/posts/reliable-materials-proven-partnership-in-metal-3d-printed-mold-manufacturing-mat/1408908718015930/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Hangrui Advanced Material Technologies note 社長",
+   "results": [
+    "https://www.powdmax.com/",
+    "https://shhangrui.en.alibaba.com/",
+    "https://www.shanghaihengrui.com/",
+    "https://www.powdmax.com/corporate-culture.html",
+    "https://www.qcc.com/firm/e010be6f3b06b799d9df06ba531b3309.html",
+    "https://www.hps-sh.com/",
+    "https://www.qcc.com/firm/37cb661c106035cebbb53dc8aa61dbf2.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Hangrui Advanced Material Technologies X 投稿",
+   "results": [
+    "https://www.powdmax.com/",
+    "https://shhangrui.m.en.alibaba.com/",
+    "https://advanced.onlinelibrary.wiley.com/hub/journal/2365709x/author-guidelines",
+    "https://www.facebook.com/powdmaxofficial/",
+    "https://www.powdmax.com/Metal-Powder",
+    "https://www.hps-sh.com/",
+    "https://www.qcc.com/firm/e010be6f3b06b799d9df06ba531b3309.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）"
+ }
+}

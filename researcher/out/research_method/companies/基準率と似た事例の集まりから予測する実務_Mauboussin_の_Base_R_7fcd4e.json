@@ -9,8 +9,190 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-01T07:30:11.153194+00:00",
+ "researched_at": "2026-12-02T20:53:00.179344+00:00",
  "evidence": {
+  "実例": [
+   {
+    "quote": "on debiasing itself (Chang et al., 2016). Theising et al.(2023) discuss some examples",
+    "url": "https://arxiv.org/pdf/2405.03402",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2Venn (1888) originally describes an example of a fifty-year-old consumptive Englishman with many",
+    "url": "https://arxiv.org/pdf/2405.03402",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "on the forecast horizon. Further, a case study compares the distributional forecasts with",
+    "url": "https://arxiv.org/pdf/2405.03402",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "often focus solely on information on the specific case at hand, the inside view, while",
+    "url": "https://arxiv.org/pdf/2405.03402",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "neglecting information on a class of similar cases, the outside view. Statistical or empirical",
+    "url": "https://arxiv.org/pdf/2405.03402",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "prediction, from the selection of a set of similar cases as a reference class to provide",
+    "url": "https://arxiv.org/pdf/2405.03402",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "correlation between their predictions and the outcomes in case of linear prediction, and,",
+    "url": "https://arxiv.org/pdf/2405.03402",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "classes except the general rule to use similar cases. Moreover, there is a conflict of",
+    "url": "https://arxiv.org/pdf/2405.03402",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "cases into account as possible provides the most distributional information. However, it is",
+    "url": "https://arxiv.org/pdf/2405.03402",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "5In case of a finance application like here, such a data generating mechanism may be calledmarket",
+    "url": "https://arxiv.org/pdf/2405.03402",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "clusters and due to continuity of reference variables in our case we argue that it does",
+    "url": "https://arxiv.org/pdf/2405.03402",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "6This applies to the special case here. The proposed procedures do not account for ‘natural’ clusters",
+    "url": "https://arxiv.org/pdf/2405.03402",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "that might occur. For example, there might be only 20 observations ‘very similar’ to the initial",
+    "url": "https://arxiv.org/pdf/2405.03402",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "case. But the algorithm may choose the most similar 25 observations and, thus, five less informative",
+    "url": "https://arxiv.org/pdf/2405.03402",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "from the set of candidates. In both cases, all candidate firms that are in the same major",
+    "url": "https://arxiv.org/pdf/2405.03402",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "bias by ﬁnding appropriate outside views, in our case corporate sales forecasts of",
+    "url": "https://arxiv.org/pdf/2107.11133",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "A case study compares the outside view of our distributional forecasts with actual",
+    "url": "https://arxiv.org/pdf/2107.11133",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "distribution of future sales. Moreover, in a case study we compare our forecasts with",
+    "url": "https://arxiv.org/pdf/2107.11133",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "the inside view, i.e. information on the speciﬁc case at hand, with the outside view,",
+    "url": "https://arxiv.org/pdf/2107.11133",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "i.e. information on a class of similar cases. This may include for example statistical or",
+    "url": "https://arxiv.org/pdf/2107.11133",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "which involves ﬁve steps. First, the forecaster has to identify a set of similar cases which",
+    "url": "https://arxiv.org/pdf/2107.11133",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "this point the expert uses their available information on the case for an inside prediction.",
+    "url": "https://arxiv.org/pdf/2107.11133",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "case of linear prediction, this may be the correlation between their predictions and the",
+    "url": "https://arxiv.org/pdf/2107.11133",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "from the general rule to use similar cases. Moreover, there is a fundamental conﬂict",
+    "url": "https://arxiv.org/pdf/2107.11133",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "take as many cases into account as possible. However, it is crucial that heterogeneity",
+    "url": "https://arxiv.org/pdf/2107.11133",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "In this case the probability of a biased forecast is again elevated. Based on this fact",
+    "url": "https://arxiv.org/pdf/2107.11133",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "In literature, there are several studies dealing with reference class building. For example,",
+    "url": "https://arxiv.org/pdf/2107.11133",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Lovallo et al.(2012) report two case studies with respect to private-equity investment deci-",
+    "url": "https://arxiv.org/pdf/2107.11133",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "as they used clustered data which has a substantial problem in general. As an example,",
+    "url": "https://arxiv.org/pdf/2107.11133",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "example, we could use all companies which had an operating margin±1 percentage",
+    "url": "https://arxiv.org/pdf/2107.11133",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
   "手順・やり方": [
    {
     "quote": "variates as reference variables, that are implicit predictors. The method can be",
@@ -369,188 +551,6 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "実例": [
-   {
-    "quote": "on debiasing itself (Chang et al., 2016). Theising et al.(2023) discuss some examples",
-    "url": "https://arxiv.org/pdf/2405.03402",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2Venn (1888) originally describes an example of a fifty-year-old consumptive Englishman with many",
-    "url": "https://arxiv.org/pdf/2405.03402",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "on the forecast horizon. Further, a case study compares the distributional forecasts with",
-    "url": "https://arxiv.org/pdf/2405.03402",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "often focus solely on information on the specific case at hand, the inside view, while",
-    "url": "https://arxiv.org/pdf/2405.03402",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "neglecting information on a class of similar cases, the outside view. Statistical or empirical",
-    "url": "https://arxiv.org/pdf/2405.03402",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "prediction, from the selection of a set of similar cases as a reference class to provide",
-    "url": "https://arxiv.org/pdf/2405.03402",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "correlation between their predictions and the outcomes in case of linear prediction, and,",
-    "url": "https://arxiv.org/pdf/2405.03402",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "classes except the general rule to use similar cases. Moreover, there is a conflict of",
-    "url": "https://arxiv.org/pdf/2405.03402",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "cases into account as possible provides the most distributional information. However, it is",
-    "url": "https://arxiv.org/pdf/2405.03402",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "5In case of a finance application like here, such a data generating mechanism may be calledmarket",
-    "url": "https://arxiv.org/pdf/2405.03402",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "clusters and due to continuity of reference variables in our case we argue that it does",
-    "url": "https://arxiv.org/pdf/2405.03402",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "6This applies to the special case here. The proposed procedures do not account for ‘natural’ clusters",
-    "url": "https://arxiv.org/pdf/2405.03402",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "that might occur. For example, there might be only 20 observations ‘very similar’ to the initial",
-    "url": "https://arxiv.org/pdf/2405.03402",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "case. But the algorithm may choose the most similar 25 observations and, thus, five less informative",
-    "url": "https://arxiv.org/pdf/2405.03402",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "from the set of candidates. In both cases, all candidate firms that are in the same major",
-    "url": "https://arxiv.org/pdf/2405.03402",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "bias by ﬁnding appropriate outside views, in our case corporate sales forecasts of",
-    "url": "https://arxiv.org/pdf/2107.11133",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "A case study compares the outside view of our distributional forecasts with actual",
-    "url": "https://arxiv.org/pdf/2107.11133",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "distribution of future sales. Moreover, in a case study we compare our forecasts with",
-    "url": "https://arxiv.org/pdf/2107.11133",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "the inside view, i.e. information on the speciﬁc case at hand, with the outside view,",
-    "url": "https://arxiv.org/pdf/2107.11133",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "i.e. information on a class of similar cases. This may include for example statistical or",
-    "url": "https://arxiv.org/pdf/2107.11133",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "which involves ﬁve steps. First, the forecaster has to identify a set of similar cases which",
-    "url": "https://arxiv.org/pdf/2107.11133",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "this point the expert uses their available information on the case for an inside prediction.",
-    "url": "https://arxiv.org/pdf/2107.11133",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "case of linear prediction, this may be the correlation between their predictions and the",
-    "url": "https://arxiv.org/pdf/2107.11133",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "from the general rule to use similar cases. Moreover, there is a fundamental conﬂict",
-    "url": "https://arxiv.org/pdf/2107.11133",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "take as many cases into account as possible. However, it is crucial that heterogeneity",
-    "url": "https://arxiv.org/pdf/2107.11133",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "In this case the probability of a biased forecast is again elevated. Based on this fact",
-    "url": "https://arxiv.org/pdf/2107.11133",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "In literature, there are several studies dealing with reference class building. For example,",
-    "url": "https://arxiv.org/pdf/2107.11133",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Lovallo et al.(2012) report two case studies with respect to private-equity investment deci-",
-    "url": "https://arxiv.org/pdf/2107.11133",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "as they used clustered data which has a substantial problem in general. As an example,",
-    "url": "https://arxiv.org/pdf/2107.11133",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "example, we could use all companies which had an operating margin±1 percentage",
-    "url": "https://arxiv.org/pdf/2107.11133",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
   "突き合わせ・推定": [
    {
     "quote": "of actual analysts’ estimates to distributional forecasts and of historic distributional",
@@ -738,6 +738,11 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/transree/n/n3b310f04e60f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/reading_monkey/n/n4cad11a94e94",
     "status": "ok",
     "method": "http"
@@ -753,11 +758,6 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/cyber_forest/n/n63cd6ad5852f",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://otexts.com/fppjp/toolbox.html",
     "status": "ok",
     "method": "http"
@@ -768,12 +768,22 @@
     "method": "http"
    },
    {
-    "url": "https://surveroid.jp/mr-journal/statistics/eARCT",
+    "url": "https://tech.smbc-card.com/entry/ml-probability-calibration-part1",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
-    "url": "https://data-viz-lab.com/analyticalmethod-list",
+    "url": "https://apol.co.jp/cases/data-science-business-initiatives/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ixcoach.com/ja/concerns/base-rate-definition-psychology",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ht-tax.or.jp/navi/ppa-evaluation-approach",
     "status": "ok",
     "method": "http"
    },
@@ -783,17 +793,7 @@
     "method": "http"
    },
    {
-    "url": "https://biz.nuro.jp/column/078/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jftc.go.jp/dk/guideline/unyoukijun/romuhitenka.html",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mlit.go.jp/common/001204077.pdf",
+    "url": "https://www.mlit.go.jp/common/001204083.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -803,9 +803,9 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.kiso.co.jp/yoshida/yoshida/publish/P07-16.pdf",
+    "url": "https://data-viz-lab.com/analyticalmethod-list",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
     "url": "https://www.msci.com/documents/1296102/34424357/MSCI+ESG+Ratings+Methodology_JP.pdf",
@@ -813,12 +813,12 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.mlit.go.jp/kowan/content/001879327.pdf",
+    "url": "https://www.jpo.go.jp/system/laws/rule/guideline/patent/handbook_shinsa/document/index/app_a.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.jpo.go.jp/system/laws/rule/guideline/patent/handbook_shinsa/document/index/app_a.pdf",
+    "url": "https://www.kiso.co.jp/yoshida/yoshida/publish/P07-16.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -838,23 +838,23 @@
     "method": "pdf"
    },
    {
-    "url": "https://hedgefundalpha.com/education/michael-mauboussin-the-base-rate-book/?srsltid=AY6E960O3nGpZ7pMuIn78PnBEYFfRlH9g5sg9U-g6g4A7weCHqwgleeX",
+    "url": "https://hedgefundalpha.com/education/michael-mauboussin-the-base-rate-book/?srsltid=AY6E961AedVVSjmV65k-qtMRPqNACa3xOq-xEkM24qngLCFz589vXo2a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://arxiv.org/pdf/2405.03402",
+    "url": "https://intrinsicinvesting.com/2021/10/06/forecasting-growth-part-iii-problems-with-base-rates/",
     "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://compcap.substack.com/p/michael-mauboussin-base-rates",
-    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.researchgate.net/publication/397345212_Reference_class_forecasting_promises_problems_and_a_research_agenda_moving_forward",
-    "status": "http_403",
+    "url": "https://www.scribd.com/document/1057434943/Michael-Mauboussin-e28093-Base-Rate-Books-2015-2016-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.compoundwithrene.com/p/the-ultimate-base-rates-guide-from",
+    "status": "ok",
     "method": "http"
    }
   ]
@@ -869,13 +869,13 @@
     "https://note.com/sdba_eventreport/n/n8a35df11125a",
     "https://note.com/merry_hawk8363/n/n0a2877260e3a",
     "https://note.com/ifrslabo/n/nac06acf17013",
-    "https://note.com/144292/n/n52697c9dc0ab",
     "https://note.com/misaki_ai_work/n/n7a5fd7bea09f",
+    "https://note.com/144292/n/n52697c9dc0ab",
     "https://note.com/reading_monkey/n/n4cad11a94e94",
     "https://note.com/third_inc/n/n5d58d5a253bc"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -884,18 +884,18 @@
    "query": "基準率と似た事例の集まりから予測する実務（Mauboussin の Base Rate Book 本体・売上成長率と営業利益率の分布・平均への回帰の縮み推定・Flyvbjerg の参照クラス予測・集まりの選び方の感度・4-112） note",
    "results": [
     "https://note.com/tad_shimizu/n/n49bcf8b79a45",
+    "https://note.com/transree/n/n3b310f04e60f",
     "https://note.com/reading_monkey/n/n4cad11a94e94",
     "https://note.com/kenichiro/n/n73cdd7349e00",
     "https://www.mign.io/articles/58235/",
-    "https://note.com/cyber_forest/n/n63cd6ad5852f",
     "https://otexts.com/fppjp/toolbox.html",
     "https://note.com/lively_swan2582/n/n915bf36ed75c",
     "https://www.stat.go.jp/training/2kenkyu/2-2-old.html",
     "https://www.ey.com/ja_jp/technical/corporate-accounting/accounting-topics/2025/accounting-topics-2025-11-19",
-    "https://note.com/loots/n/nb3f1e23495f2"
+    "https://note.com/miyosawa_03/n/n49631827a655"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -903,39 +903,39 @@
   {
    "query": "基準率と似た事例の集まりから予測する実務（Mauboussin の Base Rate Book 本体・売上成長率と営業利益率の分布・平均への回帰の縮み推定・Flyvbjerg の参照クラス予測・集まりの選び方の感度・4-112） やり方",
    "results": [
+    "https://tech.smbc-card.com/entry/ml-probability-calibration-part1",
+    "https://apol.co.jp/cases/data-science-business-initiatives/",
+    "https://www.ixcoach.com/ja/concerns/base-rate-definition-psychology",
+    "https://www.ht-tax.or.jp/navi/ppa-evaluation-approach",
+    "https://www.pmas-iicp.jp/media/accounting/a34",
+    "https://www.mlit.go.jp/common/001204083.pdf",
     "https://surveroid.jp/mr-journal/statistics/eARCT",
     "https://data-viz-lab.com/analyticalmethod-list",
-    "https://otexts.com/fppjp/toolbox.html",
-    "https://www.pmas-iicp.jp/media/accounting/a34",
-    "https://note.com/tad_shimizu/n/n49bcf8b79a45",
-    "https://biz.nuro.jp/column/078/",
-    "https://www.jftc.go.jp/dk/guideline/unyoukijun/romuhitenka.html",
-    "https://www.mlit.go.jp/common/001204077.pdf",
-    "https://www.youtube.com/watch?v=ukWLWdmUDU4",
-    "https://www.ixcoach.com/ja/concerns/base-rate-prediction"
+    "https://www.nta.go.jp/law/jimu-unei/hojin/010601/pdf/bessatsu.pdf",
+    "https://note.com/tad_shimizu/n/n49bcf8b79a45"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "基準率と似た事例の集まりから予測する実務（Mauboussin の Base Rate Book 本体・売上成長率と営業利益率の分布・平均への回帰の縮み推定・Flyvbjerg の参照クラス予測・集まりの選び方の感度・4-112） 事例",
    "results": [
+    "https://apol.co.jp/cases/data-science-business-initiatives/",
     "https://www.mign.io/articles/58235/",
-    "https://otexts.com/fppjp/toolbox.html",
+    "https://note.com/transree/n/n3b310f04e60f",
     "https://www.pmas-iicp.jp/media/accounting/a34",
     "https://www.nta.go.jp/law/jimu-unei/hojin/010601/pdf/bessatsu.pdf",
-    "https://www.jftc.go.jp/dk/guideline/unyoukijun/romuhitenka.html",
-    "https://www.kiso.co.jp/yoshida/yoshida/publish/P07-16.pdf",
+    "https://data-viz-lab.com/analyticalmethod-list",
     "https://www.msci.com/documents/1296102/34424357/MSCI+ESG+Ratings+Methodology_JP.pdf",
-    "https://www.mlit.go.jp/kowan/content/001879327.pdf",
     "https://www.jpo.go.jp/system/laws/rule/guideline/patent/handbook_shinsa/document/index/app_a.pdf",
+    "https://www.kiso.co.jp/yoshida/yoshida/publish/P07-16.pdf",
     "https://note.com/tad_shimizu/n/n49bcf8b79a45"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -945,53 +945,52 @@
    "results": [
     "https://mjbaldbard.wordpress.com/wp-content/uploads/2020/09/michael-mauboussin-e28093-base-rate-books-2015-2016.pdf",
     "https://www.morganstanley.com/im/publication/insights/articles/article_bayesandbaserates_ltr.pdf",
-    "https://hedgefundalpha.com/education/michael-mauboussin-the-base-rate-book/?srsltid=AY6E960O3nGpZ7pMuIn78PnBEYFfRlH9g5sg9U-g6g4A7weCHqwgleeX",
-    "https://arxiv.org/pdf/2405.03402",
+    "https://hedgefundalpha.com/education/michael-mauboussin-the-base-rate-book/?srsltid=AY6E961AedVVSjmV65k-qtMRPqNACa3xOq-xEkM24qngLCFz589vXo2a",
+    "https://intrinsicinvesting.com/2021/10/06/forecasting-growth-part-iii-problems-with-base-rates/",
+    "https://www.scribd.com/document/1057434943/Michael-Mauboussin-e28093-Base-Rate-Books-2015-2016-1",
+    "https://www.compoundwithrene.com/p/the-ultimate-base-rates-guide-from",
     "https://compcap.substack.com/p/michael-mauboussin-base-rates",
     "https://www.researchgate.net/publication/397345212_Reference_class_forecasting_promises_problems_and_a_research_agenda_moving_forward",
-    "https://assets.gov.ie/static/documents/spending-review-an-analysis-of-cost-forecasting-in-major-capital-projects-programmes.pdf",
-    "https://ink.library.smu.edu.sg/context/sis_research/article/7497/viewcontent/Probabilistic_Sales_Forecasting_for_Small_and_Medium_Size_Business_Operations.pdf",
-    "https://www.cfala.org/files/Morgan_Stanley-_Consilient_Observer_-_The_Math_of_Value_and_Growth_-_June_2020.PDF",
-    "https://josephnoko.com/wp-content/uploads/2024/04/The-Base-Rate-Book-Michael-Mauboussin.pdf"
+    "https://www.morganstanley.com/im/publication/insights/articles/article_theimpactofintangiblesonbaserates.pdf"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 9
   },
   {
    "query": "site:note.com 基準率と似た事例の集まりから予測する実務（Mauboussin の Base Rate Book 本体・売上成長率と営業利益率の分布・平均への回帰の縮み推定・Flyvbjerg の参照クラス予測・集まりの選び方の感度・4-112）",
    "results": [
     "https://note.com/sdba_eventreport/n/n8a35df11125a",
     "https://note.com/iamwhatichose/n/nb87b41e2f9e7",
-    "https://note.com/satoruhiguchi/n/nef38cf36c558",
     "https://note.com/tsunobuchi/n/n5100dbf82075",
-    "https://note.com/satoruhiguchi/n/n8da924c813df",
-    "https://note.com/kagawatomo/n/n0df5a2938051",
+    "https://note.com/satoruhiguchi/n/nef38cf36c558",
     "https://note.com/nfsq/n/n096bbda6da01",
+    "https://note.com/satoruhiguchi/n/n8da924c813df",
     "https://note.com/ogataka/n/n09d7818f0d61",
-    "https://note.com/reading_monkey/n/nd296c3a4db64",
-    "https://note.com/hakuhodoproducts/n/n44fc5732fd26"
+    "https://note.com/kagawatomo/n/n0df5a2938051",
+    "https://note.com/iamwhatichose/n/na90539bccd1e",
+    "https://note.com/reading_monkey/n/nd296c3a4db64"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 17
   },
   {
    "query": "site:x.com 基準率と似た事例の集まりから予測する実務（Mauboussin の Base Rate Book 本体・売上成長率と営業利益率の分布・平均への回帰の縮み推定・Flyvbjerg の参照クラス予測・集まりの選び方の感度・4-112）",
    "results": [
     "https://x.com/zakiryo1533/article/2076676054467727432",
     "https://x.com/oki_kosuke",
-    "https://x.com/TobenMedia/status/2118139120782659827",
     "https://x.com/zakiryo1533/status/1851808080633397662",
-    "https://x.com/deloitte_jp/status/2095047073452167316",
     "https://x.com/ecodata222",
-    "https://x.com/KagawaTomo/status/2123542353877320112",
+    "https://x.com/TobenMedia/status/2118139120782659827",
+    "https://x.com/deloitte_jp/status/2095047073452167316",
+    "https://x.com/kuga_spqr/status/2124471667393278257",
     "https://x.com/arnaudmercier/status/2125171880654970955",
-    "https://x.com/ibarakirobots/status/2097943155895108050",
-    "https://jf.x.com/images/media-preview/2099501630916014358"
+    "https://x.com/shin_sasaki19/status/2107768250167861657",
+    "https://jf.x.com/images/media-preview/2092412678383841592"
    ],
    "engines": [
     "ddgs:google",
@@ -1002,16 +1001,16 @@
   {
    "query": "site:linkedin.com 基準率と似た事例の集まりから予測する実務（Mauboussin の Base Rate Book 本体・売上成長率と営業利益率の分布・平均への回帰の縮み推定・Flyvbjerg の参照クラス予測・集まりの選び方の感度・4-112）",
    "results": [
-    "https://www.linkedin.com/posts/nttdata_microsoft-nttdata-activity-7441755631805603840-h2-q",
     "https://jp.linkedin.com/pulse/why-intermittent-demand-still-trips-us-up-what-do-badulescu-ph-d-twivc?tl=ja",
-    "https://jp.linkedin.com/pulse/permutation-importance%E7%BD%AE%E6%8F%9B%E9%87%8D%E8%A6%81%E5%BA%A6%E5%85%A5%E9%96%80-%E5%88%9D%E5%BF%83%E8%80%85%E3%81%AB%E3%82%82%E5%88%86%E3%81%8B%E3%82%8B%E5%AE%9F%E8%B7%B5%E7%9A%84%E8%A7%A3%E8%AA%AC-vector-holdings-wjhmc",
+    "https://www.linkedin.com/posts/nttdata_microsoft-nttdata-activity-7441755631805603840-h2-q",
     "https://www.linkedin.com/posts/megumi-makino-727827302_japancvcslide-activity-7478602175724548096-XdMO",
-    "https://jp.linkedin.com/pulse/bayesian-decision-theory-simplified-practical-data-durgesh-kekare-xmeoc?tl=ja",
+    "https://jp.linkedin.com/pulse/permutation-importance%E7%BD%AE%E6%8F%9B%E9%87%8D%E8%A6%81%E5%BA%A6%E5%85%A5%E9%96%80-%E5%88%9D%E5%BF%83%E8%80%85%E3%81%AB%E3%82%82%E5%88%86%E3%81%8B%E3%82%8B%E5%AE%9F%E8%B7%B5%E7%9A%84%E8%A7%A3%E8%AA%AC-vector-holdings-wjhmc",
     "https://hk.linkedin.com/company/apco-worldwide",
-    "https://jp.linkedin.com/pulse/your-conferences-creating-real-value-you-can-explain-just-ssekamwa-uauxf?tl=ja",
-    "https://www.linkedin.com/posts/akiramotomura_design-management-meetup-1-activity-7526841364462886913-Fqn8",
     "https://www.linkedin.com/posts/eli-auerbach_leveraging-ai-in-ib-pe-am-ai%E3%81%8C%E5%A4%89%E3%81%88%E3%82%8B%E6%8A%95%E8%B3%87%E9%8A%80%E8%A1%8C-activity-7529055831447744514-z_MM",
-    "https://www.linkedin.com/showcase/cdh-japan/"
+    "https://www.linkedin.com/showcase/cdh-japan/",
+    "https://jp.linkedin.com/company/thomson-reuters-japan",
+    "https://jp.linkedin.com/pulse/your-conferences-creating-real-value-you-can-explain-just-ssekamwa-uauxf?tl=ja",
+    "https://www.linkedin.com/company/impact-frontiers"
    ],
    "engines": [
     "ddgs:google",
@@ -1023,15 +1022,15 @@
    "query": "site:facebook.com 基準率と似た事例の集まりから予測する実務（Mauboussin の Base Rate Book 本体・売上成長率と営業利益率の分布・平均への回帰の縮み推定・Flyvbjerg の参照クラス予測・集まりの選び方の感度・4-112）",
    "results": [
     "https://www.facebook.com/yegjp/videos/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E6%8C%91%E6%88%A6%E3%81%8C%E5%9C%B0%E5%9F%9F%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99%E7%AC%AC24%E5%9B%9E%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%97%E3%83%A9%E3%83%B3%E3%82%B3%E3%83%B3%E3%83%86%E3%82%B9%E3%83%88%E9%A0%AD%E3%81%AE%E4%B8%AD%E3%81%AB%E3%81%82%E3%82%8B%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A2%E3%82%92%E5%85%A8%E5%9B%BD%E3%81%AE%E8%88%9E%E5%8F%B0%E3%81%A7%E7%A2%BA%E3%81%8B%E3%81%AA%E3%82%AB%E3%82%BF%E3%83%81%E3%81%AB%E3%81%97%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B%E4%BB%8A%E5%B9%B4%E3%81%AE%E3%83%86%E3%83%BC%E3%83%9E%E3%81%AF%E5%85%B1%E5%89%B5%E3%81%8B%E3%82%89%E5%B0%8E%E3%81%8F%E5%9C%B0%E5%9F%9F%E7%B5%8C%E6%B8%88%E3%81%AE%E8%BA%8D%E5%8B%95%E5%8D%98%E3%81%AA/905782815926800/",
-    "https://www.facebook.com/USConGenOsaka/posts/%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85-%E7%B1%B3%E5%9B%BD%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E5%8B%89%E5%BC%B7%E4%BC%9A-%E7%AC%AC3%E5%9B%9E%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC-%E7%B1%B3%E5%9B%BD%E5%9E%8B%E7%B4%9B%E4%BA%89%E3%83%AA%E3%82%B9%E3%82%AF%E3%81%A8%E8%A8%B4%E8%A8%9F%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%A0%E5%AF%BE%E5%BF%9C-%E7%B1%B3%E5%9B%BD%E7%89%B9%E6%9C%89%E3%81%AE%E5%A5%91%E7%B4%84%E5%AE%9F%E5%8B%99%E8%A8%B4%E8%A8%9F%E5%88%B6%E5%BA%A6%E3%82%92%E8%B8%8F%E3%81%BE%E3%81%88%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%A0%E7%99%BA%E7%94%9F%E6%99%82%E3%81%AE%E5%88%9D%E5%8B%95%E5%AF%BE%E5%BF%9C%E3%81%8B%E3%82%89%E9%9B%86%E5%9B%A3%E8%A8%B4%E8%A8%9F/1535203891968057/",
-    "https://www.facebook.com/jou2po/videos/%E5%8F%B0%E6%B9%BE%E7%89%B9%E8%A8%B1%E5%AF%A9%E6%9F%BB%E9%9D%A2%E8%AB%87%E3%81%AE%E5%AE%9F%E5%8B%99%E5%8F%8A%E3%81%B3%E6%B4%BB%E7%94%A8%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88-jou-and-jou%E7%89%B9%E8%A8%B1%E4%BA%8B%E5%8B%99%E6%89%80-%E7%89%B9%E8%A8%B1%E6%8A%80%E8%A1%93%E8%80%85-%E9%BB%83%E6%98%80%E5%82%91/1034668192579701/",
     "https://www.facebook.com/homeskunintegral/posts/%E6%96%B0%E3%81%97%E3%81%84%E6%9B%B8%E7%B1%8D%E5%A2%97%E8%A3%9C%E6%94%B9%E8%A8%82%E7%89%88%E5%88%8A%E8%A1%8C%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E6%9C%A8%E9%80%A0%E4%BD%8F%E5%AE%85%E3%81%AE%E8%A8%B1%E5%AE%B9%E5%BF%9C%E5%8A%9B%E5%BA%A6%E8%A8%88%E7%AE%97%E3%82%92%E5%AE%9F%E5%8B%99%E3%81%AB%E5%8D%B3%E3%81%97%E3%81%A6%E8%A7%A3%E8%AA%AC%E3%81%99%E3%82%8B%E6%8A%80%E8%A1%93%E6%9B%B8%E8%A8%AD%E8%A8%88%E5%AE%9F%E5%8B%99%E3%81%AB%E4%BD%BF%E3%81%88%E3%82%8B-%E6%9C%A8%E9%80%A0%E4%BD%8F%E5%AE%85%E3%81%AE%E8%A8%B1%E5%AE%B9%E5%BF%9C%E5%8A%9B%E5%BA%A6%E8%A8%88%E7%AE%97-%E5%A2%97%E8%A3%9C%E6%94%B9%E8%A8%82%E7%89%88%E8%91%97%E5%A4%A7%E6%A9%8B%E5%A5%BD%E5%85%89%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%B8%82%E5%A4%A7/1480391557443637/",
+    "https://www.facebook.com/USConGenOsaka/posts/%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85-%E7%B1%B3%E5%9B%BD%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E5%8B%89%E5%BC%B7%E4%BC%9A-%E7%AC%AC3%E5%9B%9E%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC-%E7%B1%B3%E5%9B%BD%E5%9E%8B%E7%B4%9B%E4%BA%89%E3%83%AA%E3%82%B9%E3%82%AF%E3%81%A8%E8%A8%B4%E8%A8%9F%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%A0%E5%AF%BE%E5%BF%9C-%E7%B1%B3%E5%9B%BD%E7%89%B9%E6%9C%89%E3%81%AE%E5%A5%91%E7%B4%84%E5%AE%9F%E5%8B%99%E8%A8%B4%E8%A8%9F%E5%88%B6%E5%BA%A6%E3%82%92%E8%B8%8F%E3%81%BE%E3%81%88%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%A0%E7%99%BA%E7%94%9F%E6%99%82%E3%81%AE%E5%88%9D%E5%8B%95%E5%AF%BE%E5%BF%9C%E3%81%8B%E3%82%89%E9%9B%86%E5%9B%A3%E8%A8%B4%E8%A8%9F/1535203891968057/",
     "https://www.facebook.com/JIIT.jp/posts/2026%E5%B9%B44%E6%9C%8822%E6%97%A5%E6%B0%B41400-%E7%AC%AC20%E6%9C%9F-%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E7%A0%94%E7%A9%B6%E4%BC%9A-%E7%AC%AC1%E5%9B%9E%E4%BC%9A%E5%90%88%E3%82%92%E9%96%8B%E5%82%AC%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E6%9C%AC%E7%A0%94%E7%A9%B6%E4%BC%9A%E3%81%AFit%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AE%E9%AB%98%E5%BA%A6%E5%8C%96%E3%81%A8%E4%BE%A1%E5%80%A4%E5%89%B5%E5%87%BA%E3%82%92%E3%83%86%E3%83%BC%E3%83%9E/1881491002799328/",
-    "https://www.facebook.com/dataiku/posts/9%E6%9C%8818%E6%97%A5%E9%96%8B%E5%82%AC%E7%AC%AC3%E5%9B%9E-data-ai-pulse%E3%81%A7%E3%81%AFb2c%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%81%AE%E6%88%90%E9%95%B7%E3%81%AB%E4%B8%8D%E5%8F%AF%E6%AC%A0%E3%81%AA%E9%A1%A7%E5%AE%A2%E7%90%86%E8%A7%A3%E3%81%AE%E6%B7%B1%E5%8C%96%E3%82%92%E3%83%86%E3%83%BC%E3%83%9E%E3%81%AB%E3%83%87%E3%83%BC%E3%82%BF%E6%B4%BB%E7%94%A8%E3%81%AE%E6%96%B0%E3%81%9F%E3%81%AA%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E6%8E%98%E3%82%8A%E4%B8%8B%E3%81%92%E3%81%BE%E3%81%99%E6%9C%AC%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%A7%E3%81%AF%E7%94%9F/1635534817410926/",
-    "https://www.facebook.com/japan.marketing.academy/posts/%E7%AC%AC1%E5%9B%9E%E4%B8%96%E7%95%8C%E8%A6%B3%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E4%BC%9A%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88-%E4%B8%96%E7%95%8C%E8%A6%B3%E7%A0%94%E7%A9%B6%E4%BC%9A%E3%81%A7%E3%81%AF%E3%81%95%E3%81%BE%E3%81%96%E3%81%BE%E3%81%AA%E3%81%A8%E3%81%93%E3%82%8D%E3%81%A7%E8%AA%9E%E3%82%89%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E3%81%AE%E4%B8%96%E7%95%8C%E8%A6%B3%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%E3%82%92%E6%8E%A2%E7%A9%B6%E3%81%97%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E7%A0%94%E7%A9%B6%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E4%B8%96%E7%95%8C%E8%A6%B3%E3%81%A8%E3%81%84%E3%81%86%E6%96%B0%E3%81%9F%E3%81%AA%E6%A6%82%E5%BF%B5%E3%82%92%E6%8F%90%E5%94%B1%E3%81%99/1241086141380163/",
+    "https://www.facebook.com/jou2po/videos/%E5%8F%B0%E6%B9%BE%E7%89%B9%E8%A8%B1%E5%AF%A9%E6%9F%BB%E9%9D%A2%E8%AB%87%E3%81%AE%E5%AE%9F%E5%8B%99%E5%8F%8A%E3%81%B3%E6%B4%BB%E7%94%A8%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88-jou-and-jou%E7%89%B9%E8%A8%B1%E4%BA%8B%E5%8B%99%E6%89%80-%E7%89%B9%E8%A8%B1%E6%8A%80%E8%A1%93%E8%80%85-%E9%BB%83%E6%98%80%E5%82%91/1034668192579701/",
     "https://www.facebook.com/sumpo2019/posts/press-release-lcacfp%E3%82%92%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%8B%E3%82%89%E8%87%AA%E5%88%86%E3%81%A7%E7%AE%97%E5%AE%9A%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%B8-sumpo%E3%81%AFlcacfp%E7%AE%97%E5%AE%9A%E3%81%AE%E5%AE%9F%E5%8B%99%E3%82%92%E6%8B%85%E3%81%86%E4%BA%BA%E6%9D%90%E3%82%92%E8%82%B2%E6%88%90%E3%81%99%E3%82%8Bsumpolca%E7%AE%97%E5%AE%9A%E5%AE%9F%E5%8B%99%E8%AC%9B%E5%BA%A7%E3%82%92/1851661070299010/",
-    "https://www.facebook.com/100077164352602/posts/%E5%85%AC%E7%9B%8A%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E7%A6%8F%E5%B2%A1%E8%B2%BF%E6%98%93%E4%BC%9A%E3%81%8B%E3%82%89%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A7%E3%81%99-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E8%B2%BF%E6%98%93%E5%AE%9F%E5%8B%99%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E4%B8%AD%E7%B4%9A%E7%B7%A8-%E3%81%93%E3%82%93%E3%81%AA%E3%81%AF%E3%81%9A%E3%81%98%E3%82%83%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E6%B5%B7%E5%A4%96%E5%8F%96%E5%BC%95%E3%81%A7%E8%B5%B7%E3%81%93%E3%82%8B%E8%B2%BF%E6%98%93%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB-%E1%85%A0-%E6%99%AE%E6%AE%B5%E3%81%AE%E8%B2%BF%E6%98%93%E6%A5%AD%E5%8B%99%E3%81%A7%E3%81%8A%E3%81%93/1154213040494164/",
-    "https://www.facebook.com/media/set/?set=a.665311846841996.1073741849.203020626404456&type=3"
+    "https://www.facebook.com/dataiku/posts/9%E6%9C%8818%E6%97%A5%E9%96%8B%E5%82%AC%E7%AC%AC3%E5%9B%9E-data-ai-pulse%E3%81%A7%E3%81%AFb2c%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%81%AE%E6%88%90%E9%95%B7%E3%81%AB%E4%B8%8D%E5%8F%AF%E6%AC%A0%E3%81%AA%E9%A1%A7%E5%AE%A2%E7%90%86%E8%A7%A3%E3%81%AE%E6%B7%B1%E5%8C%96%E3%82%92%E3%83%86%E3%83%BC%E3%83%9E%E3%81%AB%E3%83%87%E3%83%BC%E3%82%BF%E6%B4%BB%E7%94%A8%E3%81%AE%E6%96%B0%E3%81%9F%E3%81%AA%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E6%8E%98%E3%82%8A%E4%B8%8B%E3%81%92%E3%81%BE%E3%81%99%E6%9C%AC%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%A7%E3%81%AF%E7%94%9F/1635534817410926/",
+    "https://www.facebook.com/media/set/?set=a.665311846841996.1073741849.203020626404456&type=3",
+    "https://www.facebook.com/kachiel.jp/posts/%E6%B6%88%E8%B2%BB%E7%A8%8E%E3%81%AE%E6%A8%A9%E5%A8%81%E9%87%91%E4%BA%95%E6%81%B5%E7%BE%8E%E5%AD%90%E8%AC%9B%E5%B8%AB%E3%81%AB%E3%82%88%E3%82%8B%E7%A8%8E%E5%8B%99%E5%88%A4%E6%96%AD%E3%81%AB%E8%BF%B7%E3%81%84%E3%82%84%E3%81%99%E3%81%84%E6%B6%88%E8%B2%BB%E7%A8%8E%E5%AE%9F%E5%8B%99%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E5%91%8A%E7%9F%A5%E3%82%92%E9%96%8B%E5%A7%8B%E3%81%97%E3%81%A6%E3%81%8B%E3%82%89%E7%B4%84%EF%BC%91%E9%80%B1%E9%96%93%E3%81%A7%E3%81%99%E3%81%A7%E3%81%AB%EF%BC%95%EF%BC%91%EF%BC%94%E5%90%8D%E3%81%AE%E7%A8%8E%E7%90%86%E5%A3%AB%E4%BC%9A%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E6%96%B9%E3%81%AB%E3%81%8A%E7%94%B3%E8%BE%BC%E3%81%BF%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99/1463766645771936/",
+    "https://www.facebook.com/KPMG.JP/videos/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E7%B5%8C%E6%B8%88%E3%81%AE%E4%B8%8D%E7%A2%BA%E5%AE%9F%E6%80%A7%E3%81%8C%E9%AB%98%E3%81%BE%E3%82%8B%E4%B8%AD%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E7%B5%8C%E5%96%B6%E3%81%AF%E5%A4%A7%E3%81%8D%E3%81%AA%E8%BB%A2%E6%8F%9B%E6%9C%9F%E3%82%92%E8%BF%8E%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E5%BE%93%E6%9D%A5%E3%81%AE%E4%BA%BA%E7%9A%84%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9%E3%81%AE%E9%99%90%E7%95%8C%E3%82%92%E8%B8%8F%E3%81%BE%E3%81%88%E5%90%84%E6%8B%A0%E7%82%B9%E3%81%AE%E8%87%AA%E5%BE%8B%E6%80%A7%E3%81%A8%E5%85%A8%E4%BD%93%E6%9C%80%E9%81%A9%E3%82%92%E3%81%84%E3%81%8B%E3%81%AB%E4%B8%A1%E7%AB%8B%E3%81%99%E3%82%8B%E3%81%8B-%E3%81%84%E3%81%BE/2870497673299698/"
    ],
    "engines": [
     "ddgs:google",
@@ -1044,13 +1043,13 @@
    "results": [
     "https://note.com/third_inc/n/n5d58d5a253bc",
     "https://note.com/junyaariga/n/ndf0c19defa7e",
-    "https://note.com/h_kato/n/ndbdcc2d3f62e",
+    "https://biz.note.com/n/n17e06a769ae5",
     "https://www.mign.io/articles/58235/",
+    "https://note.com/h_kato/n/ndbdcc2d3f62e",
     "https://note.com/kabuberry_/n/nda228077fe0c",
-    "https://note.com/nikofu/n/ne94222226565",
     "https://note.com/lively_swan2582/n/n915bf36ed75c",
+    "https://note.com/nikofu/n/ne94222226565",
     "https://rmc-oden.com/blog/archives/223860",
-    "https://note.com/ohsaruman/n/n23566f17be2e",
     "https://note.com/tad_shimizu/n/n49bcf8b79a45"
    ],
    "engines": [
@@ -1062,15 +1061,15 @@
   {
    "query": "基準率と似た事例の集まりから予測する実務（Mauboussin の Base Rate Book 本体・売上成長率と営業利益率の分布・平均への回帰の縮み推定・Flyvbjerg の参照クラス予測・集まりの選び方の感度・4-112） X 投稿",
    "results": [
-    "https://www.actuaries.jp/lib/annual/pdf/2020-16.pdf",
-    "https://biz.moneyforward.com/work-efficiency/basic/18006/",
-    "https://zenn.dev/dalab/articles/9c843f0ec8aabf",
-    "https://www.flip.or.jp/file/riron.pdf",
-    "https://qiita.com/aokikenichi/items/9d829910efd5dff0b79f",
-    "https://privacymark.jp/",
-    "https://sogyotecho.jp/x-algorithm/",
+    "https://s--line.co.jp/x-twitter-business-2026/",
+    "https://dxpo.jp/college/front/x-algorithm.html",
+    "https://www.koukoku.jp/service/suketto/marketer/sns/x%E9%81%8B%E7%94%A8%E3%82%92%E5%8A%B9%E7%8E%87%E5%8C%96%E3%81%99%E3%82%8B%E9%80%B1%E6%AC%A1%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%95%E3%83%AD%E3%83%BC%EF%BD%9Cai%E6%8A%95%E7%A8%BF%E7%94%9F%E6%88%90x/",
     "https://www.ajsa.or.jp/kentei/sns/x/x-recommendation-search-boost.html",
-    "https://www.ipa.go.jp/",
+    "https://sogyotecho.jp/x-algorithm/",
+    "https://x.com/SocialDog_JP/article/2087705727393767887",
+    "https://marketdive.net/x-twitter-algorithm-2026/",
+    "https://prtimes.com/magazine/twitter-measurement-of-effectiveness/",
+    "https://grow-group.jp/archives/29326/",
     "https://note.com/tad_shimizu/n/n49bcf8b79a45"
    ],
    "engines": [
@@ -1082,16 +1081,16 @@
   {
    "query": "Mauboussin base rate book PDF sales growth distribution reference class forecasting Flyvbjerg shrinkage site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/michael-mauboussin-12519b2_drawdowns-and-recoveries-base-rates-for-activity-7331645035429466112-FX5m",
+    "https://www.linkedin.com/posts/flyvbjerg_reference-class-forecasting-for-dummies-activity-7234394269619302400-FF2D",
     "https://www.linkedin.com/posts/market-kya-kehti-hai_one-of-my-favourite-underrated-frameworks-activity-7387469369146036224-s3I0",
     "https://dk.linkedin.com/in/flyvbjerg",
     "https://ae.linkedin.com/pulse/reference-class-forecasting-evidence-based-way-make-project-tiokhin-fbzke?tl=ar",
-    "https://uk.linkedin.com/company/oxford-globalprojects",
     "https://lk.linkedin.com/posts/hildejenssen_articlefeedbackuspdf-activity-6925096963063316480-IrFt",
+    "https://ee.linkedin.com/posts/michael-mauboussin-12519b2_articlereturnoninvestedcapitalpdf-activity-6983794556135694336-4rDt",
     "https://et.linkedin.com/posts/paulo-passoni-67195_if-you-learn-anything-from-behavior-investing-activity-6993029464477564928-rnIN"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   }
@@ -1100,6 +1099,6 @@
   "一次情報の探し方": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 4,
+ "runs": 5,
  "first_researched_at": "2026-11-08T19:49:47.777949+00:00"
 }

@@ -1,0 +1,368 @@
+{
+ "name": "Eplus3D Tech GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Metal AM｜未接触",
+ "researched_at": "2026-12-02T21:14:36.573768+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Eplus3D Tech GmbH - AMjobCenter — Eplus3D was founded in 2014, the core technical team has more than 25 years of AM technology experience and is engaged in research and development of industrial-grade Additive Manufacturing systems and application technologies using MPBF™ (Metal Powder Bed Fusion) , PPBF™ (Polymer Powder Bed Fusion) and Stereolithography 3D printing technology. Eplus3D provides pr",
+    "url": "https://www.amjobcenter.com/company/eplus3d-tech-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Eplus3D Tech GmbH Company Profile | Ludwigsburg, Baden ... — Find company research, competitor information, contact details & financial data for Eplus3D Tech GmbH of Ludwigsburg, Baden-Württemberg. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.eplus3d_tech_gmbh.632eae86d93bbeaa6afe56abe4b5261c.html",
+    "pass": 3
+   },
+   {
+    "quote": "Eplus3D Tech GmbH — GmbH (Limited Liability Company ... — Jun 11, 2026 · Eplus3D Tech GmbH is a GmbH (Limited Liability Company) based in Ludwigsburg. Company profile on Implisense.",
+    "url": "https://app.implisense.com/en/companies/eplus3d-tech-gmbh-ludwigsburg--DEHMA49M5418",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Metal Additive Manufacturing Engineer bei Eplus3D Additive ... Nov 13, 2026 · Equal Opportunity Statement Eplus3D Tech GmbH is an equal opportunity employer. We welcome applications from all qualified candidates regardless of gender, age, background, religion, sexual orientation, or identity. What counts for us are qualifications, skills, and suitability for the position. Important Notice to Recru",
+    "url": "https://de.linkedin.com/jobs/view/metal-additive-manufacturing-engineer-at-eplus3d-additive-manufacturing-4489533586",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.eplus3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dpro.jp/eplus3d_epm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eplus3d.com/eplus3ds-latest-metal-3d-printing-technology-exhibited-at-manufacturing-world-japan-2023.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dpro.jp/news/eplus3d_seminar_20260219/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eplus3d.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eplus3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eplus3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eplus3d.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.eplus3d_tech_gmbh.632eae86d93bbeaa6afe56abe4b5261c.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dnatives.com/en/3d-printing-directory/eplus3d-tech-co-ltd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eplus3d.com/3d-print-case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eplus3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://am-futures.com/case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/513180-10",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/eplus3d/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/eplus/2zns1mz0t3sv0rg1w",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/eplus3d-additive-manufacturing-profile_b7fb82f0c25357f5",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/jobs/view/metal-additive-manufacturing-engineer-at-eplus3d-additive-manufacturing-4489533586",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Eplus3D Tech GmbH 日本 導入",
+   "results": [
+    "https://www.eplus3d.com/",
+    "https://www.3dpro.jp/eplus3d_epm/",
+    "https://www.eplus3d.com/eplus3ds-latest-metal-3d-printing-technology-exhibited-at-manufacturing-world-japan-2023.html",
+    "https://www.3dpro.jp/news/eplus3d_seminar_20260219/",
+    "https://3druck.com/ja/産業/metall-3d-druck-eplus3d-und-oqton-arbeiten-an-der-reduktion-von-stuetzstrukturen-15166398/",
+    "https://www.cadjapan.com/news/2025/d20250325_03.html",
+    "https://www.aeroexpo.online/ja/prod/eplus3d-187993.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eplus3D Tech GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.eplus3d.com/contact/",
+    "https://www.eplus3d.com/",
+    "https://www.amjobcenter.com/company/eplus3d-tech-gmbh/",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://www.dell.com/ja-jp/blog/837894/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eplus3D Tech GmbH Japan",
+   "results": [
+    "https://www.eplus3d.com/",
+    "https://www.eplus3d.com/contact/",
+    "https://www.dnb.com/business-directory/company-profiles.eplus3d_tech_gmbh.632eae86d93bbeaa6afe56abe4b5261c.html",
+    "https://www.3dnatives.com/en/3d-printing-directory/eplus3d-tech-co-ltd/",
+    "https://app.implisense.com/en/companies/eplus3d-tech-gmbh-ludwigsburg--DEHMA49M5418",
+    "https://www.amjobcenter.com/company/eplus3d-tech-gmbh/",
+    "https://www.3dpro.jp/eplus3d_epm/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eplus3D Tech GmbH manufacturing customer case study",
+   "results": [
+    "https://www.eplus3d.com/3d-print-case/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.eplus3d.com/",
+    "https://am-futures.com/case-studies.html",
+    "https://3druck.com/en/case-studies/eplus3d-propeller-shaft-compressors-11122304/",
+    "https://www.facebook.com/Eplus3DTech/photos/were-excited-to-share-a-detailed-case-study-by-eplus3d-in-collaboration-with-our/965221312299078/",
+    "https://3dprinting.com/news/study-shows-eplus3d-machine-is-a-winner-for-dental-prosthetics/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eplus3D Tech GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.upcounsel.com/reseller-agreement"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eplus3D Tech GmbH founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/513180-10",
+    "https://www.cbinsights.com/company/eplus3d/financials",
+    "https://www.thecompanycheck.com/company/b/eplus/2zns1mz0t3sv0rg1w",
+    "https://rocketreach.co/eplus3d-additive-manufacturing-profile_b7fb82f0c25357f5",
+    "https://acquirezy.com/organization/eplus-3d",
+    "https://www.eplus3d.com/company-profile/",
+    "https://stockanalysis.com/stocks/plus/revenue/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Eplus3D Tech GmbH",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/seigo77",
+    "https://note.com/sikakusiken/n/n5a35f88034a3",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/cgbeginner/n/n5856d402f125"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Eplus3D Tech GmbH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Eplus3D Tech GmbH",
+   "results": [
+    "https://www.linkedin.com/company/eplus3d-additive-manufacturing/",
+    "https://in.linkedin.com/company/eplus3d-additive-manufacturing",
+    "https://de.linkedin.com/company/eplus3d-additive-manufacturing",
+    "https://de.linkedin.com/jobs/view/metal-additive-manufacturing-engineer-at-eplus3d-additive-manufacturing-4489533586",
+    "https://de.linkedin.com/in/democratizeam",
+    "https://www.linkedin.com/posts/eplus3d-additive-manufacturing_metal-mpbf-pbf-activity-7356596105955987459-gAf6",
+    "https://www.linkedin.com/posts/eplus3d-additive-manufacturing_european-additivemanufacturing-new-activity-7444296637536964609-67eQ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Eplus3D Tech GmbH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Eplus3D Tech GmbH note 社長",
+   "results": [
+    "https://www.eplus3d.com/",
+    "https://www.eplus3d.com/contact/",
+    "https://www.dnb.com/business-directory/company-profiles.eplus3d_tech_gmbh.632eae86d93bbeaa6afe56abe4b5261c.html",
+    "https://app.implisense.com/en/companies/eplus3d-tech-gmbh-ludwigsburg--DEHMA49M5418",
+    "https://app.implisense.com/de/companies/eplus3d-tech-gmbh-korntal-muenchingen--DEHMA49M5418",
+    "https://www.northdata.com/Eplus3D+Tech+GmbH,+Ludwigsburg/Amtsgericht+Stuttgart+HRB+781706",
+    "https://manufactur3dmag.com/eplus-3d-opens-new-office-in-germany/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eplus3D Tech GmbH X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）"
+ }
+}

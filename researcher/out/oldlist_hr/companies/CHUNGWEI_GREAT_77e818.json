@@ -1,0 +1,431 @@
+{
+ "name": "CHUNGWEI GREAT",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T20:57:37.654809+00:00",
+ "official_url": "https://www.chungwei-great.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/chungwei-great",
+    "pass": 3
+   },
+   {
+    "quote": "Representative Company",
+    "url": "https://www.maktekfuari.com/en/brand/chungwei-great",
+    "pass": 3
+   },
+   {
+    "quote": "Go to Company Profile",
+    "url": "https://www.maktekfuari.com/en/brand/chungwei-great",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/chungwei-great",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/chungwei-great",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CHUNGWEI GREAT — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/chungwei-great",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Chungwei Hsiung - R&D Team Lead, Infrastructure at Taboola ...Chung-Wei Lin - 台積電 | LinkedInChungWei (David) Hsiao - Tokyo Electron | LinkedInChung Wei David Chen - CHUNG WEI GREAT WALL ... - LinkedInChung Wei Lee - People's Association | LinkedInChungWei Tsao - UIUX/Graphic Designer | LinkedIn Chungwei is an amazing engineering leader who has delivered multiple complex SaaS platforms while managi",
+    "url": "https://tw.linkedin.com/in/chungwei-hsiung-2132326",
+    "pass": 3
+   },
+   {
+    "quote": "Chung-Wei Lin - 台積電 | LinkedInChungWei (David) Hsiao - Tokyo Electron | LinkedInChung Wei David Chen - CHUNG WEI GREAT WALL ... - LinkedInChung Wei Lee - People's Association | LinkedInChungWei Tsao - UIUX/Graphic Designer | LinkedIn Demand and Pricing Management & Analysis to Enable Foundry Business · Experience: 台積電 · Location: San Francisco Bay Area · 179 connections on LinkedIn. View Chung-Wei",
+    "url": "https://www.linkedin.com/in/chung-wei-lin-4a705053",
+    "pass": 3
+   },
+   {
+    "quote": "ChungWei (David) Hsiao - Tokyo Electron | LinkedInChung Wei David Chen - CHUNG WEI GREAT WALL ... - LinkedInChung Wei Lee - People's Association | LinkedInChungWei Tsao - UIUX/Graphic Designer | LinkedIn 工作經歷：Tokyo Electron · 教育背景：Tulane University - A.B. Freeman School of Business · 地點：臺北市 · 500+ 位 LinkedIn 聯絡人。 上 LinkedIn 查看ChungWei (David) Hsiao的個人檔案，LinkedIn 是擁有 10 億會員的專業社群。 CHUNG WEI GREAT WA",
+    "url": "https://tw.linkedin.com/in/davidhsiao",
+    "pass": 3
+   },
+   {
+    "quote": "Chung Wei David Chen - CHUNG WEI GREAT WALL ... - LinkedIn経営チーム｜note株式会社note 社長｜加藤貞顕氏と歴代社長の一覧昨年末、東証グロースへ上場 『note』加藤 貞顕代表取締役CEOnote：役員一覧 | 社長・取締役の合計7名 CHUNG WEI GREAT WALL (HOLDINGS) LTD.Chariman · Experience: CHUNG WEI GREAT WALL (HOLDINGS) LTD. · Location: Hong Kong SAR. View Chung Wei David Chen’s profile on LinkedIn, a... Nov 30, 2020 · その後PEファンド投資先のCFO兼CAOを経て、2018年にnoteへ入社。 noteでは取締役CFOとして戦略・財",
+    "url": "https://hk.linkedin.com/in/chenchungweidavid",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.chungwei-great.com",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/en/brand/chungwei-great",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ezb2b.com/eng/c1256-chung-wei-machinery-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://greatstarjapan.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.greatgrinder.com.tw/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://greaterpacific.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/chungwei-great",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%BC%B5%E5%B3%BB%E7%91%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lee_Chong_Wei",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jstage.jst.go.jp/article/zisin1948/9/3/9_3_151/_article",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cir.nii.ac.jp/crid/1390282679283996032?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/chungwei-great",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.greatplacetowork.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.greatgrinder.com.tw/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://discovery.patsnap.com/company/chungwei-machinery/financial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://discovery.patsnap.com/company/chungwei-machinery/member/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/chengwei-capital",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://chengwei.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tw.linkedin.com/in/chungwei-hsiung-2132326",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/chung-wei-lin-4a705053",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/in/davidhsiao",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hk.linkedin.com/in/chenchungweidavid",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CHUNGWEI GREAT 日本 導入",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/chungwei-great",
+    "https://www.ezb2b.com/eng/c1256-chung-wei-machinery-co-ltd",
+    "https://greatstarjapan.co.jp/",
+    "https://www.greatgrinder.com.tw/",
+    "https://note.com/dapper_gibbon350/n/na988dd381e67",
+    "https://chuweitw.com/about/",
+    "http://www.t1machinery.com/shop.php?uid=1000246"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CHUNGWEI GREAT 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://greaterpacific.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.maktekfuari.com/en/brand/chungwei-great",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.oliverwyman.com/jp.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CHUNGWEI GREAT Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/張峻瑋",
+    "https://en.wikipedia.org/wiki/Lee_Chong_Wei",
+    "https://www.jstage.jst.go.jp/article/zisin1948/9/3/9_3_151/_article",
+    "https://cir.nii.ac.jp/crid/1390282679283996032?lang=en",
+    "https://gbank.gsj.jp/geolis/geolis_link/300007123/en",
+    "https://www.maktekfuari.com/en/brand/chungwei-great",
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=9195"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CHUNGWEI GREAT manufacturing customer case study",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/chungwei-great",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.greatplacetowork.com/resources/case-studies",
+    "http://www.greatgrinder.com.tw/",
+    "https://www.grantthornton.com/insights/case-studies/manufacturing/2025/customer-experience-transformation-at-a-global-manufacturer",
+    "https://www.ezb2b.com/eng/c1256-chung-wei-machinery-co-ltd",
+    "http://www.t1machinery.com/shop.php?uid=1000246",
+    "https://www.casestudies.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "CHUNGWEI GREAT white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CHUNGWEI GREAT founded funding employees revenue",
+   "results": [
+    "https://discovery.patsnap.com/company/chungwei-machinery/financial/",
+    "https://discovery.patsnap.com/company/chungwei-machinery/member/",
+    "https://www.crunchbase.com/organization/chengwei-capital",
+    "https://chengwei.com/",
+    "https://pitchbook.com/profiles/investor/11149-30",
+    "https://tracxn.com/d/venture-capital/chengwei-capital/__nZunsuOjED8yBmMR4bZJiWoisU0dRxAWz56DCUtnMSs",
+    "https://www.unite.ai/chenghengwei-raises-nearly-rmb-200m-series-a-to-scale-edge-ai-soc-output/",
+    "https://www.cbinsights.com/investor/chengwei-capital",
+    "https://e27.co/investor/chengwei-capital/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com CHUNGWEI GREAT",
+   "results": [
+    "https://note.com/toku_chu_an/n/n628ca479d948?hl=en",
+    "https://note.com/seigo77",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/yorianego/n/n4785b9ab2fbc?hl=en",
+    "https://note.com/yorianego/n/n4785b9ab2fbc",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/quruli/n/n35d2b6cdc37a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CHUNGWEI GREAT",
+   "results": [
+    "https://x.com/ChungweiD",
+    "https://x.com/CW_Kung/status/2112964926298001777",
+    "https://x.com/chungsdgreat",
+    "https://x.com/ChungweiT66932",
+    "https://x.com/chungwei__/status/1676603697780994052",
+    "https://x.com/ChungweiSun",
+    "https://x.com/tpepb2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CHUNGWEI GREAT",
+   "results": [
+    "https://www.linkedin.com/pub/dir/Chungwei/+",
+    "https://tw.linkedin.com/in/chungwei-hsiung-2132326",
+    "https://www.linkedin.com/in/chung-wei-lin-4a705053",
+    "https://tw.linkedin.com/in/davidhsiao",
+    "https://hk.linkedin.com/in/chenchungweidavid",
+    "https://sg.linkedin.com/in/chungwei-lee-sg",
+    "https://au.linkedin.com/in/chungwei-tsao-390282211"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CHUNGWEI GREAT",
+   "results": [
+    "https://www.facebook.com/CHUNGWEI9669/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/chungwei.lee.77/",
+    "https://www.facebook.com/chungwei.yu.7/",
+    "https://www.facebook.com/chungwei.hsu.54/",
+    "https://www.facebook.com/achungweilee/",
+    "https://www.facebook.com/wei.chung.50/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CHUNGWEI GREAT note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://hk.linkedin.com/in/chenchungweidavid",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.zaikai.jp/articles/detail/2552",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://techduker.org/tech/chung-fu-wei/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CHUNGWEI GREAT X 投稿",
+   "results": [
+    "https://x.com/ChungweiD",
+    "https://x.com/ChungweiSun",
+    "https://x.com/chungwei__/status/1676603697780994052",
+    "https://x.com/ChungweiT66932",
+    "https://x-sou.com/ja/u/ChungWeifbs7",
+    "https://www.pixiv.net/en/users/86928785",
+    "https://x.com/ChuWei10/status/2127270663731683808"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

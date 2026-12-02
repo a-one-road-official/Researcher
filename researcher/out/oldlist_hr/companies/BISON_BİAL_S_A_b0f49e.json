@@ -1,0 +1,388 @@
+{
+ "name": "BISON BİAL S.A",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T20:45:36.172027+00:00",
+ "official_url": "https://www.bison-bial.pl/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bison-bial.pl/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://bison-chuck.com/en-us/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bison-america.com/philosophy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factorymore.com/companies/bison-bial-s-a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://xn-----vlcs2a.xn--p1ai/assets/images/catalog/osnastka/zm-kolno/zn-kolno.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://bison-chuck.com/en-uk/history-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=9391",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sirmit-rso.com/bison/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bisoncustoms.com/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bison-chuck.com/en-uk/history-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bison-america.com/philosophy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bison-chuck.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoffmann-group.com/GB/en/houk/brand/bison-bial/b/M240",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bison-america.com/philosophy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fergusonindustrial.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bisoncommerce.com/what-we-do/reseller-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bisoncommerce.com/blog/same-product-new-revenue-why-white-label-works",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bison-group.com/en/additional-products/bison-loyalty-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bisonapp.com/en/affiliate-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/119853-82",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bial.com/en/financial-informations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/bison-inc/9440122",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Bison_USA",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BISON BİAL S.A 日本 導入",
+   "results": [
+    "https://bison-chuck.com/en-us/contact/",
+    "https://www.bison-america.com/philosophy.html",
+    "https://www.factorymore.com/companies/bison-bial-s-a",
+    "http://xn-----vlcs2a.xn--p1ai/assets/images/catalog/osnastka/zm-kolno/zn-kolno.pdf",
+    "http://www.myjawfinder.com/",
+    "https://bison-chuck.com/en-uk/history-2/",
+    "https://www.youtube.com/@BisonSA/videos",
+    "https://www.smalltools.com/brands/Bison.html?srsltid=AY6E963LItyKolu9m3t7Vqv9Auo57lb1V32Z3hJg7kFX0HW9I1vfdl6w",
+    "https://www.facebook.com/GNMTclampingsolution/videos/bison-chucks-authorised-distributor-in-indialooking-for-bison-chucks-in-indiagur/1080395868177657/",
+    "https://bisonenergy.net/index.php?m=home&c=Lists&a=index&tid=126&lang=ja"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BISON BİAL S.A 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://bison-chuck.com/en-uk/history-2/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=9391",
+    "https://sirmit-rso.com/bison/",
+    "https://www.bisoncustoms.com/home",
+    "https://bisonbrothers.net/",
+    "https://www.sbisonpo.co.jp/cha/jishin/",
+    "https://www.directindustry.com/ja/soc/bison-sa-235442.html",
+    "https://www.bison.co.jp/policy/",
+    "https://tenshoku.mynavi.jp/company/388299/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BISON BİAL S.A Japan",
+   "results": [
+    "https://bison-chuck.com/en-uk/history-2/",
+    "https://www.bison-america.com/philosophy.html",
+    "https://bison-chuck.com/en-us/",
+    "https://www.hoffmann-group.com/GB/en/houk/brand/bison-bial/b/M240",
+    "https://www.smalltools.com/catalogs/bison/?srsltid=AY6E963AJcx0KTschQyH7AANiMd4d7yilIyk-9lZImg7LYGiOJA0xCk7",
+    "https://www.linkedin.com/company/bison-usa-corp",
+    "https://www.allendalemachinery.com/bison",
+    "https://www.toolsandmetals.com/index.php?id_manufacturer=16&controller=manufacturer&id_lang=1",
+    "https://bisonenergy.net/index.php?m=home&c=Lists&a=index&tid=126&lang=ja",
+    "https://store.bison-chuck.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "BISON BİAL S.A manufacturing customer case study",
+   "results": [
+    "https://www.bison-america.com/philosophy.html",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.fergusonindustrial.com/case-studies/",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E960fcTfAxJ0pp2I5Zq8uBpeali0uKCkHj8UBF0eBGzIyzLxyYEBL",
+    "https://business.bt.com/insights/case-studies/manufacturing/",
+    "https://bison-chuck.com/en-us/",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.bisoncommerce.com/case-studies"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BISON BİAL S.A white label OR reseller OR partner program",
+   "results": [
+    "https://www.bisoncommerce.com/what-we-do/reseller-services",
+    "https://www.bisoncommerce.com/blog/same-product-new-revenue-why-white-label-works",
+    "https://www.bison-group.com/en/additional-products/bison-loyalty-solutions/",
+    "https://bisonapp.com/en/affiliate-partner/",
+    "https://www.bisoncommerce.com/blog/own-your-seller-account-outsource-the-effort",
+    "https://thebisoncompany.com/pages/become-a-bison-reseller?srsltid=AY6E963HS9-oaj1XtrdC0xBq1mmchGCzHXmoKN-r1DwaQ86sX87mcnXT",
+    "https://bison-chuck.com/en-us/general-terms-of-distribution-us/",
+    "https://bisonlifting.com/become-a-bison-dealer",
+    "https://www.bisoncommerce.com/",
+    "https://www.godaddy.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BISON BİAL S.A founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/119853-82",
+    "https://bial.com/en/financial-informations",
+    "https://www.zoominfo.com/c/bison-inc/9440122",
+    "https://growjo.com/company/Bison_USA",
+    "https://www.zoominfo.com/c/bial-sa/354294955",
+    "https://www.owler.com/company/bisoncapital",
+    "https://es.linkedin.com/in/papaleoluca",
+    "https://www.zoominfo.com/c/bison/395742160",
+    "https://bisonbank.com/wp-content/uploads/2023/07/RC_BISONBANK-2022-EN_VFinal.pdf",
+    "https://incfact.com/company/bison-lincoln-ne/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com BISON BİAL S.A",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/seigo77",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/sakakishinichiro",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BISON BİAL S.A",
+   "results": [
+    "https://x.com/PLsocialists",
+    "https://x.com/BISONUSACorp",
+    "https://x.com/Bison1660",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2123001181245186273",
+    "https://jf.x.com/images/media-preview/2122970622661886073",
+    "https://x.com/ABIFlyingBison",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com BISON BİAL S.A",
+   "results": [
+    "https://www.linkedin.com/company/bison-usa-corp",
+    "https://pl.linkedin.com/company/bison-sa",
+    "https://fr.linkedin.com/company/bison-italia-srl",
+    "https://www.linkedin.com/pub/dir/Michal/Mieczkowski",
+    "https://pl.linkedin.com/in/marek-rojecki-616235135",
+    "https://www.linkedin.com/pub/dir/+/Pikulinski",
+    "https://pl.linkedin.com/in/jacek-latomski-11405317",
+    "https://nl.linkedin.com/in/wonderpool",
+    "https://es.linkedin.com/in/papaleoluca",
+    "https://pl.linkedin.com/in/mateusz-pikuliński-271713112/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com BISON BİAL S.A",
+   "results": [
+    "https://www.facebook.com/BisonChuck/",
+    "https://www.facebook.com/GNMTclampingsolution/videos/bison-chucks-authorised-distributor-in-indialooking-for-bison-chucks-in-indiagur/1080395868177657/",
+    "https://www.facebook.com/iDelhiGamer/videos/zeus-vs-m-bison-street-fighter-ii/1224446552895944/",
+    "https://www.facebook.com/newscientist/posts/europes-largest-land-animal-the-bison-is-thought-to-be-relatively-unthreatened-b/1434352708733342/",
+    "https://www.facebook.com/8millimeterbar/photos/sultans-of-gedankenbrain-feat-kristof-hahn-from-the-band-swans-is-playing-at-8mm/1877475905627339/",
+    "https://www.facebook.com/groups/919229201456126/posts/26912838948335129/",
+    "https://www.facebook.com/groups/1894419401310355/posts/2400671404018483/",
+    "https://www.facebook.com/bisonmtb/",
+    "https://www.facebook.com/gmanews/videos/dalawang-lindol-ang-yumanig-sa-sarangani-at-iba-pang-bahagi-ng-mindanao/1416230700553397/",
+    "https://www.facebook.com/BISON-BIAL-SA-560738670640755/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BISON BİAL S.A note 社長",
+   "results": [
+    "https://note.com/tag/%E7%A4%BE%E9%95%B7",
+    "https://note.com/hyakkei2025",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/masanori_hotsuki/m/m34dea557ad6e",
+    "https://business.nikkei.com/atcl/seminar/21nv/00065/092800002/",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.wantedly.com/companies/company_1284824/post_articles/483167",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://bison-chuck.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BISON BİAL S.A X 投稿",
+   "results": [
+    "https://x.com/hashtag/Bison",
+    "https://www.instagram.com/p/DUdyLmfj65S/",
+    "http://twitter.com/BadlandBison",
+    "https://www.facebook.com/DailyMailVideo/posts/there-is-never-a-dull-moment-when-hes-riding-his-bison-via-additional-clip-viral/3718456194901940/",
+    "https://x.com/VerticalBison",
+    "https://buhitter.com/search?q=Bison&offset=2340",
+    "https://www.instagram.com/reel/CVm-quIht7C/",
+    "https://twstalker.com/sigma76s",
+    "https://x.com/BenBisonX",
+    "https://x.com/BISONUSACorp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

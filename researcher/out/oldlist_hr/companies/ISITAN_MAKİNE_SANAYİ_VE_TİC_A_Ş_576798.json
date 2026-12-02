@@ -1,0 +1,477 @@
+{
+ "name": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T21:26:46.116496+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "ISITAN MAKİNA SANAYİ VE TİC.A.Ş. — Bursa | Otomotiv SanayiISITAN MAKİNE SANAYİ VE TİC. A. Ş. | Konya Makine ...ISITAN MAKINE SANAYI VE TIC.A.S. | Verified Importers/buyers ...MAKTEK Eurasia 2026 - maktekfuari.com — 1959 Yılında BURSA'da küçük bir atölye olarak kurulan ISITAN MAKİNA, 1970 yılına kadar binlerce adet Kordon ve Silindir Makinesi üretmi ve sobacılara, havaland… 1959 Yılında BURSA da kü",
+    "url": "https://www.otomotivsanayi.com/tr/firmalar/isitan-makina-sanayi-ve-tic-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş. | Konya Makine ... — 1959 Yılında BURSA da küçük bir atölye olarak kurulan ISITAN MAKİNA, 1970 yılına kadar binlerce adet Kordon ve Silindir Makinesi üretmi ve sobacılara, havalandırmacı ve davlumbaz imalatçılarna ve muhtelif sac-kaporta işleri yapan firmalara satılmıştlr. Türkiye de halen birçok firma günümüzde dahi, o yıllarda satın aldığı makineleri kullanmakt",
+    "url": "https://konmakfuari.com/katilimci-listesi/isitan-makine-sanayi-ve-tic-a-s-149241-3159",
+    "pass": 3
+   },
+   {
+    "quote": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş. - maktekfuari.com — ISITAN MAKINA established on 1959 in a small workshop in BURSA and produced over thousands of Trimming and Plate Bending-Rolling Machines to thinsmiths until 1970 to domestic market, even today; most of those Machines are still used in the production of many companies all over Turkey.",
+    "url": "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş. - maktekfuari.com — Since 1959 until today ISITAN MAKINA continued its grove with customer satisfaction and after sale support, today Isitan carries its production in 15.000 m2 closed production area with 120 employees.",
+    "url": "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "ISITAN MAKİNA SANAYİ VE TİC.A.Ş. — Bursa | Otomotiv SanayiISITAN MAKİNA - LinkedInISITAN MAKİNE SANAYİ VE TİC. A. Ş. — Company Profile — ISITAN MAKİNA SANAYİ VE TİC.A.Ş. +90 224 245 89 88 Hasanağa OSB Mah.8.Cad.No:1 info@isitan.com isitan.com Favorilere Ekle 0 Teklif İste Ana Sayfa Firmalar Makine Sanayi ISITAN MAKİNA SANAYİ VE TİC.A.Ş. 1959 Yılında BURSA‘da küçük bir atölye olarak kurulan ISITAN ",
+    "url": "https://www.otomotivsanayi.com/tr/firmalar/isitan-makina-sanayi-ve-tic-a-s",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "ISITAN MAKINA established on 1959 in a small workshop in BURSA and produced over thousands of Trimming and Plate Bending-Rolling Machines to thinsmiths until 1970 to domestic market, even today; most of those Machines are still used in the production of many companies all over Turkey.",
+    "url": "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "From 1970 till 1980 ISITAN MAKINA continued its production with the addition of bigger size Pyramidal Plate Bending Machines besides of new design Trimming Machines, Circular Cutting Shears and Flanging Machines and on 1996 with the new menagement the company has started its first export sale.",
+    "url": "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Since 1959 until today ISITAN MAKINA continued its grove with customer satisfaction and after sale support, today Isitan carries its production in 15.000 m2 closed production area with 120 employees.",
+    "url": "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Since 1959 until today ISITAN MAKINA continued its grove with customer satisfaction and after sale support, today Isitan carries its production in 15.000 m2 closed production area with 120 employees.",
+    "url": "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.isitan.com/en/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Isitan_Makine_AS_en_3350720.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.otomotivsanayi.com/tr/firmalar/isitan-makina-sanayi-ve-tic-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://konmakfuari.com/katilimci-listesi/isitan-makine-sanayi-ve-tic-a-s-149241-3159",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.isitan.com/en/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.isitan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.istasyonmakine.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.cn/php/company-profile/TR/Isitan_Makine_AS_en_3350720.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.isitan.com/en/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.isitan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.haksanmakina.com.tr/en/?s397/isitan.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Isitan_Makine_AS_en_3350720.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.isitan.com/en/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.isitan.com/en/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş.",
+   "results": [
+    "https://www.isitan.com/en/home/",
+    "https://www.isitan.com/",
+    "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "https://www.otomotivsanayi.com/tr/firmalar/isitan-makina-sanayi-ve-tic-a-s",
+    "https://www.emis.cn/php/company-profile/TR/Isitan_Makine_AS_en_3350720.html",
+    "https://www.istasyonmakine.com/",
+    "https://isitan.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社ISITAN MAKİNE SANAYİ VE TİC. A. Ş.",
+   "results": [
+    "https://www.isitan.com/en/home/",
+    "https://www.isitan.com/",
+    "https://www.istasyonmakine.com/",
+    "https://www.emis.cn/php/company-profile/TR/Isitan_Makine_AS_en_3350720.html",
+    "https://www.otomotivsanayi.com/tr/firmalar/isitan-makina-sanayi-ve-tic-a-s",
+    "https://kimuretir.com/tr/company/isitan-makine-sanayi-ve-tic-a-s",
+    "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş. 株式会社",
+   "results": [
+    "https://www.isitan.com/en/home/",
+    "https://www.isitan.com/en/contact/",
+    "https://www.istasyonmakine.com/",
+    "https://www.emis.cn/php/company-profile/TR/Isitan_Makine_AS_en_3350720.html",
+    "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "https://www.haksanmakina.com.tr/en/?s397/isitan.html",
+    "https://isitan.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＩＳＩＴＡＮ　ＭＡＫİＮＥ　ＳＡＮＡＹİ　ＶＥ　ＴİＣ．　Ａ．　Ş．",
+   "results": [
+    "https://www.isitan.com/",
+    "https://www.isitan.com/en/home/",
+    "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "https://www.otomotivsanayi.com/tr/firmalar/isitan-makina-sanayi-ve-tic-a-s",
+    "https://kimuretir.com/en/company/isitan-makine-sanayi-ve-tic-a-s",
+    "https://www.emis.cn/php/company-profile/TR/Isitan_Makine_AS_en_3350720.html",
+    "https://isitan.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISITANMAKİNESANAYİVETİC.A.Ş.",
+   "results": [
+    "https://www.istanbulmakina.com.tr/",
+    "https://www.isisan.com.tr/",
+    "https://www.istanbulmakina.net/",
+    "https://setmakina.com/",
+    "https://www.isisan.com.tr/tr/hakkimizda/",
+    "https://isimsan.com.tr/",
+    "https://www.imas.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş. Japan",
+   "results": [
+    "https://www.isitan.com/en/home/",
+    "https://www.isitan.com/",
+    "https://www.istasyonmakine.com/",
+    "https://www.emis.cn/php/company-profile/TR/Isitan_Makine_AS_en_3350720.html",
+    "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "https://isitan.com.tr/",
+    "https://isitan.com.tr/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş. 日本",
+   "results": [
+    "https://www.isitan.com/en/home/",
+    "https://www.isitan.com/",
+    "https://www.emis.cn/php/company-profile/TR/Isitan_Makine_AS_en_3350720.html",
+    "https://kimuretir.com/tr/company/isitan-makine-sanayi-ve-tic-a-s",
+    "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "https://www.haksanmakina.com.tr/?s397/isitan.html",
+    "https://isitan.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş. K.K.",
+   "results": [
+    "https://www.isitan.com/en/home/",
+    "https://www.isitan.com/en/contact/",
+    "https://www.emis.cn/php/company-profile/TR/Isitan_Makine_AS_en_3350720.html",
+    "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "https://www.istasyonmakine.com/",
+    "https://www.otomotivsanayi.com/tr/firmalar/isitan-makina-sanayi-ve-tic-a-s",
+    "https://isitan.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.isitan.com/en/contact/",
+    "https://www.emis.com/php/company-profile/TR/Isitan_Makine_AS_en_3350720.html",
+    "https://www.otomotivsanayi.com/tr/firmalar/isitan-makina-sanayi-ve-tic-a-s",
+    "https://konmakfuari.com/katilimci-listesi/isitan-makine-sanayi-ve-tic-a-s-149241-3159",
+    "https://www.tendata.com/en/buyer/isitan-makine-sanayi-ve-tic-a-s-TURN2d7215a7bcb79cb32489ec3fc5cd6a81.html",
+    "https://www.isitan.com/en/home/",
+    "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş. Japan",
+   "results": [
+    "https://www.isitan.com/en/home/",
+    "https://www.isitan.com/",
+    "https://www.istasyonmakine.com/",
+    "https://www.emis.cn/php/company-profile/TR/Isitan_Makine_AS_en_3350720.html",
+    "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "https://isitan.com.tr/",
+    "https://isitan.com.tr/iletisim/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş. manufacturing customer case study",
+   "results": [
+    "https://www.isitan.com/en/home/",
+    "https://www.isitan.com/",
+    "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "https://www.haksanmakina.com.tr/en/?s397/isitan.html",
+    "https://matchory.com/supplier/isitan-makina-sanayi",
+    "https://mach4metal.com/en/isitan/isitan-sheet-metal-working-machines",
+    "https://www.importyeti.com/supplier/isitan-makine-sanayi-ve-tic-a-s"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.teachable.com/partners"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Isitan_Makine_AS_en_3350720.html",
+    "https://www.isitan.com/en/company/",
+    "https://www.isitan.com/en/home/",
+    "https://www.maktekfuari.com/en/brand/isitan-makine-sanayi-ve-tic-a-s",
+    "https://www.otomotivsanayi.com/tr/firmalar/isitan-makina-sanayi-ve-tic-a-s",
+    "https://tr.linkedin.com/company/isitan-maki̇na",
+    "https://kimuretir.com/en/company/isitan-makine-sanayi-ve-tic-a-s"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ISITAN MAKİNE SANAYİ VE TİC. A. Ş.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tag/ブラッサム",
+    "https://note.com/tag/南田南弁護士は天才肌",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/enjoy_invest01/n/n5d607225d1b7",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/goma1212goma/n/n38b75fd0a4fa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ISITAN MAKİNE SANAYİ VE TİC. A. Ş.",
+   "results": [
+    "https://x.com/makineihtisas",
+    "https://jf.x.com/images/media-preview/2123910098754134141",
+    "https://x.com/NeonMakine",
+    "https://x.com/eralmakine",
+    "https://x.com/marmarisbeltr/status/2127364819254927715",
+    "https://x.com/AtronmacMakine",
+    "https://x.com/MKEgovtr"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ISITAN MAKİNE SANAYİ VE TİC. A. Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ISITAN MAKİNE SANAYİ VE TİC. A. Ş.",
+   "results": [
+    "https://www.facebook.com/isitanmakina/",
+    "https://www.facebook.com/isitanmakina/photos/about-isitanisÄ±tan-makina-san-tic-ltd-from-turkey-who-produce-sheet-metal-workin/154693411394284/",
+    "https://www.facebook.com/isitanmakina/posts/1475732335957045/",
+    "https://www.facebook.com/people/Isıtan-Makina/100011992651511/",
+    "https://www.facebook.com/isitanmakina/photos/we-produce-machines-with-the-experience-of-the-engineers-and-the-quality-is-the-/154910808039211/",
+    "https://www.facebook.com/p/ISITAN-MAKİNA-100072280011639/",
+    "https://www.facebook.com/ISITAN-MAKİNE-197079947137037/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ISITAN MAKİNE SANAYİ VE TİC. A. Ş. X 投稿",
+   "results": [
+    "https://www.isitan.com/en/home/",
+    "https://www.isitan.com/en/contact/",
+    "https://www.emis.cn/php/company-profile/TR/Isitan_Makine_AS_en_3350720.html",
+    "https://www.otomotivsanayi.com/tr/firmalar/isitan-makina-sanayi-ve-tic-a-s",
+    "https://kimuretir.com/en/company/isitan-makine-sanayi-ve-tic-a-s",
+    "https://hosab.org.tr/firma/isitan-makina-sanayi-ve-ticaret-a-s/",
+    "https://isitan.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

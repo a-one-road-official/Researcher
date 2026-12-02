@@ -1,0 +1,712 @@
+{
+ "name": "CARBON AXIS",
+ "aliases": [],
+ "context": "旧営業リスト｜CFRP / Composite materials｜未接触",
+ "researched_at": "2026-12-02T21:14:28.235145+00:00",
+ "official_url": "https://www.carbon-axis.com/",
+ "identified_by": "search:ddgs:google:CARBON AXIS",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "34, Rue Jacques de Vaucanson, Périgny, Nouvelle-Aquitaine 17180, FR",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2018",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The medium cell in the range. Scales up for production.",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A new approach to composites automation.",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Composite automation has stayed out of reach: high cost, large footprint, and a steep skill requirement. Carbon Axis makes it compact, simple, and accessible, without compromising process performance.",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "One multi-process system, for automated fibre placement (AFP) and filament winding.",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon Axis makes AFP and filament winding accessible at every scale, from a compact R&D cell to a production line. No prior robotics experience is needed: customers starting without a robotics background are running their machines today.",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Software and hardware are developed in-house, taking you from CAD design to preform in one integrated system, with training included.",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "One cell, multiple processes.",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every machine is built to industrial standards, engineered for continuous production, and designed for easy maintenance.",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ADD processes instead of multiplying machines",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Four heads, two processes: automated fibre placement (AFP) and filament winding, each in single-tow and multi-tow.",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Compact single-tow AFP head, for precise placement on fine contours and complex geometries.",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Four-tow AFP head, for higher-speed deposition. Individual tow cut, for precise ply shaping.",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "𝗢𝗻𝗲 𝘀𝗽𝗼𝗼𝗹. 𝐍𝐨𝐰 𝗳𝗼𝘂𝗿.This is our last teaser before the reveal.At the start of this video, the XCell is filament winding with a single spool. It's the...",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "XCell-Infinite Multi Process",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our team is here to answer your questions and start imagining with you what the future of your production line can look like — whether it's saving costs or levelling up your quality standards.",
+    "url": "https://www.carbon-axis.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Founder and President",
+    "url": "https://www.carbon-axis.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Simulation, Programming, Product Development, Innovation, Robotics, Composites, Technology Development, Digital Manufacturing, Manufacturing Process, Kuka Robots, Layup Optimisation",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CARBON AXIS is a company specialised in the design and manufacturing of automated processes for the composites industry, based in la Rochelle/France. Our core expertise is the Automated Fibre Placement process by providing both a range of machines and programming softwares. We are committed to creating value and making composites technologies more accessible.",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "A K Horticulture Private Limited",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Axis has approximately",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Built to industrial standards, ready to deploy.",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by industry leaders and research pioneers worldwide.",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon Axis makes AFP and filament winding accessible at every scale, from a compact R&D cell to a production line. No prior robotics experience is needed: customers starting without a robotics background are running their machines today.",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every machine is built to industrial standards, engineered for continuous production, and designed for easy maintenance.",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our team is here to answer your questions and start imagining with you what the future of your production line can look like — whether it's saving costs or levelling up your quality standards.",
+    "url": "https://www.carbon-axis.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Automation Machinery Manufacturing",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Simulation, Programming, Product Development, Innovation, Robotics, Composites, Technology Development, Digital Manufacturing, Manufacturing Process, Kuka Robots, Layup Optimisation",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CARBON AXIS is a company specialised in the design and manufacturing of automated processes for the composites industry, based in la Rochelle/France. Our core expertise is the Automated Fibre Placement process by providing both a range of machines and programming softwares. We are committed to creating value and making composites technologies more accessible.",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Carbon Axis Automated Fibre Placement Machines and Softwares — Carbon Axis makes it compact, simple, and accessible, without compromising process performance. One multi-process system, for automated fibre placement (AFP) and filament winding.",
+    "url": "https://www.carbon-axis.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Axis - LinkedIn 日本 — Carbon Axis | LinkedInのフォロワー数1,248人。Where Composite Materials meet Robotics. | CARBON AXIS is a company specialised in the design and manufacturing of automated processes for the composites industry, based in la Rochelle/France. Our core expertise is the Automated Fibre Placement process by providing both a range of machines and programming softwares. We are committed t",
+    "url": "https://jp.linkedin.com/company/carbon-axis",
+    "pass": 3
+   },
+   {
+    "quote": "About - carbon-axis.com — Carbon Axis was born from the most demanding mechanical engineering achievements of the 21st century — flying lighter, driving faster. Making these advances accessible to all is what we are here for.",
+    "url": "https://www.carbon-axis.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Axis Group · The cost of growing indoors, under one roof — Carbon Axis Group brings lighting, distribution, growing infrastructure, utility rebates and on-site energy together for controlled environment agriculture in the United States and Canada.",
+    "url": "https://www.carbonaxisgroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Axis Revenue, Funding & Valuation - prospeo.io — Carbon Axis has revenue of $171,110, estimated valuation of $547,552. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Axis 2026 Company Profile: Valuation, Funding ... — Information on valuation, funding, cap tables, investors, and executives for Carbon Axis. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/545502-88",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon - 2026 Company Profile, Team, Funding & Competitors ...Carbon Axis - Crunchbase Company Profile & FundingCarbon Axis SAS, Périgny, France - North Data3 Axis Revenue, Funding & ValuationCarbon – Industry Ranking & Company Valuation – 2026 — Oct 10, 2026 · Explore Carbon's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions. Carbon Axi",
+    "url": "https://tracxn.com/d/companies/carbon/__-v6nRCRKFiXBSZ9r8T0Bxs_SgQB8tsOJwvSerV-AytI",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Axis - Crunchbase Company Profile & Funding — Carbon Axis designs automated fiber placement machines and programming software for the composites industry.",
+    "url": "https://www.crunchbase.com/organization/carbon-axis",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Axis SAS, Périgny, France - North Data — Earnings Earnings CAGR Employee number Equity Equity ratio Liabilities Number of public fundings per year Ownership Concentration Patents per year Pension provisions Real estate Receivables Return on equity Return on sales Revenue Revenue CAGR Revenue per employee Taxes Tax ratio Total assets Total public funding per year Trademarks per year ...",
+    "url": "https://www.northdata.com/Carbon+Axis+SAS,+Périgny/Siren+839940244",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Carbon Axis Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Carbon Axis",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Carbon Axis?",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Axis generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Carbon Axis have?",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Carbon Axis - LinkedIn Carbon Axis | 1,277 followers on LinkedIn. Where Composite Materials meet Robotics. | CARBON AXIS is a company specialised in the design and manufacturing of automated processes for the composites ...",
+    "url": "https://www.linkedin.com/company/carbon-axis/",
+    "pass": 3
+   },
+   {
+    "quote": "CarbonAxis | LinkedIn Carbon Axis is an independent market intelligence platform focused on India's Battery Energy Storage System (BESS) ecosystem. We help renewable energy developers, EPC companies, investors, lenders, and manufacturers make better commercial decisions through transparent market intelligence and procurement insights.",
+    "url": "https://in.linkedin.com/company/carbonaxis-climate",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Axis - Small Business Owner at CarbonAxis | LinkedIn Small Business Owner at CarbonAxis · CarbonAxis was started with the idea of creating real environmental impact through plantation-based carbon credit projects. We believe sustainability should create long-term value not just for businesses, but for the environment and future generations as well. Our focus is on developing nature-based so",
+    "url": "https://in.linkedin.com/in/carbon-axis-85077240b",
+    "pass": 3
+   },
+   {
+    "quote": "Axis Carbon - LinkedIn Axis Carbon | 262 followers on LinkedIn. We remove coordination risk between mine, transport and buyer | A commodities and carbon-focused brokerage. We help procurement teams avoid supply risk, audit exposure and reliability issues.",
+    "url": "https://za.linkedin.com/company/axis-carbon",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Carbon Axis - Facebook May 3, 2023 · Carbon Axis. 369 likes. Diseño y Elaboración de Productos Personalizables para Celebrar Ocasiones Especiales",
+    "url": "https://www.facebook.com/carbonaxis/",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Axis - Facebook Carbon Axis is on Facebook. Join Facebook to connect with Carbon Axis and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/carbon.axis.7/",
+    "pass": 3
+   },
+   {
+    "quote": "Hav Fate CarbonFiber Epoxy - Facebook Hav Fate CarbonFiber Epoxy. 4,388 followers · 19 talking about this. SELLING‼️ Carbon fibre Fabric Epoxy resin clear polyester resin epoxy stickers #AXISComPositesPH",
+    "url": "https://www.facebook.com/AxisComposites/",
+    "pass": 3
+   },
+   {
+    "quote": "Axis Carbon PH | Mandaue City - Facebook Axis Carbon PH, Mandaue City. 1,302 followers · 322 talking about this. Dealer , Carbon Frames and Wheels",
+    "url": "https://www.facebook.com/p/Axis-Carbon-PH-61594004803504/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.carbon-axis.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon-axis.com/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/carbon-axis",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.carbon.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.mitsuichemicals.com/jp/sustainability/beplayer-replayer/soso/archive/column/common/2026-0910-04",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://carbonex.co.jp/en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apexb1.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technocarbon.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://axisparts.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://axisparts.jp/collections/gr86",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/carbon-axis-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/545502-88",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/carbon/__-v6nRCRKFiXBSZ9r8T0Bxs_SgQB8tsOJwvSerV-AytI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/carbon-axis",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/carbon-axis/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/carbonaxis-climate",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/carbon-axis-85077240b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://za.linkedin.com/company/axis-carbon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/carbonaxis/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/carbon.axis.7/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AxisComposites/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Axis-Carbon-PH-61594004803504/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CARBON AXIS",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Carbon_(API)",
+    "https://www.carbon-axis.com/",
+    "https://www.carbonaxisgroup.com/",
+    "https://www.carbon-axis.com/?s",
+    "https://www.carbonaxisgreen.com/",
+    "https://www.linkedin.com/company/carbon-axis/",
+    "https://pitchbook.com/profiles/company/545502-88",
+    "http://www.carbonaxes.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "CARBON AXIS 日本 導入",
+   "results": [
+    "https://www.carbon-axis.com/",
+    "https://jp.linkedin.com/company/carbon-axis",
+    "https://www.carbon.co.jp/",
+    "https://jp.mitsuichemicals.com/jp/sustainability/beplayer-replayer/soso/archive/column/common/2026-0910-04",
+    "https://mirasus.jp/environment/19929",
+    "https://shizen-hatch.net/2026/02/27/carbon_tax/",
+    "https://www.enegaeru.com/completeguidetothe2026carbonbordertax"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CARBON AXIS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://carbonex.co.jp/en",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.apexb1.com/",
+    "https://www.technocarbon.co.jp/",
+    "https://www.asiax.jp/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CARBON AXIS Japan",
+   "results": [
+    "https://www.carbon-axis.com/",
+    "https://axisparts.jp/",
+    "https://www.carbon-axis.com/about",
+    "https://axisparts.jp/collections/gr86",
+    "https://www.carbonaxisgroup.com/",
+    "https://gforcethailand.com/brand/axis-japan/",
+    "https://jp.linkedin.com/company/carbon-axis"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CARBON AXIS manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "CARBON AXIS white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CARBON AXIS founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/carbon-axis-revenue",
+    "https://pitchbook.com/profiles/company/545502-88",
+    "https://tracxn.com/d/companies/carbon/__-v6nRCRKFiXBSZ9r8T0Bxs_SgQB8tsOJwvSerV-AytI",
+    "https://www.crunchbase.com/organization/carbon-axis",
+    "https://www.northdata.com/Carbon+Axis+SAS,+Périgny/Siren+839940244",
+    "https://prospeo.io/c/3-axis-revenue",
+    "https://compworth.com/company/carbon"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com CARBON AXIS",
+   "results": [
+    "https://note.com/winracingclub",
+    "https://note.com/seigo77",
+    "https://note.com/genta2223/n/na79a7e2196be?hl=en",
+    "https://note.com/otspace0715/n/ndf8f2079d99d?hl=en",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CARBON AXIS",
+   "results": [
+    "https://jf.x.com/images/media-preview/2095828865230979258",
+    "https://x.com/cognitivecarbon",
+    "https://x.com/bvahnee/status/2041649661644001739",
+    "https://x.com/Divine_Emissary/status/2127927694390083934",
+    "https://x.com/polarracking",
+    "https://x.com/SLTLGroup",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CARBON AXIS",
+   "results": [
+    "https://www.linkedin.com/company/carbon-axis/",
+    "https://in.linkedin.com/company/carbonaxis-climate",
+    "https://in.linkedin.com/in/carbon-axis-85077240b",
+    "https://za.linkedin.com/company/axis-carbon",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7122254978986979328/",
+    "https://fr.linkedin.com/in/pavel-perrotey-13b61774",
+    "https://fr.linkedin.com/in/chiemi-avila-mori-63a93977"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CARBON AXIS",
+   "results": [
+    "https://www.facebook.com/carbonaxis/",
+    "https://www.facebook.com/carbon.axis.7/",
+    "https://www.facebook.com/AxisComposites/",
+    "https://www.facebook.com/p/Axis-Carbon-PH-61594004803504/",
+    "https://www.facebook.com/axiscarbon/",
+    "https://www.facebook.com/axiscompositesPH/",
+    "https://www.facebook.com/axispercussionofficial/videos/carbon-fiber-built-the-axis-way-lightweight-rigid-responsive-designed-to-reduce-/914266404611670/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CARBON AXIS note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.carbon-axis.com/",
+    "https://note.com/sadaaki",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CARBON AXIS X 投稿",
+   "results": [
+    "https://www.carbon-axis.com/",
+    "https://ziliao.baidu.com/view/24418a19bd64783e08122b16.html",
+    "https://www.zhihu.com/question/654570839?write",
+    "https://wenku.baidu.com/view/24418a19bd64783e08122b16.html",
+    "https://muchong.com/t-13744625-1",
+    "https://www.xueshu.com/sci/40093/03.html",
+    "https://muchong.com/bbs/journal.php?view=detail&jid=1537"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索13回）"
+ }
+}

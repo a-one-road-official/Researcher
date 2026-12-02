@@ -3331,8 +3331,18 @@
 ## TARTLER GmbH（https://www.tartler.com/）
 - 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=Kw4RwVH4zwQ）
 
+## Alloy Wire International Ltd（https://www.alloywire.com/）
+- 「Japan - Alloy Wire International」（https://www.alloywire.com/locations/japan/）
+
 ## Comfil ApS（https://www.comfil.biz/）
 - 「Toray Industries is a Japanese materials group and one of the world’s largest producers of synthetic fibres, textiles and carbon fibre.」（https://textilesinside.com/manufacturers/comfil-aps/）
+
+## AM Solutions（https://www.solutions-for-am.com/）
+- 「日本国内において圧倒的シェア率を誇るWordPressですが、その導入方法について詳しく解説していきます」（https://amsolutions.jp/blog/）
+- 「日本国内でのCMSのシェアについて、その実態はどうなっているのでしょうか？」（https://amsolutions.jp/blog/）
+
+## Thought3D Ltd.（https://www.magigoo.com）
+- 「Thought3D | Japan RepRap Festival 2026」（https://japanreprapfestival.com/sponsors/thought3d）
 
 ## BCN3D  (AMT SL)（https://www.bcn3d.com）
 - 「Gutenberg is a hardware startup focused on the development and production of industrial grade FFF 3D printers. The company offers additive manufacturing solutions that cater to high performance materials such as PEEK, PEI, and PPS, designed for use in demanding production environments. It was founde」（https://www.cbinsights.com/company/bcn3d/financials）
@@ -3349,6 +3359,12 @@
 
 ## CT CoreTechnologie GmbH（https://www.coretechnologie.com）
 - 「CoreTechnologie is an international software developer with locations in Germany, France,USA, Italy, Japan, India and Great Britain. In the CAD interoperability universe, CoreTechnologie is the leading global producer of the most comprehensive 3D conversion and collaboration software tools available」（https://www.voxelmatters.directory/company/ct-coretechnologie-gmbh/）
+
+## Ugitech SA / Swiss Steel（https://www.swisssteel-group.com）
+- 「スイス・スチール - Swisssteel International - Japan」（https://www.swisssteel-international.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/swiss-steel-group-japan）
+- 「Finkl Steel の販売促進、市場拡大のため2015年に日本で事業を開始しました」（https://www.swisssteel-international.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/swiss-steel-group-japan）
+- 「今日、スイス・スチール・ジャパンはグループの製造拠点から先端技術の特殊鋼製品分野において総合的な技術相談とサポート、また広範囲に及ぶ製品とサービスを日本の自動車メーカー、石油&ガス、電子産業へ提供しております」（https://www.swisssteel-international.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/swiss-steel-group-japan）
+- 「Ugitech is part of the Swiss Steel Group, the world's largest manufacturer, processor and distributor of special steel long products.」（https://www.orthomaterials.com/contributors/ugitech-sa/）
 
 ## Makino Asia Pte Ltd（https://www.makino.com.sg/am）
 - 「3-19, Nakane 2-chome, Meguro-ku, Tokyo 152, Japan」（https://www.makino.com.sg/en-us/about-us/global-overview）
@@ -3493,17 +3509,32 @@
 ## Chia Lern CO. LTD（https://www.chialern.com/）
 - 「We not only supply local buyer, our product sale to all over the world like Northeast Asia (Korea, Japan), Europe (France, Germany, and Netherland,Italy),Middle Asia (Turkey),Australia,Israel,India, Thailand, Singapore, Malaysia.」（https://www.chialern.com/）
 
+## Dassault Systèmes SolidWorks Corporation（https://www.3ds.com/）
+- 「Japanese sportswear brand ASICS is building the foundation for its personalization services upon the industry solution experiences Perfect Consumer Product and Perfect Product Staging. The 3DEXPERIENCE platform on the cloud allows ASICS to showcase less visible parts of its products to consumers so 」（https://www.3ds.com/）
+- 「Japanese sportswear brand ASICS is building the foundation for its personalization services upon the industry solution experiences」（https://www.3ds.com/insights/customer-stories/asics-personalized-shoes）
+- 「Japanese printing equipment manufacturer ETRIA plans and optimizes its automated assembly lines virtually before implementing them on the factory floor.」（https://www.3ds.com/insights/customer-stories/joby-aviation-air-taxi）
+- 「Dassault Aviation and Dassault Systèmes are two distinct and separate companies. And just like Dassault Aviation, we are part of the Dassault Group.」（https://www.3ds.com/about/company/what-is-dassault-systemes）
+
 ## E-TECH Machinery Inc（https://www.etechtw.com/）
 - 「Our R&D products resonate with those of Europe, America, and Japan, with a focus on meeting customer and market demands. We closely monitor future industry trends and developments.」（https://www.etechtw.com/company-profile）
 
 ## GREENLEAF CORPORATION（https://greenleafcorporation.com/）
 - 「6728033 — Japan」（https://www.greenleafcorporation.com/intellectual-property.php）
 
+## GUANGDONG JSWAY CNC MACHINE TOOL CO., LTD（https://www.jswaymachinetool.com/）
+- 「来用日本原装NSK-P4色精密移杜宙承 m SLR RAVAPRASSH, CRB」（https://irrorwxhlolplq5m-static.micyjz.com/cloud/pnBpkKjpljSRmlqkpmqljm/IMG_7477_kantuwang.jpg）
+- 「Most of the major standard parts of CNC lathe machine use Taiwan brands, Japanese brands, and domestic brands. Such as screw guide HIWIN, PMI, THK. NSK for bearings, YASKAWA for servo motors, and Inovance. Control system uses SYNTEC, LNC, KND.」（https://www.jsway-cnc.com/）
+- 「JSWAY purchases large-scale high-precision machine tools from Japan, Europe, and the United States and domestic machine tool companies every year to strengthen machining capability of machining workshops' self-made parts, such as CNC gantry machine tools and gantry heptahedron machining center machi」（https://www.jsway-cnc.com/）
+
 ## Guangzhou Haozhi Industrial Co., Ltd.（）
 - 「世界が注目する日本の工場｜小型インバータ製造の裏側」（https://www.youtube.com/watch?v=WLUNcxtblUc）
 - 「アジア太平洋地域では、中国、日本、韓国の製造業を中心に、多軸加工機や旋盤向けのCNC主軸が需要を牽引しており、Luoyang ZYS や Guangzhou Haozhi Industrial などの企業が市場を支えている」（https://note.com/yhresearch_news/n/nc7961fb5c59c）
 - 「TEL：050-5840-2692（日本）；0081-5058402692（グローバル）」（https://note.com/yhresearch_news/n/nc7961fb5c59c）
 - 「First spindle enterprise listed on the market」（https://haozhispindle.com/）
+
+## HOWFIT SCIENCE AND TECHNOLOGY CO.LTD.（https://www.howfit-press.com/）
+- 「RIKEN bottom dead center detector from Japan」（https://www.howfit-press.com/howfit/）
+- 「HOWFIT’s technological strength has earned high recognition from both capital markets and the industry. The company was listed on the New Third Board (NEEQ) in 2017 (Stock Code: 870520) and has since been awarded titles such as “National High-Tech Enterprise” and “Guangdong Contract-Honoring & Credi」（https://www.howfit-press.com/news/howfit-driving-global-smart-manufacturing-with-precision-press-tech/）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

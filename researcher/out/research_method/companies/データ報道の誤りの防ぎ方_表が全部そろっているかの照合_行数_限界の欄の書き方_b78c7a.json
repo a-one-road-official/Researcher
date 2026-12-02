@@ -8,8 +8,30 @@
  ],
  "context": "裏取り",
  "kind": "market",
- "researched_at": "2026-12-01T06:10:42.563169+00:00",
+ "researched_at": "2026-12-02T20:45:23.060406+00:00",
  "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "10 simple data errors that can ruin an investigation — 10 simple data errors that can ruin an investigation The Journalist's Resource https://journalistsresource.org > home",
+    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "accurately the brain can estimate the numbers",
+    "url": "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "by using readers’ IP addresses to estimate where",
+    "url": "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "copy of the original in case you make mistakes",
@@ -160,6 +182,56 @@
     "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
     "pass": 3,
     "first_seen": "2026-11-06"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Content in a PDF document is not structured data,",
+    "url": "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "However, these only work for PDF documents with",
+    "url": "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "» More tips on PDF conversion",
+    "url": "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "data, originally in PDF format, into a spreadsheet,",
+    "url": "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "PDF processing tools such as",
+    "url": "https://gijn.org/resource/introduction-investigative-journalism-data-journalism/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "<li>PDF processing tools such as",
+    "url": "https://gijn.org/resource/introduction-investigative-journalism-data-journalism/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "<li><a href=\"https://rs1.es/tutorials/2021/10/30/poppler-pdf-tools.html\">Poppler</a></li>",
+    "url": "https://gijn.org/resource/introduction-investigative-journalism-data-journalism/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "<li><a href=\"https://azhar-sayyad.medium.com/a-step-by-step-guide-to-parsing-pdfs-using-the-pdfplumber-library-in-python-c12d94ae9f07\">pdfplumber/pdfminer&nbsp;</a></li>",
+    "url": "https://gijn.org/resource/introduction-investigative-journalism-data-journalism/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
    }
   ],
   "手順・やり方": [
@@ -555,78 +627,6 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "accurately the brain can estimate the numbers",
-    "url": "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "by using readers’ IP addresses to estimate where",
-    "url": "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "10 simple data errors that can ruin an investigation — 10 simple data errors that can ruin an investigation The Journalist's Resource https://journalistsresource.org > home",
-    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "Content in a PDF document is not structured data,",
-    "url": "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "However, these only work for PDF documents with",
-    "url": "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "» More tips on PDF conversion",
-    "url": "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "data, originally in PDF format, into a spreadsheet,",
-    "url": "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "PDF processing tools such as",
-    "url": "https://gijn.org/resource/introduction-investigative-journalism-data-journalism/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "<li>PDF processing tools such as",
-    "url": "https://gijn.org/resource/introduction-investigative-journalism-data-journalism/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "<li><a href=\"https://rs1.es/tutorials/2021/10/30/poppler-pdf-tools.html\">Poppler</a></li>",
-    "url": "https://gijn.org/resource/introduction-investigative-journalism-data-journalism/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "<li><a href=\"https://azhar-sayyad.medium.com/a-step-by-step-guide-to-parsing-pdfs-using-the-pdfplumber-library-in-python-c12d94ae9f07\">pdfplumber/pdfminer&nbsp;</a></li>",
-    "url": "https://gijn.org/resource/introduction-investigative-journalism-data-journalism/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
   ]
  },
  "figures": {},
@@ -638,17 +638,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/kagawatomo/n/n3faf2bafd446",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/consuloji_ch/n/ncb66a3f82151",
+    "url": "https://note.com/themedia2011/n/ne96c9a9f449b",
     "status": "ok",
     "method": "http"
    },
@@ -658,9 +653,19 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/nyusankin893/n/n2bcd3fea0bdc",
+    "url": "https://note.com/ishizakahiroshi/n/nf193eb7f7d78",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://tales.note.com/every_day_carry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://note.com/fancy_heron5928/n/nc7077e12c4de",
@@ -668,29 +673,24 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/light_prawn6343/n/n8fcf335d3054",
+    "url": "https://note.com/strategy_shimura/n/n28d2008e3305",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kind_yeti8302/n/ndde09e74d6e4",
+    "url": "https://note.com/yanabo/n/nb5b0e736eeb1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "url": "https://note.com/lucky_allium8251/n/nea198e79c876",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kite0510/n/n50f5dd154720",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ai_hisho_sena/n/n731f15f2aa22",
-    "status": "ok",
-    "method": "http"
+    "url": "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "status": "http_403",
+    "method": "pdf"
    },
    {
     "url": "https://data-viz-lab.com/large-scale-excel-data",
@@ -713,24 +713,14 @@
     "method": "http"
    },
    {
+    "url": "https://biz.moneyforward.com/accounting/basic/77802/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
     "url": "https://exceljoshi.cocoo.co.jp/media/excel-date-entry-rule",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://corp.genialtech.io/ja/column/collation/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.insource.co.jp/ihl/260901_excel-leader-error-prevention.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "status": "http_403",
-    "method": "pdf"
    },
    {
     "url": "https://debono.co.jp/media/ai-usecase/municipal-press-release-draft/",
@@ -738,28 +728,43 @@
     "method": "http"
    },
    {
-    "url": "https://www.siteengine.co.jp/",
+    "url": "https://malna.co.jp/blog/newspaper-ai-adoption/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://errata.rfc-editor.org/eid3227/",
+    "url": "https://coplus-one.jp/shijo-chosa-ai/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://sukyojuku.com/joho1-data-seikei/",
+    "url": "https://www.jmfrri.gr.jp/wp-content/uploads/RRI_WG3_AI_.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ppc.go.jp/files/pdf/2811_bessi2-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kimuakilabo.main.jp/STAT-MINIMUM_v7.7.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://gijn.org/resource/introduction-investigative-journalism-data-journalism/",
-    "status": "ok",
-    "method": "browser"
+    "status": "http_403",
+    "method": "http"
    },
    {
-    "url": "https://viewjournal.eu/articles/10.18146/view.332",
-    "status": "network_error:ConnectTimeout",
+    "url": "https://libguides.northwestern.edu/c.php?g=114895&p=8358627",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.theopennotebook.com/2020/07/28/interrogating-data-a-science-writers-guide-to-data-journalism/",
+    "status": "ok",
     "method": "http"
    },
    {
@@ -768,17 +773,12 @@
     "method": "http"
    },
    {
-    "url": "https://americanpressinstitute.org/challenges-data-journalism/",
+    "url": "https://rjionline.org/news/providing-context-for-data-in-journalism/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.theknowledgeacademy.com/blog/data-journalism/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://rjionline.org/news/providing-context-for-data-in-journalism/",
+    "url": "https://americanpressinstitute.org/challenges-data-journalism/",
     "status": "ok",
     "method": "http"
    }
@@ -789,35 +789,35 @@
    "query": "データ報道の誤りの防ぎ方（表が全部そろっているかの照合・行数・限界の欄の書き方） site:note.com",
    "results": [
     "https://note.com/reading_monkey/n/n5298feced1b4",
-    "https://note.com/kagawatomo/n/n3faf2bafd446",
     "https://note.com/ai_love_009/n/n2f8c22cb0191",
-    "https://note.com/consuloji_ch/n/ncb66a3f82151",
+    "https://note.com/themedia2011/n/ne96c9a9f449b",
     "https://note.com/writer_pr/n/n92273b287632",
-    "https://note.com/nyusankin893/n/n2bcd3fea0bdc",
     "https://note.com/ishizakahiroshi/n/nf193eb7f7d78",
     "https://tales.note.com/every_day_carry",
+    "https://note.com/moonlightmanager/n/n143435aee501",
     "https://note.com/sho_03_lab/n/nb6b755e6ed20",
-    "https://note.com/moonlightmanager/n/n143435aee501"
+    "https://note.com/yakudachilab/n/n65230965c2f7",
+    "https://note.com/ikeppasan/n/ne59dda95052e"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 13
   },
   {
    "query": "データ報道の誤りの防ぎ方（表が全部そろっているかの照合・行数・限界の欄の書き方） note",
    "results": [
+    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
     "https://note.com/fancy_heron5928/n/nc7077e12c4de",
-    "https://note.com/light_prawn6343/n/n8fcf335d3054",
-    "https://note.com/kind_yeti8302/n/ndde09e74d6e4",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://note.com/kite0510/n/n50f5dd154720",
-    "https://note.com/ai_hisho_sena/n/n731f15f2aa22",
-    "https://jp.smartsheet.com/node/102729",
-    "https://researchmap.jp/blogs/blog_entries/view/76287/f7ad5ef2c7cc150f9253b6146b3eefa6?page_id=2672",
+    "https://note.com/strategy_shimura/n/n28d2008e3305",
+    "https://note.com/yanabo/n/nb5b0e736eeb1",
+    "https://note.com/lucky_allium8251/n/nea198e79c876",
+    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "https://note.com/astrolabinc/n/n89121d84b99a",
+    "https://note.com/eager_alpaca2741/n/ncfe9ca4ae2e4",
     "https://note.com/moonlightmanager/n/n143435aee501",
-    "https://note.com/yakudachilab/n/n65230965c2f7"
+    "https://note.com/pochipo/n/n44e5cf7bd0c9"
    ],
    "engines": [
     "ddgs:google",
@@ -832,12 +832,32 @@
     "https://www.soumu.go.jp/main_content/000723626.pdf",
     "https://www.startchg.com/media/excel-ai-error-check/",
     "https://www.kmds.jp/pc_kowaza/03_compare/",
+    "https://biz.moneyforward.com/accounting/basic/77802/",
     "https://exceljoshi.cocoo.co.jp/media/excel-date-entry-rule",
-    "https://corp.genialtech.io/ja/column/collation/",
     "https://swing-data.com/column/data-mismatch-name-variants-duplicates/",
-    "https://www.insource.co.jp/ihl/260901_excel-leader-error-prevention.html",
-    "https://www.stat.go.jp/naruhodo/12_ppdac/data.html",
-    "https://2nd-core.com/reduce-input-errors/"
+    "https://corp.genialtech.io/ja/column/collation/",
+    "https://2nd-core.com/reduce-input-errors/",
+    "https://advan-jpn.co.jp/column/prevent-data-error/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "データ報道の誤りの防ぎ方（表が全部そろっているかの照合・行数・限界の欄の書き方） 事例",
+   "results": [
+    "https://debono.co.jp/media/ai-usecase/municipal-press-release-draft/",
+    "https://malna.co.jp/blog/newspaper-ai-adoption/",
+    "https://coplus-one.jp/shijo-chosa-ai/",
+    "https://www.jmfrri.gr.jp/wp-content/uploads/RRI_WG3_AI_.pdf",
+    "https://www.ppc.go.jp/files/pdf/2811_bessi2-1.pdf",
+    "https://kimuakilabo.main.jp/STAT-MINIMUM_v7.7.pdf",
+    "https://qiita.com/shotacure/items/48f8019d8185f8b55c8c",
+    "https://www.mhlw.go.jp/topics/bukyoku/isei/i-anzen/1/syukei4/9a.html",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/400",
+    "https://www.soumu.go.jp/main_content/000634890.pdf"
    ],
    "engines": [
     "ddgs:bing",
@@ -846,38 +866,18 @@
    "n_hits": 16
   },
   {
-   "query": "データ報道の誤りの防ぎ方（表が全部そろっているかの照合・行数・限界の欄の書き方） 事例",
-   "results": [
-    "https://www.soumu.go.jp/main_content/000723626.pdf",
-    "https://exceljoshi.cocoo.co.jp/media/excel-date-entry-rule",
-    "https://www.insource.co.jp/ihl/260901_excel-leader-error-prevention.html",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://debono.co.jp/media/ai-usecase/municipal-press-release-draft/",
-    "https://www.youtube.com/watch?v=_fpFaaCGzIU",
-    "https://www.siteengine.co.jp/",
-    "https://www.rfc-editor.org/errata/eid3227",
-    "https://sukyojuku.com/joho1-data-seikei/",
-    "https://www.soumu.go.jp/main_content/000634890.pdf"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
    "query": "data journalism checklist verify complete dataset limitations section",
    "results": [
     "https://gijn.org/resource/introduction-investigative-journalism-data-journalism/",
-    "https://viewjournal.eu/articles/10.18146/view.332",
+    "https://libguides.northwestern.edu/c.php?g=114895&p=8358627",
+    "https://www.theopennotebook.com/2020/07/28/interrogating-data-a-science-writers-guide-to-data-journalism/",
     "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "https://rjionline.org/news/providing-context-for-data-in-journalism/",
     "https://americanpressinstitute.org/challenges-data-journalism/",
     "https://www.theknowledgeacademy.com/blog/data-journalism/",
-    "https://rjionline.org/news/providing-context-for-data-in-journalism/",
-    "https://mediahelpingmedia.org/advanced/data-journalism-glossary/",
-    "https://www.ap.org/insights/ai-and-data-journalism-why-verification-matters-more-than-ever/",
     "https://www.youtube.com/watch?v=Zo00y1gK_QQ",
-    "https://infotimes.academy/blog/verify-data-before-publishing"
+    "https://guides.lib.utexas.edu/c.php?g=530875&p=9581055",
+    "https://michaelnocito.github.io/analyst-prep-kit/guides/documenting-data-limitations/"
    ],
    "engines": [
     "ddgs:google",
@@ -888,39 +888,39 @@
   {
    "query": "site:note.com データ報道の誤りの防ぎ方（表が全部そろっているかの照合・行数・限界の欄の書き方）",
    "results": [
+    "https://note.com/pcnotonari_2609/n/n2c6f3cdf814c",
     "https://note.com/egao_it/n/nd2361598c7e9",
-    "https://note.com/kazukio/n/n6d006d6486c3",
-    "https://note.com/kagawatomo/n/n0c25217f7053",
-    "https://note.com/reading_monkey/n/n49ee2b5c5d34",
-    "https://note.com/slownews",
     "https://note.com/sun_r_lab/n/n9e639092f52c",
-    "https://note.com/diisuket/n/n694838626b89",
+    "https://note.com/kazukio/n/n6d006d6486c3",
+    "https://note.com/reading_monkey/n/n49ee2b5c5d34",
     "https://note.com/strategy_shimura/n/nf5934b0bad21",
+    "https://note.com/chusho_yosuke/n/n1551b582a67e",
     "https://note.com/agile_duck9283/n/nda433a55dadf",
-    "https://note.com/ai_masaki/n/nf3a542a88874"
+    "https://note.com/nec_iise/n/nb77cacd64b70",
+    "https://note.com/yakudachilab/n/n65230965c2f7"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 16
   },
   {
    "query": "site:x.com データ報道の誤りの防ぎ方（表が全部そろっているかの照合・行数・限界の欄の書き方）",
    "results": [
-    "https://x.com/KS_1013",
-    "https://x.com/kou_nakano/status/2127261698461684120",
     "https://x.com/tsuyomiyakawa/status/1861647619824697663",
-    "https://x.com/chibaken_kouhou",
-    "https://x.com/FABYMETAL4/status/2091994224120279540",
-    "https://x.com/takaichi_sanae",
-    "https://x.com/ModJapan_jp",
-    "https://x.com/MLBear2/status/2123364133408272489",
+    "https://x.com/KS_1013",
     "https://x.com/it_trend/status/2125097996136460798",
+    "https://x.com/kaz_ogiwara",
+    "https://x.com/kou_nakano/status/2127261698461684120",
+    "https://x.com/MLIT_JAPAN",
+    "https://x.com/K_Ichida/with_replies",
+    "https://x.com/FABYMETAL4/status/2091994224120279540",
+    "https://x.com/kishida230/with_replies",
     "https://x.com/hst_tvasahi/status/2120886676067393696"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -936,8 +936,8 @@
     "https://jp.linkedin.com/pulse/experts-take-trends-predictions-2026-micha%C5%82-samojlik-03gvc?tl=ja",
     "https://jp.linkedin.com/pulse/our-playbook-getting-8868-interactions-113000-views-metricool-pklse?tl=ja",
     "https://jp.linkedin.com/pulse/robotic-process-automation-bank-reconciliation-sap-s4hana-bandara-z2fhc?tl=ja",
-    "https://jp.linkedin.com/pulse/how-get-most-out-investment-banking-internship-lcc-asia-pacific-5wskc?tl=ja",
-    "https://jp.linkedin.com/pulse/financial-closing-explained-what-happens-during-close-cycle-xenett-dujkc?tl=ja"
+    "https://jp.linkedin.com/pulse/3-ways-finance-answers-trust-gap-prasad-bhalerao-2d4jf?tl=ja",
+    "https://jp.linkedin.com/pulse/how-get-most-out-investment-banking-internship-lcc-asia-pacific-5wskc?tl=ja"
    ],
    "engines": [
     "ddgs:google",
@@ -950,17 +950,17 @@
    "results": [
     "https://www.facebook.com/tvasahinews/videos/%E5%85%B1%E5%92%8C%E5%85%9A%E5%A4%A7%E6%95%97%E3%81%AE%E4%B8%80%E5%9B%A0%E3%81%AB%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E6%97%A5%E6%9C%AC%E3%81%A7%E3%82%82%E4%B8%8D%E5%AE%89%E3%81%AE%E5%A3%B0-%E9%A7%85%E5%89%8D%E3%81%AB%E9%AB%98%E3%81%9550m%E4%BD%8F%E6%B0%91%E6%8F%90%E8%A8%B4-%E4%BB%8A%E5%9B%9E%E3%81%AE%E4%B8%AD%E9%96%93%E9%81%B8%E6%8C%99%E3%81%A7%E4%BA%89%E7%82%B9%E3%81%AE%E4%B8%80%E3%81%A4%E3%81%A8%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E3%81%AE%E3%81%8C%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97%E5%A4%A7%E7%B5%B1%E9%A0%98%E3%81%8C%E6%8E%A8%E3%81%97%E9%80%B2%E3%82%81%E3%82%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/1114518418036268/",
     "https://www.facebook.com/keisuke.murakami.56/posts/%E6%9D%B1%E4%BA%AC%E9%A7%85%E3%81%9D%E3%81%B0%E3%81%AE%E4%B8%B8%E5%96%84%E3%81%A7%E6%96%B0%E5%9C%B0%E6%96%B9%E5%89%B5%E7%94%9F%E8%AB%96%E3%81%8C3%E7%AE%87%E6%89%80%E3%81%A7%E8%A1%A8%E8%A1%A8%E7%B4%99%E3%82%92%E8%A6%8B%E3%81%9B%E3%81%A6%E5%B9%B3%E7%A9%8D%E3%81%BF%E3%81%95%E3%82%8C%E3%81%A6%E3%81%BE%E3%81%97%E3%81%9F%E3%81%A8%E3%81%A6%E3%82%82%E5%AC%89%E3%81%97%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%A7%E3%81%99%E8%B2%B7%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E7%9A%86%E6%A7%98%E6%9C%AC%E5%BD%93%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F-%E8%B2%A9%E5%A3%B2%E9%96%8B%E5%A7%8B%E6%97%A5%E5%BD%93%E6%97%A5%E3%81%AF%E9%8A%80/29278617548466494/",
-    "https://www.facebook.com/help/463983701520800?locale=ja_JP",
-    "https://www.facebook.com/groups/508567643314991/posts/2325125881659149/",
-    "https://www.facebook.com/shizukaterata/?locale=ps_AF",
     "https://www.facebook.com/tvasahinews/videos/%E3%83%90%E3%83%B3%E3%82%B9%E5%89%AF%E5%A4%A7%E7%B5%B1%E9%A0%98%E5%A4%A7%E6%95%97%E3%81%AE%E7%90%86%E7%94%B1%E3%81%AF%E6%88%A6%E4%BA%89%E7%B1%B3%E6%94%BF%E6%A8%A9%E4%B8%AD%E6%9E%A2%E3%81%AB%E3%81%99%E3%81%8D%E3%81%BE%E9%A2%A8%E3%82%A4%E3%83%A9%E3%83%B3%E6%88%A6%E4%BA%89%E3%81%AE%E8%A1%8C%E6%96%B9%E3%81%AF-%E4%B8%AD%E9%96%93%E9%81%B8%E6%8C%99%E3%81%A7%E6%83%A8%E6%95%97%E5%BE%8C%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97%E5%A4%A7%E7%B5%B1%E9%A0%98%E3%81%8C%E5%88%9D%E3%82%81%E3%81%A6%E5%85%AC%E3%81%AE%E5%A0%B4%E3%81%AB%E5%A7%BF%E3%82%92%E7%8F%BE%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%81%9D%E3%81%AE%E5%A0%B4%E3%81%AB%E3%81%84%E3%81%9F%E8%A8%98%E8%80%85%E3%81%9F%E3%81%A1%E3%81%AE%E4%B8%80%E7%95%AA%E3%81%AE%E9%96%A2/2992313411103047/",
-    "https://www.facebook.com/kitamura1973/posts/%E5%90%88%E4%BD%B5%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E5%B9%B3%E6%88%907%E5%B9%B4%E7%88%B6%E3%81%A8%E5%85%B1%E3%81%AB%E5%89%B5%E6%A5%AD%E3%81%97%E3%81%9F%E7%A4%BE%E4%BC%9A%E7%A6%8F%E7%A5%89%E6%B3%95%E4%BA%BA%E7%91%9E%E9%B3%B3%E4%BC%9A%E3%81%8A%E9%99%B0%E6%A7%98%E3%81%A731%E5%B9%B4%E3%81%AB%E3%82%8F%E3%81%9F%E3%82%8A%E9%AB%98%E9%BD%A2%E8%80%85%E4%BB%8B%E8%AD%B7%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%92%E6%8F%90%E4%BE%9B%E3%81%97%E3%81%A6%E3%81%BE%E3%81%84%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%9D%E3%81%97%E3%81%A6%E4%BB%8A%E8%88%AC%E5%BD%93%E6%B3%95%E4%BA%BA%E3%81%AF%E7%A4%BE%E4%BC%9A%E7%A6%8F%E7%A5%89%E6%B3%95%E4%BA%BA%E3%81%93%E3%81%A8%E3%81%AE%E6%B5%B7/26352005437791377/",
-    "https://www.facebook.com/JapanBearForestSociety/posts/-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%8B%89%E5%BC%B7%E4%BC%9A%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E9%83%BD%E3%81%AE%E3%82%AF%E3%83%9E%E5%AF%BE%E7%AD%96%E3%81%93%E3%81%AE%E3%81%BE%E3%81%BE%E3%81%A7%E3%81%84%E3%81%84%E6%9D%B1%E4%BA%AC%E9%83%BD%E3%81%8C%E7%AC%AC1%E6%9C%9F-%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%AC%AC%E4%BA%8C%E7%A8%AE%E3%83%84%E3%82%AD%E3%83%8E%E3%83%AF%E3%82%B0%E3%83%9E%E7%AE%A1%E7%90%86%E8%A8%88%E7%94%BB%E4%B8%AD%E9%96%93%E3%81%AE%E3%81%BE%E3%81%A8%E3%82%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%83%91%E3%83%96%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E6%84%8F%E8%A6%8B%E5%8B%9F%E9%9B%86%E3%82%92%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%84/1545662320928410/",
-    "https://www.facebook.com/mhlw.japan/posts/%E5%85%A8%E5%9B%BD%E7%9A%84%E3%81%AB%E3%81%BB%E3%81%BC%E3%81%99%E3%81%B9%E3%81%A6%E3%81%AE%E5%9C%B0%E5%9F%9F%E3%81%A7%E6%96%B0%E8%A6%8F%E6%84%9F%E6%9F%93%E8%80%85%E6%95%B0%E3%81%8C%E6%80%A5%E9%80%9F%E3%81%AB%E5%A2%97%E5%8A%A0%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E3%81%AB%E7%B5%8C%E9%A8%93%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E3%81%A7%E6%84%9F%E6%9F%93%E3%81%8C%E6%8B%A1%E5%A4%A7%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E6%84%9F%E6%9F%93%E5%AF%BE%E7%AD%96%E3%82%92%E5%BE%B9%E5%BA%95%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8F%E3%81%A8%E3%81%A8%E3%82%82%E3%81%AB%E3%81%AA%E3%81%AB%E3%82%88%E3%82%8A%E3%82%82%E4%BA%BA%E6%B7%B7%E3%81%BF%E3%81%AB%E3%81%AF%E8%BF%91/6392971244077138/",
-    "https://www.facebook.com/takaichisanae/posts/%E6%B6%88%E8%B2%BB%E8%80%85%E7%89%A9%E4%BE%A1%E6%8C%87%E6%95%B0%E3%81%A7%E3%81%AF%E6%B6%88%E8%B2%BB%E8%80%85%E7%89%A9%E4%BE%A1%E3%81%AE%E6%B8%AC%E5%AE%9A%E7%B2%BE%E5%BA%A6%E3%81%AE%E7%B6%AD%E6%8C%81%E5%90%91%E4%B8%8A%E3%81%A8%E7%89%A9%E4%BE%A1%E6%8C%87%E6%95%B0%E3%81%AE%E6%9C%89%E7%94%A8%E6%80%A7%E3%81%AE%E7%A2%BA%E4%BF%9D%E3%81%AE%E8%A6%B3%E7%82%B9%E3%81%8B%E3%82%895%E5%B9%B4%E3%81%94%E3%81%A8%E3%81%AB%E5%9F%BA%E6%BA%96%E6%94%B9%E5%AE%9A%E3%82%92%E8%A1%8C%E3%81%84%E6%8E%A1%E7%94%A8%E3%81%99%E3%82%8B%E5%93%81%E7%9B%AE%E3%82%84%E3%82%A6%E3%82%A8%E3%82%A4%E3%83%88%E3%81%AA%E3%81%A9%E3%82%92%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E5%85%88%E6%97%A58%E6%9C%887/1421394043419578/"
+    "https://www.facebook.com/shizukaterata/?locale=ps_AF",
+    "https://www.facebook.com/takaichisanae/posts/%E7%89%A9%E4%BE%A1%E9%AB%98%E5%AF%BE%E7%AD%963-%E8%B6%B3%E5%85%83%E3%81%8B%E3%82%89%E4%BB%8A%E5%BE%8C%E3%81%AB%E5%90%91%E3%81%91%E3%81%A6%E3%81%AE%E5%8F%96%E7%B5%84%E3%82%82%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99-%E3%81%93%E3%81%AE%E5%A4%8F7-9%E6%9C%88%E6%A8%99%E6%BA%96%E7%9A%84%E3%81%AA%E3%81%94%E5%AE%B6%E5%BA%AD%E3%81%A7%E3%81%AF3%E3%81%8B%E6%9C%88%E3%81%A75000%E5%86%86%E7%A8%8B%E5%BA%A6%E3%81%AE%E9%9B%BB%E6%B0%97%E3%82%AC%E3%82%B9%E6%96%99%E9%87%91%E6%94%AF%E6%8F%B4%E3%82%92%E5%AE%9F%E6%96%BD%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E5%85%88%E6%9C%88%E3%81%BE%E3%81%A7%E3%81%AE%E5%9B%BD%E4%BC%9A%E3%81%A7/1415271164031866/",
+    "https://ja-jp.facebook.com/help/fblite/463983701520800",
+    "https://www.facebook.com/y.seniorwriters/videos/%E9%87%8D%E8%A6%81%E6%80%A7%E3%82%92%E5%A2%97%E3%81%99%E6%83%85%E5%A0%B1%E7%A9%BA%E9%96%93%E3%81%AE%E5%88%86%E6%9E%90%E8%80%85%E3%81%AB%E7%95%B0%E8%89%B2%E3%81%AE%E7%B5%8C%E6%AD%B4%E3%82%92%E6%8C%81%E3%81%A4%E4%BA%BA%E7%89%A9%E3%81%8C%E3%81%84%E3%81%BE%E3%81%99%E3%83%A9%E3%82%B0%E3%83%93%E3%83%BC%E3%81%AE%E5%90%8D%E9%96%80%E5%A4%A7%E5%AD%A6%E3%81%A7%E6%97%A5%E6%9C%AC%E4%B8%80%E3%82%92%E3%81%A4%E3%81%8B%E3%81%BF%E7%A5%9E%E6%88%B8%E8%A3%BD%E9%8B%BC%E3%81%A7%E3%82%82%E3%83%97%E3%83%AD%E9%81%B8%E6%89%8B%E3%81%A8%E3%81%97%E3%81%A6%E6%B4%BB%E8%BA%8D%E3%81%97%E3%81%9F%E9%AB%98%E6%A3%AE%E9%9B%85%E5%92%8C%E3%81%95%E3%82%93%E3%81%A7%E3%81%99%E8%A4%87%E9%9B%91%E5%8C%96%E3%81%99%E3%82%8B%E6%83%85%E5%A0%B1%E7%A9%BA%E9%96%93/2016132245935987/",
+    "https://www.facebook.com/photo.php?fbid=40178814608432620&set=a.549956211745285&type=3",
+    "https://www.facebook.com/docomo.official/posts/%E4%B8%80%E9%83%A8%E5%A0%B1%E9%81%93%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%8D%E9%81%A9%E5%88%87%E3%81%AA%E3%81%8A%E5%AE%A2%E6%A7%98%E5%BF%9C%E5%AF%BE%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3-%E3%81%93%E3%81%AE%E3%81%9F%E3%81%B3%E5%A0%B1%E9%81%93%E3%81%AB%E3%81%82%E3%82%8B%E3%82%88%E3%81%86%E3%81%AA%E3%81%8A%E5%AE%A2%E6%A7%98%E3%82%92%E4%BE%AE%E8%BE%B1%E3%81%97%E3%81%9F%E4%B8%8D%E9%81%A9%E5%88%87%E3%81%AA%E5%BF%9C%E5%AF%BE%E3%81%8C%E7%99%BA%E7%94%9F%E3%81%97%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AB%E3%81%94%E4%B8%8D%E5%BF%AB%E3%81%AA%E6%80%9D%E3%81%84%E3%82%92%E3%81%95%E3%81%9B%E3%81%A6%E3%81%97%E3%81%BE%E3%81%A3%E3%81%9F%E3%81%93%E3%81%A8%E3%81%AF%E8%AA%A0%E3%81%AB%E7%94%B3%E3%81%97/2778265785586852/",
+    "https://www.facebook.com/KiyoharaKeikoMitaka/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -968,39 +968,39 @@
   {
    "query": "データ報道の誤りの防ぎ方（表が全部そろっているかの照合・行数・限界の欄の書き方） note 社長",
    "results": [
-    "https://note.com/fancy_heron5928/n/nc7077e12c4de",
-    "https://note.com/ai_hisho_sena/n/n731f15f2aa22",
-    "https://note.com/kite0510/n/n50f5dd154720",
-    "https://sac-simpleclear.com/home/column/ai-excel-shippai-kensan/",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://note.com/yakanhenshu/n/n80ab701a89fb",
-    "https://note.com/aiyoroz/n/n57e73468dba6",
-    "https://news.web.nhk/newsweb",
-    "https://jp.smartsheet.com/node/102729",
-    "https://note.com/moonlightmanager/n/n143435aee501"
+    "https://note.com/lucky_allium8251/n/nea198e79c876",
+    "https://note.com/writer_pr/n/n92273b287632",
+    "https://qiita.com/shotacure/items/48f8019d8185f8b55c8c",
+    "https://www.publication.law.nihon-u.ac.jp/pdf/journalism/journalism_24/all.pdf",
+    "https://research.konicaminolta.com/jp/wp-content/uploads/2022/03/vol19_fullpaper-1.pdf",
+    "https://www.kanazawa-gu.ac.jp/college/wp-content/uploads/2020/04/kgc_kiyou202003.pdf",
+    "https://www.publication.law.nihon-u.ac.jp/pdf/journalism/journalism_13/all.pdf",
+    "https://note.com/moonlightmanager/n/n143435aee501",
+    "https://2nd-core.com/reduce-input-errors/",
+    "https://note.com/pochipo/n/n44e5cf7bd0c9"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 14
   },
   {
    "query": "データ報道の誤りの防ぎ方（表が全部そろっているかの照合・行数・限界の欄の書き方） X 投稿",
    "results": [
-    "https://www.soumu.go.jp/main_content/000723626.pdf",
-    "https://support.claris.com/s/article/SNS-%E3%81%A7%E8%A9%B1%E9%A1%8C%E3%81%AE%E7%B7%8F%E5%8B%99%E7%9C%81%E3%83%87%E3%83%BC%E3%82%BF%E8%A1%A8%E8%A8%98%E6%96%B9%E6%B3%95%E3%81%AE%E7%B5%B1%E4%B8%80%E3%83%AB%E3%83%BC%E3%83%AB%E5%AF%BE%E5%BF%9C-%E3%81%9D%E3%82%8C-Claris-FileMaker-%E3%81%A7%E3%82%84%E3%81%A3%E3%81%A1%E3%82%83%E3%81%84%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B?language=ja",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://exceljoshi.cocoo.co.jp/media/excel-date-entry-rule",
+    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
+    "https://dxpo.jp/college/front/x-algorithm.html",
+    "https://slownews.com/n/nded781886683",
     "https://www.siteengine.co.jp/",
-    "https://qiita.com/spumoni/items/bdddb8a0991ebcc9ff56",
-    "https://jp.smartsheet.com/node/102729",
-    "https://www.amed.go.jp/content/000034153.pdf",
-    "https://x.com/kawai_design/status/2126609543190692058",
+    "https://www.wantedly.com/companies/liddell/post_articles/985591",
+    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "https://note.com/daigo_miyoshi/n/n042ee29b1a39",
+    "https://arxiv.org/abs/2211.16305",
+    "https://note.com/yanabo/n/nb5b0e736eeb1",
     "https://2nd-core.com/reduce-input-errors/"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1011,23 +1011,22 @@
     "https://www.linkedin.com/pulse/ai-assisted-investigative-journalism-pakistan-practical-aleem-xbj0f",
     "https://www.linkedin.com/pulse/how-review-research-paper-complete-reviewer-checklist-aleem-6d57f",
     "https://www.linkedin.com/pulse/ai-assisted-investigative-journalism-pakistan-practical-aleem-ajkgf",
-    "https://www.linkedin.com/in/julie-j-lee",
     "https://www.linkedin.com/in/katrventura",
     "https://www.linkedin.com/in/youyouz",
     "https://www.linkedin.com/in/surya-mattu",
     "https://www.linkedin.com/in/simonrogersjournalist",
     "https://www.linkedin.com/in/meredithbroussard",
-    "https://www.linkedin.com/in/maxsiegelbaum"
+    "https://www.linkedin.com/in/maxsiegelbaum",
+    "https://www.linkedin.com/in/aaronmkessler"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 12,
+ "runs": 13,
  "first_researched_at": "2026-11-06T20:09:01.989592+00:00"
 }

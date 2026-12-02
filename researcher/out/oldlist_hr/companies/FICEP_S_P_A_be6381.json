@@ -1,0 +1,442 @@
+{
+ "name": "FICEP S.P.A.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T20:52:17.724401+00:00",
+ "official_url": "https://ficepgroup.com/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Ficep Group | World Leader in CNC Machines Production",
+    "url": "https://ficepgroup.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We have become the largest producer in the world today of automated systems for the fabrication of structural steel, plate and an outstanding producer of equipment for the forging industry.",
+    "url": "https://ficepgroup.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "For over nine decades, the name Ficep has been synonymous with an international and worldwide presence, with a wide network of subsidiaries and agencies.",
+    "url": "https://ficepgroup.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Take advantage of our research system which will guide you step by step in identifying the best product to satisfy your needs.",
+    "url": "https://ficepgroup.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Get in contact with our skilled personnel who will be able to understand your production needs.",
+    "url": "https://ficepgroup.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Stand-alone machines and fully automatic lines for the processing of structural steel from the raw material to the finished piece.",
+    "url": "https://ficepgroup.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "and supporting you in optimizing your production process.",
+    "url": "https://ficepgroup.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "FICEP AT EUROBLECH AND FABTECH: TWO MAJOR EVENTS, ONE VISION FOR THE FUTURE OF STEEL PROCESSING",
+    "url": "https://ficepgroup.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Fill-in this form for any question, request or proposal, we will be pleased to answer to you as soon as possible.",
+    "url": "https://ficepgroup.com/en/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Commercial & industrial structures",
+    "url": "https://ficepgroup.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "MA.KE: A NEW INDUSTRIAL ECOSYSTEM TAKES SHAPE AT FICEP",
+    "url": "https://ficepgroup.com/en/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "For over nine decades, the name Ficep has been synonymous with an international and worldwide presence, with a wide network of subsidiaries and agencies.",
+    "url": "https://ficepgroup.com/en/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "FICEP S.p.A. | LinkedIn — FICEP S.p.A. | LinkedIn LinkedIn https://www.linkedin.com > ficep",
+    "url": "https://www.linkedin.com/company/ficep",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for Ficep ...Ficep Corporation Information - RocketReachFicep 2026 Company Profile: Valuation, Funding & Investors ...Ficep Corporation: Revenue, Competitors, Alternatives - GrowjoFicep - 2026 Company Profile, Team, Funding & Financials - TracxnFICEP Group Stock Price, Funding, Valuation, Revenue ... — Oct 19, 2026 · Ficep is classified as operat",
+    "url": "https://incfact.com/company/ficep-foresthill-md/",
+    "pass": 3
+   },
+   {
+    "quote": "Ficep Corporation Information - RocketReachFicep 2026 Company Profile: Valuation, Funding & Investors ...Ficep Corporation: Revenue, Competitors, Alternatives - GrowjoFicep - 2026 Company Profile, Team, Funding & Financials - TracxnFICEP Group Stock Price, Funding, Valuation, Revenue ... — Founded in October 2002, Ficep Corporation is the North American subsidiary of Ficep S.p.A., established to m",
+    "url": "https://rocketreach.co/ficep-corporation-profile_b5d4f7e9f42e3933",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "FICEP S.p.A. - LinkedIn Headquartered in Varese, Italy, Ficep is the leading manufacturer of machine tools for the steel construction fabrication industry with customers in nearly 90 countries globally.",
+    "url": "https://www.linkedin.com/company/ficep",
+    "pass": 3
+   },
+   {
+    "quote": "FICEP Corporation | USA | LinkedIn Founded in October 2002, Ficep Corporation is the North American subsidiary of Ficep S.p.A., established to meet the sales, service, and manufacturing needs of the structural steel...",
+    "url": "https://www.linkedin.com/company/ficep-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Barbara Colombo - CEO, Ficep spa | LinkedInFICEP ME - Manufacturing of CNC machines for Steel ...FICEP Hong Kong - LinkedInFICEP UK Ltd - LinkedIn CEO, Ficep spa · Esperienza: FICEP · Formazione: Università Bocconi · Località: Gazzada Schianno · Più di 500 collegamenti su LinkedIn. Vedi il profilo di Barbara Colombo su LinkedIn, una... Manufacturing of CNC machines for Steel Construction · FICEP M",
+    "url": "https://it.linkedin.com/in/barbara-colombo-33279b3b",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ficepgroup.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ficep-jp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.directindustry.com/ja/prod/ficep-14587.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ficep-jp.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vJr2VsQ3ygY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ficep-jp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/ja/brands/ficep",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ficep",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/channel/UC4RbMphLv8onjedunGO0M_Q",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=oQ2LYEMy-KY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.paperlessparts.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.com/resources/content-library/case-study/archive/prince-industries-uses-flexible-manufacturing-system-to-quickly-bring-products-to-market-/624",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whop.com/blog/reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getzendo.io/blog/best-white-label-software-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/ficep-corporation",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/ficep-foresthill-md/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/ficep-corporation-profile_b5d4f7e9f42e3933",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/291803-50",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ficep",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ficep-corporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/barbara-colombo-33279b3b",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FICEP S.P.A. 日本 導入",
+   "results": [
+    "https://ficep-jp.com/",
+    "https://www.directindustry.com/ja/prod/ficep-14587.html",
+    "https://ficep-jp.com/about/",
+    "https://www.youtube.com/watch?v=vJr2VsQ3ygY",
+    "https://jp.linkedin.com/posts/christian-colombo-64ba792_%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E6%A6%82%E8%A6%81-ficep%E3%81%AEceo%E3%81%A7%E3%81%82%E3%82%8B%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3%E3%82%B3%E3%83%AD%E3%83%B3%E3%83%9C%E6%B0%8F%E3%81%AFinternational-activity-7288946197484953600-2uOq",
+    "https://www.nuova-idropress.com/ja/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/%E5%AE%9F%E7%9F%A7%E3%81%8E%E5%BD%A2%E7%8A%B6%E5%8A%A0%E5%B7%A5%E6%A9%9F/",
+    "https://machine-sanyo.com/works/",
+    "https://mono.ipros.com/product/detail/2000489572/",
+    "https://jimtof.nikkan.co.jp/article/00004100",
+    "https://ficepgroup.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "FICEP S.P.A. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ficepgroup.com/en/",
+    "https://ficepgroup.com/ficep-corporation/",
+    "https://ficep-jp.com/",
+    "https://www.machinetools.com/ja/brands/ficep",
+    "https://jp.linkedin.com/in/osamu-suzuki-10937a18a",
+    "https://ficep-jp.com/network/",
+    "https://ficepgroup.com/ficep-corporation/company/",
+    "https://www.directindustry.com/ja/prod/ficep-14587.html",
+    "https://compalyze.co.jp/company/7120001208656"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "FICEP S.P.A. Japan",
+   "results": [
+    "https://ficepgroup.com/en/company/ficep-group/",
+    "https://www.linkedin.com/company/ficep",
+    "https://ficepgroup.com/en/",
+    "https://www.youtube.com/channel/UC4RbMphLv8onjedunGO0M_Q",
+    "https://ficep-jp.com/",
+    "https://www.machinetools.com/en/companies/1532-ficep-spa",
+    "https://www.youtube.com/watch?v=oQ2LYEMy-KY",
+    "https://www.instagram.com/ficepspa/",
+    "https://x.com/FICEP",
+    "https://jp.linkedin.com/company/ficep-japan-corp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "FICEP S.P.A. manufacturing customer case study",
+   "results": [
+    "https://www.youtube.com/watch?v=oQ2LYEMy-KY",
+    "https://www.paperlessparts.com/case-studies/",
+    "https://ficepgroup.com/en/references/tekfen-ceyhan-manufacturing-facilities-continue-to-select-ficep-s-p-a-to-advance-their-fabrication-efficiency/",
+    "https://www.makino.com/resources/content-library/case-study/archive/prince-industries-uses-flexible-manufacturing-system-to-quickly-bring-products-to-market-/624",
+    "https://www.fergusonindustrial.com/case-studies/",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.diva-portal.org/smash/get/diva2:1779357/FULLTEXT01.pdf",
+    "https://fr.linkedin.com/company/ficep",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://3dprint.com/wp-content/uploads/2021/11/FICEPS-Case-Study-Gated.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FICEP S.P.A. white label OR reseller OR partner program",
+   "results": [
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://whop.com/blog/reseller-programs/",
+    "https://getzendo.io/blog/best-white-label-software-to-resell/",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.appypie.com/blog/best-website-reseller-programs",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/enroll-as-indirect-reseller"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FICEP S.P.A. founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/ficep-corporation",
+    "https://incfact.com/company/ficep-foresthill-md/",
+    "https://rocketreach.co/ficep-corporation-profile_b5d4f7e9f42e3933",
+    "https://pitchbook.com/profiles/company/291803-50",
+    "https://growjo.com/company/Ficep_Corporation",
+    "https://tracxn.com/d/companies/ficep/__KhJEySH_6w2F0WMH0qVz3OshWesRGjDebeMQp4MajEY",
+    "https://www.cbinsights.com/company/ficep-group/financials"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com FICEP S.P.A.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com FICEP S.P.A.",
+   "results": [
+    "https://x.com/ficep",
+    "https://x.com/FICEP/status/2118734864224600262",
+    "https://x.com/FICEP/status/2105243814860337357",
+    "https://x.com/FICEP/status/2102008085879411141",
+    "https://x.com/FICEP/status/2119820737225613382",
+    "https://x.com/FICEP/status/2102412907099177421",
+    "https://x.com/FICEP/status/2124850663792234802"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com FICEP S.P.A.",
+   "results": [
+    "https://www.linkedin.com/company/ficep",
+    "https://www.linkedin.com/company/ficep-corporation",
+    "https://it.linkedin.com/company/ficep-me",
+    "https://it.linkedin.com/in/barbara-colombo-33279b3b",
+    "https://lb.linkedin.com/in/ficep-me-8539a2116",
+    "https://hk.linkedin.com/company/ficep-hong-kong",
+    "https://uk.linkedin.com/company/ficepukltd"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com FICEP S.P.A.",
+   "results": [
+    "https://www.facebook.com/ficepspa/",
+    "https://www.facebook.com/ficepcorp/",
+    "https://www.facebook.com/ficepspa/photos/-𝗧𝗛𝗘-𝗙𝗨𝗧𝗨𝗥𝗘-𝗢𝗙-𝗜𝗡𝗗𝗨𝗦𝗧𝗥𝗜𝗔𝗟-𝗣𝗥𝗢𝗗𝗨𝗖𝗧𝗜𝗢𝗡-𝗦𝗧𝗔𝗥𝗧𝗦-𝗪𝗜𝗧𝗛-𝗠𝗔-𝗞𝗘manufacturing-is-evolving-/1645342044257739/",
+    "https://www.facebook.com/ficepspa/photos/𝗔𝗱𝘃𝗮𝗻𝗰𝗲𝗱-𝗧𝗼𝗽-𝗖𝗼𝗮𝘁𝗶𝗻𝗴-𝗦𝗼𝗹𝘂𝘁𝗶𝗼𝗻𝘀-𝗳𝗼𝗿-𝗦𝘁𝗲𝗲𝗹-𝗖𝗼𝗻𝘀𝘁𝗿𝘂𝗰𝘁𝗶𝗼𝗻-️️ficep-in-cooperation-wit/1603161211809156/",
+    "https://www.facebook.com/ficepspa/posts/-𝗕𝗜𝗠𝗨-𝟮𝟬𝟮𝟲-𝗙𝗜𝗖𝗘𝗣-𝗶𝘀-𝗰𝗼𝗺𝗶𝗻𝗴-𝘁𝗼-𝗠𝗶𝗹𝗮𝗻-𝗛𝗮𝗹𝗹-𝟮𝟰-𝗕𝗼𝗼𝘁𝗵-𝗗𝟬𝟳-𝗢𝗰𝘁𝗼𝗯𝗲𝗿-𝟭𝟯𝟭𝟲-𝗠𝗶𝗹𝗮𝗻-𝗜𝘁𝗮𝗹𝘆di/1699356162189660/",
+    "https://www.facebook.com/ficepspa/posts/-𝗞𝗲𝗲𝗽-𝘆𝗼𝘂𝗿-𝗳𝗼𝗿𝗴𝗶𝗻𝗴-𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻-𝗿𝘂𝗻𝗻𝗶𝗻𝗴-𝗮𝘁-𝗽𝗲𝗮𝗸-𝗽𝗲𝗿𝗳𝗼𝗿𝗺𝗮𝗻𝗰𝗲-𝘄𝗶𝘁𝗵-𝗙𝗜𝗖𝗘𝗣-𝗠𝗮𝗶𝗻𝘁𝗲𝗻𝗮𝗻𝗰𝗲/1619151926876751/",
+    "https://www.facebook.com/ficepspa/videos/-𝗞𝗥𝗢𝗡𝗢𝗦-𝗘𝗡𝗧𝗘𝗥𝗦-𝗧𝗛𝗘-𝗣𝗜𝗣𝗘-𝗪𝗢𝗥𝗟𝗗designed-for-𝗽𝗹𝗮𝘁𝗲-𝗽𝗿𝗼𝗰𝗲𝘀𝘀𝗶𝗻𝗴-𝗙𝗜𝗖𝗘𝗣-𝗞𝗥𝗢𝗡𝗢𝗦-can-also/28168865402806594/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FICEP S.P.A. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ficepgroup.com/en/company/",
+    "https://it.linkedin.com/in/barbara-colombo-33279b3b",
+    "https://www.linkedin.com/in/giuseppe-riva-3a09022",
+    "https://ficepgroup.com/en/company/who-we-are/",
+    "https://www.crunchbase.com/person/christian-colombo-8882",
+    "https://it.linkedin.com/in/christian-colombo-64ba792"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FICEP S.P.A. X 投稿",
+   "results": [
+    "https://x.com/ficep",
+    "https://x.com/FICEP/status/2118734864224600262",
+    "https://x.com/FICEP/status/2119820737225613382",
+    "https://ficepgroup.com/en/",
+    "https://x.com/FICEP/status/2122676354776781210",
+    "https://x.com/FICEP/status/2102008085879411141",
+    "https://www.instagram.com/p/DecHvcRlUW1/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

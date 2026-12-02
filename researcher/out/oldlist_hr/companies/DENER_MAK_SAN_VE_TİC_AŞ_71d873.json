@@ -1,0 +1,365 @@
+{
+ "name": "DENER MAK. SAN VE TİC AŞ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T21:20:42.333731+00:00",
+ "official_url": "https://dener.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "IDA, Good Design, European Product Design, DIA ve Design Turkey gibi prestijli platformlardan aldığımız ödüller,",
+    "url": "https://tr.dener.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://maktekkonya.com/en/exhibitor-list/dener-mak-san-ve-tic-as-163047-3264",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "International Industrial Forum",
+    "url": "https://tr.dener.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DENER MAK. SAN VE TİC AŞ - Maktek Konya — Bugün 86 ülkeye ihracat yapmakta ve elektrikli servo abkant üretiminde dünyada ilk iki üreticiden biridir. 1500’ü aşkın tedarikçiyle çalışmakta, yerli üretim ve nitelikli iş gücüyle hem ekonomiye hem beşeri sermayeye katkı sağlamaktadır.",
+    "url": "https://maktekkonya.com/katilimci-listesi/dener-mak-san-ve-tic-as-163047-3264",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://tr.dener.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.dener.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://denerusa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in.dener.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.dener.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://denerusa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/exhibitor-list/dener-mak-san-ve-tic-as-163047-3264",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.dener.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://denerusa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in.dener.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/katilimci-listesi/dener-mak-san-ve-tic-as-163047-3264",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.dener.com/sayfa/103/mission-and-vision",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thefabricator.com/directory/showroom/dener-makina-san-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.dener.com/sayfa/101/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/dener-makina-profile_b45c1caffc6f63e1",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/en/denermakina/hakkimizda",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/dener-makina/81890573",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.dener.com/sayfa/101/about-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DENER MAK. SAN VE TİC AŞ 日本 導入",
+   "results": [
+    "https://en.dener.com/",
+    "https://denerusa.com/",
+    "https://in.dener.com/",
+    "https://dener.com/",
+    "http://www.denerteknoloji.com/",
+    "https://www.emis.com/php/company-profile/TR/Dener_Makina_AS_en_3328920.html",
+    "https://www.maktekfuari.com/en/exhibitor-list/dener-mak-san-ve-tic-as-149389-3162"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DENER MAK. SAN VE TİC AŞ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://en.dener.com/",
+    "https://denerusa.com/",
+    "https://maktekkonya.com/en/exhibitor-list/dener-mak-san-ve-tic-as-163047-3264",
+    "https://www.maktekfuari.com/brand/dener-mak-san-ve-tic-as",
+    "https://maktekkonya.com/katilimci-listesi/dener-mak-san-ve-tic-as-163047-3264",
+    "https://www.maktekfuari.com/en/exhibitor-list/dener-mak-san-ve-tic-as-149389-3162"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DENER MAK. SAN VE TİC AŞ Japan",
+   "results": [
+    "https://en.dener.com/",
+    "https://denerusa.com/",
+    "https://in.dener.com/",
+    "https://dener.com/",
+    "http://www.denerteknoloji.com/",
+    "https://www.emis.com/php/company-profile/TR/Dener_Makina_AS_en_3328920.html",
+    "https://en.dener.com/sayfa/101/about-us"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DENER MAK. SAN VE TİC AŞ manufacturing customer case study",
+   "results": [
+    "https://maktekkonya.com/katilimci-listesi/dener-mak-san-ve-tic-as-163047-3264",
+    "https://en.dener.com/sayfa/103/mission-and-vision",
+    "https://www.thefabricator.com/directory/showroom/dener-makina-san-tic-ltd-sti",
+    "https://en.dener.com/sayfa/101/about-us",
+    "https://dener.com/iletisim/",
+    "https://maktekkonya.com/en/exhibitor-list/dener-mak-san-ve-tic-as-163047-3264",
+    "http://www.denerteknoloji.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DENER MAK. SAN VE TİC AŞ white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://aws.amazon.com/partners/programs/",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DENER MAK. SAN VE TİC AŞ founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/dener-makina-profile_b45c1caffc6f63e1",
+    "https://www.makinaturkiye.com/en/denermakina/hakkimizda",
+    "https://www.zoominfo.com/c/dener-makina/81890573",
+    "https://en.dener.com/sayfa/101/about-us",
+    "https://www.crunchbase.com/organization/dener-makina",
+    "https://www.linkedin.com/company/dener-makina",
+    "https://www.emis.com/php/company-profile/TR/Dener_Makina_AS_en_3328920.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DENER MAK. SAN VE TİC AŞ",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/kakio_ja",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/draft_hakkutsu/n/nc5837ff147d7",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DENER MAK. SAN VE TİC AŞ",
+   "results": [
+    "https://x.com/denermachinery",
+    "https://x.com/denersan1",
+    "https://x.com/NACEMakine",
+    "https://x.com/odaksanpressol",
+    "https://x.com/sedat_arisoy_/status/2036458357997887846",
+    "https://x.com/merkezmotor1",
+    "https://x.com/goktimdernegi/status/2062570492444238243"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DENER MAK. SAN VE TİC AŞ",
+   "results": [
+    "https://www.linkedin.com/company/dener-makina",
+    "https://tr.linkedin.com/company/dnrdema",
+    "https://www.linkedin.com/company/tedmak",
+    "https://tr.linkedin.com/in/dener-europe-a37786153",
+    "https://tr.linkedin.com/company/deren-ambalaj-san-ve-tic-as",
+    "https://tr.linkedin.com/company/denparmakina",
+    "https://tr.linkedin.com/company/dener-makine-ar-ge-merkezi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DENER MAK. SAN VE TİC AŞ",
+   "results": [
+    "https://www.facebook.com/denermachinery/",
+    "https://www.facebook.com/denermachinery/videos/dener-ile-maktek-avrasyada-buluşalımdener-maktek-avrasya-2026da-sac-metal-işleme/1585316825821776/",
+    "https://www.facebook.com/mak.dener/",
+    "https://www.facebook.com/denermachinery/posts/dener-sheet-metal-working-machinesdener-sac-işleme-makineleri-wwwdenercom/1458611820876095/",
+    "https://www.facebook.com/denermachinery/posts/-tüyap-konya-fair-center️-october-8-11-2025were-on-the-second-day-of-the-maktek-/1421815253284429/",
+    "https://www.facebook.com/netmakcomtr/",
+    "https://www.facebook.com/denizhidrolik/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DENER MAK. SAN VE TİC AŞ note 社長",
+   "results": [
+    "https://en.dener.com/",
+    "https://dener.com/",
+    "http://www.denerteknoloji.com/",
+    "https://denerusa.com/",
+    "https://www.emis.com/php/company-profile/TR/Dener_Makina_AS_en_3328920.html",
+    "https://in.dener.com/",
+    "https://www.instagram.com/denermachinery/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DENER MAK. SAN VE TİC AŞ X 投稿",
+   "results": [
+    "https://x.com/denermachinery",
+    "https://tr.dener.com/",
+    "http://www.denerteknoloji.com/",
+    "https://dener.com/",
+    "https://www.instagram.com/denermachinery/",
+    "https://denerusa.com/",
+    "https://machineer.com.tr/tr/firmalar/dener-mak"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

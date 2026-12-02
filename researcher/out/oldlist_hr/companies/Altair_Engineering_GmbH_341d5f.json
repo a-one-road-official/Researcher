@@ -1,0 +1,504 @@
+{
+ "name": "Altair Engineering GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜CAE/topology optimization｜未接触",
+ "researched_at": "2026-12-02T20:45:22.582020+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Enhancing Manufacturing Efficiency",
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Equipment & Supplies",
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Modern Manufacturing Methods",
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Reliable Eyes for 24/7 Industrial Monitoring Video...",
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "To improve efficiency of its stamping processes for future production runs, Ford Mexico worked with Altair to explore the possibility of using Altair's machine learning and predictive analytics solution to support its business objectives. Authors: John Fisher, Senior Sales Director EMEA, Altair & Alberto Ochoa Frías, D&R and Stamping Process Engineer, Ford",
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Leveraging Digital Twin Technology to Improve Innovation",
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "No matter how it is applied and what use case it might have, a digital twin can help organizations ensure best performance and enable predictive maintenance",
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "April 2019",
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "April 2017",
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "April 22, 2026",
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "April 14, 2026",
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "L60 Thermocouple Fine Wire Welder Precision welding...",
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "April 8, 2026",
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Brady Express Labels App: Easily create & print...",
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Reliable Eyes for 24/7 Industrial Monitoring Video...",
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Altair Engineering GmbH - IEN Europe — Altair Engineering GmbH - IEN Europe IEN Europe https://www.ien.eu > company > altair...",
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Altair Engineering GmbH || Current - ETMM — Altair Engineering GmbH || Current - ETMM ETMM https://www.etmm-online.com > altair...",
+    "url": "https://www.etmm-online.com/altair-engineering-gmbh-c-188401/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/about/businesses/digital-industries/altair/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/technology/design-simulation/?__hstc=71537228.f015287f43e9bf762ec7d447cf7dbed0.1752710400674.1752710400675.1752710400676.1&__hssc=71537228.1.1752710400677&__hsfp=2324370431",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gdep.co.jp/information/press_release/%E3%82%A2%E3%83%AB%E3%83%86%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gdep.co.jp/information/press_release/%E3%82%A2%E3%83%AB%E3%83%86%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/company/about/businesses/digital-industries/altair/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mf-topper.jp/suppliers/detail/1842",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/3887/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/altair-engineering",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Altair_Engineering",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/altair-engineering-co-ltd/395972677",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altair.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://altairusa.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trueinsight.io/customer-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.themanufacturer.com/articles/altairs-ai-powered-engineering-in-100-use-cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.sw.siemens.com/en-US/case-study-altair/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/about/businesses/digital-industries/altair/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/partners/partner-details/SIT000018_ALTAIR_ENGINEERING_INC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.partengineering.com/en/blog/part-engineering-named-altair-channel-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://volupe.com/products-altair/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lightsource.ai/m/suppliers/altair-engineering",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/altair-engineering/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Altair_Engineering",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.siemens.com/en-us/siemens-altair/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Altair Engineering GmbH 日本 導入",
+   "results": [
+    "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "https://www.siemens.com/en-us/company/about/businesses/digital-industries/altair/",
+    "https://altair.com/simulation-driven-design?__hstc=71537228.f015287f43e9bf762ec7d447cf7dbed0.1752710400674.1752710400675.1752710400676.1&__hssc=71537228.1.1752710400677&__hsfp=2324370431",
+    "https://www.gdep.co.jp/information/press_release/%E3%82%A2%E3%83%AB%E3%83%86%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "https://www.etmm-online.com/altair-engineering-gmbh-c-188401/",
+    "https://en.wikipedia.org/wiki/Altair_Engineering",
+    "https://www.linkedin.com/company/altair-engineering",
+    "https://www.3ds.com/partners/partner-details/SIT000018_ALTAIR_ENGINEERING_INC",
+    "https://mf-topper.jp/suppliers/detail/1842",
+    "https://ja.wikipedia.org/wiki/アルテアエンジニアリング"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Altair Engineering GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.gdep.co.jp/information/press_release/%E3%82%A2%E3%83%AB%E3%83%86%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "https://www.siemens.com/ja-jp/company/about/businesses/digital-industries/altair/",
+    "https://mf-topper.jp/suppliers/detail/1842",
+    "https://metoree.com/companies/3887/distributors/",
+    "https://mfg.dentsusoken.com/product/cae/software/vendor/altair-engineering/",
+    "https://jp.linkedin.com/company/altair-engineering",
+    "https://funtai.jp/organization/altair_engineering.html",
+    "https://www.ipros.com/company/detail/315161/",
+    "https://www.atengineer.com/pr/altairjp/company",
+    "https://ja.wikipedia.org/wiki/アルテアエンジニアリング"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Altair Engineering GmbH Japan",
+   "results": [
+    "https://www.linkedin.com/company/altair-engineering",
+    "https://en.wikipedia.org/wiki/Altair_Engineering",
+    "https://www.zoominfo.com/c/altair-engineering-co-ltd/395972677",
+    "https://www.altair.co.jp/en/",
+    "https://www.siemens.com/en-us/company/about/businesses/digital-industries/altair/",
+    "https://fintel.io/doc/sec-altair-engineering-inc-1701732-ex21-2023-february-24-19413-7647",
+    "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "https://www.sec.gov/Archives/edgar/data/1701732/000095017025024197/altr-ex21_1.htm",
+    "https://www.eucap2017.org/images/logos/Altair.jpg/image_view_fullscreen",
+    "https://ja.wikipedia.org/wiki/アルテアエンジニアリング"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Altair Engineering GmbH manufacturing customer case study",
+   "results": [
+    "https://altairusa.com/case-studies/",
+    "https://www.trueinsight.io/customer-case-studies",
+    "https://www.themanufacturer.com/articles/altairs-ai-powered-engineering-in-100-use-cases/",
+    "https://resources.sw.siemens.com/en-US/case-study-altair/",
+    "https://www.prnewswire.com/news-releases/altairs-ai-powered-engineering-in-100-use-cases-302509869.html",
+    "https://lightsource.ai/m/suppliers/altair-engineering",
+    "https://www.linkedin.com/company/altair-engineering",
+    "https://www.3ds.com/partners/partner-details/SIT000018_ALTAIR_ENGINEERING_INC",
+    "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "https://www.casestudies.com/customer/altair-engineering"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Altair Engineering GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://www.siemens.com/en-us/company/about/businesses/digital-industries/altair/",
+    "https://www.3ds.com/partners/partner-details/SIT000018_ALTAIR_ENGINEERING_INC",
+    "https://www.partengineering.com/en/blog/part-engineering-named-altair-channel-partner",
+    "https://volupe.com/products-altair/",
+    "https://www.trueinsight.io/apa",
+    "https://www.advanced-eng.cz/wp-content/uploads/2020/12/Altair-2020_APA.pdf",
+    "https://www.nafems.org/community/consultancies-software/consultancies/page3/?srsltid=AY6E962--y6A7RwIfThsz9VvaIwzn_-f19Dhzqp8SVnQXPmYEcacsXpw",
+    "https://www.verdantix.com/client-portal/blog/siemens-acquires-altair-engineering-to-enhance-its-ai-and-digital-twin-simulation-capabilities",
+    "https://help.altair.com/hwdesktop/altair_help/topics/getting_started/product_overviews_altair_partner_alliance_r.htm",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Altair Engineering GmbH founded funding employees revenue",
+   "results": [
+    "https://lightsource.ai/m/suppliers/altair-engineering",
+    "https://www.reveliolabs.com/companies/altair-engineering/employees",
+    "https://en.wikipedia.org/wiki/Altair_Engineering",
+    "https://news.siemens.com/en-us/siemens-altair/",
+    "https://dealroom.co/companies/altair/",
+    "https://www.sec.gov/Archives/edgar/data/1701732/000095017024018804/altr-20231231.htm",
+    "https://tracxn.com/d/companies/altair/__5S_P6ykSo_WDVzwkJxt0bgKEYNDpaT1wCn568MfegUU",
+    "https://www.linkedin.com/company/altair-engineering",
+    "https://www.crunchbase.com/organization/altair-engineering",
+    "https://compworth.com/company/altair"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Altair Engineering GmbH",
+   "results": [
+    "https://note.com/kagawatomo/n/nec02a950e382",
+    "https://note.com/qy_research/n/na40fe14c74b2?hl=ko",
+    "https://note.com/seigo77",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/topic/language_learning",
+    "https://note.com/kentabright",
+    "https://note.com/tag/モチタン",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com Altair Engineering GmbH",
+   "results": [
+    "https://x.com/WHZRacingTeam",
+    "https://x.com/elektroniknet",
+    "https://x.com/KagawaTomo/status/2040227984238678436",
+    "https://x.com/Altair_GEC",
+    "https://x.com/",
+    "https://x.com/Altair_Gaming",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/humilliatedTina",
+    "https://x.com/paygoddesslilly/status/2115668034924781701",
+    "https://x.com/EppoTjuchem/status/2127148960976666658"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Altair Engineering GmbH",
+   "results": [
+    "https://www.linkedin.com/company/altair-engineering",
+    "https://de.linkedin.com/in/lars-fredriksson-9870b217",
+    "https://ch.linkedin.com/company/altair-engineering?trk=public_profile_profile-section-card_subtitle-click",
+    "https://de.linkedin.com/in/mirko-bromberger-b68a0b43",
+    "https://de.linkedin.com/in/silke-schlauch-477824364",
+    "https://www.linkedin.com/in/james-dagg-a828247",
+    "https://ca.linkedin.com/in/marc-ratzel-a8472822",
+    "https://uk.linkedin.com/in/john-wixcey-a583312a",
+    "https://de.linkedin.com/in/santhanu-jana-56b87020",
+    "https://ca.linkedin.com/in/greg-delbridge-4865707"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com Altair Engineering GmbH",
+   "results": [
+    "https://www.facebook.com/aerocrewnews/posts/tecnam-has-appointed-altair-solutions-as-its-official-maintenance-training-and-c/1542775627801822/",
+    "https://www.facebook.com/TecnamAircraft/posts/we-are-proud-to-announce-the-appointment-of-altair-solutions-as-our-official-mai/1445922297563144/",
+    "https://www.facebook.com/betacae/posts/where-simulation-experts-ideas-and-innovation-come-together-join-us-on-november/1667102525423915/",
+    "https://www.facebook.com/EconomicTimesAuto/posts/dr-sandeep-sovani-global-director-automotive-industry-ansys-inc-gives-a-presenta/1333334566863592/",
+    "https://www.facebook.com/ElxsiTata/posts/tata-elxsi-at-the-mathworks-automotive-conference-2026-india-join-abhimanyu-kuma/1525700752904864/",
+    "https://www.facebook.com/EETimes/posts/siemens-plans-to-acquire-breker-verification-systems-and-lauterbach-expanding-it/1789162469882718/",
+    "https://www.facebook.com/itkengineering/",
+    "https://www.facebook.com/EconomicTimesAuto/posts/prasanna-deshpande-manager-application-engineering-mathworks-india-pvt-ltd-share/996236002512026/",
+    "https://www.facebook.com/bakufintech/posts/we-have-exciting-news-altair-and-azimut-have-now-become-partners-of-baku-fintec/122247094202034266/",
+    "https://www.facebook.com/Altair-Engineering-GmbH-326285877508207/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Altair Engineering GmbH note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%86%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0",
+    "https://www.siemens.com/en-us/company/about/businesses/digital-industries/altair/",
+    "https://note.com/tag/vm/investment_money/us_company-ALTR",
+    "https://community.altair.com/discussion/66962/ai-%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E5%AE%9F%E8%B7%B5%E5%9E%8B%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0",
+    "https://mf-topper.jp/suppliers/detail/1842",
+    "https://www.glassdoor.com/Reviews/Altair-Engineering-Reviews-E20320.htm",
+    "https://note.com/modern_elk8749/all",
+    "https://jp.linkedin.com/company/altair-engineering",
+    "https://en.wikipedia.org/wiki/Altair_Engineering",
+    "https://de.wikipedia.org/wiki/Altair_Engineering"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Altair Engineering GmbH X 投稿",
+   "results": [
+    "https://www.siemens.com/en-us/company/about/businesses/digital-industries/altair/",
+    "https://www.linkedin.com/company/altair-engineering",
+    "https://www.ien.eu/directory/company/altair-engineering-gmbh/",
+    "https://en.wikipedia.org/wiki/Altair_Engineering",
+    "https://www.digitalengineering247.com/article/siemens-altair-the-next-chapter-in-design-and-simulation",
+    "https://community.altair.com/",
+    "https://www.youtube.com/watch?v=p4JQE-nVB_s",
+    "https://www.sec.gov/Archives/edgar/data/1701732/000095017024018804/altr-20231231.htm",
+    "https://www.reddit.com/r/MechanicalEngineering/comments/fktxx3/about_altair_optimization_software/",
+    "https://de.wikipedia.org/wiki/Altair_Engineering"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

@@ -1,0 +1,1009 @@
+{
+ "name": "Kreatize",
+ "aliases": [],
+ "context": "旧営業リスト｜Manufacturing / production systems｜NG",
+ "researched_at": "2026-12-02T21:20:15.551631+00:00",
+ "official_url": "https://kreatize.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Ein Agent, der kalkuliert, die Fertigbarkeit prüft, mit Konstruktion und Lieferanten spricht, verhandelt und vergibt.",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ein Satz genügt. Er fragt nach, was fehlt, zeichnet mit, kalkuliert live und prüft die Fertigbarkeit.",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Der Agent prüft die Fertigbarkeit, rechnet jede Änderung in Euro und klärt offene Punkte direkt mit Ihrer Konstruktion.",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Jeder Vorschlag kommt mit der Einsparung pro Stück. So entscheidet die Konstruktion mit Zahlen statt nach Gefühl.",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Zielpreis und Korridor aus Material, Rüst- und Laufzeit. Nur Sie sehen ihn.",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Über der Kalkulation verhandelt er nach, ohne Zielpreis oder fremde Angebote zu nennen.",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Jeder Schritt steht im Protokoll. Sie steuern mit einer Anweisung in normaler Sprache.",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir bauen daraus ein eigenes Modell für Ihr Unternehmen, das Ihre Teile und Produkte kennt und direkt eingebunden ist.",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trainiert mit Ihren Teilen und Produkten, eingebunden in Ihre Systeme und Ihren Sourcing-Agenten.",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "über alle produzierten Bauteile",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ein Ansprechpartner für das gesamte Netzwerk",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "8D und Erstmusterprüfung",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Model Context Protocol",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI Procurement Consulting",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dieser Agent ist ein Ausschnitt dessen, was wir im eigenen Haus betreiben. Mit 15 Jahren Erfahrung in Einkauf und Fertigung nehmen wir Ihre Prozesse und Systeme auf und bauen daraus Agenten und ein Entscheidungsmodell, die im Tagesgeschäft funktionieren.",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Einkaufsprozesse, Systeme und Daten erfassen: Wo liegen Zeichnungen, Preise, Lieferanten, und wo geht heute Zeit verloren.",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Laufenden Betrieb begleiten und das Entscheidungsmodell mit Ihren Teilen und Ist-Preisen trainieren.",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nahtlos, einfach, für bessere Produkte.",
+    "url": "https://www.kreatize.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The agent checks manufacturability, prices every change in euros and clarifies open points directly with your engineering team.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Tolerances, process, material, geometry and finish: the agent spots what makes a part needlessly expensive or risky.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "No chasing, no spreadsheets, no waiting.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Target price and corridor from material, setup and run time. Only you see it.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Improvements to the part, priced and clarified with engineering.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Above the calculation it renegotiates, without naming the target price or other quotes.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "We build from it a model of your own that knows your parts and products and is plugged right in.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Trained on your parts and products, plugged into your systems and your sourcing agent.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "across all parts produced",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Model Context Protocol",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "AI Procurement Consulting",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "We build this for your procurement.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "This agent is a slice of what we run in-house. With 15 years of experience in procurement and manufacturing we map your processes and systems and build agents and a decision model that work in day-to-day business.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Map procurement processes, systems and data: where drawings, prices and suppliers live, and where time is lost today.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Support ongoing operations and train the decision model on your parts and actual prices.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Seamless, simple, for better products.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "AI Procurement Consulting | KREATIZE",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "AI Procurement Consulting",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "We automated procurement before there were agents.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Now we build them for your procurement: agents and a decision model that knows your parts.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Parts produced through our platform",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "of mechanical parts procurement automated at Schuler",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "accepted quality in the Schuler project",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "No slides about AI, but systems that have been running in production for years.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Comes from manufacturing: before KREATIZE he was on the management board of tsf Tübinger Stahlfeinguss, an investment casting manufacturer in Tübingen. In 2015 he founded KREATIZE to automate the procurement of mechanical parts. Today he is also founder and CEO of Sophia, the AI for the industrial back office.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Procurement for industry",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Automated the procurement processes of machine and plant builders",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Platform in production",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Google's CTO AI Program",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "As CTO in Google's AI program",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "We have been automating procurement since 2015.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "With systems that run in production and results at customers.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "With the goal of automating the procurement of mechanical parts for machine and plant builders.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Led by Earlybird Venture Capital and Atlantic Labs, to expand the digital platform for producing industrial components.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Cloud manufacturing in production",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose-built cloud software analyses parts and automates the path from request to delivery. To date: 3,699,770 parts produced with a complaint rate of 0.986%, certified to DIN EN ISO 9001:2015.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Schuler automates 40% of its procurement",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "More than 40% of mechanical parts procurement runs automated: 5% savings on 1,459 ordered positions in 2022, 98% accepted quality, no delivery failure.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "The Belgian company sources and produces 80% of its mechanical parts through KREATIZE.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "With Sophia (gosophia.ai) Simon Tüchelmann builds agents that handle requests with drawings, orders, purchase orders and invoices in the existing ERP, from SAP to proALPHA and abas to Dynamics 365. People approve.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Agents and a decision model for your procurement.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "AI Procurement Consulting | KREATIZE",
+    "url": "https://www.kreatize.com/en/beratung.html#bilanz",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Years of manufacturing network",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "FORM.1: the decision model for manufacturing.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "FORM.1 is our first AI manufacturing decision model and the first in a series. It brings manufacturing data and expertise into a structured decision model.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Millions of manufacturing data relations, more than ten years of operational data, a global supply network.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Behind the agent stands a manufacturing network that has delivered for 15 years.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "documented quality from the manufacturing plan to goods receipt",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers join the network.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "This agent is a slice of what we run in-house. With 15 years of experience in procurement and manufacturing we map your processes and systems and build agents and a decision model that work in day-to-day business.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Two founders from manufacturing and software.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Comes from manufacturing: before KREATIZE he was on the management board of tsf Tübinger Stahlfeinguss, an investment casting manufacturer in Tübingen. In 2015 he founded KREATIZE to automate the procurement of mechanical parts. Today he is also founder and CEO of Sophia, the AI for the industrial back office.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing from the inside",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Managing a manufacturing company",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Automated the procurement processes of machine and plant builders",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "With the goal of automating the procurement of mechanical parts for machine and plant builders.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Led by Earlybird Venture Capital and Atlantic Labs, to expand the digital platform for producing industrial components.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Cloud manufacturing in production",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "AI agents for the industrial back office",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "is our first AI manufacturing decision model. The sourcing agent calculates, checks manufacturability, talks to engineering and suppliers, negotiates and awards.",
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "pass": 3
+   },
+   {
+    "quote": "Two founders from manufacturing and software.",
+    "url": "https://www.kreatize.com/en/beratung.html#bilanz",
+    "pass": 3
+   },
+   {
+    "quote": "Comes from manufacturing: before KREATIZE he was on the management board of tsf Tübinger Stahlfeinguss, an investment casting manufacturer in Tübingen. In 2015 he founded KREATIZE to automate the procurement of mechanical parts. Today he is also founder and CEO of Sophia, the AI for the industrial back office.",
+    "url": "https://www.kreatize.com/en/beratung.html#bilanz",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing from the inside",
+    "url": "https://www.kreatize.com/en/beratung.html#bilanz",
+    "pass": 3
+   },
+   {
+    "quote": "Managing a manufacturing company",
+    "url": "https://www.kreatize.com/en/beratung.html#bilanz",
+    "pass": 3
+   },
+   {
+    "quote": "Automated the procurement processes of machine and plant builders",
+    "url": "https://www.kreatize.com/en/beratung.html#bilanz",
+    "pass": 3
+   },
+   {
+    "quote": "With the goal of automating the procurement of mechanical parts for machine and plant builders.",
+    "url": "https://www.kreatize.com/en/beratung.html#bilanz",
+    "pass": 3
+   },
+   {
+    "quote": "Led by Earlybird Venture Capital and Atlantic Labs, to expand the digital platform for producing industrial components.",
+    "url": "https://www.kreatize.com/en/beratung.html#bilanz",
+    "pass": 3
+   },
+   {
+    "quote": "Cloud manufacturing in production",
+    "url": "https://www.kreatize.com/en/beratung.html#bilanz",
+    "pass": 3
+   },
+   {
+    "quote": "AI agents for the industrial back office",
+    "url": "https://www.kreatize.com/en/beratung.html#bilanz",
+    "pass": 3
+   },
+   {
+    "quote": "is our first AI manufacturing decision model. The sourcing agent calculates, checks manufacturability, talks to engineering and suppliers, negotiates and awards.",
+    "url": "https://www.kreatize.com/en/beratung.html#bilanz",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The sourcing agent is connected via MCP. Your assistant calls it, shows the state of the request and carries out what you decide. An award always needs your confirmation.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "KREATIZE | Agentic sourcing for manufactured parts — Email Topic Message Website I agree that KREATIZE may contact me about this request. Details in the privacy policy. Send request",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Kreatize | Video editing (@kreatize_) • Instagram photos and ... — 25K Followers, 100 Following, 53 Posts - Kreatize | Video editing (@kreatize_) on Instagram: \"💼 Video Editing | Growth-Focused Content 🏆 We make brands impossible to scroll past. 🧠 We leverage AI, but we have taste too :)\"",
+    "url": "https://www.instagram.com/kreatize_/",
+    "pass": 3
+   },
+   {
+    "quote": "KREATIZE | Agentic Sourcing für Fertigungsteile — Neu: Agentic Sourcing für Fertigungsteile. Jetzt den eigenen Agenten starten kreatize Menü",
+    "url": "https://www.kreatize.com/",
+    "pass": 3
+   },
+   {
+    "quote": "KREATIZE | Agentic sourcing for manufactured parts — Behind the agent stands a manufacturing network that has delivered for 15 years.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "KREATIZE | Agentic Sourcing für Fertigungsteile — Der Agent prüft die Fertigbarkeit, rechnet jede Änderung in Euro und klärt offene Punkte direkt mit Ihrer Konstruktion. Toleranzen, Verfahren, Werkstoff, Geometrie und Oberfläche: Der Agent erkennt, was ein Teil unnötig teuer oder riskant macht. Jeder Vorschlag kommt mit der Einsparung pro Stück.",
+    "url": "https://www.kreatize.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AI Procurement Consulting | KREATIZE — We automated procurement before there were agents. Now we build them for your procurement: agents and a decision model that knows your parts. Two founders from manufacturing and software. No slides about AI, but systems that have been running in production for years.",
+    "url": "https://www.kreatize.com/en/about",
+    "pass": 3
+   },
+   {
+    "quote": "KREATIZE — KREATIZE übernimmt hierbei die Gesamtverantwortung für das Management von Fertigung, Qualitätskontrolle, Logistik und Lieferung kundenspezifischer Bauteile und hilft Schuler, seinen Automatisierungsgrad zu erhöhen - insbesondere im Bereich der mechanischen Teilebearbeitung.",
+    "url": "https://www.kreatize.com/en/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How KREATIZE Uses Software & Services — Explore case studies featuring KREATIZE as the customer — learn how vendors and partners helped KREATIZE solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/kreatize",
+    "pass": 3
+   },
+   {
+    "quote": "KREATIZE | Agentic sourcing for manufactured parts — Agentic sourcing for manufactured parts: an agent calculates, checks manufacturability, talks to engineering and suppliers, negotiates and awards. Millions of parts, thousands of suppliers, 15 years of a global manufacturing network.",
+    "url": "https://www.kreatize.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Sensolus Case Study: KREATIZE – Kreatize uses tracking ... — KREATIZE (Information Technology and Services) partnered with Sensolus (Information Technology and Services) to solve key challenges. \"Kreatize uses tracking solution for High-quality, reusable and traceable packaging \" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/sensolus/case-study/kreatize-uses-tracking-solution-for-high-quality-reusable-and-traceable-packaging",
+    "pass": 3
+   },
+   {
+    "quote": "Kreatize uses tracking solution for high-quality, reusable ... — Challenge: Kreatize, a German procurement platform producing manufacturing parts worldwide for quality inspection, faced frequent transport damage from improper packaging, wrong deliveries, and no visibility on reusable packaging box locations or return timing.",
+    "url": "https://www.sensolus.com/knowledge-hub/success-stories/kreatize/",
+    "pass": 3
+   },
+   {
+    "quote": "Kreatize: Revenue, Worth, Valuation & Competitors 2025 — Kreatize has an estimated revenue of $580K, and 1-10 employees. Alternatives of Kreatize are QuantiTech, ChipRewards and Dynetics Technical Solutions.",
+    "url": "https://compworth.com/company/kreatize",
+    "pass": 3
+   },
+   {
+    "quote": "KREATIZE - 2026 Company Profile, Funding & Investors | The ... — KREATIZE has raised $4.52 million across 3 funding rounds from investors including Earlybird, Atlantic Labs and Internet Atlantic. KREATIZE offers products and services including Procurement Automation Platform and Quality Management Service.",
+    "url": "https://www.thecompanycheck.com/company/b/kreatize/xx31xdm9g4bncm9k7",
+    "pass": 3
+   },
+   {
+    "quote": "Kreatize 2026 Company Profile: Valuation, Funding & Investors ...KREATIZE - 2026 Company Profile, Team, Funding, Competitors ...KREATIZE’s Competitors, Revenue, Number of Employees, Funding ...KREATIVE – Company Profile & Market Insights – 2026KREATIZE Company Profile - Office Locations, Competitors ... — Information on valuation, funding, cap tables, investors, and executives for Kreatize. Use th",
+    "url": "https://pitchbook.com/profiles/company/181222-03",
+    "pass": 3
+   },
+   {
+    "quote": "KREATIZE - 2026 Company Profile, Team, Funding, Competitors ...KREATIZE’s Competitors, Revenue, Number of Employees, Funding ...KREATIVE – Company Profile & Market Insights – 2026KREATIZE Company Profile - Office Locations, Competitors ... — Mar 17, 2026 · KREATIZE is a series A company based in Berlin (Germany), founded in 2015 by Daniel Alonso Garcia Rodriguez and Simon Tuechelmann. It operates ",
+    "url": "https://tracxn.com/d/companies/kreatize/__sj_MDrPbGqbQSYEoAeBnJ6plgZYRC5tI1f1K8dSugks",
+    "pass": 3
+   },
+   {
+    "quote": "KREATIZE’s Competitors, Revenue, Number of Employees, Funding ... — KREATIZE’s Profile, Revenue and Employees. KREATIZE is a SaaS-based platform that allows businesses to optimize and manage manufacturing processes including CNC-machining and 3D printing.",
+    "url": "https://www.owler.com/company/kreatize",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "kreatize (@kreatize12) / X Just exists @kreatize12 hasn’t posted When they do, their posts will show up here.",
+    "url": "https://x.com/kreatize12",
+    "pass": 3
+   },
+   {
+    "quote": "#Kreatize - Search / X See posts about #Kreatize on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/Kreatize?f=live",
+    "pass": 3
+   },
+   {
+    "quote": "Reposts by kreatize (@kreatize12) / X Just exists @kreatize12 hasn’t reposted When they repost, those posts will show up here.",
+    "url": "https://x.com/kreatize12/reposts",
+    "pass": 3
+   },
+   {
+    "quote": "Wevolver on X: \"How hardware businesses are gaining a ... How hardware businesses are gaining a competitive edge with cloud manufacturing through streamlined request for quotes, greater agility, and more Article by @kreatize: wevolver.com/article/the-wi…",
+    "url": "https://x.com/WevolverApp/status/1458143856331984901",
+    "pass": 3
+   },
+   {
+    "quote": "#Kreatize - Search / X See posts about #Kreatize on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/Kreatize?f=media",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "KREATIZE GmbH - LinkedIn At KREATIZE our vision is to accelerate innovation that changes the world. We want to enable the Karl Benzes and Frank Whittles of our times to bring their inventions to market and scale ...",
+    "url": "https://www.linkedin.com/company/kreatize-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "KREATIZE GmbH | LinkedIn At KREATIZE our vision is to accelerate innovation that changes the world. We want to enable the Karl Benzes and Frank Whittles of our times to bring their inventions to market and scale...",
+    "url": "https://pl.linkedin.com/company/kreatize-gmbh/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Kreatize | Berlin - Facebook Mar 31, 2022 · Listen to KREATIZE CCO Tommy Hoffmeister in his recent talk with the Packaging Valley Germany e. V. podcast to learn about which procurement processes can be optimized in this industry.",
+    "url": "https://www.facebook.com/kreatize/",
+    "pass": 3
+   },
+   {
+    "quote": "Kreatize fab | Berlin - Facebook Kreatize fab, Berlin. 327 followers. KREATIZE is the leading German procurement platform for the machinery and equipment industry. With our intelligent...",
+    "url": "https://www.facebook.com/kreatizefab/",
+    "pass": 3
+   },
+   {
+    "quote": "THIS IS KREATIZE | KREATIZE is the online B2B platform for ... KREATIZE is the online B2B platform for ordering prototypes and low-volume custom parts. Intelligent software supports the customer in finding the appropriate manufacturing process and material that best fit the needs of their individual project.",
+    "url": "https://www.facebook.com/kreatize/videos/this-is-kreatize/839264952877750/",
+    "pass": 3
+   },
+   {
+    "quote": "Kreatize - BIG NEWS! With our amazing founders ... - Facebook Feb 14, 2019 · BIG NEWS! 💥With our amazing founders Daniel Alonso, Simon Diego Tuechelmann and the whole KREATIZE team we were able to attract one of the best investors in town!",
+    "url": "https://www.facebook.com/kreatize/posts/big-news-with-our-amazing-founders-daniel-alonso-simon-diego-tuechelmann-and-the/1448829318587974/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kreatize.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.kreatize.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/kreatize_/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kreatize.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://agorize.tokyo/cases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan.travel/en/au/media-releases/creative-japan-nine-wonderful-one-of-a-kind-experiences-to-try/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kreatize.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kreatize.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kreatize.com/en/beratung.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kreatize.com/en/beratung.html#bilanz",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/kreatize",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kreatize.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/sensolus/case-study/kreatize-uses-tracking-solution-for-high-quality-reusable-and-traceable-packaging",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/kreatize",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/kreatize/xx31xdm9g4bncm9k7",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/181222-03",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/kreatize/__sj_MDrPbGqbQSYEoAeBnJ6plgZYRC5tI1f1K8dSugks",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kreatize12",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Kreatize?f=live",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kreatize12/reposts",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/WevolverApp/status/1458143856331984901",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kreatize-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pl.linkedin.com/company/kreatize-gmbh/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kreatize/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kreatizefab/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kreatize/videos/this-is-kreatize/839264952877750/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kreatize/posts/big-news-with-our-amazing-founders-daniel-alonso-simon-diego-tuechelmann-and-the/1448829318587974/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kreatize12",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Kreatize?f=media",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kreatize12/reposts",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Kreatize 日本 導入",
+   "results": [
+    "https://www.kreatize.com/en",
+    "https://www.instagram.com/kreatize_/",
+    "https://www.kreatize.com/",
+    "https://agorize.tokyo/cases",
+    "https://www.moj.go.jp/isa/applications/status/designatedactivities51.html",
+    "https://promotize.jp/",
+    "https://ai.zenken.co.jp/post/claude-japan-case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kreatize 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kreatize Japan",
+   "results": [
+    "https://www.japan.travel/en/au/media-releases/creative-japan-nine-wonderful-one-of-a-kind-experiences-to-try/",
+    "https://www.kreatize.com/en",
+    "https://www.kreatize.com/",
+    "https://www.kreatize.com/en/about",
+    "https://www.japancreative.jp/",
+    "https://www.youtube.com/@JapanCreativeWorks",
+    "https://jp.creative.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kreatize manufacturing customer case study",
+   "results": [
+    "https://www.kreatize.com/en/case-study",
+    "https://www.casestudies.com/customer/kreatize",
+    "https://www.kreatize.com/en",
+    "https://www.casestudies.com/company/sensolus/case-study/kreatize-uses-tracking-solution-for-high-quality-reusable-and-traceable-packaging",
+    "https://www.sensolus.com/knowledge-hub/success-stories/kreatize/",
+    "https://atlantic.vc/portfolio/kreatize",
+    "https://kreative-media.com/case-studies/schmidt/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kreatize white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.autodesk.com/support/partners",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kreatize founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/kreatize",
+    "https://www.thecompanycheck.com/company/b/kreatize/xx31xdm9g4bncm9k7",
+    "https://pitchbook.com/profiles/company/181222-03",
+    "https://tracxn.com/d/companies/kreatize/__sj_MDrPbGqbQSYEoAeBnJ6plgZYRC5tI1f1K8dSugks",
+    "https://www.owler.com/company/kreatize",
+    "https://craft.co/kreatize",
+    "https://compworth.com/company/kreative",
+    "https://www.linkedin.com/company/kreatize-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:note.com Kreatize",
+   "results": [
+    "https://note.com/seiichi3141/n/ncaf371458f50",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/ryuma_eguchi0777/n/n1bc0b6201269",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/cccvvv1/n/nd3d08f13d90e",
+    "https://note.com/sankaku_tech/n/nd2b204116ac4"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Kreatize",
+   "results": [
+    "https://x.com/kreatize12",
+    "https://x.com/hashtag/Kreatize?f=live",
+    "https://x.com/kreatize12/reposts",
+    "https://x.com/WevolverApp/status/1458143856331984901",
+    "https://x.com/kreatize",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Kreatize",
+   "results": [
+    "https://www.linkedin.com/company/kreatize-gmbh",
+    "https://www.linkedin.com/company/kreativize",
+    "https://pl.linkedin.com/company/kreatize-gmbh/",
+    "https://in.linkedin.com/company/kreeate-global",
+    "https://in.linkedin.com/company/kreateglobal",
+    "https://de.linkedin.com/in/julia-edele-437774178",
+    "https://de.linkedin.com/in/abed-al-fatah-hammo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Kreatize",
+   "results": [
+    "https://www.facebook.com/kreatize/",
+    "https://www.facebook.com/kreatizefab/",
+    "https://www.facebook.com/kreatize/videos/this-is-kreatize/839264952877750/",
+    "https://www.facebook.com/kreatize/posts/big-news-with-our-amazing-founders-daniel-alonso-simon-diego-tuechelmann-and-the/1448829318587974/",
+    "https://www.facebook.com/kreatize/posts/940674199403491/",
+    "https://www.facebook.com/kreatize/posts/kreatize-is-a-start-up-working-with-hpe-to-create-the-ultimate-manufacturing-pla/896294320508146/",
+    "https://www.facebook.com/kreatize/posts/kreatize-is-the-name-of-our-company-but-have-you-ever-wondered-how-we-got-this-n/2380196778784552/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kreatize note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://www.zaikai.jp/articles/detail/2552"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kreatize X 投稿",
+   "results": [
+    "https://x.com/kreatize12",
+    "https://x.com/hashtag/Kreatize?f=media",
+    "https://www.instagram.com/kreatize_/",
+    "https://x.com/kreatize12/reposts",
+    "https://www.instagram.com/kreatize_official/",
+    "https://www.kreatize.com/",
+    "https://x.com/kreatize"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）"
+ }
+}

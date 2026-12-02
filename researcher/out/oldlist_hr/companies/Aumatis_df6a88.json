@@ -1,0 +1,549 @@
+{
+ "name": "Aumatis",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-02T21:42:05.907721+00:00",
+ "official_url": "https://www.aumatis.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AX-160 replicates the precise and finest details of your 3D prints in metal.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn your polymer prints into real metal parts.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlike powder-based metal printing, casting avoids the rough, sintered texture of SLM/DMLS parts. Smooth your printed pattern before casting for an even finer finish.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Create metal parts up to approximately 140 mm in diameter and 160 mm in height, with a mould chamber measuring 160 × 160 × 280 mm.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AX-160 is a vacuum casting system as simple as your polymer printer.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The same technology is used to produce jewelry, dental components, and turbine blades.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The process turns a CAD model into a finished metal part in under 24 hours, requiring only 30 minutes of hands-on time.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The process runs automatically behind a locked door.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mold material comes pre-measured in water-soluble bags. An integrated catalytic converter helps reduce emissions during burnout.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Casting Quality",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Based on precision casting technology used in aerospace turbine blades and dental implants. Delivers excellent dimensional accuracy and fine surface finishes that can be challenging to achieve with SLM/DMLS metal powder processes at this scale.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Print Your Pattern",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Use your own filament or resin 3D printer to create a pattern from your CAD model. You can also experiment with natural objects, such as flowers or broccoli, as long as they are completely combustible.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Attach a sprue (a small channel for the molten metal) to your pattern and place it in the mold container. Mix our silica-free mold material with water, pour it into the container, and let it harden for 45 minutes.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Place the hardened mold into the machine and add metal to the crucible (melting container). Close the doors and press Start. The machine takes care of the rest.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Silica-free, prepacked in water-soluble bags",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Total Processing Time:",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vacuum precision casting",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How long does the entire process take?",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As engineers, we have worked with nearly every additive fabrication technology available. Over time, we became frustrated by a recurring bottleneck: while desktop plastic printing had become simple and accessible, producing custom metal parts was still slow, complex, and expensive. We had to wait more than a week for external suppliers or dealing with complex, hazardous in-house systems.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作を社内で完結したい町工場へ 卓上鋳造機AX-160の衝撃 | Casting Pattern Production",
+    "url": "https://casting-pattern-production.businesshub.trueone.co.jp/blog/20261118-01.html",
+    "pass": 3
+   },
+   {
+    "quote": "Aumatis Squeezes Metal Casting Onto a Desktop | All3DP Pro",
+    "url": "https://all3dp.com/6/aumatis-squeezes-metal-casting-onto-a-desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "Print Plastic, Get Metal",
+    "url": "https://all3dp.com/6/aumatis-squeezes-metal-casting-onto-a-desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "' AX-160 Metal Replicator turns ordinary 3D printed plastic parts into metal castings, all in a machine small enough to sit on a workbench. The printed part serves as a sacrificial pattern, burned out and replaced with molten metal. Company founder Felix Pancheri (below) told us the machine makes parts in aluminum, copper, silver, even gold alloys. Part size is 140 x 160 mm.",
+    "url": "https://all3dp.com/6/aumatis-squeezes-metal-casting-onto-a-desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "The Secret to Perfect Casting: It All Starts with 3D Printed Wax",
+    "url": "https://all3dp.com/6/aumatis-squeezes-metal-casting-onto-a-desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printed Metal, It’s Not About Spare Parts",
+    "url": "https://all3dp.com/6/aumatis-squeezes-metal-casting-onto-a-desktop/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Based on precision casting technology used in aerospace turbine blades and dental implants. Delivers excellent dimensional accuracy and fine surface finishes that can be challenging to achieve with SLM/DMLS metal powder processes at this scale.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The entire melting, casting, and cooldown cycle takes place inside a safety-interlocked enclosure. Operators simply load the material and retrieve finished parts. The machine automatically handles all high-temperature operations.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aumatis is a technology company based near Munich, Germany, founded by Christoph and Felix. Christoph holds a doctorate from TUM in Additive Manufacturing, and Felix is completing his doctorate in robotics.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   },
+   {
+    "quote": "So we decided to build a better solution. We developed a system that automates the most complex steps of metal casting, from burnout and casting to cooldown. Today, our technology is already running at industrial customer sites. AX-150 and AX-160 are in use across industries, from automotive and defence to microtechnology.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If you’re interested in ordering AX-160, becoming a partner, or have any questions, please contact us using the form below.",
+    "url": "https://www.aumatis.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Aumatis — Aumatis is a technology company based near Munich, Germany, founded by Christoph and Felix. Christoph holds a doctorate from TUM in Additive Manufacturing, and Felix is completing his doctorate in robotics.",
+    "url": "https://www.aumatis.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Aumatis、FormnextでAX-160を発表：造形容積を2倍にした金属部品向け... — Nov 17, 2026 · Aumatis は、フランクフルトで開催されるFormnext 2026でAX-160を発表します。このデスクトップシステムは、3Dプリントした樹脂製の原型を使い、作業場所で金属部品を鋳造します。AX-160はAX-150の後継機で、造形スペースが大幅に拡大しています。",
+    "url": "https://3druck.com/ja/産業/aumatis、formnextでax-160を展示。造形容積を2倍にしたデスクト/",
+    "pass": 3
+   },
+   {
+    "quote": "試作を社内で完結したい町工場へ 卓上鋳造機AX-160の衝撃 | Casting P... — Nov 18, 2026 · ドイツAumatisが発表した卓上型インベストメント鋳造機AX-160は、3Dプリント樹脂パターンから金属部品を社内で作れる装置です。木型屋や試作工場、小ロット製造の現場への影響と、導入前に確認すべき点を解説します。",
+    "url": "https://casting-pattern-production.businesshub.trueone.co.jp/blog/20261118-01.html",
+    "pass": 3
+   },
+   {
+    "quote": "Aumatis — A metal replicator, AX-160. Make metal parts. on your desk.",
+    "url": "https://www.aumatis.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Aumatis — Aumatis is a technology company based near Munich, Germany, founded by Christoph and Felix. Christoph holds a doctorate from TUM in Additive Manufacturing, and Felix is completing his doctorate in robotics. As engineers, we have worked with nearly every additive fabrication technology available.",
+    "url": "https://www.aumatis.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Aumatis Squeezes Metal Casting Onto a Desktop | All3DP Pro — Nov 17, 2026 · Aumatis brings metal part making to your desktop. Spotted at Formnext, Aumatis' AX-160 Metal Replicator turns ordinary 3D printed plastic parts into metal castings, all in a machine small enough to sit on a workbench. The printed part serves as a sacrificial pattern, burned out and replaced with molten metal. Company found",
+    "url": "https://all3dp.com/6/aumatis-squeezes-metal-casting-onto-a-desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "Specifications | Aumatis — Aluminium, Zinc, Copper, Silver & Gold Alloys Mold Material:",
+    "url": "https://www.aumatis.com/technical-specification",
+    "pass": 3
+   },
+   {
+    "quote": "Aumatis Squeezes Metal Casting Onto a Desktop | All3DP Pro — Nov 17, 2026 · Aumatis brings metal part making to your desktop. Spotted at Formnext, Aumatis' AX-160 Metal Replicator turns ordinary 3D printed plastic parts into metal castings, all in a machine small enough to sit on a workbench.",
+    "url": "https://all3dp.com/6/aumatis-squeezes-metal-casting-onto-a-desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us - Aumatis — Aumatis GmbH Gotenstr. 43 86899 Landsberg am Lech Germany Managing Directors: Dr.-Ing. Christoph Rehekampff, Felix Pancheri",
+    "url": "https://www.aumatis.com/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "3Druck.com - English on X: \"Aumatis showcases the AX-160 at ... Aumatis showcases the AX-160 at Formnext: desktop investment casting for metal parts with double the build volume dlvr. it/TWMN9C 17 Nov 2026 08:27:13",
+    "url": "https://x.com/3printr/status/2122607477682511882",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Aumatis GmbH - LinkedIn Aumatis GmbH Machinery Manufacturing About us Website www.aumatis.com External link for Aumatis GmbH",
+    "url": "https://www.linkedin.com/company/aumatis",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.aumatis.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://3druck.com/ja/%E7%94%A3%E6%A5%AD/aumatis%E3%80%81formnext%E3%81%A7ax-160%E3%82%92%E5%B1%95%E7%A4%BA%E3%80%82%E9%80%A0%E5%BD%A2%E5%AE%B9%E7%A9%8D%E3%82%922%E5%80%8D%E3%81%AB%E3%81%97%E3%81%9F%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://casting-pattern-production.businesshub.trueone.co.jp/blog/20261118-01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000011.000180701.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%A8%E3%83%9E%E3%82%BD%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.audi.co.jp/ja/en/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.almatis.com/en/whats-new/50-year-anniversary-almatis-plant-iwakuni-japan-cooperation-morimura-bros",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://all3dp.com/6/aumatis-squeezes-metal-casting-onto-a-desktop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.almatis.com/en/whats-new/almatis-japan-optimizes-feedstock-use-pneumatic-conveying-system",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://all3dp.com/6/aumatis-squeezes-metal-casting-onto-a-desktop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/founded",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/automatic/__91AJLlg-NddplZCFS0B5vrGGBv7ANfceqzMMKem2fyQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/speechmatics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/3printr/status/2122607477682511882",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aumatis",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/3printr/status/2122607477682511882",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aumatis 日本 導入",
+   "results": [
+    "https://www.aumatis.com/",
+    "https://3druck.com/ja/産業/aumatis、formnextでax-160を展示。造形容積を2倍にしたデスクト/",
+    "https://casting-pattern-production.businesshub.trueone.co.jp/blog/20261118-01.html",
+    "https://prtimes.jp/main/html/rd/p/000000011.000180701.html",
+    "https://www.oricon.co.jp/pressrelease/2867548/",
+    "https://japan.zdnet.com/release/31180859/",
+    "https://www.mapion.co.jp/news/release/000000011.000180701-all/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aumatis 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本エマソン",
+    "https://www.aumatis.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.audi.co.jp/ja/en/",
+    "https://mono.ipros.com/company/detail/247150/",
+    "https://ambitjapan.llc/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aumatis Japan",
+   "results": [
+    "https://www.aumatis.com/",
+    "https://www.almatis.com/en/whats-new/50-year-anniversary-almatis-plant-iwakuni-japan-cooperation-morimura-bros",
+    "https://all3dp.com/6/aumatis-squeezes-metal-casting-onto-a-desktop/",
+    "https://www.almatis.com/en/whats-new/almatis-japan-optimizes-feedstock-use-pneumatic-conveying-system",
+    "https://www.aumatis.com/technical-specification",
+    "https://www.almatis.com/ja",
+    "https://www.almatis.com/ja/huishegaiyao"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aumatis manufacturing customer case study",
+   "results": [
+    "https://www.aumatis.com/",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://all3dp.com/6/aumatis-squeezes-metal-casting-onto-a-desktop/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.aumatis.com/contact",
+    "https://aws.amazon.com/solutions/case-studies/",
+    "https://www.acumatica.com/success-stories/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aumatis white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.teachable.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aumatis founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/founded",
+    "https://www.aumatis.com/",
+    "https://tracxn.com/d/companies/automatic/__91AJLlg-NddplZCFS0B5vrGGBv7ANfceqzMMKem2fyQ",
+    "https://getlatka.com/companies/speechmatics",
+    "https://pitchbook.com/profiles/company/51586-57",
+    "https://compworth.com/company/napa-auto-parts",
+    "https://techcrunch.com/2019/09/19/automattic-raises-300-million-at-3-billion-valuation-from-salesforce-ventures/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Aumatis",
+   "results": [
+    "https://note.com/fukamidorinowaki",
+    "https://note.com/dashboard",
+    "https://note.com/punisuke5160",
+    "https://note.com/kyoki_labo/n/na46b68e232fd",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/tsubo828/n/n5e1450eade5b",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Aumatis",
+   "results": [
+    "https://x.com/3printr/status/2122607477682511882",
+    "https://about.x.com/en",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/about-grok",
+    "https://x.com/amatisnetworks",
+    "https://x.com/AmatisG_",
+    "https://x.com/AMATIS_SARL"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Aumatis",
+   "results": [
+    "https://www.linkedin.com/company/aumatis",
+    "https://www.linkedin.com/company/amatis-development",
+    "https://tr.linkedin.com/company/amatis-development",
+    "https://in.linkedin.com/company/almatis",
+    "https://mx.linkedin.com/company/almatis",
+    "https://jp.linkedin.com/company/almatis",
+    "https://de.linkedin.com/posts/aumatis_aumatis-metal-replicator-activity-7393329946351521792-8U-0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Aumatis",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Aumatis note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.aumatis.com/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://shachojp.com/p/note/",
+    "https://note.com/aomitsu_official"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aumatis X 投稿",
+   "results": [
+    "https://x.com/3printr/status/2122607477682511882",
+    "https://www.aumatis.com/",
+    "https://x.com/x_auto_post",
+    "https://d-cubed-lab.com/how-to-auto-post-tweets",
+    "https://jp.xhamster.com/search/japanese+素人+投稿",
+    "https://min-biz.net/zapier-x-auto-posting-guide-2026/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

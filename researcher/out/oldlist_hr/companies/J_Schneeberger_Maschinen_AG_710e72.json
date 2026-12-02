@@ -1,0 +1,911 @@
+{
+ "name": "J. Schneeberger Maschinen AG",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T21:42:07.833014+00:00",
+ "official_url": "https://www.schneeberger.swiss/",
+ "identified_by": "search:ddgs:google:J. Schneeberger Maschinen AG",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "Geissbergstrasse 2, 4914 Roggwil, Switzerland",
+    "url": "https://www.ckb.co.jp/en/manufacturer/schneeberger-maschinen-ag/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Precision grinding machines since 1923, for tool manufacturing for profile and production grinding tasks",
+    "url": "https://www.schneeberger.swiss/",
+    "pass": 1
+   },
+   {
+    "quote": "J. SCHNEEBERGER Maschinen AG develop and produce the most modern CNC grinding machines for the manufacturing and re-grinding of cutting tools and the production of a variety of precision parts.",
+    "url": "https://www.schneeberger.swiss/",
+    "pass": 1
+   },
+   {
+    "quote": "SCHNEEBERGER is represented in all important markets with their own sales and service branch offices or qualified partners. The customers include companies from tool manufacturing, the automotive industry and its suppliers, from general machine builders, the aerospace industry, energy technology and job shop.",
+    "url": "https://www.schneeberger.swiss/",
+    "pass": 1
+   },
+   {
+    "quote": "HANBELL Selects SCHNEEBERGER Tool Grinders for Precision Profile Milling Cutter Production",
+    "url": "https://www.schneeberger.swiss/",
+    "pass": 1
+   },
+   {
+    "quote": "High-precision profile milling cutters are a key technology in the production of screw compressors. That is why HANBELL Precise Machinery Co. Ltd. uses four SCHNEEBERGER Gemini NGM machines equipped with sophisticated 24/7 automation.",
+    "url": "https://www.schneeberger.swiss/",
+    "pass": 1
+   },
+   {
+    "quote": "AG entwickelt und produziert modernste CNC gesteuerte 5-Achs-Schleif-",
+    "url": "https://search.ch/tel/roggwil/geissbergstrasse-2/j-schneeberger-maschinen-ag",
+    "pass": 3
+   },
+   {
+    "quote": "J. SCHNEEBERGER Maschinen AG has been manufacturing precision grinding machines since 1923 for the production of complex shaped tools and profile tools and various grinding processes.",
+    "url": "https://www.ckb.co.jp/en/manufacturer/schneeberger-maschinen-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "We develop and manufacture modern CNC grinding machines for the production and regrinding of cutting tools and the manufacture of various precision parts.",
+    "url": "https://www.ckb.co.jp/en/manufacturer/schneeberger-maschinen-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Through its own sales and service branches and qualified partners, the company is present in all important markets.",
+    "url": "https://www.ckb.co.jp/en/manufacturer/schneeberger-maschinen-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Educational CNC Products",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Educational Robotics Products",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "ROBODRILL Preventive Maintenance",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "ROBOSHOT Preventive Maintenance",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "ROBOCUT Preventive Maintenance",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Factory Solutions to Boost Production Efficiency (iOT)",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "PRODUCT REGISTRATION » FANUC PORTAL",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Book your training now!",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "CNC tool-grinding machine manufacturer SCHNEEBERGER Maschinen AG selected FANUC for its global reputation, durable products and support network. FANUC provided a comprehensive solution with CNC, robots, and motors, enabling seamless communication. The adoption of FANUC's latest 31𝑖-B CNC improved diagnostics and enhanced tool-grinding quality.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Monitoring and controlling both CNC and robot systems through one platform simplifies operations and improves efficiency.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "FANUC’s linear and torque motors enable fast, oscillating motion during grinding, delivering higher precision and better surface quality.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "CNC tool-grinding machine manufacturer J. SCHNEEBERGER Maschinen AG wanted to find an automation solutions specialist that could control separate CNC and robot technologies using a common platform. The supplier would also have to provide worldwide support over the lifetime of the machines.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER selected FANUC based on the company’s worldwide reputation, durable products and global support network. FANUC supplies SCHNEEBERGER with an optimal combination of 31",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "H Pro industrial PC, SCARA SR-12",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER precision tool grinders take advantage of a single control platform for both CNC and robot, with the industrial PC providing user-friendly data exchange. Furthermore, the use of FANUC motors has brought a clear improvement in tool-grinding quality and precision. Over the past year, adoption of the latest FANUC 31",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "“Our CNC precision tool grinders need to meet a number of important criteria,” states Hartmut Rühl, Head of Software Development at SCHNEEBERGER. “Firstly, they must process hard cutting-tool materials such as carbide, HSS [high-speed steel] and ceramics. Our machines must also achieve ultra-high precision, in the micron range, while another prerequisite is ensuring optimal surface quality.”",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Around 30 years ago, SCHNEEBERGER began searching for an industrial control that was highly flexible, precise and dynamic, and able to interpolate at least five axes simultaneously. For communication with the operator, a user-friendly interface was also essential.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Furthermore, worldwide availability was fundamental as our machines are exported globally. Ultimately we chose FANUC because they have a very good reputation and their products are highly reliable and durable. We also knew that FANUC’s global customer service network would ensure spare parts availability anytime, anywhere.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "H Pro industrial PC. Thanks to the use of FANUC I/O Link",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "As another benefit, SCHNEEBERGER has been using FANUC linear and torque motors since the beginning of 2000. These motors help deliver the short, fast oscillating motion of SCHNEEBERGER machines as part of the tool-grinding process. According to Grasso, “this has brought a clear improvement in grinding quality and tool precision”.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Today, SCHNEEBERGER is a near-exclusive user of FANUC products: robots, CNCs and motors.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "“FANUC has proven to be a very reliable and competent partner for us over the years,” concludes Rühl.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Get Behind the Technology: Discover Related Products",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Explore our comprehensive range of factory automation solutions, showcased in detailed case studies, and designed to optimise and streamline any manufacturing process.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Automise material handling with industrial robots to unlock numerous advantages for your business. Significantly enhance efficiency and productivity by reducing the time and effort required for manual handling. Let robots operate continuously without fatigue to ensure consistent performance and minimise errors, leading to higher throughput and faster processing times.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "CNC-Produkte für den Bildungsbereich",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "Robotik-Produkte für den Bildungsbereich",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "Elektrische Spritzgussmaschinen",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "ROBOSHOT Elektrische Spritzgussmaschinen",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "PRODUKTREGISTRIERUNG » FANUC PORTAL",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "Training & Ausbildung",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "Die Linearmotoren und Torquemotoren von FANUC ermöglichen schnelle, oszillierende Bewegungen beim Schleifen und sorgen so für höhere Präzision und bessere Oberflächenqualität.",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER entschied sich für FANUC aufgrund des weltweiten Rufs des Unternehmens, seiner langlebigen Produkte und seines globalen Support-Netzwerks. FANUC beliefert SCHNEEBERGER mit einer optimalen Kombination aus 31",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "H Pro Industrie-PC, SCARA SR-12",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Präzisionswerkzeugschleifmaschinen nutzen die Vorteile einer einzigen Steuerungsplattform für CNC und Roboter, wobei der Industrie-PC einen benutzerfreundlichen Datenaustausch ermöglicht. Darüber hinaus hat der Einsatz von FANUC Motoren zu einer deutlichen Verbesserung der Schleifqualität und Präzision geführt. Im letzten Jahr hat die Einführung der neuesten FANUC 31",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "Vor rund 30 Jahren begann SCHNEEBERGER mit der Suche nach einer Industriesteuerung, die hochflexibel, präzise und dynamisch ist und mindestens fünf Achsen gleichzeitig interpolieren kann. Für die Kommunikation mit dem Bediener war zudem eine benutzerfreundliche Schnittstelle unerlässlich.",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "H Pro Industrie-PC. Dank des Einsatzes von FANUC I/O Link",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "Ein weiterer Vorteil ist, dass SCHNEEBERGER seit Anfang 2000 Linear- und Torque-Motoren von FANUC einsetzt. Diese Motoren tragen dazu bei, die kurzen, schnellen oszillierenden Bewegungen der SCHNEEBERGER Maschinen im Rahmen des Werkzeugschleifprozesses zu realisieren. Laut Grasso \"hat dies zu einer deutlichen Verbesserung der Schleifqualität und der Werkzeugpräzision geführt\".",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "Heute ist SCHNEEBERGER ein fast ausschließlicher Anwender von FANUC Produkten: Roboter, CNCs und Motoren.",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "Erfahren Sie mehr über die Technologie: Entdecken Sie verwandte Produkte",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "Entdecken Sie unser umfassendes Angebot an Fabrikautomatisierungslösungen, die in detaillierten Fallstudien vorgestellt werden und zur Optimierung und Rationalisierung von Fertigungsprozessen entwickelt wurden.",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "Entdecken Sie unser umfassendes Angebot an Lösungen für die Fabrikautomation, die zur Optimierung und Rationalisierung von Fertigungsprozessen entwickelt wurden.",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé und Príncipe",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "Ein Produkt kaufen / Ein Angebot anfordern",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "Produktunterstützung erhalten",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "Eine Produktschulung anfordern",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Precision grinding machines since 1923, for tool manufacturing for profile and production grinding tasks",
+    "url": "https://www.schneeberger.swiss/",
+    "pass": 1
+   },
+   {
+    "quote": "J. SCHNEEBERGER Maschinen AG develop and produce the most modern CNC grinding machines for the manufacturing and re-grinding of cutting tools and the production of a variety of precision parts.",
+    "url": "https://www.schneeberger.swiss/",
+    "pass": 1
+   },
+   {
+    "quote": "SCHNEEBERGER is represented in all important markets with their own sales and service branch offices or qualified partners. The customers include companies from tool manufacturing, the automotive industry and its suppliers, from general machine builders, the aerospace industry, energy technology and job shop.",
+    "url": "https://www.schneeberger.swiss/",
+    "pass": 1
+   },
+   {
+    "quote": "J. SCHNEEBERGER Maschinen AG has been manufacturing precision grinding machines since 1923 for the production of complex shaped tools and profile tools and various grinding processes.",
+    "url": "https://www.ckb.co.jp/en/manufacturer/schneeberger-maschinen-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Users include companies in toolmaking, the automotive industry and its suppliers, general machine building, aerospace industry, energy technology, and contract machining.",
+    "url": "https://www.ckb.co.jp/en/manufacturer/schneeberger-maschinen-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "FANUC Modular Automation Combines CNC & Robots | Case Study",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Factory Solutions",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Factory Solutions to Boost Production Efficiency (iOT)",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "CNC tool-grinding machine manufacturer SCHNEEBERGER Maschinen AG selected FANUC for its global reputation, durable products and support network. FANUC provided a comprehensive solution with CNC, robots, and motors, enabling seamless communication. The adoption of FANUC's latest 31𝑖-B CNC improved diagnostics and enhanced tool-grinding quality.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "CNC tool-grinding machine manufacturer J. SCHNEEBERGER Maschinen AG wanted to find an automation solutions specialist that could control separate CNC and robot technologies using a common platform. The supplier would also have to provide worldwide support over the lifetime of the machines.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "H Pro industrial PC, SCARA SR-12",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER precision tool grinders take advantage of a single control platform for both CNC and robot, with the industrial PC providing user-friendly data exchange. Furthermore, the use of FANUC motors has brought a clear improvement in tool-grinding quality and precision. Over the past year, adoption of the latest FANUC 31",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Around 30 years ago, SCHNEEBERGER began searching for an industrial control that was highly flexible, precise and dynamic, and able to interpolate at least five axes simultaneously. For communication with the operator, a user-friendly interface was also essential.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "H Pro industrial PC. Thanks to the use of FANUC I/O Link",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Explore our comprehensive range of factory automation solutions, showcased in detailed case studies, and designed to optimise and streamline any manufacturing process.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Automise material handling with industrial robots to unlock numerous advantages for your business. Significantly enhance efficiency and productivity by reducing the time and effort required for manual handling. Let robots operate continuously without fatigue to ensure consistent performance and minimise errors, leading to higher throughput and faster processing times.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Explore our comprehensive range of factory automation solutions, designed to optimise and streamline any manufacturing process.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "I am interested in receiving updates from FANUC about factory automation. I authorise FANUC to send me relevant emails related to my interest.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "FANUC Case Study | Modulare Automatisierung von CNC und Robotik",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "J.SCHNEEBERGER Maschinen AG | 株式会社シーケービー",
+    "url": "https://www.ckb.co.jp/manufacturer/schneeberger-maschinen-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "© 2026 株式会社シーケービー.",
+    "url": "https://www.ckb.co.jp/manufacturer/schneeberger-maschinen-ag/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Japan | SCHNEEBERGERJ.SCHNEEBERGER Maschinen AG | 株式会社シーケービーSCHNEEBERGER Linear technology | JapanJ. SCHNEEBERGER Maschinen AGJ.SCHNEEBERGER Maschinen AG / sirius NGS - ⼯作機械 | 株式会社シー...【シュネベルガー社製】世界最小級工具研削盤 aries NGP【シュネベルガー社製】世界最小級工具研削盤 aries NGP — SCHNEEBERGER ® serves original equipment manufacturers operating (OEM) in various industries worldwide - from machine tool, solar technology and semic",
+    "url": "https://www.schneeberger.com/en/company/locations/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "J.SCHNEEBERGER Maschinen AG | 株式会社シーケービー — J. SCHNEEBERGER Maschinen AGは1923年の設立以来、精密研削盤を製造し、複雑形状工具やプロファイルツールおよび様々な研削工程に対応しています。 切削工具の製造および再研削、さまざまな精密部品の製造のための最新のCNC研削盤を開発および製造しています。 独自の販売およびサービス支社や有 ...",
+    "url": "https://www.ckb.co.jp/manufacturer/schneeberger-maschinen-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "J. SCHNEEBERGER Maschinen AG — J. SCHNEEBERGER Maschinen AG Precision grinding machines since 1923, for tool manufacturing for profile and production grinding tasks J. SCHNEEBERGER Maschinen AG develop and produce the most modern CNC grinding machines for the manufacturing and re-grinding of cutting tools and the production of a variety of precision parts. SCHNEEBERGER is represented in all import",
+    "url": "https://www.schneeberger.swiss/",
+    "pass": 3
+   },
+   {
+    "quote": "J.SCHNEEBERGER Maschinen AG / sirius NGS - ⼯作機械 | 株式会社シー... — J. SCHNEEBERGER Maschinen AG / sirius NGS sirius NGSは、あらゆるプロファイルの量産に対応するリニアおよびダイレクトドライブモーターを備えた6軸CNC研削盤です。 直径300mmまでの研削ホイールと関連するプロセスの安定性は、最高の精度要求を満たします。",
+    "url": "https://www.ckb.co.jp/product/7727/",
+    "pass": 3
+   },
+   {
+    "quote": "Homepage - SCHNEEBERGER (en) — J. SCHNEEBERGER Maschinen AG Precision grinding machines since 1923, for tool manufacturing for profile and production grinding tasks J. SCHNEEBERGER Maschinen AG develop and produce the most modern CNC grinding machines for the manufacturing and re-grinding of cutting tools and the production of a variety of precision parts. SCHNEEBERGER is represented in all import",
+    "url": "https://www.schneeberger.swiss/",
+    "pass": 3
+   },
+   {
+    "quote": "J. SCHNEEBERGER Maschinen AG - search.ch — Details of J. SCHNEEBERGER Maschinen AG in Roggwil (Address, E-mail, Homepage)",
+    "url": "https://search.ch/tel/roggwil/geissbergstrasse-2/j-schneeberger-maschinen-ag.en.html",
+    "pass": 3
+   },
+   {
+    "quote": "J. Schneeberger Maschinen AG | Roggwil - FacebookJ. Schneeberger Maschinen AG (CHE-103.439.120) : Turnover ...J. SCHNEEBERGER Maschinen AG, Switzerland — Oct 21, 2026 · J. Schneeberger Maschinen AG, Roggwil. 530 followers · 2 talking about this · 10 were here. A world of grinding since 1923 Grinding machines, tool grinding, automation Sep 15, 1995 · J. Schneeberger Maschinen AG at Roggwil BE (4914",
+    "url": "https://www.facebook.com/SchneebergerMachine/",
+    "pass": 3
+   },
+   {
+    "quote": "J. Schneeberger Maschinen AG (CHE-103.439.120) : Turnover ... — Sep 15, 1995 · J. Schneeberger Maschinen AG at Roggwil BE (4914) : Profit, loss, balance sheets, statutes, managers, shareholders, workforce..",
+    "url": "https://www.pappers.ch/en/company/j-schneeberger-maschinen-ag-CHE103439120",
+    "pass": 3
+   },
+   {
+    "quote": "Japan | SCHNEEBERGERJ. SCHNEEBERGER Maschinen AGJapan | SCHNEEBERGERJ. SCHNEEBERGER Maschinen AG | CKB CorporationJ.SCHNEEBERGER Maschinen AG | 株式会社シーケービーJ. SCHNEEBERGER Maschinen AGJ. Schneeberger Maschinen AG - LinkedIn — SCHNEEBERGER ® serves original equipment manufacturers operating (OEM) in various industries worldwide - from machine tool, solar technology and semiconductor technology to ele",
+    "url": "https://www.schneeberger.com/en/company/locations/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "J. SCHNEEBERGER Maschinen AG | CKB Corporation — J. SCHNEEBERGER Maschinen AG has been manufacturing precision grinding machines since 1923 for the production of complex shaped tools and profile tools and various grinding processes. We develop and manufacture modern CNC grinding machines for the production and regrinding of cutting tools and the manufacture of various precision parts. Through its ",
+    "url": "https://www.ckb.co.jp/en/manufacturer/schneeberger-maschinen-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "FANUC Modular Automation Combines CNC & Robots | Case Study — About J. SCHNEEBERGER Maschinen AG Based in Roggwil, around 40km west of Zürich, Switzerland, SCHNEEBERGER is a family-owned manufacturer of CNC precision tool-grinding machines. Founded in 1923, the company has around 180 employees worldwide and customers in practically every developed country.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "FANUC Case Study | Modulare Automatisierung von CNC und Robotik — Über J. SCHNEEBERGER Maschinen AG SCHNEEBERGER mit Sitz in Roggwil, ca. 40 km westlich von Zürich, Schweiz, ist ein Hersteller von CNC-Präzisions-Werkzeugschleifmaschinen in Familienbesitz. Das 1923 gegründete Unternehmen beschäftigt weltweit rund 180 Mitarbeiter und hat Kunden in praktisch allen entwickelten Ländern.",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Group Revenue, Funding & ValuationAnnual Revenue, Growth & Competitor Analysis Report for ...J. Schneeberger Maschinen AG (CHE-103.439.120) : Umsatz ...J. Schneeberger Maschinen AG (CHE-103.439.120) : Turnover ...History - SCHNEEBERGER (en) — SCHNEEBERGER Group has revenue of $33,000,000, estimated valuation of $105,600,000. Find contacts and company information on Prospeo. Nov 23, 20",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for ...J. Schneeberger Maschinen AG (CHE-103.439.120) : Umsatz ...J. Schneeberger Maschinen AG (CHE-103.439.120) : Turnover ...History - SCHNEEBERGER (en) — Nov 23, 2026 · Schneeberger's Annual Report & Profile shows critical firmographic facts: What is the company's size? (Annual sales and employees) Schneeberger's annual revenues are $1 - $10 m",
+    "url": "https://incfact.com/company/schneeberger-woburn-ma/",
+    "pass": 3
+   },
+   {
+    "quote": "J. Schneeberger Maschinen AG (CHE-103.439.120) : Umsatz ... — Sep 15, 1995 · J. Schneeberger Maschinen AG bei Roggwil BE (4914) : Gewinn, Verlust, Bilanzen, Statuten, Geschäftsführer, Aktionäre, Mitarbeiter..",
+    "url": "https://www.pappers.ch/de/company/j-schneeberger-maschinen-ag-CHE103439120",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "As another benefit, SCHNEEBERGER has been using FANUC linear and torque motors since the beginning of 2000. These motors help deliver the short, fast oscillating motion of SCHNEEBERGER machines as part of the tool-grinding process. According to Grasso, “this has brought a clear improvement in grinding quality and tool precision”.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Jetzt bewerben » Karriereportal",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "I am interested in receiving updates from FANUC about factory automation. I authorise FANUC to send me relevant emails related to my interest.",
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Ich bin daran interessiert, aktuelle Informationen von FANUC über die Fabrikautomation zu erhalten. Ich ermächtige FANUC, mir relevante E-Mails zu senden, die mit meinem Interesse in Zusammenhang stehen.",
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "J. Schneeberger Maschinen AG - LinkedIn J. Schneeberger Maschinen AG | 3,492 followers on LinkedIn. Schneeberger Maschinen AG produces high quality grinding machines for cutting tool production, tool service and production grinding ...",
+    "url": "https://www.linkedin.com/company/j-schneeberger-maschinen-ag",
+    "pass": 3
+   },
+   {
+    "quote": "J. Schneeberger Maschinen AG | LinkedIn J. Schneeberger Maschinen AG | 3.508 Follower:innen auf LinkedIn. Schneeberger Maschinen AG produces high quality grinding machines for cutting tool production, tool service and production grinding tasks. Since 1923 tool grinding machines, initially simple manual machines and today highly automated precision grinding machines with up to 6 CNC axes are succes",
+    "url": "https://ch.linkedin.com/company/j-schneeberger-maschinen-ag",
+    "pass": 3
+   },
+   {
+    "quote": "J. Schneeberger Maschinen AG | LinkedIn J. Schneeberger Maschinen AG | 3.500 follower su LinkedIn. Schneeberger Maschinen AG produces high quality grinding machines for cutting tool production, tool service and production grinding tasks. Since 1923 tool grinding machines, initially simple manual machines and today highly automated precision grinding machines with up to 6 CNC axes are successfully ",
+    "url": "https://it.linkedin.com/company/j-schneeberger-maschinen-ag",
+    "pass": 3
+   },
+   {
+    "quote": "J. Schneeberger Maschinen AG - LinkedIn J. Schneeberger Maschinen AG | 3 501 abonnés sur LinkedIn. Schneeberger Maschinen AG produces high quality grinding machines for cutting tool production, tool service and production grinding tasks. Since 1923 tool grinding machines, initially simple manual machines and today highly automated precision grinding machines with up to 6 CNC axes are successfully ",
+    "url": "https://fr.linkedin.com/company/j-schneeberger-maschinen-ag",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "J. Schneeberger Maschinen AG | Roggwil - FacebookJ. Schneeberger Maschinen AG - FacebookJ. Schneeberger Corp. - FacebookVisit SCHNEEBERGER at GrindingHub and see 5-axis ... - Facebook𝗦𝗽𝗹𝗶𝗻𝗲 𝘀𝗵𝗮𝗳𝘁 𝗴𝗿𝗶𝗻𝗱𝗶𝗻𝗴... - J. Schneeberger Mas...J. Schneeberger Maschinen AG - Facebook100 years of SCHNEEBERGER -... - J. Schneeberger Maschinen AG ... Oct 21, 2026 · J. Schneeberger Maschinen AG, Roggwil. 530 follo",
+    "url": "https://www.facebook.com/SchneebergerMachine/",
+    "pass": 3
+   },
+   {
+    "quote": "J. Schneeberger Maschinen AG - Facebook J. Schneeberger Maschinen AG",
+    "url": "https://www.facebook.com/J-Schneeberger-Maschinen-AG-113606445318598/",
+    "pass": 3
+   },
+   {
+    "quote": "J. Schneeberger Corp. - FacebookVisit SCHNEEBERGER at GrindingHub and see 5-axis ... - Facebook𝗦𝗽𝗹𝗶𝗻𝗲 𝘀𝗵𝗮𝗳𝘁 𝗴𝗿𝗶𝗻𝗱𝗶𝗻𝗴... - J. Schneeberger Mas...J. Schneeberger Maschinen AG - Facebook100 years of SCHNEEBERGER -... - J. Schneeberger Maschinen AG ... Jan 29, 2018 · J. Schneeberger Corp. 23 likes. J. Schneeberger Switzerland manufactures the widest and most advanced line of tool grinding technology. ",
+    "url": "https://www.facebook.com/toolgrinders/",
+    "pass": 3
+   },
+   {
+    "quote": "IWF Atlanta 2024:... - J. Schneeberger Maschinen AG | Facebook Sep 4, 2024 · IWF Atlanta 2024: Corrugated Knives, Woodworking Inserts and more with Qg1 and SCHNEEBERGER The US Woodworking Industry has been a major part for SCHNEEBERGER and will continue to be in its future....",
+    "url": "https://www.facebook.com/SchneebergerMachine/posts/iwf-atlanta-2024-corrugated-knives-woodworking-inserts-and-more-with-qg1-and-sch/819307666852664/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.schneeberger.swiss/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.schneeberger.com/en/company/locations/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ckb.co.jp/manufacturer/schneeberger-maschinen-ag/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schneeberger.com/ja/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://search.ch/tel/roggwil/geissbergstrasse-2/j-schneeberger-maschinen-ag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/SchneebergerMachine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.schneeberger.com/en/company/locations/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schneeberger.com/en/de/company/about-us/locations/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ckb.co.jp/en/manufacturer/schneeberger-maschinen-ag/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/orocommerce/case-study/schneeberger-manufacturer-of-high-quality-linear-motion-solutions-digitizes-sales-with-orocommerce",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/schneeberger",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/schneeberger-woburn-ma/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/j-schneeberger-maschinen-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/company/j-schneeberger-maschinen-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/j-schneeberger-maschinen-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/company/j-schneeberger-maschinen-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SchneebergerMachine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/J-Schneeberger-Maschinen-AG-113606445318598/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/toolgrinders/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SchneebergerMachine/posts/iwf-atlanta-2024-corrugated-knives-woodworking-inserts-and-more-with-qg1-and-sch/819307666852664/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "J. Schneeberger Maschinen AG",
+   "results": [
+    "https://www.schneeberger.swiss/",
+    "https://www.schneeberger.swiss/de/",
+    "https://www.schneeberger.com/en/",
+    "https://www.schneeberger.com/en/company/management/",
+    "http://www.schneeberger-us.com/e/ueber-uns/ueber-uns.html",
+    "http://www.schneeberger-us.com/e/jsm-fs-neu.html",
+    "https://www.ckb.co.jp/en/manufacturer/schneeberger-maschinen-ag/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J. Schneeberger Maschinen AG 日本 導入",
+   "results": [
+    "https://www.schneeberger.com/en/company/locations/japan/",
+    "https://www.ckb.co.jp/manufacturer/schneeberger-maschinen-ag/",
+    "https://www.schneeberger.com/ja/jp/",
+    "https://www.schneeberger.swiss/",
+    "https://www.ckb.co.jp/product/7727/",
+    "https://pr.mono.ipros.com/dksh/product/detail/2001130703/",
+    "https://mono.ipros.com/product/detail/2001130703/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J. Schneeberger Maschinen AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.schneeberger.swiss/",
+    "https://www.schneeberger.swiss/zh/service-verkauf",
+    "https://search.ch/tel/roggwil/geissbergstrasse-2/j-schneeberger-maschinen-ag.en.html",
+    "https://www.facebook.com/SchneebergerMachine/",
+    "https://www.pappers.ch/en/company/j-schneeberger-maschinen-ag-CHE103439120",
+    "http://www.schneeberger-us.com/e/ueber-uns/ueber-uns.html",
+    "https://www.findglocal.com/CH/Roggwil/112832077054422/J.-Schneeberger-Maschinen-AG"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J. Schneeberger Maschinen AG Japan",
+   "results": [
+    "https://www.schneeberger.com/en/company/locations/japan/",
+    "https://www.schneeberger.swiss/",
+    "https://www.schneeberger.com/en/de/company/about-us/locations/japan/",
+    "https://www.ckb.co.jp/en/manufacturer/schneeberger-maschinen-ag/",
+    "https://www.ckb.co.jp/manufacturer/schneeberger-maschinen-ag/",
+    "https://www.schneeberger.swiss/de/",
+    "https://jp.linkedin.com/company/j-schneeberger-maschinen-ag"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J. Schneeberger Maschinen AG manufacturing customer case study",
+   "results": [
+    "https://www.fanuc.eu/eu-en/case-studies/modular-automation-cnc-and-robot-common-platform",
+    "https://www.schneeberger.swiss/",
+    "https://www.casestudies.com/company/orocommerce/case-study/schneeberger-manufacturer-of-high-quality-linear-motion-solutions-digitizes-sales-with-orocommerce",
+    "https://www.fanuc.eu/de-de/fallbeispiele/modulare-automatisierung-von-cnc-und-roboter-mit-gemeinsamer-plattform",
+    "https://www.schneeberger.swiss/en/about-the-company",
+    "https://www.schneeberger.com/en/",
+    "https://www.youtube.com/watch?v=VcM9ATkb6gw"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J. Schneeberger Maschinen AG white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://www.teachable.com/partners",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.reseller.co.nz/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J. Schneeberger Maschinen AG founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/schneeberger",
+    "https://www.schneeberger.swiss/",
+    "https://prospeo.io/c/schneeberger-group-revenue",
+    "https://incfact.com/company/schneeberger-woburn-ma/",
+    "https://www.pappers.ch/de/company/j-schneeberger-maschinen-ag-CHE103439120",
+    "https://www.pappers.ch/en/company/j-schneeberger-maschinen-ag-CHE103439120",
+    "https://www.schneeberger.swiss/en/about-the-company/history"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com J. Schneeberger Maschinen AG",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/tag/ブラッサム",
+    "https://note.com/kentabright",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com J. Schneeberger Maschinen AG",
+   "results": [
+    "https://x.com/coachdjschnee",
+    "https://x.com/SSchneeberger",
+    "https://jf.x.com/images/media-preview/2123756469946655082",
+    "https://about.x.com/en",
+    "https://x.com/JakalOvid",
+    "https://help.x.com/zh-cn/using-x",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com J. Schneeberger Maschinen AG",
+   "results": [
+    "https://www.linkedin.com/company/j-schneeberger-maschinen-ag",
+    "https://ch.linkedin.com/company/j-schneeberger-maschinen-ag",
+    "https://it.linkedin.com/company/j-schneeberger-maschinen-ag",
+    "https://fr.linkedin.com/company/j-schneeberger-maschinen-ag",
+    "https://cn.linkedin.com/company/j-schneeberger-maschinen-ag",
+    "https://ch.linkedin.com/company/schneeberger-switzerland",
+    "https://www.linkedin.com/posts/j-schneeberger-maschinen-ag_schneeberger-iwfatlanta-iwf2026-activity-7498744389268152321-pVgj"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com J. Schneeberger Maschinen AG",
+   "results": [
+    "https://www.facebook.com/SchneebergerMachine/",
+    "https://www.facebook.com/J-Schneeberger-Maschinen-AG-113606445318598/",
+    "https://www.facebook.com/toolgrinders/",
+    "https://www.facebook.com/SchneebergerMachine/videos/visit-schneeberger-at-grindinghub-and-see-5-axis-cnc-grinding-technology-at-its/1153788289097435/",
+    "https://www.facebook.com/SchneebergerMachine/posts/-𝗦𝗽𝗹𝗶𝗻𝗲-𝘀𝗵𝗮𝗳𝘁-𝗴𝗿𝗶𝗻𝗱𝗶𝗻𝗴-𝘄𝗶𝘁𝗵-𝗖𝗼𝗿𝘃𝘂𝘀-𝗡𝗚𝗕grinding-of-fluted-shafts-splines-and-invo/728109105972521/",
+    "https://www.facebook.com/pages/J-Schneeberger-Maschinen-AG/113606445318598/",
+    "https://www.facebook.com/SchneebergerMachine/posts/100-years-of-schneeberger-the-big-celebration-on-land-and-sea-part-2-lake-lucern/655073943276038/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J. Schneeberger Maschinen AG note 社長",
+   "results": [
+    "https://www.schneeberger.com/en/company/management/",
+    "https://www.schneeberger.swiss/",
+    "https://www.schneeberger.swiss/en/about-the-company/history",
+    "https://www.pappers.ch/en/company/j-schneeberger-maschinen-ag-CHE103439120",
+    "https://www.linkedin.com/company/j-schneeberger-maschinen-ag",
+    "https://www.pappers.ch/de/company/j-schneeberger-maschinen-ag-CHE103439120",
+    "https://www.schneeberger.com/en/us/company/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J. Schneeberger Maschinen AG X 投稿",
+   "results": [
+    "https://www.schneeberger.swiss/",
+    "https://www.schneeberger.swiss/de/",
+    "https://www.schneeberger.com/en/company/management/",
+    "https://www.facebook.com/SchneebergerMachine/posts/iwf-atlanta-2024-corrugated-knives-woodworking-inserts-and-more-with-qg1-and-sch/819307666852664/",
+    "https://www.schneeberger.com/en/",
+    "https://www.facebook.com/SchneebergerMachine/",
+    "https://www.linkedin.com/posts/j-schneeberger-maschinen-ag_schneeberger-iwfatlanta-iwf2026-activity-7498744389268152321-pVgj"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）"
+ }
+}

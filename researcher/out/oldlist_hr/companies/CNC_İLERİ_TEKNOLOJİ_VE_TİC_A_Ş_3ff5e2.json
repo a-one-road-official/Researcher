@@ -1,0 +1,309 @@
+{
+ "name": "CNC İLERİ TEKNOLOJİ VE TİC.A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T21:02:17.260733+00:00",
+ "official_url": "https://cnc.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "CNC yazılımı, hassas işleme operasyonlarında verimliliği artırır, programlamayı kolaylaştırır ve üretim süresini optimize eder.",
+    "url": "https://cnc.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Otomotiv, makine ve endüstriyel üretim sektörleri için özel mühendislik çözümleri geliştiriyoruz; tasarımdan üretime kadar tüm süreçleri yöneterek projelerinizi güvenilir ve verimli bir şekilde hayata geçiriyoruz.",
+    "url": "https://cnc.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "CNC Advanced Technology mühendislik grubu tarafından; tüm Boxy modellerini kontrol etmek için tasarlanan PC tabanlı Softboxy Yazılım Sistemi, kullanıcı dostu arayüzü ile karmaşık işlemleri kolay ve hızlı bir şekilde programlamanıza olanak tanır; benzersiz yazılım mimarisi ile Bench & Robot ve tüm ek ekipmanların kontrolünü yönetebilir.",
+    "url": "https://cnc.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "YGM Revo 3 Axis Product",
+    "url": "https://cnc.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "YGM Revo 4 Axis Product",
+    "url": "https://cnc.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "YGM Revo 5 Axis Product",
+    "url": "https://cnc.com.tr/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CNC İLERİ TEKNOLOJİ VE TİC.A.Ş. - Maktek Konya — Established in 1996 by Yair Geller, CNC ILERI TEKNOLOJI not only provide machine tools; but also engineering services, fixture design, turnkey projects and automation systems from day one.",
+    "url": "https://maktekkonya.com/en/brand/cnc-ileri-teknoloji-ve-ticas",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://cnc.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.cncileriteknoloji.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cncileriteknoloji.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cncileriteknoloji.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cncileriteknoloji.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cncileriteknoloji.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cncileriteknoloji.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ccleaner.com/partners?cc-noredirect=",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.cloud.google.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.microsoft.com/en-us/Licensing/distributors",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cncileriteknoloji.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cncileriteknoloji.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CNC İLERİ TEKNOLOJİ VE TİC.A.Ş. 日本 導入",
+   "results": [
+    "https://cnc.com.tr/en/about-us/",
+    "https://www.cncileriteknoloji.com/",
+    "https://cnc.com.tr/",
+    "https://www.cncileriteknoloji.com/about-us/",
+    "https://www.cncgroup.com.tr/corporate/",
+    "https://www.facebook.com/CNCTR/",
+    "https://en.industryarena.com/cnc-ileri"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNC İLERİ TEKNOLOJİ VE TİC.A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "CNC İLERİ TEKNOLOJİ VE TİC.A.Ş. Japan",
+   "results": [
+    "https://cnc.com.tr/en/about-us/",
+    "https://cnc.com.tr/home/",
+    "https://www.cncileriteknoloji.com/",
+    "https://www.cncileriteknoloji.com/about-us/",
+    "https://en.industryarena.com/cnc-ileri",
+    "https://maktekkonya.com/en/brand/cnc-ileri-teknoloji-ve-ticas",
+    "https://www.cncgroup.com.tr/corporate/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNC İLERİ TEKNOLOJİ VE TİC.A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.cncileriteknoloji.com/",
+    "https://cnc.com.tr/",
+    "https://cnc.com.tr/en/about-us/",
+    "https://www.cncileriteknoloji.com/about-us/",
+    "https://maktekkonya.com/en/brand/cnc-ileri-teknoloji-ve-ticas",
+    "https://en.industryarena.com/cnc-ileri",
+    "https://www.linkedin.com/company/cnc-ileri-teknoloji"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNC İLERİ TEKNOLOJİ VE TİC.A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.ccleaner.com/partners",
+    "https://partners.cloud.google.com/",
+    "https://partner.microsoft.com/en-us/Licensing/distributors",
+    "https://devicepartner.microsoft.com/en-us/support",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNC İLERİ TEKNOLOJİ VE TİC.A.Ş. founded funding employees revenue",
+   "results": [
+    "https://cnc.com.tr/en/about-us/",
+    "https://cnc.com.tr/",
+    "https://www.cncileriteknoloji.com/",
+    "https://www.cncileriteknoloji.com/about-us/",
+    "https://rocketreach.co/cnc-ileri-teknoloji-profile_b5eef64cf42e777e",
+    "https://www.zoominfo.com/c/cnc-i̇leri-teknoloji/399567032",
+    "https://en.industryarena.com/cnc-ileri"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com CNC İLERİ TEKNOLOJİ VE TİC.A.Ş.",
+   "results": [
+    "https://note.com/tag/ブラッサム",
+    "https://note.com/tag/ファーザー+マザー+シスター+ブラザー",
+    "https://note.com/winracingclub",
+    "https://note.com/yui_joly",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/chidaism/n/n53a827cfbaeb",
+    "https://note.com/nikkyo/n/n72fbc5c51f5e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CNC İLERİ TEKNOLOJİ VE TİC.A.Ş.",
+   "results": [
+    "https://x.com/cnctr/status/1194144082811146240",
+    "https://x.com/onplusteknoloji",
+    "https://jf.x.com/images/media-preview/2125913956812468307",
+    "https://jf.x.com/images/media-preview/2124623959693934899",
+    "https://x.com/NelitIleri",
+    "https://x.com/akararitim",
+    "https://x.com/ilerigroup"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CNC İLERİ TEKNOLOJİ VE TİC.A.Ş.",
+   "results": [
+    "https://www.linkedin.com/company/cnc-ileri-teknoloji",
+    "https://tr.linkedin.com/company/epsiloncncmakina",
+    "https://tr.linkedin.com/company/cnc-ambalaj-san-ve-tic--aş-",
+    "https://www.linkedin.com/company/ilteknoa-s",
+    "https://tr.linkedin.com/in/yair-geller-605086113",
+    "https://tr.linkedin.com/in/esat-elmas-35a355209",
+    "https://tr.linkedin.com/in/suzan-yapıcı-97902b116"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CNC İLERİ TEKNOLOJİ VE TİC.A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "CNC İLERİ TEKNOLOJİ VE TİC.A.Ş. note 社長",
+   "results": [
+    "https://cnc.com.tr/en/about-us/",
+    "https://www.cncileriteknoloji.com/",
+    "https://cnc.com.tr/",
+    "https://www.cncileriteknoloji.com/about-us/",
+    "https://en.industryarena.com/cnc-ileri",
+    "https://www.linkedin.com/company/cnc-ileri-teknoloji",
+    "https://www.cncgroup.com.tr/corporate/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNC İLERİ TEKNOLOJİ VE TİC.A.Ş. X 投稿",
+   "results": [
+    "https://cnc.com.tr/",
+    "https://cnc.com.tr/en/about-us/",
+    "https://www.cncileriteknoloji.com/",
+    "https://www.cncileriteknoloji.com/contacts/",
+    "https://en.industryarena.com/cnc-ileri",
+    "https://www.facebook.com/CNCTR/",
+    "https://www.cncgroup.com.tr/corporate/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）"
+ }
+}

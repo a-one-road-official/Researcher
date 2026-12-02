@@ -1,0 +1,441 @@
+{
+ "name": "Taiwan Carbon Materials Corp.",
+ "aliases": [],
+ "context": "旧営業リスト｜CARBON_NANOMATERIALS｜未接触",
+ "researched_at": "2026-12-02T20:48:07.848849+00:00",
+ "official_url": "https://tcmc.global/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "台湾カーボンマテリアルズ株式会社（TCMC）",
+    "url": "https://tcmc.global/",
+    "pass": 1
+   },
+   {
+    "quote": "本ウェブサイト上のすべての情報は、台湾カーボンマテリアルズ株式会社の所有物です",
+    "url": "https://tcmc.global/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "TCMCの米国子会社であるCarbonix Materialsは、半導体サプライチェーンにおける炭素材料の応用を加速させるため、米国政府のNY THRIVEプログラムから支援を受けている",
+    "url": "https://tcmc.global/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "台灣碳材有限公司| Taiwan Carbon Materials Corp. (TCMC) — 台灣碳材有限公司| Taiwan Carbon Materials Corp. (TCMC) 台灣碳材有限公司 https://tcmc.global",
+    "url": "https://tcmc.global/",
+    "pass": 3
+   },
+   {
+    "quote": "new member, Taiwan Carbon Materials Corporation. TCMC ... — new member, Taiwan Carbon Materials Corporation. TCMC ... Instagram https://www.instagram.com > ...",
+    "url": "https://www.instagram.com/p/DHZS5NSzt99/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Taiwan Carbon Materials Corp. (TCMC) - LinkedIn Taiwan Carbon Materials Corp. (TCMC) - LinkedIn LinkedIn https://tw.linkedin.com > tcmc-global",
+    "url": "https://tw.linkedin.com/company/tcmc-global",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://tcmc.global/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://fonts.gstatic.com/s/i/productlogos/translate/v14/24px.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "http://www.tcnt.tw/jp/News/93",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zenchem.com/businesscontent/%E7%82%AD%E7%B4%A0%E4%BA%8B%E6%A5%AD/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOGM308N00Q6A131C2000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokaicarbon.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zenchem.com/businesscontent/%E7%82%AD%E7%B4%A0%E4%BA%8B%E6%A5%AD/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tamuracorp.com/products/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijincarbon.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokaicarbon.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/products/carbon-fiber/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gauthierroussilhe.com/book/sciencespo/SESSION7.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/resources/case-study/adaptive-manufacturing-earlens-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uncountable.com/case-studies/carbon-accelerates-digital-production",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ideas.repec.org/a/spt/admaec/v16y2026i6f16_6_10.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/p/DHZS5NSzt99/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.tcx.com.tw/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resetcarbon.com/en/taiwans-carbon-fee-to-begin-collection-in-2026-market-implications-of-preferential-rates-and-carbon-leakage-risk-adjustments/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ctxglobal.com/victoriafallscarbonexchange/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lse.ac.uk/granthaminstitute/publication/evolution-of-carbon-pricing-in-taiwan-carbon-fee-revenue-use-options/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/news/press-releases/carbon-growth-funding-announcement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cca.gov.tw/en/news-and-releases/press-releases-en/35322.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eco-business.com/news/taiwan-collects-first-carbon-fee-payments-plans-higher-rates-and-emissions-trading-pilot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tw.linkedin.com/company/tcmc-global",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/company/tcmc-global",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/company/tcmc-global",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Taiwan Carbon Materials 日本 導入",
+   "results": [
+    "http://www.tcnt.tw/jp/News/93",
+    "https://www.zenchem.com/businesscontent/%E7%82%AD%E7%B4%A0%E4%BA%8B%E6%A5%AD/",
+    "https://tcmc.global/%E6%8A%80%E8%A1%93%E6%9C%8D%E5%8B%99/",
+    "https://www.nikkei.com/article/DGXZQOGM308N00Q6A131C2000000/",
+    "https://www.sbbit.jp/article/st/188943",
+    "https://www.janus.co.jp/markets/environment/climate_change/ccus/4528/",
+    "https://www.zeon.co.jp/news/assets/pdf/251030.pdf",
+    "https://www.roc-taiwan.org/jp_ja/post/116096.html",
+    "https://www.rti.org.tw/jp/news?uid=3&pid=1054739",
+    "https://www.wacoca.com/news/2581159/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Taiwan Carbon Materials 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://tcmc.global/",
+    "https://www.tokaicarbon.co.jp/en/",
+    "https://www.zenchem.com/businesscontent/%E7%82%AD%E7%B4%A0%E4%BA%8B%E6%A5%AD/",
+    "https://www.tamuracorp.com/products/agency/",
+    "https://toyotsu-chemiplas.com/news/%E5%8F%B0%E6%B9%BE%E3%83%BB%E7%92%B0%E6%8B%93%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%EF%BC%88enrestec-inc-%EF%BC%89%E7%A4%BE%E8%A3%BD%E5%93%81%E3%81%AE%E6%97%A5/",
+    "https://ja.topglow.com/carbon-composite-materials.htm",
+    "https://www.thermolysis-asia.com/jp",
+    "https://www.resonac.com/jp/corporate/network/oversea",
+    "https://tcmc.global/%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91/",
+    "http://www.toyotanso.com.tw/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Taiwan Carbon Materials Japan",
+   "results": [
+    "https://tcmc.global/",
+    "https://www.teijincarbon.com/",
+    "https://www.tokaicarbon.co.jp/en/",
+    "https://www.teijin.com/products/carbon-fiber/",
+    "https://www.mcgc.com/english/news_release/02502.html",
+    "https://www.carbonfiber.gr.jp/english/",
+    "https://www.plasticstoday.com/automotive-mobility/teijin-to-produce-carbon-fiber-from-sustainable-raw-materials",
+    "https://mccfc.com/carbon-fiber/",
+    "https://www.ida.gov.tw/ctlr?lang=1&PRO=news.NewsView&type=News&id=40703",
+    "https://tcmc.global/?id=867"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Taiwan Carbon Materials manufacturing customer case study",
+   "results": [
+    "https://gauthierroussilhe.com/book/sciencespo/SESSION7.html",
+    "https://www.carbon3d.com/resources/case-study/adaptive-manufacturing-earlens-case-study",
+    "https://www.uncountable.com/case-studies/carbon-accelerates-digital-production",
+    "https://ideas.repec.org/a/spt/admaec/v16y2026i6f16_6_10.html",
+    "https://www.nationalacademies.org/read/18448/chapter/14",
+    "https://www.tandfonline.com/doi/abs/10.1215/18752160-2883364",
+    "https://goldcarbon.com.tw/en/about/",
+    "https://www.gsb.stanford.edu/faculty-research/case-studies/taiwan-semiconductor-manufacturing-company-semiconductor-services",
+    "https://www.kpf.com/story/material-innovation-case-studies-the-carbon-issue",
+    "https://tcmc.global/技術服務/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Taiwan Carbon Materials white label OR reseller OR partner program",
+   "results": [
+    "https://www.instagram.com/p/DHZS5NSzt99/",
+    "https://www.tcx.com.tw/en/",
+    "https://resetcarbon.com/en/taiwans-carbon-fee-to-begin-collection-in-2026-market-implications-of-preferential-rates-and-carbon-leakage-risk-adjustments/",
+    "https://ctxglobal.com/victoriafallscarbonexchange/",
+    "https://pr.tsmc.com/english/news/1578",
+    "https://www.eex.com/en/newsroom/detail?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=14164&cHash=9c419867228ad8d7d57cf5f60f5092f2",
+    "https://www.ecct.com.tw/carbon-market-dialogue-on-taiwans-carbon-fees/",
+    "https://www.greenprojecttech.com/partners/",
+    "https://app.dealroom.co/news/note/carbonix-materials-brings-tcmc-s-battery-and-graphene-materials-to-the-us",
+    "https://www.mycompanyworks.com/reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Taiwan Carbon Materials founded funding employees revenue",
+   "results": [
+    "https://www.lse.ac.uk/granthaminstitute/publication/evolution-of-carbon-pricing-in-taiwan-carbon-fee-revenue-use-options/",
+    "https://www.carbon3d.com/news/press-releases/carbon-growth-funding-announcement",
+    "https://www.cca.gov.tw/en/news-and-releases/press-releases-en/35322.html",
+    "https://www.eco-business.com/news/taiwan-collects-first-carbon-fee-payments-plans-higher-rates-and-emissions-trading-pilot/",
+    "https://link.springer.com/article/10.1007/s10018-026-00463-w",
+    "https://dealroom.co/news/170223-taiwan-s-co-tech-to-issue-up-to-212m-in-bonds-amid-revenue-surge/",
+    "https://www.mdpi.com/2071-1050/16/11/4705",
+    "https://www.linkedin.com/pulse/tcmc-founder-startup-community-support-key-entering-new-markets-cbpgc",
+    "https://investor.tsmc.com/english",
+    "https://pitchbook.com/profiles/company/755979-94"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Taiwan Carbon Materials",
+   "results": [
+    "https://note.com/taiwan_tech_note/n/n4a3b66167073?hl=en",
+    "https://note.com/better_equation/n/n157b1911e72a?hl=en",
+    "https://note.com/yuyu447/n/nc775a14e0916?hl=en",
+    "https://note.com/hirokimiyano/n/n94cf47d0648f?hl=en",
+    "https://note.com/fujitsu_pr/n/ncc87b9f87f6e?hl=en",
+    "https://note.com/semiconnavi/n/n8db949441886?hl=en",
+    "https://note.com/better_equation/n/n918947894502?hl=en",
+    "https://note.com/elvesbike/n/n0d5968f1267b?hl=en",
+    "https://note.com/medicalconsult/n/n544104479fa7?hl=en",
+    "https://note.com/jroad_cycling/n/n1c53f6360a52?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Taiwan Carbon Materials",
+   "results": [
+    "https://x.com/ITRI_Taiwan",
+    "https://x.com/KungGroup_NCKU",
+    "https://x.com/ImdeaMaterials",
+    "https://x.com/ThreadMidnight",
+    "https://x.com/FSC_IC",
+    "https://x.com/twexcellence_us",
+    "https://x.com/Focus_Taiwan/with_replies",
+    "https://x.com/taitraglobal",
+    "https://x.com/CYUT_official",
+    "https://x.com/dnystedt/status/2059808288951431197"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com Taiwan Carbon Materials",
+   "results": [
+    "https://tw.linkedin.com/company/tcmc-global",
+    "https://www.linkedin.com/company/carbonix-materials",
+    "https://www.linkedin.com/pulse/tcmc-founder-startup-community-support-key-entering-new-markets-cbpgc",
+    "https://tw.linkedin.com/company/taiwancarbonsolutionexchange",
+    "https://tw.linkedin.com/in/victor-lin-a73140296",
+    "https://www.linkedin.com/company/tcc-group-holdings",
+    "https://www.linkedin.com/company/continental-carbon",
+    "https://www.linkedin.com/company/twcstc12011u",
+    "https://in.linkedin.com/company/csrcgroup",
+    "https://www.linkedin.com/company/tcmc-global"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Taiwan Carbon Materials",
+   "results": [
+    "https://www.facebook.com/kkp.org.ph/posts/-join-the-iscm-3-2027-in-kaohsiung-taiwanthe-3rd-international-symposium-on-carb/1478192594352483/",
+    "https://www.facebook.com/ip2launchpad/videos/taiwan-demo-day-in-ny%E5%8F%B0%E7%81%A3%E7%A2%B3%E6%9D%90-tcmc%E8%87%BA%E7%81%A3%E6%96%B0%E5%89%B5%E5%89%8D%E9%80%B2%E7%B4%90%E7%B4%84%E5%B8%82%E5%A0%B4%E6%96%B0%E5%89%B5%E6%8A%95%E8%B3%87%E6%BC%94%E7%A4%BA%E6%9C%83%E5%8D%B3%E5%B0%87%E8%88%89%E8%A1%8Ctaiwanese-startups-are-enteri/2136946790025942/",
+    "https://www.facebook.com/carbon.cst/",
+    "https://www.facebook.com/taiwanplusnews/videos/computex-taiwan-tech-enablers-power-global-ai-infrastructure/1430031315550455/",
+    "https://www.facebook.com/SuperiorBikesOfficial/videos/see-how-our-top-frames-are-made-and-tested-taiwan-hodaka-is-an-expert-producer-o/2793005854052100/",
+    "https://www.facebook.com/TAITRAHochiminhcity/posts/taiwan-leads-in-eco-textiles-showcasing-innovation-and-sustainability-key-innova/910354824468425/",
+    "https://www.facebook.com/TaiwanExcellence.en/videos/smarter-faster-greener-manufacturing-taiwans-plastics-industry-is-empowering-glo/1785711749144923/",
+    "https://www.facebook.com/ComputexTaipei/posts/green-is-the-new-tech-the-computex-2026-sustainable-design-award-is-here-walk-th/1410938807729272/",
+    "https://www.facebook.com/ip2launchpad/posts/%E5%89%B5%E6%A5%AD%E5%B0%88%E8%A8%AA%E5%8F%B0%E7%81%A3%E7%A2%B3%E6%9D%90%E5%89%B5%E8%BE%A6%E4%BA%BA%E6%9E%97%E6%80%A1%E5%90%9B%E6%96%B0%E5%89%B5%E5%9C%88%E5%85%A7%E9%83%A8%E5%87%9D%E8%81%9A%E5%8A%9B%E4%BA%92%E5%8A%A9%E7%B3%BB%E7%B5%B1%E6%98%AF%E9%80%B2%E5%85%A5%E9%99%8C%E7%94%9F%E5%B8%82%E5%A0%B4%E6%9C%80%E4%BD%B3%E5%8A%A9%E5%8A%9B%E9%9A%A8%E8%91%97ai5g%E5%92%8C%E9%9B%BB%E5%8B%95%E8%BB%8A%E7%AD%89%E8%B6%A8%E5%8B%A2%E9%A0%98%E5%9F%9F%E4%B8%8D%E6%96%B7%E7%99%BC%E5%B1%95%E5%B0%8B%E6%89%BE%E6%96%B0%E8%88%88%E6%9D%90%E6%96%99%E7%9A%84%E9%87%8D%E8%A6%81%E6%80%A7%E4%B8%8D%E6%96%B7%E6%8F%90%E5%8D%87%E5%85%B6%E4%B8%AD%E7%A2%B3%E6%9D%90%E6%96%99%E6%87%89%E7%94%A8%E6%98%AF%E6%9C%AA%E4%BE%86/1107114007885318/",
+    "https://www.facebook.com/LCEALLOY/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Taiwan Carbon Materials note 社長",
+   "results": [
+    "https://tcmc.global/",
+    "https://www.mdpi.com/1996-1073/17/3/683",
+    "https://tw.linkedin.com/company/tcmc-global",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8840653/",
+    "https://www.living1991.com/en/new/taiwan-carbon-fee-livingfountain-sustainable-competitiveness",
+    "https://www.facebook.com/ip2launchpad/videos/taiwan-demo-day-in-ny%E5%8F%B0%E7%81%A3%E7%A2%B3%E6%9D%90-tcmc%E8%87%BA%E7%81%A3%E6%96%B0%E5%89%B5%E5%89%8D%E9%80%B2%E7%B4%90%E7%B4%84%E5%B8%82%E5%A0%B4%E6%96%B0%E5%89%B5%E6%8A%95%E8%B3%87%E6%BC%94%E7%A4%BA%E6%9C%83%E5%8D%B3%E5%B0%87%E8%88%89%E8%A1%8Ctaiwanese-startups-are-enteri/2136946790025942/",
+    "https://link.springer.com/article/10.1007/s00604-022-05493-1",
+    "https://www.zenicom.com.tw/portfolio/items/taiwan-carbon-materials-corp-tcmc-a5363069-9b43-42c5-a954-bd996b827553",
+    "https://www.findcompany.com.tw/en/台灣碳材有限公司",
+    "https://goldcarbon.com.tw/en/about/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Taiwan Carbon Materials X 投稿",
+   "results": [
+    "https://tcmc.global/",
+    "https://x.com/TencentGlobal/status/2125578513407266839",
+    "https://tw.linkedin.com/company/tcmc-global",
+    "https://www.facebook.com/carbon.cst/",
+    "https://carboncst.com/",
+    "https://advanced.onlinelibrary.wiley.com/journal/16163028",
+    "https://tcmc.global/products/",
+    "https://ateimpacts.net/sh/50512/tw",
+    "https://www.carboncst.com/cst-seminar",
+    "https://www.sciencedirect.com/journal/new-carbon-materials/publish/guide-for-authors"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

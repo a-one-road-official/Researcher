@@ -9,7 +9,7 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-01T07:32:38.292950+00:00",
+ "researched_at": "2026-12-02T20:52:52.302883+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
@@ -40,12 +40,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/jafcogroup8595/n/n25c2ad04c8dd",
+    "url": "https://note.com/irshukatsu/n/n3b972b8fb539",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://osd-souzoku.jp/column/business-succession/private-company-valuation/p1609/",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "status": "ok",
     "method": "http"
    },
@@ -55,27 +55,57 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/nayami_answer/n/ncacdf3ca4150",
+    "url": "https://note.com/buchok_dojo/n/na5fb3f1d0c54",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://bbc-tokyo.com/2026/09/10/hijoujou-kabushiki-kaisha-kibo-l-wariai/",
+    "url": "https://note.com/zaimani_com/n/n55c23417fd36",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jftc.go.jp/dk/kiketsu/kigyoketsugo/qa/todokede.html",
+    "url": "https://www.pwc.com/jp/ja/knowledge/column/global-ipo-insights/how-non-gaap-measures-kpis-impact-your-ipo.html",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.ht-tax.or.jp/navi/determine-company-size",
+    "url": "https://www.cpa-ishiwari.jp/column/valuation-explanation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.npokaikeikijun.jp/wp-content/uploads/d3b9d4e15f0fdae2dd628937432913d5-2.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jicpa.or.jp/specialized_field/publication/files/2-8-77-2-20110426.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://biz.moneyforward.com/accounting/basic/48267/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asb-j.jp/jp/accounting_standards_system/details.html?topics_id=39",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sekisuihouse-f-chubu.co.jp/pdf/ir/r05_chuki.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ntt.com/about-us/company-profile/finance/kessankoukoku/2022/a_04.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ey.com/ja_jp/insights/financial-accounting-advisory-services/info-sensor-2025-08-03-faas",
     "status": "ok",
     "method": "http"
    },
@@ -90,34 +120,14 @@
     "method": "pdf"
    },
    {
-    "url": "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115721",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
+    "url": "https://ngspartners.jp/track-record-case02.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.cpa-ishiwari.jp/column/valuation-explanation/",
+    "url": "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2018/jp-kpi29.pdf.coredownload.inline.pdf",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.npokaikeikijun.jp/wp-content/uploads/d3b9d4e15f0fdae2dd628937432913d5-2.pdf",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://biz.moneyforward.com/accounting/basic/48267/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ntt.com/about-us/company-profile/finance/kessankoukoku/2022/a_04.html",
-    "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
     "url": "https://www.daiichilife-group.com/investor/library/security/pdf/2024/2024.pdf",
@@ -125,22 +135,7 @@
     "method": "pdf"
    },
    {
-    "url": "https://ishihide-tax.com/tax/financial-statement/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://release.nikkei.co.jp/attach_file/0534670_02.pdf",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
     "url": "https://www.indinero.com/blog/financial-benchmarking-for-private-businesses/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://glzrgroup.com/private-company-revenue/",
     "status": "ok",
     "method": "http"
    },
@@ -160,6 +155,11 @@
     "method": "http"
    },
    {
+    "url": "https://www.thesaascfo.com/arr-per-employee-benchmarks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://gosling.cpa/business-brief-3-types-of-internal-benchmarking-reports-for-businesses/",
     "status": "ok",
     "method": "http"
@@ -175,14 +175,14 @@
     "https://note.com/nonoonenono/n/n4de1731386e6",
     "https://note.com/paguinu/n/n96cf07f01cbc",
     "https://note.com/domonjo01/n/n9d3d82ed5d7c",
-    "https://note.com/jafcogroup8595/n/n25c2ad04c8dd",
     "https://note.com/irshukatsu/n/n3b972b8fb539",
-    "https://note.com/tpm_hasegawa/n/n713a5c1b98e9",
-    "https://note.com/magic_swift2546/n/n12886c88e913",
-    "https://note.com/magic_swift2546/n/na0b334aa0cc6"
+    "https://note.com/kabuberry_/n/nc4691aa5ddd9",
+    "https://note.com/irshukatsu/n/n1559bd7ab898",
+    "https://note.com/jafcogroup8595/n/n25c2ad04c8dd",
+    "https://note.com/tpm_hasegawa/n/n713a5c1b98e9"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -190,34 +190,72 @@
   {
    "query": "非上場の売上で届出と推定が割れたときの確かめ方（グループの人数・観測の年・別業種の基準・ランキングの方法の注記） note",
    "results": [
-    "https://osd-souzoku.jp/column/business-succession/private-company-valuation/p1609/",
+    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "https://note.com/nayami_answer/n/ncacdf3ca4150",
-    "https://bbc-tokyo.com/2026/09/10/hijoujou-kabushiki-kaisha-kibo-l-wariai/",
-    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "https://www.jftc.go.jp/dk/kiketsu/kigyoketsugo/qa/todokede.html",
-    "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
-    "https://wheat-biz.com/acc/keiri-daiko-renketsu-kessan/"
+    "https://note.com/buchok_dojo/n/na5fb3f1d0c54",
+    "https://note.com/zaimani_com/n/n55c23417fd36",
+    "https://www.pwc.com/jp/ja/knowledge/column/global-ipo-insights/how-non-gaap-measures-kpis-impact-your-ipo.html",
+    "https://www.cpa-ishiwari.jp/column/valuation-explanation/",
+    "https://www.meti.go.jp/policy/economy/keiei_innovation/kigyoukaikei/pdf/20180116/20180116_gijiyoushi.pdf",
+    "https://www.zaikyo.or.jp/news/n114612.html",
+    "https://www.tsr-net.co.jp/service/detail/pdf/DnBReport_manual_dnbrating.pdf"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 9
   },
   {
    "query": "非上場の売上で届出と推定が割れたときの確かめ方（グループの人数・観測の年・別業種の基準・ランキングの方法の注記） やり方",
    "results": [
-    "https://www.ht-tax.or.jp/navi/determine-company-size",
+    "https://www.npokaikeikijun.jp/wp-content/uploads/d3b9d4e15f0fdae2dd628937432913d5-2.pdf",
+    "https://jicpa.or.jp/specialized_field/publication/files/2-8-77-2-20110426.pdf",
+    "https://biz.moneyforward.com/accounting/basic/48267/",
+    "https://www.asb-j.jp/jp/accounting_standards_system/details.html?topics_id=39",
+    "https://www.sekisuihouse-f-chubu.co.jp/pdf/ir/r05_chuki.pdf",
+    "https://www.ntt.com/about-us/company-profile/finance/kessankoukoku/2022/a_04.html",
+    "https://www.tablemark.co.jp/corp/ir/pdf/dk10.pdf",
+    "https://support.yayoi-kk.co.jp/business/faq_Subcontents.html?page_id=1609",
+    "https://www.pref.shimane.lg.jp/admin/nonprofit/npo/tetsuzuki/jigyo_hokokusho.data/05_jigyo_tyuki.pdf",
+    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "非上場の売上で届出と推定が割れたときの確かめ方（グループの人数・観測の年・別業種の基準・ランキングの方法の注記） 事例",
+   "results": [
     "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "https://www.ey.com/ja_jp/insights/financial-accounting-advisory-services/info-sensor-2025-08-03-faas",
     "https://www.g-search.or.jp/column/trend/unlisted-company/",
     "https://jicpa.or.jp/news/information/docs/120409_JICPA-IPOGuideBook_finish2.pdf",
-    "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115721",
     "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
+    "https://ngspartners.jp/track-record-case02.html",
     "https://www.cpa-ishiwari.jp/column/valuation-explanation/",
-    "https://www.zeiken.co.jp/zeimutusin/article/no3831/TA00038311901.html",
-    "https://www.pwc.com/jp/ja/knowledge/column/global-ipo-insights/how-non-gaap-measures-kpis-impact-your-ipo.html",
-    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/"
+    "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2018/jp-kpi29.pdf.coredownload.inline.pdf",
+    "https://www.daiichilife-group.com/investor/library/security/pdf/2024/2024.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "private company revenue reported vs estimated discrepancy group-wide headcount observation date benchmark industry",
+   "results": [
+    "https://www.indinero.com/blog/financial-benchmarking-for-private-businesses/",
+    "https://bizminer.com/revenue-per-employee-benchmarks/",
+    "https://www.saas-capital.com/blog-posts/revenue-per-employee-benchmarks-for-private-saas-companies/",
+    "https://www.hrbench.com/resource/learn/revenue-per-employee",
+    "https://www.thesaascfo.com/arr-per-employee-benchmarks/",
+    "https://gosling.cpa/business-brief-3-types-of-internal-benchmarking-reports-for-businesses/",
+    "https://databar.ai/blog/article/how-to-find-company-revenue",
+    "https://publications.aaahq.org/jfar/article/9/1/23/12866/Auditor-Use-of-Benchmarks-to-Assess-Fraud-Risk-The",
+    "https://creativeplanning.com/financial-insights/benchmarking-benefits/",
+    "https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue"
    ],
    "engines": [
     "ddgs:bing",
@@ -226,56 +264,16 @@
    "n_hits": 15
   },
   {
-   "query": "非上場の売上で届出と推定が割れたときの確かめ方（グループの人数・観測の年・別業種の基準・ランキングの方法の注記） 事例",
-   "results": [
-    "https://www.npokaikeikijun.jp/wp-content/uploads/d3b9d4e15f0fdae2dd628937432913d5-2.pdf",
-    "https://biz.moneyforward.com/accounting/basic/48267/",
-    "https://www.ntt.com/about-us/company-profile/finance/kessankoukoku/2022/a_04.html",
-    "https://www.daiichilife-group.com/investor/library/security/pdf/2024/2024.pdf",
-    "https://ishihide-tax.com/tax/financial-statement/",
-    "https://release.nikkei.co.jp/attach_file/0534670_02.pdf",
-    "https://ykc-g.com/4045/",
-    "https://www.murc.jp/wp-json/wp/v2/column_reports/94029",
-    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100T518.pdf",
-    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "private company revenue reported vs estimated discrepancy group-wide headcount observation date benchmark industry",
-   "results": [
-    "https://www.indinero.com/blog/financial-benchmarking-for-private-businesses/",
-    "https://glzrgroup.com/private-company-revenue/",
-    "https://bizminer.com/revenue-per-employee-benchmarks/",
-    "https://www.saas-capital.com/blog-posts/revenue-per-employee-benchmarks-for-private-saas-companies/",
-    "https://www.hrbench.com/resource/learn/revenue-per-employee",
-    "https://gosling.cpa/business-brief-3-types-of-internal-benchmarking-reports-for-businesses/",
-    "https://www.financialexecutives.org/FEI-Daily/February-2018/Private-Companies-Prepare-Before-the-2019-Revenue",
-    "https://www.insightful.io/blog/revenue-per-employee",
-    "https://www.thesaascfo.com/arr-per-employee-benchmarks/",
-    "https://www.companysights.com/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
    "query": "site:note.com 非上場の売上で届出と推定が割れたときの確かめ方（グループの人数・観測の年・別業種の基準・ランキングの方法の注記）",
    "results": [
     "https://note.com/ib_pe_hf/n/nda4809c79b91",
     "https://note.com/nayami_answer/n/ncacdf3ca4150",
-    "https://note.com/hirokimiyano/n/nf56f7e6de1a5",
     "https://note.com/irshukatsu/n/n9fd752118742",
-    "https://note.com/bloomo_economics/n/ncd864eb73506",
     "https://note.com/tetsuya_cpa/n/n07ccab513492",
-    "https://note.com/domonjo01/n/na400fa59a422",
-    "https://note.com/kensetsu_keiri/n/n1d4502e77cb7"
+    "https://note.com/hirokimiyano/n/nf56f7e6de1a5",
+    "https://note.com/trex_ai/n/na01d10327073",
+    "https://note.com/bloomo_economics/n/ncd864eb73506",
+    "https://note.com/audit_ai/n/n10c91e337450"
    ],
    "engines": [
     "ddgs:yahoo",
@@ -287,15 +285,15 @@
    "query": "site:x.com 非上場の売上で届出と推定が割れたときの確かめ方（グループの人数・観測の年・別業種の基準・ランキングの方法の注記）",
    "results": [
     "https://x.com/GBaseHub",
+    "https://x.com/Nikkei_r",
     "https://x.com/onishiki_plus",
-    "https://x.com/kepple_pr",
-    "https://x.com/chuokeizai",
-    "https://x.com/career_shikaku",
     "https://x.com/zeinomado",
+    "https://x.com/career_shikaku",
+    "https://x.com/nikoukei",
     "https://x.com/oksnmnjr?utm_medium=search&utm_source=yjfinance",
-    "https://x.com/kaikeishi1/with_replies",
+    "https://x.com/ai_300",
     "https://x.com/hori_AIdea/article/2099993233040568345",
-    "https://x.com/luigi_jpn/status/2094562625690755302"
+    "https://x.com/CSRToyokeizai"
    ],
    "engines": [
     "ddgs:google",
@@ -309,18 +307,19 @@
     "https://www.linkedin.com/help/lms/answer/a520350/linkedin-?lang=ja",
     "https://jp.linkedin.com/directory/posts/more",
     "https://jp.linkedin.com/company/works-human-intelligence",
-    "https://jp.linkedin.com/jobs/view/%E3%80%90%E8%AA%BF%E5%B8%83%E3%80%91%E7%B5%8C%E7%90%86%EF%BC%9Cipo%E6%BA%96%E5%82%99%E3%81%AE%E4%B8%AD%E6%A0%B8%E4%BA%BA%E6%9D%90%EF%BC%9E%E7%9B%A3%E6%9F%BB%E3%83%BB%E9%96%8B%E7%A4%BA%E6%A5%AD%E5%8B%99%E7%AD%89%E2%97%86%E5%AE%9F%E5%83%8D7%EF%BD%88%EF%BC%8F%E4%B8%96%E7%95%8C207%E3%83%B5%E5%9B%BD%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%AEglobal%E4%BC%81%E6%A5%AD-at-doda-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%80-4490119229?position=57&pageNum=0&refId=T8ycD6PdYo3YUv5f9QGdnw%3D%3D&trackingId=9Y0KoMUY0kKzQ2bgRm%2FNhA%3D%3D",
     "https://jp.linkedin.com/directory/posts/r",
     "https://jp.linkedin.com/jobs/view/%EF%BC%9C%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%83%81%E3%82%A7%E3%83%B3%E3%82%B8%E6%AD%93%E8%BF%8E%EF%BC%9E%E3%80%90%E5%9C%A8%E5%AE%85%E5%8B%A4%E5%8B%99%E5%8F%AF%E3%80%91%E7%B5%8C%E5%96%B6%E4%BC%81%E7%94%BB%EF%BD%9Eglobal%E8%A6%8F%E6%A8%A1%E3%81%A7%E3%81%AE%E4%BC%81%E7%94%BB%E6%A5%AD%E5%8B%99%EF%BD%9E%E3%80%90po%E3%80%91-at-doda-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%80-4496382542",
     "https://jp.linkedin.com/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEmov",
     "https://jp.linkedin.com/jobs/view/%E3%80%90%E5%9C%A8%E5%AE%85%E5%8F%AF-%E3%83%87%E3%83%BC%E3%82%BF%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC%E3%80%91%E2%97%86%E9%96%A2%E3%82%8F%E3%81%A3%E3%81%9F%E4%BA%BA%E5%85%A8%E3%81%A6%E3%82%92%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%81%AB%EF%BC%81-at-doda-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%80-4495525466",
     "https://jp.linkedin.com/jobs/view/%EF%BC%9C%E6%A1%88%E4%BB%B6no-865%EF%BC%9E%E3%80%90%E5%B9%B4%E5%8F%8E1-000%E4%B8%87%E3%80%9C2-000%E4%B8%87%E3%83%BBm-amp-a%E6%9C%AA%E7%B5%8C%E9%A8%93%E5%8F%AF%E3%80%91%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9dd%E3%83%BB%E6%88%A6%E7%95%A5%E7%AD%96%E5%AE%9A%E3%81%8B%E3%82%89%E5%89%B5%E5%87%BA%E3%81%99%E3%82%8B%E3%80%8Cm-amp-a%E6%88%A6%E7%95%A5%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%E3%80%8D-at-linkard-inc-4453503688",
-    "https://jp.linkedin.com/in/jeffery-fj"
+    "https://jp.linkedin.com/in/jeffery-fj",
+    "https://jp.linkedin.com/directory/posts/j"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com 非上場の売上で届出と推定が割れたときの確かめ方（グループの人数・観測の年・別業種の基準・ランキングの方法の注記）",
@@ -332,9 +331,9 @@
     "https://www.facebook.com/alarmbox/?locale=ja_JP",
     "https://www.facebook.com/100083033777264/posts/amazon-kindle%E7%84%A1%E6%96%99%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0-2%E5%86%A0%E9%81%94%E6%88%90-%E5%83%95%E3%81%AE%E9%9B%86%E5%AE%A2%E5%AF%BE%E7%AD%96%E3%81%99%E3%82%8B%E6%99%82%E9%96%93%E3%81%8C%E3%81%AA%E3%81%84%E5%BA%97%E8%88%97%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E9%9B%86%E5%AE%A2%E3%82%92ai%E3%81%A7%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%99%E3%82%8B%E6%95%99%E7%A7%91%E6%9B%B8%E3%81%8C%E7%B5%8C%E5%96%B6%E6%83%85%E5%A0%B1%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%BA%83%E5%91%8A%E5%AE%A3%E4%BC%9D%E3%81%AE2%E9%83%A8%E9%96%80/1139242435520205/",
     "https://www.facebook.com/vertex.realestate/",
-    "https://www.facebook.com/100083033777264/?locale=zh_CN",
     "https://www.facebook.com/doshinweb/videos/%E5%8B%95%E7%94%BB%E5%8D%8A%E5%B0%8E%E4%BD%93%E7%94%A3%E6%A5%AD%E5%8C%97%E6%B5%B7%E9%81%93%E3%81%AE%E4%BC%81%E6%A5%AD%E3%81%AB%E5%95%86%E6%A9%9F%E3%82%A2%E3%83%AA-%E3%82%B8%E3%82%A7%E3%83%88%E3%83%AD%E7%9F%B3%E9%BB%92%E6%86%B2%E5%BD%A6%E7%90%86%E4%BA%8B%E9%95%B7%E3%81%AB%E8%81%9E%E3%81%8F-%E5%8B%95%E7%94%BB%E6%9C%AC%E7%B7%A8%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89-%E5%86%86%E5%AE%89%E3%82%84%E3%82%A4%E3%83%B3%E3%83%90%E3%82%A6%E3%83%B3%E3%83%89%E8%A8%AA%E6%97%A5%E5%AE%A2%E9%9C%80%E8%A6%81%E3%81%AE%E9%AB%98%E3%81%BE%E3%82%8A%E3%82%92%E5%8F%97%E3%81%91%E6%B5%B7%E7%94%A3%E7%89%A9%E3%81%AA%E3%81%A9%E8%89%AF%E8%B3%AA%E3%81%AA%E5%8C%97%E6%B5%B7%E9%81%93%E3%81%AE%E9%A3%9F%E6%9D%90%E8%BC%B8%E5%87%BA/1471487241616312/",
-    "https://www.facebook.com/nikkei/videos/%E4%BC%81%E6%A5%AD%E3%81%AEma%E5%AF%BE%E6%8A%97tob%E3%82%84mbo%E3%81%AA%E3%81%9C%E6%B5%81%E8%A1%8C-%E3%83%99%E3%83%8D%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%AF%E3%83%B3%E3%82%92%E5%B7%A1%E3%82%8B%E8%B2%B7%E5%8F%8E%E6%88%A6%E3%82%84mbo%E3%81%AB%E3%82%88%E3%82%8B%E3%83%99%E3%83%8D%E3%83%83%E3%82%BBhd%E9%9D%9E%E4%B8%8A%E5%A0%B4%E5%8C%96%E3%81%AA%E3%81%A9%E8%A9%B1%E9%A1%8C%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E4%BC%81%E6%A5%AD%E3%81%AB%E6%88%90%E9%95%B7%E3%82%92%E6%B1%82%E3%82%81%E3%82%8B%E6%A0%AA%E4%B8%BB%E3%81%AE%E8%A6%81%E6%B1%82%E3%81%8C%E5%BC%B7%E3%81%BE%E3%81%A3%E3%81%A6%E3%81%84/1053809475713241/"
+    "https://www.facebook.com/nikkei/videos/%E4%BC%81%E6%A5%AD%E3%81%AEma%E5%AF%BE%E6%8A%97tob%E3%82%84mbo%E3%81%AA%E3%81%9C%E6%B5%81%E8%A1%8C-%E3%83%99%E3%83%8D%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%AF%E3%83%B3%E3%82%92%E5%B7%A1%E3%82%8B%E8%B2%B7%E5%8F%8E%E6%88%A6%E3%82%84mbo%E3%81%AB%E3%82%88%E3%82%8B%E3%83%99%E3%83%8D%E3%83%83%E3%82%BBhd%E9%9D%9E%E4%B8%8A%E5%A0%B4%E5%8C%96%E3%81%AA%E3%81%A9%E8%A9%B1%E9%A1%8C%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E4%BC%81%E6%A5%AD%E3%81%AB%E6%88%90%E9%95%B7%E3%82%92%E6%B1%82%E3%82%81%E3%82%8B%E6%A0%AA%E4%B8%BB%E3%81%AE%E8%A6%81%E6%B1%82%E3%81%8C%E5%BC%B7%E3%81%BE%E3%81%A3%E3%81%A6%E3%81%84/1053809475713241/",
+    "https://www.facebook.com/groups/1052659918147632/"
    ],
    "engines": [
     "ddgs:google",
@@ -345,36 +344,16 @@
   {
    "query": "非上場の売上で届出と推定が割れたときの確かめ方（グループの人数・観測の年・別業種の基準・ランキングの方法の注記） note 社長",
    "results": [
-    "https://info.gbiz.go.jp/hojin/edinetDownload?docId=S100W3FV",
-    "https://www.tosoh.co.jp/sustainability/report/data/web2026.pdf",
-    "https://note.com/ib_pe_hf/n/nda4809c79b91",
-    "https://holdings.panasonic/jp/corporate/investors/pdf/annual/2024/pana_ar2024j_a4.pdf",
-    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100D8AM.pdf",
-    "https://huggingface.co/nlp-waseda/roberta-base-japanese-with-auto-jumanpp/raw/00d40f3d2436822719699f0082a55fb9f36aca58/vocab.txt",
-    "https://corp.sbishinseibank.co.jp/ja/ir/library/securities/archive/main/01/teaserItems3/0/linkList/0/link/yuho2103.pdf",
-    "http://www.japanpa.jp/cms/wp-content/uploads/zenbu.pdf",
-    "https://www.jagspa.org/pdf/curriculum.pdf",
-    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "非上場の売上で届出と推定が割れたときの確かめ方（グループの人数・観測の年・別業種の基準・ランキングの方法の注記） X 投稿",
-   "results": [
-    "https://terminal.quid.com/brief/enc_YBK4xNFiIQKGrBpNUMbIzgYKXOI2f6vzGQdUxBkxBltzvu7iAJfhXfTtHgKjWV2n",
+    "https://www.ht-tax.or.jp/navi/determine-company-size",
+    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "https://www.jpx.co.jp/equities/follow-up/mklp770000007pzz-att/Listing_Examination_FAQ.pdf",
-    "https://www.rieti.go.jp/jp/publications/dp/15j005.pdf",
-    "https://www.spglobal.com/market-intelligence/jp/solutions/products/private-company-data",
-    "https://www.fsa.go.jp/singi/singi_kinyu/risk_money/gijiroku/20131212.html",
+    "https://note.com/buchok_dojo/n/na5fb3f1d0c54",
     "https://www.malaw.jp/archives/related-party-transactions-valuation/",
     "https://www.g-search.or.jp/column/trend/unlisted-company/",
-    "https://www8.cao.go.jp/kisei-kaikaku/kisei/meeting/wg/2501_04startup/250421/startup05_06.pdf",
-    "https://www.jftc.go.jp/dk/kiketsu/kigyoketsugo/qa/todokede.html"
+    "https://www.jpx.co.jp/listing/stocks/new/co3pgt0000001sxv-att/12note-1s.pdf",
+    "https://www.fsa.go.jp/singi/singi_kinyu/risk_money/gijiroku/20131212.html",
+    "https://ngspartners.jp/track-record-case02.html",
+    "https://note.com/nayami_answer/n/ncacdf3ca4150"
    ],
    "engines": [
     "ddgs:google",
@@ -383,24 +362,42 @@
    "n_hits": 15
   },
   {
-   "query": "private company revenue reported vs estimated discrepancy group-wide headcount observation date benchmark industry site:linkedin.com",
+   "query": "非上場の売上で届出と推定が割れたときの確かめ方（グループの人数・観測の年・別業種の基準・ランキングの方法の注記） X 投稿",
    "results": [
-    "https://www.linkedin.com/pulse/hvac-159-billion-industry-biggest-company-has-43-christoph-totter-povwe",
-    "https://www.linkedin.com/in/yujundorothyzhou",
-    "https://www.linkedin.com/in/eharkleroad",
-    "https://www.linkedin.com/in/peter-mazonas-4045498a",
-    "https://www.linkedin.com/in/neelima-verma-data-science",
-    "https://www.linkedin.com/in/ntrang",
-    "https://www.linkedin.com/in/nicolas-falbo-7420682b",
-    "https://www.linkedin.com/in/rajeevranjansingh",
-    "https://au.linkedin.com/in/muhammad-zahid-hussain-cpa-fca-10b93543",
-    "https://www.linkedin.com/pulse/impact-investing-digest-44-20th-november-2026-harry-davies-7tthe"
+    "https://www.npokaikeikijun.jp/wp-content/uploads/d3b9d4e15f0fdae2dd628937432913d5-2.pdf",
+    "https://www.ntt.com/about-us/company-profile/finance/kessankoukoku/2022/a_04.html",
+    "https://biz.moneyforward.com/accounting/basic/48267/",
+    "https://support.yayoi-kk.co.jp/business/faq_Subcontents.html?page_id=1609",
+    "https://japanex.jp/book/?p=1886",
+    "https://koichiro-tax.com/chusho-kaikei-kobetsu-chukihyo/",
+    "https://journal.bizocean.jp/corp01/a06/4889/",
+    "https://www.jpx.co.jp/listing/others/ifrs/data/3938_201512.pdf",
+    "https://budyz.com/blog/corporation-law/%E9%9D%9E%E5%85%AC%E9%96%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%80%8B%E5%88%A5%E6%B3%A8%E8%A8%98%E8%A1%A8%E3%81%AE%E8%A8%98%E8%BC%89%E4%BA%8B%E9%A0%85/",
+    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 16
+  },
+  {
+   "query": "private company revenue reported vs estimated discrepancy group-wide headcount observation date benchmark industry site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/in/neelima-verma-data-science",
+    "https://www.linkedin.com/pulse/hidden-link-between-headcount-revenue-misses-chris-mannion-z2khe",
+    "https://www.linkedin.com/posts/carohq_headcountplanning-fpa-recruitingops-activity-7490934936296734720-wI9j",
+    "https://business.linkedin.com/advertise/resources/b2b-benchmark/2023",
+    "https://www.linkedin.com/pulse/why-every-growth-oriented-company-should-benchmark-revenue-mcdonald-je89c",
+    "https://www.linkedin.com/pulse/revenue-still-tracks-headcount-sal-magnone-64rvc",
+    "https://www.linkedin.com/pulse/headcount-grew-reversed-what-accentures-qcdrf",
+    "https://www.linkedin.com/pulse/fpa-vs-headcount-variance-turning-simple-metric-prathipati-0zqfc"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
   }
  ],
  "missing": {
@@ -411,6 +408,6 @@
   "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 2,
+ "runs": 3,
  "first_researched_at": "2026-11-09T20:09:50.595907+00:00"
 }

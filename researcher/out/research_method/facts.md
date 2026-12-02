@@ -255,6 +255,11 @@
   - 「では、ファンダメンタル分析を行う場合に必要な次の3つの項目を具体的に確認していきましょう」（https://note.com/billye/n/n1b91b3c986af）
   - 「企業の「決算書」は、ファンダメンタル分析を行う場合に最初にチェックすべきものです」（https://note.com/billye/n/n1b91b3c986af）
 - 実例：
+  - 「Academic research and case studies」（https://about.crunchbase.com/blog/private-company-data）
+  - 「is a renowned management magazine that publishes articles, case studies and research on leadership, strategy, innovation and organizational behavior. HBR’s articles and research – particularly its case studies section – provide valuable perspectives on industry trends that private companies can leverage for decision-making and performance improvement.」（https://about.crunchbase.com/blog/private-company-data）
+  - 「For example, if you’re」（https://mergersandinquisitions.com/private-company-valuation/）
+  - 「It’s an interesting idea that we cover in the Kakao / Daum case study,」（https://mergersandinquisitions.com/private-company-valuation/）
+  - 「In most cases, you can use the median capital structure of the public comps to re-lever Beta, and then you can calculate Cost of Equity the normal way and calculate WACC based on this median capital structure as well (」（https://mergersandinquisitions.com/private-company-valuation/）
   - 「例えば、先ほど登場した株式会社ポケモンのBSとPLをサンキー図にしたものがこちらです▼」（https://note.com/zaimani_com/n/n55c23417fd36）
   - 「もちろん、お気に入りの指標など、自分なりの基準で比較するのも非常に重要ですが、分析結果を誰かに説明して納得してもらいたい場合は統計を活用するのが有効です」（https://note.com/zaimani_com/n/n55c23417fd36）
   - 「2.自己分析の結果と照らし合わせる」（https://careerticket.jp/media/article/1210/）
@@ -265,11 +270,6 @@
   - 「例えば入社当初からスピード感を持って自分のスキルアップがしたいと考えている方が、安定志向の企業に入ってしまうと目的が叶えられません」（https://cheercareer.jp/ip_blogs/552）
   - 「と対応させた場合、例えば、4つの要素はこうなります」（https://note.com/restart_notes25/n/nf64264f912f9）
   - 「結果として、」（https://cheercareer.jp/ip_blogs/552）
-  - 「結果として、面接時の受け答えの質が上がり、面接官から高い評価を受けやすくなるでしょう」（https://cheercareer.jp/ip_blogs/552）
-  - 「企業HPの採用情報・ケーススタディ、外国会社報告書（EDINETで検索可能な場合あり）、業界レポート、就職四季報の掲載データ、そしてクライアント企業の有報に現れるコンサル関連費用などが情報源になります」（https://www.choosenic.com/yuho-shukatsu-navi/articles/guide/non-listed-company-research/）
-  - 「Examples include WhatsApp, Instagram, and Tumblr before they were acquired.」（https://mergersandinquisitions.com/private-company-valuation/）
-  - 「small businesses fall into this category. Examples include Ikea, SAS, Cargill, and Koch Industries.」（https://mergersandinquisitions.com/private-company-valuation/）
-  - 「apply to private companies: one example is the」（https://mergersandinquisitions.com/private-company-valuation/）
 - 検索結果の抜粋：
   - 「企業分析のやり方【就活版】——投資家の5ステップを、同業3社で実際に... — Aug 11, 2026 · はじめに 「企業分析をしなさい」と言われて、採用サイトを読み込み、説明会に出て、口コミサイトを見る。 これは 情報収集 であって分析ではない。会社が見せたい姿と、他人の主観を集めているだけだからだ。 投資家は違うやり方をする。 自分の金を投じる相手を、公開データから自力で ...」（https://note.com/irshukatsu/n/n208897213bd4）
   - 「企業分析のやり方｜就活のプロが見るべきポイントや注意点を解説 | PO... — Nov 16, 2026 · 企業分析のやり方2ステップ ①企業の情報を集める ②企業ごとの特徴を比較・分析する 企業分析で見るべき10項目と調べ方 ①会社概要 ②事業内容 ③ビジネスモデル ④商品・サービス ⑤取引先やターゲット顧客 ⑥業績 ⑦採用情報 ⑧環境・制度 ⑨経営者の考え ⑩今後の事業方針 企業分析に ...」（https://www.theport.jp/portcareer/article/64126/）
@@ -5023,22 +5023,23 @@
 ## 統計の速報と確報の改訂の大きさを測る実務（平均改訂・平均絶対改訂・片寄りの検定・日本の統計の例）（revision analysis mean revision mean absolute revision bias test preliminary estimates real-time data）
 - 文脈：突き合わせ
 - 手順・やり方：
+  - 「and reliability as minimizing GDP revisions. SAs rely in one of the compilation methods described above」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「revisions should not be neglected. To that end. we follow the framework of Galvao (2017) to construct」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「3 we analyse the unconditional properties of data revisions . Section 4 outlines our theoretical framework」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「policy making purposes. In particular, we qualify methodological changes as revisions. For instance」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「ESA2010 methodology in September 2014 are both considered as data revisions.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「period where the restrictions imposed on the movement of people aﬀected the traditional methods of data」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「and methodological notes that are available on their website. See for instance Eurostat: https://」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Following Aruoba (2008) methodology, we start by assessing the statistical behaviour of revisions based」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「The ﬁrst step is to assess the ﬁrst statistical property, i.e. the desirability of total revisions mean to be」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Analysis, Methods, and Applications in Macroeconomics and Finance, for comments and support. All remaining errors are our own.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「iii) The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「Conceptualization, Formal analysis, Investigation, Methodology, Software, Writing – original draft, Writing – review & editing」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
   - 「Conceptualization, Methodology」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
   - 「], while the residual density method was applied to estimate the distribution of revised updates in weekly ILI data [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「]. More recent efforts have focused on probabilistic and Bayesian frameworks to better handle uncertainty and temporal variation in delays. A flexible Bayesian model, Nowcasting by Bayesian Smoothing (NobBS), was introduced to accommodate time-varying delay distributions and improve uncertainty quantification for dengue and ILI case counts [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「]. Generalized Bayesian methods using Laplace approximation were applied to dengue and SARI data in Brazil [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「] - were developed and evaluated within a common probabilistic scoring framework. Some models also account for backfill uncertainty without explicitly modeling its dynamics [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「Compared with seasonal infectious diseases, COVID-19 surveillance data are noisier and less regular, making it harder to extract stable features for revision modeling. To address these challenges, several recent methods have been proposed. A neural network-based framework has been proposed to refine COVID-19 forecasts using weekly case counts [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「]. Although effective, this method requires substantial computational resources and does not account for the statistical properties inherent in public health datasets. Besides, a Bayesian spatiotemporal nowcasting model was introduced to estimate COVID-19 case counts at the county level in Ohio, incorporating an autoregressive structure to capture temporal dynamics [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「]. Both methods focus on count-type data and were evaluated only during the pre-Delta phase of the pandemic.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「Among existing methods, Epinowcast [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「]. However, these macroeconomic methods are not directly transferable to public health contexts. Revisions in public health data are driven by health-seeking behavior and the administrative practices of public health agencies which are influenced by operational constraints, staffing capacity, and evolving reporting protocols, etc.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「In this paper, we introduce Delphi Revision Forecast (Delphi-RF), a robust and operational framework for correcting data revisions, which is openly available at」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「Fig 1. Overview of the Delphi-RF framework.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
 - 突き合わせ・推定：
+  - 「Oﬃcial estimates of economic growth are regularly revised and therefore forecasts for GDP growth are」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「Given a particular indicator (that is, a time series) and two subsequent estimates of it, which both refer to the same period」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「is a a preliminary (or earlier) estimate and」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「a later (more recent) estimate of the indicator. This definition of revision is used when dealing with indicators measured in growth rates (period-on-period or year-on-year growth rates). Instead, when dealing with revisions to values in level, we define revisions in relative terms:」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
@@ -5053,8 +5054,8 @@
   - 「is statistically significant, this implies that there was information available at the time of the first estimate which was not efficiently exploited and therefore the revisions can be interpreted as "noise".」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「Correlation between revision and earlier estimate (test if revisions are "news").」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「are the standard deviations of the latest and preliminary estimates, respectively, and」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「is the proportion of MSR which is not caused by systematic differences between earlier and later estimates.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
 - 一次情報の探し方：
+  - 「PDF ISBN 978-92-899-6222-3 ISSN 1725-2806 doi:10.2866/706494 QB-AR-23-094-EN-N」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
@@ -5069,8 +5070,10 @@
   - 「statistikportal.de/sites/default/files/2022-09/vgrdl_Qualitaetsbericht_2022.pdf.」（https://www.ifo.de/DocDL/cesifo1_wp10315.pdf）
   - 「戦後の統計体系の見直しに向けた作業が内閣府の統計委員会を中心に行われている」（https://nira.or.jp/paper/report0810.pdf）
   - 「現在の統計体系は、戦後の混乱した日本経済を建て直し、国民生活の安定を確保する」（https://nira.or.jp/paper/report0810.pdf）
-  - 「こうした中で実施された 60年ぶりの今回の統計法の全面改訂は、 新たな時代にふさ」（https://nira.or.jp/paper/report0810.pdf）
 - 失敗・落とし穴：
+  - 「properties (rationality tests), i.e. revisions should not be biased and therefore present a zero mean,」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「initial announcement is biased in terms of size and then subsequently reduced in following releases for」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
@@ -5083,25 +5086,22 @@
   - 「These metrics collectively help evaluate the reliability, predictability, and potential biases in data revisions.」（https://rdrr.io/cran/reviser/f/inst/doc/revision-analysis.Rmd）
   - 「efficient and unbiased estimate」（https://rdrr.io/cran/reviser/f/inst/doc/revision-analysis.Rmd）
   - 「) whether the revisions have a systematic bias.」（https://rdrr.io/cran/reviser/f/inst/doc/revision-analysis.Rmd）
-  - 「data. The study of Aruoba (2008) diagnoses revisions to US national accounts to be biased」（https://www.ifo.de/DocDL/cesifo1_wp10315.pdf）
-  - 「unbiased, efficientandunpredictable. Itturnsoutthatthefirstestimatesinregionalaccounts」（https://www.ifo.de/DocDL/cesifo1_wp10315.pdf）
-  - 「the exception of gross fixed capital formation—are unbiased, efficient and accurate.」（https://www.ifo.de/DocDL/cesifo1_wp10315.pdf）
 - 実例：
-  - 「(for example, a given month or quarter) a revision can be defined as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「. However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「Several studies have addressed data revision and reporting delay issues, particularly in the context of seasonal infectious diseases with extensive weekly surveillance data. Early approaches relied on relatively simple statistical models. For instance, linear regression was used to adjust provisional data and forecast ILI case counts across 15 Latin American countries [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「]. More recent efforts have focused on probabilistic and Bayesian frameworks to better handle uncertainty and temporal variation in delays. A flexible Bayesian model, Nowcasting by Bayesian Smoothing (NobBS), was introduced to accommodate time-varying delay distributions and improve uncertainty quantification for dengue and ILI case counts [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「]. Other approaches have incorporated structured or semi-mechanistic models. For example, to nowcast delayed norovirus cases in England during winter 2023/24, three models—a generalized additive model, a Bayesian structural time series model incorporating syndromic surveillance data, and the semi-mechanistic Bayesian delay model EpiNowcast [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「Compared with seasonal infectious diseases, COVID-19 surveillance data are noisier and less regular, making it harder to extract stable features for revision modeling. To address these challenges, several recent methods have been proposed. A neural network-based framework has been proposed to refine COVID-19 forecasts using weekly case counts [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「]. Although effective, this method requires substantial computational resources and does not account for the statistical properties inherent in public health datasets. Besides, a Bayesian spatiotemporal nowcasting model was introduced to estimate COVID-19 case counts at the county level in Ohio, incorporating an autoregressive structure to capture temporal dynamics [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「. Only a minimal portion of data revision results from instances where a case is initially lost but subsequently recovered, or when a case is initially entered incorrectly but corrected later. Most data revisions are typically the result of reporting delays. The data revision sequence」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「for all reference dates and locations that captures the majority of revisions (e.g., 90% of case counts reported) after exploring the available revision history of a public health data stream. Additionally, we ensure that the target lag does not exceed 60 days to maintain the model’s adaptability.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「): To emphasize training examples that resemble the current epidemic context, we introduce sample-specific weights:」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「. For example,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「Beyond evaluating the performance of our proposed method, we compare it against established approaches such as Epinowcast and NobBS in terms of both forecast accuracy and computational efficiency for count-type public health data. We further demonstrate the adaptability of our framework by extending it to weekly datasets, including dengue and ILI case counts.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「COVID-19 cases in MA:」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「The Massachusetts Department of Public Health (MA-DPH) provides a comprehensive revision history of COVID-19 case reporting [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
+  - 「for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012), Clements and Galv˜ ao」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「2Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「for forecasting, see for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012),」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「4Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「possible.” In our case, then the hypothesis is that SAs dislike revisions to their ﬁrst GDP release, which」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「We ﬁnd that indeed this is the case for Germany, France, Italy and Spain. The new incoming data」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「The deﬁnition of “ﬁnal” data is not a trivial one and varies across the literature. For example Aruoba」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「France and net trade in Italy are also above 1. Property (P3) would be compromised in these cases.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「in the next section that this is not the case anymore when one considers GDP expenditure components」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「example, Kishor and Koenig (2012) is proposing a Kalman Filter approach to a state space model with」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「GDP and its revisions. For example, at any given quarter t we have one new release for t − 3 quarter (the」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「time the one quarter ahead and four quarters ahead forecast. For example, we ﬁrst estimate our CV-VAR」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「of the cases compared to the standard V-VAR model that does not utilise the expenditures components. In」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「instances these improvements are also statistically signiﬁcant and there is no case at all where the V-VAR」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「outperform our CV-VAR model in any case. We even ﬁnd that for Spain during the pre-Covid period our」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
 
 ## 競合・非上場の売上の調べ方を手順で書いた実務記事（公開情報の組み合わせ・推定の式・失敗例）（how to research competitor revenue private company step by step sources）
 - 文脈：推定
@@ -13125,37 +13125,37 @@
 ## 指標ごとに基準の出どころを1つ決めて突き合わせる実務（データの照合・許容の幅を指標の種類で変える・食い違いの記録）（data reconciliation single source of truth per metric tolerance thresholds discrepancy log）
 - 文脈：突き合わせ
 - 手順・やり方：
-  - 「システム間のデータ突合の方法｜運用中のずれを早く見つける仕組み｜ASTERIA Warp」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「システム間のデータ突合の方法｜運用中のずれを早く見つける仕組...」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「システム間のデータ突合の方法｜運用中のずれを早く見つける仕組み」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「なお、リリース前の検証手順は」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「目的に応じて粒度を選び、軽い方法から段階的に精度を上げるのが実務的です」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「代表的な4つの方法を整理します」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「やり方が決まったら、運用に載せるための設計をします」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「対応の型を3つに分けて決めておきましょう」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「最後に、実際に自動化する手順を示します」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「影響の大きい経路から、軽い方法で始めて広げるのが定石です」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「2つのステップに分けて進めます」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「2本目以降は同じ型を流用できるため、構築の負担は大きく下がります」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「データ連携のテスト（検証）の方法（関連記事）」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「How to build effective matching algorithms and weight attributes like a scientist」（https://beefed.ai/en/cmdb-reconciliation-rules-algorithms）
-  - 「Practical reconciliation protocol — checklist and runnable steps」（https://beefed.ai/en/cmdb-reconciliation-rules-algorithms）
+  - 「Step 3: Transform and Standardize」（https://performalytic.com/blog/data-reconciliation-guide/）
+  - 「Step 4: Compare and Match」（https://performalytic.com/blog/data-reconciliation-guide/）
+  - 「Step 5: Categorize Exceptions」（https://performalytic.com/blog/data-reconciliation-guide/）
+  - 「Step 6: Resolve and Remediate」（https://performalytic.com/blog/data-reconciliation-guide/）
+  - 「Step 7: Report and Audit」（https://performalytic.com/blog/data-reconciliation-guide/）
+  - 「Key Techniques and Methods」（https://performalytic.com/blog/data-reconciliation-guide/）
+  - 「Single Source of Truth in Finance — What It Actually Means and How to Build It | Onetribe」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
+  - 「in Finance — What It Actually Means and How to Build It:」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
+  - 「Step 1: Identify the Five Numbers」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
+  - 「Step 2: Define Each Number」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
+  - 「Step 3: Reconcile Across Sources」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
+  - 「Step 4: Eliminate Competing Truths」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
+  - 「Step 5: Establish Ongoing Reconciliation」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
+  - 「Single Source of Truth in Finance — What It Actually Means and How to Build It」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
+  - 「How to build a single source of truth in」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
 - 突き合わせ・推定：
+  - 「似た言葉の照合は、基準になる1つに照らして一致するかを確かめることを指し、突合は出どころの違う資料どうしを突き合わせて、差がどこに、いくらあるかまで追うときに使われます」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「経理での代表例が、発注書・納品書・請求書の3帳票を突き合わせる三点突合です」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「出どころの違う2件以上の資料を突き合わせ、食い違いの有無と場所を確かめる作業です」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「照合は基準1件に照らした一致の確認を指します」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「三点突合（さんてんとつごう）とは、発注書・納品書・請求書の3つの帳票を照合し、発注内容どおりの品物が届き、正しい金額で請求されているかを確認する経理業務です」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「突合の読み方は「とつごう」、意味は「突き合わせて確かめる」」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「「突き合わせる」を漢語の名詞にした言葉で、別々に作られた資料を並べ、合わない所を探す作業を指します」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「動詞にすると「突合する」、話し言葉では「突き合わせ」とも言い、合わずに残った状態は「不突合（ふとつごう）」と呼びます」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「突合と照合の違い——なぜ三点突合は単なる「照合」ではないのか」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「経理現場では「突合」と「照合」が同じ意味で使われがちですが、作業の中身で分けると説明がつきます」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「照合は、基準になる1件（原本、台帳、登録済みのデータ）に照らして、手元の1件が一致するか、存在するかを確かめる作業です」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「突合は、出どころの違う資料どうしを突き合わせ、食い違いの場所と中身まで追う作業です」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「Gartner estimates that poor data quality costs organizations an average of $12.9 million per year (Gartner, 2024). Data reconciliation is one of the most effective controls for catching discrepancies before they cascade into larger business problems. Platforms like」（https://performalytic.com/blog/data-reconciliation-guide/）
   - 「そうなる前に気づくための仕組みが、データの突合（照合）です」（https://www.asteria.com/jp/warp/blog/166270.html）
   - 「なお、リリース前の検証手順は」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「まず1経路の件数照合を自動化する」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「この「静かな失敗」を検出できるのは、結果の数字を突き合わせる作業だけです」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「もっとも手軽で効果が大きいのが件数の照合です」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「金額や数量のように積み上げて意味を持つ項目は、合計値を突き合わせます」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「会計や在庫のように数字の正確さが要求される領域では、この照合が欠かせません」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「影響の大きい1つの連携経路を選び、件数の照合と通知だけを自動化します」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「件数照合が回り始めたら、金額の合計、さらに差異明細の抽出へ広げます」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「まずは1経路の件数照合から試してみてください」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「データ連携のテスト（検証）の方法（関連記事）」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「エラーなく完了しても中身が正しいとは限らないため、数字の突き合わせが要ります」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「金額や数量のように積み上げて意味を持つ項目は合計値でも照合し、ずれが出たらキー単位で欠けた明細を特定します」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「まず件数の照合から始め、金額は合計値で、原因特定はキー単位で」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「▼ 件数照合と差異通知を、まず1経路で試す」（https://www.asteria.com/jp/warp/blog/166270.html）
 - 一次情報の探し方：
   - 「Before running checks, profile both data sets and understand their volumes, distributions, and known quirks. Reconciling unquestioningly generates noise. Profiling first makes your checks meaningful and your results actionable.」（https://www.tricentis.com/learn/data-reconciliation）
   - 「The profiling step above makes this stage a lot easier. Compare row counts between source and target for given time windows or business keys. Mismatches here typically mean ingestion or filtering failures: something didn’t make it through right.」（https://www.tricentis.com/learn/data-reconciliation）
@@ -13189,6 +13189,14 @@
   - 「うまくいったこと、失敗したことが事務所に蓄積され、ノウハウを共有できます」（https://note.com/enogu_llc/n/ncd8acbdc4199）
   - 「判断に必要な情報を開示し、失敗しても戻れる範囲を決めたうえで、決定をタレントに委ねる」（https://note.com/enogu_llc/n/ncd8acbdc4199）
 - 実例：
+  - 「在庫表と実地棚卸の結果を突合し、差異のあった2件を調べる」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「段階3の結果が一致107件、不一致6件、紐づけ不可5件に分かれたなら、人が開くのは11件です」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「実際の割合は、動かし始めた1か月目の結果を数えて確かめます」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「GASから生成AIのAPIを呼び出し、名寄せ、突合、結果の出力までを続けて動かします」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「注意点1：AIの判定結果を鵜呑みにしない」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
+  - 「Define business rules that specify how records should match. For example: "Match if Transaction ID equals AND Amount is within 0.01 AND Date is the same day." Rules can be weighted, prioritized, and chained for complex matching scenarios.」（https://performalytic.com/blog/data-reconciliation-guide/）
+  - 「Unlike general-purpose data quality tools (Great Expectations, dbt) that require significant custom scripting, 4DAlert ships with reconciliation as its core use case — not an add-on.」（https://performalytic.com/blog/data-reconciliation-guide/）
+  - 「— the foundational case for governance」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
   - 「Other use cases include」（https://docs.soda.io/soda-documentation/find/data-testing/data-reconciliation）
   - 「feed into a single target: for example, validating that a consolidated data warehouse matches both a staging environment and an operational database.」（https://docs.soda.io/soda-documentation/find/data-testing/data-reconciliation）
   - 「on each source dataset, allowing you to reconcile only a subset of records that match certain criteria (for example, only transactions from the current month, or only rows belonging to a specific business unit).」（https://docs.soda.io/soda-documentation/find/data-testing/data-reconciliation）
@@ -13196,14 +13204,6 @@
   - 「that is applied on top of any existing dataset filters. This allows you to reconcile only a targeted segment of data within the context of the specific check—for example, testing only a single business unit, product family, or date range.」（https://docs.soda.io/soda-documentation/find/data-testing/data-reconciliation）
   - 「A single filter expression only works when the same SQL is valid against both datasets. That is often not the case: a legacy source and its migrated copy routinely differ in column names, status encodings, or partitioning conventions.」（https://docs.soda.io/soda-documentation/find/data-testing/data-reconciliation）
   - 「on both sides makes a code that differs only in case or padding count as the same code, rather than as one value missing on each side. There are no key columns there, so the caution above does not apply.」（https://docs.soda.io/soda-documentation/find/data-testing/data-reconciliation）
-  - 「Pick the direction that matches the relationship — the target constrained to the values of the source (the usual case when the source is the system of record), the source constrained to the target, or the two required to hold exactly the same set. Because the comparison is over distinct values, duplicates are irrelevant and no key column has to be declared; rows whose compared columns are」（https://docs.soda.io/soda-documentation/find/data-testing/data-reconciliation）
-  - 「Entries in the source list may reference the same dataset, each through its own filter — for example, two differently filtered slices of one dataset compared against the target. Where the slicing only differs per check, a single source with per-check filters keeps the contract shorter.」（https://docs.soda.io/soda-documentation/find/data-testing/data-reconciliation）
-  - 「この「静かな失敗」を検出できるのは、結果の数字を突き合わせる作業だけです」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「Practical pattern: run deterministic rules to auto‑match the low‑risk portion, run probabilistic matching for the medium‑risk bulk, and route heuristic or ambiguous cases to a」（https://beefed.ai/en/cmdb-reconciliation-rules-algorithms）
-  - 「Attribute-weight example for a physical server (weights as」（https://beefed.ai/en/cmdb-reconciliation-rules-algorithms）
-  - 「A compact Python example implementing a Fellegi–Sunter style scoring function with Jaro–Winkler similarity for strings:」（https://beefed.ai/en/cmdb-reconciliation-rules-algorithms）
-  - 「Merge example (practical scenario):」（https://beefed.ai/en/cmdb-reconciliation-rules-algorithms）
-  - 「Sample SQL to find obvious duplicates (hostname example):」（https://beefed.ai/en/cmdb-reconciliation-rules-algorithms）
 
 ## 事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合）（business survey unit response rate vs quantity response rate imputation share large units）
 - 文脈：失敗・落とし穴
@@ -14992,11 +14992,11 @@
 
 ## 市場調査が「追認」になっていないかの点検（決める問いを先に1つに絞る・熱の数字でなく払う側の採算・コンサル・業界アナリストの随筆）（market research confirmation bias rubber stamp strategy operator economics consultant essay）
 - 文脈：手法・推定
-- 手順・やり方：記載なし（読んだ20頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ20頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ20頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
-- 実例：記載なし（読んだ20頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書）（private company research source matrix confidence levels conflicting sources adoption judgment）
 - 文脈：手法・企業調査

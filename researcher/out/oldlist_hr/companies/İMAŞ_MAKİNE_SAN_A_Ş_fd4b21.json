@@ -1,0 +1,415 @@
+{
+ "name": "İMAŞ MAKİNE SAN. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T21:34:11.027256+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "İmaş Makina A.Ş. / Imas Integrated Machinery Systemsİmaş Makina Sanayi A.Ş. AboutİMAŞ MAKİNE SAN. A.Ş. - maktekfuari.com — Oct 19, 2026 · İmaş Makina A.Ş. / Imas Integrated Machinery Systems, Konya. 3,955 followers · 37 talking about this · 589 were here. We have been producing turn-key grain milling systems and horizontal bandsaw... Founded under İmaş Makina İttifak Holding in 1989 to produce mac",
+    "url": "https://www.facebook.com/imasmakineTR/",
+    "pass": 3
+   },
+   {
+    "quote": "İMAŞ MAKİNE SAN. A.Ş. - maktekfuari.com — From day to day, we are producing high-speed horizontal band saw machines in many models like semi and full automatic, pivot, double column, circular, high speed and PLC band saw machines for our customers with our experience for more than a quarter of a century. Our professional team with international business experience at high-level successfully manage",
+    "url": "https://www.maktekfuari.com/en/brand/imas-makine-san-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.facebook.com/imasmakineTR/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.makinaturkiye.com/en/imasmakina/hakkimizda",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.imas.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.imas.com.tr/iletisim",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/imasmakineTR/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.makinaturkiye.com/en/imasmakina/hakkimizda",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kap.org.tr/en/sirket-bilgileri/genel/5592-imas-makina-sanayi-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.imas.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.viteral.com.tr/imas-makine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/imasmakineTR/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kap.org.tr/en/sirket-bilgileri/genel/5592-imas-makina-sanayi-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.imas.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "İMAŞ MAKİNE SAN. A.Ş.",
+   "results": [
+    "https://www.kap.org.tr/en/sirket-bilgileri/genel/5592-imas-makina-sanayi-a-s",
+    "https://www.facebook.com/imasmakineTR/",
+    "https://www.asmas.com/",
+    "https://www.imas.com.tr/",
+    "https://www.imas.com.tr/iletisim",
+    "https://www.viteral.com.tr/imas-makine",
+    "https://milleral.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社İMAŞ MAKİNE SAN. A.Ş.",
+   "results": [
+    "https://www.makinaturkiye.com/en/imasmakina/hakkimizda",
+    "https://www.facebook.com/imasmakineTR/",
+    "https://www.imas.com.tr/",
+    "https://www.imas.com.tr/iletisim",
+    "https://www.viteral.com.tr/imas-makine",
+    "https://maktekkonya.com/en/brand/imas-makine-san-as",
+    "https://milleral.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İMAŞ MAKİNE SAN. A.Ş. 株式会社",
+   "results": [
+    "https://www.makinaturkiye.com/en/imasmakina/hakkimizda",
+    "https://www.facebook.com/imasmakineTR/",
+    "https://www.imas.com.tr/",
+    "https://www.imas.com.tr/iletisim",
+    "https://www.viteral.com.tr/imas-makine",
+    "https://milleral.com/",
+    "https://www.milleral.com/tr/imas-makine"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İＭＡŞ　ＭＡＫİＮＥ　ＳＡＮ．　Ａ．Ş．",
+   "results": [
+    "https://www.imas.com.tr/",
+    "https://www.imas.com.tr/iletisim",
+    "https://www.viteral.com.tr/imas-makine",
+    "https://tr.investing.com/equities/imas-makina-sanayi-as",
+    "https://www.kap.org.tr/en/sirket-bilgileri/genel/5592-imas-makina-sanayi-a-s",
+    "https://www.facebook.com/imasmakineTR/",
+    "https://fintables.com/sirketler/IMASM/sirket-bilgileri"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İMAŞMAKİNESAN.A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "İMAŞ MAKİNE SAN. A.Ş. Japan",
+   "results": [
+    "https://www.facebook.com/imasmakineTR/",
+    "https://www.makinaturkiye.com/en/imasmakina/hakkimizda",
+    "https://www.kap.org.tr/en/sirket-bilgileri/genel/5592-imas-makina-sanayi-a-s",
+    "https://www.imas.com.tr/",
+    "https://www.imas.com.tr/iletisim",
+    "https://www.viteral.com.tr/imas-makine",
+    "https://milleral.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İMAŞ MAKİNE SAN. A.Ş. 日本",
+   "results": [
+    "https://www.kap.org.tr/en/sirket-bilgileri/genel/5592-imas-makina-sanayi-a-s",
+    "https://www.facebook.com/imasmakineTR/",
+    "https://www.imas.com.tr/",
+    "https://www.imas.com.tr/iletisim",
+    "https://www.viteral.com.tr/imas-makine",
+    "https://www.maktekfuari.com/en/brand/imas-makine-san-as",
+    "https://milleral.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İMAŞ MAKİNE SAN. A.Ş. K.K.",
+   "results": [
+    "https://www.imas.com.tr/tr/contact-information",
+    "https://www.facebook.com/imasmakineTR/",
+    "https://www.makinaturkiye.com/en/imasmakina/hakkimizda",
+    "https://www.imas.com.tr/",
+    "https://www.viteral.com.tr/imas-makine",
+    "https://viteral.com.tr/",
+    "https://milleral.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İMAŞ MAKİNE SAN. A.Ş. 日本 導入",
+   "results": [
+    "https://www.facebook.com/imasmakineTR/",
+    "https://www.makinaturkiye.com/en/imasmakina/hakkimizda",
+    "https://www.imas.com.tr/",
+    "https://www.imas.com.tr/iletisim",
+    "https://www.maktekfuari.com/en/brand/imas-makine-san-as",
+    "https://milleral.com/",
+    "https://www.imes.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İMAŞ MAKİNE SAN. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "İMAŞ MAKİNE SAN. A.Ş. Japan",
+   "results": [
+    "https://www.facebook.com/imasmakineTR/",
+    "https://www.makinaturkiye.com/en/imasmakina/hakkimizda",
+    "https://www.kap.org.tr/en/sirket-bilgileri/genel/5592-imas-makina-sanayi-a-s",
+    "https://www.imas.com.tr/",
+    "https://www.imas.com.tr/iletisim",
+    "https://www.viteral.com.tr/imas-makine",
+    "https://milleral.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İMAŞ MAKİNE SAN. A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.viteral.com.tr/imas-makine",
+    "https://www.facebook.com/imasmakineTR/",
+    "https://www.kap.org.tr/en/sirket-bilgileri/genel/5592-imas-makina-sanayi-a-s",
+    "https://www.imas.com.tr/",
+    "https://www.imas.com.tr/iletisim",
+    "https://viteral.com.tr/",
+    "https://www.desmud.org/en/news-388/imas-machinery-35-years-of-success-story"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İMAŞ MAKİNE SAN. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.google.com/",
+    "https://www.usncc.edu/s/",
+    "https://maps.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İMAŞ MAKİNE SAN. A.Ş. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com İMAŞ MAKİNE SAN. A.Ş.",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/luciferlove",
+    "https://note.com/higashide_note",
+    "https://note.com/keigosakatsume",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com İMAŞ MAKİNE SAN. A.Ş.",
+   "results": [
+    "https://x.com/imasmakina",
+    "https://x.com/MatriksBilanco/status/2053896574439149722",
+    "https://x.com/MatriksBilanco/status/2031809712128487878",
+    "https://x.com/PiyasaNow/status/2126317368057938381",
+    "https://x.com/imasmakina/status/803980991379476481",
+    "https://x.com/FinansalHaberTR/status/2125619008615465336",
+    "https://x.com/lorasholding"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com İMAŞ MAKİNE SAN. A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/imas-integrated-machinery-systems",
+    "https://tr.linkedin.com/in/hasanacaar",
+    "https://www.linkedin.com/feed/update/urn:li:share:7084530507824152576/",
+    "https://ca.linkedin.com/posts/world-grain_imas-opens-new-office-in-istanbul-activity-7070111955323125760-pHrg",
+    "https://in.linkedin.com/posts/shoma-hoque-santo-2b35b9222_i̇maş-makina-aş-imas-integrated-machinery-activity-7054001973133500416-CduG",
+    "https://www.linkedin.com/posts/imas-integrated-machinery-systems_i̇maş-makine-san-aş-activity-6676847145418551296-6Nvy",
+    "https://mx.linkedin.com/posts/milling-and-grain_i̇maş-launches-a-new-office-in-levent-istanbul-activity-7070360956643487744-YaMF"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com İMAŞ MAKİNE SAN. A.Ş.",
+   "results": [
+    "https://www.facebook.com/imasmakineTR/",
+    "https://www.facebook.com/imasmakineTR/posts/not-only-producing-machinery-imas-builds-turnkey-grain-and-feed-milling-projects/794004742734316/",
+    "https://www.facebook.com/imas.makine/",
+    "https://www.facebook.com/photo/?fbid=1487408980060552",
+    "https://www.facebook.com/imasmakineTR/posts/as-imas-we-follow-up-technology-closely-with-our-young-and-dynamic-company-we-ex/1968751879869927/",
+    "https://www.facebook.com/photo/?fbid=1411023467699104",
+    "https://www.facebook.com/imasmakineTR/posts/imas-builds-turnkey-flour-maize-and-feed-mills-worldwide-with-more-than-500-proj/680687617399363/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İMAŞ MAKİNE SAN. A.Ş. note 社長",
+   "results": [
+    "https://www.hisse.net/borsa/hisseler/imasm-imas-makina/sirket-bilgileri",
+    "https://simplywall.st/stocks/tr/capital-goods/ibse-imasm/imas-makina-sanayi-shares/management",
+    "https://www.stendustri.com.tr/imas-makine-genel-muduru-mustafa-ozdemirin-is-gundemi",
+    "https://stockanalysis.com/quote/ist/IMASM/company/",
+    "https://www.imas.com.tr/yonetimimiz",
+    "https://www.imas.com.tr/tr/corporate-management",
+    "https://www.kap.org.tr/tr/sirket-bilgileri/genel/8acae2c47f7cb49201802cedfbb46d26"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İMAŞ MAKİNE SAN. A.Ş. X 投稿",
+   "results": [
+    "https://x.com/PiyasaNow/status/2126317368057938381",
+    "https://www.facebook.com/imasmakineTR/",
+    "https://www.instagram.com/imasmakine/",
+    "https://www.instagram.com/p/DcAiKCrq_8f/",
+    "https://x.com/imasmakina",
+    "https://www.imas.com.tr/",
+    "https://www.imas.com.tr/iletisim"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

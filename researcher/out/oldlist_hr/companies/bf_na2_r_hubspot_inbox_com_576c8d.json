@@ -1,0 +1,502 @@
+{
+ "name": "bf.na2.r.hubspot-inbox.com",
+ "aliases": [],
+ "context": "旧営業リスト｜1lbYy4Dbhs0qbisjSbE5esvvzGiWodQjl｜要確認",
+ "researched_at": "2026-12-02T20:45:11.400989+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://knowledge.hubspot.com/inbox/set-up-the-conversations-inbox",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://knowledge.hubspot.com/ja/inbox/set-up-the-conversations-inbox",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://knowledge.hubspot.com/inbox/connect-a-hosted-email-to-your-conversations-inbox",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hubspot.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ecosystem.hubspot.com/ja/marketplace/solutions/japan",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hubspot.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hubspot.100inc.co.jp/what-is-hubspot-system",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ecosystem.hubspot.com/marketplace/explore/solutions-partners?eco_PROFILE_CATALOG_SERVICES=1&eco_PROFILE_LOCATION_COUNTRY=JP",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://community.hubspot.com/t/email-transformed-into-bf-eu1-r-hubspot-inbox/123348",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://community.hubspot.com/t/sender-adress-changed-suddenly-to-bf-hubspot-inbox-com/100677",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://knowledge.hubspot.com/inbox/set-up-the-conversations-inbox",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/hubspot/comments/nqhzl8/a_bit_confused_about_hubspots_inbox_feature/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.hubspot.com/case-studies/directory/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hubspot.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hyphadev.io/blog/hubspot-for-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app-na2.hubspot.com/login",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hubspot.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insightsalesglobal.com/white-label",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meticulosity.com/agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.computan.com/hubspot-whitelabel-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hubspot.com/company-news/hubspot-surpasses-100000-customers-and-1-billion-in-annual-recurring-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/HubSpot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hubspot.com/company-news/hubspot-ventures-announces-the-launch-of-new-100-million-fund-to-support-scaling-companies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/HubSpot",
+    "status": "http_429",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "bf.na2.r.hubspot-inbox.com",
+   "results": [
+    "https://knowledge.hubspot.com/inbox/set-up-the-conversations-inbox",
+    "https://knowledge.hubspot.com/inbox/connect-a-hosted-email-to-your-conversations-inbox",
+    "https://help.hubspot.com/",
+    "https://www.usbookspublisher.com/",
+    "https://www.eset.com/us/home/link-checker/?srsltid=AY6E962rZTHg0T7A-cM9shyfYbDFMMUfALV05QUF8oq7rRWlG9sObxvz",
+    "https://bookpublisherexpert.com/",
+    "https://casso-websites.com/blog",
+    "https://doalloutdoors.com/?srsltid=AY6E9615UT1ADV3OlG8NnyUrFiOD3foss1mxlRNrDzQ-TfdT3-PUE93s",
+    "https://www.kaggle.com/mlwhiz/spell-checker-using-word2vec/code",
+    "https://app-na2.hubspot.com/login"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "株式会社bf.na2.r.hubspot-inbox.com",
+   "results": [
+    "https://app-na2.hubspot.com/login",
+    "https://knowledge.hubspot.com/account-management/log-in-to-hubspot",
+    "https://www.hubspot.com/",
+    "https://www.hubspot.jp/",
+    "https://knowledge.hubspot.com/ja/account-management/log-in-to-hubspot",
+    "https://community.hubspot.com/t/email-transformed-into-bf-eu1-r-hubspot-inbox/123348",
+    "https://www.hubspot.com/hp-0"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "bf.na2.r.hubspot-inbox.com 株式会社",
+   "results": [
+    "https://community.hubspot.com/t/email-transformed-into-bf-eu1-r-hubspot-inbox/123348",
+    "https://community.hubspot.com/t/sender-adress-changed-suddenly-to-bf-hubspot-inbox-com/100677",
+    "https://knowledge.hubspot.com/ja/inbox/set-up-the-conversations-inbox",
+    "https://knowledge.hubspot.com/ja/inbox/use-the-conversations-inbox",
+    "https://www.hubspot.com/products/crm/conversations",
+    "https://www.youtube.com/watch?v=uOdqMGxpbWw",
+    "https://knowledge.hubspot.com/inbox/overview-of-the-conversations-inbox",
+    "https://www.youtube.com/watch?v=tX1hyAykpyc",
+    "https://www.hubspot.jp/",
+    "https://app-na2.hubspot.com/login"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ｂｆ．ｎａ２．ｒ．ｈｕｂｓｐｏｔ－ｉｎｂｏｘ．ｃｏｍ",
+   "results": [
+    "https://community.hubspot.com/t/email-transformed-into-bf-eu1-r-hubspot-inbox/123348",
+    "https://community.hubspot.com/t/sender-adress-changed-suddenly-to-bf-hubspot-inbox-com/100677",
+    "https://knowledge.hubspot.com/inbox/set-up-the-conversations-inbox",
+    "https://www.youtube.com/watch?v=krixrPYK0as",
+    "https://www.hubspot.com/products/crm/conversations",
+    "https://knowledge.hubspot.com/inbox/overview-of-the-conversations-inbox",
+    "https://www.reddit.com/r/hubspot/comments/nqhzl8/a_bit_confused_about_hubspots_inbox_feature/",
+    "https://www.youtube.com/watch?v=y9pJo_7iwt8",
+    "https://www.hubspot.com/",
+    "https://app-na2.hubspot.com/login"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "bf.na2.r.hubspot-inbox.com Japan",
+   "results": [
+    "https://community.hubspot.com/t/email-transformed-into-bf-eu1-r-hubspot-inbox/123348",
+    "https://community.hubspot.com/t/sender-adress-changed-suddenly-to-bf-hubspot-inbox-com/100677",
+    "https://knowledge.hubspot.com/inbox/set-up-the-conversations-inbox",
+    "https://www.reddit.com/r/hubspot/comments/nqhzl8/a_bit_confused_about_hubspots_inbox_feature/",
+    "https://www.hubspot.com/company-news/japan-meet-hubspot",
+    "https://help.hubspot.com/",
+    "https://masterinbox.com/hubspot-inbox",
+    "https://www.youtube.com/watch?v=ewEHk2b11sI",
+    "https://knowledge.hubspot.com/inbox/use-the-conversations-inbox"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "bf.na2.r.hubspot-inbox.com 日本",
+   "results": [
+    "https://community.hubspot.com/t/email-transformed-into-bf-eu1-r-hubspot-inbox/123348",
+    "https://community.hubspot.com/t/sender-adress-changed-suddenly-to-bf-hubspot-inbox-com/100677",
+    "https://knowledge.hubspot.com/inbox/set-up-the-conversations-inbox",
+    "https://knowledge.hubspot.com/ja/inbox/set-up-the-conversations-inbox",
+    "https://knowledge.hubspot.com/inbox/use-the-conversations-inbox",
+    "https://www.youtube.com/watch?v=kC1SZVoQQDE",
+    "https://knowledge.hubspot.com/inbox/overview-of-the-conversations-inbox",
+    "https://www.hubspot.jp/",
+    "https://knowledge.hubspot.com/ja/inbox/use-the-conversations-inbox",
+    "https://app-na2.hubspot.com/login"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "bf.na2.r.hubspot-inbox.com K.K.",
+   "results": [
+    "https://knowledge.hubspot.com/inbox/set-up-the-conversations-inbox",
+    "https://community.hubspot.com/t/sender-adress-changed-suddenly-to-bf-hubspot-inbox-com/100677",
+    "https://www.hubspot.com/products/crm/conversations",
+    "https://knowledge.hubspot.com/inbox/overview-of-the-conversations-inbox",
+    "https://www.reddit.com/r/hubspot/comments/nqhzl8/a_bit_confused_about_hubspots_inbox_feature/",
+    "https://knowledge.hubspot.com/inbox/connect-channels-to-the-conversations-inbox",
+    "https://knowledge.hubspot.com/inbox/use-the-conversations-inbox",
+    "https://www.youtube.com/watch?v=ewEHk2b11sI",
+    "https://masterinbox.com/hubspot-inbox",
+    "https://app-na2.hubspot.com/login"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "bf.na2.r.hubspot-inbox.com 日本 導入",
+   "results": [
+    "https://knowledge.hubspot.com/inbox/set-up-the-conversations-inbox",
+    "https://knowledge.hubspot.com/ja/inbox/set-up-the-conversations-inbox",
+    "https://knowledge.hubspot.com/inbox/connect-a-hosted-email-to-your-conversations-inbox",
+    "https://www.hubspot.jp/",
+    "https://knowledge.hubspot.com/ja/inbox/use-the-conversations-inbox",
+    "https://www.100inc.co.jp/en/100talk/inbound-2022-hubspot-update",
+    "https://www.harefull.co.jp/blog/hubspot-form-japan-checklist",
+    "https://www.youtube.com/watch?v=C_73MLDd5DU",
+    "https://hubs.la/Q01tJFK10",
+    "https://www.hubspot.jp/services/onboarding"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "bf.na2.r.hubspot-inbox.com 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ecosystem.hubspot.com/ja/marketplace/solutions/japan",
+    "https://www.hubspot.jp/",
+    "https://hubspot.100inc.co.jp/what-is-hubspot-system",
+    "https://ecosystem.hubspot.com/marketplace/explore/solutions-partners?eco_PROFILE_CATALOG_SERVICES=1&eco_PROFILE_LOCATION_COUNTRY=JP",
+    "https://hrbc-jp.porterscloud.com/common/navigation",
+    "https://now-village.jp/marketing-spot/knowhow/hubspot/hubspot-agency/",
+    "https://www.e2r.jp/export/ja/",
+    "https://www.f-com.co.jp/index.php",
+    "https://rsv.nta.co.jp/Affiliate/set/AF100101.aspx",
+    "https://ja.wikipedia.org/wiki/クロール_(会社)"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "bf.na2.r.hubspot-inbox.com Japan",
+   "results": [
+    "https://community.hubspot.com/t/email-transformed-into-bf-eu1-r-hubspot-inbox/123348",
+    "https://community.hubspot.com/t/sender-adress-changed-suddenly-to-bf-hubspot-inbox-com/100677",
+    "https://knowledge.hubspot.com/inbox/set-up-the-conversations-inbox",
+    "https://www.reddit.com/r/hubspot/comments/nqhzl8/a_bit_confused_about_hubspots_inbox_feature/",
+    "https://www.hubspot.com/company-news/japan-meet-hubspot",
+    "https://help.hubspot.com/",
+    "https://masterinbox.com/hubspot-inbox",
+    "https://www.youtube.com/watch?v=ewEHk2b11sI",
+    "https://knowledge.hubspot.com/inbox/use-the-conversations-inbox",
+    "https://app-na2.hubspot.com/login"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "bf.na2.r.hubspot-inbox.com manufacturing customer case study",
+   "results": [
+    "https://www.hubspot.com/case-studies/directory/manufacturing",
+    "https://www.hubspot.com/case-studies",
+    "https://www.hyphadev.io/blog/hubspot-for-manufacturing",
+    "https://app-na2.hubspot.com/login",
+    "https://www.hubspot.com/case-studies?industry=manufacturing",
+    "https://www.hubspot.com/manufacturing",
+    "https://knowledge.hubspot.com/website-and-landing-pages/create-and-manage-case-studies",
+    "https://community.hubspot.com/t/email-transformed-into-bf-eu1-r-hubspot-inbox/123348",
+    "https://knowledge.hubspot.com/",
+    "https://cdn2.hubspot.net/hubfs/2612720/Case+Studies+PDFs/Manufacturing+Cloud+Customer+Portal.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "bf.na2.r.hubspot-inbox.com white label OR reseller OR partner program",
+   "results": [
+    "https://www.hubspot.com/partners",
+    "https://insightsalesglobal.com/white-label",
+    "https://www.meticulosity.com/agencies",
+    "https://www.computan.com/hubspot-whitelabel-services",
+    "https://www.hubspot.com/solutions-partners-tiers-and-benefits-2026",
+    "https://cdn2.hubspot.net/hubfs/53/Agency/GTM%20-%20Product%20Resources%20(Justin)/White%20Label%20Content/Guide%20to%20HubSpot%20Partner%20White%20Label%20Offers.pdf",
+    "https://www.onemetric.io/white-label-hubspot-services",
+    "https://hubxpert.com/hubspot-white-label",
+    "https://www.prodigitas.com/agencies",
+    "https://www.hubspot.com/partners/solutions"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "bf.na2.r.hubspot-inbox.com founded funding employees revenue",
+   "results": [
+    "https://www.hubspot.com/company-news/hubspot-surpasses-100000-customers-and-1-billion-in-annual-recurring-revenue",
+    "https://growjo.com/company/HubSpot",
+    "https://www.hubspot.com/company-news/hubspot-ventures-announces-the-launch-of-new-100-million-fund-to-support-scaling-companies",
+    "https://en.wikipedia.org/wiki/HubSpot",
+    "https://sqmagazine.co.uk/hubspot-statistics/",
+    "https://bullfincher.io/companies/hubspot/revenue-per-employee",
+    "https://getlatka.com/companies/hubspot",
+    "https://backlinko.com/hubspot-users",
+    "https://enrichlayer.com/company/hubspot",
+    "https://tracxn.com/d/companies/hubspot/__5UNdik-uUTL7xM1NRnm528GfYte-FTyqS-ueFyX5OlA"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com bf.na2.r.hubspot-inbox.com",
+   "results": [
+    "https://note.com/jbn_director/n/n6c7c4c70f65c",
+    "https://note.com/hashida0721o/n/n20acd9d8e0e3",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/_woody/n/n6c05bf0d5849?hl=en",
+    "https://note.com/logotoru/n/n48026b6235de?hl=en",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com bf.na2.r.hubspot-inbox.com",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com bf.na2.r.hubspot-inbox.com",
+   "results": [
+    "https://www.linkedin.com/posts/rwilsoniii_hubspot-academy-activity-7464519336469114880-Mc0B",
+    "https://ca.linkedin.com/company/inboxcommunications",
+    "https://ie.linkedin.com/in/abhishek-b-r-8123912309",
+    "https://pe.linkedin.com/company/phantom-creative",
+    "https://qa.linkedin.com/posts/timstuke_connect-hubspot-and-microsoft-teams-activity-6996140558767267840-ZVUY",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7494355601930567680/",
+    "https://www.linkedin.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com bf.na2.r.hubspot-inbox.com",
+   "results": [
+    "https://www.facebook.com/VulcanAcademy/posts/%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B8%97%E0%B8%B5%E0%B9%84%E0%B8%A3-%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%88%E0%B8%B0%E0%B8%9B%E0%B8%A7%E0%B8%94-%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%A3%E0%B9%88%E0%B8%87-%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B8%A1%E0%B8%93%E0%B9%8C%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%99-%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%8B%E0%B8%B1%E0%B8%9A%E0%B8%8B%E0%B9%89%E0%B8%AD%E0%B8%99-%E0%B8%88%E0%B8%B0%E0%B8%95%E0%B8%AD%E0%B8%9A%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%A3%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%9A/122201144894777262/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/hubspot/",
+    "https://www.facebook.com/�%",
+    "https://www.facebook.com/latest/inbox/",
+    "https://www.facebook.com/login/web/",
+    "https://www.facebook.com/login.php/",
+    "https://www.facebook.com/inbox/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "bf.na2.r.hubspot-inbox.com note 社長",
+   "results": [
+    "https://knowledge.hubspot.com/ja/inbox/set-up-the-conversations-inbox",
+    "https://knowledge.hubspot.com/ja/inbox/connect-channels-to-the-conversations-inbox",
+    "https://community.hubspot.com/t/sender-adress-changed-suddenly-to-bf-hubspot-inbox-com/100677",
+    "https://knowledge.hubspot.com/ja/inbox/use-the-conversations-inbox",
+    "https://knowledge.hubspot.com/ja/inbox/overview-of-the-conversations-inbox",
+    "https://knowledge.hubspot.com/ja/inbox/connect-a-hosted-email-to-your-conversations-inbox",
+    "https://www.youtube.com/watch?v=lL41220PtJ0",
+    "https://note.com/tag/HubSpot",
+    "https://www.bluleadz.com/blog/hubspot-conversations-inbox-guide",
+    "https://app-na2.hubspot.com/login"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "bf.na2.r.hubspot-inbox.com X 投稿",
+   "results": [
+    "https://community.hubspot.com/t/email-transformed-into-bf-eu1-r-hubspot-inbox/123348",
+    "https://community.hubspot.com/t/sender-adress-changed-suddenly-to-bf-hubspot-inbox-com/100677",
+    "https://knowledge.hubspot.com/ja/inbox/set-up-the-conversations-inbox",
+    "https://knowledge.hubspot.com/ja/inbox/connect-channels-to-the-conversations-inbox",
+    "https://x.com/HubSpot",
+    "https://knowledge.hubspot.com/ja/inbox/use-the-conversations-inbox",
+    "https://masterinbox.com/hubspot-inbox",
+    "https://www.youtube.com/watch?v=uOdqMGxpbWw",
+    "https://knowledge.hubspot.com/ja/inbox/overview-of-the-conversations-inbox",
+    "https://app-na2.hubspot.com/login"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）"
+ }
+}
