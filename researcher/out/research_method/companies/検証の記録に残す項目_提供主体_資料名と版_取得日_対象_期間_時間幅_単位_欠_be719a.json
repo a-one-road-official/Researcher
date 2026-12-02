@@ -8,8 +8,91 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-11-11T22:59:10.813937+00:00",
- "evidence": {},
+ "researched_at": "2026-12-02T16:12:40.662372+00:00",
+ "evidence": {
+  "手順・やり方": [
+   {
+    "quote": "Data Provenance: What It Is and How to Use It",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For accountants, lenders, and advisors, the test is simple: can the vendor show the sources, the sample, and the method behind each benchmark?",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Who is accountable for the method?",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "describes provenance as metadata captured systematically to answer questions about a result’s history, and represents it as a graph of relationships among sources, processing steps, contextual information, and dependencies. In plain terms, every output points back to the inputs and steps that produced it.",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "describes this split, and it maps neatly to professional work: a methodology document is prospective, and an audit log of a specific run is retrospective. You want both, and you want them to agree.",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "source, legal rights, privacy and protection, generation date and method, data type, intended use, restrictions, and lineage",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "a consistent framework to track data origin, movement, integrity, and quality",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". In practice, a good vendor discloses sources and method in detail while keeping individual company records confidential. That is a reasonable line, and you should expect it.",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A written method, not “proprietary”",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Ask for the named sources, the sample size, the industry and geography definitions, the data period, and the cleaning method. Then confirm you can reproduce the figure with the same filters. If a provider cannot answer those questions, treat the benchmark as unverified.",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Prospect List Filters: How to Build a List That Fits",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Local Industry Opportunity Assessment: How to Run One",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Which filings, surveys, or datasets did it come from?",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
+ },
  "figures": {},
  "checked": {
   "pass3": [
@@ -19,14 +102,24 @@
     "method": "pdf"
    },
    {
+    "url": "https://www.gsi.go.jp/common/000186712.pdf",
+    "status": "network_error:SSLError",
+    "method": "pdf"
+   },
+   {
     "url": "https://data-viz-lab.com/medical-data-cleansing",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.gsi.go.jp/common/000186712.pdf",
-    "status": "network_error:SSLError",
+    "url": "https://www.jpma.or.jp/basis/guide/lofurc0000001zre-att/20080114guidance.pdf",
+    "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://lefixea.jp/articles/__DEFAULT__2663",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://www.ipa.go.jp/digital/software-survey/metrics/hjuojm000000c6it-att/000102171.pdf",
@@ -34,27 +127,27 @@
     "method": "pdf"
    },
    {
-    "url": "https://lefixea.jp/articles/mlit-completion-management1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/94197801_03.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.amed.go.jp/content/000048621.pdf",
+    "url": "https://www.mhlw.go.jp/content/10800000/001716906.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://ntec-net.co.jp/tech/column/audit-trail.html",
+    "url": "https://www.nintei-yushi.go.jp/submitter/sfc/servlet.shepherd/document/download/069J30000039RHoIAM",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
-    "url": "https://www.jccls.org/pdf/science_meeting/2019/koen3.pdf",
+    "url": "https://www.e2r.jp/export/ja/msad2028/images/is_ss_13.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/9af1f205-ec2d-4b4c-ae95-1c6dcfc1e1ff/dd2f6f80/20250411_policies_kodomo-data_104.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -64,14 +157,14 @@
     "method": "http"
    },
    {
-    "url": "https://ez-hygiene.com/article/haccp-procedure-11-12",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10600000-Daijinkanboukouseikagakuka/0000170957.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://service.valtes.co.jp/t-dash/blog/test-evidence_vol_80/",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://shift.env.go.jp/files/info/verification/youryou_rev3.pdf",
@@ -79,9 +172,9 @@
     "method": "pdf"
    },
    {
-    "url": "https://note.com/tabeteco_lab/n/nc8d8f466480c",
+    "url": "https://www.pmda.go.jp/files/000230471.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
     "url": "https://kouteinavi.com/articles/inspection-records-and-iso9001/",
@@ -89,12 +182,27 @@
     "method": "http"
    },
    {
-    "url": "https://www.mhlw.go.jp/content/10600000/000757280.pdf",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc5307&dataType=1&pageNo=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pmda.go.jp/files/000245951.pdf",
+    "status": "network_error:ConnectTimeout",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.amed.go.jp/content/000048621.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://service.valtes.co.jp/t-dash/blog/test-evidence_vol_80/",
+    "url": "https://chiba.hosp.go.jp/download/chiken/process_kakunin.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://bizminer.com/data-provenance/",
     "status": "ok",
     "method": "http"
    },
@@ -114,13 +222,8 @@
     "method": "http"
    },
    {
-    "url": "https://truescreen.io/articles/data-provenance-definition-source-authenticity/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.acceldata.io/blog/data-provenance",
-    "status": "ok",
+    "url": "https://medium.com/@adnanmasood/a-pragmatic-cdos-field-guide-to-data-quality-part-4-proven-techniques-that-ship-stewardship-c3c217a86a93",
+    "status": "http_403",
     "method": "http"
    },
    {
@@ -135,14 +238,14 @@
    "query": "検証の記録に残す項目（提供主体・資料名と版・取得日・対象・期間・時間幅・単位・欠測の扱い・加工内容）と比較用・検証用・運用用の分け方 site:note.com",
    "results": [
     "https://www.mlit.go.jp/tec/constplan/content/001880735.pdf",
-    "https://data-viz-lab.com/medical-data-cleansing",
     "https://www.gsi.go.jp/common/000186712.pdf",
+    "https://data-viz-lab.com/medical-data-cleansing",
+    "https://www.jpma.or.jp/basis/guide/lofurc0000001zre-att/20080114guidance.pdf",
+    "https://lefixea.jp/articles/__DEFAULT__2663",
     "https://www.ipa.go.jp/digital/software-survey/metrics/hjuojm000000c6it-att/000102171.pdf",
-    "https://lefixea.jp/articles/mlit-completion-management1",
     "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/94197801_03.pdf",
+    "https://www.pmda.go.jp/files/000245951.pdf",
     "https://www.amed.go.jp/content/000048621.pdf",
-    "https://ntec-net.co.jp/tech/column/audit-trail.html",
-    "https://www.jccls.org/pdf/science_meeting/2019/koen3.pdf",
     "https://note.com/tabeteco_lab/n/nc8d8f466480c"
    ],
    "engines": [
@@ -154,53 +257,15 @@
   {
    "query": "検証の記録に残す項目（提供主体・資料名と版・取得日・対象・期間・時間幅・単位・欠測の扱い・加工内容）と比較用・検証用・運用用の分け方 note",
    "results": [
-    "https://www.mlit.go.jp/tec/constplan/content/001880735.pdf",
-    "https://data-viz-lab.com/medical-data-cleansing",
     "https://www.gsi.go.jp/common/000186712.pdf",
-    "https://www.ipa.go.jp/digital/software-survey/metrics/hjuojm000000c6it-att/000102171.pdf",
-    "https://lefixea.jp/articles/mlit-completion-management1",
-    "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/94197801_03.pdf",
-    "https://www.amed.go.jp/content/000048621.pdf",
-    "https://ntec-net.co.jp/tech/column/audit-trail.html",
-    "https://www.jccls.org/pdf/science_meeting/2019/koen3.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "検証の記録に残す項目（提供主体・資料名と版・取得日・対象・期間・時間幅・単位・欠測の扱い・加工内容）と比較用・検証用・運用用の分け方 やり方",
-   "results": [
-    "https://www.mlit.go.jp/tec/constplan/content/001880735.pdf",
     "https://data-viz-lab.com/medical-data-cleansing",
-    "https://www.gsi.go.jp/common/000186712.pdf",
-    "https://www.ipa.go.jp/digital/software-survey/metrics/hjuojm000000c6it-att/000102171.pdf",
-    "https://lefixea.jp/articles/mlit-completion-management1",
-    "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/94197801_03.pdf",
-    "https://www.amed.go.jp/content/000048621.pdf",
-    "https://ntec-net.co.jp/tech/column/audit-trail.html",
-    "https://www.jccls.org/pdf/science_meeting/2019/koen3.pdf",
-    "https://ptaorg.com/evidence-checklist.html"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "検証の記録に残す項目（提供主体・資料名と版・取得日・対象・期間・時間幅・単位・欠測の扱い・加工内容）と比較用・検証用・運用用の分け方 事例",
-   "results": [
     "https://www.mlit.go.jp/tec/constplan/content/001880735.pdf",
-    "https://data-viz-lab.com/medical-data-cleansing",
-    "https://www.gsi.go.jp/common/000186712.pdf",
-    "https://www.ipa.go.jp/digital/software-survey/metrics/hjuojm000000c6it-att/000102171.pdf",
-    "https://lefixea.jp/articles/mlit-completion-management1",
     "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/94197801_03.pdf",
-    "https://www.amed.go.jp/content/000048621.pdf",
-    "https://ntec-net.co.jp/tech/column/audit-trail.html",
-    "https://www.jccls.org/pdf/science_meeting/2019/koen3.pdf",
+    "https://www.mhlw.go.jp/content/10800000/001716906.pdf",
+    "https://www.ipa.go.jp/digital/software-survey/metrics/hjuojm000000c6it-att/000102171.pdf",
+    "https://www.nintei-yushi.go.jp/submitter/sfc/servlet.shepherd/document/download/069J30000039RHoIAM",
+    "https://www.e2r.jp/export/ja/msad2028/images/is_ss_13.pdf",
+    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/9af1f205-ec2d-4b4c-ae95-1c6dcfc1e1ff/dd2f6f80/20250411_policies_kodomo-data_104.pdf",
     "https://ptaorg.com/evidence-checklist.html"
    ],
    "engines": [
@@ -210,18 +275,58 @@
    "n_hits": 16
   },
   {
+   "query": "検証の記録に残す項目（提供主体・資料名と版・取得日・対象・期間・時間幅・単位・欠測の扱い・加工内容）と比較用・検証用・運用用の分け方 やり方",
+   "results": [
+    "https://www.gsi.go.jp/common/000186712.pdf",
+    "https://data-viz-lab.com/medical-data-cleansing",
+    "https://www.mlit.go.jp/tec/constplan/content/001880735.pdf",
+    "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/94197801_03.pdf",
+    "https://www.mhlw.go.jp/content/10800000/001716906.pdf",
+    "https://www.ipa.go.jp/digital/software-survey/metrics/hjuojm000000c6it-att/000102171.pdf",
+    "https://www.nintei-yushi.go.jp/submitter/sfc/servlet.shepherd/document/download/069J30000039RHoIAM",
+    "https://www.e2r.jp/export/ja/msad2028/images/is_ss_13.pdf",
+    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/9af1f205-ec2d-4b4c-ae95-1c6dcfc1e1ff/dd2f6f80/20250411_policies_kodomo-data_104.pdf",
+    "https://www.mhlw.go.jp/file/06-Seisakujouhou-10600000-Daijinkanboukouseikagakuka/0000170957.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "検証の記録に残す項目（提供主体・資料名と版・取得日・対象・期間・時間幅・単位・欠測の扱い・加工内容）と比較用・検証用・運用用の分け方 事例",
+   "results": [
+    "https://www.mlit.go.jp/tec/constplan/content/001880735.pdf",
+    "https://www.gsi.go.jp/common/000186712.pdf",
+    "https://data-viz-lab.com/medical-data-cleansing",
+    "https://www.jpma.or.jp/basis/guide/lofurc0000001zre-att/20080114guidance.pdf",
+    "https://lefixea.jp/articles/__DEFAULT__2663",
+    "https://www.ipa.go.jp/digital/software-survey/metrics/hjuojm000000c6it-att/000102171.pdf",
+    "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/94197801_03.pdf",
+    "https://www.pmda.go.jp/files/000245951.pdf",
+    "https://www.amed.go.jp/content/000048621.pdf",
+    "https://ptaorg.com/evidence-checklist.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
    "query": "data provenance checklist period resolution units missing values processing",
    "results": [
+    "https://bizminer.com/data-provenance/",
     "https://cohere.com/blog/data-provenance",
     "https://www.vldb.org/pvldb/vol15/p3614-torlone.pdf",
     "https://www.ibm.com/think/topics/data-provenance",
-    "https://truescreen.io/articles/data-provenance-definition-source-authenticity/",
-    "https://www.acceldata.io/blog/data-provenance",
+    "https://medium.com/@adnanmasood/a-pragmatic-cdos-field-guide-to-data-quality-part-4-proven-techniques-that-ship-stewardship-c3c217a86a93",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11931605/",
+    "https://trustible.ai/ai-risks/lack-of-data-provenance/",
     "https://www.puppygraph.com/learn/data-provenance",
-    "https://elevateconsult.com/insights/finalizing-the-data-provenance-strategy-for-ai-data-governance/",
-    "https://manuelgarcia.info/guides/research/guide/preserve-authentic-research-data-images",
-    "https://garmenteched.com/garmented/course/ge-advanced-apparel-quality-engineering/lesson/data-provenance-cleaning-audit"
+    "https://rdmkit.elixir-europe.org/data_provenance",
+    "https://coreelement.ai/blog/preserving-provenance-during-data-cleanup-a-practical-checklist/"
    ],
    "engines": [
     "ddgs:google",
@@ -232,32 +337,49 @@
   {
    "query": "site:note.com 検証の記録に残す項目（提供主体・資料名と版・取得日・対象・期間・時間幅・単位・欠測の扱い・加工内容）と比較用・検証用・運用用の分け方",
    "results": [
-    "https://note.com/modern_flea8708/n/nd18f3abead50",
-    "https://note.com/satoruhiguchi/n/n645bc9cbb946",
     "https://note.com/modern_flea8708/n/n9935ea0e3273",
-    "https://note.com/modern_flea8708/n/n777aa2f0cdbf",
-    "https://note.com/modern_flea8708/n/n8a1274f78b31",
-    "https://note.com/modern_flea8708/n/na62748adab0a",
+    "https://note.com/satoruhiguchi/n/n645bc9cbb946",
+    "https://note.com/hot_stork8054/n/ndb52f7f998e5",
+    "https://note.com/gtminami/n/nc7c8fce9b605",
+    "https://note.com/tsunobuchi/n/n7346415104f8",
+    "https://note.com/kagawatomo/n/n4dace2b07411",
+    "https://note.com/s_line/n/n50f9f03dc811",
+    "https://note.com/comix_ceo162230/n/n7ab5479bf3a1",
     "https://note.com/modern_flea8708/n/n58b97b3ee490",
-    "https://note.com/modern_flea8708/n/nf9e5b20931e5",
-    "https://note.com/modern_flea8708/n/n5067d737f665",
-    "https://note.com/modern_flea8708/n/n8f3aaca3eca8"
+    "https://note.com/nyannkich/n/n980e26b6dc67"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 17
   },
   {
    "query": "site:x.com 検証の記録に残す項目（提供主体・資料名と版・取得日・対象・期間・時間幅・単位・欠測の扱い・加工内容）と比較用・検証用・運用用の分け方",
    "results": [
-    "https://x.com/konotarogomame/status/1641438291433263107",
+    "https://jf.x.com/images/media-preview/2122533549693976869",
+    "https://jf.x.com/images/media-preview/2115503871342809258",
+    "https://x.com/nayuta_office/status/2123642608719110164",
     "https://x.com/amor_tizacion/status/2101449273745498173",
-    "https://x.com/skoba/status/2065654648762204514",
-    "https://x.com/ELLLYRR/status/2112135166697361652",
-    "https://x.com/ea_kenshoshitsu/status/2112836485275685148",
-    "https://x.com/ea_kenshoshitsu/status/2114306476734890418",
-    "https://x.com/mark_baseball/status/2019741365710573582"
+    "https://x.com/katsuo_sns/article/2102382486911393851",
+    "https://x.com/workingsupport/status/2118545392501661739",
+    "https://x.com/ke2932398915273/status/2126245344556335585"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 検証の記録に残す項目（提供主体・資料名と版・取得日・対象・期間・時間幅・単位・欠測の扱い・加工内容）と比較用・検証用・運用用の分け方",
+   "results": [
+    "https://jp.linkedin.com/pulse/smtラインの検査工程１spi-naoya-okumura",
+    "https://jp.linkedin.com/pulse/工場内工程の記録を残す方法について-yukihito-hara",
+    "https://jp.linkedin.com/pulse/understanding-verification-validation-key-pillars-quality-ttcyc?tl=ja",
+    "https://www.linkedin.com/posts/久弥-石原-346545211_株式会社g-gen自治体向けgws-lbo検証パッケージの提供開始-株式会社-activity-7318271657842810880-UyW-",
+    "https://www.linkedin.com/jobs/microbiology-laboratory-technician-jobs",
+    "https://jp.linkedin.com/pulse/verification-vs-validation-differences-usage-software-tnbdf?tl=ja",
+    "https://jp.linkedin.com/learning/1-minute-learning-negotiation-techniques-for-business/3986272"
    ],
    "engines": [
     "ddgs:google"
@@ -265,31 +387,15 @@
    "n_hits": 7
   },
   {
-   "query": "site:linkedin.com 検証の記録に残す項目（提供主体・資料名と版・取得日・対象・期間・時間幅・単位・欠測の扱い・加工内容）と比較用・検証用・運用用の分け方",
-   "results": [
-    "https://jp.linkedin.com/pulse/工場内工程の記録を残す方法について-yukihito-hara",
-    "https://jp.linkedin.com/posts/哲也-木谷-b063253b3_品質の壁④記録の質が安定しない理由-記録は知識を未来に残す仕組みである-activity-7505098367681851392-gJhM",
-    "https://jp.linkedin.com/learning/business-analysis-foundations/2890206",
-    "https://www.linkedin.com/posts/久弥-石原-346545211_株式会社g-gen自治体向けgws-lbo検証パッケージの提供開始-株式会社-activity-7318271657842810880-UyW-",
-    "https://www.linkedin.com/posts/株式会社ディジタルメディアプロフェッショナル_dmp東海道新幹線ホームの安全性向上に向けた検証にdi1搭載aiカメラを提供エッジ-activity-7488393716303425536-XD-Q",
-    "https://jp.linkedin.com/pulse/understanding-verification-validation-key-pillars-quality-ttcyc?tl=ja",
-    "https://jp.linkedin.com/pulse/verification-vs-validation-differences-usage-software-tnbdf?tl=ja"
-   ],
-   "engines": [
-    "ddgs:yahoo"
-   ],
-   "n_hits": 7
-  },
-  {
    "query": "site:facebook.com 検証の記録に残す項目（提供主体・資料名と版・取得日・対象・期間・時間幅・単位・欠測の扱い・加工内容）と比較用・検証用・運用用の分け方",
    "results": [
+    "https://www.facebook.com/kyototool/videos/自動車整備士さん必見-工具と連携もできる点検記録アプリ登場e-整備/449534072331252/",
+    "https://www.facebook.com/photo.php/?fbid=1248834448887366",
     "https://www.facebook.com/chiseishin.caspa/photos/運輸支局等窓口での継続検査等における自動車検査証記録事項帳票出力の終了に係る対応等について自動車検査証の電子化以降運輸支局等窓口にて電子車検証の交付時と更新時に/122207308022098761/",
     "https://www.facebook.com/nissoken.osaka/photos/セミナーピックアップ根拠に基づいたソーシャルワーク記録の書き方生かし方只今好評配信中-指導講師髙石麗理湖氏国際医療福祉大学-医療福祉学部医療福祉マネジメント学科/1153572326777961/",
     "https://www.facebook.com/ImmigrationServicesAgency.MOJ/posts/開示請求手続のご案内外国人登録原票や出入帰国記録に係る開示請求手続についてはこちらのウェブページでご案内しています請求書等の必要書類についてもウェブページからダ/1446376200823266/",
-    "https://www.facebook.com/nisshinkyo/photos/日本語教育機関のための自己点検評価項目2025年版を公開しました日振協では日振協第三者評価を行うに当たり日本語教育機関が自己点検評価を行う際の参考としてこのたび/1075115247746320/",
-    "https://www.facebook.com/100057237588265/posts/檢驗項目-108項慢性食物過敏原-檢測報告時效7-10日食物不耐受食物過敏是對食物或食物添加劑的免疫反應免疫反應是由於小腸的滲透性增加而產生的這使得食物成分通過/331414121597068/",
-    "https://www.facebook.com/taipeilabornews/posts/1086600178172885/",
-    "https://www.facebook.com/taipeilabornews/posts/q健檢報告有我的隱私我一定要交給雇主嗎a健檢報告需要交給雇主但非法定項目則須經過勞工個人同意才可以留存-職業安全衛生法第20條規定雇主僱用勞工時應施行體格檢查對/1177516229081279/"
+    "https://www.facebook.com/photo.php/?fbid=787815848510665",
+    "https://www.facebook.com/nichibun.g/posts/昨年公開した道徳科深い学びのための内容項目ハンドブックの関連資料として道徳の内容項目と深い学びのキーワード一覧を公開しました-島恒生先生畿央大学大学院教授が考察/787815898510660/"
    ],
    "engines": [
     "ddgs:google"
@@ -300,15 +406,33 @@
    "query": "検証の記録に残す項目（提供主体・資料名と版・取得日・対象・期間・時間幅・単位・欠測の扱い・加工内容）と比較用・検証用・運用用の分け方 note 社長",
    "results": [
     "https://www.mlit.go.jp/tec/constplan/content/001880735.pdf",
-    "https://data-viz-lab.com/medical-data-cleansing",
     "https://www.gsi.go.jp/common/000186712.pdf",
+    "https://data-viz-lab.com/medical-data-cleansing",
+    "https://www.jpma.or.jp/basis/guide/lofurc0000001zre-att/20080114guidance.pdf",
+    "https://lefixea.jp/articles/__DEFAULT__2663",
     "https://www.ipa.go.jp/digital/software-survey/metrics/hjuojm000000c6it-att/000102171.pdf",
-    "https://lefixea.jp/articles/mlit-completion-management1",
     "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/94197801_03.pdf",
+    "https://www.pmda.go.jp/files/000245951.pdf",
+    "https://www.amed.go.jp/content/000048621.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "検証の記録に残す項目（提供主体・資料名と版・取得日・対象・期間・時間幅・単位・欠測の扱い・加工内容）と比較用・検証用・運用用の分け方 X 投稿",
+   "results": [
+    "https://www.mlit.go.jp/tec/constplan/content/001880735.pdf",
+    "https://www.gsi.go.jp/common/000186712.pdf",
+    "https://data-viz-lab.com/medical-data-cleansing",
+    "https://www.jpma.or.jp/basis/guide/lofurc0000001zre-att/20080114guidance.pdf",
+    "https://lefixea.jp/articles/__DEFAULT__2663",
+    "https://www.ipa.go.jp/digital/software-survey/metrics/hjuojm000000c6it-att/000102171.pdf",
+    "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/94197801_03.pdf",
+    "https://www.pmda.go.jp/files/000245951.pdf",
     "https://www.amed.go.jp/content/000048621.pdf",
-    "https://ntec-net.co.jp/tech/column/audit-trail.html",
-    "https://www.jccls.org/pdf/science_meeting/2019/koen3.pdf",
-    "https://note.com/tabeteco_lab/n/nc8d8f466480c"
+    "https://service.valtes.co.jp/t-dash/blog/test-evidence_vol_80/"
    ],
    "engines": [
     "ddgs:bing",
@@ -317,54 +441,115 @@
    "n_hits": 16
   },
   {
-   "query": "検証の記録に残す項目（提供主体・資料名と版・取得日・対象・期間・時間幅・単位・欠測の扱い・加工内容）と比較用・検証用・運用用の分け方 X 投稿",
+   "query": "data provenance checklist period resolution units missing values processing site:linkedin.com",
    "results": [
-    "https://www.mlit.go.jp/tec/constplan/content/001880735.pdf",
-    "https://data-viz-lab.com/medical-data-cleansing",
-    "https://www.gsi.go.jp/common/000186712.pdf",
-    "https://www.ipa.go.jp/digital/software-survey/metrics/hjuojm000000c6it-att/000102171.pdf",
-    "https://lefixea.jp/articles/mlit-completion-management1",
-    "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/94197801_03.pdf",
-    "https://www.amed.go.jp/content/000048621.pdf",
-    "https://ntec-net.co.jp/tech/column/audit-trail.html",
-    "https://www.jccls.org/pdf/science_meeting/2019/koen3.pdf",
-    "https://ptaorg.com/evidence-checklist.html"
+    "https://www.linkedin.com/pulse/ehds-20272029-preparing-your-data-reliable-evidence-now-pedro-lisbona-mpnwe",
+    "https://uk.linkedin.com/company/datavid",
+    "https://sg.linkedin.com/in/yiming-lin-a83b0620a",
+    "https://www.linkedin.com/in/elizabethsimion",
+    "https://www.linkedin.com/pulse/eu-ai-act-compliance-playbook-step-by-step-guide-high-risk-khan-g7htf",
+    "https://www.linkedin.com/posts/vaidyaabhijit_satellite-data-portals-for-policy-research-activity-7504229626148184064-zyxX",
+    "https://www.linkedin.com/pulse/human-intelligence-hi-vs-generative-ai-how-get-best-aken-phd-cissp-vyfec",
+    "https://www.linkedin.com/company/center-for-ai-and-digital-policy",
+    "https://www.linkedin.com/company/avrok-bio",
+    "https://www.linkedin.com/company/aperioai"
    ],
    "engines": [
     "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "data provenance checklist period resolution units missing values processing site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/in/jayeshg",
-    "https://www.linkedin.com/company/aperioai",
-    "https://www.linkedin.com/in/gungor-polatkan",
-    "https://www.linkedin.com/in/jacquesschuhmacher",
-    "https://es.linkedin.com/in/elenayndurain",
-    "https://be.linkedin.com/company/sodadata",
-    "https://in.linkedin.com/in/ayushi-mishra-30813b174",
-    "https://www.linkedin.com/in/sonalgoyal",
-    "https://de.linkedin.com/in/stevenrenwick",
-    "https://ca.linkedin.com/company/spatialdata-ai"
-   ],
-   "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 17
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ23頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ23頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ23頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ23頁・検索12回）",
-  "実例": "記載なし（読んだ23頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ27頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ27頁・検索12回）",
+  "実例": "記載なし（読んだ27頁・検索12回）"
  },
- "new_this_run": {},
- "runs": 6,
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "Data Provenance: What It Is and How to Use It",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For accountants, lenders, and advisors, the test is simple: can the vendor show the sources, the sample, and the method behind each benchmark?",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Who is accountable for the method?",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "describes provenance as metadata captured systematically to answer questions about a result’s history, and represents it as a graph of relationships among sources, processing steps, contextual information, and dependencies. In plain terms, every output points back to the inputs and steps that produced it.",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "describes this split, and it maps neatly to professional work: a methodology document is prospective, and an audit log of a specific run is retrospective. You want both, and you want them to agree.",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "source, legal rights, privacy and protection, generation date and method, data type, intended use, restrictions, and lineage",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "a consistent framework to track data origin, movement, integrity, and quality",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". In practice, a good vendor discloses sources and method in detail while keeping individual company records confidential. That is a reasonable line, and you should expect it.",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A written method, not “proprietary”",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Ask for the named sources, the sample size, the industry and geography definitions, the data period, and the cleaning method. Then confirm you can reproduce the figure with the same filters. If a provider cannot answer those questions, treat the benchmark as unverified.",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Prospect List Filters: How to Build a List That Fits",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Local Industry Opportunity Assessment: How to Run One",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Which filings, surveys, or datasets did it come from?",
+    "url": "https://bizminer.com/data-provenance/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
+ },
+ "runs": 7,
  "first_researched_at": "2026-11-08T03:12:37.371205+00:00"
 }

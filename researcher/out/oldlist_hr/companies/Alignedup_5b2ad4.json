@@ -1,0 +1,1479 @@
+{
+ "name": "Alignedup",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜状態なし",
+ "researched_at": "2026-12-02T16:36:46.249243+00:00",
+ "official_url": "https://www.alignedup.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$60M",
+    "url": "https://getlatka.com/companies/aligned-alignedupcom",
+    "pass": 3
+   },
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/aligned-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$18,000",
+    "url": "https://prospeo.io/c/aligned-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Remote First, United States",
+    "url": "https://prospeo.io/c/aligned-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2021",
+    "url": "https://prospeo.io/c/aligned-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Content Management System",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Organise and share the right content",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch the 2 min product tour",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prep, follow-up and next steps, done for you",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deal Builder, Content Generator and more",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Always on, in every deal room. Preps calls, updates the room and drafts follow-ups.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Solve a specific step in your sales process.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Run deals in a single shared space where buyers decide faster, and AI agents surface risk, map stakeholders, create content, and guide the next step.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Give buyers one organized space for content, tasks, timelines, and next steps so decisions happen faster.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI answers buyer questions and guides buyers using only your shared deal content, surfaces hidden stakeholders and follow-up signals, and keeps momentum moving even when sellers are offline.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Equip Champions with AI-Built Content",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Empower your internal advocates with AI-generated content that helps them sell to leadership.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatically creates clear, decision-ready stories: business cases, exec summaries, MAPs, POCs, onboarding plans — structured for how decisions actually get made.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Champions forward a single link — no reformatting, no decks, no rewriting emails, no spreadsheets.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "MAPs live where the deal runs — not ignored spreadsheets — driving real follow-through and momentum.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See real intent through repeat pricing views, internal sharing, stalled steps, and engagement patterns — correlated with calls, email, and CRM.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-interpreted risks & opportunities",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI reads calls, emails, CRM, and buyer activity together — then recommends what to do next, when it matters",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your best practices appear directly in the workflow using pre-built templates",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Predictable execution across every rep",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bridge the gap between sales and marketing with Enablement that lives inside the deal—not in a library.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enablement shows up where it’s used—battlecards, ROI, security, mutual plans, and proof where buyers evaluate and reps execute—not buried in libraries.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See which assets actually close deals—engagement, internal sharing, stakeholder spread.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deal context, commitments, and success criteria flow into onboarding",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "of buyers prefer to buy",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Content Management System",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Organise and share the right content",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Watch the 2 min product tour",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Prep, follow-up and next steps, done for you",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Deal Builder, Content Generator and more",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Always on, in every deal room. Preps calls, updates the room and drafts follow-ups.",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Solve a specific step in your sales process.",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "The Invisible Sale Blueprint: Win Complex Deals Without Being in the Room",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "A VP of Procurement’s Guide to Closing Enterprise Deals",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "RevOps Co op Puts Aligned in the Spotlight Turning Deal Chaos Into Predictable Revenue",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Sales Process",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Multi-Product Sales Process",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Product-Led Sales Process",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Technical Sales Process",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "“A structured room designed to keep proof-of-concept deals aligned, measurable, and mutually owned from kickoff to evaluation.”",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "“Sellers are struggling to multi thread stakeholders and are losing deals to status quo. We created this template so that sellers can access hidden stakeholders and keep deal momentum moving forward. Use this template and you’ll be on your road to President’s Club!”",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Co-founders, 30 Minutes to Presidents Club",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "\"I've seen a real difference in my outbound sales with this process. I’ve created this template that’s great for crafting targeted, persuasive pitches.\"",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Founder, Practical Prospecting | Content Creator, Sell Better",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "\"Using this mid-market sales room has been a game-changer for my sales approach. It's completely streamlined my process, and my clients love it.”",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "\"Whenever I use this room for my SMB sales, I’ve seen a huge improvement in how I connect with clients. Use my template to become more efficient, successful, and close deals faster.”",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "\"My multi-product sales have never been smoother when I use this process. Use my template to showcase each product effectively, boosting sales.\"",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Founder @ Creator Buzz I B2B Content Creator",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "“Product-led sales is elevated with this step-by-step. My template will help you showcase your offerings in a way that resonates with customers and drives growth.”",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "sr mgr, executive presence & evangelism @ Apollo",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Aligned Pricing — Free Plan + Pro | Aligned",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Content Management System",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Organise and share the right content",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch the 2 min product tour",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Prep, follow-up and next steps, done for you",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Deal Builder, Content Generator and more",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Always on, in every deal room. Preps calls, updates the room and drafts follow-ups.",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Solve a specific step in your sales process.",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Content Experience Platforms",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Email & password protected.",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": ", and professional white-labeling for your brand.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Match Rooms to your brand with your own accent and call-to-action colours.",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "White-labelled email invites",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Serve Rooms from your own domain (rooms.yourcompany.com) so buyers see your brand from the first click — not Aligned's.",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Customise Room accent and call-to-action colours to match your brand.",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Revenue insights and buying signals",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“It’s like someone shined a light on every part of a deal. We see who’s engaging and for how long, so we can anticipate needs and serve our prospects accordingly.”",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue insights and buying signals",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "RevOps Co op Puts Aligned in the Spotlight Turning Deal Chaos Into Predictable Revenue",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "VP, Revenue @ Certificial | 2023 DemandBase 25 Sales Exec. | Advisory COO/CRO",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Founder/CEO @PORCH | Fractional CRO @revenue•x | GTM / Revenue Advisor & Operator",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "10 Sales Enablement Content Types Every Revenue Team Needs",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Sales Contract Management Best Practices for Revenue Teams",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Sales Contract Management: A Complete Guide for Revenue Teams",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "DSR Sales Playbook: How Revenue Teams Win Complex Deals",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Deal Room Software: The Complete Guide for Revenue Teams",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Stakeholder Mapping: The Complete Guide for Revenue Teams",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "GTM Enablement Strategy: A Guide for Revenue Leaders",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "The Ultimate Guide to Revenue Enablement",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue insights and buying signals",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Customer Revenue Optimization",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Less than 30 employees? Ask about our",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "“It’s like someone shined a light on every part of a deal. We see who’s engaging and for how long, so we can anticipate needs and serve our prospects accordingly.”",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue insights and buying signals",
+    "url": "https://alignedup.com/case-study/ventrata-shortens-enterprise-sales-cycles-by-30-with-buyer-led-workspaces/",
+    "pass": 1
+   },
+   {
+    "quote": "“It’s like someone shined a light on every part of a deal. We see who’s engaging and for how long, so we can anticipate needs and serve our prospects accordingly.”",
+    "url": "https://alignedup.com/case-study/ventrata-shortens-enterprise-sales-cycles-by-30-with-buyer-led-workspaces/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue insights and buying signals",
+    "url": "https://alignedup.com/case-study/deel-case-study-2",
+    "pass": 1
+   },
+   {
+    "quote": "Shannon, the man in charge as Deel’s Country leader for Australia and New Zealand, embarked on this adventure in July 2021, a time when there were just 198 employees, and he was flying solo in Australia.",
+    "url": "https://alignedup.com/case-study/deel-case-study-2",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue insights and buying signals",
+    "url": "https://alignedup.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "“It’s like someone shined a light on every part of a deal. We see who’s engaging and for how long, so we can anticipate needs and serve our prospects accordingly.”",
+    "url": "https://alignedup.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue insights and buying signals",
+    "url": "https://alignedup.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue insights and buying signals",
+    "url": "https://alignedup.com/integration/hubspot/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue insights and buying signals",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=2&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "VP, Revenue @ Certificial | 2023 DemandBase 25 Sales Exec. | Advisory COO/CRO",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=2&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Founder/CEO @PORCH | Fractional CRO @revenue•x | GTM / Revenue Advisor & Operator",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=2&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "10 Sales Enablement Content Types Every Revenue Team Needs",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=2&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Sales Contract Management Best Practices for Revenue Teams",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=2&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Sales Contract Management: A Complete Guide for Revenue Teams",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=2&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "DSR Sales Playbook: How Revenue Teams Win Complex Deals",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=2&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Deal Room Software: The Complete Guide for Revenue Teams",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=2&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Stakeholder Mapping: The Complete Guide for Revenue Teams",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=2&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "GTM Enablement Strategy: A Guide for Revenue Leaders",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=2&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "The Ultimate Guide to Revenue Enablement",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=2&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue insights and buying signals",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=3&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "VP, Revenue @ Certificial | 2023 DemandBase 25 Sales Exec. | Advisory COO/CRO",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=3&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Founder/CEO @PORCH | Fractional CRO @revenue•x | GTM / Revenue Advisor & Operator",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=3&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "10 Sales Enablement Content Types Every Revenue Team Needs",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=3&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Sales Contract Management Best Practices for Revenue Teams",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=3&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Sales Contract Management: A Complete Guide for Revenue Teams",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=3&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "DSR Sales Playbook: How Revenue Teams Win Complex Deals",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=3&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Deal Room Software: The Complete Guide for Revenue Teams",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=3&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Stakeholder Mapping: The Complete Guide for Revenue Teams",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=3&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "GTM Enablement Strategy: A Guide for Revenue Leaders",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=3&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "The Ultimate Guide to Revenue Enablement",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=3&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue insights and buying signals",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=4&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "17 SaaS Sales Metrics: Unveiling the Secrets to Revenue Growth",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=4&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Unlocking Sales Success: Accelerate Revenue Growth with Data-Driven Insights",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=4&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "VP, Revenue @ Certificial | 2023 DemandBase 25 Sales Exec. | Advisory COO/CRO",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=4&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Founder/CEO @PORCH | Fractional CRO @revenue•x | GTM / Revenue Advisor & Operator",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=4&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "10 Sales Enablement Content Types Every Revenue Team Needs",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=4&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Sales Contract Management Best Practices for Revenue Teams",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=4&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Sales Contract Management: A Complete Guide for Revenue Teams",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=4&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "DSR Sales Playbook: How Revenue Teams Win Complex Deals",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=4&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Deal Room Software: The Complete Guide for Revenue Teams",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=4&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Stakeholder Mapping: The Complete Guide for Revenue Teams",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=4&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "GTM Enablement Strategy: A Guide for Revenue Leaders",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=4&tab=customer-stories",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Connect CRM, calls, email and calendar",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep resources, questions, and next steps in one place; no email-file-link overwhelm or buyers out of the loop.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Champions forward a single link — no reformatting, no decks, no rewriting emails, no spreadsheets.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See what your CRM alone can’t — by reading the full deal across calls, emails, calendar, CRM, and workspace buying activity.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Instantly surface and map new decision-makers the moment they view, forward, or engage — no more blind email forwards.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See real intent through repeat pricing views, internal sharing, stalled steps, and engagement patterns — correlated with calls, email, and CRM.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI reads calls, emails, CRM, and buyer activity together — then recommends what to do next, when it matters",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Send me 57 links and attachments, over 103 emails”—Said No Buyer Ever",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3x CTR vs the email ping pong",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect once through MCP. Ask Claude or ChatGPT about any deal and get answers built on real calls, emails, and CRM data — not a blank slate.",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“I’ll tell you what, I absolutely love that sales room (Aligned) that you guys use. Its really separated you from the other providers we are considering. it is so much easier then looking through a thread of emails”",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Or sign up with email & password",
+    "url": "https://alignedup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect CRM, calls, email and calendar",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Or sign up with email & password",
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Connect CRM, calls, email and calendar",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Email & password protected.",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Syncs data from: CRM, call transcripts, email, calendar meetings, room engagement and creates smart insights & actions",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Creates smart deal summaries, ready for forecasting and better deal visibility. Based on: CRM, call transcripts, email, calendar meetings, room engagement",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us for more details",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Add your company’s own privacy notice alongside Aligned’s whenever a buyer submits an email.",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Aligned AI syncs data from: CRM, call transcripts, email, calendar meetings, room engagement and creates smart insights & actions",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Aligned AI creates smart deal summaries, ready for forecasting and better deal visibility. Based on: CRM, call transcripts, email, calendar meetings, room engagement",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "One branded link replaces the email-and-attachment chaos — every stakeholder gets the full deal in a click, no login required.",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Invite buyers and stakeholders into a Room by email or link — unlimited stakeholders, no seat cost.",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "In-context conversations on any section — buyers tag teammates, ask questions, and reply by email without losing the thread.",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Control which Room activity reaches you by email and Slack, per Room and per user.",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatic re-engagement emails to buyers who have gone quiet, so follow-up never depends on memory.",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "White-labelled email invites",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "When a deal closes in your CRM, Aligned celebrates it in-app, in Slack, and by email so the whole team sees the win.",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Live deal intelligence — opportunities, flags, and risks — drawn from Room engagement, CRM activity, calls, and emails. Every insight comes with a recommended next move.",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Missing an integration? Contact us, there are many not on this list and great new ones in the oven!",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "“I’ll tell you what, I absolutely love that sales room (Aligned) that you guys use. Its really separated you from the other providers we are considering. it is so much easier then looking through a thread of emails”",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Or sign up with email & password",
+    "url": "https://alignedup.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect CRM, calls, email and calendar",
+    "url": "https://alignedup.com/case-study/ventrata-shortens-enterprise-sales-cycles-by-30-with-buyer-led-workspaces/",
+    "pass": 1
+   },
+   {
+    "quote": "Ventrata sells ticketing and membership software to attractions in 58 countries and 260 cities. After adopting Aligned, the team replaced email sprawl with deal rooms that centralized videos, compliance docs, and project timelines per account.",
+    "url": "https://alignedup.com/case-study/ventrata-shortens-enterprise-sales-cycles-by-30-with-buyer-led-workspaces/",
+    "pass": 1
+   },
+   {
+    "quote": "for conferences. Attendees scanned a QR code to enter, leaving emails automatically captured. This delivered a polished first impression and gave instant visibility into who engaged and what they viewed.",
+    "url": "https://alignedup.com/case-study/ventrata-shortens-enterprise-sales-cycles-by-30-with-buyer-led-workspaces/",
+    "pass": 1
+   },
+   {
+    "quote": "Or sign up with email & password",
+    "url": "https://alignedup.com/case-study/ventrata-shortens-enterprise-sales-cycles-by-30-with-buyer-led-workspaces/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect CRM, calls, email and calendar",
+    "url": "https://alignedup.com/case-study/deel-case-study-2",
+    "pass": 1
+   },
+   {
+    "quote": "Shannon was helping a client who wanted to spread out to several countries, meaning different contracts were needed. What they got was a tangle of emails—each one having over 50 threads. Shannon had to dig through every one of them just to figure out what was shared and what wasn’t.",
+    "url": "https://alignedup.com/case-study/deel-case-study-2",
+    "pass": 1
+   },
+   {
+    "quote": "And this wasn’t a one-time thing; it was an example of how using email can make closing a sale take forever. There were times Shannon thought a deal was almost done, but the client pulled out at the last second.",
+    "url": "https://alignedup.com/case-study/deel-case-study-2",
+    "pass": 1
+   },
+   {
+    "quote": "Before Deel got help from Aligned, figuring out how clients felt was like shooting in the dark; trying to understand what parts of the deal they liked was proving impossible. Plus, making Mutual Action Plans turned into long, draining back-and-forths on calls and emails, sometimes stretching over a year.",
+    "url": "https://alignedup.com/case-study/deel-case-study-2",
+    "pass": 1
+   },
+   {
+    "quote": "Now, thanks to Aligned, Shannon has a much easier time. He can give his clients one place where they can find everything—no more digging through endless emails, saving tons of links, or rummaging through their inboxes. Everyone has just one link that takes them to all the shared content, saving tons of time.",
+    "url": "https://alignedup.com/case-study/deel-case-study-2",
+    "pass": 1
+   },
+   {
+    "quote": "Or sign up with email & password",
+    "url": "https://alignedup.com/case-study/deel-case-study-2",
+    "pass": 1
+   },
+   {
+    "quote": "Connect CRM, calls, email and calendar",
+    "url": "https://alignedup.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "“I’ll tell you what, I absolutely love that sales room (Aligned) that you guys use. Its really separated you from the other providers we are considering. it is so much easier then looking through a thread of emails”",
+    "url": "https://alignedup.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Or sign up with email & password",
+    "url": "https://alignedup.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect CRM, calls, email and calendar",
+    "url": "https://alignedup.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Or sign up with email & password",
+    "url": "https://alignedup.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect CRM, calls, email and calendar",
+    "url": "https://alignedup.com/integration/hubspot/",
+    "pass": 1
+   },
+   {
+    "quote": "Room visitors with an email address",
+    "url": "https://alignedup.com/integration/hubspot/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, by default. A buyer with an identifiable email who enters a connected room is added as a Contact, with no duplicates. Buyers see no sign of this. You can turn it off in integration settings.",
+    "url": "https://alignedup.com/integration/hubspot/",
+    "pass": 1
+   },
+   {
+    "quote": "Or sign up with email & password",
+    "url": "https://alignedup.com/integration/hubspot/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect CRM, calls, email and calendar",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=2&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Or sign up with email & password",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=2&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Connect CRM, calls, email and calendar",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=3&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Or sign up with email & password",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=3&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Connect CRM, calls, email and calendar",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=4&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Or sign up with email & password",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=4&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Connect CRM, calls, email and calendar",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=5&tab=customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Or sign up with email & password",
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=5&tab=customer-stories",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Nuvo operates in the trade credit space within the accounting software stack. They sell to mid market and enterprise accounts. The company is trusted by more than 50,000 customers, including several of the largest companies in the United States. Nuvo has raised 45 million dollars in total funding. Their Series A led by Sequoia Capital and Spark Capital.",
+    "url": "https://alignedup.com/case-study/nuvos-secret-to-20x-growth-in-under-2-years/",
+    "pass": 1
+   },
+   {
+    "quote": "Onebeat Case Study | Communicate Efficiently with Aligned",
+    "url": "https://alignedup.com/case-study/onebeat-experiences-better-communication-with-aligned/",
+    "pass": 1
+   },
+   {
+    "quote": "Given the pace of today’s world, tracking essential pieces of information from such extensive threads was nearly an insurmountable task. Every key detail, be it a case study, reference, or presentation, is critical to the sales process. However, amidst all the back-and-forth, such information often got lost in the shuffle.",
+    "url": "https://alignedup.com/case-study/onebeat-experiences-better-communication-with-aligned/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Aligned (alignedup.com) Revenue 2026: $1M, $60M Raised — Aug 10, 2026 · Aligned (alignedup.com) 2026 revenue: $1M. Total funding: $60M across 1 round. 51 employees. Industry: Software Development Agency. Updated Aug 10, 2026.",
+    "url": "https://getlatka.com/companies/aligned-alignedupcom",
+    "pass": 3
+   },
+   {
+    "quote": "Aligned (Business/Productivity Software) 2026 Company Profile ...Aligned Stock Price, Funding, Valuation, Revenue & Financial ...Aligned — Company Profile & Funding | Indexed.vcHow Alignedup Gets Visitors (March 2026) | ReviewBolt — May 2, 2023 · Information on valuation, funding, cap tables, investors, and executives for Aligned (Business/Productivity Software). Use the PitchBook Platform to expl",
+    "url": "https://pitchbook.com/profiles/company/496060-66",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Aligned (@Aligned_up) / X alignedup.com Joined January 2023 29 Following 5 Followers Mention Follow RepliesRepliesRepostsRepostsMediaMedia",
+    "url": "https://x.com/Aligned_up",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Aligned - LinkedIn Website https://www.alignedup.com?utm_source=Social&utm_medium=Aligned_Page&utm_campaign=website_button&utm_id=163&avk=mvk_Linkedin_Page External link for Aligned Industry Software Development...",
+    "url": "https://www.linkedin.com/company/alignedup/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Team Aligned - Facebook Feb 11, 2026 · Not yet rated (0 Reviews) Posts. Team Aligned updated their cover photo. Feb 11. Team Aligned updated their cover photo.",
+    "url": "https://www.facebook.com/profile.php/?id=61580659614135",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://alignedup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/resources/?tab=customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/pricing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/case-study/ventrata-shortens-enterprise-sales-cycles-by-30-with-buyer-led-workspaces/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/case-study/deel-case-study-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/pricing",
+    "status": "http_520",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/integration/hubspot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=2&tab=customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=3&tab=customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=4&tab=customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/resources/?e-page-3f48d9d=5&tab=customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/case-study/sureco-ichra-onboarding-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/case-study/nuvos-secret-to-20x-growth-in-under-2-years/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/case-study/deel-case-study-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/case-study/certificial-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/get-free-demo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/case-study/onebeat-experiences-better-communication-with-aligned/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/blog/aligned-now-an-official-hubspot-partner-aligned/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://alignedup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.alignedup.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trafficnews.jp/post/721548",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.alignedup.com/en/articles/6852335-how-to-create-and-set-up-your-aligned-account",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshin-dental.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.alignedup.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.alignedup.com/en/articles/9580192-billing-manage-your-account-and-subscription",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alignedup.com/case-study/certificial-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://go.alignednegotiation.com/hubfs/Manufacturing+Case+Study+Aligned.pdf",
+    "status": "http_404",
+    "method": "pdf"
+   },
+   {
+    "url": "https://alignedautomation.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/aligned",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/aligned-alignedupcom",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/aligned-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/aligned",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/496060-66",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Aligned_up",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/alignedup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=61580659614135",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Aligned_up",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Alignedup 日本 導入",
+   "results": [
+    "https://alignedup.com/",
+    "https://help.alignedup.com/",
+    "https://trafficnews.jp/post/721548",
+    "https://help.alignedup.com/en/articles/6852335-how-to-create-and-set-up-your-aligned-account",
+    "https://ooligo.com/ja/tools/aligned/",
+    "https://www.msn.com/ja-jp/news/other/世界一流が-賛成-反対-の代わりに口にする言葉とは-世界一流の口癖-13/ar-AA2irsyM",
+    "https://trust.alignedup.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alignedup 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.toshin-dental.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.alliance-p.com/",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alignedup Japan",
+   "results": [
+    "https://alignedup.com/",
+    "https://help.alignedup.com/",
+    "https://alignedup.com/about-us/",
+    "https://help.alignedup.com/en/articles/9580192-billing-manage-your-account-and-subscription",
+    "https://aligendup.com/",
+    "https://trust.alignedup.com/",
+    "https://alignup.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alignedup manufacturing customer case study",
+   "results": [
+    "https://alignedup.com/certificial-case-study/",
+    "https://go.alignednegotiation.com/hubfs/Manufacturing+Case+Study+Aligned.pdf",
+    "https://alignedautomation.com/case-studies",
+    "https://www.casestudies.com/company/aligned",
+    "https://aligned.net/case-studies/",
+    "https://help.alignedup.com/en/articles/16797343-links-examples-section-share-links-and-case-studies",
+    "https://alignedup.com/case-study/certificial-case-study/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alignedup white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.weltrade.com/partners/",
+    "https://alignedup.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alignedup founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/aligned-alignedupcom",
+    "https://prospeo.io/c/aligned-revenue",
+    "https://compworth.com/company/aligned",
+    "https://pitchbook.com/profiles/company/496060-66",
+    "https://www.cbinsights.com/company/aligned-2/financials",
+    "https://indexed.vc/companies/aligned",
+    "https://reviewbolt.com/r/alignedup.com"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Alignedup",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/buchi314/n/n8fd30d5608cc?hl=en",
+    "https://note.com/career_to_life/n/nb331df6e8a91?hl=en",
+    "https://note.com/hagi48k/n/n8c20bc9fd459?hl=en",
+    "https://note.com/2chlove/n/nce1dffedd0ae?hl=en",
+    "https://note.com/heroes_property/n/nfe1d9fb687f7?hl=en",
+    "https://note.com/ronten_kansatsu/n/nba8569faadc5?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Alignedup",
+   "results": [
+    "https://x.com/Aligned_up",
+    "https://x.com/Aligned_co",
+    "https://x.com/AlignedFndn",
+    "https://x.com/alignedlayer",
+    "https://x.com/aligneddc",
+    "https://x.com/AlignedEclipse",
+    "https://x.com/Aligned_SI"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Alignedup",
+   "results": [
+    "https://www.linkedin.com/company/alignedup/",
+    "https://il.linkedin.com/in/galaga",
+    "https://in.linkedin.com/company/aligned-automation",
+    "https://www.linkedin.com/products/alignedup-digital-sales-room/",
+    "https://www.linkedin.com/company/aligneddc",
+    "https://www.linkedin.com/products/alignedup-aligned/",
+    "https://www.linkedin.com/products/alignedup-mutual-action-plans/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Alignedup",
+   "results": [
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/WeAreAligned1/",
+    "https://www.facebook.com/Alignedteam/",
+    "https://www.facebook.com/profile.php/?id=61580659614135",
+    "https://business.facebook.com/groups/AlignedU/",
+    "https://www.facebook.com/p/Team-Aligned-61580659614135/",
+    "https://www.facebook.com/alignedandempowered/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alignedup note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://alignedup.com/",
+    "https://help.alignedup.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Alignedup X 投稿",
+   "results": [
+    "https://x.com/Aligned_up",
+    "https://x.com/alignedlayer",
+    "https://alignedup.com/",
+    "https://x.com/alignedlayer/status/2039116019654861141",
+    "https://help.alignedup.com/",
+    "https://x.com/alignedlayer/status/2039843532723089531",
+    "https://help.alignedup.com/en/articles/6852335-how-to-create-and-set-up-your-aligned-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部28頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

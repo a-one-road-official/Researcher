@@ -1,0 +1,1245 @@
+{
+ "name": "Anecdotes",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜状態なし",
+ "researched_at": "2026-12-02T16:31:47.966100+00:00",
+ "official_url": "https://www.anecdotes.ai",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$30M",
+    "url": "https://getlatka.com/companies/anecdotes",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Enterprise GRC Platform Powered by Agentic AI | Anecdotes",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Anecdotes is the only agentic GRC platform enterprises rely on to stop choosing between speed, scale and accuracy.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise GRC Teams Were Forced to Compromise:",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The automatically-collected foundation for your program",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor what happens between approval cycles, detecting implementation gaps, and triggering automated remediation.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Transform every stage of the risk lifecycle with pre-built agents that keep your risk program adaptive and always current. You can also build your own in the Agent Studio.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-Grade Customization",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Manage risks across subsidiaries, business units, or geographic regions with each entity maintaining its own risk register and rolling up to enterprise-wide views.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Automates the entire workflow: detect gaps, notify stakeholders, remediate issues and verify resolution, all with pre-built and custom agents.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Adopt 60+ pre-mapped frameworks or import any framework and let AI map your existing requirements and evidence automatically.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Anecdotes' proprietary requirement-level mapping eliminates duplication. The same evidence satisfies NIST, ISO 27001 and HIPAA simultaneously.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Every data point is captured with a precise timestamp and clear source system identification so you always know exactly where the data came from and when it was collected.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Our GRC team's technical expertise combined with a modern, enterprise-ready platform like Anecdotes helped us architect a scalable compliance operation that turns complexity into competitive advantage.\"",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Everything you need to build, deploy, and monitor AI agents that work alongside your team to transform your program.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy production-ready GRC agents in minutes.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Query your entire program through conversation.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Model Context Protocol",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for Enterprise Scale",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Traditional tools are too rigid for enterprise GRC programs.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Anecdotes' agentic GRC platform delivers the flexibility, scale, and intelligence necessary to manage mature, multi-entity programs without compromise.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Manage GRC across products, subsidiaries, and geographies. Each entity maintains its own program while rolling up to enterprise-wide views.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Simple no-code solutions that allow you to automatically collect any data artifact from your systems, even without an Anecdotes pre-built plugin.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Customize fields, agents, frameworks, and... you name it! Because if you're doing GRC right, your program shouldn't look like anyone else's.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Build custom agents with no code to automate your unique workflows. Define triggers, tasks, and actions that match your exact processes and compliance requirements.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "230+ pre-built integrations",
+    "url": "https://www.anecdotes.ai/technology-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade governance apps",
+    "url": "https://www.anecdotes.ai/technology-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Dynamic enterprise risk management",
+    "url": "https://www.anecdotes.ai/technology-partners",
+    "pass": 1
+   },
+   {
+    "quote": "AI-Native Enterprise GRC",
+    "url": "https://www.anecdotes.ai/technology-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Enterprise Risk Management",
+    "url": "https://www.anecdotes.ai/technology-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Services",
+    "url": "https://www.anecdotes.ai/technology-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Anecdotes partners with leading technology companies to connect trusted data, automation, and AI across the enterprise GRC ecosystem.",
+    "url": "https://www.anecdotes.ai/technology-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Our technology partnerships help organizations bring security, risk, compliance, and business data together to build more connected, continuous, and efficient GRC programs.",
+    "url": "https://www.anecdotes.ai/technology-partners",
+    "pass": 1
+   },
+   {
+    "quote": "A strong GRC program depends on the systems, data, and technologies that power the enterprise. Anecdotes works with technology partners to connect these environments, extend the value of existing platforms, and help organizations operate GRC with greater automation and intelligence.",
+    "url": "https://www.anecdotes.ai/technology-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Anecdotes integrates with ServiceNow IRM to bring trusted data and AI-powered automation directly into the GRC workflows enterprise teams already use.",
+    "url": "https://www.anecdotes.ai/technology-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Anecdotes and LogicGate connect trusted data and automation to help organizations continuously manage risk, compliance, and control programs.",
+    "url": "https://www.anecdotes.ai/technology-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Anecdotes leverages Google Cloud technologies to support secure, governed AI and data workflows for enterprise GRC.",
+    "url": "https://www.anecdotes.ai/technology-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you’re looking to integrate technologies, bring a joint solution to market, create new opportunities through the channel, or build a co-marketing program, we’d like to hear from you.",
+    "url": "https://www.anecdotes.ai/technology-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise GRC,",
+    "url": "https://www.anecdotes.ai/technology-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Without the Compromises",
+    "url": "https://www.anecdotes.ai/technology-partners",
+    "pass": 1
+   },
+   {
+    "quote": "230+ pre-built integrations",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade governance apps",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Dynamic enterprise risk management",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "AI-Native Enterprise GRC",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Enterprise Risk Management",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Services",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Our robust partner network utilizes Anecdotes’ platform as part of their service offering to provide customers with end-to-end risk and compliance programs.",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Anecdotes Channel Partner Network provides customers with an array of elite service offerings. These partners utilize Anecdotes to provide customers with state of the art risk and compliance programs, unlocking new channels and revenue opportunities.",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Technology solutions provider for digital businesses specializing in cybersecurity, mobility, data center, and digital platform solutions.",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Offering a wide range of cybersecurity technologies and services, knowing that every customer needs a custom approach.",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Provides organizations with tailored solutions and services to help make better cybersecurity decisions that minimize risk.",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise GRC,",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Without the Compromises",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "230+ pre-built integrations",
+    "url": "https://www.anecdotes.ai/audit-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade governance apps",
+    "url": "https://www.anecdotes.ai/audit-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Dynamic enterprise risk management",
+    "url": "https://www.anecdotes.ai/audit-partners",
+    "pass": 1
+   },
+   {
+    "quote": "AI-Native Enterprise GRC",
+    "url": "https://www.anecdotes.ai/audit-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Enterprise Risk Management",
+    "url": "https://www.anecdotes.ai/audit-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Services",
+    "url": "https://www.anecdotes.ai/audit-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Gain access to an exclusive network of top tier audit partners to level-up your Compliance program",
+    "url": "https://www.anecdotes.ai/audit-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline your audit process with an elite network of auditors",
+    "url": "https://www.anecdotes.ai/audit-partners",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Everyone claims their AI is accurate, but AI is only as accurate as the data it runs on. Anecdotes is the only solution that runs on structured data trusted by the world's top auditors.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Direct connections to your systems, not brokered API layers. Trusted by top auditors for evidence quality.",
+    "url": "https://www.anecdotes.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Compliance OS is all about having the right data, in the right place, at the right time. Anecdotes’ data is trusted by some of the top audit firms. Access our elite network of audit partners to help streamline your audit process and meet your strategic objectives.",
+    "url": "https://www.anecdotes.ai/audit-partners",
+    "pass": 1
+   },
+   {
+    "quote": "GRC Success Stories: Trusted by Industry Leaders | Anecdotes",
+    "url": "https://www.anecdotes.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Hundreds of Audit, Risk, and Compliance Experts",
+    "url": "https://www.anecdotes.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Global Enterprises",
+    "url": "https://www.anecdotes.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "The data collected by the Anecdotes Data Engine is used by the world's top audit firms.",
+    "url": "https://www.anecdotes.ai/data-engine",
+    "pass": 1
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/anecdotes/case-studies",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Collaboration: The Anecdotes Channel Partner Network",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "The Anecdotes Channel Partner Network",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Anecdotes Channel Partner Network provides customers with an array of elite service offerings. These partners utilize Anecdotes to provide customers with state of the art risk and compliance programs, unlocking new channels and revenue opportunities.",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Anecdotes Partner Program: Join Forces for Data Excellence",
+    "url": "https://www.anecdotes.ai/anecdotes-partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "Customers demand smarter, easier-to-use GRC solutions. The Anecdotes Partner Program helps you deliver the technology, support, and go-to-market momentum to stand out and grow.",
+    "url": "https://www.anecdotes.ai/anecdotes-partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "Discover the partner program that’s right for you",
+    "url": "https://www.anecdotes.ai/anecdotes-partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "The Anecdotes Channel Partner Network",
+    "url": "https://www.anecdotes.ai/anecdotes-partner-program",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Our robust partner network utilizes Anecdotes’ platform as part of their service offering to provide customers with end-to-end risk and compliance programs.",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "A robust partner network with an array of elite service offerings",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Anecdotes Channel Partner Network provides customers with an array of elite service offerings. These partners utilize Anecdotes to provide customers with state of the art risk and compliance programs, unlocking new channels and revenue opportunities.",
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "pass": 1
+   },
+   {
+    "quote": "If you’re looking to grow quickly, make real impact, and be part of a team that cares deeply about what it builds; we’d love to meet you!",
+    "url": "https://www.anecdotes.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Every Data Artifact Carries Bulletproof IPE",
+    "url": "https://www.anecdotes.ai/data-studio",
+    "pass": 1
+   },
+   {
+    "quote": "Communicating product value proposition to internal, customer facing stakeholders and propagating the ideal narrative.",
+    "url": "https://www.anecdotes.ai/job/solutions-engineer",
+    "pass": 1
+   },
+   {
+    "quote": "Anecdotes is a place where your ideas are heard, your contributions are valued, and your professional growth is a priority. Join us, and be part of a team that's not only shaping the future of GRC solutions but also redefining the way we work together.",
+    "url": "https://www.anecdotes.ai/job/solutions-engineer",
+    "pass": 1
+   },
+   {
+    "quote": "MARRIAGETOXIN saison 2 : date de sortie, bande-annonce, doubleurs et où la regarder",
+    "url": "https://furansujapon.com/culture/japon-anecdotes/",
+    "pass": 3
+   },
+   {
+    "quote": "coffee bar in a narrow, intimate alley of the famous Tsukiji fish market.",
+    "url": "https://jm.dev/japanecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "The married couple I befriended takes me to dinner",
+    "url": "https://jm.dev/japanecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "I made some friends with a married couple perhaps 10-15 years my senior. We",
+    "url": "https://jm.dev/japanecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "contribute to paying for any part of the meals. Every time we go, it's their",
+    "url": "https://jm.dev/japanecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "An inserted story or episode within a larger narrative, often in literature. Can be used for an anecdote that serves as a digression.",
+    "url": "https://kotomora.com/en/ja/guide/anecdote",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/anecdotes/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Anecdotes Revenue 2024: $10.9M Est., $30M Raised",
+    "url": "https://getlatka.com/companies/anecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "Anecdotes has not published its revenue. GetLatka estimates it at about $10.9M a year (October 2024).",
+    "url": "https://getlatka.com/companies/anecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "All 3 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/anecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "Anecdotes CEO, founders & employees",
+    "url": "https://getlatka.com/companies/anecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "Roi Amior founded Anecdotes in 2020. Yair Kuznitsov is CEO. Anecdotes had 123 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/anecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "What is Anecdotes' revenue?",
+    "url": "https://getlatka.com/companies/anecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Anecdotes' revenue at about",
+    "url": "https://getlatka.com/companies/anecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Anecdotes have?",
+    "url": "https://getlatka.com/companies/anecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/anecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/anecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/anecdotes",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Evidence now syncs automatically from Anecdotes to Fieldguide – no manual collection, no duplicate uploads, and no evidence request emails.",
+    "url": "https://www.anecdotes.ai/customer-case-studies/the-best-of-both-worlds-how-platform-integration-streamlined-norths-11-pci-audits",
+    "pass": 1
+   },
+   {
+    "quote": "Nous lisons chaque commentaire et nous vous répondons. Votre adresse e-mail ne sera pas publiée.",
+    "url": "https://furansujapon.com/culture/japon-anecdotes/",
+    "pass": 3
+   },
+   {
+    "quote": "Pas de publicité ni de liens promotionnels : ces messages sont supprimés. Votre e-mail sert uniquement à vous prévenir d'une réponse.",
+    "url": "https://furansujapon.com/culture/japon-anecdotes/",
+    "pass": 3
+   },
+   {
+    "quote": "Me prévenir par e-mail quand quelqu'un me répond",
+    "url": "https://furansujapon.com/culture/japon-anecdotes/",
+    "pass": 3
+   },
+   {
+    "quote": "Retenir mon nom et mon e-mail sur cet appareil",
+    "url": "https://furansujapon.com/culture/japon-anecdotes/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/anecdotes/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/anecdotes/case-studies",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Anecdotes、継続的な取締役会の可視性を提供するためにセキュリティKP... — Nov 5, 2026 · Anecdotesは、このリリースがCISOから繰り返し聞かれる課題、つまり数週間にも及ぶ手動データ収集をせずに、ビジネス用語でセキュリティプロジェクトの状況を明確かつ信頼性高く取締役会に提示する方法を解決することを目的としていると述べています。",
+    "url": "https://www.kucoin.com/ja/news/flash/anecdotes-launches-security-kpis-to-provide-continuous-boardroom-visibility",
+    "pass": 3
+   },
+   {
+    "quote": "anecdotes + Asana — Automate, manage, and customize your end-to-end compliance program—all in one centralized workspace with anecdotes.",
+    "url": "https://asana.com/ja/apps/anecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "「anecdote」の意味・使い方・表現・読み方 - 英辞郎 on the WEB — anecdote 【名】逸話、秘話、エピソード 可算 人の体験・経験に関する短い話・He told anecdotes about h...【発音】ǽnikdòut【カナ】アネクドート【変化】《複》anecdotes - アルクがお届けするオンライン英和・和英辞書検索サービス。",
+    "url": "https://eow.alc.co.jp/search?q=anecdote",
+    "pass": 3
+   },
+   {
+    "quote": "7 anecdotes sur le Japon qui rendent ce pays unique — Sep 26, 2020 · Dans cet article, retrouvez 7 anecdotes intéressantes sur le Japon. Dans un monde où la criminalité ne cesse d’augmenter avec des conditions générales de plus en plus difficiles, le Japon a toujours fait figure d’exception.",
+    "url": "https://furansujapon.com/culture/japon-anecdotes/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanecdotes - jm.dev — She's waiting to see if there's anything I need, so she can pounce upon any request I have with sub-second response time. I try to pretend I cannot feel her gaze. Service in Japan is impeccable, and you come to love aspects of it. But sometimes it has a palpable intensity.",
+    "url": "https://jm.dev/japanecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "Let’s hear your Japan anecdotes, Japanecdotes if you will — I was always a bit unsure about the laws regarding security cameras in Japan, whether you could record public spaces, audio, etc as the laws vary wildly around the world, but I could never find any proper info about Japanese CCTV laws with my shitty Japanese internet search abilities.",
+    "url": "https://www.reddit.com/r/japanlife/comments/gjl16j/lets_hear_your_japan_anecdotes_japanecdotes_if/",
+    "pass": 3
+   },
+   {
+    "quote": "GRC Success Stories: Trusted by Industry Leaders | Anecdotes — Explore how industry leading GRC teams from around the globe leverage Anecdotes’ data-driven platform to automate, strengthen and scale their programs.",
+    "url": "https://www.anecdotes.ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Anecdotes B2B Case Studies & Customer Successes — See how Anecdotes solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/anecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Anecdote Uses Software & Services — Explore case studies featuring Anecdote as the customer — learn how vendors and partners helped Anecdote solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/anecdote",
+    "pass": 3
+   },
+   {
+    "quote": "12 Anecdotes Case Studies, Success Stories, & Customer ... — Anecdotes has a 4.8/5 star rating. Learn what their customers think, get 12 free case studies and more.",
+    "url": "https://www.featuredcustomers.com/vendor/anecdotes/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Anecdotes Revenue 2024: $10.9M Est., $30M Raised — Oct 30, 2026 · Anecdotes 2024 estimated revenue: $10.9M (up from $7.3M in 2023). Total funding: $30M across 2 rounds. 123 employees. Founded 2020. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/anecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "Anecdotes 2026 Company Profile: Valuation, Funding ...Anecdotes: $85M Funding, 169 Employees & Latest News | MandosAnecdotes AI - 2026 Company Profile, Team, Funding ... - TracxnAnecdotes Stock Price, Funding, Valuation, Revenue ...Anecdote Revenue, Funding & Valuation - prospeo.ioAnecdotes Funding History: $85.0M | Indexed.vc — Information on valuation, funding, cap tables, investors, and executi",
+    "url": "https://pitchbook.com/profiles/company/437890-51",
+    "pass": 3
+   },
+   {
+    "quote": "Anecdotes: $85M Funding, 169 Employees & Latest News | Mandos — Nov 18, 2026 · Anecdotes is a cybersecurity company specializing in GRC, founded in 2020 and headquartered in Palo Alto, United States. It has raised $85M in equity across 4 priced rounds, employs about 169 people, and is privately held.",
+    "url": "https://mandos.io/data/companies/anecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "Anecdotes AI - 2026 Company Profile, Team, Funding ... - Tracxn — Jan 3, 2026 · When was Anecdotes AI founded? Anecdotes AI was founded in 2020 and raised its 1st funding round 1 year after it was founded.",
+    "url": "https://tracxn.com/d/companies/anecdotes-ai/__DZ9rpTnKisGUAB2vtFGBKdv5_WIO3ZvtKzVRNb40TZ0",
+    "pass": 3
+   },
+   {
+    "quote": "Anecdotes Stock Price, Funding, Valuation, Revenue ... — Apr 8, 2025 · See Anecdotes funding rounds, investors, investments, exits and more. Evaluate their financials based on Anecdotes's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/anecdotes/financials",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Tokyo pour les fans d’anime",
+    "url": "https://furansujapon.com/culture/japon-anecdotes/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Rail Pass 2026",
+    "url": "https://furansujapon.com/culture/japon-anecdotes/",
+    "pass": 3
+   },
+   {
+    "quote": "Une rue de Tokyo, calme et déserte en pleine nuit – Photo : Tim Brennan,",
+    "url": "https://furansujapon.com/culture/japon-anecdotes/",
+    "pass": 3
+   },
+   {
+    "quote": "énorme séisme se produira à proximité de la capitale, Tokyo",
+    "url": "https://furansujapon.com/culture/japon-anecdotes/",
+    "pass": 3
+   },
+   {
+    "quote": ", Tokyo,",
+    "url": "https://furansujapon.com/culture/japon-anecdotes/",
+    "pass": 3
+   },
+   {
+    "quote": "À Osaka, l’autoroute Hanshin traverse directement les 5e, 6e et 7e étages du Gate Tower Building. Les travailleurs du bâtiment ne le voient pas vraiment, dans la mesure où les murs et les sols sont insonorisés et où l’autoroute ne touche pas le bâtiment. Mais quelle originalité !",
+    "url": "https://furansujapon.com/culture/japon-anecdotes/",
+    "pass": 3
+   },
+   {
+    "quote": "La tour Tatsumi-yagura du palais impérial de Tokyo, résidence de l’empereur – Photo : Pierre Blaché, domaine public (",
+    "url": "https://furansujapon.com/culture/japon-anecdotes/",
+    "pass": 3
+   },
+   {
+    "quote": "Anecdotes from my time living in Japan.",
+    "url": "https://jm.dev/japanecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "That's the story of my first morning in Japan: delicious coffee and breakfast, a",
+    "url": "https://jm.dev/japanecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "It was one of my first days in Japan. Maybe the second or third day.",
+    "url": "https://jm.dev/japanecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "in Ginza, Tokyo. Sleep deprived and just through the coronavirus precautionary",
+    "url": "https://jm.dev/japanecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "Contrary to western intuition, Japanese people are generally happy to see",
+    "url": "https://jm.dev/japanecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "foreigners in traditional Japanese clothing. It is seen as an appreciation of",
+    "url": "https://jm.dev/japanecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "in Japanese, \"the fifth floor is the current floor\". As if the victim of a",
+    "url": "https://jm.dev/japanecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "「日本語上手！」 (\"Your Japanese is good!\"). With a nervous laugh, she selects",
+    "url": "https://jm.dev/japanecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "All of this occurred in just a handful of seconds, on a rainy evening in Tokyo.",
+    "url": "https://jm.dev/japanecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "Lunch. Kagurazaka, Tokyo. Saturday afternoon. I'm the only customer at a brunch",
+    "url": "https://jm.dev/japanecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "Service in Japan is impeccable, and you come to love aspects of it. But",
+    "url": "https://jm.dev/japanecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "\"anecdote\" in Japanese: 逸話, 笑い話, 例え話 — which to use | Kotomora",
+    "url": "https://kotomora.com/en/ja/guide/anecdote",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Introducing our crisis misinformation policy - blog.x.com Developing the policy ... Addressing the most severe harms ... Strong commentary, efforts to debunk or fact check, and personal anecdotes or first person accounts do not fall within the scope of the policy.",
+    "url": "https://blog.x.com/en/company/introducing-our-crisis-misinformation-policy",
+    "pass": 3
+   },
+   {
+    "quote": "all my anecdotes on X: \" [GLOBAL AUDITION 2026] Step Into ... [GLOBAL AUDITION 2026] Step Into Your Moment. 👤 boys / girls 🌐 Online Global Audition 🗓️ 7/3 ~ 8/3 🔗 Apply now ama-official.com No boundaries. Just your story. all my anecdotes 005 youtu.be/sX0ersx78bs #allmyanecdotes #올마이애닉도츠 #ORCA #GlobalAudition #BoyGroup #GirlGroup",
+    "url": "https://x.com/allmyanecdotes/status/2072696862474465740",
+    "pass": 3
+   },
+   {
+    "quote": "Histoires & Anecdotes (@AnecdotHistoire) / X Histoires & Anecdotes @AnecdotHistoire Des faits vrais, souvent oubliés, parfois incroyables. 📜 Histoire | 🧠 Culture G | 💡Curiosité Joined July 2025",
+    "url": "https://x.com/AnecdotHistoire",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Anecdotes - LinkedIn AI is only as smart as the data it's built on, which is why Anecdotes runs on a foundation of complete, accurate, and structured data, automatically collected from your systems and trusted by the...",
+    "url": "https://www.linkedin.com/company/anecdotes-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Anecdotes | LinkedIn With experiences designed across genres including cultural, adventure, wildlife, culinary & more, Anecdotes portfolio spans continents from Asia, Africa, Antarctica to Europe & beyond!",
+    "url": "https://in.linkedin.com/company/world-of-anecdotes",
+    "pass": 3
+   },
+   {
+    "quote": "Anecdotes - LinkedIn AI is only as smart as the data it's built on, which is why Anecdotes runs on a foundation of complete, accurate, and structured data, automatically collected from your systems and trusted by the...",
+    "url": "https://il.linkedin.com/company/anecdotes-ai",
+    "pass": 3
+   },
+   {
+    "quote": "7 Hilarious Anecdotes from Everyday Interactions with Friends ... Apr 15, 2023 · These moments often come up in day-to-day interactions with friends and family, and they can make for some of the most memorable and funny anecdotes.",
+    "url": "https://www.linkedin.com/pulse/7-hilarious-anecdotes-from-everyday-interactions-friends-alpha-yadav",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Anecdotes Stories - Facebook Nov 12, 2026 · Anecdotes Stories Delight in the funniest, strangest, and most inspiring anecdotes from Reddit.",
+    "url": "https://www.facebook.com/Reddits.Anecdotes/",
+    "pass": 3
+   },
+   {
+    "quote": "American Anecdotes - FacebookKilkenny and Beverley (South Australia) Local HistoryLa Crau d'Hier et d'Aujourd'hui... | FacebookAnecdotes - FacebookEchoes & Anecdotes on Reels - FacebookStory Of Anguished Anecdotes on Reels - Facebook Dec 19, 2019 · American Anecdotes. 4,412 followers. American Anecdotes by Stitch brings you heartwarming stories from a community just like yours. For people with mem",
+    "url": "https://www.facebook.com/AmericanAnecdotes/",
+    "pass": 3
+   },
+   {
+    "quote": "La Crau d'Hier et d'Aujourd'hui... | Facebook 3 days ago · Mais notre ambition première restait de partager la culture, les belles histoires, les anecdotes et surtout nos promenades culturelles. Et aujourd’hui à l’aube vous étiez 5040 et ce nombre ne cesse de s’incrémenter ! La culture se partage, et visiblement, vous êtes nombreux à avoir envie de la partager avec nous !",
+    "url": "https://business.facebook.com/groups/biographe83/",
+    "pass": 3
+   },
+   {
+    "quote": "Anecdotes - Facebook Aug 18, 2025 · So, if you're at all curious, you can go to Amazon and do a search for \"bob burford anecdotes\" and both BOOK ONE and BOOK TWO should pop up. Combined 200 pages and several dozen anecdotes.",
+    "url": "https://www.facebook.com/groups/24296274660043878/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.anecdotes.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anecdotes.ai/technology-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anecdotes.ai/channel-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anecdotes.ai/audit-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anecdotes.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anecdotes.ai/anecdotes-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anecdotes.ai/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anecdotes.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anecdotes.ai/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anecdotes.ai/data-engine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anecdotes.ai/data-studio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anecdotes.ai/customer-case-studies/the-best-of-both-worlds-how-platform-integration-streamlined-norths-11-pci-audits",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anecdotes.ai/customer-case-studies/well-health-cut-manual-work-by-73-with-anecdotes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anecdotes.ai/customer-case-studies/how-summit-utilities-caught-a-critical-security-gap-with-anecdotes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anecdotes.ai/job/solutions-engineer",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.kucoin.com/ja/news/flash/anecdotes-launches-security-kpis-to-provide-continuous-boardroom-visibility",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asana.com/ja/apps/anecdotes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eow.alc.co.jp/search?q=anecdote",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://theenglishfarm.com/ja/blog/how-use-anecdotes-evidence",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chigai-hikaku.com/?p=36920",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qqeng.com/blog2/study/agency.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://furansujapon.com/culture/japon-anecdotes/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jm.dev/japanecdotes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/japanlife/comments/uwgu8w/whats_the_coolest_or_funniest_anecdote_youve/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kotomora.com/en/ja/guide/anecdote",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/anecdotes",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/anecdote",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/anecdotes/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.partner.io/glossary/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/anecdotes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/437890-51",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mandos.io/data/companies/anecdotes",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/anecdotes-ai/__DZ9rpTnKisGUAB2vtFGBKdv5_WIO3ZvtKzVRNb40TZ0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://blog.x.com/en/company/introducing-our-crisis-misinformation-policy",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/allmyanecdotes/status/2072696862474465740",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/anecdotes-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/world-of-anecdotes",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/company/anecdotes-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/7-hilarious-anecdotes-from-everyday-interactions-friends-alpha-yadav",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Reddits.Anecdotes/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AmericanAnecdotes/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/biographe83/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/24296274660043878/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AnecdotHistoire",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Anecdotes 日本 導入",
+   "results": [
+    "https://www.kucoin.com/ja/news/flash/anecdotes-launches-security-kpis-to-provide-continuous-boardroom-visibility",
+    "https://asana.com/ja/apps/anecdotes",
+    "https://eow.alc.co.jp/search?q=anecdote",
+    "https://theenglishfarm.com/ja/blog/how-use-anecdotes-evidence",
+    "https://ejje.weblio.jp/content/anecdote",
+    "https://tanosuke.com/2018/09/17/japanese-class-donyu/",
+    "https://www.issjp.com/columns/column-3711/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Anecdotes 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://chigai-hikaku.com/?p=36920",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.qqeng.com/blog2/study/agency.html",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.sidebizz.net/blog/agent/general-agency/",
+    "https://news.microsoft.com/ja-jp/leadership/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Anecdotes Japan",
+   "results": [
+    "https://furansujapon.com/culture/japon-anecdotes/",
+    "https://jm.dev/japanecdotes",
+    "https://www.reddit.com/r/japanlife/comments/uwgu8w/whats_the_coolest_or_funniest_anecdote_youve/",
+    "https://www.kotomora.com/en/ja/guide/anecdote",
+    "https://www.reddit.com/r/japanlife/comments/gjl16j/lets_hear_your_japan_anecdotes_japanecdotes_if/",
+    "https://www.youtube.com/@japananecdote/videos",
+    "https://lesonelifeurs.fr/10-anecdotes-sur-le-japon"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Anecdotes manufacturing customer case study",
+   "results": [
+    "https://www.anecdotes.ai/customers",
+    "https://www.casestudies.com/company/anecdotes",
+    "https://www.casestudies.com/customer/anecdote",
+    "https://www.featuredcustomers.com/vendor/anecdotes/case-studies",
+    "https://www.mckinsey.com/about-us/case-studies",
+    "https://5xwhys.com/articles/5-whys/manufacturing-examples/",
+    "https://www.anecdotes.ai/customer-case-studies/how-summit-utilities-caught-a-critical-security-gap-with-anecdotes"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Anecdotes white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.partner.io/glossary/reseller",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Anecdotes founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/anecdotes",
+    "https://pitchbook.com/profiles/company/437890-51",
+    "https://mandos.io/data/companies/anecdotes",
+    "https://tracxn.com/d/companies/anecdotes-ai/__DZ9rpTnKisGUAB2vtFGBKdv5_WIO3ZvtKzVRNb40TZ0",
+    "https://www.cbinsights.com/company/anecdotes/financials",
+    "https://prospeo.io/c/anecdote-revenue",
+    "https://indexed.vc/companies/anecdotes"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Anecdotes",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Anecdotes",
+   "results": [
+    "https://x.com:2096/anecdotes_ai",
+    "https://blog.x.com/en/company/introducing-our-crisis-misinformation-policy",
+    "https://about.x.com/en",
+    "https://x.com/allmyanecdotes/status/2072696862474465740",
+    "https://x.com/allmyanecdotes/status/2117180262908141908",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://business.x.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Anecdotes",
+   "results": [
+    "https://www.linkedin.com/company/anecdotes-ai",
+    "https://in.linkedin.com/company/world-of-anecdotes",
+    "https://il.linkedin.com/company/anecdotes-ai",
+    "https://www.linkedin.com/pulse/7-hilarious-anecdotes-from-everyday-interactions-friends-alpha-yadav",
+    "https://il.linkedin.com/in/yair-kuznitsov",
+    "https://in.linkedin.com/in/aditi-chadha-72423b17",
+    "https://uk.linkedin.com/in/jakeleobernardes"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Anecdotes",
+   "results": [
+    "https://www.facebook.com/Reddits.Anecdotes/",
+    "https://www.facebook.com/AmericanAnecdotes/",
+    "https://business.facebook.com/groups/biographe83/",
+    "https://www.facebook.com/groups/24296274660043878/",
+    "https://www.facebook.com/61594554906900/videos/2344517716318645/",
+    "https://www.facebook.com/61588851951562/videos/1644824627142285/",
+    "https://business.facebook.com/groups/tellyourstorykilkennybeverleylocalhistory/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Anecdotes note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/saiyou_dekirukun/all",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/hashtag/社長",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Anecdotes X 投稿",
+   "results": [
+    "https://x.com/AnecdotHistoire",
+    "https://x-sou.com/ja/u/anecdote_wy",
+    "https://www.episodex.org/story_type/toukou/",
+    "https://x.com/japananecdote",
+    "https://help.x.com/ja/using-x/articles",
+    "https://help.x.com/ja/using-x/edit-post",
+    "https://h-full.co.jp/marketingplus1/sns-081/",
+    "https://www.episodex.org/categlist/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

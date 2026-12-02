@@ -1,0 +1,276 @@
+{
+ "name": "3B DİZAYN BİLGİSAYAR MAKİNA KALIP MODEL TAS. SAN. VE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T16:51:31.620406+00:00",
+ "official_url": "https://www.3bdizayn.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "3B DİZAYN San. ve Tic. Ltd. Şti. imalat sektörüne 12 yıldır hizmet vermektedir. 3B DİZAYN; makina imalat, hacim kalıpçılığı ve prograsiv kalıpçılığı, döküm sektörü, kuyumculuk ve bunlar gibi birçok alanda imalat yapan müşterilerine uzun yıllardır",
+    "url": "https://www.3bdizayn.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "TopSolid; tam parametrik CAD/CAM/CAE yazılımıdır. TopSolid'CAM, TopSolid'in talaşlı imalat modülüdür. 2-2.5-3-4 ve 5 eksenli frezeler için takımyolu çıkartır. Tüm kontrol ünitelerine özel post-processorler oluşturur. 2 ve C/Y eksen Tornalama ve EDM tezgahları için de takımyolları oluşturur.",
+    "url": "https://www.3bdizayn.com.tr/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.3bdizayn.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.bulurum.com/CaptchaPage?url=%2fdetails%2fd5bh6a2g7_cacfad20_bda716e2j_7_1&token=",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.infobel.com/tr/turkey/3_b_dizayn_bilgisayar_makina_kalip_model_tasarimi_sanayi_ve/atasehir/TR100257879-02164700680/businessdetails.aspx",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bulurum.com/CaptchaPage?url=%2fdetails%2fd5bh6a2g7_cacfad20_bda716e2j_7_1&token=",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bulurum.com/CaptchaPage?url=%2fdetails%2fd5bh6a2g7_cacfad20_bda716e2j_7_1&token=",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bulurum.com/CaptchaPage?url=%2fdetails%2fd5bh6a2g7_cacfad20_bda716e2j_7_1&token=",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3bdizayn.com.tr/index.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.infobel.com/tr/turkey/3_b_dizayn_bilgisayar_makina_kalip_model_tasarimi_sanayi_ve/atasehir/TR100257879-02164700680/businessdetails.aspx",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "3B DİZAYN BİLGİSAYAR MAKİNA KALIP MODEL TAS. SAN. VE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [
+    "https://www.3bdizayn.com.tr/",
+    "https://www.3bdizayn.com.tr/kurumsal.asp",
+    "https://www.3bdizayn.com.tr/iletisim.asp",
+    "https://www.bulurum.com/details/d5bh6a2g7_cacfad20_bda716e2j_7_1",
+    "https://www.infobel.com/tr/turkey/3_b_dizayn_bilgisayar_makina_kalip_model_tasarimi_sanayi_ve/atasehir/TR100257879-02164700680/businessdetails.aspx",
+    "https://www.maktekfuari.com/brand/3b-dizayn-bilgisayar-makina-kalip-model-tas-san-ve-tic-ltd-sti",
+    "https://www.3bdizayn.com.tr/urundetay.asp?sno=18"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3B DİZAYN BİLGİSAYAR MAKİNA KALIP MODEL TAS. SAN. VE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.3bdizayn.com.tr/",
+    "https://www.infobel.com/tr/turkey/3_b_dizayn_bilgisayar_makina_kalip_model_tasarimi_sanayi_ve/atasehir/TR100257879-02164700680/businessdetails.aspx",
+    "https://www.3bdizayn.com.tr/iletisim.asp",
+    "https://www.bulurum.com/details/d5bh6a2g7_cacfad20_bda716e2j_7_1",
+    "https://www.sektorel.com/3b-dizayn-san-ve-tic-ltd-sti/",
+    "https://www.bulurum.com/details/532c3j24b10j__2g130gcead3a1a20c0",
+    "https://www.maktekfuari.com/en/brand/3b-dizayn-bilgisayar-makina-kalip-model-tas-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3B DİZAYN BİLGİSAYAR MAKİNA KALIP MODEL TAS. SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.3bdizayn.com.tr/",
+    "https://www.3bdizayn.com.tr/kurumsal.asp",
+    "https://www.bulurum.com/details/d5bh6a2g7_cacfad20_bda716e2j_7_1",
+    "https://www.3bdizayn.com.tr/iletisim.asp",
+    "https://www.infobel.com/tr/turkey/3_b_dizayn_bilgisayar_makina_kalip_model_tasarimi_sanayi_ve/atasehir/TR100257879-02164700680/businessdetails.aspx",
+    "https://www.maktekfuari.com/brand/3b-dizayn-bilgisayar-makina-kalip-model-tas-san-ve-tic-ltd-sti",
+    "https://www.3bdizayn.com.tr/urundetay.asp?sno=18"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3B DİZAYN BİLGİSAYAR MAKİNA KALIP MODEL TAS. SAN. VE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.3bdizayn.com.tr/",
+    "https://www.3bdizayn.com.tr/kurumsal.asp",
+    "https://www.3bdizayn.com.tr/iletisim.asp",
+    "https://www.bulurum.com/details/d5bh6a2g7_cacfad20_bda716e2j_7_1",
+    "https://www.infobel.com/tr/turkey/3_b_dizayn_bilgisayar_makina_kalip_model_tasarimi_sanayi_ve/atasehir/TR100257879-02164700680/businessdetails.aspx",
+    "https://www.maktekfuari.com/brand/3b-dizayn-bilgisayar-makina-kalip-model-tas-san-ve-tic-ltd-sti",
+    "https://www.3bdizayn.com.tr/urundetay.asp?sno=18"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3B DİZAYN BİLGİSAYAR MAKİNA KALIP MODEL TAS. SAN. VE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://3bdizayn.com.tr/index.asp",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.reseller.co.nz/",
+    "https://www.maktekfuari.com/brand/3b-dizayn-bilgisayar-makina-kalip-model-tas-san-ve-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/3b-dizayn-bilgisayar-makina-kalip-model-tas-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3B DİZAYN BİLGİSAYAR MAKİNA KALIP MODEL TAS. SAN. VE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://www.3bdizayn.com.tr/",
+    "https://www.3bdizayn.com.tr/kurumsal.asp",
+    "https://www.3bdizayn.com.tr/iletisim.asp",
+    "https://www.infobel.com/tr/turkey/3_b_dizayn_bilgisayar_makina_kalip_model_tasarimi_sanayi_ve/atasehir/TR100257879-02164700680/businessdetails.aspx",
+    "https://www.bulurum.com/details/d5bh6a2g7_cacfad20_bda716e2j_7_1",
+    "https://www.maktekfuari.com/brand/3b-dizayn-bilgisayar-makina-kalip-model-tas-san-ve-tic-ltd-sti",
+    "https://www.3bdizayn.com.tr/urundetay.asp?sno=18"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 3B DİZAYN BİLGİSAYAR MAKİNA KALIP MODEL TAS. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/liberjapan/n/n2f359e6fdf3c"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "site:x.com 3B DİZAYN BİLGİSAYAR MAKİNA KALIP MODEL TAS. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/3Kalip",
+    "https://jf.x.com/images/media-preview/2112552191781433727",
+    "https://x.com/MdMakinaDizayn",
+    "https://x.com/Cagatayyunlu/status/1399679295753183232",
+    "https://x.com/OptimusDizayn",
+    "https://x.com/TheAhmadOsman/status/2066825976705646929",
+    "https://x.com/dizayn_ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 3B DİZAYN BİLGİSAYAR MAKİNA KALIP MODEL TAS. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/company/3bdesign",
+    "https://www.linkedin.com/posts/design3b_design-designer-3d-activity-7207030035952635906-kI9B",
+    "https://tr.linkedin.com/posts/design3b_her-şey-sizin-için-activity-7407398040052875264-gYPN",
+    "https://www.linkedin.com/posts/design3b_design-designer-3d-activity-7244259667902676993-lJ84",
+    "https://tr.linkedin.com/posts/design3b_design-designer-3d-activity-7267094604192129025-DZXM",
+    "https://tr.linkedin.com/company/3bdizayn",
+    "https://tr.linkedin.com/in/nrlkoc/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 3B DİZAYN BİLGİSAYAR MAKİNA KALIP MODEL TAS. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "3B DİZAYN BİLGİSAYAR MAKİNA KALIP MODEL TAS. SAN. VE TİC. LTD. ŞTİ. note 社長",
+   "results": [
+    "https://www.3bdizayn.com.tr/",
+    "https://www.3bdizayn.com.tr/kurumsal.asp",
+    "https://www.3bdizayn.com.tr/iletisim.asp",
+    "https://www.bulurum.com/details/d5bh6a2g7_cacfad20_bda716e2j_7_1",
+    "https://www.infobel.com/tr/turkey/3_b_dizayn_bilgisayar_makina_kalip_model_tasarimi_sanayi_ve/atasehir/TR100257879-02164700680/businessdetails.aspx",
+    "https://www.maktekfuari.com/en/exhibitor-list/3b-dizayn-bilgisayar-makina-kalip-model-tas-san-ve-tic-ltd-sti-145259-3162",
+    "https://www.3bdizayn.com.tr/urundetay.asp?sno=18"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3B DİZAYN BİLGİSAYAR MAKİNA KALIP MODEL TAS. SAN. VE TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://www.3bdizayn.com.tr/",
+    "https://www.3bdizayn.com.tr/kurumsal.asp",
+    "https://www.3bdizayn.com.tr/iletisim.asp",
+    "https://www.bulurum.com/details/d5bh6a2g7_cacfad20_bda716e2j_7_1",
+    "https://www.infobel.com/tr/turkey/3_b_dizayn_bilgisayar_makina_kalip_model_tasarimi_sanayi_ve/atasehir/TR100257879-02164700680/businessdetails.aspx",
+    "https://www.maktekfuari.com/brand/3b-dizayn-bilgisayar-makina-kalip-model-tas-san-ve-tic-ltd-sti",
+    "https://www.3bdizayn.com.tr/urundetay.asp?sno=18"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）"
+ }
+}

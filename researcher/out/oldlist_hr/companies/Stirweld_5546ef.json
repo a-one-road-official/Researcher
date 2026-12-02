@@ -1,0 +1,904 @@
+{
+ "name": "Stirweld",
+ "aliases": [],
+ "context": "旧営業リスト｜Joining / Friction Stir Welding｜未接触",
+ "researched_at": "2026-12-02T16:49:12.349868+00:00",
+ "official_url": "https://stirweld.com/en/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$8,900,000",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "4k, Rue du Lieutenant-Colonel Dubois, Rennes, Brittany 35000, FR",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2017",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Seeking innovative solutions for aluminum welding or bimaterial assemblies? Prioritizing economic competitiveness in welding? You are at the right place. With Stirweld, innovation touches diverse sectors, from aerospace to automotive, energy, and beyond. We are democratizing",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "As an emerging technology, having the right backing is crucial. We offer expert guidance from your initial ventures into Friction Stir Welding to your most advanced projects.",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Our solutions undergo comprehensive and rigorous testing, backed by widespread industry validation. This guarantees robustness and reliability for all your friction stir welding projects.",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Guiding Your Company to FSW Success: Our 3-Step Implementation Process",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Begin your FSW journey with a detailed, complimentary analysis of your part to assess and understand its full potential within the realm of Friction Stir Welding. We will help you get a clear picture of the Total Cost of Ownership, ensuring informed decision-making. From there, we move to prototype development, providing tangible insights before full-scale production.",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborative design, precision clamping solutions, comprehensive quality checks and continuous improvement for your FSW prototypes.",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Commissioning and Training",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Our range of FSW heads adapt to 3, 4, or 5-axis CNC machines. Stirweld adds FSW capabilities to your center, with force control, cooling, and spindle protection against loads and vibrations.",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Friction Stir Welding Training",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance team proficiency in Friction Stir Welding with a detailed training program spanning two days. Focused on practical application and essential knowledge, this program equips staff with the expertise to effectively implement FSW technology and improve production processes.",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Why Trust Stirweld for Your Friction Stir Welding Project?",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "and beyond, our clientele showcases the versatility and reach of our Friction Stir Welding solutions. Below are just a few examples, representing a broader spectrum of our valued partnerships.",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "The impact of Stirweld extends far beyond borders. Our global footprint is a testament to the universal appeal and adaptability of our FSW solutions. Explore the map below to see the widespread presence of Stirweld across continents, highlighting our commitment to delivering excellence in Friction Stir Welding technology worldwide.",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Engage in interactive sessions with FSW experts, covering from the basics to advanced applications, providing both practical and theoretical insights.",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Immerse yourself in detailed documents that focus on the scientific and practical aspects of FSW, offering a comprehensive overview of this technique.",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Gain insights into Friction Stir Welding with our articles on latest trends, applications and techniques, bridging theory with practical use.",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "More Stirweld products: FSW tools, FSW clamping system, temperature measurement and FSW prototyping.",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "STIRWELD has approximately",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Stirweld 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of welding technologies designed for industrial sectors. The company offers industrial friction welding machines, clamping systems, prototyping, training, and expert advice, enabling the automotive, space, aerospace, and metalworking industries to use friction stir welding on all computer numerical control machine tools.",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "Copropriete Le Forum Bat. B-4K",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "4. Secondary Transaction - Private",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "Calculated using Exit Type probabilities, the company’s stage, and PitchBook’s historical returns data.",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "Stirweld’s primary industry is Industrial Supplies and Parts.",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "Is Stirweld a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "Stirweld is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Seeking innovative solutions for aluminum welding or bimaterial assemblies? Prioritizing economic competitiveness in welding? You are at the right place. With Stirweld, innovation touches diverse sectors, from aerospace to automotive, energy, and beyond. We are democratizing",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Stirweld is an industrial member of TWI, a leading independent research and technology organisation and the inventor of the friction stir welding patent. This membership gives us access to exclusive information on the latest innovations in FSW R&D, enabling us to keep growing rapidly and steadily.",
+    "url": "https://www.hungchih.com/brand/stirweld/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Machinery Manufacturing",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Friction Stir Welding, Aluminium Welding, FSW, Fsw Head, Fsw Industrial Study, Fsw Technology, Outil Fsw, Outillage Fsw, Soudage Alu Acier, Soudage Aluminium, Soudage Dissimilaire, Soudage Par Friction Malaxage",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Supplies and Parts",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of welding technologies designed for industrial sectors.",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of welding technologies designed for industrial sectors. The company offers industrial friction welding machines, clamping systems, prototyping, training, and expert advice, enabling the automotive, space, aerospace, and metalworking industries to use friction stir welding on all computer numerical control machine tools.",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "Stirweld’s primary industry is Industrial Supplies and Parts.",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Keep abreast of the latest in Friction Stir Welding. Enter your email to receive regular updates directly to your inbox.",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "We are here to help you take your first steps in FSW technology - contact us without commitment!",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "東京都 港区六本木 1-8-7",
+    "url": "https://www.correns.co.jp/supplier/stirweld/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都 港区六本木 1-8-7",
+    "url": "https://www.correns.co.jp/supplier/stirweld/service.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "25名のチームを擁し、アメリカ・ミシガン州デトロイトに子会社「Stirweld Inc.」を設立",
+    "url": "https://www.correns.co.jp/supplier/stirweld/",
+    "pass": 3
+   },
+   {
+    "quote": "2026 年までに4つの新しい子会社の設立と従業員数の倍増のために 600 万ユーロを調達",
+    "url": "https://www.correns.co.jp/supplier/stirweld/",
+    "pass": 3
+   },
+   {
+    "quote": "STIRWELD Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At STIRWELD",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of STIRWELD?",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "STIRWELD generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does STIRWELD have?",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "Stirweld has 34 total employees.",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "What is Stirweld’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Stirweld is",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Stirweld / ステアウェルド社のご紹介 | Stirweld / ステアウェルド — Stirweld / ステアウェルド社 FSW-摩擦攪拌接合プロセス FSW（摩擦攪拌接合）とは？ FSW（摩擦攪拌接合）は、部材を溶かさず、摩擦熱と攪拌による固相接合を行う技術です。 この方法は、低熱入力で部材の変形を最小限に抑え、高品質な接合を実現します。",
+    "url": "https://www.correns.co.jp/supplier/stirweld/",
+    "pass": 3
+   },
+   {
+    "quote": "Stirweld - Friction Stir Welding | FSW is now accessible — Explore the map below to see the widespread presence of Stirweld across continents, highlighting our commitment to delivering excellence in Friction Stir Welding technology worldwide.",
+    "url": "https://stirweld.com/en/home-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Stirweld - Soudage FSW | La technologie FSW est accessible — Découvrez notre portée internationale en explorant la carte ci-dessous, qui illustre la vaste présence de Stirweld sur différents continents. Cela met en lumière notre détermination à offrir une excellence sans pareille en technologie FSW à l’échelle planétaire.",
+    "url": "https://stirweld.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ステアウェルド社のサービス | Stirweld / ステアウェルド — 1.パーツ評価とプロトタイピング ステアウェルド社では、FSW（摩擦攪拌接合）の導入を成功させるため、「パーツ評価」と「プロトタイピング」の2つのステップを提供します。 パーツ評価では、パーツのFSW適合性を評価し、必要な設計変更を提案します。",
+    "url": "https://www.correns.co.jp/supplier/stirweld/service.html",
+    "pass": 3
+   },
+   {
+    "quote": "Contact Stirweld - Your Access to Global FSW Expertise — Stirweld delivers expert FSW support globally. Contact us for assistance with your friction stir welding projects anytime, anywhere.",
+    "url": "https://stirweld.com/en/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Stirweld: making accessible Friction Stir Welding technology — Since its inception, Stirweld has been at the forefront of the Friction Stir Welding industry. Our foundational mission is not only to introduce you to this groundbreaking technology but to ensure its seamless integration into your operations.",
+    "url": "https://stirweld.com/en/about-stirweld/",
+    "pass": 3
+   },
+   {
+    "quote": "STIRWELD - LinkedIn — FSW is now accessible to SMEs: visit us to learn more about our range of FSW heads for CNC machines. The Stirweld team has developed a technology allowing the use of Friction Stir Welding...",
+    "url": "https://www.linkedin.com/company/stirweld",
+    "pass": 3
+   },
+   {
+    "quote": "STIRWELD - 鴻池實業 — Stirweld is an industrial member of TWI, a leading independent research and technology organisation and the inventor of the friction stir welding patent. This membership gives us access to exclusive information on the latest innovations in FSW R&D, enabling us to keep growing rapidly and steadily.",
+    "url": "https://www.hungchih.com/brand/stirweld/",
+    "pass": 3
+   },
+   {
+    "quote": "Stirweld / ステアウェルド社のご紹介 | Stirweld / ステアウェルド — フランスの先駆的なスタートアップであるステアウェルド社は、FSWのプロジェクトを専門に世界中で活躍しており、既存のCNCやロボットに取り付けるだけで、FSWを実施できるというソリューションを提供しています。 お客様が接合されたいパーツの評価、治具の設計・製造、サンプルの作成、品質管理、トレーニング、そしてアフターサービスを通して、FSWに必要不可欠となるノウハウをも提供しております。 個別最適化されたサポート 新興技術として、適切なバックアップが不可欠です。 FSW（摩擦攪拌接合）への初の取り組みから最先端のプロジェクトまで、専門家のガイダンスを提供します。",
+    "url": "https://www.correns.co.jp/supplier/stirweld/",
+    "pass": 3
+   },
+   {
+    "quote": "Stirweld — Company Profile | The Company Check — Nov 12, 2026 · Stirweld has successfully raised a total of $6.55M across 3 strategic funding rounds. The most recent funding activity was a Series A round of $6.55 million completed in July 2024.",
+    "url": "https://www.thecompanycheck.com/company/b/stirweld/2fzo88nisi62g2b8z",
+    "pass": 3
+   },
+   {
+    "quote": "STIRWELD Revenue, Funding & Valuation - prospeo.io — STIRWELD has revenue of $2,908,870, estimated valuation of $9,400,000, $8,900,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Stirweld 2026 Company Profile: Valuation, Funding & Investors ...STIRWELD – Growth Analysis & Alternative Companies – 2026Stirweld - Crunchbase Company Profile & FundingStirweld Stock Price, Funding, Valuation, Revenue & Financial ...STIRWELD: Revenue, Competitors, Alternatives - growjo.com — Information on valuation, funding, cap tables, investors, and executives for Stirweld. Use the PitchBook P",
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "pass": 3
+   },
+   {
+    "quote": "STIRWELD – Growth Analysis & Alternative Companies – 2026 — Discover STIRWELD's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/stirweld",
+    "pass": 3
+   },
+   {
+    "quote": "Stirweld - Crunchbase Company Profile & FundingStirweld Stock Price, Funding, Valuation, Revenue & Financial ...STIRWELD: Revenue, Competitors, Alternatives - growjo.com — Stirweld is a company that develops new friction stir welding (FSW) technologies for machines and tools. See Stirweld funding rounds, investors, investments, exits and more. Evaluate their financials based on Stirweld's post-mon",
+    "url": "https://www.crunchbase.com/organization/stirweld",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Stirweld (@FSW_Stirweld) / Posts / X At STIRWELD, we delve into the innovative realm of #FrictionStirWelding and its crucial role in addressing the global welder shortage. See our blog post and develop for more ⬇️",
+    "url": "https://x.com/FSW_Stirweld/",
+    "pass": 3
+   },
+   {
+    "quote": "#Stirweld - Search / X @FSW_Stirweld Friction Stir Welding is now accessible: visit us to know more about our FSW head for CNC. #frictionstirwelding #fsw #aluminium #liquidcoldplate #Stirweld",
+    "url": "https://x.com/hashtag/Stirweld?f=user",
+    "pass": 3
+   },
+   {
+    "quote": "#Stirweld - Search / X See posts about #Stirweld on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/Stirweld?f=list",
+    "pass": 3
+   },
+   {
+    "quote": "Stirweld (@FSW_Stirweld) / Posts / X Mar 25, 2022 · At STIRWELD, we delve into the innovative realm of #FrictionStirWelding and its crucial role in addressing the global welder shortage. See our blog post and develop for more ⬇️",
+    "url": "https://x.com/FSW_Stirweld/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "STIRWELD - LinkedIn About us The Stirweld team has developed a technology allowing the use of Friction Stir Welding (FSW) on all types of CNC machine (3, 4 or 5 axes).",
+    "url": "https://www.linkedin.com/company/stirweld",
+    "pass": 3
+   },
+   {
+    "quote": "STIRWELD | LinkedIn The Stirweld team has developed a technology allowing the use of Friction Stir Welding (FSW) on all types of CNC machine (3, 4 or 5 axes). We support you in the optimisation of your machine park...",
+    "url": "https://in.linkedin.com/company/stirweld",
+    "pass": 3
+   },
+   {
+    "quote": "STIRWELD GmbH - LinkedIn Das Stirweld-Team hat eine Technologie entwickelt, die den Einsatz von Friction Stir Welding (FSW) auf allen Arten von CNC-Maschinen (3, 4 oder 5 Achsen) ermöglicht.",
+    "url": "https://www.linkedin.com/company/stirweld-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Laurent Dubourg PhD - CEO STIRWELD - Friction Stir Welding ...We have good news to share with you: the Stirweld Inc. | STIRWELDStirLight | Friction Stir Welding - LinkedInSTIRWELD GmbH | 10 „Gefällt mir“-Klicks | LinkedIn I am the co-founder & CEO of Stirweld, a company created in 2017 with a clear ambition: democratize Friction Stir Welding (FSW) and make this high-performance technology accessib",
+    "url": "https://fr.linkedin.com/in/laurent-dubourg",
+    "pass": 3
+   },
+   {
+    "quote": "Laurent Dubourg PhD - CEO STIRWELD - Friction Stir Welding ...Stirweld CEO, Founder, Key Executive Team, Board of Directors ...Stirweld: making accessible Friction Stir Welding technologyLaurent Dubourg - Co-Founder & Chief Executive Officer ...Laurent Dubourg Email & Phone Number | STIRWELD CEO Contact ...STIRWELD | LinkedIn I am the co-founder & CEO of Stirweld, a company created in 2017 with a ",
+    "url": "https://fr.linkedin.com/in/laurent-dubourg",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Stirweld - Facebook Sep 18, 2026 · Discover how 𝐎𝐫𝐛𝐢𝐭𝐚𝐥 𝐅𝐫𝐢𝐜𝐭𝐢𝐨𝐧 𝐒𝐭𝐢𝐫 𝐖𝐞𝐥𝐝𝐢𝐧𝐠 (𝐅𝐒𝐖) can transform aluminum tank production 🔩 With Stirweld’s 𝐫𝐞𝐭𝐫𝐚𝐜𝐭𝐚𝐛𝐥𝐞 𝐩𝐢𝐧 𝐡𝐞𝐚𝐝, the exit hole can be progressively closed at the end of the weld, a key ...",
+    "url": "https://www.facebook.com/p/Stirweld-61585453804985/",
+    "pass": 3
+   },
+   {
+    "quote": "Stirweld - Facebook Stirweld - Facebook ... Stirweld",
+    "url": "https://www.facebook.com/Stirweld-102810125555154/",
+    "pass": 3
+   },
+   {
+    "quote": "Stirweld - 𝐇𝐨𝐰 𝐜𝐚𝐧 𝐲𝐨𝐮 𝐰𝐞𝐥𝐝 𝐦𝐞𝐭𝐚𝐥 𝐰𝐢𝐭𝐡𝐨𝐮... Sep 3, 2026 · Discover how 𝐎𝐫𝐛𝐢𝐭𝐚𝐥 𝐅𝐫𝐢𝐜𝐭𝐢𝐨𝐧 𝐒𝐭𝐢𝐫 𝐖𝐞𝐥𝐝𝐢𝐧𝐠 (𝐅𝐒𝐖) can transform aluminum tank production 🔩 With Stirweld’s 𝐫𝐞𝐭𝐫𝐚𝐜𝐭𝐚𝐛𝐥𝐞 𝐩𝐢𝐧 𝐡𝐞𝐚𝐝, the exit hole can be progressively closed at the end of the weld, a key",
+    "url": "https://www.facebook.com/61585453804985/posts/-𝐇𝐨𝐰-𝐜𝐚𝐧-𝐲𝐨𝐮-𝐰𝐞𝐥𝐝-𝐦𝐞𝐭𝐚𝐥-𝐰𝐢𝐭𝐡𝐨𝐮𝐭-𝐦𝐞𝐥𝐭𝐢𝐧𝐠-𝐢𝐭thats-exactly-what-happens-with-𝐅𝐫𝐢𝐜𝐭𝐢/122139363177181793/",
+    "pass": 3
+   },
+   {
+    "quote": "Stirweld - ️ 𝗖𝗵𝗼𝗼𝘀𝗶𝗻𝗴 𝘆𝗼𝘂𝗿 𝗙𝗦𝗪 𝘁𝗼𝗼𝗹 𝗺𝗮𝗱𝗲 ... Jan 27, 2026 · next FSW FAQ videos. 🎥 Watch more technical videos on the Stirweld YouTube channel and keep learning about Friction Stir Welding, aluminum welding, solid-state welding, and advanced manufacturing technologies. 📩 Want to discuss your next Friction Stir Welding project or request a quote? Contact us: contact@stirweld.com",
+    "url": "https://www.facebook.com/61585453804985/posts/️-𝗖𝗵𝗼𝗼𝘀𝗶𝗻𝗴-𝘆𝗼𝘂𝗿-𝗙𝗦𝗪-𝘁𝗼𝗼𝗹-𝗺𝗮𝗱𝗲-𝗲𝗮𝘀𝘆-𝗳𝗿𝗼𝗺-𝘀𝗲𝗹𝗲𝗰𝘁𝗶𝗼𝗻-𝘁𝗼-𝗼𝗿𝗱𝗲𝗿in-friction-stir-weldi/122111161791181793/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://stirweld.com/en/home-2/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://stirweld.com/wp-content/uploads/2025/08/Stirweld_Who-are-we-international-customers.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://stirweld.com/wp-content/uploads/2026/01/Defense-manufacturing.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.correns.co.jp/supplier/stirweld/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.correns.co.jp/supplier/stirweld/service.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/stirweld",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.hungchih.com/brand/stirweld/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/stirweld/2fzo88nisi62g2b8z",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/stirweld-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/460231-30",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/stirweld",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/FSW_Stirweld/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Stirweld?f=user",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Stirweld?f=list",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/stirweld",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/stirweld",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/stirweld-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/in/laurent-dubourg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Stirweld-61585453804985/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Stirweld-102810125555154/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61585453804985/posts/-𝐇𝐨𝐰-𝐜𝐚𝐧-𝐲𝐨𝐮-𝐰𝐞𝐥𝐝-𝐦𝐞𝐭𝐚𝐥-𝐰𝐢𝐭𝐡𝐨𝐮𝐭-𝐦𝐞𝐥𝐭𝐢𝐧𝐠-𝐢𝐭thats-exactly-what-happens-with-𝐅𝐫𝐢𝐜𝐭𝐢/122139363177181793/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61585453804985/posts/️-𝗖𝗵𝗼𝗼𝘀𝗶𝗻𝗴-𝘆𝗼𝘂𝗿-𝗙𝗦𝗪-𝘁𝗼𝗼𝗹-𝗺𝗮𝗱𝗲-𝗲𝗮𝘀𝘆-𝗳𝗿𝗼𝗺-𝘀𝗲𝗹𝗲𝗰𝘁𝗶𝗼𝗻-𝘁𝗼-𝗼𝗿𝗱𝗲𝗿in-friction-stir-weldi/122111161791181793/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/in/laurent-dubourg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FSW_Stirweld/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Stirweld?f=user",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Stirweld-61585453804985/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Stirweld 日本 導入",
+   "results": [
+    "https://www.correns.co.jp/supplier/stirweld/",
+    "https://stirweld.com/en/home-2/",
+    "https://stirweld.com/",
+    "https://www.correns.co.jp/supplier/stirweld/service.html",
+    "https://news.webike.net/bikenews/575867/",
+    "https://jp.linkedin.com/pulse/手動溶接スタッドの日本企業と海外メーカー-cruciblex-we3wf",
+    "https://www.nsw-j.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stirweld 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://stirweld.com/en/contact-us/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stirweld Japan",
+   "results": [
+    "https://stirweld.com/en/home-2/",
+    "https://stirweld.com/en/about-stirweld/",
+    "https://www.linkedin.com/company/stirweld",
+    "https://www.hungchih.com/brand/stirweld/",
+    "https://www.correns.co.jp/supplier/stirweld/",
+    "https://www.correns.co.jp/supplier/stirweld/service.html",
+    "https://mitusaproducts.com/stirweld-friction-stir-welding-seamer/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stirweld manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Stirweld white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.wiz.io/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stirweld founded funding employees revenue",
+   "results": [
+    "https://www.thecompanycheck.com/company/b/stirweld/2fzo88nisi62g2b8z",
+    "https://prospeo.io/c/stirweld-revenue",
+    "https://pitchbook.com/profiles/company/460231-30",
+    "https://compworth.com/company/stirweld",
+    "https://www.crunchbase.com/organization/stirweld",
+    "https://www.cbinsights.com/company/stirweld/financials",
+    "https://growjo.com/company/STIRWELD"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Stirweld",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/kang",
+    "https://note.com/trend",
+    "https://note.com/winracingclub",
+    "https://note.com/kentabright",
+    "https://note.com/para7mii/n/n036af9e505b2"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Stirweld",
+   "results": [
+    "https://x.com/FSW_Stirweld/",
+    "https://x.com/hashtag/Stirweld?f=user",
+    "https://x.com/hashtag/Stirweld?f=list",
+    "https://x.com/",
+    "https://x.com/KarsNavAle",
+    "https://x.com/MTIwelding",
+    "https://x.com/zhidekan/status/2127741259330486712"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Stirweld",
+   "results": [
+    "https://www.linkedin.com/company/stirweld",
+    "https://in.linkedin.com/company/stirweld",
+    "https://www.linkedin.com/company/stirweld-gmbh",
+    "https://fr.linkedin.com/in/laurent-dubourg",
+    "https://in.linkedin.com/posts/stirweld_stirweld-inc-the-arrival-of-a-new-team-member-activity-7069704091697848320-mKcM",
+    "https://uk.linkedin.com/company/stirlight",
+    "https://de.linkedin.com/posts/stirweld-gmbh_rührreibschweissen-fsw-einziehbarerstift-activity-7531729761132298240-Z2cZ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Stirweld",
+   "results": [
+    "https://www.facebook.com/p/Stirweld-61585453804985/",
+    "https://www.facebook.com/Stirweld-102810125555154/",
+    "https://www.facebook.com/61585453804985/posts/-𝐇𝐨𝐰-𝐜𝐚𝐧-𝐲𝐨𝐮-𝐰𝐞𝐥𝐝-𝐦𝐞𝐭𝐚𝐥-𝐰𝐢𝐭𝐡𝐨𝐮𝐭-𝐦𝐞𝐥𝐭𝐢𝐧𝐠-𝐢𝐭thats-exactly-what-happens-with-𝐅𝐫𝐢𝐜𝐭𝐢/122139363177181793/",
+    "https://www.facebook.com/61585453804985/posts/️-𝗖𝗵𝗼𝗼𝘀𝗶𝗻𝗴-𝘆𝗼𝘂𝗿-𝗙𝗦𝗪-𝘁𝗼𝗼𝗹-𝗺𝗮𝗱𝗲-𝗲𝗮𝘀𝘆-𝗳𝗿𝗼𝗺-𝘀𝗲𝗹𝗲𝗰𝘁𝗶𝗼𝗻-𝘁𝗼-𝗼𝗿𝗱𝗲𝗿in-friction-stir-weldi/122111161791181793/",
+    "https://www.facebook.com/resurgamproject/",
+    "https://www.facebook.com/61585453804985/posts/true-or-false-friction-stir-welding-always-relies-on-manual-clamping-falsemanual/122110994553181793/",
+    "https://www.facebook.com/MazakCorp/videos/fsw-technology-by-mazak-megastir-/498262089431629/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stirweld note 社長",
+   "results": [
+    "https://stirweld.com/en/home-2/",
+    "https://fr.linkedin.com/in/laurent-dubourg",
+    "https://www.cbinsights.com/company/stirweld/people",
+    "https://stirweld.com/en/about-stirweld/",
+    "https://www.crunchbase.com/person/laurent-dubourg",
+    "https://rocketreach.co/laurent-dubourg-email_529830447",
+    "https://jp.linkedin.com/company/stirweld/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stirweld X 投稿",
+   "results": [
+    "https://x.com/FSW_Stirweld/",
+    "https://x.com/hashtag/Stirweld?f=user",
+    "https://stirweld.com/en/home-2/",
+    "https://www.facebook.com/p/Stirweld-61585453804985/",
+    "https://stirweld.com/",
+    "https://www.instagram.com/stirweld/",
+    "https://www.xvideos.com/tags/素人-投稿"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部30頁・検索12回）"
+ }
+}

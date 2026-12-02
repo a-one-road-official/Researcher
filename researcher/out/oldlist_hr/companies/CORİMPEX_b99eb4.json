@@ -1,0 +1,406 @@
+{
+ "name": "CORİMPEX",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T16:23:21.512713+00:00",
+ "official_url": "https://www.corimpexgroup.com/contatti/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Più di 850 linee di produzione attive in 83 paesi nel mondo",
+    "url": "https://www.corimpexgroup.com/contatti/",
+    "pass": 1
+   },
+   {
+    "quote": "Segui i nostri profili",
+    "url": "https://www.corimpexgroup.com/contatti/",
+    "pass": 1
+   },
+   {
+    "quote": "Seleziona il tuo profilo di accessibilità",
+    "url": "https://www.corimpexgroup.com/contatti/",
+    "pass": 1
+   },
+   {
+    "quote": "Profilo sicuro contro le crisi",
+    "url": "https://www.corimpexgroup.com/contatti/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Nascondi barra degli strumenti",
+    "url": "https://www.corimpexgroup.com/contatti/",
+    "pass": 1
+   },
+   {
+    "quote": "Per quanto tempo vuoi nascondere la barra degli strumenti di accessibilità?Per quanto tempo vuoi nascondere la barra degli strumenti di accessibilità?",
+    "url": "https://www.corimpexgroup.com/contatti/",
+    "pass": 1
+   },
+   {
+    "quote": "Durata nascondi barra strumenti",
+    "url": "https://www.corimpexgroup.com/contatti/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.corimpexgroup.com/contatti/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=Wg6It4n9jJc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://and-pro.jp/company-info-113/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://1cs.jp/hcs/csc/company/group/displayGroupSalon.do",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compalyze.co.jp/api/company/4120001195484/export",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://it.linkedin.com/company/corimpex-srl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/channel/UC0fdDfSK33dhCbILl2Bwhpw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.westermans.com/corimpex.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963J4T9lgSrd4qrdGBHE-h5tkWloPSWKO9alYwJ1ZD9l3fz6iNfr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alacriant.com/streamlining-manufacturing-processes-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.focusedonmachining.com/customer-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keykeg.com/news/corimpex-services-official-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Wg6It4n9jJc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/channel/UC0fdDfSK33dhCbILl2Bwhpw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/cnbc/videos/ai-hiring-startup-mercor-announced-100-million-in-a-series-b-funding-round-reach/1334595887577446/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CORİMPEX 日本 導入",
+   "results": [
+    "https://www.corimpexgroup.com/en/",
+    "https://www.youtube.com/watch?v=Wg6It4n9jJc",
+    "https://www.corimpexgroup.com/en/contact-us/send-your-request/",
+    "https://www.corimpexgroup.com/en/settori_applicazione/transport-en/",
+    "https://www.youtube.com/watch?v=tDsTa4yOr70",
+    "https://www.jbic.go.jp/ja/information/press/press-2025/press_00129.html",
+    "https://info.kistler.com/servopress-ncfe-ja/",
+    "https://niigata-reha.jp/news/info/202203013116/",
+    "https://www.ihi.co.jp/all_news/2015/industrial_general_machine/1190335_1665.html",
+    "https://www.machinetools.com/ja/brands/corimplex"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "CORİMPEX 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "https://and-pro.jp/company-info-113/",
+    "https://1cs.jp/hcs/csc/company/group/displayGroupSalon.do",
+    "https://compalyze.co.jp/api/company/4120001195484/export",
+    "https://www.correns.co.jp/",
+    "http://horikoshi.jp/index4.html",
+    "https://confit.atlas.jp/guide/event/jgs58/exhibitor/1070/list/ja?page=2&initial=&&lang=ja",
+    "https://jobtalk.jp/company_archives/6010539",
+    "https://f2ff.jp/2022/dsj/exhibitor/show.php?id=1154&lang=en",
+    "https://www.corimpexgroup.com/en/products/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CORİMPEX Japan",
+   "results": [
+    "https://www.corimpexgroup.com/en/",
+    "https://it.linkedin.com/company/corimpex-srl",
+    "https://www.youtube.com/channel/UC0fdDfSK33dhCbILl2Bwhpw",
+    "https://www.westermans.com/corimpex.aspx",
+    "https://www.youtube.com/watch?v=Wg6It4n9jJc",
+    "https://www.machinetools.com/en/brands/corimplex/models",
+    "https://www.exapro.com/corimpex-20001000-p240131054/",
+    "https://www.corimpexgroup.com/en/contact-us/",
+    "https://www.youtube.com/watch?v=etlXFC8juho",
+    "https://en.wikipedia.org/wiki/Complex_(band)"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "CORİMPEX manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963J4T9lgSrd4qrdGBHE-h5tkWloPSWKO9alYwJ1ZD9l3fz6iNfr",
+    "https://alacriant.com/streamlining-manufacturing-processes-case-study/",
+    "https://www.focusedonmachining.com/customer-case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.korcomptenz.com/case-studies",
+    "https://www.tungstenautomation.com/case-studies",
+    "https://convergixautomation.com/case-studies",
+    "https://markforged.com/resources/case-studies",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://www.corimpexgroup.com/en/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CORİMPEX white label OR reseller OR partner program",
+   "results": [
+    "https://webinone.com/reseller-program",
+    "https://www.mycompanyworks.com/reseller",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.keykeg.com/news/corimpex-services-official-reseller/",
+    "https://www.corimpexgroup.com/en/",
+    "https://www.conquestgraphics.com/about-us/resellers-brokers?srsltid=AY6E961FLevh2ZSZdIRItb4fIhc8wn4d-hcu4R7iosnb_GX7hruNr1Zt",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CORİMPEX founded funding employees revenue",
+   "results": [
+    "https://www.corimpexgroup.com/en/",
+    "https://www.youtube.com/watch?v=Wg6It4n9jJc",
+    "https://www.youtube.com/channel/UC0fdDfSK33dhCbILl2Bwhpw",
+    "https://www.facebook.com/cnbc/videos/ai-hiring-startup-mercor-announced-100-million-in-a-series-b-funding-round-reach/1334595887577446/",
+    "https://growjo.com/company/COR",
+    "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001628280-25-023161/0001628280-25-023161.pdf",
+    "https://www.corpay.com/about-us",
+    "https://www.corimpexgroup.com/en/company/",
+    "https://en.wikipedia.org/wiki/Corpay",
+    "https://compworth.com/company/keratin-complex"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com CORİMPEX",
+   "results": [
+    "https://note.com/topic/language_learning",
+    "https://note.com/hirokimiyano",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/aki_aoba/n/n9479f4d663fb",
+    "https://note.com/pdnob_japan/n/nece8231eff23",
+    "https://note.com/caffelover/n/n0e6fee367342",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CORİMPEX",
+   "results": [
+    "https://x.com/FicepHK/status/1289112058017935360",
+    "https://x.com/ryanzip",
+    "https://x.com/corimpex",
+    "https://x.com/hashtag/Corimpex",
+    "https://x.com/ficep_uk/status/1887433544684728535",
+    "https://x.com/",
+    "https://x.com/ficep_uk",
+    "https://x.com/FicepHK",
+    "https://x.com/jessesingal/status/2126001388484268365"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com CORİMPEX",
+   "results": [
+    "https://it.linkedin.com/company/corimpex-srl",
+    "https://www.linkedin.com/posts/corimpex-srl_corimpex-busydays-extraheavydutybeamweldingline-activity-7133763706051510273-LWGc",
+    "https://www.linkedin.com/posts/antonio-rossidis-827b5753_corimpex-beamweldingline-madeinitaly-activity-7123955153828818944-quLX",
+    "https://it.linkedin.com/in/paolo-storer-230a75a4",
+    "https://it.linkedin.com/in/nico-carparelli-24887246",
+    "https://it.linkedin.com/company/corimpex-service",
+    "https://it.linkedin.com/in/ermindo-argentieri-81b6b72b",
+    "https://in.linkedin.com/in/manick-marannan-ficep-tech-india-780b2935",
+    "https://it.linkedin.com/in/paolo-libralato-36a65a96",
+    "https://www.linkedin.com/company/corimpex-srl"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com CORİMPEX",
+   "results": [
+    "https://www.facebook.com/p/Corimpex-srl-100057597012130/",
+    "https://www.facebook.com/100057597012130/posts/quite-busy-our-assembling-hall-at-corimpex-headquarter-this-morning-ready-for-th/798222362107657/",
+    "https://www.facebook.com/100057597012130/videos/hfi-horizontal-fully-integrated-beam-welding-line/624200781574028/",
+    "https://www.facebook.com/corimpex.es/mentions/",
+    "https://www.facebook.com/corimpexservice/",
+    "https://www.facebook.com/corimpex.es/",
+    "https://www.facebook.com/soldamundoperu/videos/soldadora-de-vigas-corimpex/766171237111270/",
+    "https://www.facebook.com/dnhsecheron/posts/only-2-days-to-go-until-engineering-excellence-takes-center-stage-the-countdown/1324404923064187/",
+    "https://www.facebook.com/corimpexservice/posts/maxivin-%C3%A8-la-linea-di-prodotti-studiata-progettata-e-prodotta-direttamente-da-co/1012475847340106/",
+    "https://www.facebook.com/profile.php/?id=100057597012130"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "CORİMPEX note 社長",
+   "results": [
+    "https://note.com/coelu_inc/m/m1625bd64f46a",
+    "https://note.com/coten_inc/n/n82cd2b3c3a73?hl=en",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.instagram.com/p/DQq0taMEywh/",
+    "https://note.com/corpy",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.com/conspi_murakami",
+    "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E8%B2%9E%E9%A1%95",
+    "https://note.com/tsugiyuki_toppa/n/nc8895eafab49",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "CORİMPEX X 投稿",
+   "results": [
+    "https://www.youtube.com/channel/UC0fdDfSK33dhCbILl2Bwhpw",
+    "https://www.corimpexgroup.com/en/",
+    "https://www.youtube.com/watch?v=Wg6It4n9jJc",
+    "https://www.westermans.com/assets/products/18920/files/11686/corimpex%20beam%20welder%20model%20cb%20hh%202c%204x3.pdf",
+    "https://www.youtube.com/watch?v=etlXFC8juho",
+    "https://www.youtube.com/watch?v=CbHD0wamiR8",
+    "https://www.scribd.com/document/198116396/Corimpex",
+    "https://www.machinetools.com/en/brands/corimplex/models",
+    "https://www.youtube.com/watch?v=a4qUglTlINw",
+    "https://x.com/PoetryReadfes"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

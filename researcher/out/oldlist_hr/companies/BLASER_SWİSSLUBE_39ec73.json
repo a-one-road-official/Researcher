@@ -1,0 +1,483 @@
+{
+ "name": "BLASER SWİSSLUBE",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T16:28:59.890988+00:00",
+ "official_url": "https://blaser.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "High-performance metalworking fluids, CNC process optimization, and support services.",
+    "url": "https://blaser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get the most out of your investment and profit from our initial offer.",
+    "url": "https://blaser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide a wide variety of services to optimize your machining process.",
+    "url": "https://blaser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "production facilities",
+    "url": "https://blaser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PDF Downloads of certifications, product specifications, general information and documentations.",
+    "url": "https://blaser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Data Protection Policy",
+    "url": "https://blaser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社のソリューション - Blaser Swisslube Products",
+    "url": "https://blaser.com/ja/%e5%bd%93%e7%a4%be%e3%81%ae%e3%82%bd%e3%83%aa%e3%83%a5%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3/",
+    "pass": 1
+   },
+   {
+    "quote": "バスコミル E: same performance as Vascomill, with a sustainable approach",
+    "url": "https://blaser.com/ja/%e5%bd%93%e7%a4%be%e3%81%ae%e3%82%bd%e3%83%aa%e3%83%a5%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3/%e3%83%8b%e3%83%bc%e3%83%88%e3%82%aa%e3%82%a4%e3%83%ab/",
+    "pass": 1
+   },
+   {
+    "quote": "名古屋市中区丸の内3-20-3 BPRプレイス久屋大通10階",
+    "url": "https://blaser.com/wp-content/uploads/brochure_handling_and_care_14.214_jp.pdf",
+    "pass": 2
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "international agencies",
+    "url": "https://blaser.com/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Become part of our team.",
+    "url": "https://blaser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Become part of our team!",
+    "url": "https://blaser.com/ja/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ブラザー ・ スイ スルー ブ ・ ジ ャパン株式会社",
+    "url": "https://blaser.com/wp-content/uploads/brochure_handling_and_care_14.214_jp.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "info-japan@blaser.com",
+    "url": "https://blaser.com/wp-content/uploads/brochure_handling_and_care_14.214_jp.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://blaser.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaser.com/ja/%e5%bd%93%e7%a4%be%e3%81%ae%e3%82%bd%e3%83%aa%e3%83%a5%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaser.com/ja/%e5%bd%93%e7%a4%be%e3%81%ae%e3%82%bd%e3%83%aa%e3%83%a5%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3/%e7%a7%81%e3%81%9f%e3%81%a1%e3%81%ae%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaser.com/ja/industries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaser.com/ja/%e7%a7%81%e3%81%9f%e3%81%a1%e3%81%ab%e9%96%a2%e3%81%97%e3%81%a6%e3%81%af/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaser.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaser.com/ja/%e5%bd%93%e7%a4%be%e3%81%ae%e3%82%bd%e3%83%aa%e3%83%a5%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3/%e6%b0%b4%e6%b7%b7%e5%92%8c%e6%80%a7%e6%b5%81%e4%bd%93/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaser.com/ja/%e5%bd%93%e7%a4%be%e3%81%ae%e3%82%bd%e3%83%aa%e3%83%a5%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3/%e3%83%8b%e3%83%bc%e3%83%88%e3%82%aa%e3%82%a4%e3%83%ab/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaser.com/ja/industries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaser.com/ja/%e5%bd%93%e7%a4%be%e3%81%ae%e3%82%bd%e3%83%aa%e3%83%a5%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaser.com/ja/%e5%bd%93%e7%a4%be%e3%81%ae%e3%82%bd%e3%83%aa%e3%83%a5%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaser.com/ja/%e5%bd%93%e7%a4%be%e3%81%ae%e3%82%bd%e3%83%aa%e3%83%a5%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3/%e7%a7%81%e3%81%9f%e3%81%a1%e3%81%ae%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaser.com/ja/%e5%bd%93%e7%a4%be%e3%81%ae%e3%82%bd%e3%83%aa%e3%83%a5%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3/%e7%a7%81%e3%81%9f%e3%81%a1%e3%81%ae%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaser.com/ja/%e5%bd%93%e7%a4%be%e3%81%ae%e3%82%bd%e3%83%aa%e3%83%a5%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3/%e6%b0%b4%e6%b7%b7%e5%92%8c%e6%80%a7%e6%b5%81%e4%bd%93/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaser.com/ja/%e5%bd%93%e7%a4%be%e3%81%ae%e3%82%bd%e3%83%aa%e3%83%a5%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3/%e6%b0%b4%e6%b7%b7%e5%92%8c%e6%80%a7%e6%b5%81%e4%bd%93/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaser.com/ja/%e5%bd%93%e7%a4%be%e3%81%ae%e3%82%bd%e3%83%aa%e3%83%a5%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3/%e3%83%8b%e3%83%bc%e3%83%88%e3%82%aa%e3%82%a4%e3%83%ab/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaser.com/ja/%e5%bd%93%e7%a4%be%e3%81%ae%e3%82%bd%e3%83%aa%e3%83%a5%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3/%e3%83%8b%e3%83%bc%e3%83%88%e3%82%aa%e3%82%a4%e3%83%ab/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://blaser.com/wp-content/uploads/brochure_handling_and_care_14.214_jp.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20870%20578'%3E%3C/svg%3E",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "https://blaser.com/wp-content/uploads/2021/09/Industries_4-Final.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.pbswisstools.com/ja/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E8%A9%B3%E7%B4%B0/kooperation-mit-blaser-swisslube-ganzheitlicher-ansatz-optimiert-prozesse-und-werkzeugstandzeiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/80197/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.butlerbros.com/blaser",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lb.kompass.com/en/c/blaser-swisslube-japan-co-ltd/jp052550/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jmtia.gr.jp/directory/member/category_english.php?categoryID=51",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.scribd.com/document/761725584/Blaser-Swisslubel-Case-Study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/blaser-swisslube",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hagenpr.com/wp-content/uploads/2026/09/blaser-casestudy-en.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/blaser-swisslube-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/blaser-swisslube",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/209955-25",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/blaserswisslubesubsidiarie-goshen-ny/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BLASER SWİSSLUBE 日本 導入",
+   "results": [
+    "https://blaser.com/ja/私たちに関しては/",
+    "https://www.pbswisstools.com/ja/ニュース/詳細/kooperation-mit-blaser-swisslube-ganzheitlicher-ansatz-optimiert-prozesse-und-werkzeugstandzeiten",
+    "https://blaser.com/ja/",
+    "https://metoree.com/companies/80197/distributors/",
+    "https://www.yukawa.co.jp/pages/42/",
+    "https://nk-works.co.jp/docs/pdf/BlaserSwisslube_B-CoolMC660_10.135_ja.pdf",
+    "https://nihonsanki-shimbun.com/180105interview-blaser/",
+    "https://blaser.com/ja/ノーハウ/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "BLASER SWİSSLUBE 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://blaser.com/",
+    "https://www.butlerbros.com/blaser",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://blaser.com/ja/当社のソリューション/ニートオイル/",
+    "https://www.dell.com/ja-jp/blog/837894/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BLASER SWİSSLUBE Japan",
+   "results": [
+    "https://blaser.com/ja/私たちに関しては/",
+    "https://lb.kompass.com/en/c/blaser-swisslube-japan-co-ltd/jp052550/",
+    "https://www.jmtia.gr.jp/directory/member/category_english.php?categoryID=51",
+    "https://blaser.com/ja/",
+    "https://lubrication.blaser.com/products/",
+    "https://www.yukawa.co.jp/pages/42/",
+    "https://lubrication.blaser.com/lubrication-technology-products/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BLASER SWİSSLUBE manufacturing customer case study",
+   "results": [
+    "https://www.scribd.com/document/761725584/Blaser-Swisslubel-Case-Study",
+    "https://blaser.com/category/know-how/customer-cases/",
+    "https://www.casestudies.com/customer/blaser-swisslube",
+    "https://www.hagenpr.com/wp-content/uploads/2026/09/blaser-casestudy-en.pdf",
+    "https://www.casestudies.com/company/ge-digital/case-study/blaser-swisslube-customer-case-study",
+    "https://www.hagenpr.com/wp-content/uploads/2026/09/blaser-casestudy-de-1.pdf",
+    "https://sphera.com/resources/case-study/supporting-global-operations-with-a-comprehensive-product-compliance/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BLASER SWİSSLUBE white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://partner.vw.com/",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.reseller.co.nz/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BLASER SWİSSLUBE founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/blaser-swisslube-revenue",
+    "https://compworth.com/company/blaser-swisslube",
+    "https://pitchbook.com/profiles/company/209955-25",
+    "https://incfact.com/company/blaserswisslubesubsidiarie-goshen-ny/",
+    "https://incfact.com/company/blaserswisslube-goshen-ny/",
+    "https://rocketreach.co/blaser-swisslube-profile_b5c43ec9f42e0d9a",
+    "https://prospeo.io/c/blaser-swisslube-cz-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BLASER SWİSSLUBE",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com BLASER SWİSSLUBE",
+   "results": [
+    "https://x.com/BlaserSwisslube",
+    "https://x.com/BlaserSLUSA",
+    "https://x.com/BlaserSwisslube/status/2056432455649828914",
+    "https://x.com/swisslube",
+    "https://x.com/BlaserSwisslube/status/2035139914925330636",
+    "https://x.com/BlaserSwisslube/status/2093039675443183864",
+    "https://x.com/BlaserSwisslube/status/2071664817878831344"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BLASER SWİSSLUBE",
+   "results": [
+    "https://www.linkedin.com/company/blaser-swisslube",
+    "https://sg.linkedin.com/company/blaser-swisslube",
+    "https://ca.linkedin.com/company/blaser-swisslube",
+    "https://in.linkedin.com/company/blaser-swisslube",
+    "https://br.linkedin.com/company/blaser-swisslube",
+    "https://jp.linkedin.com/company/blaser-swisslube",
+    "https://it.linkedin.com/company/blaser-swisslube"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com BLASER SWİSSLUBE",
+   "results": [
+    "https://www.facebook.com/blaserswisslube/",
+    "https://www.facebook.com/blaserswisslube/videos/a-simple-coolant-change-greatly-effects-thread-forming-torque/1822861602374245/",
+    "https://www.facebook.com/blaserswisslube/posts/one-of-the-highlights-of-biss-2026-was-the-opportunity-for-our-employees-and-bus/1472585698218363/",
+    "https://www.facebook.com/blaserswisslube/videos/never-lose-the-overview/1156297233998644/",
+    "https://www.facebook.com/blaserswisslube/posts/the-future-in-aerospace-machining-aerospace-machining-demands-precision-reliabil/1596051812538417/",
+    "https://www.facebook.com/blaserswisslube/videos/expertly-machined-flowmeter-body/1805335064027804/",
+    "https://www.facebook.com/blaserswisslube/videos/version-2-of-our-custom-flowmeter-rotor/2588795474892731/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BLASER SWİSSLUBE note 社長",
+   "results": [
+    "https://blaser.com/",
+    "https://blaser.com/About-Us/",
+    "https://rocketreach.co/blaser-swisslube-management_b5c43ec9f42e0d9a",
+    "https://ch.linkedin.com/in/marc-blaser-blaser-swisslube",
+    "https://jp.linkedin.com/in/hiroaki-nishi-b93b7295",
+    "https://www.linkedin.com/posts/marc-blaser-blaser-swisslube_almost-16-years-as-ceo-of-blaser-swisslube-activity-7437021964457906176-KOnH",
+    "https://www.youtube.com/watch?v=KFHcolvwUds"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BLASER SWİSSLUBE X 投稿",
+   "results": [
+    "https://x.com/BlaserSwisslube",
+    "https://x.com/BlaserSLUSA",
+    "https://blaser.com/",
+    "https://www.instagram.com/blaserswisslube/",
+    "https://www.facebook.com/blaserswisslube/",
+    "https://blaser.com/grinding-with-blaser/",
+    "https://cfm.sso.blaser.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式17頁／PDF・画像3件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式17頁／PDF・画像3件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像3件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像3件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式17頁／PDF・画像3件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式17頁／PDF・画像3件／外部18頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式17頁／PDF・画像3件／外部18頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式17頁／PDF・画像3件／外部18頁・検索12回）"
+ }
+}

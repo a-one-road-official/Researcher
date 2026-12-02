@@ -1,0 +1,832 @@
+{
+ "name": "Sicomin",
+ "aliases": [],
+ "context": "旧営業リスト｜Epoxy / Reinforcements / Core Materials｜AI送信失敗",
+ "researched_at": "2026-12-02T16:23:31.852843+00:00",
+ "official_url": "https://sicomin.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Sicomin dans la presse",
+    "url": "https://sicomin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Projets inspirants, innovations, coulisses de nos réalisations…",
+    "url": "https://sicomin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Recevez en avant-première toutes nos actualités directement dans votre boîte mail.",
+    "url": "https://sicomin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Les axes principaux de développement sont : la réduction du poids, l’amélioration des performances ainsi que la diminution de l’impact environnemental de la production de ces équipements.",
+    "url": "https://sicomin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Les matériaux composites permettent de répondre aux défis techniques rencontrés lors de l’élaboration de nouveaux designs architecturaux. Grâce à leurs propriétés exceptionnelles, ils repoussent les limites des matériaux conventionnels du bâtiment.",
+    "url": "https://sicomin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nous fournissons des constructeurs de navires commerciaux, militaires et de super-yachts nécessitant des matériaux robustes et fiables. Nos clients exigent des produits de haute qualité pour atteindre leurs objectifs de constructions exceptionnelles.",
+    "url": "https://sicomin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sicomin a développé une gamme de systèmes époxy connus pour des procédures de fabrication et des environnements de production spécifiques",
+    "url": "https://sicomin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Un projet ou une simple demande ?",
+    "url": "https://sicomin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From their state of the art facility in Southern France, Sicomin formulate highly specialised, custom-made epoxy resins as well as off the shelf solutions. Their products are used in the Aerospace, Defence, Marine, Renewable Energy, Sports and Civil Engineering markets throughout Europe, the USA and Asia.",
+    "url": "https://www.matrix-composites.co.uk/sicomin-epoxy-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Vacuum Infusion Tack Spray",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   },
+   {
+    "quote": "Silicon Dispense / Spray Machines",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin has over 40 years’ experience in developing products with high mechanical and thermal properties, which are compatible with numerous manufacturing methods. The resin systems are formulated with the fabricator and the environment in mind, exhibiting low toxicity.",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   },
+   {
+    "quote": "Hardener Product Code",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   },
+   {
+    "quote": "Multi purpose system. Suited to laminating, injecting, filament winding, cold or hot press moulding, casting, and bonding. Low toxicity. Mixable hardeners providing broad range of gel times. Lloyd’s Register approved.",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   },
+   {
+    "quote": "General purpose system with high carbon content from plant-based sources. High mechanical properties. Low toxicity.",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   },
+   {
+    "quote": "Hardener Kit Availability Resin Product Code Hardener Product Code Specially formulated for resin transfer processes such as injection or infusion. Has a very low viscosity at ambient temperature. Temperature resistance up to 80°C. Germanischer Lloyd approved.",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   },
+   {
+    "quote": "New generation self-leveling clear epoxy system with high bio-based carbon content. Very good UV stability. High gloss and transparency of laminates. Good toughness and scratch resistance.",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin is a leading formulator and manufacturer of advanced epoxy systems. Our dedicated team possess over 30 years of experience in the production of high quality resins.",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "From Sicomin’s state of the art facility in Southern France we formulate highly specialized, custom made epoxies and off the shelf solutions. Thanks to our efficient distribution network, we can deliver your products anywhere in the world and we have supply links with the Aerospace, Defense, Marine, Renewable Energy, Sports and Civil Engineering markets throughout Europe, the USA and Asia.",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Our products are used in a variety of applications including Infusion, RTM, Pultrusion, Hand Lay Up and on site Prepreg techniques. These are available in a selection of Sprayable, Casting, Foaming and Fire retardant systems.",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "At Sicomin we place a strong emphasis on product innovation. To ensure we remain at the forefront of these advancements we have a dedicated R& D facility where we create our own unique, custom made formulations and work on global composite solutions and analyze and enhance emerging technologies.",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Browse Products by Market",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "8 products",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "4 products",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "1 product",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Browse Products by Technology",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Compression Molding, Continuous Lamination, Centrifugal Casting, Injection Molding, Filament Winding",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin SR GreenPoxy 56 / SD 7561 / SD Surf Clear is a laminating epoxy systems developed by Sicomin and adapted for the production of high performance composites. SR GreenPoxy 56 resin is based on the latest innovations in green chemistry. Resin is produced with a high carbon content of plant origin.",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Compression Molding, Continuous Lamination, Centrifugal Casting, Injection Molding",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin SR 1660 / SD 1305 is a laminating epoxy systems developed by Sicomin and adapted for the production of high performance composites. This systems developed for high service temperature tooling from 120°C up to over 200°C continuously depending on the chosen hardener.",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin SR GreenPoxy 33 / SD 477x is a laminating epoxy systems developed by Sicomin and adapted for the production of high performance composites. SR GreenPoxy 33 resin is out coming from the latest innovations in bio-based chemistry. SR GreenPoxy 33 resin is produced with a high content of carbon from plant origin.",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin SR 1280 / SD 477x is a laminating epoxy systems developed by Sicomin and adapted for the production of high performance composites. This high performance epoxy resin is developped for a lot of industrial application.",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin SR 1700 / SD 280x / 7820 / 2802HT is a laminating epoxy systems developed by Sicomin and adapted for the production of high performance composites. It is high mechanical performance epoxy system use to long working time with a variety of reinforcements such as glass, aramid and carbon.",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Hand Lay-up, Compression Molding, Centrifugal Casting, Injection Molding, Filament Winding",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin SR 8500 / SD 860x is a laminating epoxy systems developed by Sicomin and adapted for the production of high performance composites. It is Germanischer Llyod's certified, this multi-purpose epoxy system is recommended for the construction of large components.",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin SR 8200 / SD 720x is a laminating epoxy systems developed by Sicomin and adapted for the production of high performance composites. It is laminating epoxy containing with no phenol or DDM available with various hardeners offering a wide range of reactivity.",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin, the formulator of high-performance epoxy resin systems including the market leading GreenPoxy® bio-resin range, has confirmed that eco-surfboard specialist NOTOX will use GreenPoxy 56 in its latest line of R-CARBON boards. The new NOTOX R-CARBON boards are the first to use 100 % upcycled carbon fibre fabrics recovered from a production waste stream at Airbus.",
+    "url": "https://greenpoxy.org/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Borealis delivers on promise of sustainable snowboards with the use of sicomin’s greenpoxy®",
+    "url": "https://greenpoxy.org/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Greenpoxy® bio resins facilitate sustainable production practices for zag™ skis",
+    "url": "https://greenpoxy.org/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin has collaborated with Archer Cork Skateboards to provide a dynamic direction in environmentally responsible composite technologies.",
+    "url": "https://greenpoxy.org/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin, the leading formulator and supplier of epoxy resin systems and high-performance composite solutions is proud to announce the qualification of its epoxy infusion resins and adhesive products for the series production of Candela’s groundbreaking new all electric foiling boat.",
+    "url": "https://greenpoxy.org/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin’s greenpoxy® bio-based resins – sustainable materials with uncompromising performance for the greenboats® flax 27",
+    "url": "https://greenpoxy.org/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "GREENBOATS® has been producing innovative natural fibre composites at their Bremen facility for more than a decade, expertly craﬅing a range of marine and industrial products with a mission to use 100 % renewable and sustainable raw materials in sandwich composite structures.",
+    "url": "https://greenpoxy.org/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Sustainable materials with uncompromising performance",
+    "url": "https://greenpoxy.org/case-study/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Sicomin has been a leading formulator and manufacturer of advanced epoxy resin systems since 1985.",
+    "url": "https://www.matrix-composites.co.uk/sicomin-epoxy-systems",
+    "pass": 3
+   },
+   {
+    "quote": "From their state of the art facility in Southern France, Sicomin formulate highly specialised, custom-made epoxy resins as well as off the shelf solutions. Their products are used in the Aerospace, Defence, Marine, Renewable Energy, Sports and Civil Engineering markets throughout Europe, the USA and Asia.",
+    "url": "https://www.matrix-composites.co.uk/sicomin-epoxy-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Composite Plug Manufacturing",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin has over 40 years’ experience in developing products with high mechanical and thermal properties, which are compatible with numerous manufacturing methods. The resin systems are formulated with the fabricator and the environment in mind, exhibiting low toxicity.",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   },
+   {
+    "quote": "General purpose system with high carbon content from plant-based sources. High mechanical properties. Low toxicity.",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin - Epoxy Systems - High Quality Resins - Aerospace",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin is a leading formulator and manufacturer of advanced epoxy systems. Our dedicated team possess over 30 years of experience in the production of high quality resins.",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "From Sicomin’s state of the art facility in Southern France we formulate highly specialized, custom made epoxies and off the shelf solutions. Thanks to our efficient distribution network, we can deliver your products anywhere in the world and we have supply links with the Aerospace, Defense, Marine, Renewable Energy, Sports and Civil Engineering markets throughout Europe, the USA and Asia.",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive & Transportation",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin SR GreenPoxy 56 / SD 7561 / SD Surf Clear is a laminating epoxy systems developed by Sicomin and adapted for the production of high performance composites. SR GreenPoxy 56 resin is based on the latest innovations in green chemistry. Resin is produced with a high carbon content of plant origin.",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin SR GreenPoxy 33 / SD 477x is a laminating epoxy systems developed by Sicomin and adapted for the production of high performance composites. SR GreenPoxy 33 resin is out coming from the latest innovations in bio-based chemistry. SR GreenPoxy 33 resin is produced with a high content of carbon from plant origin.",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin SR 1280 / SD 477x is a laminating epoxy systems developed by Sicomin and adapted for the production of high performance composites. This high performance epoxy resin is developped for a lot of industrial application.",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study - GreenPoxy",
+    "url": "https://greenpoxy.org/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "GREENBOATS® has been producing innovative natural fibre composites at their Bremen facility for more than a decade, expertly craﬅing a range of marine and industrial products with a mission to use 100 % renewable and sustainable raw materials in sandwich composite structures.",
+    "url": "https://greenpoxy.org/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "GreenPoxy by Sicomin is the only one high mechanical performanced system with can have up more 50% of its molecular structure coming from plant origin",
+    "url": "https://greenpoxy.org/case-study/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "EMAIL: COMPOSITES@LAVENDER-CE.COM",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Specific products - Sicomin — Specific products - Sicomin Sicomin https://sicomin.com > ... > Epoxy",
+    "url": "https://sicomin.com/en/epoxy-products/epoxy/specific-products/",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin Epoxy Systems | MATRIX COMPOSITE — Sicomin Epoxy Systems | MATRIX COMPOSITE Matrix Composite Materials https://www.matrix-composites.co.uk > ...",
+    "url": "https://www.matrix-composites.co.uk/sicomin-epoxy-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin Epoxy Resins (@sicomin_official) - Instagram — Sicomin Epoxy Resins (@sicomin_official) - Instagram Instagram https://www.instagram.com > sicomin...",
+    "url": "https://www.instagram.com/sicomin_official/",
+    "pass": 3
+   },
+   {
+    "quote": "Epoxy Resins for Composites | Sicomin — Epoxy Resins for Composites | Sicomin Lavender Composites https://lavendercomposites.com.au > r...",
+    "url": "https://lavendercomposites.com.au/resins/",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin - Epoxy Systems - High Quality Resins - Aerospace — Sicomin - Epoxy Systems - High Quality Resins - Aerospace Knowde https://www.knowde.com > sicomin",
+    "url": "https://www.knowde.com/stores/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin – Epoxy Resins & Composite Materials — Sicomin – Epoxy Resins & Composite Materials Sicomin https://sicomin.com > ...",
+    "url": "https://sicomin.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "About us - Sicomin — About us - Sicomin Sicomin https://sicomin.com > about-us",
+    "url": "https://sicomin.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin Epoxy Systems Catalogue 2025 | PDF - Scribd — Sicomin Epoxy Systems Catalogue 2025 | PDF - Scribd Scribd https://www.scribd.com > document",
+    "url": "https://www.scribd.com/document/860466799/catalog-sicomin-en-web",
+    "pass": 3
+   },
+   {
+    "quote": "Infusion & RTM - Sicomin — Infusion & RTM - Sicomin Sicomin https://sicomin.com > ... > Epoxy",
+    "url": "https://sicomin.com/en/epoxy-products/epoxy/infusion-rtm/",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin | LinkedIn — Sicomin | LinkedIn LinkedIn https://fr.linkedin.com > sicomin",
+    "url": "https://fr.linkedin.com/company/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Epoxy Resin Store - Factory-Direct Resin Sales - Sicomin — Epoxy Resin Store - Factory-Direct Resin Sales - Sicomin Boutique résine époxy https://www.boutique-resine-epoxy.fr > ...",
+    "url": "https://www.boutique-resine-epoxy.fr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Case study - Sicomin — Case study - Sicomin Sicomin https://sicomin.com > Home > News",
+    "url": "https://sicomin.com/en/news/case-study/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "SICOMINES S.A. on X: \"#RDC | #Infrastructures SICOMINES S.A. on X: \"#RDC | #Infrastructures X https://x.com > @SICOMINES",
+    "url": "https://x.com/SICOMINES/status/1866864307700400209",
+    "pass": 3
+   },
+   {
+    "quote": "sicomines s.a. - X sicomines s.a. - X X https://x.com > SICOMINES",
+    "url": "https://x.com/SICOMINES",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Sicomin | LinkedIn Sicomin | LinkedIn LinkedIn https://fr.linkedin.com > sicomin",
+    "url": "https://fr.linkedin.com/company/sicomin",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin | LinkedIn Sicomin | LinkedIn LinkedIn Schweiz https://ch.linkedin.com > sicomin",
+    "url": "https://ch.linkedin.com/company/sicomin?trk=ppro_cprof",
+    "pass": 3
+   },
+   {
+    "quote": "Sicomin's Post - LinkedIn Sicomin's Post - LinkedIn LinkedIn https://www.linkedin.com > posts > si...",
+    "url": "https://www.linkedin.com/posts/sicomin_composites-epoxyresins-greenpoxy-activity-7288524278180790272-n1bQ",
+    "pass": 3
+   },
+   {
+    "quote": "Philippe Marcovich introduces Ken Marcovich as Sicomin CEO Philippe Marcovich introduces Ken Marcovich as Sicomin CEO LinkedIn https://www.linkedin.com > posts > sicomin_philippe-mar...",
+    "url": "https://www.linkedin.com/posts/sicomin_philippe-marcovich-introduces-ken-marcovich-activity-7303426301200093184-j_Ep",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Aerontec is South Africa's only distributor of Sicomin products ... Aerontec is South Africa's only distributor of Sicomin products ... Facebook https://www.facebook.com > aerontec > posts > aerontec-i...",
+    "url": "https://www.facebook.com/aerontec/posts/aerontec-is-south-africas-only-distributor-of-sicomin-products-sicomin-boasts-a-/411967760938150/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sicomin.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.matrix-composites.co.uk/sicomin-epoxy-systems",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/sicomin_official/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://lavendercomposites.com.au/resins/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/sicomin_official/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.knowde.com/stores/sicomin",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.instagram.com/sicomin_official/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/company/sicomin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://markforged.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://greenpoxy.org/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.specguard.us.com/private-label-distribution/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://simvoly.com/website-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inc.com/james-surowiecki/some-of-americas-fastest-growing-companies-have-very-few-employees/91376790",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-boring-co-cognition-massive-week/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uncorkcapital.com/news",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/SICOMINES/status/1866864307700400209",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SICOMINES",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/company/sicomin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/company/sicomin?trk=ppro_cprof",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/sicomin_composites-epoxyresins-greenpoxy-activity-7288524278180790272-n1bQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/sicomin_philippe-marcovich-introduces-ken-marcovich-activity-7303426301200093184-j_Ep",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aerontec/posts/aerontec-is-south-africas-only-distributor-of-sicomin-products-sicomin-boasts-a-/411967760938150/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Sicomin 日本 導入",
+   "results": [
+    "https://sicomin.com/en/epoxy-products/epoxy/specific-products/",
+    "https://www.matrix-composites.co.uk/sicomin-epoxy-systems",
+    "https://www.instagram.com/sicomin_official/",
+    "https://lavendercomposites.com.au/resins/",
+    "https://www.knowde.com/stores/sicomin",
+    "https://sicomin.com/en/",
+    "https://greenpoxy.org/green-infusion/",
+    "https://www.scribd.com/document/860466799/catalog-sicomin-en-web",
+    "https://www.aerontec.co.za/product/sicomin-greenpoxy-33-bio-based-epoxy/",
+    "https://jp.linkedin.com/company/sicomin"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Sicomin 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://sicomin.com/en/",
+    "https://www.instagram.com/sicomin_official/",
+    "https://www.knowde.com/stores/sicomin",
+    "https://sicomin.com/en/about-us/",
+    "https://www.scribd.com/document/860466799/catalog-sicomin-en-web",
+    "https://fsicti.com/ja/locations/distributors/",
+    "https://sicomin.com/en/contact/",
+    "https://www.zeomic.co.jp/company/distributors/",
+    "https://industrial-diagnostics.biz.sdc.shimadzu.co.jp/support/distributor/",
+    "https://portal2026.semiconjapan.org/co/jcm-japan"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Sicomin Japan",
+   "results": [
+    "https://sicomin.com/en/",
+    "https://sicomin.com/en/epoxy-products/epoxy/infusion-rtm/",
+    "https://www.instagram.com/sicomin_official/",
+    "https://fr.linkedin.com/company/sicomin",
+    "https://www.boutique-resine-epoxy.fr/en/",
+    "https://www.knowde.com/stores/sicomin",
+    "https://www.jeccomposites.com/news/spotted-by-jec/sicomin-launch-new-firegreen-37-fire-retardant-bio-epoxy-laminating-resin-system/?news_type=business,product-technology&process=hand-lay-up&tax_product=bio-based-thermosetting-resin,thermosetting-resins",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11052385/",
+    "https://www.timeout.de/pdf/ALLGEMEIN/Sicomin-Produktkatalog-2018-ENG-.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Sicomin manufacturing customer case study",
+   "results": [
+    "https://sicomin.com/en/news/case-study/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://markforged.com/resources/case-studies",
+    "https://greenpoxy.org/case-study/",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.savillex.com/en/content/customer-case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://sicomin.com/en/category/case-studies/feed/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Sicomin white label OR reseller OR partner program",
+   "results": [
+    "https://webinone.com/reseller-program",
+    "https://www.specguard.us.com/private-label-distribution/",
+    "https://simvoly.com/website-reseller",
+    "https://wayfront.com/features/resellers",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://www.mycompanyworks.com/reseller",
+    "https://sicomin.com/en/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.sap.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Sicomin founded funding employees revenue",
+   "results": [
+    "https://bullfincher.io/",
+    "https://www.inc.com/james-surowiecki/some-of-americas-fastest-growing-companies-have-very-few-employees/91376790",
+    "https://news.crunchbase.com/venture/biggest-funding-rounds-boring-co-cognition-massive-week/",
+    "https://uncorkcapital.com/news",
+    "https://pitchbook.com/profiles/company/459308-44",
+    "https://www.usaspending.gov/award/CONT_AWD_W91CRB20C0026_9700_-NONE-_-NONE-",
+    "https://www.reveliolabs.com/companies/sicim/employees",
+    "https://thinkmoco.com/about/news/7-5m-awarded-to-fifty-five-montgomery-county-companies-to-support-their-business-growth/",
+    "https://www.clay.com/dossier",
+    "https://rocketreach.co/sicomin-profile_b55a56b7f9d933bb"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Sicomin",
+   "results": [
+    "https://note.com/qy_research/n/nca7571fafef0",
+    "https://note.com/qy_research/n/n3cb052ee3b7b",
+    "https://note.com/qy_research/n/n5c777704ea02",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/tag/我々は宇宙人",
+    "https://note.com/tag/LoL",
+    "https://note.com/sim/n/n2c6fe6688de8",
+    "https://note.com/hecate_mk2/n/n76b0fb396098",
+    "https://note.com/lovejourney/n/n4261c51c6439"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Sicomin",
+   "results": [
+    "https://x.com/SICOMINES/status/1866864307700400209",
+    "https://x.com/SICOMINES",
+    "https://x.com/secondopinionID/status/284311723811409920",
+    "https://x.com/secondopinionID/status/315830647237263360",
+    "https://x.com/Sicomin",
+    "https://x.com/",
+    "https://x.com/ResineEpoxy",
+    "https://x.com/ayu_gyogyogyo/status/2128039602271482302",
+    "https://x.com/F1/status/1996943204805988687",
+    "https://x.com/Raz_Ciuca/status/2126028767877595436"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Sicomin",
+   "results": [
+    "https://fr.linkedin.com/company/sicomin",
+    "https://ch.linkedin.com/company/sicomin?trk=ppro_cprof",
+    "https://www.linkedin.com/posts/sicomin_composites-epoxyresins-greenpoxy-activity-7288524278180790272-n1bQ",
+    "https://www.linkedin.com/posts/sicomin_philippe-marcovich-introduces-ken-marcovich-activity-7303426301200093184-j_Ep",
+    "https://cd.linkedin.com/in/jerkydude-rm-0a71343a6",
+    "https://fr.linkedin.com/in/marc-denjean-29b08a98",
+    "https://fr.linkedin.com/in/baptiste-quienne",
+    "https://fr.linkedin.com/in/sean-blair-19149966",
+    "https://www.linkedin.com/posts/tim-roden-82049848_for-everyone-who-is-making-the-annual-pilgrimage-activity-7528433125186490368-gXod",
+    "https://www.linkedin.com/company/sicomin"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Sicomin",
+   "results": [
+    "https://www.facebook.com/aerontec/posts/aerontec-is-south-africas-only-distributor-of-sicomin-products-sicomin-boasts-a-/411967760938150/",
+    "https://www.facebook.com/groups/1128565927491051/posts/2382021532145478/",
+    "https://www.facebook.com/codalimited/posts/as-part-of-our-green-initiative-we-are-now-locally-stocking-sicomin-greencast-ep/4153744541419863/",
+    "https://www.facebook.com/MatrixComposites/",
+    "https://www.facebook.com/groups/1128565927491051/posts/2217221121958854/",
+    "https://www.facebook.com/groups/1591556227859626/posts/2959526107729291/",
+    "https://www.facebook.com/polymatrixkft/posts/sicomin-sr-greenpoxy-550-sd-55x-bio-alap%C3%BA-epoxi-rendszert-amely-t%C3%B6k%C3%A9letes-v%C3%A1lasz/1643203224481170/",
+    "https://www.facebook.com/societesicomin.sicomin/",
+    "https://www.facebook.com/pages/Sicomin/106425099421754/",
+    "https://secure.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Sicomin note 社長",
+   "results": [
+    "https://note.com/sic_group",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://x.com/sadaaki",
+    "https://note.com/yoheionishi_ine",
+    "https://www.youtube.com/watch?v=6cz4NR5yvwU",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://diamond.jp/articles/-/388572"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Sicomin X 投稿",
+   "results": [
+    "https://sicomin.com/",
+    "https://www.youtube.com/watch?v=EMio9-Z1UlQ",
+    "https://www.instagram.com/sicomin_official/",
+    "https://www.youtube.com/watch?v=g-ThhJxLLOw",
+    "https://fr.linkedin.com/company/sicomin",
+    "https://sicomin.com/fichiers/catalog_sicomin_en_web.pdf",
+    "https://www.matrix-composites.co.uk/sicomin-epoxy-systems",
+    "https://www.metstrade.com/products-and-services/sicomin",
+    "https://www.specialchem.com/plastics/supplier/sicomin",
+    "https://x.com/Sicomin"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

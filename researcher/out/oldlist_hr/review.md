@@ -3072,11 +3072,20 @@
 - 「system into operation in Japan.」（https://www.exentis-group.com/app/uploads/2026/11/Exentis-Investor-Information-22.04.2026-Another-large-Exentis-production-system-launched-in-Japan_1.pdf）
 - 「on the occasion of the successful launch of another large Exentis production system in Japan」（https://www.exentis-group.com/app/uploads/2026/11/Exentis-Investor-Information-22.04.2026-Another-large-Exentis-production-system-launched-in-Japan_1.pdf）
 
+## GROB-WERKE GmbH & Co. KG（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「自動的に日本語のウェブサイトにリダイレクトされました」（https://www.grobgroup.com/jp/%E5%BD%93%E7%A4%BE/%E6%B2%BF%E9%9D%A9/）
+- 「You were automatically redirected to our Japanese website.」（https://www.grobgroup.com/jp/%E5%BD%93%E7%A4%BE/%E6%B2%BF%E9%9D%A9/）
+- 「Approx. 6,600 employees, over €1.5 billion in revenue」（https://oxid-esales.com/en/case-study/grob-werke）
+
 ## Haynes International Inc.（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「日本語 - Haynes International」（https://haynesintl.com/ja/）
 - 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=P5kTmvv_hKE）
 - 「Corporation in Japan through a license agreement to manufacture and distribute the」（https://cindasdata.com/newsletters/2018/01/HAYNES_INTERNATIONAL_HISTORY_final071512.pdf）
 - 「2007年3月23日、当社は新規株式公開を完了し、NASDAQに上場しました」（https://haynesintl.com/ja/%E4%BC%81%E6%A5%AD%E6%83%85%E5%A0%B1/%E5%BD%93%E7%A4%BE%E3%81%AE%E6%AD%B4%E5%8F%B2/）
+
+## Interspectral AB（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「Interspectral will be exhibiting at TCT Japan, 2025!」（https://interspectral.com/news/）
+- 「Interspectral is kicking off 2025 by participating for the first trade exhibition in Japan at TCT Japan 2025, the country’s premier event for additive manufacturing and 3D printing. TCT Japan creates…」（https://interspectral.com/news/）
 
 ## LÖMI GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Neue Handels­vertretung für Japan, Korea und Taiwan | LÖMI」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
@@ -3312,6 +3321,9 @@
 ## TARTLER GmbH（https://www.tartler.com/）
 - 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=Kw4RwVH4zwQ）
 
+## Comfil ApS（https://www.comfil.biz/）
+- 「Toray Industries is a Japanese materials group and one of the world’s largest producers of synthetic fibres, textiles and carbon fibre.」（https://textilesinside.com/manufacturers/comfil-aps/）
+
 ## BCN3D  (AMT SL)（https://www.bcn3d.com）
 - 「Gutenberg is a hardware startup focused on the development and production of industrial grade FFF 3D printers. The company offers additive manufacturing solutions that cater to high performance materials such as PEEK, PEI, and PPS, designed for use in demanding production environments. It was founde」（https://www.cbinsights.com/company/bcn3d/financials）
 
@@ -3393,6 +3405,17 @@
 - 「WINNIPEG, MB, June 17, 2021 /PRNewswire/ -- Librestream, the #1-rated provider of augmented reality (AR) and remote collaboration solutions, expands its investment in Japan with an in region office and staff, supporting its growing customer base in the APAC region.」（https://growjo.com/company/Librestream_Technologies）
 - 「In October 2025, Librestream was acquired by N. Harris Computer Corporation. Harris provides mission-critical software to more than 100,000 clients in utilities, the public sector, government and healthcare, with more than 15,000 employees in over 200 business units worldwide.」（https://librestream.com/about/）
 
+## Astrix（https://astrix.security）
+- 「Astrix Japan - YouTube」（https://www.youtube.com/watch?v=O_esWMqGqsk）
+- 「Astrix - Scientific Reality - Japan 2002 - YouTube」（https://www.youtube.com/watch?v=vnMEvex1YF8）
+- 「Astrix - Scientific Reality - Japan 2002」（https://www.youtube.com/watch?v=vnMEvex1YF8）
+
+## Anecdotes（https://www.anecdotes.ai）
+- 「Japan Rail Pass 2026」（https://furansujapon.com/culture/japon-anecdotes/）
+- 「Anecdotes from my time living in Japan.」（https://jm.dev/japanecdotes）
+- 「That's the story of my first morning in Japan: delicious coffee and breakfast, a」（https://jm.dev/japanecdotes）
+- 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/anecdotes/case-studies）
+
 ## Amplemarket（https://www.amplemarket.com/）
 - 「日本企業には操作習得に2-3ヶ月の学習期間が必要で、チーム展開の障壁となる」（https://ai-biz-tools.com/blog/amplemarket-guide/）
 - 「: 主に欧米企業のデータが中心で、日本市場向けのリード発掘には限界がある」（https://ai-biz-tools.com/blog/amplemarket-guide/）
@@ -3404,11 +3427,29 @@
 - 「Alex Kerr (born June 16, 1952) is an American Japanologist, author, and cultural preservationist focused on traditional」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)）
 - 「, he pursued studies in Japanese at」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)）
 
+## 1Mind（https://www.1mind.com）
+- 「Annie traveled further than a website widget, too. Birdsall has taken her on the road, presenting her in Japanese at Alteryx on Tour: Tokyo, and Adam appeared live on-site at Alteryx Inspire, answering attendee questions in front of customers.」（https://www.1mind.com/case-study/alteryx）
+- 「なんと、マーケティングテック業界でその名を轟かせた6senseの創業者、アマンダ・カーロー（Amanda Kahlow）氏が、全く新しいAIスタートアップ「1mind（ワンマインド）」を立ち上げ、その資金調達で3000万ドル（日本円で約45億円！）という巨額の資金を集めたことが発表されました」（https://note.com/2wd/n/ndc6af0813280）
+- 「そして、この壮大なビジョンを実現するために、「1mind」は3000万ドル（日本円で約45億円、1ドル150円換算）という巨額の資金を調達しました」（https://note.com/2wd/n/ndc6af0813280）
+- 「5,001–10,000 employees」（https://www.1mind.com/case-study/hubspot）
+
+## BEIJING JINGDIAO GROUP CO., LTD.（https://en.jingdiao.com/）
+- 「“This is not just another cheap Chinese machine tool; it is phenomenal technology. Some Japanese machine tool companies might be game over.”」（https://note.com/tadah_fujimoto/n/n2dbc99e5f982?hl=en）
+- 「". The micro-machining centers developed by the company were exhibited for the first time at the 31st Japan International Machine Tool Fair (JIMTOF2022), held at Tokyo Big Sight from November 8th to 13th, and are attracting the attention of visitors.」（https://note.com/tadah_fujimoto/n/n2dbc99e5f982?hl=en）
+- 「However, 5-axis MCs are quite common in the Japanese machine tool industry. What captivated visitors at the Beijing Jingdiao demonstration was the fact that it recognized the shape of raw eggs—which are not industrial products and have irregular shapes—one by one, and beautifully machined letters an」（https://note.com/tadah_fujimoto/n/n2dbc99e5f982?hl=en）
+- 「In addition to the structural design of the main body to suppress thermal displacement, everything from the CNC unit to software like CAM, spindles, dust collectors, and tanks are manufactured in-house. According to Vice President David Fan, who visited Japan for JIMTOF, "We have 4,800 employees. Of」（https://note.com/tadah_fujimoto/n/n2dbc99e5f982?hl=en）
+
 ## BEIJING WORLDIA DIAMOND TOOLS CO.,LTD.（https://www.worldiatools.com/）
 - 「JIMTOF2026·展会开幕2026年10月26日至31日，第33届日本国际机」（https://www.worldiatools.com/）
 - 「2026年10月26日至31日，第33届日本国际机床展览会（JIMTOF）在东京有明国际会展中心（Tokyo Big Sight）举办」（https://www.worldiatools.com/news/company-news-981.html）
 - 「沃尔德携多款刀具产品与加工技术方案亮相本次展会，依托这一亚洲机床行业重要平台，与日本及周边区域客户面对面交流，」（https://www.worldiatools.com/news/company-news-981.html）
 - 「One of the first 25 companies listed on the SSE STAR Market in 2019.」（https://www.worldia-tools.com/）
 
+## CASTEK Mechatron Ind. Co., Ltd.（https://www.castek-edmdrill.com/）
+- 「With stable discharge control and consistent performance, the machines deliver reliable drilling accuracy and are exported to Germany, France, the United States, Mexico, Japan, China, Turkey, and India.」（https://www.castek-edmdrill.com/about）
+
 ## CDT - Coborn Diamond Technology（https://coborn.com/）
 - 「Europe, Japan and Korea」（https://coborn.com/）
+
+## E-TECH Machinery Inc（https://www.etechtw.com/）
+- 「Our R&D products resonate with those of Europe, America, and Japan, with a focus on meeting customer and market demands. We closely monitor future industry trends and developments.」（https://www.etechtw.com/company-profile）

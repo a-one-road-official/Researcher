@@ -1,0 +1,1312 @@
+{
+ "name": "Micropsi Industries",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-02T16:13:07.697021+00:00",
+ "official_url": "https://www.micropsi-industries.com/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "5. Seed Round",
+    "value": "23-May-2017    Completed Startup",
+    "url": "https://pitchbook.com/profiles/company/102086-02",
+    "pass": 3
+   },
+   {
+    "label": "3. Seed Round",
+    "value": "11-Mar-2016 $884K $884K  Completed Startup",
+    "url": "https://pitchbook.com/profiles/company/102086-02",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "variance in production",
+    "url": "https://www.micropsi-industries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Robots guided by our AI-vision software, MIRAI, can do tasks that are just not viable with other systems. It performs reliably even with reflective and transparent objects. Not just that, MIRAI is fast and easy to both deploy and adapt to process updates.",
+    "url": "https://www.micropsi-industries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Also no camera calibration, controlled light, or visual-feature predefinition. MIRAI reliably handles variance in real time.",
+    "url": "https://www.micropsi-industries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial robots powered with the MIRAI system can be easily trained and retrained for various production tasks.",
+    "url": "https://www.micropsi-industries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The MIRAI system has been engineered to excel in changing factory conditions, making it more robust and precise than standard computer vision systems.",
+    "url": "https://www.micropsi-industries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Using MIRAI, we have solved a challenge we could not solve with standard automation technologies. All cycle time, accuracy, and performance KPIs have been reached, improving productivity and quality.",
+    "url": "https://www.micropsi-industries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The MIRAI system is available through our knowledgable, reliable integration partners and distribution partners, located throughout Europe. These partners can advise you on how MIRAI will streamline your production tasks. They can also support with the integration of MIRAI into your facility.",
+    "url": "https://www.micropsi-industries.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "micropsi industries is a software company that provides ready-to-use AI systems for industrial robots.",
+    "url": "https://www.micropsi-industries.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "At micropsi industries, we enable automation where automation was previously not viable, making factories more productive, workspaces more ergonomic, and businesses more resilient.",
+    "url": "https://www.micropsi-industries.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our first product,",
+    "url": "https://www.micropsi-industries.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "micropsi industries believes in learning. We take pains to understand our customer needs and feedback, and we relish in finding elegant solutions to tough problems, be they technical, mathematical, strategic, or design-related.",
+    "url": "https://www.micropsi-industries.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Traditional vision solutions struggle with automation tasks common in automotive manufacturing, for instance bolt torquing or picking reflective parts. This is because such tasks are complicated by variance. The MIRAI system enables robots to handle variance, so you can automate process steps otherwise inviable with other systems.",
+    "url": "https://www.micropsi-industries.com/applications/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive manufacturing lines change regularly. A MIRAI setup can be quickly adapted to changes in parts and processes.",
+    "url": "https://www.micropsi-industries.com/applications/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "MIRAI excels in changing factory conditions. It is more robust, flexible, and precise than traditional vision systems.",
+    "url": "https://www.micropsi-industries.com/applications/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Easily adapts to process changes",
+    "url": "https://www.micropsi-industries.com/applications/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "A devoted customer-success team will work with you to set up MIRAI in your factory, deploy the automation solution, and keep it live 24/7. We can also help you to procure any needed hardware for the MIRAI integration, including suitable 2D cameras and edge devices.",
+    "url": "https://www.micropsi-industries.com/applications/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "ZF wanted to automate the process of picking metal rings from a crate and placing them on a conveyor belt. Variance in the position and appearance of the rings, among other complexities, made automating this task with conventional automation solutions unreliable.",
+    "url": "https://www.micropsi-industries.com/mirai-cases/zf-gear-picking",
+    "pass": 1
+   },
+   {
+    "quote": "The rings in the crate shift during transportation, making their positions unpredictable.",
+    "url": "https://www.micropsi-industries.com/mirai-cases/zf-gear-picking",
+    "pass": 1
+   },
+   {
+    "quote": "The form of the crate can vary. Sometimes its sides are not straight. They can be pressed inward, with a deviation of 20–30 mm.",
+    "url": "https://www.micropsi-industries.com/mirai-cases/zf-gear-picking",
+    "pass": 1
+   },
+   {
+    "quote": "In the spring and autumn, the workspace gets direct sunlight. Although a crate’s inside walls are covered with carton paper, one-third of the rings are still directly exposed to sunlight.",
+    "url": "https://www.micropsi-industries.com/mirai-cases/zf-gear-picking",
+    "pass": 1
+   },
+   {
+    "quote": "The surface of the rings can have oil and rust. This creates variance in their visual representation from the robot’s perspective.",
+    "url": "https://www.micropsi-industries.com/mirai-cases/zf-gear-picking",
+    "pass": 1
+   },
+   {
+    "quote": "The variance in the process made automation with standard solutions unviable.",
+    "url": "https://www.micropsi-industries.com/mirai-cases/zf-gear-picking",
+    "pass": 1
+   },
+   {
+    "quote": "2023年6月26日付 Micropsi Industries Press Release（英語）",
+    "url": "https://note.com/robizy/n/n83f56ceb518b",
+    "pass": 3
+   },
+   {
+    "quote": "Press Alt+1 for screen-reader mode, Alt+0 to cancel",
+    "url": "https://www.moomoo.com/ja/news/post/17282322/micropsi-industries-ai-software-mirai-now-compatible-with-fanuc-robots",
+    "pass": 3
+   },
+   {
+    "quote": "BofAによると、Hudson Pacific Propertiesは2028年まで純営業利益（NOI）の成長余地があるものの、実行リスクが懸念される",
+    "url": "https://www.moomoo.com/ja/news/post/17282322/micropsi-industries-ai-software-mirai-now-compatible-with-fanuc-robots",
+    "pass": 3
+   },
+   {
+    "quote": "6:45 PM - 7:00 PM | German Entrepreneurship についての紹介",
+    "url": "https://prtimes.jp/main/html/rd/p/000000012.000086299.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://germanentrepreneurship.typeform.com/to/iGVlRNHs",
+    "url": "https://prtimes.jp/main/html/rd/p/000000012.000086299.html",
+    "pass": 3
+   },
+   {
+    "quote": "イベントの様子は静止画、動画、音声などの形で撮影し、German Entrepreneurship GmbH（またはGerman Entrepreneurship GmbHが認めた代理人）の配布する各種メディアで使用される可能性があります",
+    "url": "https://prtimes.jp/main/html/rd/p/000000012.000086299.html",
+    "pass": 3
+   },
+   {
+    "quote": "German AcceleratorはGerman Entrepreneurship GmbHによって運営され、ドイツ連邦経済・気候変動対策省（BMWK）から資金援助を受けています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000012.000086299.html",
+    "pass": 3
+   },
+   {
+    "quote": "MIRAI is AI-vision software that lets an industrial robot see its workspace through cameras and correct its movements in real time. It does not need CAD data, camera calibration, controlled light or predefined visual features.",
+    "url": "https://www.knottsco.com/manufacturers/micropsi-industries",
+    "pass": 3
+   },
+   {
+    "quote": "Our specialists are trained to help you choose the correct product for your application.",
+    "url": "https://www.knottsco.com/manufacturers/micropsi-industries",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehensive Product Offerings",
+    "url": "https://www.knottsco.com/manufacturers/micropsi-industries",
+    "pass": 3
+   },
+   {
+    "quote": "The company provides a wide range of automation and motion control products, including robotics, pneumatics, and machine vision systems.",
+    "url": "https://www.knottsco.com/manufacturers/micropsi-industries",
+    "pass": 3
+   },
+   {
+    "quote": "Effective Air Preparation Whitepaper",
+    "url": "https://www.knottsco.com/manufacturers/micropsi-industries",
+    "pass": 3
+   },
+   {
+    "quote": "Enhancing Precision & Efficiency in Welding Applications - Optimizing Metalworking Operations with Collaborative Robot (Part 2)",
+    "url": "https://www.knottsco.com/manufacturers/micropsi-industries",
+    "pass": 3
+   },
+   {
+    "quote": "controlling and training industrial robots.",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "hand-eye-coordinated actions for automation of tasks that improve",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "productivity in industrial environments",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "its $30M Series B funding round. The company provides ready-to-use AI systems",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "processes that so far could not be automated.",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "appliances in Europe, are already using MIRAI in their production halls.",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "funding round. Existing investors Project A Ventures and M Ventures also",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "preparatory work is necessary: specialists develop software code line by line to",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "Micropsi’s product MIRAI changes this: Using artificial intelligence, workers are",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "humans to robots. We have not optimized the textbook approach for specific",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "applications but took a radically different approach inspired by how humans",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "is a proven and independent technology that’s working 24/7 in the factories of our",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "already verifiably do what many current startups only promise to develop.”",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "as it performs a task. MIRAI skills are not programs, they are collected intuitions of",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "hired robotics expert Prof. Dominik Bösl as managing director to be in charge of",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "the company’s ambitious technology roadmap. Prof. Bösl previously held",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "automation could tap into a currently locked productivity pool. The",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "opportunity to provide smart capital to deep technology. With a philosophy espousing the",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "importance of relationships and trust, Ahren Innovation Capital provides long-term capital",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "17 April, 2024",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "Adrestia Acquired by Insmed Incorporated, Bringing its Novel Approach to Tackling Intractable Genetic Diseases to Insmed’s Early-Stage Research Portfolio",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "Ahren Leads $30mn Funding Round in Cambridge Epigenetix",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "Micropsi Industries 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/102086-02",
+    "pass": 3
+   },
+   {
+    "quote": "Business/Productivity Software",
+    "url": "https://pitchbook.com/profiles/company/102086-02",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/102086-02",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Automotive manufacturing applications",
+    "url": "https://www.micropsi-industries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our expert engineers work with you to deploy a robust, scalable, MIRAI-powered automation solution in your factory.",
+    "url": "https://www.micropsi-industries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial robots powered with the MIRAI system can be easily trained and retrained for various production tasks.",
+    "url": "https://www.micropsi-industries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The MIRAI system has been engineered to excel in changing factory conditions, making it more robust and precise than standard computer vision systems.",
+    "url": "https://www.micropsi-industries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "micropsi industries is a software company that provides ready-to-use AI systems for industrial robots.",
+    "url": "https://www.micropsi-industries.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "At micropsi industries, we enable automation where automation was previously not viable, making factories more productive, workspaces more ergonomic, and businesses more resilient.",
+    "url": "https://www.micropsi-industries.com/about",
+    "pass": 1
+   },
+   {
+    "quote": ", attaches to and augments industrial robots. Once fitted with MIRAI, a robot can perceive its workspace through cameras and correct its movements where needed as it performs a task. MIRAI has been deployed in manufacturing, and we are now looking into other application fields, like lab automation and logistics.",
+    "url": "https://www.micropsi-industries.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Manufacturing | micropsi industries",
+    "url": "https://www.micropsi-industries.com/applications/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Traditional vision solutions struggle with automation tasks common in automotive manufacturing, for instance bolt torquing or picking reflective parts. This is because such tasks are complicated by variance. The MIRAI system enables robots to handle variance, so you can automate process steps otherwise inviable with other systems.",
+    "url": "https://www.micropsi-industries.com/applications/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "MIRAI is AI-vision software that enables industrial robots to perform automation tasks otherwise considered too complex to solve. The system enables robots to handle variance in position, shape, light, color, and background.",
+    "url": "https://www.micropsi-industries.com/applications/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Traditional vision systems lack robustness and the ability to handle variance. MIRAI excels in changing factory conditions.",
+    "url": "https://www.micropsi-industries.com/applications/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive manufacturing lines change regularly. A MIRAI setup can be quickly adapted to changes in parts and processes.",
+    "url": "https://www.micropsi-industries.com/applications/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Our expert engineers work with you to deploy a reliable, scalable, MIRAI-powered automation solution in your factory.",
+    "url": "https://www.micropsi-industries.com/applications/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "A leading automotive OEM based in North America uses the MIRAI AI-vision software to automate bolt torquing on seating assembly lines.",
+    "url": "https://www.micropsi-industries.com/applications/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "MIRAI excels in changing factory conditions. It is more robust, flexible, and precise than traditional vision systems.",
+    "url": "https://www.micropsi-industries.com/applications/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "A devoted customer-success team will work with you to set up MIRAI in your factory, deploy the automation solution, and keep it live 24/7. We can also help you to procure any needed hardware for the MIRAI integration, including suitable 2D cameras and edge devices.",
+    "url": "https://www.micropsi-industries.com/applications/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Leading US automotive OEM",
+    "url": "https://www.micropsi-industries.com/mirai-cases/zf-gear-picking",
+    "pass": 1
+   },
+   {
+    "quote": "The Knotts Company in Berkeley Heights, NJ supplies MIRAI AI software for industrial robots from micropsi industries to manufacturers in New Jersey, New York and Eastern Pennsylvania.",
+    "url": "https://www.knottsco.com/manufacturers/micropsi-industries",
+    "pass": 3
+   },
+   {
+    "quote": "MIRAI is AI-vision software that lets an industrial robot see its workspace through cameras and correct its movements in real time. It does not need CAD data, camera calibration, controlled light or predefined visual features.",
+    "url": "https://www.knottsco.com/manufacturers/micropsi-industries",
+    "pass": 3
+   },
+   {
+    "quote": "Common MIRAI applications include insertion, end-of-line testing, rack hanging and automotive manufacturing tasks with part or position variance. MIRAI 2 is designed to make deployment across robot fleets easier, and micropsi industries engineers work with you on the deployment.",
+    "url": "https://www.knottsco.com/manufacturers/micropsi-industries",
+    "pass": 3
+   },
+   {
+    "quote": "Micropsi Raises $30M Series B Funding to Scale Industrial Automation With Human Motion Trained Robots - Ahren Innovation Capital",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "Micropsi Raises $30M Series B Funding to Scale Industrial Automation With Human Motion Trained Robots",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "controlling and training industrial robots.",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "productivity in industrial environments",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "for controlling industrial robots to enable the automation of manufacturing",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "hand-eye-coordinated actions in industrial environments. MIRAI is successfully",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "automotive suppliers in the world, and BSH, the largest manufacturer of home",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial robots can compensate for labour shortages and secure supply chains.",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "The manufacturing skills gap in the U.S for example could result in",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "unfilled jobs by 2030. But before factories can put robots into service, a lot of",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "commercial potential of industrial robots, as it allows them to handle complexity",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "is a proven and independent technology that’s working 24/7 in the factories of our",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "MIRAI augments industrial robots. Once configured with MIRAI, a robot arm can",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "array of industrial settings. The ease of use and the fast learning cycle make",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "innovation in robotic automation for manufacturing, with a particular emphasis on",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "include companies such as Isar Aerospace, IQM Quantum Computing, Morpheus Space or",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of an industrial robot control software system designed to perform automation tasks otherwise considered too complex to automate with traditional methods.",
+    "url": "https://pitchbook.com/profiles/company/102086-02",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Manufacturing",
+    "url": "https://pitchbook.com/profiles/company/102086-02",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of an industrial robot control software system designed to perform automation tasks otherwise considered too c",
+    "url": "https://pitchbook.com/profiles/company/102086-02",
+    "pass": 3
+   },
+   {
+    "quote": "Automated Warehouse Research Reports",
+    "url": "https://www.therobotreport.com/micropsi-industries-robot-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Mirai learns movements that are intuitive for humans but challenging for robots, by using imitation and transfer learning to pick up knowledge of motions from humans. With Mirai, industrial robots can now be trained to handle complex tasks in days instead of weeks via programming – enabling a robot to operate in unstructured and unpredictable environments, fast and cost effectively.",
+    "url": "https://www.therobotreport.com/micropsi-industries-robot-control/",
+    "pass": 3
+   },
+   {
+    "quote": "According to Markets and Markets, the industrial robotics market is expected to grow at a CAGR of 9.60 percent to $71.72 billion by 2023. Micropsi Industries is poised to leverage this market opportunity by automating various complex and dexterous tasks on the factory floor, such as plugging cables into the right port.",
+    "url": "https://www.therobotreport.com/micropsi-industries-robot-control/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "A leading automotive OEM based in North America uses the MIRAI AI-vision software to automate bolt torquing on seating assembly lines.",
+    "url": "https://www.micropsi-industries.com/applications/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Leading US automotive OEM",
+    "url": "https://www.micropsi-industries.com/mirai-cases/zf-gear-picking",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本機材 ThaNKs通信 vol.62 日本機材株式会社",
+    "url": "https://www.nihonkizai.co.jp/mailmagazine/NK_vol62_hon.html",
+    "pass": 3
+   },
+   {
+    "quote": "この春、4月23日(火)と24日(水)に、東京都立産業貿易センター浜松町館で開催される本イベントでは、協働ロボットの導入事例や最新の周辺機器など、ここでしか得られない貴重な情報が盛りだくさんです",
+    "url": "https://www.nihonkizai.co.jp/mailmagazine/NK_vol62_hon.html",
+    "pass": 3
+   },
+   {
+    "quote": "Miraiは当初、デンマークUniversal Robots社と日本のファナックのロボット向けに設計されたが、統合ソフトウェア会社の独voraus robotik 社との提携により、コボットや産業用ロボットを含むすべての6軸ロボットやその他のキネマティクスが、光の変化や油、錆などの動的な環境条件に対応できるよう改良された",
+    "url": "https://note.com/robizy/n/n83f56ceb518b",
+    "pass": 3
+   },
+   {
+    "quote": "サンフランシスコ--#AI--Micropsi Industriesは今日、人工知能(AI)に基づくソフトウェアMiraiが現在、日本をリードするロボットや工場自動化サプライヤーFanucおよびその米国子会社Fanuc America製の多くのロボットと互換性があると発表した",
+    "url": "https://www.moomoo.com/ja/news/post/17282322/micropsi-industries-ai-software-mirai-now-compatible-with-fanuc-robots",
+    "pass": 3
+   },
+   {
+    "quote": "国際都市ヨコハマ『世界のトレンドを掴む』シリーズ Vol.3：German Startup Night in Yokohama | CROSSBIE JAPAN 株式会社のプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000012.000086299.html",
+    "pass": 3
+   },
+   {
+    "quote": "【共催】横浜市、CROSSBIE JAPAN 株式会社",
+    "url": "https://prtimes.jp/main/html/rd/p/000000012.000086299.html",
+    "pass": 3
+   },
+   {
+    "quote": "国際都市ヨコハマに住み、働き学ぶからこそ、日本にいながらにして世界のトレンドを知ることができる",
+    "url": "https://prtimes.jp/main/html/rd/p/000000012.000086299.html",
+    "pass": 3
+   },
+   {
+    "quote": "【共催】横浜市、CROSSBIE JAPAN株式会社",
+    "url": "https://prtimes.jp/main/html/rd/p/000000012.000086299.html",
+    "pass": 3
+   },
+   {
+    "quote": "欧州トップクラスのスタートアップ都市ベルリンに拠点を置き、日本と欧州のスタートアップ・エコシステムをつなげるアクセラレーターです",
+    "url": "https://prtimes.jp/main/html/rd/p/000000012.000086299.html",
+    "pass": 3
+   },
+   {
+    "quote": "JETROグローバル・アクセラレーション・ハブ事業や東京XHUBプロジェクトなどを通じて、多くのスタートアップの挑戦や、企業様向けにスタートアップサーチなどの支援をしています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000012.000086299.html",
+    "pass": 3
+   },
+   {
+    "quote": "＜CROSSBIE JAPAN 株式会社 概要＞",
+    "url": "https://prtimes.jp/main/html/rd/p/000000012.000086299.html",
+    "pass": 3
+   },
+   {
+    "quote": "CROSSBIE JAPAN 株式会社は、CROSSBIE UG (本社：ドイツ・ベルリン)の事業子会社です",
+    "url": "https://prtimes.jp/main/html/rd/p/000000012.000086299.html",
+    "pass": 3
+   },
+   {
+    "quote": "・代表者：CEO 山本知佳（ドイツ）、COO 近藤敦（日本代表）",
+    "url": "https://prtimes.jp/main/html/rd/p/000000012.000086299.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "サンフランシスコ--#AI--Micropsi Industriesは今日、人工知能(AI)に基づくソフトウェアMiraiが現在、日本をリードするロボットや工場自動化サプライヤーFanucおよびその米国子会社Fanuc America製の多くのロボットと互換性があると発表した",
+    "url": "https://www.moomoo.com/ja/news/post/17282322/micropsi-industries-ai-software-mirai-now-compatible-with-fanuc-robots",
+    "pass": 3
+   },
+   {
+    "quote": "CROSSBIE JAPAN 株式会社は、CROSSBIE UG (本社：ドイツ・ベルリン)の事業子会社です",
+    "url": "https://prtimes.jp/main/html/rd/p/000000012.000086299.html",
+    "pass": 3
+   },
+   {
+    "quote": "arm through the work task, which then learns and carries out the movements",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "array of industrial settings. The ease of use and the fast learning cycle make",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "Adrestia Acquired by Insmed Incorporated, Bringing its Novel Approach to Tackling Intractable Genetic Diseases to Insmed’s Early-Stage Research Portfolio",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/102086-02",
+    "pass": 3
+   },
+   {
+    "quote": "Micropsi Industries has 62 total employees.",
+    "url": "https://pitchbook.com/profiles/company/102086-02",
+    "pass": 3
+   },
+   {
+    "quote": "What is Micropsi Industries’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/102086-02",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Micropsi Industries is",
+    "url": "https://pitchbook.com/profiles/company/102086-02",
+    "pass": 3
+   },
+   {
+    "quote": "Mergers & Acquisitions",
+    "url": "https://www.therobotreport.com/micropsi-industries-robot-control/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "独 Micropsi Industries 社、AI搭載ロボットコントローラ「Mirai ... — 独 Micropsi Industries 社、AI搭載ロボットコントローラ「Mirai ... note https://note.com > 科学・テクノロジー > ロボット技術",
+    "url": "https://note.com/robizy/n/n83f56ceb518b",
+    "pass": 3
+   },
+   {
+    "quote": "Micropsi Industries のAIソフトウェアMiraiは現在Fanuc Robots ... — Micropsi Industries のAIソフトウェアMiraiは現在Fanuc Robots ... Moomoo https://www.moomoo.com > news > post > micropsi-indus...",
+    "url": "https://www.moomoo.com/ja/news/post/17282322/micropsi-industries-ai-software-mirai-now-compatible-with-fanuc-robots",
+    "pass": 3
+   },
+   {
+    "quote": "AI-Powered Machine Vision for Robots | micropsi industries — AI-Powered Machine Vision for Robots | micropsi industries Micropsi Industries https://www.micropsi-industries.com",
+    "url": "https://www.micropsi-industries.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Micropsi Industries - LinkedIn — Micropsi Industries - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/micropsi-industries/",
+    "pass": 3
+   },
+   {
+    "quote": "AI-Robotics Software Leader Micropsi Industries Becomes ... — AI-Robotics Software Leader Micropsi Industries Becomes ... Business Wire https://www.businesswire.com > home",
+    "url": "https://www.businesswire.com/news/home/20240924536731/en/AI-Robotics-Software-Leader-Micropsi-Industries-Becomes-U.S.-Based-Company",
+    "pass": 3
+   },
+   {
+    "quote": "micropsi industries - The Knotts Company — micropsi industries - The Knotts Company The Knotts Company https://www.knottsco.com > micropsi-...",
+    "url": "https://www.knottsco.com/manufacturers/micropsi-industries",
+    "pass": 3
+   },
+   {
+    "quote": "Tech Jobs at Micropsi Industries | Relocate.me — Tech Jobs at Micropsi Industries | Relocate.me Relocate.me https://relocate.me > micropsi-industries",
+    "url": "https://relocate.me/companies-hiring/micropsi-industries",
+    "pass": 3
+   },
+   {
+    "quote": "Micropsi Industries - Crunchbase Company Profile & Funding — Micropsi Industries - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > micro...",
+    "url": "https://www.crunchbase.com/organization/micropsi-industries",
+    "pass": 3
+   },
+   {
+    "quote": "Micropsi Industries 2026 Company Profile - PitchBook — Micropsi Industries 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/102086-02",
+    "pass": 3
+   },
+   {
+    "quote": "Micropsi Industries raises $6M for robot control software — Micropsi Industries raises $6M for robot control software The Robot Report https://www.therobotreport.com > mi...",
+    "url": "https://www.therobotreport.com/micropsi-industries-robot-control/",
+    "pass": 3
+   },
+   {
+    "quote": "micropsi industries - 2026 Company Profile & Team - Tracxn — micropsi industries - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/micropsi-industries/__YlFnXjiE2ndnt16SdZx-F-2aC3ENnYv01-V4dFxWXvA",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "contact@micropsi-industries.com",
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/102086-02",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "独 Micropsi Industries 社、AI搭載ロボットコントローラ「Mirai ... 独 Micropsi Industries 社、AI搭載ロボットコントローラ「Mirai ... note https://note.com > 科学・テクノロジー > ロボット技術",
+    "url": "https://note.com/robizy/n/n83f56ceb518b",
+    "pass": 3
+   },
+   {
+    "quote": "German company Micropsi Industries expands the application ... Sep 18, 2023 · On June 26, 2023, German company Micropsi Industries announced that it is expanding the application range of its AI-powered robot controller 'Mirai' with the goal of reaching a wider user base.",
+    "url": "https://note.com/robizy/n/n83f56ceb518b?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "独Micropsi Industries社、AI搭載ロボットコントローラ「Mirai」の適用範囲を拡大｜NPO法人ロボットビジネス支援機構",
+    "url": "https://note.com/robizy/n/n83f56ceb518b",
+    "pass": 3
+   },
+   {
+    "quote": "独Micropsi Industries社、AI搭載ロボットコントローラ「Mirai」の適用範囲を拡大",
+    "url": "https://note.com/robizy/n/n83f56ceb518b",
+    "pass": 3
+   },
+   {
+    "quote": "2023年6月26日、独Micropsi Industries社は、AI搭載ロボットコントローラ「Mirai」のより幅広いユーザーの獲得を目指し、適用範囲を拡大すると発表した。",
+    "url": "https://note.com/robizy/n/n83f56ceb518b",
+    "pass": 3
+   },
+   {
+    "quote": "Miraiは当初、デンマークUniversal Robots社と日本のファナックのロボット向けに設計されたが、統合ソフトウェア会社の独voraus robotik 社との提携により、コボットや産業用ロボットを含むすべての6軸ロボットやその他のキネマティクスが、光の変化や油、錆などの動的な環境条件に対応できるよう改良された。Miraiは、搭載されたカメラでタスクと環境を繰り返し示すことで、これらの動きは変化に適応できるスキルに変換され、AIを使ってロボットの動きをリアルタイムで生成。以前は高コストや実現困難だったケーブルの挿入やギアのピッキングなどのタスクの自動化を支援し、複雑なコーディングが不要で柔軟で高性能なロボット動作を提供するとしている。",
+    "url": "https://note.com/robizy/n/n83f56ceb518b",
+    "pass": 3
+   },
+   {
+    "quote": "Miraiは2023年第4四半期初めには、独Kukaのロボットと互換性を持つようになり、その他の協働ロボットや産業用ロボットにも要望に応じて対応するようになる。すでに、自動車部品製造企業の独ZF社、独Siemens Energy社、家電メーカーの独BSH Hausgeräte社といった大手企業は、複雑なオートメーション・タスクにMiraiの能力を活用し、より迅速でコスト効率の高いソリューションを提供しているとのこと。",
+    "url": "https://note.com/robizy/n/n83f56ceb518b",
+    "pass": 3
+   },
+   {
+    "quote": "2023年6月26日付 Micropsi Industries Press Release（英語）",
+    "url": "https://note.com/robizy/n/n83f56ceb518b",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.businesswire.com/news/home/20230626570029/en/Micropsi-Industries%E2%80%99-AI-Powered-Robot-Controller-Is-Now-Hardware-Agnostic",
+    "url": "https://note.com/robizy/n/n83f56ceb518b",
+    "pass": 3
+   },
+   {
+    "quote": "2023年9月6日付 Robotics & Automation（英語）",
+    "url": "https://note.com/robizy/n/n83f56ceb518b",
+    "pass": 3
+   },
+   {
+    "quote": "German company Micropsi Industries expands the application range of its AI-powered robot controller 'Mirai'｜NPO法人ロボットビジネス支援機構",
+    "url": "https://note.com/robizy/n/n83f56ceb518b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "German company Micropsi Industries expands the application range of its AI-powered robot controller 'Mirai'",
+    "url": "https://note.com/robizy/n/n83f56ceb518b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On June 26, 2023, German company Micropsi Industries announced that it is expanding the application range of its AI-powered robot controller 'Mirai' with the goal of reaching a wider user base.",
+    "url": "https://note.com/robizy/n/n83f56ceb518b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mirai was initially designed for robots from Denmark's Universal Robots and Japan's FANUC, but through a partnership with German integration software company voraus robotik, it has been improved so that all 6-axis robots and other kinematics, including cobots and industrial robots, can adapt to dynamic environmental conditions such as changes in light, oil, and rust. By repeatedly demonstrating ta",
+    "url": "https://note.com/robizy/n/n83f56ceb518b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mirai will become compatible with Kuka robots from Germany by the beginning of the fourth quarter of 2023, and will support other collaborative and industrial robots upon request. Major companies such as German automotive parts manufacturer ZF, Siemens Energy, and home appliance manufacturer BSH Hausgeräte are already leveraging Mirai's capabilities for complex automation tasks, providing faster a",
+    "url": "https://note.com/robizy/n/n83f56ceb518b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "June 26, 2023 Micropsi Industries Press Release (English)",
+    "url": "https://note.com/robizy/n/n83f56ceb518b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.businesswire.com/news/home/20230626570029/en/Micropsi-Industries%E2%80%99-AI-Powered-Robot-Controller-Is-Now-Hardware-Agnostic",
+    "url": "https://note.com/robizy/n/n83f56ceb518b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "September 6, 2023 Robotics & Automation (English)",
+    "url": "https://note.com/robizy/n/n83f56ceb518b?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Micropsi Industries (@micropsi) / X Micropsi Industries seeks an automation engineer. We make a first-of-its-kind robot control system that, using machine learning, enables robots to perceive their work environment and adapt to changing conditions.",
+    "url": "https://x.com/micropsi",
+    "pass": 3
+   },
+   {
+    "quote": "Micropsi Industries on X: \"We also sell our MIRAI system to ... Dec 3, 2020 · We also sell our MIRAI system to educational and research institutions that study robotics. When equipped with MIRAI, these institutions can conceive and carry out novel, forward-thinking robotics projects that incorporate out-of-the-box AI. micropsi-industries.com/education-rese…",
+    "url": "https://x.com/micropsi/status/1334448647212249088",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Micropsi Industries - LinkedIn Micropsi Industries - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/micropsi-industries/",
+    "pass": 3
+   },
+   {
+    "quote": "Ronnie Vuine - micropsi industries founder - LinkedIn Ronnie Vuine - micropsi industries founder - LinkedIn LinkedIn https://de.linkedin.com > rvuine",
+    "url": "https://de.linkedin.com/in/rvuine/en",
+    "pass": 3
+   },
+   {
+    "quote": "Gary Jackson - CEO - Micropsi Industries - LinkedIn Gary Jackson - CEO - Micropsi Industries - LinkedIn LinkedIn https://www.linkedin.com > garypjac...",
+    "url": "https://www.linkedin.com/in/garypjackson",
+    "pass": 3
+   },
+   {
+    "quote": "micropsi industries - LinkedIn micropsi industries - LinkedIn LinkedIn https://www.linkedin.com > pulse > m...",
+    "url": "https://www.linkedin.com/pulse/micropsi-industries-ronnie-vuine",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.micropsi-industries.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.micropsi-industries.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.micropsi-industries.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.micropsi-industries.com/applications/automotive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.micropsi-industries.com/mirai-cases/zf-gear-picking",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.micropsi-industries.com/images/669e6410683fc0fb5a212817_240722_Blog_Micropsi_automotive-manufacturing-automation_bolt-torquing.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.micropsi-industries.com/images/669e6410683fc0fb5a212817_240722_Blog_Micropsi_automotive-manufacturing-automation_bolt-torquing.avif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.nihonkizai.co.jp/mailmagazine/NK_vol62_hon.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/robizy/n/n83f56ceb518b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.universal-robots.com/ja/reautomated/the-present-and-future-of-ai-driven-robotics-part-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moomoo.com/ja/news/post/17282322/micropsi-industries-ai-software-mirai-now-compatible-with-fanuc-robots",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nihonkizai.co.jp/mailmagazine/NK_vol62_hon.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.universal-robots.com/ja/reautomated/the-present-and-future-of-ai-driven-robotics-part-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/biz/areareports/2023/556a63de53fa8127.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000012.000086299.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/micropsi-industries/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20240924536731/en/AI-Robotics-Software-Leader-Micropsi-Industries-Becomes-U.S.-Based-Company",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.knottsco.com/manufacturers/micropsi-industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20240924536731/en/AI-Robotics-Software-Leader-Micropsi-Industries-Becomes-U.S.-Based-Company",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://motioncontrolsrobotics.com/about/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/micropsi-industries/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20240924536731/en/AI-Robotics-Software-Leader-Micropsi-Industries-Becomes-U.S.-Based-Company",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://conversight.ai/oem-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/micropsi-industries",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/102086-02",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.therobotreport.com/micropsi-industries-robot-control/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/micropsi-industries/__YlFnXjiE2ndnt16SdZx-F-2aC3ENnYv01-V4dFxWXvA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/robizy/n/n83f56ceb518b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/robizy/n/n83f56ceb518b?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/micropsi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/micropsi/status/1334448647212249088",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/micropsi-industries/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/rvuine/en",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/garypjackson",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/micropsi-industries-ronnie-vuine",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/robizy/n/n83f56ceb518b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/micropsi-industries/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Micropsi Industries 日本 導入",
+   "results": [
+    "https://www.nihonkizai.co.jp/mailmagazine/NK_vol62_hon.html",
+    "https://note.com/robizy/n/n83f56ceb518b",
+    "https://www.universal-robots.com/ja/reautomated/the-present-and-future-of-ai-driven-robotics-part-2/",
+    "https://www.moomoo.com/ja/news/post/17282322/micropsi-industries-ai-software-mirai-now-compatible-with-fanuc-robots",
+    "https://www.jetro.go.jp/invest/investment_environment/success_stories/realtime_robotics.html",
+    "https://www.youtube.com/watch?v=lph93AEBEko",
+    "https://www.icom-giken.com/blog/%E3%83%95%E3%82%A3%E3%82%B8%E3%82%AB%E3%83%ABai%E3%81%AE%E5%B7%A5%E5%A0%B4%E5%B0%8E%E5%85%A5%E3%81%AB%E5%8D%94%E5%83%8D%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%81%AF%E6%9C%89%E5%88%A9%EF%BC%9F%E7%A0%94/",
+    "https://blog.allstarsaas.com/posts/ai-lab-16",
+    "https://www.aperza.com/ja/document/viewer/10008843/10008843/?documentDisplayId=D10100000069737",
+    "https://www.micropsi-industries.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Micropsi Industries 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.nihonkizai.co.jp/mailmagazine/NK_vol62_hon.html",
+    "https://www.universal-robots.com/ja/reautomated/the-present-and-future-of-ai-driven-robotics-part-2/",
+    "https://www.jetro.go.jp/biz/areareports/2023/556a63de53fa8127.html",
+    "https://prtimes.jp/main/html/rd/p/000000012.000086299.html",
+    "https://www.nihonkizai.co.jp/mailmagazine/NK_vol61_hon_(1).html",
+    "https://www.idaten.vc/post/%E3%80%90%E6%B5%B7%E5%A4%96%E3%80%912022%E5%B9%B42%E6%9C%88%EF%BC%88%E5%89%8D%E5%8D%8A%EF%BC%89%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%83%BB%E3%82%82%E3%81%AE%E3%81%AF%E3%81%93%E3%81%B3%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E8%B3%87%E9%87%91%E8%AA%BF%E9%81%94%E9%96%A2%E9%80%A3%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "https://jp.linkedin.com/in/%E7%9C%81%E4%B8%89-%E5%B1%B1%E5%8F%A3-1614701b1",
+    "https://www.micropsi-industries.com/about",
+    "https://www.companyhouse.de/en/micropsi-industries-GmbH-Berlin",
+    "https://www.zoominfo.com/c/micropsi-industries-gmbh/372549755"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 21
+  },
+  {
+   "query": "Micropsi Industries Japan",
+   "results": [
+    "https://www.micropsi-industries.com/",
+    "https://www.linkedin.com/company/micropsi-industries/",
+    "https://www.businesswire.com/news/home/20240924536731/en/AI-Robotics-Software-Leader-Micropsi-Industries-Becomes-U.S.-Based-Company",
+    "https://www.knottsco.com/manufacturers/micropsi-industries",
+    "https://relocate.me/companies-hiring/micropsi-industries",
+    "https://us.mitsubishielectric.com/fa/en/support/technical-support/knowledge-base/getdocument/?docid=3E26SJWH3ZZR-38-3509&id=micropsi-industries",
+    "https://www.youtube.com/c/MicropsiIndustries",
+    "https://www.automation.com/article/micropsi-industries-ai-software-mirai-fanuc-robots",
+    "https://www.youtube.com/watch?v=RzxODQIiRmE",
+    "https://www.micropsi-industries.com/about"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Micropsi Industries manufacturing customer case study",
+   "results": [
+    "https://www.micropsi-industries.com/",
+    "https://www.businesswire.com/news/home/20240924536731/en/AI-Robotics-Software-Leader-Micropsi-Industries-Becomes-U.S.-Based-Company",
+    "https://motioncontrolsrobotics.com/about/case-studies/",
+    "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "https://www.youtube.com/watch?v=oYx1wMsC23M",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.automate.org/vision/case-studies",
+    "https://relocate.me/companies-hiring/micropsi-industries",
+    "https://www.makino.com/resources/content-library/case-study/archive/prince-industries-uses-flexible-manufacturing-system-to-quickly-bring-products-to-market-/624",
+    "https://www.ayladesign.io/work/micropsi-industries"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Micropsi Industries white label OR reseller OR partner program",
+   "results": [
+    "https://www.micropsi-industries.com/",
+    "https://www.linkedin.com/company/micropsi-industries/",
+    "https://www.businesswire.com/news/home/20240924536731/en/AI-Robotics-Software-Leader-Micropsi-Industries-Becomes-U.S.-Based-Company",
+    "https://conversight.ai/oem-partners/",
+    "https://www.agentz.ai/partners",
+    "https://wolfbot.ai/partners",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://pitchbook.com/profiles/company/102086-02",
+    "https://getquantic.com/become-white-label-software-reseller/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Micropsi Industries founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/micropsi-industries",
+    "https://pitchbook.com/profiles/company/102086-02",
+    "https://www.therobotreport.com/micropsi-industries-robot-control/",
+    "https://tracxn.com/d/companies/micropsi-industries/__YlFnXjiE2ndnt16SdZx-F-2aC3ENnYv01-V4dFxWXvA",
+    "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "https://app.dealroom.co/companies/micropsi_industries",
+    "https://www.micropsi-industries.com/blog/micropsi-industries-secures-30m-in-series-b",
+    "https://www.privateequityinternational.com/micropsi-snaps-up-6-08-mln-series-a/",
+    "https://www.businesswire.com/news/home/20240924536731/en/AI-Robotics-Software-Leader-Micropsi-Industries-Becomes-U.S.-Based-Company",
+    "https://compworth.com/company/micropsi-industries"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Micropsi Industries",
+   "results": [
+    "https://note.com/robizy/n/n83f56ceb518b",
+    "https://note.com/robizy/n/n350294eb2595",
+    "https://note.com/kagawatomo/n/n0c50fe4ffbfd",
+    "https://note.com/robizy/n/n83f56ceb518b?hl=en",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/nikkyo/n/n72fbc5c51f5e",
+    "https://note.com/shida_huit/n/n351e0b61240e"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com Micropsi Industries",
+   "results": [
+    "https://x.com/pickful",
+    "https://x.com/konstruktionspr",
+    "https://x.com/micropsi",
+    "https://x.com/micropsi/status/1334448647212249088",
+    "https://x.com/micropsi/status/606828409222778880",
+    "https://x.com/",
+    "https://x.com/derleomartin/status/2077049228480881062",
+    "https://x.com/jessesingal/status/2126001388484268365",
+    "https://x.com/hiscoraline/status/2117883148188909857"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com Micropsi Industries",
+   "results": [
+    "https://www.linkedin.com/company/micropsi-industries/",
+    "https://de.linkedin.com/in/rvuine/en",
+    "https://www.linkedin.com/in/garypjackson",
+    "https://www.linkedin.com/pulse/micropsi-industries-ronnie-vuine",
+    "https://de.linkedin.com/in/alexandrosmantzios",
+    "https://de.linkedin.com/in/r-barragan",
+    "https://de.linkedin.com/in/dominik-welland-324b2394",
+    "https://www.linkedin.com/company/truphysics",
+    "https://www.linkedin.com/in/joe-petramale",
+    "https://de.linkedin.com/in/rvuine"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com Micropsi Industries",
+   "results": [
+    "https://www.facebook.com/a3robotics/",
+    "https://www.facebook.com/projectaberlin/",
+    "https://www.facebook.com/matthew.mesman/",
+    "https://www.facebook.com/innodisk/posts/from-navigating-busy-roads-to-inspecting-production-lines-industries-increasingl/1621013686705142/",
+    "https://www.facebook.com/ChefRoyChoi/photos/d41d8cd9/1383479699820502/",
+    "https://www.facebook.com/AutomationMag/",
+    "https://www.facebook.com/A3motionctrl/",
+    "https://www.facebook.com/61578691719218/posts/meet-cybopal-easy-to-set-up-ready-to-move-designed-to-fit-into-your-lifethe-futu/122188007114956390/",
+    "https://www.facebook.com/micropsiindustries/",
+    "https://www.facebook.com/micropsiindustries/posts/micropsi-industries-seeks-an-automation-engineer-we-make-a-product-called-mirai-/3773605699413547/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Micropsi Industries note 社長",
+   "results": [
+    "https://note.com/robizy/n/n83f56ceb518b",
+    "https://pitchbook.com/profiles/company/102086-02",
+    "https://www.motek-messe.de/en/specials/ai-robotics-with-hand-eye-coordination-maximilian-mutschler-micropsi-industries/",
+    "https://www.universal-robots.com/ja/reautomated/the-present-and-future-of-ai-driven-robotics-part-2/",
+    "https://manuals.plus/m/7b5e65007ad290fc89c2b07d290ae6108516186e6852d5612d493d59b4fa55fc",
+    "https://note.com/kmoriyama/n/n3122af556bcb",
+    "https://note.com/shoji_orihara/n/n5c628cec544a",
+    "https://note.com/micronity",
+    "https://www.micropsi-industries.com/",
+    "https://www.micropsi-industries.com/about"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Micropsi Industries X 投稿",
+   "results": [
+    "https://www.micropsi-industries.com/",
+    "https://www.linkedin.com/company/micropsi-industries/",
+    "https://www.youtube.com/c/MicropsiIndustries",
+    "https://www.youtube.com/watch?v=RzxODQIiRmE",
+    "https://cdn2.hubspot.net/hubfs/13219/Micropsi-New-product-page_220120.pdf",
+    "https://www.therobotreport.com/micropsi-industries-robot-control/",
+    "https://www.metalformingmagazine.com/article/?/pressroom-automation/robotics/micropsi-industries-develops-hardware-agnostic-ai-powered-robot-controller",
+    "https://www.ahreninnovationcapital.com/micropsiseriesb/",
+    "https://x.com/micropsi",
+    "https://x.com/micropsi/status/1334448647212249088"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部31頁・検索12回）"
+ }
+}

@@ -4,23 +4,23 @@
 - 公式URL：https://www.fujiarte.co.jp/（given）
 - 創業年度：創業：1962年（昭和37年）3月（https://fujiarte.co.jp/about/company-overview・1回目）
 - 創業年度：設立：1995年（平成7年）3月（https://fujiarte.co.jp/about/company-overview・1回目）
-- 創業年度：設立：2011年4月1日（https://fujiarte-ssc.jp/information/・3回目）
+- 創業年度：設立：1995年（創業1962年）（https://www.gakujo.ne.jp/campus/company/baseinfo/68585/・3回目）
 - 資本金：5,000万円（連結2億9,804万円）（https://fujiarte.co.jp/about/company-overview・1回目）
 - 資本金：800万円（https://fujiarte.co.jp/about/company-overview・1回目）
 - 資本金：1,000万円（https://fujiarte.co.jp/about/company-overview・1回目）
 - 従業員数：1,000名以上（https://fujiarte.co.jp/・1回目）
 - 従業員数：300名以上（https://fujiarte.co.jp/・1回目）
 - 従業員数：100名以上（https://fujiarte.co.jp/results/case/post-254・1回目）
+- 売上高：561億円（2026年3月期） グループ合計607億円（2026年3月期）（https://www.gakujo.ne.jp/campus/company/baseinfo/68585/・3回目）
 - 売上高：561億円（2026年3月期） グループ合計607億円（2026年3月期）（https://job.mynavi.jp/27/pc/search/corp81695/outline.html・3回目）
 - 売上高：561億円（2026年3月期） 
 グループ合計607億円（2026年3月期）（https://job.mynavi.jp/27/pc/search/corp81695/outline.html・3回目）
-- 売上高：561億円（2026年3月期） グループ合計607億円（2026年3月期）（https://www.gakujo.ne.jp/campus/company/baseinfo/68585/・3回目）
 - 事業内容：総合人材サービス事業 人材派遣事業 人材紹介事業 アウトソーシング事業 労働者派遣事業・労働大臣許可／（派）27-300012 有料職業紹介事業・労働大臣許可／27-ユ-300013（https://fujiarte.co.jp/about/company-overview・1回目）
 - 事業内容：バックオフィス支援事業 データ入力・スキャニングサービス事業（https://fujiarte.co.jp/about/company-overview・1回目）
 - 事業内容：半導体・エッジAI設計開発事業（https://fujiarte.co.jp/about/company-overview・1回目）
 - 代表者：代表取締役社長　平尾　隆志（https://fujiarte.co.jp/about/company-overview・1回目）
 - 代表者：平尾 隆志（https://fujiarte.co.jp/about/csr・1回目）
-- 代表者：代表取締役社長　宮田 信治（https://fujiarte-ssc.jp/information/・3回目）
+- 代表者：代表取締役社長　平尾　隆志（https://www.gakujo.ne.jp/campus/company/baseinfo/68585/・3回目）
 - 株主構成：
   - 「フジアルテ出資会社クロスリンク、Ｗｅｂ人材派遣一括管理システム「ＨＲクロス」を運用開始 | 製造業の人材派遣会社ならフジアルテ」（https://fujiarte.co.jp/topics/post-367・3回目）
   - 「フジアルテ出資会社クロスリンク、Ｗｅｂ人材派遣一括管理システム「ＨＲクロス」を運用開始」（https://fujiarte.co.jp/topics/post-367・3回目）
@@ -63,6 +63,8 @@
 - 料金：
   - 「800万円（グループ資本金 合計 1億6,800万円）」（https://fujiarte-ssc.jp/information/・3回目）
   - 「3,000万円」（https://fujiarte-ssc.jp/information/・3回目）
+  - 「○住宅補助（半額負担）※引越しに関わる費用（荷物移動・交通費）は会社負担」（https://www.gakujo.ne.jp/campus/company/baseinfo/68585/・3回目）
+  - 「5,000万円（グループ連結 2億4,803万円）」（https://www.gakujo.ne.jp/campus/company/baseinfo/68585/・3回目）
   - 「サービス内容、料金体系など、お気軽に」（https://fujiarte.co.jp/topics/post-367・3回目）
   - 「サービスや料金体系など、ご不明点を直接ご相談したい方はこちらから」（https://fujiarte.co.jp/topics/post-367・3回目）
   - 「5,000万円（グループ資本金 2億4,803万円）」（https://job.mynavi.jp/27/pc/search/corp81695/outline.html・3回目）
@@ -71,8 +73,6 @@
   - 「サービスや料金体系など、ご不明点を直接ご相談したい方はこちらから」（https://fujiarte.co.jp/columns/cat/%E6%8E%A1%E7%94%A8%E6%94%B9%E5%96%84・1回目）
   - 「13,490百万円（2019年3月期）」（https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%B8%E3%82%A2%E3%83%AB%E3%83%86・3回目）
   - 「8,323百万円（2019年3月期）」（https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%B8%E3%82%A2%E3%83%AB%E3%83%86・3回目）
-  - 「サービス内容、料金体系など、お気軽に」（https://fujiarte.co.jp/results/case/post-248・1回目）
-  - 「サービスや料金体系など、ご不明点を直接ご相談したい方はこちらから」（https://fujiarte.co.jp/results/case/post-248・1回目）
 - 製造業の顧客：
   - 「フジアルテ株式会社は、1962年創業の製造業に特化した総合人材サービス会社です」（https://fujiarte.co.jp/・1回目）
   - 「2026年11月号（2026年9月データ）1分で分かる！製造業の採用市況」（https://fujiarte.co.jp/・1回目）
@@ -87,6 +87,9 @@
   - 「また、上記の目的に必要な範囲で、当社の関係会社、お取引先などに委託することがあります」（https://fujiarte.co.jp/about/csr・1回目）
   - 「コンプライアンス | 製造業の人材派遣会社ならフジアルテ」（https://fujiarte.co.jp/about/compliance・1回目）
 - 売り方：
+  - 「事業内容は人材派遣・アウトソーシング・人材紹介など！各事業いずれもモノづくりのお客様に対するサービスを行っています」（https://www.gakujo.ne.jp/campus/company/baseinfo/68585/・3回目）
+  - 「そんな方にはぜひ当社セミナーにご参加いただければと思います」（https://www.gakujo.ne.jp/campus/company/baseinfo/68585/・3回目）
+  - 「理念研修、安全衛生研修、ものづくり研修、営業研修、採用研修、生産管理研修等」（https://www.gakujo.ne.jp/campus/company/baseinfo/68585/・3回目）
   - 「全国37拠点と研修センター8か所で、製造派遣・製造請負・人材紹介を行っています」（https://fujiarte.co.jp/・1回目）
   - 「出勤率向上で退職率を改善！「相談しやすい環境」を営業所全体で構築し、定着率を高めた早期フォロー体制の導入事例」（https://fujiarte.co.jp/results/case・1回目）
   - 「全国37の営業拠点と8か所の研修センター」（https://fujiarte.co.jp/about/network・1回目）
@@ -96,9 +99,6 @@
   - 「【営業所・オフィス・採用センター】全国37拠点」（https://job.mynavi.jp/27/pc/search/corp81695/outline.html・3回目）
   - 「◆フィクスコミュニケーション株式会社（営業支援事業、販売促進支援事業）」（https://job.mynavi.jp/27/pc/search/corp81695/outline.html・3回目）
   - 「主な事業は、製造派遣、製造請負、エンジニア派遣、人材紹介である」（https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%B8%E3%82%A2%E3%83%AB%E3%83%86・3回目）
-  - 「◆有料職業紹介事業・労働大臣許可／27-ユ-300013」（https://job.mynavi.jp/27/pc/search/corp81695/outline.html・3回目）
-  - 「当サイトでは利便性向上や閲覧の追跡のためにGoogle・他提携サービスによりCookieが使用されています」（https://fujiarte.co.jp/services/mobility・1回目）
-  - 「当サイトでは利便性向上や閲覧の追跡のためにGoogle・他提携サービスによりCookieが使用されています」（https://fujiarte.co.jp/about・1回目）
 - 採用・人数：
   - 「1989年から本格化した日系ブラジル人雇用と採用No.1の実績を強みに、製造現場の課題を解決します」（https://fujiarte.co.jp/・1回目）
   - 「2026年11月号（2026年9月データ）1分で分かる！製造業の採用市況」（https://fujiarte.co.jp/・1回目）
@@ -127,6 +127,7 @@
   - 「今の社長は2代目」（https://en-hyouban.com/company/10096952335/23/・3回目）
 - 検索結果の抜粋：
   - 「フジアルテ の 社長 と経営方針【代表 : 平尾隆志】の口コミ — フジアルテ の 社長 と経営方針【代表 : 平尾隆志】の口コミ 転職会議 https://jobtalk.jp > ... > 社長と経営方針の口コミ」（https://jobtalk.jp/companies/52053/answers/1031489・3回目）
+  - 「フジアルテ 株式会社 | 『日本の人事部』 — フジアルテ 株式会社 | 『日本の人事部』 日本の人事部 https://jinjibu.jp > ... > 中途採用 > 中途ナビサイト」（https://jinjibu.jp/corporate/CP0004418/・3回目）
   - 「Web人材派遣一括管理システム「HRクロス」を運用開始 — Web人材派遣一括管理システム「HRクロス」を運用開始 フジアルテ https://fujiarte.co.jp > ニュースリリース」（https://fujiarte.co.jp/topics/post-367・3回目）
   - 「グループ一覧 - フジアルテグループ株式会社 — グループ一覧 - フジアルテグループ株式会社 fujiarte-group.co.jp https://fujiarte-group.co.jp > group」（https://fujiarte-group.co.jp/group/・3回目）
   - 「製造業 の人材派遣会社なら フジアルテ — 製造業 の人材派遣会社なら フジアルテ フジアルテ https://fujiarte.co.jp」（https://fujiarte.co.jp/・3回目）
@@ -137,7 +138,6 @@
   - 「フジアルテ と人材サービス業界平均の比較 「社員クチコミ ... — フジアルテ と人材サービス業界平均の比較 「社員クチコミ ... OpenWork https://www.openwork.jp > 人材サービス > フジアルテ」（https://www.openwork.jp/a0910000006Ps97/compa_f/0070/・3回目）
   - 「#8798 決算分析 : フジアルテ 株式会社 第31期決算 当期純利益 ... — #8798 決算分析 : フジアルテ 株式会社 第31期決算 当期純利益 ... 決算公告データ倉庫 https://ryo-nakamura1.hatenablog.jp > その他いろいろ」（https://ryo-nakamura1.hatenablog.jp/entry/2026/01/21/190000_2・3回目）
   - 「フジアルテ 株式会社 — フジアルテ 株式会社 マイナビ https://job.mynavi.jp > corpinfo > doInitSpecialInfoUrl」（https://job.mynavi.jp/27/pc/corpinfo/displayForwardOutsideUrl/doInitSpecialInfoUrl/?optNo=3991247&optPosn=1・3回目）
-  - 「フジアルテ 株式会社の会社情報 - はたらこねっと — フジアルテ 株式会社の会社情報 - はたらこねっと はたらこねっと https://www.hatarako.net > company」（https://www.hatarako.net/company/41761/・3回目）
 - 株主：記載なし（3回確認済み：公式30頁／PDF・画像3件／外部29頁・検索12回）
 - 許認可：記載なし（3回確認済み：公式30頁／PDF・画像3件／外部29頁・検索12回）
 
@@ -205,18 +205,18 @@
   - 「株式会社にて、当社が指名する者 1 名を候補者とした取締役選任議案を提出いただく予定」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20240517500753/140120240517500753.pdf・3回目）
   - 「（１） 名称 ＮＩＳＳＯホールディングス株式会社」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20240517500753/140120240517500753.pdf・3回目）
 - 料金：
-  - 「2. 日総工産の平均年収487.7万円は「内勤1,424人」の平均」（https://note.com/careercompass_c/n/n62bf98b42ad8・3回目）
-  - 「2026年3月期の有価証券報告書から、日総工産の平均年収（1,424人、40.9歳、487.7万円）が載るようになりました」（https://note.com/careercompass_c/n/n62bf98b42ad8・3回目）
-  - 「有価証券報告書に出てくる3つの「平均」（持株会社21人の726.8万円、日総工産1,424人の487.7万円、製造スタッフ約1.9万人は非公表）を分解し、誰の数字なのかを図で整理しました」（https://note.com/careercompass_c/n/n62bf98b42ad8・3回目）
-  - 「「上場企業で安定しているから」「平均年収が700万円以上と聞いた」といった答えは、持株会社と日総工産の数字を取り違えているため、深掘りで崩れます」（https://note.com/careercompass_c/n/n62bf98b42ad8・3回目）
-  - 「上場しているのは持株会社のＮＩＳＳＯホールディングスで、日総工産の平均年収487.7万円は工場で働く約1.9万人を含まない内勤1,424人の平均です」（https://note.com/careercompass_c/n/n62bf98b42ad8・3回目）
-  - 「上場しているのは持株会社のＮＩＳＳＯホールディングスで、日総工産の平均年収487.7万円は工場で働く約1.9万人を含まない内勤1,424人の平均です」（https://note.com/careercompass_c/n/n13d94374e31d・3回目）
-  - 「上場しているのは持株会社のＮＩＳＳＯホールディングスで、日総工産の平均年収487.7万円は工場で働く約1.9…」（https://note.com/careercompass_c/m/me09cee416768・3回目）
-  - 「トラックのエンジン製造！高時給1,900円！月収例43万円以上！稼ぎたい方、必見！」（https://jobhouse.jp/factory/columns/1181・3回目）
-  - 「1R寮費が永年無料！（年間60万円相当お得♪）」（https://jobhouse.jp/factory/columns/1181・3回目）
-  - 「（５） 資本金 2,016 百万円」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20240517500753/140120240517500753.pdf・3回目）
-  - 「15,333 百万円」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20240517500753/140120240517500753.pdf・3回目）
-  - 「連結総資産 31,354 百万円」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20240517500753/140120240517500753.pdf・3回目）
+  - 「2,015百万円（2021年3月31日現在）」（https://jobhouse.jp/factory/columns/1105・3回目）
+  - 「実際にどんな寮にどのくらいの費用で住むことができるのか、覗いてみましょう」（https://jobhouse.jp/factory/columns/1105・3回目）
+  - 「寮費は地域によっても異なりますが、6万円ほどが相場です」（https://jobhouse.jp/factory/columns/1105・3回目）
+  - 「かかったとしても高くて2万円ほど」（https://jobhouse.jp/factory/columns/1105・3回目）
+  - 「会社負担(0円)or自己負担(2～5万円)」（https://jobhouse.jp/factory/columns/1105・3回目）
+  - 「0円、2～5万円」（https://jobhouse.jp/factory/columns/1105・3回目）
+  - 「★寮費無料/ 入社特典最大80万円相当支給/ 未経験でも月収35万円可/ 半導体製造の求人での一例★」（https://jobhouse.jp/factory/columns/1105・3回目）
+  - 「★入社特典90万円相当/ 高月収30万円/ 寮費無料/ マシンオペレーター・検査の求人での一例★」（https://jobhouse.jp/factory/columns/1105・3回目）
+  - 「入社特典60万円/ 初年度年収520万円以上/ トヨタ自動車でハイブリッド車の製造」（https://jobhouse.jp/factory/columns/1105・3回目）
+  - 「で固定費を抑え、食事も食堂メニューを利用するなどして生活している方で、1年で300万円ほど貯める方は多くいらっしゃいます」（https://jobhouse.jp/factory/columns/1105・3回目）
+  - 「固定月給25.8万円＋...」（https://jobhouse.jp/factory/columns/1105・3回目）
+  - 「【【製造未経験OK】片手で持てる工具を使ったアルミパーツの組立】<日勤・寮費無料>12月入社で特典30万円！！ 高時給1500円です◎」（https://jobhouse.jp/factory/columns/1105・3回目）
 - 製造業の顧客：
   - 「お取引先様のニーズや仕様を把握し、独自の教育ノウハウと訓練施設を使って人を育て、長年積み上げてきた管理体制とキャリアパスで人を活かし、現場の「ひとづくり力」と「ものづくり力」を必要なレベルに高めます」（https://www.nisso.co.jp/service/contract/・1回目）
   - 「弊社の製造請負は、お取引先様と共に価値を創り出すビジネスモデルであり、例えば設備管理と融合した一貫サービスの導入により、さらにプラスの効果が期待できます」（https://www.nisso.co.jp/service/contract/・1回目）
@@ -244,19 +244,20 @@
   - 「製造業・エンジニアの人材派遣・紹介・請負の日総工産」（https://www.nisso.co.jp/service/bpo/・1回目）
   - 「ものづくりを支える8つのソリューションを活用事例でご紹介」（https://www.nisso.co.jp/service/case/・1回目）
 - 採用・人数：
-  - 「日総工産の情報は、持株会社のＮＩＳＳＯホールディングスの有価証券報告書と決算資料、中期経営計画、統合報告書、日総工産の採用サイトと工場求人ナビ、各種の求人票に散らばっています」（https://note.com/careercompass_c/n/n62bf98b42ad8・3回目）
-  - 「応募先は日総工産やグループ各社で、本社・営業所の中途求人はグループ各社の分も同じ採用サイトにまとまっています」（https://note.com/careercompass_c/n/n62bf98b42ad8・3回目）
-  - 「そこで、日総工産（ＮＩＳＳＯホールディングスと日総グループ各社）への中途転職に特化した「企業研究＆転職戦略ガイド 2027年度版」を作成しました」（https://note.com/careercompass_c/n/n62bf98b42ad8・3回目）
-  - 「本社・営業所で働く営業・労務管理・採用・管理部門の方と、製造現場で働く方（技能社員・契約社員）の両方を想定し、雇用区分ごとに書き分けています」（https://note.com/careercompass_c/n/n62bf98b42ad8・3回目）
-  - 「しかし、彼らはその後、別の派遣会社を通じても採用されにくくなるという厳しい現実に直面しました」（https://note.com/switching_jobs/n/nd24c651ae710・3回目）
-  - 「【面接対策】不採用になる人の共通点と、合格を勝ち取る「たった一つ」のコツ」（https://note.com/switching_jobs/n/nd24c651ae710・3回目）
-  - 「「お金を貯めて〇〇がしたい」という、具体的で泥臭い理由の方が、工場側は安心して採用します」（https://note.com/switching_jobs/n/nd24c651ae710・3回目）
-  - 「最短で採用を勝ち取り、稼ぎ始める」（https://note.com/switching_jobs/n/nd24c651ae710・3回目）
-  - 「心に、採用領域におけるコンサルティング＆ソリューションカンパニーとして成長してまい」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20240517500753/140120240517500753.pdf・3回目）
-  - 「サービス業や卸売 ・ 小売業の大手企業様を中心に、 採用課題解決を提供する事で成長を進め」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20240517500753/140120240517500753.pdf・3回目）
-  - 「育成を通じた高品質な製造派遣 ・ 製造請負を行っており、 当社が目指すお客様の採用課題解」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20240517500753/140120240517500753.pdf・3回目）
-  - 「弊社を介さずに応募すると、経歴やスキルが応募要項に見合わず、不採用になってしまう人でも、現場での活躍を評価されて派遣先の直接雇用社員になるケースがあります」（https://hrbc.porters.jp/magazine/special_detail/id=573・3回目）
+  - 「#夏採用 ＃秋採用 ＃冬採用 #内々定まで最短2週間」（https://job.mynavi.jp/27/pc/search/corp65057/outline.html・3回目）
+  - 「コーポレート職は、採用・労務管理・企業への提案・キャリア支援に関わる総合職」（https://job.mynavi.jp/27/pc/search/corp65057/outline.html・3回目）
+  - 「＜採用から、安心して働ける毎日まで＞」（https://job.mynavi.jp/27/pc/search/corp65057/outline.html・3回目）
+  - 「・応募者の良さを見つけ、入社を支える採用の仕事」（https://job.mynavi.jp/27/pc/search/corp65057/outline.html・3回目）
+  - 「人材の採用や育成、配置、職場づくりまで支えることで、技術も現場も力を発揮できる」（https://job.mynavi.jp/27/pc/search/corp65057/outline.html・3回目）
+  - 「当社の育成と採用スタイル「寄り添うこと」を大切にしています」（https://job.mynavi.jp/27/pc/search/corp65057/outline.html・3回目）
+  - 「■（１）採用・応募者対応」（https://job.mynavi.jp/27/pc/search/corp65057/outline.html・3回目）
+  - 「【採用拠点】▼採用担当が駐在拠点としているオフィスです」（https://job.mynavi.jp/27/pc/search/corp65057/outline.html・3回目）
+  - 「過去3年間の新卒採用者数（男女別）」（https://job.mynavi.jp/27/pc/search/corp65057/outline.html・3回目）
+  - 「過去3年間の新卒採用者数・」（https://job.mynavi.jp/27/pc/search/corp65057/outline.html・3回目）
+  - 「マンパワーグループ(株)（M-Shine）【M-Shine 事務職採用コース】」（https://job.mynavi.jp/27/pc/search/corp65057/outline.html・3回目）
+  - 「４．採用〜就業」（https://jobhouse.jp/factory/columns/1105・3回目）
 - 発言：
+  - 「工場関係で出てくる代表的な雇用形態名称これに含まれるもの、別の名称正社員フルタイム正社員、短時間正社員、正職員契約社員アルバイト、パートタイマー（パート）、嘱託社員、期間工派遣社員派遣労働者、登録型派遣、無期雇用派遣、紹介予定派遣正社員について正社員は一般には無期雇用を前提としたフルタイム勤務の労働者を指します」（https://jobhouse.jp/factory/columns/1105・3回目）
   - 「「なぜUTではなく日総工産か」を、規模や利益率ではなく「育成」と「雇用の形」で語るための比較表と、志望動機の型を収録しています」（https://note.com/careercompass_c/n/n62bf98b42ad8・3回目）
   - 「：上場会社・代表者・資本金・従業員・平均年収を並べ、どの数字が誰のものかを整理しました」（https://note.com/careercompass_c/n/n62bf98b42ad8・3回目）
   - 「鼠家和彦さん（ティーペック株式会社 代表取締役社長 兼 CEO）：」（https://service.jinjibu.jp/article/detl/innovator/1149/・3回目）
@@ -268,8 +269,8 @@
   - 「（３） 代表者の役職・氏名 代表取締役 米田 光宏」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20240517500753/140120240517500753.pdf・3回目）
   - 「清水 竜一インタビュー【PORTERS MAGAZINE】人材紹介・人材派遣管理システム」（https://hrbc.porters.jp/magazine/special_detail/id=573・3回目）
   - 「日総工産の清水社長は、製造業の現在や今後をどのように見ているのか」（https://hrbc.porters.jp/magazine/special_detail/id=573・3回目）
-  - 「豊田営業所長、取締役生産事業本部長、 常務取締役、取締役副社長を経て 2004年代表取締役社長に就任」（https://hrbc.porters.jp/magazine/special_detail/id=573・3回目）
 - 検索結果の抜粋：
+  - 「工場派遣の寮ってどんな感じ？メリット・デメリットって？日 ... — 工場派遣の寮ってどんな感じ？メリット・デメリットって？日 ... バイトル https://www.baitoru.com > ... > 派遣の仕事探し > 日総工産」（https://www.baitoru.com/contents/list/detail/id=4331・3回目）
   - 「日総工産 /1Qの 売上高 としては上場来過去最高 — 日総工産 /1Qの 売上高 としては上場来過去最高 ログミーFinance https://finance.logmi.jp > articles」（https://finance.logmi.jp/articles/377242・3回目）
   - 「日総工産 (株)【生産技術エンジニア・プロダクト職コース】 — 日総工産 (株)【生産技術エンジニア・プロダクト職コース】 マイナビ https://job.mynavi.jp > search > corp226291 > outline」（https://job.mynavi.jp/27/pc/search/corp226291/outline.html・3回目）
   - 「スタッフ インタビュー | 工場・製造業の求人・お仕事・派遣 ... — スタッフ インタビュー | 工場・製造業の求人・お仕事・派遣 ... 工場求人ナビ https://www.717450.net > interview」（https://www.717450.net/interview/・3回目）
@@ -281,9 +282,8 @@
   - 「日総工産 給与をご紹介！ジョブハウスなら給与体系がわかる！ — 日総工産 給与をご紹介！ジョブハウスなら給与体系がわかる！ ジョブハウス https://jobhouse.jp > ... > 工場で働くコツ・ルール」（https://jobhouse.jp/factory/columns/1105・3回目）
   - 「日総工産 株式会社 派遣事業 の給与 - Indeed (インディード) — 日総工産 株式会社 派遣事業 の給与 - Indeed (インディード) Indeed https://jp.indeed.com > cmp > salaries」（https://jp.indeed.com/cmp/%E6%97%A5%E7%B7%8F%E5%B7%A5%E7%94%A3%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E6%B4%BE%E9%81%A3%E4%BA%8B%E6%A5%AD/salaries・3回目）
   - 「日総工産社長 無類の現場好き、ユーザー目線で人材供給 — 日総工産社長 無類の現場好き、ユーザー目線で人材供給 日本経済新聞 https://www.nikkei.com > article」（https://www.nikkei.com/article/DGXZQOUC04BG20U1A101C2000000/・3回目）
-  - 「日総工産 (株)【研究開発エンジニア職コース】 - マイナビ — 日総工産 (株)【研究開発エンジニア職コース】 - マイナビ マイナビ https://job.mynavi.jp > search > corp294748 > outline」（https://job.mynavi.jp/27/pc/search/corp294748/outline.html・3回目）
-- 株主：記載なし（3回確認済み：公式30頁／PDF・画像1件／外部27頁・検索12回）
-- 従業員数：記載なし（3回確認済み：公式30頁／PDF・画像1件／外部27頁・検索12回）
+- 株主：記載なし（3回確認済み：公式30頁／PDF・画像1件／外部28頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式30頁／PDF・画像1件／外部28頁・検索12回）
 
 ## 株式会社PLEX
 - 公式URL：https://plex.co.jp/（given）
@@ -303,7 +303,7 @@
 - 許認可：13-ユ-312160（https://remedy-tokyo.co.jp/media/3942/・3回目）
 - 代表者：黒﨑 俊（https://plex.co.jp/news/sakumiru-purchase-ai/・1回目）
 - 代表者：黒﨑 俊（https://plex.co.jp/news/ewri-report-5/・1回目）
-- 代表者：黒﨑 俊（https://plex.co.jp/news/sakumiru-4000/・1回目）
+- 代表者：大野 紘也（https://remedy-tokyo.co.jp/media/3942/・3回目）
 - 株主構成：
   - 「また、ＮＡＬ社は、日本の親会社から承認を得る課程でのサポートも必要としていました」（https://www.plantemoran.com/explore-our-thinking/case-studies/jbs-nal-replaces-multiple-erp-systems-with-plex-manufacturing-cloud・3回目）
   - 「このシステム選定作業においての難題は、日本の親会社から承認を得ることでした」（https://www.plantemoran.com/explore-our-thinking/case-studies/jbs-nal-replaces-multiple-erp-systems-with-plex-manufacturing-cloud・3回目）
@@ -344,6 +344,10 @@
   - 「サクミルは、従業員数50名規模以下の中小建設業を中心に導入が拡大している、建設業に特化したクラウド型の現場管理・工事管理・経営管理サービスです」（https://plex.co.jp/news/sakumiru-4000/・1回目）
   - 「M&A仲介事業立ち上げ2年目として、過去の上場記録を超える6.2億円の売上を突破」（https://plex.co.jp/recruit/biz-planning/・1回目）
 - 料金：
+  - 「Plex・Embyの料金は2026年12月2日に再確認）／」（https://arigatonas.com/nas-mediaserver-plex-jellyfin-emby/・3回目）
+  - 「：Plex Pass（月額$6.99〜）かRemote Watch Pass（月額$2.99〜）が要る（管理者がPlex Passなら共有相手は不要」（https://arigatonas.com/nas-mediaserver-plex-jellyfin-emby/・3回目）
+  - 「ただし外出先で動画を観るには、Plex Pass（月額$6.99〜）かRemote Watch Pass（月額$2.99〜）が必要（管理者がPlex Passなら共有相手は不要）」（https://arigatonas.com/nas-mediaserver-plex-jellyfin-emby/・3回目）
+  - 「同日、Plexの有料が必要な場面の記述をまとめと弱みでも本文に揃え、旧永久ライセンス価格を$119.99に訂正しました」（https://arigatonas.com/nas-mediaserver-plex-jellyfin-emby/・3回目）
   - 「日系大手自動車部品メーカーがクラウド型ERPを導入し、業務効率の向上と大幅なシステム費用の削減を実現しました | Our Insights | Plante Moran」（https://www.plantemoran.com/explore-our-thinking/case-studies/jbs-nal-replaces-multiple-erp-systems-with-plex-manufacturing-cloud・3回目）
   - 「日系大手自動車部品メーカーがクラウド型ERPを導入し、業務効率の向上と大幅なシステム費用の削減を実現しました」（https://www.plantemoran.com/explore-our-thinking/case-studies/jbs-nal-replaces-multiple-erp-systems-with-plex-manufacturing-cloud・3回目）
   - 「そこでプラントモラン日系企業部の日英語バイリンガルチームが、日本本社役員向けに PLEX システム導入計画書から導入プロジェクトの日程表と費用見積、また PLEX システム導入前のシステム環境精査の結果報告を含む説明資料一式を作成し、ＮＡＬ社経営陣を支援した結果、無事本社にて承認を得ることが出来ました」（https://www.plantemoran.com/explore-our-thinking/case-studies/jbs-nal-replaces-multiple-erp-systems-with-plex-manufacturing-cloud・3回目）
@@ -352,10 +356,6 @@
   - 「この記事では、3サービスを価格・機能・NAS対応状況などの観点で徹底比較し、あなたの用途に合った選び方をわかりやすく解説します」（https://arigatonas.com/nas-mediaserver-plex-jellyfin-emby/・3回目）
   - 「Plex・Jellyfin・Embyそれぞれの特徴と料金（」（https://arigatonas.com/nas-mediaserver-plex-jellyfin-emby/・3回目）
   - 「2026年7月のPlex価格改定を反映」（https://arigatonas.com/nas-mediaserver-plex-jellyfin-emby/・3回目）
-  - 「月額サブスクなしで大量のコンテンツを一元管理できる」（https://arigatonas.com/nas-mediaserver-plex-jellyfin-emby/・3回目）
-  - 「2025年4月と2026年6〜7月に段階的な価格改定」（https://arigatonas.com/nas-mediaserver-plex-jellyfin-emby/・3回目）
-  - 「があり、現在の料金は下記のとおりです（1USD＝150円換算）」（https://arigatonas.com/nas-mediaserver-plex-jellyfin-emby/・3回目）
-  - 「月額：$6.99（約1,050円）」（https://arigatonas.com/nas-mediaserver-plex-jellyfin-emby/・3回目）
 - 製造業の顧客：
   - 「日系大手自動車部品メーカーがクラウド型ERPを導入し、業務効率の向上と大幅なシステム費用の削減を実現しました | Our Insights | Plante Moran」（https://www.plantemoran.com/explore-our-thinking/case-studies/jbs-nal-replaces-multiple-erp-systems-with-plex-manufacturing-cloud・3回目）
   - 「日系大手自動車部品メーカーがクラウド型ERPを導入し、業務効率の向上と大幅なシステム費用の削減を実現しました」（https://www.plantemoran.com/explore-our-thinking/case-studies/jbs-nal-replaces-multiple-erp-systems-with-plex-manufacturing-cloud・3回目）
@@ -409,6 +409,10 @@
   - 「続いて、各事業を牽引する3名の事業責任者と2025年新卒の代表メンバーから、メッセージが贈られました」（https://note.com/plex/n/na1b33c4db749・3回目）
   - 「代表 黒﨑さんから一人ひとりに内定証書が手渡され、内定者はそれぞれ決意表明を行いました」（https://note.com/plex/n/na1b33c4db749・3回目）
 - 検索結果の抜粋：
+  - 「企業情報 - 株式会社プレックス — 企業情報 - 株式会社プレックス 株式会社プレックス https://plex.co.jp > about」（https://plex.co.jp/about/・3回目）
+  - 「株式会社プレックスの第19期決算公告の決算・財務情報 — 株式会社プレックスの第19期決算公告の決算・財務情報 prtimes.com https://prtimes.com > finance > settlement」（https://prtimes.com/finance/6470001004633/settlement/168393・3回目）
+  - 「Case Studies | Rockwell Automation | Plex | US — Case Studies | Rockwell Automation | Plex | US Rockwell Automation https://plex.rockwellautomation.com > ...」（https://plex.rockwellautomation.com/en-us/case-studies.html・3回目）
+  - 「Use cases of Plex in the manufacturing industry | Rockwell ... — Use cases of Plex in the manufacturing industry | Rockwell ... LinkedIn https://www.linkedin.com > posts > ro...」（https://www.linkedin.com/posts/rockwell-automation_use-cases-of-plex-in-the-manufacturing-industry-activity-7113130318596857856-jn9J・3回目）
   - 「大林組、豪州建築大手のMultiplex社を子会社化 - 建設通信新聞 — 大林組、豪州建築大手のMultiplex社を子会社化 - 建設通信新聞 建設通信新聞Digital https://www.kensetsunews.com > 新着ニュース > 【速報】」（https://www.kensetsunews.com/sokuho/1247662・3回目）
   - 「プレックスQ&A｜事業・年収・働き方についてよくある質問 — プレックスQ&A｜事業・年収・働き方についてよくある質問 株式会社プレックス https://plex.co.jp > story > plex-faq」（https://plex.co.jp/story/plex-faq/・3回目）
   - 「Motus Integrated Technologies ケーススタディ | Plex | US — Motus Integrated Technologies ケーススタディ | Plex | US Rockwell Automation https://plex.rockwellautomation.com > ... > ケーススタディ」（https://plex.rockwellautomation.com/ja-jp/case-studies/motus-integrated-technologies-unites-global-manufacturing-plants-plex.html・3回目）
@@ -417,13 +421,8 @@
   - 「【独占記事】プレックス黒崎 社長 へ インタビュー 前編 ... — 【独占記事】プレックス黒崎 社長 へ インタビュー 前編 ... unique-box.jp https://unique-box.jp > 企業研究記事」（https://unique-box.jp/corporate-research/plex-kurosaki/・3回目）
   - 「ハウスベック・ピクルスは家族経営ビジネスを Plex に託してい ... — ハウスベック・ピクルスは家族経営ビジネスを Plex に託してい ... Rockwell Automation https://plex.rockwellautomation.com > ja-jp > videos > wh...」（https://plex.rockwellautomation.com/ja-jp/videos/why-hausbeck-pickles-trusts-plex-with-brand-name.html・3回目）
   - 「Toyotetsu、プラントモランの支援により北米で PLEX システム ... — Toyotetsu、プラントモランの支援により北米で PLEX システム ... Plante Moran https://www.plantemoran.com > news > 2019/05 > plante-...」（https://www.plantemoran.com/get-to-know/news/2019/05/plante-moran-assists-toyotetsu-go-live-with-plex-systems-in-north-america?lang=ja・3回目）
-  - 「Plex IPO Timeline and Financing Details - Forge Global — Plex IPO Timeline and Financing Details - Forge Global Forge Global https://forgeglobal.com > plex_ipo」（https://forgeglobal.com/plex_ipo/・3回目）
-  - 「映画や番組をオンラインで無料で見よう - Plex — 映画や番組をオンラインで無料で見よう - Plex Plex https://watch.plex.tv > ...」（https://watch.plex.tv/ja・3回目）
-  - 「売上96億円まで成長したプレックス、新卒採用の強化に向けて ... — 売上96億円まで成長したプレックス、新卒採用の強化に向けて ... 株式会社プレックス https://plex.co.jp > ニュース」（https://plex.co.jp/news/newgraduate-recruitment-ad-2026/・3回目）
-  - 「株式会社プレックスの第22期決算公告の決算・財務情報 — 株式会社プレックスの第22期決算公告の決算・財務情報 prtimes.com https://prtimes.com > finance > settlement」（https://prtimes.com/finance/6470001004633/settlement/316971・3回目）
-- 株主：記載なし（3回確認済み：公式22頁／PDF・画像0件／外部32頁・検索12回）
-- 売上高：記載なし（3回確認済み：公式22頁／PDF・画像0件／外部32頁・検索12回）
-- 許認可：記載なし（3回確認済み：公式22頁／PDF・画像0件／外部32頁・検索12回）
+- 株主：記載なし（3回確認済み：公式22頁／PDF・画像0件／外部35頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式22頁／PDF・画像0件／外部35頁・検索12回）
 
 ## 株式会社R4
 - 公式URL：https://www.r-4.co.jp/（given）
@@ -1056,6 +1055,9 @@
   - 「：月額固定型と従量課金型が主流で、両方を組み合わせたハイブリッド型も多い」（https://willof-partner.co.jp/blog/rpo-cost/・3回目）
   - 「：人材紹介の手数料は理論年収の30〜35%程度が一般的」（https://willof-partner.co.jp/blog/rpo-cost/・3回目）
 - 製造業の顧客：
+  - 「研修の実施はもちろんですが、内勤の社員も入社後６カ月～１年の間、コールセンターや製造工場などで現場を経験することが当社ならではの特長として挙がります」（https://hrbc.porters.jp/magazine/special_detail/id=1131・3回目）
+  - 「現在は、特定技能外国人を製造業、介護、外食産業などに紹介することがメインですが、今後は、宿泊、運送業（トラック、バス、タクシー）、航空、鉄道などへ領域を広げていきたいと考えています」（https://hrbc.porters.jp/magazine/special_detail/id=1131・3回目）
+  - 「――御社は常に顧客ファーストで事業戦略を立てられるのだと、お話を聞いて感じました」（https://hrbc.porters.jp/magazine/special_detail/id=1131・3回目）
   - 「火力発電所に使用されるガスタービン部品は高い技術力から、ゼネラル・エレクトリック（GE）社や三菱重工業など名だたる企業を取引先に持ち、自動ドアの自社ブランドも好調な製造業のグループ企業です」（https://www.nihon-ma.co.jp/news/20261027_6089-24/・3回目）
   - 「後継者のいない製造業を譲り受けながら成長を果たしています」（https://www.nihon-ma.co.jp/news/20261027_6089-24/・3回目）
   - 「■家電メーカー販売 人材派遣・紹介・業務委託」（https://job.mynavi.jp/28/pc/search/corp220143/outline.html・3回目）
@@ -1065,9 +1067,6 @@
   - 「スムーズな運営と顧客満足度の向上に効果的なサービスです」（https://it-trend.jp/callcenter_outsourcing/21387/price・3回目）
   - 「製造・工場向け人材サービス総合ガイド | ウィルオブ・ワーク - Powered by イプロスものづくり」（https://pr.mono.ipros.com/willof-work/product/detail/2001570525/・3回目）
   - 「当資料では、当社が提供する製造・工場における人材サービス」（https://pr.mono.ipros.com/willof-work/product/detail/2001570525/・3回目）
-  - 「当社は1997年の創業当初から専門性を磨いてきた製造工場向けの」（https://pr.mono.ipros.com/willof-work/product/detail/2001570525/・3回目）
-  - 「製造業界の人材・現場運営のお悩みや当社が選ばれ続ける理由、」（https://pr.mono.ipros.com/willof-work/product/detail/2001570525/・3回目）
-  - 「工場人材不足時代の採用戦略・若手人材の確保と定着を成功させるポイント」（https://pr.mono.ipros.com/willof-work/product/detail/2001570525/・3回目）
 - 売り方：
   - 「【参加無料】11月18日（水）愛知県・名古屋市にて外国人材の採用・定着セミナーを開催 入国前6か月の専門教育で受け入れの準備を整える3者連携モデルを紹介」（https://willof-work.co.jp/・1回目）
   - 「ただ人材を紹介して終わりという会社に依頼した場合、」（https://willof-work.co.jp/corp/case/1413/・1回目）
@@ -1111,6 +1110,7 @@
   - 「採用代行の費用相場は？ 料金 体系・依頼範囲別の目安と ... — 採用代行の費用相場は？ 料金 体系・依頼範囲別の目安と ... 株式会社ウィルオブ・パートナー https://willof-partner.co.jp > お役立ちコラム」（https://willof-partner.co.jp/blog/rpo-cost/・3回目）
   - 「ウィルオブ ワーク とは？ | 評判や 料金 プラン・特徴を解説 — ウィルオブ ワーク とは？ | 評判や 料金 プラン・特徴を解説 ミツモア https://meetsmore.com > ... > 人材派遣サービスの比較」（https://meetsmore.com/products/willof-work-temporary-staffing・3回目）
   - 「お給料について｜株式会社 ウィルオブ ・ ワーク — お給料について｜株式会社 ウィルオブ ・ ワーク ウィルオブ https://willof.jp > ... > お給料について」（https://willof.jp/works/guide/manual/mnl_salary/・3回目）
+  - 「株式会社 ウィルオブ ・ ワーク の年収・給料 - キャリビー — 株式会社 ウィルオブ ・ ワーク の年収・給料 - キャリビー キャリビー https://career-be.jp > companies > salary」（https://career-be.jp/companies/c-85540608b784529c/salary・3回目）
   - 「【 ウィルオブ 】ゼロからたよれる、お仕事選び。｜求人検索 ... — 【 ウィルオブ 】ゼロからたよれる、お仕事選び。｜求人検索 ... ウィルオブ https://willof.jp」（https://willof.jp/・3回目）
   - 「改善 事例 | ウィルオブ ・ ワーク 法人サイト — 改善 事例 | ウィルオブ ・ ワーク 法人サイト 株式会社ウィルオブ・ワーク https://willof-work.co.jp > corp > improvement_case」（https://willof-work.co.jp/corp/improvement_case/・3回目）
   - 「株式会社 ウィルオブ ・ ワーク の企業情報 - キャリタス就活 — 株式会社 ウィルオブ ・ ワーク の企業情報 - キャリタス就活 キャリタス就活 https://job.career-tasu.jp > corp」（https://job.career-tasu.jp/corp/00070735/・3回目）
@@ -1119,9 +1119,8 @@
   - 「【 ウィルオブ ・ ワーク 】営業求人 | 株式会社ウィルグループ — 【 ウィルオブ ・ ワーク 】営業求人 | 株式会社ウィルグループ HRMOS https://hrmos.co > pages > willgroup > jobs」（https://hrmos.co/pages/willgroup/jobs/30000002・3回目）
   - 「社員 インタビュー 04 梅澤 隆宏さん - ウィルオブ ・チャレンジ — 社員 インタビュー 04 梅澤 隆宏さん - ウィルオブ ・チャレンジ ウィルオブ・チャレンジ https://willof-challenge.co.jp > インタビュー一覧」（https://willof-challenge.co.jp/interview/umezawa/・3回目）
   - 「株式会社 ウィルオブ ・ ワーク の求人・企業情報 - Daijob.com — 株式会社 ウィルオブ ・ ワーク の求人・企業情報 - Daijob.com Daijob.com https://www.daijob.com > jobs > company」（https://www.daijob.com/jobs/company/18235・3回目）
-  - 「ウィルオブ 工場求人 — ウィルオブ 工場求人 ウィルオブ工場求人 https://willof-kojo.jp」（https://willof-kojo.jp/・3回目）
-- 株主：記載なし（3回確認済み：公式30頁／PDF・画像7件／外部30頁・検索12回）
-- 代表者：記載なし（3回確認済み：公式30頁／PDF・画像7件／外部30頁・検索12回）
+- 株主：記載なし（3回確認済み：公式30頁／PDF・画像7件／外部31頁・検索12回）
+- 代表者：記載なし（3回確認済み：公式30頁／PDF・画像7件／外部31頁・検索12回）
 
 ## 株式会社エフエム広島
 - 公式URL：https://www.hfm.jp/（given）
@@ -1239,7 +1238,7 @@
   - 「営業情報 | 広島FM 【公式】 — 営業情報 | 広島FM 【公式】 hfm.jp https://hfm.jp > company > sales」（https://hfm.jp/company/sales/・3回目）
   - 「radiko(ラジコ) | 広島FM がスマホやPCで今すぐ聴ける - radiko — radiko(ラジコ) | 広島FM がスマホやPCで今すぐ聴ける - radiko radiko https://radiko.jp > index > HFM」（https://radiko.jp/index/HFM/・3回目）
   - 「6月のゲスト インタビュー 記事 広島 テレビ放送株式会社 代表 ... — 6月のゲスト インタビュー 記事 広島 テレビ放送株式会社 代表 ... hfm.jp https://hfm.jp > topics」（https://hfm.jp/topics/26724/・3回目）
-- 許認可：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 許認可：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
 
 ## 株式会社ジンジブ
 - 公式URL：https://jinjib.co.jp/（given）
@@ -1785,25 +1784,28 @@
 - 公式URL：https://www.meitec.co.jp/（given）
 - 創業年度：創業：1974年7月17日（https://www.meitec.co.jp/about/company・1回目）
 - 創業年度：設立：2023年4月3日（https://www.meitec.co.jp/about/company・1回目）
-- 創業年度：創業：1974年7月17日（https://www.meitec.co.jp/company/overview.html・1回目）
+- 創業年度：設立：1974年 （ 昭和 49年） 7月17日 （株式会社名古屋技術センター）（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+- 株主：日本生命保険 相互会社 5.30% 明治安田生命保険 相互会社 5.22% CREDIT SUISSE SECURITIES(USA)LLC SPCL. FOR EXCL. BEN 3.16% JP MORGAN CHASE BANK 385632 2.94% THE BANK OF NEW YORK MELLON 140044 2.64% GOLDMAN,SACHS& CO.REG 1.89% （2017年3月31日現在）（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+- 株主：株式会社メイテックグループホールディングス（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
 - 株主：持株数(千株) 持株比率(%)（https://www.meitecgroup-holdings.com/ja/ir/stock/basic.html・3回目）
-- 株主：9,240 12,252 12,343 12,740 15,051（https://www.meitecgroup-holdings.com/ja/ir/finance/highlight.html・3回目）
+- 資本金：50億円（2022年3月31日現在）（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+- 資本金：8億円（2023年10月1日現在） [ 1 ]（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
 - 資本金：8億円（https://www.meitec.co.jp/company/overview.html・1回目）
-- 資本金：8億円（https://job.mynavi.jp/27/pc/search/corp72008/outline.html・3回目）
+- 従業員数：連結：13,319人 （2025年3月31日現在）（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
 - 従業員数：8,202名（2026年3月31日現在） グループ連結：13,190名（2026年3月31日現在）（https://www.meitec.co.jp/company/overview.html・1回目）
 - 従業員数：■メイテック単体／8,202名 ■グループ連結／13,190名 （2026年3月末時点）（https://job.mynavi.jp/27/pc/search/corp72008/outline.html・3回目）
-- 従業員数：■メイテック単体／8,202名 
-■グループ連結／13,190名 （2026年3月末時点）（https://job.mynavi.jp/27/pc/search/corp72008/outline.html・3回目）
+- 売上高：連結：1330億68百万円 単体：924億86百万円 （2025年3月期）（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+- 売上高：956億8200万円 （2026年3月期） [ 2 ]（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
 - 売上高：956億82百万円（2026年3月期） グループ連結：1,376億86百万円（2026年3月期）（https://www.meitec.co.jp/company/overview.html・1回目）
-- 売上高：■メイテック単体／956億8千2百万円（2026年3月期） ■グループ連結／1,376億8千6百万円（2026年3月期）（https://job.mynavi.jp/27/pc/search/corp72008/outline.html・3回目）
-- 売上高：■メイテック単体／956億8千2百万円（2026年3月期） 
-■グループ連結／1,376億8千6百万円（2026年3月期）（https://job.mynavi.jp/27/pc/search/corp72008/outline.html・3回目）
-- 事業内容：AWS、GC、Oracle VM VirtualBox、MS Azure（https://www.meitec.co.jp/service/solutions.html・1回目）
-- 事業内容：エンジニアリングソリューション事業 （機械設計、電気・電子設計、ソフトウェア開発、 ケミカルエンジニアリング、解析・評価） 労働者派遣事業許可番号「派 14-303487」（https://www.meitec.co.jp/company/overview.html・1回目）
-- 事業内容：メイテックは、 お客さま企業の設計・開発業務において「人と技術」のサービスで、お客さまに最適な課題解決策を提供しています。 ◆提供している技術分野 機械設計、電気・電子、制御、IT、化学、複合技術 ◆活躍している製品分野 モビリティー、ロボット、航空・宇宙、半導体・LSI、産業用機械、電気・電子機器、素材、エネルギー・プラント、システム、医療、ゲーム、鉄道、次世代技術… ■メイテックの4つの特徴■ -------------------- １｜豊富な選択肢≪大手・優良メーカーで経験を積める≫ -------------------- 製品・技術分野の枠を超えて、多種多様な技術を習得することができます。 専門性が広がれば、活躍のフィールドも拡大。 できることから一歩ずつ着実にステップアップし、常に時代の先端を走り続けることができます。 -------------------- ２｜教育・研修≪業界一の講座数を誇る研修プログラム≫ -------------------- 626講座の社内研修を用意。充実した研修設備や最新機材を活用し、 継続的に技術力を向上させています。 --------（https://job.mynavi.jp/27/pc/search/corp72008/outline.html・3回目）
+- 事業内容：グループ会社の経営管理等（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+- 事業内容：技術者派遣事業 エンジニアリングソリューション事業 グローバル事業 キャリアサポート事業（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+- 事業内容：ハイエンドエンジニアによる製造業の設計・開発部門への派遣サービスを主軸として、幅広いフェーズの技術者を派遣している。（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+- 代表者：上村正人 （代表取締役社長 メイテックグループCEO）（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+- 代表者：関口晃介 （代表取締役社長）（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
 - 代表者：代表取締役社長　関口 晃介（https://www.meitec.co.jp/company/overview.html・1回目）
-- 代表者：代表取締役社長　関口 晃介（https://job.mynavi.jp/27/pc/search/corp72008/outline.html・3回目）
 - 株主構成：
+  - 「1991年2月8日上場」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「1987年上場の企業」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
   - 「上場企業および優良中堅企業約1,300社」（https://www.meitec.co.jp/about/company・1回目）
   - 「名古屋証券取引所第2部上場」（https://www.meitec.co.jp/about/history・1回目）
   - 「東京証券取引所 第2部上場」（https://www.meitec.co.jp/about/history・1回目）
@@ -1814,21 +1816,19 @@
   - 「(株)アドテックプラズマテクノロジー【東証スタンダード市場上場】」（https://job.mynavi.jp/27/pc/search/corp72008/outline.html・3回目）
   - 「私たちメイテックグループは、全社員がつながり合い、エンジニア価値を起点とした「社員価値」「顧客価値」「株主価値」「社会価値」の5つの価値を持続的に向上させるため、「目指すべき姿」を定め取り組んでいます」（https://www.meitec.co.jp/company/index.html・1回目）
   - 「上場企業および優良中堅企業約1,300社」（https://www.meitec.co.jp/company/overview.html・1回目）
-  - 「メイテックグループは、事業を通じて、経営資源(人・技術・情報)を社会的に共有することにより、エンジニア、社員、顧客、株主、社会と共に生き、共に繁栄していきます」（https://www.meitec.co.jp/company/principal.html・1回目）
-  - 「4) 株主価値」（https://www.meitec.co.jp/company/principal.html・1回目）
 - 創業年度：
   - 「創業：1974年7月17日」（https://www.meitec.co.jp/about/company・1回目）
   - 「設立：2023年4月3日」（https://www.meitec.co.jp/about/company・1回目）
+  - 「1974年に設立し、1987年に人材派遣業界で初めて株式を公開している」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「- シニアエンジニア特定派遣会社「メイテックEX（ｲｰｴｯｸｽ）」を設立」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「1974年設立の企業」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「2023年設立の日本企業」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
   - 「※ 株式会社メイテックは2023年10月1日の持株会社体制への移行にともない、新たに設立となりました（詳しくは「メイテックの沿革」をご覧ください）」（https://www.meitec.co.jp/about/company・1回目）
   - 「（1985年に株式会社ジエクスに社名変更）を設立」（https://www.meitec.co.jp/about/history・1回目）
   - 「そのために、1974 年の創業以来、50年の事業活動を通じて、」（https://www.meitec.co.jp/company/gtmi5c000000832o-att/meitec_companyprofile_20261026.pdf・2回目）
   - 「創業以来50年間、私たちメイテックは「技術の核心」といえる部分を情熱を持って切り拓き、重要な仕事を託される醍醐味を通じて、エンジニア一人ひとりがプロフェッショナルとしての価値を高めています」（https://www.meitec.co.jp/・1回目）
   - 「創業以来45年間、私たちメイテックは「技術の核心」といえる部分を情熱を持って切り拓き、重要な仕事を託される醍醐味を通じて、エンジニア一人ひとりがプロフェッショナルとしての価値を高めています」（https://www.meitec.co.jp/service/index.html・1回目）
   - 「メイテックは、創業以来延べ4,000社、常時約1,400社の製造業の皆さまとの取引実績を持ち、無期雇用のエンジニアに対して｢プロのエンジニア集団｣として常にキャリアアップを支援しながら、ハイエンド領域の設計・開発支援を行うことで、製造業の皆さまの高度化するニーズに、派遣および受託形態でお応えしています」（https://www.meitec.co.jp/service/solutions.html・1回目）
-  - 「※株式会社メイテックは2023年10月1日の持株会社体制への移行にともない、新たに設立となりました(メイテックの沿革は」（https://www.meitec.co.jp/company/overview.html・1回目）
-  - 「メイテックの設立以来目指し続けてきたことであり、現在もグループで掲げる経営理念です」（https://www.meitec.co.jp/company/principal.html・1回目）
-  - 「株式会社名古屋技術センターを設立」（https://www.meitec.co.jp/company/overview/history.html・1回目）
-  - 「（1985年に株式会社ジエクスに社名変更）を設立」（https://www.meitec.co.jp/company/overview/history.html・1回目）
 - 売上・規模：
   - 「国内主要都市 約50拠点」（https://www.meitec.co.jp/about/company・1回目）
   - 「売上高や社員数などについては「会社案内を見る」（PDF）をご覧ください」（https://www.meitec.co.jp/about/company・1回目）
@@ -1841,22 +1841,25 @@
   - 「グローバル事業の大幅成長（東南アジア・台湾・中国に拠点）」（https://note.com/kabutabi2000/n/n05d4c5e87818・3回目）
   - 「：2026年12月期に売上高555億円、営業利益57億円、経常利益58億円、親会社株主に帰属する当期純利益38億円、」（https://note.com/kabutabi2000/n/n05d4c5e87818・3回目）
   - 「今回、解析をメインに担当する機械設計エンジニアと、マイクロ風車の設計をメインに担当する機械設計エンジニアの2名に対する2時間程度のインタビューでした」（https://note.com/challenergy/n/ne62e8fd0d8be・3回目）
-  - 「株式会社メイテック（英文社名：MEITEC CORPORATION）」（https://www.meitec.co.jp/about/company・1回目）
+  - 「：日比野克彦デザイン時代の名古屋本社外観の」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
 - 料金：
-  - 「956億82百万円（2026年3月期）」（https://www.meitec.co.jp/about/company・1回目）
-  - 「グループ連結：1,376億86百万円（2026年3月期）」（https://www.meitec.co.jp/about/company・1回目）
-  - 「（傷病手当金や出産手当金を計算するときもこの標準報酬月額が基礎となります）」（https://www.meitec-kenpo.jp/member/outline/fee.html・3回目）
-  - 「ただし、年度の累計額で573万円が上限となります」（https://www.meitec-kenpo.jp/member/outline/fee.html・3回目）
-  - 「令和8年度 保険料月額表」（https://www.meitec-kenpo.jp/member/outline/fee.html・3回目）
-  - 「令和7年度 保険料月額表」（https://www.meitec-kenpo.jp/member/outline/fee.html・3回目）
-  - 「標準報酬月額は被保険者資格を取得するときに決まりますが、毎年見直しが行われます」（https://www.meitec-kenpo.jp/member/outline/fee.html・3回目）
-  - 「その年の4月、5月、6月の報酬をもとに、原則として全被保険者の標準報酬月額が7月1日現在で決め直されます」（https://www.meitec-kenpo.jp/member/outline/fee.html・3回目）
-  - 「決め直された標準報酬月額は、9月1日から翌年8月31日まで適用されます」（https://www.meitec-kenpo.jp/member/outline/fee.html・3回目）
-  - 「昇給等により固定的賃金に変動があり、連続した3ヵ月間に受けた報酬の平均月額が2等級以上変わる場合は決め直されます」（https://www.meitec-kenpo.jp/member/outline/fee.html・3回目）
-  - 「各保険料は、標準報酬月額および標準賞与額に各保険料率を乗じて決められます」（https://www.meitec-kenpo.jp/member/outline/fee.html・3回目）
-  - 「一般保険料は、主に健康保険の給付を行う財源となる保険料ですが、高齢者の医療を支援する費用をまかなうための財源にもなっています」（https://www.meitec-kenpo.jp/member/outline/fee.html・3回目）
+  - 「連結：1330億68百万円」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「単体：924億86百万円」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「連結：188億30百万円」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「単体：145億99百万円」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「連結：189億11百万円」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「単体：146億14百万円」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「連結：127億40百万円」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「単体：102億53百万円」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「連結：487億76百万円」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「956億8200万円」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「159億3300万円」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「159億8500万円」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
 - 製造業の顧客：
   - 「自動車メーカーや精密機器メーカー等の工場の作業環境と製品の浄化、保護のために粉塵やダストを排除する機能製品、省人省力化の製品を開発、提供しています」（https://www.mayteck.co.jp/case/precisioninstrumentormachine/%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%80%E3%82%B9%E3%83%88%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81%E3%83%8D%E3%83%83%E3%83%88/・3回目）
+  - 「）は、機械系、電気・電子系、マイコンソフト系、IT系、化学系の設計・開発技術者を正社員として雇用し、常時1,000社・延べ4,000社の日本の大手製造業に技術者を派遣する」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「技術者を「期間の定めのない労働契約」で雇用して、製造業にサービスを提供（いわゆるアウトソーシング）する際に「派遣サービス」という業務契約形態をとっている無期雇用型派遣会社」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「ハイエンドエンジニアによる製造業の設計・開発部門への派遣サービスを主軸として、幅広いフェーズの技術者を派遣している」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
   - 「2018年にメイテックへ新卒入社した桐林遼さんは、医療機器の生産工場で評価や設備の保守、デジタル化に携わり、現在は3Dモデルを使ったシミュレーション環境の開発に取り組んでいます」（https://www.meitec.co.jp/interview/kiribayashi-r・1回目）
   - 「以前は、工場で実際の装置を触りながら仕事をしていました」（https://www.meitec.co.jp/interview/kiribayashi-r・1回目）
   - 「医療機器メーカーの生産工場で、生産技術の部門に配属されました」（https://www.meitec.co.jp/interview/kiribayashi-r・1回目）
@@ -1865,9 +1868,6 @@
   - 「メイテックのエンジニアが向き合うのは、日本を代表する大手メーカーから成長著しいスタートアップ企業まで、多彩な開発現場です」（https://www.meitec.co.jp/recruit/numbers・1回目）
   - 「単なる技術スキルの習得にとどまらず、顧客の課題を聴き出す「人間力」を磨く研修まで」（https://www.meitec.co.jp/recruit/career・1回目）
   - 「顧客の課題を捉える力、チームを動かす力など専門技術を軸にしたプロフェッショナルスキルを磨いていく」（https://www.meitec.co.jp/recruit/career・1回目）
-  - 「自動車・電機メーカーのリストラ・人員整理が下請けの派遣ニーズに波及」（https://note.com/kabutabi2000/n/n05d4c5e87818・3回目）
-  - 「大手製造業の幅広い技術ニーズに応えられる量的な競争優位を確立している」（https://note.com/kabutabi2000/n/n05d4c5e87818・3回目）
-  - 「主要顧客（製造業）の研究開発投資縮小リスク」（https://note.com/kabutabi2000/n/n05d4c5e87818・3回目）
 - 売り方：
   - 「アルプス技研 2025/12期予想：売上527億円(+5.7%)、営業利益54億円(+4.7%)、純利益37億円(+0.6%)」（https://note.com/kabutabi2000/n/n05d4c5e87818・3回目）
   - 「メイテックHD 2026/3期：売上1,376.86億円(+3.5%)、営業利益199.03億円(+5.7%)、純利益150.51億円(+18.1%)」（https://note.com/kabutabi2000/n/n05d4c5e87818・3回目）
@@ -1895,6 +1895,11 @@
   - 「メイテックへの入社・採用や、」（https://www.meitec.co.jp/recruit・1回目）
   - 「メイテックへの入社・採用や、」（https://www.meitec.co.jp/interview/kiribayashi-r・1回目）
 - 発言：
+  - 「（代表取締役社長 メイテックグループCEO）」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「であるが、1996年に同社代表取締役社長を解任される」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「付で、長年にわたり代表取締役社長を務めた西本甲介に代わり、取締役執行役員の國分秀世が代表取締役社長に昇格した」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「2026年1月より経営を刷新し、関口晃介が代表取締役社長に昇格した」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
+  - 「メイテック新社長に國分取締役昇格、生え抜きのエンジニア出身 西本氏は会長職へ」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
   - 「桐林 遼｜電気・電子エンジニア｜産業用機械｜インタビュー｜株式会社メイテック」（https://www.meitec.co.jp/interview/kiribayashi-r・1回目）
   - 「白橋 愛祐美｜マイコンシステムエンジニア｜AI・IoT・データサイエンス｜インタビュー｜株式会社メイテック」（https://www.meitec.co.jp/interview/shirahashi-a・1回目）
   - 「さまざまな開発に携わるメイテックのエンジニアが語る、仕事の面白さと、ともに働く仲間のこと」（https://www.meitec.co.jp/about・1回目）
@@ -1902,14 +1907,11 @@
   - 「メイテックのエンジニアが向き合うのは、日本を代表する大手メーカーから成長著しいスタートアップ企業まで、多彩な開発現場です」（https://www.meitec.co.jp/recruit/numbers・1回目）
   - 「鼠家和彦さん（ティーペック株式会社 代表取締役社長 兼 CEO）：」（https://service.jinjibu.jp/article/detl/innovator/1539/3/・3回目）
   - 「代表の鼠家和彦さんは、長年勤めた金融業界から「大切なものは健康」という...」（https://service.jinjibu.jp/article/detl/innovator/1539/3/・3回目）
-  - 「山口 明｜電気・電子エンジニア｜医療用機器｜インタビュー｜株式会社メイテック」（https://www.meitec.co.jp/interview/yamaguchi-a・1回目）
-  - 「今回メイテック社が運営するエンジニアのキャリアを応援するメディア「fabcross forエンジニア」に、「働き方」や「キャリア形成」の事例紹介したいと、弊社機械設計エンジニアの若手社員インタビューが行われました」（https://note.com/challenergy/n/ne62e8fd0d8be・3回目）
-  - 「今回は、そのインタビューの様子と、インタビュアーのメイテック様に「チャレナジーの印象」について逆質問した際の様子についての記事をお届けします」（https://note.com/challenergy/n/ne62e8fd0d8be・3回目）
-  - 「１．メイテック社による社員インタビューの様子」（https://note.com/challenergy/n/ne62e8fd0d8be・3回目）
-  - 「今回、解析をメインに担当する機械設計エンジニアと、マイクロ風車の設計をメインに担当する機械設計エンジニアの2名に対する2時間程度のインタビューでした」（https://note.com/challenergy/n/ne62e8fd0d8be・3回目）
 - 検索結果の抜粋：
   - 「導入事例 - 株式会社メイテック — 導入事例 - 株式会社メイテック mayteck.co.jp https://www.mayteck.co.jp > スーパーダストキャッチネット」（https://www.mayteck.co.jp/case/precisioninstrumentormachine/%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%80%E3%82%B9%E3%83%88%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81%E3%83%8D%E3%83%83%E3%83%88/・3回目）
   - 「食品工場 - 株式会社メイテック — 食品工場 - 株式会社メイテック mayteck.co.jp https://www.mayteck.co.jp > case > foodfactory」（https://www.mayteck.co.jp/case/foodfactory/・3回目）
+  - 「(株) メイテック 【技術職コース】の会社概要 | マイナビ2028 — (株) メイテック 【技術職コース】の会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp72008 > outline」（https://job.mynavi.jp/28/pc/search/corp72008/outline.html・3回目）
+  - 「株式会社 メイテック キャスト東京営業所（株式会社 ... - エン派遣 — 株式会社 メイテック キャスト東京営業所（株式会社 ... - エン派遣 エン派遣 https://haken.en-japan.com > 派遣会社をさがす」（https://haken.en-japan.com/c_573/・3回目）
   - 「グループ会社 - メイテック — グループ会社 - メイテック 株式会社メイテック https://www.meitec.co.jp > company > group」（https://www.meitec.co.jp/company/group.html・3回目）
   - 「メイテック GHD【9744】の大 株主 - バフェット・コード — メイテック GHD【9744】の大 株主 - バフェット・コード バフェット・コード https://www.buffett-code.com > mainshareholder」（https://www.buffett-code.com/company/9744/mainshareholder・3回目）
   - 「会社概要｜ メイテック ～エンジニアリングソリューション ... — 会社概要｜ メイテック ～エンジニアリングソリューション ... 株式会社メイテック https://www.meitec.co.jp > company > overview」（https://www.meitec.co.jp/company/overview.html・3回目）
@@ -1918,15 +1920,7 @@
   - 「製品領域からソリューションを探す - メイテック — 製品領域からソリューションを探す - メイテック 株式会社メイテック https://www.meitec.co.jp > service > product」（https://www.meitec.co.jp/service/product.html・3回目）
   - 「令和7年度 株式会社 メイテック フィルダーズ 派遣事業運営情報 ... — 令和7年度 株式会社 メイテック フィルダーズ 派遣事業運営情報 ... メイテックフィルダーズ PDF https://www.m-fielders.co.jp > cms > pdf > margin」（https://www.m-fielders.co.jp/cms/pdf/margin/01_utsunomiya_margin.pdf・3回目）
   - 「トップメッセージ｜ メイテック ～エンジニアリング ... — トップメッセージ｜ メイテック ～エンジニアリング ... 株式会社メイテック https://www.meitec.co.jp > sustainability > greeting」（https://www.meitec.co.jp/sustainability/greeting/index.html・3回目）
-  - 「【 メイテック社長 國分 秀世から社員への ... - Instagram — 【 メイテック社長 國分 秀世から社員への ... - Instagram Instagram https://www.instagram.com > ...」（https://www.instagram.com/p/CPj8ve0DAx0/・3回目）
-  - 「株式会社 メイテック の事業内容・強み・将来性 - キャリビー — 株式会社 メイテック の事業内容・強み・将来性 - キャリビー キャリビー https://career-be.jp > 企業から探す > 株式会社メイテック」（https://career-be.jp/companies/c-bbeaf5a03582803f/business・3回目）
-- 株主：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部26頁・検索12回）
-- 資本金：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部26頁・検索12回）
-- 従業員数：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部26頁・検索12回）
-- 売上高：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部26頁・検索12回）
-- 事業内容：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部26頁・検索12回）
-- 許認可：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部26頁・検索12回）
-- 代表者：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部26頁・検索12回）
+- 許認可：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部28頁・検索12回）
 
 ## 株式会社リクルート（ジョブズリサーチセンター）
 - 公式URL：https://jbrc.recruit.co.jp/（given）

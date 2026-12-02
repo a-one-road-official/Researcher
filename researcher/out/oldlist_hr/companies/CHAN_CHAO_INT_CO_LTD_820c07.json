@@ -1,0 +1,338 @@
+{
+ "name": "CHAN CHAO INT. CO .LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T16:53:37.977810+00:00",
+ "official_url": "https://www.chanchao.com.tw/en/contact.asp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "Taiwan Industrial Exhibitions",
+    "url": "https://www.chanchao.com.tw/en/contact.asp",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact Us - Chan Chao Exhibition Hall",
+    "url": "https://www.chanchao.com.tw/en/contact.asp",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.chanchao.com.tw/en/contact.asp",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://exhibitionsvoice.com/organizer/chan-chao-international-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pack.org.tw/web/vendor/vendor_in.jsp?dm_no=DM1576547606890&subdm_no=DM1576547730585&sp_no=SP1574670145468&lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japanese.prm-taiwan.com/com/ChanChao.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incham.vn/members-incham/associate/chan-chao-intl-co-ltd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/chan-chao-international-co-ltd-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.2exhibitions.com/author/chan-chao-international-co-ltd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pack.org.tw/web/vendor/vendor_in.jsp?dm_no=DM1576547606890&subdm_no=DM1576547730585&sp_no=SP1574670145468&lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.2exhibitions.com/author/chan-chao-international-co-ltd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exhibitionsvoice.com/organizer/chan-chao-international-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pack.org.tw/web/vendor/vendor_in.jsp?dm_no=DM1576547606890&subdm_no=DM1576547730585&sp_no=SP1574670145468&lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/@CHANCHAO-IMC",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/chan-chao-international-co-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/chan-chao-international-co-ltd-profile_b5901886f65683f2",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://contactout.com/company/Chan-Chao-International-Co-Ltd-91495",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TW/Chan_Chao_International_Co_Ltd__Chan_Chao_International_Co_Ltd__en_7203067.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CHAN CHAO INT. CO .LTD. 日本 導入",
+   "results": [
+    "https://www.chanchao.com.tw/en/",
+    "https://exhibitionsvoice.com/organizer/chan-chao-international-co-ltd",
+    "https://www.pack.org.tw/web/vendor/vendor_in.jsp?dm_no=DM1576547606890&subdm_no=DM1576547730585&sp_no=SP1574670145468&lang=en",
+    "https://japanese.prm-taiwan.com/com/ChanChao.html",
+    "https://www.emis.com/php/company-profile/TW/Chan_Chao_International_Co_Ltd__Chan_Chao_International_Co_Ltd__en_7203067.html",
+    "https://qiplume.com/jp/org/chan-chao-international-co-ltd",
+    "https://www.chanchao.com.tw/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CHAN CHAO INT. CO .LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://incham.vn/members-incham/associate/chan-chao-intl-co-ltd/",
+    "https://www.linkedin.com/company/chan-chao-international-co-ltd-",
+    "https://www.chanchao.com.tw/en/companyBrand.asp",
+    "https://www.2exhibitions.com/author/chan-chao-international-co-ltd/",
+    "https://www.hawaexpo.com/chan-chao-international-co-ltd/",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.pack.org.tw/web/vendor/vendor_in.jsp?dm_no=DM1576547606890&subdm_no=DM1576547730585&sp_no=SP1574670145468&lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CHAN CHAO INT. CO .LTD. Japan",
+   "results": [
+    "https://www.chanchao.com.tw/en/",
+    "https://www.pack.org.tw/web/vendor/vendor_in.jsp?dm_no=DM1576547606890&subdm_no=DM1576547730585&sp_no=SP1574670145468&lang=en",
+    "https://www.2exhibitions.com/author/chan-chao-international-co-ltd/",
+    "https://www.chanchao.com.tw/en/company.asp",
+    "https://www.emis.com/php/company-profile/TW/Chan_Chao_International_Co_Ltd__Chan_Chao_International_Co_Ltd__en_7203067.html",
+    "https://www.linkedin.com/company/chan-chao-international-co-ltd-",
+    "https://www.brushexpert.com/directory/company/4725"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CHAN CHAO INT. CO .LTD. manufacturing customer case study",
+   "results": [
+    "https://www.chanchao.com.tw/en/",
+    "https://exhibitionsvoice.com/organizer/chan-chao-international-co-ltd",
+    "https://www.pack.org.tw/web/vendor/vendor_in.jsp?dm_no=DM1576547606890&subdm_no=DM1576547730585&sp_no=SP1574670145468&lang=en",
+    "https://www.youtube.com/@CHANCHAO-IMC",
+    "https://www.chanchao.com.tw/en/expo.asp",
+    "https://expogage.com/organizer/chan-chao-international-co-ltd",
+    "https://www.linkedin.com/company/chan-chao-international-co-ltd-"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CHAN CHAO INT. CO .LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner",
+    "https://mapptrap.com/resources/guides/authorized-reseller-program",
+    "https://www.housecallpro.com/partner/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CHAN CHAO INT. CO .LTD. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/chan-chao-international-co-revenue",
+    "https://rocketreach.co/chan-chao-international-co-ltd-profile_b5901886f65683f2",
+    "https://contactout.com/company/Chan-Chao-International-Co-Ltd-91495",
+    "https://www.emis.com/php/company-profile/TW/Chan_Chao_International_Co_Ltd__Chan_Chao_International_Co_Ltd__en_7203067.html",
+    "https://www.zoominfo.com/pic/chan-chao-international-co-ltd/348489655",
+    "https://www.zoominfo.com/c/chan-chao-international-co-ltd/348489655",
+    "https://www.clodura.ai/directory/company/chan-chao-international-co-ltd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com CHAN CHAO INT. CO .LTD.",
+   "results": [
+    "https://note.com/shirazu41/n/nebe4b9231955",
+    "https://note.com/karasawa_b_club/n/n558e3afbd4c7",
+    "https://note.com/ponmagazine/n/n1d9d187f1b83",
+    "https://note.com/dorahuttofan/n/n31a50a7c06fd",
+    "https://note.com/goku1up/n/n664f4cfd41e1",
+    "https://note.com/behindesk/n/nbc7cb0758d36",
+    "https://note.com/hoiku_edu_parent/n/nb33ba97a6590"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CHAN CHAO INT. CO .LTD.",
+   "results": [
+    "https://x.com/Chan_chao",
+    "https://x.com/AQUAFLOW6",
+    "https://x.com/rmp_int",
+    "https://x.com/SuChanVA",
+    "https://x.com/RapSheet/status/2124507383753822381",
+    "https://x.com/xhazeling/status/2118895947803504933",
+    "https://x.com/SpaceX/status/2121715216597827756"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CHAN CHAO INT. CO .LTD.",
+   "results": [
+    "https://www.linkedin.com/company/chan-chao-international-co-ltd-",
+    "https://tw.linkedin.com/in/gina-chou-a85224234",
+    "https://tw.linkedin.com/in/tracy-chang-b6427821b",
+    "https://www.linkedin.com/jobs/view/operation-executive-at-chan-chao-international-co-ltd-4185438862",
+    "https://vn.linkedin.com/in/grace-liao-80362212",
+    "https://kh.linkedin.com/in/srun-sambath-55b539139",
+    "https://in.linkedin.com/company/chan-international"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CHAN CHAO INT. CO .LTD.",
+   "results": [
+    "https://www.facebook.com/Chan-Chao-Intl-Co-Ltd-112324453855137/",
+    "https://www.facebook.com/ChanChaoInternational/",
+    "https://www.facebook.com/singchamvn/posts/𝐌𝐞𝐦𝐛𝐞𝐫𝐬-𝐍𝐞𝐰𝐬-chan-chao-international-co-ltdvietnams-leading-plastics-rubber-indu/1044827508183601/",
+    "https://www.facebook.com/chan.chao.482481/",
+    "https://www.facebook.com/chanchxo/",
+    "https://www.facebook.com/singchamvn/posts/𝐌𝐞𝐦𝐛𝐞𝐫𝐬-𝐍𝐞𝐰𝐬-chan-chao-international-co-ltd𝐕𝐢𝐞𝐭𝐧𝐚𝐦𝐏𝐫𝐢𝐧𝐭𝐏𝐚𝐜𝐤-𝟐𝟎𝟐𝟔-𝐏𝐫𝐢𝐧𝐭𝐢𝐧𝐠-𝐏𝐚𝐜𝐤𝐚𝐠/1062041986462153/",
+    "https://www.facebook.com/mwiamalaysia/photos/group-photo-taken-at-saigon-exhibition-convention-center-with-mr-chen-person-in-/702583952923131/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CHAN CHAO INT. CO .LTD. note 社長",
+   "results": [
+    "https://www.twincn.com/item.aspx?no=23115308",
+    "https://www.emis.com/php/company-profile/TW/Chan_Chao_International_Co_Ltd__Chan_Chao_International_Co_Ltd__en_7203067.html",
+    "https://www.pack.org.tw/web/vendor/vendor_in.jsp?dm_no=DM1576547606890&subdm_no=DM1576547730585&sp_no=SP1574670145468&lang=en",
+    "https://www.tfpa.org.tw/en/member/inquire_d.php?memsno=N-6037",
+    "https://www.findcompany.com.tw/en/展昭國際企業股份有限公司",
+    "https://www.twfile.com/item.aspx?no=23115308",
+    "https://www.findcompany.com.tw/展昭國際企業股份有限公司"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CHAN CHAO INT. CO .LTD. X 投稿",
+   "results": [
+    "https://www.chanchao.com.tw/en/",
+    "https://www.pack.org.tw/web/vendor/vendor_in.jsp?dm_no=DM1576547606890&subdm_no=DM1576547730585&sp_no=SP1574670145468&lang=en",
+    "https://www.chanchao.com.tw/en/company.asp",
+    "https://exhibitionsvoice.com/organizer/chan-chao-international-co-ltd",
+    "https://vietnamprintpack.chanchao.com.tw/en/Contact",
+    "https://www.thaifranchisecenter.com/links/show.php?id=3520",
+    "https://automationtaipei.chanchao.com.tw/en/Contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

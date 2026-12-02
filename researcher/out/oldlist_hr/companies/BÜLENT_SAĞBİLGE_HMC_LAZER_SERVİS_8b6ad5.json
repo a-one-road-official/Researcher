@@ -1,0 +1,336 @@
+{
+ "name": "BÜLENT SAĞBİLGE HMC LAZER SERVİS",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T16:44:33.834703+00:00",
+ "official_url": "https://www.hmclazer.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/bulent-sagbilge-hmc-lazer-servis",
+    "pass": 3
+   },
+   {
+    "quote": "Metal - sheet metal processing machines",
+    "url": "https://www.maktekfuari.com/en/brand/bulent-sagbilge-hmc-lazer-servis",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/bulent-sagbilge-hmc-lazer-servis",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/bulent-sagbilge-hmc-lazer-servis",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BÜLENT SAĞBİLGE HMC LAZER SERVİS — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/bulent-sagbilge-hmc-lazer-servis",
+    "pass": 3
+   },
+   {
+    "quote": "BÜLENT SAĞBİLGE HMC LAZER SERVİS — MAKTEK AVRASYA 2026 9. Uluslararası Takım Tezgahları, Metal - Sac İşleme Makineleri, Tutucular - Kesici Takımlar, Kalite Kontrol - Ölçüm Sistemleri, CAD/CAM, PLM Yazılımları ve Üretim Teknolojileri Fuarı",
+    "url": "https://www.maktekfuari.com/brand/bulent-sagbilge-hmc-lazer-servis",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hmclazer.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hmclazer.com/uploads/product_banner_2232227931.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hmclazer.com/uploads/product_banner_2665624119.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hmclazer.com/uploads/product_banner_2959029800.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hmclazer.com/uploads/product_banner_2442123796.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/bulent.sagbilge/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hmclazer.com/sayfa-iletisim",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/bulent.sagbilge/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Hmclazer-100063525821499/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hmclazer.com/sayfa-iletisim",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/bulent-sagbilge-hmc-lazer-servis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/bulent.sagbilge/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.superantispyware.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hmclazer.com/sayfa-iletisim",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/bulent.sagbilge/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Hmclazer-100063525821499/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BÜLENT SAĞBİLGE HMC LAZER SERVİS 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BÜLENT SAĞBİLGE HMC LAZER SERVİS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://ja.wikipedia.org/wiki/ナイアンティック",
+    "https://www.hmclazer.com/",
+    "https://www.facebook.com/bulent.sagbilge/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.maktekfuari.com/en/brand/bulent-sagbilge-hmc-lazer-servis",
+    "https://www.netwitness.com/ja/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BÜLENT SAĞBİLGE HMC LAZER SERVİS Japan",
+   "results": [
+    "https://www.hmclazer.com/",
+    "https://hmclazer.com/sayfa-iletisim",
+    "https://www.facebook.com/bulent.sagbilge/",
+    "https://www.facebook.com/p/Hmclazer-100063525821499/",
+    "https://www.ajmadison.com/cgi-bin/ajmadison/HMC80152UC.html",
+    "https://www.maktekfuari.com/brand/bulent-sagbilge-hmc-lazer-servis",
+    "https://www.maktekfuari.com/en/brand/bulent-sagbilge-hmc-lazer-servis"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BÜLENT SAĞBİLGE HMC LAZER SERVİS manufacturing customer case study",
+   "results": [
+    "https://www.hmclazer.com/",
+    "https://hmclazer.com/sayfa-iletisim",
+    "https://www.maktekfuari.com/en/brand/bulent-sagbilge-hmc-lazer-servis",
+    "https://www.facebook.com/bulent.sagbilge/",
+    "https://hmcmanufacturing.net/",
+    "https://www.maktekfuari.com/brand/bulent-sagbilge-hmc-lazer-servis",
+    "https://www.hmlazer.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BÜLENT SAĞBİLGE HMC LAZER SERVİS white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.reseller.co.nz/",
+    "https://www.maktekfuari.com/en/brand/bulent-sagbilge-hmc-lazer-servis"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BÜLENT SAĞBİLGE HMC LAZER SERVİS founded funding employees revenue",
+   "results": [
+    "https://www.hmclazer.com/",
+    "https://hmclazer.com/sayfa-iletisim",
+    "https://www.facebook.com/bulent.sagbilge/",
+    "https://www.facebook.com/p/Hmclazer-100063525821499/",
+    "https://www.maktekfuari.com/brand/bulent-sagbilge-hmc-lazer-servis",
+    "https://www.maktekfuari.com/en/product-detail/brand/bulent-sagbilge-hmc-lazer-servis",
+    "https://www.mecklenburgva.com/directory.aspx?EID=147",
+    "https://www.hmlazer.com.tr/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:note.com BÜLENT SAĞBİLGE HMC LAZER SERVİS",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/soratana_lab/n/n544ef03fe5fa",
+    "https://note.com/dsm_niigata/n/n8640134d27c2",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BÜLENT SAĞBİLGE HMC LAZER SERVİS",
+   "results": [
+    "https://x.com/",
+    "https://x.com/gizliservis06/status/2112100721667743745",
+    "https://x.com/laserservis",
+    "https://x.com/sahaistanbul/status/2127055596717240653",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/JonHeyman/status/2127250762116010264",
+    "https://x.com/Barchart/status/2113465123016765637"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BÜLENT SAĞBİLGE HMC LAZER SERVİS",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com BÜLENT SAĞBİLGE HMC LAZER SERVİS",
+   "results": [
+    "https://www.facebook.com/bulent.sagbilge/",
+    "https://www.facebook.com/bulent.sagbilge/videos/1277928970364268/",
+    "https://www.facebook.com/bulent.sagbilge/posts/rezonatörünüzde-veya-fiber-kablonuzda-arıza-mı-varbize-ulaşın-anında-sorunu-tesp/10243290018214622/",
+    "https://www.facebook.com/p/Hmclazer-100063525821499/",
+    "https://www.facebook.com/bulent.sagbilge.3/",
+    "https://www.facebook.com/bulent.sagbilge/videos/28337377165891552/",
+    "https://www.facebook.com/bulent.sagbilge/videos/rezenator-tamiri-ve-fiber-kablo-değişim-nasıl-yapılır/28341917118798268/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BÜLENT SAĞBİLGE HMC LAZER SERVİS note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BÜLENT SAĞBİLGE HMC LAZER SERVİS X 投稿",
+   "results": [
+    "https://www.hmclazer.com/",
+    "https://hmclazer.com/sayfa-iletisim",
+    "https://www.facebook.com/bulent.sagbilge/",
+    "https://www.tamsamakina.com/tamlazer/",
+    "https://www.maktekfuari.com/en/brand/bulent-sagbilge-hmc-lazer-servis",
+    "https://www.maktekfuari.com/brand/bulent-sagbilge-hmc-lazer-servis",
+    "https://maps.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部16頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部16頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

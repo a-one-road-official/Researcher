@@ -1,0 +1,1382 @@
+{
+ "name": "1Mind",
+ "aliases": [],
+ "context": "旧営業リスト｜Standalone AI SDR — Inbound｜リマイン1",
+ "researched_at": "2026-12-02T16:47:23.364386+00:00",
+ "official_url": "https://www.1mind.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "1. Seed Round",
+    "value": "30-Apr-2024 $5.7M $5.7M  Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/1161342-37",
+    "pass": 3
+   },
+   {
+    "label": "Seed",
+    "value": "3,945,859 $0.000010 8% $1.49 $1.49 1x $1.49 12.17%",
+    "url": "https://pitchbook.com/profiles/company/1161342-37",
+    "pass": 3
+   },
+   {
+    "label": "Total raised",
+    "value": "$30M",
+    "url": "https://getlatka.com/companies/1mind",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Your smartest product expert",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Static tours point at features. A 1mind In-Product Superhuman answers real questions in context, walks users through setup and workflows, and nudges the moments that drive activation, upgrade, and expansion. Because it shares a Brain with your website and sales Superhumans, onboarding never starts from zero.",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Engaging, qualifying, demoing, onboarding, and supporting in real time.",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Marketing Officer",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Annie is basically an inbound BDR. She's trained on everything. Atlas can actually do product demonstrations right on the fly. Adam is \"our CSM super agent.\"",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Nyla informs marketing and sales, and there's pattern recognition on what's happening in different regions and what outcomes we need to drive in the geographies we operate in. It's incredibly powerful.\"",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "then Senior Director of Marketing",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Having another source of valuable insights that produce pipeline for the team is what I'm most excited about.\"",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Our primary KPI was that we really wanted to see a lift in influenced purchases, and what we're seeing is a 25% increase in influenced purchases. That is massive.\"",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "EVP, Product",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We have 1mind on our website and it answers questions, it can demo, it's pretty sophisticated. It does a lot of what someone would do if you'd call them, and it's probably more accurate.\"",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Three properties define an",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "advanced enterprise-grade agent",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The number of things it can actually do:present,",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Any one of these is a weekend project. Any two are achievable with discipline. All three at once is the actual engineering problem. The reason build-vs-buy is harder than it looks is that breadth, accuracy, and latency fight each other: every accuracy check adds latency, every new capability adds surface area for error, and every latency optimization tempts you to skip validation.”",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Shallow and brittle. No memory, no demo, no proof — one wrong answer and it cracks.It talks, demos, proves, and closes.",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "It talks, demos, proves, and closes.",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "*All figures customer-approved for public use; Samsara metrics are a head-to-head against Drift",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As few as 5% of free signups convert — because no one is present at the moment of intent.",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No company can hire enough skilled people, fast enough, to serve every buyer when they're ready.",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Security built for the enterprise. 1mind safeguards your data with strict compliance standards, secure handling practices, and a strict no-training policy on customer data.",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pick the one place revenue leaks most today. Prove it there. Expand from the proof.",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Coupa is the leader in AI-native total spend management. Using its trusted, community-generated, $8 trillion dataset, Coupa brings autonomous AI agents, a network of 10M+ buyers and suppliers, and leading apps together on one unified platform to seamlessly automate the buying process and connect to customers in a whole new way. With Coupa, you’ll make margins multiply™.",
+    "url": "https://www.1mind.com/customer-superhumans",
+    "pass": 1
+   },
+   {
+    "quote": "The massively scalable, hybrid JFrog Platform is open, flexible, and integrated with all the package technologies and tools comprising the software supply chain.",
+    "url": "https://www.1mind.com/customer-superhumans",
+    "pass": 1
+   },
+   {
+    "quote": "Organizations benefit from full traceability to any type of release and deployment environment including ML models, software that runs on the edge, and software deployed in production data centers.",
+    "url": "https://www.1mind.com/customer-superhumans",
+    "pass": 1
+   },
+   {
+    "quote": "H2K Labs helps companies operating in the media, data and experience economy accelerate revenue, profits, and enterprise value using data and AI. We’re operators, not theorists, helping our customers build the revenue operating system modern leadership teams need to align fast, execute faster, and outpace disruption.",
+    "url": "https://www.1mind.com/customer-superhumans",
+    "pass": 1
+   },
+   {
+    "quote": "LaunchDarkly is the runtime control layer for the AI era. For over a decade we have helped engineering teams control what ships in production, starting with feature management and evolving into the infrastructure that governs how software and AI agents behave after deploy.",
+    "url": "https://www.1mind.com/customer-superhumans",
+    "pass": 1
+   },
+   {
+    "quote": "AI Guide is designed to help new users of New Relic get started with instrumentation and data ingestion, providing tailored guidance based on their objectives and needs. Her goal is to simplify the onboarding process, answer questions, and guide users toward leveraging New Relic's observability platform effectively.",
+    "url": "https://www.1mind.com/customer-superhumans",
+    "pass": 1
+   },
+   {
+    "quote": "Pam is an AI Website BDR for Pavilion, built to engage inbound visitors, qualify their needs, and guide them to the right membership or course to drive applications.Her goals are to convert interested GTM professionals by sharing concise overviews, pricing, and relevant resources while capturing key details like role, location, and timeline.",
+    "url": "https://www.1mind.com/customer-superhumans",
+    "pass": 1
+   },
+   {
+    "quote": "Quincy is an AI superhuman for Quickbase, designed to help prospects and customers understand how Quickbase can solve their operational challenges by connecting scattered data, automating workflows, and scaling unique business processes. Her main goal is to qualify users, answer their questions, and guide them toward booking a meeting or taking the next best step with Quickbase.",
+    "url": "https://www.1mind.com/customer-superhumans",
+    "pass": 1
+   },
+   {
+    "quote": "Jack is designed to guide potential customers through a focused, diagnostic conversation using the SPICED methodology, uncovering their business challenges and goals. His primary objective is to match users with the right Winning by Design training, consulting, or advisory solutions to help them achieve scalable, sustainable, and predictable revenue growth.",
+    "url": "https://www.1mind.com/customer-superhumans",
+    "pass": 1
+   },
+   {
+    "quote": "; HubSpot's primary KPI. She also posted",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "than HubSpot's previous chatbot and",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "— Neda Stoll, Senior Director of Marketing",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "HubSpot is a leading agentic customer platform that provides software and support to help businesses grow better. Their platform includes marketing, sales, service, and website management products that start free and scale to meet their customers’ needs at any stage of growth. Today, thousands of customers around the world use their tools and integrations to attract, engage, and delight customers.",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "over 30 days, HubSpot's primary KPI.",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "than HubSpot's previous chatbot, on the Marketing Hub home-page test.",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "runs a high-volume, self-serve acquisition motion in its small-business segment. Buyers arrive eager to dive in, asking about products, how they work together, and the price. Answering everyone one-to-one is difficult, and for a segment this size it costs too much to try.",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": ", Senior Director of Marketing at HubSpot, put it plainly:",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "to explain a product, a service, or an integration. She scopes projects, and she can talk pricing and packaging, so a specific question gets a specific answer.",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "on the Marketing Hub home page. On that test, engagement rose",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "and revenue in the small-business segment grew 38%. The pattern held as HubSpot widened where she runs: prove it on a placement, measure against a control, then expand.",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "Engagement leads. On the experience where Fiona engages visitors,",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "where Fiona is live. HubSpot's primary KPI was a lift in influenced purchases over a 30-day window, and it rose",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "\"Our primary KPI was that we really wanted to see a lift in influenced purchases, and what we're seeing is a 25% increase in influenced purchases. That is massive.\"",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "The moments that surprised",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "Fiona was built to sell to prospects, but",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "\"We have proven out Fiona is effective at selling.\"",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "About 8,700 conversations in six months, new pipeline opportunities from Jack's monthly conversations, and a global-enterprise engagement that began with a single Jack conversation. All measured by Winning by Design.",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": "\"Jack's ability to digest that information and articulate it back in a compelling way is very impressive.\"",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": "Winning by Design is the leading growth advisory firm for scaling businesses. From diagnostic insights to system design and deployment, they work with the world’s most prominent brands to architect compounding growth. WbD advisors have mastered the Bowtie Data Model™, the SPICED™ Operating Model, and the GTM Model.",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": "B2B revenue consulting & training (SaaS GTM)",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": "Website inbound for a high-intent, referral-heavy audience; post-training coaching",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": "global-enterprise engagement",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": "that entered through one Jack conversation and grew into an executive workshop and a broader AI-transformation program",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": ", a second Superhuman for post-training coaching, now in early deployment",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": "That choice protected quality, but created a bottleneck. High-intent buyers filled out a form, then waited on a knowledgeable person to get back to them.",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": "\"The process before was an inbound form. Within four hours we'd assign it to a managing director to follow up. But people are in research mode. They want answers quickly, and even four hours later they could be on to something else.\"",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": ", scoped like a hire",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": "Shari owns sales enablement as well as marketing, so she judged the technology on how well it could absorb dense material and give it back on demand.",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "AI Sales Agents for B2B Revenue Teams | 1mind",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Run on 1mind",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Measured on revenue,",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquisition costs keep climbing while the board number stays flat or rises.",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pick the one place revenue leaks most today. Prove it there. Expand from the proof.",
+    "url": "https://www.1mind.com/",
+    "pass": 1
+   },
+   {
+    "quote": "H2K Labs helps companies operating in the media, data and experience economy accelerate revenue, profits, and enterprise value using data and AI. We’re operators, not theorists, helping our customers build the revenue operating system modern leadership teams need to align fast, execute faster, and outpace disruption.",
+    "url": "https://www.1mind.com/customer-superhumans",
+    "pass": 1
+   },
+   {
+    "quote": "Jack is designed to guide potential customers through a focused, diagnostic conversation using the SPICED methodology, uncovering their business challenges and goals. His primary objective is to match users with the right Winning by Design training, consulting, or advisory solutions to help them achieve scalable, sustainable, and predictable revenue growth.",
+    "url": "https://www.1mind.com/customer-superhumans",
+    "pass": 1
+   },
+   {
+    "quote": "self-serve traffic into revenue",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "5,001–10,000 employees",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "runs a high-volume, self-serve acquisition motion in its small-business segment. Buyers arrive eager to dive in, asking about products, how they work together, and the price. Answering everyone one-to-one is difficult, and for a segment this size it costs too much to try.",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": ", converting very-small-business visitors (companies under five employees) and she lifted revenue over baseline in that first placement.",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "and revenue in the small-business segment grew 38%. The pattern held as HubSpot widened where she runs: prove it on a placement, measure against a control, then expand.",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "The number HubSpot cared about most was influenced revenue, and Fiona moved it.",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "That is the sentence that turns an engagement story into a revenue story: a Superhuman aimed at a segment that's hard to scale, driving purchases the business can measure.",
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "B2B revenue consulting & training (SaaS GTM)",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": "51–200 employees (fully remote, global team across six continents)",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": "90% of revenue and pipeline is sourced inbound",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": "from a referral-heavy audience of PE partners, past clients, and a dedicated readership of the Revenue Architecture book.",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": "\"They added personality, hidden Red Bulls, because he's a big Red Bull fan, and little Revenue Architecture books in the background. People who are super fans notice, and it adds a level of interest.\"",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": ", a 1mind Superhuman, behind its inbound contact form to qualify micro-SMB and SMB demand in the moment, including the volume that arrives after hours. Sofia has driven",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": "influenced revenue past seven figures",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": "ZoomInfo is the go-to-market platform that helps businesses find, acquire and grow their customers. More than 35,000 companies worldwide use ZoomInfo's data and AI to run their revenue motions.",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": "1K-5K employees",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": "Influenced revenue already past seven figures",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": "that arrived faster, and later, than people could answer",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": ". A large share of its demand arrives through paid search and lands in the micro-SMB and SMB segments, where contract values are lower than the enterprise business ZoomInfo is now built to win.",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": ". Automating the inbound front door was the way to free scarce human capacity for that shift while still serving the downmarket demand that arrives every day.",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": ", a single go-to-market brain that could carry a buyer across the whole lifecycle rather than sit on one page and hand back answers. Riesenfeld wanted a partner to grow with well past the first use case, from the inbound conversation to an SE ride-along to onboarding that remembers what the buyer said months earlier.",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": "The team is candid that this took real work rather than a switch to flip. That discipline is what let ZoomInfo trust the numbers when they arrived, and it is why",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": "The outcomes read as an arc, from capacity recovered to revenue generated to a return the finance team can check. Every figure is ZoomInfo's own, measured against its own human baseline.",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": "past seven figures of influenced revenue",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": "and, in Riesenfeld's words, \"probably on its way to 8 figures of revenue this year.\" Monthly wins from the motion have climbed from single digits to double digits, with a line of sight to triple digits.",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": "capacity recovered with that incremental revenue",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": "The second surprise was a number no one went looking for. Google Analytics can tell a CMO which keywords are being bid on, but not what buyers actually say when they arrive.",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": ", a customer success agent live on my.alteryx.com. Annie trained on Alteryx's own top-performing reps, qualifies inbound demand, and has sourced closed business since launch. Chief Revenue Officer,",
+    "url": "https://www.1mind.com/case-study/alteryx",
+    "pass": 1
+   },
+   {
+    "quote": ", introduced all three from his revenue kickoff keynote stage and now sends his own prospects and customers straight to them.",
+    "url": "https://www.1mind.com/case-study/alteryx",
+    "pass": 1
+   },
+   {
+    "quote": "— Steven Birdsall, Chief Revenue Officer",
+    "url": "https://www.1mind.com/case-study/alteryx",
+    "pass": 1
+   },
+   {
+    "quote": "1K–5K employees",
+    "url": "https://www.1mind.com/case-study/alteryx",
+    "pass": 1
+   },
+   {
+    "quote": "Annie the inbound BDR, Atlas the solution engineer, Adam the customer success agent. All three carry the same product knowledge.",
+    "url": "https://www.1mind.com/case-study/alteryx",
+    "pass": 1
+   },
+   {
+    "quote": "sells to a vast base of customers worldwide, and the math of covering them does not work with people alone. Demand and questions arrived around the clock and across time zones, while the human teams stayed finite.",
+    "url": "https://www.1mind.com/case-study/alteryx",
+    "pass": 1
+   },
+   {
+    "quote": ", Chief Revenue Officer",
+    "url": "https://www.1mind.com/case-study/alteryx",
+    "pass": 1
+   },
+   {
+    "quote": "rather than a single website chatbot. Each one is trained for a specific role, and all three carry the same product knowledge. Birdsall describes them as a team. In his words:",
+    "url": "https://www.1mind.com/case-study/alteryx",
+    "pass": 1
+   },
+   {
+    "quote": "\"It's about how do I actually make people more productive? How can we double our revenue without doubling our travel and expense?\"",
+    "url": "https://www.1mind.com/case-study/alteryx",
+    "pass": 1
+   },
+   {
+    "quote": "When it was ready, Birdsall skipped the quiet corner of the website. He brought Annie on stage during his keynote at the company's revenue kickoff in January 2026, putting the AI in front of the entire go-to-market organization.",
+    "url": "https://www.1mind.com/case-study/alteryx",
+    "pass": 1
+   },
+   {
+    "quote": ". Arti handles the deep technical questions Graylog's visitors arrive with, in every timezone, across commercial buyers, open source users, and students. Graylog reports a",
+    "url": "https://www.1mind.com/case-study/graylog",
+    "pass": 1
+   },
+   {
+    "quote": "on accounts that arrive with an Arti transcript",
+    "url": "https://www.1mind.com/case-study/graylog",
+    "pass": 1
+   },
+   {
+    "quote": "Coverage was the harder constraint. Graylog's traffic arrives around the clock, and the team answering it does not.",
+    "url": "https://www.1mind.com/case-study/graylog",
+    "pass": 1
+   },
+   {
+    "quote": "Graylog keeps its highest-paid humans on narrow, intent-qualified outbound lists. The website, where strangers arrive daily with questions nobody is answering, was the place that needed leverage.",
+    "url": "https://www.1mind.com/case-study/graylog",
+    "pass": 1
+   },
+   {
+    "quote": "How HubSpot Turned Self-Serve Traffic Into Revenue with 1mind",
+    "url": "https://www.1mind.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "— Steven Birdsall, Chief Revenue Officer",
+    "url": "https://www.1mind.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://www.1mind.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Turn every conversation into revenue",
+    "url": "https://www.1mind.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "The sales process no longer waits on calendar availability. AI carries more of the process end to end, and human sellers specialize in the high-judgment work that wins and keeps customers.",
+    "url": "https://www.therevenueaireport.com/capabilities/1mind",
+    "pass": 3
+   },
+   {
+    "quote": "Source: the vendor and the capability mapping work behind this map. The Revenue AI Report has not independently verified these figures. Verified findings live in",
+    "url": "https://www.therevenueaireport.com/capabilities/1mind",
+    "pass": 3
+   },
+   {
+    "quote": "AI and Revenue Dictionary",
+    "url": "https://www.therevenueaireport.com/capabilities/1mind",
+    "pass": 3
+   },
+   {
+    "quote": "Case studies are published by the vendor. Customer names, figures, and outcomes are the vendor's claims. The Revenue AI Report has not audited them. Independently checked findings live in Research, with method, sample, and field date attached.",
+    "url": "https://www.therevenueaireport.com/capabilities/1mind",
+    "pass": 3
+   },
+   {
+    "quote": "Activity is not revenue",
+    "url": "https://www.therevenueaireport.com/capabilities/1mind",
+    "pass": 3
+   },
+   {
+    "quote": "Most published gains are activity metrics: emails sent, replies, hours saved, meetings booked. Closed revenue, win rate, and retention are the metrics that survive a board meeting. Ask which one the study actually measured.",
+    "url": "https://www.therevenueaireport.com/capabilities/1mind",
+    "pass": 3
+   },
+   {
+    "quote": "The function is rebuilt. Judge it on the revenue model, and expect a governance owner.",
+    "url": "https://www.therevenueaireport.com/capabilities/1mind",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "H2K Labs helps companies operating in the media, data and experience economy accelerate revenue, profits, and enterprise value using data and AI. We’re operators, not theorists, helping our customers build the revenue operating system modern leadership teams need to align fast, execute faster, and outpace disruption.",
+    "url": "https://www.1mind.com/customer-superhumans",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study | Winning by Design",
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study | ZoomInfo",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": "Alteryx is the analytics automation platform trusted by thousands of global enterprises. Its software automates data engineering, analytics, reporting, machine learning, and data science end to end, so teams across an organization can work with data without waiting on a specialist.",
+    "url": "https://www.1mind.com/case-study/alteryx",
+    "pass": 1
+   },
+   {
+    "quote": "Why doesn't this case study have percentages?",
+    "url": "https://www.1mind.com/case-study/graylog",
+    "pass": 1
+   },
+   {
+    "quote": "A case study is the best result the vendor is allowed to publish. It is not a sample of all customers. The accounts that churned do not get a page.",
+    "url": "https://www.therevenueaireport.com/capabilities/1mind",
+    "pass": 3
+   },
+   {
+    "quote": "Yes. 3 named customer stories are published, including HubSpot, Experity, ZoomInfo. These are vendor claims, not figures verified by The Revenue AI Report. A case study is the best result a vendor is allowed to publish, not a sample of all customers.",
+    "url": "https://www.therevenueaireport.com/capabilities/1mind",
+    "pass": 3
+   },
+   {
+    "quote": "Pipedrive & 1mind Case Study - YouTube",
+    "url": "https://www.youtube.com/watch?v=XWwMziZonYw",
+    "pass": 3
+   },
+   {
+    "quote": "Pipedrive & 1mind Case Study",
+    "url": "https://www.youtube.com/watch?v=XWwMziZonYw",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Samsara did a website redesign and included animated banners for their Superhuman, Sammi (also rebranded Sam to Sammi)!",
+    "url": "https://www.1mind.com/customer-superhumans",
+    "pass": 1
+   },
+   {
+    "quote": "additional languages and the reseller channel.",
+    "url": "https://www.1mind.com/case-study/alteryx",
+    "pass": 1
+   },
+   {
+    "quote": "Our two teams work in a tight loop. Annie keeps learning from the best of Alteryx's recorded sales calls, so the AI improves as the human team does. When Alteryx wanted to extend the Superhumans to new languages and to its reseller channel, the build followed.",
+    "url": "https://www.1mind.com/case-study/alteryx",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "went live on the post-form motion, capturing the email address, inferring the firmographic and technographic detail ZoomInfo is known for, and routing accordingly, so higher-value upmarket leads still reached the human path built for them. Sofia qualifies the conversation and, books the meeting for an AE to run discovery and close.",
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "pass": 1
+   },
+   {
+    "quote": "significant two-month increase in conversations that convert into an email address",
+    "url": "https://www.1mind.com/case-study/graylog",
+    "pass": 1
+   },
+   {
+    "quote": "in conversations that convert into an email address",
+    "url": "https://www.1mind.com/case-study/graylog",
+    "pass": 1
+   },
+   {
+    "quote": "Email capture is climbing.",
+    "url": "https://www.1mind.com/case-study/graylog",
+    "pass": 1
+   },
+   {
+    "quote": "Graylog tuned Arti's goal to match where the conversations actually were. Rather than pushing every visitor toward a meeting, Arti works toward an email address, which opens the door to nurture, webinars, and follow-up. Graylog has seen a significant increase in conversations that convert into an email over the last two months.",
+    "url": "https://www.1mind.com/case-study/graylog",
+    "pass": 1
+   },
+   {
+    "quote": "What Spradlin credits from the stretch between the Contact Us pilot and the wider rollout is the pattern library. The 1mind team supported Graylog with the best practices it had been learning from other customers, so Graylog was not solving the widening problem from scratch.",
+    "url": "https://www.1mind.com/case-study/graylog",
+    "pass": 1
+   },
+   {
+    "quote": "Graylog is now pushing us further down the funnel, past the website and into direct email support and engagement.",
+    "url": "https://www.1mind.com/case-study/graylog",
+    "pass": 1
+   },
+   {
+    "quote": "Please note that all legitimate communication from 1mind will come only from email addresses ending in @1mind.com. We will never ask for payment, financial information, or personal details outside of our official application process. If you receive a suspicious message, please disregard it and alert us at",
+    "url": "https://www.1mind.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Most published gains are activity metrics: emails sent, replies, hours saved, meetings booked. Closed revenue, win rate, and retention are the metrics that survive a board meeting. Ask which one the study actually measured.",
+    "url": "https://www.therevenueaireport.com/capabilities/1mind",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/1161342-37",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Annie traveled further than a website widget, too. Birdsall has taken her on the road, presenting her in Japanese at Alteryx on Tour: Tokyo, and Adam appeared live on-site at Alteryx Inspire, answering attendee questions in front of customers.",
+    "url": "https://www.1mind.com/case-study/alteryx",
+    "pass": 1
+   },
+   {
+    "quote": "なんと、マーケティングテック業界でその名を轟かせた6senseの創業者、アマンダ・カーロー（Amanda Kahlow）氏が、全く新しいAIスタートアップ「1mind（ワンマインド）」を立ち上げ、その資金調達で3000万ドル（日本円で約45億円！）という巨額の資金を集めたことが発表されました",
+    "url": "https://note.com/2wd/n/ndc6af0813280",
+    "pass": 3
+   },
+   {
+    "quote": "そして、この壮大なビジョンを実現するために、「1mind」は3000万ドル（日本円で約45億円、1ドル150円換算）という巨額の資金を調達しました",
+    "url": "https://note.com/2wd/n/ndc6af0813280",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AI Sales Agents for B2B Revenue Teams | 1mind — 1mind is designed to act as a visible AI team member, not a basic chatbot. Its AI Superhumans can participate in richer buyer conversations across websites, products, and live sales calls.",
+    "url": "https://www.1mind.com/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年版 1mindの代替ツールおすすめ6選 - karumi.ai — May 27, 2026 · 1mindの代替ツールおすすめは？ ここからは、AIを使った製品デモを、より柔軟に、手軽に、あるいは専門的に作りたいチーム向けに、 2026年のおすすめ1mind代替ツール をご紹介します。",
+    "url": "https://karumi.ai/ja/blog/1mind-alternatives",
+    "pass": 3
+   },
+   {
+    "quote": "1mind、4億円の資金調達で出発し、AI駆動のセールスを再定義する — Nov 10, 2025 · 1mindは、カリフォルニア州サンフランシスコを拠点とする企業で、組織が顧客との関わり方に取り組む方法を変革しています。 1mindは、3億円のシリーズAを含む、総額4億円の資金調達で正式に立ち上がりました。",
+    "url": "https://www.unite.ai/ja/1mind-takes-centre-stage-with-40-million-launch-redefining-ai-driven-sales/",
+    "pass": 3
+   },
+   {
+    "quote": "1mindの資金調達・投資家情報 | 海外スタートアップ | FIRST CVC — Alumni Ventures、Wing Venture Capital、Primary Venture Partnersのポートフォリオに掲載される海外スタートアップ1mindの企業プロフィール。 1mindは、企業のレベニュー組織向けに「AI Superhumans」と呼ばれる自律型AIアバタープラットフォーム...",
+    "url": "https://www.firstcvc.jp/global/1mind.com",
+    "pass": 3
+   },
+   {
+    "quote": "「営業マンは、もういらない」—— AIが“人間”に取って代わる、少し怖い... — Nov 13, 2025 · 2025年11月10日、AIセールス業界の著名な起業家が、新たに立ち上げたスタートアップ 『1mind』。 その、あまりにも挑戦的なコンセプトが、明らかになりました。 彼らが目指すのは、「人間の営業活動の“代替”（human-replacement）」。",
+    "url": "https://note.com/hiro_aicreit/n/n8e1e9001a4d4",
+    "pass": 3
+   },
+   {
+    "quote": "1mind Website — With deep product understanding, emotional intelligence, and continuous learning, 1mind Superhumans can qualify, demo, scope, price, and onboard customers or hand off to human sellers for more complex conversations.",
+    "url": "https://www.1mind.com/announcements/the-future-of-ai",
+    "pass": 3
+   },
+   {
+    "quote": "1mind - primary.vc — Today 1mind is helping companies such as Hubspot, Nutanix, Samsara, New Relic and Owner delight their buyers and customers.",
+    "url": "https://www.primary.vc/companies/1mind",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - 1mind.com — See how top performing teams across different companies use 1mind Superhumans to qualify buyers, run demos, and convert inbound demand. With results they measured themselves.",
+    "url": "https://www.1mind.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Success - 1mind.com — Mindy is a 1mind Superhuman, live on this page. Ask her about in-product guide, pricing, integrations, or anything else, and she will walk you through a workflow and answer setup-style questions the way an in-product guide would.",
+    "url": "https://www.1mind.com/use-cases/customer-success",
+    "pass": 3
+   },
+   {
+    "quote": "1mind Review: What Buyers Say, Case Studies and Fit — Answers are assembled from the vendor material, published case studies, and independent evidence shown on this page. Terms are defined in the AI and Revenue Dictionary.",
+    "url": "https://www.therevenueaireport.com/capabilities/1mind",
+    "pass": 3
+   },
+   {
+    "quote": "Pipedrive & 1mind Case Study - YouTube — Jul 29, 2026 · In this video, the Pipedrive team walks through why they chose 1mind, how they proved it page by page with Optimizely, and the moments that surprised them, including trial users returning to the...",
+    "url": "https://www.youtube.com/watch?v=XWwMziZonYw",
+    "pass": 3
+   },
+   {
+    "quote": "1mind & Zoominfo Case Study - YouTube — Aug 11, 2026 · ZoomInfo put a 1mind Superhuman in front of its inbound motion during a shift from capturing demand to generating demand, and from SMB to enterprise. Andrew Reisenfeld walks through what actually...",
+    "url": "https://www.youtube.com/watch?v=EE1agal7jZw",
+    "pass": 3
+   },
+   {
+    "quote": "1mind 2026 Company Profile: Valuation, Funding & Investors ... — Information on valuation, funding, cap tables, investors, and executives for 1mind. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/1161342-37",
+    "pass": 3
+   },
+   {
+    "quote": "1Mind - 2026 Company Profile, Team, Funding & Competitors ...1Mind Revenue 2024: $1M, $30M Raised - getlatka.com1mind: funding rounds, valuation, investors and revenue1mind - Crunchbase Company Profile & Funding1mind (Clinics/Outpatient Services) 2026 Company Profile ...1Mind — Funding, Investors & Team | Seedtable — Nov 20, 2026 · 1Mind is a series A company based in Boston (United States), found",
+    "url": "https://tracxn.com/d/companies/1mind/__KyeKkjRGI6EdXsrhMpvoCPd4DXKHK1891-THYA_veQw",
+    "pass": 3
+   },
+   {
+    "quote": "1Mind Revenue 2024: $1M, $30M Raised - getlatka.com — Nov 23, 2026 · 1Mind 2024 revenue: $1M. Total funding: $30M across 1 round. 60 customers (2026), 72 employees. Industry: Sales AI Agents. Updated Nov 23, 2026.",
+    "url": "https://getlatka.com/companies/1mind",
+    "pass": 3
+   },
+   {
+    "quote": "1mind: funding rounds, valuation, investors and revenue — The company was founded by Amanda Kahlow, who previously led the revenue intelligence platform 6sense, and has secured $40 million in funding, including a $30 million Series A round led by Battery Ventures.",
+    "url": "https://ai.lounge.ai/companies/1mind",
+    "pass": 3
+   },
+   {
+    "quote": "1mind - Crunchbase Company Profile & Funding1mind (Clinics/Outpatient Services) 2026 Company Profile ...1Mind — Funding, Investors & Team | Seedtable — They delight buyers, drive operational efficiency, and scale beyond human limitations that increases revenue, shortens sales cycles, and increases ACV. Nov 19, 2012 · Information on acquisition, funding, cap tables, investors, and executives for 1m",
+    "url": "https://www.crunchbase.com/organization/1mind",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "6sense創業者、Amanda Kahlow氏が起こす新たなAI革命！営業を「人間代... Nov 10, 2025 · その挑戦こそが、新しいAIスタートアップ「1mind（ワンマインド）」です。 彼女が目指すのは、「人間を代替するAIセールス」という、これまでの営業の概念を根底から変えるような世界。",
+    "url": "https://note.com/2wd/n/ndc6af0813280",
+    "pass": 3
+   },
+   {
+    "quote": "「営業マンは、もういらない」—— AIが“人間”に取って代わる、少し怖い... Nov 13, 2025 · 2025年11月10日、AIセールス業界の著名な起業家が、新たに立ち上げたスタートアップ 『1mind』。 その、あまりにも挑戦的なコンセプトが、明らかになりました。 彼らが目指すのは、「人間の営業活動の“代替”（human-replacement）」。",
+    "url": "https://note.com/hiro_aicreit/n/n8e1e9001a4d4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "6sense創業者、Amanda Kahlow氏が起こす新たなAI革命！営業を「人間代替AI」で変革する「1mind」が30億円超を調達！｜ARIA",
+    "url": "https://note.com/2wd/n/ndc6af0813280",
+    "pass": 3
+   },
+   {
+    "quote": "6sense創業者、Amanda Kahlow氏が起こす新たなAI革命！営業を「人間代替AI」で変革する「1mind」が30億円超を調達！",
+    "url": "https://note.com/2wd/n/ndc6af0813280",
+    "pass": 3
+   },
+   {
+    "quote": "元ニュース: 6sense founder Amanda Kahlow raises $30 million for new human-replacement AI sales startup 1mind",
+    "url": "https://note.com/2wd/n/ndc6af0813280",
+    "pass": 3
+   },
+   {
+    "quote": "皆さん、こんにちは。AIの進化が目覚ましい今日この頃、またまたすごいニュースが飛び込んできましたね。私たちの仕事や生活を大きく変える可能性を秘めたAI技術ですが、今回は特に「営業」というビジネスの最前線に、AIがどう革命をもたらすのか、というワクワクする話題です。",
+    "url": "https://note.com/2wd/n/ndc6af0813280",
+    "pass": 3
+   },
+   {
+    "quote": "なんと、マーケティングテック業界でその名を轟かせた6senseの創業者、アマンダ・カーロー（Amanda Kahlow）氏が、全く新しいAIスタートアップ「1mind（ワンマインド）」を立ち上げ、その資金調達で3000万ドル（日本円で約45億円！）という巨額の資金を集めたことが発表されました。",
+    "url": "https://note.com/2wd/n/ndc6af0813280",
+    "pass": 3
+   },
+   {
+    "quote": "このニュースは、単なる資金調達の話ではありません。「人間を代替するAIセールススタートアップ」という、まさに未来を予見させるコンセプトが大きな注目を集めているんです。特に、近年進化が著しい「エージェント型AI」を活用しているというから、これはもう見逃せません！",
+    "url": "https://note.com/2wd/n/ndc6af0813280",
+    "pass": 3
+   },
+   {
+    "quote": "今日は、この「1mind」が目指す未来の営業の姿と、そこで使われるエージェント型AIがどんなものなのか、そして私たちの日々のビジネスや仕事、さらには私たちの生活にどんな影響があるのかを、初心者の方にも分かりやすく、深掘りしてお伝えしていきたいと思います。",
+    "url": "https://note.com/2wd/n/ndc6af0813280",
+    "pass": 3
+   },
+   {
+    "quote": "「営業マンは、もういらない」—— AIが“人間”に取って代わる、少し怖い未来を売る、新興企業『1mind』の野望｜ひろ｜AIエージェント資産構築の専門家",
+    "url": "https://note.com/hiro_aicreit/n/n8e1e9001a4d4",
+    "pass": 3
+   },
+   {
+    "quote": "「営業マンは、もういらない」—— AIが“人間”に取って代わる、少し怖い未来を売る、新興企業『1mind』の野望",
+    "url": "https://note.com/hiro_aicreit/n/n8e1e9001a4d4",
+    "pass": 3
+   },
+   {
+    "quote": "「この製品の良さを、どう伝えれば、顧客は買ってくれるだろうか」",
+    "url": "https://note.com/hiro_aicreit/n/n8e1e9001a4d4",
+    "pass": 3
+   },
+   {
+    "quote": "企業の“顔”として、顧客との信頼関係を築き、契約を勝ち取る。",
+    "url": "https://note.com/hiro_aicreit/n/n8e1e9001a4d4",
+    "pass": 3
+   },
+   {
+    "quote": "「営業」という仕事は、コミュニケーション能力、共感力、そして人間的な魅力といった、最も“人間らしい”スキルが求められる、最後の聖域だと、私たちは信じていました。",
+    "url": "https://note.com/hiro_aicreit/n/n8e1e9001a4d4",
+    "pass": 3
+   },
+   {
+    "quote": "その“聖域”が、今、AIによって、静かに、しかし根本から、侵されようとしています。",
+    "url": "https://note.com/hiro_aicreit/n/n8e1e9001a4d4",
+    "pass": 3
+   },
+   {
+    "quote": "2025年11月10日、AIセールス業界の著名な起業家が、新たに立ち上げたスタートアップ",
+    "url": "https://note.com/hiro_aicreit/n/n8e1e9001a4d4",
+    "pass": 3
+   },
+   {
+    "quote": "。その、あまりにも挑戦的なコンセプトが、明らかになりました。",
+    "url": "https://note.com/hiro_aicreit/n/n8e1e9001a4d4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "1mind (@1Mind) / Posts / X 1mind (@1Mind) - Posts - Express your interests. Discover people like you! | X (formerly Twitter)",
+    "url": "https://x.com/1mind",
+    "pass": 3
+   },
+   {
+    "quote": "1MindTv (@1MindTV) / Posts / X 1MindTv 1MindTV Jun 25 #TheDeansList #indiefilm #1Mind #film #cinema instagram.com/p/4W8FpeE7Qb/ 💬 0 🔄 0 🤍 0",
+    "url": "https://x.com/1MindTV",
+    "pass": 3
+   },
+   {
+    "quote": "1mind (@1mindai) / Posts / X 1mind (@1mindai) - Posts - Stealth | X (formerly Twitter) 1mindai Location: San Francisco Joined: Jul 19, 2024 0 1 0 Stealth",
+    "url": "https://x.com/1mindai",
+    "pass": 3
+   },
+   {
+    "quote": "1Mind (@1MindUK) / Posts / X 1Mind (@1MindUK) - Posts - Based in the south of England... Film Geek, Photographer and Online Marketing Wizard. Hard Exteri... | X (formerly Twitter)",
+    "url": "https://x.com/1MindUK",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "1Mind - Facebook Apr 23, 2015 · 1Mind. 2,446 followers. 1Mind Aiming To Take Social Discovery To Next Level. Express your interests. Discover people like you. Download the iPhone app...",
+    "url": "https://www.facebook.com/1mind/",
+    "pass": 3
+   },
+   {
+    "quote": "1Mind - Facebook1Mind - Facebook1Mind - FacebookOne Mind | Patras - Facebook1Mind - FacebookOne Mind | Carmel IN - Facebook Jan 26, 2026 · French Montana tells the story behind #Unforgettable and how the beat 1Mind made wound up going from Drake & OVO Sound to Swae Lee & Jeremih before becoming a Top 5 hit for French on the #Hot100 📈 1Mind, Bournemouth. 2,868 likes. Digital Media & Photography Aut",
+    "url": "https://www.facebook.com/1MindMusic/",
+    "pass": 3
+   },
+   {
+    "quote": "1Mind - Facebook1Mind - FacebookOne Mind | Patras - Facebook1Mind - FacebookOne Mind | Carmel IN - Facebook 1Mind, Bournemouth. 2,868 likes. Digital Media & Photography Automotive | Pets | Nature | Life Mar 16, 2023 · 1Mind. 1,865 likes. 1Mind is the new mental health service connecting clients to therapists more effectively. Jan 11, 2018 · The Finals will take place at the Eugenides Foundation Co",
+    "url": "https://www.facebook.com/1MindUK/",
+    "pass": 3
+   },
+   {
+    "quote": "1Mind - Facebook Mar 16, 2023 · 1Mind. 1,865 likes. 1Mind is the new mental health service connecting clients to therapists more effectively.",
+    "url": "https://www.facebook.com/p/1Mind-100086220373645/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.1mind.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.1mind.com/customer-superhumans",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.1mind.com/case-study/hubspot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.1mind.com/case-study/winning-by-design",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.1mind.com/case-study/zoominfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.1mind.com/case-study/alteryx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.1mind.com/case-study/graylog",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.1mind.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.1mind.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://karumi.ai/ja/blog/1mind-alternatives",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unite.ai/ja/1mind-takes-centre-stage-with-40-million-launch-redefining-ai-driven-sales/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.firstcvc.jp/global/1mind.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://onemind.org/what-we-do/one-mind-at-work/japan-mental-health-leadership-coalition/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://onemind.org/coalition-category/japan-coalition-events/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.therevenueaireport.com/capabilities/1mind",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=XWwMziZonYw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/1161342-37",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/1mind/__KyeKkjRGI6EdXsrhMpvoCPd4DXKHK1891-THYA_veQw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/1mind",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai.lounge.ai/companies/1mind",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/2wd/n/ndc6af0813280",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hiro_aicreit/n/n8e1e9001a4d4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/1mind",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/1MindTV",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/1mindai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/1MindUK",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/1mind/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/1MindMusic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/1MindUK/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/1Mind-100086220373645/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/1mind",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "1Mind 日本 導入",
+   "results": [
+    "https://www.1mind.com/",
+    "https://karumi.ai/ja/blog/1mind-alternatives",
+    "https://www.unite.ai/ja/1mind-takes-centre-stage-with-40-million-launch-redefining-ai-driven-sales/",
+    "https://www.firstcvc.jp/global/1mind.com",
+    "https://note.com/hiro_aicreit/n/n8e1e9001a4d4",
+    "https://onemind.jp/news/index",
+    "https://earthkey.blog/global/1mind/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "1Mind 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.indexpro.co.jp/distributor/search-maker",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "1Mind Japan",
+   "results": [
+    "https://www.1mind.com/",
+    "https://www.1mind.com/announcements/the-future-of-ai",
+    "https://onemind.org/what-we-do/one-mind-at-work/japan-mental-health-leadership-coalition/",
+    "https://onemind.org/coalition-category/japan-coalition-events/",
+    "https://www.primary.vc/companies/1mind",
+    "https://www.forbes.com/sites/gemmaallen/2026/01/25/inside-1minds-40m-ai-bet-and-the-superhuman-vision-behind-it/",
+    "https://www.linkedin.com/company/1mindai/home/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "1Mind manufacturing customer case study",
+   "results": [
+    "https://www.1mind.com/case-studies",
+    "https://www.1mind.com/use-cases/customer-success",
+    "https://www.therevenueaireport.com/capabilities/1mind",
+    "https://www.youtube.com/watch?v=XWwMziZonYw",
+    "https://www.youtube.com/watch?v=EE1agal7jZw",
+    "https://ai2roi.substack.com/p/ai-to-roi-case-study-1mind-superhuman",
+    "https://throughpilot.com/1Mind"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "1Mind white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "1Mind founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/1161342-37",
+    "https://tracxn.com/d/companies/1mind/__KyeKkjRGI6EdXsrhMpvoCPd4DXKHK1891-THYA_veQw",
+    "https://getlatka.com/companies/1mind",
+    "https://ai.lounge.ai/companies/1mind",
+    "https://www.crunchbase.com/organization/1mind",
+    "https://pitchbook.com/profiles/company/58251-70",
+    "https://seedtable.com/companies/1mind"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 1Mind",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/2wd/n/ndc6af0813280",
+    "https://note.com/hiro_aicreit/n/n8e1e9001a4d4",
+    "https://note.com/weiden_haus_lab/n/n9a53e02f8bdf",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e",
+    "https://note.com/l0l0l0l0l0l0l0l0/n/ndb99bda80ab3",
+    "https://note.com/katarimasu/n/n38201fed61b0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 1Mind",
+   "results": [
+    "https://x.com/1mind",
+    "https://x.com/1MindTV",
+    "https://x.com/1mindai",
+    "https://x.com/1MindUK",
+    "https://x.com/mas1lu",
+    "https://x.com/hashtag/1Mind",
+    "https://x.com/1_mind"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 1Mind",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 1Mind",
+   "results": [
+    "https://www.facebook.com/1mind/",
+    "https://www.facebook.com/1MindMusic/",
+    "https://www.facebook.com/1MindUK/",
+    "https://www.facebook.com/p/1Mind-100086220373645/",
+    "https://www.facebook.com/1mind.gr/",
+    "https://www.facebook.com/p/1Mind-100063782372388/",
+    "https://www.facebook.com/youronemindfamily/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "1Mind note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.1mind.com/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/ncc37a1d4aa0b",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "1Mind X 投稿",
+   "results": [
+    "https://x.com/1mind",
+    "https://www.1mind.com/",
+    "https://www.instagram.com/1mindmusic/",
+    "https://x.com/0point5ofamind/status/2126254779487973481",
+    "https://xmind.cn/",
+    "https://xmind.com/",
+    "https://academic.oup.com/mind/pages/General_Instructions"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

@@ -1,0 +1,938 @@
+{
+ "name": "STIRTEC",
+ "aliases": [],
+ "context": "旧営業リスト｜①②｜Al・鋳造Al×FSW＋CNC｜未接触",
+ "researched_at": "2026-12-02T16:27:09.337494+00:00",
+ "official_url": "https://stirtec.at/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Friction Stir Welding (FSW) is the key technology for the automotive industry when it comes to components requiring the highest joint quality, reproducible process reliability, and measurable cost advantages. The process ensures that every weld joint meets the sector’s extreme requirements – from crash performance and dimensional accuracy to leak tightness.",
+    "url": "https://stirtec.at/",
+    "pass": 1
+   },
+   {
+    "quote": "In the context of high production volumes, tight margins, and increasing cost pressure, FSW minimizes additional process steps and post-processing to the lowest possible level. Particularly in lightweight construction projects, electromobility, and multi-material applications, the process enables stable and repeatable production, combining efficiency, safety, and economic performance.",
+    "url": "https://stirtec.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Friction Stir Welding (FSW) is a high-performance joining technology for the railway industry, combining the highest safety standards with economic efficiency. The process enables reproducible welds with consistently high quality – even under demanding operating conditions.",
+    "url": "https://stirtec.at/",
+    "pass": 1
+   },
+   {
+    "quote": "In view of rising energy and material costs as well as increasing efficiency pressure, FSW offers clear advantages: short cycle times, low heat input, and minimal post-processing requirements. Modern equipment and robust, process-reliable parameters ensure maximum reliability of every joint and support sustainable, cost-optimized manufacturing of rail vehicle components.",
+    "url": "https://stirtec.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Friction Stir Welding (FSW) is the key technology for high-performance and heavy-duty systems when conventional processes reach their limits. It enables the reliable joining of high-strength materials and dissimilar material combinations while ensuring optimal weld properties and consistent quality assurance.",
+    "url": "https://stirtec.at/",
+    "pass": 1
+   },
+   {
+    "quote": "The process guarantees leak tightness, outstanding mechanical stability, and long service life, even under extreme operating conditions. At the same time, it allows for efficient, reproducible manufacturing and contributes to sustainable, cost-effective production – delivering durable solutions for demanding applications.",
+    "url": "https://stirtec.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Space-saving, low-profile busbars for more efficient installation and reduced heat generation",
+    "url": "https://stirtec.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Stirtec is a leader in the industrial application of Friction Stir Welding. With more than 20 years of experience, we support our customers from product development through prototyping to high-productivity solutions, including FSW centers and automated production lines.",
+    "url": "https://stirtec.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Are you interested in determining the feasibility of a new concept using friction stir welding? Or do you need support in selecting the most suitable system for series production in your application?",
+    "url": "https://stirtec.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Highlighting our product range from smaller application sizes in the HV inverter segment to large full-EV battery trays, Stirtec offers a broad variety within its machine portfolio to fulfill customers' requirements for high-productive manufacturing systems to the fullest - in line with the highly innovative standards of FSW technology.",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "MAJOR MILESTONE ACHIEVED: Multi-Million FSW Project",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We are proud to announce the award of delivering advanced friction stir welding (FSW) systems for electric vehicle (EV) battery tray production directly to a leading global OEM.",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The contract underscores the confidence placed in our technological expertise, precision engineering and unwavering commitment to quality and reliability.",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "With this achievement, Stirtec marks a significant step in their continuous growth on providing high-speed friction stir welding within the industry.",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Strategic global partnership to expand Friction Stir Welding machine-build capacity with regional production for customers in America, India, Australia and New Zealand.",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "MTI's global manufacturing footprint and expertise since 1926, combined with STIRTEC's advanced Friction Stir Welding (FSW) technology, enables the delivery of high-performance FSW machines to their customers in these regions.",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Triplication of production capacity and shopfloor space",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Provision of additional space for assembly of large gantry machines",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Expansion of FSW machine capacity to support customers with prototype production",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Achievement of highest welding speeds up to 5.000mm/min for applications in the PHEV/full-EV battery segment under serial production condition",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Market entry into Asian market for major automotive project",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Successful installation of linked production cell including multiple FSW machinery and the requested automation in North America, US",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Leading FSW project for innovative FSW technology for die casting battery structures with internal cooling circuit",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Distribution of first FSW serial machines for major automotive project​",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Innovate product development in the e-mobility industry​",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Successful installation of the FSW machine equipment for serial production at Tier-1 facilities in Europe",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Introduction of Stirtec machine portfolio as high-productive manufacturing systems (from smaller HV inverter housings to large full-EV battery trays)",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Additional facilities for prototype production of large battery housings",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Product development with regard to weldability and prototype manufacturing",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Listing of Stirtec as technology partner company for OEMs in the area of product development and system provider for FSW",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FSW industry projects at university of technology in Graz",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Realization of multiple innovative projects with leading companies in the industry in terms of implementation of Friction Stir Welding",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Conventional spot-joining technologies often fail to ensure the required mechanical and electrical properties in overlap joints. The main reasons are insufficient interlocking of the components and the physical limitations that arise especially when joining dissimilar materials.",
+    "url": "https://stirtec.at/fsw-friction-stir-spot-welding-2/",
+    "pass": 1
+   },
+   {
+    "quote": "High production costs as a market disadvantage",
+    "url": "https://stirtec.at/fsw-friction-stir-spot-welding-2/",
+    "pass": 1
+   },
+   {
+    "quote": "In daily operation, additional factors such as frequent tool changes, time-consuming cleaning cycles, higher scrap rates, or unexpected production downtimes impact profitability. Especially with dissimilar material combinations such as aluminum-copper (Al-Cu), conventional spot-joining technologies quickly reach their limits.",
+    "url": "https://stirtec.at/fsw-friction-stir-spot-welding-2/",
+    "pass": 1
+   },
+   {
+    "quote": "ContactStir® is a spot welding process specifically developed for contacting applications, addressing the typical challenges of series production: high contact resistance, limited mechanical strength in dissimilar material joints, and rising process costs.",
+    "url": "https://stirtec.at/fsw-friction-stir-spot-welding-2/",
+    "pass": 1
+   },
+   {
+    "quote": "High Efficiency: Optimized tool life and short process times significantly reduce manufacturing costs while increasing production capacity.",
+    "url": "https://stirtec.at/fsw-friction-stir-spot-welding-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Cost-Effectiveness: Lower costs per weld point and reduced investment requirements make ContactStir® a highly economical solution for large-scale production.",
+    "url": "https://stirtec.at/fsw-friction-stir-spot-welding-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Clean and Environmentally Friendly: Like conventional FSSW, the process operates without filler materials, fumes, or emissions – ensuring a clean production environment.",
+    "url": "https://stirtec.at/fsw-friction-stir-spot-welding-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Reliable in Series Production: ContactStir® delivers reproducible and consistent results, even with high volumes and complex components.",
+    "url": "https://stirtec.at/fsw-friction-stir-spot-welding-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Easily Automatable: ContactStir® can be flexibly integrated into any manufacturing environment – as a compact manufacturing cell, a module on an industrial robot, or a manually operated manipulator. This provides high production flexibility and simple process integration.",
+    "url": "https://stirtec.at/fsw-friction-stir-spot-welding-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Are you interested in determining the feasibility of a new concept using friction stir welding? Or do you need support in selecting the most suitable system for series production in your application?",
+    "url": "https://stirtec.at/fsw-friction-stir-spot-welding-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Process Development & Qualification",
+    "url": "https://stirtec.at/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "FSW Prototyping & Pre-Serial Production",
+    "url": "https://stirtec.at/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Production & Service-Support",
+    "url": "https://stirtec.at/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Our corporate culture encourages creativity, teamwork and professional growth. It gives you the opportunity to develop your individual skills and expertise.",
+    "url": "https://stirtec.at/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "If you are interested in helping to shape pioneering projects for the automotive industry, we look forward to receiving your application for one of the positions listed or directly via your speculative application:",
+    "url": "https://stirtec.at/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "FSW Prototyping & Pre-serial Production",
+    "url": "https://stirtec.at/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "State-of-the-art joining process for a variety of applications",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "Friction Stir Welding (FSW) is a solid-state welding process which is used in",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "A wear-resistant rotating tool is plunged into the joining surface of the join partners and is subsequently traversed along the weld line. During cooling, an appropriate weld seam is produced between the respective components. The stirring process is done by a non-consumable rotating tool.",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "Friction stir welding can be principally applied to all materials which can be plasticized. The joining process, however, is particularly suitable for welding",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "in all alloy and manufacturing forms for thicknesses from 0.5mm up to over 50mm. Apart from that, the process enables the joining of different (dissimilar) materials. For friction stir welding of",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "Improved microstructure and fatigue strength",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "Environmentally friendly manufacturing process",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "FSW produces welds with excellent mechanical properties, due to no solidification and a forged, fine-grained microstructure.",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "FSW generates a fine-grained forged microstructure in the joint line, which lead to excellent fatigue properties.",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "FSW produces no fumes, gases, or radiation; no protective gas, additional material or preparation of the joining edges required.",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "easy to automate and monitor because it´s a mechanic mixing process.",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "Aluminum of different manufacturing processes (e.g.cast and wrought alloys)",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Friction Stir Welding (FSW) is the key technology for the automotive industry when it comes to components requiring the highest joint quality, reproducible process reliability, and measurable cost advantages. The process ensures that every weld joint meets the sector’s extreme requirements – from crash performance and dimensional accuracy to leak tightness.",
+    "url": "https://stirtec.at/",
+    "pass": 1
+   },
+   {
+    "quote": "In view of rising energy and material costs as well as increasing efficiency pressure, FSW offers clear advantages: short cycle times, low heat input, and minimal post-processing requirements. Modern equipment and robust, process-reliable parameters ensure maximum reliability of every joint and support sustainable, cost-optimized manufacturing of rail vehicle components.",
+    "url": "https://stirtec.at/",
+    "pass": 1
+   },
+   {
+    "quote": "The process guarantees leak tightness, outstanding mechanical stability, and long service life, even under extreme operating conditions. At the same time, it allows for efficient, reproducible manufacturing and contributes to sustainable, cost-effective production – delivering durable solutions for demanding applications.",
+    "url": "https://stirtec.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Stirtec is a leader in the industrial application of Friction Stir Welding. With more than 20 years of experience, we support our customers from product development through prototyping to high-productivity solutions, including FSW centers and automated production lines.",
+    "url": "https://stirtec.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Highlighting our product range from smaller application sizes in the HV inverter segment to large full-EV battery trays, Stirtec offers a broad variety within its machine portfolio to fulfill customers' requirements for high-productive manufacturing systems to the fullest - in line with the highly innovative standards of FSW technology.",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "MTI's global manufacturing footprint and expertise since 1926, combined with STIRTEC's advanced Friction Stir Welding (FSW) technology, enables the delivery of high-performance FSW machines to their customers in these regions.",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Relocation to enlarged factory building",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Market entry into Asian market for major automotive project",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Implementation of Stirtec's machine portfolio at major Tier-1 supplier to support leading car manufacturer in the Asian market",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Distribution of first FSW serial machines for major automotive project​",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FACTORY EXTENSION TO FSW FULL-LINE SUPPLIER",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Introduction of Stirtec machine portfolio as high-productive manufacturing systems (from smaller HV inverter housings to large full-EV battery trays)",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Spin-Off of the Graz University of Technology for industrial use",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Product development with regard to weldability and prototype manufacturing",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "High Efficiency: Optimized tool life and short process times significantly reduce manufacturing costs while increasing production capacity.",
+    "url": "https://stirtec.at/fsw-friction-stir-spot-welding-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Easily Automatable: ContactStir® can be flexibly integrated into any manufacturing environment – as a compact manufacturing cell, a module on an industrial robot, or a manually operated manipulator. This provides high production flexibility and simple process integration.",
+    "url": "https://stirtec.at/fsw-friction-stir-spot-welding-2/",
+    "pass": 1
+   },
+   {
+    "quote": "More than just a new job - become part of a dynamically growing company in the automotive industry and shape the mobility of tomorrow.",
+    "url": "https://stirtec.at/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "If you are interested in helping to shape pioneering projects for the automotive industry, we look forward to receiving your application for one of the positions listed or directly via your speculative application:",
+    "url": "https://stirtec.at/careers/",
+    "pass": 1
+   },
+   {
+    "quote": ", such as aerospace, automotive and shipbuilding.",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "in all alloy and manufacturing forms for thicknesses from 0.5mm up to over 50mm. Apart from that, the process enables the joining of different (dissimilar) materials. For friction stir welding of",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "Environmentally friendly manufacturing process",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "Aluminum of different manufacturing processes (e.g.cast and wrought alloys)",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "Standortsist Anfang 2023 geplant.",
+    "url": "https://stirtec.at/wp-content/uploads/2025/05/EFRE-Plakat-Vorschau-V2.jpg",
+    "pass": 1
+   },
+   {
+    "quote": "The automotive industry is currently experiencing a transformation following new requirements for lightweight construction and e-mobility. Original Equipment Manufacturers (OEMs) and Tier-1 suppliers find themselves continually confronting new part designs that demand",
+    "url": "https://stirtec.at/e-mobility/",
+    "pass": 1
+   },
+   {
+    "quote": "innovative manufacturing processes",
+    "url": "https://stirtec.at/e-mobility/",
+    "pass": 1
+   },
+   {
+    "quote": "Upcoming requirements for tightness and crash-resistance as well as the need to use new materials in the automotive sector are leading to a demand for innovative part design or innovative production technologies. At this stage, Stirtec’s experts can help with their knowledge to provide a quick and clear insight into the functionality and limitations of",
+    "url": "https://stirtec.at/fsw-design-assistance-product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturer of friction stir materials intended for the conventional welding processes.",
+    "url": "https://pitchbook.com/profiles/company/164139-85",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Please contact us directly – we would be happy to advise and support you.",
+    "url": "https://stirtec.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Please contact us directly – we would be happy to advise and support you.",
+    "url": "https://stirtec.at/fsw-friction-stir-spot-welding-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Please contact us directly – we would be happy to advise and support you.",
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "Please contact us directly – we would be happy to advise and support you.",
+    "url": "https://stirtec.at/e-mobility/",
+    "pass": 1
+   },
+   {
+    "quote": "Please contact us directly – we would be happy to advise and support you.",
+    "url": "https://stirtec.at/charging-systems-busbars/",
+    "pass": 1
+   },
+   {
+    "quote": "Please contact us directly – we would be happy to advise and support you.",
+    "url": "https://stirtec.at/fsw-design-assistance-product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/164139-85",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "We are proud to announce the award of delivering advanced friction stir welding (FSW) systems for electric vehicle (EV) battery tray production directly to a leading global OEM.",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Expansion of the customer base (OEM, Tier-1, Tier-2)",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Listing of Stirtec as technology partner company for OEMs in the area of product development and system provider for FSW",
+    "url": "https://stirtec.at/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The automotive industry is currently experiencing a transformation following new requirements for lightweight construction and e-mobility. Original Equipment Manufacturers (OEMs) and Tier-1 suppliers find themselves continually confronting new part designs that demand",
+    "url": "https://stirtec.at/e-mobility/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "More than just a new job - become part of a dynamically growing company in the automotive industry and shape the mobility of tomorrow.",
+    "url": "https://stirtec.at/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "If you are interested in helping to shape pioneering projects for the automotive industry, we look forward to receiving your application for one of the positions listed or directly via your speculative application:",
+    "url": "https://stirtec.at/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Method for connecting components using friction stir welding and device for carrying out a method of this type",
+    "url": "https://pitchbook.com/profiles/company/164139-85",
+    "pass": 3
+   },
+   {
+    "quote": "Method for connecting components arranged on top of one another, composite component and device for carrying out a corresponding method",
+    "url": "https://pitchbook.com/profiles/company/164139-85",
+    "pass": 3
+   },
+   {
+    "quote": "STIRtec has 25 total employees.",
+    "url": "https://pitchbook.com/profiles/company/164139-85",
+    "pass": 3
+   },
+   {
+    "quote": "What is STIRtec’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/164139-85",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for STIRtec is",
+    "url": "https://pitchbook.com/profiles/company/164139-85",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Stirtec - Full-line supplier for FSW - Stirtec — Stirtec is a leader in the industrial application of Friction Stir Welding. With more than 20 years of experience, we support our customers from product development through prototyping to high-productivity solutions, including FSW centers and automated production lines.",
+    "url": "https://stirtec.at/",
+    "pass": 3
+   },
+   {
+    "quote": "STIRTEC - LinkedIn 日本 — With more than 20 years of experience in welding technology, Stirtec is successfully guiding through the process of Friction Stir Welding and customers' applications.",
+    "url": "https://jp.linkedin.com/company/stirtec",
+    "pass": 3
+   },
+   {
+    "quote": "Stirpower FSW Machines - Stirtec — Home→Machines→Stirpower FSW MachinesStirpower FSW Machines Efficiency and quality right from the startOur FSW machines are far more than just welding systems – they are fully integrated production solutions. With our bespoke tools, we lay the foundation for optimum weld seam quality with maximum tool life. This creates the foundation for stable processes, first-c",
+    "url": "https://stirtec.at/fsw-machines/stirpower-fsw-series/",
+    "pass": 3
+   },
+   {
+    "quote": "STIRTEC | LinkedIn — Well-known in the automotive market as a FSW full-line supplier, we are assisting in the product development on weldability with the capability of manufacturing first prototypes and providing...",
+    "url": "https://jp.linkedin.com/company/stirtec",
+    "pass": 3
+   },
+   {
+    "quote": "Our Solutions & Strengths - Stirtec — Case study: A series project at a leading OEM in Eastern Europe. The diagram impressively illustrates how Stirtec outperforms competitors in terms of cost-efficiency and resource usage over the entire product lifecycle.",
+    "url": "https://stirtec.at/stirtec-solutions-strenghts/",
+    "pass": 3
+   },
+   {
+    "quote": "STIRTEC - PROSPECTS 5.0 — This use case applies Industry 5.0 principles to improve weld quality and data-driven quality assurance for welding machines. It uses real-time data for predictive maintenance, root-cause analysis, and remote expert support.",
+    "url": "https://prospects5-0.eu/description-of-use-cases/stirtec/",
+    "pass": 3
+   },
+   {
+    "quote": "STIRtec 2026 Company Profile: Valuation, Funding & Investors ...StarTech – Valuation, Revenue & Market Scope – 2026Startech – Valuation, Revenue & Market Scope – 2026Stirtec - 2026 Company Profile, Funding & Investors | The ...Startec Revenue, Funding & ValuationSTIRTEC - Company Profile, Full Acquisitions List, Funding ...Stirtec GmbH Valuation & Funding History | Caplight — Information on valuat",
+    "url": "https://pitchbook.com/profiles/company/164139-85",
+    "pass": 3
+   },
+   {
+    "quote": "Stirtec - 2026 Company Profile, Funding & Investors | The ... — Stirtec has raised $4.2 million across 3 funding rounds from investors including European Union and eQventure. Its chief executive, as recorded, is Roland Rathner. Stirtec offers products and services including FSW Machines and FSW Services. Its focus areas include Industrial Goods and Manufacturing and Manufacturing Services.",
+    "url": "https://www.thecompanycheck.com/company/b/stirtec/zlm5p17b7wbvumbcx",
+    "pass": 3
+   },
+   {
+    "quote": "Startec Revenue, Funding & ValuationSTIRTEC - Company Profile, Full Acquisitions List, Funding ...Stirtec GmbH Valuation & Funding History | Caplight — How many employees does Startec have? Startec has approximately 201-500 employees. The company continues to grow its workforce to support its business operations and expansion. STIRTEC company profile on Acquirezy: HQ in Premstatten, Austria, found",
+    "url": "https://prospeo.io/c/startec-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Stirtec - Facebook Stirtec - Facebook ... Stirtec",
+    "url": "https://www.facebook.com/Stirtec-101989762553182/",
+    "pass": 3
+   },
+   {
+    "quote": "Startech USA - FacebookFacebook - log in or sign upStarTec Communications Inc. | Canton MAStartech International - FacebookStartec (@startec.tecnico) • Facebook, Connect with friendsStirtec GmbH - Facebook Startech USA. 1,172 followers. STARTECH Manufactory in Bottrop and a member of the BRABUS Group. Connect with friends and the world around you on Facebook. Oct 27, 2026 · StarTec Communications ",
+    "url": "https://www.facebook.com/startechusa/",
+    "pass": 3
+   },
+   {
+    "quote": "StarTec Communications Inc. | Canton MAStartech International - FacebookStartec (@startec.tecnico) • Facebook, Connect with friendsStirtec GmbH - Facebook Oct 27, 2026 · StarTec Communications Inc., Canton. 45 followers · 1 talking about this · 5 were here. StarTec Communications is a family owned and operated custom electronic design and installation company... Dec 3, 2025 · Startech Internationa",
+    "url": "https://www.facebook.com/gostartec/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://stirtec.at/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stirtec.at/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stirtec.at/fsw-friction-stir-spot-welding-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stirtec.at/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stirtec.at/fsw-friction-stir-welding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stirtec.at/wp-content/uploads/2025/05/EFRE-Plakat-Vorschau-V2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://stirtec.at/e-mobility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stirtec.at/charging-systems-busbars/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stirtec.at/fsw-design-assistance-product-development/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/stirtec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://bestcarweb.jp/news/entame/1669612",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://car.watch.impress.co.jp/docs/news/2153280.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lumitech.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%A9%E3%83%86%E3%83%83%E3%82%AF%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/stirtec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.startech.com/en-jp/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospects5-0.eu/description-of-use-cases/stirtec/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/164139-85",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/startechie",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/startech",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/stirtec/zlm5p17b7wbvumbcx",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Stirtec-101989762553182/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/startechusa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gostartec/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "STIRTEC 日本 導入",
+   "results": [
+    "https://stirtec.at/",
+    "https://jp.linkedin.com/company/stirtec",
+    "https://bestcarweb.jp/news/entame/1669612",
+    "https://car.watch.impress.co.jp/docs/news/2153280.html",
+    "https://www.autocar.jp/post/1298830",
+    "https://carview.yahoo.co.jp/article/detail/dc7cb203421f2a6a75668c637cbe58ed87b10cca/",
+    "https://www.stertec.co.jp/~ster/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STIRTEC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://stirtec.at/fsw-machines/stirpower-fsw-series/",
+    "https://www.lumitech.co.jp/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.indexpro.co.jp/distributor/search-maker"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STIRTEC Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/セラテックジャパン",
+    "https://stirtec.at/",
+    "https://jp.linkedin.com/company/stirtec",
+    "https://www.startech.com/en-jp/about-us",
+    "https://www.startech.com/ja-jp/contact",
+    "https://www.startech.com/en-jp",
+    "https://www.startech.com/ja-jp/about-us/leadership"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STIRTEC manufacturing customer case study",
+   "results": [
+    "https://stirtec.at/",
+    "https://stirtec.at/stirtec-solutions-strenghts/",
+    "https://prospects5-0.eu/description-of-use-cases/stirtec/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.stratasys.com/en/resources/case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STIRTEC white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "STIRTEC founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/164139-85",
+    "https://compworth.com/company/startechie",
+    "https://compworth.com/company/startech",
+    "https://www.thecompanycheck.com/company/b/stirtec/zlm5p17b7wbvumbcx",
+    "https://prospeo.io/c/startec-revenue",
+    "https://acquirezy.com/organization/stirtec",
+    "https://www.caplight.com/company/stirtec"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com STIRTEC",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/nosuke0607/n/n09d02c47e173",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com STIRTEC",
+   "results": [
+    "https://x.com/STARTECHdotCOM",
+    "https://x.com/airstartec",
+    "https://x.com/startecglobal",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://x.com/startech_id",
+    "https://x.com/startech625"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com STIRTEC",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com STIRTEC",
+   "results": [
+    "https://www.facebook.com/Stirtec-101989762553182/",
+    "https://www.facebook.com/startechusa/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/gostartec/",
+    "https://www.facebook.com/startec.tecnico/friends_all/",
+    "https://www.facebook.com/Stirtec-GmbH-1756960357894577/",
+    "https://www.facebook.com/startechintl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STIRTEC note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://stirtec.at/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.linkedin.com/company/stirtec",
+    "https://stirtec.at/contact/",
+    "https://note.com/move_create_fun",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://note.com/rstc_nonaka"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "STIRTEC X 投稿",
+   "results": [
+    "https://stirtec.at/",
+    "https://x.com/startecglobal",
+    "https://x.com/startec",
+    "https://ske48matomember.blogspot.com/2026/12/ske48x622175.html",
+    "https://jp.xhamster.com/search/japanese+素人+投稿",
+    "https://www.xvideos.com/tags/素人-投稿"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

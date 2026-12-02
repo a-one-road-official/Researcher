@@ -8,9 +8,205 @@
  ],
  "context": "企業",
  "kind": "market",
- "researched_at": "2026-11-11T23:18:57.473276+00:00",
+ "researched_at": "2026-12-02T16:27:04.980322+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "法定開示は投資家保護を主眼に置いたものですので、情報に誤りがあると、投資判断に有用な情報が開示されたことにはなりません",
+    "url": "https://biz.moneyforward.com/accounting/basic/45916/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "徹底的に、投資してはダメな理由と投資すべき理由を探すために",
+    "url": "https://note.com/good_dill292/n/n566358f01735",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "⑥ 衛星打上の失敗のリスクについて：ロケット点火失敗・軌道投入不能（保険未カバーの事業機会損失）リスク",
+    "url": "https://note.com/good_dill292/n/n566358f01735",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "徹底的に、投資してはダメな理由と投資すべき理由を探すために",
+    "url": "https://note.com/good_dill292/n/na85fb5504591",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "【(2)① 衛星打上げ失敗リスクについて：ロケット打上げ失敗による衛星喪失リスク",
+    "url": "https://note.com/good_dill292/n/na85fb5504591",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "徹底的に、投資してはダメな理由と投資すべき理由を探すために",
+    "url": "https://note.com/good_dill292/n/n41c622e52337",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "▪ ロケット打上げ失敗による衛星の紛失、ロケット開発の遅延や打上げスケジュールの順延、打上げ事業者の事故や破綻等が生じた場合、事業計画の大幅な遅延と追加費用の発生を余儀なくされる可能性",
+    "url": "https://note.com/good_dill292/n/n41c622e52337",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "業界や会社の規模、年齢の構成が違う会社の平均年間給与を、単純に比べるのは注意が必要です",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "⚠️ 10章 読むときの注意点",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "⚠️ 連結と単体、平均値、時点、会計の基準という注意点",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "40%以上あれば優良、20%を下回ると少し注意が必要",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "100%を下回っている状態は、短期的な資金繰りが厳しい可能性を示唆するため注意が必要です",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "有価証券報告書は、企業分析における非常に強力なツールですが、その情報を活用する上では、いくつかの注意点を理解しておく必要があります",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "実際に、多くの有価証券報告書には、以下のような趣旨の注意書き（ディスクレーマー）が記載されています",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ここに書かれている情報を鵜呑みにするのではなく、あくまで数ある判断材料の一つとして客観的に捉える姿勢が重要です",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "これらの注意点を理解した上で向き合うことで、初めてその価値を最大限に引き出すことができるのです",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "専門用語の多さや、内容が将来を保証するものではないといった注意点も理解しつつ、まずは興味のある一社の報告書を実際に手に取って開いてみましょう",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "監査人は、当社グループが単一CGUとして集計する前提の合理性、将来事業計画に基づく割引キャッシュ・フロー見積もりの妥当性を検証し、現時点で減損損失の認識は不要であると判断・認定いたしました",
+    "url": "https://note.com/good_dill292/n/n566358f01735",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "専門用語「バーンレート」をわかりやすく平易に解説しつつ、資金ショートリスクの有無を検証します",
+    "url": "https://note.com/good_dill292/n/na85fb5504591",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "◆ 第3章：増資は悪か？（1株あたりの価値が高まる「良い増資」の数値検証）",
+    "url": "https://note.com/good_dill292/n/na85fb5504591",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "：継続的な営業損失およびマイナスの営業CFの計上を踏まえ、経営陣による資金繰り計画の合理性、みずほ銀行・三井住友銀行との借入契約・財務制限条項の維持可能性、および上場等による手元流動性確保を詳細に検証",
+    "url": "https://note.com/good_dill292/n/n41c622e52337",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "：AxelLiner事業等における進捗度（原価比例法）算定の基礎となる見積総原価について、部材調達単価・作業工数・仕様変更影響の妥当性を検証",
+    "url": "https://note.com/good_dill292/n/n41c622e52337",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "がもたらす将来キャッシュ・フローの爆発力を検証",
+    "url": "https://note.com/good_dill292/n/n41c622e52337",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "会社自身の説明を読み、自分なりの仮説を持つ",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "その仮説を、説明会や面接、社員の話で確かめる",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": "【1分でわかる有報の読み方 Vol.11】「設備の状況」で企業の生産能力と未来の大型投資計画を見抜く｜まさ（税理士 髙筒雅彦）",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "【1分でわかる有報の読み方 Vol.11】「設備の状況」で企業の生産能力と未来の大型投資計画を見抜く",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一見地味な固定資産のリストに見えますが、企業の生産能力の上限や、数年先を見据えた「攻めの大型投資計画」がいち早く分かる重要セクションです",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これから建設・導入する工場や大型設備の投資予定額と完成時期を確認します",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "設備投資の「資金調達方法（手元資金か借入・増資か）」",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "計画中の大型設備投資をどうやって支払う予定かが記載されています",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「衛星の量産工場やクリーンルームの新設」「大型試験設備（振動・熱真空試験機）の導入」「地上局ネットワークの増設」などの投資計画を追うことで、研究室レベルの試作段階から、本格的な量産・商業化インフラへの脱皮がどこまで進んでいるかを客観的に評価できます",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "なぜデータ収集がこれほどストレスになるのか、その根本原因と「ストレスフリーな連携」を実現する方法を解説します",
     "url": "https://biz.moneyforward.com/accounting/basic/45916/",
@@ -438,111 +634,37 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "失敗・落とし穴": [
-   {
-    "quote": "法定開示は投資家保護を主眼に置いたものですので、情報に誤りがあると、投資判断に有用な情報が開示されたことにはなりません",
-    "url": "https://biz.moneyforward.com/accounting/basic/45916/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "徹底的に、投資してはダメな理由と投資すべき理由を探すために",
-    "url": "https://note.com/good_dill292/n/n566358f01735",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "⑥ 衛星打上の失敗のリスクについて：ロケット点火失敗・軌道投入不能（保険未カバーの事業機会損失）リスク",
-    "url": "https://note.com/good_dill292/n/n566358f01735",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "徹底的に、投資してはダメな理由と投資すべき理由を探すために",
-    "url": "https://note.com/good_dill292/n/na85fb5504591",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "【(2)① 衛星打上げ失敗リスクについて：ロケット打上げ失敗による衛星喪失リスク",
-    "url": "https://note.com/good_dill292/n/na85fb5504591",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "徹底的に、投資してはダメな理由と投資すべき理由を探すために",
-    "url": "https://note.com/good_dill292/n/n41c622e52337",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "▪ ロケット打上げ失敗による衛星の紛失、ロケット開発の遅延や打上げスケジュールの順延、打上げ事業者の事故や破綻等が生じた場合、事業計画の大幅な遅延と追加費用の発生を余儀なくされる可能性",
-    "url": "https://note.com/good_dill292/n/n41c622e52337",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "業界や会社の規模、年齢の構成が違う会社の平均年間給与を、単純に比べるのは注意が必要です",
-    "url": "https://note.com/olp2017/n/ne86a3fa45995",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "⚠️ 10章 読むときの注意点",
-    "url": "https://note.com/olp2017/n/ne86a3fa45995",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "⚠️ 連結と単体、平均値、時点、会計の基準という注意点",
-    "url": "https://note.com/olp2017/n/ne86a3fa45995",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "40%以上あれば優良、20%を下回ると少し注意が必要",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "100%を下回っている状態は、短期的な資金繰りが厳しい可能性を示唆するため注意が必要です",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "有価証券報告書は、企業分析における非常に強力なツールですが、その情報を活用する上では、いくつかの注意点を理解しておく必要があります",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "実際に、多くの有価証券報告書には、以下のような趣旨の注意書き（ディスクレーマー）が記載されています",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ここに書かれている情報を鵜呑みにするのではなく、あくまで数ある判断材料の一つとして客観的に捉える姿勢が重要です",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "これらの注意点を理解した上で向き合うことで、初めてその価値を最大限に引き出すことができるのです",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "専門用語の多さや、内容が将来を保証するものではないといった注意点も理解しつつ、まずは興味のある一社の報告書を実際に手に取って開いてみましょう",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "一次情報の探し方": [
+   {
+    "quote": "有価証券報告書は分量も多くとっつきにくいイメージがあります",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "毎回連載で少しずつ有価証券報告書の読み方を紐解いていきたいと思います",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "有価証券報告書（有報）の【設備の状況】には、企業が事業を行うために保有している工場、研究開発拠点、オフィスなどの「主要な設備」の帳簿価額や従業員数、そして今後予定している「設備の新設・除却等の計画」が記載されています",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "私自身の投資経験と税理士の専門知識を活かし、宇宙株をはじめとする注目企業の有価証券報告書を「要約・ポイント解説・リスク分析」した有料記事を配信しています",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "個別銘柄の有価証券報告書の要約・分析・解説の記事を格納したマガジンがあります",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "有価証券報告書とは？読み方や調べ方、見るべきポイントを解説 | [ファンダナビ]Funda Navi",
     "url": "https://navi.funda.jp/article/securities-report",
@@ -1312,56 +1434,6 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "突き合わせ・推定": [
-   {
-    "quote": "監査人は、当社グループが単一CGUとして集計する前提の合理性、将来事業計画に基づく割引キャッシュ・フロー見積もりの妥当性を検証し、現時点で減損損失の認識は不要であると判断・認定いたしました",
-    "url": "https://note.com/good_dill292/n/n566358f01735",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "専門用語「バーンレート」をわかりやすく平易に解説しつつ、資金ショートリスクの有無を検証します",
-    "url": "https://note.com/good_dill292/n/na85fb5504591",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "◆ 第3章：増資は悪か？（1株あたりの価値が高まる「良い増資」の数値検証）",
-    "url": "https://note.com/good_dill292/n/na85fb5504591",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "：継続的な営業損失およびマイナスの営業CFの計上を踏まえ、経営陣による資金繰り計画の合理性、みずほ銀行・三井住友銀行との借入契約・財務制限条項の維持可能性、および上場等による手元流動性確保を詳細に検証",
-    "url": "https://note.com/good_dill292/n/n41c622e52337",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "：AxelLiner事業等における進捗度（原価比例法）算定の基礎となる見積総原価について、部材調達単価・作業工数・仕様変更影響の妥当性を検証",
-    "url": "https://note.com/good_dill292/n/n41c622e52337",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "がもたらす将来キャッシュ・フローの爆発力を検証",
-    "url": "https://note.com/good_dill292/n/n41c622e52337",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "会社自身の説明を読み、自分なりの仮説を持つ",
-    "url": "https://note.com/olp2017/n/ne86a3fa45995",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "その仮説を、説明会や面接、社員の話で確かめる",
-    "url": "https://note.com/olp2017/n/ne86a3fa45995",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "実例": [
    {
     "quote": "」を2019年にイプシロンロケット4号機で打上げ（日本の政府系機関衛星開発をスタートアップが受託した初の事例）",
@@ -1579,117 +1651,37 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/good_dill292/n/n566358f01735",
+    "url": "https://note.com/teritamadozo/n/naf00f516fb6b",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/good_dill292/n/na85fb5504591",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "url": "https://note.com/irshukatsu/n/n426fc7c8c112",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/good_dill292/n/n41c622e52337",
+    "url": "https://note.com/nekstam3246/n/n562009151f4f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/good_dill292/n/n03323fd7b893",
+    "url": "https://note.com/ryonishimura/n/n801663b74f43",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/uenotakefumi0921/n/n1a69dd465a48",
+    "url": "https://note.com/yoh2619/n/nab63a136eecc",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.fasf-j.jp/jp/wp-content/uploads/sites/2/youhotext_202404.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.com/tatsuya_sabato/n/n812e0aaedcab",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.meti.go.jp/shingikai/economy/corporate_information/pdf/001_a_04_00.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://biz.moneyforward.com/accounting/basic/45916/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.imes.boj.or.jp/research/papers/japanese/kk40-3-2.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.fsa.go.jp/p_mof/singikai/kaikei/tosin/1a922.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.fasf-j.jp/jp/wp-content/uploads/sites/2/youhotext_202504.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://ac.jobcan.ne.jp/knowledge/23147/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://viewpoint.pwc.com/dt/jp/ja/pwc/japan_gaap_topis/japan_gaap_topics_JP/japan_topics_230405a.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kinmyakucode.com/ja/guide/yuho/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/ja-jp/technical/info-sensor/2020/pdf/ey-japan-info-sensor-2020-01-05.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://worldfinanceedu.com/articles/yuho-reading/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.fsa.go.jp/news/27/sonota/20160325-3/02.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://viewpoint.pwc.com/dt/jp/ja/pwc/japan_gaap_topis/japan_gaap_topics_JP/japan-topics-260406.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2020/info-sensor-2020-01-05",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.asahi.com/sdgs/article/15903325",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tkc.jp/consolidate/webcolumn/014513/",
     "status": "ok",
     "method": "http"
    },
@@ -1699,32 +1691,72 @@
     "method": "http"
    },
    {
-    "url": "https://investor.pseg.com/financial-information/forward-looking-statements/default.aspx",
+    "url": "https://fundamental-lab.com/basics/yuho-structure/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.atricure.com/forward-looking-statements",
+    "url": "https://cpa-apple.com/2593/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sec.gov/files/reada10k.pdf",
+    "url": "https://shiraberu-note.com/edinet-securities-report-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://edinetdb.jp/blog/how-to-read-yuho",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://triumphmind.com/cma/glossary/g1-fa-10/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fsa.go.jp/news/r6/singi/20250324-2/05.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kepco.co.jp/ir/brief/securities/92/index_img/3.pdf",
     "status": "http_403",
     "method": "pdf"
    },
    {
-    "url": "https://www.investopedia.com/terms/f/forward-looking.asp",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://online.hbs.edu/blog/post/how-to-read-an-annual-report",
+    "url": "https://www.fsa.go.jp/news/r6/sonota/20250401-3/20250401.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://us.pg.com/annualreport2026/",
+    "url": "https://fastercapital.com/content/Capital-Expenditure-Plan--Investing-in-the-Future--Capital-Expenditure-Plans-and-Forward-Looking-Statements.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/investor/reports/ar25/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.magna.com/forward-looking-statements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/883980/000119312510247025/dex992.htm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://validate.perfdrive.com/64b926de080836ab9a2812de3f961c22/?ssa=91a3fdeb-f21c-424c-ab16-94dab67a5876&ssb=94078208741&ssc=https%3A%2F%2Fmerchants.fiserv.com%2Fen-us%2Flegal%2Fforward-looking-statements%2F&ssi=86b85ad8-cskb-46fd-b34a-100c10b2ba8a&ssk=botmanager_support@radware.com&ssm=97565055858676227106975441854361&ssn=1f41d4a1e32f9ab61d6bc48c62e6db6c2d26e538f2fe-1424-4b21-ac8921&sso=10737ef0-bd035e49a8953c5aae6473f2ac6a67d29f6726faaef03a58&ssp=85690586371796293439179624479960244&ssq=86122202896497039596528964409147963983880&ssr=NTIuMTg4Ljg3Ljcx&sst=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/126.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBlNTM4ZjJmZS0xNDI0LTRiMjEtYWVmMC1iZDAzNWU0OWE4OTUxLTE3OTYyMjg5NjQyMzUwLTAwNThmZWFhYzc4Yjg4MjRjNDMxMCJ9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://glacierlakepartners.com/insights/capital-expenditure-planning-annual-discipline",
     "status": "ok",
     "method": "http"
    }
@@ -1734,140 +1766,114 @@
   {
    "query": "有価証券報告書の設備の状況・セグメント情報・将来見通しの読み方 site:note.com",
    "results": [
-    "https://note.com/good_dill292/n/n566358f01735",
-    "https://note.com/good_dill292/n/na85fb5504591",
-    "https://note.com/olp2017/n/ne86a3fa45995",
-    "https://note.com/good_dill292/n/n41c622e52337",
-    "https://note.com/good_dill292/n/n03323fd7b893",
-    "https://note.com/uenotakefumi0921/n/n1a69dd465a48",
-    "https://note.com/sato_7f/n/nf19d05e2ed5a",
-    "https://note.com/kvaluation/n/n9198e9cd20ed",
-    "https://note.com/aum_kat1/n/nb9fe3a5efe22",
-    "https://note.com/denkikogyo/n/ndb8bffb766ec"
+    "https://note.com/teritamadozo/n/naf00f516fb6b",
+    "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "https://note.com/irshukatsu/n/n426fc7c8c112",
+    "https://note.com/nekstam3246/n/n562009151f4f",
+    "https://note.com/ryonishimura/n/n801663b74f43",
+    "https://note.com/yoh2619/n/nab63a136eecc",
+    "https://note.com/sato_7f/n/nf19d05e2ed5a"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "有価証券報告書の設備の状況・セグメント情報・将来見通しの読み方 note",
    "results": [
-    "https://note.com/good_dill292/n/n566358f01735",
-    "https://www.fasf-j.jp/jp/wp-content/uploads/sites/2/youhotext_202404.pdf",
-    "https://note.com/tatsuya_sabato/n/n812e0aaedcab",
-    "https://www.meti.go.jp/shingikai/economy/corporate_information/pdf/001_a_04_00.pdf",
-    "https://biz.moneyforward.com/accounting/basic/45916/",
-    "https://www.imes.boj.or.jp/research/papers/japanese/kk40-3-2.pdf",
-    "https://www.fsa.go.jp/p_mof/singikai/kaikei/tosin/1a922.htm",
-    "https://kinmyakucode.com/ja/guide/yuho/",
-    "https://navi.funda.jp/article/securities-report",
-    "https://worldfinanceedu.com/articles/yuho-reading/"
+    "https://worldfinanceedu.com/articles/yuho-reading/",
+    "https://zaimiru.jp/articles/yuho-edinet-how-to-read",
+    "https://fundamental-lab.com/basics/yuho-structure/",
+    "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "https://note.com/irshukatsu/n/n426fc7c8c112",
+    "https://cpa-apple.com/2593/",
+    "https://shiraberu-note.com/edinet-securities-report-guide/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "有価証券報告書の設備の状況・セグメント情報・将来見通しの読み方 やり方",
    "results": [
-    "https://www.fasf-j.jp/jp/wp-content/uploads/sites/2/youhotext_202504.pdf",
-    "https://www.meti.go.jp/shingikai/economy/corporate_information/pdf/001_a_04_00.pdf",
-    "https://biz.moneyforward.com/accounting/basic/45916/",
-    "https://www.imes.boj.or.jp/research/papers/japanese/kk40-3-2.pdf",
-    "https://ac.jobcan.ne.jp/knowledge/23147/",
-    "https://www.fsa.go.jp/p_mof/singikai/kaikei/tosin/1a922.htm",
-    "https://viewpoint.pwc.com/dt/jp/ja/pwc/japan_gaap_topis/japan_gaap_topics_JP/japan_topics_230405a.html",
-    "https://kinmyakucode.com/ja/guide/yuho/",
-    "https://www.ey.com/content/dam/ey-unified-site/ey-com/ja-jp/technical/info-sensor/2020/pdf/ey-japan-info-sensor-2020-01-05.pdf",
-    "https://worldfinanceedu.com/articles/yuho-reading/"
+    "https://worldfinanceedu.com/articles/yuho-reading/",
+    "https://fundamental-lab.com/basics/yuho-structure/",
+    "https://zaimiru.jp/articles/yuho-edinet-how-to-read",
+    "https://cpa-apple.com/2593/",
+    "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "https://edinetdb.jp/blog/how-to-read-yuho",
+    "https://triumphmind.com/cma/glossary/g1-fa-10/"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "有価証券報告書の設備の状況・セグメント情報・将来見通しの読み方 事例",
    "results": [
-    "https://www.fasf-j.jp/jp/wp-content/uploads/sites/2/youhotext_202504.pdf",
-    "https://www.meti.go.jp/shingikai/economy/corporate_information/pdf/001_a_04_00.pdf",
-    "https://www.fsa.go.jp/news/27/sonota/20160325-3/02.pdf",
-    "https://biz.moneyforward.com/accounting/basic/45916/",
-    "https://viewpoint.pwc.com/dt/jp/ja/pwc/japan_gaap_topis/japan_gaap_topics_JP/japan-topics-260406.html",
-    "https://www.ey.com/ja_jp/technical/library/info-sensor/2020/info-sensor-2020-01-05",
-    "https://www.imes.boj.or.jp/research/papers/japanese/kk40-3-2.pdf",
-    "https://www.asahi.com/sdgs/article/15903325",
-    "https://www.tkc.jp/consolidate/webcolumn/014513",
-    "https://worldfinanceedu.com/articles/yuho-reading/"
+    "https://worldfinanceedu.com/articles/yuho-reading/",
+    "https://zaimiru.jp/articles/yuho-edinet-how-to-read",
+    "https://cpa-apple.com/2593/",
+    "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "https://www.fsa.go.jp/news/r6/singi/20250324-2/05.pdf",
+    "https://www.kepco.co.jp/ir/brief/securities/92/index_img/3.pdf",
+    "https://www.fsa.go.jp/news/r6/sonota/20250401-3/20250401.html"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "reading annual report capex plan segment forward-looking statement",
    "results": [
-    "https://investor.pseg.com/financial-information/forward-looking-statements/default.aspx",
-    "https://www.atricure.com/forward-looking-statements",
-    "https://www.sec.gov/files/reada10k.pdf",
-    "https://www.investopedia.com/terms/f/forward-looking.asp",
-    "https://online.hbs.edu/blog/post/how-to-read-an-annual-report",
-    "https://us.pg.com/annualreport2026/",
-    "https://apacorp.com/legal/forward-looking-statements-and-cautionary-note/",
-    "https://www.eightpointplan.com/how-to-read-an-annual-report",
-    "https://www.pwc.com/jm/en/research-publications/pdf/basic-understanding-of-a-companys-financials.pdf",
-    "https://www.magna.com/forward-looking-statements"
+    "https://fastercapital.com/content/Capital-Expenditure-Plan--Investing-in-the-Future--Capital-Expenditure-Plans-and-Forward-Looking-Statements.html",
+    "https://www.microsoft.com/investor/reports/ar25/index.html",
+    "https://www.magna.com/forward-looking-statements",
+    "https://www.sec.gov/Archives/edgar/data/883980/000119312510247025/dex992.htm",
+    "https://merchants.fiserv.com/en-us/legal/forward-looking-statements/",
+    "https://glacierlakepartners.com/insights/capital-expenditure-planning-annual-discipline",
+    "https://corporatefinanceinstitute.com/resources/accounting/forward-looking-statements-example/"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "site:note.com 有価証券報告書の設備の状況・セグメント情報・将来見通しの読み方",
    "results": [
-    "https://note.com/good_dill292/n/n41c622e52337",
-    "https://note.com/olp2017/n/ne86a3fa45995",
-    "https://note.com/uenotakefumi0921/n/n1a69dd465a48",
+    "https://note.com/teritamadozo/n/naf00f516fb6b",
+    "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "https://note.com/irshukatsu/n/n426fc7c8c112",
+    "https://note.com/nekstam3246/n/n562009151f4f",
+    "https://note.com/yoh2619/n/nab63a136eecc",
     "https://note.com/sato_7f/n/nf19d05e2ed5a",
-    "https://note.com/aum_kat1/n/nb9fe3a5efe22",
-    "https://note.com/yokoyama_kentaro/n/n057012ce4c0a",
-    "https://note.com/cheeky_crab838/n/n3787cfe3e506",
-    "https://note.com/tatsuya_sabato/n/n177abbe35477",
-    "https://note.com/hirokimiyano/n/n969d79fefd90",
-    "https://note.com/irshukatsu/n/n3dc1baf48f1f"
+    "https://note.com/company_jobhunt/n/nfee32d55b15c"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:x.com 有価証券報告書の設備の状況・セグメント情報・将来見通しの読み方",
    "results": [
-    "https://x.com/luigi_jpn/status/2096029427725685078",
-    "https://x.com/consul_ichinose/status/2115687010870677715",
-    "https://x.com/KessanMaster/status/1294585147208036359",
+    "https://x.com/masanoutyuu/status/2126824567729709097",
+    "https://x.com/masanoutyuu/status/2106518763118194995",
     "https://x.com/timeismoney55/status/2077285430656184417",
-    "https://x.com/redata_cre/status/2105494251916382568",
-    "https://x.com/fudosandb/status/2110310542158233773",
-    "https://x.com/yoshihiko_ickw/status/2026063772528632105",
-    "https://x.com/STAR_PRIMER/status/2092621471600590938"
+    "https://x.com/shukatsu_FAQ/status/1163590065802510336",
+    "https://x.com/KessanMaster/status/1294585147208036359",
+    "https://x.com/masanoutyuu/status/2122835690543357988",
+    "https://x.com/archetype_corp/status/2089547923772059737"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 8
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 有価証券報告書の設備の状況・セグメント情報・将来見通しの読み方",
@@ -1881,7 +1887,7 @@
     "https://jp.linkedin.com/posts/pwc-japan-グループ_人的資本に関する開示状況の分析2024年3月期有価証券報告書-activity-7298174563614347265-cInF"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -1891,10 +1897,10 @@
     "https://www.facebook.com/EYJapanOfficial/posts/セグメント情報監査人の目線から見た会計上開示上のポイント監査人は日頃-セグメント情報-をどのような視点で-監査-しているのでしょうか会計開示-上の論点をぜひご視/6457565484322753/",
     "https://www.facebook.com/EYJapanOfficial/posts/有価証券報告書の最終チェック見落としはありませんか-情報センサー5月掲載では2026年3月決算会社に向けて有価証券報告書作成時の最終確認ポイントを整理開示府令改/1540742661397049/",
     "https://www.facebook.com/NAcademy/photos/有価証券報告書の読み方記載内容や初心者が見るべきポイントをわかりやすく解説-有価証券報告書ってどこにあるの何が書かれているの全部読まなきゃいけないの-今さら聞け/1435922011652561/",
-    "https://www.facebook.com/jinsha2024/photos/ビジネス社会学科現代社会学科井上ゼミでは就活対策の一環としてeolを用いた有価証券報告書の読み方講座を実施しています志望度の高い企業とライバル企業の比較を行い業/1196688262260445/",
+    "https://www.facebook.com/BoardsinJapan/photos/bdtiファイナンス塾1029開講受講者の声有価証券報告書等の見方投資家の考え方社外取締役の役割等学ぶことが大変多かった企業のタイムリーな素材を扱い活きた見方を/1953768055391754/",
     "https://www.facebook.com/itabashikigyou/posts/cfoの実践スキルである有価証券報告書の読み方をみっちり学ぶ毎回好評のcfo養成講座オンライン今回は有価証券報告書編を開催しますこれまでの決算書講座を通じて多く/4463804020321000/",
-    "https://www.facebook.com/KPMG.JP/photos/有価証券報告書開示に関する改正-重要な契約等株式の保有状況の開示2025年3月期以降の有価証券報告書から適用となる開示の拡充の留意点などをあずさ監査法人-パート/1102196291927567/",
-    "https://www.facebook.com/humanpower.r/posts/オンライン初めての人のための有価証券報告書の読み方入門講座開催日時20220727-水-1330-1630-httpswwwbc-seminarjpfdipmt/4706451969458660/"
+    "https://www.facebook.com/jinsha2024/photos/ビジネス社会学科現代社会学科井上ゼミでは就活対策の一環としてeolを用いた有価証券報告書の読み方講座を実施しています志望度の高い企業とライバル企業の比較を行い業/1196688262260445/",
+    "https://www.facebook.com/KPMG.JP/photos/有価証券報告書開示に関する改正-重要な契約等株式の保有状況の開示2025年3月期以降の有価証券報告書から適用となる開示の拡充の留意点などをあずさ監査法人-パート/1102196291927567/"
    ],
    "engines": [
     "ddgs:bing"
@@ -1904,66 +1910,131 @@
   {
    "query": "有価証券報告書の設備の状況・セグメント情報・将来見通しの読み方 note 社長",
    "results": [
-    "https://note.com/good_dill292/n/n566358f01735",
-    "https://www.fasf-j.jp/jp/wp-content/uploads/sites/2/youhotext_202404.pdf",
-    "https://www.meti.go.jp/shingikai/economy/corporate_information/pdf/001_a_04_00.pdf",
-    "https://www.fsa.go.jp/p_mof/singikai/kaikei/tosin/1a922.htm",
-    "https://note.com/tatsuya_sabato/n/n42cf734362a7",
-    "https://biz.moneyforward.com/accounting/basic/45916/",
-    "https://www.imes.boj.or.jp/research/papers/japanese/kk40-3-2.pdf",
-    "https://www.ey.com/ja_jp/technical/library/info-sensor/2020/info-sensor-2020-01-05",
-    "https://www.jpx.co.jp/listing/stocks/new/co3pgt0000001sxv-att/12note-1s.pdf",
-    "https://worldfinanceedu.com/articles/yuho-reading/"
+    "https://worldfinanceedu.com/articles/yuho-reading/",
+    "https://fundamental-lab.com/basics/yuho-structure/",
+    "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "https://note.com/irshukatsu/n/n426fc7c8c112",
+    "https://cpa-apple.com/2593/",
+    "https://edinetdb.jp/blog/how-to-read-yuho",
+    "https://shiraberu-note.com/edinet-securities-report-guide/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "有価証券報告書の設備の状況・セグメント情報・将来見通しの読み方 X 投稿",
    "results": [
-    "https://www.fasf-j.jp/jp/wp-content/uploads/sites/2/youhotext_202404.pdf",
-    "https://www.meti.go.jp/shingikai/economy/corporate_information/pdf/001_a_04_00.pdf",
-    "https://viewpoint.pwc.com/dt/jp/ja/pwc/japan_gaap_topis/japan_gaap_topics_JP/japan-topics-260406.html",
-    "https://biz.moneyforward.com/accounting/basic/45916/",
-    "https://www.imes.boj.or.jp/research/papers/japanese/kk40-3-2.pdf",
-    "https://www.fsa.go.jp/policy/kaiji/sustainability03.pdf",
-    "https://www.obc.co.jp/360/list/post235",
-    "https://www.nomuraholdings.com/jp/investor/library/report.html",
-    "https://www.ey.com/ja_jp/technical/library/info-sensor/2020/info-sensor-2020-01-05",
-    "https://worldfinanceedu.com/articles/yuho-reading/"
+    "https://worldfinanceedu.com/articles/yuho-reading/",
+    "https://fundamental-lab.com/basics/yuho-structure/",
+    "https://zaimiru.jp/articles/yuho-edinet-how-to-read",
+    "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "https://cpa-apple.com/2593/",
+    "https://edinetdb.jp/blog/how-to-read-yuho",
+    "https://www.kensinhan.com/entry/2026/10/23/223812"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "reading annual report capex plan segment forward-looking statement site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/numbers-annual-report-how-read-them-find-insights-fively",
-    "https://www.linkedin.com/top-content/finance/analyzing-financial-statements/key-takeaways-from-annual-financial-statements/",
-    "https://www.linkedin.com/pulse/how-analyze-your-competitors-10-k-annual-report-michael-antinozzi-0mb5c",
-    "https://www.linkedin.com/top-content/writing/writing-for-finance-industry/how-to-write-financial-analyses/",
-    "https://www.linkedin.com/in/steven-chin-551956b",
-    "https://www.linkedin.com/posts/pratyush-kumar-4340b9172_3-basic-cash-flow-rules-to-follow-while-reading-activity-7405710552913674240-ZIOQ",
-    "https://www.linkedin.com/posts/azharmahmood2_corporate-finance-activity-7515095911685861376-9YQE",
-    "https://www.linkedin.com/top-content/finance/financial-literacy-and-planning/understanding-financial-data-for-business-owners/",
-    "https://www.linkedin.com/top-content/business-strategy/business-insights-and-analysis/extracting-strategic-insights-from-corporate-reports/",
-    "https://www.linkedin.com/pulse/annual-report-reading-how-much-story-akanksha-giri-ytkpc"
+    "https://www.linkedin.com/pulse/annual-report-reading-how-much-story-akanksha-giri-ytkpc",
+    "https://www.linkedin.com/pulse/annual-report-reading-capex-vs-daily-spending-akanksha-giri-xmtgc",
+    "https://na.linkedin.com/in/kristof7",
+    "https://mm.linkedin.com/in/zin-mar-win-29604861",
+    "https://uk.linkedin.com/in/keian-dulai",
+    "https://au.linkedin.com/in/avinash-kulkarni-phd-a25b473",
+    "https://in.linkedin.com/in/narendra-gangwar-350b6a15"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 26,
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "【1分でわかる有報の読み方 Vol.11】「設備の状況」で企業の生産能力と未来の大型投資計画を見抜く｜まさ（税理士 髙筒雅彦）",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "【1分でわかる有報の読み方 Vol.11】「設備の状況」で企業の生産能力と未来の大型投資計画を見抜く",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一見地味な固定資産のリストに見えますが、企業の生産能力の上限や、数年先を見据えた「攻めの大型投資計画」がいち早く分かる重要セクションです",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これから建設・導入する工場や大型設備の投資予定額と完成時期を確認します",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "設備投資の「資金調達方法（手元資金か借入・増資か）」",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "計画中の大型設備投資をどうやって支払う予定かが記載されています",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「衛星の量産工場やクリーンルームの新設」「大型試験設備（振動・熱真空試験機）の導入」「地上局ネットワークの増設」などの投資計画を追うことで、研究室レベルの試作段階から、本格的な量産・商業化インフラへの脱皮がどこまで進んでいるかを客観的に評価できます",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "有価証券報告書は分量も多くとっつきにくいイメージがあります",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "毎回連載で少しずつ有価証券報告書の読み方を紐解いていきたいと思います",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "有価証券報告書（有報）の【設備の状況】には、企業が事業を行うために保有している工場、研究開発拠点、オフィスなどの「主要な設備」の帳簿価額や従業員数、そして今後予定している「設備の新設・除却等の計画」が記載されています",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "私自身の投資経験と税理士の専門知識を活かし、宇宙株をはじめとする注目企業の有価証券報告書を「要約・ポイント解説・リスク分析」した有料記事を配信しています",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "個別銘柄の有価証券報告書の要約・分析・解説の記事を格納したマガジンがあります",
+    "url": "https://note.com/good_dill292/n/n54e8c9bcb676",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
+ },
+ "runs": 27,
  "first_researched_at": "2026-11-05T03:04:17.642180+00:00"
 }

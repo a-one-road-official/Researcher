@@ -1,0 +1,417 @@
+{
+ "name": "DOWELL - TONG YI MACHINERY INC.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T16:58:42.665961+00:00",
+ "official_url": "https://www.dowellmachines.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "At TONG YI MACHINERY INC., we focus on research and development to meet market demands and ensure technological leadership. Our R & D team explores new materials and processes to improve product performance and efficiency. By collaborating closely with clients, we create customized solutions tailored to various industries.",
+    "url": "https://www.dowellmachines.com/",
+    "pass": 1
+   },
+   {
+    "quote": "TONG YI MACHINERY INC., consistently prioritize \"quality first\" as our core value, continuously improving the quality of our products and services to meet customer needs. At the same time, we enhance overall operational efficiency, providing customers with the most reliable products and services.",
+    "url": "https://www.dowellmachines.com/",
+    "pass": 1
+   },
+   {
+    "quote": "TONG YI MACHINERY INC. provides reliable technical support and solutions for various industries with its high-quality casting products.",
+    "url": "https://www.dowellmachines.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All Featured Products",
+    "url": "https://www.dowellmachines.com/",
+    "pass": 1
+   },
+   {
+    "quote": "produces a wide range of grinding machines including manual, semi-auto, auto, NC and CNC, double column grinding machine and rotary surface grinder.",
+    "url": "https://www.dowellmachines.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High Precision Grinder NC/CNC",
+    "url": "https://www.dowellmachines.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All Product Categories",
+    "url": "https://www.dowellmachines.com/",
+    "pass": 1
+   },
+   {
+    "quote": "About Tong Yi Machinery Inc. | Dowell Precision Grinding Technology",
+    "url": "https://www.dowellmachines.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "high-precision grinding machines",
+    "url": "https://www.dowellmachines.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": ". In its early stages, the company focused on serving the precision metal mold and electronics industries.",
+    "url": "https://www.dowellmachines.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "produces a wide range of grinding machines",
+    "url": "https://www.dowellmachines.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "With the rapid growth of the semiconductor sector, Tong Yi leveraged its exceptional precision equipment and technical expertise to successfully expand into the grinding and processing of advanced materials such as ceramics, quartz, and silicon wafers. The company has earned technical certifications from several leading semiconductor enterprises, cementing its position as an industry leader.",
+    "url": "https://www.dowellmachines.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "has consistently upheld the philosophy of \"pursuing excellence and sustainable operation.\" The company is dedicated to meeting the diverse process requirements of its customers, enhancing manufacturing efficiency, and continuously driving technological innovation and product upgrades.",
+    "url": "https://www.dowellmachines.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Each of our products is meticulously designed by a professional team, offering customized models to meet the specialized grinding needs of various industries.",
+    "url": "https://www.dowellmachines.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Adhering to a philosophy of diversity and user-center design, we strive to enhance processing efficiency and user experience.",
+    "url": "https://www.dowellmachines.com/company-profile",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Dowell : Grinding Machine Manufacturer - Trusted Grinding Machine from Taiwan | Tong Yi",
+    "url": "https://www.dowellmachines.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Specializes in the research, development, and manufacturing of",
+    "url": "https://www.dowellmachines.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Development of Semiconductor Industrial",
+    "url": "https://www.dowellmachines.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "has consistently upheld the philosophy of \"pursuing excellence and sustainable operation.\" The company is dedicated to meeting the diverse process requirements of its customers, enhancing manufacturing efficiency, and continuously driving technological innovation and product upgrades.",
+    "url": "https://www.dowellmachines.com/company-profile",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DOWELL - TONG YI MACHINERY INC. - maktekfuari.com — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/dowell-tong-yi-machinery-inc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "#dowell #surfacegrinder #ceramics #si #quartz - LinkedIn 想進一步了解更多 VRT-600 的應用與規格嗎? 📩 歡迎聯絡我們：info@dowellmachine.com.tw 🔥TONG YI MACHINERY INC. specializes in the research and manufacture of precision ...",
+    "url": "https://www.linkedin.com/posts/銅翌機械有限公司｜dowell-machines_dowell-surfacegrinder-ceramics-activity-7397114152651145216-AAfO",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dowellmachines.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dowellmachines.com/company-profile",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://smp.dowellmachines.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smp.dowellmachines.com/ja/company-profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smp.dowellmachines.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.komachine.com/en/companies/tong-yi-machinery-inc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://smp.dowellmachines.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smp.dowellmachines.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smp.dowellmachines.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smp.dowellmachines.com/en/company-profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smp.dowellmachines.com/en/company-profile/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TW/Tong_Yi_Machinery_Inc__Tong_Yi_Machinery_Inc__en_7263919.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.manufacturers.com.tw/showroom-9458-4-1-0-4004.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/銅翌機械有限公司｜dowell-machines_dowell-surfacegrinder-ceramics-activity-7397114152651145216-AAfO",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DOWELL - TONG YI MACHINERY INC. 日本 導入",
+   "results": [
+    "https://smp.dowellmachines.com/ja/",
+    "https://smp.dowellmachines.com/ja/company-profile/",
+    "https://www.dowellmachines.com/company-profile",
+    "https://www.dowellmachines.com/",
+    "https://www.ezb2b.com/eng/c1157-tong-yi-machinery-inc",
+    "https://www.maktekfuari.com/en/brand/dowell-tong-yi-machinery-inc",
+    "https://www.dowell.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DOWELL - TONG YI MACHINERY INC. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://smp.dowellmachines.com/en/",
+    "https://www.dowellmachines.com/",
+    "https://www.dowellmachines.com/worldwide",
+    "https://www.komachine.com/en/companies/tong-yi-machinery-inc",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_11888.html",
+    "https://www.ezb2b.com/eng/c1157-tong-yi-machinery-inc",
+    "https://smp.dowellmachines.com/en/company-profile/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DOWELL - TONG YI MACHINERY INC. Japan",
+   "results": [
+    "https://smp.dowellmachines.com/en/",
+    "https://www.dowellmachines.com/company-profile",
+    "https://www.dowellmachines.com/",
+    "https://smp.dowellmachines.com/ja/",
+    "https://www.maktekfuari.com/en/brand/dowell-tong-yi-machinery-inc",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_11888.html",
+    "https://maktekkonya.com/en/brand/dowell-tong-yi-machinery-inc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DOWELL - TONG YI MACHINERY INC. manufacturing customer case study",
+   "results": [
+    "https://www.dowellmachines.com/",
+    "https://smp.dowellmachines.com/en/",
+    "https://smp.dowellmachines.com/en/company-profile/",
+    "https://www.dowellmachines.com/company-profile",
+    "https://www.cens.com/cens/html/en/news/news_inner_49209.html",
+    "https://www.ezb2b.com/eng/c1157-tong-yi-machinery-inc",
+    "https://www.komachine.com/en/companies/tong-yi-machinery-inc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DOWELL - TONG YI MACHINERY INC. white label OR reseller OR partner program",
+   "results": [
+    "https://www.dowellmachines.com/",
+    "https://www.dowellmachines.com/contactus",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.globalindustrial.com/reseller/",
+    "https://aws.amazon.com/partners/programs/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DOWELL - TONG YI MACHINERY INC. founded funding employees revenue",
+   "results": [
+    "https://www.dowellmachines.com/company-profile",
+    "https://smp.dowellmachines.com/en/company-profile/history/",
+    "https://www.emis.com/php/company-profile/TW/Tong_Yi_Machinery_Inc__Tong_Yi_Machinery_Inc__en_7263919.html",
+    "https://www.manufacturers.com.tw/showroom-9458-4-1-0-4004.php",
+    "https://www.timtos.com.tw/en/exhibitor/E2359E6212BD08318C1B4D8A72774119/info.html?vt=brand-name&cr=28&cate=D",
+    "https://www.dowellmachines.com/history",
+    "https://smp.dowellmachines.com/en/company-profile/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DOWELL - TONG YI MACHINERY INC.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/dashboard",
+    "https://note.com/tag/みいちゃんと山田さん",
+    "https://note.com/tag/赤青ルーシー",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DOWELL - TONG YI MACHINERY INC.",
+   "results": [
+    "https://x.com/Dowell_laser",
+    "https://jf.x.com/images/media-preview/2123943973970698721",
+    "https://x.com/dowelldotcom",
+    "https://x.com/gongyimachinery",
+    "https://x.com/dowelltowingor",
+    "https://help.x.com/en/using-x",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DOWELL - TONG YI MACHINERY INC.",
+   "results": [
+    "https://www.linkedin.com/in/tong-yi-335767303",
+    "https://www.linkedin.com/posts/銅翌機械有限公司｜dowell-machines_dowell-surfacegrinder-ceramics-activity-7397114152651145216-AAfO",
+    "https://cn.linkedin.com/in/wang-tony-b10b1131",
+    "https://tw.linkedin.com/in/renee-su-b1b208303",
+    "https://tw.linkedin.com/company/銅翌機械有限公司｜dowell-machines",
+    "https://ca.linkedin.com/company/dowell-systems-inc-",
+    "https://in.linkedin.com/company/dowell-technologies-pvt.-ltd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DOWELL - TONG YI MACHINERY INC.",
+   "results": [
+    "https://www.facebook.com/DOWELL-TONG-YI-MACHINERY-INC-507583749327045/",
+    "https://www.facebook.com/Dowell-tong-yi-114637254890618/",
+    "https://www.facebook.com/dowellmachine.com.tw/mentions/",
+    "https://www.facebook.com/dowellmachine.com.tw/posts/hr-600cnc-數控臥軸旋轉台平面磨床dowell-tong-yi-machinery-inc-銅翌機械有限公司cnc-rotary-table-grind/2806734962787189/",
+    "https://www.facebook.com/DowellPrintingMachinery/about/",
+    "https://www.facebook.com/dowellmachine.com.tw/posts/4761970067263659/",
+    "https://www.facebook.com/dowellmachine.com.tw/posts/691578913006683/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DOWELL - TONG YI MACHINERY INC. note 社長",
+   "results": [
+    "https://www.dowellmachines.com/company-profile",
+    "https://www.dowellmachines.com/",
+    "https://smp.dowellmachines.com/en/company-profile/",
+    "https://smp.dowellmachines.com/en/",
+    "https://www.komachine.com/en/companies/tong-yi-machinery-inc",
+    "https://www.ezb2b.com/eng/c1157-tong-yi-machinery-inc",
+    "https://www.findcompany.com.tw/銅翌機械有限公司"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DOWELL - TONG YI MACHINERY INC. X 投稿",
+   "results": [
+    "https://www.dowellmachines.com/company-profile",
+    "https://smp.dowellmachines.com/en/",
+    "https://www.dowellmachines.com/",
+    "https://smp.dowellmachines.com/en/company-profile/",
+    "https://www.youtube.com/watch?v=znXuh3qfW38",
+    "https://www.ezb2b.com/eng/c1157-tong-yi-machinery-inc",
+    "https://www.komachine.com/en/companies/tong-yi-machinery-inc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部14頁・検索12回）"
+ }
+}

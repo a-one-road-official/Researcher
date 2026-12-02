@@ -1,0 +1,403 @@
+{
+ "name": "ETXE TAR SA",
+ "aliases": [],
+ "context": "旧営業リスト｜Powder/industrial equipment｜未接触",
+ "researched_at": "2026-12-02T16:14:57.940828+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.etxetar.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.etxetar.com/en/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/etxetar/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.zoominfo.com/c/etxe-tar-sa/21563029",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.etxetar.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.etxetar.com/en/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/etxetar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.te.com/ja/customer-support/authorized-distributors.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.etxetar.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/etxetar/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://directory.imts.com/8_0/exhibitor/00039306/ETXE-TAR-USA-Corporation",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.etxetar.com/en/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.etxetar.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prototypingsolutions.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://infodreamgroup.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.etxetar.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://directory.imts.com/8_0/exhibitor/00039306/ETXE-TAR-USA-Corporation",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/etxetar/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.etxetar.com/legal-advice",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/etxe-tar-sa/21563029",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/etxe-tarsa-profile_b5fcb58ef9c357eb",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.etxetar.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seat11a.com/industrials/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ETXE TAR SA 日本 導入",
+   "results": [
+    "https://www.etxetar.com/",
+    "https://www.etxetar.com/en/contact",
+    "https://www.linkedin.com/company/etxetar/",
+    "https://www.zoominfo.com/c/etxe-tar-sa/21563029",
+    "https://www.inzugroup.com/legal-advice",
+    "https://rocketreach.co/etxe-tarsa-profile_b5fcb58ef9c357eb",
+    "https://www.emis.com/php/company-profile/MX/Etxe-Tar_Services_SA_De_CV_en_14032041.html",
+    "https://www.etxetar.com/en/products",
+    "https://portal.brexa-tech.jp/node/2916",
+    "https://patent-i.com/report/wo/applicant/ETXE-TAR+S+A/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ETXE TAR SA 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.etxetar.com/",
+    "https://www.etxetar.com/en/products",
+    "https://jp.linkedin.com/company/etxetar",
+    "https://www.te.com/ja/customer-support/authorized-distributors.html",
+    "https://and-pro.jp/company-info-40605/",
+    "http://www.zett.co.jp/home.htm",
+    "https://www.directindustry.com/ja/prod/etxetar-sa-245923.html",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2887",
+    "https://smd.co.jp/dealers/",
+    "https://ja.wikipedia.org/wiki/日本タタ・コンサルタンシー・サービシズ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ETXE TAR SA Japan",
+   "results": [
+    "https://www.etxetar.com/",
+    "https://www.linkedin.com/company/etxetar/",
+    "https://directory.imts.com/8_0/exhibitor/00039306/ETXE-TAR-USA-Corporation",
+    "https://www.etxetar.com/en/about-us",
+    "https://visitors.emo-hannover.de/exhibitor/etxe-tar/068802",
+    "https://en.industryarena.com/etxe-tar",
+    "https://www.jimtof.org/search/en/ExhibitorDetails?b=E8001",
+    "https://www.etas.com/ww/en/contact/etas-in-japan/",
+    "https://www.etxetar.com/en/products",
+    "https://www.tradeindata.com/supplier_detail/?id=2309e8861de1e19bd17d464ec5e8eccf"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ETXE TAR SA manufacturing customer case study",
+   "results": [
+    "https://www.etxetar.com/",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "https://infodreamgroup.com/case-studies/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E961zp_p59NEGouNRYxn78uSkEKCPRqvxMqpCwb3XSioRilKSTNDe",
+    "https://www.startproto.com/manufacturer-case-studies",
+    "http://eurotrade-x.com/images/pfannenberg/download-centre/Case_Study_TALENS_ETXE_TAR_EN.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ETXE TAR SA white label OR reseller OR partner program",
+   "results": [
+    "https://www.etxetar.com/",
+    "https://directory.imts.com/8_0/exhibitor/00039306/ETXE-TAR-USA-Corporation",
+    "https://www.linkedin.com/company/etxetar/",
+    "https://www.etxetar.com/legal-advice",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.genetiqsoftware.com/en-us/partnership-program",
+    "https://www.remofirst.com/reseller",
+    "https://www.afm.es/en/companies/members/etxe-tar-2",
+    "https://www.extremenetworks.com/partners/resellers",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ETXE TAR SA founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/etxe-tar-sa/21563029",
+    "https://rocketreach.co/etxe-tarsa-profile_b5fcb58ef9c357eb",
+    "https://www.etxetar.com/",
+    "https://seat11a.com/industrials/",
+    "https://www.vestbee.com/insights/latest-news",
+    "https://imagroup.com/documents/AR0000P37-2005391519-2346.pdf",
+    "https://getlatka.com/companies/etix",
+    "https://forgeglobal.com/crossborder-solutions_ipo/",
+    "https://stavtar.com/resource/stavtar-solutions-secures-55-million-from-elephant-to-accelerate-growth-and-scale-operations/",
+    "https://www.thecompanycheck.com/company/b/etxetar/xclgot0950j7kokm7"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com ETXE TAR SA",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7",
+    "https://note.com/bellem/n/ne002e05f8e35",
+    "https://note.com/sippo79_/n/nefd801448c65"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ETXE TAR SA",
+   "results": [
+    "https://x.com/igalfarsoro"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "site:linkedin.com ETXE TAR SA",
+   "results": [
+    "https://www.linkedin.com/company/etxetar/",
+    "https://cn.linkedin.com/in/dehai-xie-b259a2145",
+    "https://es.linkedin.com/company/etxetar",
+    "https://es.linkedin.com/in/borja-cantero-arrieta-52384566",
+    "https://es.linkedin.com/in/xuban-uranga-letamendia-6920b6138",
+    "https://es.linkedin.com/in/rodrigo-del-pozo-garc%C3%ADa-324393138",
+    "https://es.linkedin.com/in/lander-valle-b3669442",
+    "https://www.linkedin.com/in/alfonso-pertierra-boto-463bb54",
+    "https://es.linkedin.com/in/asier-torre-zabala-963a07128",
+    "https://mx.linkedin.com/company/etxe-diseño"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com ETXE TAR SA",
+   "results": [
+    "https://www.facebook.com/ATHLETICCLUB/posts/eng-three-athletic-club-players-led-by-another-former-athletic-footballer-are-wo/1579082230243645/",
+    "https://www.facebook.com/divaparaguay/",
+    "https://www.facebook.com/sarahshermansamuel.stories/",
+    "https://www.facebook.com/enanasverdes/",
+    "https://www.facebook.com/BCAMalta/videos/xtista-tag%C4%A7mel-sabiex-darek-tkun-aktar-sostenibbli-l-iskema-irrinova-darek-toffr/730820146360526/",
+    "https://www.facebook.com/NewYorkMag/posts/what-happened-to-iban-goicoechea/10159993104009826/",
+    "https://www.facebook.com/p/Noblese-100077975352590/",
+    "https://www.facebook.com/p/B%C3%A1squet-Total-100063454067860/",
+    "https://www.facebook.com/morganelamportfashionlabel/photos/1247142707394040/",
+    "https://www.facebook.com/Etxe-tar-143715022504473/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ETXE TAR SA note 社長",
+   "results": [
+    "https://www.etxetar.com/en/about-us",
+    "https://www.linkedin.com/company/etxetar/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html?categoryId=mf_ppx_import_9842138",
+    "https://note.com/jfe_tec/n/ne8340bf8ba1d",
+    "https://note.com/compturn/n/na462c0068773",
+    "https://www.audiokinetic.com/ja/profile/115636/",
+    "https://note.com/yamabug",
+    "https://eventory.cc/event/jumpstarter/speaker/50950",
+    "https://www.torex.co.jp/about-us/profile?_pid=852767783424_1793232000110",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ETXE TAR SA X 投稿",
+   "results": [
+    "https://www.etxetar.com/",
+    "https://directory.imts.com/8_0/exhibitor/00039306/ETXE-TAR-USA-Corporation",
+    "https://www.etxetar.com/en/contact",
+    "https://www.afm.es/en/companies/members/etxe-tar-2",
+    "https://www.youtube.com/watch?v=47DJe8Ilde0",
+    "https://www.axesor.es/Informes-Empresas/112454/ETXE_TAR_SA.html",
+    "https://www.sariki.es/casos-de-exito/etxe-tar/",
+    "https://www.sigridandassoc.com/manufacturers/etxetar/",
+    "https://x.com/EtxeTar",
+    "https://www.importinfo.com/etxe-tar-sa"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

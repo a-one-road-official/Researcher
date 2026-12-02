@@ -1,0 +1,405 @@
+{
+ "name": "BERK GAZ KİMYA ENERJİ SAN. TİC.LTD.ŞTİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T16:21:25.782500+00:00",
+ "official_url": "https://berkenerji.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Endüstriyel gaz, kaynak gazı ve gaz ekipmanı ihtiyaçlarınız için profesyonel ürün danışmanlığı ve bölgesel destek.",
+    "url": "https://berkenerji.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Üretim, kesme, proses ve inertleme uygulamalarında kullanılan temel sanayi gazları.",
+    "url": "https://berkenerji.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Paketleme, soğutma, dondurma ve içecek uygulamaları için gıda proses gazları.",
+    "url": "https://berkenerji.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Laboratuvar, analiz, kalibrasyon ve özel proses ihtiyaçlarına yönelik ürün grupları.",
+    "url": "https://berkenerji.com.tr/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://berkenerji.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/brand/berk-gaz-kimya-enerji-san-ticltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bge.com/smartenergy/%C4%B1nnovationtechnology/pages/default.aspx",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://berkpetrokimya.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.chemicious.com/listing/berk-kimya-sanayi-ve-ticaret-a-s-tr/",
+    "status": "http_500",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brenntag.com/en-tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://berkkimya.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://berkpetrokimya.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://berkkimya.lookchem.com/Contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chemicious.com/listing/berk-kimya-sanayi-ve-ticaret-a-s-tr/",
+    "status": "http_500",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/berk-budak-2773bb22b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.berk-demir.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bakerhughes.com/insights-case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.gevernova.com/steam-power/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brenntag.com/en-tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/bilge-berk-0b90b5346",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.baywa-re.de/en/services/direct-marketing/for-white-label-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vivatech.com/partners/brkz",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://it.linkedin.com/in/imberk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/265354-21",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.berenberg.de/uploads/import/si-report-import/SI_REPORT_EQUITY.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://resourcegovernance.org/sites/default/files/documents/risky-bet-national-oil-companies-in-the-energy-transition-summary.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BERK GAZ KİMYA ENERJİ SAN. TİC.LTD.ŞTİ 日本 導入",
+   "results": [
+    "https://www.maktekfuari.com/brand/berk-gaz-kimya-enerji-san-ticltdsti",
+    "https://berkenerji.com.tr/",
+    "https://www.bge.com/smartenergy/%C4%B1nnovationtechnology/pages/default.aspx",
+    "https://berkpetrokimya.com/",
+    "https://berkenerji.com.tr/kurumsal",
+    "https://www.lindegazmarket.com/satis-noktalarimiz",
+    "https://tokyobrief.com/articles/jbic-calik-enerji-memorandum-annex-energy-exports",
+    "https://www.sbiaruhi-group.jp/news/publicity/855",
+    "https://www.argusmedia.com/ja/news/2235225-gazprom-cuts-supply-to-some-turkish-private-importers",
+    "https://www.maktekfuari.com/en/brand/berk-gaz-kimya-enerji-san-ticltdsti"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "BERK GAZ KİMYA ENERJİ SAN. TİC.LTD.ŞTİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.chemicious.com/listing/berk-kimya-sanayi-ve-ticaret-a-s-tr/",
+    "https://www.brenntag.com/en-tr/",
+    "https://berkkimya.net/",
+    "https://berkpetrokimya.com/",
+    "https://berkenergy.com/homepage",
+    "https://www.linkedin.com/company/berk-kimya-tic-as",
+    "https://www.kibarenerji.com/",
+    "https://www.kibar.com/en/group-companies/trade/kbr-dogalgaz",
+    "http://www.berkegaz.com/urunlerimiz"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BERK GAZ KİMYA ENERJİ SAN. TİC.LTD.ŞTİ Japan",
+   "results": [
+    "https://berkkimya.lookchem.com/Contact.html",
+    "https://www.chemicious.com/listing/berk-kimya-sanayi-ve-ticaret-a-s-tr/",
+    "https://tr.linkedin.com/in/berk-budak-2773bb22b",
+    "https://www.berk-demir.com/",
+    "https://yandex.com.tr/maps/org/berk_enerji_gaz/70467972436/",
+    "https://berk.is/about",
+    "https://berktechnology.com/",
+    "https://berkpetrokimya.com/",
+    "https://berkkimya.net/",
+    "https://berkenerji.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BERK GAZ KİMYA ENERJİ SAN. TİC.LTD.ŞTİ manufacturing customer case study",
+   "results": [
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://www.bakerhughes.com/insights-case-studies",
+    "https://www.gevernova.com/steam-power/resources/case-studies",
+    "https://c3.ai/customers",
+    "https://www.boge.com/en-de/case-studies-and-insights/",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://kcftech.com/case-study-industry/food-beverage/",
+    "https://grantek.com/case-studies/",
+    "https://www.metalfabgroup.com/workedwith/customer-success-case-studies",
+    "https://www.maktekfuari.com/en/brand/berk-gaz-kimya-enerji-san-ticltdsti"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BERK GAZ KİMYA ENERJİ SAN. TİC.LTD.ŞTİ white label OR reseller OR partner program",
+   "results": [
+    "https://www.brenntag.com/en-tr/",
+    "https://tr.linkedin.com/in/bilge-berk-0b90b5346",
+    "https://www.baywa-re.de/en/services/direct-marketing/for-white-label-services",
+    "https://vivatech.com/partners/brkz",
+    "https://berkenerji.com.tr/kurumsal",
+    "https://webinone.com/reseller-program",
+    "https://www.rubrik.com/partners",
+    "https://birdeye.com/partners/resellers/",
+    "https://2-g.com/en/services/become-a-partner",
+    "https://dor.wa.gov/taxes-rates/retail-sales-tax/reseller-permits/how-verify-reseller-permits"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BERK GAZ KİMYA ENERJİ SAN. TİC.LTD.ŞTİ founded funding employees revenue",
+   "results": [
+    "https://it.linkedin.com/in/imberk",
+    "https://pitchbook.com/profiles/company/265354-21",
+    "https://www.berenberg.de/uploads/import/si-report-import/SI_REPORT_EQUITY.pdf",
+    "https://resourcegovernance.org/sites/default/files/documents/risky-bet-national-oil-companies-in-the-energy-transition-summary.pdf",
+    "https://www.bbenergy.com/wp-content/uploads/2025/05/2025-BBE-Company-Profile-Online.pdf",
+    "https://nasdaqbaltic.com/market/upload/reports/kne1/2025_ar_en_con.pdf",
+    "https://brenntagprod-media.e-spirit.cloud/06432017-be1f-41ce-8d1d-564e2a66d213/documents/corporate/investor-relations/2024/annual-report-2024/brenntag_annual-financial-statements-2024_en.pdf",
+    "https://www.kmg.kz/en/press-center/press-releases/fr-6-25/",
+    "https://www.gem.wiki/Bereket_Enerji",
+    "https://companydata.com/company-revenue-lookup/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com BERK GAZ KİMYA ENERJİ SAN. TİC.LTD.ŞTİ",
+   "results": [
+    "https://note.com/tag/Claude+Duet",
+    "https://note.com/kotaogawa",
+    "https://note.com/shigen_kanri",
+    "https://note.com/tag/日付シート",
+    "https://note.com/_takumi_inoue_/n/n1847df9de26a",
+    "https://note.com/reocoffee/n/n9744ca3ad878",
+    "https://note.com/minimal_pops/n/nbfb33de35ad1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BERK GAZ KİMYA ENERJİ SAN. TİC.LTD.ŞTİ",
+   "results": [
+    "https://x.com/berkkimya",
+    "https://x.com/berkkaratoprak",
+    "https://x.com/KaranfilBerk",
+    "https://x.com/akbasoglu_sa",
+    "https://x.com/BakirEnerji",
+    "https://x.com/berk_42konya",
+    "https://x.com/ccc4259"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BERK GAZ KİMYA ENERJİ SAN. TİC.LTD.ŞTİ",
+   "results": [
+    "https://tr.linkedin.com/in/berk-%C5%9Fent%C3%BCrk-b90a33b2",
+    "https://tr.linkedin.com/directory/companies/b-1",
+    "https://tr.linkedin.com/directory/people/b-3",
+    "https://tr.linkedin.com/in/umittayokutmuhendislikotomasyon",
+    "https://tr.linkedin.com/in/duygu-canpolat-20b749172",
+    "https://tr.linkedin.com/directory/companies/e",
+    "https://www.linkedin.com/pub/dir/+/Verim",
+    "https://tr.linkedin.com/directory/companies/a-2",
+    "https://tr.linkedin.com/company/detaendustri",
+    "https://tr.linkedin.com/company/berk-kimya-tic-as"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com BERK GAZ KİMYA ENERJİ SAN. TİC.LTD.ŞTİ",
+   "results": [
+    "https://www.facebook.com/groups/55966595852/",
+    "https://www.facebook.com/groups/1949577885313693/",
+    "https://www.facebook.com/groups/bigaisilanlari/",
+    "https://www.facebook.com/groups/3705163232935689/",
+    "https://www.facebook.com/groups/357920722183423/",
+    "https://www.facebook.com/groups/641146860277146/",
+    "https://www.facebook.com/groups/1764770283833060/",
+    "https://www.facebook.com/groups/568686389976163/",
+    "https://www.facebook.com/groups/544872999752462/",
+    "https://www.facebook.com/public/Berk-Gaz/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BERK GAZ KİMYA ENERJİ SAN. TİC.LTD.ŞTİ note 社長",
+   "results": [
+    "https://berkenerji.com.tr/kurumsal",
+    "https://turkmenberk-metal.com/en/history",
+    "https://tr.linkedin.com/in/berk-budak-2773bb22b",
+    "https://www.nationalfuel.com/tr/corporate/a-message-from-president-ceo/",
+    "https://berkenergy.com/",
+    "https://betaenerji.com/en/board-of-directors/",
+    "https://www.youtube.com/watch?v=jq7ZqU-uTVQ",
+    "https://www.developmentaid.org/organizations/view/144158/uzbekneftegaz",
+    "https://berkenerji.com.tr/",
+    "https://www.berkkimya.net/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "BERK GAZ KİMYA ENERJİ SAN. TİC.LTD.ŞTİ X 投稿",
+   "results": [
+    "https://x.com/berkalog",
+    "https://twitter.com/BdlGas/media",
+    "https://berkpetrokimya.com/",
+    "https://yandex.com.tr/maps/org/berk_enerji_gaz/70467972436/",
+    "https://x.com/berkatan",
+    "https://berkkimya.net/",
+    "https://www.instagram.com/berkkimya_ticaret_as/",
+    "https://www.instagram.com/reel/DcglfdDIRwY/",
+    "https://berkenerji.com.tr/",
+    "https://www.berkkimya.net/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

@@ -1,0 +1,1172 @@
+{
+ "name": "FormAlloy Technologies",
+ "aliases": [],
+ "context": "旧営業リスト｜Wire-Laser DED / Repair｜未接触",
+ "researched_at": "2026-12-02T16:37:21.842545+00:00",
+ "official_url": "https://formalloy.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$167,000",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "2810 Via Orange Way, Suite A, Spring Valley, California 91978, US",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2016",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Deposition (DED) systems and provides metal additive manufacturing services from El Cajon, California. We help aerospace, defense, energy, and industrial manufacturers produce new metal parts, add features and coatings to existing ones, and repair worn or damaged components. DEDSmart® supports both powder and wire deposition, with real-time process monitoring and control.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As a full-service additive manufacturing company, FormAlloy Technologies provides DED systems and services, delivering precise additive printing metal and steel additive deposition for additive mfg, joining, and repair through its DEDSmart® Metallic Tech and proprietary alloy technologies.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy DEDSmart Technology enables unique designs, producing high-quality, repeatable parts 2-100x faster with superior monitoring. It enhances products with multi-material features, wear-resistant coatings, and improved mechanical properties. It also repairs components with fully dense, metallurgically bonded layers, minimizing post-processing.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy DEDSmart Technology creates precise, repeatable parts faster, enhances products with multi-material features, and repairs components with metallurgically bonded layers.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DEDSmart® builds metal parts layer by layer with features that conventional machining or casting can’t produce. Parts are produced 2–100x faster than other methods, with in-process monitoring for consistent, repeatable quality. Materials include IN718, IN625, Stellite 6, and copper.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our DEDSmart® DED process creates high-quality, repeatable parts 2-100x faster than conventional methods with exceptional in-process monitoring and control.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Provides mechanical strength to a conductive copper part.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy’s DEDSmart® technology delivers precision, speed, and reliability. Real-time monitoring ensures quality when processing IN718, IN625, Stellite 6, and Copper + IN625 Clad for aerospace, industrial, and high-performance applications. Optimize designs, enhance efficiency, and achieve next-generation performance.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy’s DEDSmart® technology ensures precision, speed, and reliability with real-time monitoring for consistent quality and next-generation performance.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DEDSmart® adds new features and multiple materials to new or existing parts. Our cladding process creates fully dense, metallurgically bonded coatings that improve wear resistance, corrosion resistance, and high-temperature performance. For example, an IN625 cladding layer adds mechanical strength to a conductive copper part.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy systems enhance products with multi-material features, improving strength, temperature resistance, and corrosion protection through metallurgically bonded coatings.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy’s DEDSmart® technology enhances performance with advanced metal manufacturing solutions capabilities. Strengthen components, improve durability, and extend service life with metallurgically bonded coatings and multi-material solutions. Achieve superior wear, corrosion, and heat resistance for demanding applications.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy’s DEDSmart® technology strengthens components, improves durability, and enhances wear, corrosion, and heat resistance with metallurgically bonded coatings and multi-material solutions.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DEDSmart® rebuilds worn or damaged areas on high-value components such as machine parts, dies, and molds. The process deposits fully dense, metallurgically bonded material in layers from microns thick and up, so repaired parts need minimal post-processing and return to service sooner.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy’s DEDSmart® technology restores worn components with metallurgically bonded layers, enabling precise, durable repairs with minimal post-processing.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy’s DEDSmart® technology restores damaged components with precision and strength. Achieve durable, metallurgically bonded repairs with minimal post-processing. Extend equipment life, reduce downtime, and enhance performance for critical applications.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Extend equipment life with FormAlloy’s precision repairs. Achieve durable, metallurgically bonded restoration with minimal downtime for critical applications.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy Technologies, Inc. designs and builds DEDSmart® Directed Energy Deposition (DED) systems and provides metal additive manufacturing services. Based in El Cajon, California, the company helps manufacturers produce new metal parts, add features and coatings to existing parts, and repair worn or damaged components.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Directed Energy Deposition is a metal additive manufacturing process where a focused energy source, such as a laser, melts metal powder or wire as it is deposited. The material bonds to the part layer by layer. DED is used to build new parts, add features to existing parts, apply protective coatings, and repair damaged components.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Does FormAlloy provide DED systems and services?",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Both. FormAlloy builds and sells DEDSmart® DED systems, and also offers in-house services including part production, repair, cladding, feasibility testing, and material development. Customers can start with a service project and later bring the technology in-house with their own system.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy processes nickel superalloys such as IN718 and IN625, cobalt alloys such as Stellite 6, and copper, including copper parts clad with IN625.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. DEDSmart® rebuilds worn or damaged areas on machine components, dies, and molds by depositing fully dense, metallurgically bonded material. Layers can be as thin as microns, so repaired parts need minimal post-processing.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy combines DED system manufacturing and production services in one company. DEDSmart® supports both powder and wire feedstock, includes real-time process monitoring and control, and handles production, enhancement, and repair on one platform. [Add a specific advantage, such as build volume, certifications, or number of patents.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy’s DEDSmart® process produces parts 2–100x faster than conventional methods, depending on the part and material. Because DED adds material only where it is needed, it also reduces waste and machining time compared to cutting parts from solid metal.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DED Manufacturing Solutions for Smarter Metal Production",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Smarter 3D Metal Printing, Cladding, and Repair for Modern Industry",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": ". Designed for precision, flexibility, and performance, our technology enables manufacturers to 3D print, clad, or repair metal components with unmatched accuracy and material control. Whether you’re producing gradient metal parts or repairing worn components, our DED systems integrate seamlessly into your workflow to increase uptime, productivity, and ROI.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy’s X-Series and L-Series DED systems provide precision, flexibility, and control to 3D print, clad, or repair metal components across multiple industrial manufacturing applications.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Our systems feature closed-loop control, variable-wavelength lasers, and advanced powder feed technology, giving you full command over the material deposition process. Built to perform in the most demanding environments, FormAlloy solutions empower manufacturers in",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy’s X and L-Series machines use DED tech with closed-loop control and lasers for consistent, flexible, high-precision metal builds. PF and ADF feeders create gradient or bi-metallic parts. Ideal for repairs and production. Expect reliability, repeatability, and material control.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "DED Integration Hardware for Robotic and Production Line Applications",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy offers modular DED hardware that integrates effortlessly with existing robotic arms, CNCs, and production lines. Designed to enable advanced 3D metal printing, cladding, and component repair, our OEM systems are engineered to perform under pressure.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy’s modular DED hardware integrates with robotic arms and CNCs to enable high-performance metal printing, cladding, and repair in production environments.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Wide Range of Metal Alloys for Precision Advanced Manufacturing",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-alloyed Carbides and Borides",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy specializes in additive metal 3D printing with DEDSmart® technology, delivering alloy technologies for manufacturing, enhancement, and repair as a trusted additive manufacturing company. Contact us to learn how our solutions deliver speed, precision, and performance across industries.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "< 10 ppm oxygen content (L-Series)",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Provides an exceptional combination of performance, reliability, ease-of maintenance and value for additive manufacturing, laser cladding and metallic part repair applications.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Designed for robotic systems, manufacturing production lines and retrofits, the FormAlloy AX enables state-of-the-art Directed Energy Deposition (DED) and laser cladding capabilities for a wide variety of applications.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Enables precise metering of the powder delivered to the FormAlloy AX head. The novel planetary-drive design enables precise metering of the powder from 1 gram per minute to more than 160 grams per minute.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "The FormAlloy ADF is compatible with the standard FormAlloy PF feeder and can be used in parallel with multiple ADF’s or PF feeders to enable interchangeability and seamless integration with the X-Series or L-Series systems. The FormAlloy ADF provides an unprecedented capability for material development, functionally graded materials (FGMs) and research.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Technologies, Inc. is an industry leader in Directed Energy Deposition (DED) systems and services. Founded in 2016 by engineers from aerospace and heavy industry, FormAlloy was created to push metal additive manufacturing beyond traditional limits. With our proprietary DEDSmart® technology, we enable high-quality metal powder and wire deposition for advanced part production and repair.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy leads in DED metal manufacturing. Founded by aerospace engineers, we deliver advanced systems and services powered by proprietary DEDSmart® technology for precision and performance.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "From high-strength aerospace components to complex multi-material systems, our technology brings flexibility, precision, and efficiency to every build. Backed by a leadership team with deep technical roots, we’re building smarter manufacturing solutions that turn imagination into engineered results.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our tools enable efficient builds, repairs, and multi-material components. Every solution is backed by expert leadership, proven technology, and a commitment to pushing the limits of additive manufacturing.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy Technologies, Inc. is a leading company providing Directed Energy Deposition (DED) systems and services. FormAlloy’s DEDSmart® technology provides high-quality and precise metal powder and wire deposition capabilities for additive manufacturing and repair applications, empowering industries with greater manufacturing flexibility and efficiency.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy was founded in 2016 by engineers from the Aerospace and Heavy Industry with proven expertise and leadership in machine design, engineering, program management and business development.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The company was founded with the goal to deliver on the future we could have previously only imagined – from Impossible to AMpossible.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy is a metal additive manufacturing company specializing in Directed Energy Deposition systems and services. Its technology supports metal part production, repair, enhancement, cladding, and material development for advanced manufacturing applications.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy specializes in Directed Energy Deposition and metal additive manufacturing technology. Its systems and services support the production, repair, enhancement, and development of metal components using controlled material deposition.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy Technologies is a metal additive manufacturing company that develops Directed Energy Deposition systems and related manufacturing technologies. The company combines DED systems, engineering, material development, and production capabilities for advanced metal applications.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy DED technology can build new metal parts, add material to existing components, repair worn or damaged areas, create multi material features, and apply metallurgically bonded material to a component. The technology gives manufacturers precise control over where material is deposited.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy serves aerospace, defense, energy, oil and gas, automotive, government and national laboratories, and general manufacturing. Its DED technology supports applications involving metal part production, repair, enhancement, cladding, and material development.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy is based in El Cajon, California. The company develops Directed Energy Deposition systems and supports metal additive manufacturing applications through engineering, material development, production, repair, and component enhancement services.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy specializes in additive metal 3D printing with DEDSmart® technology, delivering alloy technologies for manufacturing, enhancement, and repair as a trusted additive manufacturing company. Contact us to learn how our solutions deliver speed, precision, and performance across industries.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "DEDSmart® Advanced Manufacturing",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Solutions",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy Directed Energy Deposition Systems and Metal Manufacturing Services",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deposition (DED) systems and provides metal additive manufacturing services from El Cajon, California. We help aerospace, defense, energy, and industrial manufacturers produce new metal parts, add features and coatings to existing ones, and repair worn or damaged components. DEDSmart® supports both powder and wire deposition, with real-time process monitoring and control.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As a full-service additive manufacturing company, FormAlloy Technologies provides DED systems and services, delivering precise additive printing metal and steel additive deposition for additive mfg, joining, and repair through its DEDSmart® Metallic Tech and proprietary alloy technologies.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy’s DEDSmart® technology delivers precision, speed, and reliability. Real-time monitoring ensures quality when processing IN718, IN625, Stellite 6, and Copper + IN625 Clad for aerospace, industrial, and high-performance applications. Optimize designs, enhance efficiency, and achieve next-generation performance.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced Metal Manufacturing Solutions",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy’s DEDSmart® technology enhances performance with advanced metal manufacturing solutions capabilities. Strengthen components, improve durability, and extend service life with metallurgically bonded coatings and multi-material solutions. Achieve superior wear, corrosion, and heat resistance for demanding applications.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy Technologies, Inc. designs and builds DEDSmart® Directed Energy Deposition (DED) systems and provides metal additive manufacturing services. Based in El Cajon, California, the company helps manufacturers produce new metal parts, add features and coatings to existing parts, and repair worn or damaged components.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Directed Energy Deposition is a metal additive manufacturing process where a focused energy source, such as a laser, melts metal powder or wire as it is deposited. The material bonds to the part layer by layer. DED is used to build new parts, add features to existing parts, apply protective coatings, and repair damaged components.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy works with aerospace, defense, energy, and industrial manufacturing companies. These industries use DED for high-value metal parts where speed, material performance, and the ability to repair components matter.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy combines DED system manufacturing and production services in one company. DEDSmart® supports both powder and wire feedstock, includes real-time process monitoring and control, and handles production, enhancement, and repair on one platform. [Add a specific advantage, such as build volume, certifications, or number of patents.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How fast is DED compared to other manufacturing methods?",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. FormAlloy provides metal additive manufacturing services, including part production, feasibility testing, material development, and repair. Customers can send part requirements to FormAlloy to evaluate whether DED is the right fit before committing to production.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy specializes in additive metal 3D printing with DEDSmart® technology, delivering alloy technologies for manufacturing, enhancement, and repair as a trusted additive manufacturing company. Contact us to learn how our solutions deliver speed, precision, and performance across industries.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DED Manufacturing Solutions | Metal Additive Manufacturing",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "DEDSmart® Advanced Manufacturing",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Solutions",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "DED Manufacturing Solutions for Smarter Metal Production",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "delivers next-generation DED manufacturing solutions through its industry-leading X-Series and L-Series",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": ". Designed for precision, flexibility, and performance, our technology enables manufacturers to 3D print, clad, or repair metal components with unmatched accuracy and material control. Whether you’re producing gradient metal parts or repairing worn components, our DED systems integrate seamlessly into your workflow to increase uptime, productivity, and ROI.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy’s X-Series and L-Series DED systems provide precision, flexibility, and control to 3D print, clad, or repair metal components across multiple industrial manufacturing applications.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Our systems feature closed-loop control, variable-wavelength lasers, and advanced powder feed technology, giving you full command over the material deposition process. Built to perform in the most demanding environments, FormAlloy solutions empower manufacturers in",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": ", automotive, defense, energy, and beyond to push the boundaries of what’s possible in additive manufacturing and industrial repair.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Equipped with advanced lasers, powder feeders, and closed-loop control, our machines help manufacturers boost efficiency, reduce downtime, and expand material capabilities with absolute confidence.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced DED Manufacturing Solutions",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "High-Performance DED Systems for Complex Metal Manufacturing",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "DED Manufacturing HARD",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "DED Integration Hardware for Robotic and Production Line Applications",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy offers modular DED hardware that integrates effortlessly with existing robotic arms, CNCs, and production lines. Designed to enable advanced 3D metal printing, cladding, and component repair, our OEM systems are engineered to perform under pressure.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "DED Manufacturing MATE",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Wide Range of Metal Alloys for Precision Advanced Manufacturing",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy specializes in additive metal 3D printing with DEDSmart® technology, delivering alloy technologies for manufacturing, enhancement, and repair as a trusted additive manufacturing company. Contact us to learn how our solutions deliver speed, precision, and performance across industries.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Provides an exceptional combination of performance, reliability, ease-of maintenance and value for additive manufacturing, laser cladding and metallic part repair applications.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Designed for robotic systems, manufacturing production lines and retrofits, the FormAlloy AX enables state-of-the-art Directed Energy Deposition (DED) and laser cladding capabilities for a wide variety of applications.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "About FormAlloy Technologies and DED Manufacturing",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "DEDSmart® Advanced Manufacturing",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Solutions",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Technologies, Inc. is an industry leader in Directed Energy Deposition (DED) systems and services. Founded in 2016 by engineers from aerospace and heavy industry, FormAlloy was created to push metal additive manufacturing beyond traditional limits. With our proprietary DEDSmart® technology, we enable high-quality metal powder and wire deposition for advanced part production and repair.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy leads in DED metal manufacturing. Founded by aerospace engineers, we deliver advanced systems and services powered by proprietary DEDSmart® technology for precision and performance.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "From high-strength aerospace components to complex multi-material systems, our technology brings flexibility, precision, and efficiency to every build. Backed by a leadership team with deep technical roots, we’re building smarter manufacturing solutions that turn imagination into engineered results.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our tools enable efficient builds, repairs, and multi-material components. Every solution is backed by expert leadership, proven technology, and a commitment to pushing the limits of additive manufacturing.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "High-Performance DED Systems for Complex Metal Manufacturing",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy Technologies, Inc. is a leading company providing Directed Energy Deposition (DED) systems and services. FormAlloy’s DEDSmart® technology provides high-quality and precise metal powder and wire deposition capabilities for additive manufacturing and repair applications, empowering industries with greater manufacturing flexibility and efficiency.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy was founded in 2016 by engineers from the Aerospace and Heavy Industry with proven expertise and leadership in machine design, engineering, program management and business development.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy's Directed Energy Deposition Systems for Advanced Manufacturing",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy is a metal additive manufacturing company specializing in Directed Energy Deposition systems and services. Its technology supports metal part production, repair, enhancement, cladding, and material development for advanced manufacturing applications.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy specializes in Directed Energy Deposition and metal additive manufacturing technology. Its systems and services support the production, repair, enhancement, and development of metal components using controlled material deposition.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy Technologies is a metal additive manufacturing company that develops Directed Energy Deposition systems and related manufacturing technologies. The company combines DED systems, engineering, material development, and production capabilities for advanced metal applications.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy DED technology can build new metal parts, add material to existing components, repair worn or damaged areas, create multi material features, and apply metallurgically bonded material to a component. The technology gives manufacturers precise control over where material is deposited.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy serves aerospace, defense, energy, oil and gas, automotive, government and national laboratories, and general manufacturing. Its DED technology supports applications involving metal part production, repair, enhancement, cladding, and material development.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy was founded in 2016 by Melanie Lang and Jeff Riemann, engineers with backgrounds in aerospace, manufacturing, and advanced machine development. They continue to lead the company as Co Founder and CEO and Co Founder and CTO.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Jeff Riemann is the Co Founder and CTO of FormAlloy. He is a mechanical engineer and Directed Energy Deposition subject matter expert with extensive experience in machine design, manufacturing systems, and DED technology.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy is based in El Cajon, California. The company develops Directed Energy Deposition systems and supports metal additive manufacturing applications through engineering, material development, production, repair, and component enhancement services.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy specializes in additive metal 3D printing with DEDSmart® technology, delivering alloy technologies for manufacturing, enhancement, and repair as a trusted additive manufacturing company. Contact us to learn how our solutions deliver speed, precision, and performance across industries.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing, Additive Manufacturing, Laser Cladding, Alloy Development, Metal Part Repair, Directed Energy Deposition, Functionally Graded Materials, In-Situ Monitoring And Control",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy Technologies Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FormAlloy Technologies Revenue",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At FormAlloy Technologies",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Brustman Carrino Public Relations",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of FormAlloy Technologies?",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FormAlloy Technologies generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does FormAlloy Technologies have?",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "FormAlloy specializes in additive metal 3D printing with DEDSmart® technology, delivering alloy technologies for manufacturing, enhancement, and repair as a trusted additive manufacturing company. Contact us to learn how our solutions deliver speed, precision, and performance across industries.",
+    "url": "https://formalloy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy specializes in additive metal 3D printing with DEDSmart® technology, delivering alloy technologies for manufacturing, enhancement, and repair as a trusted additive manufacturing company. Contact us to learn how our solutions deliver speed, precision, and performance across industries.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "FormAlloy specializes in additive metal 3D printing with DEDSmart® technology, delivering alloy technologies for manufacturing, enhancement, and repair as a trusted additive manufacturing company. Contact us to learn how our solutions deliver speed, precision, and performance across industries.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "FormAlloy offers modular DED hardware that integrates effortlessly with existing robotic arms, CNCs, and production lines. Designed to enable advanced 3D metal printing, cladding, and component repair, our OEM systems are engineered to perform under pressure.",
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "About FormAlloy Technologies and DED Manufacturing — About FormAlloy and what it does? Meet our team and learn how our DED systems support metal additive manufacturing across advanced industries.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "FormAlloy Technologies, Inc. | LinkedIn — FormAlloy Technologies, Inc. | 5,359 followers on LinkedIn. Build - Enhance - Repair Metal Components with Smart Directed Energy Deposition tech | Headquartered in San Diego, California, FormAlloy ...",
+    "url": "https://www.linkedin.com/company/formalloy",
+    "pass": 3
+   },
+   {
+    "quote": "About | FormAlloy Technologies Inc | Aviation Week Marketplace — Headquartered in San Diego, California, FormAlloy Technologies, Inc. is an advanced manufacturing company specializing in Directed Energy Deposition (DED). We design, develop, produce, and integrate high-performance...",
+    "url": "https://marketplace.aviationweek.com/suppliers/formalloy-technologies-inc/",
+    "pass": 3
+   },
+   {
+    "quote": "FormAlloy Directed Energy Deposition Systems and Solutions — As a full-service additive manufacturing company, FormAlloy Technologies provides DED systems and services, delivering precise additive printing metal and steel additive deposition for additive mfg, joining, and repair through its DEDSmart® Metallic Tech and proprietary alloy technologies.",
+    "url": "https://formalloy.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About FormAlloy Technologies and DED Manufacturing — FormAlloy Technologies is a metal additive manufacturing company that develops Directed Energy Deposition systems and related manufacturing technologies. The company combines DED systems, engineering, material development, and production capabilities for advanced metal applications.",
+    "url": "https://formalloy.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "FormAlloy Technologies, Inc. - LinkedIn — FormAlloy’s patented technology provides an innovative, cost-effective solution for 3D metal part production, repair, enhancement and cladding to a diverse set of industries.",
+    "url": "https://www.linkedin.com/company/formalloy",
+    "pass": 3
+   },
+   {
+    "quote": "FormAlloy Directed Energy Deposition Systems and Solutions — FormAlloy Technologies, Inc. designs and builds DEDSmart® Directed Energy Deposition (DED) systems and provides metal additive manufacturing services from El Cajon, California.",
+    "url": "https://formalloy.com/",
+    "pass": 3
+   },
+   {
+    "quote": "FormAlloy Technologies Revenue, Funding & Valuation — Headquartered in San Diego, California, FormAlloy is a metal additive manufacturing technology company that is principally engaged in the design, research, development, manufacture and integration of Directed Energy Deposition manufacturing systems, products and services.",
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Formalloy 2026 Company Profile: Valuation, Funding ...FormAlloy Technologies – Company Profile & Market Insights – 2026Formalloy - $1.2 M Revenue, Employees & Growth | Kona EquityFormalloy Stock Price, Funding, Valuation, Revenue ...FormAlloy Technologies, Inc. Valuation & Funding History ...FORMALLOY TECHNOLOGIES INC — Company Profile & Funding ... — Information on valuation, funding, cap tables,",
+    "url": "https://pitchbook.com/profiles/company/277543-18",
+    "pass": 3
+   },
+   {
+    "quote": "FormAlloy Technologies – Company Profile & Market Insights – 2026 — Revenue, valuation, and funding figures for FormAlloy Technologies are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods.",
+    "url": "https://compworth.com/company/formalloy-technologies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "FormAlloy Technologies, Inc. - LinkedIn Headquartered in San Diego, California, FormAlloy is a metal additive manufacturing technology company that is principally engaged in the design, research, development, manufacture and...",
+    "url": "https://www.linkedin.com/company/formalloy",
+    "pass": 3
+   },
+   {
+    "quote": "Melanie Lang - FormAlloy | LinkedInCome check out this part and more at RAPID + TCT in Chicago ...Ruben Saldana - FormAlloy Technologies | LinkedInFormAlloy DED Technology for Metal Additive ManufacturingJeff Riemann - Co-Founder of Formalloy, Directed Energy ...FormAlloy's DEDSmart® technology for Multi-Material FGM ... About Melanie Lang, FormAlloy Co-Founder and CEO, is motivated by developing ",
+    "url": "https://www.linkedin.com/in/melaniealang",
+    "pass": 3
+   },
+   {
+    "quote": "Come check out this part and more at RAPID + TCT in Chicago ... The team at FormAlloy Technologies, Inc. has been demonstrating multi-metal prints for years, but we’ve made recent technical advancements to automate the process to make complex geometries and material transitions more practical than ever before. The below image shows a nozzle with copper-alloy inner wall and nickel-alloy ribs and ou",
+    "url": "https://et.linkedin.com/posts/jeff-riemann-21b94756_come-check-out-this-part-and-more-at-rapid-activity-7053915593732710401-m3Ui",
+    "pass": 3
+   },
+   {
+    "quote": "Ruben Saldana - FormAlloy Technologies | LinkedInFormAlloy DED Technology for Metal Additive ManufacturingJeff Riemann - Co-Founder of Formalloy, Directed Energy ...FormAlloy's DEDSmart® technology for Multi-Material FGM ... FormAlloy Technologies · Experience: FormAlloy Technologies, Inc. · Location: 91978 · 33 connections on LinkedIn. If you’re new to FormAlloy, here’s a quick introduction. We’r",
+    "url": "https://www.linkedin.com/in/ruben-saldana-59979820b",
+    "pass": 3
+   },
+   {
+    "quote": "FormAlloy Technologies, Inc. - LinkedIn FormAlloy’s patented technology provides an innovative, cost-effective solution for 3D metal part production, repair, enhancement and cladding to a diverse set of industries.",
+    "url": "https://www.linkedin.com/company/formalloy",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Formalloy | Spring Valley CA - FacebookIntroducing: The Formalloy L-series featuring Blue Laser ...Formalloy's 3D metal printing technology utilizes Laser Metal ...FormAlloy... - Metal Additive Manufacturing magazine | FacebookFormalloy - Need a modular solution for metal 3D printing ...Formalloy - Formalloy selected to present at Inside 3D ...Formalloy - Melanie Lang here, Formalloy Co-Founder. T",
+    "url": "https://www.facebook.com/FORMALLOY/",
+    "pass": 3
+   },
+   {
+    "quote": "FormAlloy... - Metal Additive Manufacturing magazine | Facebook FormAlloy Technologies Inc. debuted the X5R at RAPID + TCT Event and the AeroDef 2025 Conference. Read more:...",
+    "url": "https://www.facebook.com/story.php/?story_fbid=1237963671670809&id=100063715623479",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formalloy.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formalloy.com/manufacturing-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formalloy.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formalloy.com/wp-content/uploads/2025/11/formalloy-X2.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://formalloy.com/wp-content/uploads/2025/11/FormAlloy-X5-1024x1024.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://formalloy.com/wp-content/uploads/2025/03/All-parts-in-one-image-1024x892.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.idtechex.com/ja/research-article/formalloy/20995",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/ja/models/formalloy-x-series",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.formtechnologies.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/formalloy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/formalloy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.idtechex.com/portal.v2/pages/company-profile.ja.asp?articleid=20995&portaltopicid=174&prev=true",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/mrpeasy/case-study/formalloy-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/formalloy",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/formalloy-technologies-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/277543-18",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/formalloy-technologies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.konaequity.com/company/formalloy-10399606552/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/formalloy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/melaniealang",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://et.linkedin.com/posts/jeff-riemann-21b94756_come-check-out-this-part-and-more-at-rapid-activity-7053915593732710401-m3Ui",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/ruben-saldana-59979820b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FORMALLOY/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/story.php/?story_fbid=1237963671670809&id=100063715623479",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/formalloy",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FormAlloy Technologies 日本 導入",
+   "results": [
+    "https://formalloy.com/",
+    "https://formalloy.com/manufacturing-solutions",
+    "https://www.idtechex.com/ja/research-article/formalloy/20995",
+    "https://www.machinetools.com/ja/models/formalloy-x-series",
+    "https://www.idtechex.com/ja/timeline/formalloy/c146795",
+    "https://ainow.jp/palantir-foundry-aip-guide-2026/",
+    "https://fsmdirect.com/ja/directed-energy/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FormAlloy Technologies 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://formalloy.com/",
+    "https://formalloy.com/about-us/",
+    "https://www.formtechnologies.com/",
+    "https://www.linkedin.com/company/formalloy",
+    "https://marketplace.aviationweek.com/suppliers/formalloy-technologies-inc/",
+    "https://leadiq.com/c/formalloy-technologies-inc/5a1db8732300005c00b47ee4",
+    "https://www.everloy.co.jp/company/company_everloy.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FormAlloy Technologies Japan",
+   "results": [
+    "https://formalloy.com/",
+    "https://formalloy.com/about-us/",
+    "https://www.linkedin.com/company/formalloy",
+    "https://www.idtechex.com/portal.v2/pages/company-profile.ja.asp?articleid=20995&portaltopicid=174&prev=true",
+    "https://www.machinetools.com/ja/models/formalloy-x-series",
+    "https://www.youtube.com/watch?v=QNsI4lUvGMs",
+    "https://www.idtechex.com/portal.v2/pages/company-profile.ja.asp?articleid=20995&portaltopicid=174"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FormAlloy Technologies manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/mrpeasy/case-study/formalloy-customer-case-study",
+    "https://formalloy.com/",
+    "https://www.casestudies.com/customer/formalloy",
+    "https://formalloy.com/manufacturing-solutions",
+    "https://www.metal-am.com/articles/from-aerospace-engineering-to-am-melanie-lang-on-formalloy-and-the-future-of-directed-energy-deposition-ded/",
+    "https://3dprint.com/248927/interview-with-formalloys-melanie-lang-on-directed-energy-deposition/",
+    "https://trokutsolutions.com/wp-content/uploads/2025/04/full-part-production_1.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FormAlloy Technologies white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FormAlloy Technologies founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/formalloy-technologies-revenue",
+    "https://pitchbook.com/profiles/company/277543-18",
+    "https://compworth.com/company/formalloy-technologies",
+    "https://www.konaequity.com/company/formalloy-10399606552/",
+    "https://www.cbinsights.com/company/formalloy/financials",
+    "https://www.caplight.com/company/formalloy",
+    "https://indexed.vc/companies/formalloy-technologies-inc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com FormAlloy Technologies",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/diparururun",
+    "https://note.com/tag/みいちゃんと山田さん",
+    "https://note.com/light_coot554",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FormAlloy Technologies",
+   "results": [
+    "https://x.com/3DPrint_com/status/2123139996937052511",
+    "https://x.com/3DPrintBoard/status/2123140519735750969",
+    "https://x.com/3DPrintGirl/status/2123140175169835128",
+    "https://x.com/My3DPrinting",
+    "https://x.com/3DPrintGirl",
+    "https://x.com/DrKChristofidou",
+    "https://x.com/3DPrint_com/status/2103537783176573057"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com FormAlloy Technologies",
+   "results": [
+    "https://www.linkedin.com/company/formalloy",
+    "https://www.linkedin.com/in/melaniealang",
+    "https://et.linkedin.com/posts/jeff-riemann-21b94756_come-check-out-this-part-and-more-at-rapid-activity-7053915593732710401-m3Ui",
+    "https://www.linkedin.com/in/ruben-saldana-59979820b",
+    "https://www.linkedin.com/posts/formalloy_meet-formalloy-activity-7510429657914060801-mooe",
+    "https://www.linkedin.com/posts/formalloy_advancedmanufacturing-fgm-innovation-activity-7394885762179096576-sCSB",
+    "https://www.linkedin.com/in/jeff-riemann-21b94756"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com FormAlloy Technologies",
+   "results": [
+    "https://www.facebook.com/FORMALLOY/",
+    "https://www.facebook.com/FORMALLOY/videos/formalloy-l-series/868452883313344/",
+    "https://www.facebook.com/TiziriTech/videos/formalloys-3d-metal-printing-technology-utilizes-laser-metal-deposition-lmd-to-c/2085515258405359/",
+    "https://www.facebook.com/story.php/?story_fbid=1237963671670809&id=100063715623479",
+    "https://www.facebook.com/FORMALLOY/posts/need-a-modular-solution-for-metal-3d-printing-applications-introducing-formax-me/834740530017913/",
+    "https://www.facebook.com/FORMALLOY/posts/890201671138465/",
+    "https://www.facebook.com/FORMALLOY/posts/1212718172220145/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FormAlloy Technologies note 社長",
+   "results": [
+    "https://formalloy.com/",
+    "https://formalloy.com/about-us/",
+    "https://www.cbinsights.com/company/formalloy/people",
+    "https://www.linkedin.com/company/formalloy",
+    "https://www.cacompanyregistry.com/companies/formalloy-technologies-inc/",
+    "https://rocketreach.co/formalloy-technologies-inc-management_b5b5fb91f66934d7",
+    "https://www.rapid3devent.com/link/645da7553e7341e1b9c12e887d00e5e6.aspx"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FormAlloy Technologies X 投稿",
+   "results": [
+    "https://formalloy.com/",
+    "https://www.youtube.com/watch?v=rI3oSV2shK0",
+    "https://www.fabbaloo.com/2018/06/the-formalloy-x-series-3d-metal-printer",
+    "https://www.youtube.com/watch?v=QNsI4lUvGMs",
+    "https://3dprint.com/211627/formalloy-x-series-lmd-3d-printer/",
+    "https://www.machinetools.com/ja/models/formalloy-x-series",
+    "https://formalloy.com/manufacturing-solutions"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部19頁・検索12回）"
+ }
+}

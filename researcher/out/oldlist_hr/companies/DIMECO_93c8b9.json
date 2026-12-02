@@ -1,0 +1,958 @@
+{
+ "name": "DIMECO",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T16:47:06.576492+00:00",
+ "official_url": "https://www.dimeco.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Alimentation de presse",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lignes flexibles de production",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "De l’alimentation de presse à la ligne complète, nous vous accompagnons pour concrétiser vos projets d’industrialisation avec des équipements conçus et fabriqués par nos soins pour renforcer la performance, la flexibilité et la fiabilité de vos lignes de production.",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Expert en solutions de production à partir de tôles en bobines",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Être le partenaire technique de référence pour les équipements de production à partir de tôles en bobines, en alliant excellence technique et proximité client.",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Permettre à nos clients de produire mieux, de réduire leurs coûts et de gagner en compétitivité grâce à des équipements conçus au plus près de leurs besoins.",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dévidoirs, redresseurs, amenages: du standard au sur-mesure, nos machines sont fabriquées dans nos ateliers pour s'intégrer à votre ligne de production.",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ligne flexible de production",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Conçues et fabriquées dans nos ateliers, nos lignes flexibles se rentabilisent rapidement pour une production entre 100.000 et 2.000.000 de pièces par an.",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Réduisez drastiquement vos temps d'arrêt avec nos équipements de changement rapide, conçus pour une manipulation sécurisée et une production plus rapide.",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SAV réactif et proximité",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hotline gratuite, télémaintenance et 15.000 références en stock expédiées sous 24h pour ne jamais interrompre votre production.",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Chaque projet est unique : nous adaptons chacune de nos machines à vos besoins et à votre ligne de production.",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vous nous présentez votre projet et vos contraintes de production. Nos experts analysent vos besoins et vous proposent une première approche technique.",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prêt à franchir un nouveau cap industriel ?",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Retrofit d’une Alimentation de Presse : comment redonner vie à vos équipements de production",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Votre ligne d'alimentation de presse fonctionne depuis des années et certains équipements commencent à montrer des signes d'usure ? Faut-il...",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "La méthode SMED appliquée à la presse : comment réduire vos temps de changement de série",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Chaque minute passée en changement de série est une minute de production perdue. Inspirée de la méthode SMED, l’approche DIMECO...",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Le rendez-vous mondial du travail de la tôle approche. Dimeco participera au salon EuroBLECH 2026, qui se tiendra du 20...",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Les délais varient selon la complexité et le niveau de personnalisation de votre équipement. Ils sont définis avec précision lors de l'étude de votre projet. Notre organisation en lean engineering nous permet de suivre l’avancée de la production pour respecter les délais annoncés.",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Comment assurez-vous le support technique après la livraison de mes équipements ?",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Une question, un projet ? Parlons-en",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Notre équipe d’experts est à votre écoute pour étudier votre projet et vous accompagner à chaque étape.",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Alimentation de presse",
+    "url": "https://www.dimeco.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Lignes flexibles de production",
+    "url": "https://www.dimeco.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Un service à la hauteur de la performance de vos lignes de production",
+    "url": "https://www.dimeco.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Un diagnostic à distance via connexion VPN pour résoudre vos problèmes techniques rapidement.",
+    "url": "https://www.dimeco.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Des rapports d’inspection détaillés pour anticiper et prévenir toute défaillance.",
+    "url": "https://www.dimeco.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Modernisez vos équipements existants pour pérenniser votre outil de production.",
+    "url": "https://www.dimeco.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Des formations sur-mesure pour enrichir les compétences de vos équipes et optimiser votre production.",
+    "url": "https://www.dimeco.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Modernisez vos équipements, pérennisez votre production",
+    "url": "https://www.dimeco.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Vos machines Dimeco sont fiables et robustes, mais les technologies évoluent. La solution retrofit vous permet de moderniser vos équipements existants sans les remplacer entièrement. Une solution économique et durable qui prolonge la vie de vos équipements tout en leur offrant les performances d'une machine moderne.",
+    "url": "https://www.dimeco.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Anticipez pour mieux produire",
+    "url": "https://www.dimeco.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Nos équipes interviennent sur site pour expertiser l'état de vos installations Dimeco et vous remettre un rapport d'inspection détaillé, avec les modifications et améliorations recommandées pour maintenir vos machines au meilleur niveau. Un investissement préventif qui vous évite les arrêts non planifiés et les coûts de réparation imprévus.",
+    "url": "https://www.dimeco.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Un problème, une question ? Nos experts vous répondent",
+    "url": "https://www.dimeco.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "La hotline Dimeco est un service gratuit. Nos experts répondent à vos questions techniques, vous aident à diagnostiquer un problème et organisent si besoin une intervention sur site, partout dans le monde.",
+    "url": "https://www.dimeco.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Ligne flexible de production",
+    "url": "https://www.dimeco.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximizing Productivity and Material Utilization in Continuous Coil Cutting",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "DIMECO developed LINACUT®, an innovative continuous laser cutting system for coil processing. To fully exploit the productivity of continuous cutting, the company needed specialized nesting software capable of optimizing long-coil layouts, minimizing scrap, reducing programming time, and integrating with automated part unloading and palletizing systems.",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Reducing programming time",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "DIMECO is a family-owned French manufacturer specializing in coil-based production systems. The company combines advanced engineering expertise with international industrial automation experience, serving customers across the electrical equipment, construction, metal furniture, and automotive sectors.",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Coil processing automation specialist",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "International industrial presence",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Traditional sheet-based laser cutting limits both productivity and part length. DIMECO’s LINACUT® system combines the flexibility of laser cutting with the efficiency of continuous coil processing, enabling automatic production of large volumes of parts with very low scrap rates.",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "High-volume automated production",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "DIMECO selected Alma as the embedded nesting solution for LINACUT® because of its advanced automatic nesting capabilities, excellent material optimization, and ability to adapt to the specific operating principles of continuous coil cutting systems.",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Material utilization improvement",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Alma software was customized to integrate with DIMECO’s automated unloading, gripping, sorting, and palletizing systems. The software communicates the exact position of every part to the handling equipment, creating a fully automated production workflow from nesting to part evacuation.",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "End-to-end production automation",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "DIMECO and Alma have continuously collaborated to improve the productivity of the LINACUT® solution. Ongoing software enhancements, customer-specific developments, and close technical cooperation have enabled the system to evolve while supporting highly automated coil processing operations worldwide.",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Continuous productivity improvements",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Nesting and programming time",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Slower manual nesting and programming",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Faster automated nesting with reduced programming time",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Continuous coil processing with automated unloading and palletizing",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Automatic production lines for profiles",
+    "url": "https://b2b.dimeco.es/en/roll-forming-lines-metal-parts-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "MAXIMUM PRODUCTIVITY & VERSATILITY",
+    "url": "https://b2b.dimeco.es/en/roll-forming-lines-metal-parts-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "We are experts in advanced solutions for metal profiles manufacturing companies.",
+    "url": "https://b2b.dimeco.es/en/roll-forming-lines-metal-parts-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "AT DIMECO WE SUPPORT THE EVOLUTION OF OUR CUSTOMERS BY ENSURING HIGH PRODUCTION AND QUALITY FINISHING.",
+    "url": "https://b2b.dimeco.es/en/roll-forming-lines-metal-parts-manufacturers/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "De l’alimentation de presse à la ligne complète, nous vous accompagnons pour concrétiser vos projets d’industrialisation avec des équipements conçus et fabriqués par nos soins pour renforcer la performance, la flexibilité et la fiabilité de vos lignes de production.",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DIMECO Case Study Continuous Coil Laser Cutting with Almacam — CADCAM Automation Systems",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "DIMECO is a family-owned French manufacturer specializing in coil-based production systems. The company combines advanced engineering expertise with international industrial automation experience, serving customers across the electrical equipment, construction, metal furniture, and automotive sectors.",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Family-owned manufacturing company",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "International industrial presence",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Multi-sector manufacturing solutions",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Long-part manufacturing capability",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Increased manufacturing autonomy",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Dimeco | Roll forming lines for metal parts manufacturers",
+    "url": "https://b2b.dimeco.es/en/roll-forming-lines-metal-parts-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Automatic production lines for profiles",
+    "url": "https://b2b.dimeco.es/en/roll-forming-lines-metal-parts-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "We are experts in advanced solutions for metal profiles manufacturing companies.",
+    "url": "https://b2b.dimeco.es/en/roll-forming-lines-metal-parts-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "We design and supply turnkey production lines that include punching & roll-forming and other processes to manufacture metal parts from coil.",
+    "url": "https://b2b.dimeco.es/en/roll-forming-lines-metal-parts-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Our flexible roll-forming manufacturing systems can be customized to meet your specific application and operational needs.",
+    "url": "https://b2b.dimeco.es/en/roll-forming-lines-metal-parts-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Turn-key, automatic, versatile and flexible production lines",
+    "url": "https://b2b.dimeco.es/en/roll-forming-lines-metal-parts-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "With our production lines you will save work and time, avoiding technical stops caused by breakdowns",
+    "url": "https://b2b.dimeco.es/en/roll-forming-lines-metal-parts-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "INDUSTRIALISATION SERVICE FOR NEW REFERENCES",
+    "url": "https://b2b.dimeco.es/en/roll-forming-lines-metal-parts-manufacturers/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Réduisez drastiquement vos temps d'arrêt avec nos équipements de changement rapide, conçus pour une manipulation sécurisée et une production plus rapide.",
+    "url": "https://www.dimeco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pour nous, la relation client ne s’arrête pas à la livraison de vos équipements. De la hotline au retrofit, en passant par la fourniture de pièces détachées et la formation de vos équipes, nous vous accompagnons à chaque étape de la vie de vos machines, partout dans le monde, à tout moment.",
+    "url": "https://www.dimeco.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Nos équipes interviennent sur site pour expertiser l'état de vos installations Dimeco et vous remettre un rapport d'inspection détaillé, avec les modifications et améliorations recommandées pour maintenir vos machines au meilleur niveau. Un investissement préventif qui vous évite les arrêts non planifiés et les coûts de réparation imprévus.",
+    "url": "https://www.dimeco.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Dimeco (DIMC) Revenue",
+    "url": "https://stockanalysis.com/quote/otc/DIMC/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Dimeco had revenue of $15.61M in the quarter ending September 30, 2026, with 15.02% growth. This brings the company's total for the last twelve months to $56.37M, up 14.26% year-over-year. In the year 2025, Dimeco had annual revenue of $50.33M with 14.58% growth. That makes Dimeco the 27,159th largest company in the world by revenue and 3,685th in the United States.",
+    "url": "https://stockanalysis.com/quote/otc/DIMC/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/quote/otc/DIMC/revenue/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DIMECO | Coil Processing Equipment - Coil-Fed Solutions — Our range covers a wide diversity of applications. Whatever your industry, if your process uses coils, Dimeco is very likely to have the right solution for your needs.",
+    "url": "https://www.dimeco.com/en/home/",
+    "pass": 3
+   },
+   {
+    "quote": "DIMECOのすべてのカタログと技術パンフレット — Rollforming 4 ページ CABLE TRAYS 4 ページ Linacut 8 ページ Dimeco Group EN 6 ページ Press safety & Monitoring 8 ページ Quick die change – Rotobloc 15 ページ Surveillance 8 ページ",
+    "url": "https://pdf.directindustry.com/ja/pdf/dimeco-8585.html",
+    "pass": 3
+   },
+   {
+    "quote": "DIMECO - LinkedIn 日本 — Dimeco provides solutions to companies involved in sheet metal part production. Stamping, punching, shearing, rollforming and bending solutions are available to guarantee from coil, high...",
+    "url": "https://jp.linkedin.com/company/dimeco-coil-fed-solutions",
+    "pass": 3
+   },
+   {
+    "quote": "Coil Processing News | Updates, Trade Shows and ... - Dimeco — News Behind the scenes at Dimeco New products, trade shows, technical innovations, company life : it’s all here. A window into our day-to-day, and into where the coil processing industry is headed.",
+    "url": "https://www.dimeco.com/en/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Dimeco — Since 1957, Dimeco builds customized solutions and provides tailor made equipment to match customer target in terms of productivity, flexibility and investment pay back.",
+    "url": "https://www.dimecorollforming.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Dimeco — Dimeco provides solutions to companies involved in sheet metal part production. Stamping, punching, shearing, rollforming and bending solutions are available to guarantee from coil, high production rates for high quality finished or semi-finished sheet metal components.",
+    "url": "https://www.dimecorollforming.com/",
+    "pass": 3
+   },
+   {
+    "quote": "DIMECO | LinkedIn — Dimeco provides solutions to companies involved in sheet metal part production. Stamping, punching, shearing, rollforming and bending solutions are available to guarantee from coil, high...",
+    "url": "https://jp.linkedin.com/company/dimeco-coil-fed-solutions",
+    "pass": 3
+   },
+   {
+    "quote": "DIMECO - LinkedIn — Dimeco provides solutions to companies involved in sheet metal part production. Stamping, punching, shearing, rollforming and bending solutions are available to guarantee from coil, high...",
+    "url": "https://www.linkedin.com/company/dimeco-coil-fed-solutions",
+    "pass": 3
+   },
+   {
+    "quote": "DIMECO | Coil Processing Equipment - Coil-Fed Solutions — From press feeding to complete flexible manufacturing systems, we help bring your industrialization projects to life, with equipment we design and build in-house to strengthen the performance, flexibility, and reliability of your production lines.",
+    "url": "https://www.dimeco.com/en/home/",
+    "pass": 3
+   },
+   {
+    "quote": "DIMECO | Fabricant de Machines Spéciales pour Tôle en Bobine — De l’alimentation de presse à la ligne complète, nous vous accompagnons pour concrétiser vos projets d’industrialisation avec des équipements conçus et fabriqués par nos soins pour renforcer la performance, la flexibilité et la fiabilité de vos lignes de production.",
+    "url": "https://www.dimeco.com/",
+    "pass": 3
+   },
+   {
+    "quote": "DIMECO Case Study Continuous Coil Laser Cutting with Almacam ... — DIMECO is a family-owned French manufacturer specializing in coil-based production systems. The company combines advanced engineering expertise with international industrial automation experience, serving customers across the electrical equipment, construction, metal furniture, and automotive sectors.",
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Coil Processing News | Updates, Trade Shows and ... - Dimeco — Behind every project are machines and equipment designed and manufactured in France by Dimeco. Each machine is engineered to enhance the performance, flexibility and reliability of your production lines.",
+    "url": "https://www.dimeco.com/en/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Dimeco | Roll forming lines for metal parts manufacturers — AT DIMECO WE SUPPORT THE EVOLUTION OF OUR CUSTOMERS BY ENSURING HIGH PRODUCTION AND QUALITY FINISHING. We design and supply turnkey production lines that include punching & roll-forming and other processes to manufacture metal parts from coil.",
+    "url": "https://b2b.dimeco.es/",
+    "pass": 3
+   },
+   {
+    "quote": "Rollforming - Dimeco — After our technicians carefully study the project, we assure the feasibility of the required parts with the new set of rolls on the rollforming machine.",
+    "url": "https://www.dimecorollforming.com/dimeco-solutions/rollforming/",
+    "pass": 3
+   },
+   {
+    "quote": "Dimeco Revenue per Employee 2026: 526,950.82 USD (+20.86% ... — Jul 15, 2026 · How has Dimeco Revenue per Employee developed historically? On Eulerpool you can find the complete historical development of Revenue per Employee Dimeco since 2006 – with annual values, charts, and detailed analysis.",
+    "url": "https://eulerpool.com/stock/Dimeco-Stock-US25432W1045/revenueperemployee",
+    "pass": 3
+   },
+   {
+    "quote": "DimeCo Revenue per Employee -2026 | DIMC - Macrotrends — Revenue per employee is the fiscal year's revenue divided by the number of employees at the year end: how much business each employee brings in. DimeCo revenue per employee for the fiscal year ending December 31, 2025 was $481.7K.",
+    "url": "https://www.macrotrends.net/stocks/charts/DIMC/dimeco/revenue-per-employee",
+    "pass": 3
+   },
+   {
+    "quote": "Dimeco - 2026 Company Profile - Tracxn — Nov 9, 2026 · Dimeco is an acquired company based in Pirey (France), founded in 1957. It operates as a Provider of coil handling & storage, electrical equipment, construction, and logistic services. Dimeco got acquired by Cafom on May 04, 2018. Dimeco has not raised any funding rounds yet. Founder? Claim Profile. Dimeco has 151 employees as of Oct 26.",
+    "url": "https://tracxn.com/d/companies/dimeco/__8hD3Y8aDGidMYJSogCDKKx-hpaibljqjV-BpTGxKcYo",
+    "pass": 3
+   },
+   {
+    "quote": "Dimeco (DIMC) Revenue - Stock Analysis — 20 hours ago · Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of products or services. It does not take any expenses into account and is therefore different from profits.",
+    "url": "https://stockanalysis.com/quote/otc/DIMC/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Dimeco (DIMC) Financials Overview - Stock Analysis — 20 hours ago · Financials overview for Dimeco (DIMC) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends.",
+    "url": "https://stockanalysis.com/quote/otc/DIMC/financials/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us and discover the most complete solution",
+    "url": "https://b2b.dimeco.es/en/roll-forming-lines-metal-parts-manufacturers/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "DimeCo. (@shopdimeco) / Posts / X DimeCo. (@shopdimeco) - Posts - 🐰 Cruelty & Paraben Free 🛍 Free shipping on all orders over $35 📸 #ShopDime to be featured | X (formerly Twitter)",
+    "url": "https://x.com/shopdimeco",
+    "pass": 3
+   },
+   {
+    "quote": "Amber Jalink (@dimeco) / Posts / X Amber Jalink (@dimeco) - Posts - Marketing online since 1997 - dimeconsultants.com ... activitybookgenerator.com | X (formerly Twitter)",
+    "url": "https://x.com/dimeco",
+    "pass": 3
+   },
+   {
+    "quote": "Rocco DiMeco (@Rocco_DiMeco) / X Rocco DiMeco 3,665 posts Rocco DiMeco @Rocco_DiMeco Co-Defensive Coordinator | Special Teams Coordinator | Linebackers Coach | Psalm 118:11",
+    "url": "https://x.com/Rocco_DiMeco",
+    "pass": 3
+   },
+   {
+    "quote": "oldest dimeco (@d1meco) / Posts / X d1meco Location: 🇬🇷 Website: http://linktr.ee/Dimeco Joined: Nov 12, 2019 3808Posts 461Following 378Followers 18",
+    "url": "https://x.com/d1meco",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "DIMECO - LinkedIn DIMECO | 4,064 followers on LinkedIn. Dimeco provides solutions to companies involved in sheet metal part production.",
+    "url": "https://www.linkedin.com/company/dimeco-coil-fed-solutions",
+    "pass": 3
+   },
+   {
+    "quote": "DIMECO | LinkedIn Dimeco provides solutions to companies involved in sheet metal part production. Stamping, punching, shearing, rollforming and bending solutions are available to guarantee from coil, high...",
+    "url": "https://in.linkedin.com/company/dimeco-coil-fed-solutions",
+    "pass": 3
+   },
+   {
+    "quote": "DIMECO Roll Forming - LinkedIn At DIMECO Roll Forming, we design and supply turnkey production lines for coil-fed sheet metal processing, integrating roll forming, punching and other in-line operations.",
+    "url": "https://www.linkedin.com/company/dimeco-rollforming",
+    "pass": 3
+   },
+   {
+    "quote": "DIMECO - LinkedIn Dimeco provides solutions to companies involved in sheet metal part production. Stamping, punching, shearing, rollforming and bending solutions are available to guarantee from coil, high...",
+    "url": "https://es.linkedin.com/company/dimeco-coil-fed-solutions",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Dimeco | San Pedro Sula - FacebookDiMeco's Landscape & Irrigation Co. Inc. | Lancaster MADime Co | Manila - FacebookDimeco - Dimeco saluda a todos los niños de Honduras en su ...Dimeco - Te esperamos en Edificio Dimeco, 5 calle, 7-8 ...Dimeco | Mixco - FacebookThe story of DiMeco's success comes from humble beginnings ... 6 days ago · En DIMECO puedes recibir tus resultados directamente por WhatsA",
+    "url": "https://www.facebook.com/Dimecolab/",
+    "pass": 3
+   },
+   {
+    "quote": "DiMeco's Landscape & Irrigation Co. Inc. | Lancaster MADime Co | Manila - FacebookDimeco - Dimeco saluda a todos los niños de Honduras en su ...Dimeco - Te esperamos en Edificio Dimeco, 5 calle, 7-8 ...Dimeco | Mixco - FacebookThe story of DiMeco's success comes from humble beginnings ... Nov 10, 2026 · Curious about the traditional uses of the herbs growing around us? Join us at DiMeco’s for our ",
+    "url": "https://www.facebook.com/dimecosnursery/",
+    "pass": 3
+   },
+   {
+    "quote": "Dime Co | Manila - Facebook Bring the HEAT ON AND OFF THE COURT! 🔥 Classic Dime Side Logo Mesh Shorts in 4 Colors. Grab a Dime!🏃💨 Website: www.dimeco.store/collections/all-bottoms Shopee: https://shopee. ph/product/823329905/42964932201/",
+    "url": "https://www.facebook.com/dimeco19/",
+    "pass": 3
+   },
+   {
+    "quote": "Dimeco - Dimeco saluda a todos los niños de Honduras en su ... Sep 10, 2021 · Tu salud merece tecnología precisa. 🩺 La tomografía multicortes permite obtener imágenes detalladas del cuerpo para apoyar diagnósticos médicos oportunos. 🖥️🔍 Cuida tu salud con DIMECO. 💙",
+    "url": "https://www.facebook.com/Dimecolab/posts/4876293129064868/",
+    "pass": 3
+   },
+   {
+    "quote": "Dimeco | San Pedro Sula - Facebook En DIMECO puedes recibir tus resultados directamente por WhatsApp, sin tener que regresar a recogerlos. Más práctico, más rápido y desde donde estés. 💗 Aplica para estudios seleccionados.",
+    "url": "https://www.facebook.com/Dimecolab/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dimeco.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dimeco.com/solutions/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/dimeco-8585.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/dimeco-coil-fed-solutions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.dimecorollforming.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/dimeco-coil-fed-solutions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dimeco-coil-fed-solutions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b2b.dimeco.es/en/roll-forming-lines-metal-parts-manufacturers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dimecorollforming.com/dimeco-solutions/rollforming/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://no.co/become-a-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eulerpool.com/stock/Dimeco-Stock-US25432W1045/revenueperemployee",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macrotrends.net/stocks/charts/DIMC/dimeco/revenue-per-employee",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/dimeco/__8hD3Y8aDGidMYJSogCDKKx-hpaibljqjV-BpTGxKcYo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://stockanalysis.com/quote/otc/DIMC/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/shopdimeco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dimeco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Rocco_DiMeco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/d1meco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dimeco-coil-fed-solutions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/dimeco-coil-fed-solutions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dimeco-rollforming",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/company/dimeco-coil-fed-solutions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Dimecolab/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dimecosnursery/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dimeco19/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Dimecolab/posts/4876293129064868/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/shopdimeco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/d1meco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Dimecolab/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DIMECO 日本 導入",
+   "results": [
+    "https://www.dimeco.com/en/home/",
+    "https://pdf.directindustry.com/ja/pdf/dimeco-8585.html",
+    "https://jp.linkedin.com/company/dimeco-coil-fed-solutions",
+    "https://www.dimeco.com/en/news/",
+    "https://www.dimecorollforming.com/",
+    "https://bestcarweb.jp/news/entame/1669612",
+    "https://prtimes.jp/main/html/rd/p/000000007.000145527.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DIMECO 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DIMECO Japan",
+   "results": [
+    "https://www.dimecorollforming.com/",
+    "https://jp.linkedin.com/company/dimeco-coil-fed-solutions",
+    "https://www.linkedin.com/company/dimeco-coil-fed-solutions",
+    "https://www.dimeco.com/en/home/",
+    "https://www.dimeco.com/",
+    "https://pdf.directindustry.com/ja/pdf/dimeco-8585.html",
+    "https://dimerco.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DIMECO manufacturing customer case study",
+   "results": [
+    "https://www.cadcamsys.com/case-studies/dimeco-continuous-laser-cutting-of-coil-with-intelligent-nesting-automation",
+    "https://www.dimeco.com/en/news/",
+    "https://b2b.dimeco.es/",
+    "https://www.dimecorollforming.com/dimeco-solutions/rollforming/",
+    "https://www.dimeco.com/en/home/",
+    "https://bianditz.es/en/cutting-dies-for-industrial-lines-testimonial-dimeco/",
+    "https://www.dimecorollforming.com/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DIMECO white label OR reseller OR partner program",
+   "results": [
+    "https://no.co/become-a-reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DIMECO founded funding employees revenue",
+   "results": [
+    "https://eulerpool.com/stock/Dimeco-Stock-US25432W1045/revenueperemployee",
+    "https://www.macrotrends.net/stocks/charts/DIMC/dimeco/revenue-per-employee",
+    "https://tracxn.com/d/companies/dimeco/__8hD3Y8aDGidMYJSogCDKKx-hpaibljqjV-BpTGxKcYo",
+    "https://stockanalysis.com/quote/otc/DIMC/revenue/",
+    "https://stockanalysis.com/quote/otc/DIMC/financials/",
+    "https://pitchbook.com/profiles/company/452965-60",
+    "https://akta.pro/company-profiles/000jz52/dimeco"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DIMECO",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e",
+    "https://note.com/quruli/n/n35d2b6cdc37a",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DIMECO",
+   "results": [
+    "https://x.com/shopdimeco",
+    "https://x.com/dimeco",
+    "https://x.com/Rocco_DiMeco",
+    "https://x.com/d1meco",
+    "https://x.com/Dimeco28",
+    "https://x.com/DimecoMedia",
+    "https://x.com/Rocco_DiMeco/status/2124285850489880995"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DIMECO",
+   "results": [
+    "https://www.linkedin.com/company/dimeco-coil-fed-solutions",
+    "https://in.linkedin.com/company/dimeco-coil-fed-solutions",
+    "https://www.linkedin.com/company/dimeco-rollforming",
+    "https://es.linkedin.com/company/dimeco-coil-fed-solutions",
+    "https://cn.linkedin.com/company/dimeco-coil-fed-solutions",
+    "https://mx.linkedin.com/in/carlosmasri",
+    "https://bg.linkedin.com/company/dimekoltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DIMECO",
+   "results": [
+    "https://www.facebook.com/Dimecolab/",
+    "https://www.facebook.com/dimecosnursery/",
+    "https://www.facebook.com/dimeco19/",
+    "https://www.facebook.com/Dimecolab/posts/4876293129064868/",
+    "https://www.facebook.com/Dimecolab/posts/te-esperamos-en-edificio-dimeco-5-calle-7-8-avenida-no-barrio-guamilito-san-pedr/4726259400734909/",
+    "https://www.facebook.com/Dimeco.gt/",
+    "https://www.facebook.com/dimecosnursery/videos/the-story-of-dimecos-success-comes-from-humble-beginnings-as-owner-dale-dimeco-i/786967196528083/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DIMECO note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DIMECO X 投稿",
+   "results": [
+    "https://x.com/shopdimeco",
+    "https://x.com/d1meco",
+    "https://www.dimeco.com/en/home/",
+    "https://www.facebook.com/Dimecolab/",
+    "https://www.dimeco.com/en/news/",
+    "https://www.youtube.com/watch?v=mpUF3Rdp58I",
+    "https://www.youtube.com/@DimecoGr"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索12回）"
+ }
+}
