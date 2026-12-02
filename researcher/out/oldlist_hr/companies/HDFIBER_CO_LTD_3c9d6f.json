@@ -1,0 +1,547 @@
+{
+ "name": "HDFIBER CO.,LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-02T08:13:51.987626+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.hdfiber.com/en/company/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.t-aerospace.com/brand-hdfiber",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachi-solutions-west.co.jp/products/industry/koubaikanri/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nanokorea.net/eng/company/02.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hhpr.com/ja/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.t-aerospace.com/brand-hdfiber",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hnfriends-jp.com/%E4%BC%9A%E7%A4%BE%E6%83%85%E5%A0%B1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harbs.co.jp/en/company/privacy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.hdfiber.com/en/company/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.t-aerospace.com/brand-hdfiber",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afgc.co.jp/en/company/company_profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asahi-net.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963NA4yjzlCG-19hd5iffb-B4Og1z1JddWoKnzx3sir9Fn9Rrw1n",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hpe.com/us/en/customer-case-studies.html",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldbroadbandassociation.com/wp-content/uploads/2022/09/Print_2609_WBBA-Broadband-Success-Stories.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.hdwebsoft.com/engagement-models/white-label-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390025066839/ea0249945-s1a1_white.htm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hdwebsoft.com/services/white-label-software-development-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.corning.com/optical-communications/worldwide/en/home/products/fiber-optic-cable/outdoor-cables/altos.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_largest_internet_companies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/dhitelecom",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/IQ_Fiber",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HDFIBER CO.,LTD.",
+   "results": [
+    "http://www.hdfiber.com/en/company/index.htm",
+    "https://www.t-aerospace.com/brand-hdfiber",
+    "https://www.komachine.com/companies/hyundai-fiber",
+    "https://static1.squarespace.com/static/68bef8988242855eb22027ae/t/68c3d5e6a237055bc5ded990/1757664742453/HDfiber+brochure.pdf",
+    "https://nanokorea.net/eng/company/02.php",
+    "http://www.hdfiber.com/en/",
+    "https://www.hengtonggroup.com/en/home/products/detail/id/12.html",
+    "http://www.htfiber.com/en/1120.html",
+    "https://www.chemknock.com/chem/hdfiber",
+    "https://hdfiber.en.ec21.com/company_info.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "株式会社HDFIBER CO.,LTD.",
+   "results": [
+    "http://www.hdfiber.com/en/company/index.htm",
+    "https://www.h-repic.co.jp/maker/oxford_fiber",
+    "https://nippon-fi.co.jp/en/contact/",
+    "https://www.nisshinbo.co.jp/",
+    "https://www.furukawaelectric.com/telecom/en/product/opt_fibercable/",
+    "http://www.hdfiber.com/en/products/index.htm",
+    "https://www.asahi-fiber.co.jp/img/download/profile_dl_jp.pdf",
+    "https://fiberjapan.co.jp/",
+    "https://dhf.co.jp/company/global.html",
+    "https://hdfiber.en.ec21.com/company_info.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HDFIBER CO.,LTD. 株式会社",
+   "results": [
+    "http://www.hdfiber.com/ch/process/index.htm",
+    "https://www.h-repic.co.jp/maker/oxford_fiber",
+    "https://dhf.co.jp/",
+    "https://www.nisshinbo.co.jp/",
+    "https://nippon-fi.co.jp/en/contact/",
+    "https://www.asahi-fiber.co.jp/en/",
+    "https://www.fiberlabs.co.jp/",
+    "https://ja.t-aerospace.com/brand-hdfiber",
+    "https://www.sumidenshoji.co.jp/commodity/electronics/contents.html",
+    "http://www.hdfiber.com/en/company/index.htm"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ＨＤＦＩＢＥＲ　ＣＯ．，ＬＴＤ．",
+   "results": [
+    "https://thefibreco.com/?srsltid=AY6E960EEuk3OJy9N_OtvAQj5uVWWIx_NfzQ379oUKvqYGt1u7BTNfQF",
+    "https://www.facebook.com/thefibreco/",
+    "https://www.woolandcompany.com/pages/the-fibre-company",
+    "https://www.instagram.com/thefibrecompany/",
+    "https://yarnatwebsters.com/the-fibre-company/?srsltid=AY6E963SEdtp8YzlzxFvWiMuMYW4dUQrTX2JGR0UwcxQQGv_ttzIzWyl",
+    "https://uplandfiberco.com/",
+    "https://yarnsub.com/yarns/the_fibre_company/lore",
+    "https://uk.linkedin.com/company/the-fibre-company-uk-ltd",
+    "http://www.hdfiber.com/en/company/index.htm",
+    "http://www.hdfiber.com/en/products/index.htm"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HDFIBERCO.,LTD.",
+   "results": [
+    "https://thefibreco.com/?srsltid=AY6E962r2aLNmsDECZTdCgi7dovLwq4wZCD-oP2aE_MZVVMRsQI0oZYH",
+    "https://www.facebook.com/thefibreco/",
+    "https://www.woolandcompany.com/pages/the-fibre-company",
+    "https://www.instagram.com/thefibrecompany/",
+    "https://yarnatwebsters.com/the-fibre-company/?srsltid=AY6E961e2UnSJ-bfEjLm_fEtvl9C7-CF_f1XnFRmMjoBsfIdjIdRH8kD",
+    "https://www.fiberco.com/",
+    "https://uk.linkedin.com/company/the-fibre-company-uk-ltd",
+    "https://uplandfiberco.com/",
+    "http://www.hdfiber.com/en/company/index.htm",
+    "https://hdfiber.en.ec21.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HDFIBER CO.,LTD. Japan",
+   "results": [
+    "http://www.hdfiber.com/en/",
+    "https://www.t-aerospace.com/brand-hdfiber",
+    "https://www.hagiwara.co.jp/english/",
+    "https://hippo-hakkaimaru.com/en",
+    "http://www.dlgbattery-japan.com/info.html",
+    "https://www.hdgroup.jp/pdf/company/hdg_companyprofile_en.pdf",
+    "https://www.hdk-corp.com/en/",
+    "https://www.hdrenewables.com/en/",
+    "https://www.lunainc.com/see-what-youve-been-missing-hd-fiber-optic-sensing",
+    "http://www.hdfiber.com/en/company/index.htm"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "HDFIBER CO.,LTD. 日本",
+   "results": [
+    "https://www.t-aerospace.com/brand-hdfiber",
+    "https://www.t-aerospace.com/brand-xiamen-lft",
+    "https://www.t-aerospace.com/brand-tbcarbon",
+    "https://staceystrange.com/o-m-y-omy-oriental-magnetic-3392142809",
+    "https://www.t-aerospace.com/brand-sino-composite",
+    "https://pilatesway.co.uk/o-m-y-omy-oriental-magnetic-2203057626",
+    "https://www.matematikon.edu.pl/shop/nardine/strouding633392675058.shtm",
+    "https://www.t-aerospace.com/brand-deawa",
+    "http://www.hdfiber.com/en/company/index.htm",
+    "http://www.hdfiber.com/en/products/index.htm"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HDFIBER CO.,LTD. K.K.",
+   "results": [
+    "https://www.dishhome.com.np/?srsltid=AY6E9630Nhh7yRd2A-_zEPXG3BQ5BOSTz83MNbHICjAd059Hcoy-dXxr",
+    "https://www.hdfire.com/",
+    "https://www.facebook.com/HuaweiEnterprise/videos/dishhome-fibernet-teams-up-with-huawei-to-build-a-premium-all-optical-network-in/1140980136978613/",
+    "https://www.hansencx.com/nepals-dishhome-enhances-customer-offers-and-experiences-with-hansen/",
+    "https://e.huawei.com/at/case-studies/solutions/enterprise-optical-network/2024-premium-full-fiber-network",
+    "https://www.facebook.com/DishHome.Support/posts/looking-to-ring-in-the-new-year-with-a-fast-and-reliable-internet-connection-loo/598994035578629/",
+    "https://www.linkedin.com/company/dmnnpl",
+    "https://en.wikipedia.org/wiki/DishHome",
+    "https://imegroup.com.np/business/infotainment/",
+    "http://www.hdfiber.com/en/company/index.htm"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "HDFIBER CO.,LTD. 日本 導入",
+   "results": [
+    "http://www.hdfiber.com/en/company/index.htm",
+    "https://www.t-aerospace.com/brand-hdfiber",
+    "https://www.hitachi-solutions-west.co.jp/products/industry/koubaikanri/case/",
+    "https://nanokorea.net/eng/company/02.php",
+    "https://www.komachine.com/companies/hyundai-fiber",
+    "https://static1.squarespace.com/static/68bef8988242855eb22027ae/t/68c3d5e6a237055bc5ded990/1757664742453/HDfiber+brochure.pdf",
+    "https://hbr.org/sponsored/2021/03/how-japans-hydrogen-innovations-may-fuel-cleaner-days-ahead",
+    "http://www.hdfiber.com/en/",
+    "https://www.youtube.com/watch?v=SfcBfoD1N3Y",
+    "https://nitigura.co.jp/company/about.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HDFIBER CO.,LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://hhpr.com/ja/",
+    "https://ja.t-aerospace.com/brand-hdfiber",
+    "https://www.hnfriends-jp.com/%E4%BC%9A%E7%A4%BE%E6%83%85%E5%A0%B1",
+    "https://www.harbs.co.jp/en/company/privacy/",
+    "https://hyperpc.co.jp/",
+    "https://www.handfintl.com/company",
+    "http://h-kr.co.jp/index.php",
+    "https://www.hafele.co.jp/ja/info/about_hafele/360/",
+    "https://hde.co.jp/jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "HDFIBER CO.,LTD. Japan",
+   "results": [
+    "http://www.hdfiber.com/en/company/index.htm",
+    "https://www.t-aerospace.com/brand-hdfiber",
+    "https://www.afgc.co.jp/en/company/company_profile.html",
+    "https://asahi-net.jp/en/",
+    "https://www.furukawaelectric.com/telecom/en/product/opt_fibercable/",
+    "https://nippon-fi.co.jp/en/office/",
+    "https://nipponfc.com/en/aboutus",
+    "https://www.globalspec.com/local/1208/C_JP",
+    "http://www.hdfiber.com/en/",
+    "https://hdfiber.en.ec21.com/company_info.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HDFIBER CO.,LTD. manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963NA4yjzlCG-19hd5iffb-B4Og1z1JddWoKnzx3sir9Fn9Rrw1n",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://worldbroadbandassociation.com/wp-content/uploads/2022/09/Print_2609_WBBA-Broadband-Success-Stories.pdf",
+    "https://markforged.com/resources/case-studies",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://www.hagerman.com/resources/success-stories",
+    "https://www.f5.com/case-studies",
+    "http://www.hdfiber.com/en/company/index.htm"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "HDFIBER CO.,LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://www.hdwebsoft.com/engagement-models/white-label-partnership",
+    "https://www.sec.gov/Archives/edgar/data/2042022/000121390025066839/ea0249945-s1a1_white.htm",
+    "https://www.hdwebsoft.com/services/white-label-software-development-services",
+    "https://www.corning.com/optical-communications/worldwide/en/home/products/fiber-optic-cable/outdoor-cables/altos.html",
+    "https://www.seeclearfield.com/fiber-optic-splitters.html",
+    "https://indinet.co.in/",
+    "https://www.shi.com/product/45539492/RACK-MOUNT-HD-FIBER-TAPS16-24SLOT-1U-TAA-COMPLIANT",
+    "https://bazargpt.com/product/fiber-cement-siding-1027257",
+    "https://optshow.com/about/",
+    "https://robofiber.com/reseller/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "HDFIBER CO.,LTD. founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/List_of_largest_internet_companies",
+    "https://bullfincher.io/",
+    "https://www.owler.com/company/dhitelecom",
+    "https://growjo.com/company/IQ_Fiber",
+    "https://sg.finance.yahoo.com/quote/HDFIRE.BO/",
+    "https://tracxn.com/d/companies/fiber-ai/__ApXbv7hje8c2RTNj5DH93amv35X2RivVvz7v1JwD6ig",
+    "https://www.zippia.com/hd-fowler-careers-484686/revenue/",
+    "https://www.sec.gov/Archives/edgar/data/1001082/000155837025002818/dish-20241231x10k.htm",
+    "https://www.youtube.com/watch?v=Ws596DYS_eI",
+    "https://rocketreach.co/hyundai-fiber-co-ltd-profile_b42fccf7fe980d3c"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com HDFIBER CO.,LTD.",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/tag/ゴジラ‑0.0",
+    "https://note.com/tag/オデュッセイア",
+    "https://note.com/brave_raven4464",
+    "https://note.com/luciferlove",
+    "https://note.com/tigershark/n/n2dc62dd45050",
+    "https://note.com/mio_adviser_8888/n/n24154b63e5f8"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HDFIBER CO.,LTD.",
+   "results": [
+    "https://x.com/FiberatHomeLtd",
+    "https://x.com/ValleyFiberLTD",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2098843322592755913",
+    "https://x.com/beyond256netug",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://x.com/SanderSassen/status/2118368959086883175",
+    "https://x.com/protechj"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com HDFIBER CO.,LTD.",
+   "results": [
+    "https://be.linkedin.com/in/jean-philippe-aerts-8948b0",
+    "https://fr.linkedin.com/in/christophe-decaen-0a01b9",
+    "https://de.linkedin.com/in/liang-chen-a007b5a1",
+    "https://nl.linkedin.com/in/panagiotis-tsilikas-40baa9175",
+    "https://cl.linkedin.com/in/gaston-elsholz-815270163",
+    "https://www.linkedin.com/company/h-d-fiber-llc",
+    "https://www.linkedin.com/company/hifiber",
+    "https://uk.linkedin.com/company/dhtelecomfiber",
+    "https://in.linkedin.com/company/htl-limited",
+    "https://cn.linkedin.com/company/shenzhen-hs-fiber-communication-equipment-co-ltd"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:facebook.com HDFIBER CO.,LTD.",
+   "results": [
+    "https://www.facebook.com/kotrabudapest/?locale=hu_HU",
+    "https://www.facebook.com/p/HD-Fiber-Optics-61557155662681/",
+    "https://www.facebook.com/p/HD-Fiber-LLC-61590305705950/",
+    "https://www.facebook.com/hhdfiberoptic/",
+    "https://www.facebook.com/profile.php/?id=61587333056301",
+    "https://www.facebook.com/p/Hebei-Junye-Fiber-Co-Ltd-61582479578032/",
+    "https://www.facebook.com/p/HD-Fiberworks-LLC-61592500145003/",
+    "https://www.facebook.com/AdvanceFiberTH/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "HDFIBER CO.,LTD. note 社長",
+   "results": [
+    "https://note.com/araihirofumi/n/n9f12456d2c5d?hl=en",
+    "http://www.hdfiber.com/en/company/index.htm",
+    "https://www.ga-tech.co.jp/news/t5sp95e9nmw0wj9/",
+    "https://plus-note.jp/en/ceo-message/",
+    "https://www.facebook.com/hrbrainbiz/posts/%E5%BD%B9%E5%93%A1note%E5%85%AC%E9%96%8B-%E5%8F%96%E7%B7%A0%E5%BD%B9%E5%89%AF%E7%A4%BE%E9%95%B7cro%E7%99%BD%E4%BA%95%E3%81%AEnote%E7%AC%AC6%E5%BC%BE%E5%85%AC%E9%96%8B%E3%81%A7%E3%81%99-%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AF%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%A8%E3%81%84%E3%81%86%E4%BA%BA%E7%A8%AE%E3%82%92%E7%90%86%E8%A7%A3%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%81%8B-%E8%A8%98%E4%BA%8B%E3%81%AF%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E6%AC%84%E3%82%92%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF/1768371175288504/",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://note.com/kuradashi/n/na03ec3748f6b?hl=en",
+    "https://diamond.jp/articles/-/388572",
+    "https://thvp.co.jp/media/6158/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HDFIBER CO.,LTD. X 投稿",
+   "results": [
+    "http://www.hdfiber.com/en/company/index.htm",
+    "https://x.com/hashtag/carbonfiber",
+    "https://www.youtube.com/watch?v=gFnPzIzGM8k",
+    "https://www.fiberxpro.com/",
+    "https://en.fiberhome.com/",
+    "https://japanese.hxfiber.com/",
+    "https://xsofibers.com/",
+    "https://www.lxtelecom.com/",
+    "https://networkxevent.com/fibre-the-future-of-long-distance-connectivity/",
+    "http://www.hdfiber.com/en/products/index.htm"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

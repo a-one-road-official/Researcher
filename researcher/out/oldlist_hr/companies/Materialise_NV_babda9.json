@@ -1,0 +1,616 @@
+{
+ "name": "Materialise NV",
+ "aliases": [],
+ "context": "旧営業リスト｜AM software/service｜未接触",
+ "researched_at": "2026-12-02T08:49:04.376495+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Materialise Manufacturing",
+    "url": "https://stockanalysis.com/stocks/mtls/revenue/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Materialise NV (MTLS) Revenue 2005-2026",
+    "url": "https://stockanalysis.com/stocks/mtls/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "NASDAQ: MTLS · Real-Time Price · USD",
+    "url": "https://stockanalysis.com/stocks/mtls/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Materialise NV Revenue",
+    "url": "https://stockanalysis.com/stocks/mtls/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Materialise NV had revenue of 67.67M EUR in the quarter ending September 30, 2026, with 2.13% growth. This brings the company's total for the last twelve months to 274.18M, up 4.19% year-over-year. In the year 2025, Materialise NV had annual revenue of 267.63M with 0.33% growth.",
+    "url": "https://stockanalysis.com/stocks/mtls/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/stocks/mtls/revenue/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "単独インタビュー Materialise社 ヴァンクラーン会長に聞く「日本のAM活用の課題と解決策」 | 業務用3Dプリンターのポータルサイト ShareLab – ShareLab NEWS",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "【独占インタビュー】マテリアライズ社 ヴァンクラーン会長に聞く「日本のAM活用の課題と解決策」",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "Materialiseジャパン株式会社主催「",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "」開催に合わせ来日されたMaterialise NV社（ベルギー本社）の創業者であり現在会長のウィルフリード・ヴァンクラーン氏からのご招待により、シェアラボ編集部の丸岡が2024年6月12日に東京都内で単独インタビューした",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "世界的にも比する方がいないAMの開拓者かつ実践者であり、現在も第一人者である ヴァンクラーン氏から、日本のAM活用の課題と解決策について直接伺えた大変貴重な機会となった",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "マテリアライズ社員であったこと、その後も交流が続いていたことから、ヴァンクラーン会長がAM専門ポータルサイトであるシェアラボとAMを理解している人を通じて日本の方々にメッセージを届けたいというご希望があったことを書き添える",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "Materialiseカンファレンス2024」での講演でも触れますが、日本でもAMに対するリアルな現状を知ってもらい、正しい見方をしていただくために",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "日本はAMによる成長の波に乗っていないという危機感",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のAM活用の実情、課題をどのようにお考えですか？",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の様々な工業や医療の産業が、AMによる世界的な産業の成長に加われていないのではという危機感を持っています",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "例えば補聴器はオーダーメイドの耳栓の製造に、2000年初めからデジタル設計とAMを製造に取り入れた欧米の数企業により世界市場が現状ほぼ独占されていますが、日本企業はシェアを失っています",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "世界的な高成長産業である半導体製造産業においても、半導体露光装置で日本の競合企業を大きく引き離しています",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "マテリアライズ社を最初かつ最大とするAM製造サプライチェーンを構築し、多くのAM製部品を半導体製造装置に使っていますが、日本でそのような企業は見られません",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のAM活用の課題に対する解決策についてお考えをお聞かせください",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "日本ではAM活用の取り組みやそのための投資を途中であきらめてしまうケースが多いのではないでしょうか",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば日本では、医療機器製造の認可を得るのが難しく、長期間かかるかもしれません",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "日本でも同じ活動が効果を出せるかはともかく、動かなければ何も起きないと考えています",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "かつて日本にも、世界的に最大規模の3Dプリンティングサービス企業がありましたが、今ではそれほどの企業はありません",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "日本でも政府や行政がAM活用、学生などを支援する、また新しいビジネスやデザインに取り組むスタート企業を支援するように動いてもらう活動も必要だと思います",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の企業を見ると、多くの企業が自社研究調査のためAM装置導入の投資をしすぎています",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "先ほどのASML社のように、社外にAM製造サプライチェーンを構築することで投資対効果を最適にする方法もありますが、その実現には日本国内に「強いAMサービス企業」がもっと増えることが必要と考えています",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   },
+   {
+    "quote": "ヴァンクラーン会長からは「日本でも世界で起きているAMのリアルな現実を多くの人に知っていただくことが重要で、シェアラボにもその役割に期待しています」という励ましのメッセージを頂いた",
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Materialise NV — Materialise NV provides innovative 3D printing solutions, software, and services for industrial and healthcare applications, empowering sustainable solutions and enhancing patient outcomes.",
+    "url": "https://investors.materialise.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Materialise NV - Wikipedia — Materialise NV, headquartered in Leuven, Belgium, is a company in the 3D printing / additive manufacturing sector. Materialise was founded in June 1990 by Wilfried Vancraen and his wife Hilde Ingelaere as a Rapid Prototyping service bureau.",
+    "url": "https://en.wikipedia.org/wiki/Materialise_NV",
+    "pass": 3
+   },
+   {
+    "quote": "Materialise NV (MTLS) Revenue 2005-2026 - Stock Analysis — 11 hours ago · Current and historical revenue information for Materialise NV (MTLS) stock, including a chart and comparison to related stocks.",
+    "url": "https://stockanalysis.com/stocks/mtls/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Reports | Materialise NV — U PROBEERT TOEGANG TE KRIJGEN TOT MATERIALEN MET BETREKKING TOT DE TOELATING TOT VERHANDELING VAN ALLE AANDELEN IN MATERIALISE NV OP EURONEXT BRUSSEL. DEZE MATERIALEN VORMEN GEEN AANBOD, NOCH ENIG VERZOEK TOT EEN AANBOD, NOCH ENIGE UITNODIGING TOT HET VERKOPEN, AANKOPEN, OF INSCHRIJVEN VAN EFFECTEN.",
+    "url": "https://investors.materialise.com/financials/reports",
+    "pass": 3
+   },
+   {
+    "quote": "Materialise - 2026 Company Profile, Team, Funding ... - TracxnMaterialise NV – Performance Metrics & Competitor Intelligence…Materialise NV - WikipediaMaterialise NV (EBR:MTLS) Revenue - Stock Analysis — Dec 6, 2025 · Materialise - About the company Materialise is a public company based in Leuven (Belgium), founded in 1990 by Hilde Ingelaere and Fried Vancraen. It operates as a Provider of 3D prin",
+    "url": "https://tracxn.com/d/companies/materialise/__eLjYftAJUe8touLZjXRZKKQFOcAc_lPyROBhDEVMDbw",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "🎁 Black Friday: 50% off Unlimited and 30% off Pro annual plans",
+    "url": "https://stockanalysis.com/stocks/mtls/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "NASDAQ: MTLS · Real-Time Price · USD",
+    "url": "https://stockanalysis.com/stocks/mtls/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "products or services. It does not take any expenses into account and is therefore different from profits.",
+    "url": "https://stockanalysis.com/stocks/mtls/revenue/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Materialise (@MaterialiseNV) / X We turned 35 at Materialise, and our offices came out to celebrate! Japan, Colombia, Germany, Malaysia, Brazil, Belgium, and more marked the occasion with activities from badminton and canoeing to bowling and BBQs.",
+    "url": "https://x.com/MaterialiseNV",
+    "pass": 3
+   },
+   {
+    "quote": "MaterialiseJapan (@MaterialiseJP) / X マテリアライズジャパンは積層造形技術と3Dプリント用ソフトウェア開発のリーディングカンパニーであるMaterialise NV (1990年設立、NASDAQ:MTLS) の子会社です。 materialise.co.jp",
+    "url": "https://x.com/MaterialiseJP",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Materialise - FacebookMaterialise NV - Facebooki.materialise - FacebookSupporting you from pre-clinical validation to series ...Materialise - Materialise is proud to call Leuven the home ...Your AM environment has unique needs. You deserve a modular ...Materialise Dental NV - Facebook Nov 24, 2026 · Are you up and running with the new Materialise Mimics update yet? This webinar will get you well o",
+    "url": "https://www.facebook.com/MaterialiseNV/",
+    "pass": 3
+   },
+   {
+    "quote": "Materialise NV - Facebook Materialise NV - Facebook ... Materialise NV",
+    "url": "https://www.facebook.com/Materialise-NV-112465815433075/",
+    "pass": 3
+   },
+   {
+    "quote": "i.materialise - FacebookSupporting you from pre-clinical validation to series ...Materialise - Materialise is proud to call Leuven the home ...Your AM environment has unique needs. You deserve a modular ...Materialise Dental NV - Facebook Oct 31, 2025 · Have you had the chance to explore Materialise OnSite yet? With our big merger coming up at the end of October, here’s a quick look at what the pl",
+    "url": "https://www.facebook.com/i.materialise/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.materialise.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.materialise.com/ja/about/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.materialise.com/ja_JP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.materialise.com/ja/about/locations/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.materialise.com/ja/healthcare/mimics/mimics-enlight-cmf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/materialise/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.materialise.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.materialise.com/en/about/locations/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://investors.materialise.com/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.materialise_japan_co_ltd.948f5f85a15d9d723c018c45c3eea6a6.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.materialise.com/en/inspiration/cases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/materialise",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.materialise.com/en/inspiration/cases/airbus-3d-printing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reinvent.hp.com/us-en-3dprint-materialise",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.materialise.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Materialise_NV",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/materialise-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/mtls/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://investors.materialise.com/financials/reports",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/MaterialiseNV",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MaterialiseJP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MaterialiseNV/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Materialise-NV-112465815433075/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/i.materialise/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MaterialiseNV",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Materialise NV 日本 導入",
+   "results": [
+    "https://www.materialise.com/ja",
+    "https://www.materialise.com/ja/about/history",
+    "https://news.sharelab.jp/interviews/materialise-interview-240619/",
+    "https://help.materialise.com/ja_JP",
+    "https://help.materialise.com/147002/1050260",
+    "https://prtimes.jp/main/html/rd/p/000000028.000076712.html",
+    "https://investors.materialise.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Materialise NV 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://www.materialise.com/ja/about/locations/japan",
+    "https://www.materialise.com/ja/healthcare/mimics/mimics-enlight-cmf",
+    "https://www.atengineer.com/pr/materialise/company",
+    "https://www.millerjapan.com/outline/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://prtimes.jp/main/html/rd/p/000000687.000032317.html",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.dell.com/ja-jp/blog/837894/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Materialise NV Japan",
+   "results": [
+    "https://www.materialise.com/ja",
+    "https://www.materialise.com/en/about/locations/japan",
+    "https://investors.materialise.com/",
+    "https://www.dnb.com/business-directory/company-profiles.materialise_japan_co_ltd.948f5f85a15d9d723c018c45c3eea6a6.html",
+    "https://www.dnb.com/business-directory/company-profiles.materialise_kk.645bd197e3df54f530df24ff558b3c30.html",
+    "https://www.atengineer.com/pr/materialise/company",
+    "https://finance.yahoo.co.jp/quote/MTLS/profile"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Materialise NV manufacturing customer case study",
+   "results": [
+    "https://www.materialise.com/en/inspiration/cases",
+    "https://www.casestudies.com/company/materialise",
+    "https://www.materialise.com/en/inspiration/cases/airbus-3d-printing",
+    "https://reinvent.hp.com/us-en-3dprint-materialise",
+    "https://www.casestudies.com/company/materialise/case-study/how-am-is-helping-cnh-steer-a-stronger-supply-chain-strategy",
+    "https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=4AA7-1418ENW",
+    "https://www.featuredcustomers.com/vendor/materialise/case-studies"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Materialise NV white label OR reseller OR partner program",
+   "results": [
+    "https://partner.materialise.com/",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Materialise NV founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Materialise_NV",
+    "https://prospeo.io/c/materialise-revenue",
+    "https://stockanalysis.com/stocks/mtls/revenue/",
+    "https://investors.materialise.com/financials/reports",
+    "https://tracxn.com/d/companies/materialise/__eLjYftAJUe8touLZjXRZKKQFOcAc_lPyROBhDEVMDbw",
+    "https://compworth.com/company/materialise-nv",
+    "https://stockanalysis.com/quote/ebr/MTLS/revenue/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Materialise NV",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/kentabright",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/seigo77",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Materialise NV",
+   "results": [
+    "https://x.com/MaterialiseNV",
+    "https://x.com/imaterialise",
+    "https://x.com/MGXMaterialise",
+    "https://x.com/MaterialiseJP",
+    "https://x.com/materialiseMY",
+    "https://x.com/",
+    "https://x.com/rtenews/status/1803154369195515947"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Materialise NV",
+   "results": [
+    "https://www.linkedin.com/company/materialise",
+    "https://in.linkedin.com/company/materialise",
+    "https://www.linkedin.com/company/materialise-ltd",
+    "https://es.linkedin.com/company/materialise",
+    "https://fr.linkedin.com/company/materialise",
+    "https://de.linkedin.com/company/materialise",
+    "https://co.linkedin.com/company/materialise"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Materialise NV",
+   "results": [
+    "https://www.facebook.com/MaterialiseNV/",
+    "https://www.facebook.com/Materialise-NV-112465815433075/",
+    "https://www.facebook.com/i.materialise/",
+    "https://www.facebook.com/MaterialiseNV/posts/materialise-is-proud-to-call-leuven-the-home-of-our-headquarters-and-even-proude/751141957052403/",
+    "https://www.facebook.com/Materialise-Dental-NV-1408907729326551/",
+    "https://www.facebook.com/MaterialiseNV/videos/supporting-you-from-pre-clinical-validation-to-series-production-in-just-a-few-w/1112715764887474/",
+    "https://www.facebook.com/MaterialiseNV/videos/your-am-environment-has-unique-needs-you-deserve-a-modular-software-ecosystem-th/2123373048541230/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Materialise NV note 社長",
+   "results": [
+    "https://www.materialise.com/en/news/press-releases/new-ceo-brigitte-de-vet-veithen",
+    "https://investors.materialise.com/",
+    "https://www.materialise.com/ja/news/press-releases/new-ceo-brigitte-de-vet-veithen",
+    "https://www.unifygtm.com/insights/executives/materialise-nv-ceo",
+    "https://www.metal-am.com/materialise-appoints-brigitte-de-vet-veithen-as-ceo/",
+    "https://www.advancedmanufacturing.org/leadership-innovation/executive-perspectives/additive-s-next-chapter-from-hype-to-impact/article_9ae910b9-9bd9-4fb1-a460-f44864d995c1.html",
+    "https://finance.yahoo.co.jp/quote/MTLS/profile"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Materialise NV X 投稿",
+   "results": [
+    "https://x.com/MaterialiseNV",
+    "https://x.com/imaterialise",
+    "https://www.materialise.com/en",
+    "https://investors.materialise.com/",
+    "https://www.instagram.com/materialisenv/",
+    "https://www.materialise.com/en/industrial/3d-printing-materials",
+    "https://investors.materialise.com/financials/reports"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）"
+ }
+}

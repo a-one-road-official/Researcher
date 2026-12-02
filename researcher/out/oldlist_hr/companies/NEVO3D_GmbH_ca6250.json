@@ -1,0 +1,716 @@
+{
+ "name": "NEVO3D GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜INDUSTRIAL_FDM｜未接触",
+ "researched_at": "2026-12-02T08:07:26.020755+00:00",
+ "official_url": "https://www.nevo3d.com/en/home",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Your partner for industrial 3D printing - NEVO3D",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "industrial 3D printing",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Are you looking for an efficient solution for additive manufacturing of your components in series? Mechanical durability and precision are critical for your application? Do short lead times and cost-effective unit prices take top priority for you? Would you appreciate personal consultation?",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Outsource Productio​n",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial 3D Printers",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing Service",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "The entire 3D printing industry gathers at Formnext. It's the perfect place to learn about all kinds of technology.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "We are your specialist for fire protection-critical components in rail vehicles — with materials and processes certified according to EN45545 up to fire protection class R1/HL3. From consulting and prototypes to series production.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "3D printing railway components​​",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient series production",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial 3D printing now enables the economical series production of batch sizes ranging from several hundred to several thousand units.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "more information about our 3d printing service",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Precise dimensions & high strength",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "We print technical plastics with excellent mechanical properties thanks to our hot chamber and full process control. Component sizes up to 800 mm are possible without warping and with dimensional stability.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "We are a manufacturer of industrial 3D printers and a printing service provider based in Austria.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "We develop and manufacture 3D printers for the most demanding industrial requirements. These are equipped with a powerful IDEX system for cost-efficient implementation of your small series production. Our customers receive an open system with the latest software such as Orca and Klipper.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "As a European 3D printing service provider, we are experts in series production. We produce FDM components up to 800 mm in series for our customers. Using certified materials, we offer industry solutions for rail, automotive, and aviation.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "FDM Industrial Printers",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial FDM Printers",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Large, heated build chamber for 24/7 serial production",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Large-format printing that works",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "A build volume of 800 x 500 x 500 mm (200 liters) enables the printing of large components. Build chamber temperatures of up to 100°C ensure low-warping results with high dimensional stability and excellent mechanical properties.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical engineering for real series production.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "A robust steel and aluminum construction weighing nearly 600 kg ensures stability, reliability, and long service life. Ball screws on all axes guarantee precision and easy maintenance.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about our printers​​",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "3DSP - 3D Screen Printing/M",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "CSD - Cold Spray Deposition",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "DLP - Digital Light Processing/M",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "LMP - Liquid Metal Printing",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "3DSP - 3D Screen Printing/P",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "DLP - Digital Light Processing/P",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "GDP - Gel Dispensing Printing",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "3DSP - 3D Screen Printing/K",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "DLP - Digital Light Processing/K",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "3DSP - 3D Screen Printing/A",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "NEVO3D bietet Produkte in folgenden Themen",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "Waldprechtsstr. 31",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "Das Fachmagazin für Rapid Prototyping, - Tooling, - Manufacturing",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "x-technik Industriemarketing GmbH",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Your partner for industrial 3D printing - NEVO3D",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "industrial 3D printing",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Are you looking for an efficient solution for additive manufacturing of your components in series? Mechanical durability and precision are critical for your application? Do short lead times and cost-effective unit prices take top priority for you? Would you appreciate personal consultation?",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial 3D Printers",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "The meeting place for the rail industry - find out all the latest news on additive manufacturing for rail vehicles here.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Your competitive advantage through additive manufacturing",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial 3D printing now enables the economical series production of batch sizes ranging from several hundred to several thousand units.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "We are a manufacturer of industrial 3D printers and a printing service provider based in Austria.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "We develop and manufacture 3D printers for the most demanding industrial requirements. These are equipped with a powerful IDEX system for cost-efficient implementation of your small series production. Our customers receive an open system with the latest software such as Orca and Klipper.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "As a European 3D printing service provider, we are experts in series production. We produce FDM components up to 800 mm in series for our customers. Using certified materials, we offer industry solutions for rail, automotive, and aviation.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "FDM Industrial Printers",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial FDM Printers",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Outsource additive manufacturing without risk",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "FAQ – Questions and answers about industrial 3D printing",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "What is the difference between industrial 3D printing and conventional (private) 3D printing?",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial 3D printing is designed for process stability, repeatability, and material quality. In contrast to conventional 3D printing, which is mostly used in the private or semi-professional sector, professional hardware made from high-quality components is used here to ensure a long service life and continuous operation.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "What materials are used in industrial 3D printing?",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "High-performance materials that meet specific mechanical, thermal, or chemical requirements are used in industrial environments. A wide variety of additive manufacturing processes allow for a large selection of materials, including metals and fiber-reinforced materials.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "How precise is industrial 3D printing?",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Is industrial 3D printing suitable for series production?",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "In particular, the FDM technology used by NEVO3D enables cost-effective series production thanks to its speed advantages and low material costs.",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "In which industries is industrial 3D printing used?",
+    "url": "https://www.nevo3d.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "LLM/LOM - Layer Laminate Manufacturing/M",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "WAM - Wire-based Additive Manufacturing",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "LAM - Liquid Additive Manufacturing",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "LLM/LOM - Layer Laminate Manufacturing/P",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "LLM/LOM - Layer Laminate Manufacturing/A",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   },
+   {
+    "quote": "Das Fachmagazin für Rapid Prototyping, - Tooling, - Manufacturing",
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "NEVO3D GmbH - Ihr Partner für industriellen 3D Druck — Besonders die FDM-Technologie, mit welcher NEVO3D arbeitet, ermöglicht durch ihre Geschwindigkeitsvorteile und günstigen Materialkosten eine wirtschaftliche Serienfertigung.",
+    "url": "https://www.nevo3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "prototypenbau | NEVO3D GmbH — prototypenbau | NEVO3D GmbH NEVO3D https://www.nevo3d.com > prototype...",
+    "url": "https://www.nevo3d.com/en/prototypenbau",
+    "pass": 3
+   },
+   {
+    "quote": "Academy | NEVO3D GmbH — Academy | NEVO3D GmbH NEVO3D https://www.nevo3d.com > academy",
+    "url": "https://www.nevo3d.com/en/academy",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Kevin Griesmayr – NEVO3D GmbH - LinkedIn Kevin Griesmayr – NEVO3D GmbH - LinkedIn LinkedIn Österreich https://at.linkedin.com > griesmayrke...",
+    "url": "https://at.linkedin.com/in/griesmayrkevin",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nevo3d.com/en/home",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00050/00108/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3druck.com/ja/%E3%82%B1%E3%83%BC%E3%82%B9%E3%82%B9%E3%82%BF%E3%83%87%E3%82%A3/nevo3d%E3%80%81%E9%98%B2%E8%A1%9B%E5%88%86%E9%87%8E%E3%81%8B%E3%82%89%E5%A4%A7%E5%9E%8B%E5%8F%97%E6%B3%A8%E3%82%92%E7%8D%B2%E5%BE%97%E3%81%97%E3%80%81%E6%9C%88%E9%96%931300%E7%82%B9%E4%BB%A5%E4%B8%8A/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://3druck.com/ja/%E3%83%96%E3%83%AD%E3%82%B0/nevo3d-%E7%A4%BE%E3%80%81ebb-%E7%A4%BE%E3%81%AE%E6%96%B0%E3%81%97%E3%81%84%E9%89%84%E9%81%93%E6%A5%AD%E7%95%8C%E5%90%91%E3%81%91%E9%9B%A3%E7%87%83%E6%80%A7-3d-%E3%83%97%E3%83%AA%E3%83%B3%E3%83%86/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.rnuvo.co.jp/?srsltid=AY6E962HZInT9wajzP0gblqSFmf1Who5QR3k-VhIMi_xKu6ZhDBH2jbg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jncainter.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://neomedical.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxelmatters.com/japanese-additive-manufacturing-is-rising/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprint.com/308760/3d-printer-maker-evo-tech-reborn-as-nevo3d-once-more-with-feeling/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9632uxnWfUxHu4qtbUQCMQRsJ8bluYQV0VwChDuZqJ_U18rqyE3V",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://printago.io/solutions/oem",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealroom.co/lists/additive-manufacturing-startups/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxelmatters.com/category/money/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanalyze.com/2019/02/most-funded-3d-printing-startups-2018/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://at.linkedin.com/in/griesmayrkevin",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NEVO3D GmbH 日本 導入",
+   "results": [
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00050/00108/",
+    "https://3druck.com/ja/ケーススタディ/nevo3d、防衛分野から大型受注を獲得し、月間1300点以上/",
+    "https://www.nevo3d.com/en/home",
+    "https://3druck.com/ja/ブログ/nevo3d-社、ebb-社の新しい鉄道業界向け難燃性-3d-プリンテ/",
+    "https://www.nevo3d.com/",
+    "https://www.nanjixiong.com/thread-172643-1-1.html",
+    "https://www.eneos.co.jp/newsrelease/2026/20260717_01_01_mr07.html",
+    "https://www.raise3d.jp/case"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "NEVO3D GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "http://www.rnuvo.co.jp/?srsltid=AY6E962HZInT9wajzP0gblqSFmf1Who5QR3k-VhIMi_xKu6ZhDBH2jbg",
+    "https://jncainter.com/",
+    "https://neomedical.co.jp/company/",
+    "https://sharelab.jp/company/3dprinter/",
+    "https://naruhodoagent.com/jp/",
+    "https://www.negeso.com/ja/",
+    "https://neo-healer.jp/en/company/",
+    "https://hnavi.co.jp/corporation/10482/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "NEVO3D GmbH Japan",
+   "results": [
+    "https://www.nevo3d.com/en/home",
+    "https://www.nevo3d.com/en/prototypenbau",
+    "https://www.voxelmatters.com/japanese-additive-manufacturing-is-rising/",
+    "https://3dprint.com/308760/3d-printer-maker-evo-tech-reborn-as-nevo3d-once-more-with-feeling/",
+    "https://at.linkedin.com/company/nevo3d",
+    "https://www.youtube.com/watch?v=BXur-ajdT94",
+    "https://en.aspect.jpn.com/",
+    "https://aminsightasia.com/countries/japan/",
+    "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "https://www.nevo3d.com/en/about-us"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NEVO3D GmbH manufacturing customer case study",
+   "results": [
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9632uxnWfUxHu4qtbUQCMQRsJ8bluYQV0VwChDuZqJ_U18rqyE3V",
+    "https://www.nevo3d.com/en/home",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://solidprint3d.ie/case-study-library/",
+    "https://www.voxelmatters.com/category/industry/case-study/",
+    "https://formlabs.com/blog/formlabs-wenext-advanced-manufacturing-case-study/",
+    "https://www.mdpi.com/2227-9717/13/5/1282",
+    "https://markforged.com/resources/case-studies",
+    "https://3druck.com/en/case-studies/nevo3d-receives-major-order-from-the-defense-sector-and-manufactures-over-1300-fdm-components-per-month-55165618/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "NEVO3D GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://www.nevo3d.com/en/home",
+    "https://printago.io/solutions/oem",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.nevo3d.com/en/academy",
+    "https://webinone.com/reseller-program",
+    "https://www.novisign.com/partners/",
+    "https://www.raise3d.com/sales-partners-voice/",
+    "https://3dprint.com/308760/3d-printer-maker-evo-tech-reborn-as-nevo3d-once-more-with-feeling/",
+    "https://ultimate3dprintingstore.com/pages/reseller-program?srsltid=AY6E960Du8-LtzZACxLseueD8QDQ-BtuI1UurV5gfvZQtFcxRrWTyPAK",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NEVO3D GmbH founded funding employees revenue",
+   "results": [
+    "https://www.nevo3d.com/en/about-us",
+    "https://dealroom.co/lists/additive-manufacturing-startups/",
+    "https://www.voxelmatters.com/category/money/",
+    "https://www.nanalyze.com/2019/02/most-funded-3d-printing-startups-2018/",
+    "https://newmarketpitch.com/blogs/news/metal-additive-manufacturing-top-startups-fundraising",
+    "https://www.theneweconomy.com/technology/3d-printing-start-up-secures-81m-in-new-funding",
+    "https://www.vcbacked.co/directory/industries/3d-printing",
+    "https://formnext.mesago.com/frankfurt/en/industry-insights/fonmag/fonmag_articles/articles/Sifting-through-1200-start-ups-and-investing-in-five.html",
+    "https://www.forbes.com/sites/sarahgoehrke/2020/08/25/these-3-d-printing-companies-have-raised-millions-during-the-pandemic/",
+    "https://www.cbinsights.com/company/nevo3d/financials"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com NEVO3D GmbH",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/cinquecento252/n/na0376c0e1f58",
+    "https://note.com/naru797574",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/math_translator/n/n5d2600a29405",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/basebowyer/n/nea46cf874b40"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NEVO3D GmbH",
+   "results": [
+    "https://x.com/realnevo",
+    "https://x.com/nevoev",
+    "https://x.com/FishOnFirstPod/status/2126018146314424478",
+    "https://x.com/nevo_design",
+    "https://x.com/NevoLabs",
+    "https://x.com/Nevowo_",
+    "https://x.com/wickedguro"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NEVO3D GmbH",
+   "results": [
+    "https://at.linkedin.com/company/nevo3d",
+    "https://www.linkedin.com/company/hage3d-gmbh",
+    "https://at.linkedin.com/in/griesmayrkevin",
+    "https://at.linkedin.com/in/markus-kaltenbrunner-21841153",
+    "https://ch.linkedin.com/company/jellypipe",
+    "https://at.linkedin.com/in/tobias-ingelsberger-4297812b8",
+    "https://at.linkedin.com/in/adi-pohn-926162210",
+    "https://www.linkedin.com/company/hdc-group-gmbh",
+    "https://www.linkedin.com/pub/dir/+/Griesmayr",
+    "https://www.linkedin.com/company/nevo3d"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com NEVO3D GmbH",
+   "results": [
+    "https://www.facebook.com/roman.kotanko/",
+    "https://www.facebook.com/nevoglobal/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/nevoireland/",
+    "https://www.facebook.com/nevoGmbH/about/",
+    "https://www.facebook.com/nevoESP/",
+    "https://www.facebook.com/nevoev/",
+    "https://www.facebook.com/NEVONH/posts/2025-was-built-by-hard-work-trust-and-a-damn-good-teamto-our-customersthank-you-/1451713946956037/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "NEVO3D GmbH note 社長",
+   "results": [
+    "https://www.nevo3d.com/en/about-us",
+    "https://www.nevo3d.com/en/inocon",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/efalcon_ceo",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://note.com/sawa8/n/n3ded9039aba7",
+    "https://note.com/neautech/n/n7b702e79ac49?hl=en",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NEVO3D GmbH X 投稿",
+   "results": [
+    "https://www.nevo3d.com/en/web/login",
+    "https://www.nevo3d.com/en/home",
+    "https://www.additive-fertigung.com/firma/evo-tech-1",
+    "https://x.com/nathan22211",
+    "https://www.nevo3d.com/en/prototypenbau",
+    "https://nuvo3d.com/",
+    "https://x.com/Nahz3D/status/1874813903403962454",
+    "https://www.nevo3d.com/en/about-us",
+    "https://x.com/Ne3DNe",
+    "https://www.twstalker.com/Nova3dofficial"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

@@ -1,0 +1,418 @@
+{
+ "name": "XENIA Srl",
+ "aliases": [],
+ "context": "旧営業リスト｜Composite AM｜未接触",
+ "researched_at": "2026-12-02T08:49:53.325838+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Xenia srl | LinkedIn Xenia srl | 109 follower su LinkedIn. La nostra storia nasce a metà degli anni 80’ quando, con un consorzio di altre società, abbiamo deciso di credere ed investire nel settore del software gestionale per le piccole e medie imprese. Sono stati anni di grandi cambiamenti, l’avventura di Xenia Srl si evolve ulteriormente nei primissimi anni 2000, l’approccio al web offre nuove s",
+    "url": "https://it.linkedin.com/company/xenia-srl",
+    "pass": 3
+   },
+   {
+    "quote": "Xenia Progetti srl | LinkedIn Xenia Progetti srl | 2.553 follower su LinkedIn. Your Partner for Excellence | Fondata nel 1990, Xenia Progetti si occupa di progettazione, consulenza e commercializzazione di beni e servizi nel settore dell’Information Technology. E’ specializzata nello sviluppo di software personalizzati, di sistemi di supervisione e controllo e di Manufacturing Execution Systems (M",
+    "url": "https://it.linkedin.com/company/xenia-progetti-srl",
+    "pass": 3
+   },
+   {
+    "quote": "XS Srl- Xenia Software & Services | LinkedIn XS Srl- Xenia Software & Services | 140 followers on LinkedIn. XS Srl - Xenia Software & Services, il partner giusto per ogni progetto. | Fondata a metà degli anni ’80 insieme a un consorzio di ...",
+    "url": "https://www.linkedin.com/company/xs-srl",
+    "pass": 3
+   },
+   {
+    "quote": "Mario Partenope - Direttore generale presso Xenia srl | LinkedInXenia S.r.l. — Nutrimento, Arte e InnovazioneXenia srl Management Team | Org Chart - RocketReachXENIA SRL Company Profile | ROMA, ROMA | Competitors ...XENIA SRL Company Profile | NAPOLI, NAPOLI, Italy ...Xenia srl - LinkedInChi Siamo – Xenia Global Direttore generale presso Xenia srl · Esperienza: Xenia srl · Località: Bergamo · 15 c",
+    "url": "https://it.linkedin.com/in/mario-partenope-1544924a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "XENIA srl - Facebook May 29, 2026 · XENIA srl. 140 followers · 3 talking about this. Commercial & Industrial",
+    "url": "https://www.facebook.com/p/XENIA-srl-61569298628096/",
+    "pass": 3
+   },
+   {
+    "quote": "Xenia Srl Impresa Sociale | Turin - Facebook Sep 2, 2021 · Xenia Srl Impresa Sociale, Turin. 172 likes · 1 was here. Eredità culturali. Siamo il nostro passato nel presente e costruiamo insieme il nostro futuro.",
+    "url": "https://www.facebook.com/xeniasrl.org/",
+    "pass": 3
+   },
+   {
+    "quote": "Xenia srl | Città di Castello - FacebookXENIA srl - FacebookXeniasoft Srl - FacebookXenia srl - FacebookXenia Progetti | Aci Castello - Facebook Dec 24, 2020 · Xenia srl, Città di Castello. 521 followers · 1 talking about this · 1 was here. commercio e produzione di articoli promozionali di ogni genere e tipo. Dec 30, 2025 · XENIA srl. 129 likes · 4 talking about this. Commercial & Industrial Oct ",
+    "url": "https://www.facebook.com/XeniaSrl/",
+    "pass": 3
+   },
+   {
+    "quote": "XENIA srl - Facebook Dec 30, 2025 · XENIA srl. 129 likes · 4 talking about this. Commercial & Industrial",
+    "url": "https://www.facebook.com/61569298628096/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://himanekoblog.hatenablog.com/entry/20260615/1781526310",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://himanekoblog.hatenablog.com/entry/20260604/1780560266",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xeniaglobal.net/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://xenia.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weblio.jp/content/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/xenia/case-study/brian-james-trailers-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/xenia",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.xenia.team/customers/brian-james-trailers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xenia-consulting.com/category/case-studies/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/xenia-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/xenia",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/xenia-capital-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/xenia-platform-1/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it.linkedin.com/company/xenia-srl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/xenia-progetti-srl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/xs-srl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/XENIA-srl-61569298628096/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/xeniasrl.org/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/XeniaSrl/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61569298628096/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/mario-partenope-1544924a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/XENIA-srl-61569298628096/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "XENIA Srl 日本 導入",
+   "results": [
+    "https://himanekoblog.hatenablog.com/entry/20260615/1781526310",
+    "https://himanekoblog.hatenablog.com/entry/20260604/1780560266",
+    "https://xeniaglobal.net/",
+    "https://xenia.jp/",
+    "https://www.xeniamaterials.com/en/",
+    "https://sanelia.eu/ja/eu-market-access",
+    "https://www.xeniaclinic.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "XENIA Srl 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.weblio.jp/content/総代理店",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "XENIA Srl Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "XENIA Srl manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/xenia/case-study/brian-james-trailers-customer-case-study",
+    "https://www.casestudies.com/company/xenia",
+    "https://www.xenia.team/customers/brian-james-trailers",
+    "https://xenia-consulting.com/category/case-studies/manufacturing/",
+    "https://xenia-consulting.com/category/case-studies/",
+    "https://www.featuredcustomers.com/vendor/xenia/case-studies",
+    "https://www.xenia.team/customers/service-source"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "XENIA Srl white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.seoreseller.com/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "XENIA Srl founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/xenia-revenue",
+    "https://compworth.com/company/xenia",
+    "https://prospeo.io/c/xenia-capital-revenue",
+    "https://www.cbinsights.com/company/xenia-platform-1/financials",
+    "https://pitchbook.com/profiles/company/433496-17",
+    "https://pitchbook.com/profiles/company/489475-09",
+    "https://www.cbinsights.com/company/xenia/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com XENIA Srl",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com XENIA Srl",
+   "results": [
+    "https://x.com/xeniaproject",
+    "https://x.com/xeniadidthat",
+    "https://x.com/xeniahelenaa",
+    "https://x.com/",
+    "https://x.com/real_xeniawood/status/1290319593366523904",
+    "https://x.com/xeniatchoumi",
+    "https://x.com/UtdFaithfuls/status/2127098195654144390"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com XENIA Srl",
+   "results": [
+    "https://it.linkedin.com/company/xenia-srl",
+    "https://it.linkedin.com/company/xenia-progetti-srl",
+    "https://www.linkedin.com/company/xenia-app",
+    "https://www.linkedin.com/company/xs-srl",
+    "https://ro.linkedin.com/in/xenia-poperesniuc-7a847a29",
+    "https://md.linkedin.com/in/xenia-romanenco-450178123",
+    "https://hk.linkedin.com/posts/xenia-progetti-srl_xenia-xeniasolution-ict-activity-7019230900248883200-sKfp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com XENIA Srl",
+   "results": [
+    "https://www.facebook.com/p/XENIA-srl-61569298628096/",
+    "https://www.facebook.com/xeniasrl.org/",
+    "https://www.facebook.com/XeniaSrl/",
+    "https://www.facebook.com/61569298628096/",
+    "https://www.facebook.com/xeniasoft.it/",
+    "https://www.facebook.com/Xenia-srl-563774990366789/",
+    "https://www.facebook.com/XeniaProgettiSrl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "XENIA Srl note 社長",
+   "results": [
+    "https://it.linkedin.com/in/mario-partenope-1544924a",
+    "https://www.xenia.srl/",
+    "https://rocketreach.co/xenia-srl-management_b44b19affd026950",
+    "https://www.dnb.com/business-directory/company-profiles.xenia_srl.45c8e7e5046b55aa3c9bfd52421ebeee.html",
+    "https://www.dnb.com/business-directory/company-profiles.xenia_srl.bb6206865d1b56342ee46719f781921c.html",
+    "https://www.linkedin.com/company/xenia-srl",
+    "https://www.xeniaglobal.cloud/wp/chi-siamo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "XENIA Srl X 投稿",
+   "results": [
+    "https://x.com/XeniaRust",
+    "https://www.xenia.srl/",
+    "https://www.facebook.com/p/XENIA-srl-61569298628096/",
+    "https://www.mydatavalue.com/operators/xenia/",
+    "https://xeniaglobal.net/",
+    "https://www.xeniaglobal.cloud/wp/en/",
+    "https://x.com/m6038/status/2127158950831542459"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）"
+ }
+}

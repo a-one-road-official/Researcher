@@ -933,7 +933,7 @@
   - www.conmark.jp と web-kanji.com：品目の重なり 2/2（100%）
   - www.neo-career.co.jp と marugotoinc.jp：品目の重なり 3/4（75%）
   - www.conmark.jp と cone-c-slide.com：品目の重なり 1/3（33%）
-  - web-kanji.com と cone-c-slide.com：品目の重なり 1/3（33%）
+  - cone-c-slide.com と web-kanji.com：品目の重なり 1/3（33%）
   - marugotoinc.jp と www.conmark.jp：品目の重なり 1/4（25%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）

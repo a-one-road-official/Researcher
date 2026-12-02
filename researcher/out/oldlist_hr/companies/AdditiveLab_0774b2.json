@@ -1,0 +1,793 @@
+{
+ "name": "AdditiveLab",
+ "aliases": [],
+ "context": "旧営業リスト｜DfAM / AM Simulation｜未接触",
+ "researched_at": "2026-12-02T08:13:22.830228+00:00",
+ "official_url": "https://www.additive-lab.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AdditiveLab was particularly developed to address the engineering needs of AM engineers without requiring simulation knowledge. AdditiveLab's 3D printing simulation solution provides a very simple user-interface and automated model preparation processes, reducing the state-of-the-art simulation to only a few clicks.",
+    "url": "https://www.additive-lab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AdditiveLab allows users to investigate, understand and learn more about their Metal AM manufacturing processes. The visual feedback of simulation results in AdditiveLab allows to quickly identify critical regions - regions that suffer from large deformations, localized stress concentrations and excessive temperatures.",
+    "url": "https://www.additive-lab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“The new release of AdditiveLab RESEARCH allowed us to virtually explore the efficiency of our AM process parameter sets. With the help of AdditiveLab RESEARCH, we identified valuable process parameter sets beyond our anticipation for improved productivity and crack mitigation.”",
+    "url": "https://www.additive-lab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“The new release of AdditiveLab RESEARCH allowed us to virtually explore the efficiency of our AM process parameter sets. With the help of AdditiveLab RESEARCH, we identified valuable process parameter sets beyond our anticipation for improved productivity and crack mitigation.”",
+    "url": "https://www.additive-lab.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "Service Spectrum: Represented in 3 categories",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.category_title_singular }}",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.categories }}",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "{{ stripHTML(product.description) }}",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "The controller within the meaning of Art. 4(7) GDPR is: IndustryArena GmbH, Schneiderstr. 6, 40764 Langenfeld, Germany.",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "You may reach our data protection officer under",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose of processing",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR.",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "Personal data will only be transmitted to third parties if this is necessary for the aforementioned purposes or if another legal basis exists. If necessary, we conclude the corresponding data protection agreements with third parties, in particular pursuant to Art. 28 GDPR.",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transmitted to the company of the newsroom for further processing. The period of storing is the duration of the processing of your request by the respective company.",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé and Príncipe",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "Towards Zero Waste and Failures: AdditiveLab’s Customizable Simulation Enables Increase in Metal Additive Manufacturing Efficiency - 3DPrint.com | Additive Manufacturing Business",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "Metal 3D Printing",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "3DPrint.com",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "The predicted model in AdditiveLab indicates the regions in red as the region prone to the most deformation.",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "The software of AdditiveLab addresses these AM simulation needs; their product",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "Process simulations immediately indicate that different cones were exposed to different loads (tensions) as illustrated in the images below. With further analysis, the reaction forces occurring in the cone supports due to the tension loads are used as a measure to optimize the cone structures.",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "The figures above show the simulation results of the building process. The color-coding shows the tension loads at the bottom of the support structure with red indicating higher tension loads.",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "After understanding the effect of the loads occurring on the cones during the building process, the cone diameter was iteratively optimized based on the tension loads via simulation algorithms written in the AdditiveLab Python API. One example result of the optimization with this algorithm is illustrated in the figures below:",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "The figures above show the bottom view of the dental design with the originally designed support structures (left) and the optimized structures (right). The difference between the cone support diameters is illustrated with the optimized design needing 40% less material without compromising the structural integrity during the building process.",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "With using the AdditiveLab Python API, advanced simulation users, researchers and AM teams have the power at their disposal to create customized simulations, to optimize their processes and to create their own simulation IP.",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "Stay up-to-date on all the latest news from the 3D printing industry and receive information and offers from third party vendors.",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "metal 3d printing",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "metal 3D printing simulation",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "Upload your 3D Models and get them printed quickly and efficiently.",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "3DPrinting Business Directory",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Events",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "Medical 3D Printing",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "Medical additive manufacturing is expanding rapidly inside major healthcare institutions. In 2026 alone, hospital systems including Indiana University Health and Sheffield Teaching Hospitals launched dedicated point-of-care 3D printing facilities to...",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "Walter Reed Gets Premarket Clearance to Make 3D Printed Point-of-Care Medical Devices",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "The Walter Reed National Military Medical Center’s 3-D Medical Application Center (3-D MAC) has received premarket clearance to make 3D printed medical devices. This is the first time that a...",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Research",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing News Briefs, July 1, 2026: Prosthetics, Drug Delivery, & More",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "We’re focused on healthcare and research in today’s 3D Printing News Briefs, including 3D printed prosthetics, patient-specific implants, drug delivery, and more. Read on for all the details! Students from...",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "FDA Clears MedCAD’s 3D Printed Guides That Could Cut Surgery Time",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "AdditiveLab Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/additivelab/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/additivelab/financials",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/additivelab/financials",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Simulate Metal Additive Manufacturing. Iterate between multiple manufacturing scenarios fast. Build for success.",
+    "url": "https://www.additive-lab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AdditiveLab allows users to investigate, understand and learn more about their Metal AM manufacturing processes. The visual feedback of simulation results in AdditiveLab allows to quickly identify critical regions - regions that suffer from large deformations, localized stress concentrations and excessive temperatures.",
+    "url": "https://www.additive-lab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "Towards Zero Waste and Failures: AdditiveLab’s Customizable Simulation Enables Increase in Metal Additive Manufacturing Efficiency - 3DPrint.com | Additive Manufacturing Business",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "Towards Zero Waste and Failures: AdditiveLab’s Customizable Simulation Enables Increase in Metal Additive Manufacturing Efficiency",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "The figure above shows the originally designed support for the dental implant with the over-dimensioned, cone-like support structures.",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "in the panel session 2, Design Software for AM to learn more about additive manufacturing simulation and other software tools you need for additive manufacturing.",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "Medical additive manufacturing is expanding rapidly inside major healthcare institutions. In 2026 alone, hospital systems including Indiana University Health and Sheffield Teaching Hospitals launched dedicated point-of-care 3D printing facilities to...",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "We’re focused on healthcare and research in today’s 3D Printing News Briefs, including 3D printed prosthetics, patient-specific implants, drug delivery, and more. Read on for all the details! Students from...",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AdditiveLab | Metal AM Simulation — Simulate Metal Additive Manufacturing processes before you build via AdditiveLab. Iterate between multiple manufacturing scenarios fast. Build for success.",
+    "url": "https://www.additive-lab.com/",
+    "pass": 3
+   },
+   {
+    "quote": "金属3Dプリント：AdditiveLabのシミュレーションソフトウェアがAddUp ... — Jun 12, 2024 · AdditiveLabのシミュレーションソフトウェアは非常に使いやすく、AddUp Managerに機能を統合する方法も簡単でした」と、AddUp社の最高技術責任者（CTO）であるSebastien Devroe氏は説明します。",
+    "url": "https://3druck.com/ja/プログラム/additivelabの金属3dプリンティング・シミュレーション・/",
+    "pass": 3
+   },
+   {
+    "quote": "AdditiveLab - LinkedIn 日本 — With AdditiveLab we want to introduce a tailored AM simulation technology that can be easily integrated into the AM process chain and can be used by anyone without requiring simulation knowledge.",
+    "url": "https://jp.linkedin.com/company/additivelab",
+    "pass": 3
+   },
+   {
+    "quote": "AdditiveLabは、プロセスシミュレーションソフトウェアRESEARCHの新し... — Aug 8, 2022 · „「AdditiveLab RESEARCHの新しいバージョンにより、私たちはAMプロセスパラメータセットの効率を仮想的に研究できるようになりました」と、Gordon Tajiri博士、AM Technologiesのテクニカルフェローは述べています。",
+    "url": "https://3druck.com/ja/プログラム/additivelabは、プロセスシミュレーションソフトウェアresearch-2/",
+    "pass": 3
+   },
+   {
+    "quote": "About AdditiveLab | Metal AM Simulation — AdditiveLab has been specifically developed to address the engineering needs of Additive Manufacturing. It is designed for process engineers, design engineers, researchers and scientists working in AM who strive to efficiently investigate, understand and optimize their manufacturing processes.",
+    "url": "https://www.additive-lab.com/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "AdditiveLab Events | Metal AM Simulation — Sep 9, 2019 · At AdditiveLab, we are pushing the boundaries of physics-based simulation to optimize the multi-material Additive Manufacturing (AM) process. As multi-material AM applications gain traction in industries like aerospace, defense, nuclear and tooling, accurate simulation tools are crucial for predicting distortions, optimizing scanning strateg",
+    "url": "https://www.additive-lab.com/events",
+    "pass": 3
+   },
+   {
+    "quote": "AdditiveLab - LinkedIn — With AdditiveLab we want to introduce a tailored AM simulation technology that can be easily integrated into the AM process chain and can be used by anyone without requiring simulation knowledge.",
+    "url": "https://jp.linkedin.com/company/additivelab",
+    "pass": 3
+   },
+   {
+    "quote": "Home - AdditiveLab — AdditiveLab has been specifically developed to address the engineering needs of Additive Manufacturing. It is designed for process engineers, design engineers, researchers and scientists working in AM who strive to efficiently investigate, understand and optimize their manufacturing processes.",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing Simulation Software | AdditiveLab — AdditiveLab has been specifically developed to address the engineering needs of Additive Manufacturing. It is designed for process engineers, design engineers, researchers and scientists working in AM who strive to efficiently investigate, understand and optimize their manufacturing processes.",
+    "url": "https://addupsolutions.com/company/partners/additive-lab/",
+    "pass": 3
+   },
+   {
+    "quote": "Towards Zero Waste and Failures: AdditiveLab’s Customizable ... — Jan 26, 2021 · This project illustrates a real case example where the AdditiveLab Python API was used to enable the user with customizable, beyond standard simulation features.",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   },
+   {
+    "quote": "VTT Pipe Case Simulation Study with AdditiveLab. — Mar 23, 2020 · For those who are not familiar with the VTT pipe case study, the study contains an in-depth description of the additive manufacturing process of a pipe geometry, as well as measurements post-manufacturing.",
+    "url": "https://www.additive-lab.com/post/vtt-pipe-case-simulation-study-with-additivelab",
+    "pass": 3
+   },
+   {
+    "quote": "AdditiveLab - Uncaging the Power of Additive Manufacturing ... — Nov 10, 2021 · Below we would like to share a case from Tangible Solutions of a novel spinal fusion cage concept that revealed residual deformations that were hard to make sense of. Such cases are commonly...",
+    "url": "https://www.linkedin.com/pulse/additivelab-uncaging-power-additive-manufacturing-simulation-mir",
+    "pass": 3
+   },
+   {
+    "quote": "AdditiveLab Stock Price, Funding, Valuation, Revenue ... — Sep 11, 2019 · See AdditiveLab funding rounds, investors, investments, exits and more. Evaluate their financials based on AdditiveLab's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/additivelab/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Additivelab - Crunchbase Company Profile & Funding — AdditiveLab BVBA develops simulation software for metal additive manufacturing processes. The company focuses on tools that predict distortions, residual stresses, thermal histories, and melt-pool behavior for technologies such as powder bed fusion and directed energy deposition.",
+    "url": "https://www.crunchbase.com/organization/additivelab",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/additive-lab",
+    "pass": 3
+   },
+   {
+    "quote": "Subscribe to Our Email Newsletter",
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "AdditiveLab Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/additivelab/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/additivelab/financials",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "MASOC (@MASOC_eng) / X MASOC @MASOC_eng Mar 28, 2024 TSI opens new AdditiveLab facility in Rīga: TSI opens new AdditiveLab facility in Rīga From eng.lsm.lv 10",
+    "url": "https://x.com/MASOC_eng",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AdditiveLab - LinkedIn With AdditiveLab we want to introduce a tailored AM simulation technology that can be easily integrated into the AM process chain and can be used by anyone without requiring simulation knowledge.",
+    "url": "https://www.linkedin.com/company/additivelab",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Lab - LinkedIn Additive Lab | 185 followers on LinkedIn. ⚙️Metal Wire Additive Manufacturing 🖨️3D Metal Printing using WAAM & WLAM 💡Research, education, innovation | The Robotics and Additive Technologies Innovation Research Cluster is at the forefront of cutting-edge research in Robotics, Additive Manufacturing (AM), and Computer Vision. Our primary focus is on Wire Arc Additive ...",
+    "url": "https://lv.linkedin.com/company/additivelabtsilv",
+    "pass": 3
+   },
+   {
+    "quote": "#additivelabresearch | AdditiveLab - LinkedIn Here is a summary video of our latest version of #AdditiveLabRESEARCH 🚀. It features significant enhancements in performance ⏱ , usability, automation, customization, and documentation. We ...",
+    "url": "https://www.linkedin.com/posts/additivelab_additivelabresearch-activity-7193931204230893569-jDXH",
+    "pass": 3
+   },
+   {
+    "quote": "Mariam Mir - Co-Founder at AdditiveLab | LinkedIn#additivelabresearch #additivelabresearch | AdditiveLabAdditiveLab - Uncaging the Power of Additive Manufacturing ...#formnext2025 #additivelabresearch #formnext2025 # ... - LinkedIn AdditiveLab - Uncaging the Power of Additive Manufacturing Simulation. We at AdditiveLab develop software for Additive Manufacturing (AM) process simulation and get to ",
+    "url": "https://be.linkedin.com/in/mariam-mir-11825910",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "3Dnatives - AdditiveLab is our first #3Dstartup of the... AdditiveLab is our first #3Dstartup of the year! The company has developed software solutions that allow any engineer to perform simulations even if they...",
+    "url": "https://www.facebook.com/3Dnatives/posts/additivelab-is-our-first-3dstartup-of-the-year-the-company-has-developed-softwar/2568775129907103/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.additive-lab.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additive-lab.com/about-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://3druck.com/ja/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0/additivelab%E3%81%AE%E9%87%91%E5%B1%9E3d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%BB%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/additivelab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://3druck.com/ja/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0/additivelab%E3%81%AF%E3%80%81%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2research-2/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japanadvancedchemicals.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/additivelab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.industryarena.com/additive-lab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/additivelab-uncaging-power-additive-manufacturing-simulation-mir",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/enroll-as-indirect-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bartendersoftware.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.t-mobile.com/business/partner-recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/additivelab/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/additive-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/additivelab",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/MASOC_eng",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/additivelab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://lv.linkedin.com/company/additivelabtsilv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/additivelab_additivelabresearch-activity-7193931204230893569-jDXH",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://be.linkedin.com/in/mariam-mir-11825910",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/3Dnatives/posts/additivelab-is-our-first-3dstartup-of-the-year-the-company-has-developed-softwar/2568775129907103/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/additivelab",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AdditiveLab 日本 導入",
+   "results": [
+    "https://www.additive-lab.com/",
+    "https://3druck.com/ja/プログラム/additivelabの金属3dプリンティング・シミュレーション・/",
+    "https://jp.linkedin.com/company/additivelab",
+    "https://3druck.com/ja/プログラム/additivelabは、プロセスシミュレーションソフトウェアresearch-2/",
+    "https://www.additive-lab.com/about-us",
+    "https://be-full.jp/vda001/",
+    "https://www.additivalab.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AdditiveLab 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://www.additive-lab.com/events",
+    "https://japanadvancedchemicals.com/",
+    "https://www.byk.com/ja",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://jpn-nlab.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AdditiveLab Japan",
+   "results": [
+    "https://www.additive-lab.com/",
+    "https://www.additive-lab.com/about-us",
+    "https://jp.linkedin.com/company/additivelab",
+    "https://en.industryarena.com/additive-lab",
+    "https://addupsolutions.com/company/partners/additive-lab/",
+    "https://deepenrich.com/company/300f/additivelab-0011tgrux",
+    "https://www.additivalab.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AdditiveLab manufacturing customer case study",
+   "results": [
+    "https://www.additive-lab.com/",
+    "https://3dprint.com/278211/towards-zero-waste-and-failures-additivelabs-customizable-simulation-enables-increase-in-metal-additive-manufacturing-efficiency/",
+    "https://www.additive-lab.com/post/vtt-pipe-case-simulation-study-with-additivelab",
+    "https://www.linkedin.com/pulse/additivelab-uncaging-power-additive-manufacturing-simulation-mir",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11085389/",
+    "https://www.osti.gov/servlets/purl/1828245",
+    "https://additivemanufacturing.com/content-type/case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AdditiveLab white label OR reseller OR partner program",
+   "results": [
+    "https://learn.microsoft.com/en-us/partner-center/enroll/enroll-as-indirect-reseller",
+    "https://www.databricks.com/partners",
+    "https://www.bartendersoftware.com/partners",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.autodesk.com/support/partners",
+    "https://www.se.com/ww/en/partners/alliance-partner-program/",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AdditiveLab founded funding employees revenue",
+   "results": [
+    "https://www.cbinsights.com/company/additivelab/financials",
+    "https://prospeo.io/c/additive-revenue",
+    "https://www.crunchbase.com/organization/additivelab",
+    "https://compworth.com/",
+    "https://getlatka.com/companies/lovable.dev",
+    "https://www.crunchbase.com/organization/additivelab/growth_outlook",
+    "https://tracxn.com/d/companies/lief-labs/__9SOSJFNJPe_DJesbSYjnq5E7swO5URObQaLRDk96NMM"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com AdditiveLab",
+   "results": [
+    "https://note.com/shikina_lab/n/nfc113b22f599?hl=en",
+    "https://note.com/dashboard",
+    "https://note.com/farmacy_lab/n/nbb78f96cd03e?hl=en",
+    "https://note.com/uragawa_lab/n/nfa962aab7370?hl=en",
+    "https://note.com/aromalab_hagion/n/nf5cd9fa4af63?hl=en",
+    "https://note.com/365aoki/n/nd7e8289aea0d?hl=en",
+    "https://note.com/104lab/n/n6ee2ec9f1dd0?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AdditiveLab",
+   "results": [
+    "https://x.com/",
+    "https://help.x.com/en",
+    "https://x.com/MASOC_eng",
+    "https://x.com/Additive_Xltd",
+    "https://x.com/RoboAMLab",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://x.com/equispheres"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AdditiveLab",
+   "results": [
+    "https://www.linkedin.com/company/additivelab",
+    "https://lv.linkedin.com/company/additivelabtsilv",
+    "https://www.linkedin.com/posts/additivelab_additivelabresearch-activity-7193931204230893569-jDXH",
+    "https://be.linkedin.com/in/mariam-mir-11825910",
+    "https://www.linkedin.com/posts/additivelab_additivelabresearch-additivelabresearch-activity-7392536079117033472-h6H9",
+    "https://www.linkedin.com/pulse/additivelab-uncaging-power-additive-manufacturing-simulation-mir",
+    "https://www.linkedin.com/posts/additivelab_formnext2025-additivelabresearch-formnext2025-activity-7391481618248445953-_PjB"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com AdditiveLab",
+   "results": [
+    "https://www.facebook.com/additivelab1/",
+    "https://www.facebook.com/additivelab/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/3Dnatives/posts/additivelab-is-our-first-3dstartup-of-the-year-the-company-has-developed-softwar/2568775129907103/",
+    "https://www.facebook.com/AdditiveXltd/videos/one-printer-two-material-systems-zero-compromises-this-bundle-brings-you-the-bam/1317271677121310/",
+    "https://business.facebook.com/",
+    "https://www.facebook.com/AdditiveXltd/videos/it-calibrates-itself-you-just-print-the-bambu-lab-a1-takes-the-fiddly-part-out-o/2245958759279710/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AdditiveLab note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.additive-lab.com/",
+    "https://www.cbinsights.com/company/additivelab/people",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AdditiveLab X 投稿",
+   "results": [
+    "https://www.additive-lab.com/",
+    "https://www.linkedin.com/company/additivelab",
+    "https://www.additive-lab.com/blog",
+    "https://en.industryarena.com/additive-lab",
+    "https://www.additive-x.com/",
+    "https://funclave2.blogspot.com/2026/11/464-1128.html",
+    "https://www.additivalab.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

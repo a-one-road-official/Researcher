@@ -1,0 +1,501 @@
+{
+ "name": "Schreck GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Tooling/AM｜未接触",
+ "researched_at": "2026-12-02T08:21:13.393127+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Mehrfach-Spannvorrichtung für Lenkkolben zum Schleifen des Zahnprofils – Hydraulische Spannvorrichtung für Wasserpumpengehäuse zur Verwendung auf Bearbeitungszentren Sonderwerkzeuge und Werkzeug Einstellgeräte für Bearbeitungszentren – Spannvorrichtung für Zylinderköpfe zum Einsatz auf einer Taktmaschine",
+    "url": "https://schreck.de/home/",
+    "pass": 3
+   },
+   {
+    "quote": "Prüfvorrichtung für Schmiedeteil –",
+    "url": "https://schreck.de/home/",
+    "pass": 3
+   },
+   {
+    "quote": "Kontrollvorrichtung für Druckgußgehäuse – Prüfeinrichtung zur Aufmaß- und Konturenkontrolle",
+    "url": "https://schreck.de/home/",
+    "pass": 3
+   },
+   {
+    "quote": "Pulver aus dem Prozess wird zur Wiederverwendung aufgefangen.",
+    "url": "https://schreck.de/home/",
+    "pass": 3
+   },
+   {
+    "quote": "<a href=\"https://watch-my-city.de/goldbach/emil-schreck-praezisionsmessgeraete-und-vorrichtungsbau-gmbh-co-kg/\">Hier finden Sie unseren virtuellen Rundgang</a>",
+    "url": "https://schreck.de/home/",
+    "pass": 3
+   },
+   {
+    "quote": "Privatsphäre-Einstellungen ändern",
+    "url": "https://schreck.de/home/",
+    "pass": 3
+   },
+   {
+    "quote": "Historie der Privatsphäre-Einstellungen",
+    "url": "https://schreck.de/home/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-Mail: entpulvern@schreck.de",
+    "url": "https://schreck.de/home/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Sebastian Schreck - ADLATUS Robotics GmbH - LinkedIn Sebastian Schreck - ADLATUS Robotics GmbH - LinkedIn LinkedIn https://de.linkedin.com > sebastian-sc...",
+    "url": "https://de.linkedin.com/in/sebastian-schreck-28a969243",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Trapezblechverkauf24 - Matthias Schreck GmbH | Fechenbach Trapezblechverkauf24 - Matthias Schreck GmbH | Fechenbach Facebook https://www.facebook.com > ... > Commercial & Industrial",
+    "url": "https://www.facebook.com/p/Trapezblechverkauf24-Matthias-Schreck-GmbH-100057213291130/",
+    "pass": 3
+   },
+   {
+    "quote": "T. Schreck GmbH | Aschaffenburg - Facebook T. Schreck GmbH | Aschaffenburg - Facebook Facebook https://www.facebook.com > ... > Businesses > Real Estate",
+    "url": "https://www.facebook.com/schreck.unternehmensgruppe/",
+    "pass": 3
+   },
+   {
+    "quote": "Gärtnerei Schreck GmbH & Co. KG | Delmenhorst - Facebook Gärtnerei Schreck GmbH & Co. KG | Delmenhorst - Facebook Facebook https://www.facebook.com > ... > Gardener",
+    "url": "https://www.facebook.com/Gaertnerei.Schreck/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://prtimes.com/story/detail/zxgm4vTYnQb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DIzk2k3Ceu9U&q=EgQDKp2JGISqv9gGIjDk0zXjmgilPzCi285oEEv0-3FgxxJbtHu90y7y4PUUNi1VbP7sEIk1XJVCbdNeYvQyAnJSWgFDYMae_4yGic7SywE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://mescada.jp/systec/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://schwerdtel.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shop.schreck.at/en?srsltid=AY6E9607JF_oT_d36n-AJhE1tJkzs7ob90hX8OnuogHssVmJAHkbPUjL",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://genryo.co.jp/kleemeierscheweco-ksh-gmbh%EF%BC%88%E3%83%89%E3%82%A4%E3%83%84%EF%BC%89%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84%E7%B7%A0%E7%B5%90/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.batop.de/japanese/sales-offices_jp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rix.co.jp/company/info/detail/000089.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://schrick.com/en/Company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagahama.co.jp/en/company/about-schenck/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schenck-rotec.jp/products/product-catalog/search-results.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://schreck.de/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961dxicUhTGD1DHGNeclTcDhz0AiNP1_foozXVWXoJB9JkVPklSI",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scheer-imc.com/case-study-overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DK5irRmNExp4&q=EgQDKp2JGPGqv9gGIjBLnMpEyeL9sO52nhtOJYK5c0dr5b-cpMMabDIHzlEtWp8ml7v0gxM0Ur7konGR2ZEyAnJSWgFDYKHRrpuTu_jRbQ",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DfcHYtBYPvpo&q=EgQDKp2JGPyqv9gGIjAwm77rdQFjcy0Tn7AsAYUYf0idIsX--JihzNYWgdGNUeblfsf6nd-Q3OQEmC_GkacyAnJSWgFDYP3WjO6vndiJJA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/freihoff",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.whu.edu/en/news-insights/whu-magazine/article/start-ups-investment-report-18/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.antonioblago.com/brand-radar/brain-effect",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/in/sebastian-schreck-28a969243",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Trapezblechverkauf24-Matthias-Schreck-GmbH-100057213291130/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/schreck.unternehmensgruppe/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Gaertnerei.Schreck/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Schreck GmbH 日本 導入",
+   "results": [
+    "https://prtimes.com/story/detail/zxgm4vTYnQb",
+    "https://www.youtube.com/watch?v=Izk2k3Ceu9U",
+    "https://mescada.jp/systec/",
+    "https://schwerdtel.co.jp/",
+    "https://www.schuelke.com/ja-jp/about-us/",
+    "https://www.sensing-icg.co.jp/corporate/",
+    "https://www.sk-japan.co.jp/company/archives/1083/feed",
+    "http://www.ss-japan.co.jp/history.html",
+    "https://www.selleck.co.jp/FGFR.html?page=others",
+    "http://schreckgmbh.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Schreck GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://shop.schreck.at/en?srsltid=AY6E9607JF_oT_d36n-AJhE1tJkzs7ob90hX8OnuogHssVmJAHkbPUjL",
+    "https://genryo.co.jp/kleemeierscheweco-ksh-gmbh%EF%BC%88%E3%83%89%E3%82%A4%E3%83%84%EF%BC%89%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84%E7%B7%A0%E7%B5%90/",
+    "https://www.batop.de/japanese/sales-offices_jp.html",
+    "https://www.rix.co.jp/company/info/detail/000089.html",
+    "https://www.winckler.co.jp/%E6%96%B0%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+    "https://www.schreckgmbh.de/index.php?id=25",
+    "http://www.ss-japan.co.jp/history.html",
+    "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=678643386368_1789516800123",
+    "https://www.gbo.com/ja-jp/%E4%BC%9A%E7%A4%BE/%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%8A%E3%82%88%E3%81%B3%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Schreck GmbH Japan",
+   "results": [
+    "https://schrick.com/en/Company/",
+    "https://nagahama.co.jp/en/company/about-schenck/",
+    "https://www.schenck-rotec.jp/products/product-catalog/search-results.html",
+    "https://schreck.de/home/",
+    "https://www.japantimes.co.jp/community/2024/07/24/our-lives/hedwig-schreck-japanese-culture/",
+    "https://www.schreckgmbh.de/",
+    "https://www.schrack.com/",
+    "https://www.schreck-kunststofftechnik.de/",
+    "https://www.schenck-rotec.jp/products/product-catalog/product-world-by-industries.html",
+    "http://schreckgmbh.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Schreck GmbH manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961dxicUhTGD1DHGNeclTcDhz0AiNP1_foozXVWXoJB9JkVPklSI",
+    "https://www.scheer-imc.com/case-study-overview/",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://markforged.com/resources/case-studies",
+    "https://www.ssi-schaefer.com/en-us/trends-insights/case-studies",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.siemens.com/en-us/company/software-case-studies/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Schreck GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://wayfront.com/features/resellers",
+    "https://webinone.com/reseller-program",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.agentz.ai/partners",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Schreck GmbH founded funding employees revenue",
+   "results": [
+    "https://www.youtube.com/watch?v=fcHYtBYPvpo",
+    "https://www.owler.com/company/freihoff",
+    "https://www.whu.edu/en/news-insights/whu-magazine/article/start-ups-investment-report-18/",
+    "https://www.antonioblago.com/brand-radar/brain-effect",
+    "https://www.dbresearch.com/PROD/IE-PROD/PROD0000000000593289/German_startup_ecosystem_%E2%80%93_punching_below_its_weig.PDF",
+    "https://superpowerdaily.com/posts/germany-sets-startup-formation-record-with-one-third-of-new-firms-focused-on-ai",
+    "https://www.businessinsider.com/re-cap-german-revenue-based-finance-startup-raises-millions-2024-6",
+    "https://www.linkedin.com/in/michael-schreck-732a9b3",
+    "https://www.sprind.org/en/words/magazine/closing-the-gap",
+    "https://www.zoominfo.com/c/schreck-gmbh/511728356"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Schreck GmbH",
+   "results": [
+    "https://note.com/nn1112/n/n55ecc1aed756",
+    "https://note.com/nn1112/n/nfb8bac099523",
+    "https://note.com/m0rikuni/n/n41978435a31a",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Schreck GmbH",
+   "results": [
+    "https://x.com/tim_kocht",
+    "https://x.com/tpllaw",
+    "https://x.com/BDUe_Fachverlag",
+    "https://x.com/JoachimHesse",
+    "https://x.com/bw_journal",
+    "https://x.com/DegitalG/status/2121490922756334002/photo/3",
+    "https://x.com/DegitalG/status/2121490922756334002/photo/6",
+    "https://x.com/DegitalG/status/2121490922756334002/photo/4",
+    "https://x.com/PSchreckWX",
+    "https://about.x.com/en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Schreck GmbH",
+   "results": [
+    "https://www.linkedin.com/pub/dir/Thomas/Schreck",
+    "https://www.linkedin.com/in/bradschreck",
+    "https://de.linkedin.com/in/harald-schreck-b1367a165",
+    "https://de.linkedin.com/in/sebastian-schreck-28a969243",
+    "https://www.linkedin.com/pub/dir/+/Schreck/at-0-Austria",
+    "https://de.linkedin.com/pulse/katharina-schreck-ist-neue-gesch%C3%A4ftsf%C3%BChrerin-der-deutsche-arne-freund-blupe",
+    "https://de.linkedin.com/in/marc-schreck-8b199b224",
+    "https://de.linkedin.com/in/raoulschreck",
+    "https://de.linkedin.com/in/hansschreck",
+    "https://www.linkedin.com/company/schreck-mieves-gmbh"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com Schreck GmbH",
+   "results": [
+    "https://www.facebook.com/p/Trapezblechverkauf24-Matthias-Schreck-GmbH-100057213291130/",
+    "https://www.facebook.com/schreck.at/",
+    "https://www.facebook.com/schreck.unternehmensgruppe/",
+    "https://www.facebook.com/Gaertnerei.Schreck/",
+    "https://www.facebook.com/www.schreckversicherung.at/",
+    "https://www.facebook.com/larissa.schreck.7/",
+    "https://www.facebook.com/bernhard.schreck/",
+    "https://www.facebook.com/reuterschreck.de/",
+    "https://www.facebook.com/julia.schreck.7/",
+    "https://www.facebook.com/schreck.unternehmensgruppe/info/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Schreck GmbH note 社長",
+   "results": [
+    "https://note.com/standage/n/n2fc61ef58196",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/tag/%E7%A4%BE%E9%95%B7",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://www.linkedin.com/in/stefan-schreck-0b341927",
+    "https://x.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Schreck GmbH X 投稿",
+   "results": [
+    "https://x.com/Zeena_Schreck",
+    "http://old.denver.eu/about-us/employees/sales-denver-germany-gmbh/werner-schreck/",
+    "https://www.rferl.org/author/carl-schreck/g_-_qp",
+    "https://github.com/thomas-schreck",
+    "https://op.europa.eu/en/web/who-is-who/person/-/person/COM_000030C0DC",
+    "https://www.srsacquiom.com/about-us/team/alexander-schreck/",
+    "https://www.linkedin.com/in/steveschreck22",
+    "https://shop.schreck.at/en?srsltid=AY6E962-XToK0D_7wUeHZefhX3-I2DWr-1K70G4KfaHcjkGfgzA2-l_s",
+    "https://x.com/hashtag/Schreck?f=media",
+    "http://schreckgmbh.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）"
+ }
+}

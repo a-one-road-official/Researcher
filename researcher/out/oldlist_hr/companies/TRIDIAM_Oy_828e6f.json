@@ -1,0 +1,379 @@
+{
+ "name": "TRIDIAM Oy",
+ "aliases": [],
+ "context": "旧営業リスト｜Powder/materials｜未接触",
+ "researched_at": "2026-12-02T08:35:08.844841+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "We create large scale metal parts with shortened lead time utilizing additive manufacturing.",
+    "url": "https://arcticlion.fi/exhibitor/3diam-oy",
+    "pass": 3
+   },
+   {
+    "quote": "TRIDIAM provides large scale metal Additive Manufacturing services with WAAM to shorten lead times and to create high-performance parts. We help our customers to manufacture products faster and more sustainable way with excellent material properties. We will build your critical components bead by bead up to designed shapes. Are you in need of high-quality metal parts? Contact us!",
+    "url": "https://expo.exponaut.me/exhibitors/tridiam-fi",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TRIDIAM Oy - arcticlion.fi — We create large scale metal parts with shortened lead time utilizing additive manufacturing. Our mission is to solve our customers' critical challenges through additive manufacturing. We are dedicated to providing an agile supply chain and an end-to-end service model, from initial ideation to final certification. By embracing innovation, we deliver shorter lead times, ",
+    "url": "https://arcticlion.fi/exhibitor/3diam-oy",
+    "pass": 3
+   },
+   {
+    "quote": "TRIDIAM Oy - expo.exponaut.me — TRIDIAM provides large scale metal Additive Manufacturing services with WAAM to shorten lead times and to create high-performance parts. We help our customers to manufacture products faster and more sustainable way with excellent material properties.",
+    "url": "https://expo.exponaut.me/exhibitors/tridiam-fi",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "TRIDIAM provides large scale metal Additive Manufacturing services with WAAM to shorten lead times and to create high-performance parts. We help our customers to manufacture products faster and more sustainable way with excellent material properties. We will build your critical components bead by bead up to designed shapes. Are you in need of high-quality metal parts? Contact us!",
+    "url": "https://expo.exponaut.me/exhibitors/tridiam-fi",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "TRIDIAM provides large scale metal Additive Manufacturing services with WAAM to shorten lead times and to create high-performance parts. We help our customers to manufacture products faster and more sustainable way with excellent material properties. We will build your critical components bead by bead up to designed shapes. Are you in need of high-quality metal parts? Contact us!",
+    "url": "https://expo.exponaut.me/exhibitors/tridiam-fi",
+    "pass": 3
+   },
+   {
+    "quote": "Please find the confirmation email from your mailbox.",
+    "url": "https://expo.exponaut.me/exhibitors/tridiam-fi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Jari-Antero Sivula - CEO & Founder at TRIDIAM Oy | LinkedIn CEO & Founder at TRIDIAM Oy · My goal is to create value for customers, my organization and stakeholders through strategic leadership and effective project management. As the CEO and Founder of TRIDIAM Oy and former the Development Manager at Valmet, I leverage my extensive experience in mechanical engineering and technology development t",
+    "url": "https://fi.linkedin.com/in/jarianterosivula",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://hdc3d.com/ja/portfolio-item/mx3d%E3%80%81%E3%83%95%E3%82%A3%E3%83%B3%E3%83%A9%E3%83%B3%E3%83%89%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%85%88%E9%80%B2%E7%9A%84waam%E7%94%9F%E7%94%A3%E6%8B%A0%E7%82%B9%E3%82%92%E7%AB%8B%E3%81%A1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tridiam.fi/fi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tridiam.fi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tridium.com/ja/ja/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E8%88%B6%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/t2_international_corp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tridiam.fi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arcticlion.fi/exhibitor/3diam-oy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tridiam.fi/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tridiam.fi/fi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://expo.exponaut.me/exhibitors/tridiam-fi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additivecompanion.com/providers/tridiam",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tridiam.fi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tridium.com/content/dam/tridium/en/documents/document-lists/case-study/2021-0033-CaseStudy-MetroOffice-Conti.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/company/george-p-johnson/case-study/tridium-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/tridium",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fi.linkedin.com/in/jarianterosivula",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fi.linkedin.com/in/jarianterosivula",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TRIDIAM Oy 日本 導入",
+   "results": [
+    "https://hdc3d.com/ja/portfolio-item/mx3d、フィンランドにおける先進的waam生産拠点を立ち/",
+    "https://tridiam.fi/fi/",
+    "https://tridiam.fi/",
+    "https://www.tridium.com/ja/ja/home",
+    "https://www.tridium.com/ja/ja/services-support/professional-services",
+    "https://www.chugai-pharm.co.jp/news/detail/20261016153000_1624.html",
+    "https://prtimes.jp/main/html/rd/p/000000140.000023574.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIDIAM Oy 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/船舶代理店",
+    "https://www.instagram.com/t2_international_corp/",
+    "https://tridiam.fi/",
+    "https://arcticlion.fi/exhibitor/3diam-oy",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://prtimes.jp/main/html/rd/p/000000687.000032317.html",
+    "https://jp.micron.com/sales-support/sales-network/authorized-distributors",
+    "https://ja.wikipedia.org/wiki/ナイアンティック",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "TRIDIAM Oy Japan",
+   "results": [
+    "https://tridiam.fi/about-us/",
+    "https://tridiam.fi/fi/",
+    "https://expo.exponaut.me/exhibitors/tridiam-fi",
+    "https://www.additivecompanion.com/providers/tridiam",
+    "https://www.tridiam.org/",
+    "https://tridiam.fi/",
+    "https://www.tridium.com/ja/ja/home"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIDIAM Oy manufacturing customer case study",
+   "results": [
+    "https://tridiam.fi/",
+    "https://www.tridium.com/content/dam/tridium/en/documents/document-lists/case-study/2021-0033-CaseStudy-MetroOffice-Conti.pdf",
+    "https://www.casestudies.com/company/george-p-johnson/case-study/tridium-customer-case-study",
+    "https://www.casestudies.com/company/tridium",
+    "https://tridium.ie/case-studies/",
+    "https://www.featuredcustomers.com/vendor/tridium/case-studies",
+    "https://www.tridium.com/content/dam/tridium/en/documents/document-lists/case-study/tri-casestudy-otrecovery-garcia-en-2026-0013.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIDIAM Oy white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIDIAM Oy founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com TRIDIAM Oy",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com TRIDIAM Oy",
+   "results": [
+    "https://x.com/MetalAMMag/status/2032396256148890065",
+    "https://x.com/",
+    "https://x.com/AmbokoJH/status/2087046492468965658",
+    "https://x.com/EppoTjuchem/status/2127148960976666658",
+    "https://x.com/jessesingal/status/2126001388484268365",
+    "https://x.com/derspiegel/status/2126351499790066086",
+    "https://x.com/GJoyce9/status/2120269927915700248"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TRIDIAM Oy",
+   "results": [
+    "https://www.linkedin.com/company/tridiam",
+    "https://fi.linkedin.com/in/jarianterosivula",
+    "https://www.linkedin.com/company/tridiaminc",
+    "https://fi.linkedin.com/in/santerivaris",
+    "https://uk.linkedin.com/company/tridium",
+    "https://ie.linkedin.com/company/tridium-ltd",
+    "https://co.linkedin.com/in/tatosiachoque/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com TRIDIAM Oy",
+   "results": [
+    "https://www.facebook.com/TridiamInc/about/",
+    "https://www.facebook.com/tridiam.sk/about/",
+    "https://www.facebook.com/TridiamInc/videos/744736285928210/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/61574636410622/",
+    "https://www.facebook.com/porvoonkruunu/",
+    "https://www.facebook.com/61579989512389/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIDIAM Oy note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://tridiam.fi/about-us/",
+    "https://fi.linkedin.com/in/jarianterosivula",
+    "https://www.crunchbase.com/person/tato-siachoque",
+    "https://www.linkedin.com/company/tridiam",
+    "https://tridiam.fi/",
+    "https://arcticlion.fi/exhibitor/3diam-oy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIDIAM Oy X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）"
+ }
+}

@@ -1,23 +1,23 @@
 # 分野_マテリアル_ニュース（業界ニュース（毎日）・顧客起点の3C＋PEST・事実のみ）
 
 ### 業界ニュース（毎日）｜永久磁石（permanent magnet）
-- 取得：2026-12-01T06:22・調査9回目・読んだ頁44
+- 取得：2026-12-02T08:07・調査10回目・読んだ頁44
 - 痛み・損（深さの印）（2件）：
   - ［記事］2026-11-08「多能工化は、人材の有効活用、欠員時の対応力向上、そして従業員のエンゲージメント向上にも寄与する、一石三鳥の取り組みと言えるでしょう」https://www.nx-soken.co.jp/topics/blog_20260330
   - ［記事］2026-11-06「歴史の教訓は明らか：2015年前後に中国がレアアースの割当を解除した後、国際レアアース価格は底値まで下落し、前世代のMountain Pass運営会社Molycorpは直接倒産した」https://www.moomoo.com/ja/community/feed/weekly-strategy-report-u-s-rare-earths-2026-mp-has-116522130735909
-- 顧客（金を払う側）（63件）：
+- 顧客（金を払う側）（56件）：
+  - ［一次］2026-12-02「2 品質等に関する顧客との合意に関する不適切行為 ......................................................... 12」https://www.proterial.com/press/backnumber/2021/pdf/0128jp.pdf
+  - ［一次］2026-12-02「(1) 安来工場 ........................................................................................................................ 65」https://www.proterial.com/press/backnumber/2021/pdf/0128jp.pdf
+  - ［一次］2026-12-02「(2) 桶川工場 ........................................................................................................................ 76」https://www.proterial.com/press/backnumber/2021/pdf/0128jp.pdf
   - ［一次］2026-12-01「横山主任研究員による研究ノート「永久磁石の材料「レアアース」は安定調達できるのか? 」を掲載しました」https://www.npi.or.jp/research/2021/03/18165526.html
   - ［一次］2026-12-01「○2010 年のレアアースショックにより、中国への警戒感が強まってきたが、米国の鉱山 はコスト競争に負けて経営破綻し、一部中国資本の入った企業の傘下に入り、精製工程は 手放してしまった（なお中国以外では豪州の鉱山が、マレーシアで精製していた）」https://www.npi.or.jp/research/2021/03/18165526.html
-  - ［一次］2026-12-01「材料メーカー、モーターメーカーなど、の永久磁石を必要とする企業、またリサイクルに取り組む企業とも連携しながら、高性能な永久磁石の開発を進めていきます」https://www.aist.go.jp/aist_j/magazine/20241030-2.html
-  - ［一次］2026-11-07「その特定重要物資の1つである永久磁石については、急激に増加するネオジム磁石需要に対応するための製造設備増強とサマリウムコバルト磁石の安定供給、原材料を安定的に調達するためのネオジム磁石リサイクル設備投資と低コストリサイクル技術開発、併せて、レアアース（特に重希土類）フリー磁石の開発等の取組が行われています」https://www.nedo.go.jp/koubo/GI2_100001_00026.html
-  - ［一次］2026-11-07「そこで、本調査では、民間企業による永久磁石の生産設備投資に対する支援を行った場合における適切な評価モデル構築や経済波及効果の試算等を行います」https://www.nedo.go.jp/koubo/GI2_100001_00026.html
-- 顧客の顧客（発注元が求めること）（55件）：
+- 顧客の顧客（発注元が求めること）（59件）：
+  - ［記事］2026-12-02「. 成長はエネルギー効率が良いモーターのための電気車の生産、再生可能エネルギーの配置、産業オートメーションおよび増加の要求を拡大することによって運転されます」https://www.sphericalinsights.com/jp/blogs/top-20-companies-in-global-rare-earth-free-permanent-magnet-market-2026-2035-expert-view-by-spherical-insights
+  - ［記事］2026-12-02「産業メーカーは、電気消費を削減し、運用性能を改善し、製造、自動化、ポンプ、コンプレッサー、産業機械のアプリケーションを横断する脱炭素化をサポートする効率的なモーターのための高度な永久磁石技術を採用しています」https://www.sphericalinsights.com/jp/blogs/top-20-companies-in-global-rare-earth-free-permanent-magnet-market-2026-2035-expert-view-by-spherical-insights
+  - ［記事］2026-12-02「自動車OEM、電動モーター製造業者および磁石サプライヤーは、カスタマイズされた磁気アセンブリの需要が増加する車両の電動化として、この移行の恩恵を受ける」https://www.coherentmarketinsights.com/ja/%E3%83%AC%E3%82%A2%E3%82%A2%E3%83%BC%E3%82%B9%E7%A3%81%E7%9F%B3%E5%B8%82%E5%A0%B4
+  - ［記事］2026-12-02「この傾向は、磁石のプロデューサー、自動車のサプライヤー、および制約された要素に対するパフォーマンスの最適化を求める産業機器企業の間での研究優先順位の影響を受けています」https://www.coherentmarketinsights.com/ja/%E3%83%AC%E3%82%A2%E3%82%A2%E3%83%BC%E3%82%B9%E7%A3%81%E7%9F%B3%E5%B8%82%E5%A0%B4
   - ［記事］2026-12-01「主な種類としては、ストロンチウムフェライト磁石（Srフェライト）やバリウムフェライト磁石（Baフェライト）があり、用途や要求される磁気性能に応じて使い分けられている」https://newscast.jp/smart/news/4786155
-  - ［記事］2026-12-01「具体的には、原材料とそのサプライヤー、永久磁石ブロックの製造コスト構造分析、永久磁石ブロックの製造プロセス分析、および永久磁石ブロックの産業チェーン構造が網羅されています」https://www.atpress.ne.jp/news/3640143
-  - ［記事］2026-12-01「特にサマリウム関連品目とSmCo永久磁石材料をめぐる輸出管理の強化は、価格だけでなく納期、代替調達、在庫政策にも影響を与える要因となっている」https://www.dreamnews.jp/press/0000353143
-  - ［記事］2026-12-01「標準品では価格と供給安定性が重視される一方、航空宇宙、防衛、医療、精密機器向けでは認証、品質管理、長期供給能力が差別化要因となる」https://www.dreamnews.jp/press/0000353143
-  - ［記事］2026-12-01「同社はアメリカ国内の唯一のSmCo磁石の垂直統合型サプライヤーであり、希土類永久磁石サプライチェーンの強化を目指している」https://www.dreamnews.jp/press/0000353143
-- 顧客の競合（奪いに来る側）（64件）：
+- 顧客の競合（奪いに来る側）（57件）：
   - ［一次］2026-12-01「中国は 1990 年代から急激に生産を増やし、安値を武器に世界最大だった米国鉱山からシェアを奪い、今世紀には圧倒的な世界 No1 の生産国になっているが、その主因として環境対策にコストをかけていない疑いが強い」https://www.npi.or.jp/research/2021/03/18165526.html
   - ［一次］2026-12-01「○2010 年のレアアースショックにより、中国への警戒感が強まってきたが、米国の鉱山 はコスト競争に負けて経営破綻し、一部中国資本の入った企業の傘下に入り、精製工程は 手放してしまった（なお中国以外では豪州の鉱山が、マレーシアで精製していた）」https://www.npi.or.jp/research/2021/03/18165526.html
   - ［一次］2026-12-01「○特に Dy のような重希土類は、中国やミャンマーで採掘されるイオン吸着鉱という放射性 物質を伴わない資源が高い競争力を持つ一方、通常の鉱山では構成比が非常に低く、しかも構成比の高い別の元素は、レアアースショック後の代替材開発等が奏功して、需要量を大きく減らしている」https://www.npi.or.jp/research/2021/03/18165526.html
@@ -29,15 +29,15 @@
   - ［記事］2026-11-09「第11章には、永久磁石 フェライト磁石の販売チャネル（直接チャネルと間接チャネル）、主要な販売代理店、および顧客に関する情報が詳述されています」https://newscast.jp/smart/news/2498377
   - ［記事］2026-11-04「また、これにより深刻なコストの不安定化も招かれており、原材料価格の変動が製造マージンや長期契約の採算性に悪影響を及ぼす事態も生じています」https://newscast.jp/news/1930453
   - ［記事］2026-11-04「tariff exclusion schedules and implementing guidance published by the Office of the United States Trade Representative (USTR); Harmonized Tariff Schedule interpretations issued by the U.S. International Trade Commission 」https://www.duramag.com/techtalk/magnet-news/understanding-the-2026-section-301-tariffs-on-permanent-magnets-what-the-market-needs-to-know/
-- 政治（法・予算・規制）（56件）：
+- 政治（法・予算・規制）（58件）：
   - ［一次］2026-12-01「特別セミナー「欧州の対中戦略を読み解く――期待される経済安全保障分野での日欧協力」をコンラート・アデナウアー財団と共催しました」https://www.npi.or.jp/research/2021/03/18165526.html
   - ［一次］2026-11-07「また、米国向けに、軍事ユーザーおよび軍事用途での両用品目の輸出禁止措置に加え、ガリウム、ゲルマニウムなどの両用品目の輸出管理強化（2024年12月施行）などを行ってきた」https://www.jetro.go.jp/biz/areareports/special/2026/0101/5229e687b7a111eb.html
   - ［一次］2026-11-07「なお、2025年10月には、一部のレアアース品目についての中国国外における再輸出規制の実施の決定や、一部の中・重レアアース関連品目に対する輸出規制実施などを含む6つの公告が公布された」https://www.jetro.go.jp/biz/areareports/special/2026/0101/5229e687b7a111eb.html
   - ［一次］2026-11-07「中国政府による希少鉱物に対する輸出管理の強化のうち、2025年においてジェトロが対応した企業からの相談や問い合わせの数、企業へのヒアリングやその内容から判断すると、2025年4月施行のサマリウム、ジスプロシウムなどの7種のレアアースの輸出管理の強化に関する公告（商務部 海関総署公告2025年第18号）の影響が最も大きかったといえる」https://www.jetro.go.jp/biz/areareports/special/2026/0101/5229e687b7a111eb.html
   - ［一次］2026-11-06「第７節 複数事業者が申請する供給確保計画の認定に関する事項 ...................................................... 26」https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf
-- 経済（規模・価格・為替）（48件）：
+- 経済（規模・価格・為替）（43件）：
   - ［一次］2026-11-06「ス価格が７倍程度に高騰、永久磁石生産に遅れが発生した」https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf
-  - ［一次］2026-11-04「⇒経済安全保障基金事業(令和4～12年度、464億円) ①永久磁石製造設備の能力増強、②廃磁石からのレアアース原料リサイクル技術の」https://www.meti.go.jp/policy/policy_management/ebpm/kensyo_shinario/260331_jishaku.pdf
+  - ［記事］2026-12-02「40年度までに2000億円を投じ、30年時点で国内供給される永久磁石の原材料の約3割をリサイクルで賄う目標が示された」https://business.nikkei.com/atcl/gen/19/00620/080700030/
   - ［記事］2026-12-01「フェライト永久磁石市場規模は2026年3727百万米ドル、成長率3.97%で拡大予測」https://newscast.jp/smart/news/4786155
   - ［記事］2026-12-01「QY Research株式会社（所在地：東京都中央区）は、「フェライト永久磁石―グローバル市場シェアとランキング、全体の売上と需要予測、2026～2032」に関する最新調査レポートを公開しました」https://newscast.jp/smart/news/4786155
   - ［記事］2026-12-01「2.フェライト永久磁石市場規模および成長見通し」https://newscast.jp/smart/news/4786155
@@ -47,53 +47,53 @@
   - ［一次］2026-11-06「ハブとなる環境を構築することで、世界から優秀な人材が集まるAIロボティクスのCenter of Excellenceやテストベットを」https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf
   - ［記事］2026-12-01「再生・細胞医療・遺伝子治療製品を受託製造する拠点を整備するとともに、次世代製造に必要な自動化装置や品質管理システム等の導入の促進・製造人材育成支援を実施することで、主に国内の創薬シーズに関して効率的かつ安定的な製造プロセス開発を促し、我が国の創薬力強化・受託製造産業の輸出産業化を目指す」https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/
   - ［記事］2026-12-01「介護現場の効率化に繋がる効果の高い機器・システムのパッケージ化、改良及び投資効果検証を支援することで、介護現場の DX 投資を促し、介護人材不足の解消に貢献する」https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/
-- 技術（新しい技術・実証）（66件）：
+- 技術（新しい技術・実証）（63件）：
+  - ［一次］2026-12-02「三環磁材（南通）有限公司） 、Hitachi Metals (Thailand) Ltd.及び Metglas, Inc.等がある」https://www.proterial.com/press/backnumber/2021/pdf/0128jp.pdf
+  - ［一次］2026-12-02「Vietnam Co., Ltd.、HC Queretaro, S.A. de C.V .及び Hitachi Metals (Thailand) Ltd.等がある」https://www.proterial.com/press/backnumber/2021/pdf/0128jp.pdf
   - ［一次］2026-12-01「○特に Dy のような重希土類は、中国やミャンマーで採掘されるイオン吸着鉱という放射性 物質を伴わない資源が高い競争力を持つ一方、通常の鉱山では構成比が非常に低く、しかも構成比の高い別の元素は、レアアースショック後の代替材開発等が奏功して、需要量を大きく減らしている」https://www.npi.or.jp/research/2021/03/18165526.html
   - ［一次］2026-12-01「○今後の対策として、①Dy 構成比の高い別の鉱石資源を開発する（但しこれもやはり放射性物質が混合している） ②わが国としては南鳥島近郊の深海底にあるレアアース 泥の開発が検討される ③Dy フリーひいては Nd 省資源化磁石を開発するといった取組みが考えられる」https://www.npi.or.jp/research/2021/03/18165526.html
   - ［一次］2026-12-01「永久磁石の現状や産総研で行われている研究内容について、極限機能材料研究部門 次世代磁石材料グループの平山悠介研究グループ長に聞きました」https://www.aist.go.jp/aist_j/magazine/20241030-2.html
-  - ［一次］2026-12-01「これはネオジム（Nd）、鉄（Fe）、ホウ素（B）の原子の結晶から作られており、日本の佐川眞人博士とジョン・J・クロート博士が1980年代初期、ほぼ同時に開発したものです」https://www.aist.go.jp/aist_j/magazine/20241030-2.html
-  - ［一次］2026-12-01「サマリウム鉄系磁石の実用化に向けて、超微細な粉末にする技術、粉末を焼結して固める粉末冶金技術、結晶構造を変える技術開発などに取り組んでいます」https://www.aist.go.jp/aist_j/magazine/20241030-2.html
+- SNS・note（note・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 - SNS・note（X・検索結果の抜粋）（1件）：
   - ［SNS］2026-11-07「桑様 on X: "磁場を 永久磁石 カスプ型装置に変えた。" / X 桑様 on X: "磁場を 永久磁石 カスプ型装置に変えた。" / X X https://x.com > @kuwahara82」https://x.com/kuwahara82/status/2045057000992895439
-- SNS・note（note・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 - SNS・note（note・本文）（21件）：
   - ［SNS］2026-12-01「レアアース・永久磁石の供給網再編2027–2030｜どの企業に、何を、いつ売る？設備投資28案件と営業機会を分析【PDF白書＋Excel】【市場調査レポート】」https://note.com/wish11_11/n/n1b7747b16477
   - ［SNS］2026-12-01「社内稟議・購買申請などで見積書が必要な場合は、製造業サプライチェーン研究所の見積発行ページをご利用ください。」https://note.com/wish11_11/n/n1b7747b16477
   - ［SNS］2026-12-01「会社名・担当者名・メールアドレス・対象商品を入力するだけで、PDF形式の見積書をその場で発行できます。」https://note.com/wish11_11/n/n1b7747b16477
   - ［SNS］2026-12-01「見積書を発行しただけでは購入にはなりません。」https://note.com/wish11_11/n/n1b7747b16477
   - ［SNS］2026-12-01「社内確認用・購買申請用としてお気軽にご利用ください。」https://note.com/wish11_11/n/n1b7747b16477
-- 検索結果の抜粋：未完（まだ取れていない・掘る対象）
 - SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
+- 検索結果の抜粋：未完（まだ取れていない・掘る対象）
 ### 業界ニュース（毎日）｜グリーンスチール（green steel）
-- 取得：2026-12-01T06:36・調査9回目・読んだ頁46
+- 取得：2026-12-02T08:20・調査10回目・読んだ頁46
 - 痛み・損（深さの印）（2件）：
   - ［記事］2026-11-07「が、気候変動による被害額は2000年以降すでに3兆6000億米ドルを超え、緊急対策が講じられなければ、世界のGDPは2100年までに累計で最大22％減少する可能性があると警告した」https://steelwatch.org/commentary/2025eoy/?lang=ja
   - ［SNS］2026-11-06「直近決算の売上・営業利益・受注・利益率の変化：2026年3月期本決算（2026年5月8日発表）においては、全体の鋼材需要の低迷に加え、第5変電所での事故による電気炉の操業停止が響き、売上高1,483億600万円（前期比12.4％減）、経常利益48億600万円（同40.8％減）と大幅な減収減益となりました」https://note.com/ready_fox3873/n/nd2206df7934f
-- 顧客（金を払う側）（71件）：
+- 顧客（金を払う側）（77件）：
   - ［一次］2026-11-06「各国の大手鉄鋼メーカーは、そうした、いわゆるグリーンスチールについて、さまざまな形で提供を始めつつあります」https://www.enecho.meti.go.jp/about/special/johoteikyo/green_steel_01.html
   - ［一次］2026-11-06「日本でも、日本製鉄、神戸製鋼、JFEスチールなどの鉄鋼メーカーが供給について発表しています」https://www.enecho.meti.go.jp/about/special/johoteikyo/green_steel_01.html
   - ［一次］2026-11-06「推進のためのグリーン鉄研究会(以下、グリーン鉄研究会)」では、低CFPの鋼材のうち、「GX推進のためのグリーン鉄」を「企業単位での追加的な直接的排出削減行動による大きな環境負荷の低減があり、排出削減行動に伴うコストを上乗せした場合に、一般的製品よりも価格が大きく上昇する鋼材」と位置づけ、政府による優先調達・購入支援等を重点的に講じることを通じた需要拡大支援を行う対象と整理しました」https://www.jisf.or.jp/business/ondanka/kouken/greensteel/
   - ［一次］2026-11-06「・旧「グリーンスチールに関するガイドライン」で規定していた、削減証書を用いるGXマスバランス方式に加え、新たに鉄鋼製造プロセスにおける排出削減のGX価値をCFPに直接反映する方法であるGXアロケーション方式を導入」https://www.jisf.or.jp/business/ondanka/kouken/greensteel/
   - ［一次］2026-11-06「GXスチールは鉄鋼メーカーの温室効果ガス削減効果を特定の鋼材に反映したものです」https://www.jisf.or.jp/business/ondanka/kouken/greensteel/
-- 顧客の顧客（発注元が求めること）（44件）：
+- 顧客の顧客（発注元が求めること）（53件）：
   - ［一次］2026-11-07「脱炭素化技術を開発し、「グリーンスチール」を実現することが不可欠となる」https://green-innovation.nedo.go.jp/resources/pdf/development-co2-separation-recovery/item-001-2/vision-nipponsteel-001.pdf
   - ［一次］2026-11-06「鉄鋼業の脱炭素化に向けた世界の取り組み（前編）～「グリーンスチール」とは何か？」https://www.enecho.meti.go.jp/about/special/johoteikyo/green_steel_01.html
   - ［一次］2026-11-06「そこで合意された声明文書（コミュニケ）では、世界共通の課題である気候変動対策として、「産業の脱炭素化」、つまり生産など事業プロセスにおいて二酸化炭素（CO2）を排出する産業を脱炭素化することの重要性が強調されました」https://www.enecho.meti.go.jp/about/special/johoteikyo/green_steel_01.html
   - ［一次］2026-11-06「世界的な課題である「カーボンニュートラル」の実現に向けては、エネルギーをクリーンにするだけでなく、CO2 の主要な排出源である産業の脱炭素化がひじょうに重要です」https://www.enecho.meti.go.jp/about/special/johoteikyo/green_steel_01.html
   - ［一次］2026-11-06「ここ1～2年、鉄鋼業の脱炭素化を図る国際的なイニシアティブ（構想・計画）があちこちで立ち上がり、世界鉄鋼協会によると、現在、その数は30以上にものぼりますが、いくつかのイニシアティブで議論となっているのが、」https://www.enecho.meti.go.jp/about/special/johoteikyo/green_steel_01.html
-- 顧客の競合（奪いに来る側）（45件）：
+- 顧客の競合（奪いに来る側）（50件）：
   - ［一次］2026-11-11「特に、グリーン水素の製造コストが欧州でも最も低い水準にあるとされ、今後の水素経済の中核を担っていくと期待されている」https://www.jetro.go.jp/biz/areareports/special/2024/1002/89bccd968dc90398.html
   - ［一次］2026-11-11「うちポルトガルで既に用地を確保しており、風力・太陽光といった再エネが豊富で、深海港を有することから、欧州内の他地域のHBI輸送に適している」https://www.jetro.go.jp/biz/areareports/special/2024/1002/89bccd968dc90398.html
   - ［一次］2026-11-11「海外拠点では主にグリーン水素および還元鉄の生産を行い、HBIとして欧州に輸出し、最終的な製鋼を欧州で実施する可能性がある」https://www.jetro.go.jp/biz/areareports/special/2024/1002/89bccd968dc90398.html
   - ［一次］2026-11-10「した新たな非財務報告の枠組みで、欧州グリーンディールの一環として、企業の持続可能性の義務」https://www.meti.go.jp/shingikai/mono_info_service/green_steel/follow_up/pdf/001_07_00.pdf
   - ［一次］2026-11-10「欧州グリーンディール、循環型経済行動計画の一環」https://www.meti.go.jp/shingikai/mono_info_service/green_steel/follow_up/pdf/001_07_00.pdf
-- 自社の競合（商社・代理店・仲介）（17件）：
+- 自社の競合（商社・代理店・仲介）（19件）：
   - ［一次］2026-11-04「17 Energy Transitions Commission, “Keeping 1.5 ℃ Alive: Closing the Gap in the 2020s” （2021」https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf
   - ［一次］2026-11-04「注２ COMMUNICATION FROM THE COMMISSION ”Ecodesign for Sustainable Products and Energy Labelling Working Plan 2025-2030” 16 April 2025」https://www.meti.go.jp/shingikai/mono_info_service/green_steel/follow_up/pdf/002_03_00.pdf
+  - ［記事］2026-12-02「このような背景のもと、Transition Asiaは「高級鋼やプライマリー・スチールの生産、あるいはグリーンアイアンの利用などによってEAF鉄鋼メーカーが存在感を高めるのではないか」と仮説を立て、EAF鉄鋼メーカーや商社、業界関係者に対するインタビューを実施した」https://transitionasia.org/voices-from-the-sector-japans-scrap-eaf-mills/?lang=ja
+  - ［記事］2026-12-02「EAF鉄鋼メーカーや商社によると、こうした製品に対する国内需要は一定程度存在しており、スコープ3の排出削減を意識する製造業や建設業の一部が関心を示しているが、こうした低炭素鋼ブランド開発の主因は低炭素鋼材に対する海外需要に応えるためだという」https://transitionasia.org/voices-from-the-sector-japans-scrap-eaf-mills/?lang=ja
   - ［記事］2026-11-07「（発注機関とは：国や自治体など公共工事を発注する組織）が公表する試行工事の情報を定期的にチェックしておく、鋼材メーカーや商社から低炭素資材に関する情報を早めに集めておく、環境配慮への取り組みを自社のアピールポイントとして整理しておく、といった準備が考えられます」https://kensetsu-engine-media.jp/biz-learn/14881074
-  - ［記事］2026-11-06「このミルシートが流通過程において鉄鋼商社からエンドユーザーに渡ることで、エンドユーザーは自社が購買した鋼材が求めるスペックに見合ったものなのかを確認する」https://www.owls-cg.com/report/2024/03/29/3154/
-  - ［記事］2026-11-06「地方を中心に存在する小規模鉄工所等が紙での発行を望む、かつ、その顧客である中小の建築会社等もアナログ対応が中心という状況にあるため、デジタル化を望む鉄鋼商社等もアナログ対応をせざるを得ないという状況なのだ」https://www.owls-cg.com/report/2024/03/29/3154/
-- 政治（法・予算・規制）（61件）：
+- 政治（法・予算・規制）（65件）：
   - ［一次］2026-11-11「スウェーデン環境法に基づき、工業施設など環境に有害とされる活動を行うにはスウェーデン政府からの環境許可の取得が義務付けられている」https://www.jetro.go.jp/biz/areareports/special/2024/1002/89bccd968dc90398.html
   - ［一次］2026-11-11「オーストラリアのグリーン水素（1）連邦政府の水素戦略と製造支援策」https://www.jetro.go.jp/biz/areareports/special/2024/1002/89bccd968dc90398.html
   - ［一次］2026-11-11「スペインのグリーン水素（1）規制策定で見えてくるビジネス課題」https://www.jetro.go.jp/biz/areareports/special/2024/1002/89bccd968dc90398.html
@@ -111,27 +111,27 @@
   - ［記事］2026-11-10「工場閉鎖や人員整理に対して絶対反対の姿勢を貫いてきた組合側は、長期的な設備投資と雇用の補償を約束する協定の履行状況を厳しく監視している」https://test.friant.com/profile/u-s-suchiiru-22173/
   - ［記事］2026-11-07「土地利用転換のコンセプトとして、カーボンニュートラル、イノベーション、レジリエンスを実現する先進的な取り組みに挑戦するフィールドを創出することを掲げており、国の重点課題の解決に資する公共・公益性の高い土地利用への転換を図るとともに、次の100年を担う新たな産業の立地や雇用の創出を通じて、地域・社会の持続的発展に貢献する方針です」https://www.jfe-holdings.co.jp/sustainability/environment/climate/
   - ［記事］2026-11-06「ただ、このアナログ対応により、中間の鉄鋼商社等においては、ミルシートの読み合わせを人が目視で行うことによる人件費負担の増加や、ミルシートの添付間違いによる再輸送のコスト増加等が恒常的に発生しており、人材不足も相まってデジタル化を強く望む声が日に日に強くなっている状況である」https://www.owls-cg.com/report/2024/03/29/3154/
-- 技術（新しい技術・実証）（37件）：
+- 技術（新しい技術・実証）（39件）：
   - ［一次］2026-12-01「国土交通省新技術情報提供システム（NETIS）にGXスチール登録」https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai14/shiryo2.pdf
   - ［一次］2026-11-10「引き続き多様な技術開発や設備投資支援、税制措置など生産者側への支援をおこなうとともに、さらなるコストの低減に向けた対応を検討していきます」https://www.enecho.meti.go.jp/about/special/johoteikyo/green_steel_2026.html
   - ［一次］2026-11-07「技術開発 グリーンイノベーション(GI)基金｢製鉄プロセスにおける水素活用｣1,935億円 ➡ 4,499億円へ増額」https://www.nipponsteel.com/ir/library/settlement/pdf/20240801_300.pdf
   - ［一次］2026-11-07「脱炭素化技術を開発し、「グリーンスチール」を実現することが不可欠となる」https://green-innovation.nedo.go.jp/resources/pdf/development-co2-separation-recovery/item-001-2/vision-nipponsteel-001.pdf
   - ［一次］2026-11-06「※3: 化学部門は、「エネルギー起源/化学（含石油石炭製品）」と「非エネルギー起源/化学産業」の合算値、窯業セメント部門は、「エネルギー起源/窯業・土石製品（セメント焼成等」と「非エネルギー起源/鉱物産業」の合算値（出典）国立研究開発法人 国立環境研究所 日本の温室効果ガス排出データ（1990~2020年度）確報値を基に経済産業省作成」https://www.enecho.meti.go.jp/about/special/johoteikyo/green_steel_01.html
+- SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
+- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
+- 検索結果の抜粋：未完（まだ取れていない・掘る対象）
+- SNS・note（note・検索結果の抜粋）（1件）：
+  - ［SNS］2026-11-04「グリーン 鉄、データでつながる日。サプライチェーン実証と ... グリーン 鉄、データでつながる日。サプライチェーン実証と ... note https://note.com > 政治・経済 > ビジネス・経済」https://note.com/scivanai/n/n7aa9e21b27c4
 - SNS・note（note・本文）（17件）：
   - ［SNS］2026-11-06「国土交通省が、製造時の二酸化炭素排出量を削減したグリーン鉄を直轄土木工事で試行的に活用する取り組みを開始した。背景には、日本の産業部門で最大の排出量を占める鉄鋼分野の脱炭素化を政府が率先して調達することで牽引し、初期の市場形成を促す狙いがある。」https://note.com/lithe_crocus8929/n/ned665e96446a
   - ［SNS］2026-11-06「国土交通省は2026年7月31日、製造段階も含めた二酸化炭素排出量を削減した鋼材であるグリーン鉄を、同省が発注する直轄土木工事において試行的に活用すると発表した。試行工事の初弾として2026年7月24日時点で合計6件の工事が選定されている。具体的な対象工事には、北海道開発局が発注する一般国道5号仁木町銀山大橋上部中央工事のほか、中部地方整備局の鵜森三郷排水路整備工事と42号松阪多気BP朝田高架橋鋼上部工事、中国地方整備局の福山道路赤坂東」https://note.com/lithe_crocus8929/n/ned665e96446a
   - ［SNS］2026-11-06「今回の試行工事は、経済産業省が主導するGX需要創出・カーボンプライシング運営事業と緊密に連携して実施される。日本の鉄鋼業は、製造業全体の二酸化炭素排出量のうち最大の約35%から、産業部門全体の約4割を占める極めて炭素集約的な分野であるため、脱炭素化へのプロセス転換が急務とされている。しかし、初期段階における脱炭素型の製鉄は製造コストが高くなりやすく、民間市場での流通や十分な需要形成には至っていない。そこで政府が率先して公共調達を行うこと」https://note.com/lithe_crocus8929/n/ned665e96446a
   - ［SNS］2026-11-04「グリーン鉄、データでつながる日。サプライチェーン実証と国際標準の最前線｜scivan」https://note.com/scivanai/n/n7aa9e21b27c4
   - ［SNS］2026-11-04「グリーン鉄、データでつながる日。サプライチェーン実証と国際標準の最前線」https://note.com/scivanai/n/n7aa9e21b27c4
-- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
-- 検索結果の抜粋：未完（まだ取れていない・掘る対象）
-- SNS・note（note・検索結果の抜粋）（1件）：
-  - ［SNS］2026-11-04「グリーン 鉄、データでつながる日。サプライチェーン実証と ... グリーン 鉄、データでつながる日。サプライチェーン実証と ... note https://note.com > 政治・経済 > ビジネス・経済」https://note.com/scivanai/n/n7aa9e21b27c4
-- SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 ### 業界ニュース（毎日）｜耐熱合金（superalloy）
-- 取得：2026-12-01T06:04・調査9回目・読んだ頁43
+- 取得：2026-12-02T07:54・調査10回目・読んだ頁43
 - 痛み・損（深さの印）：未完（まだ取れていない・掘る対象）
-- 顧客（金を払う側）（56件）：
+- 顧客（金を払う側）（55件）：
   - ［記事］2026-12-01「(株)プロテリアル桶川工場では、50年以上に亘り培った溶解技術・加工技術・品質管理体制・多様な環境での耐熱データ・高温腐食データ等を基に各種耐熱合金の製造と同時に耐熱合金のご提案・各種サービスを提供しております」https://www.proterial.com/products/aircraft_energy/heatresist/
   - ［記事］2026-12-01「主要企業にはTANIOBIS、Plansee、Global Advanced Metals、JX Advanced Metals、Tokyo Denkai、Mitsui Kinzoku、Ningxia Orient Tantalum Industry、Jiujiang Tanbre、Jiangxi Dinghai Tantalum & Niobium、Hengyang King Xing Lifeng New Materials、Xim」https://www.atpress.ne.jp/news/9272990
   - ［記事］2026-12-01「QYResearchは、企業インタビュー、産業チェーン調査、公開情報のクロスチェック、データベース蓄積を通じて、市場規模、競争環境、顧客需要、サプライチェーン変化、技術動向に関する研究支援を提供している」https://www.atpress.ne.jp/news/9272990
@@ -165,7 +165,7 @@
   - ［記事］2026-12-01「本記事は、QY Research発行のレポート「タンタル ニオブ金属―グローバル市場シェアとランキング、全体の売上と需要予測、2026～2032」に基づき、市場動向および競合分析の概要を解説します」https://www.atpress.ne.jp/news/9272990
   - ［記事］2026-11-06「特殊ファスナーの世界市場（2026年～2032年）、市場規模（合金鋼、高品位ステンレス鋼、ニッケル基超合金、チタン合金、エンジニアリングプラスチック／複合材料）・分析レポートを発表」https://www.atpress.ne.jp/news/3743444
 - 社会（人・担い手）：未完（まだ取れていない・掘る対象）
-- 技術（新しい技術・実証）（52件）：
+- 技術（新しい技術・実証）（51件）：
   - ［一次］2026-12-01「耐熱材料は、耐熱性の向上および長寿命化に向けた長年の研究開発を通じて、火力発電タービン、航空機エンジン等の熱機関や、化学・石油プラント等の反応装置の高効率化に大きく貢献してきた」https://www.isij.or.jp/event/event2026/20260923-2.html
   - ［一次］2026-12-01「本シンポジウムでは、脱炭素化に向けた産業界の取組み、水素製造の新たな方法として注目される高温ガス炉開発において耐熱合金に期待される役割、ならびにNi基耐熱合金における水素脆化に関する講演を企画した」https://www.isij.or.jp/event/event2026/20260923-2.html
   - ［一次］2026-12-01「これらの講演を通じて、脱炭素化社会の実現に向けて耐熱鋼・耐熱合金が直面する従来課題および新規課題を共有し、今後取り組むべき研究開発の方向性について議論する場を提供する」https://www.isij.or.jp/event/event2026/20260923-2.html
@@ -174,60 +174,64 @@
 - 検索結果の抜粋：未完（まだ取れていない・掘る対象）
 - SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 ### 業界ニュース（毎日）｜低炭素アルミ（low carbon aluminum）
-- 取得：2026-12-01T06:04・調査9回目・読んだ頁41
+- 取得：2026-12-02T08:14・調査10回目・読んだ頁41
 - 痛み・損（深さの印）：未完（まだ取れていない・掘る対象）
-- 顧客（金を払う側）（79件）：
-  - ［一次］2026-11-07「● 低炭素素材の調達、リサイクル技術の確立」https://www.nikkeikinholdings.co.jp/common/file/ir/ir2024_p27-36.pdf
+- 顧客（金を払う側）（86件）：
+  - ［一次］2026-12-02「植物工場の照明から出た熱をアルミで回収し、LEDの長寿命化や工場の合理化を試みた」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
+  - ［一次］2026-12-02「中小企業の生産現場での見える化によりアルミバ」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
+  - ［一次］2026-12-02「企業の試作や調査をアルミコンソが伴走支援し、将来のビジネスのタネを模索する事業で、令和3年度より毎年3〜4件の事案が採択となっている」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
+  - ［一次］2026-12-02「県内のアルミ関連企業の協力を得て実施している」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
+  - ［一次］2026-12-02「人材育成では県内外の大学生・高専生を対象に県内アルミ関連企業へのインターンシップを実施」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
+- 顧客の顧客（発注元が求めること）（31件）：
+  - ［一次］2026-12-02「そのアルミコンソが今年1月、LCA日本フォーラム表彰において、最高賞の「経済産業省脱炭素成長型経済構造移行推進審議官賞」を受賞した」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
+  - ［一次］2026-12-02「「とやまアルミコンソーシアム」がLCA日本フォーラム表彰の最高賞「経済産業省脱炭素成長型経済移行推進審議官賞」を受賞できたのは、これらの取組みや成果が評価されてのことか…」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
+  - ［一次］2026-12-02「富山のアルミ関連企業は、100年以上にわたる産業の歩みを背景に、アルミ産業の集積にとどまらず、脱炭素社会に向けた「グリーン化」への挑戦にも踏み出し始めた」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
   - ［一次］2026-11-07「当社グループ全体のアルミ素材の脱炭素化を推進する上で、調達・製造・販売が一体となった活動が必要であるとの判断から、」https://www.nikkeikinholdings.co.jp/common/file/ir/ir2024_p27-36.pdf
-  - ［一次］2026-11-07「スコープ3でのCO2排出量削減に向けた中核的で機動的な実行組織と して、グリーンアルミの調達やスクラ ップの利用拡大、リサ」https://www.nikkeikinholdings.co.jp/common/file/ir/ir2024_p27-36.pdf
-  - ［一次］2026-11-07「アルミ合金をボル ト メーカーと共同開発し、鉄・ステンレス製のボル トからの代替が可能な「高強度アルミボル ト」の商品化により、」https://www.nikkeikinholdings.co.jp/common/file/ir/ir2024_p27-36.pdf
-  - ［一次］2026-11-04「BMW、リオティントのカナダ工場から低炭素アルミニウム調達」https://www.jetro.go.jp/biznews/2023/02/51e654593caa7e00.html
-- 顧客の顧客（発注元が求めること）（28件）：
-  - ［一次］2026-11-07「当社グループ全体のアルミ素材の脱炭素化を推進する上で、調達・製造・販売が一体となった活動が必要であるとの判断から、」https://www.nikkeikinholdings.co.jp/common/file/ir/ir2024_p27-36.pdf
-  - ［記事］2026-12-01「このソリューションを業界に先駆けて、ビル向け建材のみならず、住宅向け製品も含めて展開することで、建築業界の脱炭素化のさらなる発展に貢献してまいります」https://digitalpr.jp/r/118035
-  - ［記事］2026-12-01「競争環境は中程度に統合されており、主要メーカーは技術革新、持続可能な材料開発、自動車OEMとの戦略的提携、生産能力の拡大に注力し、市場での地位を強化し、進化する業界要件に対応しています」https://newscast.jp/news/7951293
-  - ［記事］2026-12-01「日本のアルミニウムメーカーは、脱炭素化の義務と顧客の持続可能性要件に対応するため、低炭素アルミニウム製品の開発と商業化に注力しています」https://newscast.jp/news/7951293
-  - ［記事］2026-12-01「政府の脱炭素化計画（2040年までに温室効果ガス排出量を2013年比73%削減目標）は、製造業および建設部門でリサイクル可能なアルミニウムソリューションへの材料代替を加速させています」https://newscast.jp/news/7951293
-- 顧客の競合（奪いに来る側）（44件）：
+  - ［記事］2026-12-02「企業・自治体・官公庁・研究機関の公式発表やプレスリリースなどの一次情報をもとに、IT・AI、ビジネス、新商品・新サービス、暮らし、地域、文化・社会の最新ニュースを紹介します」https://pr-cast.jp/releases/3901
+- 顧客の競合（奪いに来る側）（46件）：
   - ［一次］2026-11-04「BMWは2024年から低炭素アルミニウムを調達、米国サウスカロライナ州スパータンバーグ工場（2022年生産台数：41万6,301台）でボンネット製造などに使用する」https://www.jetro.go.jp/biznews/2023/02/51e654593caa7e00.html
   - ［一次］2026-11-04「メルセデス・ベンツ、欧州フォードなど他の自動車メーカーや、シェフラーなどの自動車部品大手でも、グリーン鉄鋼調達の動きがある（」https://www.jetro.go.jp/biznews/2023/02/51e654593caa7e00.html
   - ［一次］2026-11-04「同アルミニウムは、製品ライフサイクル全体で二酸化炭素（CO2）排出量を欧州平均に比べ約7割削減したもの」https://www.jetro.go.jp/biznews/2022/12/761d8e4afeb92bf2.html
-  - ［記事］2026-12-01「欧州をはじめ、製造時のCO₂排出量が多い製品の市場参入規制を導入する動きがある中で、需要家も低炭素な部素材を求める動きが見られ、欧州バッテリー規則では2031年から再生材の使用が義務付けられます」https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html
-  - ［記事］2026-12-01「合金開発における技術革新、リサイクル性への注力、省エネルギー建築システムへの応用拡大も、日本アルミニウム押出市場のシェアを強化しています」https://newscast.jp/news/7951293
+  - ［記事］2026-12-02「これを受け、台湾外交部（外務省）の蕭光偉報道官は4日、台湾メディア『風傳媒（ストームメディア）』の取材に対し、台湾の対米外交は、党派を問わず幅広く友好関係を築き、積極的に交流することを一貫した方針としており、米議会の超党派議員や行......」https://japan.storm.mg/articles/1172126
+  - ［記事］2026-12-02「中国地質調査局の海洋調査船「海洋地質8号」が中国の海上民兵船とみられる漁船4隻を伴い、台湾の排他的経済水域（EEZ）に違法に侵入し、船尾から目的不明の探査機器を投下した」https://japan.storm.mg/articles/1172126
 - 自社の競合（商社・代理店・仲介）（1件）：
   - ［記事］2026-11-05「輸入商社のフォーカルポイント株式会社は、シンガポールのGyges Labs（ジャイジス・ラボ）が開発した次世代ウェアラブルAIデバイス「Vocci（ヴォッチ）」の日本上陸に伴い、2026年9月30日午前11時よりクラウドファンディングサイト「GREEN FUNDING」にてプロジェクトを開始した」https://japan.storm.mg/articles/1172126
-- 政治（法・予算・規制）（30件）：
+- 政治（法・予算・規制）（31件）：
+  - ［記事］2026-12-02「ご要望に応じて一般社団法人日本品質保証機構(JQA)が認定している「グリーン電力証書」付きで貴社製品(グリーンアルミニウム)を押出製造します」https://katokei.co.jp/sdgs/
   - ［記事］2026-12-01「欧州をはじめ、製造時のCO₂排出量が多い製品の市場参入規制を導入する動きがある中で、需要家も低炭素な部素材を求める動きが見られ、欧州バッテリー規則では2031年から再生材の使用が義務付けられます」https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html
   - ［記事］2026-12-01「2026年11月LMEアルミ相場 月間9.1％安、3M下落と現物高が併存 逆ザヤ405ドルでLMEが緊急規制」https://www.iru-miru.com/article/87396
   - ［記事］2026-12-01「この市場は、自動車および建設部門における軽量材料への需要の加速、電気自動車の採用推進、厳しい排出ガス規制、都市再開発イニシアチブによって、力強い成長を経験しています」https://newscast.jp/news/7951293
   - ［記事］2026-12-01「政府の脱炭素化計画（2040年までに温室効果ガス排出量を2013年比73%削減目標）は、製造業および建設部門でリサイクル可能なアルミニウムソリューションへの材料代替を加速させています」https://newscast.jp/news/7951293
-  - ［記事］2026-12-01「東洋アルミ軽金属みらい財団「教育研究資金・補助金」要領」https://www.keikinzoku.co.jp/
 - 経済（規模・価格・為替）（27件）：
   - ［記事］2026-12-01「CO₂排出量50％削減の循環型低炭素アルミ「PremiAL」をLIXIL製品のアルミ(※1)に価格据え置きで標準展開」https://digitalpr.jp/r/118035
   - ［記事］2026-12-01「東洋アルミ、アルミ箔や加工品の価格を１月から値上げ」https://www.iru-miru.com/article/87396
   - ［記事］2026-12-01「アルミニウム押出の日本市場（2026年～2034年）、市場規模（ミル仕上げ、陽極酸化処理、粉体塗装）・分析レポートを発表」https://newscast.jp/news/7951293
   - ［記事］2026-12-01「日本アルミニウム押出市場は、2025年に61.9億米ドルと評価され、2034年までに121億米ドルに達し、2026年から2034年までの予測期間において年平均成長率（CAGR）7.74%で成長すると予測されています」https://newscast.jp/news/7951293
   - ［記事］2026-12-01「2025年1月2日には、S&Pグローバル・コモディティ・インサイトのPlatts部門が、日本およびアジア向けの低炭素アルミニウムプレミアムの毎日の評価を開始し、持続可能なアルミニウム製品の透明な価格設定への地域的な関心が高まっていることを示しています」https://newscast.jp/news/7951293
-- 社会（人・担い手）（1件）：
+- 社会（人・担い手）（5件）：
+  - ［一次］2026-12-02「機関、団体等含）が、富山県知事を会長とするアルミコンソーシアム推進委員会（富山大学や富山県立大学、富山県内の各種産業界、県商工労働部や当機構等が委員）のもと、アルミの特性を活かす研究開発の推進や、大学や高専のシーズを活かしたアルミ産業分野における新事業創出、さらには次世代の人材育成や海外の研究者との交流などを行う事業体のこと」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
+  - ［一次］2026-12-02「前述のような研究開発の支援の他に、アルミコンソでは人材育成や国際交流の事業にも取り組んでいる」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
+  - ［一次］2026-12-02「人材育成では県内外の大学生・高専生を対象に県内アルミ関連企業へのインターンシップを実施」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
+  - ［一次］2026-12-02「個別企業が行う、新卒学生の雇用を目的としたインターンシップより間口を広く構え、富山のアルミ産業の魅力を伝えるために行うもの」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
   - ［記事］2026-11-04「本合意により、環境負荷を抑えたアルミの長期的な安定供給に寄与するとともに、ケベック州の地域経済や安定雇用の創出にも引き続き貢献していきます」https://www.marubeni.com/jp/news/2025/info/00033.html
-- 技術（新しい技術・実証）（61件）：
-  - ［一次］2026-11-07「化アルミニウム／アルミナの積極的な開発を進めているほか、水酸化アルミニウム／アルミナに特殊光学特性や高熱伝導性を付与」https://www.nikkeikinholdings.co.jp/common/file/ir/ir2024_p27-36.pdf
-  - ［一次］2026-11-07「アルミ合金をボル ト メーカーと共同開発し、鉄・ステンレス製のボル トからの代替が可能な「高強度アルミボル ト」の商品化により、」https://www.nikkeikinholdings.co.jp/common/file/ir/ir2024_p27-36.pdf
-  - ［記事］2026-12-01「生産基盤構築、スクラップ確保の技術開発・設備投資、グリーンな原材料の確保、リサイクル支援で、高品位かつGX価値を有する金属部素材の供給体制を確立することが勝ち筋です」https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html
-  - ［記事］2026-12-01「なお、『東海道新幹線再生アルミ』を活用した「PremiAL」は、第一弾として野村不動産株式会社および東邦ガス不動産開発株式会社が開発中の新築分譲マンションで、サッシとして採用されることが決定しています」https://newsroom.lixil.com/ja/2026112001
-  - ［記事］2026-12-01「JR東海グループは、新幹線車両に使用されたアルミから付着物を取り除いて、高純度のアルミ合金のみを抽出する手法を開発（特許第6786689号）し、アルミのマテリアルリサイクルを実現しました」https://newsroom.lixil.com/ja/2026112001
+- 技術（新しい技術・実証）（71件）：
+  - ［一次］2026-12-02「機関、団体等含）が、富山県知事を会長とするアルミコンソーシアム推進委員会（富山大学や富山県立大学、富山県内の各種産業界、県商工労働部や当機構等が委員）のもと、アルミの特性を活かす研究開発の推進や、大学や高専のシーズを活かしたアルミ産業分野における新事業創出、さらには次世代の人材育成や海外の研究者との交流などを行う事業体のこと」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
+  - ［一次］2026-12-02「近時は自動車や産業機械、航空宇宙関係等の機器の部材にも使われ、アルミの特性（軽い、強い、加工しやすい、錆びにくい、熱・電気を伝えやすい等々）を活かしての用途開発は一層進んできた」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
+  - ［一次］2026-12-02「アルミコンソは平成30（2018）年に設立されたが、アルミのメリット・デメリットを総合的に把握し、高性能・高品質なアルミ製品を市場に送ること（血液の流れに例えて動脈産業）を支援するとともに、アルミのリサイクル技術の向上やリサイクルしたアルミの活用・用途開発（血液の流れに例えて静脈産業）の助成にも注力」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
+  - ［一次］2026-12-02「開発されたアルミ製の LED廃熱回収装置（左）」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
+  - ［一次］2026-12-02「アルミコンソ設立初年度（平成30年度）には、次の4つのテーマを掲げ、研究開発が進められた」https://www.tonio.or.jp/joho/tonionews/topic/bn82.html
+- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 - 検索結果の抜粋：未完（まだ取れていない・掘る対象）
 - SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
-- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 ### 業界ニュース（毎日）｜レアメタルリサイクル（e-waste precious metal recovery）
-- 取得：2026-12-01T06:31・調査9回目・読んだ頁43
+- 取得：2026-12-02T07:59・調査10回目・読んだ頁43
 - 痛み・損（深さの印）：未完（まだ取れていない・掘る対象）
-- 顧客（金を払う側）（71件）：
+- 顧客（金を払う側）（68件）：
+  - ［一次］2026-12-02「生各国で重要鉱物及びリサイクル資源の輸出管理強化、 国内資源確保、 グローバル企業の再生材利用が進お中、 我が国で」https://www.jwrf.or.jp/20fb0a14be939c3a9d69e31e26eb34dba46b2066.pdf
+  - ［一次］2026-12-02「レアメタルのリサイクルを実施する企業へ金融支援を措置」https://www.jwrf.or.jp/20fb0a14be939c3a9d69e31e26eb34dba46b2066.pdf
+  - ［一次］2026-12-02「• 重要鉱物の安定供給確保に向け、上流開発・リサイクル・需要サイドの調達源多角化・国際連携を講じるべき」https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/mining/pdf/003_03_00.pdf
+  - ［一次］2026-12-02「○従来品からの価格上昇に対し、供給源を多角化するための国際的な枠組みを検討するとともに、中下流企業の行動変容等を促すことで、新たな供給源立ち上げを」https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/mining/pdf/003_03_00.pdf
   - ［一次］2026-11-11「 レアアース等、希尐資源を回収するリサイクル設備を導入」https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf
-  - ［一次］2026-11-11「FCC触媒は、補正予算による、代替材料の開発に成功したものの、量産化へはまだ時間がかかるため、引き続き中国からのランタンの輸入が必要」https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf
-  - ［一次］2026-11-08「生各国で重要鉱物及びリサイクル資源の輸出管理強化、 国内資源確保、 グローバル企業の再生材利用が進む中、 我が国で」https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf
-  - ［一次］2026-11-08「@レアメタルのリサイクルを実施する企業へ金融支援を措置」https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf
-  - ［一次］2026-11-07「※3 総合環境企業ミヤマ株式会社. "再資源化（リサイクル）".」https://tenbou.nies.go.jp/science/description/detail.php?id=62
 - 顧客の顧客（発注元が求めること）（22件）：
   - ［一次］2026-12-01「◆ 自動車メーカーへの廃車リサイクルに関する欧州等の要求」https://www.smm.co.jp/ir/event/roadshow/pdf/2025/260518_setsumeikai.pdf
   - ［一次］2026-11-11「（参考１）レアメタル等鉱物資源確保対策の全体像(24年度要求)」https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf
@@ -246,13 +250,13 @@
   - ［記事］2026-11-04「European Commission, Waste from Electrical and Electronic Equipment (WEEE). environment.ec.europa.eu」https://www.gminsights.com/industry-analysis/precious-metals-e-waste-recovery-market
   - ［記事］2026-11-04「Johnson Matthey remains a major platinum-group-metals refiner, with refinery commissioning activity scheduled by the end of FY2025/26. Its position rests on refining expertise and customer requirements for specification-」https://www.gminsights.com/industry-analysis/precious-metals-e-waste-recovery-market
   - ［SNS］2026-11-07「：日本は商社単独では動かず、JOGMECの出融資・債務保証とセットで権益を取りに行く（双日×JOGMEC×ライナスが典型）」https://note.com/izuku_idea/n/nfd1693d962ff
-- 政治（法・予算・規制）（58件）：
+- 政治（法・予算・規制）（53件）：
+  - ［一次］2026-12-02「生各国で重要鉱物及びリサイクル資源の輸出管理強化、 国内資源確保、 グローバル企業の再生材利用が進お中、 我が国で」https://www.jwrf.or.jp/20fb0a14be939c3a9d69e31e26eb34dba46b2066.pdf
+  - ［一次］2026-12-02「重要鉱物・リサイクル資源に関する輸出管理強化・国内資源確保の動き」https://www.jwrf.or.jp/20fb0a14be939c3a9d69e31e26eb34dba46b2066.pdf
+  - ［一次］2026-12-02「各国で重要鉱物及びリサイクル資源の輸出管理強化 、国内資源確保、グローバル企業の再生材利用が進む 中、我が国で」https://www.env.go.jp/council/content/i_02/000428916.pdf
+  - ［一次］2026-12-02「重要鉱物・リサイクル資源に関する輸出管理強化・国内資源確保の動き」https://www.env.go.jp/council/content/i_02/000428916.pdf
   - ［一次］2026-12-01「ペアルミをはじめとする重要な金属資源等のリサイクルの推進に向けた政府の取組や先進事例についてて」https://www.jwrf.or.jp/20fb0a14be939c3a9d69e31e26eb34dba46b2066.pdf
-  - ［一次］2026-11-08「生各国で重要鉱物及びリサイクル資源の輸出管理強化、 国内資源確保、 グローバル企業の再生材利用が進む中、 我が国で」https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf
-  - ［一次］2026-11-07「また、2011年4月からは「小型家電リサイクル法」という法律が施行されました」https://tenbou.nies.go.jp/science/description/detail.php?id=62
-  - ［一次］2026-11-07「家電の回収活動で先行している自治体等と連携して検討を進めるほか、レアメタルの回収技術やそれに伴う重金属等有害物質対策、残渣処理技術等の研究開発について、「レアメタル回収技術特別枠」（循環型社会形成推進科学研究費補助金に、2009年度から新設）などの枠組みを使って積極的な支援を行っています」https://tenbou.nies.go.jp/science/description/detail.php?id=62
-  - ［一次］2026-11-05「今後も経済安全保障のテーマはより頻繁に取り上げられることになると考えられることから、その経緯を整理する上での参考として活用いただければ幸いである」https://journal.jogmec.go.jp/metal/current-topics/current-topics_01146.html
-- 経済（規模・価格・為替）（42件）：
+- 経済（規模・価格・為替）（41件）：
   - ［一次］2026-11-11「レアメタル備蓄 4.8億円【4.2億円】」https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf
   - ［一次］2026-11-11「レアメタルリサイクル・製錬技術対策 6.4億円【 4.8億円】」https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf
   - ［一次］2026-11-08「２、調達先が偏っており、生産地域の情勢や当該国の政策が供給に大きな影響を与える可能性があり、市場 価格が急激に変動するリスクを常に抱えているため、個別企業の対応では安定供給の確保に限界があることから、レアメタル確保が重要な課題です」https://www.cjc.or.jp/raremetal/overview/needs-targets
@@ -263,12 +267,16 @@
   - ［記事］2026-11-07「私自身、CLOMA(クリーン・オーシャン・マテリアル・アライアンス)の海外廃プラスチック資源循環ワーキンググループでチームリーダーを務めながら、AOTS(海外産業人材育成協会)の技術派遣プログラム、そしてDCTAと」https://www.dctainc.com/blog/
   - ［記事］2026-11-07「はじめに 「バトン」が渡らないとき製造業の現場で「技能継承」という言葉を聞くとき、わたしはいつも一人のベテラン技術者を思い出します」https://www.dctainc.com/blog/
   - ［記事］2026-11-06「さらに、リサイクルの取り組みは新たな産業や雇用の創出、地域経済の活性化にも繋がるとされ、多角的な視点からの取り組みが求められています」https://sanwamekki.com/info/column/column_peeling/raremetal-recycling/
-- 技術（新しい技術・実証）（64件）：
-  - ［一次］2026-11-11「○製造工程で発生 するレアアースのリサイク ル技術開発」https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf
-  - ［一次］2026-11-11「○リサイクル優先レアメタルの回収技術開発 1.2億円【新規】」https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf
-  - ［一次］2026-11-11「鉱種 レアアース・レアメタル使用量削減・代替材料開発 実施内容」https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf
-  - ［一次］2026-11-08「ヶ都市叙山か5のレアメタル、 レアアース等の製錬・分離精製、 解体選別などの技術開発」https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf
-  - ［一次］2026-11-07「4. レアメタルリサイクル技術の開発」https://tenbou.nies.go.jp/science/description/detail.php?id=62
+- 技術（新しい技術・実証）（68件）：
+  - ［一次］2026-12-02「ァ都市鉱山から5のレアメタル、 レアアースS 錬・分離精製、解体選別などの技術開発」https://www.jwrf.or.jp/20fb0a14be939c3a9d69e31e26eb34dba46b2066.pdf
+  - ［一次］2026-12-02「• 重要鉱物の安定供給確保に向け、上流開発・リサイクル・需要サイドの調達源多角化・国際連携を講じるべき」https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/mining/pdf/003_03_00.pdf
+  - ［一次］2026-12-02「○鉱山開発から製錬、加工に至るまでの一連のサプライチェーンを国内及び同志国と確保するとともに、供給途絶を回避するための国家備蓄の強化に取り組み、強」https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/mining/pdf/003_03_00.pdf
+  - ［一次］2026-12-02「〇2030年時点の需要量に対して必要な上流開発による資源量を確保する（バッテリーメタル計38万t、レアアース計1.4万t）」https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/mining/pdf/003_03_00.pdf
+  - ［一次］2026-12-02「都市鉱山からのレアメタル、レアアース等の製錬・分離精製、解体選別などの技術開発」https://www.env.go.jp/council/content/i_02/000428916.pdf
+- SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
+- 検索結果の抜粋（2件）：
+  - ［一次］2026-11-07「レアメタルリサイクル技術 - 環境技術解説｜環境展望台：国立環境研究... — その課題解決の一翼を担うと期待されるレアメタルリサイクル技術について、事例を交えながら、最近の動向と課題を紹介します。 1. レアメタルとは 2. レアメタル確保の取り組み 3. レアメタルリサイクルを事業化するには」https://tenbou.nies.go.jp/science/description/detail.php?id=62
+  - ［一次］2026-11-07「レアメタルリサイクル／産業環境管理協会／資源・リサイクル促進セン... — Jan 31, 2025 · 2019.12.11 〔ネオジム〕東京エコリサイクル株式会社、日和サービス株式会社、NEOMAXエンジニアリング株式会社による先進事業「レアアース磁石におけるサーキュラーエコノミーの推進」を掲載しました。」https://www.cjc.or.jp/raremetal/
 - SNS・note（note・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 - SNS・note（note・本文）（11件）：
   - ［SNS］2026-11-11「都市鉱山という名の主権 レアアース危機が問う日本の資源戦略 【Prologue】〜「あなたのモーターは、あと何個つくれますか?」」https://note.com/iceman_23/n/n6986f937b8b3
@@ -276,19 +284,19 @@
   - ［SNS］2026-11-11「2026年に入って最初の数日、私のところに届くメッセージが少しだけ増えました。東南アジアの取引先、国内の中堅メーカーの調達担当の方、そして昔の同僚。みなさん言い回しは違うのですが、聞きたいことはほとんど同じでした。」https://note.com/iceman_23/n/n6986f937b8b3
   - ［SNS］2026-11-11「きっかけは、2026年1月6日です。中国の商務部が、軍民両用（デュアルユース）品目の対日輸出管理を強化する公告を発表し、即日で施行されました。台湾有事をめぐる高市早苗首相の国会答弁に中国が反発を強めたことが背景だと報じられています。ここで政治の良し悪しを論じるつもりはありません。私が現場で見てきたのは、もっと手前の、もっと地味な「構造」の話でした。」https://note.com/iceman_23/n/n6986f937b8b3
   - ［SNS］2026-11-04「ゴミの山は宝の山！「都市鉱山」が注目される理由——レアメタル争奪戦と日本の秘める可能性」https://note.com/tasty_godwit501/n/na76bda3fa27a
-- 検索結果の抜粋（2件）：
-  - ［一次］2026-11-07「レアメタルリサイクル技術 - 環境技術解説｜環境展望台：国立環境研究... — その課題解決の一翼を担うと期待されるレアメタルリサイクル技術について、事例を交えながら、最近の動向と課題を紹介します。 1. レアメタルとは 2. レアメタル確保の取り組み 3. レアメタルリサイクルを事業化するには」https://tenbou.nies.go.jp/science/description/detail.php?id=62
-  - ［一次］2026-11-07「レアメタルリサイクル／産業環境管理協会／資源・リサイクル促進セン... — Jan 31, 2025 · 2019.12.11 〔ネオジム〕東京エコリサイクル株式会社、日和サービス株式会社、NEOMAXエンジニアリング株式会社による先進事業「レアアース磁石におけるサーキュラーエコノミーの推進」を掲載しました。」https://www.cjc.or.jp/raremetal/
-- SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 ### 業界ニュース（毎日）｜マテリアルズインフォマティクス（materials informatics）
-- 取得：2026-12-01T06:22・調査9回目・読んだ頁47
-- 痛み・損（深さの印）：未完（まだ取れていない・掘る対象）
-- 顧客（金を払う側）（64件）：
+- 取得：2026-12-02T08:17・調査10回目・読んだ頁46
+- 痛み・損（深さの印）（4件）：
+  - ［記事］2026-12-02「社会全体ではどれほどの機会を逃しているのでしょうか？ 日本経済新聞と日本総合研究所調査部の西岡慎一主席研究員は人手不足が招いた機会損失額の計算を試みました」https://vdata.nikkei.com/newsgraphics/labor-supply-constraint/
+  - ［記事］2026-12-02「Japan’s labor shortage has become extremely serious, resulting in an estimated annual economic loss of 16 trillion yen due to missed opportunities. Of this, 13 trillion yen occurs in non-manufacturing sectors such as hot」https://ma-japan.info/archives/157979
+  - ［記事］2026-12-02「In the long term, if orders are placed with adequate compensation, the labor shortage should naturally ease. The fundamental issue, therefore, lies in the accumulation of low-margin or underpaid work that fails to attrac」https://ma-japan.info/archives/157979
+  - ［記事］2026-12-02「To address this, software implementation is key. For example, UNIQLO stores use unmanned checkout systems equipped with hardware that allows payment without barcode scanning, supported by advanced software. This has enab」https://ma-japan.info/archives/157979
+- 顧客（金を払う側）（66件）：
   - ［一次］2026-11-06「 これに対し、MIを活用すれば、開発に必要なリソースが抑えられ、ベンチャー企業等にとって参入余地が広がる可能性があります」https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport090.pdf
   - ［一次］2026-11-06「 しかしながら、現段階では、実際のMI導入に際し、①データ基盤の不足、②データ解析技術の向上、③データ人材の不在、等の課題」https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport090.pdf
   - ［一次］2026-11-06「2019年10月 LANXESS ドイツ  米Citrine Informaticsと提携し、高機能プラスチックの開発･製造へAIを導入するプロジェクトを立上げ」https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport090.pdf
-  - ［記事］2026-12-01「化学メーカーなど日本の大手製造業が、人工知能（AI）をはじめとする情報科学の手法を応用し、材料開発の効率を高めるマテリアルズ・インフォマティクス（MI）を加速させている」https://xtech.nikkei.com/atcl/nxt/column/18/02104/062100001/
-  - ［記事］2026-12-01「自動車用タイヤなどに使う合成ゴムを製造する日本ゼオンは、タイヤメーカーなどの顧客向けに提供するゴム加工の「レシピ」の開発にMIを応用した」https://xtech.nikkei.com/atcl/nxt/column/18/02104/062100001/
+  - ［記事］2026-12-02「回答者118名のうち、企業の研究開発部門と分析・評価部門に所属する82名（82社）の回答を集計の対象としています（品質管理・生産管理・企画部門や大学・研究機関などの回答は対象外としました）」https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/
+  - ［記事］2026-12-02「人手不足を理由に案件受注を見送ったことがあるかを尋ねたところ、「よくある」が30.5％、「たまにある」が52.3％となり、合計で約８割の人が受注見送りの経験があると回答した」https://forbesjapan.com/articles/detail/93940
 - 顧客の顧客（発注元が求めること）（18件）：
   - ［一次］2026-12-01「パイプ事業の抜本的改革（固定費削減、受注部門全社センター化）、介護用品のブランド力強化（JIS認証取得、安寿会ルート活用、2012年11アイテム新製品投入）、東亞合成とアロン化成のリソース融合による川下事業拡大（ものづくりセンター開所、新製品開発加速）」https://edinetdb.jp/company/E00770/midterm-plans/
   - ［一次］2026-11-11「日本の前処理技術導入により低品位・混合廃プラからコークス炉ガスやコークス代替品を回収し、収益性及び脱炭素効果の両立をはかる」https://www.meti.go.jp/information/publicoffer/saitaku/2026/s260630002.html
@@ -301,36 +309,45 @@
   - ［一次］2026-11-04「米国  Materials Genome Initiative（MGI）：2011年に提唱、材料開発の短期化・低コスト化に向けデータの重要性に着目（2012～2016年の5年間で5億ドルを投資）」https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport090.pdf
   - ［一次］2026-11-04「欧州  Computational Materials Engineering：マルチスケール計算材料科学の確立（シミュレーションに特化）」https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport090.pdf
   - ［一次］2026-11-04「韓国  Creative Materials Discovery Project：2015年から10年計画で立ち上げ  2016年、韓国科学技術研究所内にMaterials Infomatics Database for Advanced Search（MIDAS）を設置」https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport090.pdf
-- 自社の競合（商社・代理店・仲介）（8件）：
+- 自社の競合（商社・代理店・仲介）（9件）：
+  - ［記事］2026-12-02「* CherryPicks.Reviews is reader-supported, Our editor review, and recommend the best products based on extensive data analysis, if you click on the product links, we may earn a commission through qualifying products purc」https://www.cherrypicksreviews.com/greeting-cards/sustainable-greetings
   - ［記事］2026-12-01「Lyu et al., When code does not run: reproducibility challenges in materials machine learning benchmarks, AI Agent 2, 23（2026年9月28日）」https://www.aist-solutions.co.jp/contents/alchemia/column/column_20261111-01.html
   - ［記事］2026-11-08「グローバルインフォメーションは360iResearch (360iリサーチ)の日本における正規代理店です」https://newscast.jp/smart/news/8350130
   - ［記事］2026-11-05「単にインフォマティクスのツールを売るだけでなく、段階的なMIの導入や、装置メーカーや商社機能としての強みを活かした課題解決ができることから、2017年から現在まで」https://www.mi-seek.com/
   - ［記事］2026-11-05「長瀬産業とIBMが共同で開発したプラットフォーム「TABRASA」は、化学系専門商社ならではの知見に加え、MIの主流であるアナリティクスにコグニティブを搭載します」https://www.mi-seek.com/
-  - ［記事］2026-11-04「また、マテリアルズ・インフォマティクスに関わるメーカーや商社の場合、当展示会へ出展者としてご参加いただくことも可能です」https://www.wsew.jp/hub/ja-jp/blog/article_35.html
-- 政治（法・予算・規制）（32件）：
+- 政治（法・予算・規制）（40件）：
   - ［一次］2026-11-11「令和7年度補正「グローバルサウス未来志向型共創等事業費補助金（小規模実証・FS事業）」に係る間接補助事業者について、令和8年4月17日（金曜日）から令和8年5月11日（月曜日）までの期間をもって公募を行ったところ238件の応募がありました」https://www.meti.go.jp/information/publicoffer/saitaku/2026/s260630002.html
   - ［一次］2026-11-11「シンガポールにおけるデジタルインフラの展開に向け、現地市場や制度・規制の調査を行い、事業実施体制（拠点・人材・運用）の構築に向けたフィージビリティスタディを実施する」https://www.meti.go.jp/information/publicoffer/saitaku/2026/s260630002.html
   - ［一次］2026-11-11「技術・経済・規制の観点から事業化の可能性を検証し、現地パートナーとの戦略連携を活用して「水素3 本柱型（太陽光・バイオマス・廃棄物起源）」プラント構造の実現可能性を確認する」https://www.meti.go.jp/information/publicoffer/saitaku/2026/s260630002.html
   - ［一次］2026-11-04「 日本においても、政府が打ち出すConnected Industriesの取組の中でMIは重要な意味合いを有しており、政府系研究機関が中」https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport090.pdf
   - ［一次］2026-11-04「website belongs to an official government organization in the United States.」https://www.nist.gov/news-events/events/2026/06/artificial-intelligence-materials-science-aims-2026
-- 経済（規模・価格・為替）（23件）：
-  - ［記事］2026-12-01「、JSTはフラグシップ事業ARiSE（基金320億円）で、3年後までに「新素材開発速度が従来比10倍の潜在力を持つAI駆動マテリアル開発システム」を実現することを戦略ターゲットの一つに掲げた」https://www.aist-solutions.co.jp/contents/alchemia/column/column_20261111-01.html
-  - ［記事］2026-12-01「「第1章：プロセス・インフォマティクス」では、マテリアルDXにおけるPIの概要とトピックス、市場規模、関連する企業や大学などの動向が掲載され必要な情報が得られます」https://www.yano.co.jp/market_reports/C67121000?srsltid=AY6E9600SWLsmmORe0e2U5P7GckAYY768JbB5Z80c3aebBFPXvroaye2
-  - ［記事］2026-12-01「「第2章：計算科学とシミュレーション技術」では、マテリアルDXにおける計算科学とシミュレーション技術の概要とトピックス、市場規模、関連する企業や大学などの動向が掲載され必要な情報が得られます」https://www.yano.co.jp/market_reports/C67121000?srsltid=AY6E9600SWLsmmORe0e2U5P7GckAYY768JbB5Z80c3aebBFPXvroaye2
-  - ［記事］2026-12-01「「第3章：AI・機械学習による材料設計」では、マテリアルDXにおけるAI・機械学習による材料設計のトピックス、市場規模、関連する企業や大学などの動向が掲載され必要な情報が得られます」https://www.yano.co.jp/market_reports/C67121000?srsltid=AY6E9600SWLsmmORe0e2U5P7GckAYY768JbB5Z80c3aebBFPXvroaye2
-  - ［記事］2026-12-01「「第4章：有機材料インフォマティクス」では、マテリアルDXにおける有機材料インフォマティクスの概要とトピックス、市場規模、関連する企業や大学などの動向が掲載され必要な情報が得られます」https://www.yano.co.jp/market_reports/C67121000?srsltid=AY6E9600SWLsmmORe0e2U5P7GckAYY768JbB5Z80c3aebBFPXvroaye2
-- 社会（人・担い手）（48件）：
+- 経済（規模・価格・為替）（28件）：
+  - ［記事］2026-12-02「2025年のマテリアルDXの世界市場規模（4分野計）は、メーカー出荷金額ベースで1兆371億8,000万円を見込む」https://www.yano.co.jp/press-release/show/press_id/4047?srsltid=AY6E960a1B9zISzsV6p0p_jlJIJpH0mEpufmM8X9F2wN3grhu4TI_MNb
+  - ［記事］2026-12-02「2030年のマテリアルDXの世界市場規模（4分野計）は3兆1,653億5,000万円になると予測する」https://www.yano.co.jp/press-release/show/press_id/4047?srsltid=AY6E960a1B9zISzsV6p0p_jlJIJpH0mEpufmM8X9F2wN3grhu4TI_MNb
+  - ［記事］2026-12-02「材料分野別の内訳をみると、有機材料インフォマティクスは約1兆3,392億円（全体の42.3%）、無機材料インフォマティクスは約1兆2,339億円（同39%）、プロセス・インフォマティクスは約4,604億円（同14.5%）、計測インフォマティクス（計算科学とシミュレーション技術）は約1,317億円（同4.2%）まで成長すると予測する」https://www.yano.co.jp/press-release/show/press_id/4047?srsltid=AY6E960a1B9zISzsV6p0p_jlJIJpH0mEpufmM8X9F2wN3grhu4TI_MNb
+  - ［記事］2026-12-02「本調査におけるマテリアルDX市場とは、プロセス・インフォマティクス（PI）、計測インフォマティクス（計算科学とシミュレーション技術）、AI・機械学習を活用した材料設計、有機材料インフォマティクス、無機材料インフォマティクスのを対象とし、このうち、AI・機械学習を活用した材料設計を除く4分野における世界市場規模（4分野計）をメーカー出荷金額ベースで算出している」https://www.yano.co.jp/press-release/show/press_id/4047?srsltid=AY6E960a1B9zISzsV6p0p_jlJIJpH0mEpufmM8X9F2wN3grhu4TI_MNb
+  - ［記事］2026-12-02「化学・素材のAI導入・デジタル化には「デジタル化・AI導入補助金（旧IT導入補助金）」などが候補になり、補助率は1/2以内（条件により2/3以内）です（最大450万円（通常枠））」https://digital-ai-hojokin.jp/articles/chemical-ai-subsidy/
+- 社会（人・担い手）（52件）：
   - ［一次］2026-11-11「コロンビア、メキシコにおいて、国土強靭化に資する橋梁・トンネル等のコンクリート構造物の長寿命化を実現する高性能なひび割れ補修技術と技術習得のためのWebXR教育システムによる技能講習プログラムの実証を行い、インフラの予防保全の推進に貢献する」https://www.meti.go.jp/information/publicoffer/saitaku/2026/s260630002.html
   - ［一次］2026-11-11「シンガポールにおけるデジタルインフラの展開に向け、現地市場や制度・規制の調査を行い、事業実施体制（拠点・人材・運用）の構築に向けたフィージビリティスタディを実施する」https://www.meti.go.jp/information/publicoffer/saitaku/2026/s260630002.html
   - ［一次］2026-11-11「日本発のデータビジネスとしてデファクト化し、交通安全向上とインフラ維持管理高度化を実現すると同時に、国内への収益還流と高度IT人材の雇用創出という波及効果をもたらす」https://www.meti.go.jp/information/publicoffer/saitaku/2026/s260630002.html
   - ［一次］2026-11-11「タジキスタンにおいて、デジタル技術を活用した橋梁設計・維持管理および人材育成を一体的に実施するモデルを構築し、災害対応も視野に入れた同国の交通インフラ分野の高度化と現地雇用創出を図るとともに、日本企業の海外展開および人材不足解消に貢献する実証事業を実施する」https://www.meti.go.jp/information/publicoffer/saitaku/2026/s260630002.html
   - ［一次］2026-11-06「三菱ケミカルHD  中期経営計画(18～20年度)で、データプラットフォームの整備やデジタル人材の育成、MIや量子コンピュータ等の革新的なデジタル技術を活用･検討すると標榜」https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport090.pdf
-- 技術（新しい技術・実証）（64件）：
+- 技術（新しい技術・実証）（69件）：
   - ［一次］2026-11-06「マテリアルズ・インフォマティクスによる材料開発」https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport090.pdf
   - ［一次］2026-11-06「 MIは、研究者の経験や勘に基づく従来型の手法に比べ、開発期間の大幅な短縮や開発コストの低減を実現できる他、データベース」https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport090.pdf
   - ［一次］2026-11-06「 これに対し、MIを活用すれば、開発に必要なリソースが抑えられ、ベンチャー企業等にとって参入余地が広がる可能性があります」https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport090.pdf
-  - ［記事］2026-12-01「化学メーカーなど日本の大手製造業が、人工知能（AI）をはじめとする情報科学の手法を応用し、材料開発の効率を高めるマテリアルズ・インフォマティクス（MI）を加速させている」https://xtech.nikkei.com/atcl/nxt/column/18/02104/062100001/
-  - ［記事］2026-12-01「過去の実験データから機械学習モデルを開発し、材料候補の構造や組成からその機能や特性を予測したり、ある機能や特性を満たす材料の分子構造や組成などを予測したりする」https://xtech.nikkei.com/atcl/nxt/column/18/02104/062100001/
+  - ［記事］2026-12-02「人類が持続的に発展していくには新しい材料の創出が欠かせず、そのためには計算化学やAIをはじめとする計算の力を最大限に使い、発見を加速することが必要だと考えています」https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/
+  - ［記事］2026-12-02「回答者118名のうち、企業の研究開発部門と分析・評価部門に所属する82名（82社）の回答を集計の対象としています（品質管理・生産管理・企画部門や大学・研究機関などの回答は対象外としました）」https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/
+- SNS・note（note・検索結果の抜粋）（2件）：
+  - ［SNS］2026-11-07「マテリアルズインフォマティクスの動向 2026/8/30｜トマかめ Aug 30, 2026 · ベイズ推定では、ときにありえない条件が提示されてくる、という問題があります。人間側で事前情報を与えることで現実的な条件を提示させる。 Geminiが提示してきた問題点は、もし人間側の事前情報が間違っていたら修正できないこと。 私の見解は、ある程度法則が見え始めた開発中期に ...」https://note.com/yh1973/n/n0222fa42e419
+  - ［SNS］2026-11-07「マテリアルズインフォマティクス - 2026-02｜かなめ │ ケミストのDXノ... 化学業界に静かに起きている革命——マテリアルズインフォマティクスという切り札私は化学業界で約20年、材料開発の最前線に携わってきました。これまでに出願した特許も20件を超えます。そんな現場を知る立場として ...」https://note.com/ideal_lemur777/m/m78107f358db2/archive/2026-02
+- 検索結果の抜粋（12件）：
+  - ［記事］2026-11-07「【2026年10月最新】マテリアルズインフォマティクス（MI）とは？導入... — Oct 2, 2026 · マテリアルズインフォマティクス（MI）の定義・メリット・国内外の動向・企業7社の事例を整理し、専門部署がない中小企業がAIで同じ発想を活かす方法まで解説します。」https://genai-ai.co.jp/ai-kanri/blog/materials-informatics/
+  - ［記事］2026-11-07「マテリアルズインフォマティクス関連セミナー | アイアール技術者教育... — マテリアルズインフォマティクス関連セミナー 化学/素材 研究・開発 専門技術・ノウハウ 申込受付中 WEB開催 提携セミナー 開催日 2026 年 12 月 22 日（火） 担当講師 久保 百司 氏」https://engineer-education.com/seminar_tag/seminar_materials-informatics/
+  - ［記事］2026-11-07「MI Conf 2026 -Materials Informatics Conference- — Jul 15, 2026 · MIに特化したカンファレンス、MI Conf 2026の公式サイトです。アカデミア・企業の中から厳選されたMIのトップランナーが一堂に会し、最新の潮流や今後の方向性を紹介します。」https://miconf.mi-6.co.jp/2026
+  - ［記事］2026-11-07「マテリアルズインフォマティクス（MI）の世界市場（2026年～2036年） — May 11, 2026 · マテリアルズインフォマティクス（MI）の世界市場（2026年～2036年） The Global Materials Informatics Market 2026-2036 マテリアル/化学品 発行 Future Markets, Inc. 発行日 2026年05月11日 ページ情報 英文 190 Pages, 31 Tabl」https://www.gii.co.jp/report/fmi1510802-global-materials-informatics-market.html
+  - ［記事］2026-11-07「ビッグテックの設備投資の推移【2026年10月】Microsoft・Google・Amaz... — Oct 18, 2026 · 4社の2026年7〜9月期の設備投資は合計2,019億ドルで、前年同期の約2.08倍です。Microsoft・Google（Alphabet）・Amazon・Metaの設備投資を、決算書の現金ベースで2025年1〜3月期から7四半期並べ、通年見通しの改定履歴とリースを含む数え方の違いを整理します。Amazo」https://aiteller.jp/blog/bigtech-ai-setsubi-toushi-suii
 - SNS・note（X・検索結果の抜粋）（3件）：
   - ［SNS］2026-11-07「おにぎり＠マテリアルズ・インフォマティクス (@mat_info_ai) / X 高分子の物性をAIで予測するWebアプリ「Polymer-ML」を公開しました！ モノマー構造を入力するとガラス転移温度やヤング率等の物性を即座に算出します。3Dモデルの確認も可能です URLは返信欄に載せています！ #マテリアルズインフォマティクス #Python #Streamlit #高分子」https://x.com/mat_info_ai
   - ［SNS］2026-11-07「横山トモヤス｜計算材料科学者 (@yoko_materialDX) / X パナソニック ホールディングス株式会社 シニアリードリサーチャー｜素材×DX（#マテリアルズインフォマティクス ）によるクリーンエネルギー材料の研究開発｜社会人博士課程修了｜計算材料科学、第一原理計算、機械学習｜その他の情報は個人HPへ｜会社の研修がきっかけで始めました ...」https://x.com/yoko_materialDX
@@ -342,12 +359,3 @@
   - ［SNS］2026-12-01「Geminiと選んだ、今注目すべきマテリアルズインフォマティクスの成果はこれ！」https://note.com/yh1973/n/na1fd433d5731
   - ［SNS］2026-12-01「機械学習ポテンシャル自体は先々週の記事で紹介しましたが、これ自体は以前から提唱されており新しい概念ではありません。Geminiと議論した結果、新しいところは」https://note.com/yh1973/n/na1fd433d5731
 - SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
-- 検索結果の抜粋（12件）：
-  - ［記事］2026-11-07「【2026年10月最新】マテリアルズインフォマティクス（MI）とは？導入... — Oct 2, 2026 · マテリアルズインフォマティクス（MI）の定義・メリット・国内外の動向・企業7社の事例を整理し、専門部署がない中小企業がAIで同じ発想を活かす方法まで解説します。」https://genai-ai.co.jp/ai-kanri/blog/materials-informatics/
-  - ［記事］2026-11-07「マテリアルズインフォマティクス関連セミナー | アイアール技術者教育... — マテリアルズインフォマティクス関連セミナー 化学/素材 研究・開発 専門技術・ノウハウ 申込受付中 WEB開催 提携セミナー 開催日 2026 年 12 月 22 日（火） 担当講師 久保 百司 氏」https://engineer-education.com/seminar_tag/seminar_materials-informatics/
-  - ［記事］2026-11-07「MI Conf 2026 -Materials Informatics Conference- — Jul 15, 2026 · MIに特化したカンファレンス、MI Conf 2026の公式サイトです。アカデミア・企業の中から厳選されたMIのトップランナーが一堂に会し、最新の潮流や今後の方向性を紹介します。」https://miconf.mi-6.co.jp/2026
-  - ［記事］2026-11-07「マテリアルズインフォマティクス（MI）の世界市場（2026年～2036年） — May 11, 2026 · マテリアルズインフォマティクス（MI）の世界市場（2026年～2036年） The Global Materials Informatics Market 2026-2036 マテリアル/化学品 発行 Future Markets, Inc. 発行日 2026年05月11日 ページ情報 英文 190 Pages, 31 Tabl」https://www.gii.co.jp/report/fmi1510802-global-materials-informatics-market.html
-  - ［記事］2026-11-07「ビッグテックの設備投資の推移【2026年10月】Microsoft・Google・Amaz... — Oct 18, 2026 · 4社の2026年7〜9月期の設備投資は合計2,019億ドルで、前年同期の約2.08倍です。Microsoft・Google（Alphabet）・Amazon・Metaの設備投資を、決算書の現金ベースで2025年1〜3月期から7四半期並べ、通年見通しの改定履歴とリースを含む数え方の違いを整理します。Amazo」https://aiteller.jp/blog/bigtech-ai-setsubi-toushi-suii
-- SNS・note（note・検索結果の抜粋）（2件）：
-  - ［SNS］2026-11-07「マテリアルズインフォマティクスの動向 2026/8/30｜トマかめ Aug 30, 2026 · ベイズ推定では、ときにありえない条件が提示されてくる、という問題があります。人間側で事前情報を与えることで現実的な条件を提示させる。 Geminiが提示してきた問題点は、もし人間側の事前情報が間違っていたら修正できないこと。 私の見解は、ある程度法則が見え始めた開発中期に ...」https://note.com/yh1973/n/n0222fa42e419
-  - ［SNS］2026-11-07「マテリアルズインフォマティクス - 2026-02｜かなめ │ ケミストのDXノ... 化学業界に静かに起きている革命——マテリアルズインフォマティクスという切り札私は化学業界で約20年、材料開発の最前線に携わってきました。これまでに出願した特許も20件を超えます。そんな現場を知る立場として ...」https://note.com/ideal_lemur777/m/m78107f358db2/archive/2026-02

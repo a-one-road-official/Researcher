@@ -8,9 +8,107 @@
  ],
  "context": "改訂",
  "kind": "market",
- "researched_at": "2026-11-11T05:21:51.533729+00:00",
+ "researched_at": "2026-12-02T07:47:43.396086+00:00",
  "evidence": {
+  "手順・やり方": [
+   {
+    "quote": "such revisions? Many methods have been proposed, as we discuss in the section “Optimal",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Forecasting When Data Revisions Exist.” However, no method appears to solve all the",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "and methodologies and can make improved estimates of the economic activity they are",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "incorporate changes in the base year (for real variables) or changes in methodology.",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "But this is problematic if there have been redefinitions and significant changes in methodology",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "while avoiding methodological changes).",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Stark and Croushore developed a novel method of showing how changes in the data that",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "affect the jumping-off point for forecasts can be visualized—a method known as repeated",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "form our forecasts. The one-step-ahead forecast is",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "We described above the methods by which gove rnment statistical agencies receive their",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "statistical agencies change their methods). For example, for U.K. data, Patterson and Heravi",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "research using such models. Estimation of the model using principal components methods can",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "show that other forecasting methods work better than factor models. In particular, a variety of",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "through enough revisions. But over 30 years ago, Howrey (1978) discussed how to adjust data",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "such methods by Harvey, McKenzie, Blake, and Desai (1983) accounts for data revisions using",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
   "一次情報の探し方": [
+   {
+    "quote": "https://facultystaff.richmond.edu/~dcrousho/docs/realtime_lit.pdf provides many examples.",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "Primary source for Point-in-time data and vintages",
     "url": "https://stochastly.com/learn/point-in-time-data-and-vintages",
@@ -20,10 +118,224 @@
   ],
   "失敗・落とし穴": [
    {
+    "quote": "than first-release data. They also suggest that first-release data are biased estimates of later,",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "revised data, but find it difficult to use that bias to forecast the later, revised data. Patterson",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "use estimated bias and serial correlation in first-release data to predict revisions to consumption",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "bias in first-release data for certain variables, Croushore (forthcoming) suggests that such",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "biased and inefficient. In an example with consumption data, the use of preliminary data led to a",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
     "quote": "Survivorship bias in backtesting",
     "url": "https://stochastly.com/learn/point-in-time-data-and-vintages",
     "pass": 3,
     "first_seen": "2026-11-09"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "and methodologies and can make improved estimates of the economic activity they are",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1990 to 127192 in April 2009 does not mean that the early estimate was only about half of the",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "estimate today, but reflects both additional source data and most importantly a change in the base",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "than first-release data. They also suggest that first-release data are biased estimates of later,",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "use estimated bias and serial correlation in first-release data to predict revisions to consumption",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "effects on the estimated coefficients of a model; and (3) changes in the lag structure of the",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Suppose that all we observe is an estimate of yt provided by a government statistical agency.",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "That agency produces a set of estimates of the data over time, with the data release at date v",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "where the hats (^) denote our estimated coefficients, each of which has a vintage subscript to",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "underscore the fact that the estimate depends on the vintage of the data. But consider a later",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "coefficient estimates matter. Now, if data revisions are small and random, then the differences in",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "estimates or the variables included in equation (6), then forecasts may change substantially.",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "construct their estimates of the data, as discussed initially by Sargent (1989).",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "combines that information with other useful information to produce an optimal estimate of the",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "estimate. In the latter case, the government’s release of the data is such that each data release is",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "second month after the economic activity has occurred. For example, in the United Kingdom, the",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "example of the revisions that occur for a particular quarter, in this case the quarterly growth rate",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Of course, it may be the case that you are forecasting with a model for which short-run",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "example, if you were making a forecast of U.K. expenditure growth in early 1995, you would",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://facultystaff.richmond.edu/~dcrousho/docs/realtime_lit.pdf provides many examples.",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A large branch of the literature shows that if one uses revised data (for example, the last column",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "biased and inefficient. In an example with consumption data, the use of preliminary data led to a",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "true value of the data. In the first case, the government’s release of the data will have the",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "estimate. In the latter case, the government’s release of the data is such that each data release is",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "news to the previously released estimate. We model these polar cases in the following manner:",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In this case, revisions will be correlated with earlier data because the error terms of successive",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "by the same government statistical agency, in some cases), and over time (as government",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "statistical agencies change their methods). For example, for U.K. data, Patterson and Heravi",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "providing rich examples.",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "and Forecasts: A Case Study Based on the Canadian Preliminary National Accounts,” Review of",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    }
   ]
  },
@@ -31,104 +343,154 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/gigathlete_inc/n/n71dd8ab9623d",
+    "url": "https://note.com/kagawatomo/n/ndd5d58104076",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ripe_ixora5107/n/n98a58167ecf6",
+    "url": "https://note.com/kagawatomo/n/n084bef25101c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hidetoshi_h_/n/n406be1439669",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ichi_twnovel/n/n882ed4255064",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hidetoshi_h_/n/n702c4c29025f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/lifestylepro/n/nd926a19d2e0c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data-viz-lab.com/real-time-data-integration",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rhapsody01w/n/n23927ad87544",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/frozen321/n/nffd2cb749f47",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lab.ludashi.com/evaluation/article/59",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://note.com/nyanco_lab/n/n3f29045de2a8",
+    "url": "https://jikken-note.com/eln-reproducibility/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/porters_mktg/n/n34b33a430490",
+    "url": "https://note.com/merci_game/n/n7881051a1c0e",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/okmylife/n/neac9c5d6b94a",
+    "url": "https://swing-data.com/column/data-mismatch-name-variants-duplicates/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kimatta_kotae/n/nf8441329c1cb",
+    "url": "https://udai.c-learning.jp/s/class/index/cn86007726",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kmds.jp/pc_kowaza/03_compare/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://hukuhuku.co.jp/blog/data-fetch-recipes/fetch-27-preliminary-revised",
+    "url": "https://nan.ac/solutions/23743",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ai_soubashi_gin/n/n097532021b7a",
+    "url": "https://bellcurve.jp/statistics/course/18948.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://blog.kurashiq.com/preliminary-vs-final-statistics/",
+    "url": "https://www.tac-school.co.jp/kouza_denken/denken2_bunseki.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://analytics-okinawa.jp/data-analysis/2725/",
+    "url": "https://udai.c-learning.jp/s/class/index/cn35752734",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.esri.cao.go.jp/jp/sna/menu.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.bizstats-dashboard.com/glossary/preliminary-final-estimates/",
+    "url": "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4604",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://apps.apple.com/jp/app/%E7%89%B9%E5%8B%99%E6%A9%9F%E9%96%A2nerv%E9%98%B2%E7%81%BD/id1472338480",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://n-trend.com/trade-stats-preliminary-final/",
+    "url": "https://samegawa.fcs.ed.jp/json/bbses/saveLikeJson/2/4/770",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shohidoko.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://services.connecto-data.com/media/System-Development/a60",
+    "url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/changes-to-the-real-time-data-set",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/dl/maikin-sokukakukeikou.pdf",
+    "url": "https://www.riskinmind.ai/blogs/vintage-analysis-cecl",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.listendata.com/2019/09/credit-risk-vintage-analysis.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://essay.utwente.nl/fileshare/file/61383/MSc_M_Bosman.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://stochastly.com/learn/point-in-time-data-and-vintages",
+    "url": "https://www.frgrisk.com/cecl-the-power-of-vintage-analysis/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://finzdata.com/guides/point-in-time-fundamentals-backtesting",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/routput",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://noetrion.com/articles/economic-data-revisions-python/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.researchgate.net/publication/242254912_Forecasting_with_Real-Time_Data_Vintages",
-    "status": "http_403",
-    "method": "http"
+    "method": "pdf"
    }
   ]
  },
@@ -136,93 +498,113 @@
   {
    "query": "リアルタイムデータ（その時点の版）で過去の数字を比べる実務（速報と確報を系列の中で混ぜない） site:note.com",
    "results": [
-    "https://note.com/gigathlete_inc/n/n71dd8ab9623d",
-    "https://note.com/ripe_ixora5107/n/n98a58167ecf6",
-    "https://note.com/nyanco_lab/n/n3f29045de2a8",
-    "https://note.com/porters_mktg/n/n34b33a430490",
-    "https://note.com/okmylife/n/neac9c5d6b94a",
-    "https://note.com/kimatta_kotae/n/nf8441329c1cb",
-    "https://note.com/fuku_gyo/n/nc55eaed99939"
+    "https://note.com/kagawatomo/n/ndd5d58104076",
+    "https://note.com/kagawatomo/n/n084bef25101c",
+    "https://note.com/hidetoshi_h_/n/n406be1439669",
+    "https://note.com/ichi_twnovel/n/n882ed4255064",
+    "https://note.com/hidetoshi_h_/n/n702c4c29025f",
+    "https://note.com/lifestylepro/n/nd926a19d2e0c",
+    "https://note.com/ichi_twnovel/n/n53b5aa039a0c",
+    "https://note.com/huge_kamaitachi/n/n1e5a455b59b6",
+    "https://note.com/fair_godwit545/n/n9302047d2880",
+    "https://note.com/spider36/n/n252316815741"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "リアルタイムデータ（その時点の版）で過去の数字を比べる実務（速報と確報を系列の中で混ぜない） note",
    "results": [
-    "https://hukuhuku.co.jp/blog/data-fetch-recipes/fetch-27-preliminary-revised",
-    "https://note.com/ai_soubashi_gin/n/n097532021b7a",
-    "https://blog.kurashiq.com/preliminary-vs-final-statistics/",
-    "https://analytics-okinawa.jp/data-analysis/2725/",
-    "https://www.bizstats-dashboard.com/glossary/preliminary-final-estimates/",
-    "https://n-trend.com/trade-stats-preliminary-final/",
-    "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/dl/maikin-sokukakukeikou.pdf"
+    "https://www.youtube.com/watch?v=7nIz4yO2ODA",
+    "https://data-viz-lab.com/real-time-data-integration",
+    "https://note.com/rhapsody01w/n/n23927ad87544",
+    "https://note.com/frozen321/n/nffd2cb749f47",
+    "https://lab.ludashi.com/evaluation/article/59",
+    "https://jikken-note.com/eln-reproducibility/",
+    "https://note.com/merci_game/n/n7881051a1c0e",
+    "https://nan.ac/solutions/23743",
+    "https://www.torikyo.ed.jp/ytogo-e/json/blogs/saveLikeJson/1/6/3745",
+    "https://services.connecto-data.com/media/System-Development/a60"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "リアルタイムデータ（その時点の版）で過去の数字を比べる実務（速報と確報を系列の中で混ぜない） やり方",
    "results": [
+    "https://swing-data.com/column/data-mismatch-name-variants-duplicates/",
+    "https://data-viz-lab.com/real-time-data-integration",
+    "https://udai.c-learning.jp/s/class/index/cn86007726",
+    "https://www.kmds.jp/pc_kowaza/03_compare/",
+    "https://nan.ac/solutions/23743",
+    "https://bellcurve.jp/statistics/course/18948.html",
+    "https://www.tac-school.co.jp/kouza_denken/denken2_bunseki.html",
+    "https://aizumisato.fcs.ed.jp/json/blogs/saveLikeJson/21/49/2344",
     "https://services.connecto-data.com/media/System-Development/a60",
-    "https://hukuhuku.co.jp/blog/data-fetch-recipes/fetch-27-preliminary-revised",
-    "https://blog.kurashiq.com/preliminary-vs-final-statistics/",
-    "https://analytics-okinawa.jp/data-analysis/2725/",
-    "https://www.bizstats-dashboard.com/glossary/preliminary-final-estimates/",
-    "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/dl/maikin-sokukakukeikou.pdf",
-    "https://n-trend.com/trade-stats-preliminary-final/"
+    "https://hukuhuku.co.jp/blog/data-fetch-recipes/fetch-27-preliminary-revised"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "リアルタイムデータ（その時点の版）で過去の数字を比べる実務（速報と確報を系列の中で混ぜない） 事例",
    "results": [
-    "https://services.connecto-data.com/media/System-Development/a60",
-    "https://hukuhuku.co.jp/blog/data-fetch-recipes/fetch-27-preliminary-revised",
-    "https://blog.kurashiq.com/preliminary-vs-final-statistics/",
-    "https://analytics-okinawa.jp/data-analysis/2725/",
-    "https://www.bizstats-dashboard.com/glossary/preliminary-final-estimates/",
-    "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/dl/maikin-sokukakukeikou.pdf",
-    "https://n-trend.com/trade-stats-preliminary-final/"
+    "https://data-viz-lab.com/real-time-data-integration",
+    "https://udai.c-learning.jp/s/class/index/cn35752734",
+    "https://nan.ac/solutions/23743",
+    "https://www.esri.cao.go.jp/jp/sna/menu.html",
+    "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4604",
+    "https://apps.apple.com/jp/app/%E7%89%B9%E5%8B%99%E6%A9%9F%E9%96%A2nerv%E9%98%B2%E7%81%BD/id1472338480",
+    "https://samegawa.fcs.ed.jp/json/bbses/saveLikeJson/2/4/770",
+    "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shohidoko.html",
+    "https://www.stat-search.boj.or.jp/",
+    "https://services.connecto-data.com/media/System-Development/a60"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "real-time data vintage analysis first release versus latest vintage practice",
    "results": [
-    "https://stochastly.com/learn/point-in-time-data-and-vintages",
-    "https://ropensci.org/blog/2026/04/13/reviser/",
-    "https://finzdata.com/guides/point-in-time-fundamentals-backtesting",
-    "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/routput",
-    "https://noetrion.com/articles/economic-data-revisions-python/",
-    "https://www.researchgate.net/publication/242254912_Forecasting_with_Real-Time_Data_Vintages",
-    "https://www.jstor.org/stable/3211700"
+    "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/changes-to-the-real-time-data-set",
+    "https://www.riskinmind.ai/blogs/vintage-analysis-cecl",
+    "https://www.listendata.com/2019/09/credit-risk-vintage-analysis.html",
+    "https://essay.utwente.nl/fileshare/file/61383/MSc_M_Bosman.pdf",
+    "https://www.frgrisk.com/cecl-the-power-of-vintage-analysis/",
+    "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "https://www.wipfli.com/insights/articles/fi-cecl-methodologies",
+    "https://www.experian.com/blogs/insights/vintage-analysis-the-risk-within-the-risk-vintage-101/",
+    "https://svannorden.org/original-vintage-data-sources/",
+    "https://ropensci.org/blog/2026/04/13/reviser/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:note.com リアルタイムデータ（その時点の版）で過去の数字を比べる実務（速報と確報を系列の中で混ぜない）",
    "results": [
-    "https://note.com/gigathlete_inc/n/n71dd8ab9623d",
-    "https://note.com/ripe_ixora5107/n/n98a58167ecf6",
+    "https://note.com/loots/n/na5c737a6aae6",
     "https://note.com/nyanco_lab/n/n3f29045de2a8",
+    "https://note.com/ai_soubashi_gin/n/n097532021b7a",
+    "https://note.com/kind_fowl6682/n/n8cde0930f5a3",
     "https://note.com/porters_mktg/n/n34b33a430490",
-    "https://note.com/okmylife/n/neac9c5d6b94a",
     "https://note.com/fuku_gyo/n/nc55eaed99939",
-    "https://note.com/kimatta_kotae/n/nf8441329c1cb"
+    "https://note.com/hollow14/n/n2388e2bd9a35"
    ],
    "engines": [
     "ddgs:google"
@@ -233,12 +615,12 @@
    "query": "site:x.com リアルタイムデータ（その時点の版）で過去の数字を比べる実務（速報と確報を系列の中で混ぜない）",
    "results": [
     "https://x.com/ncyukio/status/2103054347122995349",
-    "https://x.com/yuyawatase/status/2081070485648101771",
-    "https://x.com/sugimoto_kei/status/2043196796550463952",
     "https://x.com/anosaka_46/status/2094714815780626664",
-    "https://x.com/MeetsDX/status/2106903972066038104",
-    "https://x.com/d_a_s_h_/status/2080085287489970645",
-    "https://x.com/ai_jitan/status/1966978726484418610"
+    "https://help.x.com/ja/managing-your-account/how-to-download-your-x-archive",
+    "https://x.com/yuyawatase/status/2081070485648101771",
+    "https://x.com/googb777/status/2104931743556092100",
+    "https://x.com/quant_turk/status/2124644434914758851",
+    "https://x.com/yuichisatoeco/status/2082256605161136341"
    ],
    "engines": [
     "ddgs:yahoo"
@@ -250,9 +632,9 @@
    "results": [
     "https://jp.linkedin.com/pulse/real-time-vs-historical-data-when-use-each-chidimma-ezeigwe-pmp-mb9wc?tl=ja",
     "https://jp.linkedin.com/pulse/comparing-model-predictions-real-time-data-using-python-rahanjani-5ampc?tl=ja",
+    "https://www.linkedin.com/pulse/ipdインテグレーテッドプロジェクトデリバリーとリアルタイムデータの役割-hayami-nikko-日光-速--yszxe",
     "https://jp.linkedin.com/pulse/leveraging-amazon-redshift-real-time-data-analytics-hite-cissp-vrpze?tl=ja",
-    "https://jp.linkedin.com/pulse/how-real-time-data-analytics-can-boost-business-magdy-m-sc-pmp-bh48f?tl=ja",
-    "https://jp.linkedin.com/pulse/real-time-data-extraction-building-live-dashboards-applications-gegqe?tl=ja",
+    "https://jp.linkedin.com/pulse/ai-fly-real-time-data-streaming-from-apache-kafka-live-gautam-goswami-kuy5c?tl=ja",
     "https://jp.linkedin.com/pulse/how-enterprises-use-databricks-real-time-data-insights-uswcf?tl=ja",
     "https://jp.linkedin.com/pulse/scalable-balance-tracking-custodians-better-alternative-node-based-wiyuc?tl=ja"
    ],
@@ -264,13 +646,13 @@
   {
    "query": "site:facebook.com リアルタイムデータ（その時点の版）で過去の数字を比べる実務（速報と確報を系列の中で混ぜない）",
    "results": [
-    "https://www.facebook.com/17841453237443689/videos/829202422485750/",
-    "https://www.facebook.com/BIPROGY/videos/同じ売上データなのに数字が合わない原因はデータの意味や算出ルールの違いかもデータ活用で押さえたいポイントを解説ホワイトペーパーはこちらhttpsformbipr/2031634644162769/",
-    "https://www.facebook.com/aika.ike/videos/その過去最高県民の暮らしに届いてますか大切なのは数字が良くなったかだけではなく-県民の暮らしは本当に良くなったのか過去最高や改善の背景を県の資料をもとに検証しま/2054571305146359/",
     "https://www.facebook.com/imakarasuugaku/videos/時系列データとは時系列データとは特定の対象を複数地点にわたって観察したデータです例えばある企業の売上を2010年から2020年まで並べたようなデータです時系列デ/693265602106958/",
-    "https://www.facebook.com/sratohokuinc/videos/いまさら聞けない数字の見える化番外編ダイジェスト版/539061076252108/",
+    "https://www.facebook.com/aika.ike/videos/その過去最高県民の暮らしに届いてますか大切なのは数字が良くなったかだけではなく-県民の暮らしは本当に良くなったのか過去最高や改善の背景を県の資料をもとに検証しま/2054571305146359/",
+    "https://www.facebook.com/sorabatake.telstar/posts/2つの時点の差分を衛星データから抽出チャレンジabeja社による差分抽出アルゴリズムhttpssorabatakejp13207衛星データプラットフォームtel/5053483034677380/",
     "https://www.facebook.com/abashiri.kondo/photos/数字は正直だ2025年実施の国勢調査の結果速報値が公表されたので気になって調べてみたところ案の定だった過去30年の国勢調査を5年ごとに比較すると直近の佐賀県武雄/27378525575118302/",
-    "https://www.facebook.com/DagikEarth/videos/新たに過去の天気図コンテンツを公開しましたウェブ版-赤外線雲画像と天気図httpdagikorgdatatenkizudow_cloudshtml2001年から/735433467125281/"
+    "https://www.facebook.com/kagakujyoho/photos/12月刊行まるっと解説-pythonケモインフォマティクス-データ収集から予測生成まで難しい数式は避けつつ手を動かしながら実務で使えるケモインフォマティクスの基/1433858272078786/",
+    "https://www.facebook.com/DagikEarth/videos/新たに過去の天気図コンテンツを公開しましたウェブ版-赤外線雲画像と天気図httpdagikorgdatatenkizudow_cloudshtml2001年から/735433467125281/",
+    "https://www.facebook.com/nara.colleges.recurrent/videos/1021開催-全4回-会場参加あり/1807103730482467/"
    ],
    "engines": [
     "ddgs:google"
@@ -280,48 +662,383 @@
   {
    "query": "リアルタイムデータ（その時点の版）で過去の数字を比べる実務（速報と確報を系列の中で混ぜない） note 社長",
    "results": [
-    "https://hukuhuku.co.jp/blog/data-fetch-recipes/fetch-27-preliminary-revised",
-    "https://note.com/nyanco_lab/n/n3f29045de2a8",
-    "https://blog.kurashiq.com/preliminary-vs-final-statistics/",
-    "https://note.com/ai_soubashi_gin/n/n097532021b7a",
-    "https://analytics-okinawa.jp/data-analysis/2725/",
-    "https://www.bizstats-dashboard.com/glossary/preliminary-final-estimates/",
-    "https://n-trend.com/trade-stats-preliminary-final/"
+    "https://www.youtube.com/watch?v=7nIz4yO2ODA",
+    "https://note.com/rhapsody01w/n/n23927ad87544",
+    "https://data-viz-lab.com/real-time-data-integration",
+    "https://note.com/yakanhenshu/n/n80ab701a89fb",
+    "https://note.com/pokemimi/n/nc4b6cfd25f67",
+    "https://note.com/inobe_raku/n/n273c776f2a64",
+    "https://it-trend.jp/api/article/cms/34-15648/contents",
+    "https://bioanalysisforum.jp/images/2024_15thJBFS/D2-A3-01_JBF15_Tadahiro_Yoshiyama.pdf",
+    "https://note.com/tag/%E7%B5%B1%E8%A8%88",
+    "https://services.connecto-data.com/media/System-Development/a60"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "リアルタイムデータ（その時点の版）で過去の数字を比べる実務（速報と確報を系列の中で混ぜない） X 投稿",
    "results": [
+    "https://nan.ac/solutions/23743",
+    "https://support.yahoo-net.jp/SccRealtime/s/article/H000007994",
+    "https://www.esri.cao.go.jp/jp/sna/menu.html",
+    "https://apps.apple.com/jp/app/%E7%89%B9%E5%8B%99%E6%A9%9F%E9%96%A2nerv%E9%98%B2%E7%81%BD/id1472338480",
+    "https://x.com/docomo",
+    "https://note.com/fugusaka/n/ndf6d0333b2ac",
+    "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4604",
+    "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shohidoko.html",
     "https://services.connecto-data.com/media/System-Development/a60",
-    "https://hukuhuku.co.jp/blog/data-fetch-recipes/fetch-27-preliminary-revised",
-    "https://blog.kurashiq.com/preliminary-vs-final-statistics/",
-    "https://analytics-okinawa.jp/data-analysis/2725/",
-    "https://www.bizstats-dashboard.com/glossary/preliminary-final-estimates/",
-    "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/dl/maikin-sokukakukeikou.pdf",
-    "https://n-trend.com/trade-stats-preliminary-final/"
+    "https://hukuhuku.co.jp/blog/data-fetch-recipes/fetch-27-preliminary-revised"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "real-time data vintage analysis first release versus latest vintage practice site:linkedin.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.linkedin.com/posts/niketa-agarwal-frm-72803aa_creditrisk-riskmanagement-portfoliomanagement-activity-7467109969465733120-sibZ",
+    "https://hk.linkedin.com/in/kevin-chim-223316216",
+    "https://www.linkedin.com/posts/prateek964_creditrisk-datascience-riskmanagement-activity-7508036270472867840-CMuL",
+    "https://www.linkedin.com/top-content/finance/credit-risk-evaluation/how-to-assess-retail-loan-risk-in-banks/",
+    "https://www.linkedin.com/posts/amit-yadav-804ab1252_ttc-pd-vs-pit-pd-activity-7382340791572226048-ISOH",
+    "https://www.linkedin.com/posts/vintage-investment-partners_%D7%A4%D7%A8%D7%A7-%D7%91%D7%95%D7%A0%D7%95%D7%A1-%D7%9E%D7%A9%D7%91%D7%A8-%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA-%D7%90%D7%95-%D7%94%D7%96%D7%93%D7%9E%D7%A0%D7%95%D7%AA-%D7%97%D7%93%D7%A9%D7%94-%D7%9E%D7%91%D7%98-activity-7387129332177117184-wGbM",
+    "https://www.linkedin.com/pulse/credit-risk-scorecard-monitoring-tracking-shailendra",
+    "https://www.linkedin.com/in/august-wagner",
+    "https://www.linkedin.com/posts/suhail-bashir_creditrisk-probabilityofdefault-ttcvspit-activity-7378803936117522432-YayC",
+    "https://www.linkedin.com/posts/creditvigil_creditrisk-digitallending-modelmonitoring-activity-7440805015956574209-FM0Y"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   }
  ],
- "missing": {
-  "手順・やり方": "記載なし（読んだ20頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ20頁・検索12回）",
-  "実例": "記載なし（読んだ20頁・検索12回）"
+ "missing": {},
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "such revisions? Many methods have been proposed, as we discuss in the section “Optimal",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Forecasting When Data Revisions Exist.” However, no method appears to solve all the",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "and methodologies and can make improved estimates of the economic activity they are",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "incorporate changes in the base year (for real variables) or changes in methodology.",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "But this is problematic if there have been redefinitions and significant changes in methodology",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "while avoiding methodological changes).",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Stark and Croushore developed a novel method of showing how changes in the data that",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "affect the jumping-off point for forecasts can be visualized—a method known as repeated",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "form our forecasts. The one-step-ahead forecast is",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "We described above the methods by which gove rnment statistical agencies receive their",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "statistical agencies change their methods). For example, for U.K. data, Patterson and Heravi",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "research using such models. Estimation of the model using principal components methods can",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "show that other forecasting methods work better than factor models. In particular, a variety of",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "through enough revisions. But over 30 years ago, Howrey (1978) discussed how to adjust data",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "such methods by Harvey, McKenzie, Blake, and Desai (1983) accounts for data revisions using",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "https://facultystaff.richmond.edu/~dcrousho/docs/realtime_lit.pdf provides many examples.",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "than first-release data. They also suggest that first-release data are biased estimates of later,",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "revised data, but find it difficult to use that bias to forecast the later, revised data. Patterson",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "use estimated bias and serial correlation in first-release data to predict revisions to consumption",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "bias in first-release data for certain variables, Croushore (forthcoming) suggests that such",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "biased and inefficient. In an example with consumption data, the use of preliminary data led to a",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "and methodologies and can make improved estimates of the economic activity they are",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1990 to 127192 in April 2009 does not mean that the early estimate was only about half of the",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "estimate today, but reflects both additional source data and most importantly a change in the base",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "than first-release data. They also suggest that first-release data are biased estimates of later,",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "use estimated bias and serial correlation in first-release data to predict revisions to consumption",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "effects on the estimated coefficients of a model; and (3) changes in the lag structure of the",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Suppose that all we observe is an estimate of yt provided by a government statistical agency.",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "That agency produces a set of estimates of the data over time, with the data release at date v",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "where the hats (^) denote our estimated coefficients, each of which has a vintage subscript to",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "underscore the fact that the estimate depends on the vintage of the data. But consider a later",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "coefficient estimates matter. Now, if data revisions are small and random, then the differences in",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "estimates or the variables included in equation (6), then forecasts may change substantially.",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "construct their estimates of the data, as discussed initially by Sargent (1989).",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "combines that information with other useful information to produce an optimal estimate of the",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "estimate. In the latter case, the government’s release of the data is such that each data release is",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "second month after the economic activity has occurred. For example, in the United Kingdom, the",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "example of the revisions that occur for a particular quarter, in this case the quarterly growth rate",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Of course, it may be the case that you are forecasting with a model for which short-run",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "example, if you were making a forecast of U.K. expenditure growth in early 1995, you would",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://facultystaff.richmond.edu/~dcrousho/docs/realtime_lit.pdf provides many examples.",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A large branch of the literature shows that if one uses revised data (for example, the last column",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "biased and inefficient. In an example with consumption data, the use of preliminary data led to a",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "true value of the data. In the first case, the government’s release of the data will have the",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "estimate. In the latter case, the government’s release of the data is such that each data release is",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "news to the previously released estimate. We model these polar cases in the following manner:",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In this case, revisions will be correlated with earlier data because the error terms of successive",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "by the same government statistical agency, in some cases), and over time (as government",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "statistical agencies change their methods). For example, for U.K. data, Patterson and Heravi",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "providing rich examples.",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "and Forecasts: A Case Study Based on the Canadian Preliminary National Accounts,” Review of",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
  },
- "new_this_run": {},
- "runs": 12,
+ "runs": 13,
  "first_researched_at": "2026-11-06T18:51:06.655138+00:00"
 }

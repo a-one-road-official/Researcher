@@ -4,7 +4,7 @@
   "nCore"
  ],
  "context": "製造業の採用支援（地方）",
- "researched_at": "2026-12-01T22:20:54.752556+00:00",
+ "researched_at": "2026-12-02T08:25:52.080896+00:00",
  "official_url": "https://ncore.co.jp/",
  "identified_by": "given",
  "profile": {
@@ -98,375 +98,154 @@
   ]
  },
  "evidence": {
-  "売上・規模": [
+  "検索結果の抜粋": [
    {
-    "quote": "なお、 合併後の社名は株式会社BPORTUS（ビーポータス） （代表取締役 ： 田中 一基、 以下 「BPORTUS」）",
-    "url": "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
+    "quote": "Ncore Ventures - スピーダ スタートアップ情報リサーチ — Ncore Ventures - スピーダ スタートアップ情報リサーチ スピーダ スタートアップ情報リサーチ https://initial.inc > investors",
+    "url": "https://initial.inc/investors/V12791",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "N CORE 株式会社（東京都）の会社概要・役員 | Compalyze — N CORE 株式会社（東京都）の会社概要・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索",
+    "url": "https://compalyze.co.jp/company/6010401141626",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "累計受講者5000名超！品質事故や業務トラブル再発防止の鉄板講座",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "quote": "nCore : Revenue, Competitors, Alternatives - Growjo — nCore : Revenue, Competitors, Alternatives - Growjo Growjo https://growjo.com > company > nCore",
+    "url": "https://growjo.com/company/nCore",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "ゆうちょ銀が勘定系をオープン化へ、2574億円でNTTデータが落札",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "空港工事で排水管の深さ勝手に変更、照明基礎も不備 五洋建設など指名停止",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "次回のコメントで使用するためブラウザーに自分の名前、メールアドレス、サイトを保存する",
-    "url": "https://tikatetu.com/audio/hypex-ncore-list/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "中年期の終わりから本当の退職時期が近づくまで、あるいは老齢になるまでの間に、まだ名づけられていない人生の新たな段階を発見し、我々はそれを目の当たりにしているのです",
-    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "しかし、この「無名の段階」が姿を顕しつつあります「アメリカ心理学会」の創設者であり、アメリカで最初の心理学博士号を取得したグランヴィル・スタンレー・ホール氏は、1904年、1906年に「青年期(Adolescence)」や「若者(Youth)」についての著書を発表しました",
-    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "命名はされていませんが、何千万人もの人々が、この独自の視点と膨大な経験をもってこの期間になだれこんでいます",
-    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "私たちは、ジミー・カーター元大統領に代表されるように、情熱と目的が交差する人生の第2幕を開けた多くの著名人から刺激を受けました",
-    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "このように経験を重ねて成功するタイプを「実験家肌の天才」とガレンソン氏は名付けました",
-    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "名古屋市中区丸の内3丁目23番20号",
+    "quote": "NCore 株式会社の会社情報 - 官報決算データベース — NCore 株式会社の会社情報 - 官報決算データベース 官報決算データベース https://catr.jp > companies",
     "url": "https://catr.jp/companies/1a1ef/64747",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "名古屋市西区牛島町6番1号",
-    "url": "https://catr.jp/companies/1a1ef/64747",
+    "quote": "料金 プラン・ご依頼の流れ - ノンコア — 料金 プラン・ご依頼の流れ - ノンコア ノンコア https://noncore.jp > plan",
+    "url": "https://noncore.jp/plan/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "NCore株式会社の商号または名称変更履歴",
-    "url": "https://catr.jp/companies/1a1ef/64747",
+    "quote": "料金 システム｜名古屋で絶対外さないメンズエステ ... — 料金 システム｜名古屋で絶対外さないメンズエステ ... encore-nagoya.com https://encore-nagoya.com > system",
+    "url": "https://encore-nagoya.com/system.php",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "修理技師のブラックリストが暴く：今すぐ買うべきではない有名アンプの残酷な真実",
-    "url": "https://www.youtube.com/watch?v=jolM7o-p3Kk&vl=ja",
+    "quote": "Encore Container（ アンコール コンテナ）がグリーンビル郡に ... — Encore Container（ アンコール コンテナ）がグリーンビル郡に ... South Carolina Department of Commerce https://www.sccommerce.com > newsroom > encore-conta...",
+    "url": "https://www.sccommerce.com/ja/newsroom/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "【須田慎一郎×高橋洋一】やっぱりこの自民党造反議員４名はやっぱり処分されると思う",
-    "url": "https://www.youtube.com/watch?v=jolM7o-p3Kk&vl=ja",
+    "quote": "ノルウェージャン アンコール Cruise Itineraries | NCL — ノルウェージャン アンコール Cruise Itineraries | NCL Norwegian Cruise Line https://www.ncl.com > vacations > ships=ENCORE",
+    "url": "https://www.ncl.com/jp/ja/vacations?ships=ENCORE",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-11-11"
    },
    {
-    "quote": "※12月末までの期間限定※【名車再生S2】スズキSJ410 [Full] / 名車再生！クラシックカー・ディーラーズ シーズン2 EP5-6【吹替】＜2004年制作＞",
-    "url": "https://www.youtube.com/watch?v=jolM7o-p3Kk&vl=ja",
+    "quote": "Testing the capabilities of Ncore , the world's ... - YouTube — Testing the capabilities of Ncore , the world's ... - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=WxvCloXj-eA&vl=ja",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-11-10"
    },
    {
-    "quote": "名車再生!公式チャンネル【ディスカバリーチャンネル】",
-    "url": "https://www.youtube.com/watch?v=jolM7o-p3Kk&vl=ja",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "390万ドルの投資により、89名の新規雇用が創出される見込みです",
+    "quote": "Encore Container（ アンコール コンテナ）がグリーンビル郡に ... — Encore Container（ アンコール コンテナ）がグリーンビル郡に ... South Carolina Department of Commerce https://www.sccommerce.com > niyusurumu > encore-con...",
     "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "新しい企業が事業拠点としてSouth Carolinaを選ぶのを見るのは、常に喜ばしいことです",
-    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「Encore Container（アンコール・コンテナ）がグリーンビルで初期事業を展開し、390万ドルの投資と89名の新規雇用を創出するという決断を祝します」とNikki Haley（ニッキー・ヘイリー）州知事は述べました",
-    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "また、商務省は2010年初頭以来、リサイクル関連部門において4億3千万ドル以上の資本投資と1,000名以上の新規雇用を誘致しています",
-    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「起業家精神は我々の経済の重要な一部であり、アンコールコンテナがSouth Carolina（サウスカロライナ）に拠点を構えることを大変嬉しく思います",
-    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "以前、オドム氏はグリーンビルに拠点を置くInnovative Container（イノベーティブ・コンテナ）の創設者兼CEOを5年間務めており、Encore Container（アンコール・コンテナ）と類似した事業を展開していました",
-    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "三和ホールディングス 27年3月期の利益予想を下方修正、売上高予想は据え置き",
+    "quote": "ワイヤレスゲート 米国 nCore 社へ 出資 を決定 - 財経新聞 — ワイヤレスゲート 米国 nCore 社へ 出資 を決定 - 財経新聞 財経新聞 https://www.zaikei.co.jp > article",
     "url": "https://www.zaikei.co.jp/article/20151019/274515.html",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "三和ホールディングス 上限100億円・371万株の自己株式取得を決議",
-    "url": "https://www.zaikei.co.jp/article/20151019/274515.html",
+    "quote": "NCore 株式会社の情報 - 官報決算データベース — NCore 株式会社の情報 - 官報決算データベース 官報決算データベース https://catr.jp > companies",
+    "url": "https://catr.jp/companies/1a1ef/64747",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "50万円を50億円に増やした 投資家の父から娘への教え",
-    "url": "https://www.zaikei.co.jp/article/20151019/274515.html",
+    "quote": "USENの音楽情報サイト「encore（ アンコール ）」 - X — USENの音楽情報サイト「encore（ アンコール ）」 - X X https://x.com > @encore_inf",
+    "url": "https://x.com/encore_inf/status/2116002171653444069",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "商品名：NEC VS-N VK11CS-N CPU：インテル Core ｍ5-6Y54 （ 1.1GHz）／メモリ：8GB／容量：SSD256GB OS：Windows 11 Pro（64bit)orWindows 10 Pro（64...",
+    "quote": "合同会社 NCORE 東日本｜法人番号 4070003005622 — 合同会社 NCORE 東日本｜法人番号 4070003005622 法律人 LawPlayer https://lawplayer.com > 日本法令検索 > 法人情報",
+    "url": "https://lawplayer.com/jp/company/4070003005622",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "墨田区産業共創施設 SUMIDA INNOVATION CORE — 墨田区産業共創施設 SUMIDA INNOVATION CORE sic-sumida.net https://sic-sumida.net",
+    "url": "https://sic-sumida.net/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "最強の Ncore パワーアンプ - Innocent Key — 最強の Ncore パワーアンプ - Innocent Key Innocent Key http://innocent-key.com > wordpress",
+    "url": "http://innocent-key.com/wordpress/?page_id=1208",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "高音質D級アンプ Ncore ! その低ひずみ率の秘密 ... - YouTube — 高音質D級アンプ Ncore ! その低ひずみ率の秘密 ... - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=3tS8eIsPzro",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "子会社「株式会社Colorful Palette ENCORE 」 設立 のお知らせ — 子会社「株式会社Colorful Palette ENCORE 」 設立 のお知らせ 株式会社Colorful Palette https://colorfulpalette.co.jp > topics > post-",
+    "url": "https://colorfulpalette.co.jp/topics/post-/17/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "コンパクトな筐体にハイパワーのHypex社製 Ncore モジュール ... — コンパクトな筐体にハイパワーのHypex社製 Ncore モジュール ... TEAC https://teac.jp > support > news",
+    "url": "https://teac.jp/jp/support/news/5937",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "NCore 株式会社の東京都・コンサルの会社概要【2026年時点】 — NCore 株式会社の東京都・コンサルの会社概要【2026年時点】 SalesNow https://salesnow.jp > トップ > 都道府県 > 東京都",
+    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社N CORE - 全国企業データベース — 株式会社N CORE - 全国企業データベース 全国企業データベース https://companydata.tsujigawa.com > company2",
+    "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
+    "pass": 3
+   },
+   {
+    "quote": "N CORE 株式会社の求人・採用と企業情報 - HelloBoss — N CORE 株式会社の求人・採用と企業情報 - HelloBoss HelloBoss https://helloboss.com > corp",
+    "url": "https://helloboss.com/corp/6010401141626",
+    "pass": 3
+   },
+   {
+    "quote": "「 ncore 」の人気商品一覧・価格比較 — 「 ncore 」の人気商品一覧・価格比較 価格.com https://search.kakaku.com > ncore",
     "url": "https://search.kakaku.com/ncore/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "富士通、Uvanceの軸足を汎用型から業種特化AIへ 5年で売上2.4倍目指す",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "大人2名 · 子供0名 · 1部屋",
-    "url": "https://www.booking.com/hotel/us/encore-las-vegas.ja.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "オンキヨーはなぜ破産した？日本の名門オーディオメーカーの末路",
-    "url": "https://www.youtube.com/watch?v=jolM7o-p3Kk&vl=ja",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "合併は2023年7月1日の予定で、合併後の社名は「BPORTUS（ビーポータス）」とする",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
     "pass": 3
    },
    {
-    "quote": "パナソニック、禁止した生成AIに33万人分の個人情報 従業員の家族も",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "quote": "LEncore会員（エル アンコール ） - ローチケ — LEncore会員（エル アンコール ） - ローチケ ローチケ https://l-tike.com > 先行発売・会員について",
+    "url": "https://l-tike.com/member/lencore/",
     "pass": 3
    },
    {
-    "quote": "S/4HANA切り替えで大混乱、TOYO TIREは42億円の減益要因 穴は「周辺連携」",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
-    "pass": 3
-   },
-   {
-    "quote": "ヤンマー建機、図面検索の「品番か品名しばり」を解消し情報利用を拡大",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
-    "pass": 3
-   },
-   {
-    "quote": "防災庁が発足、初日に「緊急要請」発表へ 27年度概算要求は652億円",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
-    "pass": 3
-   },
-   {
-    "quote": "なお、 合併後の社名は株式会社BPORTUS（ビーポータス） （代表取締役 ： 田中 一基、 以下 「BPORTUS」）",
-    "url": "https://www.smbc.co.jp/news/pdf/j20230518_01.pdf",
-    "pass": 3
-   },
-   {
-    "quote": "能力を持った従業員を登用してまいります",
-    "url": "https://www.smbc.co.jp/news/pdf/j20230518_01.pdf",
-    "pass": 3
-   },
-   {
-    "quote": "売上レンジ (推定)",
-    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
-    "pass": 3
-   },
-   {
-    "quote": "国内にある売上1億円未満の企業リスト",
-    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
-    "pass": 3
-   },
-   {
-    "quote": "合資会社/合名会社",
-    "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
-    "pass": 3
-   },
-   {
-    "quote": "氏名又は名称",
-    "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
-    "pass": 3
-   },
-   {
-    "quote": "匿名の閲覧傾向をもとにした関連企業です",
-    "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
-    "pass": 3
-   },
-   {
-    "quote": "【女子高生ミスコン2026】ファイナリスト15名が決定…",
-    "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
-    "pass": 3
-   },
-   {
-    "quote": "angela『スタチャまみれ？！』インタビュー――世代を超えて受け継がれるスタチャ名作アニメソングたちをカヴァー！",
-    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
-    "pass": 3
-   },
-   {
-    "quote": "なに「なには、“財務担当専務”という役職で“財布をゆるめる！”担当です！ 仕事内容は財務担当の役職名の通り、ファンの皆さんが思わず財布の紐をゆるめてしまうような活動を提案していくことがミッションです！ 私自身は、以前から財布の紐がゆるくて（笑）",
-    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
-    "pass": 3
-   }
-  ],
-  "売り方": [
-   {
-    "quote": "12/8(火)開催「なぜなぜ分析」演習付きセミナー実践編",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "国内代理店（ナスペック）でも発売されるようです",
+    "quote": "Hypex nCore 搭載のデジタルアンプ一覧 - ちかてつ.com — Hypex nCore 搭載のデジタルアンプ一覧 - ちかてつ.com tikatetu.com https://tikatetu.com > audio > hypex-ncore-list",
     "url": "https://tikatetu.com/audio/hypex-ncore-list/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "同社はリコンディショニング工程で発生するプラスチック廃材を新しいドラム缶の製造に再利用し、スチール廃材は鉄鋼リサイクル会社との提携によりリサイクルしています",
-    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "新たに追加される職種には、設備オペレーター、熟練メンテナンス職、カスタマーサポート、未経験労働職に加え、組織の成長をサポートするための営業、経理、事務職が含まれます",
-    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "TEACスペシャルインタビュー！続いてはステレオプリメインアンプの「AX-505」をご紹介いたします！",
-    "url": "https://www.youtube.com/watch?v=jolM7o-p3Kk&vl=ja",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "芋づる式に建設資格の不正取得発覚、技術者の要件満たさず営業停止",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "CS8923 日本正規代理店製品 保証2年 専用にカスタムされた120mmオールインワン水冷CPUクーラーを搭載し、Core i9やRyzen 9などのハイエンドプロセッサを使用することができるほか、AMD AM4 や Intel L...",
-    "url": "https://search.kakaku.com/ncore/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Booking.com旅行代理店専用ツール",
-    "url": "https://www.booking.com/hotel/us/encore-las-vegas.ja.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "お薦めセミナー",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
     "pass": 3
    },
    {
-    "quote": "従来手法との違いとメリットを完全理解したうで7つの工程に分けて進め方をマスター！AIをフル活用する「仕様駆動開発」の手法を演習豊富なこのセミナーで体得しませんか",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
-    "pass": 3
-   },
-   {
-    "quote": "金融機関用システム開発事業",
-    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
-    "pass": 3
-   },
-   {
-    "quote": "金融機関向けアドバイザリー事業",
-    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
-    "pass": 3
-   },
-   {
-    "quote": "同じ業界の主要企業や営業リスト候補を確認できます",
-    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
-    "pass": 3
-   },
-   {
-    "quote": "金融機関用システム開発事業を営む会社一覧",
-    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
-    "pass": 3
-   },
-   {
-    "quote": "金融機関用システム開発事業の企業一覧",
-    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
-    "pass": 3
-   },
-   {
-    "quote": "NCore株式会社には金融機関用システム開発事業、金融機関向けアドバイザリー事業などの事業タグが紐づいています",
-    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
-    "pass": 3
-   },
-   {
-    "quote": "営業ナレッジ",
-    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
-    "pass": 3
-   },
-   {
-    "quote": "おまかせMEO、世界に店舗の魅力を発信する紹介メディ…",
-    "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
-    "pass": 3
-   },
-   {
-    "quote": "AUDIOPHONICSはフランスのショップで、日本には代理店なんてもちろん存在しないので個人で輸入する必要があります",
-    "url": "https://note.com/skatebass0314/n/n978afebd2baf",
-    "pass": 3
-   },
-   {
-    "quote": "ここで、特に教育について紹介したいことがあります",
-    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E-2/",
-    "pass": 3
-   },
-   {
-    "quote": "Ncore 100 MAX｜Cooler Master｜株式会社アユート PCパーツ・VR・オーディオ等周辺機器 総合代理店",
-    "url": "https://note.com/magotoras/n/n8b7a02934a22",
+    "quote": "USENの音楽情報サイト「encore（ アンコール ）」 - X — USENの音楽情報サイト「encore（ アンコール ）」 - X X https://x.com > @encore_inf",
+    "url": "https://x.com/encore_inf/status/2116863008752488805",
     "pass": 3
    }
   ],
@@ -947,151 +726,724 @@
     "pass": 3
    }
   ],
-  "株主構成": [
+  "売り方": [
    {
-    "quote": "SMBC グループ・NEC グループ子会社の会社合併について",
-    "url": "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "株主構成 株式会社三井住友フィナンシャルグループ 64%",
-    "url": "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "株主構成 日本電気株式会社 51%",
-    "url": "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "株主構成 株式会社三井住友フィナンシャルグループ 51%",
-    "url": "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "旭化成ホームズが森組にTOB、完全子会社化で施工力確保 不動産開発強化",
+    "quote": "12/8(火)開催「なぜなぜ分析」演習付きセミナー実践編",
     "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "株式会社BPORTUSの子会社・関連会社一覧",
+    "quote": "国内代理店（ナスペック）でも発売されるようです",
+    "url": "https://tikatetu.com/audio/hypex-ncore-list/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "同社はリコンディショニング工程で発生するプラスチック廃材を新しいドラム缶の製造に再利用し、スチール廃材は鉄鋼リサイクル会社との提携によりリサイクルしています",
+    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "新たに追加される職種には、設備オペレーター、熟練メンテナンス職、カスタマーサポート、未経験労働職に加え、組織の成長をサポートするための営業、経理、事務職が含まれます",
+    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "TEACスペシャルインタビュー！続いてはステレオプリメインアンプの「AX-505」をご紹介いたします！",
+    "url": "https://www.youtube.com/watch?v=jolM7o-p3Kk&vl=ja",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "芋づる式に建設資格の不正取得発覚、技術者の要件満たさず営業停止",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "CS8923 日本正規代理店製品 保証2年 専用にカスタムされた120mmオールインワン水冷CPUクーラーを搭載し、Core i9やRyzen 9などのハイエンドプロセッサを使用することができるほか、AMD AM4 や Intel L...",
+    "url": "https://search.kakaku.com/ncore/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Booking.com旅行代理店専用ツール",
+    "url": "https://www.booking.com/hotel/us/encore-las-vegas.ja.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "お薦めセミナー",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "pass": 3
+   },
+   {
+    "quote": "従来手法との違いとメリットを完全理解したうで7つの工程に分けて進め方をマスター！AIをフル活用する「仕様駆動開発」の手法を演習豊富なこのセミナーで体得しませんか",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "pass": 3
+   },
+   {
+    "quote": "金融機関用システム開発事業",
+    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
+    "pass": 3
+   },
+   {
+    "quote": "金融機関向けアドバイザリー事業",
+    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
+    "pass": 3
+   },
+   {
+    "quote": "同じ業界の主要企業や営業リスト候補を確認できます",
+    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
+    "pass": 3
+   },
+   {
+    "quote": "金融機関用システム開発事業を営む会社一覧",
+    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
+    "pass": 3
+   },
+   {
+    "quote": "金融機関用システム開発事業の企業一覧",
+    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
+    "pass": 3
+   },
+   {
+    "quote": "NCore株式会社には金融機関用システム開発事業、金融機関向けアドバイザリー事業などの事業タグが紐づいています",
+    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
+    "pass": 3
+   },
+   {
+    "quote": "営業ナレッジ",
+    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
+    "pass": 3
+   },
+   {
+    "quote": "おまかせMEO、世界に店舗の魅力を発信する紹介メディ…",
+    "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
+    "pass": 3
+   },
+   {
+    "quote": "AUDIOPHONICSはフランスのショップで、日本には代理店なんてもちろん存在しないので個人で輸入する必要があります",
+    "url": "https://note.com/skatebass0314/n/n978afebd2baf",
+    "pass": 3
+   },
+   {
+    "quote": "ここで、特に教育について紹介したいことがあります",
+    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Ncore 100 MAX｜Cooler Master｜株式会社アユート PCパーツ・VR・オーディオ等周辺機器 総合代理店",
+    "url": "https://note.com/magotoras/n/n8b7a02934a22",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Coco- ncore Remember Me｜たこぴ - note Coco- ncore Remember Me｜たこぴ - note note https://note.com > 映画・ドラマ > 映画",
+    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Ncore 100 MAX へ思いを馳せる｜N2さいとうさん - note Ncore 100 MAX へ思いを馳せる｜N2さいとうさん - note note https://note.com > コンピュータ・IT > パソコン・周辺機器",
+    "url": "https://note.com/magotoras/n/n8b7a02934a22",
+    "pass": 3
+   }
+  ],
+  "採用・人数": [
+   {
+    "quote": "1級建築士が「採用したい」建材・設備メーカー、全30部門最新ランキング",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "採用したい建材・設備メーカーランキング2026 from 日経アーキテクチュア",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "パワーアンプ部には、オランダHypex社製NcoreにTEACによる音質チューニングを施した専用設計のモジュールを採用",
+    "url": "https://teac.jp/jp/support/news/5937",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "専用チューニングを施したHypex社製Ncoreパワーモジュール採用",
+    "url": "https://teac.jp/jp/support/news/5937",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "大容量トロイダルコア電源トランス、およびショットキーバリアダイオード採用の電源部",
+    "url": "https://teac.jp/jp/support/news/5937",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "設置が容易な3点支持ピンポイントフット採用（特許第4075477号、特許第3778108号）",
+    "url": "https://teac.jp/jp/support/news/5937",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "同社は、グリーンビルのオーガスタロード7021番地にある約7,400平方メートルの既存施設で事業を確立し、すでに採用、設備設置、立ち上げプロセスを開始しています",
+    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "浦安市が「さくらのクラウド」採用、ガバメントクラウド移行で自治体初",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Cooler Master Ncore 100 MAX Bronze Ediition オープンフレームデザイン採用 120mm水冷クーラー・850W SFX電源・PCIe4.0ラ...",
+    "url": "https://search.kakaku.com/ncore/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "フィジカルAI半導体、鍵は「低遅延と拡張性」 川崎重工が採用決めた国内新興",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "pass": 3
+   },
+   {
+    "quote": "Integrated 250のページを読むと分かりますが、このNCoreのパワーアンプモジュールを採用していることが書かれています",
+    "url": "https://note.com/skatebass0314/n/n978afebd2baf",
+    "pass": 3
+   },
+   {
+    "quote": "・400W/500Wモデルをハイエンドメーカーが何社か採用している",
+    "url": "https://note.com/skatebass0314/n/n978afebd2baf",
+    "pass": 3
+   },
+   {
+    "quote": "・TEACやMarantzにもNCoreを採用したモデルが存在している",
+    "url": "https://note.com/skatebass0314/n/n978afebd2baf",
+    "pass": 3
+   },
+   {
+    "quote": "これは良さそうだぞ、ということでどうにかこのNCoreを採用しているアンプを安く買えないか調べてみることにしました",
+    "url": "https://note.com/skatebass0314/n/n978afebd2baf",
+    "pass": 3
+   },
+   {
+    "quote": "パッシブスピーカーを持ってない？NCoreをアンプとして採用したアクティブスピーカーが出るのを待ちましょう",
+    "url": "https://note.com/skatebass0314/n/n978afebd2baf",
+    "pass": 3
+   },
+   {
+    "quote": "そこで彼女は「Now Teach」という組織を立ち上げ、STEM分野（科学/Science、技術/Technology、工学/Engineering、数学/Mathematics)のうち特に科学、技術、数学の教職に高齢者を採用しました",
+    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E-2/",
+    "pass": 3
+   },
+   {
+    "quote": "と思って追加で調べていたら、以前ArkでBTOラインアップにこのケースを採用したビルドが存在した様子だった",
+    "url": "https://note.com/magotoras/n/n8b7a02934a22",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Auto translation by AI. Be sure, accuracy, nuances and authorial intent may not be fully reflected.",
+    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Coco-ncore Remember Me｜たこぴ",
+    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Coco-ncore Remember Me",
+    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "I watched this movie twice today.",
+    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Once dubbed, and then once more with subtitles while the lingering feeling was still there.",
+    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Even that wasn't enough, so I'm writing this on impulse.",
+    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Once children and dogs appeared in this movie, my tear ducts never stood a chance.",
+    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Miguel's overly pure gaze and Dante, the dog who is cute beyond measure.",
+    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "AIOが120mmとしても1万円前後、SFX電源がATX3.0（12VHPWR）で80PLUS GOLDとしても2万円後半くらい？",
+    "url": "https://note.com/magotoras/n/n8b7a02934a22",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "としたら、4割くらいがケースの実質金額かね。",
+    "url": "https://note.com/magotoras/n/n8b7a02934a22",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "それだけ見るとわりとハイエンド向け価格帯だけど、デザイン代と見るとわりと妥当っすかね。",
+    "url": "https://note.com/magotoras/n/n8b7a02934a22",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "公式は最近言語対応削ったのか、ja-jpのページも無ければ、製品ページから仕様やマニュアルへのダウンロードリンクがない。 適当にググって、外部の怪しいサイトからそれっぽいマニュアルをダウンロードしてみたが、対応ソケット以外のCPUサポートリストは掲載されていなかった。",
+    "url": "https://note.com/magotoras/n/n8b7a02934a22",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Ncore 100 MAX へ思いを馳せる｜N2さいとうさん",
+    "url": "https://note.com/magotoras/n/n8b7a02934a22",
+    "pass": 3
+   },
+   {
+    "quote": "Ncore 100 MAX へ思いを馳せる",
+    "url": "https://note.com/magotoras/n/n8b7a02934a22",
+    "pass": 3
+   },
+   {
+    "quote": "Commerce Cloud Storefront Reference Architecture",
+    "url": "https://note.com/magotoras/n/n8b7a02934a22",
+    "pass": 3
+   },
+   {
+    "quote": "6万円かたっけぇな～、と思っていたのだけど、よくみたら簡易水冷とSFX電源が同梱されている様子だった。",
+    "url": "https://note.com/magotoras/n/n8b7a02934a22",
+    "pass": 3
+   },
+   {
+    "quote": "（CoolerMasterの製品はMAXとつくシリーズが水冷と電源ビルトイン、という理解で良いのですかね？）",
+    "url": "https://note.com/magotoras/n/n8b7a02934a22",
+    "pass": 3
+   },
+   {
+    "quote": "COOLER MASTER Ncore 100 MAX 価格比較 - 価格.com",
+    "url": "https://note.com/magotoras/n/n8b7a02934a22",
+    "pass": 3
+   },
+   {
+    "quote": "COOLER MASTER Ncore 100 MAXの最安値を見つけよう！全国各地のお店の価格情報がリアルタイムにわかる",
+    "url": "https://note.com/magotoras/n/n8b7a02934a22",
+    "pass": 3
+   },
+   {
+    "quote": "縦型レイアウトのMini-ITXケース「Ncore 100 MAX」が発売、専用水冷クーラー搭載",
+    "url": "https://note.com/magotoras/n/n8b7a02934a22",
+    "pass": 3
+   }
+  ],
+  "売上・規模": [
+   {
+    "quote": "なお、 合併後の社名は株式会社BPORTUS（ビーポータス） （代表取締役 ： 田中 一基、 以下 「BPORTUS」）",
+    "url": "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "累計受講者5000名超！品質事故や業務トラブル再発防止の鉄板講座",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ゆうちょ銀が勘定系をオープン化へ、2574億円でNTTデータが落札",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "空港工事で排水管の深さ勝手に変更、照明基礎も不備 五洋建設など指名停止",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "次回のコメントで使用するためブラウザーに自分の名前、メールアドレス、サイトを保存する",
+    "url": "https://tikatetu.com/audio/hypex-ncore-list/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中年期の終わりから本当の退職時期が近づくまで、あるいは老齢になるまでの間に、まだ名づけられていない人生の新たな段階を発見し、我々はそれを目の当たりにしているのです",
+    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "しかし、この「無名の段階」が姿を顕しつつあります「アメリカ心理学会」の創設者であり、アメリカで最初の心理学博士号を取得したグランヴィル・スタンレー・ホール氏は、1904年、1906年に「青年期(Adolescence)」や「若者(Youth)」についての著書を発表しました",
+    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "命名はされていませんが、何千万人もの人々が、この独自の視点と膨大な経験をもってこの期間になだれこんでいます",
+    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "私たちは、ジミー・カーター元大統領に代表されるように、情熱と目的が交差する人生の第2幕を開けた多くの著名人から刺激を受けました",
+    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "このように経験を重ねて成功するタイプを「実験家肌の天才」とガレンソン氏は名付けました",
+    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "名古屋市中区丸の内3丁目23番20号",
     "url": "https://catr.jp/companies/1a1ef/64747",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "子会社・関連会社一覧を見る(全1社)",
+    "quote": "名古屋市西区牛島町6番1号",
     "url": "https://catr.jp/companies/1a1ef/64747",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "株式会社三井住友フィナンシャルグループの子会社・関連会社一覧",
+    "quote": "NCore株式会社の商号または名称変更履歴",
     "url": "https://catr.jp/companies/1a1ef/64747",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "子会社・関連会社一覧を見る(全95社)",
-    "url": "https://catr.jp/companies/1a1ef/64747",
+    "quote": "修理技師のブラックリストが暴く：今すぐ買うべきではない有名アンプの残酷な真実",
+    "url": "https://www.youtube.com/watch?v=jolM7o-p3Kk&vl=ja",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "株式会社三井住友銀行の子会社・関連会社一覧",
-    "url": "https://catr.jp/companies/1a1ef/64747",
+    "quote": "【須田慎一郎×高橋洋一】やっぱりこの自民党造反議員４名はやっぱり処分されると思う",
+    "url": "https://www.youtube.com/watch?v=jolM7o-p3Kk&vl=ja",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "子会社・関連会社一覧を見る(全37社)",
-    "url": "https://catr.jp/companies/1a1ef/64747",
+    "quote": "※12月末までの期間限定※【名車再生S2】スズキSJ410 [Full] / 名車再生！クラシックカー・ディーラーズ シーズン2 EP5-6【吹替】＜2004年制作＞",
+    "url": "https://www.youtube.com/watch?v=jolM7o-p3Kk&vl=ja",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "ワイヤレスゲート 米国nCore社へ出資を決定 | 財経新聞",
+    "quote": "名車再生!公式チャンネル【ディスカバリーチャンネル】",
+    "url": "https://www.youtube.com/watch?v=jolM7o-p3Kk&vl=ja",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "390万ドルの投資により、89名の新規雇用が創出される見込みです",
+    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "新しい企業が事業拠点としてSouth Carolinaを選ぶのを見るのは、常に喜ばしいことです",
+    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「Encore Container（アンコール・コンテナ）がグリーンビルで初期事業を展開し、390万ドルの投資と89名の新規雇用を創出するという決断を祝します」とNikki Haley（ニッキー・ヘイリー）州知事は述べました",
+    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "また、商務省は2010年初頭以来、リサイクル関連部門において4億3千万ドル以上の資本投資と1,000名以上の新規雇用を誘致しています",
+    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「起業家精神は我々の経済の重要な一部であり、アンコールコンテナがSouth Carolina（サウスカロライナ）に拠点を構えることを大変嬉しく思います",
+    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "以前、オドム氏はグリーンビルに拠点を置くInnovative Container（イノベーティブ・コンテナ）の創設者兼CEOを5年間務めており、Encore Container（アンコール・コンテナ）と類似した事業を展開していました",
+    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "三和ホールディングス 27年3月期の利益予想を下方修正、売上高予想は据え置き",
     "url": "https://www.zaikei.co.jp/article/20151019/274515.html",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "ワイヤレスゲート 米国nCore社へ出資を決定",
+    "quote": "三和ホールディングス 上限100億円・371万株の自己株式取得を決議",
     "url": "https://www.zaikei.co.jp/article/20151019/274515.html",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "*08:56JST ワイヤレスゲート---米国nCore社へ出資を決定",
+    "quote": "50万円を50億円に増やした 投資家の父から娘への教え",
     "url": "https://www.zaikei.co.jp/article/20151019/274515.html",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "ワイヤレスゲート<9419>は15日、Wi-Fiを活用した通信サービスの研究開発等を手掛ける米nCore Communicatios, Inc.（以下、nCore社）に出資することを決定したと発表",
-    "url": "https://www.zaikei.co.jp/article/20151019/274515.html",
+    "quote": "商品名：NEC VS-N VK11CS-N CPU：インテル Core ｍ5-6Y54 （ 1.1GHz）／メモリ：8GB／容量：SSD256GB OS：Windows 11 Pro（64bit)orWindows 10 Pro（64...",
+    "url": "https://search.kakaku.com/ncore/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "ワイヤレスゲート<9419>は、今回の出資を通じて、両社の関係をより強固なものとし、将来的に同社のビジネスの拡大につなげたい考え",
-    "url": "https://www.zaikei.co.jp/article/20151019/274515.html",
+    "quote": "富士通、Uvanceの軸足を汎用型から業種特化AIへ 5年で売上2.4倍目指す",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-11-05"
    },
    {
-    "quote": "パイオニアはなぜオーディオ事業を手放した？｜たった1社で13社に勝った会社が、最後に音を手放した【東証への上場が消えた経緯】 #パイオニア #pioneer #pioneerdj #kuro",
+    "quote": "大人2名 · 子供0名 · 1部屋",
+    "url": "https://www.booking.com/hotel/us/encore-las-vegas.ja.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "オンキヨーはなぜ破産した？日本の名門オーディオメーカーの末路",
     "url": "https://www.youtube.com/watch?v=jolM7o-p3Kk&vl=ja",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "SMBCとNECが両社出資の子会社を合併、新たなデジタルサービスの提供目指す | 日経クロステック（xTECH）",
+    "quote": "合併は2023年7月1日の予定で、合併後の社名は「BPORTUS（ビーポータス）」とする",
     "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
     "pass": 3
    },
    {
-    "quote": "SMBCとNECが両社出資の子会社を合併、新たなデジタルサービスの提供目指す",
+    "quote": "パナソニック、禁止した生成AIに33万人分の個人情報 従業員の家族も",
     "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
     "pass": 3
    },
    {
-    "quote": "三井住友フィナンシャルグループ（SMBCグループ）とNECは、両社が出資するブリースコーポレーションとNCoreの2社を合併すると発表した",
+    "quote": "S/4HANA切り替えで大混乱、TOYO TIREは42億円の減益要因 穴は「周辺連携」",
     "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
     "pass": 3
    },
    {
-    "quote": "ENEOSがNIPPOを完全子会社化、アスファルトの需給を一体管理",
+    "quote": "ヤンマー建機、図面検索の「品番か品名しばり」を解消し情報利用を拡大",
     "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
     "pass": 3
    },
    {
-    "quote": "SMBC グループ・NEC グループ子会社の会社合併について",
+    "quote": "防災庁が発足、初日に「緊急要請」発表へ 27年度概算要求は652億円",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "pass": 3
+   },
+   {
+    "quote": "なお、 合併後の社名は株式会社BPORTUS（ビーポータス） （代表取締役 ： 田中 一基、 以下 「BPORTUS」）",
     "url": "https://www.smbc.co.jp/news/pdf/j20230518_01.pdf",
     "pass": 3
    },
    {
-    "quote": "株主構成 株式会社三井住友フィナンシャルグループ 64%",
+    "quote": "能力を持った従業員を登用してまいります",
     "url": "https://www.smbc.co.jp/news/pdf/j20230518_01.pdf",
     "pass": 3
    },
    {
-    "quote": "株主構成 日本電気株式会社 51%",
+    "quote": "売上レンジ (推定)",
+    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
+    "pass": 3
+   },
+   {
+    "quote": "国内にある売上1億円未満の企業リスト",
+    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
+    "pass": 3
+   },
+   {
+    "quote": "合資会社/合名会社",
+    "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
+    "pass": 3
+   },
+   {
+    "quote": "氏名又は名称",
+    "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
+    "pass": 3
+   },
+   {
+    "quote": "匿名の閲覧傾向をもとにした関連企業です",
+    "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
+    "pass": 3
+   },
+   {
+    "quote": "【女子高生ミスコン2026】ファイナリスト15名が決定…",
+    "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
+    "pass": 3
+   },
+   {
+    "quote": "angela『スタチャまみれ？！』インタビュー――世代を超えて受け継がれるスタチャ名作アニメソングたちをカヴァー！",
+    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
+    "pass": 3
+   },
+   {
+    "quote": "なに「なには、“財務担当専務”という役職で“財布をゆるめる！”担当です！ 仕事内容は財務担当の役職名の通り、ファンの皆さんが思わず財布の紐をゆるめてしまうような活動を提案していくことがミッションです！ 私自身は、以前から財布の紐がゆるくて（笑）",
+    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "NCORE (@NCORE_game) / X NCORE (@NCORE_game) / X X https://x.com > NCORE_game",
+    "url": "https://x.com/NCORE_game",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ENCORE (@encore_filtr) / X ENCORE (@encore_filtr) / X X https://x.com > encore_filtr",
+    "url": "https://x.com/encore_filtr",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "nCore news (@ncorenews) / X nCore news (@ncorenews) / X X https://x.com > ncorenews",
+    "url": "https://x.com/ncorenews",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "USENの音楽情報サイト「 encore （ アンコール ）」 - X USENの音楽情報サイト「 encore （ アンコール ）」 - X X https://x.com > @encore_inf",
+    "url": "https://x.com/encore_inf/status/2126305051048399188",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "nCORE Games| FAU-G: Domination OUT NOW - X nCORE Games| FAU-G: Domination OUT NOW - X X https://x.com > nCore_games",
+    "url": "https://x.com/nCore_games",
+    "pass": 3
+   },
+   {
+    "quote": "NCORE (@NCOREou) / X NCORE (@NCOREou) / X X https://x.com > NCOREou",
+    "url": "https://x.com/NCOREou",
+    "pass": 3
+   },
+   {
+    "quote": "nCORE Games| FAU-G: Domination OUT NOW on X nCORE Games| FAU-G: Domination OUT NOW on X X https://x.com > @nCore_games",
+    "url": "https://x.com/nCore_games/status/1415634752988598277",
+    "pass": 3
+   },
+   {
+    "quote": "nCore - X nCore - X X https://x.com > ncore",
+    "url": "https://x.com/ncore",
+    "pass": 3
+   },
+   {
+    "quote": "天海てん@THE ENCORE on X : \"ディズニー行った日の 投稿 ... 天海てん@THE ENCORE on X : \"ディズニー行った日の 投稿 ... X https://x.com > @ten_encore",
+    "url": "https://x.com/ten_encore/status/2114682775211241582",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "quote": "設立予定 2023 年 7 月1 日",
+    "url": "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "設立日 2014 年 12 月 5 日",
+    "url": "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "設立日 2000 年 9 月29 日",
+    "url": "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "(2000年09月設立)",
+    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "」の創立者であり、社長兼CEOで、『How to Live Forever: The Enduring Power of Connecting the Generations（永遠に生きるには：世代をつなぐ永続的な力）』の著者でもあります",
+    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、米国22都市で50歳以上の人々が、低所得層の小学生の学業成績を向上させ将来の可能性を広げることに取り組む「Experience Corps」を共同設立しました",
+    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、私の個人的な英雄である(Gray Panthersの創立者)マギー・クーン氏は、高齢者について、「無駄にしていい人は一人もいない」と言いました",
+    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Encore Container（アンコールコンテナ）がグリーンビル郡に本社および製造施設を設立 | South Carolina Department of Commerce",
+    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Encore Container（アンコールコンテナ）がグリーンビル郡に本社および製造施設を設立",
+    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "設立予定 2023 年 7 月1 日",
     "url": "https://www.smbc.co.jp/news/pdf/j20230518_01.pdf",
     "pass": 3
    },
    {
-    "quote": "株主構成 株式会社三井住友フィナンシャルグループ 51%",
+    "quote": "設立日 2014 年 12 月 5 日",
     "url": "https://www.smbc.co.jp/news/pdf/j20230518_01.pdf",
     "pass": 3
    },
    {
-    "quote": "5月 アイ・エスクロウ・ジャパン(株)が(株)三井住友銀行の100％出資子会社となる",
+    "quote": "設立日 2000 年 9 月29 日",
+    "url": "https://www.smbc.co.jp/news/pdf/j20230518_01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "9月 アイ・エスクロウ・ジャパン(株)設立",
     "url": "https://www.bportus.co.jp/history/",
     "pass": 3
    },
@@ -1101,193 +1453,133 @@
     "pass": 3
    },
    {
-    "quote": "未上場の会社一覧",
+    "quote": "業歴 (設立年月)",
     "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
     "pass": 3
    },
    {
-    "quote": "同じ上場区分の企業を確認できます",
+    "quote": "廃業 (2000年09月設立)",
     "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
     "pass": 3
    },
    {
-    "quote": "未上場企業一覧",
+    "quote": "NCore株式会社はいつ設立されましたか？",
     "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
     "pass": 3
    },
    {
-    "quote": "上場区分から企業を探す",
+    "quote": "NCore株式会社は2000年9月に設立されました",
     "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
     "pass": 3
    },
    {
-    "quote": "上場企業分析",
+    "quote": "設立年から企業を探す",
+    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Ｎ ＣＯＲＥ（エヌコア）は、2015年設立の東京都武蔵野市吉祥寺本町２丁目３５番１１号に所在する法人です（法人番号: 2013302018145）",
     "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
     "pass": 3
    },
    {
-    "quote": "上場企業の財務分析",
+    "quote": "※2015/10/05より前に設立された法人の法人番号は、一律で2015/10/05に指定されています",
     "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
     "pass": 3
    },
    {
-    "quote": "上場企業の株価全般",
+    "quote": "新規設立（法人番号登録）",
     "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
     "pass": 3
    },
    {
-    "quote": "日本の上場企業の株価",
+    "quote": "株式会社Ｎ ＣＯＲＥが設立登記され、法人番号が指定されました",
     "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
+    "pass": 3
+   },
+   {
+    "quote": "新規設立企業",
+    "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年新規設立企業(法人)一覧",
+    "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
+    "pass": 3
+   },
+   {
+    "quote": "ITEM DETAIL 1949年に設立され、世界的なスポーツ・カルチャーシーンを牽引し続けるadidasから、注目の最新モデルが到着しました",
+    "url": "https://search.kakaku.com/ncore/",
+    "pass": 3
+   },
+   {
+    "quote": "Encore.org CEO 創立者",
+    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E-2/",
+    "pass": 3
+   },
+   {
+    "quote": "」の創立者であり、社長兼CEOで、『How to Live Forever: The Enduring Power of Connecting the Generations（永遠に生きるには：世代をつなぐ永続的な力）』の著者でもあります",
+    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E-2/",
+    "pass": 3
+   },
+   {
+    "quote": "また、米国22都市で50歳以上の人々が、低所得層の小学生の学業成績を向上させ将来の可能性を広げることに取り組む「Experience Corps」を共同設立しました",
+    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E-2/",
+    "pass": 3
+   },
+   {
+    "quote": "ですから、非常に創造的な取り組みであると私が考えているのは、チップ・コンリー氏(※)がバハ・カリフォルニアに設立した「",
+    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E-2/",
+    "pass": 3
+   },
+   {
+    "quote": "※チップ・コンリー：Airbnbのグローバル・ホスピタリティ責任者を経て、『モダンエルダー 40代以上が「職場の賢者」を目指すこれからの働き方』（日経BP）の内容をベースにしたプログラムを受講できる「モダンエルダー・アカデミー」を2018年に設立、知恵と経験によって尊敬される「新しい年長者」としての働き方を提唱している",
+    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E-2/",
+    "pass": 3
+   },
+   {
+    "quote": "ゆるめるモ！インタビュー――新会社を設立し、まったく新しいアイドル運営の形に挑戦するゆるめるモ！ | USENの音楽情報サイト「encore（アンコール）」",
+    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
+    "pass": 3
+   },
+   {
+    "quote": "ゆるめるモ！インタビュー――新会社を設立し、まったく新しいアイドル運営の形に挑戦するゆるめるモ！",
+    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
+    "pass": 3
+   },
+   {
+    "quote": "ゆるめるモ！が新会社「ゆるめるモ！合同会社」を設立し、独立",
+    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
     "pass": 3
    },
    {
     "quote": "──ゆるめるモ！がモバイルアーツの芸能部門を担う100%子会社として「ゆるめるモ！合同会社」を設立し、前事務所から独立",
     "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
     "pass": 3
-   }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "N CORE 株式会社（東京都）の会社概要・役員 | Compalyze — N CORE 株式会社（東京都）の会社概要・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索",
-    "url": "https://compalyze.co.jp/company/6010401141626",
-    "pass": 3,
-    "first_seen": "2026-12-01"
    },
    {
-    "quote": "nCore : Revenue, Competitors, Alternatives - Growjo — nCore : Revenue, Competitors, Alternatives - Growjo Growjo https://growjo.com > company > nCore",
-    "url": "https://growjo.com/company/nCore",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "NCore 株式会社の会社情報 - 官報決算データベース — NCore 株式会社の会社情報 - 官報決算データベース 官報決算データベース https://catr.jp > companies",
-    "url": "https://catr.jp/companies/1a1ef/64747",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "料金 プラン・ご依頼の流れ - ノンコア — 料金 プラン・ご依頼の流れ - ノンコア ノンコア https://noncore.jp > plan",
-    "url": "https://noncore.jp/plan/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "料金 システム｜名古屋で絶対外さないメンズエステ ... — 料金 システム｜名古屋で絶対外さないメンズエステ ... encore-nagoya.com https://encore-nagoya.com > system",
-    "url": "https://encore-nagoya.com/system.php",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Encore Container（ アンコール コンテナ）がグリーンビル郡に ... — Encore Container（ アンコール コンテナ）がグリーンビル郡に ... South Carolina Department of Commerce https://www.sccommerce.com > newsroom > encore-conta...",
-    "url": "https://www.sccommerce.com/ja/newsroom/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ノルウェージャン アンコール Cruise Itineraries | NCL — ノルウェージャン アンコール Cruise Itineraries | NCL Norwegian Cruise Line https://www.ncl.com > vacations > ships=ENCORE",
-    "url": "https://www.ncl.com/jp/ja/vacations?ships=ENCORE",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Testing the capabilities of Ncore , the world's ... - YouTube — Testing the capabilities of Ncore , the world's ... - YouTube YouTube https://www.youtube.com > watch",
-    "url": "https://www.youtube.com/watch?v=WxvCloXj-eA&vl=ja",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "Encore Container（ アンコール コンテナ）がグリーンビル郡に ... — Encore Container（ アンコール コンテナ）がグリーンビル郡に ... South Carolina Department of Commerce https://www.sccommerce.com > niyusurumu > encore-con...",
-    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ワイヤレスゲート 米国 nCore 社へ 出資 を決定 - 財経新聞 — ワイヤレスゲート 米国 nCore 社へ 出資 を決定 - 財経新聞 財経新聞 https://www.zaikei.co.jp > article",
-    "url": "https://www.zaikei.co.jp/article/20151019/274515.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "NCore 株式会社の情報 - 官報決算データベース — NCore 株式会社の情報 - 官報決算データベース 官報決算データベース https://catr.jp > companies",
-    "url": "https://catr.jp/companies/1a1ef/64747",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "USENの音楽情報サイト「encore（ アンコール ）」 - X — USENの音楽情報サイト「encore（ アンコール ）」 - X X https://x.com > @encore_inf",
-    "url": "https://x.com/encore_inf/status/2116002171653444069",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "合同会社 NCORE 東日本｜法人番号 4070003005622 — 合同会社 NCORE 東日本｜法人番号 4070003005622 法律人 LawPlayer https://lawplayer.com > 日本法令検索 > 法人情報",
-    "url": "https://lawplayer.com/jp/company/4070003005622",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "墨田区産業共創施設 SUMIDA INNOVATION CORE — 墨田区産業共創施設 SUMIDA INNOVATION CORE sic-sumida.net https://sic-sumida.net",
-    "url": "https://sic-sumida.net/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "最強の Ncore パワーアンプ - Innocent Key — 最強の Ncore パワーアンプ - Innocent Key Innocent Key http://innocent-key.com > wordpress",
-    "url": "http://innocent-key.com/wordpress/?page_id=1208",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "高音質D級アンプ Ncore ! その低ひずみ率の秘密 ... - YouTube — 高音質D級アンプ Ncore ! その低ひずみ率の秘密 ... - YouTube YouTube https://www.youtube.com > watch",
-    "url": "https://www.youtube.com/watch?v=3tS8eIsPzro",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "子会社「株式会社Colorful Palette ENCORE 」 設立 のお知らせ — 子会社「株式会社Colorful Palette ENCORE 」 設立 のお知らせ 株式会社Colorful Palette https://colorfulpalette.co.jp > topics > post-",
-    "url": "https://colorfulpalette.co.jp/topics/post-/17/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "コンパクトな筐体にハイパワーのHypex社製 Ncore モジュール ... — コンパクトな筐体にハイパワーのHypex社製 Ncore モジュール ... TEAC https://teac.jp > support > news",
-    "url": "https://teac.jp/jp/support/news/5937",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "NCore 株式会社の東京都・コンサルの会社概要【2026年時点】 — NCore 株式会社の東京都・コンサルの会社概要【2026年時点】 SalesNow https://salesnow.jp > トップ > 都道府県 > 東京都",
-    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
+    "quote": "──独立して会社を設立し、自らが社長兼プロデューサーになるという決断は、すぐにできたのでしょうか？",
+    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
     "pass": 3
    },
    {
-    "quote": "株式会社N CORE - 全国企業データベース — 株式会社N CORE - 全国企業データベース 全国企業データベース https://companydata.tsujigawa.com > company2",
-    "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
+    "quote": "そんなゆるめるモ！のこれからを、新会社「ゆるめるモ！合同会社」を設立し、ねるんさんが社長兼プロデューサーに就任した現状を踏まえてお話を聞かせてください",
+    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
     "pass": 3
    },
    {
-    "quote": "N CORE 株式会社の求人・採用と企業情報 - HelloBoss — N CORE 株式会社の求人・採用と企業情報 - HelloBoss HelloBoss https://helloboss.com > corp",
-    "url": "https://helloboss.com/corp/6010401141626",
+    "quote": "プライベートが充実した方が、アイドルとしても輝けるはずですし、せっかく新会社を設立して社長になったんだから、お休みも企業チックに変えてみました」",
+    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
     "pass": 3
    },
    {
-    "quote": "「 ncore 」の人気商品一覧・価格比較 — 「 ncore 」の人気商品一覧・価格比較 価格.com https://search.kakaku.com > ncore",
-    "url": "https://search.kakaku.com/ncore/",
+    "quote": "なに「新会社設立前の治安が悪かったわけではないですけど（笑）",
+    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
     "pass": 3
    },
    {
-    "quote": "LEncore会員（エル アンコール ） - ローチケ — LEncore会員（エル アンコール ） - ローチケ ローチケ https://l-tike.com > 先行発売・会員について",
-    "url": "https://l-tike.com/member/lencore/",
-    "pass": 3
-   },
-   {
-    "quote": "Hypex nCore 搭載のデジタルアンプ一覧 - ちかてつ.com — Hypex nCore 搭載のデジタルアンプ一覧 - ちかてつ.com tikatetu.com https://tikatetu.com > audio > hypex-ncore-list",
-    "url": "https://tikatetu.com/audio/hypex-ncore-list/",
-    "pass": 3
-   },
-   {
-    "quote": "USENの音楽情報サイト「encore（ アンコール ）」 - X — USENの音楽情報サイト「encore（ アンコール ）」 - X X https://x.com > @encore_inf",
-    "url": "https://x.com/encore_inf/status/2116863008752488805",
+    "quote": "でも、今後はみんなにもっと働いてもらいます！ 新会社設立から",
+    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
     "pass": 3
    }
   ],
@@ -1423,6 +1715,92 @@
    {
     "quote": "・400W/500Wモデルをハイエンドメーカーが何社か採用している",
     "url": "https://note.com/skatebass0314/n/n978afebd2baf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "nCORE Global - LinkedIn nCORE Global - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/ncore-global",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "nCore HR - LinkedIn nCore HR - LinkedIn LinkedIn https://www.linkedin.com > products",
+    "url": "https://www.linkedin.com/products/company-ncorehr-ncore-hr/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Ncore Technologies - LinkedIn Ncore Technologies - LinkedIn LinkedIn India https://in.linkedin.com > company",
+    "url": "https://in.linkedin.com/company/ncore-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "NCORE TECHNOLOGY - LinkedIn NCORE TECHNOLOGY - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/ncore-technology",
+    "pass": 3
+   },
+   {
+    "quote": "nCore Data Management, Inc. - LinkedIn nCore Data Management, Inc. - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/ncore-data-management-inc",
+    "pass": 3
+   },
+   {
+    "quote": "nCORE Games - LinkedIn nCORE Games - LinkedIn LinkedIn India https://in.linkedin.com > ncore-games",
+    "url": "https://in.linkedin.com/company/ncore-games",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "nCore (@ncoreofficial) - About - Facebook nCore (@ncoreofficial) - About - Facebook Facebook https://www.facebook.com > ... > Community > nCore",
+    "url": "https://www.facebook.com/ncoreofficial/about/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "NCore 100 Max case cooling issues with high-end hardware ... NCore 100 Max case cooling issues with high-end hardware ... Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/372119787729533/posts/1470673237874177/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Hypex ncore ncx252mp amplifier module review - Facebook Hypex ncore ncx252mp amplifier module review - Facebook Facebook https://www.facebook.com > ElectronicParts > posts",
+    "url": "https://www.facebook.com/groups/ElectronicParts/posts/3060410750814906/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Ncore Training and Events | Derby - Facebook Ncore Training and Events | Derby - Facebook Facebook https://www.facebook.com > ... > Businesses > Education",
+    "url": "https://www.facebook.com/NcoreTraining/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "NCORE Games (@nCOREGAMESBLR) - Facebook NCORE Games (@nCOREGAMESBLR) - Facebook Facebook https://www.facebook.com > ... > Game Publisher",
+    "url": "https://www.facebook.com/nCOREGAMESBLR/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The 2025 National Conference on Race & Ethnicity ( NCORE ... The 2025 National Conference on Race & Ethnicity ( NCORE ... Facebook https://www.facebook.com > groups > naspaapikc > posts",
+    "url": "https://www.facebook.com/groups/naspaapikc/posts/10164172641370278/",
+    "pass": 3
+   },
+   {
+    "quote": "NCORE Official (@ncoreofficiall) - Facebook NCORE Official (@ncoreofficiall) - Facebook Facebook https://www.facebook.com > ... > Gaming video creator",
+    "url": "https://www.facebook.com/ncoreofficiall/",
+    "pass": 3
+   },
+   {
+    "quote": "nCore (@ncoreofficial) - Facebook nCore (@ncoreofficial) - Facebook Facebook https://www.facebook.com > Pages > Other > Community",
+    "url": "https://www.facebook.com/ncoreofficial/",
+    "pass": 3
+   },
+   {
+    "quote": "NCORE Latinx Caucus - Facebook NCORE Latinx Caucus - Facebook Facebook https://www.facebook.com > Facebook Groups",
+    "url": "https://www.facebook.com/groups/ncorelatinx/",
     "pass": 3
    }
   ],
@@ -1763,78 +2141,151 @@
     "pass": 3
    }
   ],
-  "創業年度": [
+  "株主構成": [
    {
-    "quote": "設立予定 2023 年 7 月1 日",
+    "quote": "SMBC グループ・NEC グループ子会社の会社合併について",
     "url": "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "設立日 2014 年 12 月 5 日",
+    "quote": "株主構成 株式会社三井住友フィナンシャルグループ 64%",
     "url": "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "設立日 2000 年 9 月29 日",
+    "quote": "株主構成 日本電気株式会社 51%",
     "url": "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "(2000年09月設立)",
-    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
+    "quote": "株主構成 株式会社三井住友フィナンシャルグループ 51%",
+    "url": "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "」の創立者であり、社長兼CEOで、『How to Live Forever: The Enduring Power of Connecting the Generations（永遠に生きるには：世代をつなぐ永続的な力）』の著者でもあります",
-    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/",
+    "quote": "旭化成ホームズが森組にTOB、完全子会社化で施工力確保 不動産開発強化",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "また、米国22都市で50歳以上の人々が、低所得層の小学生の学業成績を向上させ将来の可能性を広げることに取り組む「Experience Corps」を共同設立しました",
-    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/",
+    "quote": "株式会社BPORTUSの子会社・関連会社一覧",
+    "url": "https://catr.jp/companies/1a1ef/64747",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "また、私の個人的な英雄である(Gray Panthersの創立者)マギー・クーン氏は、高齢者について、「無駄にしていい人は一人もいない」と言いました",
-    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/",
+    "quote": "子会社・関連会社一覧を見る(全1社)",
+    "url": "https://catr.jp/companies/1a1ef/64747",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "Encore Container（アンコールコンテナ）がグリーンビル郡に本社および製造施設を設立 | South Carolina Department of Commerce",
-    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
+    "quote": "株式会社三井住友フィナンシャルグループの子会社・関連会社一覧",
+    "url": "https://catr.jp/companies/1a1ef/64747",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Encore Container（アンコールコンテナ）がグリーンビル郡に本社および製造施設を設立",
-    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
+    "quote": "子会社・関連会社一覧を見る(全95社)",
+    "url": "https://catr.jp/companies/1a1ef/64747",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "設立予定 2023 年 7 月1 日",
+    "quote": "株式会社三井住友銀行の子会社・関連会社一覧",
+    "url": "https://catr.jp/companies/1a1ef/64747",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社・関連会社一覧を見る(全37社)",
+    "url": "https://catr.jp/companies/1a1ef/64747",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ワイヤレスゲート 米国nCore社へ出資を決定 | 財経新聞",
+    "url": "https://www.zaikei.co.jp/article/20151019/274515.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ワイヤレスゲート 米国nCore社へ出資を決定",
+    "url": "https://www.zaikei.co.jp/article/20151019/274515.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "*08:56JST ワイヤレスゲート---米国nCore社へ出資を決定",
+    "url": "https://www.zaikei.co.jp/article/20151019/274515.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ワイヤレスゲート<9419>は15日、Wi-Fiを活用した通信サービスの研究開発等を手掛ける米nCore Communicatios, Inc.（以下、nCore社）に出資することを決定したと発表",
+    "url": "https://www.zaikei.co.jp/article/20151019/274515.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ワイヤレスゲート<9419>は、今回の出資を通じて、両社の関係をより強固なものとし、将来的に同社のビジネスの拡大につなげたい考え",
+    "url": "https://www.zaikei.co.jp/article/20151019/274515.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "パイオニアはなぜオーディオ事業を手放した？｜たった1社で13社に勝った会社が、最後に音を手放した【東証への上場が消えた経緯】 #パイオニア #pioneer #pioneerdj #kuro",
+    "url": "https://www.youtube.com/watch?v=jolM7o-p3Kk&vl=ja",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "SMBCとNECが両社出資の子会社を合併、新たなデジタルサービスの提供目指す | 日経クロステック（xTECH）",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "pass": 3
+   },
+   {
+    "quote": "SMBCとNECが両社出資の子会社を合併、新たなデジタルサービスの提供目指す",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "pass": 3
+   },
+   {
+    "quote": "三井住友フィナンシャルグループ（SMBCグループ）とNECは、両社が出資するブリースコーポレーションとNCoreの2社を合併すると発表した",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "pass": 3
+   },
+   {
+    "quote": "ENEOSがNIPPOを完全子会社化、アスファルトの需給を一体管理",
+    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
+    "pass": 3
+   },
+   {
+    "quote": "SMBC グループ・NEC グループ子会社の会社合併について",
     "url": "https://www.smbc.co.jp/news/pdf/j20230518_01.pdf",
     "pass": 3
    },
    {
-    "quote": "設立日 2014 年 12 月 5 日",
+    "quote": "株主構成 株式会社三井住友フィナンシャルグループ 64%",
     "url": "https://www.smbc.co.jp/news/pdf/j20230518_01.pdf",
     "pass": 3
    },
    {
-    "quote": "設立日 2000 年 9 月29 日",
+    "quote": "株主構成 日本電気株式会社 51%",
     "url": "https://www.smbc.co.jp/news/pdf/j20230518_01.pdf",
     "pass": 3
    },
    {
-    "quote": "9月 アイ・エスクロウ・ジャパン(株)設立",
+    "quote": "株主構成 株式会社三井住友フィナンシャルグループ 51%",
+    "url": "https://www.smbc.co.jp/news/pdf/j20230518_01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "5月 アイ・エスクロウ・ジャパン(株)が(株)三井住友銀行の100％出資子会社となる",
     "url": "https://www.bportus.co.jp/history/",
     "pass": 3
    },
@@ -1844,493 +2295,48 @@
     "pass": 3
    },
    {
-    "quote": "業歴 (設立年月)",
+    "quote": "未上場の会社一覧",
     "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
     "pass": 3
    },
    {
-    "quote": "廃業 (2000年09月設立)",
+    "quote": "同じ上場区分の企業を確認できます",
     "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
     "pass": 3
    },
    {
-    "quote": "NCore株式会社はいつ設立されましたか？",
+    "quote": "未上場企業一覧",
     "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
     "pass": 3
    },
    {
-    "quote": "NCore株式会社は2000年9月に設立されました",
+    "quote": "上場区分から企業を探す",
     "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
     "pass": 3
    },
    {
-    "quote": "設立年から企業を探す",
-    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
-    "pass": 3
-   },
-   {
-    "quote": "株式会社Ｎ ＣＯＲＥ（エヌコア）は、2015年設立の東京都武蔵野市吉祥寺本町２丁目３５番１１号に所在する法人です（法人番号: 2013302018145）",
+    "quote": "上場企業分析",
     "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
     "pass": 3
    },
    {
-    "quote": "※2015/10/05より前に設立された法人の法人番号は、一律で2015/10/05に指定されています",
+    "quote": "上場企業の財務分析",
     "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
     "pass": 3
    },
    {
-    "quote": "新規設立（法人番号登録）",
+    "quote": "上場企業の株価全般",
     "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
     "pass": 3
    },
    {
-    "quote": "株式会社Ｎ ＣＯＲＥが設立登記され、法人番号が指定されました",
+    "quote": "日本の上場企業の株価",
     "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
-    "pass": 3
-   },
-   {
-    "quote": "新規設立企業",
-    "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
-    "pass": 3
-   },
-   {
-    "quote": "2026年新規設立企業(法人)一覧",
-    "url": "https://companydata.tsujigawa.com/company2/2013302018145/",
-    "pass": 3
-   },
-   {
-    "quote": "ITEM DETAIL 1949年に設立され、世界的なスポーツ・カルチャーシーンを牽引し続けるadidasから、注目の最新モデルが到着しました",
-    "url": "https://search.kakaku.com/ncore/",
-    "pass": 3
-   },
-   {
-    "quote": "Encore.org CEO 創立者",
-    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E-2/",
-    "pass": 3
-   },
-   {
-    "quote": "」の創立者であり、社長兼CEOで、『How to Live Forever: The Enduring Power of Connecting the Generations（永遠に生きるには：世代をつなぐ永続的な力）』の著者でもあります",
-    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E-2/",
-    "pass": 3
-   },
-   {
-    "quote": "また、米国22都市で50歳以上の人々が、低所得層の小学生の学業成績を向上させ将来の可能性を広げることに取り組む「Experience Corps」を共同設立しました",
-    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E-2/",
-    "pass": 3
-   },
-   {
-    "quote": "ですから、非常に創造的な取り組みであると私が考えているのは、チップ・コンリー氏(※)がバハ・カリフォルニアに設立した「",
-    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E-2/",
-    "pass": 3
-   },
-   {
-    "quote": "※チップ・コンリー：Airbnbのグローバル・ホスピタリティ責任者を経て、『モダンエルダー 40代以上が「職場の賢者」を目指すこれからの働き方』（日経BP）の内容をベースにしたプログラムを受講できる「モダンエルダー・アカデミー」を2018年に設立、知恵と経験によって尊敬される「新しい年長者」としての働き方を提唱している",
-    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E-2/",
-    "pass": 3
-   },
-   {
-    "quote": "ゆるめるモ！インタビュー――新会社を設立し、まったく新しいアイドル運営の形に挑戦するゆるめるモ！ | USENの音楽情報サイト「encore（アンコール）」",
-    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
-    "pass": 3
-   },
-   {
-    "quote": "ゆるめるモ！インタビュー――新会社を設立し、まったく新しいアイドル運営の形に挑戦するゆるめるモ！",
-    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
-    "pass": 3
-   },
-   {
-    "quote": "ゆるめるモ！が新会社「ゆるめるモ！合同会社」を設立し、独立",
-    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
     "pass": 3
    },
    {
     "quote": "──ゆるめるモ！がモバイルアーツの芸能部門を担う100%子会社として「ゆるめるモ！合同会社」を設立し、前事務所から独立",
     "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
-    "pass": 3
-   },
-   {
-    "quote": "──独立して会社を設立し、自らが社長兼プロデューサーになるという決断は、すぐにできたのでしょうか？",
-    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
-    "pass": 3
-   },
-   {
-    "quote": "そんなゆるめるモ！のこれからを、新会社「ゆるめるモ！合同会社」を設立し、ねるんさんが社長兼プロデューサーに就任した現状を踏まえてお話を聞かせてください",
-    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
-    "pass": 3
-   },
-   {
-    "quote": "プライベートが充実した方が、アイドルとしても輝けるはずですし、せっかく新会社を設立して社長になったんだから、お休みも企業チックに変えてみました」",
-    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
-    "pass": 3
-   },
-   {
-    "quote": "なに「新会社設立前の治安が悪かったわけではないですけど（笑）",
-    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
-    "pass": 3
-   },
-   {
-    "quote": "でも、今後はみんなにもっと働いてもらいます！ 新会社設立から",
-    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
-    "pass": 3
-   }
-  ],
-  "SNS・note（note・検索結果の抜粋）": [
-   {
-    "quote": "Coco- ncore Remember Me｜たこぴ - note Coco- ncore Remember Me｜たこぴ - note note https://note.com > 映画・ドラマ > 映画",
-    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Ncore 100 MAX へ思いを馳せる｜N2さいとうさん - note Ncore 100 MAX へ思いを馳せる｜N2さいとうさん - note note https://note.com > コンピュータ・IT > パソコン・周辺機器",
-    "url": "https://note.com/magotoras/n/n8b7a02934a22",
-    "pass": 3
-   }
-  ],
-  "SNS・note（X・検索結果の抜粋）": [
-   {
-    "quote": "NCORE (@NCORE_game) / X NCORE (@NCORE_game) / X X https://x.com > NCORE_game",
-    "url": "https://x.com/NCORE_game",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ENCORE (@encore_filtr) / X ENCORE (@encore_filtr) / X X https://x.com > encore_filtr",
-    "url": "https://x.com/encore_filtr",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "nCore news (@ncorenews) / X nCore news (@ncorenews) / X X https://x.com > ncorenews",
-    "url": "https://x.com/ncorenews",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "USENの音楽情報サイト「 encore （ アンコール ）」 - X USENの音楽情報サイト「 encore （ アンコール ）」 - X X https://x.com > @encore_inf",
-    "url": "https://x.com/encore_inf/status/2126305051048399188",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "nCORE Games| FAU-G: Domination OUT NOW - X nCORE Games| FAU-G: Domination OUT NOW - X X https://x.com > nCore_games",
-    "url": "https://x.com/nCore_games",
-    "pass": 3
-   },
-   {
-    "quote": "NCORE (@NCOREou) / X NCORE (@NCOREou) / X X https://x.com > NCOREou",
-    "url": "https://x.com/NCOREou",
-    "pass": 3
-   },
-   {
-    "quote": "nCORE Games| FAU-G: Domination OUT NOW on X nCORE Games| FAU-G: Domination OUT NOW on X X https://x.com > @nCore_games",
-    "url": "https://x.com/nCore_games/status/1415634752988598277",
-    "pass": 3
-   },
-   {
-    "quote": "nCore - X nCore - X X https://x.com > ncore",
-    "url": "https://x.com/ncore",
-    "pass": 3
-   },
-   {
-    "quote": "天海てん@THE ENCORE on X : \"ディズニー行った日の 投稿 ... 天海てん@THE ENCORE on X : \"ディズニー行った日の 投稿 ... X https://x.com > @ten_encore",
-    "url": "https://x.com/ten_encore/status/2114682775211241582",
-    "pass": 3
-   }
-  ],
-  "SNS・note（LinkedIn・検索結果の抜粋）": [
-   {
-    "quote": "nCORE Global - LinkedIn nCORE Global - LinkedIn LinkedIn https://www.linkedin.com > company",
-    "url": "https://www.linkedin.com/company/ncore-global",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "nCore HR - LinkedIn nCore HR - LinkedIn LinkedIn https://www.linkedin.com > products",
-    "url": "https://www.linkedin.com/products/company-ncorehr-ncore-hr/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Ncore Technologies - LinkedIn Ncore Technologies - LinkedIn LinkedIn India https://in.linkedin.com > company",
-    "url": "https://in.linkedin.com/company/ncore-technologies",
-    "pass": 3
-   },
-   {
-    "quote": "NCORE TECHNOLOGY - LinkedIn NCORE TECHNOLOGY - LinkedIn LinkedIn https://www.linkedin.com > company",
-    "url": "https://www.linkedin.com/company/ncore-technology",
-    "pass": 3
-   },
-   {
-    "quote": "nCore Data Management, Inc. - LinkedIn nCore Data Management, Inc. - LinkedIn LinkedIn https://www.linkedin.com > company",
-    "url": "https://www.linkedin.com/company/ncore-data-management-inc",
-    "pass": 3
-   },
-   {
-    "quote": "nCORE Games - LinkedIn nCORE Games - LinkedIn LinkedIn India https://in.linkedin.com > ncore-games",
-    "url": "https://in.linkedin.com/company/ncore-games",
-    "pass": 3
-   }
-  ],
-  "採用・人数": [
-   {
-    "quote": "1級建築士が「採用したい」建材・設備メーカー、全30部門最新ランキング",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "採用したい建材・設備メーカーランキング2026 from 日経アーキテクチュア",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "パワーアンプ部には、オランダHypex社製NcoreにTEACによる音質チューニングを施した専用設計のモジュールを採用",
-    "url": "https://teac.jp/jp/support/news/5937",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "専用チューニングを施したHypex社製Ncoreパワーモジュール採用",
-    "url": "https://teac.jp/jp/support/news/5937",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "大容量トロイダルコア電源トランス、およびショットキーバリアダイオード採用の電源部",
-    "url": "https://teac.jp/jp/support/news/5937",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "設置が容易な3点支持ピンポイントフット採用（特許第4075477号、特許第3778108号）",
-    "url": "https://teac.jp/jp/support/news/5937",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "同社は、グリーンビルのオーガスタロード7021番地にある約7,400平方メートルの既存施設で事業を確立し、すでに採用、設備設置、立ち上げプロセスを開始しています",
-    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "浦安市が「さくらのクラウド」採用、ガバメントクラウド移行で自治体初",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Cooler Master Ncore 100 MAX Bronze Ediition オープンフレームデザイン採用 120mm水冷クーラー・850W SFX電源・PCIe4.0ラ...",
-    "url": "https://search.kakaku.com/ncore/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "フィジカルAI半導体、鍵は「低遅延と拡張性」 川崎重工が採用決めた国内新興",
-    "url": "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
-    "pass": 3
-   },
-   {
-    "quote": "Integrated 250のページを読むと分かりますが、このNCoreのパワーアンプモジュールを採用していることが書かれています",
-    "url": "https://note.com/skatebass0314/n/n978afebd2baf",
-    "pass": 3
-   },
-   {
-    "quote": "・400W/500Wモデルをハイエンドメーカーが何社か採用している",
-    "url": "https://note.com/skatebass0314/n/n978afebd2baf",
-    "pass": 3
-   },
-   {
-    "quote": "・TEACやMarantzにもNCoreを採用したモデルが存在している",
-    "url": "https://note.com/skatebass0314/n/n978afebd2baf",
-    "pass": 3
-   },
-   {
-    "quote": "これは良さそうだぞ、ということでどうにかこのNCoreを採用しているアンプを安く買えないか調べてみることにしました",
-    "url": "https://note.com/skatebass0314/n/n978afebd2baf",
-    "pass": 3
-   },
-   {
-    "quote": "パッシブスピーカーを持ってない？NCoreをアンプとして採用したアクティブスピーカーが出るのを待ちましょう",
-    "url": "https://note.com/skatebass0314/n/n978afebd2baf",
-    "pass": 3
-   },
-   {
-    "quote": "そこで彼女は「Now Teach」という組織を立ち上げ、STEM分野（科学/Science、技術/Technology、工学/Engineering、数学/Mathematics)のうち特に科学、技術、数学の教職に高齢者を採用しました",
-    "url": "https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E-2/",
-    "pass": 3
-   },
-   {
-    "quote": "と思って追加で調べていたら、以前ArkでBTOラインアップにこのケースを採用したビルドが存在した様子だった",
-    "url": "https://note.com/magotoras/n/n8b7a02934a22",
-    "pass": 3
-   }
-  ],
-  "SNS・note（note・本文）": [
-   {
-    "quote": "Auto translation by AI. Be sure, accuracy, nuances and authorial intent may not be fully reflected.",
-    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Coco-ncore Remember Me｜たこぴ",
-    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Coco-ncore Remember Me",
-    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "I watched this movie twice today.",
-    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Once dubbed, and then once more with subtitles while the lingering feeling was still there.",
-    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Even that wasn't enough, so I'm writing this on impulse.",
-    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Once children and dogs appeared in this movie, my tear ducts never stood a chance.",
-    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Miguel's overly pure gaze and Dante, the dog who is cute beyond measure.",
-    "url": "https://note.com/vergil92/n/nba8a4fe462ce?hl=en",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "AIOが120mmとしても1万円前後、SFX電源がATX3.0（12VHPWR）で80PLUS GOLDとしても2万円後半くらい？",
-    "url": "https://note.com/magotoras/n/n8b7a02934a22",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "としたら、4割くらいがケースの実質金額かね。",
-    "url": "https://note.com/magotoras/n/n8b7a02934a22",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "それだけ見るとわりとハイエンド向け価格帯だけど、デザイン代と見るとわりと妥当っすかね。",
-    "url": "https://note.com/magotoras/n/n8b7a02934a22",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "公式は最近言語対応削ったのか、ja-jpのページも無ければ、製品ページから仕様やマニュアルへのダウンロードリンクがない。 適当にググって、外部の怪しいサイトからそれっぽいマニュアルをダウンロードしてみたが、対応ソケット以外のCPUサポートリストは掲載されていなかった。",
-    "url": "https://note.com/magotoras/n/n8b7a02934a22",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Ncore 100 MAX へ思いを馳せる｜N2さいとうさん",
-    "url": "https://note.com/magotoras/n/n8b7a02934a22",
-    "pass": 3
-   },
-   {
-    "quote": "Ncore 100 MAX へ思いを馳せる",
-    "url": "https://note.com/magotoras/n/n8b7a02934a22",
-    "pass": 3
-   },
-   {
-    "quote": "Commerce Cloud Storefront Reference Architecture",
-    "url": "https://note.com/magotoras/n/n8b7a02934a22",
-    "pass": 3
-   },
-   {
-    "quote": "6万円かたっけぇな～、と思っていたのだけど、よくみたら簡易水冷とSFX電源が同梱されている様子だった。",
-    "url": "https://note.com/magotoras/n/n8b7a02934a22",
-    "pass": 3
-   },
-   {
-    "quote": "（CoolerMasterの製品はMAXとつくシリーズが水冷と電源ビルトイン、という理解で良いのですかね？）",
-    "url": "https://note.com/magotoras/n/n8b7a02934a22",
-    "pass": 3
-   },
-   {
-    "quote": "COOLER MASTER Ncore 100 MAX 価格比較 - 価格.com",
-    "url": "https://note.com/magotoras/n/n8b7a02934a22",
-    "pass": 3
-   },
-   {
-    "quote": "COOLER MASTER Ncore 100 MAXの最安値を見つけよう！全国各地のお店の価格情報がリアルタイムにわかる",
-    "url": "https://note.com/magotoras/n/n8b7a02934a22",
-    "pass": 3
-   },
-   {
-    "quote": "縦型レイアウトのMini-ITXケース「Ncore 100 MAX」が発売、専用水冷クーラー搭載",
-    "url": "https://note.com/magotoras/n/n8b7a02934a22",
-    "pass": 3
-   }
-  ],
-  "SNS・note（Facebook・検索結果の抜粋）": [
-   {
-    "quote": "nCore (@ncoreofficial) - About - Facebook nCore (@ncoreofficial) - About - Facebook Facebook https://www.facebook.com > ... > Community > nCore",
-    "url": "https://www.facebook.com/ncoreofficial/about/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "NCore 100 Max case cooling issues with high-end hardware ... NCore 100 Max case cooling issues with high-end hardware ... Facebook https://www.facebook.com > groups > posts",
-    "url": "https://www.facebook.com/groups/372119787729533/posts/1470673237874177/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Hypex ncore ncx252mp amplifier module review - Facebook Hypex ncore ncx252mp amplifier module review - Facebook Facebook https://www.facebook.com > ElectronicParts > posts",
-    "url": "https://www.facebook.com/groups/ElectronicParts/posts/3060410750814906/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Ncore Training and Events | Derby - Facebook Ncore Training and Events | Derby - Facebook Facebook https://www.facebook.com > ... > Businesses > Education",
-    "url": "https://www.facebook.com/NcoreTraining/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "NCORE Games (@nCOREGAMESBLR) - Facebook NCORE Games (@nCOREGAMESBLR) - Facebook Facebook https://www.facebook.com > ... > Game Publisher",
-    "url": "https://www.facebook.com/nCOREGAMESBLR/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The 2025 National Conference on Race & Ethnicity ( NCORE ... The 2025 National Conference on Race & Ethnicity ( NCORE ... Facebook https://www.facebook.com > groups > naspaapikc > posts",
-    "url": "https://www.facebook.com/groups/naspaapikc/posts/10164172641370278/",
-    "pass": 3
-   },
-   {
-    "quote": "NCORE Official (@ncoreofficiall) - Facebook NCORE Official (@ncoreofficiall) - Facebook Facebook https://www.facebook.com > ... > Gaming video creator",
-    "url": "https://www.facebook.com/ncoreofficiall/",
-    "pass": 3
-   },
-   {
-    "quote": "nCore (@ncoreofficial) - Facebook nCore (@ncoreofficial) - Facebook Facebook https://www.facebook.com > Pages > Other > Community",
-    "url": "https://www.facebook.com/ncoreofficial/",
-    "pass": 3
-   },
-   {
-    "quote": "NCORE Latinx Caucus - Facebook NCORE Latinx Caucus - Facebook Facebook https://www.facebook.com > Facebook Groups",
-    "url": "https://www.facebook.com/groups/ncorelatinx/",
     "pass": 3
    }
   ]
@@ -2357,36 +2363,36 @@
    },
    {
     "url": "https://www.bportus.co.jp/history/",
-    "status": "ok",
+    "status": "network_error:ConnectTimeout",
     "method": "http"
    },
    {
     "url": "https://www.bportus.co.jp/history/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nri.com/jp/company/map/core_bts.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
+    "url": "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://x.com/FABYMETAL4/status/2087635142886260772",
-    "status": "robots_disallowed",
-    "method": ""
    },
    {
     "url": "https://www.core.co.jp/ir/hilight",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
-    "url": "https://us.kabutan.jp/news/n202611050139",
+    "url": "https://finance.logmi.jp/articles/385190",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chugai-pharm.co.jp/news/detail/20260129170004_1552.html",
     "status": "ok",
     "method": "http"
    },
@@ -2416,8 +2422,8 @@
     "method": "browser"
    },
    {
-    "url": "https://www.booking.com/hotel/us/encore-las-vegas.ja.html",
-    "status": "http_202",
+    "url": "http://innocent-key.com/wordpress/?page_id=1208",
+    "status": "http_403",
     "method": "http"
    },
    {
@@ -2426,14 +2432,14 @@
     "method": ""
    },
    {
-    "url": "https://www.nacol.co.jp/post-2182/",
+    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
+    "url": "https://www.youtube.com/watch?v=ZnbQCzgPZU4",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
     "url": "https://note.com/magotoras/n/n8b7a02934a22",
@@ -2461,12 +2467,12 @@
     "method": ""
    },
    {
-    "url": "https://www.linkedin.com/products/company-ncorehr-ncore-hr/",
+    "url": "https://www.linkedin.com/company/ncore-technology",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://www.linkedin.com/company/ncore-technology",
+    "url": "https://www.linkedin.com/products/company-ncorehr-ncore-hr/",
     "status": "robots_disallowed",
     "method": ""
    },
@@ -2499,11 +2505,6 @@
     "url": "https://x.com/encore_filtr",
     "status": "robots_disallowed",
     "method": ""
-   },
-   {
-    "url": "https://www.facebook.com/ncoreofficial/about/",
-    "status": "robots_disallowed",
-    "method": ""
    }
   ]
  },
@@ -2515,52 +2516,53 @@
     "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
     "https://www.bportus.co.jp/history/",
     "https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/",
-    "https://jpn.nec.com/press/202305/20230518_03.html",
     "https://www.utokyo-ipc.co.jp/ja/news/2025/03/core-biomedicine/",
-    "https://prtimes.jp/main/html/rd/p/000000030.000115385.html",
+    "https://jpn.nec.com/press/202305/20230518_03.html",
     "https://www.thewdstore.com/?c=f1of91cbpks2h29",
+    "https://prtimes.jp/main/html/rd/p/000000030.000115385.html",
     "https://jp.investing.com/equities/ener-core-inc-ownership",
     "https://ja.wikipedia.org/wiki/子会社"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "nCore 設立 OR 創業",
+   "results": [
+    "https://www.bportus.co.jp/history/",
+    "https://www.nri.com/jp/company/map/core_bts.html",
+    "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
+    "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
+    "https://initial.inc/investors/V12791",
+    "https://ncorevc.com/",
+    "https://lawplayer.com/jp/company/7010401099145",
+    "https://colorfulpalette.co.jp/topics/post-/17/",
+    "https://www.crunchbase.com/organization/ncore-ventures",
+    "https://ja.wikipedia.org/wiki/起業"
    ],
    "engines": [
     "ddgs:google",
     "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 22
-  },
-  {
-   "query": "nCore 設立 OR 創業",
-   "results": [
-    "https://www.bportus.co.jp/history/",
-    "https://www.sccommerce.com/ja/newsroom/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
-    "https://www.smfg.co.jp/news/pdf/j20230518_01.pdf",
-    "https://salesnow.jp/db/companies/jcba81x205f1n4ub6",
-    "https://colorfulpalette.co.jp/topics/post-/17/",
-    "https://sic-sumida.net/",
-    "https://www.jeki-procore.co.jp/news/2023/06/establishment/",
-    "https://www.kansai-u.ac.jp/ja/assets/pdf/about/pr/press_release/2025/No28.pdf",
-    "https://x.com/angkor20010725/status/2126299222366671221",
-    "https://ja.wikipedia.org/wiki/起業"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
+   "n_hits": 17
   },
   {
    "query": "nCore 売上高 OR 年商",
    "results": [
-    "https://x.com/FABYMETAL4/status/2087635142886260772",
     "https://www.core.co.jp/ir/hilight",
-    "https://us.kabutan.jp/news/n202611050139",
+    "https://finance.logmi.jp/articles/385190",
     "https://www.chugai-pharm.co.jp/news/detail/20260129170004_1552.html",
-    "https://finance.logmi.jp/articles/385001",
-    "https://finance.biggo.jp/news/GalwRJwBT1cp21-dQAPu",
+    "https://the-shashi.com/tse/2325/financials/sales/",
+    "https://finance.biggo.jp/news/2c13b989-82e5-4696-9f4b-010ac8d39313",
+    "https://growjo.com/company/nCore",
+    "https://www.nacoo.com/Portals/0/images/main/pdf/ir_fy2026_Q1_ppt.pdf",
     "https://minkabu.jp/stock/2359/settlement",
-    "https://catr.jp/companies/1a1ef/64747",
-    "https://www.facebook.com/JMSDF.PAO.fp/videos/%E9%9F%B3%E3%82%92%E5%B0%8E%E3%81%8F%E3%81%9D%E3%81%AE%E4%B8%80%E7%9E%AC-%E3%82%BF%E3%82%AF%E3%83%88%E3%82%92%E6%8C%AF%E3%82%8B%E5%A7%BF%E3%81%AB%E6%80%9D%E3%82%8F%E3%81%9A%E7%9B%AE%E3%82%92%E5%A5%AA%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%99-%E8%87%AA%E8%A1%9B%E9%9A%8A%E9%9F%B3%E6%A5%BD%E3%81%BE%E3%81%A4%E3%82%8A-%E3%82%A2%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%AB/2397045974431169/",
+    "https://prtimes.jp/main/html/rd/p/000000002.000170068.html",
     "https://www.manawin.jp/languagegap/finance/nennsyou-uriagedaka/"
    ],
    "engines": [
@@ -2577,54 +2579,59 @@
     "https://o9solutions.com/ja/resources/o9-digital-brain-manufacturing-case-studies",
     "https://air-core.io/ja/use-cases/",
     "https://food.uchida-it.co.jp/solution/case/",
-    "https://www.njc.co.jp/solution/enterprise/manufacture/core-netdirect.html",
     "https://www.heartcore.co.jp/rpa/case.html",
     "https://www.nec-nexs.com/sl/mfg-job-order/case/",
-    "https://www.techs-s.com/case",
+    "https://www.njc.co.jp/solution/enterprise/manufacture/core-netdirect.html",
+    "https://nooscoreholdings.com/portfolio",
     "https://ai-devlab.co.jp/2024/11/07/no-code-development-business-efficiency-manufacturing-case/"
    ],
    "engines": [
     "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 17
   },
   {
    "query": "nCore 料金",
    "results": [
     "https://search.kakaku.com/ncore/",
     "https://www.youtube.com/watch?v=jolM7o-p3Kk&vl=ja",
-    "https://www.booking.com/hotel/us/encore-las-vegas.ja.html",
     "http://innocent-key.com/wordpress/?page_id=1208",
+    "https://www.booking.com/hotel/us/encore-las-vegas.ja.html",
     "https://teac.jp/jp/support/news/5937",
     "https://tikatetu.com/audio/hypex-ncore-list/",
     "https://l-tike.com/member/lencore/",
-    "https://note.com/skatebass0314/n/n978afebd2baf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 8
-  },
-  {
-   "query": "nCore 社長 インタビュー",
-   "results": [
-    "https://x.com/encore_inf/status/2116863008752488805",
-    "https://www.nacol.co.jp/post-2182/",
-    "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
-    "https://www.youtube.com/watch?v=FZIq7zL8hr4",
-    "https://nozokuru.jp/interview/",
-    "https://www.wantedly.com/companies/company_1786070/post_articles/1036915",
-    "https://recruit.n-resolution.jp/interview_01.html",
-    "https://www.youtube.com/watch?v=JJQAL9O4EEI",
-    "https://nexus-group.jp/news/post-6632/",
-    "https://jp.linkedin.com/in/将-中嶋-2977b9334"
+    "https://note.com/skatebass0314/n/n978afebd2baf",
+    "https://ncore.pro/login.php?set_lang=en",
+    "https://ncore.pro/"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
+  },
+  {
+   "query": "nCore 社長 インタビュー",
+   "results": [
+    "https://x.com/encore_inf/status/2116863008752488805",
+    "https://e.usen.com/interview/interview-original/ylmlm-independenceday.html",
+    "https://www.youtube.com/watch?v=ZnbQCzgPZU4",
+    "https://recruit.n-resolution.jp/interview_01.html",
+    "https://www.nikkei.com/topics/24120401",
+    "https://japan.cnet.com/interview/",
+    "https://www.instagram.com/p/DcKyLmQkfPW/",
+    "https://www.phileweb.com/interview/article/202303/02/921.html",
+    "https://jp.linkedin.com/in/将-中嶋-2977b9334",
+    "https://ncorejapan.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   },
   {
    "query": "site:note.com nCore",
@@ -2638,13 +2645,14 @@
     "https://note.com/daioujou/n/n234ad4451a63",
     "https://note.com/tag/Core%20i9",
     "https://note.com/mocchan/n/ncb11181a0d78",
-    "https://note.com/hsmt124/n/n2f23ccdb43c5"
+    "https://note.com/seigo77"
    ],
    "engines": [
     "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 17
   },
   {
    "query": "site:x.com nCore",
@@ -2669,22 +2677,22 @@
   {
    "query": "site:linkedin.com nCore",
    "results": [
-    "https://www.linkedin.com/products/company-ncorehr-ncore-hr/",
     "https://www.linkedin.com/company/ncore-technology",
+    "https://www.linkedin.com/products/company-ncorehr-ncore-hr/",
     "https://www.linkedin.com/company/ncore-data-management-inc",
     "https://www.linkedin.com/posts/zan-gojcic-92104b107_data-in-the-cornestone-of-everything-weve-activity-7450883329962328064-6GIK",
+    "https://in.linkedin.com/company/ncore-technologies",
     "https://in.linkedin.com/company/ncore-games",
     "https://www.linkedin.com/company/swchrs",
-    "https://in.linkedin.com/company/ncore-technologies",
     "https://www.linkedin.com/company/ncore-global",
-    "https://uk.linkedin.com/company/ncoretraining",
-    "https://www.linkedin.com/in/jordan-rhoads-7a342a8"
+    "https://www.linkedin.com/company/company-ncorehr/",
+    "https://uk.linkedin.com/company/ncoretraining"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 15
   },
   {
    "query": "site:facebook.com nCore",
@@ -2698,13 +2706,13 @@
     "https://www.facebook.com/groups/DIYLoudspeakerProjecPad/posts/1482651448757354/",
     "https://www.facebook.com/groups/372119787729533/posts/1470673237874177/",
     "https://www.facebook.com/groups/ncore.pro/",
-    "https://www.facebook.com/swchrsOU/"
+    "https://www.facebook.com/ncoreofficial/"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "nCore note 社長",
@@ -2712,9 +2720,9 @@
     "https://x.com/sadaaki",
     "https://note.com/sadaaki",
     "https://note.jp/n/n51b6ea4b0bd6",
-    "https://diamond.jp/articles/-/388572",
+    "https://the-shashi.com/tse/5243/ceo/",
     "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
-    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://diamond.jp/articles/-/388572",
     "https://lp.startup-db.com/media/articles/piece-of-cake",
     "https://online.nikkei-cnbc.co.jp/vod/65359",
     "https://ja.wikipedia.org/wiki/加藤貞顕",
@@ -2730,42 +2738,43 @@
    "query": "nCore X 投稿",
    "results": [
     "https://x.com/encore_filtr",
-    "https://www.youtube.com/watch?v=SfZX-nhUhwo",
-    "https://www.facebook.com/ncoreofficial/about/",
     "https://www.threads.com/@nexz_japan_fanbase/post/DWrABask4Fg/usen%E3%81%AE%E9%9F%B3%E6%A5%BD%E6%83%85%E5%A0%B1%E3%82%B5%E3%82%A4%E3%83%88encore%E3%82%A2%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%ABl-x%E6%8A%95%E7%A8%BF%E3%82%88%E3%82%8A%E3%82%A8%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%8850%E7%B5%84%E3%81%AE%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0%E9%80%94%E4%B8%AD%E7%B5%8C%E9%81%8E4%E6%9C%881%E6%97%A5%E7%8F%BE%E5%9C%A8%E3%82%92%E7%99%BA%E8%A1%A8%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E7%89%B9%E5%88%A5%E8%B3%9E%E6%8E%A8%E3%81%97%E6%B4%BB%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%82%A2?hl=ja",
-    "https://github.com/NVIDIA/ncore",
-    "https://ncorestudios.com/",
-    "https://www.reddit.com/r/nCore/",
-    "https://www.youtube.com/@ncoremediaa",
+    "https://xgalx.com/xg/news/detail.php?id=1130901",
+    "https://marvel.disney.co.jp/movie/avengers-doomsday/endgame-encore",
+    "https://www.tca-pictures.net/skystage/request/",
+    "https://given-exhibition.com/",
+    "https://dcd.aikatsu.com/encore/",
+    "https://kanagawa-geikyo.com/encore/",
     "https://x.com/NCORE_game",
     "https://x.com/ncoreofficial_"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 17
   }
  ],
  "missing": {
-  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
-  "資本金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
-  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
-  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
-  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
-  "許認可": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
-  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）"
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "資本金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "許認可": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）"
  },
  "new_this_run": {
   "検索結果の抜粋": [
    {
-    "quote": "Encore Container（ アンコール コンテナ）がグリーンビル郡に ... — Encore Container（ アンコール コンテナ）がグリーンビル郡に ... South Carolina Department of Commerce https://www.sccommerce.com > newsroom > encore-conta...",
-    "url": "https://www.sccommerce.com/ja/newsroom/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli",
+    "quote": "Ncore Ventures - スピーダ スタートアップ情報リサーチ — Ncore Ventures - スピーダ スタートアップ情報リサーチ スピーダ スタートアップ情報リサーチ https://initial.inc > investors",
+    "url": "https://initial.inc/investors/V12791",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    }
   ]
  },
- "runs": 21,
+ "runs": 22,
  "first_researched_at": "2026-11-04T15:02:03.288744+00:00"
 }

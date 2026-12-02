@@ -5,7 +5,7 @@
   "ちゅうぎんキャリア"
  ],
  "context": "瀬戸内の地場（広島）",
- "researched_at": "2026-12-01T22:24:39.213781+00:00",
+ "researched_at": "2026-12-02T08:10:28.659711+00:00",
  "official_url": "https://www.chugoku-np.co.jp/",
  "identified_by": "given",
  "profile": {
@@ -215,107 +215,6 @@
   ]
  },
  "evidence": {
-  "株主構成": [
-   {
-    "quote": "上場で最大１０兆円調達",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "上場で最大１０兆円調達",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "サカナＡＩ２７年秋にも上場",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "【ロシア、ＪＴ子会社管理下に】事実上の接収、撤退企業も",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "広島県と広島市が出資する広島高速道路公社（東区）が示した広島高速全体の新料金案を巡り、東区の町内会長たちが、再検討を求める陳情書を公社に届けた",
-    "url": "https://www.chugoku-np.co.jp/articles/-/903992",
-    "pass": 1,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "エヌバイテクノロジーズ(株)【TOKYO PRO Market上場】【旧社名：中山不動産(株)】",
-    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=83036&recruitingCourseId=27019828",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "④マツダとトヨタが折半出資のアラバマ工場、深まる協業",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ＪＰＸ、新興企業に３億円出資",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "④マツダとトヨタが折半出資のアラバマ工場、深まる協業",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "広島県と広島市が出資する広島高速道路公社（東区）が示した広島高速全体の新料金案に対して、反対する声が一部で出ている",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1
-   },
-   {
-    "quote": "広島県と広島市が出資する広島高速道路公社（東区）は31日、広島高速全体の料金見直しに向けた有識者の調査会を中区で開き、新料金の公社案を示した",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1
-   },
-   {
-    "quote": "上場企業内定が6倍に、周南公立大学の1期生 今春卒業へ【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1
-   },
-   {
-    "quote": "子会社・関連会社",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3
-   },
-   {
-    "quote": "持ち株会社の掲載、またはグループ掲載(複数社合同掲載)している場合は、持ち株会社の連結子会社またはグループ掲載内で求人掲載している各事業会社が「業界別売上高ランキング」のコンテンツにランクインしている場合に該当業界のアイコンを表示しています",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3
-   },
-   {
-    "quote": "オリコミ広告とポスティング、WEB広告、保険などの営業を行う「中国新聞サービスセンター」は、中国新聞社と中国新聞販売所の出資により1962年に創業しました",
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3
-   },
-   {
-    "quote": "中四国最大の発行部数の中国新聞社と中国新聞販売所の出資により、1962年(昭和37年)に創業いたしました",
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3
-   },
-   {
-    "quote": "東亜道路工業(株)【東証プライム市場上場】",
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3
-   },
-   {
-    "quote": "(株)毎日教育総合研究所【100％毎日新聞社出資会社】",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3
-   }
-  ],
   "創業年度": [
    {
     "quote": "ラピダス小池淳義社長が母校で語った熱いメッセージ 呉三津田高校創立120周年式典での講演全文【広島シリコンヒルズ】",
@@ -419,2138 +318,115 @@
     "pass": 3
    }
   ],
-  "SNS・note（note・本文）": [
-   {
-    "quote": "【新規事業】社員の提案が事業になるまで。中国新聞「新地場企業群像」に掲載されました📰｜シグマ株式会社",
-    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【新規事業】社員の提案が事業になるまで。中国新聞「新地場企業群像」に掲載されました📰",
-    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "朝刊・中国経済面「新地場企業群像」で、シグマ株式会社をご紹介いただきました📰",
-    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "」。いま社内で進めている、釣り用の鉄製おもり「やさシンカー」の開発を取り上げていただいています。",
-    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "（ごとう・ゆきのぶ）さん。生産技術部長であり、いまは「おもり事業推進部長」でもあります。",
-    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "転機になったのは、会社のカーボンニュートラル（CN）の取り組みでした。",
-    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "シグマは2030年までにCO2排出量42%削減を掲げ、全社で取り組みを進めています。その活動に関わるなかで、後藤さんのなかに",
-    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "そして、いつもの釣り場の景色が、違って見えるようになります。",
-    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "本書では、非正規労働者や女性、高齢者など様々な働き手からこの国の現実が語られる。",
-    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "中国新聞連載「この働き方大丈夫？」が本に。刊行に寄せて、作家雨宮処凛さんらがメッセージ｜中国新聞U35",
-    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3
-   },
-   {
-    "quote": "中国新聞連載「この働き方大丈夫？」が本に。刊行に寄せて、作家雨宮処凛さんらがメッセージ",
-    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3
-   },
-   {
-    "quote": "働く人たちの生の声から職場の今を見つめた中国新聞くらし面の連載記事が、書籍「この働き方大丈夫？」として刊行されました。",
-    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3
-   },
-   {
-    "quote": "中国新聞くらし面連載「この働き方大丈夫？」はコチラから",
-    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3
-   },
-   {
-    "quote": "連載は２０２０年の貧困ジャーナリズム賞を受賞。バブル崩壊後の就職氷河期という「貧乏くじ」を引いた世代の嘆きや、「活躍」の大号令の下で仕事と家事、育児に追われる女性たちのため息など、働き手の本音を収録しています。Ａ５判オールカラー、２４８ページ。集広舎刊。１５４０円。全国の主要書店などで販売しています。",
-    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3
-   },
-   {
-    "quote": "刊行に寄せて、働き方のひずみや格差、貧困の問題に詳しい作家の雨宮処凜さんと、ＮＰＯ法人「ＰＯＳＳＥ」代表の今野晴貴さん（いずれも東京）にメッセージをもらいました。",
-    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3
-   },
-   {
-    "quote": "刊行に寄せて NPO法人「POSSE」代表 今野晴貴さん",
-    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3
-   },
-   {
-    "quote": "「家賃を払えずシェアハウスを追い出されてしまいました」「所持金も尽き、頼る人もおらず、どうしていいかわかりません」「もう自殺するしかないでしょうか」。これらは、コロナ不況で仕事を失った女性たちから聞いた声だ。",
-    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3
-   }
-  ],
-  "SNS・note（Facebook・検索結果の抜粋）": [
-   {
-    "quote": "中国新聞 デジタルに掲載されました 排出ガス規制の強化 ... 中国新聞 デジタルに掲載されました 排出ガス規制の強化 ... Facebook https://www.facebook.com > tsubame.etime > posts > 中...",
-    "url": "https://www.facebook.com/tsubame.etime/posts/%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%81%9E%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%81%AB%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E6%8E%92%E5%87%BA%E3%82%AC%E3%82%B9%E8%A6%8F%E5%88%B6%E3%81%AE%E5%BC%B7%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8A2025%E5%B9%B411%E6%9C%88%E3%81%AB%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%82%92%E5%8B%95%E5%8A%9B%E3%81%A8%E3%81%99%E3%82%8B%E7%B7%8F%E6%8E%92%E6%B0%97%E9%87%8F50cc%E4%BB%A5%E4%B8%8B%E3%81%AE%E5%8E%9F%E4%BB%981%E7%A8%AE%E3%81%AE%E7%94%9F%E7%94%A3%E3%81%8C%E7%B5%82%E4%BA%86%E3%81%99%E3%82%8B%E8%A6%8B%E8%BE%BC%E3%81%BF%E3%81%A8%E3%81%AA%E3%82%8A/1209356017867310/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "SNS・note（LinkedIn・検索結果の抜粋）": [
-   {
-    "quote": "Kyosuke Matsuura - 日本語人材 採用支援 / 中国 転職 / ヘッド ... Kyosuke Matsuura - 日本語人材 採用支援 / 中国 転職 / ヘッド ... LinkedIn https://cn.linkedin.com > ...",
-    "url": "https://cn.linkedin.com/in/kyosuke-matsuura-71497116b",
-    "pass": 3
-   }
-  ],
-  "採用・人数": [
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/488706",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/488706",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/469434",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/469434",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/933050",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/933050",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/922809",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/922809",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/852035",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/852035",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%86%85%E3%81%AE%E9%AB%98%E6%A0%A1%E5%85%A5%E8%A9%A6%E5%80%8D%E7%8E%87%E3%81%A8%E5%A4%A7%E5%AD%A6%E5%90%88%E6%A0%BC%E5%AE%9F%E7%B8%BE",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%86%85%E3%81%AE%E9%AB%98%E6%A0%A1%E5%85%A5%E8%A9%A6%E5%80%8D%E7%8E%87%E3%81%A8%E5%A4%A7%E5%AD%A6%E5%90%88%E6%A0%BC%E5%AE%9F%E7%B8%BE",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/860476",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/860476",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/891660",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/891660",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/891649",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/891649",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/479971",
-    "pass": 1,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/920568",
-    "pass": 1,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/920568",
-    "pass": 1,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
-    "pass": 1,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/920584",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917469",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "県内各エリアに均一にリーチできるため、広域採用から地域密着の募集まで、ターゲットに応じた最適な求人展開をサポートします",
-    "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/list/audionews",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/list/mynews",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917469",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/921045",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/921045",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/479971",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "新卒採用 | 中国新聞社コーポレートサイト",
-    "url": "https://chugoku-np.com/saiyou/newgraduate/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "新卒採用とキャリア採用の社員募集、応募方法などをお知らせします",
-    "url": "https://chugoku-np.com/saiyou/newgraduate/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "株式会社中国新聞社の企業情報 | インターンシップ・新卒採用情報からES・面接対策まで掲載！キャリタス就活",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "新卒学生のためのインターンシップ・採用情報サイト",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "新卒採用者数と離職者数（過去3年間）",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2025年度：採用人数6名、うち離職者数0名",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2024年度：採用人数7名、うち離職者数0名",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2023年度：採用人数9名、うち離職者数0名",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "新卒採用者数の男女別人数（過去3年間）",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "自分らしい働き方で、理想のキャリアを実現できる企業の採用情報が検索できます",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "(株)中国新聞社の採用データ | マイナビ2027",
-    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=83036&recruitingCourseId=27019828",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "・記者職、ビジネス総合職、技術総合職で募集します",
-    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=83036&recruitingCourseId=27019828",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "※募集人数は記者職、ビジネス総合職、技術総合職の合計",
-    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=83036&recruitingCourseId=27019828",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "職種別（記者職、ビジネス総合職、技術総合職）で採用",
-    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=83036&recruitingCourseId=27019828",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "(株)中国新聞社の新卒採用・会社概要 | マイナビ2027",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "【3/30志願書締切】記者職・ビジネス総合職・技術総合職を募集中！",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "募集職種は、「記者職」「ビジネス総合職」「技術総合職」",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "過去3年間の新卒採用者数（男女別）",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "過去3年間の新卒採用者数・",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "採用情報 | 中国新聞社コーポレートサイト",
-    "url": "https://chugoku-np.com/saiyou/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "また、Google Workspaceとの連携性やセキュリティ面も評価し、「サテライトオフィス・ワークフロー for Google Workspace」（以下、ワークフロー）を採用しました",
-    "url": "https://www.sateraito.jp/case_gw/17.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "その後、複数のワークフロー製品を比較検討した結果、Google サイトによる社内ポータル構築を前提に、2021年8月頃にサテライトオフィスのワークフローの採用を決定しました",
-    "url": "https://www.sateraito.jp/case_gw/17.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "また、導入段階からシングルサインオン（SSO）を採用し、利便性を高めると同時にセキュリティも確保するなど、安全性と使いやすさの両立にも配慮しています",
-    "url": "https://www.sateraito.jp/case_gw/17.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "採用したソリューションとMapboxの活用方法",
-    "url": "https://www.mapbox.jp/download-form/showcase-chugoku-newspaper",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "私たちは、採用支援で役に立ち、社会・お客様に貢献する仕事をミッションに掲げます",
-    "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "採用のゴール（人数・人物像・時期・予算・地域など）を共有した上で、最適な採用戦略を提案します",
-    "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "自社の採用ページやATS（採用管理ツール）を活用した採用手法",
-    "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "(株)中国新聞サービスセンターの新卒採用・会社概要 | マイナビ2027",
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "こんにちは！中国新聞サービスセンターの採用担当です",
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2027年度卒の新卒採用を開始いたしました",
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "過去3年間の新卒採用者数（男女別）",
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "過去3年間の新卒採用者数・",
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/list/audionews",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/list/audionews",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/list/mynews",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/list/mynews",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1
-   },
-   {
-    "quote": "広島市プレミアム商品券 市民の３割申し込まず、17億円余る 2次募集は？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1
-   },
-   {
-    "quote": "天井にウルトラスエードを、ステアリングに上質な手触りの本杢目を採用し、上質感を高めた",
-    "url": "https://www.chugoku-np.co.jp/stp/Ad/t-corolla_alphard_vellfire_202606/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
-    "pass": 1
-   },
-   {
-    "quote": "回転式アームレストの採用に加え、前後のシートスライド（手動）は最大688mmまで可能",
-    "url": "https://www.chugoku-np.co.jp/stp/Ad/t-corolla_alphard_vellfire_202606/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
-    "pass": 1
-   },
-   {
-    "quote": "両車はリヤの造形にも違いがあり、アルファードがグリルと連動したブロック状のランプを採用しているのに対し、ヴェルファイアはシャープな横一文字のランプでどっしりとしたスタンスを演出",
-    "url": "https://www.chugoku-np.co.jp/stp/Ad/t-corolla_alphard_vellfire_202606/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
-    "pass": 1
-   },
-   {
-    "quote": "センターピラーは、５歳くらいの子どもでも握りやすいロングアシストグリップを採用している",
-    "url": "https://www.chugoku-np.co.jp/stp/Ad/t-corolla_alphard_vellfire_202606/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
-    "pass": 1
-   },
-   {
-    "quote": "HEVモデルには、優れた熱効率を誇る2.5L ダイナミックフォースエンジンを採用した最新のハイブリッドシステムが搭載されている",
-    "url": "https://www.chugoku-np.co.jp/stp/Ad/t-corolla_alphard_vellfire_202606/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
-    "pass": 1
-   },
-   {
-    "quote": "また、ヴェルファイアのターボガソリン車は、アクセル操作に対して気持ちよく伸びる2.4L直列４気筒ターボエンジンを採用",
-    "url": "https://www.chugoku-np.co.jp/stp/Ad/t-corolla_alphard_vellfire_202606/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
-    "pass": 1
-   },
-   {
-    "quote": "軽くて丈夫なカーボン素材を採用し、",
-    "url": "https://www.chugoku-np.co.jp/stp/Ad/netz-hiroshima_whillmodelclite_202610/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
-    "pass": 1
-   },
-   {
-    "quote": "周南の西京銀行ビル「アクトコア」、赤坂印刷が取得 採用や営業を強化",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1
-   },
-   {
-    "quote": "広島市プレミアム商品券 市民の３割申し込まず、17億円余る 2次募集は？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1
-   },
-   {
-    "quote": "周南の西京銀行ビル「アクトコア」、赤坂印刷が取得 採用や営業を強化 | 中国新聞デジタル",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
-    "pass": 1
-   },
-   {
-    "quote": "周南の西京銀行ビル「アクトコア」、赤坂印刷が取得 採用や営業を強化",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
-    "pass": 1
-   },
-   {
-    "quote": "新聞配達スタッフ募集中！",
-    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
-    "pass": 1
-   },
-   {
-    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
-    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
-    "pass": 1
-   }
-  ],
-  "発言": [
-   {
-    "quote": "ラピダス小池淳義社長が母校で語った熱いメッセージ 呉三津田高校創立120周年式典での講演全文【広島シリコンヒルズ】",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "社長宅にも発砲し損壊疑い、神戸",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "音楽専用ホール、広響の「悲願」より愛される楽団へ 部谷俊雄・新会長インタビュー",
-    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ボクシング増田陸、初防衛は「面白い試合だった」 広島・広陵高出身 一夜明け手応え語る",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "インタビュー05 | 中国新聞アド",
-    "url": "https://chu-ad.com/interview05/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "自動車部品・素材の基準統一 マツダ社長、国際競争力アップに期待",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "自動車部品・素材の基準統一 マツダ社長、国際競争力アップに期待",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "浜先克範社長は、新聞の取材でこう話しています",
-    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "中国新聞アドで働く社員へ、仕事内容や、やりがい、プライベートまでインタビュー！",
-    "url": "https://chu-ad.com/recruit/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "当社の特徴としてはカープ、サンフレに代表されるスポーツ取材が多いことが挙げられます",
-    "url": "https://chugoku-np.com/saiyou/occupation/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ひろしま就活サポーターにインタビュー～株式会社中国新聞社 藤本壮汰さん～ - ひろしま就活応援サイト「Go！ひろしま」 | 広島県",
-    "url": "https://www.pref.hiroshima.lg.jp/site/hiroshima-uij/r6supporter-14.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ひろしま就活サポーターにインタビュー～株式会社中国新聞社 藤本壮汰さん～",
-    "url": "https://www.pref.hiroshima.lg.jp/site/hiroshima-uij/r6supporter-14.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "（インタビュー記事・会社概要・プロフィールは2024年７月時点）",
-    "url": "https://www.pref.hiroshima.lg.jp/site/hiroshima-uij/r6supporter-14.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/922809",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/list/audionews",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/list/mynews",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/922809",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/479971",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/479971",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "全国高校駅伝、男女の中国地区代表はどこに? 11月14日中国高校駅伝の展望",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "鳥取ガス、前社長を提訴",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/852035",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "全国高校駅伝、男女の中国地区代表はどこに? 11月14日中国高校駅伝の展望",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/860476",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/891660",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/891649",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "貴社は広島県を代表する新聞社であり、当たり前に私の生活に存在していました",
-    "url": "https://syukatsu-kaigi.jp/companies/18431",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "名刺一枚で大企業の社長にも、行政のトップにも会える仕事は他にない",
-    "url": "https://syukatsu-kaigi.jp/companies/18431",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "若者・女性に選ばれる街に」 就任10年インタビュー",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "カープ西川篤夢ら3人、休日返上 日本代表戦が刺激",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "若者・女性に選ばれる街に」 就任10年インタビュー",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "サンフレのイエンギ、オーストラリア代表に選出",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "野球日本代表、練習試合でカープに快勝",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
-    "pass": 1,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "吉田拓郎を起点に日本のロック史を語る 田家秀樹さんとスージー鈴木さんの対談本が刊行",
-    "url": "https://www.chugoku-np.co.jp/articles/-/920568",
-    "pass": 1,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "大阪維新、吉村代表の３選承認",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【新社長】カイハラ社長・貝原祥之氏（41）広島県福山市 海外販路拡大と生産体制の省力化が課題",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "法人ダルク代表、１億円私的流用",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【新社長】カイハラ社長・貝原祥之氏（41）広島県福山市 海外販路拡大と生産体制の省力化が課題",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【新社長】カイハラ社長・貝原祥之氏（41）広島県福山市 海外販路拡大と生産体制の省力化が課題",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【新社長】カイハラ社長・貝原祥之氏（41）広島県福山市 海外販路拡大と生産体制の省力化が課題",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "平和を祈る広島の皆さんの思いが、世界へ届くように心を込めて歌いたい」と語る",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917469",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "吉田拓郎を起点に日本のロック史を語る 田家秀樹さんとスージー鈴木さんの対談本が刊行",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917469",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【新社長】カイハラ社長・貝原祥之氏（41）広島県福山市 海外販路拡大と生産体制の省力化が課題",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "全東信社長が１０月に死去",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広ガス社長、サハリン2契約終了後に言及 LNG調達先「固まっている」",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広ガス社長、サハリン2契約終了後に言及 LNG調達先「固まっている」",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "隣県との広域連携強化を、人材育成必要性高まる 山陰インバウンド機構の野浪健代表理事【やまぐち観光新章へ】",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "隣県との広域連携強化を、人材育成必要性高まる 山陰インバウンド機構の野浪健代表理事【やまぐち観光新章へ】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "隣県との広域連携強化を、人材育成必要性高まる 山陰インバウンド機構の野浪健代表理事【やまぐち観光新章へ】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "セガサミーHDの里見社長、人材育成やスタートアップとの協業の意義語る TSUNAGU広島2026",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/list/audionews",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/list/mynews",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "セガサミーHDの里見社長、人材育成やスタートアップとの協業の意義語る TSUNAGU広島2026",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
-    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1
-   },
-   {
-    "quote": "サンフレ中野就斗「生き残り競争が待っている」 日本代表再招集で覚悟",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/list/audionews",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/list/mynews",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
-    "pass": 1
-   },
-   {
-    "quote": "立憲山口県連、再建へオンライン会見 新代表に森本参院議員",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
-    "pass": 1
-   },
-   {
-    "quote": "元ヤフー社長が広島ならではの起業のこつ紹介 TSUNAGU広島2026",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
-    "pass": 1
-   },
-   {
-    "quote": "ヒロシマの記録 遺影は語る",
-    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
-    "pass": 1
-   },
-   {
-    "quote": "代表取締役社長：岡畠 鉄也",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3
-   },
-   {
-    "quote": "代表取締役社長",
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3
-   },
-   {
-    "quote": "代表取締役社長",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3
-   },
-   {
-    "quote": "（代表）／ FAX : 050-6861-2893",
-    "url": "https://www.sateraito.jp/case_gw/17.html",
-    "pass": 3
-   },
-   {
-    "quote": "刊行に寄せて、働き方のひずみや格差、貧困の問題に詳しい作家の雨宮処凜さんと、ＮＰＯ法人「ＰＯＳＳＥ」代表の今野晴貴さん（いずれも東京）にメッセージをもらいました",
-    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3
-   },
-   {
-    "quote": "刊行に寄せて NPO法人「POSSE」代表 今野晴貴さん",
-    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3
-   },
-   {
-    "quote": "市民団体の反貧困ネットワーク（代表世話人・宇都宮健児元日弁連会長）が、貧困問題を巡る優れた報道に贈る賞だ",
-    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3
-   }
-  ],
-  "製造業の顧客": [
-   {
-    "quote": "ノーコードツールが可能にしたWeb制作の内製化による圧倒的な生産性向上 ｜導入事例 | Studio",
-    "url": "https://studio.design/ja/customer-story/chugoku-np",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "本社工場の装置で、長さ約10センチの円柱状の試作品を製作",
-    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "私はメーカーを主に志望しており、地元のメーカーを探していましたが、視点を変えてそれらの企業の取り組みを地域に伝える地方新聞の役割や仕事内容を知りたいと考えて、中国新聞社のインターンシップに参加した",
-    "url": "https://syukatsu-kaigi.jp/companies/18431",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "呉のディスコ桑畑工場、従業員2000人の4割が女性 サポートや研修で働きやすい職場づくり",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/list/audionews",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/list/mynews",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917469",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "村田製作所、瀬戸内市で新規含め最大2000人人員拡大 AI向け部品工場新設",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/921045",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "④マツダとトヨタが折半出資のアラバマ工場、深まる協業",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "台湾パナ工場で２人死亡",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "④マツダとトヨタが折半出資のアラバマ工場、深まる協業",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Gグレードではメーカーオプションとして選択が可能だ",
-    "url": "https://www.chugoku-np.co.jp/stp/Ad/t-corolla_alphard_vellfire_202606/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
-    "pass": 1
-   },
-   {
-    "quote": "DX専門のコンサルタントが個々の取引先の課題を整理した上で、生産性向上に向けた計画の策定や必要なツールの導入、運用までを支援しています",
-    "url": "https://www.chugoku-np.co.jp/stp/Ad/hirogin_layerx_202603/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
-    "pass": 1
-   },
-   {
-    "quote": "顧客のＤＸを支援する上で重視しているのが、",
-    "url": "https://www.chugoku-np.co.jp/stp/Ad/hirogin_layerx_202603/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
-    "pass": 1
-   },
-   {
-    "quote": "自社の取引先ごとの仕訳ルールを学習し、次回からは自動で推測・提案を行うようになります",
-    "url": "https://www.chugoku-np.co.jp/stp/Ad/hirogin_layerx_202603/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
-    "pass": 1
-   },
-   {
-    "quote": "ＡＩによる効率化で生まれる時間を、顧客との対話や経営判断など、人にしかできない付加価値の高い業務に生かしていただきたいと思います",
-    "url": "https://www.chugoku-np.co.jp/stp/Ad/hirogin_layerx_202603/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
-    "pass": 1
-   },
-   {
-    "quote": "会社見学・工場見学あり",
-    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=83036&recruitingCourseId=27019828",
-    "pass": 3
-   },
-   {
-    "quote": "広島市郊外の疎開工場から本社屋に復帰し、印刷開始",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3
-   },
-   {
-    "quote": "廿日市市に新印刷工場の広島制作センター（ちゅーピーパーク）がオープン",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3
-   },
-   {
-    "quote": "株式会社中国新聞社 様｜導入事例｜【公式】(株)サテライトオフィス:ChatGPT(チャットGPT)/Google Workspace/Chromebook/Microsoft 365/LINE WORKS/Google Workspace for Educationの導入支援はお任せください！",
-    "url": "https://www.sateraito.jp/case_gw/17.html",
-    "pass": 3
-   },
-   {
-    "quote": "導入事例 - 株式会社 中国新聞社｜資料ダウンロードフォーム｜Mapbox Japan",
-    "url": "https://www.mapbox.jp/download-form/showcase-chugoku-newspaper",
-    "pass": 3
-   },
-   {
-    "quote": "導入事例 - 株式会社 中国新聞社",
-    "url": "https://www.mapbox.jp/download-form/showcase-chugoku-newspaper",
-    "pass": 3
-   }
-  ],
-  "SNS・note（note・検索結果の抜粋）": [
-   {
-    "quote": "【新規事業】社員の提案が事業になるまで。 中国新聞 「新地場 ... 【新規事業】社員の提案が事業になるまで。 中国新聞 「新地場 ... note https://note.com > ビジネス > ビジネス全般",
-    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "中国新聞 連載「この働き方大丈夫？」が本に。刊行に寄せて 中国新聞 連載「この働き方大丈夫？」が本に。刊行に寄せて note https://note.com > キャリア > キャリア全般",
-    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3
-   }
-  ],
   "料金": [
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "新人王、巨人・竹丸４１００万円",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "楽天の宗山、５２００万円に増額",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/479971",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/488706",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/469434",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
     "url": "https://www.chugoku-np.co.jp/",
@@ -3642,114 +1518,382 @@
     "url": "https://www.chugoku-np.co.jp/articles/-/913482",
     "pass": 1,
     "first_seen": "2026-11-08"
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【新規事業】社員の提案が事業になるまで。中国新聞「新地場企業群像」に掲載されました📰｜シグマ株式会社",
+    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "広島高速の新料金案、全国標準の距離制に 不公平感なくし利用促進図る",
+    "quote": "【新規事業】社員の提案が事業になるまで。中国新聞「新地場企業群像」に掲載されました📰",
+    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "朝刊・中国経済面「新地場企業群像」で、シグマ株式会社をご紹介いただきました📰",
+    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "」。いま社内で進めている、釣り用の鉄製おもり「やさシンカー」の開発を取り上げていただいています。",
+    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（ごとう・ゆきのぶ）さん。生産技術部長であり、いまは「おもり事業推進部長」でもあります。",
+    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "転機になったのは、会社のカーボンニュートラル（CN）の取り組みでした。",
+    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "シグマは2030年までにCO2排出量42%削減を掲げ、全社で取り組みを進めています。その活動に関わるなかで、後藤さんのなかに",
+    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そして、いつもの釣り場の景色が、違って見えるようになります。",
+    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本書では、非正規労働者や女性、高齢者など様々な働き手からこの国の現実が語られる。",
+    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "中国新聞連載「この働き方大丈夫？」が本に。刊行に寄せて、作家雨宮処凛さんらがメッセージ｜中国新聞U35",
+    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
+    "pass": 3
+   },
+   {
+    "quote": "中国新聞連載「この働き方大丈夫？」が本に。刊行に寄せて、作家雨宮処凛さんらがメッセージ",
+    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
+    "pass": 3
+   },
+   {
+    "quote": "働く人たちの生の声から職場の今を見つめた中国新聞くらし面の連載記事が、書籍「この働き方大丈夫？」として刊行されました。",
+    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
+    "pass": 3
+   },
+   {
+    "quote": "中国新聞くらし面連載「この働き方大丈夫？」はコチラから",
+    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
+    "pass": 3
+   },
+   {
+    "quote": "連載は２０２０年の貧困ジャーナリズム賞を受賞。バブル崩壊後の就職氷河期という「貧乏くじ」を引いた世代の嘆きや、「活躍」の大号令の下で仕事と家事、育児に追われる女性たちのため息など、働き手の本音を収録しています。Ａ５判オールカラー、２４８ページ。集広舎刊。１５４０円。全国の主要書店などで販売しています。",
+    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
+    "pass": 3
+   },
+   {
+    "quote": "刊行に寄せて、働き方のひずみや格差、貧困の問題に詳しい作家の雨宮処凜さんと、ＮＰＯ法人「ＰＯＳＳＥ」代表の今野晴貴さん（いずれも東京）にメッセージをもらいました。",
+    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
+    "pass": 3
+   },
+   {
+    "quote": "刊行に寄せて NPO法人「POSSE」代表 今野晴貴さん",
+    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
+    "pass": 3
+   },
+   {
+    "quote": "「家賃を払えずシェアハウスを追い出されてしまいました」「所持金も尽き、頼る人もおらず、どうしていいかわかりません」「もう自殺するしかないでしょうか」。これらは、コロナ不況で仕事を失った女性たちから聞いた声だ。",
+    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
+    "pass": 3
+   }
+  ],
+  "製造業の顧客": [
+   {
+    "quote": "ノーコードツールが可能にしたWeb制作の内製化による圧倒的な生産性向上 ｜導入事例 | Studio",
+    "url": "https://studio.design/ja/customer-story/chugoku-np",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本社工場の装置で、長さ約10センチの円柱状の試作品を製作",
+    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "私はメーカーを主に志望しており、地元のメーカーを探していましたが、視点を変えてそれらの企業の取り組みを地域に伝える地方新聞の役割や仕事内容を知りたいと考えて、中国新聞社のインターンシップに参加した",
+    "url": "https://syukatsu-kaigi.jp/companies/18431",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "呉のディスコ桑畑工場、従業員2000人の4割が女性 サポートや研修で働きやすい職場づくり",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
     "url": "https://www.chugoku-np.co.jp/articles/-/913482",
     "pass": 1,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "広島高速の新料金案「待った」 広島市東区の町内会長ら「生活道路の値上げに反対」",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/list/audionews",
     "pass": 1,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "小林結太、50万円増「下の子が入ってきても、自分のやるべきことをやれば勝てる自信ある」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
     "pass": 1,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "小林結太、50万円増「下の子が入ってきても、自分のやるべきことをやれば勝てる自信ある」【一問一答】",
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/list/mynews",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
     "url": "https://www.chugoku-np.co.jp/articles/-/917705",
     "pass": 1,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "持丸泰輝、950万円増の1500万円でサイン「開幕スタメンを勝ち取れるように」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
     "pass": 1,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "黒原拓未、600万円減「当然",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
-    "pass": 1,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "菊地ハルン、250万増の800万円でサイン「50試合投げたい」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
-    "pass": 1,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "斉藤優汰、300万増の1000万円でサイン「完投したい」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
-    "pass": 1,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "「異常な上がり方」広島高速の新料金案、地元住民に反対の声 公社が年内に出す結論は【ニュース深掘り】",
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
     "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
     "pass": 1,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "小林結太、50万円増「下の子が入ってきても、自分のやるべきことをやれば勝てる自信ある」【一問一答】",
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
     "url": "https://www.chugoku-np.co.jp/articles/-/783140",
     "pass": 1,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "「たるポ」に対応した中国新聞のデジタル商品の閲読料金や提供内容等",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "小林結太、50万円増「下の子が入ってきても、自分のやるべきことをやれば勝てる自信ある」【一問一答】",
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
     "url": "https://www.chugoku-np.co.jp/articles/-/887542",
     "pass": 1,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "小林結太、50万円増「下の子が入ってきても、自分のやるべきことをやれば勝てる自信ある」【一問一答】",
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
     "url": "https://www.chugoku-np.co.jp/articles/-/887878",
     "pass": 1,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "「異常な上がり方」広島高速の新料金案、地元住民に反対の声 公社が年内に出す結論は【ニュース深掘り】",
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
     "url": "https://www.chugoku-np.co.jp/articles/-/912354",
     "pass": 1,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "小林結太、50万円増「下の子が入ってきても、自分のやるべきことをやれば勝てる自信ある」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917469",
     "pass": 1,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "小林結太、50万円増「下の子が入ってきても、自分のやるべきことをやれば勝てる自信ある」【一問一答】",
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
     "url": "https://www.chugoku-np.co.jp/articles/-/880757",
     "pass": 1,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "小林結太、50万円増「下の子が入ってきても、自分のやるべきことをやれば勝てる自信ある」【一問一答】",
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
     "url": "https://www.chugoku-np.co.jp/articles/-/854640",
     "pass": 1,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "背景には民間賃金の上昇があるが、現在の月額支給額はともに全国上位10位以内",
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
     "url": "https://www.chugoku-np.co.jp/articles/-/909252",
     "pass": 1,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "村田製作所、瀬戸内市で新規含め最大2000人人員拡大 AI向け部品工場新設",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "マツダKDセンター完成 地場メーカーの部品集約、海外の工場へ",
+    "url": "https://www.chugoku-np.co.jp/articles/-/921045",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "④マツダとトヨタが折半出資のアラバマ工場、深まる協業",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "台湾パナ工場で２人死亡",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "④マツダとトヨタが折半出資のアラバマ工場、深まる協業",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Gグレードではメーカーオプションとして選択が可能だ",
+    "url": "https://www.chugoku-np.co.jp/stp/Ad/t-corolla_alphard_vellfire_202606/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
+    "pass": 1
+   },
+   {
+    "quote": "DX専門のコンサルタントが個々の取引先の課題を整理した上で、生産性向上に向けた計画の策定や必要なツールの導入、運用までを支援しています",
+    "url": "https://www.chugoku-np.co.jp/stp/Ad/hirogin_layerx_202603/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
+    "pass": 1
+   },
+   {
+    "quote": "顧客のＤＸを支援する上で重視しているのが、",
+    "url": "https://www.chugoku-np.co.jp/stp/Ad/hirogin_layerx_202603/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
+    "pass": 1
+   },
+   {
+    "quote": "自社の取引先ごとの仕訳ルールを学習し、次回からは自動で推測・提案を行うようになります",
+    "url": "https://www.chugoku-np.co.jp/stp/Ad/hirogin_layerx_202603/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
+    "pass": 1
+   },
+   {
+    "quote": "ＡＩによる効率化で生まれる時間を、顧客との対話や経営判断など、人にしかできない付加価値の高い業務に生かしていただきたいと思います",
+    "url": "https://www.chugoku-np.co.jp/stp/Ad/hirogin_layerx_202603/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
+    "pass": 1
+   },
+   {
+    "quote": "会社見学・工場見学あり",
+    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=83036&recruitingCourseId=27019828",
+    "pass": 3
+   },
+   {
+    "quote": "広島市郊外の疎開工場から本社屋に復帰し、印刷開始",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "廿日市市に新印刷工場の広島制作センター（ちゅーピーパーク）がオープン",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社中国新聞社 様｜導入事例｜【公式】(株)サテライトオフィス:ChatGPT(チャットGPT)/Google Workspace/Chromebook/Microsoft 365/LINE WORKS/Google Workspace for Educationの導入支援はお任せください！",
+    "url": "https://www.sateraito.jp/case_gw/17.html",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 - 株式会社 中国新聞社｜資料ダウンロードフォーム｜Mapbox Japan",
+    "url": "https://www.mapbox.jp/download-form/showcase-chugoku-newspaper",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 - 株式会社 中国新聞社",
+    "url": "https://www.mapbox.jp/download-form/showcase-chugoku-newspaper",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Kyosuke Matsuura - 日本語人材 採用支援 / 中国 転職 / ヘッド ... Kyosuke Matsuura - 日本語人材 採用支援 / 中国 転職 / ヘッド ... LinkedIn https://cn.linkedin.com > ...",
+    "url": "https://cn.linkedin.com/in/kyosuke-matsuura-71497116b",
+    "pass": 3
    }
   ],
   "検索結果の抜粋": [
@@ -3957,6 +2101,12 @@
   "SNS・note（X・検索結果の抜粋）": [
    {
     "quote": "鈴木淳司＠外国人材22年 採用支援 実績あり - X 鈴木淳司＠外国人材22年 採用支援 実績あり - X X https://x.com > @suzuki_asia",
+    "url": "https://x.com/suzuki_asia/status/2122335311409848321",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "鈴木淳司＠外国人材22年 採用支援 実績あり - X 鈴木淳司＠外国人材22年 採用支援 実績あり - X X https://x.com > @suzuki_asia",
     "url": "https://x.com/suzuki_asia/status/2125197933238948030",
     "pass": 3,
     "first_seen": "2026-12-01"
@@ -3980,6 +2130,192 @@
    }
   ],
   "売上・規模": [
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/list/audionews",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/list/audionews",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人の追徴額３７１４億円",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/list/mynews",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/list/mynews",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "大雨のたび不安がちらつく、広島の男性 亡くなった親名義ののり面崩落、責任は自分に【相続のリアル】",
     "url": "https://www.chugoku-np.co.jp/",
@@ -4993,195 +3329,28 @@
     "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
     "pass": 1,
     "first_seen": "2026-11-06"
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【新規事業】社員の提案が事業になるまで。 中国新聞 「新地場 ... 【新規事業】社員の提案が事業になるまで。 中国新聞 「新地場 ... note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島から「現代の名工」に3人選出",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島から「現代の名工」に3人選出",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島から「現代の名工」に3人選出",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917469",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島から「現代の名工」に3人選出",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島から「現代の名工」に3人選出",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島から「現代の名工」に3人選出",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島から「現代の名工」に3人選出",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に博物館、新設したら最大100億円 市が試算",
-    "url": "https://www.chugoku-np.co.jp/articles/-/921045",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広島市に文化ホール、新設なら150億～780億円必要 市が事業費試算 エンタメや演劇、クラシック音楽の施設を複数想定",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "広島市に文化ホール、新設なら150億～780億円必要 市が事業費試算 エンタメや演劇、クラシック音楽の施設を複数想定",
-    "url": "https://www.chugoku-np.co.jp/list/audionews",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "広島市に文化ホール、新設なら150億～780億円必要 市が事業費試算 エンタメや演劇、クラシック音楽の施設を複数想定",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "広島市に文化ホール、新設なら150億～780億円必要 市が事業費試算 エンタメや演劇、クラシック音楽の施設を複数想定",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "広島市に文化ホール、新設なら150億～780億円必要 市が事業費試算 エンタメや演劇、クラシック音楽の施設を複数想定",
-    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "広島市に文化ホール、新設なら150億～780億円必要 市が事業費試算 エンタメや演劇、クラシック音楽の施設を複数想定",
-    "url": "https://www.chugoku-np.co.jp/list/mynews",
-    "pass": 1,
-    "first_seen": "2026-11-05"
+    "quote": "中国新聞 連載「この働き方大丈夫？」が本に。刊行に寄せて 中国新聞 連載「この働き方大丈夫？」が本に。刊行に寄せて note https://note.com > キャリア > キャリア全般",
+    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
+    "pass": 3
    }
   ],
   "売り方": [
+   {
+    "quote": "グループ各社が手掛ける企業、官公庁向けの広告商品、事業を網羅的に紹介",
+    "url": "https://www.chugoku-np.co.jp/articles/-/469434",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "庄原市高野の「ふるさと村高暮」で不適切な運営 営業許可未申請で10月から臨時休館",
     "url": "https://www.chugoku-np.co.jp/",
@@ -6214,6 +4383,1849 @@
     "url": "https://www.chugoku-np.co.jp/articles/-/917516",
     "pass": 1
    }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "中国新聞 デジタルに掲載されました 排出ガス規制の強化 ... 中国新聞 デジタルに掲載されました 排出ガス規制の強化 ... Facebook https://www.facebook.com > tsubame.etime > posts > 中...",
+    "url": "https://www.facebook.com/tsubame.etime/posts/%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%81%9E%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%81%AB%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E6%8E%92%E5%87%BA%E3%82%AC%E3%82%B9%E8%A6%8F%E5%88%B6%E3%81%AE%E5%BC%B7%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8A2025%E5%B9%B411%E6%9C%88%E3%81%AB%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%82%92%E5%8B%95%E5%8A%9B%E3%81%A8%E3%81%99%E3%82%8B%E7%B7%8F%E6%8E%92%E6%B0%97%E9%87%8F50cc%E4%BB%A5%E4%B8%8B%E3%81%AE%E5%8E%9F%E4%BB%981%E7%A8%AE%E3%81%AE%E7%94%9F%E7%94%A3%E3%81%8C%E7%B5%82%E4%BA%86%E3%81%99%E3%82%8B%E8%A6%8B%E8%BE%BC%E3%81%BF%E3%81%A8%E3%81%AA%E3%82%8A/1209356017867310/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "発言": [
+   {
+    "quote": "ラピダス小池淳義社長が母校で語った熱いメッセージ 呉三津田高校創立120周年式典での講演全文【広島シリコンヒルズ】",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "社長宅にも発砲し損壊疑い、神戸",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "音楽専用ホール、広響の「悲願」より愛される楽団へ 部谷俊雄・新会長インタビュー",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ボクシング増田陸、初防衛は「面白い試合だった」 広島・広陵高出身 一夜明け手応え語る",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "インタビュー05 | 中国新聞アド",
+    "url": "https://chu-ad.com/interview05/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "自動車部品・素材の基準統一 マツダ社長、国際競争力アップに期待",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "自動車部品・素材の基準統一 マツダ社長、国際競争力アップに期待",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "浜先克範社長は、新聞の取材でこう話しています",
+    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中国新聞アドで働く社員へ、仕事内容や、やりがい、プライベートまでインタビュー！",
+    "url": "https://chu-ad.com/recruit/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "当社の特徴としてはカープ、サンフレに代表されるスポーツ取材が多いことが挙げられます",
+    "url": "https://chugoku-np.com/saiyou/occupation/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ひろしま就活サポーターにインタビュー～株式会社中国新聞社 藤本壮汰さん～ - ひろしま就活応援サイト「Go！ひろしま」 | 広島県",
+    "url": "https://www.pref.hiroshima.lg.jp/site/hiroshima-uij/r6supporter-14.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ひろしま就活サポーターにインタビュー～株式会社中国新聞社 藤本壮汰さん～",
+    "url": "https://www.pref.hiroshima.lg.jp/site/hiroshima-uij/r6supporter-14.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（インタビュー記事・会社概要・プロフィールは2024年７月時点）",
+    "url": "https://www.pref.hiroshima.lg.jp/site/hiroshima-uij/r6supporter-14.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/922809",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/list/audionews",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/list/mynews",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/922809",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/479971",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/479971",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "水谷豊さん、縁ある広島で半生語る 松田優作さんとの「裸の付き合い」など秘話も【中国新聞レディースクラブSTORY特別講演会から】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "全国高校駅伝、男女の中国地区代表はどこに? 11月14日中国高校駅伝の展望",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "鳥取ガス、前社長を提訴",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/852035",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "全国高校駅伝、男女の中国地区代表はどこに? 11月14日中国高校駅伝の展望",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/860476",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/891660",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/891649",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "劇団四季「マンマ・ミーア!」の男性キャスト6人、広島愛やマンマ愛語る オフトークステージ【写真集あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "貴社は広島県を代表する新聞社であり、当たり前に私の生活に存在していました",
+    "url": "https://syukatsu-kaigi.jp/companies/18431",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "名刺一枚で大企業の社長にも、行政のトップにも会える仕事は他にない",
+    "url": "https://syukatsu-kaigi.jp/companies/18431",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "若者・女性に選ばれる街に」 就任10年インタビュー",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "カープ西川篤夢ら3人、休日返上 日本代表戦が刺激",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "若者・女性に選ばれる街に」 就任10年インタビュー",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "サンフレのイエンギ、オーストラリア代表に選出",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "野球日本代表、練習試合でカープに快勝",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
+    "pass": 1,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "吉田拓郎を起点に日本のロック史を語る 田家秀樹さんとスージー鈴木さんの対談本が刊行",
+    "url": "https://www.chugoku-np.co.jp/articles/-/920568",
+    "pass": 1,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "大阪維新、吉村代表の３選承認",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【新社長】カイハラ社長・貝原祥之氏（41）広島県福山市 海外販路拡大と生産体制の省力化が課題",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "法人ダルク代表、１億円私的流用",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【新社長】カイハラ社長・貝原祥之氏（41）広島県福山市 海外販路拡大と生産体制の省力化が課題",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【新社長】カイハラ社長・貝原祥之氏（41）広島県福山市 海外販路拡大と生産体制の省力化が課題",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【新社長】カイハラ社長・貝原祥之氏（41）広島県福山市 海外販路拡大と生産体制の省力化が課題",
+    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "平和を祈る広島の皆さんの思いが、世界へ届くように心を込めて歌いたい」と語る",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917469",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "吉田拓郎を起点に日本のロック史を語る 田家秀樹さんとスージー鈴木さんの対談本が刊行",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917469",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【新社長】カイハラ社長・貝原祥之氏（41）広島県福山市 海外販路拡大と生産体制の省力化が課題",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "全東信社長が１０月に死去",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広ガス社長、サハリン2契約終了後に言及 LNG調達先「固まっている」",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広ガス社長、サハリン2契約終了後に言及 LNG調達先「固まっている」",
+    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "隣県との広域連携強化を、人材育成必要性高まる 山陰インバウンド機構の野浪健代表理事【やまぐち観光新章へ】",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "隣県との広域連携強化を、人材育成必要性高まる 山陰インバウンド機構の野浪健代表理事【やまぐち観光新章へ】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "隣県との広域連携強化を、人材育成必要性高まる 山陰インバウンド機構の野浪健代表理事【やまぐち観光新章へ】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "セガサミーHDの里見社長、人材育成やスタートアップとの協業の意義語る TSUNAGU広島2026",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/list/audionews",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/list/mynews",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "セガサミーHDの里見社長、人材育成やスタートアップとの協業の意義語る TSUNAGU広島2026",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヤマダHD社長「広島を家電の街に」 ヤマダデンキ広島本店、パセーラに6日出店",
+    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "サンフレ中野就斗「生き残り競争が待っている」 日本代表再招集で覚悟",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/list/audionews",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/list/mynews",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
+    "pass": 1
+   },
+   {
+    "quote": "立憲山口県連、再建へオンライン会見 新代表に森本参院議員",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
+    "pass": 1
+   },
+   {
+    "quote": "元ヤフー社長が広島ならではの起業のこつ紹介 TSUNAGU広島2026",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
+    "pass": 1
+   },
+   {
+    "quote": "ヒロシマの記録 遺影は語る",
+    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
+    "pass": 1
+   },
+   {
+    "quote": "代表取締役社長：岡畠 鉄也",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3
+   },
+   {
+    "quote": "代表取締役社長",
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "代表取締役社長",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "（代表）／ FAX : 050-6861-2893",
+    "url": "https://www.sateraito.jp/case_gw/17.html",
+    "pass": 3
+   },
+   {
+    "quote": "刊行に寄せて、働き方のひずみや格差、貧困の問題に詳しい作家の雨宮処凜さんと、ＮＰＯ法人「ＰＯＳＳＥ」代表の今野晴貴さん（いずれも東京）にメッセージをもらいました",
+    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
+    "pass": 3
+   },
+   {
+    "quote": "刊行に寄せて NPO法人「POSSE」代表 今野晴貴さん",
+    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
+    "pass": 3
+   },
+   {
+    "quote": "市民団体の反貧困ネットワーク（代表世話人・宇都宮健児元日弁連会長）が、貧困問題を巡る優れた報道に贈る賞だ",
+    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
+    "pass": 3
+   }
+  ],
+  "株主構成": [
+   {
+    "quote": "上場で最大１０兆円調達",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "上場で最大１０兆円調達",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "サカナＡＩ２７年秋にも上場",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "【ロシア、ＪＴ子会社管理下に】事実上の接収、撤退企業も",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "広島県と広島市が出資する広島高速道路公社（東区）が示した広島高速全体の新料金案を巡り、東区の町内会長たちが、再検討を求める陳情書を公社に届けた",
+    "url": "https://www.chugoku-np.co.jp/articles/-/903992",
+    "pass": 1,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "エヌバイテクノロジーズ(株)【TOKYO PRO Market上場】【旧社名：中山不動産(株)】",
+    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=83036&recruitingCourseId=27019828",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "④マツダとトヨタが折半出資のアラバマ工場、深まる協業",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ＪＰＸ、新興企業に３億円出資",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "④マツダとトヨタが折半出資のアラバマ工場、深まる協業",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "広島県と広島市が出資する広島高速道路公社（東区）が示した広島高速全体の新料金案に対して、反対する声が一部で出ている",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1
+   },
+   {
+    "quote": "広島県と広島市が出資する広島高速道路公社（東区）は31日、広島高速全体の料金見直しに向けた有識者の調査会を中区で開き、新料金の公社案を示した",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1
+   },
+   {
+    "quote": "上場企業内定が6倍に、周南公立大学の1期生 今春卒業へ【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1
+   },
+   {
+    "quote": "子会社・関連会社",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3
+   },
+   {
+    "quote": "持ち株会社の掲載、またはグループ掲載(複数社合同掲載)している場合は、持ち株会社の連結子会社またはグループ掲載内で求人掲載している各事業会社が「業界別売上高ランキング」のコンテンツにランクインしている場合に該当業界のアイコンを表示しています",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3
+   },
+   {
+    "quote": "オリコミ広告とポスティング、WEB広告、保険などの営業を行う「中国新聞サービスセンター」は、中国新聞社と中国新聞販売所の出資により1962年に創業しました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "中四国最大の発行部数の中国新聞社と中国新聞販売所の出資により、1962年(昭和37年)に創業いたしました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "東亜道路工業(株)【東証プライム市場上場】",
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株)毎日教育総合研究所【100％毎日新聞社出資会社】",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "pass": 3
+   }
+  ],
+  "採用・人数": [
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/488706",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/488706",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/469434",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/469434",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/933050",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/933050",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/922809",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/922809",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/852035",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/852035",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%86%85%E3%81%AE%E9%AB%98%E6%A0%A1%E5%85%A5%E8%A9%A6%E5%80%8D%E7%8E%87%E3%81%A8%E5%A4%A7%E5%AD%A6%E5%90%88%E6%A0%BC%E5%AE%9F%E7%B8%BE",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%86%85%E3%81%AE%E9%AB%98%E6%A0%A1%E5%85%A5%E8%A9%A6%E5%80%8D%E7%8E%87%E3%81%A8%E5%A4%A7%E5%AD%A6%E5%90%88%E6%A0%BC%E5%AE%9F%E7%B8%BE",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/860476",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/860476",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/891660",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/891660",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/891649",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/891649",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/479971",
+    "pass": 1,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/920568",
+    "pass": 1,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/920568",
+    "pass": 1,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
+    "pass": 1,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/920584",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917469",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "県内各エリアに均一にリーチできるため、広域採用から地域密着の募集まで、ターゲットに応じた最適な求人展開をサポートします",
+    "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/list/audionews",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/list/mynews",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917469",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/921045",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/921045",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中",
+    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/479971",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "新卒採用 | 中国新聞社コーポレートサイト",
+    "url": "https://chugoku-np.com/saiyou/newgraduate/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "新卒採用とキャリア採用の社員募集、応募方法などをお知らせします",
+    "url": "https://chugoku-np.com/saiyou/newgraduate/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "株式会社中国新聞社の企業情報 | インターンシップ・新卒採用情報からES・面接対策まで掲載！キャリタス就活",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "新卒学生のためのインターンシップ・採用情報サイト",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "新卒採用者数と離職者数（過去3年間）",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2025年度：採用人数6名、うち離職者数0名",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2024年度：採用人数7名、うち離職者数0名",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2023年度：採用人数9名、うち離職者数0名",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "新卒採用者数の男女別人数（過去3年間）",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "自分らしい働き方で、理想のキャリアを実現できる企業の採用情報が検索できます",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "(株)中国新聞社の採用データ | マイナビ2027",
+    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=83036&recruitingCourseId=27019828",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "・記者職、ビジネス総合職、技術総合職で募集します",
+    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=83036&recruitingCourseId=27019828",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "※募集人数は記者職、ビジネス総合職、技術総合職の合計",
+    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=83036&recruitingCourseId=27019828",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "職種別（記者職、ビジネス総合職、技術総合職）で採用",
+    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=83036&recruitingCourseId=27019828",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "(株)中国新聞社の新卒採用・会社概要 | マイナビ2027",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "【3/30志願書締切】記者職・ビジネス総合職・技術総合職を募集中！",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "募集職種は、「記者職」「ビジネス総合職」「技術総合職」",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "過去3年間の新卒採用者数（男女別）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "過去3年間の新卒採用者数・",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "採用情報 | 中国新聞社コーポレートサイト",
+    "url": "https://chugoku-np.com/saiyou/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "また、Google Workspaceとの連携性やセキュリティ面も評価し、「サテライトオフィス・ワークフロー for Google Workspace」（以下、ワークフロー）を採用しました",
+    "url": "https://www.sateraito.jp/case_gw/17.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "その後、複数のワークフロー製品を比較検討した結果、Google サイトによる社内ポータル構築を前提に、2021年8月頃にサテライトオフィスのワークフローの採用を決定しました",
+    "url": "https://www.sateraito.jp/case_gw/17.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "また、導入段階からシングルサインオン（SSO）を採用し、利便性を高めると同時にセキュリティも確保するなど、安全性と使いやすさの両立にも配慮しています",
+    "url": "https://www.sateraito.jp/case_gw/17.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "採用したソリューションとMapboxの活用方法",
+    "url": "https://www.mapbox.jp/download-form/showcase-chugoku-newspaper",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "私たちは、採用支援で役に立ち、社会・お客様に貢献する仕事をミッションに掲げます",
+    "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "採用のゴール（人数・人物像・時期・予算・地域など）を共有した上で、最適な採用戦略を提案します",
+    "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "自社の採用ページやATS（採用管理ツール）を活用した採用手法",
+    "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "(株)中国新聞サービスセンターの新卒採用・会社概要 | マイナビ2027",
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "こんにちは！中国新聞サービスセンターの採用担当です",
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2027年度卒の新卒採用を開始いたしました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "過去3年間の新卒採用者数（男女別）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "過去3年間の新卒採用者数・",
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/list/audionews",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/list/audionews",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/list/mynews",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/list/mynews",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917705",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1
+   },
+   {
+    "quote": "広島市プレミアム商品券 市民の３割申し込まず、17億円余る 2次募集は？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1
+   },
+   {
+    "quote": "天井にウルトラスエードを、ステアリングに上質な手触りの本杢目を採用し、上質感を高めた",
+    "url": "https://www.chugoku-np.co.jp/stp/Ad/t-corolla_alphard_vellfire_202606/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
+    "pass": 1
+   },
+   {
+    "quote": "回転式アームレストの採用に加え、前後のシートスライド（手動）は最大688mmまで可能",
+    "url": "https://www.chugoku-np.co.jp/stp/Ad/t-corolla_alphard_vellfire_202606/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
+    "pass": 1
+   },
+   {
+    "quote": "両車はリヤの造形にも違いがあり、アルファードがグリルと連動したブロック状のランプを採用しているのに対し、ヴェルファイアはシャープな横一文字のランプでどっしりとしたスタンスを演出",
+    "url": "https://www.chugoku-np.co.jp/stp/Ad/t-corolla_alphard_vellfire_202606/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
+    "pass": 1
+   },
+   {
+    "quote": "センターピラーは、５歳くらいの子どもでも握りやすいロングアシストグリップを採用している",
+    "url": "https://www.chugoku-np.co.jp/stp/Ad/t-corolla_alphard_vellfire_202606/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
+    "pass": 1
+   },
+   {
+    "quote": "HEVモデルには、優れた熱効率を誇る2.5L ダイナミックフォースエンジンを採用した最新のハイブリッドシステムが搭載されている",
+    "url": "https://www.chugoku-np.co.jp/stp/Ad/t-corolla_alphard_vellfire_202606/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
+    "pass": 1
+   },
+   {
+    "quote": "また、ヴェルファイアのターボガソリン車は、アクセル操作に対して気持ちよく伸びる2.4L直列４気筒ターボエンジンを採用",
+    "url": "https://www.chugoku-np.co.jp/stp/Ad/t-corolla_alphard_vellfire_202606/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
+    "pass": 1
+   },
+   {
+    "quote": "軽くて丈夫なカーボン素材を採用し、",
+    "url": "https://www.chugoku-np.co.jp/stp/Ad/netz-hiroshima_whillmodelclite_202610/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
+    "pass": 1
+   },
+   {
+    "quote": "周南の西京銀行ビル「アクトコア」、赤坂印刷が取得 採用や営業を強化",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1
+   },
+   {
+    "quote": "広島市プレミアム商品券 市民の３割申し込まず、17億円余る 2次募集は？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1
+   },
+   {
+    "quote": "周南の西京銀行ビル「アクトコア」、赤坂印刷が取得 採用や営業を強化 | 中国新聞デジタル",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
+    "pass": 1
+   },
+   {
+    "quote": "周南の西京銀行ビル「アクトコア」、赤坂印刷が取得 採用や営業を強化",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/917516",
+    "pass": 1
+   },
+   {
+    "quote": "新聞配達スタッフ募集中！",
+    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
+    "pass": 1
+   },
+   {
+    "quote": "中国新聞販売所では、新聞配達スタッフを募集しています",
+    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
+    "pass": 1
+   }
   ]
  },
  "checked": {
@@ -6388,22 +6400,7 @@
   ],
   "pass3": [
    {
-    "url": "https://chugoku-np.com/saiyou/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/recruiting_course27019828/recruiting_course.html?site_preference=pc",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://chu-ad.com/recruit/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://chugoku-np.com/saiyou/",
+    "url": "https://chugoku-np.com/saiyou/newgraduate/",
     "status": "ok",
     "method": "http"
    },
@@ -6413,17 +6410,27 @@
     "method": "http"
    },
    {
-    "url": "https://chu-ad.com/recruit/",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://chugoku-np.com/saiyou/newgraduate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://chugoku-np.com/saiyou/",
     "status": "ok",
     "method": "http"
    },
@@ -6438,24 +6445,29 @@
     "method": "http"
    },
    {
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.mapbox.jp/download-form/showcase-chugoku-newspaper",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://chugoku-np.com/saiyou/",
+    "url": "https://chugoku-np.com/saiyou/interview/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "url": "https://studio.design/ja/customer-story/chugoku-np",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://chugoku-np.com/saiyou/newgraduate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chugoku-np-sc.jp/company/recruit.html",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
@@ -6463,17 +6475,17 @@
     "method": "http"
    },
    {
-    "url": "https://chugoku-np.com/saiyou/occupation/",
+    "url": "https://chugoku-np.com/saiyou/interview/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.pref.hiroshima.lg.jp/site/hiroshima-uij/r6supporter-14.html",
+    "url": "https://chu-ad.com/interview05/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://chu-ad.com/recruit/",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
     "status": "ok",
     "method": "http"
    },
@@ -6488,7 +6500,17 @@
     "method": ""
    },
    {
+    "url": "https://x.com/suzuki_asia/status/2122335311409848321",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
     "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
     "status": "ok",
     "method": "http"
    },
@@ -6503,114 +6525,36 @@
   {
    "query": "中国新聞社(採用支援) 株主 OR 出資 OR 親会社",
    "results": [
-    "https://chugoku-np.com/saiyou/",
-    "https://job.mynavi.jp/27/pc/search/corp83036/recruiting_course27019828/recruiting_course.html?site_preference=pc",
-    "https://chu-ad.com/recruit/",
+    "https://chugoku-np.com/saiyou/newgraduate/",
+    "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
     "https://job.career-tasu.jp/corp/00051970/",
-    "https://chugoku-np-yuso.co.jp/recruit",
     "https://www.instagram.com/p/DVUiiNNkvy-/",
-    "https://www.chugoku-np-sc.jp/company/recruit.html",
-    "https://www.openwork.jp/one_answer.php?vid=a0A2x000006dpvR&qco=3",
-    "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%81%9E%E7%A4%BE"
+    "https://www.onecareer.jp/companies/7139",
+    "https://chu-ad.com/recruit/",
+    "https://www.mateschugoku.co.jp/corporation/",
+    "https://www.future.co.jp/press_room/PDF/PressRelease_ChugokuShimbun_FutureArchitect_20240216.pdf",
+    "https://ja.m.wikipedia.org/wiki/中国新聞社",
+    "https://ja.m.wikipedia.org/wiki/子会社"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 18
   },
   {
    "query": "中国新聞社(採用支援) 設立 OR 創業",
    "results": [
-    "https://chugoku-np.com/saiyou/",
-    "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "https://chu-ad.com/recruit/",
+    "https://chugoku-np.com/saiyou/newgraduate/",
     "https://job.career-tasu.jp/corp/00051970/",
-    "https://www.onecareer.jp/companies/7139",
-    "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%81%9E%E7%A4%BE",
-    "https://chugoku-np.com/saiyou/workstyle/",
-    "https://www.chuin.co.jp/about/",
-    "https://www.youtube.com/watch?v=PoaOXP1a9kA",
-    "https://ja.wikipedia.org/wiki/中国新聞社"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "中国新聞社(採用支援) 売上高 OR 年商",
-   "results": [
-    "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "https://chugoku-np.com/saiyou/",
-    "https://job.career-tasu.jp/corp/00051970/",
-    "https://syukatsu-kaigi.jp/companies/18431",
-    "https://chu-ad.com/recruit/",
-    "https://www.openwork.jp/a0910000000G1bX/job/",
-    "https://job.mynavi.jp/28/pc/search/corp83036/outline.html",
+    "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
     "https://www.instagram.com/p/DVUiiNNkvy-/",
-    "https://www.chugoku-np-sc.jp/company/profile.html",
-    "https://www.freee.co.jp/kb/kb-accounting/annual-sales/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "中国新聞社(採用支援) 製造業 導入事例",
-   "results": [
-    "https://chugoku-np.com/saiyou/",
-    "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "https://www.mapbox.jp/download-form/showcase-chugoku-newspaper",
-    "https://www.sateraito.jp/case_gw/17.html",
-    "https://www.chugoku-np-sc.jp/company/recruit.html",
-    "https://smilesurvey.jp/case/chugoku-np/",
-    "https://job.career-tasu.jp/corp/00051970/",
-    "https://eventos.tokyo/ibehaku/case/chugoku-shimbun/",
-    "https://www.openwork.jp/a0910000000G1bX/job/",
-    "https://www.chugoku-np.co.jp/stp/saiyou/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "中国新聞社(採用支援) 料金",
-   "results": [
-    "https://chugoku-np.com/saiyou/",
-    "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
-    "https://www.chugoku-np-sc.jp/company/recruit.html20220303",
     "https://chu-ad.com/recruit/",
-    "https://www.shinbun-navi.com/chihou/cyugoku.html",
-    "https://job.career-tasu.jp/corp/00051970/",
-    "https://www.ad-chugoku.com/adrate/",
-    "https://www.openwork.jp/a0910000000G1bX/job/",
-    "https://chugoku-np.com/saiyou/workstyle/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 13
-  },
-  {
-   "query": "中国新聞社(採用支援) 社長 インタビュー",
-   "results": [
-    "https://chugoku-np.com/saiyou/occupation/",
-    "https://www.pref.hiroshima.lg.jp/site/hiroshima-uij/r6supporter-14.html",
-    "https://chu-ad.com/recruit/",
-    "https://www.instagram.com/reel/DSCeBbuiOpe/",
-    "https://www.my-life.jp/blog/776/",
-    "https://howl.fenrir-inc.com/note/3",
-    "https://www.youtube.com/watch?v=PoaOXP1a9kA",
-    "https://kaya-kg.co.jp/information/%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%81%9E%E3%80%8C%E5%B0%B1%E6%B4%BB%E3%83%8A%E3%83%93%E6%AC%84%E3%80%8D%E3%81%AB%E5%BD%93%E7%A4%BE%E3%81%AE%E5%8F%96%E6%9D%90%E8%A8%98%E4%BA%8B%E3%81%8C%E6%8E%B2%E8%BC%89/",
-    "https://mekanken.com/contents/6504/",
-    "https://chugoku-np.com/saiyou/"
+    "https://www.onecareer.jp/companies/7139",
+    "https://chugoku-np.com/saiyou/interview/",
+    "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%81%9E%E7%A4%BE",
+    "https://www.chuin.co.jp/about/",
+    "https://mariposa-ca.com/services/"
    ],
    "engines": [
     "ddgs:google",
@@ -6619,18 +6563,100 @@
    "n_hits": 16
   },
   {
+   "query": "中国新聞社(採用支援) 売上高 OR 年商",
+   "results": [
+    "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "https://job.career-tasu.jp/corp/00051970/",
+    "https://chugoku-np.com/saiyou/",
+    "https://syukatsu-kaigi.jp/companies/18431",
+    "https://job.mynavi.jp/28/pc/search/corp83036/outline.html",
+    "https://www.chugoku-np-sc.jp/company/profile.html",
+    "https://chu-ad.com/recruit/",
+    "https://www.instagram.com/p/DVUiiNNkvy-/",
+    "https://katsu-navi.com/companies/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%81%9E%E7%A4%BE/",
+    "http://fps-usa.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 39
+  },
+  {
+   "query": "中国新聞社(採用支援) 製造業 導入事例",
+   "results": [
+    "https://www.mapbox.jp/download-form/showcase-chugoku-newspaper",
+    "https://chugoku-np.com/saiyou/interview/",
+    "https://studio.design/ja/customer-story/chugoku-np",
+    "https://talenco.jp/library/",
+    "https://giftee.biz/cases/chugoku-np/",
+    "https://classmethod.jp/cases/chugoku-np/",
+    "https://cloud.nri-net.com/cases/chugoku-np/",
+    "https://smilesurvey.jp/case/chugoku-np/",
+    "https://company.moovy.jp/column/2249/",
+    "https://www.linkedin.com/login?fromSignIn=true"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "中国新聞社(採用支援) 料金",
+   "results": [
+    "https://chugoku-np.com/saiyou/newgraduate/",
+    "https://www.chugoku-np-sc.jp/company/recruit.html",
+    "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
+    "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "https://job.career-tasu.jp/corp/00051970/",
+    "https://www.instagram.com/p/DVUiiNNkvy-/",
+    "https://chu-ad.com/recruit/",
+    "https://syukatsu-kaigi.jp/companies/130358",
+    "https://www.shinbun-navi.com/chihou/cyugoku.html",
+    "https://job.mynavi.jp/27/pc/corpinfo/displayRecruitingCourseList/index?corpId=83036"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "中国新聞社(採用支援) 社長 インタビュー",
+   "results": [
+    "https://chugoku-np.com/saiyou/interview/",
+    "https://chu-ad.com/interview05/",
+    "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "https://job.career-tasu.jp/corp/00051970/",
+    "https://www.pref.hiroshima.lg.jp/site/hiroshima-uij/r6supporter-14.html",
+    "https://www.instagram.com/p/De_DVM5AUNp/",
+    "https://www.youtube.com/watch?v=PoaOXP1a9kA",
+    "https://syukatsu-kaigi.jp/companies/18431",
+    "https://chugoku-np.com/saiyou/",
+    "https://www.onecareer.jp/experiences/companies/7139/middle_categories/interview"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
    "query": "site:note.com 中国新聞社(採用支援)",
    "results": [
-    "https://note.com/sigmakcojp/n/n96da3b53d816",
     "https://note.com/takada188/n/n305d69caa63e",
-    "https://note.com/takada188/n/nf271edc147fd",
     "https://note.com/takada188/n/nbd97ff938c6f",
+    "https://note.com/takada188/n/nf271edc147fd",
+    "https://note.com/sigmakcojp/n/n96da3b53d816",
     "https://note.com/takada188/n/ncb034c83d1bb",
     "https://note.com/lucky_daphne262/n/n78aec53dd06f",
     "https://note.com/takada188/n/nff113ce6ed34",
-    "https://note.com/local_newsletter/n/nd359bc2d27b1",
     "https://note.com/takada188/n/ne579efbf579a",
-    "https://note.com/mystellalink/n/n45ff2b7ef33c"
+    "https://note.com/tag/%E5%B0%B1%E8%81%B7%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88",
+    "https://note.com/takada188/n/n4f1a31fcd618"
    ],
    "engines": [
     "ddgs:google",
@@ -6641,16 +6667,16 @@
   {
    "query": "site:x.com 中国新聞社(採用支援)",
    "results": [
-    "https://x.com/HiroshimaCSMEAC/status/2116319245881548873",
     "https://x.com/hennge_pr/status/2118538867469152423",
-    "https://x.com/uij_gohiroshima",
+    "https://x.com/HiroshimaCSMEAC/status/2116319245881548873",
     "https://x.com/suzuki_asia/status/2125197933238948030",
-    "https://x.com/AsagumoNews52",
     "https://x.com/suzuki_asia/status/2122335311409848321",
+    "https://x.com/AsagumoNews52",
     "https://x.com/RS_lab_Osaka",
+    "https://x.com/suzuki_asia/status/2125725160745681220",
     "https://x.com/suzuki_asia",
-    "https://x.com/jobiwakuni",
-    "https://x.com/suzuki_asia/status/2125725160745681220"
+    "https://x.com/uij_gohiroshima",
+    "https://x.com/hennge_pr"
    ],
    "engines": [
     "ddgs:bing",
@@ -6661,74 +6687,75 @@
   {
    "query": "site:linkedin.com 中国新聞社(採用支援)",
    "results": [
-    "https://jp.linkedin.com/company/asia-to-japan",
     "https://jp.linkedin.com/in/%E6%AD%A3%E5%B7%B1-%E6%B5%9C%E5%B4%8E-51b80032/ja",
     "https://jp.linkedin.com/in/takeshi-kikui",
-    "https://jp.linkedin.com/company/beyondtechnologiesinc",
-    "https://jp.linkedin.com/in/nagumokatsumasa",
     "https://jp.linkedin.com/in/hiroyasakamoto",
     "https://jp.linkedin.com/in/mitsuaki-inoue/en",
     "https://www.linkedin.com/pub/dir/Takayuki/Miyake",
+    "https://jp.linkedin.com/in/%E7%A5%90%E6%A8%B9-%E8%99%8E%E4%BA%95-2b729b189",
     "https://jp.linkedin.com/in/kazuyamamoto",
-    "https://jp.linkedin.com/in/kokitsuruhisa"
+    "https://jp.linkedin.com/company/asia-to-japan",
+    "https://jp.linkedin.com/in/kokitsuruhisa",
+    "https://jp.linkedin.com/in/kazunori-edaki-303a3b40"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com 中国新聞社(採用支援)",
    "results": [
     "https://www.facebook.com/ifsajob/",
     "https://www.facebook.com/prtimes.business/posts/1728956502571766/",
-    "https://www.facebook.com/p/%E5%B0%B1%E6%B4%BB%E5%BF%9C%E6%8F%B4Go%E3%81%B2%E3%82%8D%E3%81%97%E3%81%BE-61558975738678/",
-    "https://www.facebook.com/asialink.jp/",
-    "https://www.facebook.com/100064698696547/posts/%E7%92%B0%E4%BF%9D%E5%8D%94%E7%AC%AC6%EF%BC%94%E5%9B%9E%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%85%AC%E8%A1%86%E8%A1%9B%E7%94%9F%E5%A4%A7%E4%BC%9A-%E7%92%B0%E5%A2%83%E3%81%A8%E5%81%A5%E5%BA%B7%E3%81%AE%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%E6%A8%99%E8%AA%9E%E3%82%B3%E3%83%B3%E3%82%AF%E3%83%BC%E3%83%AB%E5%84%AA%E7%A7%80%E4%BD%9C%E5%93%81%E8%A1%A8%E5%BD%B0%E5%BC%8F-%E7%9C%8C%E5%A4%A7%E4%BC%9A%E3%81%AE%E4%BC%9A%E5%A0%B4%E3%81%A7%E5%84%AA%E7%A7%80%E4%BD%9C%E5%93%81%E3%81%AE%E8%A1%A8%E5%BD%B0%E3%81%8C%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%9F%E4%BB%96%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC%E3%81%AB%E5%85%A5%E9%81%B8%E4%BD%9C%E5%93%81%E3%82%92%E5%B1%95%E7%A4%BA%E3%81%97%E6%9D%A5%E5%A0%B4%E8%80%85%E3%81%AB/740316121468338/",
-    "https://www.facebook.com/chugokunpu35/posts/%E5%BA%83%E5%B3%B6%E7%9C%8C%E3%81%8C%E5%85%A8%E5%9B%BD%E6%9C%80%E5%A4%9A-%E4%BA%BA%E5%8F%A3%E3%81%AE%E8%BB%A2%E5%87%BA%E8%B6%85%E9%81%8E%E5%B0%B1%E8%81%B7%E3%82%84%E9%80%B2%E5%AD%A6%E3%81%A7%E8%8B%A5%E8%80%85%E3%81%8C%E6%9D%B1%E4%BA%AC%E3%81%AB%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%97%E3%81%BE%E3%81%86%E8%BB%A2%E5%85%A5%E3%81%97%E3%81%A6%E6%9D%A5%E3%82%8B%E4%BA%BA%E3%82%82%E3%81%84%E3%82%8B%E3%81%91%E3%82%8C%E3%81%A9%E8%BB%A2%E5%87%BA%E3%81%AE%E4%BA%BA%E6%95%B0%E3%81%8C%E5%A4%A7%E3%81%8D%E3%81%8F%E4%B8%8A%E5%9B%9E%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E7%B7%8F%E5%8B%99%E7%9C%81%E3%81%8C%E7%99%BA%E8%A1%A8%E3%81%97%E3%81%9F%E4%BA%BA%E5%8F%A3%E7%A7%BB%E5%8B%95%E5%A0%B1%E5%91%8A%E3%81%AB%E3%82%88%E3%82%8B%E3%81%A8/418928533984336/",
-    "https://www.facebook.com/ikumen.kigyoudounei/",
     "https://www.facebook.com/careersupportproject/posts/career-cafe-connect%E6%97%A7%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%82%AB%E3%83%95%E3%82%A7%E4%B8%AD%E5%9B%BD%E3%81%95%E3%82%93%E3%81%A8%E5%85%B1%E5%90%8C%E3%81%A7%E5%AE%9F%E6%96%BD%E3%81%AE%E5%85%B1%E5%83%8D%E3%81%8D%E6%99%82%E4%BB%A3%E3%81%AE%E9%A7%90%E5%9C%A8%E3%82%A2%E3%83%B3%E3%82%B1%E3%83%BC%E3%83%88%E7%B5%90%E6%9E%9C-%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%81%A7%E7%B4%B9%E4%BB%8B%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F/1142853361380429/",
-    "https://www.facebook.com/chugokushimbun/posts/%E3%83%9E%E3%83%AB%E3%83%8B%E6%9C%A8%E5%B7%A5%E3%81%AE%E6%A4%85%E5%AD%90-%E7%B1%B3%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB%E6%8E%A1%E7%94%A8-hiroshima%E3%81%AE%E5%90%8D%E3%82%92%E5%86%A0%E3%81%97%E3%81%9F%E3%83%9E%E3%83%AB%E3%83%8B%E6%9C%A8%E5%B7%A5%E5%BA%83%E5%B3%B6%E5%B8%82%E4%BD%90%E4%BC%AF%E5%8C%BA%E3%81%AE%E6%A4%85%E5%AD%90%E3%81%8C%E7%B1%B3%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB%E7%A4%BE%E3%81%8C%E3%82%AB%E3%83%AA%E3%83%95%E3%82%A9%E3%83%AB%E3%83%8B%E3%82%A2%E5%B7%9E%E3%81%AB%E6%98%A8%E5%B9%B4%E6%A7%8B%E3%81%88%E3%81%9F%E6%96%B0%E7%A4%BE%E5%B1%8B%E3%82%92%E4%B8%AD%E5%BF%83%E3%81%A8%E3%81%99%E3%82%8B%E3%82%A2%E3%83%83%E3%83%97/942573195898509/",
-    "https://www.facebook.com/ChinaNewsService/"
+    "https://www.facebook.com/edashcarbonneutral/posts/%E7%AC%AC6%E5%9B%9E-%E8%84%B1%E7%82%AD%E7%B4%A0%E7%B5%8C%E5%96%B6expo%E9%96%A2%E8%A5%BF%E9%96%89%E5%B9%95-e-dash%E3%83%96%E3%83%BC%E3%82%B9%E3%81%B8%E3%81%8A%E8%B6%8A%E3%81%97%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E7%9A%86%E6%A7%98%E6%9C%AC%E5%BD%93%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F-%E4%BD%95%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B%E3%81%B9%E3%81%8D%E3%81%8B%E8%A6%8B%E3%81%88%E3%81%9F%E8%87%AA%E6%B2%BB%E4%BD%93%E3%81%AE%E6%94%AF%E6%8F%B4%E7%AD%96%E3%82%92%E7%9F%A5%E3%82%8C%E3%81%A6%E3%82%88%E3%81%8B%E3%81%A3%E3%81%9F/1170891295895038/",
+    "https://www.facebook.com/JapanMaritimeDaily/posts/2026%E5%B9%B411%E6%9C%8816%E6%97%A5%E4%BB%98%E3%81%AE%E3%83%98%E3%83%83%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3-%E4%B8%AD%E5%9B%BD%E9%80%A0%E8%88%B9%E6%89%80%E4%BC%91%E7%9C%A0%E5%86%8D%E7%A8%BC%E5%83%8D%E7%B6%9A%E3%81%8F%E6%96%B0%E9%80%A0%E5%86%8D%E9%96%8B%E5%95%86%E8%88%B9%E6%96%B0%E8%A6%8F%E5%8F%82%E5%85%A5%E3%82%82-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-vlcc%E5%B8%82%E6%B3%81%E9%AB%98%E9%A8%B0-%E4%BB%8A%E5%BE%8C%E3%81%AE%E8%A6%8B%E9%80%9A%E3%81%972%E5%95%86%E8%88%B9%E4%B8%89%E4%BA%95%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E4%BA%8B%E6%A5%AD%E6%9C%AC%E9%83%A8/1850212140445998/",
+    "https://www.facebook.com/groups/1168835896656600/",
+    "https://www.facebook.com/careersupportproject/",
+    "https://www.facebook.com/61550854387672/posts/%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E5%B0%B1%E8%81%B7%E3%83%95%E3%82%A7%E3%82%A2-2026%E9%96%8B%E5%82%AC%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E6%97%A5%E6%99%822026%E5%B9%B410%E6%9C%8817%E6%97%A5%E5%9C%9F10301730%E4%BA%88%E5%AE%9A%E4%BC%9A%E5%A0%B4%E5%A4%A7%E6%AD%A3%E5%A4%A7%E5%AD%A6%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E4%B8%BB%E3%81%AA%E5%86%85%E5%AE%B9%E4%B8%AD%E5%9B%BD%E3%81%AE%E5%A4%A7%E5%AD%A6-%E4%B8%AD%E5%9B%BD%E3%81%AE%E5%A4%A7%E5%AD%A6%E6%97%A5%E6%9C%AC%E6%A0%A1%E3%81%AB%E3%82%88%E3%82%8B%E7%95%99%E5%AD%A6%E7%9B%B8/122330707970028479/",
+    "https://www.facebook.com/p/%E5%B0%B1%E6%B4%BB%E5%BF%9C%E6%8F%B4Go%E3%81%B2%E3%82%8D%E3%81%97%E3%81%BE-61558975738678/",
+    "https://www.facebook.com/asialink.jp/"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 17
   },
   {
    "query": "中国新聞社(採用支援) note 社長",
    "results": [
+    "https://howl.fenrir-inc.com/note/3",
+    "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
+    "https://note.com/sigmakcojp/n/n24318f5d698a",
     "https://chugoku-np.com/saiyou/",
+    "https://www.future.co.jp/press_room/PDF/PressRelease_ChugokuShimbun_FutureArchitect_20240216.pdf",
     "https://www.instagram.com/reel/CcCMTqzjm-m/",
     "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "https://howl.fenrir-inc.com/note/3",
-    "https://note.com/chugokunp_u35",
-    "https://note.com/sigmakcojp/n/n24318f5d698a",
-    "https://syukatsu-kaigi.jp/companies/18431",
-    "https://www.pref.hiroshima.lg.jp/site/hiroshima-uij/r6supporter-14.html",
-    "https://ja.wikipedia.org/wiki/川本一之"
+    "https://syukatsu-kaigi.jp/companies/18431/screening",
+    "https://ja.wikipedia.org/wiki/川本一之",
+    "https://ja.wikipedia.org/wiki/岡畠鉄也"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 18
   },
   {
    "query": "中国新聞社(採用支援) X 投稿",
    "results": [
     "https://chugoku-np.com/saiyou/",
     "https://x.com/ChugokuShimbun",
+    "https://www.instagram.com/reel/CcCMTqzjm-m/",
+    "https://www.tracom.co.jp/tralog/sns-recruitment-2/",
     "https://www.instagram.com/p/DVUiiNNkvy-/",
     "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "https://www.instagram.com/reel/CcCMTqzjm-m/",
     "https://chu-ad.com/recruit/",
     "https://syukatsu-kaigi.jp/companies/18431/jobhunt_prompt_reports",
-    "https://www.openwork.jp/a0910000000G1bX/job/",
-    "https://job.career-tasu.jp/corp/00051970/",
+    "https://www.sansokan.jp/mng/keiei-column/059/",
     "https://www.chugoku-np.co.jp/stp/saiyou/"
    ],
    "engines": [
@@ -6739,272 +6766,330 @@
   }
  ],
  "missing": {
-  "株主": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部22頁・検索12回）",
-  "資本金": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部22頁・検索12回）",
-  "従業員数": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部22頁・検索12回）",
-  "売上高": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部22頁・検索12回）",
-  "事業内容": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部22頁・検索12回）",
-  "許認可": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部22頁・検索12回）",
-  "代表者": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部22頁・検索12回）"
+  "株主": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部24頁・検索12回）",
+  "資本金": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部24頁・検索12回）",
+  "事業内容": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部24頁・検索12回）",
+  "許認可": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部24頁・検索12回）",
+  "代表者": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部24頁・検索12回）"
  },
  "new_this_run": {
-  "発言": [
-   {
-    "quote": "中国新聞アドで働く社員へ、仕事内容や、やりがい、プライベートまでインタビュー！",
-    "url": "https://chu-ad.com/recruit/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "当社の特徴としてはカープ、サンフレに代表されるスポーツ取材が多いことが挙げられます",
-    "url": "https://chugoku-np.com/saiyou/occupation/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ひろしま就活サポーターにインタビュー～株式会社中国新聞社 藤本壮汰さん～ - ひろしま就活応援サイト「Go！ひろしま」 | 広島県",
-    "url": "https://www.pref.hiroshima.lg.jp/site/hiroshima-uij/r6supporter-14.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ひろしま就活サポーターにインタビュー～株式会社中国新聞社 藤本壮汰さん～",
-    "url": "https://www.pref.hiroshima.lg.jp/site/hiroshima-uij/r6supporter-14.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "（インタビュー記事・会社概要・プロフィールは2024年７月時点）",
-    "url": "https://www.pref.hiroshima.lg.jp/site/hiroshima-uij/r6supporter-14.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
   "料金": [
    {
-    "quote": "通常、加入料金が11,000円（税込み）のところ、ちゅーピーくらぶ会員は5,500円（税込み）と特別価格でお申し込みいただけます",
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "新人王、巨人・竹丸４１００万円",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "楽天の宗山、５２００万円に増額",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/479971",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
     "url": "https://www.chugoku-np.co.jp/articles/-/497859",
     "pass": 1,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "利用料は加入料金5,500円（税込み）、月額2,750円（税込み）です",
-    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/488706",
     "pass": 1,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "駆けつけや要請によるご利用者の様子確認、通話などは別途料金が発生します",
-    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/469434",
     "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "学生なら、月額780円の利用料が無料に！学年・居住地を問わず利用できます",
-    "url": "https://chugoku-np.com/saiyou/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "入社後3年以内かつ30歳以下の社員を対象に最大で年12万円を補助",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/recruiting_course27019828/recruiting_course.html?site_preference=pc",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "メンター制度、奨学金返済支援制度、入社支度金10万円など",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "奨学金返済支援制度:入社後3年以内かつ30歳以下の社員を対象に最大で年12万円補助",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "非正規の女性の平均年収は１５２万円（国税庁調べ）で、これでは貯金もままならないからだ",
-    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    }
   ],
-  "検索結果の抜粋": [
+  "SNS・note（X・検索結果の抜粋）": [
    {
-    "quote": "企業情報:: 採用 情報 - 中国新聞サービスセンター — 企業情報:: 採用 情報 - 中国新聞サービスセンター 中国新聞サービスセンター https://www.chugoku-np-sc.jp > recruit.html20220303",
-    "url": "https://www.chugoku-np-sc.jp/company/recruit.html20220303",
+    "quote": "鈴木淳司＠外国人材22年 採用支援 実績あり - X 鈴木淳司＠外国人材22年 採用支援 実績あり - X X https://x.com > @suzuki_asia",
+    "url": "https://x.com/suzuki_asia/status/2122335311409848321",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "採用 情報-仕事を知る アーカイブ - 中国新聞社 — 採用 情報-仕事を知る アーカイブ - 中国新聞社 chugoku-np.com https://chugoku-np.com > saiyou > occupation",
-    "url": "https://chugoku-np.com/saiyou/occupation/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ワタシの就活の軸は「地元愛」 中国新聞社 の前田賢伸さん ... — ワタシの就活の軸は「地元愛」 中国新聞社 の前田賢伸さん ... Instagram https://www.instagram.com > reel > DSCeBbuiOpe",
-    "url": "https://www.instagram.com/reel/DSCeBbuiOpe/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "『 中国新聞 LEADERS倶楽部』に糸賀 社長 の インタビュー 記事 ... — 『 中国新聞 LEADERS倶楽部』に糸賀 社長 の インタビュー 記事 ... マイライフ株式会社 https://www.my-life.jp > スタッフブログ > お知らせ",
-    "url": "https://www.my-life.jp/blog/776/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    }
   ],
   "売上・規模": [
    {
-    "quote": "DeNA元投手、竹原高校野球部コーチに就任 名将、故迫田穆成監督の志を継ぎ甲子園後押し",
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/list/audionews",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/list/audionews",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
     "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
     "pass": 1,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "DeNA元投手、竹原高校野球部コーチに就任 名将、故迫田穆成監督の志を継ぎ甲子園後押し",
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人の追徴額３７１４億円",
     "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
     "pass": 1,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "DeNA元投手、竹原高校野球部コーチに就任 名将、故迫田穆成監督の志を継ぎ甲子園後押し",
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/list/mynews",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/list/mynews",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
     "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
     "pass": 1,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "DeNA元投手、竹原高校野球部コーチに就任 名将、故迫田穆成監督の志を継ぎ甲子園後押し",
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
     "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
     "pass": 1,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "DeNA元投手、竹原高校野球部コーチに就任 名将、故迫田穆成監督の志を継ぎ甲子園後押し",
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
     "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
     "pass": 1,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "DeNA元投手、竹原高校野球部コーチに就任 名将、故迫田穆成監督の志を継ぎ甲子園後押し",
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
     "url": "https://www.chugoku-np.co.jp/articles/-/783140",
     "pass": 1,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "DeNA元投手、竹原高校野球部コーチに就任 名将、故迫田穆成監督の志を継ぎ甲子園後押し",
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
+    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「薬品に曝露した」東広島のマイクロン敷地でやけど、従業員2人搬送 気分不良の9人も",
     "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
     "pass": 1,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "DeNA元投手、竹原高校野球部コーチに就任 名将、故迫田穆成監督の志を継ぎ甲子園後押し",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "quote": "広島市、南区の工事で水道管を破損させた2社を指名停止",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
     "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "DeNA元投手、竹原高校野球部コーチに就任 名将、故迫田穆成監督の志を継ぎ甲子園後押し",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "DeNA元投手、竹原高校野球部コーチに就任 名将、故迫田穆成監督の志を継ぎ甲子園後押し",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "DeNA元投手、竹原高校野球部コーチに就任 名将、故迫田穆成監督の志を継ぎ甲子園後押し",
-    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "DeNA元投手、竹原高校野球部コーチに就任 名将、故迫田穆成監督の志を継ぎ甲子園後押し",
-    "url": "https://www.chugoku-np.co.jp/articles/-/479971",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "DeNA元投手、竹原高校野球部コーチに就任 名将、故迫田穆成監督の志を継ぎ甲子園後押し",
-    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "DeNA元投手、竹原高校野球部コーチに就任 名将、故迫田穆成監督の志を継ぎ甲子園後押し",
-    "url": "https://www.chugoku-np.co.jp/articles/-/488706",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "DeNA元投手、竹原高校野球部コーチに就任 名将、故迫田穆成監督の志を継ぎ甲子園後押し",
-    "url": "https://www.chugoku-np.co.jp/articles/-/469434",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ご署名の上、履歴書(写真貼付)に同封し下記までお送り下さい",
-    "url": "https://chu-ad.com/recruit/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "198億円 ※2024年12月期",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "386名（男性300名、女性86名）※2026年1月1日現在",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "（94名中10名）",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "2026年 7名 入社予定",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "2025年 6名 入社",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "2024年 7名 入社",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "2023年 9名 入社",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    }
   ],
   "売り方": [
    {
-    "quote": "広島県熊野「文宏堂」の三村理紗さん、書道のユネスコ遺産登録見越しパリで展示会「熊野筆を世界に」",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "quote": "グループ各社が手掛ける企業、官公庁向けの広告商品、事業を網羅的に紹介",
+    "url": "https://www.chugoku-np.co.jp/articles/-/469434",
     "pass": 1,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    }
   ]
  },
- "runs": 21,
+ "runs": 22,
  "first_researched_at": "2026-11-04T15:01:55.501062+00:00"
 }

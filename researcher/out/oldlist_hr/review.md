@@ -3057,6 +3057,12 @@
 - 「system into operation in Japan.」（https://www.exentis-group.com/app/uploads/2026/11/Exentis-Investor-Information-22.04.2026-Another-large-Exentis-production-system-launched-in-Japan_1.pdf）
 - 「on the occasion of the successful launch of another large Exentis production system in Japan」（https://www.exentis-group.com/app/uploads/2026/11/Exentis-Investor-Information-22.04.2026-Another-large-Exentis-production-system-launched-in-Japan_1.pdf）
 
+## Haynes International Inc.（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「日本語 - Haynes International」（https://haynesintl.com/ja/）
+- 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=P5kTmvv_hKE）
+- 「Corporation in Japan through a license agreement to manufacture and distribute the」（https://cindasdata.com/newsletters/2018/01/HAYNES_INTERNATIONAL_HISTORY_final071512.pdf）
+- 「2007年3月23日、当社は新規株式公開を完了し、NASDAQに上場しました」（https://haynesintl.com/ja/%E4%BC%81%E6%A5%AD%E6%83%85%E5%A0%B1/%E5%BD%93%E7%A4%BE%E3%81%AE%E6%AD%B4%E5%8F%B2/）
+
 ## LÖMI GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Neue Handels­vertretung für Japan, Korea und Taiwan | LÖMI」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
 - 「Neue Handels­vertretung für Japan, Korea und Taiwan」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
@@ -3065,6 +3071,10 @@
 
 ## LTG Aktiengesellschaft（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Japan Archives - LTG AG」（https://ltg.de/standort/japan/）
+
+## LUGOlabs Co., Ltd.（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「【LIVE】浅間山ライブカメラ 24時間｜群馬県嬬恋村 標高1,444m｜Mt. Asama Live Cam, Japan」（https://www.youtube.com/watch?v=kFqNYkGxsQA）
+- 「24時間 Lo-fi Radio 🎺 管楽器BGM｜作業・勉強・睡眠 / Beats to Study, Work & Relax｜Japan Live Info｜6:17 AM」（https://www.youtube.com/watch?v=kFqNYkGxsQA）
 
 ## MachineWorks Ltd.（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「started working with Japanese machine tool OEM」（https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/）
@@ -3076,6 +3086,12 @@
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）
 
+## MITUTOYO Deutschland GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「ミツト ヨチ ェ コはチ ェ コと スロバキアにおける日本企業の強力なパー ト ナーと して3」（https://mitutoyo.eu/application/files/9317/0954/3821/PRE_15372_-_MEU_CompanyLeaflet_JAPANDESK_2023_WEB.pdf）
+- 「ミツト ヨ ド イ ツはヨーロ ッパにおいて50年の歴史があり多く の日本企業の皆様にご」（https://mitutoyo.eu/application/files/9317/0954/3821/PRE_15372_-_MEU_CompanyLeaflet_JAPANDESK_2023_WEB.pdf）
+- 「"Precision is Our Profession"私たちの専門的なサービスは多く の日本企業を含」（https://mitutoyo.eu/application/files/9317/0954/3821/PRE_15372_-_MEU_CompanyLeaflet_JAPANDESK_2023_WEB.pdf）
+- 「ヨーロ ッパのミツト ヨ子会社は、 QAイ ンス」（https://mitutoyo.eu/application/files/9317/0954/3821/PRE_15372_-_MEU_CompanyLeaflet_JAPANDESK_2023_WEB.pdf）
+
 ## Mosaic Manufacturing Ltd.（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「技術的優位性・市場背景・TRL×調達ステージ・日本産業との接続は、Deep会員が読めます」（https://deeptech.nextblue.com/startups/mosaic-manufacturing）
 
@@ -3085,9 +3101,15 @@
 ## Qualified AM GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Additive Japan Corporation」（https://mga-net.com/members/qualifiedam/）
 
+## Roland DG EMEA NV（https://www.rolanddg.eu）
+- 「The Embassy of Japan in Lithuania」（https://www.rolanddg.eu/）
+
 ## Rovalma S.A.（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Japan - Rovalma S.A.Rovalma S.A.」（https://rovalma.com/map_maps/japan/）
 - 「Osaka, 590-0007, Japan」（https://rovalma.com/map_maps/japan/）
+
+## SPEE3D Pty Ltd（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「If the information provided is held by us, we generally store the personal information that we collect in electronic databases. These databases are generally hosted in our dedicated data centres in Australia, USA, and Japan.」（https://www.spee3d.com/privacy-policy/）
 
 ## Tethon Corporation（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin | Tethon 3D」（https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/）
@@ -3159,13 +3181,26 @@
 - 「日本でNO.1です」（https://www.topglass.co.jp/）
 - 「日本一のトップガラスで早めにリペアしましょう」（https://www.topglass.co.jp/）
 
+## UBE Corporation Europe（https://ube.es/）
+- 「Japan, Korea」（https://ube.es/ja/）
+- 「Japan, Korea」（https://ube.es/products/nylon/other-industries/）
+- 「Japan, Korea」（https://ube.es/stories/）
+
 ## TeXtreme / Oxeon（https://textreme.com/）
 - 「The store shows prices automatically in your local currency, so you do not need to convert anything. We support the euro (EUR), the US dollar (USD), the Canadian dollar (CAD), the British pound (GBP), the New Zealand dollar (NZD), the Japanese yen (JPY) and the Australian dollar (AUD).」（https://textreme.it/en）
+
+## Westlake Epoxy（https://www.westlake.com/）
+- 「Tokyo, 100-6007, Japan」（https://www.westlakeepoxy.com/en-us/find-epoxy-distributor）
+- 「HOUSTON, Nov. 20, 2026 (GLOBE NEWSWIRE) -- Westlake Corporation (NYSE: WLK) today released its 2025 Sustainability Report, marking the company’s ninth annual sustainability report. The report...」（https://www.westlake.com/）
 
 ## Twikit（https://www.twikit.com/）
 - 「今回の東京都知事選、相変わらず日本のメディアは腐ってた」（https://note.com/diy_smile/n/n52aec5eba567）
 - 「個人献金は2ヶ月で岸田総理を超え日本一の2億円」（https://note.com/diy_smile/n/n52aec5eba567）
 - 「Text: 東京終了及び日本終了のお知らせ」（https://note.com/diy_smile/n/n52aec5eba567）
+
+## HydroGraph Clean Power（https://hydrograph.com/）
+- 「【国内企業の最新事例】日本で最もペロブスカイトを取材するジャーナリストに聞く、国内のリアルな開発状況 #4」（https://www.youtube.com/watch?v=B4dbiISYjnE）
+- 「【成田悠輔×野口聡一】宇宙AIで第4次産業革命!? 「SpaceX巨大帝国」牙城崩せる?／宇宙を制する者が覇権国家へ／衛星は第2の国土に／日本は宇宙開発を諦めるべき!?《2026年宇宙の旅》」（https://www.youtube.com/watch?v=B4dbiISYjnE）
 
 ## Nano-C（https://nano-c.com/）
 - 「Nagoya, Japan」（https://pitchbook.com/profiles/company/56447-02）
@@ -3174,6 +3209,9 @@
 - 「24時間365日の日本語サポートは、リアルタイム性が求められる金融機関にとって生命線です」（https://www.fortify.jp/）
 - 「FORTIFY in Japanese - Cambridge Dictionary」（https://dictionary.cambridge.org/dictionary/english-japanese/fortify）
 - 「– English–Japanese dictionary」（https://dictionary.cambridge.org/dictionary/english-japanese/fortify）
+
+## OSCAR PLT GmbH（https://oscar-plt.de/en/）
+- 「【LIVE】浅間山ライブカメラ 24時間｜群馬県嬬恋村 標高1,444m｜Mt. Asama Live Cam, Japan」（https://www.youtube.com/watch?v=0N44HWKr4qs）
 
 ## Graphene Square Inc.（https://www.graphenesq.com/）
 - 「中国、日本、韓国は、政府による強力な支援に加え、学術機関と産業界の参加企業から成る活発なネットワークを有していることから、グラフェンのイノベーションをリードする国となっている」（https://www.gminsights.com/ja/industry-analysis/graphene-based-material-market）
@@ -3208,6 +3246,9 @@
 ## BCN3D  (AMT SL)（https://www.bcn3d.com）
 - 「Gutenberg is a hardware startup focused on the development and production of industrial grade FFF 3D printers. The company offers additive manufacturing solutions that cater to high performance materials such as PEEK, PEI, and PPS, designed for use in demanding production environments. It was founde」（https://www.cbinsights.com/company/bcn3d/financials）
 
+## Roland DG EMEA NV（https://www.rolanddg.eu）
+- 「The Embassy of Japan in Lithuania」（https://www.rolanddg.eu/）
+
 ## Guangzhou Seal Laser Rapid Prototype Co., Ltd.（https://www.seal-rp.com）
 - 「The company imported the SOUP600Gs laser rapid prototype machines made by CMET Japan, Vacuum plastic spraying machines and its nearly produced TSR821 photo curable ...」（https://www.made-in-china.com/showroom/seal-rp/）
 - 「The company imported the SOUP600Gs laser rapid prototype machines made by CMET Japan, Vacuum plastic spraying machines and its nearly produced TSR821 photo curable resin which has successfully overcomed the problem of fragility of laser models and therefore can provide clients with models of high ac」（https://www.made-in-china.com/showroom/seal-rp/）
@@ -3217,3 +3258,12 @@
 - 「Neue Handels­vertretung für Japan, Korea und Taiwan」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
 - 「Wir freuen uns, unseren neuen Handelsvertreter für die Länder Japan, Korea und Taiwan vorzustellen.」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
 - 「wholly owned subsidiary of the GAW Group, Graz, Austria」（https://www.loemi.com/en/）
+
+## Polymaker B.V.（https://www.polymaker.com）
+- 「2026/06/25 (印刷日) | JA (日本語)」（https://polymaker.com/wp-content/uploads/Polymaker-HT-PLA-Pro-SDS-Japan-JA-2026-06-25-PL-XC-2026-JP-001.pdf）
+- 「2026/7/30 (印刷日) JA (日本語) 1/7」（https://polymaker.com/wp-content/uploads/Polymaker-PLA-JP-SDS-20260730.pdf）
+- 「2026/7/30 (印刷日) JA (日本語) 2/7」（https://polymaker.com/wp-content/uploads/Polymaker-PLA-JP-SDS-20260730.pdf）
+
+## Heimann Sensor GmbH（https://www.heimannsensor.com）
+- 「Mie Pref 511-0911, Japan」（https://www.heimannsensor.com/sales）
+- 「Kuwana-Shi, Japan」（https://www.heimannsensor.com/sales）

@@ -1,0 +1,433 @@
+{
+ "name": "Jožef Stefan Institute- iRAPTOR",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-02T08:33:34.203296+00:00",
+ "official_url": "https://www.iraptor.eu",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Magnetic-Field-Controlled 3D Printing of Permanent Magnets | iRAPTOR",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "3D printing",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "A pellet-based extrusion platform that applies and measures a magnetic field at the nozzle, so particle alignment can be programmed as each layer is printed. Developed at the Jožef Stefan Institute with CIM UPC.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "iRAPTOR adds a controllable, measurable magnetic field to material extrusion. Electromagnets around the printhead orient magnetic particles as they are deposited, and Hall probes near the nozzle verify the field. The goal is bonded magnets with locally tailored magnetization, for example, multipole rings for motors and patterned magnets for sensors.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Printhead-A — angled assembly view",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Printhead-B — nozzle and feed view",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Printhead-C — symmetric magnet layout",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Printhead-D — three-quarter view",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Printhead-E — nozzle and side magnets",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "iRAPTOR combines material extrusion with an applied magnetic field to study particle alignment during deposition. Near-nozzle Hall probes are intended to verify the field.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Hall Probe Verification",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated Hall probes are intended to verify the field near the nozzle. The platform is designed for closed-loop field control.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Liquid cooling supports operation of the electromagnets integrated into the printhead.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Potential research areas include BLDC motors, sensors and encoders, and R&D prototyping.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore printed magnetic components and tailored pole patterns for BLDC motor research.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Prototype and study complex magnetic geometries in research and development settings.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover the researchers shaping a new approach to magnetic additive manufacturing.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "iRAPTOR adds field control to pellet-based magnetic 3D printing",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "JSI presented its magnetic-field-controlled material-extrusion research platform at Formnext 2026.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Read the press release",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Printhead with electromagnets and Hall-probe sensing near the deposition zone.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Apparatus for controlled application of a coating, based on magnetic particles, by three-dimensional printing",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "The core hardware platform is covered in European patent application EP26382625.7, filed on 30 April 2026, with JSI and CIM-UPC as applicants.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Major Slovenian motor manufacturer providing real-world BLDC motor validation.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Funding and Project Structure",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Discover the researchers shaping a new approach to magnetic additive manufacturing.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Computer Integrated Manufacturing of Polytechnic University of Catalonia — co-development partner.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Validation Partner",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Major Slovenian motor manufacturer providing real-world BLDC motor validation.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "iRAPTOR adds a controllable, measurable magnetic field to material extrusion. Electromagnets around the printhead orient magnetic particles as they are deposited, and Hall probes near the nozzle verify the field. The goal is bonded magnets with locally tailored magnetization, for example, multipole rings for motors and patterned magnets for sensors.",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Magnetic-Field-Assisted 3D Printing of Next-Generation Multipole Magnets for Electric Motor Applications",
+    "url": "https://www.iraptor.eu/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.iraptor.eu/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E8%88%B6%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ni.com/ja/partners/distributors.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2606/17/news053.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iraptor.eu/creators",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ctt-jozef-stefan-institute",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ampulse.online/company/iraptor-jozef-stefan-institute",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Zky2rTTmyOw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/en/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dor.wa.gov/taxes-rates/retail-sales-tax/reseller-permits/how-verify-reseller-permits",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Jo%C5%BEef_Stefan_Institute",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iraptor.eu/creators",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://craft.co/the-jozef-stefan-institute/financials",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://craft.co/the-jozef-stefan-institute",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Jožef Stefan Institute- iRAPTOR 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Jožef Stefan Institute- iRAPTOR 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/船舶代理店",
+    "https://www.ni.com/ja/partners/distributors.html",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://eetimes.itmedia.co.jp/ee/articles/2606/17/news053.html",
+    "https://ejje.weblio.jp/content/総代理店",
+    "https://www.weblio.jp/content/総代理店",
+    "https://prtimes.jp/main/html/rd/p/000000687.000032317.html",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Jožef Stefan Institute- iRAPTOR Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Jožef Stefan Institute- iRAPTOR manufacturing customer case study",
+   "results": [
+    "https://iraptor.eu/creators",
+    "https://www.linkedin.com/company/ctt-jozef-stefan-institute",
+    "https://www.ampulse.online/company/iraptor-jozef-stefan-institute",
+    "https://www.youtube.com/watch?v=Zky2rTTmyOw",
+    "https://research.com/university/jozef-stefan-institute",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/jozef-stefan-institute.html",
+    "https://iraptor.eu/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Jožef Stefan Institute- iRAPTOR white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.godaddy.com/en/reseller-program",
+    "https://dor.wa.gov/taxes-rates/retail-sales-tax/reseller-permits/how-verify-reseller-permits",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Jožef Stefan Institute- iRAPTOR founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Jožef_Stefan_Institute",
+    "https://iraptor.eu/creators",
+    "https://craft.co/the-jozef-stefan-institute/financials",
+    "https://craft.co/the-jozef-stefan-institute",
+    "https://tracxn.com/d/companies/jozef-stefan-institute/__VFACHjTHzD3kKGINJX9SdWFpbIEWOXTHuS6Iy5Im8-c/funding-and-investors",
+    "https://www.wikiwand.com/en/JoÅ¾ef_Stefan_Institute",
+    "https://projects.propublica.org/nonprofits/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Jožef Stefan Institute- iRAPTOR",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/sol_lllz/n/n2b3b5c845808",
+    "https://note.com/tetsunain_game/n/naba99d5a6c53",
+    "https://note.com/orisusarusan/n/n7d56dd8f6d89"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Jožef Stefan Institute- iRAPTOR",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Jožef Stefan Institute- iRAPTOR",
+   "results": [
+    "https://si.linkedin.com/in/iraptor-eu-191989303",
+    "https://si.linkedin.com/company/jozef-stefan-institute",
+    "https://www.linkedin.com/posts/iraptor_iraptor-formnext2026-additivemanufacturing-activity-7523305668879998976-Ve6S",
+    "https://ky.linkedin.com/company/ctt-jozef-stefan-institute",
+    "https://be.linkedin.com/in/gleb-veryasov",
+    "https://www.linkedin.com/posts/iraptor_additivemanufacturing-magnetics-emobility-activity-7424397800152580096-wLLG",
+    "https://hr.linkedin.com/in/ivan-raič-00a5482aa"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Jožef Stefan Institute- iRAPTOR",
+   "results": [
+    "https://www.facebook.com/NanoIJS/posts/the-department-for-nanostructured-materials-k7-at-the-jožef-stefan-institute-jsi/896093896313379/",
+    "https://www.facebook.com/NanoIJS/",
+    "https://www.facebook.com/IJS.SI/",
+    "https://www.facebook.com/Institut-Jozef-Stefan-137167559639516/",
+    "https://www.facebook.com/cttijs/",
+    "https://www.facebook.com/dis.institutjozefstefan/",
+    "https://www.facebook.com/NanoIJS/photos/z-zaključnim-sestankom-projekta-inspires-eit-rawmaterials-smo-sodelavci-odseka-n/480034424585997/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Jožef Stefan Institute- iRAPTOR note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Jožef Stefan Institute- iRAPTOR X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Jožef_Stefan_Institute",
+    "https://iraptor.eu/creators",
+    "https://x.com/JSI_SLO/status/1932803262060900678",
+    "https://x.com/JSI_SLO",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/jozef-stefan-institute.html",
+    "https://research.com/university/jozef-stefan-institute",
+    "https://iraptor.eu/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

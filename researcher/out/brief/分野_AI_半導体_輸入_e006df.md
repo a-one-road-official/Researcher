@@ -93,19 +93,19 @@
   - ［記事］2026-12-02「フィジカルAI・ヒューマノイド・AMRならRBB株式会社｜Agibot・HIKrobo... — Aug 27, 2026 · RBB株式会社は、Agibot・PUDUロボティクスの日本第一販売代理店として、人型ロボット・サービスロボット・AGVの導入支援・販売・保守を行う企業です。 製造・物流・飲食・観光・医療など幅広い現場の省人化・自動化を支援します。」https://www.rbb.co.jp/
   - ［記事］2026-12-02「ヒューマノイドロボットの日本企業19社まとめ｜上場企業・スタートア... — Mar 22, 2026 · ヒューマノイドロボットに関わる日本企業19社を徹底網羅。 トヨタ・Honda・川崎重工の大手完成品メーカーから、テムザック/KyoHA・Telexistence・カワダロボティクス・Mujinなどの専業企業、ハーモニック・ドライブ・ファナック・安川電機などの部品 ...」https://humanoidpress.jp/humanoid-robot-japan-companies/
 ### 海外→日本（輸入）｜エッジAIチップ（edge AI chip）
-- 取得：2026-12-01T06:19・調査9回目・読んだ頁70
+- 取得：2026-12-02T08:18・調査10回目・読んだ頁69
 - 痛み・損（深さの印）（6件）：
   - ［記事］2026-12-01「この需給逆転の背景には、AIサーバー向けチップの爆発的な受注増があり、サムスンのファウンドリ事業における中長期の受注残高は約50兆ウォン（約5兆2,700億円）にまで急増している」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
   - ［記事］2026-11-09「, driven by increasing automation, labor shortages, and continued investment in」https://www.asiabusinessoutlook.com/news/deepx-and-koshida-partner-to-expand-edge-ai-across-japan-market-nwid-12143.html
   - ［記事］2026-11-07「◇Chip Industry Sees Labor Shortages Threatening US Expansion Plan―US chip growth at risk from 67K too few skilled workers (7月25日付け BNN Bloomberg (Canada))」https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html
   - ［記事］2026-11-07「◇Chip Industry Sees Labor Shortages Threatening US Expansion Plan―Based on graduation rates, many jobs could be hard to fill―Biden administration is trying to foster domestic chipmaking (7月25日付け Bloomberg)」https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html
   - ［記事］2026-11-06「受注残増大や生産能力制約、サプライチェーン、セキュリティ、データ主権の課題に対し、AIでどう対応すべきかを示す調査レポート」https://www.ibm.com/thought-leadership/institute-business-value/jp-ja/report/semiconductors-ai-race
-- 顧客（金を払う側）（104件）：
-  - ［記事］2026-12-01「サプライチェーンリスク低減：低容量メモリチップは、引き続き容易に調達できる」https://eetimes.itmedia.co.jp/ee/articles/2605/12/news057.html
-  - ［記事］2026-12-01「TSMCの生産能力逼迫を受け、大手テクノロジー企業がサプライチェーンの多様化を模索するなか、MetaとAnthropicは次世代AIチップの生産に向け、サムスンの2ナノメートルプロセス採用を協議中で、その受注規模は10兆ウォンを超える」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
-  - ［記事］2026-12-01「この需給逆転の背景には、AIサーバー向けチップの爆発的な受注増があり、サムスンのファウンドリ事業における中長期の受注残高は約50兆ウォン（約5兆2,700億円）にまで急増している」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
-  - ［記事］2026-12-01「殺到する受注に対応するため、サムスンはすでにクオータ制を導入し、限られた先端プロセスの生産能力をテスラ、Meta、Anthropicといった中核顧客に集中配分している」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
-  - ［記事］2026-12-01「これは、AI半導体需要の高まりを受け、世界の大手テクノロジー企業からの受注が急増したため、サムスンが生産能力を既存の中核顧客と優先度の高いプロセスに優先的に割り当てざるを得なくなり、新規顧客の受注については選択的に引き受ける方針に転換したことを意味する」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
+- 顧客（金を払う側）（103件）：
+  - ［記事］2026-12-02「本調査レポートでは、エッジAIチップの市場、技術、有力企業について解説します」https://www.idtechex.com/ja/research-report/ai-chips-for-edge-applications/1148
+  - ［記事］2026-12-02「もう1つ、半導体新工場への取り組みが各国で行われる中、米国・Semiconductor Industry Association(SIA)が人材不足の問題の警鐘を鳴らす報告書を発表、2030年までに半導体業界で6万7000人不足するとして、関係方面に波紋を呼んでいる」https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html
+  - ［記事］2026-12-02「→世界最大のメモリー・半導体・メーカーであるサムスン電子は、世界経済の低迷が長引く中、グローバル半導体事業の売上げでライバルの台湾セミコンダクター・マニュファクチャリング社(TSMC)に4四半期連続で遅れをとっているよう」https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html
+  - ［記事］2026-12-02「＊サムスンは、スマートフォンやコンピューターなどの消費者向け機器に搭載されているダイナミック・ランダム・アクセス・メモリー(DRAM)・半導体の世界最大のメーカーである旨」https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html
+  - ［記事］2026-12-02「→世界第3位の受託半導体メーカーであるユナイテッド・マイクロエレクトロニクス社(UMC、聯電)は昨日、在庫主導の業界不振により第二四半期の純利益が過去8四半期で最も低い水準に落ち込んだことを受け、今四半期の工場稼働率がさらに65%程度まで落ち込むとの見通しを示した旨」https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html
 - 顧客の顧客（発注元が求めること）（87件）：
   - ［記事］2026-12-01「専用のニューラル処理ユニットによって、OEMは生成AIタスク、画像処理機能、パーソナルアシスタントのワークロードをローカルで実行できるようになり、対応する各スマートフォンに搭載されるアクセラレーターの比率が高まっている」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
   - ［記事］2026-12-01「承認期間の長期化やサプライチェーンの精査は導入を遅らせる可能性がある一方、実証済みのセキュリティ能力やサービス提供能力を持たないサプライヤーに対する参入障壁を高める」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
@@ -113,53 +113,47 @@
   - ［記事］2026-12-01「日本と欧州は産業オートメーション、自動車電子、マシンビジョン、高信頼性組み込みシステムで重要な市場であり、台湾および東南アジアは半導体・ODM/OEM供給網の重要拠点である」https://www.dreamnews.jp/press/0000362391
   - ［記事］2026-12-01「主要な参入障壁はAI演算効率、ソフトウェアツールチェーン、モデル互換性、メモリアーキテクチャ、電力・熱設計、機能安全、サイバーセキュリティ、顧客認証、長期供給能力である」https://www.dreamnews.jp/press/0000362391
 - 顧客の競合（奪いに来る側）（97件）：
+  - ［記事］2026-12-02「さらに、NPU中心型、GPUベース、DSPベース、その他といったタイプ別、<1W、1-10W、10-50W、>50Wといった消費電力エンベロープ別、家電、車載電子機器、産業オートメーション、通信・データセンター、医療機器、その他といったアプリケーション別のセグメント分析が詳細に示されており、それぞれのセグメントにおける2021年から2026年までの世界販売市場シェア、収益と市場シェア、および販売価格が網羅的に分析されています」https://newscast.jp/news/7287213
+  - ［記事］2026-12-02「さらに、中国、日本、韓国、東南アジア、インド、オーストラリア、中国台湾といった主要国/地域ごとの市場状況が個別に扱われています」https://newscast.jp/news/7287213
   - ［記事］2026-12-01「韓国の業界関係者は、「昨年のテスラのAIチップ受注を皮切りに、サムスンファウンドリが受注するAIサーバー向け半導体の受注は急成長段階に入った」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
   - ［記事］2026-12-01「一方、米国のAI大手Anthropicも、サムスンの2nmプロセスを用いたカスタムAIチップの開発を評価している」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
   - ［記事］2026-12-01「6月24日には、競合のOpenAIがブロードコムと共同で、初のカスタムAI推論チップ「Jalapeño」を発表した」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
-  - ［記事］2026-12-01「エッジAIハードウェア市場 サイズとシェア 2026-2035」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
-  - ［記事］2026-12-01「EU AI法、インドのデジタル個人データ保護法、BFSIおよび医療分野の業種別規制など、データの保管場所に関する規制枠組みにより、規制対象環境の機密性の高い業務では、クラウド経由のAI推論がますます認められなくなっている」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
-- 自社の競合（商社・代理店・仲介）（31件）：
+- 自社の競合（商社・代理店・仲介）（32件）：
+  - ［記事］2026-12-02「Try the Renesas MCP and enable your AI agents to access product info and documentation.」https://www.renesas.com/en/about/newsroom/renesas-partners-edgecortix-streamline-aiml-development?srsltid=AY6E960peWWK3PQ3CJD-4EzrZQ7SrdkW0tHOPPb-H-FJqwmcFh4rrIbQ
   - ［記事］2026-12-01「第11章「Marketing, Distributors and Customer」では、販売チャネル（直接チャネル、間接チャネル）、超エッジAIチップセットの販売業者、および超エッジAIチップセットの顧客に関する情報が記載されている」https://newscast.jp/smart/news/9440001
   - ［記事］2026-11-09「The study is designed for manufacturers, distributors, importers, exporters, investors, procurement teams, advisors, and strategy teams that need a consistent, data-driven view of market dynamics and a transparent analyt」https://www.indexbox.io/store/japan-edge-ai-semiconductor-market-analysis-forecast-size-trends-and-insights/
   - ［記事］2026-11-09「Redis Iris Adds Six Capabilities to Support Production AI Agents」https://techedgeai.com/deepx-unveils-mass-produced-dx-m1-edge-ai-chip-at-japan-it-week-2026/
   - ［記事］2026-11-09「Japan’s robotics and telecom sectors are primed for low‑power AI; local distributors such as Koshida can accelerate market penetration.」https://techedgeai.com/deepx-unveils-mass-produced-dx-m1-edge-ai-chip-at-japan-it-week-2026/
-  - ［記事］2026-11-09「Partnerships with Japanese distributors give DEEPX immediate access to telecom and manufacturing customers, shortening sales cycles.」https://techedgeai.com/deepx-unveils-mass-produced-dx-m1-edge-ai-chip-at-japan-it-week-2026/
 - 政治（法・予算・規制）（64件）：
   - ［一次］2026-11-06「」は、半導体サプライチェーンにおいてマレーシアが従来の後工程から、より付加価値の高い前工程のハブへと転換することを目指す政府主導の半導体設計人材育成・スタートアップ支援プログラムだ」https://www.jetro.go.jp/biznews/2026/06/32930a6521d0f9db.html
   - ［一次］2026-11-06「BISは、バイデン前政権下の2023年11月から、輸出管理規則（EAR）上の国別グループ「D:5」に指定された国（注1）またはマカオに本社（または最終的親会社）がある企業に対し、特定の先端コンピューティング関連製品を輸出などする際には許可取得を求める暫定最終規則（IFR）を施行している（」https://www.jetro.go.jp/biznews/2026/06/4e6356036e6ae77a.html
   - ［一次］2026-11-06「こうした経緯を背景に、BISに対して、2023年11月から施行した「D:5」またはマカオに親会社がある企業向けの輸出規制は現時点でも有効か、との質問が相次いでいた」https://www.jetro.go.jp/biznews/2026/06/4e6356036e6ae77a.html
   - ［一次］2026-11-06「バイデン前政権下の商務省で重要・新興技術顧問を務めていたサイフ・カーン氏によれば、規制上の混乱により、輸出許可なしに、中国に本社を置く企業へ最先端の米国製AI半導体の大規模な出荷が再開されていることは、「公然の秘密」だったという」https://www.jetro.go.jp/biznews/2026/06/4e6356036e6ae77a.html
   - ［一次］2026-11-06「AI拡散ルールの撤回意向が示された直後の2025年6月、首都ワシントンの専門家は、米国が強力な輸出管理規則を導入すれば中国は重要鉱物などに対する輸出管理の強化といった対抗措置を行うと考えられることから、米国は「新たな輸出管理規制を発表すると述べるだけしかできないのではないか」と指摘していた（注3）」https://www.jetro.go.jp/biznews/2026/06/4e6356036e6ae77a.html
-- 経済（規模・価格・為替）（71件）：
+- 経済（規模・価格・為替）（68件）：
+  - ［記事］2026-12-02「デバイス上で大規模言語モデルを実行できるNPUを背景に、生成AI搭載スマートフォンの世界出荷台数は2024年に2億3,420万台に達し、前年比363.6%増となった」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
+  - ［記事］2026-12-02「「エッジAI推論チップ業界予測」では、過去の売上実績を検証し、2025年の世界全体のエッジAI推論チップ売上高を分析するとともに、2026年から2032年までの予測売上高について、地域および市場セクター別の包括的な分析を提供します」https://newscast.jp/news/7287213
+  - ［記事］2026-12-02「さらに、NPU中心型、GPUベース、DSPベース、その他といったタイプ別、<1W、1-10W、10-50W、>50Wといった消費電力エンベロープ別、家電、車載電子機器、産業オートメーション、通信・データセンター、医療機器、その他といったアプリケーション別のセグメント分析が詳細に示されており、それぞれのセグメントにおける2021年から2026年までの世界販売市場シェア、収益と市場シェア、および販売価格が網羅的に分析されています」https://newscast.jp/news/7287213
   - ［記事］2026-12-01「この需給逆転の背景には、AIサーバー向けチップの爆発的な受注増があり、サムスンのファウンドリ事業における中長期の受注残高は約50兆ウォン（約5兆2,700億円）にまで急増している」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
   - ［記事］2026-12-01「評価額9,650億ドル（約155.7兆円）に達するこのスーパーユニコーンは、自社チップ開発によってエヌビディアのGPUやグーグルのTPUへの依存度を引き下げようとしている」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
-  - ［記事］2026-12-01「今年5月、サムスンはAnthropicが実施した650億ドル（約10.5兆円）規模のシリーズH資金調達ラウンドに戦略的投資家として参加しており、この資本関係がファウンドリ受注獲得に向けた重要な布石となっている」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
-  - ［記事］2026-12-01「エッジAIハードウェア市場規模と統計（2035年）」https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market
-  - ［記事］2026-11-07「エッジAIで現場課題に挑むTokyo Artisan Intelligence、11.1億円調達──再構成可能AIチップの開発に本格着手」https://kepple.co.jp/articles/vh_svobtf62p
 - 社会（人・担い手）（43件）：
   - ［一次］2026-11-06「」は、半導体サプライチェーンにおいてマレーシアが従来の後工程から、より付加価値の高い前工程のハブへと転換することを目指す政府主導の半導体設計人材育成・スタートアップ支援プログラムだ」https://www.jetro.go.jp/biznews/2026/06/32930a6521d0f9db.html
   - ［記事］2026-12-01「Anthropicはこの動きに向けて人材採用を開始し、OpenAIのカスタムチップチームの初期メンバーであるクライブ・チェン氏を引き抜いた」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
   - ［記事］2026-12-01「さらには、AIに特化した新世代の半導体製品のリリースを視野に入れた技術人材の獲得や、エッジデバイスに低消費電力のマルチモーダル生成AI、自動生成AIや最適言語モデル機能を提供するなど、革新的なエネルギー効率の実現を目指します」https://www.edgecortix.com/ja/press-releases/edgecortix-closes-20-million-in-additional-funding-round
   - ［記事］2026-12-01「一方で、賃金は上昇していて、人手不足＋人件費高騰で困っているインフラや鉄道、製造業の問題を解決するサービスが必要とされています」https://www.wantedly.com/companies/tokyo-ai/about
   - ［記事］2026-12-01「顧客の環境や状況によっては、一部をAIによる置き換えだけではなく、ロボットや自動運転とAIを活用して完全無人化による人手不足へのアプローチに取り組んでいます」https://www.wantedly.com/companies/tokyo-ai/about
-- 技術（新しい技術・実証）（120件）：
-  - ［記事］2026-12-01「DRAM不足で変わるAIシステム設計 エッジAIや特化型モデルに追い風」https://eetimes.itmedia.co.jp/ee/articles/2605/12/news057.html
-  - ［記事］2026-12-01「これは、旧式の画像認識AIワークロードの場合、専用のエッジAIアクセラレーターで実現可能だ」https://eetimes.itmedia.co.jp/ee/articles/2605/12/news057.html
-  - ［記事］2026-12-01「TSMCの生産能力逼迫を受け、大手テクノロジー企業がサプライチェーンの多様化を模索するなか、MetaとAnthropicは次世代AIチップの生産に向け、サムスンの2ナノメートルプロセス採用を協議中で、その受注規模は10兆ウォンを超える」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
-  - ［記事］2026-12-01「OpenAIなどが自社チップ開発に乗り出すなか、AI競争はモデル開発からチップ、データセンターを含むフルスタック競争へと進化しており、サムスンはTSMCとの差を縮める戦略的機会を迎えている」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
-  - ［記事］2026-12-01「この需給逆転の背景には、AIサーバー向けチップの爆発的な受注増があり、サムスンのファウンドリ事業における中長期の受注残高は約50兆ウォン（約5兆2,700億円）にまで急増している」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
+- 技術（新しい技術・実証）（127件）：
+  - ［記事］2026-12-02「エッジ用途向けAIチップ 2026-2036年：技術、市場、予測: IDTechEx」https://www.idtechex.com/ja/research-report/ai-chips-for-edge-applications/1148
+  - ［記事］2026-12-02「エッジ用途向けAIチップ 2026-2036年：技術、市場、予測」https://www.idtechex.com/ja/research-report/ai-chips-for-edge-applications/1148
+  - ［記事］2026-12-02「アプリケーション別（自動車、家電製品、ヒューマノイドロボット、予知保全）向けエッジAIチップの10年間予測」https://www.idtechex.com/ja/research-report/ai-chips-for-edge-applications/1148
+  - ［記事］2026-12-02「本調査レポートでは、エッジAIチップの市場、技術、有力企業について解説します」https://www.idtechex.com/ja/research-report/ai-chips-for-edge-applications/1148
+  - ［記事］2026-12-02「10年間（～2036年）の詳細予測の他、スマートフォン、ヒューマノイドロボット、自動車といったAIの主要エッジ用途についての調査も掲載しています」https://www.idtechex.com/ja/research-report/ai-chips-for-edge-applications/1148
 - 検索結果の抜粋（24件）：
   - ［記事］2026-11-11「日本発スタートアップのエッジAIチップがNVIDIA超え、AI処理性能は3.3... — Sep 25, 2026 · AIアクセラレータを手掛ける日本発スタートアップのEdgeCortix（エッジコーティックス）は2026年9月24日、最大3.36PFLOPSのAI（人工知能）処理性能を発揮するフィジカルAI向けの次世代スケーラブルAIチップレットプラットフォーム「RAIDEN」を発表した。」https://monoist.itmedia.co.jp/mn/articles/2609/25/news063.html
   - ［記事］2026-11-11「Edge AI Chips: Technologies, Markets, and Forecasts 2026-2036 — The report examines the edge AI chip supply chain across CPU, NPU, and GPU architectures, including a detailed review of cutting-edge semiconductor manufact」https://www.researchandmarkets.com/reports/6225879/edge-ai-chips-technologies-markets-forecasts
   - ［記事］2026-11-11「Edge AI Chips: Technologies, Markets, and Forecasts 2026–2036 ... — The report examines the edge AI chip supply chain across CPU, NPU, and GPU architectures, including a detailed review of cutting-edge semiconductor manu」https://www.dri.co.jp/auto/report/fminc/260223-edge-ai-chips.html
   - ［記事］2026-11-11「Edge AI Chips Market Report 2026-2036: Technologies, Markets ... — The edge AI chips market report 2026-2036 from Future Markets Inc provides comprehensive analysis of the silicon and chiplet solutions enabling artificia」https://www.futuremarketsinc.com/edge-ai-chips-market-report-2026-2036/
   - ［記事］2026-11-11「Japan Edge Artificial Intelligence Chips, 2026-2033エッジAIチップ：技術、市場、予測（2026年～2036年）Edge AI Semiconductor Market in Japan | Report - IndexBox ...Global Edge AI Chips Market Size, Share, Trends, and Industry ... — Jun 19, 20」https://www.grandviewresearch.com/horizon/outlook/edge-artificial-intelligence-chips/japan
-- SNS・note（X・検索結果の抜粋）（5件）：
-  - ［SNS］2026-11-10「予兆｜AI業界の変化を追い、兆しを読む on X: "EdgeCortix：エッジAI... EdgeCortix：エッジAIチップ yocho.ai/news/cbeb7834-… #AIニュース 00:00 7:03 AM · Sep 25, 2026 · 1 Views」https://x.com/yocho_ai/status/2103379898756989125
-  - ［SNS］2026-11-09「Takaping｜DevDog-Lab on X: "AIチップのPositronが評価額50億ドルの... AIチップのPositronが評価額50億ドルの資金調達に。 日本発EdgeCortixは3.36PFLOPSのエッジAIチップ「RAIDEN」を発表。 DeepLのMCP対応、ローカルQwenで3Dプリント実践など今昼のまとめ #AIチップ #生成AI」https://x.com/devdoglab/status/2103291239701659781
-  - ［SNS］2026-11-09「ボクが気になってるのは、AIがいまデータセンターから工場の現場に降... でもここで大事なのは、センターと現場では『必要なチップが全然違う』ってことなんだよ。 データセンターのNVIDIAみたいな高性能GPUじゃなくて、現場で動く低消費電力のエッジAIチップが急激に需要を増してる。 2026年の今、ここが分かれ道なんだ。」https://x.com/handoutainews/status/2041259905294962964
-  - ［SNS］2026-11-09「「AIモデルとNPUとワイヤレス機能を集積したSoCをNordicがまもなく量... 「AIモデルとNPUとワイヤレス機能を集積したSoCをNordicがまもなく量産」 Nordic Semiconductorがワイヤレスジャパンで示したエッジAIチップは2種類のAI技術を搭載した低消費電力SoCであり、MCUとマルチプロトコルの無線機能も集積したAIoT（AI+IoT）チップといえる。」https://x.com/semicon_portal/status/2065333351259734484
-  - ［SNS］2026-11-09「Takaping｜DevDog-Lab on X: "AIチップのPositronが評価額50億ドルの... Sep 25, 2026 · AIチップのPositronが評価額50億ドルの資金調達に。 日本発EdgeCortixは3.36PFLOPSのエッジAIチップ「RAIDEN」を発表。 DeepLのMCP対応、ローカルQwenで3Dプリント実践など今昼のまとめ #AIチップ #生成AI」https://x.com/devdoglab/status/2103291239701659781
 - SNS・note（LinkedIn・検索結果の抜粋）（8件）：
   - ［SNS］2026-11-11「Edge AI Computing Chips Market Outlook (2026) - LinkedIn 1 day ago · The Edge AI Computing Chips market does not look the same everywhere. This article sets the Edge AI Computing Chips market against the global picture a」https://www.linkedin.com/pulse/edge-ai-computing-chips-market-outlook-2026-future-report-6eghf
   - ［SNS］2026-11-11「Edge AI System-on-Chip (SoC) Solutions and Their ... - LinkedIn Nov 4, 2025 · Edge AI SoCs are transforming modern vehicles into intelligent, self-reliant systems capable of real-time decision-making, advanced safety, an」https://www.linkedin.com/pulse/edge-ai-system-on-chip-soc-solutions-3rurc/
@@ -172,6 +166,12 @@
   - ［SNS］2026-12-01「シンセなどのガジェットを作りたいのだが、さすがにAI関連をやらないと、生き残れる気がしない。っということで、エッジAIで活用できそうなSBC（Single-Board Computer）の調査をはじめている。Rockchip RK3566あたりが価格と性能面と使い勝手がよさそうかなと思ったが、なかなか信頼できそうな製品がみつからない。今回は、主にRK3566チップのスペックを調べてみた。」https://note.com/ndenki/n/n97d477379fab
   - ［SNS］2026-12-01「素直にラズパイ5を買った方がいいのかもと思いつつ、NPUを活用したAIの実験がしたいとも思っている。」https://note.com/ndenki/n/n97d477379fab
   - ［SNS］2026-12-01「Vemico Raspberry Pi5 4GB Kit 技適済 ラズベリーパイ5 4GBボード/Active Cooler/PD電源アダプター/32GB カード/ABS放熱ケース/Micro HDOUTケーブル/ドライバー/カードリーダー/日語説明書 教育・IoT・AI・ロボット・機械開発対応 ラズベリーパイ5キット(raspberry Pi 5 4GB セット)」https://note.com/ndenki/n/n97d477379fab
+- SNS・note（X・検索結果の抜粋）（5件）：
+  - ［SNS］2026-11-10「予兆｜AI業界の変化を追い、兆しを読む on X: "EdgeCortix：エッジAI... EdgeCortix：エッジAIチップ yocho.ai/news/cbeb7834-… #AIニュース 00:00 7:03 AM · Sep 25, 2026 · 1 Views」https://x.com/yocho_ai/status/2103379898756989125
+  - ［SNS］2026-11-09「Takaping｜DevDog-Lab on X: "AIチップのPositronが評価額50億ドルの... AIチップのPositronが評価額50億ドルの資金調達に。 日本発EdgeCortixは3.36PFLOPSのエッジAIチップ「RAIDEN」を発表。 DeepLのMCP対応、ローカルQwenで3Dプリント実践など今昼のまとめ #AIチップ #生成AI」https://x.com/devdoglab/status/2103291239701659781
+  - ［SNS］2026-11-09「ボクが気になってるのは、AIがいまデータセンターから工場の現場に降... でもここで大事なのは、センターと現場では『必要なチップが全然違う』ってことなんだよ。 データセンターのNVIDIAみたいな高性能GPUじゃなくて、現場で動く低消費電力のエッジAIチップが急激に需要を増してる。 2026年の今、ここが分かれ道なんだ。」https://x.com/handoutainews/status/2041259905294962964
+  - ［SNS］2026-11-09「「AIモデルとNPUとワイヤレス機能を集積したSoCをNordicがまもなく量... 「AIモデルとNPUとワイヤレス機能を集積したSoCをNordicがまもなく量産」 Nordic Semiconductorがワイヤレスジャパンで示したエッジAIチップは2種類のAI技術を搭載した低消費電力SoCであり、MCUとマルチプロトコルの無線機能も集積したAIoT（AI+IoT）チップといえる。」https://x.com/semicon_portal/status/2065333351259734484
+  - ［SNS］2026-11-09「Takaping｜DevDog-Lab on X: "AIチップのPositronが評価額50億ドルの... Sep 25, 2026 · AIチップのPositronが評価額50億ドルの資金調達に。 日本発EdgeCortixは3.36PFLOPSのエッジAIチップ「RAIDEN」を発表。 DeepLのMCP対応、ローカルQwenで3Dプリント実践など今昼のまとめ #AIチップ #生成AI」https://x.com/devdoglab/status/2103291239701659781
 - SNS・note（note・検索結果の抜粋）（4件）：
   - ［SNS］2026-11-10「エッジAI半導体世界市場レポート：主要企業、ランキング、成長予測202... Jul 7, 2026 · エッジAI半導体は、クラウドに依存することなく端末側でAI推論やリアルタイムデータ処理を実行するために設計された専用半導体であり、エッジコンピューティングの中核デバイスとして急速に市場規模を拡大している。」https://note.com/qy_research/n/n576e3026ce5e
   - ［SNS］2026-11-10「日本のAI半導体はここまで来ていた――EdgeCortix「RAIDEN」3.36PFLOPS... Sep 29, 2026 · 最大3.36PFLOPSのFP4演算性能を掲げるEdgeCortixの「RAIDEN」、低消費電力のPhysical AIを狙うNAIST発スタートアップLENZO、独自リコンフィギャラブルAI半導体の量産へ踏み出したTokyo Artisan Intelligence、生成AIの「メモリの壁」を3D積層D」https://note.com/kagawatomo/n/n0e318c8eef77

@@ -1,0 +1,877 @@
+{
+ "name": "Orion Additive Manufacturing GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜High-performance Polymer AM｜未接触",
+ "researched_at": "2026-12-02T08:55:03.699143+00:00",
+ "official_url": "https://www.orion-am.com/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$236,500",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Berlin",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2018",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "Orion Additive Manufacturing",
+    "url": "https://www.orion-am.com/ja",
+    "pass": 1
+   },
+   {
+    "quote": "Partner & Reseller Network | Orion Additive Manufacturing",
+    "url": "https://www.orion-am.com/ja/partner-reseller-network",
+    "pass": 1
+   },
+   {
+    "quote": "Orion Additive Manufacturingは、世界中の優れた積層造形販売代理店、システムインテグレーター、産業サービスプロバイダーと提携しています",
+    "url": "https://www.orion-am.com/ja/partner-reseller-network",
+    "pass": 1
+   },
+   {
+    "quote": "2018年にベルリンで設立されたOrion Additive Manufacturing GmbHは、工業用3Dプリンティングの最前線に立つ企業です",
+    "url": "https://www.orion-am.com/ja/about-orion-am",
+    "pass": 1
+   },
+   {
+    "quote": "Orion Additive Manufacturingと熱放射加熱について",
+    "url": "https://www.orion-am.com/ja/company-data",
+    "pass": 1
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH",
+    "url": "https://www.orion-am.com/ja/company-data",
+    "pass": 1
+   },
+   {
+    "quote": "旅行 | Orion Additive Manufacturing",
+    "url": "https://orion-am.com/ja/blog/1",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturingは、 Spectra Research Corporation （SRC）との新たなパートナーシップを通じて、カナダ市場へ正式に進出することをお知らせいたします",
+    "url": "https://orion-am.com/ja/blog/1",
+    "pass": 3
+   },
+   {
+    "quote": "親会社のPMFACTORY srlはイタリア自動車業界の有力企業であり、ボローニャの施...",
+    "url": "https://orion-am.com/ja/blog/1",
+    "pass": 3
+   },
+   {
+    "quote": "英語の原文はこちらをクリックしてください Orion Additive Manufacturing GmbHは、展開式の宇宙対応太陽電池モジュール向け先進製造プロセスの開発に焦点を当てた画期的な取り組みであるAM-SPACEプロジェクトの重要なパートナーです",
+    "url": "https://orion-am.com/ja/blog/1",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbHは、展開式の宇宙グレード太陽電池モジュール向け先進製造プロセスの開発に焦点を当てた画期的な取り組みであるAM-SPACEプロジェクトの主要パートナーです",
+    "url": "https://orion-am.com/ja/blog/1",
+    "pass": 3
+   },
+   {
+    "quote": "執筆：Adam Rumjahn（Orion Additive Manufacturing GmbH）& Lennart Zeller（Technische Universität Berlin） はじめに 3Dプリンティングの分野は近年大きく進歩しており、連続炭素繊維プリンティングは高強度・軽量部品を製造する有望な技術として台頭しています",
+    "url": "https://orion-am.com/ja/blog/1",
+    "pass": 3
+   },
+   {
+    "quote": "ベルリン、2023年1月27日 - 先進的な3Dプリンティングシステムの開発に注力するベルリンのスタートアップ、Orion Additive Manufacturing が...",
+    "url": "https://orion-am.com/ja/blog/1",
+    "pass": 3
+   },
+   {
+    "quote": "Jobs | Orion Additive Manufacturing",
+    "url": "https://orion-am.com/ja/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbHでは、成長し、イノベーションを起こし、先見性のあるチームの一員となる素晴らしい機会をご提供しています",
+    "url": "https://orion-am.com/ja/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing Intern",
+    "url": "https://orion-am.com/ja/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH",
+    "url": "https://germantech.org/network/members/orion/",
+    "pass": 3
+   },
+   {
+    "quote": "Orion AM builds industrial 3D printing systems for high-performance polymers, delivering injection-molded strength for end-use parts.",
+    "url": "https://germantech.org/network/members/orion/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing, 3D Printing, High Performance Polymers, PEEK, ULTEM, Medical, Medical Implants, Aerospace, Additive Fertigung, 3D Druck, Hochleistungspolymere, Leichtbau, Medizintechnik, Frabricación Aditiva, Impresión 3D, Polímeros De Alto Rendimiento, Aeroespacial, Implantes Medicos",
+    "url": "https://germantech.org/network/members/orion/",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH Profile",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Frontier & Industrial Tech",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH is an industrial 3D printing company that develops advanced additive manufacturing systems and solutions for high-performance polymers used in aerospace and medical applications.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Frontier & Industrial Tech, Healthcare & Life Sciences",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Is Orion Additive Manufacturing GmbH a public or private company?",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH is a private company.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "What is the share price of Orion Additive Manufacturing GmbH?",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH is a private company, so its shares have no public market price. Caplight tracks Orion Additive Manufacturing GmbH's secondary market activity and provides MarketPrice™ estimates of its share price to Caplight users.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "How much is Orion Additive Manufacturing GmbH worth (valuation)?",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Valuation information for Orion Additive Manufacturing GmbH is not publicly available.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Can I buy shares in Orion Additive Manufacturing GmbH?",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH shares may be available on secondary markets subject to transfer restrictions. Caplight facilitates secondary market transactions for accredited investors.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "When was Orion Additive Manufacturing GmbH's last funding round?",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH's most recent funding round was Grant on July 24, 2024.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Who are the main investors in Orion Additive Manufacturing GmbH?",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Key investors in Orion Additive Manufacturing GmbH include Senate Department for Economic Affairs, Energy and Public Enterprises.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Will Orion Additive Manufacturing GmbH IPO soon?",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "No public IPO plans have been announced for Orion Additive Manufacturing GmbH.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "How can I track Orion Additive Manufacturing GmbH secondary market activity?",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Caplight tracks bids, offers, and trades in Orion Additive Manufacturing GmbH's shares on secondary markets.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH operates in Frontier & Industrial Tech and is based in Berlin. Its latest recorded funding round was a Grant round in July 2024.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH Comparables",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Compare Orion Additive Manufacturing GmbH with similar companies based on industry and business-model similarity.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH comparables — related companies by embedding similarity",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH Funding Rounds",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH Investors",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH investors",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH Filings",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH filings preview — column headings only; records require access",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Common questions about Orion Additive Manufacturing GmbH's valuation, share price, and market status.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Partner & Reseller Network | Orion Additive Manufacturing",
+    "url": "https://www.orion-am.com/ja/partner-reseller-network",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "グローバルパートナー & 正規販売代理店ネットワーク",
+    "url": "https://www.orion-am.com/ja/partner-reseller-network",
+    "pass": 1
+   },
+   {
+    "quote": "Orion Additive Manufacturingは、世界中の優れた積層造形販売代理店、システムインテグレーター、産業サービスプロバイダーと提携しています",
+    "url": "https://www.orion-am.com/ja/partner-reseller-network",
+    "pass": 1
+   },
+   {
+    "quote": "Orion AM、SRCをカナダにおける独占販売代理店に",
+    "url": "https://orion-am.com/ja/blog/1",
+    "pass": 3
+   },
+   {
+    "quote": "SRCはカナダにおけるOrion AMシステムの独占正規販売代理店として、技術・営業・サポートの専門知識を現地から北米のパートナーおよびお客様へ直接提供します",
+    "url": "https://orion-am.com/ja/blog/1",
+    "pass": 3
+   },
+   {
+    "quote": "イタリアにおける当社の新たな正規販売代理店兼テクニカルサポートパートナー、 MakeAdditive をご紹介いたします",
+    "url": "https://orion-am.com/ja/blog/1",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Orion Additive Manufacturing GmbH — Orion AM produces the most advanced 3D printer for industrial additive manufacturing with high-performance polymers like PEEK, PEI, PPSU and more.",
+    "url": "https://www.orion-am.com/",
+    "pass": 3
+   },
+   {
+    "quote": "旅行 | Orion Additive Manufacturing — Orion Additive Manufacturing GmbH is a key partner in the AM-SPACE project, a groundbreaking initiative focused on developing advanced manufacturing processes for deployable, space-grade solar modules...",
+    "url": "https://orion-am.com/ja/blog/1",
+    "pass": 3
+   },
+   {
+    "quote": "Jobs | Orion Additive Manufacturingorion – germantech.org – NetworkOrion Additive Manufacturing GmbH - CrunchbaseOrion | Delivering Sustainable SolutionsOrion AM | Additive Manufacturing Company - AMPulseOrion Additive Manufacturing GmbH, Berlin, Germany — At Orion AM we focus on scientific research and development of Additive Manufacturing hardware technologies for solving the complex problems of",
+    "url": "https://orion-am.com/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH - CrunchbaseOrion | Delivering Sustainable SolutionsOrion AM | Additive Manufacturing Company - AMPulseOrion Additive Manufacturing GmbH, Berlin, Germany — Additive Manufacturing with High-Performance Polymers Orion Additive Manufacturing focuses on industrial additive manufacturing with high-performance polymers like PEEK, PAEK, PEKK, PPSU, PEI, PI and LCP. These",
+    "url": "https://www.crunchbase.com/organization/orion-additive-manufacturing-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Jobs | Orion Additive Manufacturing — At Orion Additive Manufacturing GmbH, we offer an exceptional opportunity to grow, innovate, and be part of a forward-thinking team. Join us to shape the future of industrial 3D printing technology and work on groundbreaking projects with advanced materials.",
+    "url": "https://orion-am.com/ja/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH Profile - caplight.com — Orion Additive Manufacturing GmbH operates in Frontier & Industrial Tech and is based in Berlin. Its latest recorded funding round was a Grant round in July 2024. Orion Additive Manufacturing GmbH is an industrial 3D printing company that develops advanced additive manufacturing systems and solutions for high-performance polymers used in a",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH Company Profile | Berlin ...オリオン株式会社｜試作から量産までサポートする京都の技術商社Orion Additive Manufacturing Information - RocketReachOrion Additive Manufacturing Company Profile - Office ... - Craft — Find company research, competitor information, contact details & financial data for Orion Additive Manufacturing GmbH of Berlin, Berlin. Get the latest business insights from Dun & Brads",
+    "url": "https://www.dnb.com/business-directory/company-profiles.orion_additive_manufacturing_gmbh.bf3c482c92139ab8c46ec4dbfd038e54.html",
+    "pass": 3
+   },
+   {
+    "quote": "Technical Insights & Use Cases | Orion Additive Manufacturing — Oct 23, 2026 · Orion Additive Manufacturing GmbH is a key partner in the AM-SPACE project, a groundbreaking initiative focused on developing advanced manufacturing processes for deployable, space-grade solar modules...",
+    "url": "https://orion-am.com/blog/technical-insights-use-cases-1",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH — Founded in 2018, our mission is to redefine the standards of additive manufacturing by enabling businesses to produce end-use parts with unparalleled strength and precision from ultra-high-performance polymers.",
+    "url": "https://www.orion-am.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing Company Profile - Office ... - CraftOrion Additive Manufacturing GmbH Company Profile | Berlin ...Orion Additive Manufacturing GmbH - CrunchbaseOrion Additive Manufacturing-Overview, Competitors & Contact ... — Orion Additive Manufacturing has 5 employees at their 1 location. See insights on Orion Additive Manufacturing including office locations, competitors, revenue,",
+    "url": "https://craft.co/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH Company Profile | Berlin ...Orion Additive Manufacturing GmbH - CrunchbaseOrion Additive Manufacturing-Overview, Competitors & Contact ... — Find company research, competitor information, contact details & financial data for Orion Additive Manufacturing GmbH of Berlin, Berlin. Get the latest business insights from Dun & Bradstreet. Orion Additive Manufacturing foc",
+    "url": "https://www.dnb.com/business-directory/company-profiles.orion_additive_manufacturing_gmbh.bf3c482c92139ab8c46ec4dbfd038e54.html",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "We’re a small team specialized in printing high-performance polymers for the most demanding industries on (and off) the planet. Six teammates, will you be our seventh?",
+    "url": "https://orion-am.com/ja/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Orion AM builds industrial 3D printing systems for high-performance polymers, delivering injection-molded strength for end-use parts.",
+    "url": "https://germantech.org/network/members/orion/",
+    "pass": 3
+   },
+   {
+    "quote": "Orion AM Joins Forces in AM-SPACE Project",
+    "url": "https://germantech.org/network/members/orion/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing, 3D Printing, High Performance Polymers, PEEK, ULTEM, Medical, Medical Implants, Aerospace, Additive Fertigung, 3D Druck, Hochleistungspolymere, Leichtbau, Medizintechnik, Frabricación Aditiva, Impresión 3D, Polímeros De Alto Rendimiento, Aeroespacial, Implantes Medicos",
+    "url": "https://germantech.org/network/members/orion/",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH Profile",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Secondary market pricing and funding history for institutional investors.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH is an industrial 3D printing company that develops advanced additive manufacturing systems and solutions for high-performance polymers used in aerospace and medical applications.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing, Advanced Materials, Medical Devices, Aviation & Drones",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Senate Department for Economic Affairs, Energy and Public Enterprises",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Senate Department for Economic Affairs, Energy and Public Enterprises (lead)",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "announced/in progress",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Momentum reflects funding rounds, hiring, product launches and secondary trading, among other signals.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "filings preview. Column headings only; records require access.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Pricing, funding and investors for",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Is Orion Additive Manufacturing GmbH a public or private company?",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH is a private company.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "What is the share price of Orion Additive Manufacturing GmbH?",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH is a private company, so its shares have no public market price. Caplight tracks Orion Additive Manufacturing GmbH's secondary market activity and provides MarketPrice™ estimates of its share price to Caplight users.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Key investors in Orion Additive Manufacturing GmbH include Senate Department for Economic Affairs, Energy and Public Enterprises.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "How Caplight covers private markets",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Private companies in the Caplight database",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Proprietary secondary market data",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Historical view of private secondary pricing and transaction trends.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Caplight clients see full MarketPrice™ history and secondary transactions.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Proprietary index based on bid/ask volume and sentiment.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Additive Manufacturing GmbH filings preview — column headings only; records require access",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Common questions about Orion Additive Manufacturing GmbH's valuation, share price, and market status.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "Join leading institutional investors using Caplight to access private market data, discover pricing, and execute secondary block trades.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Will Orion Additive Manufacturing GmbH IPO soon?",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   },
+   {
+    "quote": "No public IPO plans have been announced for Orion Additive Manufacturing GmbH.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For institutional investors. Book with your work email.",
+    "url": "https://www.caplight.com/company/orion-am",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.orion-am.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orion-am.com/ja/partner-reseller-network",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orion-am.com/ja/a460-large-scale-industrial-additive-manufacturing-system",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orion-am.com/ja/about-orion-am",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orion-am.com/ja/company-data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orion-am.com/ja/a460-large-scale-industrial-additive-manufacturing-system",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orion-am.com/ja/about-orion-am",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orion-am.com/ja/partner-reseller-network",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.orion-am.com/web/image/website/1/logo/Orion%20Additive%20Manufacturing?unique=0f2e7d0",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://orion-am.com/ja/blog/1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizzine.jp/news/detail/12684",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://cuebus.jp/news20260206/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://orion-am.com/ja/jobs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://germantech.org/network/members/orion/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/orion-additive-manufacturing-gmbh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://orion-am.com/ja/jobs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.caplight.com/company/orion-am",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.orion_additive_manufacturing_gmbh.bf3c482c92139ab8c46ec4dbfd038e54.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://orion-am.com/ja/blog/1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3druck.com/en/case-studies/orion-additive-manufacturing-prints-parts-for-the-european-space-agency-31115326/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.teachable.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/orion-additive-manufacturing-profile_b42a4f01fe27cac1",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.caplight.com/company/orion-am",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/orion-am",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Orion Additive Manufacturing GmbH 日本 導入",
+   "results": [
+    "https://www.orion-am.com/",
+    "https://orion-am.com/ja/blog/1",
+    "https://bizzine.jp/news/detail/12684",
+    "https://cuebus.jp/news20260206/",
+    "https://www.ibm.com/jp-ja/think/insights/one-stop-automated-material-handling-solution-orion-powered-by-giview-manufacturing-orchestrator",
+    "https://www.orion.co.jp/",
+    "https://news.yahoo.co.jp/articles/42721ce8080f2ae2197f67746475ca701b309280"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Orion Additive Manufacturing GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.orion-am.com/",
+    "https://orion-am.com/jobs",
+    "https://germantech.org/network/members/orion/",
+    "https://www.crunchbase.com/organization/orion-additive-manufacturing-gmbh",
+    "https://orioncarbons.com/",
+    "https://www.northdata.com/Orion+Additive+Manufacturing+GmbH,+Berlin/Amtsgericht+Charlottenburg+(Berlin)+HRB+201874+B",
+    "https://www.ampulse.online/company/orion-additive-manufacturing-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Orion Additive Manufacturing GmbH Japan",
+   "results": [
+    "https://www.orion-am.com/",
+    "https://orion-am.com/ja/jobs",
+    "https://www.caplight.com/company/orion-am",
+    "https://www.dnb.com/business-directory/company-profiles.orion_additive_manufacturing_gmbh.bf3c482c92139ab8c46ec4dbfd038e54.html",
+    "https://rocketreach.co/orion-additive-manufacturing-profile_b42a4f01fe27cac1",
+    "https://craft.co/orion-am",
+    "https://www.orion.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Orion Additive Manufacturing GmbH manufacturing customer case study",
+   "results": [
+    "https://www.orion-am.com/",
+    "https://orion-am.com/blog/technical-insights-use-cases-1",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://3druck.com/en/case-studies/orion-additive-manufacturing-prints-parts-for-the-european-space-agency-31115326/",
+    "https://www.linkedin.com/posts/orion-additive-manufacturing_case-study-3d-printed-ultem-1010-thrust-activity-6975371114302554112-_3ul",
+    "https://firmeneintrag.creditreform.de/10553/2012849107/ORION_ADDITIVE_MANUFACTURING_GMBH",
+    "https://www.youtube.com/@orionadditivemanufacturing8047"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Orion Additive Manufacturing GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.teachable.com/partners",
+    "https://partner.vw.com/partner",
+    "https://creators.riotgames.com/en-us",
+    "https://www.samsung.com/us/business/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Orion Additive Manufacturing GmbH founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/orion-additive-manufacturing-profile_b42a4f01fe27cac1",
+    "https://www.caplight.com/company/orion-am",
+    "https://www.orion-am.com/",
+    "https://craft.co/orion-am",
+    "https://www.dnb.com/business-directory/company-profiles.orion_additive_manufacturing_gmbh.bf3c482c92139ab8c46ec4dbfd038e54.html",
+    "https://www.crunchbase.com/organization/orion-additive-manufacturing-gmbh",
+    "https://selling.com/company/orion-additive-manufacturing/264481515"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Orion Additive Manufacturing GmbH",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/hirokimiyano",
+    "https://note.com/tag/ターナー展",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Orion Additive Manufacturing GmbH",
+   "results": [
+    "https://x.com/orion3dam",
+    "https://x.com/ADDITIVE_GmbH",
+    "https://x.com/AI_GmbH",
+    "https://x.com/AaronGleeman/status/2126765139332415872",
+    "https://x.com/NickiJhabvala/status/2127129414702190677",
+    "https://x.com/EppoTjuchem/status/2127148960976666658",
+    "https://x.com/Akiata85m/status/2117173937041805339"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Orion Additive Manufacturing GmbH",
+   "results": [
+    "https://www.linkedin.com/company/orion-additive-manufacturing",
+    "https://www.linkedin.com/pub/dir/adam/rumjahn",
+    "https://de.linkedin.com/jobs/view/additive-manufacturing-internship-at-orion-additive-manufacturing-4495805307",
+    "https://www.linkedin.com/posts/orion-additive-manufacturing_additive-manufacturing-software-specialist-activity-7211739707104186369-VaMz",
+    "https://www.linkedin.com/posts/orion-additive-manufacturing_internship-berlin-3dprinting-activity-7252635579551465472-TroM",
+    "https://www.linkedin.com/posts/orion-additive-manufacturing_hiring-activity-7326566830897049600-lh8M",
+    "https://www.linkedin.com/posts/orion-medical-gmbh_3d-printed-peek-stronger-than-injection-molding-activity-6976444732788903936-eO9d"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Orion Additive Manufacturing GmbH",
+   "results": [
+    "https://www.facebook.com/addmfgmedia/posts/building-the-orion-spacecraft-for-nasas-artemis-missions-required-a-new-material/1529197572546014/",
+    "https://www.facebook.com/p/Orion-Manufacturing-61563816102254/",
+    "https://www.facebook.com/addmfgmedia/photos/building-the-orion-spacecraft-for-nasas-artemis-missions-required-a-new-material/1529197545879350/",
+    "https://www.facebook.com/pages/Orion-Manufacturing/451258378416035/",
+    "https://www.facebook.com/orionjm/",
+    "https://www.facebook.com/orionmanufacturing/",
+    "https://www.facebook.com/orionleuchten/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Orion Additive Manufacturing GmbH note 社長",
+   "results": [
+    "https://www.orion-am.com/",
+    "https://orion-am.com/imprint",
+    "https://www.linkedin.com/pub/dir/adam/rumjahn",
+    "https://www.dnb.com/business-directory/company-profiles.orion_additive_manufacturing_gmbh.bf3c482c92139ab8c46ec4dbfd038e54.html",
+    "https://www.registercheck.de/companies/orion-additive-manufacturing-gmbh",
+    "https://business-monitor.ch/de/p/orion-additive-manufacturing-gmbh-hrb-201874-b-6505818",
+    "https://openregister.de/company/DE-HRB-F1103-201874"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Orion Additive Manufacturing GmbH X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像1件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像1件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式8頁／PDF・画像1件／外部19頁・検索12回）"
+ }
+}

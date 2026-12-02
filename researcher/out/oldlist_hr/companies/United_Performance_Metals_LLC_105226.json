@@ -1,0 +1,344 @@
+{
+ "name": "United Performance Metals, LLC",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-02T08:14:22.002130+00:00",
+ "official_url": "https://www.upmet.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "United Performance Metals, LLC Details - govtribe.com — United Performance Metals, LLC is a specialty metals solutions center offering metals, alloys, processing services, quality approvals, and supply chain solutions.",
+    "url": "https://govtribe.com/vendors/united-performance-metals-3clu1",
+    "pass": 3
+   },
+   {
+    "quote": "United Performance Metals Case Study - Star SoftwareUnited Performance Explains How ProProfs Increased Their SalesUNITED PERFORMANCE METALS IS YOUR SPECIALTY METALS SOLUTIONS ...On United Performance Metals In a eague of Their wn| United Performance Metals - upmet.comUNITED PERFORMANCE METALS, LLC VS BELLOWS MANULACTURING ...United Metals | Metals for Defense — United Performance Metals (UPM), a l",
+    "url": "https://starsoftware.co/our-casestudies/upm-case-study/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "United Performance Metals | Hamilton OH - FacebookUnited Performance LLC | Bradenton FL - FacebookUnited Performance LLC | Bradenton FL - FacebookThe UPM Difference | Find out what makes United Performance ...United Performance Metals - FacebookAt United Performance Metals, we take pride in our commitment ...Congratulations to Mike... - United Performance Metals | Facebook Nov 11, 2026 · This is t",
+    "url": "https://www.facebook.com/UnitedPerformanceMetals/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.upmet.com/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/united-performance-metals",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pdf.aeroexpo.online/ja/pdf/united-performance-metals-184093.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/91/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://distymap.com/distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.digima-japan.com/knowhow/united_states/d-globalbusiness-250205.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/united-performance-metals",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.unitedmetals.us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://starsoftware.co/our-casestudies/upm-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.proprofschat.com/case-study/united-performance-metals/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ssw-americas.com/wp-content/uploads/sites/16/2021/07/United-Performance-Metals-SSWAM201206.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/united-performance-metals",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/united-performance-metals-profile_b5c077b8f42e081b",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/United_Performance_Metals",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/united-performance-metals/344042915",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/UnitedPerformanceMetals/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "United Performance Metals, LLC 日本 導入",
+   "results": [
+    "https://www.upmet.com/",
+    "https://jp.linkedin.com/company/united-performance-metals",
+    "https://pdf.aeroexpo.online/ja/pdf/united-performance-metals-184093.html",
+    "https://www.upmet.com/about",
+    "https://www.aeroexpo.online/ja/prod/united-performance-metals-184093.html",
+    "https://www.upm.com/ja/",
+    "https://www.pemnet.com/jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "United Performance Metals, LLC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://partner-prop.com/lab/partner-business/agency/91/",
+    "https://distymap.com/distributors",
+    "https://www.digima-japan.com/knowhow/united_states/d-globalbusiness-250205.php",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.omniseal-solutions.com/ja/distributors",
+    "https://www.momentive.com/ja-jp/distributer",
+    "https://www.upmet.com/",
+    "https://univmetals.com/",
+    "https://www.unitedpmr.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "United Performance Metals, LLC Japan",
+   "results": [
+    "https://www.upmet.com/",
+    "https://www.upmet.com/products",
+    "https://jp.linkedin.com/company/united-performance-metals",
+    "https://www.unitedmetals.us/",
+    "https://govtribe.com/vendors/united-performance-metals-3clu1",
+    "https://moresuppliers.com/supplier/united-performance-metals.html",
+    "https://www.globalspec.com/supplier/profile/UnitedPerformanceMetals"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "United Performance Metals, LLC manufacturing customer case study",
+   "results": [
+    "https://starsoftware.co/our-casestudies/upm-case-study/",
+    "https://www.proprofschat.com/case-study/united-performance-metals/",
+    "https://www.upmet.com/",
+    "https://www.ssw-americas.com/wp-content/uploads/sites/16/2021/07/United-Performance-Metals-SSWAM201206.pdf",
+    "https://www.upmet.com/resources/news",
+    "https://unicourt.com/case/ca-la24-case5fd6e85ceb66e2-338540",
+    "https://www.unitedmetals.us/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "United Performance Metals, LLC white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.daniel-one.com/create-reseller-channel-partner-program",
+    "https://www.teachable.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "United Performance Metals, LLC founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/united-performance-metals",
+    "https://rocketreach.co/united-performance-metals-profile_b5c077b8f42e081b",
+    "https://growjo.com/company/United_Performance_Metals",
+    "https://www.zoominfo.com/c/united-performance-metals/344042915",
+    "https://www.zippia.com/united-performance-metals-careers-1498069/revenue/",
+    "https://www.crunchbase.com/organization/united-performance-metals",
+    "https://www.privco.com/company/united-performance-metals"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com United Performance Metals, LLC",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com United Performance Metals, LLC",
+   "results": [
+    "https://x.com/UnitedMetals",
+    "https://x.com/jdcunitedmetals",
+    "https://jf.x.com/images/media-preview/2122517684650979597",
+    "https://about.x.com/en",
+    "https://help.x.com/en",
+    "https://business.x.com/en/advertising",
+    "https://help.x.com/en/using-x/create-x-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com United Performance Metals, LLC",
+   "results": [
+    "https://www.linkedin.com/company/united-performance-metals",
+    "https://www.linkedin.com/jobs/view/laser-operator-at-united-performance-metals-4443057691",
+    "https://www.linkedin.com/in/peter-neuberger-a1247310",
+    "https://www.linkedin.com/in/tom-kennard-b7619b2a",
+    "https://www.linkedin.com/jobs/united-performance-metals-jobs",
+    "https://www.linkedin.com/jobs/view/operations-lead-upm-at-united-performance-metals-4480179806",
+    "https://www.linkedin.com/in/curt-gillingham-53031020"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com United Performance Metals, LLC",
+   "results": [
+    "https://www.facebook.com/UnitedPerformanceMetals/",
+    "https://www.facebook.com/people/United-Performance-LLC/100063607419808/",
+    "https://www.facebook.com/p/United-Performance-LLC-100063607419808/",
+    "https://www.facebook.com/UnitedPerformanceMetals/videos/the-upm-difference/3215947590573/",
+    "https://www.facebook.com/pages/United-Performance-Metals/358744817588829/",
+    "https://www.facebook.com/UnitedPerformanceMetals/videos/329522061798662/",
+    "https://www.facebook.com/UnitedPerformanceMetals/posts/congratulations-to-mike-binegar-who-is-celebrating-20-years-with-upm-mike-has-be/1583824703747425/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "United Performance Metals, LLC note 社長",
+   "results": [
+    "https://www.upmet.com/",
+    "https://www.linkedin.com/in/peter-neuberger-a1247310",
+    "https://rocketreach.co/united-performance-metals-management_b5c077b8f42e081b",
+    "https://www.linkedin.com/in/tom-kennard-b7619b2a",
+    "https://www.bloomberg.com/profile/person/21943056",
+    "https://www.crunchbase.com/person/peter-neuberger",
+    "https://rocketreach.co/peter-neuberger-email_42797061"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "United Performance Metals, LLC X 投稿",
+   "results": [
+    "https://www.upmet.com/",
+    "https://economictimes.indiatimes.com/topic/united-performance-metals",
+    "https://lc.linkedin.com/company/united-performance-metals",
+    "https://govtribe.com/vendors/united-performance-metals-3clu1",
+    "https://www.facebook.com/twmetalsllc/posts/congratulations-to-united-performance-metals-who-recently-received-special-recog/10152399406019161/",
+    "https://uametals.com/",
+    "https://www.upmet.com/resources"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

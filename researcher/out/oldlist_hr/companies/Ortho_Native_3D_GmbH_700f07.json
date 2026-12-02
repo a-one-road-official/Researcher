@@ -1,0 +1,574 @@
+{
+ "name": "Ortho Native 3D GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-02T08:23:30.401555+00:00",
+ "official_url": "https://www.orthonative.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Höchste Präzision für Ihre anspruchsvollsten Projekte",
+    "url": "https://orthonative.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Nach Ihren Ansprüchen entwickelt",
+    "url": "https://orthonative.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Bekanntlich nehmen wir Objekte im Mundraum bis zu sieben mal größer wahr, als diese tatsächlich sind. Um diesem Effekt entgegenzuwirken, haben wir in enger Zusammenarbeit mit KFO-Laboren für den Medical MAX3D extrem hohe Ansprüche an die Präzision in allen Achsen definiert.",
+    "url": "https://orthonative.de/",
+    "pass": 1
+   },
+   {
+    "quote": "so präzise, wie die meisten anderen am Markt befindlichen 3D Drucker, die mit durchschnittlichen Toleranzen von 0,1mm arbeiten.",
+    "url": "https://orthonative.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Keine Nachbearbeitung, keine Kompromisse, damit Sie die Druckobjekte genau so verarbeiten können, wie sie vom Druckbett kommen.",
+    "url": "https://orthonative.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Stellen Sie sich vor, Sie kaufen ein Auto, fahren damit 12 Monate lang 200.000 Km durch Europa, geben das Auto beim Lieferanten ab und bekommen es dann, komplett generalüberholt zurück. Mit einer “Null” auf dem Kilometerzähler! Willkommen in der Welt des Ortho Native 3D Workflow Versprechens.",
+    "url": "https://orthonative.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir haben nicht vergessen, dass ökonomischer Erfolg direkt mit der Fähigkeit zusammenhängt, Kunden genau die Produkte zu liefern, nach denen sie fragen –",
+    "url": "https://orthonative.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Damit sie auch in Zukunft von dieser herausragenden Technik Gebrauch machen können, bieten wir das in Europa einzigartige Ortho Native 3D Workflow-Versprechen an, das eine kostenlose Generalüberholung nach 12 Monaten Nutzung bietet. So performt der MedicalMAX3D auch nach täglicher Nutzung noch wie am ersten Tag.",
+    "url": "https://orthonative.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximale Geschwindigkeit, ohne Kompromisse bei der Qualität",
+    "url": "https://orthonative.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Im Gegensatz zu herkömmlichen FDM 3D-Druckern, arbeitet der Medical Max 3D stets an der maximal möglichen Geschwindigkeit, ohne Qualitätseinbußen hinzunehmen. Aktuell bedeutet dies, dass der Drucker stabil mit 250 mm/Sek. druckt und mit 500 mm/Sek. verfährt. Durch unser Workflowversprechen garantieren wir unseren Nutzenden stets die maximal mögliche Leistung.",
+    "url": "https://orthonative.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Um direkt mit dem Drucken zu starten, liegen jedem MedicalMAX3D Prusa Slicer-Druckprofile für folgende Modelle bei.",
+    "url": "https://orthonative.de/",
+    "pass": 1
+   },
+   {
+    "quote": "The first FDM 3D printer specifically developed for medical applications for clean and safe 3D printing in the medical industry.",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Maximum precision for your most demanding projects",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Bekanntlich nehmen wir Objekte im Mundraum bis zu sieben mal größer wahr, als diese tatsächlich sind. Um diesem Effekt entgegenzuwirken, haben wir in enger Zusammenarbeit mit KFO-Laboren für den Medical MAX3D extrem hohe Ansprüche an die Präzision in allen Achsen definiert.",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "so präzise, wie die meisten anderen am Markt befindlichen 3D Drucker, die mit durchschnittlichen Toleranzen von 0,1mm arbeiten.",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "No post-processing, no compromises—so you can work with your prints exactly as they come off the print bed.",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Stellen Sie sich vor, Sie kaufen ein Auto, fahren damit 12 Monate lang 200.000 Km durch Europa, geben das Auto beim Lieferanten ab und bekommen es dann, komplett generalüberholt zurück. Mit einer “Null” auf dem Kilometerzähler! Willkommen in der Welt des Ortho Native 3D Workflow Versprechens.",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We haven't forgotten that economic success is directly linked to the ability to provide customers with exactly the products they're looking for—",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "To ensure that you can continue to benefit from this outstanding technology in the future, we offer the unique Ortho Native 3D Workflow Promise which includes a free general overhaul after 12 months of use. This ensures that the MedicalMAX3D continues to perform just as well as it did on the first day, even after daily use.",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Maximum speed, uncompromising quality",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Printing at Top Speed",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Im Gegensatz zu herkömmlichen FDM 3D-Druckern, arbeitet der Medical Max 3D stets an der maximal möglichen Geschwindigkeit, ohne Qualitätseinbußen hinzunehmen. Aktuell bedeutet dies, dass der Drucker stabil mit 250 mm/Sek. druckt und mit 500 mm/Sek. verfährt. Durch unser Workflowversprechen garantieren wir unseren Nutzenden stets die maximal mögliche Leistung.",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Before each print job, to ensure optimal adhesion to the print bed",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "with magnetic print bed for effortless removal of print objects",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "with a maximum print speed of 250mm/s and resolutions of 0.1-0.25mm",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "USB und WiFi Printing",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "25 GB - Reliable and GDPR compliant!",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "for convenient monitoring of the print from any distance",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "To start printing straight away, each MedicalMAX3D comes with pre-configured Prusa Slicer print profiles for the following uses.",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Medical FDM-Printing, Made in Germany!",
+    "url": "https://orthonative.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Die Ortho Native 3D GmbH entwickelt in Zusammenarbeit mit Anwendern aus der Medizintechnik, FDM 3D-Drucker für den Praxisgebrauch.",
+    "url": "https://www.medicalsdir.com/listing/ortho-native-3d-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Präzise, schnell und zuverlässig. Ohne den Einsatz von SLA oder SLS, stehen wir für saubere und sichere Medizintechnik!",
+    "url": "https://www.medicalsdir.com/listing/ortho-native-3d-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Mit dem einzigartigen „Workflow Versprechen\" sorgen wir dafür, dass Sie immer arbeiten können, wenn Sie es wollen!",
+    "url": "https://www.medicalsdir.com/listing/ortho-native-3d-gmbh",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Ortho Native 3D GmbH - LinkedIn — Ortho Native 3D GmbH | 19 followers on LinkedIn. Medizinischer FDM Druck – Made in Germany! | Die Ortho Native 3D GmbH entwickelt in Zusammenarbeit mit Anwendern aus der Medizintechnik, FDM 3D ...",
+    "url": "https://www.linkedin.com/company/ortho-native-3d-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Ortho Native 3D GmbH - LinkedIn — Die Ortho Native 3D GmbH entwickelt in Zusammenarbeit mit Anwendern aus der Medizintechnik, FDM 3D-Drucker für den Praxisgebrauch. Präzise, schnell und zuverlässig. Ohne den Einsatz von SLA...",
+    "url": "https://www.linkedin.com/company/ortho-native-3d-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Ortho Native 3D GmbH - medical devices | Medical Devices ... — Die Ortho Native 3D GmbH entwickelt in Zusammenarbeit mit Anwendern aus der Medizintechnik, FDM 3D-Drucker für den Praxisgebrauch. Präzise, schnell und zuverlässig. Ohne den Einsatz von SLA oder SLS, stehen wir für saubere und sichere Medizintechnik!",
+    "url": "https://www.medicalsdir.com/listing/ortho-native-3d-gmbh",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "medical equipment manufacturing",
+    "url": "https://www.medicalsdir.com/listing/ortho-native-3d-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ortho Native 3D GmbH - LinkedIn Die Ortho Native 3D GmbH entwickelt in Zusammenarbeit mit Anwendern aus der Medizintechnik, FDM 3D-Drucker für den Praxisgebrauch. Präzise, schnell und zuverlässig.",
+    "url": "https://www.linkedin.com/company/ortho-native-3d-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Finn Schneider – CTO/COO bei Ortho Native 3D GmbH | LinkedInORTHOiN3D - LinkedInSarah Kostic - MA Student at Berlin University of the Arts ...Native Orthopaedics - LinkedInBeitrag von Ortho Native 3D GmbH CTO/COO bei Ortho Native 3D GmbH · Berufserfahrung: Ortho Native 3D GmbH · Standort: Berlin · 10 Kontakte auf LinkedIn. Sehen Sie sich das Profil von Finn Schneider auf... Pour cela, nous avons s",
+    "url": "https://de.linkedin.com/in/finn-schneider-4a4135355",
+    "pass": 3
+   },
+   {
+    "quote": "Ortho Native 3D GmbH - LinkedIn Die Ortho Native 3D GmbH entwickelt in Zusammenarbeit mit Anwendern aus der Medizintechnik, FDM 3D-Drucker für den Praxisgebrauch. Präzise, schnell und zuverlässig. Ohne den Einsatz von SLA...",
+    "url": "https://www.linkedin.com/company/ortho-native-3d-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Ortho Native 3D GmbH - LinkedIn Medizinischer FDM Druck – Made in Germany! Die Ortho Native 3D GmbH entwickelt in Zusammenarbeit mit Anwendern aus der Medizintechnik, FDM 3D-Drucker für den Praxisgebrauch. Präzise,...",
+    "url": "https://www.linkedin.com/company/ortho-native-3d-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "3Dnatives - Facebook3D Ortholine | Sharjah - FacebookORTHOVITAL GmbH Leipzig Markkleeberg - Facebook3D Ortho Products | Whitkirk - Facebook3D Ortho Aligners - FacebookInhaber/Geschäftsführer bei Ortho Native - FacebookFeller Orthodontics | Moses Lake WA - Facebook Is 3D printing finally ready to challenge traditional injection moulding? Photocentric’s new automated system, JENI, can output up to 2",
+    "url": "https://www.facebook.com/3Dnatives/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Ortholine | Sharjah - FacebookORTHOVITAL GmbH Leipzig Markkleeberg - Facebook3D Ortho Products | Whitkirk - Facebook3D Ortho Aligners - FacebookInhaber/Geschäftsführer bei Ortho Native - FacebookFeller Orthodontics | Moses Lake WA - Facebook Oct 21, 2026 · Elevate your dental practice with 3D Ortholine. We combine expert craftsmanship with precision to deliver natural, high-quality veneers that",
+    "url": "https://www.facebook.com/3dortholine/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://orthonative.de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://orthonative.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://orthonative.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/ortho-native-3d/tech_details",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stryker.com/content/dam/stryker/ja/ja/portfolios/orthopaedics/joint-replacement/navigation/OrthoMap+3D+%E3%83%8A%E3%83%93%E3%82%B2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3+%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2+%E3%83%91%E3%83%B3%E3%83%95%E3%83%AC%E3%83%83%E3%83%88.pdf",
+    "status": "http_404",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/SAP%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AB%E3%83%A1%E3%83%83%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ortho-native-3d-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://orthonative.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ortho-native-3d-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.medicalsdir.com/listing/ortho-native-3d-gmbh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additivecompanion.com/providers/ortho-native",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Align_Technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://orthonative.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scribd.com/document/106398406/Ortholine-Case-Study-pdf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quidelortho.com/mea/en/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.icdsoft.com/en/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://business.google.com/us/support/become-a-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.target.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.techtarget.com/topic/cio/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ortho-native-3d-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/finn-schneider-4a4135355",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/3Dnatives/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/3dortholine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ortho-native-3d-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ortho-native-3d-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ortho Native 3D GmbH 日本 導入",
+   "results": [
+    "https://orthonative.de/en/",
+    "https://orthonative.de/",
+    "https://www.crunchbase.com/organization/ortho-native-3d/tech_details",
+    "https://www.stryker.com/content/dam/stryker/ja/ja/portfolios/orthopaedics/joint-replacement/navigation/OrthoMap+3D+ナビゲーション+ソフトウェア+パンフレット.pdf",
+    "https://www.stryker.com/content/dam/stryker/ja/ja/portfolios/orthopaedics/joint-replacement/navigation/LN01-026_OrthoMap3D_210908_s.pdf",
+    "https://www.picturethisai.com/region/United-States-Washington-Moses-Lake.html",
+    "https://www.anthropic.com/news/anthropic-nec"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ortho Native 3D GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/SAPジャパン",
+    "https://ja.wikipedia.org/wiki/バルメット",
+    "https://www.linkedin.com/company/ortho-native-3d-gmbh",
+    "https://orthonative.de/en/home-2-2/",
+    "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ortho Native 3D GmbH Japan",
+   "results": [
+    "https://orthonative.de/en/",
+    "https://www.linkedin.com/company/ortho-native-3d-gmbh",
+    "https://www.medicalsdir.com/listing/ortho-native-3d-gmbh",
+    "https://www.additivecompanion.com/providers/ortho-native",
+    "https://www.aniwaa.com/brands/ortho-native-3d/",
+    "https://www.crunchbase.com/organization/ortho-native-3d/tech_details",
+    "https://orthonative.de/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ortho Native 3D GmbH manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/Align_Technology",
+    "https://orthonative.de/en/",
+    "https://www.scribd.com/document/106398406/Ortholine-Case-Study-pdf",
+    "https://www.quidelortho.com/mea/en/resources/case-studies",
+    "https://orthonative.de/",
+    "https://www.eos.info/industries/customer-success-stories/medical/orthoapnea-revolutionizing-dentistry",
+    "https://www.orchid-ortho.com/Portals/0/adam/Content/R57fwBsDaUqvA4MzacSZDg/LinkPath/3D-Printing-Large-Joint-Business-Case.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ortho Native 3D GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://www.icdsoft.com/en/reseller",
+    "https://business.google.com/us/support/become-a-partner/",
+    "https://partners.target.com/",
+    "https://www.techtarget.com/searchitchannel/definition/reseller",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.facebook.com/resellermx/",
+    "https://partners.formlabs.com/s/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ortho Native 3D GmbH founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Ortho Native 3D GmbH",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/para7mii/n/n036af9e505b2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Ortho Native 3D GmbH",
+   "results": [
+    "https://x.com/AINativeF",
+    "https://x.com/Roblox/status/2033588123108597844",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/nova3d_ai",
+    "https://x.com/trythreews/status/2051261108506558901",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/noah/status/211"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Ortho Native 3D GmbH",
+   "results": [
+    "https://www.linkedin.com/company/ortho-native-3d-gmbh",
+    "https://www.linkedin.com/company/3dnatives",
+    "https://de.linkedin.com/in/finn-schneider-4a4135355",
+    "https://www.linkedin.com/company/native-orthopaedics",
+    "https://www.linkedin.com/posts/ortho-native-3d-gmbh_kieferorthopädie-medicalmax3d-zukunft-activity-7302313880033120257-dx_A",
+    "https://fr.linkedin.com/company/orthoin3d",
+    "https://de.linkedin.com/in/sarah-kostic/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Ortho Native 3D GmbH",
+   "results": [
+    "https://www.facebook.com/3Dnatives/",
+    "https://www.facebook.com/3dortholine/",
+    "https://www.facebook.com/orthovitalgmbh/",
+    "https://www.facebook.com/3DOrthoPro/",
+    "https://www.facebook.com/3dorthoaligners/",
+    "https://www.facebook.com/pages/InhaberGeschäftsführer-bei-Ortho-Native/102841412283174/",
+    "https://www.facebook.com/fellerortho/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ortho Native 3D GmbH note 社長",
+   "results": [
+    "https://orthonative.de/en/",
+    "https://www.companyhouse.de/Ortho-Native-3D-GmbH-Berlin",
+    "https://firmendata.com/en/company/berlin-charlottenburg/HRB244191/ortho-native-3d-gmbh",
+    "https://www.linkedin.com/company/ortho-native-3d-gmbh",
+    "https://orthonative.de/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.northdata.com/Born,+Christian,+Ahrensfelde/17ns"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ortho Native 3D GmbH X 投稿",
+   "results": [
+    "https://orthonative.de/en/",
+    "https://www.linkedin.com/company/ortho-native-3d-gmbh",
+    "https://www.additivecompanion.com/providers/ortho-native",
+    "https://www.crunchbase.com/organization/ortho-native-3d/tech_details",
+    "https://www.crunchbase.com/organization/ortho-native-3d",
+    "https://orthonative.de/",
+    "https://www.wunderground.com/weather/us/wa/moses-lake/98837"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

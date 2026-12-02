@@ -1,0 +1,475 @@
+{
+ "name": "Stratasys GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-02T08:51:41.563559+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Stratasys | Rehovot - FacebookStratasys - German service bureau PartsToGo GmbH is... - FacebookStratasys Direct Manufacturing | Minnetonka MN - FacebookStratasys - Award-winning German design company DQBD GmbH ...Stratasys - See how EANT GmbH used Stratasys F900 and the ...Stratasys - Expanding our dental technology across Europe ...We had an amazing time at the 5th 3D Printing for Life ... Join S",
+    "url": "https://www.facebook.com/stratasys/",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys - German service bureau PartsToGo GmbH is... - Facebook German service bureau PartsToGo GmbH is scaling it’s additive manufacturing capabilities with Stratasys Neo SLA 3D printers, for the production of high-quality, accurate and repeatable parts for their customers’ industrial-level application needs.",
+    "url": "https://www.facebook.com/stratasys/posts/german-service-bureau-partstogo-gmbh-is-scaling-its-additive-manufacturing-capab/802118831953166/",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys Direct Manufacturing | Minnetonka MN - FacebookStratasys - Award-winning German design company DQBD GmbH ...Stratasys - See how EANT GmbH used Stratasys F900 and the ...Stratasys - Expanding our dental technology across Europe ...We had an amazing time at the 5th 3D Printing for Life ... Jun 10, 2026 · Stratasys Direct is proud to be featuring advanced additive manufacturing solutions fo",
+    "url": "https://www.facebook.com/StratasysDirectManufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys - Award-winning German design company DQBD GmbH ... Dec 9, 2021 · Award-winning German design company DQBD GmbH is leveraging the Stratasys H350 3D printer to produce fully personalized cycling saddles that offer a...",
+    "url": "https://www.facebook.com/stratasys/posts/award-winning-german-design-company-dqbd-gmbh-is-leveraging-the-stratasys-h350-3/10158306159968053/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.co.jp/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fabscene.com/new/news/stratasys-acquires-dmec-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/contact-us/office-locations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://careers.stratasys.com/content/Our-Locations/?locale=en_US",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/contact-us/office-locations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.stratasys.com/jp/contact-us",
+    "status": "http_502",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/stratasysdirect/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "status": "http_502",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/stratasys",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/stratasys",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/ssys/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/stratasys/__C5hqNpL3fGCQyT0J0Pc3LRhmg8rJaJVJ6TKEV9maThk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/stratasys/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/stratasys/posts/german-service-bureau-partstogo-gmbh-is-scaling-its-additive-manufacturing-capab/802118831953166/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/StratasysDirectManufacturing/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/stratasys/posts/award-winning-german-design-company-dqbd-gmbh-is-leveraging-the-stratasys-h350-3/10158306159968053/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Stratasys GmbH",
+   "results": [
+    "https://en.wikipedia.org/wiki/Stratasys",
+    "https://www.stratasys.com/",
+    "https://www.bloomberg.com/profile/company/0473292D:GR",
+    "https://investors.stratasys.com/",
+    "https://investors.stratasys.com/company-information",
+    "https://support.stratasys.com/contact-us",
+    "https://www.stratasys.com/de/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Stratasys GmbH",
+   "results": [
+    "https://en.wikipedia.org/wiki/Stratasys",
+    "https://www.bloomberg.com/profile/company/0473292D:GR",
+    "https://www.stratasys.com/",
+    "https://www.stratasys.com/en/landing-pages/about-us2/",
+    "https://support.stratasys.com/contact-us",
+    "https://investors.stratasys.com/company-information",
+    "https://www.stratasys.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stratasys GmbH 株式会社",
+   "results": [
+    "https://en.wikipedia.org/wiki/Stratasys",
+    "https://ja.wikipedia.org/wiki/Stratasys",
+    "https://www.stratasys.com/",
+    "https://www.bloomberg.com/profile/company/0473292D:GR",
+    "https://www.stratasys.com/en/landing-pages/about-us2/",
+    "https://www.stratasys.co.jp/",
+    "https://www.stratasys.co.jp/about-us/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｓｔｒａｔａｓｙｓ　ＧｍｂＨ",
+   "results": [
+    "https://en.wikipedia.org/wiki/Stratasys",
+    "https://de.wikipedia.org/wiki/Stratasys",
+    "https://www.stratasys.com/",
+    "https://www.stratasys.com/de/",
+    "https://investors.stratasys.com/company-information",
+    "https://www.linkedin.com/company/stratasys/",
+    "https://support.stratasys.com/de/contact-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "StratasysGmbH",
+   "results": [
+    "https://en.wikipedia.org/wiki/Stratasys",
+    "https://www.stratasys.com/",
+    "https://investors.stratasys.com/",
+    "https://www.stratasys.com/en/about-us/",
+    "https://hub.stratasys.com/s/?language=en_US",
+    "https://investors.stratasys.com/company-information",
+    "https://support.stratasys.com/contact-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stratasys GmbH Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Stratasys GmbH 日本",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Stratasys",
+    "https://support.stratasys.com/jp/contact-us",
+    "https://www.stratasys.com/",
+    "https://www.stratasys.co.jp/",
+    "https://support.stratasys.com/jp/resources/translated-resources/japanese-",
+    "https://www.stratasys.co.jp/contact-us/office-locations",
+    "https://www.atengineer.com/pr/stratasys/company"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stratasys GmbH K.K.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Stratasys",
+    "https://www.stratasys.com/",
+    "https://www.stratasys.com/en/contact-us/office-locations/",
+    "https://www.bloomberg.com/profile/company/0473292D:GR",
+    "https://investors.stratasys.com/",
+    "https://investors.stratasys.com/company-information",
+    "https://support.stratasys.com/contact-us"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stratasys GmbH 日本 導入",
+   "results": [
+    "https://note.com/jei_info/n/na1aae90e676f",
+    "https://www.stratasys.co.jp/resources/case-studies/",
+    "https://www.stratasys.co.jp/",
+    "https://fabscene.com/new/news/stratasys-acquires-dmec-japan/",
+    "https://prtimes.jp/main/html/rd/p/000000095.000050375.html",
+    "https://www.ctiweb.co.jp/2026/09/17/【3dプリンタ】ストラタシスの大型sla-3dプリンタ「neo800/",
+    "https://news.sharelab.jp/interviews/interviews-stratasys-231001/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stratasys GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.stratasys.com/en/contact-us/office-locations/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://careers.stratasys.com/content/Our-Locations/?locale=en_US",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.nokia.com/ja_jp/about-us/data/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stratasys GmbH Japan",
+   "results": [
+    "https://www.stratasys.co.jp/",
+    "https://www.stratasys.com/en/contact-us/office-locations/",
+    "https://support.stratasys.com/jp/contact-us",
+    "https://www.stratasys.com/",
+    "https://www.stratasys.co.jp/contact-us/office-locations",
+    "https://prtimes.jp/main/html/searchrlp/company_id/50375",
+    "https://www.atengineer.com/pr/stratasys/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stratasys GmbH manufacturing customer case study",
+   "results": [
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.stratasys.com/en/stratasysdirect/resources/case-studies/",
+    "https://support.stratasys.com/en/resources/case-studies",
+    "https://www.casestudies.com/company/stratasys",
+    "https://prototypingsolutions.com/wp-content/uploads/2026/06/Stratasys-Direct-Manufacturing-FDM-BASE-Case-Study.pdf",
+    "https://www.casestudies.com/company/stratasys-direct-manufacturing",
+    "https://www.postprocess.com/wp-content/uploads/2024/12/Stratasys-Direct-Manufacturing-Case-Study-V2-Final.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stratasys GmbH white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Stratasys GmbH founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/stratasys-revenue",
+    "https://compworth.com/company/stratasys",
+    "https://stockanalysis.com/stocks/ssys/revenue/",
+    "https://tracxn.com/d/companies/stratasys/__C5hqNpL3fGCQyT0J0Pc3LRhmg8rJaJVJ6TKEV9maThk",
+    "https://www.zoominfo.com/c/stratasys/36783292",
+    "https://investors.stratasys.com/financial-information",
+    "https://investors.stratasys.com/financial-information/financial-results"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Stratasys GmbH",
+   "results": [
+    "https://note.com/jei_info/n/na1aae90e676f?hl=en",
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Stratasys GmbH",
+   "results": [
+    "https://x.com/stratasys",
+    "https://x.com/StratasysDirect",
+    "https://x.com/",
+    "https://x.com/humilliatedTina",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/ByRobertMurray/status/2126423613406691718",
+    "https://x.com/bigmonkeong/status/2125283574727282817"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Stratasys GmbH",
+   "results": [
+    "https://www.linkedin.com/company/stratasys/",
+    "https://www.linkedin.com/company/stratasys/jobs",
+    "https://in.linkedin.com/company/stratasys",
+    "https://in.linkedin.com/company/stratasys/life",
+    "https://de.linkedin.com/company/stratasys-medical-deutschland",
+    "https://de.linkedin.com/company/stratasys/life",
+    "https://www.linkedin.com/showcase/stratasys-manufacturing-and-production"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Stratasys GmbH",
+   "results": [
+    "https://www.facebook.com/stratasys/",
+    "https://www.facebook.com/stratasys/posts/german-service-bureau-partstogo-gmbh-is-scaling-its-additive-manufacturing-capab/802118831953166/",
+    "https://www.facebook.com/StratasysDirectManufacturing/",
+    "https://www.facebook.com/stratasys/posts/award-winning-german-design-company-dqbd-gmbh-is-leveraging-the-stratasys-h350-3/10158306159968053/",
+    "https://www.facebook.com/stratasys/photos/see-how-eant-gmbh-used-stratasys-f900-and-the-high-capacity-t40-tip-with-fdm-nyl/1018850673613313/",
+    "https://www.facebook.com/stratasys/photos/-expanding-our-dental-technology-across-europe-were-excited-to-announce-new-stra/1088173360014377/",
+    "https://www.facebook.com/stratasys/videos/we-had-an-amazing-time-at-the-5th-3d-printing-for-life-sciences-symposium-at-the/2460608234109071/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stratasys GmbH note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Stratasys",
+    "https://investors.stratasys.com/company-information/management-team",
+    "https://investors.stratasys.com/corporate-governance/board-of-directors",
+    "https://www.theofficialboard.com/org-chart/stratasys",
+    "https://www.stratasys.com/",
+    "https://www.stratasys.com/en/landing-pages/about-us2/",
+    "https://openregister.de/company/DE-HRB-B1601-707992"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stratasys GmbH X 投稿",
+   "results": [
+    "https://x.com/stratasys",
+    "https://x.com/StratasysDirect",
+    "https://www.stratasys.com/de/",
+    "https://www.stratasys.com/",
+    "https://www.stratasys-china.com/",
+    "https://investors.stratasys.com/news-events/press-releases/detail/999/stratasys-unveils-h550-at-formnext-2026-scaling",
+    "https://investors.stratasys.com/news-events/press-releases/detail/996/stratasys-introduces-new-printer-for-serial-production"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

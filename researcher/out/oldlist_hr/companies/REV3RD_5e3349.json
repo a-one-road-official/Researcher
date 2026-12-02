@@ -1,0 +1,666 @@
+{
+ "name": "REV3RD",
+ "aliases": [],
+ "context": "旧営業リスト｜LFAM / Pellet Extrusion｜未接触",
+ "researched_at": "2026-12-02T08:27:09.490114+00:00",
+ "official_url": "https://rev3rd.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Fasano, Apulia, Italy",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2020",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "REV3RD | Large scale 3d printing, pellet extruder, additive manufacturing technology, innovative & recycled materials",
+    "url": "https://rev3rd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing Systems",
+    "url": "https://rev3rd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing | Pellet Extrusion | Services",
+    "url": "https://rev3rd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "REV3RD is specialized in Large Scale Additive Manufacturing with innovative and recycled materials: a revolutionary, quick and cost-effective solution to realize prototypes and projects. REV3RD is able to produce large-scale 3D objects in",
+    "url": "https://rev3rd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "REV3RD pellet extruder provides limitless print options with custom and recycled materials: affordable feedstocks, temperatures up to 500°C, faster print times.",
+    "url": "https://rev3rd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "REV3RD 3d printers use industrial CNC motion control systems and servo drives on all axes. With their increased speed and reliability all of our machines are ready to go for industrial grade.",
+    "url": "https://rev3rd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3d printing systems",
+    "url": "https://rev3rd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "make your project come true",
+    "url": "https://rev3rd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "REV3RD provides design and manufacturing services through use of latest machine technology. Discover our services: large scale 3D printing, laser cutting, material testing, consulting and more.",
+    "url": "https://rev3rd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We continuously add new info, products, works and services. Stay tuned!",
+    "url": "https://rev3rd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Kings 3D Printing",
+    "url": "https://www.3d-tech.org/maker/344",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing, Additive Manufacturing, 3D Printing Systems, Filament Extruder, Pellet Extruder, Pellet Extrusion, Large Scale 3D Printing, Large Scale Additive Manufaturing",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "REV3RD is specialized in Large Scale Additive Manufacturing with innovative and recycled materials: a revolutionary, quick and cost-effective solution to realize prototypes and projects. REV3RD technology is able to produce large-scale 3D objects in aeronautical, automotive and construction fields.",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "REV3RD has approximately",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "REV3RD | Large scale 3d printing, pellet extruder, additive manufacturing technology, innovative & recycled materials",
+    "url": "https://rev3rd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The future in Additive Manufacturing & Recycling",
+    "url": "https://rev3rd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "REV3RD is specialized in Large Scale Additive Manufacturing with innovative and recycled materials: a revolutionary, quick and cost-effective solution to realize prototypes and projects. REV3RD is able to produce large-scale 3D objects in",
+    "url": "https://rev3rd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "REV3RD 3d printers use industrial CNC motion control systems and servo drives on all axes. With their increased speed and reliability all of our machines are ready to go for industrial grade.",
+    "url": "https://rev3rd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "REV3RD provides design and manufacturing services through use of latest machine technology. Discover our services: large scale 3D printing, laser cutting, material testing, consulting and more.",
+    "url": "https://rev3rd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Machinery Manufacturing",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing, Additive Manufacturing, 3D Printing Systems, Filament Extruder, Pellet Extruder, Pellet Extrusion, Large Scale 3D Printing, Large Scale Additive Manufaturing",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "REV3RD is specialized in Large Scale Additive Manufacturing with innovative and recycled materials: a revolutionary, quick and cost-effective solution to realize prototypes and projects. REV3RD technology is able to produce large-scale 3D objects in aeronautical, automotive and construction fields.",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@rev3rd.com",
+    "url": "https://rev3rd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "メーカー・代理店の方へ: 掲載情報の確認・修正の依頼について",
+    "url": "https://www.3d-tech.org/maker/344",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "REV3RD | Large scale 3d printing, pellet extruder, additive ... — What we do. REV3RD is specialized in Large Scale Additive Manufacturing with innovative and recycled materials: a revolutionary, quick and cost-effective solution to realize prototypes and projects. REV3RD is able to produce large-scale 3D objects in aeronautical, automotive and construction fields.",
+    "url": "https://rev3rd.com/",
+    "pass": 3
+   },
+   {
+    "quote": "REV3RDの3Dプリンター一覧 | 3Techs — REV3RDの3Dプリンター2機種のスペック一覧。主な造形方式はFused Filament Fabrication・Fused Granulate Fabrication。造形方式・造形サイズ・価格を並べて確認でき、各機種の詳細ページで仕様を比較できます。",
+    "url": "https://www.3d-tech.org/maker/344",
+    "pass": 3
+   },
+   {
+    "quote": "EVO 3D、ADAXISとREV3RDで3Dプリンティングサービスを拡大 — Jan 10, 2023 · 自動ペレット3Dプリンティングをさらに拡大するため、EVO 3DはADAXISとREV3RDともパートナーシップを結んだ。 前者のADAXIS社は、ロボットユーザーが3Dプリンティング用にマシンを簡単に設定できるようにするソフトウェアの開発者としてよく知られている。",
+    "url": "https://3druck.com/ja/産業/evo-3d、adaxisとrev3rdで3dプリントのポートフォリオを拡大-12114912/",
+    "pass": 3
+   },
+   {
+    "quote": "Pellet Extruders - REV3RD — Pellet Extruders REV3RD pellet extruders provide limitless print options with custom and recycled materials: affordable feedstocks, temperatures up to 500°C, faster print times.",
+    "url": "https://rev3rd.com/pellet-extruders/",
+    "pass": 3
+   },
+   {
+    "quote": "REV3RD | Large scale 3d printing, pellet extruder, additive ... — REV3RD provides design and manufacturing services through use of latest machine technology. Discover our services: large scale 3D printing, laser cutting, material testing, consulting and more. Sustainability is the core of what we do.",
+    "url": "https://rev3rd.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Services - REV3RD — REV3RD provides design and manufacturing services through use of latest machine technology. Discover our services: large scale 3D printing, laser cutting, material testing, consulting and more. We offer 3D printing services with our own large scale 3D printers.",
+    "url": "https://rev3rd.com/services/",
+    "pass": 3
+   },
+   {
+    "quote": "RD-T20 Medium format 3D Printer | REV3RD — RD-T20 is REV3RD’s first innovative medium-format 3D printing machine. With a volume of 600x900x1200 mm, it is able to print very large industrial parts. It is an effective and affordable solution to create geometrically complex products, and it is useful for full-scale applications that smaller printers cannot fulfil.",
+    "url": "https://rev3rd.com/3d-printing-systems/rd-t20-medium-format-3d-printer/",
+    "pass": 3
+   },
+   {
+    "quote": "REV3RD | Large scale 3d printing, pellet extruder, additive ... — REV3RD is able to produce large-scale 3D objects in aeronautical, automotive and construction fields. REV3RD pellet extruder provides limitless print options with custom and recycled materials: affordable feedstocks, temperatures up to 500°C, faster print times.",
+    "url": "https://rev3rd.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Services - REV3RD — REV3RD provides design and manufacturing services through use of latest machine technology. Discover our services: large scale 3D printing, laser cutting, material testing, consulting and more.",
+    "url": "https://rev3rd.com/services/",
+    "pass": 3
+   },
+   {
+    "quote": "REV3RD Revenue, Funding & Valuation - prospeo.io — REV3RD is specialized in Large Scale Additive Manufacturing with innovative and recycled materials: a revolutionary, quick and cost-effective solution to realize prototypes and projects.",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "REV3RD - Crunchbase Company Profile & Funding — REV3RD offers 3D printing, laser cutting, material testing, consulting, and more services. Their 3D printing system formats include RD-HUGE and RD-T20. They use industrial CNC motion control systems and servo drives on all axes. They specialised in scale additive manufacturing and recycled materials.",
+    "url": "https://www.crunchbase.com/organization/rev3rd",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "REV3RD Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "REV3RD Revenue",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At REV3RD",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of REV3RD?",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "REV3RD generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does REV3RD have?",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "MouseThatRoared on X: \"@GloriousRev3rd @yanety22 @WarMonitor3 ... @GloriousRev3rd @yanety22 @WarMonitor3 Not his point. If Poland want to show how strong they are, they can start by shooting down any Russian (or Ukrainian) drone or missile that enters its territory, even if it turns around and heads back to Ukraine. You don't need NATO's approval to stop incursio…",
+    "url": "https://x.com/RoaredThat/status/2127004425327874493",
+    "pass": 3
+   },
+   {
+    "quote": "@GloriousRev3rd In this case I think it's safe to side with ... Zoomer (@ZoomerHistorian). 76 likes 4 replies. @GloriousRev3rd In this case I think it's safe to side with the Argentinians despite them obviously being a (to varying degrees) mixed-raced nation, their opponents were Egypt",
+    "url": "https://x.com/ZoomerHistorian/status/2074564095374717304",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Rev3rd - FacebookThis is how our #3dprinting machine RD-T20 and our - FacebookRev3rd - RD-HUGE is REV3RD first innovative large-format ...Rev3rd - Rev3rd added a new photo. - FacebookRev3rd - Join our partner MULTIAX at #JEC2024 ... - FacebookRev3rd - Did REV3RD land in the U.S.? Yes! We ... - FacebookRev3rd - REV3RD World Tour 2023 starts ... - Facebook Sep 6, 2026 · These days literally \"flew by",
+    "url": "https://www.facebook.com/rev3rd/",
+    "pass": 3
+   },
+   {
+    "quote": "This is how our #3dprinting machine RD-T20 and our - FacebookRev3rd - RD-HUGE is REV3RD first innovative large-format ...Rev3rd - Rev3rd added a new photo. - FacebookRev3rd - Join our partner MULTIAX at #JEC2024 ... - FacebookRev3rd - Did REV3RD land in the U.S.? Yes! We ... - FacebookRev3rd - REV3RD World Tour 2023 starts ... - Facebook Feb 16, 2021 · Printing time: 126min / Weight: 7.8kg / Layer",
+    "url": "https://www.facebook.com/rev3rd/videos/this-is-how-our-3dprinting-machine-rd-t20-and-our-pelletextruder-rd-m10-work-tog/3699680830121829/",
+    "pass": 3
+   },
+   {
+    "quote": "Rev3rd - RD-HUGE is REV3RD first innovative large-format ... Jan 16, 2022 · RD-HUGE is REV3RD first innovative large-format 3D printing machine. With a working area of 2500x2700x2100 mm, it is able to print large industrial parts. It is an effective industrial solution to create geometrically complex products and it is useful for full- scale.",
+    "url": "https://www.facebook.com/rev3rd/posts/rd-huge-is-rev3rd-first-innovative-large-format-3d-printing-machine-with-a-worki/337483738195639/",
+    "pass": 3
+   },
+   {
+    "quote": "Rev3rd - Rev3rd added a new photo. - Facebook Oct 30, 2021 · @i_am_waruta 📩 𝗶𝗻𝗳𝗼@𝗿𝗲𝘃𝟯𝗿𝗱.𝗰𝗼𝗺#AdditiveManufacturing#PelletExtrusion#Robotics#REV3RD#LargeScaleAM#RDM25 Pierluigi Carbonara 1 Rev3rd Nov 18, 2025 · @formnext is heating up ️🔥— and so are some of the projects powered by our #pellet#extruders.",
+    "url": "https://www.facebook.com/rev3rd/photos/292461439364536/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://rev3rd.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.3d-tech.org/maker/344",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3druck.com/ja/%E7%94%A3%E6%A5%AD/evo-3d%E3%80%81adaxis%E3%81%A8rev3rd%E3%81%A73d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%81%AE%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA%E3%82%92%E6%8B%A1%E5%A4%A7-12114912/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.raise3d.jp/case",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%AB%E3%83%B3%E3%83%89%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp-rev.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://revhardmotors.com/available-in-japan",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/rev-trac/case-study/fortune-500-global-manufacturing-company-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/rev-trac/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bartendersoftware.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/rev3rd-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/rev",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/rddt/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/rev3rd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/RoaredThat/status/2127004425327874493",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ZoomerHistorian/status/2074564095374717304",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rev3rd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rev3rd/videos/this-is-how-our-3dprinting-machine-rd-t20-and-our-pelletextruder-rd-m10-work-tog/3699680830121829/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rev3rd/posts/rd-huge-is-rev3rd-first-innovative-large-format-3d-printing-machine-with-a-worki/337483738195639/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rev3rd/photos/292461439364536/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "REV3RD 日本 導入",
+   "results": [
+    "https://rev3rd.com/",
+    "https://www.3d-tech.org/maker/344",
+    "https://3druck.com/ja/産業/evo-3d、adaxisとrev3rdで3dプリントのポートフォリオを拡大-12114912/",
+    "https://www.raise3d.jp/case",
+    "https://rev3d.com/",
+    "https://motor-fan.jp/article/1604771/",
+    "https://www.subaru.co.jp/news/2026_06_06_101600/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REV3RD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/セカンドストリート",
+    "https://rev3rd.com/",
+    "https://rev3rd.com/pellet-extruders/",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.dell.com/ja-jp/blog/837894/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REV3RD Japan",
+   "results": [
+    "https://rev3rd.com/",
+    "https://rev3rd.com/services/",
+    "https://jp-rev.com/",
+    "https://revhardmotors.com/available-in-japan",
+    "https://rev3rd.com/3d-printing-systems/rd-t20-medium-format-3d-printer/",
+    "https://www.instagram.com/rev3rd/",
+    "https://rev3d.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REV3RD manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/rev-trac/case-study/fortune-500-global-manufacturing-company-customer-case-study",
+    "https://rev3rd.com/",
+    "https://www.featuredcustomers.com/vendor/rev-trac/case-studies",
+    "https://rev3rd.com/services/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://aws.amazon.com/solutions/case-studies/",
+    "https://rev3d.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REV3RD white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.bartendersoftware.com/partners",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.canva.com/partners/reseller/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.autodesk.com/support/partners"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REV3RD founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/rev3rd-revenue",
+    "https://getlatka.com/companies/rev",
+    "https://stockanalysis.com/stocks/rddt/revenue/",
+    "https://www.crunchbase.com/organization/rev3rd",
+    "https://compworth.com/company/rev-com",
+    "https://tracxn.com/d/companies/dev-rev/__jhiFMkWyjMSHyFXICm2cZXXDGIMjo7RW-hRvkymmGMQ",
+    "https://tracxn.com/d/companies/rev/__62GRLyZ3nDMa8Dd5741w19Ipkn4-b4DLqzVRAJUJJ9M"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com REV3RD",
+   "results": [
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/tag/Gemma+4",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kiramin_rev/n/nae00a92dbd4a?hl=en",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://tales.note.com/",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com REV3RD",
+   "results": [
+    "https://x.com/RoaredThat/status/2127004425327874493",
+    "https://x.com/ZoomerHistorian/status/2074564095374717304",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://help.x.com/en",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com REV3RD",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com REV3RD",
+   "results": [
+    "https://www.facebook.com/rev3rd/",
+    "https://www.facebook.com/rev3rd/videos/this-is-how-our-3dprinting-machine-rd-t20-and-our-pelletextruder-rd-m10-work-tog/3699680830121829/",
+    "https://www.facebook.com/rev3rd/posts/rd-huge-is-rev3rd-first-innovative-large-format-3d-printing-machine-with-a-worki/337483738195639/",
+    "https://www.facebook.com/rev3rd/photos/292461439364536/",
+    "https://www.facebook.com/rev3rd/posts/-join-our-partner-multiax-at-jec2024-in-𝐏𝐚𝐫𝐢𝐬-from-𝐌𝐚𝐫𝐜𝐡-𝟓𝐭𝐡-𝐭𝐨-𝟕𝐭𝐡-step-into-ha/782013260619712/",
+    "https://www.facebook.com/rev3rd/posts/did-rev3rd-land-in-the-us-yes-we-are-thrilled-to-take-part-in-the-imts-internati/481090920501586/",
+    "https://www.facebook.com/rev3rd/posts/rev3rd-world-tour-2023-starts-tomorrow-youre-welcome-to-visit-our-stands-at-hann/600545352099838/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REV3RD note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/ample_pika7429/n/na2ca93a3ab09",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REV3RD X 投稿",
+   "results": [
+    "https://rev3rd.com/",
+    "https://www.youtube.com/@Rev3rd/videos",
+    "https://x.com/Rebirth_Sunset/status/2126214210996826562",
+    "https://rev3d.com/",
+    "https://help.x.com/ja/using-x/how-to-repost",
+    "https://search.yahoo.co.jp/realtime/search/投稿/",
+    "https://help.x.com/ja"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

@@ -1351,7 +1351,7 @@
   - 「９ 調査結果の」（https://www.soumu.go.jp/main_content/000744047.pdf）
   - 「ウ また、工業統計調査においては、市区町村別結果等の詳細集計や個人経営事業所」（https://www.soumu.go.jp/main_content/000744047.pdf）
   - 「ウ これに基づき、乙調査の位置づけについて検討を行った結果、①甲調査という産業」（https://www.soumu.go.jp/main_content/000744047.pdf）
-- 失敗・落とし穴：記載なし（読んだ29頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
 
 ## エキスパートや調査会社のリサーチャーが書いた調べ方のブログ（professional researcher blog research techniques）
 - 文脈：凄腕・実務
@@ -1683,6 +1683,14 @@
 ## 調査会社の市場規模推計の食い違いと見分け方（market research report estimates discrepancy how to evaluate）
 - 文脈：突き合わせ
 - 手順・やり方：
+  - 「同総説は、IWSR、GlobalData、Mordor Intelligence などの市場情報を、市場規模や成長の推計を示すためだけに使ったと方法の節に書く」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「各社の方法は独自のものなので、そこから引いた数字は「目安の推計」として示す、とも断っている」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「範囲、単位、年、定義、方法の五つである」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「Gallup は調査の方法の欄で、標本誤差のほかに、質問の文面や調査の実務上の困難が誤差や偏りを生みうると書く」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「だから地図の上の数字には、範囲、単位、年、定義、方法に加えて、主体と宛先の札が要る」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「市場規模を知ることは、事業環境を理解する最初のステップです」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「例えばBtoBのビジネスで、「ある商品に使われている部品を作るための⾦型」の市場規模が知りたい場合は、最終的な商品の年間⽣産数量」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「に、1製品当たりに使われる当該部品の数や、1つの型で何個の部品を作れるかなどの数字を使って計算していきます」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
   - 「These steps are also sometimes referred to as data processing」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
   - 「In much the same way that some meals are great while others are inedible, some data files are great and some are unusable. The quality of a data file is perhaps the biggest cause of problems experienced by people when learning how to analyze surveys, as a common mistake is to put insufficient effort into obtaining ‘good’ data which results in the analysis being much harder than it needs to be.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
   - 「is often incorrect and the first step in analyzing data is often to correct these errors. Where there are a substantial amount of errors in metadata it is often the case that the best solution is to try and get a better data file. This page lists the most common problems and their remedies.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
@@ -1690,47 +1698,43 @@
   - 「How to Split Questions Into Separate Variables」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
   - 「How to Change Variable Type and Question Type」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
   - 「How to Change the Name of a Question or Variable」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「How To Remove a Category and Re-Base a Table」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「for information on how to re-base tables in different programs.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「How To Show Missing Values on a Table」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「Many multivariate analysis methods, such as」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「, special-purpose analysis methods exist to manipulate date variables (e.g., to automatically create moving averages, aggregate date periods, etc).」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「市場規模の調べ方｜国内の無料データソースと推計手順 | ネクストイノベーションベース」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「市場規模の調べ方｜国内の無料データソースと推計手順」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「市場規模の算定方法は、大きな統計から対象分を絞るトップダウンと、顧客数・購入頻度・単価を積み上げるボトムアップの2系統です」（https://media.spready.co.jp/how-to-estimate-market-size/）
 - 突き合わせ・推定：
-  - 「We can improve our estimate by weighting. A weight is computed for every respondent in a sample, and it is computed by dividing the correct proportion by the observed proportion. The correct proportion of males in our population is 50% and the observed proportion is 20%, so the weight for each male is 50%/20%=2.5 and the weight for each female is 50%/80%=0.625. Thus, our data becomes:」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「We now compute our estimate of the proportion of people to have Brad Pitt as their favorite celebrity by summing up the weights of each of the respondents to prefer Brad Pitt and dividing this by the sum of all of the respondents’ weights:」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「市場規模の調べ方｜国内の無料データソースと推計手順 | ネクストイノベーションベース」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「市場規模の調べ方｜国内の無料データソースと推計手順」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「第三者が再計算できる経路を残すことが、細かな一点推計より重要です」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「この記事では、市場規模の推計に必要な基礎数値を無料の公的統計からどう探し、どうそろえ、2つの経路で計算して差を検証するところまでを追います」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「市場規模は外部にある確定値ではなく、意思決定のために置く仮説でもあります」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「何が分かれば推計を更新し、何が崩れたら対象市場を見直すかまで、調査前に決めておきます」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「市場規模の調べ方はトップダウンとボトムアップを照合する」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「2つの推計が一致する必要はありません」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「市場規模をそのまま掲載した資料が見つからなくても、推計に必要な母集団や支出額は公開されていることがあります」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「調査会社や業界メディアの数字は、無料公開部分で定義・推計方法・基準年・地域を確認できなければ計算根拠に置きません」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「公開統計で埋まらない導入率、利用頻度、支払意思は、顧客候補への聞き取りや販売検証へ渡します」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「公開統計から取った値と、一次調査で置いた仮説は、同じ強さの根拠として扱いません」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「市場規模調査は、定義、変数分解、分類照合、原典取得、正規化、2系統の計算、差分検証の7工程で進めます」（https://media.spready.co.jp/how-to-estimate-market-size/）
+  - 「勧告の0.05%と矛盾すると見られうる、と協議文書自身が認めている」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「市場全体の大きさを示す数字は、企業の推計に限られた」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「nippon.com が2025年9月7日に伝えたサントリーの推計では、2024年のノンアルコール飲料市場は4,584万ケースで、前年比11%増だった」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「同総説は、IWSR、GlobalData、Mordor Intelligence などの市場情報を、市場規模や成長の推計を示すためだけに使ったと方法の節に書く」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「各社の方法は独自のものなので、そこから引いた数字は「目安の推計」として示す、とも断っている」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「英国では、勧告の0.05%と免許法の0.5%が並び、協議文書自身がその食い違いを認めていた」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「サントリーの推計から「nippon.com の報道による」を外せば、一次資料を確かめた数字のように見える」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「4,584万ケースの範囲と、ケースという単位の中身は、報道を通した推計としてしか読めていない」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「食い違いの多くを目的の違いとして読む見方は、ただの写し違いを見逃すおそれがある」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「nippon.com「ノンアル市場10年前の1.6倍に―サントリー推計」（2025年9月7日」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「この記事では市場規模を調べる⽅法だけでなく、フェルミ推定などの⽅法を」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「市場規模は、新規事業を⽴ち上げるときには、どの程度の売り上げが⾒込めるかを推定するための基礎的な情報です」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「フェルミ推定で算出する3-2」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「フェルミ推定で算出する2.」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「フェルミ推定とは、実際に計測したり、綿密な調査をしたりせずに、いくつかの⼿がかりをベースに論理的に計算して、ざっくりと量を推」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
 - 一次情報の探し方：
-  - 「次に、公的統計から母集団、支出、販売額を取り、同じ年次・単位・範囲へそろえます」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「この記事では、市場規模の推計に必要な基礎数値を無料の公的統計からどう探し、どうそろえ、2つの経路で計算して差を検証するところまでを追います」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「市場規模の算定方法は、大きな統計から対象分を絞るトップダウンと、顧客数・購入頻度・単価を積み上げるボトムアップの2系統です」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「トップダウンが大きすぎるなら、上位統計に対象外の用途が混ざっている可能性があります」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「無料データの起点は、官公庁が公表する統計です」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「市場名から探すのではなく、必要な変数が企業数なのか、世帯支出なのか、販売額なのかを決めてから統計を選びます」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「統計ごとの公表周期、対象年、確報・速報を確認」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「年齢、世帯類型、地域など統計表ごと」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「為替、分類、名目・実質、暦年・年度を国内統計と揃える必要がある」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「医療、介護、建設、教育、エネルギーなどは、e-Statで所管機関の統計を探し、作成機関の原典へ戻ります」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「法人企業統計調査を使う場合も、資本金規模や業種区分が顧客条件と合うかを見ます」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「広い品目の総額を自社市場と置かず、商業動態統計調査を併用するなら、世帯支出と小売販売額が同じ取引段階を見ているかを確かめます」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「公開統計で埋まらない導入率、利用頻度、支払意思は、顧客候補への聞き取りや販売検証へ渡します」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「公開統計から取った値と、一次調査で置いた仮説は、同じ強さの根拠として扱いません」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「市場規模の調べ方｜公的統計を式へつなぐ7工程」（https://media.spready.co.jp/how-to-estimate-market-size/）
+  - 「今週の線を引いていたのは、法律、業界の自主基準、行政の勧告、連邦の規則、外国政府の渡航情報、調査会社、世論調査会社、そして官庁の統計だった」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「第四に、日本の若い世代で飲む人が減っているかどうかを示す、公的な一次資料の時系列を、本連載は今週も確認できなかった」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「確かめたのは他者の条文、統計、発表であって、私たちの一杯の来歴ではない」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「この二つは、統計を読む作法であると同時に、食卓で一杯を説明する作法でもありうる、とSun&R.Labは考える」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「今週の第3週は、線がいまどこに引かれ、誰がそれを数えているのかを、条文と統計の言葉で確かめた」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「条文も統計も発表も、他者が自分の目的で引いた線だった」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「https://www.brewers.or.jp/contents/self-pdf/Self-Regulatory_jap.pdf」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「https://www.mhlw.go.jp/content/10900000/001603146.pdf」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「https://www.kirinholdings.com/jp/newsroom/release/2024/0410_02.pdf」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「業界団体が発⾏する資料から調べる2-2」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「それらの政府による統計調査は、ホ」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「例えば経済産業省のホームページから【統計】という箇所 をみると、公表された調査結果の⼀覧がでてきます」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「財務省では「法⼈企業統計調査 」が実施されており、その中でも市場規模を公開しています」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「上記のように事業分野によって扱う省庁が違いますが、どこで調べるか不明な場合は、e-Stat という政府統計の総合窓⼝となるホーム」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「それなり程度の規模がある業界は、⼀般社団法⼈である業界団体が存在し、関連情報を無料公開している場合があります」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
 - 失敗・落とし穴：
+  - 「主体の違う数字が食い違うとき、その多くは誤りであるより、目的の違いの表れではないか」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「このように計算する場合の注意点は、A社が公表している売上⾦額がどこまでを含んでいるか確認することです」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「若年層とは？若者への調査方法や傾向、実施/分析での注意点について解説」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
+  - 「界隈消費とは？界隈を捉える実践的アプローチと落とし穴・対処法を紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
   - 「海外調査（Webアンケート）を失敗しないための注意点」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
   - 「BIツールだけでは顧客ニーズを見逃す！？ 従来の分析の落とし穴を解消する新時代のアプローチ」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
   - 「顧客満足度(CS)調査のやり方｜調査手法や分析手法、失敗例と注意点まで紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
@@ -1742,26 +1746,22 @@
   - 「定点調査とは？基本からメリット・デメリットや活用事例、注意点をご紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
   - 「セグメンテーションとは？重要なポイントや失敗事例を紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
   - 「全体の桁を見誤りにくい反面、掛ける比率の出典が弱いと、計算を重ねるほど根拠が薄くなります」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「BtoCでは、利用者が個人でも支出主体が世帯である商品に注意が必要です」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「Identifying Bias in Market Research Reports」（https://hrfraternity.com/marketing-excellence/navigating-conflicting-market-research-results-how-to-identify-the-most-accurate-analysis.html）
-  - 「? Identifying Bias in Market Research Reports」（https://hrfraternity.com/marketing-excellence/navigating-conflicting-market-research-results-how-to-identify-the-most-accurate-analysis.html）
-  - 「Triangulation involves comparing multiple data sources or methods to validate findings, helping to identify consistent patterns and reduce bias.」（https://hrfraternity.com/marketing-excellence/navigating-conflicting-market-research-results-how-to-identify-the-most-accurate-analysis.html）
 - 実例：
+  - 「結果を受け取るために近いうちにまた訪れてほしい、と短い一文が続く」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「nippon.com が2025年9月7日に伝えたサントリーの推計では、2024年のノンアルコール飲料市場は4,584万ケースで、前年比11%増だった」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「4,584万ケースの範囲と、ケースという単位の中身は、報道を通した推計としてしか読めていない」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「厚生労働省「令和6年国民健康・栄養調査結果の概要」」（https://note.com/sun_r_lab/n/n1a5c4394f985）
+  - 「また、例えば⾃社の売上が好調で、同時に市場規模も⼤きく伸びていたとします」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「例えば、将来的な⾃社の展開を広く考えるために「ヘルスケア産業」の市場規模といった広い括りで調べる場合もあれば、⾃社の具体的な」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「例えば経済産業省のホームページから【統計】という箇所 をみると、公表された調査結果の⼀覧がでてきます」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「例を挙げたらきりがありませんが、例えば以下のような団体が市場規模を公開しています」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「例えば、ある地域における商品の年間消費量を調べようとした場合は、以下のような計算式になります」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「例えばBtoBのビジネスで、「ある商品に使われている部品を作るための⾦型」の市場規模が知りたい場合は、最終的な商品の年間⽣産数量」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「さらに会社を継いだ経営者のインタビューや売り上げアップ、経営改⾰に役⽴つ事例など、次の時代を勝」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
   - 「Data tidying involves manipulating the way that data is set up to make it easier to interpret. For example, changing birth dates into age categories, or removing ‘don’t know’ categories.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
   - 「is called the raw data. The table below shows raw data for ten households (from a larger data file). Each row in a table of raw data represents the data from an individual respondent, and there are no blank rows. In this case, each respondent was a household. Each column is referred to as a variable. Each variable is a measure of some characteristic of the respondents.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
   - 「. For example, note that the last three variables, Q1a, Q1b and Q1c are related and form a part of a single question (which asked people which of the companies they had heard of); a good data file will contain metadata showing that these are linked together.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
   - 「Versioning. For example, changes to question wording that occurred during the data collection process and different translations.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「Many of the important features of the survey will not be evident in the data file. For example, if you have asked a question getting people to give ratings from 0 to 10, when you create a table in a text file they will be ordered as: 0, 1, 10, 2, 3, …. Similarly,」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「This is generally the best of the text file formats (although this is very much a case of being the tallest dwarf). It uses a comma to separate each variable.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「Obtaining a good data file is not just a case of specifying the desired format. In particular, in the case of the SPSS」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「The term ‘data file’ is a bit misleading, as files are only useful if they contain data in the appropriate format. For example, the data shown below is largely useless. Yes, it shows some results from the survey. However, it is impossible to use this data to compute many useful things. For example, this data cannot be used to work out if males were more likely to be satisfied than females.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「is often incorrect and the first step in analyzing data is often to correct these errors. Where there are a substantial amount of errors in metadata it is often the case that the best solution is to try and get a better data file. This page lists the most common problems and their remedies.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「Each category of the question appears as a separate summary table, with two categories (hence the term ‘binary’). For example, the following shows a part of a MarketSight Summary Report, which reveals that a question titled」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「Most of the more modern survey analysis programs (e.g., R, Q, Displayr and MarketSight) use metadata to automate how they produce summary tables. For example, in the following output from MarketSight, the average is shown for」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「In addition to allowing the user to change from numeric to categorical and back, Q and Displayr also allow the user to change between different question types. Consider the table from Displayr below on the left. The metadata in this example has treated this table as a」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「Commonly data files will either refer to questions by their question number (for example, a question showing age data may be referred to as」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「(which in this case is a total) is 100% and that this corresponds to 718 respondents (」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「) by the total sample size. For example, the 5% for Manager/administrator is computed as 33 / 718. The first row on this table shows that 54% (389) of the respondents have missing data, which in this case was because they were students, retired, unemployed or home-makers.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
 
 ## 同じ会社かどうかの判定（エンティティ・レゾリューション、名寄せ）（entity resolution company record matching rules）
 - 文脈：同一性
@@ -5807,54 +5807,59 @@
 ## 名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方）（entity matching benchmark corner cases threshold gold standard）
 - 文脈：同一性
 - 手順・やり方：
-  - 「名寄せシステム開発の進め方/やり方/流れや方法/手法/工程/手順 - ブログ｜株式会社ripla」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「名寄せシステム開発の進め方/やり方/流れや方法/手法/工程/手順」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「そのため、受入条件には、精度、処理時間、エラー通知、復旧手順、担当者の操作性を含めます」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「初回リリースでは、共通ID付与と候補確認だけに絞る方法も選べます」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「また、既存データを自動で上書きしない方法もあります」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「：ロールバックの方法と、担当者研修の準備」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「外部委託する場合は、ファイルの受け渡し方法や再委託の扱い、アクセス権を契約に含めます」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「あわせて、安全な提供方法と検証用サンプルを準備します」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「個人情報を扱うRFPでは、具体的な安全管理策と、委託先の確認方法を定めます」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「：多少の未統合を許容できる場合があり、候補を広く提示して担当者が確認する方法もあります」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「費用とリスクを抑えるには、顧客または法人など1ドメインに絞り、2〜3システムでPoCを行う方法が現実的です」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「株式会社riplaでは、お客様の事業・ユーザー・業務に最適化したオーダーメイド型システムを、構想策定・要件定義から開発・改善まで一気通貫で支援」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「また、当社独自の開発テンプレート「Boxシリーズ」による標準機能の高速開発と、AI駆動開発の独自フレームワーク「GoDD」による独自機能のAI実装を組み合わせることで、低コスト・短期間で開発を実現いたします」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「事業会社でIT・DXを経験したプロフェッショナルが集う株式会社riplaにおいて、お客様の事業・ユーザー・業務に最適化したオーダーメイド型システムを構想策定・要件定義から開発・改善まで一気通貫で支援し、単なるシステム納品にとどまらず、クライアントと同じ目線で事業成果の最大化に向けた伴走支援を行う」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「本記事では、機械学習を用いた名寄せの実装方法や精度向上のテクニックを具体的に解説します」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
+  - 「データクレンジングとは？手順・Excelのやり方とAI活用の前提を解説」（https://salesnow.jp/media/125/）
+  - 「住所の表記ゆれとは？正規化の5つの手順とパターン一覧、社名（前株・後株）の統一ルール」（https://salesnow.jp/media/125/）
+  - 「formation on how to evaluate the performance. To answer the ques-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「the closure of such a result set could easily be created, this step」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「consist of multiple steps [44]. Measuring the performance between」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「these steps, as supported by Frost, can provide useful insights for」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「typically consists of the following steps:」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「duplicates [9, 18]. Typically, this step produces a final similarity」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「heterogeneity of datasets are a crucial step towards finding repre-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「framework [13] and provides 46 datasets, 20 matching solutions」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「Some data matching execution frameworks also work as (par-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「frameworks or do not use a framework at all. A newer approach to」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「et al. developed a method for this estimation [33].」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「provides a framework for aggregating soft KPIs and quality metrics」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「To achieve this, Snowman optimizes every step of the evaluation」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
 - 突き合わせ・推定：
+  - 「名寄せロジックは、現状把握→照合キー→前処理→アルゴリズムと閾値→検証の順に設計します」（https://salesnow.jp/media/125/）
+  - 「この順を飛ばしてアルゴリズムから選ぶと、自社のデータに合わない照合ルールができあがり、精度と運用の手間の両方で手戻りが出ます」（https://salesnow.jp/media/125/）
+  - 「so that they can estimate the performance of different matching」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「the performance estimated in this way is only meaningful if both」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「dataset is unknown, these numbers have to be estimated. Heise」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「metrics and evaluation strategies that try to estimate matching」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「Chaudhuri et al. [7] can estimate the quality of the whole match-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「viations from the majority votes can be used to estimate the」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「the ability to aggregate metrics. For example, to estimate costs, the」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
   - 「データ棚卸しから始め、判定を正解例で検証し、段階的に移行して定着させます」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
   - 「正解例での検証と段階移行を経ると、誤統合を抑えた共通ID基盤につながります」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
   - 「開発に入る前に、現状データを調べ、判定基準を検証しておくと安全です」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
   - 「完全一致、ルール一致、あいまい一致の判定を検証します」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
   - 「業務担当者が正解ラベルを付け、結果と照合します」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
   - 「データ棚卸し、正解例での判定検証、段階移行、運用定着の順に進めます」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「移行作業と継続システムでは費用の前提が異なるため、規模や追加作業を含めた推定レンジを確認します」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「：数万〜数十万件、CSV数本、標準的な氏名・住所・電話番号の正規化と候補リスト作成なら、50万〜300万円程度が推定レンジです」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「たとえば、小規模なら月5万〜30万円、中規模なら月30万〜100万円以上が予算上の推定レンジです」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「実際の料金は、必ず提案書の前提条件と照合します」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「あわせて、安全な提供方法と検証用サンプルを準備します」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「さらに、開発・検証・本番の分離や保持期限を確認します」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「そのため、相場は目安として扱い、プロファイリングとサンプル検証のあとに個別見積もりへ進みます」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「例えば、停車地の方向指示詞を別フィールド化し、検証を繰り返して精度を高めます」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
-  - 「停車地の方向指示詞を別フィールド化し検証を繰り返す」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
 - 一次情報の探し方：
+  - 「営業担当10人が各自1日1時間かけていた求人情報からのリスト作成も、SalesNowで自動で抽出できるようになっています」（https://salesnow.jp/media/125/）
+  - 「with traditional profiling metrics and three new metrics for mea-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「solely on profiling benchmark datasets and grouped 21 benchmarks」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「according to five profiling metrics, namely schema complexity, tex-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「profiling metrics allow for better comparability of quality metrics」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「sidered. Moreover, profiling metrics that measure the difficulty or」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「Frost supports a wide range of profiling metrics for measuring」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「dataset’s difficulty together with additional profiling dimensions.」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「real-world matching task. A suitability score based on profiling」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「[49] Anna Primpeli and Christian Bizer. 2020. Profiling Entity Matching Benchmark」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「http://ceur-ws.org/Vol-1486/paper_43.pdf」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
   - 「：統合後に、どのレコードの値を採用するかの取り決め」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
   - 「代表レコードは、項目ごとに採用基準を決めます」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
   - 「特許スクリーニングをAIで効率化｜最大80％の工数削減事例と導入メリット | Hakky Handbook」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
   - 「本記事では特許調査における膨大な文献のスクリーニング作業をAIで効率化する方法を解説します」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
-  - 「provides profiling information for all variants of the benchmark.」（https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf）
-  - 「4 BENCHMARK PROFILING」（https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf）
-  - 「[36] Anna Primpeli and Christian Bizer. 2020. Profiling Entity Matching Benchmark」（https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf）
-  - 「完全一致方式を採用する場合は、事前の正規化処理が不可欠です」（https://salesnow.jp/media/125/）
-  - 「金融機関や大手企業など、判定の透明性が求められる組織で多く採用されています」（https://salesnow.jp/media/125/）
-  - 「SalesNowは独自のJCコードを基準に名寄せを行い、法人番号を公的キーとして紐づけて管理しているため、ユーザーのCRM/SFAデータに法人番号を自動付与することもできます」（https://salesnow.jp/media/125/）
-  - 「同社はSalesNowを導入し、独自のJCコードを基準とした照合ロジックを採用することで名寄せ率を以前の3倍まで引き上げました」（https://salesnow.jp/media/125/）
-  - 「☐ 採用するマッチングアルゴリズム（完全一致/あいまい一致/類似度スコアリング/ルールベース/AI）の組み合わせが決まっている」（https://salesnow.jp/media/125/）
-  - 「with traditional profiling metrics and three new metrics for mea-」（https://d-nb.info/1351217534/34）
-  - 「solely on profiling benchmark datasets and grouped 21 benchmarks」（https://d-nb.info/1351217534/34）
-  - 「according to five profiling metrics, namely schema complexity, tex-」（https://d-nb.info/1351217534/34）
 - 失敗・落とし穴：
+  - 「partition. While this technique is unbiased, it may also only」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「1. This technique has the advantage of unbiasedly representing」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「occurrences within an attribute do not bias the𝑛𝑢𝑙𝑙𝑅𝑎𝑡𝑖𝑜 . Calculat-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「[2] Tobias Bachteler and Jörg Reiher. 2012.TDGen: A Test Data Generator for Evaluat-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「[58] Tobias Vogel, Arvid Heise, Uwe Draisbach, Dustin Lange, and Felix Naumann.」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
   - 「機能に加えて、ファイルの欠損・重複、APIのタイムアウト、再取り込み、途中失敗からの再開も試します」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
   - 「：良かった例だけでなく、失敗例や未判定例を示せる会社は、実運用の課題を説明しやすい傾向があります」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
   - 「respective other class(es). In order to prevent selection bias to-」（https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf）
@@ -5865,23 +5870,22 @@
   - 「1. This technique has the advantage of unbiasedly representing」（https://d-nb.info/1351217534/34）
   - 「occurrences within an attribute do not bias the𝑛𝑢𝑙𝑙𝑅𝑎𝑡𝑖𝑜 . Calculat-」（https://d-nb.info/1351217534/34）
   - 「[2] Tobias Bachteler and Jörg Reiher. 2012.TDGen: A Test Data Generator for Evaluat-」（https://d-nb.info/1351217534/34）
-  - 「[58] Tobias Vogel, Arvid Heise, Uwe Draisbach, Dustin Lange, and Felix Naumann.」（https://d-nb.info/1351217534/34）
 - 実例：
-  - 「業務担当者が正解ラベルを付け、結果と照合します」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「12〜24か月以上のケースがあります」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「特に、データ調査と、名寄せ結果を各システムに戻す連携では、工数が増えやすくなります」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「Hakkyの案件事例や提供するソリューションを確認する」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
-  - 「例えば、住所の表記ゆれや名前の略称などを識別し、重複を排除します」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
-  - 「単純な文字列比較では、例えば「丁目」や「番地」の違い、略称やスペースの有無などに対応できません」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
-  - 「データの正確性を向上させ、効率的なマーケティング戦略を構築するための具体的な方法や成功事例も紹介しているので、ぜひ参考にしてください」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
-  - 「例えば、停車地の方向指示詞を別フィールド化し、検証を繰り返して精度を高めます」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
-  - 「ChatGPTを活用した名寄せ手法｜業種別事例とAPI設計ポイント解説 | Hakky Handbook」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
-  - 「表記揺れの正規化や多言語データ統合により作業時間を約80％削減した事例を紹介しています」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
-  - 「例えば、Precisely Trilliumなどのツールを用いて全角・半角の統一や表記揺れの解消を行います」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
-  - 「特許スクリーニングをAIで効率化｜最大80％の工数削減事例と導入メリット | Hakky Handbook」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
-  - 「実例として、1,000件の分析を40時間から8時間に短縮し80％の工数削減を実現した事例を紹介します」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
-  - 「例えば、Jaccard係数とNGramを組み合わせることでF1スコアが約10%向上し、GridSearchでSVMのC値やgammaを最適化するとさらに7%改善します」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
-  - 「アンサンブル学習でkNNとSVMを組み合わせるとF1スコアが0.94に達する事例もあります」（https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results）
+  - 「実践事例：ROBOT PAYMENTが名寄せ率を3倍に引き上げ、ハウスリストの掘り起こしの土台を整えた取り組み」（https://salesnow.jp/media/125/）
+  - 「あわせて従業員数・売上・業界の3項目では、比較した他3社の企業データベースツールの中でSalesNowの付与率が最も高い結果でした」（https://salesnow.jp/media/125/）
+  - 「figure shows the ground truth matches that Examplerun-1 found」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「and Examplerun-2 did not find.」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「detect when a pair of records is a duplicate. An example rule in the」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「other hand, are trained by domain experts who label example pairs」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「To find the best matching solution for a specific use case and to help」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「having a high relevance for common use cases, such as fine-tuning」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「industry use cases with datasets lacking a ground truth.」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「algorithm specific to the use case can be applied [20, 31].」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「about matching solutions in Section 4. Finally, we showcase Snow-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「tuality, sparsity, development set size , and corner cases [49]. Such」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「ration dashboard to analyze matching results, for example the influ-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「its use-cases are rather limited, as it also does not allow general」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「called corner cases [49] to push matching solutions to their limits」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
 
 ## 官報の決算公告の探し方と会社の取り違えの防ぎ方（検索の鍵・期間・費用・同名の会社）（how to search official gazette financial statement notices Japan）
 - 文脈：同一性
@@ -8888,13 +8892,64 @@
 
 ## リアルタイムデータ（その時点の版）で過去の数字を比べる実務（速報と確報を系列の中で混ぜない）（real-time data vintage analysis first release versus latest vintage practice）
 - 文脈：改訂
+- 手順・やり方：
+  - 「such revisions? Many methods have been proposed, as we discuss in the section “Optimal」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「Forecasting When Data Revisions Exist.” However, no method appears to solve all the」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「and methodologies and can make improved estimates of the economic activity they are」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「incorporate changes in the base year (for real variables) or changes in methodology.」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「But this is problematic if there have been redefinitions and significant changes in methodology」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「while avoiding methodological changes).」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「Stark and Croushore developed a novel method of showing how changes in the data that」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「affect the jumping-off point for forecasts can be visualized—a method known as repeated」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「form our forecasts. The one-step-ahead forecast is」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「We described above the methods by which gove rnment statistical agencies receive their」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「statistical agencies change their methods). For example, for U.K. data, Patterson and Heravi」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「research using such models. Estimation of the model using principal components methods can」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「show that other forecasting methods work better than factor models. In particular, a variety of」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「through enough revisions. But over 30 years ago, Howrey (1978) discussed how to adjust data」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「such methods by Harvey, McKenzie, Blake, and Desai (1983) accounts for data revisions using」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+- 突き合わせ・推定：
+  - 「and methodologies and can make improved estimates of the economic activity they are」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「1990 to 127192 in April 2009 does not mean that the early estimate was only about half of the」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「estimate today, but reflects both additional source data and most importantly a change in the base」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「than first-release data. They also suggest that first-release data are biased estimates of later,」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「use estimated bias and serial correlation in first-release data to predict revisions to consumption」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「effects on the estimated coefficients of a model; and (3) changes in the lag structure of the」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「Suppose that all we observe is an estimate of yt provided by a government statistical agency.」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「That agency produces a set of estimates of the data over time, with the data release at date v」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「where the hats (^) denote our estimated coefficients, each of which has a vintage subscript to」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「underscore the fact that the estimate depends on the vintage of the data. But consider a later」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「coefficient estimates matter. Now, if data revisions are small and random, then the differences in」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「estimates or the variables included in equation (6), then forecasts may change substantially.」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「construct their estimates of the data, as discussed initially by Sargent (1989).」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「combines that information with other useful information to produce an optimal estimate of the」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「estimate. In the latter case, the government’s release of the data is such that each data release is」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
 - 一次情報の探し方：
+  - 「https://facultystaff.richmond.edu/~dcrousho/docs/realtime_lit.pdf provides many examples.」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
   - 「Primary source for Point-in-time data and vintages」（https://stochastly.com/learn/point-in-time-data-and-vintages）
 - 失敗・落とし穴：
+  - 「than first-release data. They also suggest that first-release data are biased estimates of later,」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「revised data, but find it difficult to use that bias to forecast the later, revised data. Patterson」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「use estimated bias and serial correlation in first-release data to predict revisions to consumption」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「bias in first-release data for certain variables, Croushore (forthcoming) suggests that such」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「biased and inefficient. In an example with consumption data, the use of preliminary data led to a」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
   - 「Survivorship bias in backtesting」（https://stochastly.com/learn/point-in-time-data-and-vintages）
-- 手順・やり方：記載なし（読んだ20頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ20頁・検索12回）
-- 実例：記載なし（読んだ20頁・検索12回）
+- 実例：
+  - 「second month after the economic activity has occurred. For example, in the United Kingdom, the」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「example of the revisions that occur for a particular quarter, in this case the quarterly growth rate」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「Of course, it may be the case that you are forecasting with a model for which short-run」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「example, if you were making a forecast of U.K. expenditure growth in early 1995, you would」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「https://facultystaff.richmond.edu/~dcrousho/docs/realtime_lit.pdf provides many examples.」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「A large branch of the literature shows that if one uses revised data (for example, the last column」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「biased and inefficient. In an example with consumption data, the use of preliminary data led to a」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「true value of the data. In the first case, the government’s release of the data will have the」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「estimate. In the latter case, the government’s release of the data is such that each data release is」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「news to the previously released estimate. We model these polar cases in the following manner:」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「In this case, revisions will be correlated with earlier data because the error terms of successive」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「by the same government statistical agency, in some cases), and over time (as government」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「statistical agencies change their methods). For example, for U.K. data, Patterson and Heravi」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「providing rich examples.」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
+  - 「and Forecasts: A Case Study Based on the Canadian Preliminary National Accounts,” Review of」（https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf）
 
 ## 引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価）（misgrounded citation detection RAG hallucination evaluation legal research）
 - 文脈：検証
@@ -9065,22 +9120,23 @@
 ## 聞き方・検索語に置いた数字が答えを引き寄せるアンカリングを調査で防ぐ実務（共通の偏りは差で読む）（anchoring bias research question design avoid numeric anchors common-mode bias trust the delta）
 - 文脈：偏り
 - 手順・やり方：
-  - 「アンカリング効果を実践するための5ステップ」（https://hrmos.co/trend/talent-management/10187/）
-  - 「本記事では、アンカリング効果の定義や仕組み、具体例やビジネスでの活用方法について詳しく解説します」（https://hrmos.co/trend/talent-management/10187/）
-  - 「先ほど紹介した「通常価格」と「割引後の価格」を併記する二重価格表示も、アンカリング効果を利用した価格設定の典型的な例です」（https://hrmos.co/trend/talent-management/10187/）
-  - 「・1on1の進め方」（https://hrmos.co/trend/talent-management/10187/）
-  - 「ブラインド選考は、アンカリング効果を最小限に抑える効果的な方法です」（https://hrmos.co/trend/talent-management/10187/）
-  - 「具体的には保有資格や職務経歴書を最初に見て、その後に履歴書を見る方法です」（https://hrmos.co/trend/talent-management/10187/）
-  - 「【事例付き】タレントマネジメントとは？目的、システム導入や比較・活用方法」（https://hrmos.co/trend/talent-management/10187/）
-  - 「評価シートの配布・回収・集計の負担を減らす方法を解説資料で確認できます」（https://hrmos.co/trend/talent-management/10187/）
-  - 「フレーミング効果は、同じ情報であっても提示方法によって判断や意思決定が変化する現象です」（https://hrmos.co/trend/talent-management/10187/）
-  - 「アンカリング効果が最初に提示された情報に影響されるのに対し、フレーミング効果は情報の「枠組み」（フレーム）によって受け取り方が変わることを指します」（https://hrmos.co/trend/talent-management/10187/）
-  - 「アンカリング効果を効果的に活用するためには、適切なステップで実施することが重要です」（https://hrmos.co/trend/talent-management/10187/）
-  - 「ステップ通りに進めることで、アンカリング効果を最大限に引き出せます」（https://hrmos.co/trend/talent-management/10187/）
-  - 「ステップは以下の5つです」（https://hrmos.co/trend/talent-management/10187/）
-  - 「ステップ1: 目的と対象の明確化」（https://hrmos.co/trend/talent-management/10187/）
-  - 「ステップ2: 情報収集と分析」（https://hrmos.co/trend/talent-management/10187/）
+  - 「しっかりと外的妥当性が担保できる抽出方法を採用しているか」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ1：概念の設計図を先に作る」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ2：質問項目の“使途”を明記する」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ3：ワーディング／順序のバイアス対策」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ4：スケールの設計（ここ、結構奥が深い）」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ5：パイロット」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ1：比較の作り込み（設計段階が8割）」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ2：PAP（Pre-Analysis Plan：事前分析計画）を書く」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「固定する項目：主要KPI／副次KPI／統制共変量／除外基準／ロバストネス手順」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ3：分析は二段構えで」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ4：ロバストネス & 反証可能性」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ5：品質管理を二重化」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ1：母集団の定義を先に固定」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ2：抽出設計（サンプリング）をちゃんとやる」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ3：回収と補正」（https://note.com/structuring_labo/n/n19771a167659）
 - 突き合わせ・推定：
+  - 「定量調査であれば設計段階から母集団の推定のため調査をすることが大原則だと思いますが、」（https://note.com/structuring_labo/n/n19771a167659）
   - 「アンカリング効果は、直前に与えられた数値情報が後続の数量推定に影響を与える認知バイアスです」（https://hrmos.co/trend/talent-management/10187/）
   - 「研究では、その説を検証するため、以下の2つの条件でアンカリング効果の強さを比較しました」（https://hrmos.co/trend/talent-management/10187/）
   - 「Aグループには「術後1か月の生存率は90％である」と伝え、Bグループには「術後1か月の死亡率は10％である」と伝え、手術を選択する割合を検証した実験です」（https://hrmos.co/trend/talent-management/10187/）
@@ -9095,8 +9151,8 @@
   - 「Order bias is about how earlier questions reshape the context for later ones; anchoring is about a specific value becoming the starting point a respondent adjusts from. A price shown in question two can anchor an estimate in question five.」（https://www.koji.so/docs/anchoring-bias-research）
   - 「判断・計測・推定・設計などを行う際に、何が“系統的なゆがみ”の発生源となるかを説明するための共通語として、さまざまな領域で使われます」（https://qiqumo.jp/contents/knowhow/7500）
   - 「、設計上の欠陥によって推定が系統的に偏るリスクとして整理されます」（https://qiqumo.jp/contents/knowhow/7500）
-  - 「推定量の系統誤差、設計・計測上の偏り」（https://qiqumo.jp/contents/knowhow/7500）
 - 一次情報の探し方：
+  - 「しっかりと外的妥当性が担保できる抽出方法を採用しているか」（https://note.com/structuring_labo/n/n19771a167659）
   - 「アンカリング効果は、採用においても大きな影響を与えます」（https://hrmos.co/trend/talent-management/10187/）
   - 「ブラインド選考を実施することで、公平な採用はもちろん、潜在能力の高い人材や異なる背景を持つ人材の採用ができ、新しいアイデアの創造にもつながります」（https://hrmos.co/trend/talent-management/10187/）
   - 「ブラインド採用とは？メリットとデメリット、実行の際のポイントを徹底解説！」（https://hrmos.co/trend/talent-management/10187/）
@@ -9107,37 +9163,37 @@
   - 「p-hacking／データドレッジング（P-hacking / Data dredging）──“試して当たった有意差”を採用してしまう」（https://qiqumo.jp/contents/knowhow/7500）
   - 「セグメントを細かく切っていき、有意になった切り口だけを採用して結論を作る」（https://qiqumo.jp/contents/knowhow/7500）
 - 失敗・落とし穴：
+  - 「、質問順や項目の表示順がバイアスをかけてしまっていないか、」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「限界はあり、時には制約やバイアスによって全く異なる結果になる場合もあります」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「欠測・サンプルサイズ不足による測定誤差・選択バイアス・観測期間・再現性」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「質問順序を深く考えない → 前の質問が後の回答にバイアスをかけまくる」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ3：ワーディング／順序のバイアス対策」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「→ 自分では気づかないバイアスは必ずある（とても重要）」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「フレーム欠落（Coverage bias）」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「選択バイアス（Selection / Self-selection）」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「バイアスとか多変量解析とか、面白いですよね」（https://note.com/structuring_labo/n/n19771a167659）
   - 「企業がアンカリング効果を利用する際の注意点」（https://hrmos.co/trend/talent-management/10187/）
   - 「アンカリング効果は、直前に与えられた数値情報が後続の数量推定に影響を与える認知バイアスです」（https://hrmos.co/trend/talent-management/10187/）
   - 「そのため、リスクを過小評価しすぎたり、過度な期待を抱いてしまったりして失敗するケースがあります」（https://hrmos.co/trend/talent-management/10187/）
   - 「明確な基準を設けることにより、評価者は主観的な印象やバイアスに頼るのではなく、具体的な指標に基づいて評価を行うことができます」（https://hrmos.co/trend/talent-management/10187/）
   - 「明確な基準があることで、評価者は自身のバイアスに気づきやすくなり、それを意識的に排除する努力ができます」（https://hrmos.co/trend/talent-management/10187/）
   - 「評価者はアンカリング効果やその他の認知バイアスが評価に影響することを理解し、意識した上で評価を行う必要があります」（https://hrmos.co/trend/talent-management/10187/）
-  - 「バイアスを意識的に避けるためのトレーニングの実施や、社外の講義やワークショップに参加してもらうのもよいでしょう」（https://hrmos.co/trend/talent-management/10187/）
-  - 「トレーニングとフィードバックによって評価者のバイアスを改善することで、人事評価の精度を高められます」（https://hrmos.co/trend/talent-management/10187/）
-  - 「アンカリング効果を活用する際には、いくつかの注意点を理解しておくことで、効果を最大限に引き出しつつ、信用を失うといったリスクを避けられます」（https://hrmos.co/trend/talent-management/10187/）
-  - 「以下の3つの注意点について詳しく見ていきましょう」（https://hrmos.co/trend/talent-management/10187/）
-  - 「もし、訴訟問題に発展すれば、法的罰則はもちろん、取引先からの信頼も失うなど企業へのダメージは避けられません」（https://hrmos.co/trend/talent-management/10187/）
-  - 「このような事態を避けるためには、適切な価格表示や正確な情報提供を心がけ、消費者を誤認させないように十分な注意が必要です」（https://hrmos.co/trend/talent-management/10187/）
-  - 「アンカリング効果は、最初に提示された情報や数値に引きずられ、その後の判断や評価が影響を受ける認知バイアスのひとつです」（https://hrmos.co/trend/talent-management/10187/）
-  - 「アンカリング効果などのバイアスによる偏りを軽減することは人事評価において重要です」（https://hrmos.co/trend/talent-management/10187/）
-  - 「自己評価の書き方とは？職種・業種別の例文や注意点、活用方法を解説」（https://hrmos.co/trend/talent-management/10187/）
 - 実例：
-  - 「導入企業の事例もまとめた資料はこちらからご覧ください」（https://hrmos.co/trend/talent-management/10187/）
-  - 「実験の結果「10」と記録したグループは、国連加盟国のうちアフリカ諸国が占める割合は、平均で25%と回答しました」（https://hrmos.co/trend/talent-management/10187/）
-  - 「その結果、数字を提示した場合に比べ、意味情報のみを提示した場合のアンカリング効果は非常に弱いことが分かりました」（https://hrmos.co/trend/talent-management/10187/）
-  - 「三菱重工業株式会社、川崎重工業株式会社、キリンホールディングス株式会社など、どのような効果が得られたのか分かる事例をご紹介中」（https://hrmos.co/trend/talent-management/10187/）
-  - 「例えば、待ち合わせに20分遅刻してしまうとします」（https://hrmos.co/trend/talent-management/10187/）
-  - 「事前に「20分くらい遅れそう」と伝えておく場合と「30分くらい遅れそう」と伝えておく場合では、どちらも結果としては同じ「20分の遅刻」にも関わらず、「30分くらい遅れそう」と伝えた場合の方が「30分」がアンカーとなり10分早く到着した事になり「30分遅れると言っていたのに、急いできてくれた」と印象が良くなることがあります」（https://hrmos.co/trend/talent-management/10187/）
-  - 「たとえば、株式投資の銘柄を決める際に、過去の株価がアンカーになるケースです」（https://hrmos.co/trend/talent-management/10187/）
-  - 「そのため、リスクを過小評価しすぎたり、過度な期待を抱いてしまったりして失敗するケースがあります」（https://hrmos.co/trend/talent-management/10187/）
-  - 「商品ラインナップにアンカリング効果を活用するケースもあります」（https://hrmos.co/trend/talent-management/10187/）
-  - 「中間の「竹」をアンカーにすることで「松」と「梅」を比較しやすくなり、結果的に「竹」を購入してもらう心理操作です」（https://hrmos.co/trend/talent-management/10187/）
-  - 「【事例付き】タレントマネジメントとは？目的、システム導入や比較・活用方法」（https://hrmos.co/trend/talent-management/10187/）
-  - 「この結果、AグループのほうがBグループよりも手術を選択する医師が多いという結果が出ました」（https://hrmos.co/trend/talent-management/10187/）
-  - 「例えば「朝起きる」という行動を見た後に、その後の行動である「歯磨き」を無意識に認識するなどがあります」（https://hrmos.co/trend/talent-management/10187/）
-  - 「具体的には「どのような結果を得たいのか」と「誰に対してアンカリング効果を働かせたいのか」を決めることが不可欠です」（https://hrmos.co/trend/talent-management/10187/）
-  - 「結果を踏まえて戦略を見直し、必要に応じて適切なアンカーを見つけていくとよいでしょう」（https://hrmos.co/trend/talent-management/10187/）
+  - 「意思決定は不確実性の下で行われるため、Factベースだけでは不十分で、そのファクトが生成された背景まで考慮しないと将来の結果を正しく予想できません」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「誰にも将来のことは分からないため、意思決定で求められるのはFactだけに基づいた必然性ではなく、意思決定の結果どうなる可能性が高そうかという蓋然性になります」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「これは心理学の概念ですが、つまり取りたい情報が取れるような設計になっているか（または結果として取れたのか）ということです」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「例えば新商品のコンセプトや価格などを調査する際に、」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「リサーチの結果や解釈がファクトベースになっているかということです」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「よりラフに言えば、「分析の結果や解釈に思い込みや設計・設定のミスがない」ということです」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「リサーチで得られた結果・解釈はあくまでその限定された対象から得られた結果ですが、それを想定する母集団や時間的にどこまで一般化して適用できるかということです」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ここを設計から詰めておかないと、肝心の母集団や時間軸で先の将来では全く異なる結果になってしまいます」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「リサーチの設計・実査・分析・結果の解釈や一般化における制約のことです」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「限界はあり、時には制約やバイアスによって全く異なる結果になる場合もあります」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「①意思決定の蓋然性を上げるにはどの様にすればいいのか、②腹落ちするように結果を説明するにはどうすればいいのか、この2点について考えたいと思います」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「」ってなるパターンは、クライアントに指摘された場合、やり直しがきかないため最悪なケースです」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「100枚とかの結果」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ラフに言えば、「本当にデータと結果が結びついていると言えるのか？」を詰めるということです」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「分析は、やろうと思えば良い結果や恣意的な見せ方を作れてしまいます」（https://note.com/structuring_labo/n/n19771a167659）
 
 ## 上場廃止・増資・負債の増加で決算公告の義務と損益計算書の有無が変わる時点の確かめ方（大会社の判定を毎期）（Japan kessan koukoku obligation change delisting capital increase large company P/L summary）
 - 文脈：決算公告
@@ -11203,85 +11259,85 @@
 ## 競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ（analysis of competing hypotheses limitations hypothesis mapping empirical evidence）
 - 文脈：突き合わせ
 - 手順・やり方：
-  - 「「数学のやり方が大きく変わる」と捉えています」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「数学の歴史を振り返っても、研究の方法や枠組みが根本的に変わった転換点はいくつもあります」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「② ロボットの主役は、人型だけではない」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「そのため、適切な手順を踏めば完全なオフライン・ローカル環境で動かすことができます」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「GLM-5.3-Flashをローカルで実行する方法」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「) vLLM、SGLang、KTransformers、llama.cpp、Ollama を使用して GLM-5.3-Flash をローカルで実行する方法を、RAM、VRAM、GGUF およびハードウェア要件を含めて学ぶ」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「実務に必要な賢さを備えているLLMかどうかをクラウド上で確認したうえで、そのLLMを動かすことができるハードウェアを頑張って予算を取って購入するという手順が良いのではないでしょうか」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「GLM-5.3-Flash: How to Run Locally」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「2. 攻撃者が侵入を成功させた具体的な5ステップ」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「ステップ1：ターゲットの偵察（スキャン）」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「ステップ2：エクスプロイト（脆弱性の悪用）の実行」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「ステップ3：管理者アカウント（セッション）の窃取」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「ステップ4：Webシェル（バックドア）の設置」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「ステップ5：内部ネットワークへの展開（ラテラルムーブメント）」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「変なファイルが出現してたら、管理者がすぐ気づくのでは？あるいは、気づくための監視方法を教えて」（http://scienceandtechnology.jp/archives/category/uncategorized）
+  - 「仮説検証の全工程を網羅する5つのアプローチ - 著名フレームワークに学ぶスタートアップの勝ち筋｜Masao｜AI部署｜中小企業のAI実装｜OpenAIセレクトパートナー｜Prompthing｜広島」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「仮説検証の全工程を網羅する5つのアプローチ - 著名フレームワークに学ぶスタートアップの勝ち筋」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「Eric Ries、Steve Blank、Alexander Osterwalder、Teresa Torres、Alberto Savo - 彼らが提唱するフレームワークには共通点があります」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「4. 検証方法の提案」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「: 「ステップバイステップで考えてください」」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「3. アプローチ2: Customer Development 4ステップ（Steve Blank流）」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「の『The Four Steps to the Epiphany』(2005)は、Lean Startupの理論的基盤となった古典です」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「Business Model CanvasとValue Proposition Canvasを統合し、仮説を構造化してテストする方法を提供します」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「し、**Opportunity Solution Tree (OST)**で意思決定を可視化するフレームワークです」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「method: "コールドリーチ（知り合いは避ける）"」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「- To verify, we will: [実験方法]」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「市場に出す前に、それが正しい製品かどうかを知る方法がある」」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「- step_1: "Pretotyping（Fake Door）で関心度を計測"」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「- step_2: "Design Sprint で5日間集中検証"」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「- step_3: "Lean Startup MVPで本格検証"」（https://note.com/masao_n/n/n230addb7a7f2）
 - 突き合わせ・推定：
-  - 「」（以下ACH）というのは、観測された競合する複数の仮説を評価するための公平な方法論と言われています」（https://note.com/ia_wake/n/ne7dcc8132cdf）
-  - 「①仮説 ②証拠 ③診断 ④改善 ⑤矛盾 ⑥感度 ⑦結論と評価」（https://note.com/ia_wake/n/ne7dcc8132cdf）
-  - 「プロセスの最初のステップは可能性のあるすべての仮説を特定することです」（https://note.com/ia_wake/n/ne7dcc8132cdf）
-  - 「このプロセスではアナリストが「可能性が高い」と思われる仮説を一つ選択し、その正確性を証明するための証拠を使うことを阻止します」（https://note.com/ia_wake/n/ne7dcc8132cdf）
-  - 「考えられるすべての仮説を考慮すると、認知バイアスが最小限に抑えられるからです」（https://note.com/ia_wake/n/ne7dcc8132cdf）
-  - 「次にアナリストは賛否のある証拠と（仮定と論理的推論を含む）仮説をリストアップします」（https://note.com/ia_wake/n/ne7dcc8132cdf）
-  - 「マトリックス（行列）を使って、アナリストは可能な限り多くの理論を反証するために、各仮説に対して証拠を適用します」（https://note.com/ia_wake/n/ne7dcc8132cdf）
-  - 「それは対立する仮説の相対的な可能性を判断するのに役立つ証拠があるからです」（https://note.com/ia_wake/n/ne7dcc8132cdf）
-  - 「アナリストは一つの仮説とすべての証拠を見るのではなく、一回ごとに一つの証拠を検討し、考えられるすべての仮説に対してそれを調べることをが奨励されています」（https://note.com/ia_wake/n/ne7dcc8132cdf）
-  - 「アナリストは調査結果を確認し、ギャップを特定し、残りの仮説をできるだけ多く否定するために必要な追加の証拠を収集します」（https://note.com/ia_wake/n/ne7dcc8132cdf）
-  - 「次にアナリストは各仮説の相対的な可能性について暫定的な結論を導き出そうとします」（https://note.com/ia_wake/n/ne7dcc8132cdf）
-  - 「マトリックスは各仮説について明確な数学的合計を生み出しますが、アナリストは最終的な結論を出すために自らの判断を用いる必要があります」（https://note.com/ia_wake/n/ne7dcc8132cdf）
-  - 「ACHはアナリストにマトリックスを構築するよう要求するため、証拠と仮説を逆追跡することができます」（https://note.com/ia_wake/n/ne7dcc8132cdf）
-  - 「社会構造主義者の批判によると、ACHはグリッドを生み出すために使われる仮説の初期形成の問題の性質を十分に強調することができません」（https://note.com/ia_wake/n/ne7dcc8132cdf）
-  - 「たとえば、仮説の生成に影響を与える可能性のある官僚的、心理的、また政治的なバイアスに加えて、文化やアイデンティティの要素も働いているというかなりの証拠があります」（https://note.com/ia_wake/n/ne7dcc8132cdf）
+  - 「仮説を立て、検証する際に入り込む思い込みや先入観を抑える方法として、ACH（Analysis of Competing Hypotheses：競合仮説分析）があります」（https://atsumori.shop/archives/2346）
+  - 「ACHの特徴は、仮説を「裏付ける証拠」ではなく、「否定する証拠」で評価する点にあります」（https://atsumori.shop/archives/2346）
+  - 「どの仮説が正しいかを考えるのではなく、「どの仮説が成り立たないか」を消していくのです」（https://atsumori.shop/archives/2346）
+  - 「まず、考えられる仮説を複数用意します」（https://atsumori.shop/archives/2346）
+  - 「そのうえで、それぞれの証拠について、各仮説との関係を一つずつ判断します」（https://atsumori.shop/archives/2346）
+  - 「強く当てはまる場合はCC、明確に矛盾する場合はIIとします」（https://atsumori.shop/archives/2346）
+  - 「ここで重要なのは、「すべての仮説に当てはまる証拠」や「どの仮説にも影響しない証拠」は捨てることです」（https://atsumori.shop/archives/2346）
+  - 「証拠を整理したら、各仮説について「不整合（IやII）」の数を数えます」（https://atsumori.shop/archives/2346）
+  - 「このとき、不整合が最も少ない仮説が、現時点で最も有力な仮説になります」（https://atsumori.shop/archives/2346）
+  - 「逆に、不整合が多い仮説は除外されます」（https://atsumori.shop/archives/2346）
+  - 「ただし、将来のシナリオを考える際にも、仮説の整理には使えます」（https://atsumori.shop/archives/2346）
+  - 「仮説を立て、幅を持たせる」（https://atsumori.shop/archives/2346）
+  - 「証拠で立証し、因果関係で検証する」（https://atsumori.shop/archives/2346）
+  - 「さらに前提そのものを疑い、仮説を並べて削り込む」（https://atsumori.shop/archives/2346）
+  - 「前提を疑い、仮説を並べ、証拠で検証し、合わないものを捨てる」（https://atsumori.shop/archives/2346）
 - 一次情報の探し方：
-  - 「https://github.com/openai/math/blob/main/preprints/A-linear-cycle-and-edge-decomposition-of-every-graph-September-24-2026/main.pdf」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「なんと，第2回のSPReADの公募では，ファイル名の様式が変わって「姓と名の間に『半角スペース』を入れろ」とのこと（”第2回_様式0_申請様式チェックリスト_xxxxxxxxxxxxx_komori masashi.pdf”みたいに）．」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「AI for Science萌芽的挑戦研究創出事業(SPReAD)_第2回公募要領.pdf | Powered by Box」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「人工知能基本計画 ～「信頼できるＡＩ」による「日本再起」～ 令和７年12月23日 閣議決定 https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_20251223.pdf」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「AI for Scienceの推進に向けた 基本的な戦略方針 令和８年３月３１日 文部科学省 https://www.mext.go.jp/content/20260403-mxt_jyohoka01-000048752_1.pdf」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「(採用数)/(総応募数)が3％なのは既に公開されてるけど、(採用数)/(無作為抽出の対象数)=無作為抽出の当たり率はどのくらいなんだろう」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「公的資金で書いた論文は、出版と同時に公開されているのが当たり前、という方向へ寄っていく」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「統計の延長線上で「読解」が起きた理由：新井教授が「不可能」とした壁を、現在のAI（LLM）がどうやって乗り越えたのか」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「意味を理解する」アプローチではなく、「統計を極限まで突き詰める」アプローチ」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「指示代名詞（これ、それ）」の特定や、「文脈の裏読み」すらも、統計的な相関関係として処理」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「統計的解析にはWilcoxon順位和検定を用い、log2FC > 1かつ調整済みp値 < 0.01を基準として候補を絞り込む」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「・Kaken C et al. Glycoproteomic profiling of breast cancer cell surface reveals subtype-specific signatures. J Proteome Res, 23(1):89-102, 2024.」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「RNA‑seq により発現プロファイルを取得し、TCGA など公的コホートを統合解析して、TNBC 特異的高発現遺伝子を抽出する」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「発現と予後（無再発生存、全生存）、治療応答、臨床病理学的因子との関連を統計解析し、予後・予測バイオマーカーとしての有用性を評価する」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「典型的には「Jupyter Notebookで、PDF群からテキストを抽出して、正規表現でマッチングして、Excelに書き出す」といった、」（http://scienceandtechnology.jp/archives/category/uncategorized）
+  - 「https://web.stanford.edu/group/e145/cgi-bin/winter/drupal/upload/handouts/Four_Steps.pdf」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「最も目を引く証拠である求人は、すべての仮説に合致し、何も決めない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「ある競合企業が過去2か月で、バッテリー技術者の求人を十数件出したとする」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「通常の人員入れ替わりであり、求人にはあまり意味がない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「最も目を引く証拠である求人の急増は、診断性が最も低いことがわかる」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「Opinions can be expressed as beta PDFs (probability density functions). The beta-family of distributions」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
+  - 「is a continuous family of distribution functions indexed by the two parameters and . The beta PDF」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
+  - 「The following mapping denes how opinions can be represented as beta PDFs.」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
+  - 「to a uniform PDF. It also means that a dogmatic opinion with ux = 0 which maps to beta (bx; dx)」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
+  - 「where  ! 1 is equivalent to a spike PDF with innitesimal width and innite height. Dogmatic opinions」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
+  - 「in Fig.2a. Then after r positive and s negative observations the a posteriori distribution is the beta PDF」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
+  - 「with the parameters = r + 1 and = s + 1. For example the beta PDF after observing 7 positive and」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
+  - 「(a) Uniform beta PDF: beta(1,1)」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
+  - 「(b) Beta PDF: beta(8,2)」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
+  - 「Fig. 2. Beta PDF examples」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
 - 失敗・落とし穴：
-  - 「24.6万件の個人情報が漏えいか デジタル庁GSSへの不正アクセスで見えた「ゼロトラスト」の落とし穴」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「ADC開発の失敗の多くは効果不足ではなく on-target/off-tumor 毒性による」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「仮に相関が低いことが示されれば、それ自体が「既存の標的探索パイプラインは系統的なバイアスを持つ」という強い主張の実証となり、本研究の全構成を正当化する」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「「転写量に基づく標的探索の系統的バイアス」を定量的に示すことで、」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「こういう注意書きがあるので、元の僕の考え方なのだと思います（いい人が来るまで公募がオープン形式）」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「さすがに、どうしてもダメ(不備含む)が落とされて、その後抽選やと思っていた」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「無作為抽出による不採択、って制度設計の失敗じゃないかい」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「SPReAD、落ちたけど3時間も使ってないからあんまダメージないし、申請書書きやすかったし実験的なこと色々試してるし、まあ確かに3%ってのはちょっとよくなかったかもしれんが、そこ以外は割と好意的に見ている」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「#004 今回のAI for Science SPReAD1000って成功？それとも失敗？正直どう思った？ 山さんのラボ計画 山さんのラボ計画 チャンネル登録者数 3人」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「スーパーサイエンスハイスクールの生徒の対応を大学院生の頃したけど、引率の先生が「なんかないっすかね？」と丸投げで来て、生徒さんも3Dプリンターでこれを作ってテストしようと思うんですと言うは良い物の現実的に強度が足りてなかったり… もっと基礎的な所で失敗させた方が良いと思った」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「ハコは建った、でも人は来なかった——その失敗を繰り返すのか」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「SlowNews | スローニュース 2026年5月12日 11:30 2023年10月10日、A氏は別の研究員1人も同席のもとで、失敗に終わった追試の結果やマウス実験のデータの削除に気づいたことを小田氏に伝えた」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「5億円の間違いでは?」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「ハルシネーションや間違いを見抜く”高い専門性”がAI時代にこそ重要」「AIが出した設計を現実の材料・工程で成立させる技能者の価値は高まる」」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「土台がダメなとこに豪邸建てても、いずれ歪みが出て崩れる」（http://scienceandtechnology.jp/archives/category/uncategorized）
+  - 「私が抱えている悩みとして、『仮説検証』せずプロダクトを作り込んだり、先走ったアクションをしてしまう事で、何度も同じような失敗を重ねてきました」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「今後同じような失敗をしないという戒めと、同様の悩みを持つ方に届けば幸いです」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「スタートアップの失敗原因を分析したCB Insightsの調査によると、**42%が「市場ニーズがなかった」**を第一の理由に挙げています」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「Y Combinatorの分析ではさらに厳しく、**67%のスタートアップが「誰も欲しがらない製品を作った」**ことで失敗しています」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「- "知り合いをインタビューする（バイアスが入る）"」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「| 学習 | 成功/失敗の2択 | 相対的な優劣を学習 |」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「| バイアス | 確証バイアスに陥りやすい | 客観的比較が可能 |」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「3. 想定されるバイアスと対策:」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「8. 成功事例と失敗から学ぶ教訓」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「Cognitive bias field guide」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「実験によれば、ACHは思考の整理には役立つが、バイアスを自動的に取り除くわけではない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「厳密に感じられるが、実際には弁護であり、賢い人々が自信満々の誤りに自分を言いくるめてしまうのはこうしてである」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「バイアスを知っていても、それから身を守れるわけではない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「かにも、何があるかと同じように注意を払う」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「：計画がすでに失敗したと仮定し、その理由を問う」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
 - 実例：
-  - 「例えば17世紀、デカルトらによって座標幾何学が発展し、それまで幾何学的に扱われていた問題を、代数的な方程式で研究できるようになりました」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「What does a superhuman level of mathematics look like? Here is one elementary example I could give to nonexperts.」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「The candidate function produced by SI gives a bound matching the known lower-bound examples up to a constant factor, including the sharp logarithmic correction.」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「「AIが良い候補を出せるか」だけでなく、「実験で確かめた結果をどれだけ速く次の設計に戻せるか」への関心」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「例えばbitBiomeは、微生物ゲノムデータ、AI、ラボ自動化を用いて酵素・菌株開発を支援しています」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「Webシェルが悪用される際、サーバーから外部の攻撃者サーバーへ向かって通信を確立させようとするケース（リバースシェル）が多いため、出口を固めます」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「大学の事務DX化のためのAIパソコン導入事例」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「大学運営上の機密情報を扱う目的でのAIパソコン導入事例」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「大学の経営・運営上の機密情報を扱う目的で、ローカルLLM（オンプレミスAI環境）の導入を考えている大学は多いのではないかと思いますが、具体的な事例やシステム運用の実態は、どのようなものなのでしょうか」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「されるケースも多く、クラウドLLMでは活用範囲が限定されがちです」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「RTX6000Ada搭載 参考価格３００万円 https://www.applied.ne.jp/hpc-casestudy/post-6401/」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「【導入事例紹介】 岡山大学 ローカルLLM環境 研究用途 MSI製 AIスーパーコンピュータ EdgeXpert 2台 ＋ QSFPリンクケーブルセット https://twitter.com/applied_HPC_AI/status/2074786459719180290」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「LOCAL LLMS: SAFEGUARDING DATA PRIVACY IN THE AGE OF GENERATIVE AI. A CASE STUDY AT THE UNIVERSITY OF ANDORRA」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「CASE STUDY FROM EMORY UNIVERSITY GPT stands for」（http://scienceandtechnology.jp/archives/category/uncategorized）
-  - 「AI Governance in Higher Education: Case Studies of Guidance at Big Ten Universities」（http://scienceandtechnology.jp/archives/category/uncategorized）
+  - 「example: "忙しいエンジニアは週10時間以上をコードレビューに費やしている"」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「example: "50人のエンジニアにサーベイを実施する"」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「example: "コードレビューに費やす平均時間"」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「example: "70%以上が週8時間以上と回答"」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「example: "平均は週5時間だが、特定のチーム構成で12時間超"」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「example: "問題は全員ではなく、特定のセグメントに集中"」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「example: "大規模チームのリードエンジニアに絞って再検証"」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「| テクニック | 説明 | 事例 | コスト |」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「Pretotyping + Design Sprint の結果に基づいて、以下の判断を行います:」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「| 結果 | 判断 | 次のアクション |」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「8. 成功事例と失敗から学ぶ教訓」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「| 企業 | アプローチ | 検証方法 | 結果 |」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「以下の実験結果に基づいて、ピボットすべきか継続すべきか判断してください」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「- We observed: [観察結果]」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「- "実験成功率（仮説通りの結果が出た割合）"」（https://note.com/masao_n/n/n230addb7a7f2）
 - 検索結果の抜粋：
   - 「Analysis of Competing Hypotheses — Analysis of Competing Hypotheses Stony Brook University PDF https://www3.cs.stonybrook.edu > ~mueller > teaching」（https://www3.cs.stonybrook.edu/~mueller/teaching/cse591_visAnalytics/Visual%20Analytics%20-%20Chapter%208.pdf）
   - 「Analysis of Competing Hypotheses (ACH part 1) - SANS ISC — Analysis of Competing Hypotheses (ACH part 1) - SANS ISC SANS Internet Storm Center https://isc.sans.edu > diary」（https://isc.sans.edu/diary/22460）
@@ -11310,7 +11366,7 @@
   - 「Unfortunately, fake profiles and errors do occur. Especially for lesser-known or smaller businesses, a single company page can attract numerous unrelated profiles. One LinkedIn expert noted cases where a firm with only 30 real employees had」（https://blog.getaura.ai/headcount-data）
   - 「on its LinkedIn page, mostly due to individuals accidentally or intentionally attaching themselves to the wrong company. In another extreme case, a one-person company ended up with over 1,500 “employees” on LinkedIn because many people mistakenly selected that company name on their profiles. These examples show how dramatically LinkedIn data can deviate from reality.」（https://blog.getaura.ai/headcount-data）
   - 「Many companies operate through subsidiaries, acquisitions, or international branches that might use different names. For example, a large multinational company might have separate LinkedIn pages for “Acme Corp (US)," “Acme Corp UK," “Acme Corp India,” and so on, each with its own employee count. One public source might summarize them, while another might not.」（https://blog.getaura.ai/headcount-data）
-- 一次情報の探し方：記載なし（読んだ19頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ29頁・検索12回）
 
 ## データ報道の編集者の点検の問い（全数か一部か・割合の母数・申告の数字・名前の照合の確かめ・項目表）（data journalism editor checklist questions universe subset sample self-reported name matching record layout）
 - 文脈：突き合わせ
@@ -11812,11 +11868,11 @@
 
 ## 分析の検証記録の付け方（検索ごとの件数・採った件数・一次0件の不達の記録・3つの仮説・確率と確信度の分離・ICD 203）（analytic tradecraft research log search hits accepted sources unreachable primary ICD 203 confidence likelihood separate）
 - 文脈：裏取り
-- 手順・やり方：記載なし（読んだ17頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ17頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ17頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ17頁・検索12回）
-- 実例：記載なし（読んだ17頁・検索12回）
+- 手順・やり方：記載なし（読んだ25頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ25頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ25頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ25頁・検索12回）
+- 実例：記載なし（読んだ25頁・検索12回）
 
 ## PDFの表の読み取りの確かめ方（文字の誤りと行・列・単位・注記の取り違えを分ける・印刷のページとファイルのページ）-求人 -就活（verify PDF table extraction errors footnote units row column journalist data checking）
 - 文脈：手法
@@ -12877,11 +12933,11 @@
 
 ## 運用会社・アナリストの企業取材と決算説明会の質疑の使い方（会社の説明の裏取り・仮説を先に持つ・ファンドマネージャーやアナリストの note）（fund manager company interview earnings call verification analyst note）
 - 文脈：会社・一次
-- 手順・やり方：記載なし（読んだ21頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ21頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ21頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ21頁・検索12回）
-- 実例：記載なし（読んだ21頁・検索12回）
+- 手順・やり方：記載なし（読んだ18頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ18頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ18頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ18頁・検索12回）
+- 実例：記載なし（読んだ18頁・検索12回）
 
 ## 情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価）（intelligence grading 3x5x2 handling code dissemination OSINT）
 - 文脈：検証

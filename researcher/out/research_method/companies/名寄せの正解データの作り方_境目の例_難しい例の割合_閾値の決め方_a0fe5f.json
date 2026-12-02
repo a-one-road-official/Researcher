@@ -8,9 +8,63 @@
  ],
  "context": "同一性",
  "kind": "market",
- "researched_at": "2026-11-11T06:25:56.551370+00:00",
+ "researched_at": "2026-12-02T07:47:32.506524+00:00",
  "evidence": {
   "突き合わせ・推定": [
+   {
+    "quote": "名寄せロジックは、現状把握→照合キー→前処理→アルゴリズムと閾値→検証の順に設計します",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この順を飛ばしてアルゴリズムから選ぶと、自社のデータに合わない照合ルールができあがり、精度と運用の手間の両方で手戻りが出ます",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "so that they can estimate the performance of different matching",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "the performance estimated in this way is only meaningful if both",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "dataset is unknown, these numbers have to be estimated. Heise",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "metrics and evaluation strategies that try to estimate matching",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Chaudhuri et al. [7] can estimate the quality of the whole match-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "viations from the majority votes can be used to estimate the",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "the ability to aggregate metrics. For example, to estimate costs, the",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "データ棚卸しから始め、判定を正解例で検証し、段階的に移行して定着させます",
     "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
@@ -276,7 +330,117 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Tejan Dargar - Head - Treasury & Capital Markets | LinkedInAsma Ahmed - Software Engineer | CS Sheridan | Full-Stack ...Entity Resolution at Scale: Probabilistic Matching Techniques ...How QA Strengthens Your Data Foundation Through Better MDM ...Advanced Entity Matching in Financial AI using LLM ... - LinkedIn Nov 1, 2018 · Head - Treasury & Capital Markets · I am a Capital Markets leader with a ",
+    "url": "https://in.linkedin.com/in/tejan-dargar",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "実例": [
+   {
+    "quote": "実践事例：ROBOT PAYMENTが名寄せ率を3倍に引き上げ、ハウスリストの掘り起こしの土台を整えた取り組み",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "あわせて従業員数・売上・業界の3項目では、比較した他3社の企業データベースツールの中でSalesNowの付与率が最も高い結果でした",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "figure shows the ground truth matches that Examplerun-1 found",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "and Examplerun-2 did not find.",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "detect when a pair of records is a duplicate. An example rule in the",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "other hand, are trained by domain experts who label example pairs",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "To find the best matching solution for a specific use case and to help",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "having a high relevance for common use cases, such as fine-tuning",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "industry use cases with datasets lacking a ground truth.",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "algorithm specific to the use case can be applied [20, 31].",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "about matching solutions in Section 4. Finally, we showcase Snow-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "tuality, sparsity, development set size , and corner cases [49]. Such",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ration dashboard to analyze matching results, for example the influ-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "its use-cases are rather limited, as it also does not allow general",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "called corner cases [49] to push matching solutions to their limits",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "be compatible with the objectives of the evaluation. For example,",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "the real-world scenario as defined by the use case (e.g., matching",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "業務担当者が正解ラベルを付け、結果と照合します",
     "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
@@ -634,6 +798,36 @@
   ],
   "失敗・落とし穴": [
    {
+    "quote": "partition. While this technique is unbiased, it may also only",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1. This technique has the advantage of unbiasedly representing",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "occurrences within an attribute do not bias the𝑛𝑢𝑙𝑙𝑅𝑎𝑡𝑖𝑜 . Calculat-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "[2] Tobias Bachteler and Jörg Reiher. 2012.TDGen: A Test Data Generator for Evaluat-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "[58] Tobias Vogel, Arvid Heise, Uwe Draisbach, Dustin Lange, and Felix Naumann.",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
     "quote": "機能に加えて、ファイルの欠損・重複、APIのタイムアウト、再取り込み、途中失敗からの再開も試します",
     "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
     "pass": 3,
@@ -700,15 +894,73 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "SNS・note（LinkedIn・検索結果の抜粋）": [
-   {
-    "quote": "Tejan Dargar - Head - Treasury & Capital Markets | LinkedInAsma Ahmed - Software Engineer | CS Sheridan | Full-Stack ...Entity Resolution at Scale: Probabilistic Matching Techniques ...How QA Strengthens Your Data Foundation Through Better MDM ...Advanced Entity Matching in Financial AI using LLM ... - LinkedIn Nov 1, 2018 · Head - Treasury & Capital Markets · I am a Capital Markets leader with a ",
-    "url": "https://in.linkedin.com/in/tejan-dargar",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "一次情報の探し方": [
+   {
+    "quote": "営業担当10人が各自1日1時間かけていた求人情報からのリスト作成も、SalesNowで自動で抽出できるようになっています",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "with traditional profiling metrics and three new metrics for mea-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "solely on profiling benchmark datasets and grouped 21 benchmarks",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "according to five profiling metrics, namely schema complexity, tex-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "profiling metrics allow for better comparability of quality metrics",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "sidered. Moreover, profiling metrics that measure the difficulty or",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Frost supports a wide range of profiling metrics for measuring",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "dataset’s difficulty together with additional profiling dimensions.",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "real-world matching task. A suitability score based on profiling",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "[49] Anna Primpeli and Christian Bizer. 2020. Profiling Entity Matching Benchmark",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "http://ceur-ws.org/Vol-1486/paper_43.pdf",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "：統合後に、どのレコードの値を採用するかの取り決め",
     "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
@@ -843,6 +1095,108 @@
    }
   ],
   "手順・やり方": [
+   {
+    "quote": "データクレンジングとは？手順・Excelのやり方とAI活用の前提を解説",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "住所の表記ゆれとは？正規化の5つの手順とパターン一覧、社名（前株・後株）の統一ルール",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "formation on how to evaluate the performance. To answer the ques-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "the closure of such a result set could easily be created, this step",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "consist of multiple steps [44]. Measuring the performance between",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "these steps, as supported by Frost, can provide useful insights for",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "typically consists of the following steps:",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "duplicates [9, 18]. Typically, this step produces a final similarity",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "heterogeneity of datasets are a crucial step towards finding repre-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "framework [13] and provides 46 datasets, 20 matching solutions",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Some data matching execution frameworks also work as (par-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "frameworks or do not use a framework at all. A newer approach to",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "et al. developed a method for this estimation [33].",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "provides a framework for aggregating soft KPIs and quality metrics",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "To achieve this, Snowman optimizes every step of the evaluation",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "and Snowman a significant step in the direction of a standardized",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ing Record Linkage Methods . Technical Report wp-grlc-2012-01. German Record",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "名寄せシステム開発の進め方/やり方/流れや方法/手法/工程/手順 - ブログ｜株式会社ripla",
     "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
@@ -1233,27 +1587,32 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/atstream/n/na4971a88118f",
+    "url": "https://note.com/zephel01/n/n37a4b9cb8284",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/atstream/n/n4b6dd8a1e381",
+    "url": "https://note.com/humble_dog9839/n/n6c559d5d96e2",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/anomaly_inc/n/n6d00441f4ed8",
+    "url": "https://note.com/nonoonenono/n/n4de1731386e6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/anomaly_inc/n/n15611efccadc",
+    "url": "https://note.com/michibikugroup/n/n138dc00939ca",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tt_biz/n/n2cc5e4bb5ec7",
+    "url": "https://note.com/drunk_as_a_fish/n/nddc9b7e7c419",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/paguinu/n/n7fb9c4dbbaa0",
     "status": "ok",
     "method": "http"
    },
@@ -1263,7 +1622,62 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/tender_hawk4482/n/ne99993b74788",
+    "url": "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/atstream/n/na4971a88118f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/humanome/n/n9e9b0f152c1b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datarobot.com/jp/blog/inbalanceddata/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://scisoken.com/t-00072/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uis-inf.co.jp/products/dins/column/column_learning.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://annotation.brycen.co.jp/column-detail42",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data-viz-lab.com/machine-learning-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://usonar.co.jp/blog/6258.html",
     "status": "ok",
     "method": "http"
    },
@@ -1273,27 +1687,17 @@
     "method": "http"
    },
    {
-    "url": "https://eatransform.net/nayose",
+    "url": "https://blog.bizboost.co.jp/what-is-data-management-for-btob-marketing",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://qiita.com/hotate_2235/items/2cbdc79fc5f0cd53f87b",
+    "url": "https://mazrica.com/product/businesslab/dx/about-name-identification-tools/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.saaske.com/blog/ma-sfa-crm/data-deduplication-saaske/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://data.bfts.co.jp/blog/data-cleansing-nayose-basics",
+    "url": "https://media.tcdigital.jp/ai-knowledge-flow/articles/ai-record-linkage-strategy/",
     "status": "ok",
     "method": "http"
    },
@@ -1303,34 +1707,34 @@
     "method": "http"
    },
    {
-    "url": "https://dl.acm.org/doi/10.1145/3340531.3412781",
-    "status": "http_403",
+    "url": "https://ldbcouncil.org/post/elements-of-instance-matching-benchmarks-a-short-overview/",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "url": "https://arxiv.org/html/2511.22832",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://deepwiki.com/ing-bank/EntityMatchingModel/8-threshold-decision-making",
+    "url": "https://medium.com/data-science/entity-resolution-identifying-real-world-entities-in-noisy-data-3e8c59f4f41c",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://arxiv.org/html/2106.08455v1",
+    "url": "https://www.uni-mannheim.de/dws/news/billigerde-products-bilingual-entity-matching-benchmark-released/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://link.springer.com/article/10.1007/s13740-012-0015-8",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://arxiv.org/abs/2106.08455",
+    "url": "https://amperity.com/blog/three-commonly-overlooked-challenges-in-entity-matching-and-how-were-overcoming-them",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    }
   ]
  },
@@ -1338,97 +1742,130 @@
   {
    "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） site:note.com",
    "results": [
-    "https://note.com/atstream/n/na4971a88118f",
-    "https://note.com/atstream/n/n4b6dd8a1e381",
-    "https://note.com/anomaly_inc/n/n6d00441f4ed8",
-    "https://note.com/anomaly_inc/n/n15611efccadc",
-    "https://note.com/tt_biz/n/n2cc5e4bb5ec7",
-    "https://note.com/atstream/n/n15ddcade7e85",
-    "https://note.com/corenica_lab/n/n2d05604bc208"
+    "https://note.com/zephel01/n/n37a4b9cb8284",
+    "https://note.com/humble_dog9839/n/n6c559d5d96e2",
+    "https://note.com/nonoonenono/n/n4de1731386e6",
+    "https://note.com/michibikugroup/n/n138dc00939ca",
+    "https://note.com/drunk_as_a_fish/n/nddc9b7e7c419",
+    "https://note.com/paguinu/n/n7fb9c4dbbaa0",
+    "https://note.com/nonoonenono/n/n0ba7ecdd9da0",
+    "https://note.com/gati_suraimu/n/n1e02b198642e",
+    "https://note.com/frievea/n/nd4c7044918f4",
+    "https://note.com/tsukamoto/n/nde90adca6845"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） note",
    "results": [
-    "https://note.com/tender_hawk4482/n/ne99993b74788",
-    "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "https://eatransform.net/nayose",
+    "https://note.com/atstream/n/n15ddcade7e85",
+    "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
     "https://note.com/atstream/n/na4971a88118f",
-    "https://qiita.com/hotate_2235/items/2cbdc79fc5f0cd53f87b",
-    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "https://www.saaske.com/blog/ma-sfa-crm/data-deduplication-saaske/"
+    "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://note.com/humanome/n/n9e9b0f152c1b",
+    "https://lab.ludashi.com/evaluation/article/54",
+    "https://note.com/lively_swan2582/n/n915bf36ed75c",
+    "https://note.com/gati_suraimu/n/n1e02b198642e",
+    "https://note.com/tender_hawk4482/n/ne99993b74788"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.youtube.com/watch?v=OvZHAIZyV5c",
+    "https://www.datarobot.com/jp/blog/inbalanceddata/",
+    "https://scisoken.com/t-00072/",
+    "https://www.uis-inf.co.jp/products/dins/column/column_learning.html",
+    "https://annotation.brycen.co.jp/column-detail42",
+    "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
+    "https://data-viz-lab.com/machine-learning-2",
+    "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
+    "https://milab.mi-6.co.jp/article/t0017",
+    "https://data-viz-lab.com/data-matching-and-data-cleansing"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） 事例",
    "results": [
+    "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
+    "https://note.com/atstream/n/n15ddcade7e85",
+    "https://usonar.co.jp/blog/6258.html",
     "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "https://eatransform.net/nayose",
-    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "https://qiita.com/hotate_2235/items/2cbdc79fc5f0cd53f87b",
-    "https://www.saaske.com/blog/ma-sfa-crm/data-deduplication-saaske/",
-    "https://data.bfts.co.jp/blog/data-cleansing-nayose-basics",
-    "https://salesnow.jp/media/125/"
+    "https://blog.bizboost.co.jp/what-is-data-management-for-btob-marketing",
+    "https://www.datarobot.com/jp/blog/inbalanceddata/",
+    "https://mazrica.com/product/businesslab/dx/about-name-identification-tools/",
+    "https://media.tcdigital.jp/ai-knowledge-flow/articles/ai-record-linkage-strategy/",
+    "https://salesnow.jp/media/125/",
+    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "entity matching benchmark corner cases threshold gold standard",
    "results": [
-    "https://dl.acm.org/doi/10.1145/3340531.3412781",
-    "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "https://deepwiki.com/ing-bank/EntityMatchingModel/8-threshold-decision-making",
-    "https://arxiv.org/html/2106.08455v1",
-    "https://link.springer.com/article/10.1007/s13740-012-0015-8",
-    "https://arxiv.org/abs/2106.08455",
-    "https://webdatacommons.org/largescaleproductcorpus/wdc-products/"
+    "https://ldbcouncil.org/post/elements-of-instance-matching-benchmarks-a-short-overview/",
+    "https://arxiv.org/html/2511.22832",
+    "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "https://medium.com/data-science/entity-resolution-identifying-real-world-entities-in-noisy-data-3e8c59f4f41c",
+    "https://www.uni-mannheim.de/dws/news/billigerde-products-bilingual-entity-matching-benchmark-released/",
+    "https://amperity.com/blog/three-commonly-overlooked-challenges-in-entity-matching-and-how-were-overcoming-them",
+    "https://www.greshamtech.com/blog/solving-the-entity-matching-challenge",
+    "https://parallel.ai/articles/entity-matching",
+    "https://www.youtube.com/watch?v=nlKE4gvJjMo",
+    "https://fuzzy.direct/build-gold-standard-dataset-entity-resolution"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:note.com 名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方）",
    "results": [
-    "https://note.com/atstream/n/na4971a88118f",
-    "https://note.com/atstream/n/n4b6dd8a1e381",
-    "https://note.com/anomaly_inc/n/n6d00441f4ed8",
-    "https://note.com/tt_biz/n/n2cc5e4bb5ec7",
-    "https://note.com/atstream/n/n15ddcade7e85",
-    "https://note.com/anomaly_inc/n/n15611efccadc",
-    "https://note.com/corenica_lab/n/n2d05604bc208"
+    "https://note.com/humble_dog9839/n/n6c559d5d96e2",
+    "https://note.com/nonoonenono/n/n4de1731386e6",
+    "https://note.com/michibikugroup/n/n138dc00939ca",
+    "https://note.com/nonoonenono/n/n0ba7ecdd9da0",
+    "https://note.com/drunk_as_a_fish/n/nddc9b7e7c419",
+    "https://note.com/paguinu/n/n7fb9c4dbbaa0",
+    "https://note.com/frievea/n/nd4c7044918f4",
+    "https://note.com/kagawatomo/n/n5425654d0f5d",
+    "https://note.com/shotar/n/n25128162862f",
+    "https://note.com/vivid_sheep6561/n/nd10555daaeca"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "site:x.com 名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方）",
    "results": [
+    "https://x.com/shisyu_gaku/status/1811250497615269923",
     "https://x.com/hhayashiss/status/2068967239894843745",
     "https://x.com/matsuura_AI_oji/status/2078055480996565233",
-    "https://x.com/ai_x_ow_jp_01/status/2107039843444560161",
-    "https://x.com/Kenichi_KNZW/status/2119550539075567784",
-    "https://x.com/takanishi12/status/2087433963375923620",
+    "https://x.com/hiroki_daichi/status/2124416530964160546",
+    "https://x.com/shigoto_tools/status/2125555267282800847",
     "https://x.com/IRASUTO_WAKARU/status/2040172493231808543",
     "https://x.com/ai_neko6/status/2108760609450021073"
    ],
@@ -1440,13 +1877,13 @@
   {
    "query": "site:linkedin.com 名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方）",
    "results": [
-    "https://www.linkedin.com/company/kpit",
+    "https://www.linkedin.com/company/intelbras",
     "https://jp.linkedin.com/pulse/why-data-definition-hard-md-aamir-iqbal?tl=ja",
     "https://jp.linkedin.com/posts/datarobot-japan_datarobot-codespaceでllmを活用した名寄せ処理をやってみた-activity-7298587463697014784-zCK7",
     "https://jp.linkedin.com/posts/shoki-kato-22b505113_生成aiを活用したテキスト分類名寄せのアイデアdatabricks-qiita-activity-7199016694948773888-osWV",
-    "https://jp.linkedin.com/posts/yutaro-endo_hubspotの名寄せと重複レコード統合マージで戻せないものと統合ルールの決め方-activity-7521394164933120000-uut9",
     "https://jp.linkedin.com/learning/microsoft-azure-ai-fundamentals-ai-900-machine-learning-fundamentals/4217106",
-    "https://www.linkedin.com/jobs/高度な名寄せを実現している企業-代表例-jobs"
+    "https://jp.linkedin.com/posts/yutaro-endo_hubspotの名寄せと重複レコード統合マージで戻せないものと統合ルールの決め方-activity-7521394164933120000-uut9",
+    "https://jp.linkedin.com/learning/solidworks-2022-essential-training-the-basics-and-parts-modeling/3067554"
    ],
    "engines": [
     "ddgs:bing"
@@ -1456,70 +1893,440 @@
   {
    "query": "site:facebook.com 名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方）",
    "results": [
-    "https://www.facebook.com/saaskecloud/photos/おすすめコンテンツのご紹介マーケティングブログデータクレンジングと名寄せデータの質を高める実践方法を公開しましたデータクレンジングの重要性とビジネスへの影響とは/996842299114322/",
-    "https://www.facebook.com/nttcoms/photos/こんにちはmdmマスターデータマネジメントエバンジェリストの水谷です先日オンラインで開催したmdmセミナー多くの方にご視聴いただき画面越しにも熱気が伝わるセミナ/1133322442150325/",
-    "https://www.facebook.com/WebMiningStudies/posts/2837173246302443/",
-    "https://www.facebook.com/hashup.inc/posts/住所表記の名寄せがいかに難しいかが最近話題に上っていましたが弊社サービス楽単らくだの教員名でも同じような問題がありました昨年入社のエンジニア棚橋が早速この問題を/707457648054847/",
-    "https://www.facebook.com/sratohokuinc/posts/研究者の名前がデータベースに異なる形式で登録されることは学術研究や資金調達の際に混乱を招く可能性があります名寄せの課題を解決することで研究者の業績の正確な評価や/857495186385362/",
-    "https://www.facebook.com/net.bizs/videos/セルフ名寄せサービスb-plusビープラスの紹介動画/2548219398804230/",
-    "https://www.facebook.com/wadai.hitparade/posts/意外と正解できない割増し割引き/1366799852254822/"
+    "https://www.facebook.com/nistep.japan/posts/humanities-and-social-sciences-communications%E3%81%AB%E8%AB%96%E6%96%87%E3%81%8C%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F49-%E3%81%93%E3%81%AE%E3%81%9F%E3%81%B3%E5%BD%93%E7%A0%94%E7%A9%B6%E6%89%80nistep%E7%AC%AC2%E7%A0%94%E7%A9%B6%E3%82%B0%E3%83%AB%E3%83%BC/1117883007050431/"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 1
   },
   {
    "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） note 社長",
    "results": [
-    "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "https://eatransform.net/nayose",
+    "https://note.com/atstream/n/n15ddcade7e85",
+    "https://note.com/note_tds/n/n595913f89c9f",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
     "https://note.com/atstream/n/na4971a88118f",
+    "https://lab.ludashi.com/evaluation/article/59",
+    "https://researchmap.jp/nakashimay/presentations/55368050",
+    "https://data-viz-lab.com/machine-learning-2",
+    "https://usonar.co.jp/blog/b_1935.html",
     "https://note.com/atstream/n/n4b6dd8a1e381",
-    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "https://www.saaske.com/blog/ma-sfa-crm/data-deduplication-saaske/",
-    "https://qiita.com/hotate_2235/items/2cbdc79fc5f0cd53f87b"
+    "https://note.com/tender_hawk4482/n/ne99993b74788"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） X 投稿",
    "results": [
-    "https://eatransform.net/nayose",
-    "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "https://qiita.com/hotate_2235/items/2cbdc79fc5f0cd53f87b",
-    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "https://note.com/tender_hawk4482/n/ne99993b74788",
-    "https://www.saaske.com/blog/ma-sfa-crm/data-deduplication-saaske/",
-    "https://salesnow.jp/media/125/"
+    "https://lab.ludashi.com/evaluation/article/59",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://www.amed.go.jp/content/000034153.pdf",
+    "https://note.com/atstream/n/n15ddcade7e85",
+    "https://datachemeng.com/how_to_set_threshold_of_ad/",
+    "https://researchmap.jp/nakashimay/presentations/55368050",
+    "https://zenn.dev/seya/articles/ba06e37d226182",
+    "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2023/data/html/program/pdf/E-004.pdf",
+    "https://icrek.w3.kanazawa-u.ac.jp/wp/wp-content/uploads/2022/11/20221206.pdf",
+    "https://data-viz-lab.com/data-matching-and-data-cleansing"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "entity matching benchmark corner cases threshold gold standard site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/credit-benchmark_the-biggest-challenge-with-external-credit-activity-7445449188340940800-Gmw_",
-    "https://www.linkedin.com/pulse/how-face-matching-works-kyc-embeddings-scores-threshold-pétros-qko8f",
-    "https://www.linkedin.com/pulse/entity-resolution-scale-probabilistic-matching-techniques-reddy-g934c",
-    "https://www.linkedin.com/pulse/advanced-entity-matching-financial-ai-using-hybrid-jitender-malik-k6xwc/",
-    "https://www.linkedin.com/posts/dr-gonzalez-hernandez_a-fair-gold-standard-benchmark-for-geographic-activity-7498820728473964544-Y95D",
-    "https://www.linkedin.com/posts/yallappa-kalaguri-276520275_informaticamdm-masterdatamanagement-dataquality-activity-7470072243306409984-30xZ",
-    "https://www.linkedin.com/pulse/how-qa-strengthens-your-data-foundation-through-better-akgzc"
+    "https://www.linkedin.com/in/lorihe11",
+    "https://uk.linkedin.com/in/petarvelickovic",
+    "https://www.linkedin.com/posts/fernando-martinez-urrutia_acs-talks-you-missed-how-ai-is-transforming-activity-7507851848750391296-VZYJ",
+    "https://www.linkedin.com/in/drjuliapenfield",
+    "https://www.linkedin.com/in/josh-narode-442b2b6",
+    "https://www.linkedin.com/in/jahanvi-kolte",
+    "https://www.linkedin.com/in/julian-colbert-61b54619a",
+    "https://www.linkedin.com/in/soham-tiwari",
+    "https://www.linkedin.com/posts/akshay-pachaar_jev-vs-laya-clearly-explained-a-faster-activity-7513634624665849856-ZDVA",
+    "https://www.linkedin.com/in/krishnabc"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 16,
+ "new_this_run": {
+  "突き合わせ・推定": [
+   {
+    "quote": "名寄せロジックは、現状把握→照合キー→前処理→アルゴリズムと閾値→検証の順に設計します",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この順を飛ばしてアルゴリズムから選ぶと、自社のデータに合わない照合ルールができあがり、精度と運用の手間の両方で手戻りが出ます",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "so that they can estimate the performance of different matching",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "the performance estimated in this way is only meaningful if both",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "dataset is unknown, these numbers have to be estimated. Heise",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "metrics and evaluation strategies that try to estimate matching",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Chaudhuri et al. [7] can estimate the quality of the whole match-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "viations from the majority votes can be used to estimate the",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "the ability to aggregate metrics. For example, to estimate costs, the",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "実践事例：ROBOT PAYMENTが名寄せ率を3倍に引き上げ、ハウスリストの掘り起こしの土台を整えた取り組み",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "あわせて従業員数・売上・業界の3項目では、比較した他3社の企業データベースツールの中でSalesNowの付与率が最も高い結果でした",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "figure shows the ground truth matches that Examplerun-1 found",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "and Examplerun-2 did not find.",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "detect when a pair of records is a duplicate. An example rule in the",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "other hand, are trained by domain experts who label example pairs",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "To find the best matching solution for a specific use case and to help",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "having a high relevance for common use cases, such as fine-tuning",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "industry use cases with datasets lacking a ground truth.",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "algorithm specific to the use case can be applied [20, 31].",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "about matching solutions in Section 4. Finally, we showcase Snow-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "tuality, sparsity, development set size , and corner cases [49]. Such",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ration dashboard to analyze matching results, for example the influ-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "its use-cases are rather limited, as it also does not allow general",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "called corner cases [49] to push matching solutions to their limits",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "be compatible with the objectives of the evaluation. For example,",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "the real-world scenario as defined by the use case (e.g., matching",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "partition. While this technique is unbiased, it may also only",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1. This technique has the advantage of unbiasedly representing",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "occurrences within an attribute do not bias the𝑛𝑢𝑙𝑙𝑅𝑎𝑡𝑖𝑜 . Calculat-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "[2] Tobias Bachteler and Jörg Reiher. 2012.TDGen: A Test Data Generator for Evaluat-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "[58] Tobias Vogel, Arvid Heise, Uwe Draisbach, Dustin Lange, and Felix Naumann.",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "営業担当10人が各自1日1時間かけていた求人情報からのリスト作成も、SalesNowで自動で抽出できるようになっています",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "with traditional profiling metrics and three new metrics for mea-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "solely on profiling benchmark datasets and grouped 21 benchmarks",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "according to five profiling metrics, namely schema complexity, tex-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "profiling metrics allow for better comparability of quality metrics",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "sidered. Moreover, profiling metrics that measure the difficulty or",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Frost supports a wide range of profiling metrics for measuring",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "dataset’s difficulty together with additional profiling dimensions.",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "real-world matching task. A suitability score based on profiling",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "[49] Anna Primpeli and Christian Bizer. 2020. Profiling Entity Matching Benchmark",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "http://ceur-ws.org/Vol-1486/paper_43.pdf",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "データクレンジングとは？手順・Excelのやり方とAI活用の前提を解説",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "住所の表記ゆれとは？正規化の5つの手順とパターン一覧、社名（前株・後株）の統一ルール",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "formation on how to evaluate the performance. To answer the ques-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "the closure of such a result set could easily be created, this step",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "consist of multiple steps [44]. Measuring the performance between",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "these steps, as supported by Frost, can provide useful insights for",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "typically consists of the following steps:",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "duplicates [9, 18]. Typically, this step produces a final similarity",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "heterogeneity of datasets are a crucial step towards finding repre-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "framework [13] and provides 46 datasets, 20 matching solutions",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Some data matching execution frameworks also work as (par-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "frameworks or do not use a framework at all. A newer approach to",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "et al. developed a method for this estimation [33].",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "provides a framework for aggregating soft KPIs and quality metrics",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "To achieve this, Snowman optimizes every step of the evaluation",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "and Snowman a significant step in the direction of a standardized",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ing Record Linkage Methods . Technical Report wp-grlc-2012-01. German Record",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
+ },
+ "runs": 17,
  "first_researched_at": "2026-11-05T22:56:47.894576+00:00"
 }

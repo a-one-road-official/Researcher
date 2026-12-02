@@ -8,8 +8,342 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-11-11T06:19:51.528192+00:00",
+ "researched_at": "2026-12-02T07:55:30.228592+00:00",
  "evidence": {
+  "手順・やり方": [
+   {
+    "quote": "この中では、学問の探究が対象に応じてどのような方法論をとるか、ということを論じていました",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これは人類の探究活動の最極致にある学術研究においてどのようなやり方が使われるか、という部分を扱ったものですが、社会の大多数を占める人々は専門家ではありません",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "専門家に関する研究の中では、科学技術社会論（Science and technology studies, または science, technology, and society, STS）の中で、ハリー・コリンズとロバート・エヴァンズによって論じられた専門知の類型論が注目に値します",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "コリンズ＆エヴァンズ（2007、邦訳 2020）『専門知を再考する』では、\"専門知の周期表\"として専門知の類型が論じられています",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これは「ビアマット知識」「通俗的理解」「一次資料知識」「対話型専門知」「貢献型専門知」の5つの類型に分けられます",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "「貢献型専門知」は、一般に\"専門家\"という言葉から連想されるような、特定の分野において実践的にことを為すことができるような能力をもたらす専門知のことです",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "一方「対話型専門知」は、その分野において実践的な貢献は行わないが、分野のコミュニティに関わり、その特定分野に固有の暗黙知を身に付けた状態で、専門的なトピックに関して流暢なコミュニケーションを行うことを可能にするような専門知を指します",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "対話型専門知はコリンズとエヴァンズが新たに着想した概念で、『専門知を再考する』の中ではかなり詳しく論じられています",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "対話型専門知および貢献型専門知には特定分野のコミュニティにおける社会的な暗黙知が必要となります",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "また、特にその分野の実践を伴う貢献型専門知においては、物真似単形性のような技能の身体化が見られるようになります",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "コリンズとエヴァンズの議論では、貢献型専門知を持った人々は、少なくとも潜在的には対話型専門知をも身に付けている、と論じられています",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "学術コミュニティの場合は学会などでのやりとりとして言語によるコミュニケーションが行われるので、多くの場合対話型専門知が顕在化していることが多いと思います",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "なお、芸術評論家は貢献型専門知を持たず対話型専門知のみを持っているような例になっています",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これは、他の言葉で言えば批判的思考（クリティカル・シンキング）のようなものを行えるような資質のことを意味していて、特に学術分野における貢献型専門知の実践に深く関与しています",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これらの「対話能力」「熟慮能力」は特定の分野に限った能力ではないためこの行とは別に立てられていて、対話型専門知や貢献型専門知を顕在化させたり習熟させるのに役立つような資質として位置づけられています",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "as “methods” underlying human expert opinions. These attempts have not been wholly",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "confusion and offer a coherent framework for conceptualizing and regulating machine",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "offers a framework for understanding machine credibility by describing the",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "processes are based on reliable methods and are implemented in a reliable way.",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "methodology are sound.",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "community and determine reliability not only of the method, but also of the",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "software implementing that method, based on industry standards. In some cases,",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ability to operationalize an otherwise reliable method.",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "black box dangers and methods of confronting accusatory machine conveyances",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "framework for identifying credibility-dependent machine evidence",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "being believed. It then offers a framework for describing the testimonial",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "engaged in analytical missteps.",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ways that cause analytical errors. Machines learn how to categorize new data by",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Armed with the black box dangers framework, this Part",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "requirements for expert methodologies.",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "通説との関係で見ると、教科書は「十分確実とみなされた内容」を優先して採用するため、専門家コミュニティでの議論の最前線や、通説が更新されつつある部分が反映されるまでには時間的なラグが生じます",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "制作主体は試験を実施する公的機関や業界団体、民間出版社など多様であり、執筆者もその分野の専門家から予備校講師・実務家まで幅があります",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "一方で、専門書が大学の教科書としてどの程度採用されているか、専門誌の書評でどのように評価されているかといった外在的な情報は、その専門書がコミュニティ内でどの位置づけにあるのかを推測する手がかりを与えます",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "さらに、驚きのある結果や統計的に有意な結果が採録されやすい、いわゆる出版バイアスの影響も指摘されており、単一の論文だけを取り出して読むと、実際よりも強い主張として受け取られてしまうことがあります",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "専門分野の基礎理論や統計手法、実験技法などについて十分な前提知識がない場合、論文の主張の強さや位置づけを適切に評価することは難しくなります",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "政府機関や独立行政法人、地方公共団体などが発行する白書・統計書・調査報告・審議会答申は、公的な立場からの現状認識や政策判断を示す文献です",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "法制度や行政運営に関する情報では、これらが「公式見解」や「公的統計」として事実上の基準になることも多く、行政がどのような問題設定と前提に立っているかを知る手がかりになります",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "統計や報告書は年次で作成され、速報値・確報値の区別や後年の改定が行われます",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "同じ名称の統計でも、調査方法や分類が途中で変わることがあり、時系列比較を行う際には、版・掲載年・調査方法を確認する必要があります",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "統計や調査では、指標の選定にあたって専門家の助言が得られることが多く、学問的知見や広く共有された枠組みに沿った設計が行われますが、どの指標やグラフを強調するかといった編集方針には、政策課題や組織の関心が反映されます",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "統計書は調査対象・抽出方法・集計手順などを明示するのが通例であり、本原性の高い情報源です",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "統計表や図表が多数掲載されていても、それが学界のどの議論と対応しているか、どの程度通説に近い位置づけなのかは、本文だけでは分かりにくく、必要に応じて専門書や学術論文と組み合わせて読むことが求められます",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "一次資料や学術論文、公的統計へのリンクを丁寧に示すサイトでは、記述の根拠をたどりやすい一方で、出典をほとんど示さないまま断定的に語るサイトや、二次情報の重ね書きで元の出典が不明瞭になっているサイトもあります",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "非専門家にとって、個人サイトは多くの場合無料で利用でき、検索エンジンやSNS経由で到達しやすいという意味でアクセスコストは低いものの、運営者の専門性や立場、参照されている情報源の質を自分で見極める必要があり、複数サイトや公的資料・専門書と照らし合わせる評価コストは小さくありません",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "研究者や公的機関・報道機関の公式アカウントの発信は、その組織の対外的な責任がかかる分だけ一定の慎重さが期待できますが、匿名個人やパロディアカウント、なりすましなども混在します",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "/amended-fbi-str-final-6-16-15.pdf [http://perma.cc/FR35-44TN].",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ", United States v. Liebert, 519 F.2d 542, 543 (3d Cir. 1975) (discussing a list of persons not filing tax returns that was stored on IRS computers).",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "/ostp/PCAST/pcast_forensic_science_report_final.pdf",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "_Admissibility.pdf [http://perma.cc/3TFA-8VA5] (excluding STRmix results under",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ota_Barr_REDACTED.pdf [http://perma.cc/N2KP-ZS7K] (noting numerous software errors leading to Toyota Camry unintended acceleration issue that were only apparent upon review of source code).",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ".pdf [http://perma.cc/N6ZB-VLCW].",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "tent/uploads/2011/07/Algorithmic-Accountability-Reporting_final.pdf",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "_Criminal_Proceedings.pdf [http://perma.cc/WU2H-CWFW]).",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ".cybgen.com/information/newsroom/2015/dec/Smith2015.pdf [http://",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "/11394/4833/VanTonder_gp_llm_law_2013.pdf [http://perma.cc/PTY6-SDG7].",
+    "url": "https://yalelawjournal.org/article/machine-testimony",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "これには、「軽信によって起こったもの、不注意から来たもの、独断によって誤られたもの、批判的誤りから生じたもの等」のような種類があることが言及されています",
@@ -374,188 +708,6 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "手順・やり方": [
-   {
-    "quote": "この中では、学問の探究が対象に応じてどのような方法論をとるか、ということを論じていました",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これは人類の探究活動の最極致にある学術研究においてどのようなやり方が使われるか、という部分を扱ったものですが、社会の大多数を占める人々は専門家ではありません",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "専門家に関する研究の中では、科学技術社会論（Science and technology studies, または science, technology, and society, STS）の中で、ハリー・コリンズとロバート・エヴァンズによって論じられた専門知の類型論が注目に値します",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "コリンズ＆エヴァンズ（2007、邦訳 2020）『専門知を再考する』では、\"専門知の周期表\"として専門知の類型が論じられています",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これは「ビアマット知識」「通俗的理解」「一次資料知識」「対話型専門知」「貢献型専門知」の5つの類型に分けられます",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "「貢献型専門知」は、一般に\"専門家\"という言葉から連想されるような、特定の分野において実践的にことを為すことができるような能力をもたらす専門知のことです",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "一方「対話型専門知」は、その分野において実践的な貢献は行わないが、分野のコミュニティに関わり、その特定分野に固有の暗黙知を身に付けた状態で、専門的なトピックに関して流暢なコミュニケーションを行うことを可能にするような専門知を指します",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "対話型専門知はコリンズとエヴァンズが新たに着想した概念で、『専門知を再考する』の中ではかなり詳しく論じられています",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "対話型専門知および貢献型専門知には特定分野のコミュニティにおける社会的な暗黙知が必要となります",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "また、特にその分野の実践を伴う貢献型専門知においては、物真似単形性のような技能の身体化が見られるようになります",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "コリンズとエヴァンズの議論では、貢献型専門知を持った人々は、少なくとも潜在的には対話型専門知をも身に付けている、と論じられています",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "学術コミュニティの場合は学会などでのやりとりとして言語によるコミュニケーションが行われるので、多くの場合対話型専門知が顕在化していることが多いと思います",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "なお、芸術評論家は貢献型専門知を持たず対話型専門知のみを持っているような例になっています",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これは、他の言葉で言えば批判的思考（クリティカル・シンキング）のようなものを行えるような資質のことを意味していて、特に学術分野における貢献型専門知の実践に深く関与しています",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これらの「対話能力」「熟慮能力」は特定の分野に限った能力ではないためこの行とは別に立てられていて、対話型専門知や貢献型専門知を顕在化させたり習熟させるのに役立つような資質として位置づけられています",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "as “methods” underlying human expert opinions. These attempts have not been wholly",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "confusion and offer a coherent framework for conceptualizing and regulating machine",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "offers a framework for understanding machine credibility by describing the",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "processes are based on reliable methods and are implemented in a reliable way.",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "methodology are sound.",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "community and determine reliability not only of the method, but also of the",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "software implementing that method, based on industry standards. In some cases,",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ability to operationalize an otherwise reliable method.",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "black box dangers and methods of confronting accusatory machine conveyances",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "framework for identifying credibility-dependent machine evidence",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "being believed. It then offers a framework for describing the testimonial",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "engaged in analytical missteps.",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ways that cause analytical errors. Machines learn how to categorize new data by",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Armed with the black box dangers framework, this Part",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "requirements for expert methodologies.",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
   "実例": [
    {
     "quote": "ビアマット知識のような断片的な情報ではなく、推論によって具体的な事例に適用したりできるような、ある程度まとまった観念を指しています",
@@ -737,310 +889,113 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "通説との関係で見ると、教科書は「十分確実とみなされた内容」を優先して採用するため、専門家コミュニティでの議論の最前線や、通説が更新されつつある部分が反映されるまでには時間的なラグが生じます",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "制作主体は試験を実施する公的機関や業界団体、民間出版社など多様であり、執筆者もその分野の専門家から予備校講師・実務家まで幅があります",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "一方で、専門書が大学の教科書としてどの程度採用されているか、専門誌の書評でどのように評価されているかといった外在的な情報は、その専門書がコミュニティ内でどの位置づけにあるのかを推測する手がかりを与えます",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "さらに、驚きのある結果や統計的に有意な結果が採録されやすい、いわゆる出版バイアスの影響も指摘されており、単一の論文だけを取り出して読むと、実際よりも強い主張として受け取られてしまうことがあります",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "専門分野の基礎理論や統計手法、実験技法などについて十分な前提知識がない場合、論文の主張の強さや位置づけを適切に評価することは難しくなります",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "政府機関や独立行政法人、地方公共団体などが発行する白書・統計書・調査報告・審議会答申は、公的な立場からの現状認識や政策判断を示す文献です",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "法制度や行政運営に関する情報では、これらが「公式見解」や「公的統計」として事実上の基準になることも多く、行政がどのような問題設定と前提に立っているかを知る手がかりになります",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "統計や報告書は年次で作成され、速報値・確報値の区別や後年の改定が行われます",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "同じ名称の統計でも、調査方法や分類が途中で変わることがあり、時系列比較を行う際には、版・掲載年・調査方法を確認する必要があります",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "統計や調査では、指標の選定にあたって専門家の助言が得られることが多く、学問的知見や広く共有された枠組みに沿った設計が行われますが、どの指標やグラフを強調するかといった編集方針には、政策課題や組織の関心が反映されます",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "統計書は調査対象・抽出方法・集計手順などを明示するのが通例であり、本原性の高い情報源です",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "統計表や図表が多数掲載されていても、それが学界のどの議論と対応しているか、どの程度通説に近い位置づけなのかは、本文だけでは分かりにくく、必要に応じて専門書や学術論文と組み合わせて読むことが求められます",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "一次資料や学術論文、公的統計へのリンクを丁寧に示すサイトでは、記述の根拠をたどりやすい一方で、出典をほとんど示さないまま断定的に語るサイトや、二次情報の重ね書きで元の出典が不明瞭になっているサイトもあります",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "非専門家にとって、個人サイトは多くの場合無料で利用でき、検索エンジンやSNS経由で到達しやすいという意味でアクセスコストは低いものの、運営者の専門性や立場、参照されている情報源の質を自分で見極める必要があり、複数サイトや公的資料・専門書と照らし合わせる評価コストは小さくありません",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "研究者や公的機関・報道機関の公式アカウントの発信は、その組織の対外的な責任がかかる分だけ一定の慎重さが期待できますが、匿名個人やパロディアカウント、なりすましなども混在します",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "/amended-fbi-str-final-6-16-15.pdf [http://perma.cc/FR35-44TN].",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ", United States v. Liebert, 519 F.2d 542, 543 (3d Cir. 1975) (discussing a list of persons not filing tax returns that was stored on IRS computers).",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "/ostp/PCAST/pcast_forensic_science_report_final.pdf",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "_Admissibility.pdf [http://perma.cc/3TFA-8VA5] (excluding STRmix results under",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ota_Barr_REDACTED.pdf [http://perma.cc/N2KP-ZS7K] (noting numerous software errors leading to Toyota Camry unintended acceleration issue that were only apparent upon review of source code).",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ".pdf [http://perma.cc/N6ZB-VLCW].",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "tent/uploads/2011/07/Algorithmic-Accountability-Reporting_final.pdf",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "_Criminal_Proceedings.pdf [http://perma.cc/WU2H-CWFW]).",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ".cybgen.com/information/newsroom/2015/dec/Smith2015.pdf [http://",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "/11394/4833/VanTonder_gp_llm_law_2013.pdf [http://perma.cc/PTY6-SDG7].",
-    "url": "https://yalelawjournal.org/article/machine-testimony",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/hirokimiyano/n/n9058a7356b81",
+    "url": "https://note.com/lofty_myrtle4645/n/nb7e07855273d",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kongoshuppan/n/n056b58858798",
+    "url": "https://note.com/tizawarin/n/n1f155ce632c0",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "url": "https://note.com/clever_oriole603/n/ne9a210881fe9",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/shoeisha_bizit/n/n01430c8bb087",
+    "url": "https://note.com/matsuseinote/n/n6e1b341b3985",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/dc_lawyer/n/nf1e10b45ec8c",
+    "url": "https://note.com/riranonaka2021/n/nb7cdd25a02e4",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/amakinagomu/n/ndaaa04ce5acc",
+    "url": "https://note.com/haurix/n/n636bdf9ae5b4",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ryu_nakayama/n/nc941d1d068ba",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://norudakeset-ishikawa.net/wp-content/uploads/9.pdf",
+    "url": "https://psych.or.jp/wp-content/uploads/2024/10/107_4-7.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://researchmap.jp/yousuke-uehata/presentations/18543402/attachment_file.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.tsuji.ac.jp/press/news/cat919/13-2.html?training=&135029=&CID=TJCNMB0303",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.kyoto-art.ac.jp/t-blog/?p=93516",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/taka_souvenir/n/n26bf38628562",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ark-gr.co.jp/business_blog/interview-tips/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.bridgeworks.jp/blog/20260806",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://righting.co.jp/interview-article.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tsuji.ac.jp/life_support/voice/?training=&135029=&CID=TJONCS1001&GENRE_CD=0&KW_FLD=2",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.conmark.jp/column/interview-dialogue-format",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://cro-co.co.jp/media/seo/interview-article-writing-guide/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://repository.kulib.kyoto-u.ac.jp/handle/2433/68813",
+    "url": "https://cir.nii.ac.jp/crid/1520583469498615680",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://www.amed.go.jp/content/000065715.pdf",
+    "url": "https://www.jstage.jst.go.jp/article/jssw/64/4/64_30/_pdf/-char/ja",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/81185/1/Aiko_Matsumoto_abstract.pdf",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://aist.repo.nii.ac.jp/records/2003346",
+    "url": "https://journal.jspn.or.jp/Disp?style=ofull&vol=124&year=2022&mag=0&number=9&start=637",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
-    "url": "https://policy-practice.com/db/3_181.pdf",
+    "url": "https://www.jstage.jst.go.jp/article/jjsnr/43/3/43_20200911003/_pdf/-char/ja",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.tsuji.ac.jp/about/publication/?training=&2011%2C03%2C01=&2006%2C11%2C07=",
+    "url": "https://note.com/lively_crocus242/n/ne373991b54e1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ndlsearch.ndl.go.jp/books/R000000004-I031279012",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ndlsearch.ndl.go.jp/books/R000000004-I032426835",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-11J02122/",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://en.wikipedia.org/wiki/Interactional_expertise",
-    "status": "ok",
+    "status": "http_429",
     "method": "http"
    },
    {
-    "url": "https://sites.cardiff.ac.uk/harrycollins/key-concepts/",
-    "status": "ok",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0039368114000557",
+    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.forensisgroup.com/resources/blog/going-to-credibility-and-weight-not-to-admissibility",
-    "status": "ok",
+    "url": "https://www.researchgate.net/publication/263665922_Clarifying_interactional_and_contributory_expertise",
+    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2665847",
+    "url": "https://www.semanticscholar.org/paper/Clarifying-interactional-and-contributory-Goddiksen/9a091b13d691367d4f877ba6a79ffab11901eac9",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://openwa.pressbooks.pub/rethinkingcriminalinvestigationsapractitionersguidetobestpractices/chapter/chapter-8-expert-testimony-in-interviews-interrogations-and-eyewitness-evidence/",
-    "status": "ok",
+    "url": "https://www.researchgate.net/publication/283933647_Expertise_revisited_Part_II_Contributory_expertise",
+    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://repository.uclawsf.edu/cgi/viewcontent.cgi?article=1008&context=judgesbook",
+    "url": "https://philpapers.org/rec/COLERP",
     "status": "http_403",
     "method": "http"
    }
@@ -1050,247 +1005,198 @@
   {
    "query": "証言者の専門知の型（現場の当事者と外から語る人）で聞き取り・記事の証言の重みを変える実務 site:note.com",
    "results": [
-    "https://note.com/hirokimiyano/n/n9058a7356b81",
-    "https://note.com/kongoshuppan/n/n056b58858798",
-    "https://note.com/wattson496/n/n853a10f28714",
-    "https://note.com/shoeisha_bizit/n/n01430c8bb087",
-    "https://note.com/dc_lawyer/n/nf1e10b45ec8c",
-    "https://note.com/amakinagomu/n/ndaaa04ce5acc",
-    "https://note.com/davide_tech/n/n05a7bc439eae",
-    "https://note.com/hirokimiyano/n/n2b0ccf749481",
-    "https://note.com/reading_monkey/n/nd32f1440f3db",
-    "https://note.com/ready_honest8301/n/n59bba03c79a9"
+    "https://note.com/lofty_myrtle4645/n/nb7e07855273d",
+    "https://note.com/tizawarin/n/n1f155ce632c0",
+    "https://note.com/clever_oriole603/n/ne9a210881fe9",
+    "https://note.com/matsuseinote/n/n6e1b341b3985",
+    "https://note.com/riranonaka2021/n/nb7cdd25a02e4",
+    "https://note.com/haurix/n/n636bdf9ae5b4",
+    "https://note.com/lively_crocus242/n/ne373991b54e1"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 20
+   "n_hits": 7
   },
   {
    "query": "証言者の専門知の型（現場の当事者と外から語る人）で聞き取り・記事の証言の重みを変える実務 note",
    "results": [
-    "https://note.com/ryu_nakayama/n/nc941d1d068ba",
-    "https://norudakeset-ishikawa.net/wp-content/uploads/9.pdf",
-    "https://researchmap.jp/yousuke-uehata/presentations/18543402/attachment_file.pdf",
-    "https://www.tsuji.ac.jp/press/news/cat919/13-2.html?training=&135029=&CID=TJCNMB0303",
-    "https://www.kyoto-art.ac.jp/t-blog/?p=93516",
-    "https://note.com/taka_souvenir/n/n26bf38628562",
-    "https://www.cira.kyoto-u.ac.jp/assets_c/pdf/20190820_fukushima_symposium.pdf",
-    "https://mojioko-lab.com/reviews/interview-transcription/",
-    "https://lab.ndl.go.jp/dl/book/1877174?page=3",
-    "https://ja.wikipedia.org/wiki/証言"
+    "https://note.com/matsuseinote/n/n6e1b341b3985",
+    "https://psych.or.jp/wp-content/uploads/2024/10/107_4-7.pdf",
+    "https://cir.nii.ac.jp/crid/1520583469498615680",
+    "https://www.jstage.jst.go.jp/article/jssw/64/4/64_30/_pdf/-char/ja",
+    "https://journal.jspn.or.jp/Disp?style=ofull&vol=124&year=2022&mag=0&number=9&start=637",
+    "https://www.jstage.jst.go.jp/article/jjsnr/43/3/43_20200911003/_pdf/-char/ja",
+    "https://note.com/lively_crocus242/n/ne373991b54e1"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 19
+   "n_hits": 7
   },
   {
    "query": "証言者の専門知の型（現場の当事者と外から語る人）で聞き取り・記事の証言の重みを変える実務 やり方",
    "results": [
-    "https://www.ark-gr.co.jp/business_blog/interview-tips/",
-    "https://www.bridgeworks.jp/blog/20260806",
-    "https://righting.co.jp/interview-article.html",
-    "https://www.tsuji.ac.jp/life_support/voice/?training=&135029=&CID=TJONCS1001&GENRE_CD=0&KW_FLD=2",
-    "https://www.conmark.jp/column/interview-dialogue-format",
-    "https://cro-co.co.jp/media/seo/interview-article-writing-guide/",
-    "https://fungry.co.jp/cnaps/blog/how-to-write-interview-article/",
-    "https://tomorrowgate.co.jp/blog/2959/",
-    "https://cone-c-slide.com/see-sla/blog/interview-writing/",
-    "https://ja.wikipedia.org/wiki/証言"
+    "https://cir.nii.ac.jp/crid/1520583469498615680",
+    "https://psych.or.jp/wp-content/uploads/2024/10/107_4-7.pdf",
+    "https://ndlsearch.ndl.go.jp/books/R000000004-I031279012",
+    "https://ndlsearch.ndl.go.jp/books/R000000004-I032426835",
+    "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-11J02122/",
+    "https://www.jstage.jst.go.jp/article/jssw/64/4/64_30/_pdf/-char/ja",
+    "https://www.jstage.jst.go.jp/article/jjsnr/43/3/43_20200911003/_pdf/-char/ja"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 19
+   "n_hits": 7
   },
   {
    "query": "証言者の専門知の型（現場の当事者と外から語る人）で聞き取り・記事の証言の重みを変える実務 事例",
    "results": [
-    "https://www.kyoto-art.ac.jp/t-blog/?p=93516",
-    "https://repository.kulib.kyoto-u.ac.jp/handle/2433/68813",
-    "https://www.amed.go.jp/content/000065715.pdf",
-    "https://researchmap.jp/yousuke-uehata/presentations/18543402/attachment_file.pdf",
-    "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/81185/1/Aiko_Matsumoto_abstract.pdf",
-    "https://aist.repo.nii.ac.jp/records/2003346",
-    "https://policy-practice.com/db/3_181.pdf",
-    "https://www.tsuji.ac.jp/about/publication/?training=&2011%2C03%2C01=&2006%2C11%2C07=",
-    "https://evaluationjp.org/wp-content/uploads/2024/07/Vol24_No1.pdf",
-    "https://ja.wikipedia.org/wiki/証言"
+    "https://cir.nii.ac.jp/crid/1520583469498615680",
+    "https://psych.or.jp/wp-content/uploads/2024/10/107_4-7.pdf",
+    "https://ndlsearch.ndl.go.jp/books/R000000004-I032426835",
+    "https://ndlsearch.ndl.go.jp/books/R000000004-I031279012",
+    "https://journal.jspn.or.jp/Disp?style=ofull&vol=124&year=2022&mag=0&number=9&start=637",
+    "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-11J02122/",
+    "https://www.jstage.jst.go.jp/article/jssw/64/4/64_30/_pdf/-char/ja"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 19
+   "n_hits": 7
   },
   {
    "query": "weighting testimony contributory vs interactional expertise interviews",
    "results": [
     "https://en.wikipedia.org/wiki/Interactional_expertise",
-    "https://sites.cardiff.ac.uk/harrycollins/key-concepts/",
-    "https://www.forensisgroup.com/resources/expert-legal-witness-blog/going-to-credibility-and-weight-not-to-admissibility",
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2665847",
-    "https://openwa.pressbooks.pub/rethinkingcriminalinvestigationsapractitionersguidetobestpractices/chapter/chapter-8-expert-testimony-in-interviews-interrogations-and-eyewitness-evidence/",
-    "https://repository.uclawsf.edu/cgi/viewcontent.cgi?article=1008&context=judgesbook",
-    "https://www.fjc.gov/sites/default/files/2012/SciMan3D03.pdf",
-    "https://yalelawjournal.org/article/machine-testimony",
-    "https://scholarlycommons.law.northwestern.edu/cgi/viewcontent.cgi?article=1244&context=nulr",
-    "https://www.microsoft.com/en-us/"
+    "https://www.sciencedirect.com/science/article/pii/S0039368114000557",
+    "https://www.researchgate.net/publication/263665922_Clarifying_interactional_and_contributory_expertise",
+    "https://www.semanticscholar.org/paper/Clarifying-interactional-and-contributory-Goddiksen/9a091b13d691367d4f877ba6a79ffab11901eac9",
+    "https://www.researchgate.net/publication/283933647_Expertise_revisited_Part_II_Contributory_expertise",
+    "https://philpapers.org/rec/COLERP",
+    "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.730985/full"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 29
+   "n_hits": 7
   },
   {
    "query": "site:note.com 証言者の専門知の型（現場の当事者と外から語る人）で聞き取り・記事の証言の重みを変える実務",
    "results": [
-    "https://note.com/shisoji/n/nba138fd7fa2b",
-    "https://note.com/yasumikikuchi/n/n2750a02227e6",
-    "https://note.com/ready_honest8301/n/n552c3591ac68",
-    "https://note.com/kenquichi/n/n349cd059ca58",
-    "https://note.com/jimbunshoin/n/n28c379a5c46c",
-    "https://note.com/ready_honest8301/n/n04eff16af0c0",
-    "https://note.com/hirokimiyano/n/n9058a7356b81",
-    "https://note.com/wattson496/n/n853a10f28714",
-    "https://note.com/nakanishiya_ed/n/nb87b2cc59e8b",
-    "https://note.com/kongoshuppan/n/ne3b1a70573c1"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 20
-  },
-  {
-   "query": "site:x.com 証言者の専門知の型（現場の当事者と外から語る人）で聞き取り・記事の証言の重みを変える実務",
-   "results": [
-    "https://ja.wikipedia.org/wiki/証言",
-    "https://ja.wikipedia.org/wiki/証言_(ヒップホップ)",
-    "https://kotobank.jp/word/証言-531323",
-    "https://imijiten.net/証言とは？意味、類語、使い方・例文をわかりや/",
-    "https://www.youtube.com/watch?v=6NH0IRQJpEY",
-    "https://kotobasta.com/10861/",
-    "https://www.youtube.com/watch?v=9ogF14OxKL0",
-    "https://utaten.com/lyric/jb50811170/",
-    "https://www.weblio.jp/content/証言",
-    "https://kokugo.jitenon.jp/word/p24011"
+    "https://note.com/lofty_myrtle4645/n/nb7e07855273d",
+    "https://note.com/clever_oriole603/n/ne9a210881fe9",
+    "https://note.com/tizawarin/n/n1f155ce632c0",
+    "https://note.com/lively_crocus242/n/ne373991b54e1",
+    "https://note.com/riranonaka2021/n/nb7cdd25a02e4",
+    "https://note.com/riranonaka2021/n/n642e77a99b41",
+    "https://note.com/19hz/n/n0be859b892b9"
    ],
    "engines": [
     "ddgs:yahoo"
    ],
-   "n_hits": 10
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 証言者の専門知の型（現場の当事者と外から語る人）で聞き取り・記事の証言の重みを変える実務",
+   "results": [
+    "https://x.com/itouyoshihiro/status/2098575233066422317",
+    "https://x.com/amakara_senichi/status/2110012581209628932",
+    "https://x.com/UnivFukuchiyama/status/2117883426183528574",
+    "https://x.com/haba_survivor/status/2080307320081514909",
+    "https://x.com/michisign/status/2086309961819365810",
+    "https://x.com/sotsugyo_nurse/status/2038099908784435656",
+    "https://x.com/nippyo/status/2085516275489337751"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 証言者の専門知の型（現場の当事者と外から語る人）で聞き取り・記事の証言の重みを変える実務",
    "results": [
-    "https://jp.linkedin.com/pulse/cross-examination-expert-witness-international-ammamuthu-bhoac?tl=ja",
-    "https://jp.linkedin.com/pulse/whats-your-edge-rethinking-expertise-ijidc?tl=ja",
-    "https://jp.linkedin.com/pulse/your-people-brand-building-employee-stories-inspire-obazf?tl=ja",
-    "https://jp.linkedin.com/pulse/cost-being-right-too-early-alpesh-b-patel-obe-u8w1c?tl=ja",
-    "https://jp.linkedin.com/pulse/stop-saying-software-supply-chain-michael-burch-ydt0e?tl=ja",
-    "https://jp.linkedin.com/pulse/investigating-black-box-forensic-methods-ai-models-joe-od9mc?tl=ja",
-    "https://jp.linkedin.com/pulse/teachers-ai-meant-witness-learning-protect-professional-trust-cpsuf?tl=ja",
-    "https://jp.linkedin.com/pulse/presentation-guidelines-business-leaders-japan-series-dr-greg-story-f4suc?tl=ja",
-    "https://jp.linkedin.com/pulse/patience-paradox-emotional-cycle-change-kae-wagner-vtrae?tl=ja",
-    "https://jp.linkedin.com/pulse/question-nobody-asks-before-retirement-who-you-title-wandera-mihrm-o47cf?tl=ja"
+    "https://jp.linkedin.com/posts/fukushima-dialogue_the-co-expertise-process-activity-7482611087066980352-jpEz",
+    "https://jp.linkedin.com/pulse/当事者研究とは-陽-佐藤-1c0ic",
+    "https://jp.linkedin.com/pulse/party-appointed-vs-tribunal-appointed-expert-witness-arbitration-jvngc?tl=ja",
+    "https://jp.linkedin.com/pulse/博士はなぜ製造業で専門外でも活躍できるのか-豊-名田-ljppc",
+    "https://www.linkedin.com/posts/tsutomu-aota-73415045_hrbp-これまで意図的に書いてこなかったhrbpをテーマにhrbp当事者-activity-7413805266992848914-GWD1",
+    "https://jp.linkedin.com/posts/tamotsunihonyanagi_書評法務の現場でつかんだビジネスがわかっていないと言われたら読む本-専門性-activity-7507673241331843073-2i5W",
+    "https://jp.linkedin.com/pulse/暗黙知と形式知の違いとは何かseciモデルの前に知っておきたい知識の在り方-hiroaki-mori-ycljc"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 20
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com 証言者の専門知の型（現場の当事者と外から語る人）で聞き取り・記事の証言の重みを変える実務",
    "results": [
-    "https://www.facebook.com/yoji.kiyota/posts/%E9%80%A3%E8%BC%89%E7%AC%AC7%E5%9B%9E%E6%9C%AA%E6%9D%A5%E3%81%8B%E3%82%89%E6%9D%A5%E3%81%9F%E4%BA%BA%E3%81%AE%E4%BA%88%E8%A8%80%E3%82%92%E7%AD%94%E3%81%88%E5%90%88%E3%82%8F%E3%81%9B%E3%81%99%E3%82%8B2019%E5%B9%B4%E3%81%AE%E9%95%B7%E5%B0%BE%E7%9C%9F%E3%81%AF%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E8%A6%8B%E3%81%88%E3%81%A6%E3%81%84%E3%81%9F%E3%81%8B%E6%81%A9%E5%B8%AB%E9%95%B7%E5%B0%BE%E7%9C%9F%E5%85%88%E7%94%9F%E3%81%AE%E9%81%BA%E3%81%95%E3%82%8C%E3%81%9F%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E6%83%85%E5%A0%B1%E5%AD%A6%E3%81%AF%E5%93%B2%E5%AD%A6%E3%81%AE%E6%9C%80%E5%89%8D%E7%B7%9A%E3%82%92%E7%94%9F%E6%88%90ai%E6%99%82%E4%BB%A3%E3%81%AB%E8%AA%AD%E3%81%BF%E7%9B%B4/10239620395039374/",
-    "https://www.facebook.com/akihisa.shiozaki/posts/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AB%E7%B5%B6%E5%AF%BE%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%E3%81%AE%E8%88%B9%E6%A9%8B%E5%85%88%E7%94%9F%E3%81%AE%E4%B8%80%E5%86%8A%E4%BA%8C%E5%86%8A%E6%9B%B8%E8%A9%95%E3%82%92%E3%83%96%E3%83%AD%E3%82%B0%E3%81%AB%E6%9B%B8%E3%81%8B%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%83%96%E3%83%AD%E3%82%B0%E6%AD%B4%E5%8F%B2%E3%81%AB%E5%88%BB%E3%81%BE%E3%82%8C%E3%82%8B%E6%94%BF%E6%A8%A9%E4%B8%AD%E6%9E%A2%E3%81%AE%E8%A8%98%E9%8C%B2%E8%88%B9%E6%A9%8B%E6%B4%8B%E4%B8%80%E5%AE%BF%E5%91%BD%E3%81%AE%E5%AD%90%E3%82%92%E8%AA%AD%E3%82%80%E4%BA%94%E5%8D%81%E4%BA%94%E5%B9%B4%E3%81%AE%E6%AD%B3%E6%9C%88%E3%82%92%E7%B5%8C%E3%81%A6%E7%88%B6%E3%81%A8%E5%90%8C%E3%81%98%E3%82%88/10161613846917950/",
-    "https://www.facebook.com/caojapan/posts/1049066430661786/",
-    "https://www.facebook.com/UTokyo.IFI/",
-    "https://www.facebook.com/shun.ngsk/posts/%E6%98%A8%E5%A4%9C%E3%81%AE%E7%AC%AC53%E5%9B%9E-%E5%8E%9F%E7%88%86%E6%AE%89%E9%9B%A3%E8%80%85%E6%85%B0%E9%9C%8A%E7%A5%AD%E3%81%A7%E3%82%82%E4%BB%8A%E6%9C%9D%E3%81%AE%E8%A2%AB%E7%88%8680%E5%91%A8%E5%B9%B4-%E9%95%B7%E5%B4%8E%E5%8E%9F%E7%88%86%E7%8A%A0%E7%89%B2%E8%80%85%E6%85%B0%E9%9C%8A%E5%B9%B3%E5%92%8C%E7%A5%88%E5%BF%B5%E5%BC%8F%E5%85%B8%E3%81%A7%E3%82%82%E3%81%9D%E3%82%8C%E3%81%BE%E3%81%A7%E9%99%8D%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E9%9B%A8%E3%81%8C%E5%BC%8F%E5%85%B8%E3%81%8C%E5%A7%8B%E3%81%BE%E3%82%8B%E3%81%A8%E3%81%A8%E3%82%82%E3%81%AB%E4%B8%8A%E3%81%8C%E3%82%8B%E3%81%A8%E3%81%84%E3%81%86%E5%81%B6%E7%84%B6%E3%81%AB%E3%81%AA%E3%82%93%E3%81%A0%E3%81%8B%E4%BA%BA/1131769522305831/",
-    "https://www.facebook.com/GainesvilleBunko/",
-    "https://www.facebook.com/groups/konoeiganokokogasuki/posts/4578388995777471/",
-    "https://www.facebook.com/100017950053585/posts/2140905846517730/",
-    "https://www.facebook.com/fresh.kitagami/",
-    "https://www.facebook.com/yumiko.furusawa.92/posts/%E5%A4%96%E3%81%AF%E9%9B%A8%E3%81%9D%E3%82%93%E3%81%AA%E6%9C%9D%E3%81%AF%E7%81%AF%E3%81%8C%E6%B8%A9%E3%81%8B%E3%81%8F%E8%BF%8E%E3%81%88%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%BE%E3%81%99%E3%82%86%E3%81%A3%E3%81%9F%E3%82%8A%E3%81%AE%E3%82%93%E3%81%B3%E3%82%8A%E5%92%8C%E3%81%BF%E3%81%AE%E6%99%82%E9%96%93%EF%B8%8F%E5%B8%B0%E3%82%8B%E9%A0%83%E3%81%AF%E6%BA%80%E5%B8%AD%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99%EF%B8%8F%E5%BA%AD%E3%81%A7%E9%87%8E%E7%B4%BA%E8%8F%8A%E3%81%8C%E5%92%B2%E3%81%8F%E6%99%82%E7%AF%80%E3%81%A7%E3%81%99%E6%97%A5%E3%80%85%E3%81%8C%E5%81%A5%E3%82%84%E3%81%8B%E3%81%A7%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%82%88%E3%81%86%E3%81%AB%E5%85%83%E7%94%BA%E7%8F%88%E7%90%B2%E6%AD%A6%E8%B1%8A%E3%81%AE%E9%9B%A2/4613082465603926/"
+    "https://www.facebook.com/comhca.org/",
+    "https://www.facebook.com/msf.japan/posts/発表国境なき医師団-証言活動アワード2025あなたのアクションが人道援助に学校から企業までユニークな8つの事例を紹介国境なき医師団は医療人道援助活動と同時に現地/1274620224711033/",
+    "https://www.facebook.com/msf.japan/posts/978129857693406/",
+    "https://www.facebook.com/LRGjp/posts/lrg53三康図書館にみる専門知とその活用近代史研究の視座から長尾宗典第1章利用者の視点は国立国会図書館の元職員で現在は筑波大学で近代史研究に専念している長尾宗/847848537607925/",
+    "https://www.facebook.com/100073338312611/videos/1655062736028055/",
+    "https://www.facebook.com/LRGjp/photos/lrg53三康図書館にみる専門知とその活用近代史研究の視座から長尾宗典第1章利用者の視点は国立国会図書館の元職員で現在は筑波大学で近代史研究に専念している長尾宗/847848520941260/",
+    "https://www.facebook.com/TohokuUniversity/posts/オリジナル対談企画-専門家が果たすべき役割-専門知の活かし方記事はリンクから-区別-自分の相対化-意思決定-視点-議論-融合-科学者の行動規範東北大学-大学-c/4733619523372090/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 20
+   "n_hits": 7
   },
   {
    "query": "証言者の専門知の型（現場の当事者と外から語る人）で聞き取り・記事の証言の重みを変える実務 note 社長",
    "results": [
-    "https://note.com/chiikishinbun/n/n9a009927f538",
-    "https://note.com/tag/%E5%AF%BE%E8%AB%87%E8%A8%98%E4%BA%8B",
-    "https://note.com/voicy_design/n/n0749ae7d6042",
-    "https://slownews.com/n/n405793fde8e8",
-    "https://www.seikyoonline.com/article/E498BF27103EA24FFC9607722C25417A",
-    "https://www.kotonoha-plus.com/interview-to-article/",
-    "https://www.nikkei.com/article/DGXZQOFM013AB0R00C26A6000000/",
-    "https://note.com/unknowninterview/n/n696e4662d38a",
-    "https://www.kyoto-art.ac.jp/t-blog/?p=93516",
-    "https://ja.wikipedia.org/wiki/証言"
+    "https://cir.nii.ac.jp/crid/1520583469498615680",
+    "https://psych.or.jp/wp-content/uploads/2024/10/107_4-7.pdf",
+    "https://journal.jspn.or.jp/Disp?style=ofull&vol=124&year=2022&mag=0&number=9&start=637",
+    "https://note.com/matsuseinote/n/n6e1b341b3985",
+    "https://www.jstage.jst.go.jp/article/jssw/64/4/64_30/_pdf/-char/ja",
+    "https://ndlsearch.ndl.go.jp/books/R000000004-I032426835",
+    "https://ndlsearch.ndl.go.jp/books/R000000004-I031279012"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 19
+   "n_hits": 7
   },
   {
    "query": "証言者の専門知の型（現場の当事者と外から語る人）で聞き取り・記事の証言の重みを変える実務 X 投稿",
    "results": [
-    "https://www.youtube.com/watch?v=OH5zDAN-pSs",
-    "https://x.com/kamitonami/status/2116870680113561699",
-    "https://youtube.com/watch?v=vUDx7Zrrplw&si=lh8ACJFBu2mGY642",
-    "https://j-forum.org/2019-2/",
-    "https://www.tsuji.ac.jp/socialmedia/?training=&2007%2C03%2C07=",
-    "https://www.todaishimbun.org/symposium_20240216/",
-    "https://www.kyoto-art.ac.jp/t-blog/?p=93516",
-    "https://researchmap.jp/yousuke-uehata/presentations/18543402/attachment_file.pdf",
-    "https://www.youtube.com/watch?v=rqejQcLYchM",
-    "https://ja.wikipedia.org/wiki/証言"
+    "https://psych.or.jp/wp-content/uploads/2024/10/107_4-7.pdf",
+    "https://cir.nii.ac.jp/crid/1520583469498615680",
+    "https://journal.jspn.or.jp/Disp?style=ofull&vol=124&year=2022&mag=0&number=9&start=637",
+    "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-11J02122/",
+    "https://ndlsearch.ndl.go.jp/books/R000000004-I032426835",
+    "https://www.jstage.jst.go.jp/article/jjsnr/43/3/43_20200911003/_pdf/-char/ja",
+    "https://www.jstage.jst.go.jp/article/jssw/64/4/64_30/_pdf/-char/ja"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 19
+   "n_hits": 7
   },
   {
    "query": "weighting testimony contributory vs interactional expertise interviews site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/bryankorourke",
-    "https://uk.linkedin.com/in/jens-koed-madsen",
-    "https://www.linkedin.com/in/james-martherus-a46b9174",
-    "https://www.linkedin.com/in/bkrichter",
-    "https://www.linkedin.com/in/mostafaviali",
-    "https://www.linkedin.com/in/labiba-jahan-660866b2",
-    "https://www.linkedin.com/in/tansel-yucelen",
-    "https://www.linkedin.com/in/tammie-briscoe",
-    "https://ca.linkedin.com/in/patrick-ciaschi",
-    "https://ca.linkedin.com/in/courtsandau"
+    "https://in.linkedin.com/company/team-computers",
+    "https://mn.linkedin.com/company/seh",
+    "https://pe.linkedin.com/pulse/contributory-vs-comparative-fault-attorney-jeff-vastola-vastola",
+    "https://www.linkedin.com/pulse/role-expert-testimony-construction-disputes-lessons-v-seán-2rdxc",
+    "https://uk.linkedin.com/jobs/payroll-jobs-oxford-united-kingdom",
+    "https://www.linkedin.com/posts/alex-walters_productmanagement-crossfunctionalteams-interdisciplinarity-activity-7213813695401865218-ShVa",
+    "https://uk.linkedin.com/jobs/view/german-programme-manager-at-msx-international-4480995745"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 27
+   "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 6,
+ "runs": 7,
  "first_researched_at": "2026-11-08T02:03:12.188705+00:00"
 }

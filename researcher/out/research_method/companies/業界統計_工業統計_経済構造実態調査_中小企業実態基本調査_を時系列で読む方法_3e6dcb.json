@@ -8,11 +8,17 @@
  ],
  "context": "凄腕・統計",
  "kind": "market",
- "researched_at": "2026-11-11T07:27:46.495497+00:00",
+ "researched_at": "2026-12-02T07:53:12.353045+00:00",
  "evidence": {
-  "手順・やり方": [
+  "実例": [
    {
-    "quote": "態調査への包摂に係る検討の中で、母集団ＤＢの年次フレームを調査名簿として用いる",
+    "quote": "イ これについては、前述（２）の調査対象の範囲に基づき、試算した結果、現行計画",
+    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "の事業所24万５千事業所の計約30万５千事業所（経済センサス‐活動調査結果を基",
     "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -24,55 +30,73 @@
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "イ このうち、報告者の選定方法については、工業統計調査においては、実施に先立",
+    "quote": "少ない報告者数で調査結果の概略について把握することが可能となるとしている",
     "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "（４）報告を求めるために用いる方法",
+    "quote": "ａ 試算結果等の数値的な根拠を含め、製造業事業所調査の調査対象の属性的範囲",
     "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "り行っていたが、本件申請では、製造業事業所調査の調査方法は、郵送又はオンラ",
+    "quote": "ｂ これらの変更により結果の時系列、地域別表章への影響はないか",
     "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "調査方法に関する業務以外の記載があったことを踏まえ、形式的に修正している",
+    "quote": "って調査を受ける事業所を確定するために、準備調査を行い、準備調査の結果に基",
     "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "表９ 報告を求めるために用いる方法（製造業事業所調査）",
+    "quote": "・ 市区町村別結果等については参考表として特別集計する",
     "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "（２）調査方法 ■調査員調査 ■郵送調査 ■オンラ",
+    "quote": "イ また、製造業事業所調査の集計結果については、表10のとおり、経済構造実態調",
     "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "ウ これについては、産業横断調査と同様の調査方法に変更するものであり、おおむ",
+    "quote": "工業統計調査の集計結果は、",
     "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "○ 調査方法について、調査員調査から郵送調査及びオンライン調査とすることに",
+    "quote": "により公表されていたが、推計結果は調査結果を確定した上で実施することが望ま",
     "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "の包摂に係る検討の中で、母集団ＤＢの年次フレームを調査名簿として用いる方向",
+    "quote": "表10 調査結果の公表及び期日（製造業事業所調査）",
+    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "９ 調査結果の",
+    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ウ また、工業統計調査においては、市区町村別結果等の詳細集計や個人経営事業所",
+    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ウ これに基づき、乙調査の位置づけについて検討を行った結果、①甲調査という産業",
     "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -170,98 +194,6 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "実例": [
-   {
-    "quote": "イ これについては、前述（２）の調査対象の範囲に基づき、試算した結果、現行計画",
-    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "の事業所24万５千事業所の計約30万５千事業所（経済センサス‐活動調査結果を基",
-    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "方法から、基準年である経済センサス－活動調査結果の産業分類別の出荷額を用い",
-    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "少ない報告者数で調査結果の概略について把握することが可能となるとしている",
-    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ａ 試算結果等の数値的な根拠を含め、製造業事業所調査の調査対象の属性的範囲",
-    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ｂ これらの変更により結果の時系列、地域別表章への影響はないか",
-    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "って調査を受ける事業所を確定するために、準備調査を行い、準備調査の結果に基",
-    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "・ 市区町村別結果等については参考表として特別集計する",
-    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "イ また、製造業事業所調査の集計結果については、表10のとおり、経済構造実態調",
-    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "工業統計調査の集計結果は、",
-    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "により公表されていたが、推計結果は調査結果を確定した上で実施することが望ま",
-    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "表10 調査結果の公表及び期日（製造業事業所調査）",
-    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "９ 調査結果の",
-    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ウ また、工業統計調査においては、市区町村別結果等の詳細集計や個人経営事業所",
-    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ウ これに基づき、乙調査の位置づけについて検討を行った結果、①甲調査という産業",
-    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "突き合わせ・推定": [
    {
     "quote": "象外事業所の推計が困難である「卸売販売額の販売先割合（本支店間移動の割合） 」",
@@ -293,13 +225,86 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "態調査への包摂に係る検討の中で、母集団ＤＢの年次フレームを調査名簿として用いる",
+    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "方法から、基準年である経済センサス－活動調査結果の産業分類別の出荷額を用い",
+    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "イ このうち、報告者の選定方法については、工業統計調査においては、実施に先立",
+    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "（４）報告を求めるために用いる方法",
+    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "り行っていたが、本件申請では、製造業事業所調査の調査方法は、郵送又はオンラ",
+    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "調査方法に関する業務以外の記載があったことを踏まえ、形式的に修正している",
+    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "表９ 報告を求めるために用いる方法（製造業事業所調査）",
+    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "（２）調査方法 ■調査員調査 ■郵送調査 ■オンラ",
+    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ウ これについては、産業横断調査と同様の調査方法に変更するものであり、おおむ",
+    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "○ 調査方法について、調査員調査から郵送調査及びオンライン調査とすることに",
+    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "の包摂に係る検討の中で、母集団ＤＢの年次フレームを調査名簿として用いる方向",
+    "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/kagawatomo/n/nfe51c4f0f92a",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kagawatomo/n/n0881a758d4a5",
     "status": "ok",
     "method": "http"
    },
@@ -309,7 +314,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "url": "https://note.com/kagawatomo/n/nfe51c4f0f92a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hirokimiyano/n/na97a2a755ace",
     "status": "ok",
     "method": "http"
    },
@@ -319,12 +329,37 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/jack4manastalk/n/n880406135053",
+    "url": "https://www.chusho.meti.go.jp/koukai/chousa/kihon/index.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tatsuya_sabato/n/ne84e5d12723f",
+    "url": "https://note.com/keisemi/n/naf14ab3c9062",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://keiridriven.mjs.co.jp/180875/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/kkj/pdf/kkj23leaflet.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_sosiki/singi/toukei/2008wg/wg4/wg4_4/siryou_4.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jstage.jst.go.jp/article/johokanri/54/12/54_12_836/_pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.meti.go.jp/statistics/toppage/jikeiretsu/index.html",
     "status": "ok",
     "method": "http"
    },
@@ -334,57 +369,27 @@
     "method": "http"
    },
    {
-    "url": "https://www.meti.go.jp/statistics/tyo/kkj/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "http://www.etisa.or.jp/kkj-1.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.soumu.go.jp/main_content/000744047.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.e-stat.go.jp/index.php/stat-search/database?page=1&layout=dataset&toukei=00200555&toukei_kind=6&statdisp_id=0004030080",
+    "url": "https://keiridriven.mjs.co.jp/179387/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.jagat.or.jp/archives/99010",
+    "url": "https://www.stat.go.jp/info/kenkyu/kkjkenkyu/pdf/giji01_4.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://www.e-stat.go.jp/stat-search/database?page=1&layout=dataset&alpha=2&toukei=00200555&result_page=1&statdisp_id=0003433760",
-    "status": "ok",
-    "method": "http"
+    "url": "https://www-shinsei.jsps.go.jp/kaken/docs/2_csv_torikomi.pdf",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://www.pref.chiba.lg.jp/toukei/toukeidata/kougyou/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nstac.go.jp/support/make-support/enterprisesupport/?doing_wp_cron=1794382109.4287660121917724609375",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ja.wikipedia.org/wiki/%E5%B7%A5%E6%A5%AD%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.stat.go.jp/data/kkj/kekka/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.e-stat.go.jp/stat-search/database?toukei=00200555",
+    "url": "https://www.meti.go.jp/statistics/tyo/kkj/index.html",
     "status": "ok",
     "method": "http"
    },
@@ -394,42 +399,37 @@
     "method": "http"
    },
    {
-    "url": "https://www.jstat.or.jp/mwbhpwp/wp-content/uploads/2022_02_p003-004_0001.pdf",
+    "url": "http://www.etisa.or.jp/kkj-1.htm",
     "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/stat-search/files?cycle=0&layout=datalist&page=1&result_page=1&tclass1val=0&toukei=00200555",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei-r.co.jp/news/information/id8435",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.chiba.lg.jp/toukei/toukeidata/kougyou/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat-search.boj.or.jp/info/simple_manual_en.pdf",
+    "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.chusho.meti.go.jp/koukai/chousa/kihon/index.html",
+    "url": "https://www.stat.go.jp/data/shugyou/2022/pdf/jtyui.pdf",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.e-stat.go.jp/stat-search/files?tstat=000001221300",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.meti.go.jp/statistics/tyo/kkj/seizo_result.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.boj.or.jp/en/statistics/outline/note/faqlong.htm",
-    "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
     "url": "https://dashboard.e-stat.go.jp/en/timeSeries",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://guides.library.yale.edu/c.php?g=295893&p=1975547",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.meti.go.jp/english/statistics/index.html",
     "status": "ok",
     "method": "http"
    },
@@ -439,7 +439,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.tigerdata.com/blog/time-series-analysis-what-is-it-how-to-use-it",
+    "url": "https://www.meti.go.jp/english/statistics/tyo/iip/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.econometrics-with-r.org/14.2-tsdasc.html",
     "status": "ok",
     "method": "http"
    }
@@ -449,16 +454,16 @@
   {
    "query": "業界統計（工業統計・経済構造実態調査・中小企業実態基本調査）を時系列で読む方法 site:note.com",
    "results": [
-    "https://note.com/kagawatomo/n/nfe51c4f0f92a",
-    "https://note.com/epolicy_actvst/n/nca89858e3caf",
     "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "https://note.com/kagawatomo/n/n0881a758d4a5",
+    "https://note.com/epolicy_actvst/n/nca89858e3caf",
+    "https://note.com/kagawatomo/n/nfe51c4f0f92a",
+    "https://note.com/hirokimiyano/n/na97a2a755ace",
     "https://note.com/kagawatomo/n/nd985c3959405",
-    "https://note.com/jack4manastalk/n/n880406135053",
-    "https://note.com/tatsuya_sabato/n/ne84e5d12723f",
-    "https://note.com/mc_motto/n/n13f89168ab01",
     "https://note.com/techocean_corp/n/na73d93d1c63a",
-    "https://note.com/humble_crane7701/n/n917c11401561",
-    "https://note.com/tskomatani/n/n541e686f42bd"
+    "https://note.com/wish11_11/store",
+    "https://note.com/mc_motto/n/n13f89168ab01",
+    "https://note.com/umaki11/n/nce9c68a07077"
    ],
    "engines": [
     "ddgs:google",
@@ -469,39 +474,39 @@
   {
    "query": "業界統計（工業統計・経済構造実態調査・中小企業実態基本調査）を時系列で読む方法 note",
    "results": [
-    "https://www.stat.go.jp/data/kkj/index.html",
-    "https://www.meti.go.jp/statistics/tyo/kkj/index.html",
-    "http://www.etisa.or.jp/kkj-1.htm",
-    "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "https://www.e-stat.go.jp/index.php/stat-search/database?page=1&layout=dataset&toukei=00200555&toukei_kind=6&statdisp_id=0004030080",
-    "https://www.jagat.or.jp/archives/99010",
-    "https://ja.wikipedia.org/wiki/%E5%B7%A5%E6%A5%AD%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "https://www.nishi.or.jp/shisei/tokei/tokeichosakekka/keizaikouzou.html",
-    "https://www.pref.kumamoto.jp/uploaded/attachment/237024.pdf",
-    "https://www.stat.go.jp/data/kkj/kekka/index.html"
+    "https://www.chusho.meti.go.jp/koukai/chousa/kihon/index.html",
+    "https://note.com/keisemi/n/naf14ab3c9062",
+    "https://keiridriven.mjs.co.jp/180875/",
+    "https://www.stat.go.jp/data/kkj/pdf/kkj23leaflet.pdf",
+    "https://www.soumu.go.jp/main_sosiki/singi/toukei/2008wg/wg4/wg4_4/siryou_4.pdf",
+    "https://www.jstage.jst.go.jp/article/johokanri/54/12/54_12_836/_pdf",
+    "https://www.rieti.go.jp/jp/columns/a01_0348.html",
+    "https://note.com/yajirushi_works/n/n93360ad7b5b2",
+    "https://nira.or.jp/paper/report0810.pdf",
+    "https://www.stat.go.jp/data/kkj/index.html"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 15
   },
   {
    "query": "業界統計（工業統計・経済構造実態調査・中小企業実態基本調査）を時系列で読む方法 やり方",
    "results": [
+    "https://www.meti.go.jp/statistics/toppage/jikeiretsu/index.html",
     "https://www.stat.go.jp/data/kkj/index.html",
-    "https://www.meti.go.jp/statistics/tyo/kkj/index.html",
-    "http://www.etisa.or.jp/kkj-1.htm",
+    "https://www.chusho.meti.go.jp/koukai/chousa/kihon/index.html",
     "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "https://www.jagat.or.jp/archives/99010",
-    "https://www.e-stat.go.jp/stat-search/database?page=1&layout=dataset&alpha=2&toukei=00200555&result_page=1&statdisp_id=0003433760",
-    "https://www.pref.chiba.lg.jp/toukei/toukeidata/kougyou/index.html",
-    "https://www.nstac.go.jp/support/make-support/enterprisesupport/",
-    "https://ja.wikipedia.org/wiki/%E5%B7%A5%E6%A5%AD%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "https://www.stat.go.jp/data/kkj/kekka/index.html"
+    "https://keiridriven.mjs.co.jp/179387/",
+    "https://www.stat.go.jp/info/kenkyu/kkjkenkyu/pdf/giji01_4.pdf",
+    "https://www-shinsei.jsps.go.jp/kaken/docs/2_csv_torikomi.pdf",
+    "https://www.chusho.meti.go.jp/koukai/chousa/kihon/download/040910youryou.pdf",
+    "https://re-play-life.com/sme-survey-check/",
+    "https://www.meti.go.jp/statistics/tyo/kkj/index.html"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 14
@@ -513,15 +518,15 @@
     "https://www.meti.go.jp/statistics/tyo/kkj/index.html",
     "https://www.pref.nagano.lg.jp/tokei/tyousa/manufacture.html",
     "http://www.etisa.or.jp/kkj-1.htm",
-    "https://www.e-stat.go.jp/stat-search/database?page=1&layout=dataset&alpha=2&toukei=00200555&result_page=1&statdisp_id=0003433760",
-    "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "https://www.jagat.or.jp/archives/99010",
+    "https://www.e-stat.go.jp/stat-search/files?cycle=0&layout=datalist&page=1&result_page=1&tclass1val=0&toukei=00200555",
+    "https://www.nikkei-r.co.jp/news/information/id=8435",
     "https://www.pref.chiba.lg.jp/toukei/toukeidata/kougyou/index.html",
-    "https://www.jstat.or.jp/mwbhpwp/wp-content/uploads/2022_02_p003-004_0001.pdf",
+    "https://www.jagat.or.jp/archives/99010",
+    "https://www.soumu.go.jp/main_content/000744047.pdf",
     "https://www.stat.go.jp/data/kkj/kekka/index.html"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 14
@@ -529,39 +534,39 @@
   {
    "query": "how to read Japanese industrial statistics time series",
    "results": [
-    "https://www.boj.or.jp/en/statistics/outline/note/faqlong.htm",
+    "https://www.stat-search.boj.or.jp/info/simple_manual_en.pdf",
+    "https://www.stat.go.jp/data/shugyou/2022/pdf/jtyui.pdf",
     "https://dashboard.e-stat.go.jp/en/timeSeries",
-    "https://guides.library.yale.edu/c.php?g=295893&p=1975547",
-    "https://www.meti.go.jp/english/statistics/index.html",
     "https://rnavi.ndl.go.jp/en/post-485394.html",
-    "https://www.tigerdata.com/blog/time-series-analysis-what-is-it-how-to-use-it",
-    "https://www.abs.gov.au/websitedbs/d3310114.nsf/home/time+series+analysis:+the+basics",
-    "https://blogs.ubc.ca/nakamura/files/2016/03/nakamura_jer_1998.pdf",
-    "https://www.ametekmocon.com/solutions/testmethods/jis-test-methods",
-    "https://www.meti.go.jp/english/statistics/tyo/iip/index.html"
+    "https://www.meti.go.jp/english/statistics/tyo/iip/index.html",
+    "https://www.econometrics-with-r.org/14.2-tsdasc.html",
+    "https://www.stat.go.jp/english/info/guide/2025pamphlet.html",
+    "https://www.sciencedirect.com/science/article/pii/S1059056026010713",
+    "https://www.soumu.go.jp/english/dgpp_ss/data/io/outline.htm",
+    "https://www.meti.go.jp/english/statistics/index.html"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 14
   },
   {
    "query": "site:note.com 業界統計（工業統計・経済構造実態調査・中小企業実態基本調査）を時系列で読む方法",
    "results": [
-    "https://note.com/kagawatomo/n/nfe51c4f0f92a",
-    "https://note.com/epolicy_actvst/n/nca89858e3caf",
     "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "https://note.com/jack4manastalk/n/n880406135053",
-    "https://note.com/kagawatomo/n/nd985c3959405",
-    "https://note.com/mc_motto/n/n13f89168ab01",
-    "https://note.com/tatsuya_sabato/n/ne84e5d12723f",
-    "https://note.com/humble_crane7701/n/n917c11401561",
-    "https://note.com/tea3jp/n/n3dd10140069e",
-    "https://note.com/hirokimiyano/n/nf56f7e6de1a5"
+    "https://note.com/kagawatomo/n/n0881a758d4a5",
+    "https://note.com/epolicy_actvst/n/nca89858e3caf",
+    "https://note.com/techocean_corp/n/na73d93d1c63a",
+    "https://note.com/umaki11/n/nce9c68a07077",
+    "https://note.com/gokaku_inshi0320/n/ne747a78c35a1",
+    "https://note.com/wish11_11/store",
+    "https://note.com/jack4manastalk/n/n55be22f4a1c3",
+    "https://note.com/tasuto11/n/nc2f612ecb356",
+    "https://note.com/kagawatomo/n/nfe51c4f0f92a"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -569,48 +574,38 @@
   {
    "query": "site:x.com 業界統計（工業統計・経済構造実態調査・中小企業実態基本調査）を時系列で読む方法",
    "results": [
-    "https://x.com/OgawaSeisakusho",
+    "https://x.com/KagawaTomo/status/2094335718952747143",
+    "https://x.com/tokei_ibaraki/status/2082712347798577159",
+    "https://jf.x.com/images/media-preview/2111693893666545962",
     "https://x.com/tokei_ibaraki/status/2038550140701851845",
-    "https://x.com/isyokenmei/status/1905515817355329587",
-    "https://x.com/rika_investor/status/2094287238842794033",
     "https://x.com/kido_office/status/2089094854446125168",
-    "https://x.com/keiridriven/status/2039513111313756336",
     "https://x.com/NDLJP/status/2072515620990554139",
-    "https://x.com/meti_chusho"
+    "https://x.com/OgawaSeisakusho",
+    "https://x.com/JFC_information/status/2016743798408462396"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 8
   },
   {
    "query": "site:linkedin.com 業界統計（工業統計・経済構造実態調査・中小企業実態基本調査）を時系列で読む方法",
-   "results": [
-    "https://jp.linkedin.com/in/智-中村-1618b2393",
-    "https://jp.linkedin.com/pulse/製薬業界の競争構造を解き明かす分布構造分析が示す新たな羅針盤-michio-okazaki-9gvdc",
-    "https://www.linkedin.com/pulse/国内製薬業界が今後も衰退し続ける構造的理由-michio-okazaki-qum7c",
-    "https://jp.linkedin.com/posts/健一-片山-958614237_2025年度-海外進出日系企業実態調査中国編2026年3月-調査レポート-activity-7438172710993600512-2viu",
-    "https://jp.linkedin.com/pulse/表向きは堅調しかし深刻-製薬業界が抱える二重構造の現実-michio-okazaki-hh3rc",
-    "https://jp.linkedin.com/posts/kpmg-jp_企業報告-統合報告書-activity-7323964541162135552-YYtt",
-    "https://jp.linkedin.com/posts/daisuke-wakui-labz_日本企業のdx推進実態調査2024速報版足踏みする日本のdxの実態-activity-7223869165965602817-4np6"
-   ],
-   "engines": [
-    "ddgs:yahoo"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:facebook.com 業界統計（工業統計・経済構造実態調査・中小企業実態基本調査）を時系列で読む方法",
    "results": [
-    "https://www.facebook.com/100064515737150?locale=cx_PH",
+    "https://www.facebook.com/pages/It%E3%83%97%E3%83%AD%E3%83%9E%E3%83%83%E3%83%81%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0/987854894580882/",
     "https://www.facebook.com/ibaraki.tokei/posts/2024年経済構造実態調査製造業事業所調査茨城県結果を公表しました事業所数従業者数製造品出荷額等付加価値額などを従業者規模地域別市町村別などに集計しました詳細は/1384167243755964/",
     "https://www.facebook.com/ibaraki.tokei/posts/2024年経済構造実態調査製造業事業所調査集計結果-茨城県概要2024年６月１日現在で実施した2024年経済構造実態調査製造業事業所調査集計結果の概要を９月２日/1209595741213116/",
     "https://www.facebook.com/smrjpr/",
+    "https://www.facebook.com/keizai.co.jp/",
     "https://www.facebook.com/tokyo.smeca.johtoh/posts/2023430城東地区5区の産業構造等の概要について更新城東地区5区の産業構造等の概要についての第5版を作成しました今回第5版を作成するにあたるメンバー間で議論/704157815048103/",
     "https://www.facebook.com/stat.japan/posts/3月27日総務省統計局からお知らせします2025年経済構造実態調査一次集計結果-産業横断調査企業等に関する集計-総務省及び経済産業省は2025年6月に実施した2/1369600878537270/",
-    "https://www.facebook.com/jpkanagata/posts/機械統計金型-10月分発表機械統計とは金型を製造している従業員規模30名以上の事業所を調査対象として毎月生産金額生産数量生産重量の各項目を経済産業省が調査集計し/1485580476904104/",
-    "https://www.facebook.com/jpkanagata/posts/機械統計金型-6月分発表機械統計とは金型を製造している従業員規模30名以上の事業所を調査対象として毎月生産金額生産数量生産重量の各項目を経済産業省が調査集計して/1374119468050206/"
+    "https://www.facebook.com/nihon.horei/posts/中小受託事業者との取引に関する調査令和8年度中小受託事業者との取引に関する調査を実施しています-中小企業庁-特設サイト-中小企業庁は取適法の規定に基づき受託取引/1585815203548328/"
    ],
    "engines": [
     "ddgs:google",
@@ -624,12 +619,12 @@
     "https://www.stat.go.jp/data/kkj/index.html",
     "https://www.meti.go.jp/statistics/tyo/kkj/index.html",
     "https://www.soumu.go.jp/main_content/000744047.pdf",
-    "http://www.etisa.or.jp/kkj-2.htm",
     "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00553010&tstat=000001019842",
     "https://www.jagat.or.jp/archives/99010",
+    "https://www.nikkei-r.co.jp/news/information/id=8435",
+    "http://www.etisa.or.jp/kkj-1.htm",
     "https://www.toukei.metro.tokyo.lg.jp/kougyou/kg-index.htm",
     "https://www.jstat.or.jp/mwbhpwp/wp-content/uploads/2022_02_p003-004_0001.pdf",
-    "https://www.pref.aomori.lg.jp/soshiki/kenko/kkenkofu/files/20190521betten3.pdf",
     "https://www.stat.go.jp/data/kkj/kekka/index.html"
    ],
    "engines": [
@@ -643,17 +638,17 @@
    "results": [
     "https://www.stat.go.jp/data/kkj/index.html",
     "https://www.meti.go.jp/statistics/tyo/kkj/index.html",
-    "http://www.etisa.or.jp/kkj-2.htm",
     "https://www.pref.chiba.lg.jp/toukei/toukeidata/kougyou/index.html",
-    "https://www.jagat.or.jp/archives/99010",
-    "https://www.e-stat.go.jp/stat-search/database?page=1&layout=dataset&toukei=00200555&tstat=000001232565&lid=000001128869&result_page=1&statdisp_id=0004055501",
-    "https://www.fooma.or.jp/%E7%B5%8C%E6%B8%88%E6%A7%8B%E9%80%A0%E5%AE%9F%E6%85%8B%E8%AA%BF%E6%9F%BB%E3%81%AE%E5%AE%9F%E6%96%BD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%BB%E7%B7%8F%E5%8B%99%E7%9C%81%E3%83%BB%E7%B5%8C%E6%B8%88/",
-    "https://www.pref.mie.lg.jp/DATABOX/12133003755.htm",
     "https://www.soumu.go.jp/main_content/000744047.pdf",
+    "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00553010&tstat=000001019842",
+    "https://www.jagat.or.jp/archives/99010",
+    "https://www.pref.kumamoto.jp/site/keizai-kouzou/",
+    "https://www.pref.niigata.lg.jp/site/tokei/keizaikouzou-r7.html",
+    "https://www.nikkei-r.co.jp/news/information/id=8435",
     "https://www.stat.go.jp/data/kkj/kekka/index.html"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 14
@@ -662,27 +657,27 @@
    "query": "how to read Japanese industrial statistics time series site:linkedin.com",
    "results": [
     "https://www.linkedin.com/pulse/how-use-machine-learning-time-series-forecasting-vegard-flovik-phd-1f",
-    "https://www.linkedin.com/posts/poornachandra-kongara_time-series-concepts-every-data-analyst-should-activity-7511031286661033984-QHOA",
     "https://www.linkedin.com/posts/data-dawn_it-took-me-6-years-to-land-my-first-data-activity-7283490070278369280-7dgG",
-    "https://www.linkedin.com/posts/jason-corso_time-series-forecasting-is-one-of-those-activity-7444758944931053568-TcQH",
-    "https://www.linkedin.com/in/morgan-l-frazier",
+    "https://www.linkedin.com/posts/carolhargreaves_denoising-stock-price-time-series-with-singular-activity-7424282923480104960-VJfP",
+    "https://www.linkedin.com/pulse/from-historian-databricks-moving-industrial-time-series-indranil-paul-ikaxc",
+    "https://www.linkedin.com/posts/matthewmike_most-time-series-are-1-of-7-shapes-define-activity-7507771054422073345-6Yof",
     "https://www.linkedin.com/in/davidpatricklundquist",
-    "https://www.linkedin.com/in/jhtao",
-    "https://www.linkedin.com/in/shanbaphd",
-    "https://uk.linkedin.com/in/statistics-ziyang-yang/en",
-    "https://www.linkedin.com/posts/spotfire_semiconductor-manufacturing-ai-activity-7430619778031038465--sW3"
+    "https://www.linkedin.com/in/rohanchhatre",
+    "https://www.linkedin.com/posts/akshay-pachaar_google-just-open-sourced-a-time-series-foundation-activity-7430967011423375360-vM5N",
+    "https://www.linkedin.com/posts/kent-marten_do-you-work-with-time-series-data-databricks-activity-7514385933132103680-CWnO",
+    "https://www.linkedin.com/in/ryanmercerai"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
   }
  ],
  "missing": {
-  "失敗・落とし穴": "記載なし（読んだ29頁・検索12回）"
+  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 26,
+ "runs": 27,
  "first_researched_at": "2026-11-05T00:48:20.098134+00:00"
 }

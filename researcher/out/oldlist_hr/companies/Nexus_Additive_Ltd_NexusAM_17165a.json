@@ -1,0 +1,776 @@
+{
+ "name": "Nexus Additive Ltd (NexusAM)",
+ "aliases": [],
+ "context": "旧営業リスト｜DFAM_MANUFACTURING_SOFTWARE｜未接触",
+ "researched_at": "2026-12-02T08:37:16.208117+00:00",
+ "official_url": "https://www.nexus-am.com/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Key Investors",
+    "value": "Creator Fund; Empirical Ventures; Parkwalk Advisors; Cambridge Angels; Project Ventures (backing reported Sep 2026, terms undisclosed)",
+    "url": "https://www.ampulse.online/company/nexus-additive-ltd",
+    "pass": 3
+   },
+   {
+    "label": "Seed",
+    "value": "Oct 7, 2026 Demo Demo Demo Demo",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "label": "Pre Seed",
+    "value": "Mar 31, 2025 Demo Demo Demo Demo",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We accelerate the adoption of metal additive manufacturing by turning real-time sensor data into quantifiable insights enabling you to push process limits, reduce waste and go faster.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NexusAM is transforming metal additive manufacturing by tackling its biggest barrier: the prohibitive cost of part qualification. Our platform cuts qualification time and costs while ensuring traceable, consistent quality.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our proprietary AI technology stack combines real-time process monitoring with artifical intelligence to catch defects as or before they happen—reducing the need for slow and costly post-process inspection.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built on breakthrough research from Imperial College London and validated on production systems, our technology accelerates qualification, reduces costs, and delivers consistent, traceable quality.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our proprietary AI technology stack combines real time process monitoring with predictive intelligence, dramatically accelerating the qualification process.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built on breakthrough research from leading institutions and validated on production systems, our technology targets qualification cost reductions of over 50% while ensuring consistent, traceable quality.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Qualifying new components and materials for production requires extensive testing and documentation. What should take weeks stretches into months—or even years—creating a massive barrier between prototype and production.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Post-process inspection—X-ray CT, destructive testing—accounts for 30-50% of part costs. Worse, defects are discovered only after the build and costly post-processing steps are complete, when scrap is the only option.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Economics Problem",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Traditional inspection methods fail for large, complex geometries—the very parts where AM offers the most value. You're forced to choose between uninspectable designs or prohibitively expensive validation.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "November 2025 - The team will be at this year's Formnext, the premier European trade show for metal additive manufacturing.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "April 2025 – NexusAM closes oversubscribed first round funded by CreatorFund, Empirical Ventures, Parkwalk Advisors and Cambridge Angels",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NexusAM is transforming metal additive manufacturing by tackling its biggest barrier: the prohibitive cost of part qualification. Our platform cuts qualification time and costs while ensuring traceable, consistent quality.",
+    "url": "https://www.nexus-am.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our proprietary AI technology stack combines real time process monitoring with predictive intelligence, dramatically accelerating the qualification process.",
+    "url": "https://www.nexus-am.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Built on breakthrough research from leading institutions and validated on production systems, our technology targets qualification cost reductions of over 50% while ensuring consistent, traceable quality.",
+    "url": "https://www.nexus-am.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Creator Fund; Empirical Ventures; Parkwalk Advisors; Cambridge Angels; Project Ventures (backing reported Sep 2026, terms undisclosed)",
+    "url": "https://www.ampulse.online/company/nexus-additive-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Technology & Products",
+    "url": "https://www.ampulse.online/company/nexus-additive-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "NEXUS platform: real-time process monitoring software with AI-based defect detection during the build and digital qualification records. It deploys on-premise or in the cloud.",
+    "url": "https://www.ampulse.online/company/nexus-additive-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Sensor- and machine-agnostic software that detects defects during printing instead of relying only on post-process inspection. The company targets a reduction of over 50% in qualification cost and says the software can be operational in days.",
+    "url": "https://www.ampulse.online/company/nexus-additive-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Companies House lists five directors as of Nov 2026, two of them appointed 22 Jul 2026. The company closed a pre-seed round in Apr 2025 and won an OSSTEC validation grant in Jun 2025. Project Ventures backing was reported in Sep 2026. A LinkedIn repost shows a Data Engineer role was advertised.",
+    "url": "https://www.ampulse.online/company/nexus-additive-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 2025",
+    "url": "https://www.ampulse.online/company/nexus-additive-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Opening company profile",
+    "url": "https://www.ampulse.online/company/nexus-additive-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Additive is transforming industrial manufacturing by addressing one of the most significant barriers in metal 3D printing: the prohibitive cost of part qualification. Its proprietary AI technology stack integrates real-time process monitoring with predictive intelligence, significantly accelerating the qualification process.",
+    "url": "https://thecreatorfund.com/case-studies/nexusam/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing, Smart Manufacturing, Quality Management, Defense Tech",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "Historical view of private secondary pricing and transaction trends.",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "Caplight clients see full MarketPrice™ history and secondary transactions.",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "Proprietary index based on bid/ask volume and sentiment.",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "Pre Seed, Seed",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "NexusAM filings preview — column headings only; records require access",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "Common questions about NexusAM's valuation, share price, and market status.",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "Is NexusAM a public or private company?",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "NexusAM is a private company.",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "What is the share price of NexusAM?",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "NexusAM is a private company, so its shares have no public market price. Caplight tracks NexusAM's secondary market activity and provides MarketPrice™ estimates of its share price to Caplight users.",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "Key investors in NexusAM include Cambridge Angels, Project Ventures, Empirical Ventures, Parkwalk Advisors, The Creator Fund.",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "Join leading institutional investors using Caplight to access private market data, discover pricing, and execute secondary block trades.",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We accelerate the adoption of metal additive manufacturing by turning real-time sensor data into quantifiable insights enabling you to push process limits, reduce waste and go faster.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NexusAM is transforming metal additive manufacturing by tackling its biggest barrier: the prohibitive cost of part qualification. Our platform cuts qualification time and costs while ensuring traceable, consistent quality.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our platform enables manufacturers to venture into territory that seemed impossible—large, complex geometries, experimental alloys, extreme tolerances—while maintaining the rigorous quality validation demanded by aerospace, medical, and energy applications.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We're enabling manufacturers across aerospace, medical, and energy sectors to unlock the full potential of additive manufacturing at scale.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built by a team with over three decades in metal additive manufacturing for safety-critical industries, combining deep expertise in AI, software development, materials science, and scaling successful ventures.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "November 2025 - The team will be at this year's Formnext, the premier European trade show for metal additive manufacturing.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "June 2025 - NexusAM will be working closely with medical device manufacturer OSSTEC to validate the technology on safety-critical knee replacement components helping eliminate costly inspection barriers.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NexusAM is transforming metal additive manufacturing by tackling its biggest barrier: the prohibitive cost of part qualification. Our platform cuts qualification time and costs while ensuring traceable, consistent quality.",
+    "url": "https://www.nexus-am.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We're enabling manufacturers across aerospace, medical, and energy sectors to unlock the full potential of additive manufacturing at scale.",
+    "url": "https://www.nexus-am.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "NexusAM | Additive Manufacturing Company - AMPulse",
+    "url": "https://www.ampulse.online/company/nexus-additive-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "NexusAM (Nexus Additive Ltd) is a London-based software company that uses real-time sensor data and AI to monitor metal additive manufacturing builds layer by layer, to cut the time and cost of part qualification for aerospace, medical and energy applications.",
+    "url": "https://www.ampulse.online/company/nexus-additive-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Metal additive manufacturers and end users in aerospace, medical device and energy sectors that need traceable qualification of safety-critical parts.",
+    "url": "https://www.ampulse.online/company/nexus-additive-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace; Medical devices; Energy",
+    "url": "https://www.ampulse.online/company/nexus-additive-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "OSSTEC (medical device manufacturer, grant-funded validation on knee-replacement components)",
+    "url": "https://www.ampulse.online/company/nexus-additive-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Additive is transforming industrial manufacturing by addressing one of the most significant barriers in metal 3D printing: the prohibitive cost of part qualification. Its proprietary AI technology stack integrates real-time process monitoring with predictive intelligence, significantly accelerating the qualification process.",
+    "url": "https://thecreatorfund.com/case-studies/nexusam/",
+    "pass": 3
+   },
+   {
+    "quote": "Frontier & Industrial Tech",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "NexusAM operates in Frontier & Industrial Tech and is based in London. Its latest recorded funding round was a Seed round in October 2026.",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "NexusAM is a software company that develops an AI-powered quality assurance platform for metal additive manufacturing.",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing, Smart Manufacturing, Quality Management, Defense Tech",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "NexusAM is transforming metal additive manufacturing by tackling its biggest barrier: the prohibitive cost of part qualification. Our platform cuts qualification time and costs while ensuring traceable, consistent quality.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Qualifying new components and materials for production requires extensive testing and documentation. What should take weeks stretches into months—or even years—creating a massive barrier between prototype and production.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Qualification Barrier",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "June 2025 - NexusAM will be working closely with medical device manufacturer OSSTEC to validate the technology on safety-critical knee replacement components helping eliminate costly inspection barriers.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NexusAM is transforming metal additive manufacturing by tackling its biggest barrier: the prohibitive cost of part qualification. Our platform cuts qualification time and costs while ensuring traceable, consistent quality.",
+    "url": "https://www.nexus-am.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Nexus Additive is transforming industrial manufacturing by addressing one of the most significant barriers in metal 3D printing: the prohibitive cost of part qualification. Its proprietary AI technology stack integrates real-time process monitoring with predictive intelligence, significantly accelerating the qualification process.",
+    "url": "https://thecreatorfund.com/case-studies/nexusam/",
+    "pass": 3
+   },
+   {
+    "quote": "Will NexusAM IPO soon?",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "No public IPO plans have been announced for NexusAM.",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "NexusAM — NexusAM is transforming metal additive manufacturing by tackling its biggest barrier: the prohibitive cost of part qualification. Our platform cuts qualification time and costs while ensuring traceable, consistent quality.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 3
+   },
+   {
+    "quote": "NexusAM - LinkedIn — AI-powered Quality Assurance for Metal Additive Manufacturing | NexusAM is transforming industrial manufacturing by tackling a critical barrier in metal 3D printing adoption: the prohibitive cost...",
+    "url": "https://uk.linkedin.com/company/nexus-additive",
+    "pass": 3
+   },
+   {
+    "quote": "NexusAM | Additive Manufacturing Company - AMPulse — NexusAM (Nexus Additive Ltd) is a London-based software company that uses real-time sensor data and AI to monitor metal additive manufacturing builds layer by layer, to cut the time and cost of part qualification for aerospace, medical and energy applications.",
+    "url": "https://www.ampulse.online/company/nexus-additive-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "NexusAM - LinkedIn — NexusAM | 1,488 followers on LinkedIn. AI-powered Quality Assurance for Metal Additive Manufacturing | NexusAM is transforming industrial manufacturing by tackling a critical barrier in metal 3D printing adoption: the prohibitive cost of part qualification. Our proprietary AI technology stack combines real-time process monitoring with predictive intelligence providing in-proce",
+    "url": "https://uk.linkedin.com/company/nexus-additive",
+    "pass": 3
+   },
+   {
+    "quote": "NexusAM - Crunchbase Company Profile & Funding — NexusAM is an industrial manufacturing firm that offers 3D printing with AI technology to resolve issues of additive manufacturing.",
+    "url": "https://www.crunchbase.com/organization/nexusam",
+    "pass": 3
+   },
+   {
+    "quote": "Careers - NexusAM — NexusAM is transforming metal additive manufacturing by tackling its biggest barrier: the prohibitive cost of part qualification. Our platform cuts qualification time and costs while ensuring traceable, consistent quality.",
+    "url": "https://www.nexus-am.com/careers",
+    "pass": 3
+   },
+   {
+    "quote": "NexusAM | Unlock Advanced Manufacturing — We accelerate the adoption of metal additive manufacturing by turning real-time sensor data into quantifiable insights enabling you to push process limits, reduce waste and go faster.",
+    "url": "https://www.nexus-am.com/",
+    "pass": 3
+   },
+   {
+    "quote": "NexusAM - The Creator Fund — Nexus Additive is transforming industrial manufacturing by addressing one of the most significant barriers in metal 3D printing: the prohibitive cost of part qualification.",
+    "url": "https://thecreatorfund.com/case-studies/nexusam/",
+    "pass": 3
+   },
+   {
+    "quote": "NexusAM - 2026 Company Profile, Team, Funding & Competitors ... — NexusAM is a funded company based in London (United Kingdom), founded in 2024 by Sebastian Larsen and Shaaz Ghouse. It operates as a Developer of AI-powered quality assurance platform for metal 3D printing.",
+    "url": "https://tracxn.com/d/companies/nexusam/__oANZOhNaa1rBtdppBih0zdmNo7StQ1jvftXROUD8Mpo",
+    "pass": 3
+   },
+   {
+    "quote": "NexusAM — Company Profile, Funding & Investors — NexusAM company profile with HQ in London, United Kingdom, founded 2024. Explore its acquisitions, funding rounds, investors, key people and contacts on Acquirezy — updated 2026.",
+    "url": "https://acquirezy.com/organization/nexusam",
+    "pass": 3
+   },
+   {
+    "quote": "NexusAM Valuation & Funding History | Caplight — Company Overview NexusAM operates in Frontier & Industrial Tech and is based in London. Its latest recorded funding round was a Seed round in October 2026. NexusAM is a software company that develops an AI-powered quality assurance platform for metal additive manufacturing.",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Additive Ltd., London, Companies House 15785829 ... — 1 Dec 2025 in Ukri UK funding (£374,302): INSPECT: IN-process monitoring for Sustainable Printing and Enhanced Component Trust 1 Jul 2025 in Ukri UK funding (£216,196): Defect Detection for Safer Implants: In-process quality assurance for medical metal additive manufacturing",
+    "url": "https://www.northdata.com/nexus+additive+ltdÂ·",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For institutional investors. Book with your work email.",
+    "url": "https://www.caplight.com/company/nexus-am",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "I am Nexus (@NexusAm79331) / X I am Nexus’s posts @NexusAm79331 hasn’t posted When they do, their posts will show up here.",
+    "url": "https://x.com/NexusAm79331",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "NexusAM - LinkedIn AI-powered Quality Assurance for Metal Additive Manufacturing | NexusAM is transforming industrial manufacturing by tackling a critical barrier in metal 3D printing adoption: the prohibitive cost...",
+    "url": "https://uk.linkedin.com/company/nexus-additive",
+    "pass": 3
+   },
+   {
+    "quote": "James N. - AI Engineer at NexusAM | LinkedInAdditive Nexus, LLC - LinkedInNexusAM at ICAM with talks on LPBF monitoring and ...Nexus Technologies - Nexus technologies | LinkedInJames Meyer - Data Engineer at Nexus Additive | LinkedIn#formnext #additivemanufacturing #lpbf #3dprinting | NexusAM AI Engineer at NexusAM · Experience: Nexus Additive · Education: Imperial College London · Location: Londo",
+    "url": "https://uk.linkedin.com/in/jn2",
+    "pass": 3
+   },
+   {
+    "quote": "NexusAM at ICAM with talks on LPBF monitoring and ... NexusAM is at the International Conference on Advanced Manufacturing (ICAM) this week with two talks on in-process monitoring and qualification in LPBF 👇 Two Sensors, One Decision: AI-Driven ...",
+    "url": "https://www.linkedin.com/posts/nexus-additive_additivemanufacturing-lpbf-icam2026-activity-7510287213650272256-E8_n",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nexus-am.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nexus-am.com/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.nexus-w.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://additivenexus.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/772825-33",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ampulse.online/company/nexus-additive-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/nexus-additive",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://additivenexus.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nexusadditives.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thecreatorfund.com/case-studies/nexusam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://additivenexus.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/nexus-additive-profile_b681d58dc9d00a47",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/nexusam/__oANZOhNaa1rBtdppBih0zdmNo7StQ1jvftXROUD8Mpo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://acquirezy.com/organization/nexusam",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.caplight.com/company/nexus-am",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/772825-33",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/NexusAm79331",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/nexus-additive",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/jn2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/nexus-additive_additivemanufacturing-lpbf-icam2026-activity-7510287213650272256-E8_n",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Nexus Additive Ltd (NexusAM) 日本 導入",
+   "results": [
+    "https://www.nexus-am.com/",
+    "http://www.nexus-w.com/jp/",
+    "https://additivenexus.com/",
+    "https://pitchbook.com/profiles/company/772825-33",
+    "https://uk.linkedin.com/company/nexus-additive",
+    "https://www.youtube.com/watch?v=z6O5m9A5xvo",
+    "https://journal.meti.go.jp/policy/202611/49109/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nexus Additive Ltd (NexusAM) 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://www.nexus-am.com/",
+    "https://www.ampulse.online/company/nexus-additive-ltd",
+    "https://uk.linkedin.com/company/nexus-additive",
+    "https://www.crunchbase.com/organization/nexusam",
+    "https://nexus-now.com/",
+    "https://www.nexus-am.com/careers/ai-engineer"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nexus Additive Ltd (NexusAM) Japan",
+   "results": [
+    "https://www.nexus-am.com/",
+    "https://additivenexus.com/",
+    "https://www.nexus-am.com/careers",
+    "https://nexusadditives.com/",
+    "http://www.nexus-w.com/jp/",
+    "https://www.bloomberg.com/profile/company/2619345D:LN",
+    "https://www.linkedin.com/company/nexus-additive"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nexus Additive Ltd (NexusAM) manufacturing customer case study",
+   "results": [
+    "https://www.nexus-am.com/",
+    "https://thecreatorfund.com/case-studies/nexusam/",
+    "https://additivenexus.com/",
+    "https://rocketreach.co/nexus-additive-profile_b681d58dc9d00a47",
+    "https://nexusdata.global/category/case-study-manufacturing/",
+    "https://www.linkedin.com/posts/nexus-additive_formnext-additivemanufacturing-lpbf-activity-7529495995341176832-pH64",
+    "https://www.linkedin.com/company/nexus-additive"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nexus Additive Ltd (NexusAM) white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.nexus-am.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.salesforce.com/partners/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nexus Additive Ltd (NexusAM) founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/nexusam/__oANZOhNaa1rBtdppBih0zdmNo7StQ1jvftXROUD8Mpo",
+    "https://acquirezy.com/organization/nexusam",
+    "https://www.caplight.com/company/nexus-am",
+    "https://pitchbook.com/profiles/company/772825-33",
+    "https://www.northdata.com/nexus+additive+ltdÂ·",
+    "https://fundup.ai/recently-funded-startups/company/fe1bb00a5d7cf8bf72e54e110106c38d331d35bd8a8a8975e847a702beeaa1d6/nexus-additive",
+    "https://www.nexus-am.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Nexus Additive Ltd (NexusAM)",
+   "results": [
+    "https://note.com/sankituushin/n/nbe1d3bc08687?hl=en",
+    "https://note.com/loss_vaster/n/na20468c39317?hl=en",
+    "https://note.com/inokun/n/n7efa91c9eeb2",
+    "https://note.com/2ch3ch/n/n191a8c3749e1",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4",
+    "https://note.com/yuugure0_0/n/n4206f473e528",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Nexus Additive Ltd (NexusAM)",
+   "results": [
+    "https://x.com/NexusAm79331",
+    "https://x.com/insydium_ltd/status/2074163467716571238",
+    "https://jf.x.com/images/media-preview/2124065279902675216",
+    "https://x.com/NexusOfficial",
+    "https://x.com/nexuscorp_ltd",
+    "https://x.com/nexuslabs",
+    "https://x.com/Additive_Xltd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Nexus Additive Ltd (NexusAM)",
+   "results": [
+    "https://uk.linkedin.com/company/nexus-additive",
+    "https://uk.linkedin.com/in/jn2",
+    "https://www.linkedin.com/company/additive-nexus-llc",
+    "https://www.linkedin.com/posts/nexus-additive_additivemanufacturing-lpbf-icam2026-activity-7510287213650272256-E8_n",
+    "https://in.linkedin.com/in/nexus-technologies-678a4335b",
+    "https://uk.linkedin.com/in/james-meyer-2aa717131",
+    "https://www.linkedin.com/posts/nexus-additive_formnext-additivemanufacturing-lpbf-activity-7528509406674862081-k1v3"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Nexus Additive Ltd (NexusAM)",
+   "results": [
+    "https://www.facebook.com/NexusLTD/",
+    "https://www.facebook.com/profile.php/?id=100063490541514",
+    "https://business.facebook.com/groups/1374604465915235/",
+    "https://www.facebook.com/nexusbiosciencepvtltd/photos/could-be-used-as-an-additive-for-fertilizer-to-promote-plants-growth-and-increas/731710777574348/",
+    "https://www.facebook.com/nexusbiosciencepvtltd/",
+    "https://www.facebook.com/eXstreamengineering/videos/593670752370061/",
+    "https://www.facebook.com/nexuspharmakr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nexus Additive Ltd (NexusAM) note 社長",
+   "results": [
+    "https://www.nexus-am.com/",
+    "https://find-and-update.company-information.service.gov.uk/company/15785829",
+    "https://www.pappers.co.uk/company/nexus-additive-ltd-15785829",
+    "https://www.ampulse.online/company/nexus-additive-ltd",
+    "https://pitchbook.com/profiles/company/772825-33",
+    "https://www.linkedin.com/company/nexus-additive",
+    "https://open.endole.co.uk/insight/people/32657189-dr-paul-hooper"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nexus Additive Ltd (NexusAM) X 投稿",
+   "results": [
+    "https://www.nexus-am.com/",
+    "https://additivenexus.com/",
+    "https://www.ampulse.online/company/nexus-additive-ltd",
+    "https://thecreatorfund.com/case-studies/nexusam/",
+    "https://find-and-update.company-information.service.gov.uk/company/15785829",
+    "https://www.linkedin.com/company/nexus-additive",
+    "https://www.linkedin.com/posts/nexus-additive_formnext-additivemanufacturing-lpbf-activity-7529495995341176832-pH64"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

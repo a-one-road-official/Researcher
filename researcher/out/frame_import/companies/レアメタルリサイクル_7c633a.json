@@ -8,41 +8,173 @@
  ],
  "context": "9 マテリアル ⑤製錬・分離精製・リサイクル",
  "kind": "market",
- "researched_at": "2026-12-01T06:19:37.140247+00:00",
+ "researched_at": "2026-12-02T08:09:36.169166+00:00",
  "evidence": {
-  "検索結果の抜粋": [
+  "痛み・損（深さの印）": [
    {
-    "quote": "使用済小型家電からの レアメタルリサイクル について - 環境省 — 使用済小型家電からの レアメタルリサイクル について - 環境省 環境省 PDF https://www.env.go.jp > council > former2013 > ref04",
-    "url": "https://www.env.go.jp/council/former2013/03haiki/y030-47/ref04.pdf",
+    "quote": "国内ステンレススクラップ市況 12月入りで一斉5円下げ 304系240円台は一旦消滅 日鉄減産と冶金・新型電炉不調が響く 400系も下げ？",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "レアメタルリサイクル 市場規模は、 2026 年から2033年までの ... — レアメタルリサイクル 市場規模は、 2026 年から2033年までの ... LinkedIn https://jp.linkedin.com > pulse > レアメタルリサイクル市場...",
-    "url": "https://jp.linkedin.com/pulse/%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%81%AF2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E9%96%93%E3%81%ABcagr133%E3%81%A7%E5%AE%89%E5%AE%9A%E3%81%97%E3%81%9F%E6%88%90%E9%95%B7%E3%82%92%E9%81%82%E3%81%92%E3%81%A6%E3%81%8A%E3%82%8A%E5%B8%82%E5%A0%B4%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86-7493500947101380608-tk2xe",
+    "quote": "フェロシリコン（FeSi）グローバル価格分析（11.16-11.27）：インドのみ上昇、中国は減産下でも小幅安",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-11-04"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "資料3 レアメタルリサイクル の現状 1． レアメタル ... — 資料3 レアメタルリサイクル の現状 1． レアメタル ... 環境省 PDF https://www.env.go.jp > content",
-    "url": "https://www.env.go.jp/content/900535625.pdf",
+    "quote": "よる被害額が世界で 年間2.6兆円にも及ぶ中、ローカライズによる正規版流通を進",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
     "pass": 3,
-    "first_seen": "2026-11-04"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "米国が本腰を入れるレアアース「都市鉱山」と 日本 企業の商機 ... — 米国が本腰を入れるレアアース「都市鉱山」と 日本 企業の商機 ... オウルズコンサルティンググループ https://www.owls-cg.com > report > 2026/07/22",
-    "url": "https://www.owls-cg.com/report/2026/07/22/5235/",
+    "quote": "日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注",
+    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
     "pass": 3,
-    "first_seen": "2026-11-04"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "レアメタルリサイクル市場規模 は、 2026 年から2033年までの ... — レアメタルリサイクル市場規模 は、 2026 年から2033年までの ... LinkedIn https://jp.linkedin.com > pulse > レアメタルリサイクル市場...",
-    "url": "https://jp.linkedin.com/pulse/%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%81%AF2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E9%96%93%E3%81%ABcagr133%E3%81%A7%E5%AE%89%E5%AE%9A%E3%81%97%E3%81%9F%E6%88%90%E9%95%B7%E3%82%92%E9%81%82%E3%81%92%E3%81%A6%E3%81%8A%E3%82%8A%E5%B8%82%E5%A0%B4%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86-7493500947101380608-tk2xe",
+    "quote": "事業に関して、一部企業は撤退や減産を発表",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/019_02_00.pdf",
     "pass": 3,
-    "first_seen": "2026-11-04"
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "安定した調達は操業の安定化と機会損失の減少につながるため、公平・公正な取引、腐敗防止、法令遵守、人権等に配慮し、取引先と社会や環境への負の影響を予防・軽減する協力関係の構築を目指しています",
+    "url": "https://ir.mmc.co.jp/ja/sustainability/social/supply_chain.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
    }
   ],
   "社会（人・担い手）": [
+   {
+    "quote": "経営人材の選考、性格特性を重視",
+    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "加えて、技術開発や人材の確保など、さまざまな課題に対応すべく、産学官が連携して取り組むこととしています",
+    "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/kokusaisigensenryaku_03.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "・研究開発能力の維持・強化に向けたデータセット構築や人材育",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "・ＡＩ駆動素材開発の普及に向け、データ整備や人材育成など、必要",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "・素材開発向け基盤モデル・AIエージェントや規格統一されたデータセットの構築、人材の育成など、",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "①新技術立国・競争力強化、②スタートアップ、③金融を通じた潜在力の解放、④人材育成",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "家事支援サービスに係る国家資格（技能検定）の創設",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "４．人材育成 ......................................................... 52",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "の技術、人材、産業基盤は弱まり、成長の機会を失う",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "作っていくことにより、全産業を変え、日本の人材や産業の高付加価値化を実現し",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "特に、先端技術の開発と社会実装の主要な担い手であるスタートアッ",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一方で、投資を実際に 行うには、資金と人材が欠かせない",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "くわえて、17 の戦略分野やそれを支えるエッセンシャルサービスの担い手を",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "働き方を実現し、多様な人材の労働参加を促進していく",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "おける女性活躍は重要であり、女性を含め多様な人材がライフイベントによりキャ",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "内投資を全国に拡げ、地域の産業・雇用・所得を底上げ しなければならない",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "つの分野横断的な課題」への対応策は、インフラ整備、地域金融力の強化、人材の",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "を強化し、雇用と所得を増やし、消費マインドを改善し、事業収益が上がり、税率",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "また、ロボットを 導入し、データ収集、検証、標準化、人材育成を同時に進",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "点の整備等を通じ、半導体設計開発支援の強化や設計人材の育成に取り組む",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "・AT、ロボットによる作業負荷軽減・生産性向上、 外国人育成就労特定技能制度の活用",
+    "url": "https://www.jwrf.or.jp/20fb0a14be939c3a9d69e31e26eb34dba46b2066.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "戦後復興を見据え建設業で注目のウクライナ留学生 語学力と高い専門性、雇用創出にも期待",
     "url": "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
@@ -350,7 +482,119 @@
     "first_seen": "2026-11-04"
    }
   ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "レアメタル など重要鉱物を「都市鉱山」から リサイクル で確保 ... レアメタル など重要鉱物を「都市鉱山」から リサイクル で確保 ... Facebook https://www.facebook.com > posts > サーキュラーエコノミ...",
+    "url": "https://www.facebook.com/KazuchikaIwataOfficial/posts/%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%A9%E3%83%BC%E3%82%A8%E3%82%B3%E3%83%8E%E3%83%9F%E3%83%BC%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E9%96%A2%E4%BF%82%E9%83%A8%E4%BC%9A%E4%BC%9A%E8%AD%B0%E3%81%AB%E5%87%BA%E5%B8%AD%E7%B5%8C%E5%9B%A3%E9%80%A3%E3%81%A8%E6%97%A5%E6%9C%AC%E8%A3%BD%E9%90%B5%E3%81%8B%E3%82%89%E3%83%92%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%92%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E3%81%AE%E8%B3%87%E6%BA%90%E7%AF%80%E7%B4%84%E3%81%AE%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%81%AB%E5%8A%A0%E3%81%88%E3%81%A6%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%81%AA%E3%81%A9%E9%87%8D%E8%A6%81%E9%89%B1%E7%89%A9%E3%82%92%E9%83%BD%E5%B8%82%E9%89%B1%E5%B1%B1/1304906408124121/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "レアメタルリサイクル 市場規模は、2026年から2033年までの ... レアメタルリサイクル 市場規模は、2026年から2033年までの ... LinkedIn https://jp.linkedin.com > pulse > レアメタルリサイクル市場...",
+    "url": "https://jp.linkedin.com/pulse/%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%81%AF2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E9%96%93%E3%81%ABcagr133%E3%81%A7%E5%AE%89%E5%AE%9A%E3%81%97%E3%81%9F%E6%88%90%E9%95%B7%E3%82%92%E9%81%82%E3%81%92%E3%81%A6%E3%81%8A%E3%82%8A%E5%B8%82%E5%A0%B4%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86-7493500947101380608-tk2xe",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   }
+  ],
   "顧客の競合（奪いに来る側）": [
+   {
+    "quote": "台湾危機「既に経済有事」レアアースが配給制になる日 有識者12人分析",
+    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広州ショーで占う27年の中国 ｢速成車｣の根絶宣言相次ぐ",
+    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "フェロシリコン（FeSi）グローバル価格分析（11.16-11.27）：インドのみ上昇、中国は減産下でも小幅安",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "マレーシア手袋のワン・グローブ、レアアース精錬を強化 脱中国依存進める",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "MLCC輸出入Report #92輸出 2026年台湾向けの輸出平均単価上昇中",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "LMEニッケル在庫、中国向けに流動化へ キャンセルワラント5万トン増、インドネシアの供給制約が背景",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "中国の鉄鋼業界：世界62ヵ国から輸入制限処置を受けているにもかかわらず、鋼材輸出は伸長",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "コンテナ運賃動向（2026年11月）、太平洋と北欧州航路は下落に転じる",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "中国経済、10月再び低迷・輸入以外は悪化、銀行融資がまたマイナスに・指標一覧",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ファンCEO辞任で銅相場急落 AI投資の資金循環に疑念、中国の現物逼迫と米国在庫の偏在も焦点",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2026年1－9月のインドネシアフェロニッケル輸出概況 前年比10％減へ",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2026年10月 中国リチウムイオン電池輸出概況 日本向けは約2.9万トン",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2026年10月 中国希土類系永久磁石輸出概況 日本向けは214.6トン、前月比約25%増",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2026年10月 中国酸化プラセオジム輸出概況 日本向けはゼロ、台湾向けは1.05トン",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "3. レアアースと中国",
+    "url": "https://www.jeri.or.jp/survey/202606-07_09/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "重要なのは、世界中でレアアースを掘り出しているのは中国がほとんどで、精錬はいま実質的に中国でしか行なわれていない、ということです",
+    "url": "https://www.jeri.or.jp/survey/202606-07_09/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "次の太陽電池ペロブスカイトで覇権を握る国は？ 独自技術の日本か、量産で先行する中国か",
     "url": "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
@@ -1424,6 +1668,66 @@
   ],
   "経済（規模・価格・為替）": [
    {
+    "quote": "WSTS2026年秋季半導体市場予測報告 2026年は前年比2.26倍の1.8兆ドル、2027年は2.6兆ドル予想",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Fe scrap watch2026#26 中部鋼鈑事故の影響か、東京製鐵・名古屋の鉄スクラップ価格引き下げ",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "フェロシリコン（FeSi）グローバル価格分析（11.16-11.27）：インドのみ上昇、中国は減産下でも小幅安",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "MLCC輸出入Report #92輸出 2026年台湾向けの輸出平均単価上昇中",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "国内半導体IC測定機器生産Report#23 2026年1-9月生産額1870億円 前年比4割増加",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ENEOS 12月のベンゼンの契約価格決定 前月比▲157.3 円/kg",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "原料炭価格と一般炭価格（11/27）：一般炭約1ヵ月ぶりの150ドル台回復",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2026年1－9月のインドネシアフェロニッケル輸出概況 前年比10％減へ",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本の半導体製造装置市場：売上高48.2％増、AI半導体の拡大、先端ファブへの投資が巨大なビジネス機会を創出",
+    "url": "https://www.dreamnews.jp/press/0000332942",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本の半導体製造装置市場：売上高48.2％増、AI半導体の拡大、先端ファ...",
+    "url": "https://www.dreamnews.jp/press/0000332942",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
     "quote": "タングステン市場近況2026#11 中国内外で明暗、価格差縮小で「ワニの口」は閉口へ",
     "url": "https://www.iru-miru.com/article/78327",
     "pass": 3,
@@ -2294,7 +2598,927 @@
     "first_seen": "2026-11-04"
    }
   ],
+  "顧客（金を払う側）": [
+   {
+    "quote": "次の太陽電池ペロブスカイトで覇権を握る国は？ 独自技術の日本か、量産で先行する中国か",
+    "url": "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実証プラント（岡山県）での検証とともに、正極材メーカーへのサンプル供給を通じ性能評価を進めている",
+    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "各社がレアメタルのリサイクルを強化しているのは、地政学リスクの高まりを背景に、調達先の多角化を急ぐ必要が出てきたためだ",
+    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "政府は地政学リスクを最小化するため、使用済みLIBからのレアメタルのリサイクルが必要だとして、民間企業の技術開発を支援する",
+    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "タンタル 海外取引先企業が豪州鉱山の再開を検討中",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": " 我が国企業の高い国際競争力を維持・強化",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・コアなレアアース技術を有する企業の国内立地を支援 （新規更新投資を支援し企業・技術の海外への流出防止）",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": " レアアース等、希尐資源を回収するリサイクル設備を導入",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "設備導入支援（補正予算） 使用量５０％削減達成",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "り一層厳しくなってきており、企業は在庫で生産を維持",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "FCC触媒は、補正予算による、代替材料の開発に成功したものの、量産化へはまだ時間がかかるため、引き続き中国からのランタンの輸入が必要",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "価格高騰と中国内外価格差のため中国メーカーが市場を伸ばしている",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": " 中国政府・企業が供給を絞っているジスプロシウムを含む 、電動パワーステアリングやオルタネーター等の車載モーター ・",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": " 実証・評価を終了した事業の量産化、分離精製プラントの国内立地等のための設備投資を支援",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "○レアアース・レアメタルの前倒し調達を実現するために、三井住友フィナンシャルグループがレア",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アース・レアメタルの調達資金と所有機能を提供",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": " 企業がレアアース ・レアメタルを消費するまでの間 、日本国内で三井住友フィナンシャルグループが企業のためにレアアー",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "企業がレアアース・レアメタルを消費するまで資金負担無し",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（参考３）平成２３年度以降の国内レアアース・レアメタルユーザー企業対策",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "生各国で重要鉱物及びリサイクル資源の輸出管理強化、 国内資源確保、 グローバル企業の再生材利用が進む中、 我が国で",
+    "url": "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "eEU域外への廃電子機器等の輸出規制を強化 (2024年施行) 質・量・コストの面で安定的に調達できるサプライチェーンが",
+    "url": "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "@レアメタルのリサイクルを実施する企業へ金融支援を措置",
+    "url": "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "2024年に国策企業の中国資源循環集団(資本金約2千億円)を設立",
+    "url": "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "・企業の情報開示スキームである「グローバル循環プロトコル (GCP) 1.0」の企業現場や金",
+    "url": "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "融機関での活用、企業の意見を踏まえたバージョンアップを主導、国際標準化の取組",
+    "url": "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "設備投資 ラップを追加的に る技術開発、設備投資 eee eae",
+    "url": "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これらの取り組みは、廃棄物削減だけでなく、企業のコスト競争力向上にもつながっています",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "製造業にとっては、必要な原材料を国内で調達できる機会が広がり、同時に廃棄物削減や環境負荷低減にも貢献できます",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "易解体設計の推進については、静脈企業側のニーズと動脈企業側の設計と",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "の調整の円滑化のために、例えば国が主導して動脈企業と静脈企業の連携を",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "深めるための場を設けるなどして、動脈企業と静脈企業の意思疎通の円滑化",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "超硬工具メーカーが中心となって使用済超硬工具の回収に取り組んでいる",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "切な分別やメーカーへの引き渡しを推進すべきである",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "え、自動車メーカー等においては、使用済リチウムイオン電池等の回収を実",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "報提供するほか、資源循環実証事業の中に参加メーカーとリサイクル事業者と",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "するため、自動車メーカーと解体業者との間でレアメタル含有情報の共有を",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "に係る情報を自動車メーカーから解体業者に対して提供していく等の取組が",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "効率的なリサイクルを行うため、駆動用電池メーカーと 製錬業者との間で、",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "効率的な分別に資するため、メーカーから中間処理業者に対する含有部品の",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "しつつ、メーカーとリサイクル業者との間で含有有無情報を共有していくべ",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "具体的には、 グループ内企業間（メーカーとリサイクルプラント",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "間）でネオジム磁石の含有有無情報を共有するとともに、メーカーと、リサ",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ー側と摺り合わせることによる易解体設計の推進や、メーカーからリサイクル",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "このような危機的状況を前に、リサイクル技術の導入と普及、そして新たな技術や代替品の研究が急がれているのが現状です",
+    "url": "https://sanwamekki.com/info/column/column_peeling/raremetal-recycling/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "勝てる起業家は？素直だけど執念深く型破り、バーティカルAI企業に勝機",
+    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "○主な回収フロー：主に自動車メーカー等の製造事業者から排出され、超硬工具メーカー及び回収事業者を",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "通じて、製精錬事業者や特殊鋼メーカーにおいてリサイクル",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "○国内超硬工具メーカーへの還流量：９５７トン（年間排出量に対する比率２９％）",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "○廃超硬工具のリサイクル技術はある程度あり、低コスト・省エネ型の新プロセスの導入が進められている",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "原料として国内超硬工具メーカーによりリサイクル",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "また、企業の社会的責任（CSR）や環境・社会・ガバナンス（ESG）投資への対応が重視される中、レアメタルリサイクルへの取り組みは企業ブランドの評価にも直結します",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "今後、グリーンサプライチェーンの重要性が高まるにつれて、投資家や顧客は資源の出所や再利用状況を厳しくチェックするようになります",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "製造業がリサイクルを積極的に導入し、安定供給と環境配慮を両立するモデルを示すことは、市場での差別化のポイントとなります",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "近年は人工知能（AI）や自動制御システムを活用し、薬品投入量や温度管理などの工程をリアルタイムで最適化する仕組みが導入されています",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "また、研究機関が開発した高効率溶媒抽出技術を企業が共同利用する動きも進んでいます",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "レアメタルを含むスクラップを短時間で選別できる高精度センサーなども導入されており、新規設備の導入コストを抑えつつ精製工程の自動化が進んでいます",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "特に製造業では、製品設計段階から回収しやすい構造にする工夫や、納入業者・小売業との連携による回収ルートの構築が安定供給の基盤となります",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "このため、家庭や企業が不要となった製品を迅速に回収するシステムの整備と、情報提供の充実が製造業のリサイクル強化に直結します",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "国内企業の事例として、パナソニック エナジー株式会社は住友金属鉱山株式会社と共同で、リチウムイオン電池のニッケルを再利用するプロジェクトを2025年3月31日から本格始動します（参照*5）",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "同社の国内工場で発生した電池廃材からニッケルを回収し、住友金属鉱山の製錬設備で硫酸ニッケルに転換、再度正極材として電池に循環させる計画です",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "国内では自治体と企業が連携した回収体制が整備され、電子機器回収や資源循環の取り組みが拡大しています",
+    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "企業にとっては原材料コストの抑制につながる可能性があります",
+    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "価格変動の影響を受けやすいレアメタルに対して、リサイクル資源の活用は調達リスクの低減に寄与します",
+    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "リサイクルを進めるには、消費者や企業が不要製品を適切に回収へ回す仕組みが不可欠です",
+    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "自治体や企業による回収拠点の拡充、物流の整備、分別システムの高度化が課題となっています",
+    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "補助金や税制優遇などの制度設計により、企業と消費者の参加を促進することが有効です",
+    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIとIoTを活用した識別技術により、使用済み製品の種類や含有金属を自動判別し、適切な処理工程へ振り分ける仕組みが導入されています",
+    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "企業、自治体、リサイクル事業者をつなぐプラットフォームにより、回収情報や資源情報の共有が進みます",
+    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "製造業にとっては調達リスクの低減と競争力維持に直結し、社会全体では資源循環の実現に寄与します",
+    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "リサイクル実施企業 ｜ レアメタルリサイクル／産業環境管理協会／資源・リサイクル促進センター",
+    "url": "https://www.cjc.or.jp/raremetal/company-list",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "企業名や事業内容をクリックすると該当ページへ移動します",
+    "url": "https://www.cjc.or.jp/raremetal/company-list",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "リサイクル原料として製品製造メーカーに向けて出荷しています",
+    "url": "https://www.fuji-material.co.jp/service.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "具体的には、米国でリエレメント向けの原料調達、委託精製、および同社製品のオフテイク契約（引き取り契約）を引き受けることで三菱マテリアルが北米における資源循環型サプライチェーンに参画する",
+    "url": "https://www.jetro.go.jp/biznews/2026/04/402fd0ed8c1589ef.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "同社は米国と中国との通商を巡る緊張感が高まる中、2025年4月21日に米国でのレアアース・レアメタル需要急増に対応するため、インディアナ州ノーブルズビル工場の操業設備を拡張すると発表しており、今回の三菱マテリアルとの提携は同社の米国での国内事業を強化・拡大し、グローバル化に向けた一連の取り組みに続くものとなっている",
+    "url": "https://www.jetro.go.jp/biznews/2026/04/402fd0ed8c1589ef.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "中国依存を崩す切り札になるか、米国が本腰を入れるレアアース「都市鉱山」と日本企業の商機（2026年5月 JBpress掲載）｜レポート｜オウルズコンサルティンググループ",
+    "url": "https://www.owls-cg.com/report/2026/07/22/5235/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "中国依存を崩す切り札になるか、米国が本腰を入れるレアアース「都市鉱山」と日本企業の商機（2026年5月 JBpress掲載）",
+    "url": "https://www.owls-cg.com/report/2026/07/22/5235/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2. 日本企業の商機は「都市鉱山」を供給網に変えること",
+    "url": "https://www.owls-cg.com/report/2026/07/22/5235/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "米紙ウォール・ストリート・ジャーナルは、カナダ発の新興企業Cyclic Materials社がアリゾナ州メサに立ち上げるレアアースリサイクル施設の動きを紹介している（2026年1月27日「電子ごみリサイクル、中国レアアース支配を崩せるか」）",
+    "url": "https://www.owls-cg.com/report/2026/07/22/5235/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2026年1月には7500万ドルのシリーズC資金調達を完了した",
+    "url": "https://www.owls-cg.com/report/2026/07/22/5235/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "農業関連自動車関連インフラ関連工場の自動化",
+    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "中国はレアメタル(希少金属)の輸出規制が相次いて強化されている状態で産業界からも調達懸念として話題となっている",
+    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "中国、外国企業の鉱山開発禁止、独資での精錬・分離事業不許可に",
+    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "双日商事は、日本政府機構である JOGMECと共同で 2.5億ドルを豪州のレアアースメーカー・ライナスに出資",
+    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "泰和電気工業はレアメタル集荷量増加に伴い群馬工場の倉庫を2倍にして対応し、ニッケル、コバルトなどのレアメタルの集荷量増に対応する",
+    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "3.5億円を投じて電子機器を1時間に約1トン処理できる破砕・選別ラインを導入",
+    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "物質・材料研究機構は磁石メーカーなどと共同で、高特性磁石を研究開発する産学連携プラットフォーム(磁石MOP)を2022年に発足させる",
+    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "デンソーは、鉄とニッケルのみで構成しレアアース（希土類）が不要な磁石を5～10年内に実用化する方針を示し、小型モーターでの採用を目指し、将来は電動車用モーター向けの実用化を視野に入れる",
+    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "少ないレアメタルで同等の性能を発揮する技術開発が急がれており、経済産業省は民間企業への研究助成を通じて、省資源化を推進している",
+    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "特にコバルトやリチウムは、コンゴ民主共和国や中国に産出が偏在しており、供給リスクが高いため、民間備蓄の重要性が増しており、企業による自主的な備蓄も推進され、供給リスクの軽減に寄与している",
+    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "レアメタルは市場規模が小さく、価格変動が大きいため、民間企業にとって備蓄コストが課題となっている",
+    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "2008年頃のレアメタルの価格高騰や2010年の中国によるレアアース輸出制限のような事例を受け、企業は備蓄戦略を慎重に検討している",
+    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "日本企業は、オーストラリア、ザンビア、コンゴ民主共和国などでの鉱山権益取得を進めている",
+    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "企業や消費者の意識向上も重要である",
+    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "世界のプリント配線板メーカーTop50",
+    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "実証プラント（岡山県）での検証とともに、正極材メーカーへのサンプル供給を通じ性能評価を進めている",
+    "url": "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "各社がレアメタルのリサイクルを強化しているのは、地政学リスクの高まりを背景に、調達先の多角化を急ぐ必要が出てきたためだ",
+    "url": "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "政府は地政学リスクを最小化するため、使用済みLIBからのレアメタルのリサイクルが必要だとして、民間企業の技術開発を支援する",
+    "url": "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください",
+    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "国内リサイクルを進め、日本企業のサプライチェーン（供給網）上のリスクを軽減する",
+    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "関連企業・業界",
+    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "キャリア採用の応募を受け付けています",
+    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "バーティカルAI企業、起業で勝機",
+    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "日経の企業内研修",
+    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "本社採用案内",
+    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "慮設計の導入促進",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "レアアース等利用産業等設備導入事業",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "廃超硬工具からのﾀﾝｸﾞｽﾃﾝﾘｻｲｸﾙ設備導入【鉱種：W】",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "廃小型家電等からのﾀﾝﾀﾙﾘｻｲｸﾙ設備導入【鉱種：Ta】",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "ﾘｻｲｸﾙ設備導入【鉱種：Mn,Co,Ni,Li】",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "レアメタル等の含有量に関する情報は、企業秘密に属するものもあり、関係者間で十分に共有されておらず、そのまま廃棄さ",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "ユーザー メーカー・小売店等",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "ユーザー 工具メーカー",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "○リサイクルを重点的に行うべき鉱種については、一部の自動車メーカーで自主的にニッケル水素電池や駆動用",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "パソコン製造メーカーにより回収・リサイクル",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "（製品と一体となった排出の場合）ＰＣ ：３Ｒ法に基づくメーカー回収",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "○各スキームにおける回収量：ＪＢＲＣ（１５１トン）、ＰＣメーカー（５３６トン）、ＭＲＮ（１９８トン）",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "小売店、メーカー等",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "ＪＢＲＣ、ＰＣメーカー、ＭＲＮ",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "工具メーカー",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "デジタル化・AI導入補助金",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "顧客管理システム",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "VOC（顧客の声）分析",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "Web受注システム",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "パソコン導入・運用支援",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "ネットワーク導入・運用支援",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "サーバー導入・運用支援",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "中小企業応援サイト",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "企業情報 — リコーおよびリコーグループ",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "企業情報 — リコージャパン (国内販売会社)",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "企業情報は「リコーグループ企業・IRサイト」へ遷移します",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "導入事例と成果",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "サプライチェーンの強化と安定供給が企業の競争力を左右する現代において、レアメタルの回収や再生といった循環利用の仕組みが重要視されています",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "本記事では、製造業におけるレアメタルリサイクルの最新動向や効率化手法、導入事例を紹介し、環境課題や脱炭素社会の実現にどのように貢献できるかを解説します",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "製造業は、製品の使用・廃棄段階での回収ルートを整備し、レアメタルの安定調達に貢献することが可能です",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "※3 総合環境企業ミヤマ株式会社. \"再資源化（リサイクル）\".",
+    "url": "https://tenbou.nies.go.jp/science/description/detail.php?id=62",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "また、一般社団法人JBRC（Japan Portable Rechargeable Battery Recycling Center）は、小型充電式電池のメーカーとそれを利用する企業などが共同で設立した団体で、使用済みとなったニカド電池、ニッケル水素電池、リチウムイオン電池などの回収を行っています",
+    "url": "https://tenbou.nies.go.jp/science/description/detail.php?id=62",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "この使用済みターゲット材は、ターゲット材メーカーやリサイクルメーカーへ戻され、酸溶解→中和→置換析出→溶解・鋳造→電解精製という順で処理されて、インジウムの二次地金が生産されます",
+    "url": "https://tenbou.nies.go.jp/science/description/detail.php?id=62",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "採掘だけに依存した調達には限界があり、都市に蓄積された資源を活用する視点が不可欠です",
+    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "企業による技術開発投資も活発で、回収効率やコストの改善が進んでいます",
+    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   }
+  ],
   "政治（法・予算・規制）": [
+   {
+    "quote": "2026アジア国際ブラックマス・リサイクル技術会議：市場編② 規制と現実のずれ",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "アーカイブ：第3回CMSS リン編〜経済安全保障から、半導体・電池・資源循環まで 〜",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "多くの場合、環境規制や社会的受容性といった「環境制約」がボトルネックになります",
+    "url": "https://www.jeri.or.jp/survey/202606-07_09/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "たとえばオーストラリアで採掘しても、環境規制の厳しさから別の国で処理（いわゆるロンダリング）を挟む形でサプライチェーンが組まれている実例もあります",
+    "url": "https://www.jeri.or.jp/survey/202606-07_09/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "基礎研究としては有意義でも、資源セキュリティや経済安全保障に資するアクションにはなりにくいというのが私の見解です",
+    "url": "https://www.jeri.or.jp/survey/202606-07_09/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本政府は、中国に大きく依存している現状を踏まえ、供給源の多様化、国内リサイクル能力の向上、戦略備蓄の強化などを積極的に進めています",
+    "url": "https://www.dreamnews.jp/press/0000332942",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "政府は2050年までのカーボンニュートラル達成とグリーントランスフォーメーション（GX）の推進を目指しており、リサイクルと技術革新による国内サプライチェーン構築を後押ししています",
+    "url": "https://www.dreamnews.jp/press/0000332942",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "サプライチェーンの強靭化 - 非中国系供給源の確保と重要鉱物の備蓄を促進する政府施策",
+    "url": "https://www.dreamnews.jp/press/0000332942",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "政府の「重要鉱物戦略」では、国内リサイクル、海外連携、研究資金支援を通じて、安定的なレアアース供給の確保を目指しています",
+    "url": "https://www.dreamnews.jp/press/0000332942",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本のジェネリック医薬品市場：政府による医薬品供給安定化改革、国内API製造、需要の拡大が新たなビジネス機会を創出",
+    "url": "https://www.dreamnews.jp/press/0000332942",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "政府は「危機管理投資」、「成長投資」の戦略分野として、以下の17分野を選定しました",
+    "url": "https://go.sbisec.co.jp/media/report/dom_em_weekly/dom_em_weekly_251210.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2026年から日本政府は本格的な調査に乗り出す計画で、1月には試験掘削が予定されています（各種報道ベース）",
+    "url": "https://go.sbisec.co.jp/media/report/dom_em_weekly/dom_em_weekly_251210.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "・取引所または日証金、当社による信用規制・注意喚起銘柄を除外",
+    "url": "https://go.sbisec.co.jp/media/report/dom_em_weekly/dom_em_weekly_251210.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "南鳥島のレアアース泥が商業化された場合、政府が民間企業に精錬参画を要請する可能性があります",
+    "url": "https://go.sbisec.co.jp/media/report/dom_em_weekly/dom_em_weekly_251210.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "非資源国の日本にとって、資源循環によるサプライチェーン（供給網）強靱化は、経済安全保障上の重要課題となる",
     "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
@@ -3322,851 +4546,69 @@
     "first_seen": "2026-11-04"
    }
   ],
-  "SNS・note（LinkedIn・検索結果の抜粋）": [
+  "検索結果の抜粋": [
    {
-    "quote": "レアメタルリサイクル 市場規模は、2026年から2033年までの ... レアメタルリサイクル 市場規模は、2026年から2033年までの ... LinkedIn https://jp.linkedin.com > pulse > レアメタルリサイクル市場...",
+    "quote": "使用済小型家電からの レアメタルリサイクル について - 環境省 — 使用済小型家電からの レアメタルリサイクル について - 環境省 環境省 PDF https://www.env.go.jp > council > former2013 > ref04",
+    "url": "https://www.env.go.jp/council/former2013/03haiki/y030-47/ref04.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "レアメタルリサイクル 市場規模は、 2026 年から2033年までの ... — レアメタルリサイクル 市場規模は、 2026 年から2033年までの ... LinkedIn https://jp.linkedin.com > pulse > レアメタルリサイクル市場...",
+    "url": "https://jp.linkedin.com/pulse/%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%81%AF2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E9%96%93%E3%81%ABcagr133%E3%81%A7%E5%AE%89%E5%AE%9A%E3%81%97%E3%81%9F%E6%88%90%E9%95%B7%E3%82%92%E9%81%82%E3%81%92%E3%81%A6%E3%81%8A%E3%82%8A%E5%B8%82%E5%A0%B4%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86-7493500947101380608-tk2xe",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "資料3 レアメタルリサイクル の現状 1． レアメタル ... — 資料3 レアメタルリサイクル の現状 1． レアメタル ... 環境省 PDF https://www.env.go.jp > content",
+    "url": "https://www.env.go.jp/content/900535625.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "米国が本腰を入れるレアアース「都市鉱山」と 日本 企業の商機 ... — 米国が本腰を入れるレアアース「都市鉱山」と 日本 企業の商機 ... オウルズコンサルティンググループ https://www.owls-cg.com > report > 2026/07/22",
+    "url": "https://www.owls-cg.com/report/2026/07/22/5235/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "レアメタルリサイクル市場規模 は、 2026 年から2033年までの ... — レアメタルリサイクル市場規模 は、 2026 年から2033年までの ... LinkedIn https://jp.linkedin.com > pulse > レアメタルリサイクル市場...",
     "url": "https://jp.linkedin.com/pulse/%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%81%AF2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E9%96%93%E3%81%ABcagr133%E3%81%A7%E5%AE%89%E5%AE%9A%E3%81%97%E3%81%9F%E6%88%90%E9%95%B7%E3%82%92%E9%81%82%E3%81%92%E3%81%A6%E3%81%8A%E3%82%8A%E5%B8%82%E5%A0%B4%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86-7493500947101380608-tk2xe",
     "pass": 3,
     "first_seen": "2026-11-04"
    }
   ],
-  "顧客（金を払う側）": [
-   {
-    "quote": "次の太陽電池ペロブスカイトで覇権を握る国は？ 独自技術の日本か、量産で先行する中国か",
-    "url": "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "実証プラント（岡山県）での検証とともに、正極材メーカーへのサンプル供給を通じ性能評価を進めている",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "各社がレアメタルのリサイクルを強化しているのは、地政学リスクの高まりを背景に、調達先の多角化を急ぐ必要が出てきたためだ",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "政府は地政学リスクを最小化するため、使用済みLIBからのレアメタルのリサイクルが必要だとして、民間企業の技術開発を支援する",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "タンタル 海外取引先企業が豪州鉱山の再開を検討中",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": " 我が国企業の高い国際競争力を維持・強化",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "・コアなレアアース技術を有する企業の国内立地を支援 （新規更新投資を支援し企業・技術の海外への流出防止）",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": " レアアース等、希尐資源を回収するリサイクル設備を導入",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "設備導入支援（補正予算） 使用量５０％削減達成",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "り一層厳しくなってきており、企業は在庫で生産を維持",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "FCC触媒は、補正予算による、代替材料の開発に成功したものの、量産化へはまだ時間がかかるため、引き続き中国からのランタンの輸入が必要",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "価格高騰と中国内外価格差のため中国メーカーが市場を伸ばしている",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": " 中国政府・企業が供給を絞っているジスプロシウムを含む 、電動パワーステアリングやオルタネーター等の車載モーター ・",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": " 実証・評価を終了した事業の量産化、分離精製プラントの国内立地等のための設備投資を支援",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "○レアアース・レアメタルの前倒し調達を実現するために、三井住友フィナンシャルグループがレア",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "アース・レアメタルの調達資金と所有機能を提供",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": " 企業がレアアース ・レアメタルを消費するまでの間 、日本国内で三井住友フィナンシャルグループが企業のためにレアアー",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "企業がレアアース・レアメタルを消費するまで資金負担無し",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "（参考３）平成２３年度以降の国内レアアース・レアメタルユーザー企業対策",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "生各国で重要鉱物及びリサイクル資源の輸出管理強化、 国内資源確保、 グローバル企業の再生材利用が進む中、 我が国で",
-    "url": "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "eEU域外への廃電子機器等の輸出規制を強化 (2024年施行) 質・量・コストの面で安定的に調達できるサプライチェーンが",
-    "url": "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "@レアメタルのリサイクルを実施する企業へ金融支援を措置",
-    "url": "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "2024年に国策企業の中国資源循環集団(資本金約2千億円)を設立",
-    "url": "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "・企業の情報開示スキームである「グローバル循環プロトコル (GCP) 1.0」の企業現場や金",
-    "url": "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "融機関での活用、企業の意見を踏まえたバージョンアップを主導、国際標準化の取組",
-    "url": "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "設備投資 ラップを追加的に る技術開発、設備投資 eee eae",
-    "url": "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これらの取り組みは、廃棄物削減だけでなく、企業のコスト競争力向上にもつながっています",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "製造業にとっては、必要な原材料を国内で調達できる機会が広がり、同時に廃棄物削減や環境負荷低減にも貢献できます",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "易解体設計の推進については、静脈企業側のニーズと動脈企業側の設計と",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "の調整の円滑化のために、例えば国が主導して動脈企業と静脈企業の連携を",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "深めるための場を設けるなどして、動脈企業と静脈企業の意思疎通の円滑化",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "超硬工具メーカーが中心となって使用済超硬工具の回収に取り組んでいる",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "切な分別やメーカーへの引き渡しを推進すべきである",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "え、自動車メーカー等においては、使用済リチウムイオン電池等の回収を実",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "報提供するほか、資源循環実証事業の中に参加メーカーとリサイクル事業者と",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "するため、自動車メーカーと解体業者との間でレアメタル含有情報の共有を",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "に係る情報を自動車メーカーから解体業者に対して提供していく等の取組が",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "効率的なリサイクルを行うため、駆動用電池メーカーと 製錬業者との間で、",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "効率的な分別に資するため、メーカーから中間処理業者に対する含有部品の",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "しつつ、メーカーとリサイクル業者との間で含有有無情報を共有していくべ",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "具体的には、 グループ内企業間（メーカーとリサイクルプラント",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "間）でネオジム磁石の含有有無情報を共有するとともに、メーカーと、リサ",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ー側と摺り合わせることによる易解体設計の推進や、メーカーからリサイクル",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "このような危機的状況を前に、リサイクル技術の導入と普及、そして新たな技術や代替品の研究が急がれているのが現状です",
-    "url": "https://sanwamekki.com/info/column/column_peeling/raremetal-recycling/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "勝てる起業家は？素直だけど執念深く型破り、バーティカルAI企業に勝機",
-    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "○主な回収フロー：主に自動車メーカー等の製造事業者から排出され、超硬工具メーカー及び回収事業者を",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "通じて、製精錬事業者や特殊鋼メーカーにおいてリサイクル",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "○国内超硬工具メーカーへの還流量：９５７トン（年間排出量に対する比率２９％）",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "○廃超硬工具のリサイクル技術はある程度あり、低コスト・省エネ型の新プロセスの導入が進められている",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "原料として国内超硬工具メーカーによりリサイクル",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "また、企業の社会的責任（CSR）や環境・社会・ガバナンス（ESG）投資への対応が重視される中、レアメタルリサイクルへの取り組みは企業ブランドの評価にも直結します",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "今後、グリーンサプライチェーンの重要性が高まるにつれて、投資家や顧客は資源の出所や再利用状況を厳しくチェックするようになります",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "製造業がリサイクルを積極的に導入し、安定供給と環境配慮を両立するモデルを示すことは、市場での差別化のポイントとなります",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "近年は人工知能（AI）や自動制御システムを活用し、薬品投入量や温度管理などの工程をリアルタイムで最適化する仕組みが導入されています",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "また、研究機関が開発した高効率溶媒抽出技術を企業が共同利用する動きも進んでいます",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "レアメタルを含むスクラップを短時間で選別できる高精度センサーなども導入されており、新規設備の導入コストを抑えつつ精製工程の自動化が進んでいます",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "特に製造業では、製品設計段階から回収しやすい構造にする工夫や、納入業者・小売業との連携による回収ルートの構築が安定供給の基盤となります",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "このため、家庭や企業が不要となった製品を迅速に回収するシステムの整備と、情報提供の充実が製造業のリサイクル強化に直結します",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "国内企業の事例として、パナソニック エナジー株式会社は住友金属鉱山株式会社と共同で、リチウムイオン電池のニッケルを再利用するプロジェクトを2025年3月31日から本格始動します（参照*5）",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "同社の国内工場で発生した電池廃材からニッケルを回収し、住友金属鉱山の製錬設備で硫酸ニッケルに転換、再度正極材として電池に循環させる計画です",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "国内では自治体と企業が連携した回収体制が整備され、電子機器回収や資源循環の取り組みが拡大しています",
-    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "企業にとっては原材料コストの抑制につながる可能性があります",
-    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "価格変動の影響を受けやすいレアメタルに対して、リサイクル資源の活用は調達リスクの低減に寄与します",
-    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "リサイクルを進めるには、消費者や企業が不要製品を適切に回収へ回す仕組みが不可欠です",
-    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "自治体や企業による回収拠点の拡充、物流の整備、分別システムの高度化が課題となっています",
-    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "補助金や税制優遇などの制度設計により、企業と消費者の参加を促進することが有効です",
-    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AIとIoTを活用した識別技術により、使用済み製品の種類や含有金属を自動判別し、適切な処理工程へ振り分ける仕組みが導入されています",
-    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "企業、自治体、リサイクル事業者をつなぐプラットフォームにより、回収情報や資源情報の共有が進みます",
-    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "製造業にとっては調達リスクの低減と競争力維持に直結し、社会全体では資源循環の実現に寄与します",
-    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "リサイクル実施企業 ｜ レアメタルリサイクル／産業環境管理協会／資源・リサイクル促進センター",
-    "url": "https://www.cjc.or.jp/raremetal/company-list",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "企業名や事業内容をクリックすると該当ページへ移動します",
-    "url": "https://www.cjc.or.jp/raremetal/company-list",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "リサイクル原料として製品製造メーカーに向けて出荷しています",
-    "url": "https://www.fuji-material.co.jp/service.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "具体的には、米国でリエレメント向けの原料調達、委託精製、および同社製品のオフテイク契約（引き取り契約）を引き受けることで三菱マテリアルが北米における資源循環型サプライチェーンに参画する",
-    "url": "https://www.jetro.go.jp/biznews/2026/04/402fd0ed8c1589ef.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "同社は米国と中国との通商を巡る緊張感が高まる中、2025年4月21日に米国でのレアアース・レアメタル需要急増に対応するため、インディアナ州ノーブルズビル工場の操業設備を拡張すると発表しており、今回の三菱マテリアルとの提携は同社の米国での国内事業を強化・拡大し、グローバル化に向けた一連の取り組みに続くものとなっている",
-    "url": "https://www.jetro.go.jp/biznews/2026/04/402fd0ed8c1589ef.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "中国依存を崩す切り札になるか、米国が本腰を入れるレアアース「都市鉱山」と日本企業の商機（2026年5月 JBpress掲載）｜レポート｜オウルズコンサルティンググループ",
-    "url": "https://www.owls-cg.com/report/2026/07/22/5235/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "中国依存を崩す切り札になるか、米国が本腰を入れるレアアース「都市鉱山」と日本企業の商機（2026年5月 JBpress掲載）",
-    "url": "https://www.owls-cg.com/report/2026/07/22/5235/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2. 日本企業の商機は「都市鉱山」を供給網に変えること",
-    "url": "https://www.owls-cg.com/report/2026/07/22/5235/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "米紙ウォール・ストリート・ジャーナルは、カナダ発の新興企業Cyclic Materials社がアリゾナ州メサに立ち上げるレアアースリサイクル施設の動きを紹介している（2026年1月27日「電子ごみリサイクル、中国レアアース支配を崩せるか」）",
-    "url": "https://www.owls-cg.com/report/2026/07/22/5235/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2026年1月には7500万ドルのシリーズC資金調達を完了した",
-    "url": "https://www.owls-cg.com/report/2026/07/22/5235/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "農業関連自動車関連インフラ関連工場の自動化",
-    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "中国はレアメタル(希少金属)の輸出規制が相次いて強化されている状態で産業界からも調達懸念として話題となっている",
-    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "中国、外国企業の鉱山開発禁止、独資での精錬・分離事業不許可に",
-    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "双日商事は、日本政府機構である JOGMECと共同で 2.5億ドルを豪州のレアアースメーカー・ライナスに出資",
-    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "泰和電気工業はレアメタル集荷量増加に伴い群馬工場の倉庫を2倍にして対応し、ニッケル、コバルトなどのレアメタルの集荷量増に対応する",
-    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "3.5億円を投じて電子機器を1時間に約1トン処理できる破砕・選別ラインを導入",
-    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "物質・材料研究機構は磁石メーカーなどと共同で、高特性磁石を研究開発する産学連携プラットフォーム(磁石MOP)を2022年に発足させる",
-    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "デンソーは、鉄とニッケルのみで構成しレアアース（希土類）が不要な磁石を5～10年内に実用化する方針を示し、小型モーターでの採用を目指し、将来は電動車用モーター向けの実用化を視野に入れる",
-    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "少ないレアメタルで同等の性能を発揮する技術開発が急がれており、経済産業省は民間企業への研究助成を通じて、省資源化を推進している",
-    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "特にコバルトやリチウムは、コンゴ民主共和国や中国に産出が偏在しており、供給リスクが高いため、民間備蓄の重要性が増しており、企業による自主的な備蓄も推進され、供給リスクの軽減に寄与している",
-    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "レアメタルは市場規模が小さく、価格変動が大きいため、民間企業にとって備蓄コストが課題となっている",
-    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "2008年頃のレアメタルの価格高騰や2010年の中国によるレアアース輸出制限のような事例を受け、企業は備蓄戦略を慎重に検討している",
-    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "日本企業は、オーストラリア、ザンビア、コンゴ民主共和国などでの鉱山権益取得を進めている",
-    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "企業や消費者の意識向上も重要である",
-    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "世界のプリント配線板メーカーTop50",
-    "url": "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "実証プラント（岡山県）での検証とともに、正極材メーカーへのサンプル供給を通じ性能評価を進めている",
-    "url": "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "各社がレアメタルのリサイクルを強化しているのは、地政学リスクの高まりを背景に、調達先の多角化を急ぐ必要が出てきたためだ",
-    "url": "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "政府は地政学リスクを最小化するため、使用済みLIBからのレアメタルのリサイクルが必要だとして、民間企業の技術開発を支援する",
-    "url": "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください",
-    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "国内リサイクルを進め、日本企業のサプライチェーン（供給網）上のリスクを軽減する",
-    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "関連企業・業界",
-    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "キャリア採用の応募を受け付けています",
-    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "バーティカルAI企業、起業で勝機",
-    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "日経の企業内研修",
-    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "本社採用案内",
-    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "慮設計の導入促進",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "レアアース等利用産業等設備導入事業",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "廃超硬工具からのﾀﾝｸﾞｽﾃﾝﾘｻｲｸﾙ設備導入【鉱種：W】",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "廃小型家電等からのﾀﾝﾀﾙﾘｻｲｸﾙ設備導入【鉱種：Ta】",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "ﾘｻｲｸﾙ設備導入【鉱種：Mn,Co,Ni,Li】",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "レアメタル等の含有量に関する情報は、企業秘密に属するものもあり、関係者間で十分に共有されておらず、そのまま廃棄さ",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "ユーザー メーカー・小売店等",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "ユーザー 工具メーカー",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "○リサイクルを重点的に行うべき鉱種については、一部の自動車メーカーで自主的にニッケル水素電池や駆動用",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "パソコン製造メーカーにより回収・リサイクル",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "（製品と一体となった排出の場合）ＰＣ ：３Ｒ法に基づくメーカー回収",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "○各スキームにおける回収量：ＪＢＲＣ（１５１トン）、ＰＣメーカー（５３６トン）、ＭＲＮ（１９８トン）",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "小売店、メーカー等",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "ＪＢＲＣ、ＰＣメーカー、ＭＲＮ",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "工具メーカー",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "デジタル化・AI導入補助金",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "顧客管理システム",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "VOC（顧客の声）分析",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "Web受注システム",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "パソコン導入・運用支援",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "ネットワーク導入・運用支援",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "サーバー導入・運用支援",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "中小企業応援サイト",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "企業情報 — リコーおよびリコーグループ",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "企業情報 — リコージャパン (国内販売会社)",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "企業情報は「リコーグループ企業・IRサイト」へ遷移します",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "導入事例と成果",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "サプライチェーンの強化と安定供給が企業の競争力を左右する現代において、レアメタルの回収や再生といった循環利用の仕組みが重要視されています",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "本記事では、製造業におけるレアメタルリサイクルの最新動向や効率化手法、導入事例を紹介し、環境課題や脱炭素社会の実現にどのように貢献できるかを解説します",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "製造業は、製品の使用・廃棄段階での回収ルートを整備し、レアメタルの安定調達に貢献することが可能です",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "※3 総合環境企業ミヤマ株式会社. \"再資源化（リサイクル）\".",
-    "url": "https://tenbou.nies.go.jp/science/description/detail.php?id=62",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "また、一般社団法人JBRC（Japan Portable Rechargeable Battery Recycling Center）は、小型充電式電池のメーカーとそれを利用する企業などが共同で設立した団体で、使用済みとなったニカド電池、ニッケル水素電池、リチウムイオン電池などの回収を行っています",
-    "url": "https://tenbou.nies.go.jp/science/description/detail.php?id=62",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "この使用済みターゲット材は、ターゲット材メーカーやリサイクルメーカーへ戻され、酸溶解→中和→置換析出→溶解・鋳造→電解精製という順で処理されて、インジウムの二次地金が生産されます",
-    "url": "https://tenbou.nies.go.jp/science/description/detail.php?id=62",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "採掘だけに依存した調達には限界があり、都市に蓄積された資源を活用する視点が不可欠です",
-    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "企業による技術開発投資も活発で、回収効率やコストの改善が進んでいます",
-    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   }
-  ],
   "顧客の顧客（発注元が求めること）": [
+   {
+    "quote": "⚫ 最終顧客の要求機能の高度化により、軽量・高耐熱・高周波特性・加工性といった複数の性能を両立できる",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "⚫ 欧州を中心とした素材製造プロセスの脱炭素化により、高機能性に加えて低炭素な部素材を求めるように需要家の嗜好が変化",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "・各国も脱炭素化に向けた技術開発や投資を進める中、日本でも低炭素金属部素材の供給体制を",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "・各国も脱炭素化に向けた技術開発や投資を推進している中、日本でもグリーン鉄の供給体",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "鉄系金属、非鉄金属、貴金属、白金族元素、レアメタル、電池金属など多様な資源を対象としており、単なる廃棄物処理ではなく、希少資源の安定確保や脱炭素社会実現を支える重要な産業基盤として位置付けられている",
+    "url": "https://www.atpress.ne.jp/news/1207796",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "日本の地理情報システム（GIS）市場：AI、デジタルツイン、スマートシティへの投資が世界のサプライヤーに大きな事業機会を創出",
     "url": "https://www.dreamnews.jp/press/0000332942",
@@ -4754,40 +5196,6 @@
     "url": "https://ir.mmc.co.jp/ja/sustainability/social/supply_chain.html",
     "pass": 3,
     "first_seen": "2026-11-04"
-   }
-  ],
-  "SNS・note（X・検索結果の抜粋）": [
-   {
-    "quote": "テレ東BIZ on X: \" レアメタル を“都市鉱山”から自動発掘 ... テレ東BIZ on X: \" レアメタル を“都市鉱山”から自動発掘 ... X https://x.com > @txbiz_ondemand",
-    "url": "https://x.com/txbiz_ondemand/status/2012736707972718723",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "橘 龍馬 on X: \"  ”都市鉱山”関連銘柄   貴金属回収×Eスクラップ ... 橘 龍馬 on X: \"  ”都市鉱山”関連銘柄   貴金属回収×Eスクラップ ... X https://x.com > @t_ryoma1985",
-    "url": "https://x.com/t_ryoma1985/status/1998664755880599803",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   }
-  ],
-  "痛み・損（深さの印）": [
-   {
-    "quote": "日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注",
-    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "事業に関して、一部企業は撤退や減産を発表",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/019_02_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "安定した調達は操業の安定化と機会損失の減少につながるため、公平・公正な取引、腐敗防止、法令遵守、人権等に配慮し、取引先と社会や環境への負の影響を予防・軽減する協力関係の構築を目指しています",
-    "url": "https://ir.mmc.co.jp/ja/sustainability/social/supply_chain.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
    }
   ],
   "技術（新しい技術・実証）": [
@@ -5632,14 +6040,6 @@
     "first_seen": "2026-11-04"
    }
   ],
-  "SNS・note（note・検索結果の抜粋）": [
-   {
-    "quote": "なぜレアアースの リサイクル は難しいのか ―「都市鉱山」が ... なぜレアアースの リサイクル は難しいのか ―「都市鉱山」が ... note https://note.com > 科学・テクノロジー > 金属・鉱学",
-    "url": "https://note.com/science_totoron/n/n131d4e93bb8f",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "自社の競合（商社・代理店・仲介）": [
    {
     "quote": "アジア•ヨーロッパなどの製錬所、商社、エンドユーザーなどと多数の実績があるので、幅広いニーズにお応えできます",
@@ -5875,6 +6275,28 @@
     "pass": 3,
     "first_seen": "2026-11-04"
    }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "テレ東BIZ on X: \" レアメタル を“都市鉱山”から自動発掘 ... テレ東BIZ on X: \" レアメタル を“都市鉱山”から自動発掘 ... X https://x.com > @txbiz_ondemand",
+    "url": "https://x.com/txbiz_ondemand/status/2012736707972718723",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "橘 龍馬 on X: \"  ”都市鉱山”関連銘柄   貴金属回収×Eスクラップ ... 橘 龍馬 on X: \"  ”都市鉱山”関連銘柄   貴金属回収×Eスクラップ ... X https://x.com > @t_ryoma1985",
+    "url": "https://x.com/t_ryoma1985/status/1998664755880599803",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "なぜレアアースの リサイクル は難しいのか ―「都市鉱山」が ... なぜレアアースの リサイクル は難しいのか ―「都市鉱山」が ... note https://note.com > 科学・テクノロジー > 金属・鉱学",
+    "url": "https://note.com/science_totoron/n/n131d4e93bb8f",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
   ]
  },
  "figures": {},
@@ -5901,24 +6323,24 @@
     "method": "http"
    },
    {
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
+    "url": "https://tenbou.nies.go.jp/science/description/detail.php?id=62",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://newsdig.tbs.co.jp/articles/-/2683782",
+    "url": "https://www.shigenpla.com/post/%E3%80%90%E3%81%AA%E3%81%94%E3%82%84%E3%83%A9%E3%83%9C%E3%81%A0%E3%82%88%E3%82%8A%E3%80%91%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%81%AE%E7%8F%BE%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E8%80%83%E3%81%88%E3%82%8B",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ns-tool.com/ja/for_crafting_future/category/sub_category/1005.html",
+    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.asahi.com/articles/ASV91243ZV91ULFA03PM.html",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
     "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
@@ -5931,12 +6353,12 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
+    "url": "https://www.nikkei.com/article/DGXZQOUA237L80T21C25A2000000/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nikkei.com/article/DGXZQOUA237L80T21C25A2000000/",
+    "url": "https://note.com/iceman_23/n/nfea3a09d5355",
     "status": "ok",
     "method": "http"
    },
@@ -5946,29 +6368,19 @@
     "method": "http"
    },
    {
-    "url": "https://www.iru-miru.com/article/78327",
+    "url": "https://www.iru-miru.com/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://project.nikkeibp.co.jp/ESG/forecast/atcl/news/042400148/",
-    "status": "ok",
+    "url": "https://gijutu.co.jp/doc/s_611421.htm",
+    "status": "network_error:ConnectTimeout",
     "method": "http"
    },
    {
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "url": "https://www.jeri.or.jp/survey/202606-07_09/",
     "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.env.go.jp/content/900535625.pdf",
-    "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
     "url": "https://www.nikkei.com/article/DGXZQOUA1857S0Y4A710C2000000/",
@@ -5976,12 +6388,22 @@
     "method": "http"
    },
    {
-    "url": "https://tenbou.nies.go.jp/science/description/detail.php?id=62",
+    "url": "https://www.asahi.com/articles/ASV91243ZV91ULFA03PM.html",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
-    "url": "https://www.cjc.or.jp/raremetal/advanced-business-model",
+    "url": "https://www.dreamnews.jp/press/0000332942",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/kokusaisigensenryaku_03.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/0602_co/",
     "status": "ok",
     "method": "http"
    },
@@ -5991,12 +6413,12 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.nikkei.com/article/DGXZQOUC152GV0V10C26A5000000/",
+    "url": "https://www.townmining.co.jp/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.alconix.com/media/owned/2026/01/13/AMJ.html",
+    "url": "https://www.nikkei.com/article/DGXZQOUC152GV0V10C26A5000000/",
     "status": "ok",
     "method": "http"
    },
@@ -6022,11 +6444,6 @@
    },
    {
     "url": "https://www.jetro.go.jp/biz/areareports/2026/729269e9b406c29c.html",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.iru-miru.com/article/68669",
     "status": "ok",
     "method": "http"
    },
@@ -6036,7 +6453,17 @@
     "method": "http"
    },
    {
-    "url": "https://www.dreamnews.jp/press/0000332942",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.pwc.com/jp/ja/knowledge/column/geopolitical-risk-column/vol41.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.verifiedmarketreports.com/ja/product/rare-metals-recycling-market/",
     "status": "ok",
     "method": "http"
    },
@@ -6046,19 +6473,14 @@
     "method": ""
    },
    {
-    "url": "https://www.verifiedmarketreports.com/ja/product/rare-metals-recycling-market/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://newscast.jp/news/8926979",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://service.xenobrain.jp/forecastresults/market-size/non-ferrous-metal-scrap-recycling",
+    "url": "https://www.atpress.ne.jp/news/1207796",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
     "url": "https://www.mitsui-kinzoku.com/csr/supplychain/",
@@ -6081,32 +6503,27 @@
     "method": "http"
    },
    {
-    "url": "https://www.japanmetaldaily.com/articles/-/251774",
+    "url": "https://www.japanmetal.com/news-h20251226147065.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.gyoukaku.go.jp/review/aki/R07/img/3_3_1_kikin.pdf",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/mining/pdf/003_03_00.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.env.go.jp/earth/42024_00005.html",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://www.iru-miru.com/article/79895",
+    "url": "https://www.jwrf.or.jp/20fb0a14be939c3a9d69e31e26eb34dba46b2066.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
     "url": "https://www.isz.co.jp/circular/column/1683/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.dowa-ecoj.jp/ce/2026/20260603.html",
     "status": "ok",
     "method": "http"
    },
@@ -6116,24 +6533,29 @@
     "method": "http"
    },
    {
+    "url": "https://www.dowa-ecoj.jp/ce/2026/20260603.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://www.dinsgr.co.jp/resolution/environmental/attention/113/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nikkei.com/article/DGXZQOUF226EO0S5A920C2000000/",
+    "url": "https://www.envipro.jp/news/topics/news-5163/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.tv-tokyo.co.jp/plus/business/entry/202601/18350.html",
+    "url": "https://adv.tokyo-np.co.jp/prtimes/article155603/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.env.go.jp/content/900470221.pdf",
+    "url": "https://thai.emidas.com/ja/ryohshin/machine/6010",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
     "url": "https://www.iru-miru.com/article/83112",
@@ -6141,8 +6563,8 @@
     "method": "http"
    },
    {
-    "url": "https://gijutu.co.jp/doc/s_611421.htm",
-    "status": "network_error:ConnectTimeout",
+    "url": "https://hd.dowa.co.jp/ja/news/news20260910.html",
+    "status": "ok",
     "method": "http"
    },
    {
@@ -6151,17 +6573,22 @@
     "method": "http"
    },
    {
-    "url": "https://www.pv-recycle.com/2021/05/18/demonstration-project-for-early-commercialisation-of-decarbonised-metal-recycling-system-in-2020/",
+    "url": "https://txbiz.tv-tokyo.co.jp/breakthrough/vod/post_332922",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ir.mmc.co.jp/ja/sustainability/environment/resource.html",
+    "url": "https://www.mmij.or.jp/events/25913.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://en.hamaya-corp.co.jp/facilities/",
+    "url": "https://service.matsuda-sangyo.co.jp/en/preciousmetalbusiness/metalrefine/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202210/202210_10_en.html",
     "status": "ok",
     "method": "http"
    },
@@ -6171,12 +6598,7 @@
     "method": "http"
    },
    {
-    "url": "https://nakatsuji-limited.com/en/company/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://hd.dowa.co.jp/en/csr/environment/resource-circulation.html",
+    "url": "https://www.jx-nmm.com/english/company/industry/metal-recycling/",
     "status": "ok",
     "method": "http"
    },
@@ -6194,6 +6616,11 @@
     "url": "https://jp.linkedin.com/pulse/%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%81%AF2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E9%96%93%E3%81%ABcagr133%E3%81%A7%E5%AE%89%E5%AE%9A%E3%81%97%E3%81%9F%E6%88%90%E9%95%B7%E3%82%92%E9%81%82%E3%81%92%E3%81%A6%E3%81%8A%E3%82%8A%E5%B8%82%E5%A0%B4%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86-7493500947101380608-tk2xe",
     "status": "robots_disallowed",
     "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KazuchikaIwataOfficial/posts/%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%A9%E3%83%BC%E3%82%A8%E3%82%B3%E3%83%8E%E3%83%9F%E3%83%BC%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E9%96%A2%E4%BF%82%E9%83%A8%E4%BC%9A%E4%BC%9A%E8%AD%B0%E3%81%AB%E5%87%BA%E5%B8%AD%E7%B5%8C%E5%9B%A3%E9%80%A3%E3%81%A8%E6%97%A5%E6%9C%AC%E8%A3%BD%E9%90%B5%E3%81%8B%E3%82%89%E3%83%92%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%92%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E3%81%AE%E8%B3%87%E6%BA%90%E7%AF%80%E7%B4%84%E3%81%AE%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%81%AB%E5%8A%A0%E3%81%88%E3%81%A6%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%81%AA%E3%81%A9%E9%87%8D%E8%A6%81%E9%89%B1%E7%89%A9%E3%82%92%E9%83%BD%E5%B8%82%E9%89%B1%E5%B1%B1/1304906408124121/",
+    "status": "robots_disallowed",
+    "method": ""
    }
   ]
  },
@@ -6204,30 +6631,12 @@
     "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
     "https://www.env.go.jp/council/former2013/03haiki/y0326-04/mat05.pdf",
     "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
-    "https://www.youtube.com/watch?v=2zWOenwP3dQ",
     "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
     "https://www.cjc.or.jp/raremetal/overview/needs-targets",
-    "https://magazine.iis.u-tokyo.ac.jp/article/p_2770",
-    "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "https://sanwamekki.com/info/column/column_peeling/raremetal-recycling/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "レアメタルリサイクル 受注残 人手不足",
-   "results": [
-    "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
-    "https://newsdig.tbs.co.jp/articles/-/2683782",
     "https://www.ns-tool.com/ja/for_crafting_future/category/sub_category/1005.html",
-    "https://www.asahi.com/articles/ASV91243ZV91ULFA03PM.html",
-    "https://www.iru-miru.com/article/86978",
-    "https://jpcb.jp/pickup/?m=detail&pkid=425",
-    "https://www.hitachi-hri.com/journal/file/vol3-1.pdf",
-    "https://www.nikkeibp.co.jp/atcl/newsrelease/corp/newsrelease20101026/",
-    "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "https://pro.www.ipros.com/pro-site/401/purpose/4010205",
+    "https://tenbou.nies.go.jp/learning/topics/kogatakaden4.html",
+    "https://magazine.iis.u-tokyo.ac.jp/article/p_2770",
     "https://tenbou.nies.go.jp/science/description/detail.php?id=62"
    ],
    "engines": [
@@ -6235,6 +6644,26 @@
     "yahoo_jp"
    ],
    "n_hits": 16
+  },
+  {
+   "query": "レアメタルリサイクル 受注残 人手不足",
+   "results": [
+    "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "https://tenbou.nies.go.jp/science/description/detail.php?id=62",
+    "https://www.shigenpla.com/post/%E3%80%90%E3%81%AA%E3%81%94%E3%82%84%E3%83%A9%E3%83%9C%E3%81%A0%E3%82%88%E3%82%8A%E3%80%91%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%81%AE%E7%8F%BE%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E8%80%83%E3%81%88%E3%82%8B",
+    "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
+    "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "https://www.env.go.jp/council/former2013/03haiki/y0326-04/mat05.pdf",
+    "https://www.cjc.or.jp/raremetal/overview/needs-targets",
+    "https://www.youtube.com/watch?v=2zWOenwP3dQ",
+    "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
+    "https://www.cjc.or.jp/raremetal/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   },
   {
    "query": "レアメタルリサイクル 人手不足 損失 億円",
@@ -6247,25 +6676,27 @@
     "https://note.com/iceman_23/n/nfea3a09d5355",
     "https://www.env.go.jp/content/900535625.pdf",
     "https://journal.jogmec.go.jp/content/300600724.pdf",
-    "https://ir.mmc.co.jp/ja/ir/news/news20230216102995.html"
+    "https://ir.mmc.co.jp/ja/ir/news/news20230216102995.html",
+    "https://tenbou.nies.go.jp/science/description/detail.php?id=62"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "レアメタルリサイクル 輸入 2026",
    "results": [
     "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
-    "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
     "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
-    "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
-    "https://www.iru-miru.com/article/78327",
-    "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "https://www.asahi.com/articles/ASV91243ZV91ULFA03PM.html",
-    "https://project.nikkeibp.co.jp/ESG/forecast/atcl/news/042400148/",
-    "https://jpcb.jp/pickup/?m=detail&pkid=425",
+    "https://www.iru-miru.com/",
+    "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
+    "https://gijutu.co.jp/doc/s_611421.htm",
+    "https://www.jeri.or.jp/survey/202606-07_09/",
+    "https://www.ns-tool.com/ja/for_crafting_future/category/sub_category/1005.html",
+    "https://www.youtube.com/watch?v=2zWOenwP3dQ",
+    "https://www.bc-seminar.jp/fdi?p=MjAxMDIwMDAwLDAwMDAxNDg5Nw==",
     "https://www.verifiedmarketreports.com/ja/product/rare-metals-recycling-market/"
    ],
    "engines": [
@@ -6277,19 +6708,19 @@
   {
    "query": "レアメタルリサイクル 海外製 日本 導入",
    "results": [
-    "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "https://www.env.go.jp/content/900535625.pdf",
     "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
     "https://www.nikkei.com/article/DGXZQOUA1857S0Y4A710C2000000/",
-    "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "https://tenbou.nies.go.jp/science/description/detail.php?id=62",
-    "https://www.jetro.go.jp/biznews/2026/04/402fd0ed8c1589ef.html",
-    "https://shizen-hatch.net/2020/09/08/rare-metals/",
-    "https://cmcre.com/wp-content/uploads/2023/01/pamf20230131cmcrb.pdf",
-    "https://www.cjc.or.jp/raremetal/"
+    "https://www.asahi.com/articles/ASV91243ZV91ULFA03PM.html",
+    "https://www.dreamnews.jp/press/0000332942",
+    "https://www.enecho.meti.go.jp/about/special/johoteikyo/kokusaisigensenryaku_03.html",
+    "https://toyokeizai.net/articles/-/892988?display=b",
+    "https://news.tv-asahi.co.jp/news_economy/articles/000495355.html",
+    "https://www.iru-miru.com/article/78327",
+    "https://project.nikkeibp.co.jp/ESG/forecast/atcl/news/042400148/",
+    "https://tenbou.nies.go.jp/science/description/detail.php?id=62"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -6298,14 +6729,14 @@
    "query": "レアメタルリサイクル 日本 代理店 販売開始",
    "results": [
     "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
-    "https://tenbou.nies.go.jp/science/description/detail.php?id=62",
     "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
-    "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
-    "https://www.cjc.or.jp/raremetal/advanced-business-model",
+    "https://tenbou.nies.go.jp/science/description/detail.php?id=62",
+    "https://www.mitsubishielectric.co.jp/ja/pr/2026/0602_co/",
     "https://www.env.go.jp/council/former2013/03haiki/y030-47/ref04.pdf",
+    "https://www.townmining.co.jp/",
     "https://www.nikkei.com/article/DGXZQOUC152GV0V10C26A5000000/",
-    "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "https://www.alconix.com/media/owned/2026/01/13/AMJ.html",
+    "https://www.are-holdings.com/business/precious_metals/",
+    "https://jsmcwm.or.jp/journal/?journal=no-1-%E8%AB%96%E6%96%87",
     "https://www.cjc.or.jp/raremetal/"
    ],
    "engines": [
@@ -6323,33 +6754,33 @@
     "https://www.env.go.jp/council/former2013/03haiki/y030-47/ref04.pdf",
     "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
     "https://www.fuji-material.co.jp/service.html",
-    "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
+    "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
     "https://service.matsuda-sangyo.co.jp/greenbusiness/disposal/metal/",
-    "https://baseconnect.in/companies/keyword/ba488a4c-28bb-48dd-a0e9-c35103d2d181",
-    "https://www.cjc.or.jp/raremetal/"
+    "https://www.nikkei.com/article/DGXZQOUC152GV0V10C26A5000000/",
+    "https://baseconnect.in/companies/keyword/ba488a4c-28bb-48dd-a0e9-c35103d2d181"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 15
   },
   {
    "query": "レアメタルリサイクル 海外メーカー 日本参入 2026",
    "results": [
     "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
     "https://www.jetro.go.jp/biz/areareports/2026/729269e9b406c29c.html",
-    "https://www.iru-miru.com/article_detail.php?id=68669",
-    "https://go.sbisec.co.jp/media/report/dom_em_weekly/dom_em_weekly_251210.html",
     "https://www.nikkei.com/article/DGXZQOUC152GV0V10C26A5000000/",
+    "https://go.sbisec.co.jp/media/report/dom_em_weekly/dom_em_weekly_251210.html",
     "https://www.dreamnews.jp/press/0000332942",
     "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf",
     "https://www.pwc.com/jp/ja/knowledge/column/geopolitical-risk-column/vol41.html",
     "https://news.tv-asahi.co.jp/news_economy/articles/000495355.html",
+    "https://project.nikkeibp.co.jp/ESG/forecast/atcl/news/042400148/",
     "https://www.verifiedmarketreports.com/ja/product/rare-metals-recycling-market/"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -6357,15 +6788,15 @@
   {
    "query": "レアメタルリサイクル 国内市場規模 2026",
    "results": [
-    "https://jp.linkedin.com/pulse/%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%81%AF2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E9%96%93%E3%81%ABcagr133%E3%81%A7%E5%AE%89%E5%AE%9A%E3%81%97%E3%81%9F%E6%88%90%E9%95%B7%E3%82%92%E9%81%82%E3%81%92%E3%81%A6%E3%81%8A%E3%82%8A%E5%B8%82%E5%A0%B4%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86-7493500947101380608-tk2xe",
     "https://www.verifiedmarketreports.com/ja/product/rare-metals-recycling-market/",
+    "https://jp.linkedin.com/pulse/%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%81%AF2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E9%96%93%E3%81%ABcagr133%E3%81%A7%E5%AE%89%E5%AE%9A%E3%81%97%E3%81%9F%E6%88%90%E9%95%B7%E3%82%92%E9%81%82%E3%81%92%E3%81%A6%E3%81%8A%E3%82%8A%E5%B8%82%E5%A0%B4%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86-7493500947101380608-tk2xe",
     "https://newscast.jp/news/8926979",
-    "https://service.xenobrain.jp/forecastresults/market-size/non-ferrous-metal-scrap-recycling",
-    "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
     "https://www.atpress.ne.jp/news/1207796",
     "https://www.imarcgroup.com/report/ja/japan-metal-recycling-market",
-    "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
-    "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/019_02_00.pdf",
+    "https://www.fuji-keizai.co.jp/report/detail.html?code=122605830",
+    "https://www.dreamnews.jp/press/0000367518",
+    "https://www.mizuhobank.co.jp/corporate/industry/sangyou/pdf/1080_04.pdf",
+    "https://www.fortunebusinessinsights.com/jp/%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E9%87%91%E5%B1%9E%E5%B8%82%E5%A0%B4-105328",
     "https://straitsresearch.com/jp/report/metal-recycling-market"
    ],
    "engines": [
@@ -6383,10 +6814,68 @@
     "https://www.mitsubishicorprtm.com/japan/sustainability/social/supplychain.html",
     "https://www.nabtesco.com/about/sustainability/s-013/",
     "https://www.nikkeikinholdings.co.jp/csr/fair-practice/0702.html",
-    "https://www.global.dnp/ja/sustainability/supplychain/",
     "https://corporate.murata.com/-/media/corporate/about/csr/people/suppliers/murata_group_supply_chain_csr_procurement_guideline.ashx?la=ja-jp",
     "https://www.sumibe.co.jp/csr/social/procurement/",
-    "https://em.mitsui-kinzoku.com/rare-material/about/procurement-policy/"
+    "https://hd.dowa.co.jp/ja/csr/society/human-rights/main/0/teaserItems1/01/linkList/02/link/THE_DOWA_GROUP_CSR_PROCUREMENT_GUIDELINE_v1_6.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "レアメタルリサイクル 国 予算 基金 2026",
+   "results": [
+    "https://www.nikkei.com/article/DGXZQOUA237L80T21C25A2000000/",
+    "https://www.japanmetal.com/news-h20251226147065.html",
+    "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/mining/pdf/003_03_00.pdf",
+    "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "https://www.jwrf.or.jp/20fb0a14be939c3a9d69e31e26eb34dba46b2066.pdf",
+    "https://www.japanmetaldaily.com/articles/-/251774",
+    "https://project.nikkeibp.co.jp/ESG/forecast/atcl/news/042400148/",
+    "https://www.env.go.jp/council/content/i_02/000428916.pdf",
+    "https://www.pwc.com/jp/ja/knowledge/column/geopolitical-risk-column/vol41.html",
+    "https://www.kankyo-news.co.jp/news/9d43879b-ef03-4473-9f4d-23ccd3877db5"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "レアメタルリサイクル 規制 法改正 2026",
+   "results": [
+    "https://www.isz.co.jp/circular/column/1683/",
+    "https://www.dsj.co.jp/fast-carbon/column/shigen-yuko-riyo-sokushin-ho-kaisei/",
+    "https://www.dowa-ecoj.jp/ce/2026/20260603.html",
+    "https://www.dinsgr.co.jp/resolution/environmental/attention/113/",
+    "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/resource_circulation/pdf/013_03_00.pdf",
+    "https://shifton.kpp-gr.com/media/green/a264",
+    "https://www.tansomiru.jp/media/basic/mag_1110/",
+    "https://www.e-jemai.jp/jemai_club/act_amendment/2026/06/",
+    "https://www.env.go.jp/content/000342215.pdf",
+    "https://kankyounomikata.co.jp/corporate/business/service/column/resource-effective-use-law/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "レアメタルリサイクル 人手不足 自動化",
+   "results": [
+    "https://www.envipro.jp/news/topics/news-5163/",
+    "https://adv.tokyo-np.co.jp/prtimes/article155603/",
+    "https://thai.emidas.com/ja/ryohshin/machine/6010",
+    "https://www.iru-miru.com/article/83112",
+    "https://www8.cao.go.jp/cstp//////bridge/keikaku/r8-21_bridge_r8.pdf",
+    "https://www.fareastnetwork.co.jp/tag/auto/",
+    "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "https://www.inrevium.com/case/trimath/",
+    "https://techblitz.com/expert-insight/translink-capital/",
+    "https://tenbou.nies.go.jp/science/description/detail.php?id=62"
    ],
    "engines": [
     "ddgs:google",
@@ -6395,81 +6884,21 @@
    "n_hits": 16
   },
   {
-   "query": "レアメタルリサイクル 国 予算 基金 2026",
-   "results": [
-    "https://www.nikkei.com/article/DGXZQOUA237L80T21C25A2000000/",
-    "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "https://www.japanmetaldaily.com/articles/-/251774",
-    "https://www.gyoukaku.go.jp/review/aki/R07/img/3_3_1_kikin.pdf",
-    "https://www.env.go.jp/earth/42024_00005.html",
-    "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
-    "https://www.iru-miru.com/article/79895",
-    "https://www.ousei.co.jp/news/post-5414/",
-    "https://www.japanmetal.com/news-h20251229147084.html",
-    "https://www.kankyo-news.co.jp/news/9d43879b-ef03-4473-9f4d-23ccd3877db5"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 12
-  },
-  {
-   "query": "レアメタルリサイクル 規制 法改正 2026",
-   "results": [
-    "https://www.isz.co.jp/circular/column/1683/",
-    "https://www.dowa-ecoj.jp/ce/2026/20260603.html",
-    "https://www.dsj.co.jp/fast-carbon/column/shigen-yuko-riyo-sokushin-ho-kaisei/",
-    "https://www.dinsgr.co.jp/resolution/environmental/attention/113/",
-    "https://www.jpif.gr.jp/visitor/consumer/consumer-groups/doc/material_2026-01.pdf",
-    "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/resource_circulation/pdf/013_03_00.pdf",
-    "https://shifton.kpp-gr.com/media/green/a264",
-    "https://www.e-jemai.jp/jemai_club/act_amendment/2026/06/",
-    "https://askacompany.co.jp/environmental-measures/27356/",
-    "https://kankyounomikata.co.jp/corporate/business/service/column/resource-effective-use-law/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "レアメタルリサイクル 人手不足 自動化",
-   "results": [
-    "https://www.nikkei.com/article/DGXZQOUF226EO0S5A920C2000000/",
-    "https://www.tv-tokyo.co.jp/plus/business/entry/202601/18350.html",
-    "https://www.env.go.jp/content/900470221.pdf",
-    "https://www.iru-miru.com/article/83112",
-    "https://www.satotekko-cfs.jp/blog/%E4%B8%96%E7%95%8C%E5%88%9D%E3%80%81ai%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E5%BB%83%E5%B0%8F%E5%9E%8B%E5%AE%B6%E9%9B%BB%E3%81%AE%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E5%9B%9E%E5%8F%8E%E7%84%A1/",
-    "https://www.envipro.jp/news/topics/news-5163/",
-    "https://www8.cao.go.jp/cstp//////bridge/keikaku/r8-21_bridge_r8.pdf",
-    "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "https://txbiz.tv-tokyo.co.jp/breakthrough/vod/post_332922",
-    "https://tenbou.nies.go.jp/science/description/detail.php?id=62"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
    "query": "レアメタルリサイクル 新技術 実証 2026",
    "results": [
-    "https://www.cjc.or.jp/raremetal/advanced-business-model",
-    "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
-    "https://gijutu.co.jp/doc/s_611421.htm",
-    "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
-    "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "https://hd.dowa.co.jp/ja/news/news20260910.html",
+    "https://www.youtube.com/watch?v=PTYY1OmlXMk",
     "https://www.aist.go.jp/aist_j/magazine/20260624.html",
-    "https://www.pv-recycle.com/2021/05/18/demonstration-project-for-early-commercialisation-of-decarbonised-metal-recycling-system-in-2020/",
-    "https://tenbou.nies.go.jp/science/description/detail.php?id=62",
-    "https://ir.mmc.co.jp/ja/sustainability/environment/resource.html",
+    "https://txbiz.tv-tokyo.co.jp/breakthrough/vod/post_332922",
+    "https://www.mmij.or.jp/events/25913.html",
+    "https://jp.linkedin.com/pulse/%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%81%AF2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E9%96%93%E3%81%ABcagr133%E3%81%A7%E5%AE%89%E5%AE%9A%E3%81%97%E3%81%9F%E6%88%90%E9%95%B7%E3%82%92%E9%81%82%E3%81%92%E3%81%A6%E3%81%8A%E3%82%8A%E5%B8%82%E5%A0%B4%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86-7493500947101380608-tk2xe",
+    "https://www.rdsc.co.jp/seminar/2508127",
+    "https://www.iru-miru.com/article/82478",
+    "https://www.verifiedmarketreports.com/ja/product/rare-metals-recycling-market/",
     "https://www.aist.go.jp/aist_j/news/event/ev20261130.html"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -6477,59 +6906,59 @@
   {
    "query": "e-waste precious metal recovery Japan distributor",
    "results": [
-    "https://en.hamaya-corp.co.jp/facilities/",
-    "https://www.mmc.co.jp/corporate/en/company/policy/details/e-scrap.html",
-    "https://nakatsuji-limited.com/en/company/",
-    "https://hd.dowa.co.jp/en/csr/environment/resource-circulation.html",
-    "https://eeja.com/en/recycling/",
-    "https://www.dowa-eco.co.jp/en/service/e-scrap-recycling.html",
-    "https://www.theworldfolio.com/interviews/matsuda-sangyo-advances-japans-circular-economy-with-highpurity-recycling-and-global-supply-strength/7471/",
     "https://service.matsuda-sangyo.co.jp/en/preciousmetalbusiness/metalrefine/",
-    "https://www.bioworld.co.jp/en/urban-mine-en/",
-    "https://oec.world/en/profile/bilateral-product/e-wastescrap-for-precious-metal-recovery/reporter/jpn"
+    "https://www.instagram.com/p/DWr-xTCgYZ5/",
+    "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202210/202210_10_en.html",
+    "https://www.mmc.co.jp/corporate/en/company/policy/details/e-scrap.html",
+    "https://www.jx-nmm.com/english/company/industry/metal-recycling/",
+    "https://tanaka-preciousmetals.com/en/products/recovery_refining.html",
+    "https://www.uwin-nano.com/en/news.php?id=66",
+    "https://eeja.com/en/recycling/",
+    "https://www.smm.co.jp/en/business/group/recycle_metal/",
+    "https://ensun.io/search/e-waste-recycling/japan"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 15
   },
   {
    "query": "e-waste precious metal recovery entering Japan market 2026",
    "results": [
     "https://www.gminsights.com/industry-analysis/precious-metals-e-waste-recovery-market",
-    "https://www.giiresearch.com/report/tbrc1989248-precious-metals-e-waste-recovery-global-market.html",
-    "https://www.linkedin.com/pulse/asia-pacific-precious-metals-recovery-from-e-waste-ohy5f",
-    "https://www.instagram.com/p/DWr-xTCgYZ5/",
     "https://finance.yahoo.com/news/precious-metals-e-waste-recovery-102100639.html",
-    "https://www.researchandmarkets.com/report/precious-waste-e-waste-recovery?srsltid=AY6E962tw1otU-hcnak4KJxRK3fKGOdseijjLY7iwJtk6Q91NgG8lpI-",
-    "https://eridirect.com/blog/2026/03/the-rise-of-formal-e-waste-ecosystems-in-2026/",
-    "https://www.imarcgroup.com/japan-e-waste-recycling-market",
-    "https://www.grandviewresearch.com/industry-analysis/precious-metals-e-waste-recovery-market-report",
+    "https://www.kenresearch.com/global-precious-metals-e-waste-recovery-market",
+    "https://www.marketsandmarkets.com/Market-Reports/geography/electronic-waste-recycling-market/Japan",
+    "https://www.instagram.com/p/DWr-xTCgYZ5/",
+    "https://www.datainsightsreports.com/reports/global-electronic-precious-metal-material-recovery-market-31306",
+    "https://www.grandviewresearch.com/industry-analysis/electronics-recycling-market",
+    "https://www.imarcgroup.com/japan-metal-recycling-market",
+    "https://ewaste-expo.com/",
     "https://www.researchandmarkets.com/report/precious-waste-e-waste-recovery"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 16
   },
   {
    "query": "e-waste precious metal recovery Japanese customers",
    "results": [
     "https://www.instagram.com/p/DWw6PcejVtD/",
-    "https://finance.yahoo.com/news/precious-metals-e-waste-recovery-110700850.html",
-    "https://www.retsch.com/files/454280/precious-metal-recovery-from-e-waste.pdf",
+    "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/descycle-and-mitsubishi-corporation-partner-to-advance-e-waste-41383",
     "https://emew.com/blog/precious-metals-recovery-from-e-waste",
-    "https://www.sciencedirect.com/science/article/abs/pii/S0921344922006425",
     "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202210/202210_10_en.html",
-    "https://www.umicore.com/en/markets-products/recycling-solutions/precious-metals/e-scrap/",
-    "https://www.researchandmarkets.com/report/precious-waste-e-waste-recovery?srsltid=AY6E962C8SROkIEjInQWRyCY5mKil5_5gSRuH8UovNDjxXPvowiAmOX8",
-    "https://www.witpress.com/Secure/elibrary/papers/WM14/WM14001FU1.pdf",
+    "https://eeja.com/en/recycling/",
+    "https://www.mmc.co.jp/corporate/en/company/policy/details/e-scrap.html",
+    "https://www.facebook.com/groups/1107030060374917/posts/1600459164365335/",
+    "https://www.jx-nmm.com/english/company/industry/metal-recycling/",
+    "https://epcglobalsolutions.com/tokyo-turns-e-waste-into-gold/",
     "https://www.6wresearch.com/industry-report/japan-precious-metals-e-waste-recovery-market"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -6549,7 +6978,7 @@
     "https://note.com/mitsuwapump/n/nf03222bc1eaa"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -6565,28 +6994,8 @@
     "https://x.com/t_ryoma1985/status/2025027897640304991",
     "https://x.com/_EFT_official",
     "https://x.com/JAEA_japan/status/2122261736871129340",
-    "https://x.com/t_ryoma1985/status/2018103075677086034",
-    "https://x.com/nikkeinagoya/status/2079698111715574103"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "site:linkedin.com レアメタルリサイクル",
-   "results": [
-    "https://jp.linkedin.com/pulse/%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%81%AF2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E9%96%93%E3%81%ABcagr133%E3%81%A7%E5%AE%89%E5%AE%9A%E3%81%97%E3%81%9F%E6%88%90%E9%95%B7%E3%82%92%E9%81%82%E3%81%92%E3%81%A6%E3%81%8A%E3%82%8A%E5%B8%82%E5%A0%B4%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86-7493500947101380608-tk2xe",
-    "https://jp.linkedin.com/posts/hiroshi-suzuki-781838227_%E6%97%A5%E6%9C%AC%E3%81%AE%E5%8E%9F%E5%AD%90%E5%8A%9B%E7%A0%94%E7%A9%B6%E3%81%8C%E7%94%A3%E3%82%93%E3%81%A0%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E6%96%B0%E3%81%9F%E3%81%AA%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E5%9B%9E%E5%8F%8E%E6%8A%80%E8%A1%93%E3%81%A7%E4%B8%96%E7%95%8C%E3%81%AE%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB-activity-7169513907630403584-VDCk",
-    "https://www.linkedin.com/posts/michael-sailer-92088782_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E7%B5%82%E4%BA%86%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E5%BC%8A%E7%A4%BE%E3%81%AE%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%97%A5%E7%8B%ACvc%E5%AF%BE%E8%AB%87%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%81%AB%E3%82%88%E3%82%8B-activity-7073940033866452992-5Pby",
-    "https://jp.linkedin.com/posts/hiroshi-suzuki-781838227_%E6%9C%AC%E6%97%A5%E6%B5%85%E5%B0%BE%E7%92%B0%E5%A2%83%E5%A4%A7%E8%87%A3%E3%81%A8%E9%9D%A2%E8%AB%87%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%82%A8%E3%83%9E%E3%83%AB%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%95%E3%83%AD%E3%83%BC%E3%81%AF%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB-activity-7333437480429387777-KjRJ",
-    "https://www.linkedin.com/posts/yuko-ogura_%E3%81%84%E3%82%88%E3%81%84%E3%82%88%E6%98%8E%E6%97%A5%E3%81%A7%E3%81%99%E3%81%8A%E7%94%B3%E8%BE%BC%E3%81%BF%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E3%81%8B%E3%82%89httpslnkdingbbuck9e-activity-7072013081559629824-a0NN?trk=public_profile_share_view",
-    "https://www.linkedin.com/company/emulsion-flow-technologies",
-    "https://jp.linkedin.com/in/hiroshi-suzuki-781838227",
-    "https://jp.linkedin.com/posts/intralinkjapan_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E7%B5%82%E4%BA%86%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E5%BC%8A%E7%A4%BE%E3%81%AE%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%97%A5%E7%8B%ACvc%E5%AF%BE%E8%AB%87%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%81%AB%E3%82%88%E3%82%8B-activity-7073929394825695232-YdXo",
-    "https://jp.linkedin.com/pulse/%E9%9D%9E%E9%89%84%E9%87%91%E5%B1%9E%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E5%B8%82%E5%A0%B4%E3%81%AE%E6%88%90%E9%95%B7%E3%81%A8%E5%8F%8E%E7%9B%8A%E5%8B%95%E5%90%91%E5%88%86%E6%9E%902026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%AB%E3%81%8B%E3%81%91%E3%81%A676%E3%81%AEcagr%E3%82%92%E4%BA%88%E6%B8%AC-bevel-blueprint-9ljie",
-    "https://uk.linkedin.com/in/michael-cole-6b6965369"
+    "https://x.com/t_ryoma1985/status/1977592633120706956",
+    "https://x.com/hashtag/レアメタルリサイクル"
    ],
    "engines": [
     "ddgs:google",
@@ -6595,24 +7004,43 @@
    "n_hits": 15
   },
   {
-   "query": "site:facebook.com レアメタルリサイクル",
+   "query": "site:linkedin.com レアメタルリサイクル",
    "results": [
-    "https://www.facebook.com/officialkddi/posts/%E5%AE%B6%E5%BA%AD%E3%81%AB%E7%9C%A0%E3%82%8B%E8%B3%87%E6%BA%90%E3%82%92%E6%8E%98%E3%82%8A%E8%B5%B7%E3%81%93%E3%81%99%EF%B8%8F%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%81%AE%E5%86%8D%E8%B3%87%E6%BA%90%E5%8C%96%E3%81%A8%E7%81%AB%E7%81%BD%E9%98%B2%E6%AD%A2%E3%82%92%E4%B8%A1%E7%AB%8B%E3%81%99%E3%82%8B%E5%AE%89%E5%85%A8%E3%81%AA%E5%9B%9E%E5%8F%8E%E3%81%B8kddi-%E3%81%8C%E6%9D%B1%E4%BA%AC%E9%83%BD%E3%81%AA%E3%81%A9%E3%81%A8%E9%80%A3%E6%90%BA%E3%81%97%E9%83%BD%E5%BA%81%E8%88%8E%E3%81%A7%E5%AE%9F%E6%96%BD%E3%81%97%E3%81%9F%E3%83%AA%E3%83%81%E3%82%A6%E3%83%A0%E3%82%A4%E3%82%AA%E3%83%B3%E9%9B%BB%E6%B1%A0%E5%9B%9E%E5%8F%8E%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3/1664058412177923/",
-    "https://www.facebook.com/media/set/?set=a.439375229536669.1073741992.181256395348555&type=1",
-    "https://www.facebook.com/JBIC.Japan/posts/%E6%B5%B7%E5%A4%96%E3%81%A7%E6%B4%BB%E8%BA%8D%E3%81%99%E3%82%8B%E4%B8%AD%E5%A0%85%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%82%92%E7%B4%B9%E4%BB%8B%E3%82%8F%E3%81%8C%E7%A4%BE%E3%81%AE%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E5%B1%95%E9%96%8B%E5%A4%AA%E9%99%BD%E9%89%B1%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E4%BD%BF%E7%94%A8%E6%B8%88%E3%81%BF%E8%A7%A6%E5%AA%92%E3%81%AE%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E6%8A%80%E8%A1%93%E3%82%92%E6%90%BA%E3%81%88%E3%81%A6%E5%88%9D%E3%81%AE%E6%B5%B7%E5%A4%96%E9%80%B2%E5%87%BA100%E5%84%84%E5%86%86%E8%B6%85%E3%82%92%E6%8A%95%E3%81%98%E3%82%8B%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%83%AC%E3%82%A2%E3%83%A1/1568460745323348/",
-    "https://www.facebook.com/kiyototsujitokyo2nd/photos/1370645028221755/",
-    "https://www.facebook.com/pages/IRRSG%E5%9B%BD%E9%9A%9B%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E7%A0%94%E7%A9%B6%E4%BC%9A/189935421042518",
-    "https://www.facebook.com/koike.governor.tokyo/videos/%E6%9D%B1%E4%BA%AC%E9%89%B1%E5%B1%B1%E3%81%8B%E3%82%89%E8%B3%87%E6%BA%90%E3%82%92%E6%8E%98%E3%82%8A%E8%B5%B7%E3%81%93%E3%81%97-%E6%90%BA%E5%B8%AF%E9%9B%BB%E8%A9%B1%E3%82%84%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%E3%81%AA%E3%81%A9%E3%81%AE%E5%B0%8F%E5%9E%8B%E5%85%85%E9%9B%BB%E5%BC%8F%E5%AE%B6%E9%9B%BB%E3%81%AE%E5%9B%9E%E5%8F%8E%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%82%92%E9%96%8B%E5%A7%8B%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99-%E9%83%BD%E5%BA%81%E7%AC%AC%E4%B8%80%E6%9C%AC%E5%BA%81%E8%88%8E%EF%BC%91%E9%9A%8E%E5%8D%97%E5%81%B4%E3%81%ABai%E8%87%AA%E5%8B%95%E5%88%86%E5%88%A5%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB/1644035706704038/",
-    "https://www.facebook.com/onokatsuhikoyurihonjo/posts/%E4%BB%A4%E5%92%8C8%E5%B9%B410%E6%9C%8829%E6%97%A5%E6%9C%A830%E6%97%A5%E9%87%91%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%E6%8A%95%E7%A8%BF%E6%97%A5-%E4%BB%A4%E5%92%8C8%E5%B9%B410%E6%9C%8831%E6%97%A5-%E4%BB%8A%E6%97%A5%E3%81%AF%E5%8D%88%E5%89%8D%E7%A8%AE%E8%8B%97%E4%BA%A4%E6%8F%9B%E4%BC%9A%E9%96%8B%E4%BC%9A%E5%BC%8F%E5%8D%88%E5%BE%8C%E7%9F%A2%E5%B3%B6-%E9%AB%98%E6%A0%A1100%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E7%A5%9D%E8%B3%80%E4%BC%9A%E3%81%9D%E3%82%8C%E3%81%8B%E3%82%89%E7%A7%8B%E7%94%B0%E5%B8%82-%E3%81%AB%E5%90%91%E3%81%8B%E3%81%8418%E6%99%82%E3%81%8B/1435621252085320/",
-    "https://www.facebook.com/ERCA.jp/posts/%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%A9%E3%83%BC%E3%82%A8%E3%82%B3%E3%83%8E%E3%83%9F%E3%83%BC-expo-%E3%81%AB%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99%E7%92%B0%E5%A2%83%E5%86%8D%E7%94%9F%E4%BF%9D%E5%85%A8%E6%A9%9F%E6%A7%8Berca%E3%82%A8%E3%83%AB%E3%82%AB%E3%81%AE%E7%92%B0%E5%A2%83%E7%A0%94%E7%A9%B6%E7%B7%8F%E5%90%88%E6%8E%A8%E9%80%B2%E9%83%A8%E3%81%A7%E3%81%AF%E6%98%A8%E5%B9%B4%E3%81%AB%E5%BC%95%E3%81%8D%E7%B6%9A%E3%81%8D%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%A9%E3%83%BC%E3%82%A8%E3%82%B3%E3%83%8E%E3%83%9F%E3%83%BC-expo%E3%81%AB%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99-/971396951842433/",
-    "https://www.facebook.com/kankyoutainai/posts/%E6%90%BA%E5%B8%AF%E9%9B%BB%E8%A9%B1%E3%81%AA%E3%81%A9%E3%81%AE%E5%B0%8F%E5%9E%8B%E5%AE%B6%E9%9B%BB%E3%81%AB%E3%81%AF%E9%89%84%E3%82%84%E9%8A%85%E3%81%AE%E3%81%BB%E3%81%8B%E9%87%91%E3%82%84%E5%B8%8C%E5%B0%91%E9%87%91%E5%B1%9E%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%81%AA%E3%81%A9%E3%81%8C%E4%BD%BF%E7%94%A8%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%82%92%E3%81%94%E5%AD%98%E7%9F%A5%E3%81%A7%E3%81%99%E3%81%8B%E4%BD%BF%E7%94%A8%E6%B8%88%E3%81%BF%E3%81%AE%E5%B0%8F%E5%9E%8B%E5%AE%B6%E9%9B%BB%E3%81%AF%E3%81%94%E3%81%BF%E3%81%A8%E3%81%97%E3%81%A6%E6%8D%A8%E3%81%A6%E3%82%89%E3%82%8C%E3%81%A6%E3%81%97%E3%81%BE%E3%81%A3%E3%81%9F%E3%82%8A%E5%AE%B6%E5%BA%AD%E3%81%A7%E7%9C%A0%E3%81%A3%E3%81%9F%E3%81%BE/225569301162040/",
-    "https://www.facebook.com/miraiweb.co.jp/posts/%E5%85%89%E5%AD%A6%E3%82%AC%E3%83%A9%E3%82%B9%E3%81%AE%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E4%BA%8B%E6%A5%AD%E3%82%92%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%B3%E3%82%B0%E6%A7%98%E3%81%AEweb%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E5%BC%8A%E7%A4%BE%E3%81%A7%E5%88%B6%E4%BD%9C%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E5%BB%83%E6%A3%84%E3%81%95%E3%82%8C%E3%82%8B%E5%85%89%E5%AD%A6%E3%82%AC%E3%83%A9%E3%82%B9%E3%81%8B%E3%82%89%E3%82%BF%E3%83%B3%E3%82%BF%E3%83%ABta%E3%83%8B%E3%82%AA%E3%83%96nb%E3%83%A9%E3%83%B3%E3%82%BF%E3%83%B3la%E3%82%AC/1066666678799854/"
+    "https://jp.linkedin.com/pulse/%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%81%AF2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E9%96%93%E3%81%ABcagr133%E3%81%A7%E5%AE%89%E5%AE%9A%E3%81%97%E3%81%9F%E6%88%90%E9%95%B7%E3%82%92%E9%81%82%E3%81%92%E3%81%A6%E3%81%8A%E3%82%8A%E5%B8%82%E5%A0%B4%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86-7493500947101380608-tk2xe",
+    "https://jp.linkedin.com/pulse/%E9%9D%9E%E9%89%84%E9%87%91%E5%B1%9E%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E5%B8%82%E5%A0%B4%E3%81%AE%E6%88%90%E9%95%B7%E3%81%A8%E5%8F%8E%E7%9B%8A%E5%8B%95%E5%90%91%E5%88%86%E6%9E%902026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%AB%E3%81%8B%E3%81%91%E3%81%A676%E3%81%AEcagr%E3%82%92%E4%BA%88%E6%B8%AC-bevel-blueprint-9ljie",
+    "https://jp.linkedin.com/pulse/%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E5%B8%82%E5%A0%B4%E3%81%AE%E6%88%90%E9%95%B7%E4%BA%88%E6%B8%AC-2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B461%E3%81%AEcagr%E3%81%A7%E5%8F%8E%E7%9B%8A%E3%81%A8%E5%B8%82%E5%A0%B4%E3%83%80%E3%82%A4%E3%83%8A%E3%83%9F%E3%82%AF%E3%82%B9%E3%82%92%E5%BC%B7%E8%AA%BF-zylphion-labs-is8ze",
+    "https://jp.linkedin.com/posts/hiroshi-suzuki-781838227_%E6%9C%AC%E6%97%A5%E6%B5%85%E5%B0%BE%E7%92%B0%E5%A2%83%E5%A4%A7%E8%87%A3%E3%81%A8%E9%9D%A2%E8%AB%87%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%82%A8%E3%83%9E%E3%83%AB%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%95%E3%83%AD%E3%83%BC%E3%81%AF%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB-activity-7333437480429387777-KjRJ",
+    "https://jp.linkedin.com/pulse/%E9%87%91%E5%B1%9E%E5%9B%9E%E5%8F%8E%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E5%9B%BD%E5%86%85%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%A8%E3%82%B7%E3%82%A7%E3%82%A2-polychain-market-insights-nd8xe",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E9%87%91%E5%B1%9E%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%83%E3%83%97%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E6%A9%9F%E5%B8%82%E5%A0%B4%E3%81%AE%E6%9C%80%E6%96%B0%E5%8B%95%E5%90%91-yurexiss-qvfye",
+    "https://jp.linkedin.com/pulse/%E4%BD%BF%E7%94%A8%E6%B8%88%E3%81%BF%E5%AE%B6%E9%9B%BB%E8%A3%BD%E5%93%81%E3%81%AE%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%81%AE%E4%B8%BB%E8%A6%81%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E4%B8%80%E8%A6%A7-freightflowx-qzafe",
+    "https://www.linkedin.com/company/emulsion-flow-technologies",
+    "https://jp.linkedin.com/pulse/%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB-market-size-2026-2033-cagr-122%E6%88%90%E9%95%B7%E4%BF%83%E9%80%B2%E8%A6%81%E5%9B%A0%E5%8F%8E%E7%9B%8A%E6%A5%AD%E7%95%8C%E5%8B%95%E5%90%91%E9%9C%80%E7%B5%A6%E7%8A%B6%E6%B3%81%E3%81%AB%E7%84%A6%E7%82%B9%E3%82%92%E5%BD%93%E3%81%A6%E3%82%8B-lswee",
+    "https://jo.linkedin.com/in/فحل-نار-156782102"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com レアメタルリサイクル",
+   "results": [
+    "https://www.facebook.com/photo.php?fbid=1622579359914788&set=a.343268701179200&type=3",
+    "https://www.facebook.com/officialkddi/posts/%E5%AE%B6%E5%BA%AD%E3%81%AB%E7%9C%A0%E3%82%8B%E8%B3%87%E6%BA%90%E3%82%92%E6%8E%98%E3%82%8A%E8%B5%B7%E3%81%93%E3%81%99%EF%B8%8F%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%81%AE%E5%86%8D%E8%B3%87%E6%BA%90%E5%8C%96%E3%81%A8%E7%81%AB%E7%81%BD%E9%98%B2%E6%AD%A2%E3%82%92%E4%B8%A1%E7%AB%8B%E3%81%99%E3%82%8B%E5%AE%89%E5%85%A8%E3%81%AA%E5%9B%9E%E5%8F%8E%E3%81%B8kddi-%E3%81%8C%E6%9D%B1%E4%BA%AC%E9%83%BD%E3%81%AA%E3%81%A9%E3%81%A8%E9%80%A3%E6%90%BA%E3%81%97%E9%83%BD%E5%BA%81%E8%88%8E%E3%81%A7%E5%AE%9F%E6%96%BD%E3%81%97%E3%81%9F%E3%83%AA%E3%83%81%E3%82%A6%E3%83%A0%E3%82%A4%E3%82%AA%E3%83%B3%E9%9B%BB%E6%B1%A0%E5%9B%9E%E5%8F%8E%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3/1664058412177923/",
+    "https://www.facebook.com/KazuchikaIwataOfficial/posts/%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%A9%E3%83%BC%E3%82%A8%E3%82%B3%E3%83%8E%E3%83%9F%E3%83%BC%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E9%96%A2%E4%BF%82%E9%83%A8%E4%BC%9A%E4%BC%9A%E8%AD%B0%E3%81%AB%E5%87%BA%E5%B8%AD%E7%B5%8C%E5%9B%A3%E9%80%A3%E3%81%A8%E6%97%A5%E6%9C%AC%E8%A3%BD%E9%90%B5%E3%81%8B%E3%82%89%E3%83%92%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%92%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E3%81%AE%E8%B3%87%E6%BA%90%E7%AF%80%E7%B4%84%E3%81%AE%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%81%AB%E5%8A%A0%E3%81%88%E3%81%A6%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%81%AA%E3%81%A9%E9%87%8D%E8%A6%81%E9%89%B1%E7%89%A9%E3%82%92%E9%83%BD%E5%B8%82%E9%89%B1%E5%B1%B1/1304906408124121/",
+    "https://www.facebook.com/fumiaki.kobayashi0408/posts/%E3%81%84%E3%81%BE%E4%B8%96%E7%95%8C%E3%81%A7%E8%B3%87%E6%BA%90%E3%82%92%E5%B7%A1%E3%82%8B%E5%8B%95%E3%81%8D%E3%81%8C%E6%BF%80%E5%A4%89%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E3%81%AF%E3%81%84%E3%81%8B%E3%81%AB%E5%A4%A9%E7%84%B6%E8%B3%87%E6%BA%90%E3%82%92%E7%A2%BA%E4%BF%9D%E3%81%99%E3%82%8B%E3%81%8B%E3%81%8C%E7%84%A6%E7%82%B9%E3%81%A7%E3%81%97%E3%81%9F%E3%81%8C%E7%8F%BE%E5%9C%A8%E3%81%AF%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E8%B3%87%E6%BA%90%E3%81%AE%E7%8D%B2%E5%BE%97%E7%AB%B6%E4%BA%89%E3%81%A8%E3%81%84%E3%81%86%E6%96%B0%E3%81%9F%E3%81%AA%E3%83%95%E3%82%A7%E3%83%BC%E3%82%BA%E3%81%AB%E7%AA%81%E5%85%A5%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E5%8A%A0/26516612594660180/",
+    "https://www.facebook.com/JBIC.Japan/posts/%E6%B5%B7%E5%A4%96%E3%81%A7%E6%B4%BB%E8%BA%8D%E3%81%99%E3%82%8B%E4%B8%AD%E5%A0%85%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%82%92%E7%B4%B9%E4%BB%8B%E3%82%8F%E3%81%8C%E7%A4%BE%E3%81%AE%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E5%B1%95%E9%96%8B%E5%A4%AA%E9%99%BD%E9%89%B1%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E4%BD%BF%E7%94%A8%E6%B8%88%E3%81%BF%E8%A7%A6%E5%AA%92%E3%81%AE%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E6%8A%80%E8%A1%93%E3%82%92%E6%90%BA%E3%81%88%E3%81%A6%E5%88%9D%E3%81%AE%E6%B5%B7%E5%A4%96%E9%80%B2%E5%87%BA100%E5%84%84%E5%86%86%E8%B6%85%E3%82%92%E6%8A%95%E3%81%98%E3%82%8B%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%83%AC%E3%82%A2%E3%83%A1/1568460745323348/",
+    "https://www.facebook.com/fumihitosugawara/posts/%E5%85%A8%E5%9B%BD%E5%88%9D%E3%81%A8%E3%81%AA%E3%82%8B%E5%BB%83%E6%A3%84giga%E7%AB%AF%E6%9C%AB%E3%82%92%E9%9A%9C%E5%AE%B3%E8%80%85%E9%9B%87%E7%94%A8%E3%81%A8%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E6%8E%A1%E6%8E%98%E3%81%B8%EF%B8%8F%E4%BB%A5%E5%89%8D%E3%82%88%E3%82%8A%E4%BD%95%E5%BA%A6%E3%81%8B%E7%99%BA%E4%BF%A1%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8C%E6%88%B8%E7%94%B0%E5%B8%82%E3%81%AB%E6%9C%AC%E7%A4%BE%E3%82%92%E7%BD%AE%E3%81%8Fjr%E6%9D%B1%E6%97%A5%E6%9C%AC%E3%81%AE%E7%89%B9%E4%BE%8B%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%A7%E3%81%82%E3%82%8Bjr%E6%9D%B1%E6%97%A5%E6%9C%AC%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%91%E3%83%BC/26907256608927102/",
+    "https://www.facebook.com/media/set/?set=a.439375229536669.1073741992.181256395348555&type=1",
+    "https://www.facebook.com/kiyototsujitokyo2nd/photos/1370645028221755/",
+    "https://www.facebook.com/373news/posts/%E4%B8%AD%E5%9B%BD%E3%81%8C%EF%BC%98%E5%89%B2%E7%94%9F%E7%94%A3%E3%81%AE%E5%B8%8C%E5%B0%91%E9%87%91%E5%B1%9E%E3%82%BF%E3%83%B3%E3%82%B0%E3%82%B9%E3%83%86%E3%83%B3%E4%BA%AC%E3%82%BB%E3%83%A9%E5%B7%9D%E5%86%85%E5%B7%A5%E5%A0%B4%E3%81%AB%E5%86%8D%E7%94%9F%E3%83%97%E3%83%A9%E3%83%B3%E3%83%88%E6%96%B0%E8%A8%AD-%E4%BD%BF%E7%94%A8%E6%B8%88%E3%81%BF%E5%B7%A5%E5%85%B7%E3%82%92%E7%8B%AC%E8%87%AA%E6%8A%80%E8%A1%93%E3%81%A7%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB-30%E5%B9%B4%E5%BA%A6%E7%A8%BC%E5%83%8D%E7%9B%AE%E6%8C%87%E3%81%99-%E4%BA%AC%E3%82%BB%E3%83%A9%E4%BA%AC%E9%83%BD%E5%B8%82%E3%81%8C%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B7%9D%E5%86%85%E5%B7%A5%E5%A0%B4%E8%96%A9%E6%91%A9%E5%B7%9D/1791074649690278/",
+    "https://www.facebook.com/fumiaki.kobayashi0408/photos/%E3%81%84%E3%81%BE%E4%B8%96%E7%95%8C%E3%81%A7%E8%B3%87%E6%BA%90%E3%82%92%E5%B7%A1%E3%82%8B%E5%8B%95%E3%81%8D%E3%81%8C%E6%BF%80%E5%A4%89%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E3%81%AF%E3%81%84%E3%81%8B%E3%81%AB%E5%A4%A9%E7%84%B6%E8%B3%87%E6%BA%90%E3%82%92%E7%A2%BA%E4%BF%9D%E3%81%99%E3%82%8B%E3%81%8B%E3%81%8C%E7%84%A6%E7%82%B9%E3%81%A7%E3%81%97%E3%81%9F%E3%81%8C%E7%8F%BE%E5%9C%A8%E3%81%AF%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E8%B3%87%E6%BA%90%E3%81%AE%E7%8D%B2%E5%BE%97%E7%AB%B6%E4%BA%89%E3%81%A8%E3%81%84%E3%81%86%E6%96%B0%E3%81%9F%E3%81%AA%E3%83%95%E3%82%A7%E3%83%BC%E3%82%BA%E3%81%AB%E7%AA%81%E5%85%A5%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E5%8A%A0%E9%80%9F/26516605134660926/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
   },
   {
    "query": "レアメタルリサイクル note 社長",
@@ -6620,13 +7048,13 @@
     "https://note.com/nts_journal/n/n8db5c196bc01",
     "https://note.com/t_ryoma1985/n/n081c1e1bd377",
     "https://note.com/sdgs_2021/membership/boards/bcaac40466b0/posts/d0bcb6816a87",
-    "https://www.nikkei.com/article/DGXZQOUC152GV0V10C26A5000000/",
+    "https://www.nikkei.com/article/DGXZQOUC167LA0W6A710C2000000/",
     "https://www.env.go.jp/council/former2013/03haiki/y0326-04/mat05.pdf",
-    "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "https://www.youtube.com/watch?v=PTYY1OmlXMk",
     "https://note.com/sangyo_web/n/n24cabf118564",
+    "https://www.youtube.com/watch?v=bMyRhN1ElcM",
     "https://www.hd.eneos.co.jp/ir/irrelease/jx/pdf/20110616_01_01_1010024%20.pdf",
-    "https://www.raremetal.co.jp/company"
+    "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/015_04_00.pdf",
+    "https://www.cjc.or.jp/raremetal/"
    ],
    "engines": [
     "ddgs:google",
@@ -6640,13 +7068,13 @@
     "https://www.cjc.or.jp/raremetal/",
     "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
     "https://www.ricoh.co.jp/products/list/ricoh-handy-plastic-sensor-b150/knowledge/knowledge10",
+    "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
     "https://www.nikkei.com/article/DGXZQOUA1857S0Y4A710C2000000/",
     "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/report01_02_03.pdf",
-    "https://www.sanwayuka.co.jp/column/detail.html?itemid=128&dispmid=649",
-    "https://x.com/t_ryoma1985/status/1993235314123669711",
-    "https://www.youtube.com/watch?v=PTYY1OmlXMk",
+    "https://x.com/t_ryoma1985/status/2005561557963661814",
     "https://tenbou.nies.go.jp/science/description/detail.php?id=62",
-    "https://www.cjc.or.jp/raremetal/advanced-business-model"
+    "https://www.cjc.or.jp/raremetal/overview/needs-targets",
+    "https://stbook-s.com/tag/レアメタルリサイクル"
    ],
    "engines": [
     "ddgs:google",
@@ -6658,18 +7086,18 @@
    "query": "e-waste precious metal recovery site:linkedin.com",
    "results": [
     "https://www.linkedin.com/pulse/cleaner-way-reclaim-gold-from-e-waste-2sluf",
-    "https://www.linkedin.com/posts/greentek-reman_precious-metal-recovery-from-e-waste-why-activity-7531405800704057345-bDfg",
     "https://www.linkedin.com/top-content/technology/electronic-waste-management/resource-recovery-from-e-waste/",
-    "https://www.linkedin.com/company/all-green-recycling-llc",
     "https://www.linkedin.com/posts/businessinsider_inside-one-of-the-largest-e-recyclers-facilities-activity-7442928197475856386-oRhn",
-    "https://lk.linkedin.com/jobs/view/career-opportunities-precious-metals-refining-e%E2%80%91waste-recycling-at-ceylon-waste-management-refinery-pvt-ltd-4328364049",
-    "https://www.linkedin.com/pulse/process-metal-extraction-from-pcbs-e3kaf",
     "https://in.linkedin.com/in/mayank-aggarwal-a274b8119",
+    "https://www.linkedin.com/pulse/process-metal-extraction-from-pcbs-e3kaf",
     "https://uk.linkedin.com/in/matthew-kellaway-6a577b128",
-    "https://in.linkedin.com/in/syed-sajid-ali-6764432b"
+    "https://www.linkedin.com/company/all-green-recycling-llc",
+    "https://www.linkedin.com/company/blue-planet-e-waste-solutions",
+    "https://www.linkedin.com/top-content/technology/electronic-waste-management/e-waste-economic-opportunities/",
+    "https://www.linkedin.com/pulse/united-states-electronic-scrap-precious-metals-djuhf"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -6677,681 +7105,441 @@
  ],
  "missing": {},
  "new_this_run": {
+  "痛み・損（深さの印）": [
+   {
+    "quote": "国内ステンレススクラップ市況 12月入りで一斉5円下げ 304系240円台は一旦消滅 日鉄減産と冶金・新型電炉不調が響く 400系も下げ？",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "フェロシリコン（FeSi）グローバル価格分析（11.16-11.27）：インドのみ上昇、中国は減産下でも小幅安",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "よる被害額が世界で 年間2.6兆円にも及ぶ中、ローカライズによる正規版流通を進",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
   "社会（人・担い手）": [
    {
-    "quote": "戦後復興を見据え建設業で注目のウクライナ留学生 語学力と高い専門性、雇用創出にも期待",
-    "url": "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
+    "quote": "経営人材の選考、性格特性を重視",
+    "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "鉱物資源確保に向けた共通基盤の整備（資源人材育成、関係省庁・民間との連携等）",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
+    "quote": "加えて、技術開発や人材の確保など、さまざまな課題に対応すべく、産学官が連携して取り組むこととしています",
+    "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/kokusaisigensenryaku_03.html",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "エンビプロHD リサイクル業界の人手不足解消へ",
-    "url": "https://www.iru-miru.com/article/83112",
+    "quote": "・研究開発能力の維持・強化に向けたデータセット構築や人材育",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "この取り組みは、不均一な廃棄物を扱うリサイクル工場特有の課題であった操作の属人化を防ぎ、オペレーターの物理的・精神的負担軽減および業界全体の「人手不足の解消」に貢献するもの",
-    "url": "https://www.iru-miru.com/article/83112",
+    "quote": "・ＡＩ駆動素材開発の普及に向け、データ整備や人材育成など、必要",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "また、オペレーターごとの経験の差や習熟度の違いによって処理量にばらつきが生じやすく、業界全体における慢性的な「人手不足」と「属人化の解消」、そして「働きやすい職場環境の整備」が急務となっていた",
-    "url": "https://www.iru-miru.com/article/83112",
+    "quote": "・素材開発向け基盤モデル・AIエージェントや規格統一されたデータセットの構築、人材の育成など、",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "（３）人手不足への対応",
-    "url": "https://www.iru-miru.com/article/83112",
+    "quote": "①新技術立国・競争力強化、②スタートアップ、③金融を通じた潜在力の解放、④人材育成",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "アーステクニカとともに次世代型の安全でスマートなリサイクル工場の構築を推進し、同社グループのみならず、資源循環業界全体の人手不足解消とリサイクル品質の安定化に貢献していく",
-    "url": "https://www.iru-miru.com/article/83112",
+    "quote": "家事支援サービスに係る国家資格（技能検定）の創設",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "４．人材育成 ......................................................... 52",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "の技術、人材、産業基盤は弱まり、成長の機会を失う",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "作っていくことにより、全産業を変え、日本の人材や産業の高付加価値化を実現し",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "特に、先端技術の開発と社会実装の主要な担い手であるスタートアッ",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一方で、投資を実際に 行うには、資金と人材が欠かせない",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "くわえて、17 の戦略分野やそれを支えるエッセンシャルサービスの担い手を",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "働き方を実現し、多様な人材の労働参加を促進していく",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "おける女性活躍は重要であり、女性を含め多様な人材がライフイベントによりキャ",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "内投資を全国に拡げ、地域の産業・雇用・所得を底上げ しなければならない",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "つの分野横断的な課題」への対応策は、インフラ整備、地域金融力の強化、人材の",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "を強化し、雇用と所得を増やし、消費マインドを改善し、事業収益が上がり、税率",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "また、ロボットを 導入し、データ収集、検証、標準化、人材育成を同時に進",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "点の整備等を通じ、半導体設計開発支援の強化や設計人材の育成に取り組む",
+    "url": "https://www.mhlw.go.jp/content/12602000/001753784.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "・AT、ロボットによる作業負荷軽減・生産性向上、 外国人育成就労特定技能制度の活用",
+    "url": "https://www.jwrf.or.jp/20fb0a14be939c3a9d69e31e26eb34dba46b2066.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "レアメタル など重要鉱物を「都市鉱山」から リサイクル で確保 ... レアメタル など重要鉱物を「都市鉱山」から リサイクル で確保 ... Facebook https://www.facebook.com > posts > サーキュラーエコノミ...",
+    "url": "https://www.facebook.com/KazuchikaIwataOfficial/posts/%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%A9%E3%83%BC%E3%82%A8%E3%82%B3%E3%83%8E%E3%83%9F%E3%83%BC%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E9%96%A2%E4%BF%82%E9%83%A8%E4%BC%9A%E4%BC%9A%E8%AD%B0%E3%81%AB%E5%87%BA%E5%B8%AD%E7%B5%8C%E5%9B%A3%E9%80%A3%E3%81%A8%E6%97%A5%E6%9C%AC%E8%A3%BD%E9%90%B5%E3%81%8B%E3%82%89%E3%83%92%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%92%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E3%81%AE%E8%B3%87%E6%BA%90%E7%AF%80%E7%B4%84%E3%81%AE%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%81%AB%E5%8A%A0%E3%81%88%E3%81%A6%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB%E3%81%AA%E3%81%A9%E9%87%8D%E8%A6%81%E9%89%B1%E7%89%A9%E3%82%92%E9%83%BD%E5%B8%82%E9%89%B1%E5%B1%B1/1304906408124121/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    }
   ],
   "顧客の競合（奪いに来る側）": [
    {
-    "quote": "次の太陽電池ペロブスカイトで覇権を握る国は？ 独自技術の日本か、量産で先行する中国か",
-    "url": "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "レアメタルのリサイクルに非鉄各社が注力 「脱・中国」で供給網強靱化 国も技術開発支援 - 産経ニュース",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "レアメタルのリサイクルに非鉄各社が注力 「脱・中国」で供給網強靱化 国も技術開発支援",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "レアメタルは電気自動車（EV）向けのリチウムイオン電池（LIB）などに使われる日本の製造業に欠かせない素材だが、埋蔵や生産の多くが中国など特定の国に集中し、地政学リスクを抱える",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "経済産業省によると、リチウムの製錬は約60％、コバルトは約70％、ニッケルは約50％と、多くのシェアを中国が握る",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "中国はやはり埋蔵や生産で圧倒的なシェアを持つレアアース（希土類）と同様に、レアメタルについても輸出に制限をかけることで日本などを威圧している",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "すでにタングステンやガリウムの供給は滞っているが、中国のさじ加減によっては、レアメタルの供給は今後さらに厳しくなる可能性がある",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "インド・ベンガルール、先端技術育つ（The Economist）",
+    "quote": "台湾危機「既に経済有事」レアアースが配給制になる日 有識者12人分析",
     "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "日本企業がレアアース再起動 脱中国依存へプロテリアルは国内製錬増強",
+    "quote": "広州ショーで占う27年の中国 ｢速成車｣の根絶宣言相次ぐ",
     "url": "https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "中国は世界のレアアース市場で圧倒的なシェアを持ち、アメリカをはじめとする先進国はその供給依存から脱却することを急務としている",
-    "url": "https://www.iru-miru.com/article/78327",
+    "quote": "フェロシリコン（FeSi）グローバル価格分析（11.16-11.27）：インドのみ上昇、中国は減産下でも小幅安",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "経済面では、中国依存から脱却する戦略資源として、2030年代の商業化が視野に入る",
-    "url": "https://www.iru-miru.com/article/78327",
+    "quote": "マレーシア手袋のワン・グローブ、レアアース精錬を強化 脱中国依存進める",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "米国の先進的な海洋技術と日本の海洋研究能力を組み合わせることで、商業化に向けた試験的採掘や環境保護技術の確立が期待される",
-    "url": "https://www.iru-miru.com/article/78327",
+    "quote": "MLCC輸出入Report #92輸出 2026年台湾向けの輸出平均単価上昇中",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "現代においては、日米安全保障の観点から、資源戦略も米国と共同で行うことが不可欠である",
-    "url": "https://www.iru-miru.com/article/78327",
+    "quote": "LMEニッケル在庫、中国向けに流動化へ キャンセルワラント5万トン増、インドネシアの供給制約が背景",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "国内外の法整備や国際世論、特に中国の反発を踏まえた外交戦略を併せ持つことが重要である",
-    "url": "https://www.iru-miru.com/article/78327",
+    "quote": "中国の鉄鋼業界：世界62ヵ国から輸入制限処置を受けているにもかかわらず、鋼材輸出は伸長",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "水酸化リチウム輸入Report #94 2026年後半中国からの輸入再び緩やかに増加",
-    "url": "https://www.iru-miru.com/article/78327",
+    "quote": "コンテナ運賃動向（2026年11月）、太平洋と北欧州航路は下落に転じる",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "2026年10月 コバルトくず輸出統計分析 数量8トンへ反落、中国向け再び途絶 FOBは高水準維持",
-    "url": "https://www.iru-miru.com/article/78327",
+    "quote": "中国経済、10月再び低迷・輸入以外は悪化、銀行融資がまたマイナスに・指標一覧",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "カナダのCyclic Materials、欧州で5拠点計画 独に第1号、2028年稼働目標 アジア進出も視野",
-    "url": "https://www.iru-miru.com/article/78327",
+    "quote": "ファンCEO辞任で銅相場急落 AI投資の資金循環に疑念、中国の現物逼迫と米国在庫の偏在も焦点",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "タングステン市場近況2026#11 中国内外で明暗、価格差縮小で「ワニの口」は閉口へ",
-    "url": "https://www.iru-miru.com/article/78327",
+    "quote": "2026年1－9月のインドネシアフェロニッケル輸出概況 前年比10％減へ",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "2026年11月LME亜鉛相場 月間6.3％安、月末は欧州製錬所停止で急反発 現先逆ザヤが需給格差映す",
-    "url": "https://www.iru-miru.com/article/78327",
+    "quote": "2026年10月 中国リチウムイオン電池輸出概況 日本向けは約2.9万トン",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "2026年11月LMEニッケル 月間3.3％高も上値重い インドネシア供給抑制観測と高水準在庫が綱引き",
-    "url": "https://www.iru-miru.com/article/78327",
+    "quote": "2026年10月 中国希土類系永久磁石輸出概況 日本向けは214.6トン、前月比約25%増",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "錫の輸出について、インドネシア商品取引所（ＩＣＤＸ）を介しない取引を禁止",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
+    "quote": "2026年10月 中国酸化プラセオジム輸出概況 日本向けはゼロ、台湾向けは1.05トン",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "○中国によるレアアース等の輸出枠削減（2010年）やインドネシアの鉱業法改正による事実",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
+    "quote": "3. レアアースと中国",
+    "url": "https://www.jeri.or.jp/survey/202606-07_09/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "2010年7月に成立した米国金融規制改革法（Dodd-Frank法）の中で、ＤＲＣ及び周辺国か",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
+    "quote": "重要なのは、世界中でレアアースを掘り出しているのは中国がほとんどで、精錬はいま実質的に中国でしか行なわれていない、ということです",
+    "url": "https://www.jeri.or.jp/survey/202606-07_09/",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "最近の鉱物資源をめぐる動向③ 中国の原材料輸出規制に関するＷＴＯ提訴",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "１２年３月１３日、米国及びＥＵと共に、中国に対してＷＴＯ協定に基づく協議を要請し、同年４月２",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "５日及び２６日に中国と協議を実施",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "上記協議結果を踏まえ、同年６月２７日、米国及びＥＵと共に、中国による原材料三品目に対する",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "４月２５日に、本パネル報告書について、中国が上級委員会に上訴",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "(3) 根拠ＷＴＯ協定：中国加盟議定書11.3条（輸出税の撤廃・上限輸出税率の設定）",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "中国加盟議定書第5.1条及び作業部会報告書パラグラフ83，84（貿易権の",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "資源の上位産出国（２０１３年） 上位三カ国の合計シェア",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "レアアース ①中国 ９１％ ②アメリカ ４％ ③インド ３％ 【９８％】",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "コバルト ①コンゴ民 ４８％ ②カナダ ７％ ③中国 ６％ 【６１％】",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "タングステン ①中国 ８５％ ②ロシア ４％ ③カナダ ３％ 【９２％】",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "リチウム ①チリ ３９％ ②豪州 ３７％ ③中国 １１％ 【８７％】",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    }
   ],
   "経済（規模・価格・為替）": [
    {
-    "quote": "タングステン市場近況2026#11 中国内外で明暗、価格差縮小で「ワニの口」は閉口へ",
-    "url": "https://www.iru-miru.com/article/78327",
+    "quote": "WSTS2026年秋季半導体市場予測報告 2026年は前年比2.26倍の1.8兆ドル、2027年は2.6兆ドル予想",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Fe scrap watch2026#26 中部鋼鈑事故の影響か、東京製鐵・名古屋の鉄スクラップ価格引き下げ",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "フェロシリコン（FeSi）グローバル価格分析（11.16-11.27）：インドのみ上昇、中国は減産下でも小幅安",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "MLCC輸出入Report #92輸出 2026年台湾向けの輸出平均単価上昇中",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    },
    {
     "quote": "国内半導体IC測定機器生産Report#23 2026年1-9月生産額1870億円 前年比4割増加",
-    "url": "https://www.iru-miru.com/article/78327",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "国内半導体IC測定機器生産Report#23 2026年1-9月生産額1870億円 前年比4割増加",
-    "url": "https://www.iru-miru.com/article/68669",
+    "quote": "ENEOS 12月のベンゼンの契約価格決定 前月比▲157.3 円/kg",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "日本の建設資材市場：80兆円規模の建設ブーム、AIデータセンターの拡大、インフラ投資が大きな事業機会を創出",
+    "quote": "原料炭価格と一般炭価格（11/27）：一般炭約1ヵ月ぶりの150ドル台回復",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2026年1－9月のインドネシアフェロニッケル輸出概況 前年比10％減へ",
+    "url": "https://www.iru-miru.com/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本の半導体製造装置市場：売上高48.2％増、AI半導体の拡大、先端ファブへの投資が巨大なビジネス機会を創出",
     "url": "https://www.dreamnews.jp/press/0000332942",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "スキンブースターインジェクターの世界市場（2026年～2032年）、市場規模（負圧式マルチニードルインジェクター、電子メソセラピーガン）・分析レポートを発表",
-    "url": "https://newscast.jp/news/8926979",
+    "quote": "日本の半導体製造装置市場：売上高48.2％増、AI半導体の拡大、先端ファ...",
+    "url": "https://www.dreamnews.jp/press/0000332942",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "UWB測位タグの世界市場（2026年～2032年）、市場規模（リストバンド型、カード型、その他）・分析レポートを発表",
-    "url": "https://newscast.jp/news/8926979",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "一水和物結晶性グルコースの世界市場（2026年～2032年）、市場規模（食品用、医薬品用、工業用、その他）・分析レポートを発表",
-    "url": "https://newscast.jp/news/8926979",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "塩化ビニルモノマー（VCM）の世界市場（2026年～2032年）、市場規模（液体塩化ビニルモノマー、固体塩化ビニルモノマー）・分析レポートを発表",
-    "url": "https://newscast.jp/news/8926979",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    }
   ],
   "政治（法・予算・規制）": [
    {
-    "quote": "非資源国の日本にとって、資源循環によるサプライチェーン（供給網）強靱化は、経済安全保障上の重要課題となる",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
+    "quote": "2026アジア国際ブラックマス・リサイクル技術会議：市場編② 規制と現実のずれ",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "政府は地政学リスクを最小化するため、使用済みLIBからのレアメタルのリサイクルが必要だとして、民間企業の技術開発を支援する",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
+    "quote": "アーカイブ：第3回CMSS リン編〜経済安全保障から、半導体・電池・資源循環まで 〜",
+    "url": "https://www.iru-miru.com/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "処理コストや環境規制が商業化の大きな課題である",
-    "url": "https://www.iru-miru.com/article/78327",
+    "quote": "多くの場合、環境規制や社会的受容性といった「環境制約」がボトルネックになります",
+    "url": "https://www.jeri.or.jp/survey/202606-07_09/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "2033–2039年：規制認可と初期商業化を目指す",
-    "url": "https://www.iru-miru.com/article/78327",
+    "quote": "たとえばオーストラリアで採掘しても、環境規制の厳しさから別の国で処理（いわゆるロンダリング）を挟む形でサプライチェーンが組まれている実例もあります",
+    "url": "https://www.jeri.or.jp/survey/202606-07_09/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "2026年11月LMEアルミ相場 月間9.1％安、3M下落と現物高が併存 逆ザヤ405ドルでLMEが緊急規制",
-    "url": "https://www.iru-miru.com/article/78327",
+    "quote": "基礎研究としては有意義でも、資源セキュリティや経済安全保障に資するアクションにはなりにくいというのが私の見解です",
+    "url": "https://www.jeri.or.jp/survey/202606-07_09/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "90年頃から原材料の輸出数量を規制",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
+    "quote": "日本政府は、中国に大きく依存している現状を踏まえ、供給源の多様化、国内リサイクル能力の向上、戦略備蓄の強化などを積極的に進めています",
+    "url": "https://www.dreamnews.jp/press/0000332942",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "○中国によるレアアース等の輸出枠削減（2010年）やインドネシアの鉱業法改正による事実",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
+    "quote": "政府は2050年までのカーボンニュートラル達成とグリーントランスフォーメーション（GX）の推進を目指しており、リサイクルと技術革新による国内サプライチェーン構築を後押ししています",
+    "url": "https://www.dreamnews.jp/press/0000332942",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "上の鉱石輸出禁止措置（法改正は2009年、実施は2014年）のように、資源ナショナリズ",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
+    "quote": "サプライチェーンの強靭化 - 非中国系供給源の確保と重要鉱物の備蓄を促進する政府施策",
+    "url": "https://www.dreamnews.jp/press/0000332942",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "最近の鉱物資源をめぐる動向② 鉱物資源に対する規制強化（紛争鉱物規制）",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
+    "quote": "政府の「重要鉱物戦略」では、国内リサイクル、海外連携、研究資金支援を通じて、安定的なレアアース供給の確保を目指しています",
+    "url": "https://www.dreamnews.jp/press/0000332942",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "2010年7月に成立した米国金融規制改革法（Dodd-Frank法）の中で、ＤＲＣ及び周辺国か",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
+    "quote": "日本のジェネリック医薬品市場：政府による医薬品供給安定化改革、国内API製造、需要の拡大が新たなビジネス機会を創出",
+    "url": "https://www.dreamnews.jp/press/0000332942",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "本年中にも紛争鉱物を規制する法案を議会において審議予定",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
+    "quote": "政府は「危機管理投資」、「成長投資」の戦略分野として、以下の17分野を選定しました",
+    "url": "https://go.sbisec.co.jp/media/report/dom_em_weekly/dom_em_weekly_251210.html",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "最近の鉱物資源をめぐる動向③ 中国の原材料輸出規制に関するＷＴＯ提訴",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
+    "quote": "2026年から日本政府は本格的な調査に乗り出す計画で、1月には試験掘削が予定されています（各種報道ベース）",
+    "url": "https://go.sbisec.co.jp/media/report/dom_em_weekly/dom_em_weekly_251210.html",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "政府間の協議によって問題解決に至らない場合、ＷＴＯ加盟国の要請により、パネル（第１審）という準司法的な第三",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
+    "quote": "・取引所または日証金、当社による信用規制・注意喚起銘柄を除外",
+    "url": "https://go.sbisec.co.jp/media/report/dom_em_weekly/dom_em_weekly_251210.html",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "輸出規制（輸出数量制限、輸出税の賦課）について、WTOパネル（第１審）での審理を要請",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
+    "quote": "南鳥島のレアアース泥が商業化された場合、政府が民間企業に精錬参画を要請する可能性があります",
+    "url": "https://go.sbisec.co.jp/media/report/dom_em_weekly/dom_em_weekly_251210.html",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "アを占めており、中国において輸出管理の対象鉱種となっていることから、今後中国政府",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "の政策によっては、生産及び輸出管理強化の可能性も否定できず、引き続き供給リスク",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "特に、米国金融規制改革法（Dodd-Frank法）や",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/026_04_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "顧客（金を払う側）": [
-   {
-    "quote": "次の太陽電池ペロブスカイトで覇権を握る国は？ 独自技術の日本か、量産で先行する中国か",
-    "url": "https://japan-forward.com/ja/japanese-companies-race-recycle-rare-metals-china-risk-grows/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "実証プラント（岡山県）での検証とともに、正極材メーカーへのサンプル供給を通じ性能評価を進めている",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "各社がレアメタルのリサイクルを強化しているのは、地政学リスクの高まりを背景に、調達先の多角化を急ぐ必要が出てきたためだ",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "政府は地政学リスクを最小化するため、使用済みLIBからのレアメタルのリサイクルが必要だとして、民間企業の技術開発を支援する",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "タンタル 海外取引先企業が豪州鉱山の再開を検討中",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": " 我が国企業の高い国際競争力を維持・強化",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "・コアなレアアース技術を有する企業の国内立地を支援 （新規更新投資を支援し企業・技術の海外への流出防止）",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": " レアアース等、希尐資源を回収するリサイクル設備を導入",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "設備導入支援（補正予算） 使用量５０％削減達成",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "り一層厳しくなってきており、企業は在庫で生産を維持",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "FCC触媒は、補正予算による、代替材料の開発に成功したものの、量産化へはまだ時間がかかるため、引き続き中国からのランタンの輸入が必要",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "価格高騰と中国内外価格差のため中国メーカーが市場を伸ばしている",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": " 中国政府・企業が供給を絞っているジスプロシウムを含む 、電動パワーステアリングやオルタネーター等の車載モーター ・",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": " 実証・評価を終了した事業の量産化、分離精製プラントの国内立地等のための設備投資を支援",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "○レアアース・レアメタルの前倒し調達を実現するために、三井住友フィナンシャルグループがレア",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "アース・レアメタルの調達資金と所有機能を提供",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": " 企業がレアアース ・レアメタルを消費するまでの間 、日本国内で三井住友フィナンシャルグループが企業のためにレアアー",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "企業がレアアース・レアメタルを消費するまで資金負担無し",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "（参考３）平成２３年度以降の国内レアアース・レアメタルユーザー企業対策",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    }
   ],
   "顧客の顧客（発注元が求めること）": [
    {
-    "quote": "日本の地理情報システム（GIS）市場：AI、デジタルツイン、スマートシティへの投資が世界のサプライヤーに大きな事業機会を創出",
-    "url": "https://www.dreamnews.jp/press/0000332942",
+    "quote": "⚫ 最終顧客の要求機能の高度化により、軽量・高耐熱・高周波特性・加工性といった複数の性能を両立できる",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "技術（新しい技術・実証）": [
-   {
-    "quote": "レアメタルのリサイクルに非鉄各社が注力 「脱・中国」で供給網強靱化 国も技術開発支援 - 産経ニュース",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "レアメタルのリサイクルに非鉄各社が注力 「脱・中国」で供給網強靱化 国も技術開発支援",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
+    "quote": "⚫ 欧州を中心とした素材製造プロセスの脱炭素化により、高機能性に加えて低炭素な部素材を求めるように需要家の嗜好が変化",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "DOWAホールディングスは6月末、粉砕した使用済みLIBから中間原料「ブラックマス」を取り出し、正極材の素材「ニッケル・コバルト硫酸塩」を回収する工程を開発した",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
+    "quote": "・各国も脱炭素化に向けた技術開発や投資を進める中、日本でも低炭素金属部素材の供給体制を",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "実証プラント（岡山県）での検証とともに、正極材メーカーへのサンプル供給を通じ性能評価を進めている",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
+    "quote": "・各国も脱炭素化に向けた技術開発や投資を推進している中、日本でもグリーン鉄の供給体",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "また、JX金属はLIBからリチウムを90％以上回収できる新工程を開発した",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
+    "quote": "鉄系金属、非鉄金属、貴金属、白金族元素、レアメタル、電池金属など多様な資源を対象としており、単なる廃棄物処理ではなく、希少資源の安定確保や脱炭素社会実現を支える重要な産業基盤として位置付けられている",
+    "url": "https://www.atpress.ne.jp/news/1207796",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "このほか三菱マテリアルは今年6月、レアメタルを回収・精製する実証プラントを福島県内に完工した",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "政府は地政学リスクを最小化するため、使用済みLIBからのレアメタルのリサイクルが必要だとして、民間企業の技術開発を支援する",
-    "url": "https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "○製造工程で発生 するレアアースのリサイク ル技術開発",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "・資源国協力事業（持続的資源開発推進対策事業） ３９．９億円（平成23年度三次補正予算）",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "○リサイクル優先レアメタルの回収技術開発 1.2億円【新規】",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "・資源開発の多様なステージに対応し複数の支援機関（JOGMEC、JBIC、NEXI、JICA）と支援施",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "○資源循環実証事業 1.2億円【新規】",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "・日印首脳合意「共同での開発可能性を追求」",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "（参考２）我が国が参画するレアアース開発プロジェクト",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "鉱種 レアアース・レアメタル使用量削減・代替材料開発 実施内容",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ジスプロシウム（重稀土） 希尐金属代替材料開発プロジェクトで現状から３０％以上削減を目標",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "また、希尐金属代替・削減技術実用化開発助成事業でもレアアース",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "磁石におけるレアアース削減技術開発等に補助",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "希尐金属代替・削減技術実用化開発助成事業でネオジムを使用しな",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "い磁石の開発、ネオジム磁石のリサイクル技術実用化開発等に補助",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "希尐金属代替材料開発プロジェクトで現状から３０％以上削減を目標",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "また、希尐金属代替・削減技術実用化開発助成事業で高純度で分離",
-    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "製品製造に係る実証・技術開発等の実施、スキーム整備 人",
-    "url": "https://www.jwrf.or.jp/01ec09b732abec2175b7e6454c5d1d92c7fba674.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    }
   ]
  },
- "runs": 9,
+ "runs": 10,
  "first_researched_at": "2026-11-04T01:11:29.839487+00:00"
 }
